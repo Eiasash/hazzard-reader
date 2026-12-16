@@ -503571,19 +503571,19 @@
     "id": "mcq-33d8e893909c5c615bc0c7b0",
     "sourceIndex": 7205,
     "kind": "practice",
-    "q": "A 77-year-old woman with confirmed primary hyperparathyroidism has no fractures, renal stones or nephrocalcinosis. Adjusted calcium is 11.1 mg/dL with an upper limit of 10.2 mg/dL. The lowest bone density is 2.4 standard deviations below the young adult mean at the distal radius. Glomerular filtration is 62 mL/min and a complete 24-hour collection contains 275 mg of calcium. Which finding independently meets a current surgical criterion?",
+    "q": "A 77-year-old woman with primary hyperparathyroidism has no fractures or stones. Calcium is 11.1 mg/dL with an upper limit of 10.2 mg/dL. Radius density is 2.4 standard deviations below the young adult mean. Filtration is 62 mL/min and 24-hour urine calcium is 275 mg. Which finding meets a surgical criterion?",
     "o": [
+      "Urinary calcium excretion",
       "Filtration measurement",
       "Distal forearm density",
-      "Circulating calcium level",
-      "Daily calcium excretion"
+      "Circulating calcium level"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary calcium above 250 mg/day meets the renal criterion for a woman. The other results fall just short of their thresholds.**\n\n**A. Filtration measurement.** The renal function criterion requires a rate below 60 mL/min, just under her measured value.\n**B. Distal forearm density.** The radius qualifies as a site, but the deficit must reach at least 2.5 standard deviations.\n**C. Circulating calcium level.** The excess is 0.9 mg/dL and the serum criterion requires more than 1 mg/dL above normal.\n**D. Daily calcium excretion.** Her 275 mg exceeds the female cutoff even though it would fall below the male cutoff of 300 mg/day.\n\nTrap: Distal forearm density can determine eligibility, but a deficit of 2.4 standard deviations misses the threshold.\n\nKey note: Hazzard lists urinary calcium above 400 mg in 24 hours. Current criteria instead use sex-specific thresholds.\n\nReference · Hazzard 8e, Ch. 97, p. 1539 and Fraga et al., Diagnostics 2026, section 9.1, Table 3.",
+    "explanation": "**Urinary calcium above 250 mg/day meets the renal criterion for a woman. The other results fall just short of their thresholds.**\n\n**A. Urinary calcium excretion.** Her 275 mg exceeds the female cutoff even though it would fall below the male cutoff of 300 mg/day.\n**B. Filtration measurement.** The renal function criterion requires a rate below 60 mL/min, just under her measured value.\n**C. Distal forearm density.** The radius qualifies as a site, but the deficit must reach at least 2.5 standard deviations.\n**D. Circulating calcium level.** The excess is 0.9 mg/dL and the serum criterion requires more than 1 mg/dL above normal.\n\nTrap: Distal forearm density can determine eligibility, but a deficit of 2.4 standard deviations misses the threshold.\n\nKey note: Hazzard lists urinary calcium above 400 mg in 24 hours. Current criteria instead use sex-specific thresholds.\n\nReference · Hazzard 8e, Ch. 97, p. 1539 and Fraga et al., Diagnostics 2026, section 9.1, Table 3.",
     "ref": "Hazzard 8e, Ch. 97, p. 1539 and Fraga et al., Diagnostics 2026, section 9.1, Table 3",
     "images": [],
     "topic": 71,
@@ -503592,37 +503592,40 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Fraga et al.",
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 97, p. 1539 and Fraga et al., Diagnostics 2026, section 9.1, Table 3",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Filtration measurement.** The renal function criterion requires a rate below 60 mL/min, just under her measured value."
+          "body": ". Urinary calcium excretion.** Her 275 mg exceeds the female cutoff even though it would fall below the male cutoff of 300 mg/day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Distal forearm density.** The radius qualifies as a site, but the deficit must reach at least 2.5 standard deviations."
+          "body": ". Filtration measurement.** The renal function criterion requires a rate below 60 mL/min, just under her measured value."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Circulating calcium level.** The excess is 0.9 mg/dL and the serum criterion requires more than 1 mg/dL above normal."
+          "body": ". Distal forearm density.** The radius qualifies as a site, but the deficit must reach at least 2.5 standard deviations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily calcium excretion.** Her 275 mg exceeds the female cutoff even though it would fall below the male cutoff of 300 mg/day."
+          "body": ". Circulating calcium level.** The excess is 0.9 mg/dL and the serum criterion requires more than 1 mg/dL above normal."
         }
       ]
     ],
@@ -503653,25 +503656,26 @@
       {
         "text": "\nTrap: Distal forearm density can determine eligibility, but a deficit of 2.4 standard deviations misses the threshold.\n\nKey note: Hazzard lists urinary calcium above 400 mg in 24 hours. Current criteria instead use sex-specific thresholds.\n\nReference · Hazzard 8e, Ch. 97, p. 1539 and Fraga et al., Diagnostics 2026, section 9.1, Table 3."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-0b42c26088729d1e1829b430",
     "sourceIndex": 7206,
     "kind": "practice",
-    "q": "A 72-year-old woman referred before possible neck surgery has adjusted calcium of 10.8 and 10.9 mg/dL three weeks apart, with an upper limit of 10.2 mg/dL. Intact parathyroid hormone is near the upper end of normal on both occasions. Kidney function and vitamin D status are normal. She takes neither lithium nor a thiazide. Calcium clearance is 0.7 mL/min and creatinine clearance is 100 mL/min. Which alternative to a sporadic parathyroid adenoma warrants focused assessment before proceeding?",
+    "q": "A 72-year-old woman referred for parathyroid surgery has calcium of 10.8 and 10.9 mg/dL with an upper limit of 10.2 mg/dL and high-normal parathyroid hormone. Kidney function and vitamin D are normal. Calcium clearance is 0.7 mL/min and creatinine clearance 100 mL/min. Which alternative to an adenoma needs assessment before surgery?",
     "o": [
-      "Familial hypocalciuric hypercalcemia",
       "Autonomous secretion after renal failure",
       "Local osteolysis from multiple myeloma",
-      "Calcitriol production by a lymphoma"
+      "Calcitriol production by a lymphoma",
+      "Familial hypocalciuric hypercalcemia"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Calcium clearance is less than 1% of creatinine clearance. This pattern with persistent hypercalcemia and unsuppressed parathyroid hormone raises suspicion of familial hypocalciuric hypercalcemia.**\n\n**A. Familial hypocalciuric hypercalcemia.** The clearance ratio of 0.7% is in the range typical of familial hypocalciuric hypercalcemia, making investigation appropriate before surgery.\n**B. Autonomous secretion after renal failure.** Tertiary hyperparathyroidism would fit advanced chronic kidney disease, whereas kidney function here is preserved.\n**C. Local osteolysis from multiple myeloma.** Osteolytic hypercalcemia usually suppresses parathyroid hormone instead of leaving it near the upper limit.\n**D. Calcitriol production by a lymphoma.** Excess calcitriol belongs to the low parathyroid hormone group of causes of hypercalcemia.\n\nTrap: Local osteolysis from multiple myeloma may cause hypercalcemia in older adults, but a high-normal hormone concentration is inappropriate for that mechanism.\n\nReference · Hazzard 8e, Ch. 97, p. 1538 and Fraga et al., Diagnostics 2026, sections 4 and 8.",
+    "explanation": "**Calcium clearance is less than 1% of creatinine clearance. This pattern with persistent hypercalcemia and unsuppressed parathyroid hormone raises suspicion of familial hypocalciuric hypercalcemia.**\n\n**A. Autonomous secretion after renal failure.** Tertiary hyperparathyroidism would fit advanced chronic kidney disease, whereas kidney function here is preserved.\n**B. Local osteolysis from multiple myeloma.** Osteolytic hypercalcemia usually suppresses parathyroid hormone instead of leaving it near the upper limit.\n**C. Calcitriol production by a lymphoma.** Excess calcitriol belongs to the low parathyroid hormone group of causes of hypercalcemia.\n**D. Familial hypocalciuric hypercalcemia.** The clearance ratio of 0.7% is in the range typical of familial hypocalciuric hypercalcemia, making investigation appropriate before surgery.\n\nTrap: Local osteolysis from multiple myeloma may cause hypercalcemia in older adults, but a high-normal hormone concentration is inappropriate for that mechanism.\n\nReference · Hazzard 8e, Ch. 97, p. 1538 and Fraga et al., Diagnostics 2026, sections 4 and 8.",
     "ref": "Hazzard 8e, Ch. 97, p. 1538 and Fraga et al., Diagnostics 2026, sections 4 and 8",
     "images": [],
     "topic": 71,
@@ -503680,37 +503684,40 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Fraga et al.",
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 97, p. 1538 and Fraga et al., Diagnostics 2026, sections 4 and 8",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Familial hypocalciuric hypercalcemia.** The clearance ratio of 0.7% is in the range typical of familial hypocalciuric hypercalcemia, making investigation appropriate before surgery."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Autonomous secretion after renal failure.** Tertiary hyperparathyroidism would fit advanced chronic kidney disease, whereas kidney function here is preserved."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "C",
+          "sourceLabel": "B",
           "body": ". Local osteolysis from multiple myeloma.** Osteolytic hypercalcemia usually suppresses parathyroid hormone instead of leaving it near the upper limit."
         }
       ],
       [
         {
           "prefix": "**",
-          "sourceLabel": "D",
+          "sourceLabel": "C",
           "body": ". Calcitriol production by a lymphoma.** Excess calcitriol belongs to the low parathyroid hormone group of causes of hypercalcemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Familial hypocalciuric hypercalcemia.** The clearance ratio of 0.7% is in the range typical of familial hypocalciuric hypercalcemia, making investigation appropriate before surgery."
         }
       ]
     ],
@@ -503741,7 +503748,8 @@
       {
         "text": "\nTrap: Local osteolysis from multiple myeloma may cause hypercalcemia in older adults, but a high-normal hormone concentration is inappropriate for that mechanism.\n\nReference · Hazzard 8e, Ch. 97, p. 1538 and Fraga et al., Diagnostics 2026, sections 4 and 8."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-cbdf3ecf7746789d4606de43",
@@ -503835,20 +503843,20 @@
     "id": "mcq-b2e0cd4e02dcb2bc030eed72",
     "sourceIndex": 7208,
     "kind": "practice",
-    "q": "Four adults aged 72 to 80 have incidentally detected adrenal masses. Hormonal evaluation is negative and none has a known cancer. Each report gives maximum diameter in centimetres, appearance and attenuation in Hounsfield units on unenhanced computed tomography. Which lesion can leave imaging follow-up on the initial findings alone?",
+    "q": "A 77-year-old man has a homogeneous 4.3 cm left adrenal mass of 10 Hounsfield units on unenhanced computed tomography done for kidney stones. Hormonal evaluation is negative and he has no history of cancer. What follow-up does the adrenal mass need?",
     "o": [
-      "3.8 cm, homogeneous, 11 units",
-      "3.4 cm, heterogeneous, 9 units",
-      "4.3 cm, homogeneous, 10 units",
-      "4.1 cm, homogeneous, 18 units"
+      "No further adrenal imaging",
+      "Repeat unenhanced CT in 12 months",
+      "Immediate contrast washout imaging",
+      "Adrenalectomy for size above 4 cm"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A homogeneous adrenal mass measuring at most 10 Hounsfield units on an unenhanced scan has benign imaging features regardless of diameter.**\n\n**A. 3.8 cm, homogeneous, 11 units.** This small lesion enters the 11 to 20 unit band for which further characterization is suggested.\n**B. 3.4 cm, heterogeneous, 9 units.** The low attenuation cannot establish the benign pattern because the lesion is internally heterogeneous.\n**C. 4.3 cm, homogeneous, 10 units.** The attenuation is at the inclusive cutoff and uniformity is preserved despite the diameter above 4 cm.\n**D. 4.1 cm, homogeneous, 18 units.** A mass at least 4 cm across with attenuation in this intermediate range needs individualized assessment.\n\nTrap: The homogeneous mass at 11 units looks reassuring by size, but its attenuation is one unit beyond the benign cutoff.\n\nKey note: Hazzard describes low density as below 10 units. Current guidance instead includes 10 units and removes the size restriction for homogeneous lesions.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Table 1 and Assessment of malignancy risk.",
-    "ref": "Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Table 1 and Assessment of malignancy risk",
+    "explanation": "**A homogeneous adrenal mass of 10 Hounsfield units or less on unenhanced imaging is benign irrespective of size and needs no further imaging.**\n\n**A. No further adrenal imaging.** His mass is homogeneous at 10 units, and the size criterion of 4 cm no longer applies to such lesions.\n**B. Repeat unenhanced CT in 12 months.** Repeat imaging applies to homogeneous tumors of 11 to 20 units under 4 cm, not to a mass at 10 units.\n**C. Immediate contrast washout imaging.** Immediate additional imaging is reserved for nonfunctioning tumors of 11 to 20 units, a band his mass does not reach.\n**D. Adrenalectomy for size above 4 cm.** Low density, here 10 units, outweighs size, because values this low occur only in benign adrenal tumors.\n\nTrap: Adrenalectomy for size above 4 cm reflects the older size rule, but homogeneous masses at 10 units or less are benign at any size.\n\nKey note: Hazzard describes density below 10 units as excluding malignancy and masses over 4 cm as more likely malignant. The 2023 European guidance instead removes the size criterion for homogeneous masses of 10 units or less.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Assessment of malignancy risk.",
+    "ref": "Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Assessment of malignancy risk",
     "images": [],
     "topic": 71,
     "law": false,
@@ -503856,43 +503864,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Park and Kim",
-      "locator": "Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Table 1 and Assessment of malignancy risk",
-      "outcome": "VERIFIED"
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Assessment of malignancy risk",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 3.8 cm, homogeneous, 11 units.** This small lesion enters the 11 to 20 unit band for which further characterization is suggested."
+          "body": ". No further adrenal imaging.** His mass is homogeneous at 10 units, and the size criterion of 4 cm no longer applies to such lesions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 3.4 cm, heterogeneous, 9 units.** The low attenuation cannot establish the benign pattern because the lesion is internally heterogeneous."
+          "body": ". Repeat unenhanced CT in 12 months.** Repeat imaging applies to homogeneous tumors of 11 to 20 units under 4 cm, not to a mass at 10 units."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 4.3 cm, homogeneous, 10 units.** The attenuation is at the inclusive cutoff and uniformity is preserved despite the diameter above 4 cm."
+          "body": ". Immediate contrast washout imaging.** Immediate additional imaging is reserved for nonfunctioning tumors of 11 to 20 units, a band his mass does not reach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 4.1 cm, homogeneous, 18 units.** A mass at least 4 cm across with attenuation in this intermediate range needs individualized assessment."
+          "body": ". Adrenalectomy for size above 4 cm.** Low density, here 10 units, outweighs size, because values this low occur only in benign adrenal tumors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A homogeneous adrenal mass measuring at most 10 Hounsfield units on an unenhanced scan has benign imaging features regardless of diameter.**\n"
+        "text": "**A homogeneous adrenal mass of 10 Hounsfield units or less on unenhanced imaging is benign irrespective of size and needs no further imaging.**\n"
       },
       {
         "options": [
@@ -503915,27 +503926,28 @@
         ]
       },
       {
-        "text": "\nTrap: The homogeneous mass at 11 units looks reassuring by size, but its attenuation is one unit beyond the benign cutoff.\n\nKey note: Hazzard describes low density as below 10 units. Current guidance instead includes 10 units and removes the size restriction for homogeneous lesions.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Table 1 and Assessment of malignancy risk."
+        "text": "\nTrap: Adrenalectomy for size above 4 cm reflects the older size rule, but homogeneous masses at 10 units or less are benign at any size.\n\nKey note: Hazzard describes density below 10 units as excluding malignancy and masses over 4 cm as more likely malignant. The 2023 European guidance instead removes the size criterion for homogeneous masses of 10 units or less.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Assessment of malignancy risk."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e58e609b4c5c37b896499606",
     "sourceIndex": 7209,
     "kind": "practice",
-    "q": "Four older patients with indeterminate nonfunctioning adrenal nodules chose imaging surveillance. Follow-up at 9 months shows no new morphological abnormality. The same radiologist remeasures each maximum diameter in the original plane. Which change crosses both components of the growth criterion suggesting malignancy?",
+    "q": "An 80-year-old woman chose surveillance for an indeterminate nonfunctioning adrenal nodule of 24 mm. Repeat noncontrast imaging 9 months later shows 29 mm with no new features. She is fit for surgery. What is the next step?",
     "o": [
-      "From 24 to 29 mm",
-      "From 25 to 30 mm",
-      "From 32 to 38 mm",
-      "From 16 to 20 mm"
+      "Repeat noncontrast imaging in 6 to 12 months",
+      "Surgical excision given the growth",
+      "Stop follow-up as growth is under 1 cm",
+      "Treat as benign since it is nonfunctioning"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Suspicious growth requires more than 20% enlargement and an absolute increase of at least 5 mm. Growth from 24 to 29 mm meets both conditions.**\n\n**A. From 24 to 29 mm.** The gain is exactly 5 mm and just over one fifth of the initial diameter.\n**B. From 25 to 30 mm.** This also adds 5 mm but reaches exactly 20%, short of the strict proportional criterion.\n**C. From 32 to 38 mm.** The 6 mm increase exceeds the absolute minimum but is less than one fifth of baseline.\n**D. From 16 to 20 mm.** The relative increase exceeds 20% but the absolute gain is only 4 mm.\n\nTrap: Growth from 25 to 30 mm meets the absolute minimum, but the required percentage must be exceeded rather than equalled.\n\nKey note: Hazzard describes growth of at least 5 mm within 12 months as significant. Updated guidance also requires a proportional increase above 20%.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses.",
+    "explanation": "**Growth of more than 20% and at least 5 mm in maximum diameter suggests malignancy. Her nodule grew 5 mm from 24 mm, more than a fifth, so surgery should be considered.**\n\n**A. Repeat noncontrast imaging in 6 to 12 months.** Further interval imaging is suggested when growth stays below the threshold, which hers does not.\n**B. Surgical excision given the growth.** A rise from 24 to 29 mm adds 5 mm and exceeds a fifth of the baseline diameter, meeting both growth criteria.\n**C. Stop follow-up as growth is under 1 cm.** A rise above 1 cm is the older Korean criterion. The European criterion is over 20% and at least 5 mm, which she meets.\n**D. Treat as benign since it is nonfunctioning.** Normal hormone testing does not settle malignancy when an indeterminate mass grows significantly.\n\nTrap: Repeat noncontrast imaging in 6 to 12 months suits growth below the threshold, but 5 mm and over a fifth meet both components.\n\nKey note: Hazzard describes growth of at least 5 mm within 12 months as significant. Updated guidance also requires a proportional increase above 20%.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses.",
     "ref": "Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses",
     "images": [],
     "topic": 71,
@@ -503944,43 +503956,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Park and Kim",
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". From 24 to 29 mm.** The gain is exactly 5 mm and just over one fifth of the initial diameter."
+          "body": ". Repeat noncontrast imaging in 6 to 12 months.** Further interval imaging is suggested when growth stays below the threshold, which hers does not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". From 25 to 30 mm.** This also adds 5 mm but reaches exactly 20%, short of the strict proportional criterion."
+          "body": ". Surgical excision given the growth.** A rise from 24 to 29 mm adds 5 mm and exceeds a fifth of the baseline diameter, meeting both growth criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". From 32 to 38 mm.** The 6 mm increase exceeds the absolute minimum but is less than one fifth of baseline."
+          "body": ". Stop follow-up as growth is under 1 cm.** A rise above 1 cm is the older Korean criterion. The European criterion is over 20% and at least 5 mm, which she meets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". From 16 to 20 mm.** The relative increase exceeds 20% but the absolute gain is only 4 mm."
+          "body": ". Treat as benign since it is nonfunctioning.** Normal hormone testing does not settle malignancy when an indeterminate mass grows significantly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suspicious growth requires more than 20% enlargement and an absolute increase of at least 5 mm. Growth from 24 to 29 mm meets both conditions.**\n"
+        "text": "**Growth of more than 20% and at least 5 mm in maximum diameter suggests malignancy. Her nodule grew 5 mm from 24 mm, more than a fifth, so surgery should be considered.**\n"
       },
       {
         "options": [
@@ -504003,9 +504018,10 @@
         ]
       },
       {
-        "text": "\nTrap: Growth from 25 to 30 mm meets the absolute minimum, but the required percentage must be exceeded rather than equalled.\n\nKey note: Hazzard describes growth of at least 5 mm within 12 months as significant. Updated guidance also requires a proportional increase above 20%.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses."
+        "text": "\nTrap: Repeat noncontrast imaging in 6 to 12 months suits growth below the threshold, but 5 mm and over a fifth meet both components.\n\nKey note: Hazzard describes growth of at least 5 mm within 12 months as significant. Updated guidance also requires a proportional increase above 20%.\n\nReference · Hazzard 8e, Ch. 97, p. 1532 and Park and Kim, Endocrinol Metab 2023, Indeterminate adrenal masses."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-7fce70ccc07b4357d6933b08",
@@ -504099,7 +504115,7 @@
     "id": "mcq-6962e6e48e89b2a27d56f6de",
     "sourceIndex": 7211,
     "kind": "practice",
-    "q": "A 76-year-old man took prednisone for 14 months for polymyalgia rheumatica. His illness is controlled and he is down to 5 mg daily. He wants biochemical confirmation of recovery before stopping. After withholding the dose for 24 hours, his serum cortisol at 8 in the morning is 8.7 μg/dL. Blood pressure and potassium are normal. Which plan fits this result?",
+    "q": "A 76-year-old man has taken prednisone for 14 months for polymyalgia rheumatica and is down to 5 mg daily. After withholding it for 24 hours, his serum cortisol at 8 in the morning is 8.7 μg/dL. Blood pressure and potassium are normal. Which plan fits this result?",
     "o": [
       "Stop prednisone and retest if symptoms recur",
       "Add fludrocortisone and repeat the cortisol",
@@ -504120,9 +504136,12 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Beuschlein et al.",
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
       "locator": "Ch. 97, pp. 1531, 1532 and Beuschlein et al., Joint guideline on glucocorticoid-induced adrenal insufficiency 2024, recommendations 2.7, 2.8 and 2.12",
-      "outcome": "VERIFIED"
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
@@ -504181,7 +504200,8 @@
       {
         "text": "\nTrap: An immediate corticotropin test can investigate adrenal insufficiency, but recovery during a taper is usually followed with serial morning cortisol measurements.\n\nReference · Hazzard 8e, Ch. 97, pp. 1531, 1532 and Beuschlein et al., Joint guideline on glucocorticoid-induced adrenal insufficiency 2024, recommendations 2.7, 2.8 and 2.12."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-72e57bfdf225764c5f926837",
@@ -504275,19 +504295,19 @@
     "id": "mcq-02df4347afa815f96ffd12a0",
     "sourceIndex": 7213,
     "kind": "practice",
-    "q": "A 78-year-old man has constant nocturnal thigh pain attributed to an expanded femur with cortical thickening, coarse trabeculae and mixed lytic and sclerotic areas. Scintigraphy shows intense uptake confined to that bone. Total alkaline phosphatase is normal. Calcium and vitamin D are adequate. He is well hydrated and renal function is stable. Creatinine clearance calculated using actual weight is stable at 35 mL/min. Which initial treatment plan best fits his symptoms and renal function?",
+    "q": "A 78-year-old man has night pain in a thigh where radiographs show an expanded femur with coarse trabeculae and mixed lytic and sclerotic areas. Scintigraphy shows uptake in that bone alone. Total alkaline phosphatase is normal, vitamin D is replete and creatinine clearance is stable at 35 mL/min. Which plan fits?",
     "o": [
       "Reduce the dose at a clearance of 35 mL/min",
+      "Give one 5 mg zoledronic acid infusion",
       "Wait for the enzyme to reach twice normal",
-      "Schedule yearly zoledronic acid infusions",
-      "Give one 5 mg zoledronic acid infusion"
+      "Schedule yearly zoledronic acid infusions"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Pain attributable to active Paget disease warrants treatment even with normal total alkaline phosphatase. At a stable clearance of 35 mL/min, the full 5 mg dose of zoledronic acid is appropriate.**\n\n**A. Reduce the dose at a clearance of 35 mL/min.** The restriction applies below 35 mL/min, and no dose reduction is required at the boundary.\n**B. Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment.\n**C. Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer.\n**D. Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease.\n\nTrap: Waiting for the enzyme to reach twice normal overlooks the normal results possible in single-bone disease. His bone pain is sufficient to justify therapy.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
+    "explanation": "**Pain attributable to active Paget disease warrants treatment even with normal total alkaline phosphatase. At a stable clearance of 35 mL/min, the full 5 mg dose of zoledronic acid is appropriate.**\n\n**A. Reduce the dose at a clearance of 35 mL/min.** The restriction applies below 35 mL/min, and no dose reduction is required at the boundary.\n**B. Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease.\n**C. Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment.\n**D. Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer.\n\nTrap: Waiting for the enzyme to reach twice normal overlooks the normal results possible in single-bone disease. His bone pain is sufficient to justify therapy.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
     "ref": "Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
     "images": [],
     "topic": 71,
@@ -504296,12 +504316,12 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
@@ -504315,21 +504335,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment."
+          "body": ". Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer."
+          "body": ". Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease."
+          "body": ". Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer."
         }
       ]
     ],
@@ -504367,20 +504387,20 @@
     "id": "mcq-1fdc6994bdb2136bf820d29c",
     "sourceIndex": 7214,
     "kind": "practice",
-    "q": "A 74-year-old man with reduced libido has an incidental 34 mm solid sellar mass. Testosterone is low with inappropriately normal gonadotropins. Prolactin is 46 ng/mL and remains 44 ng/mL after quiet rest. He takes verapamil and thyroid function is normal. Before attributing the result to medication or stalk compression, which laboratory step directly tests whether the mass is secreting far more hormone than reported?",
+    "q": "A 74-year-old man has a 14 mm solid sellar mass on head imaging after a fall. He has no features of acromegaly or Cushing syndrome. Prolactin is 18 ng/mL and visual fields are full. What should the evaluation include next?",
     "o": [
-      "Repeat the assay on diluted serum",
-      "Check for circulating macroprolactin",
-      "Repeat sampling after a longer rest",
-      "Reassess after replacing verapamil"
+      "Recheck prolactin after 15 minutes' rest",
+      "Start cabergoline to shrink the mass",
+      "Tests for pituitary hormone deficiencies",
+      "Reassure and stop further workup"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A large sellar lesion with only mild prolactin elevation warrants reassay after dilution. A high-dose hook effect can conceal a much greater concentration.**\n\n**A. Repeat the assay on diluted serum.** Dilution addresses a falsely low immunoassay result when abundant antigen interferes with measurement.\n**B. Check for circulating macroprolactin.** Antibody complexes can explain a raised measurement through reduced clearance, the opposite discrepancy.\n**C. Repeat sampling after a longer rest.** Rest addresses a stress-related increase and has already left the concentration essentially unchanged.\n**D. Reassess after replacing verapamil.** Verapamil can raise prolactin but a medication change would not test for assay underestimation.\n\nTrap: Circulating macroprolactin can explain an unexpectedly high reading. Here the size of the mass raises concern that the reading is too low.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528, 1529 and Freda et al., Pituitary Incidentaloma, J Clin Endocrinol Metab 2011, section 1.1.1.",
-    "ref": "Hazzard 8e, Ch. 97, pp. 1527, 1528, 1529 and Freda et al., Pituitary Incidentaloma, J Clin Endocrinol Metab 2011, section 1.1.1",
+    "explanation": "**A pituitary macroincidentaloma of 1 cm or more needs evaluation for hormone deficiency, including gonadal, thyroid and morning cortisol testing. Serial imaging then follows at 1- to 2-year intervals.**\n\n**A. Recheck prolactin after 15 minutes' rest.** Repeating prolactin after quiet rest addresses mild hyperprolactinemia, but his level of 18 ng/mL is normal.\n**B. Start cabergoline to shrink the mass.** Dopamine agonists treat prolactinomas when shrinkage is useful, and his normal prolactin argues against one.\n**C. Tests for pituitary hormone deficiencies.** At 14 mm the lesion is a macroincidentaloma, so testosterone with gonadotropins, free thyroxine with thyrotropin and morning cortisol are measured.\n**D. Reassure and stop further workup.** A benign macroadenoma is the commonest cause of chronic hypopituitarism. Macroincidentalomas are also followed with serial sellar imaging.\n\nTrap: Recheck prolactin after 15 minutes' rest is the routine step for a mild elevation, but his prolactin is normal and the mass size drives the workup.\n\nReference · Hazzard 8e, ch. 97, pp. 1528–1529.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1528–1529",
     "images": [],
     "topic": 71,
     "law": false,
@@ -504388,43 +504408,46 @@
     "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Freda et al.",
-      "locator": "Ch. 97, pp. 1527, 1528, 1529 and Freda et al., Pituitary Incidentaloma, J Clin Endocrinol Metab 2011, section 1.1.1",
-      "outcome": "VERIFIED"
+      "release": "practice-laneC-2",
+      "route": "practice-laneC",
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1528–1529",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-16T06:32:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat the assay on diluted serum.** Dilution addresses a falsely low immunoassay result when abundant antigen interferes with measurement."
+          "body": ". Recheck prolactin after 15 minutes' rest.** Repeating prolactin after quiet rest addresses mild hyperprolactinemia, but his level of 18 ng/mL is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Check for circulating macroprolactin.** Antibody complexes can explain a raised measurement through reduced clearance, the opposite discrepancy."
+          "body": ". Start cabergoline to shrink the mass.** Dopamine agonists treat prolactinomas when shrinkage is useful, and his normal prolactin argues against one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat sampling after a longer rest.** Rest addresses a stress-related increase and has already left the concentration essentially unchanged."
+          "body": ". Tests for pituitary hormone deficiencies.** At 14 mm the lesion is a macroincidentaloma, so testosterone with gonadotropins, free thyroxine with thyrotropin and morning cortisol are measured."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassess after replacing verapamil.** Verapamil can raise prolactin but a medication change would not test for assay underestimation."
+          "body": ". Reassure and stop further workup.** A benign macroadenoma is the commonest cause of chronic hypopituitarism. Macroincidentalomas are also followed with serial sellar imaging."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A large sellar lesion with only mild prolactin elevation warrants reassay after dilution. A high-dose hook effect can conceal a much greater concentration.**\n"
+        "text": "**A pituitary macroincidentaloma of 1 cm or more needs evaluation for hormone deficiency, including gonadal, thyroid and morning cortisol testing. Serial imaging then follows at 1- to 2-year intervals.**\n"
       },
       {
         "options": [
@@ -504447,9 +504470,10 @@
         ]
       },
       {
-        "text": "\nTrap: Circulating macroprolactin can explain an unexpectedly high reading. Here the size of the mass raises concern that the reading is too low.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528, 1529 and Freda et al., Pituitary Incidentaloma, J Clin Endocrinol Metab 2011, section 1.1.1."
+        "text": "\nTrap: Recheck prolactin after 15 minutes' rest is the routine step for a mild elevation, but his prolactin is normal and the mass size drives the workup.\n\nReference · Hazzard 8e, ch. 97, pp. 1528–1529."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-672b280a117b5b818c51546a",
@@ -573712,6 +573736,1942 @@
     "sourceChecked": {
       "source": "Hazzard 8e",
       "locator": "ch. 57, pp. 862 and 867",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-9bece3a01754406090529f16",
+    "sourceIndex": 30028,
+    "kind": "practice",
+    "q": "A 79-year-old woman with schizophrenia on risperidone has a prolactin of 38 ng/mL, drawn just after a difficult venipuncture. She has no visual or headache symptoms. What should be done next?",
+    "o": [
+      "Stop risperidone and recheck in 4 weeks",
+      "Order magnetic resonance imaging of the sella",
+      "Start cabergoline to normalize prolactin",
+      "Repeat it after rest and measure thyrotropin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prolactin of 20 to 50 ng/mL in an older woman needs no lowering therapy. Repeat it after 15 minutes of quiet sitting and check thyrotropin for primary hypothyroidism.**\n\n**A. Stop risperidone and recheck in 4 weeks.** A medication suspected of causing mild hyperprolactinemia need not be stopped, and her antipsychotic treats a serious illness.\n**B. Order magnetic resonance imaging of the sella.** Sellar imaging belongs to modest or severe elevations from 50 ng/mL upward, which she does not have.\n**C. Start cabergoline to normalize prolactin.** Women of her age do not benefit from resolving mild hyperprolactinemia. Prolactin itself has no known adverse effects after menopause.\n**D. Repeat it after rest and measure thyrotropin.** Venipuncture stress can raise prolactin mildly, and primary hypothyroidism is the treatable cause to exclude in a woman of her age.\n\nTrap: Stop risperidone and recheck in 4 weeks seems logical, but a drug causing mild hyperprolactinemia need not be stopped.\n\nReference · Hazzard 8e, ch. 97, pp. 1527–1528, Table 97-2.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1527–1528, Table 97-2",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop risperidone and recheck in 4 weeks.** A medication suspected of causing mild hyperprolactinemia need not be stopped, and her antipsychotic treats a serious illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order magnetic resonance imaging of the sella.** Sellar imaging belongs to modest or severe elevations from 50 ng/mL upward, which she does not have."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start cabergoline to normalize prolactin.** Women of her age do not benefit from resolving mild hyperprolactinemia. Prolactin itself has no known adverse effects after menopause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat it after rest and measure thyrotropin.** Venipuncture stress can raise prolactin mildly, and primary hypothyroidism is the treatable cause to exclude in a woman of her age."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prolactin of 20 to 50 ng/mL in an older woman needs no lowering therapy. Repeat it after 15 minutes of quiet sitting and check thyrotropin for primary hypothyroidism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop risperidone and recheck in 4 weeks seems logical, but a drug causing mild hyperprolactinemia need not be stopped.\n\nReference · Hazzard 8e, ch. 97, pp. 1527–1528, Table 97-2."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1527–1528, Table 97-2",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-5bc6d96c0ff1d1553adfc67d",
+    "sourceIndex": 30029,
+    "kind": "practice",
+    "q": "A 76-year-old man with fatigue and low libido has low testosterone with normal gonadotropins. Prolactin is 140 ng/mL on two samples taken after rest. He takes no psychoactive drugs and thyroid function is normal. What is the most appropriate step?",
+    "o": [
+      "Start testosterone replacement therapy",
+      "Recheck prolactin in 6 months",
+      "Start cabergoline and recheck later",
+      "Endocrine referral with sellar imaging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prolactin of 50 to 250 ng/mL usually means a prolactinoma or combined causes. Referral for pituitary function testing and sellar imaging is needed.**\n\n**A. Start testosterone replacement therapy.** Testosterone may later treat hypogonadism, but the cause of a prolactin in this range must be established first.\n**B. Recheck prolactin in 6 months.** Waiting suits mild elevations of 20 to 50 ng/mL, not a level in the prolactinoma range.\n**C. Start cabergoline and recheck later.** Dopamine agonists are used when tumor shrinkage is judged beneficial, which requires imaging first.\n**D. Endocrine referral with sellar imaging.** His level of 140 ng/mL lies in the modest range, where an endocrinologist evaluates pituitary function and images the sella for a large tumor.\n\nTrap: Start testosterone replacement therapy treats his symptoms, but a prolactin of 140 ng/mL calls for pituitary evaluation first.\n\nReference · Hazzard 8e, ch. 97, p. 1528.",
+    "ref": "Hazzard 8e, ch. 97, p. 1528",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start testosterone replacement therapy.** Testosterone may later treat hypogonadism, but the cause of a prolactin in this range must be established first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Recheck prolactin in 6 months.** Waiting suits mild elevations of 20 to 50 ng/mL, not a level in the prolactinoma range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start cabergoline and recheck later.** Dopamine agonists are used when tumor shrinkage is judged beneficial, which requires imaging first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Endocrine referral with sellar imaging.** His level of 140 ng/mL lies in the modest range, where an endocrinologist evaluates pituitary function and images the sella for a large tumor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prolactin of 50 to 250 ng/mL usually means a prolactinoma or combined causes. Referral for pituitary function testing and sellar imaging is needed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start testosterone replacement therapy treats his symptoms, but a prolactin of 140 ng/mL calls for pituitary evaluation first.\n\nReference · Hazzard 8e, ch. 97, p. 1528."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1528",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-0325bba664291043c78b30fa",
+    "sourceIndex": 30030,
+    "kind": "practice",
+    "q": "A 71-year-old woman has a 6 mm solid pituitary lesion on head computed tomography done after a fall. She has no features of Cushing syndrome or acromegaly, and her vision is normal. Which evaluation does the lesion need?",
+    "o": [
+      "Full anterior pituitary hormone panel",
+      "Formal visual field testing now",
+      "History, examination and serum prolactin",
+      "Dexamethasone suppression and growth hormone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**For a solid pituitary incidentaloma, the minimum evaluation is a history and examination for hormone excess plus serum prolactin. A full deficiency panel is added for lesions of 1 cm or more.**\n\n**A. Full anterior pituitary hormone panel.** Testing for hormone deficiency is required for macroincidentalomas of 1 cm or more, while hers measures 6 mm.\n**B. Formal visual field testing now.** Concern about the optic tract arises with large sellar masses, not a 6 mm lesion in a woman with normal vision.\n**C. History, examination and serum prolactin.** Her 6 mm lesion needs a search for hormone excess syndromes and a prolactin level, the minimum for a solid incidentaloma.\n**D. Dexamethasone suppression and growth hormone.** Biochemical tests for cortisol or growth hormone excess follow when history and examination suggest a hormonal excess syndrome.\n\nTrap: Full anterior pituitary hormone panel sounds thorough, but deficiency testing is for lesions of 1 cm or more.\n\nReference · Hazzard 8e, ch. 97, pp. 1528–1529.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1528–1529",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Full anterior pituitary hormone panel.** Testing for hormone deficiency is required for macroincidentalomas of 1 cm or more, while hers measures 6 mm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Formal visual field testing now.** Concern about the optic tract arises with large sellar masses, not a 6 mm lesion in a woman with normal vision."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". History, examination and serum prolactin.** Her 6 mm lesion needs a search for hormone excess syndromes and a prolactin level, the minimum for a solid incidentaloma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dexamethasone suppression and growth hormone.** Biochemical tests for cortisol or growth hormone excess follow when history and examination suggest a hormonal excess syndrome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For a solid pituitary incidentaloma, the minimum evaluation is a history and examination for hormone excess plus serum prolactin. A full deficiency panel is added for lesions of 1 cm or more.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Full anterior pituitary hormone panel sounds thorough, but deficiency testing is for lesions of 1 cm or more.\n\nReference · Hazzard 8e, ch. 97, pp. 1528–1529."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1528–1529",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-eb17c7f5d63e7c4c5d0792c6",
+    "sourceIndex": 30031,
+    "kind": "practice",
+    "q": "An 82-year-old woman on prednisone 7.5 mg daily for 2 years for polymyalgia rheumatica has bruising on her inner arms and thighs, proximal weakness and a new vertebral fracture. Her rheumatologist reports the disease is quiescent. What should you do next?",
+    "o": [
+      "Overnight dexamethasone suppression testing",
+      "Adrenal imaging for a cortisol-secreting mass",
+      "Lower the steroid dose toward stopping",
+      "Switch to the equivalent dexamethasone dose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prednisone as low as 5 mg daily is supraphysiologic for many older patients. The geriatrician works with the prescriber to stop or minimize the dose as quickly as feasible.**\n\n**A. Overnight dexamethasone suppression testing.** Testing for endogenous Cushing syndrome adds nothing while an exogenous glucocorticoid explains her features.\n**B. Adrenal imaging for a cortisol-secreting mass.** Adrenal imaging seeks a rare endogenous cause, whereas her prednisone already accounts for the syndrome.\n**C. Lower the steroid dose toward stopping.** Bruising in sun-protected skin, weakness and fracture on 7.5 mg daily point to iatrogenic glucocorticoid excess, so the dose should be reduced as quickly as feasible.\n**D. Switch to the equivalent dexamethasone dose.** Dexamethasone, like prednisone, does not reproduce normal diurnal cortisol, and an equivalent dose keeps the same excess.\n\nTrap: Overnight dexamethasone suppression testing is the usual screen for Cushing syndrome, but her prednisone is the cause.\n\nReference · Hazzard 8e, ch. 97, pp. 1530–1531.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1530–1531",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Overnight dexamethasone suppression testing.** Testing for endogenous Cushing syndrome adds nothing while an exogenous glucocorticoid explains her features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Adrenal imaging for a cortisol-secreting mass.** Adrenal imaging seeks a rare endogenous cause, whereas her prednisone already accounts for the syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lower the steroid dose toward stopping.** Bruising in sun-protected skin, weakness and fracture on 7.5 mg daily point to iatrogenic glucocorticoid excess, so the dose should be reduced as quickly as feasible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to the equivalent dexamethasone dose.** Dexamethasone, like prednisone, does not reproduce normal diurnal cortisol, and an equivalent dose keeps the same excess."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prednisone as low as 5 mg daily is supraphysiologic for many older patients. The geriatrician works with the prescriber to stop or minimize the dose as quickly as feasible.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Overnight dexamethasone suppression testing is the usual screen for Cushing syndrome, but her prednisone is the cause.\n\nReference · Hazzard 8e, ch. 97, pp. 1530–1531."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1530–1531",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-771c3d6283dd55b569c9130b",
+    "sourceIndex": 30032,
+    "kind": "practice",
+    "q": "A 77-year-old man has developed easy bruising on his inner forearms, proximal weakness and new hyperglycemia over 4 months. He takes metformin and no prescribed glucocorticoids, but buys an energy tonic online. What is the best first step?",
+    "o": [
+      "Contents of the remedy he buys",
+      "Overnight dexamethasone suppression test",
+      "Adrenal computed tomography",
+      "Morning plasma corticotropin level"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Before investigating endogenous Cushing syndrome, ask about natural remedies and nonprescription products, some of which contain adrenal extracts with glucocorticoids.**\n\n**A. Contents of the remedy he buys.** A supplement containing adrenal extract could explain cushingoid features without any prescribed steroid.\n**B. Overnight dexamethasone suppression test.** Endogenous Cushing syndrome is rare and difficult to diagnose, so exogenous sources are excluded first.\n**C. Adrenal computed tomography.** Imaging the adrenals presumes an endogenous tumor before a common exogenous source has been asked about.\n**D. Morning plasma corticotropin level.** Corticotropin testing belongs to the endocrinologist's workup of endogenous disease, which comes after exogenous sources are excluded.\n\nTrap: Overnight dexamethasone suppression test is the reflex screen, but a hidden glucocorticoid in a supplement must be excluded first.\n\nReference · Hazzard 8e, ch. 97, pp. 1530–1531.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1530–1531",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Contents of the remedy he buys.** A supplement containing adrenal extract could explain cushingoid features without any prescribed steroid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Overnight dexamethasone suppression test.** Endogenous Cushing syndrome is rare and difficult to diagnose, so exogenous sources are excluded first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adrenal computed tomography.** Imaging the adrenals presumes an endogenous tumor before a common exogenous source has been asked about."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Morning plasma corticotropin level.** Corticotropin testing belongs to the endocrinologist's workup of endogenous disease, which comes after exogenous sources are excluded."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Before investigating endogenous Cushing syndrome, ask about natural remedies and nonprescription products, some of which contain adrenal extracts with glucocorticoids.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Overnight dexamethasone suppression test is the reflex screen, but a hidden glucocorticoid in a supplement must be excluded first.\n\nReference · Hazzard 8e, ch. 97, pp. 1530–1531."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1530–1531",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-44d0e8894ec754fbdeb044ce",
+    "sourceIndex": 30033,
+    "kind": "practice",
+    "q": "An 85-year-old man has weight loss, nausea and dizziness on standing. Sodium is 132 mmol/L and potassium 5.6 mmol/L. Sixty minutes after 250 μg of corticotropin, his serum cortisol is 14 μg/dL. Which diagnosis fits?",
+    "o": [
+      "Secondary adrenal insufficiency",
+      "Primary adrenal insufficiency",
+      "Age-related hyponatremia",
+      "Normal adrenal reserve for his age"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cortisol should exceed 18 within 30 to 60 minutes of corticotropin, so 14 confirms adrenal insufficiency. Hyperkalemia points to a primary adrenal cause with mineralocorticoid deficiency.**\n\n**A. Secondary adrenal insufficiency.** Secondary insufficiency spares aldosterone because the renin-angiotensin system stays intact, so hyperkalemia would be unexpected.\n**B. Primary adrenal insufficiency.** Postural dizziness and a potassium of 5.6 mmol/L reflect the combined glucocorticoid and mineralocorticoid deficiency of adrenal disease.\n**C. Age-related hyponatremia.** Age-related water handling predisposes to hyponatremia but would not blunt the cortisol response or raise potassium.\n**D. Normal adrenal reserve for his age.** A stimulated cortisol of 14 falls short of the level of 18 that a normal response exceeds.\n\nTrap: Secondary adrenal insufficiency is the commoner form in older adults, but it does not cause hyperkalemia.\n\nReference · Hazzard 8e, ch. 97, pp. 1529 and 1531.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1529 and 1531",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Secondary adrenal insufficiency.** Secondary insufficiency spares aldosterone because the renin-angiotensin system stays intact, so hyperkalemia would be unexpected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Primary adrenal insufficiency.** Postural dizziness and a potassium of 5.6 mmol/L reflect the combined glucocorticoid and mineralocorticoid deficiency of adrenal disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age-related hyponatremia.** Age-related water handling predisposes to hyponatremia but would not blunt the cortisol response or raise potassium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Normal adrenal reserve for his age.** A stimulated cortisol of 14 falls short of the level of 18 that a normal response exceeds."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cortisol should exceed 18 within 30 to 60 minutes of corticotropin, so 14 confirms adrenal insufficiency. Hyperkalemia points to a primary adrenal cause with mineralocorticoid deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Secondary adrenal insufficiency is the commoner form in older adults, but it does not cause hyperkalemia.\n\nReference · Hazzard 8e, ch. 97, pp. 1529 and 1531."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1529 and 1531",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-07366590cb40ed0c2a9415ec",
+    "sourceIndex": 30034,
+    "kind": "practice",
+    "q": "A 79-year-old woman on apixaban had an episode of septic shock 6 months ago. She now has fatigue, abdominal pain, postural hypotension and potassium of 5.8 mmol/L. She has never taken glucocorticoids. Which cause should be suspected?",
+    "o": [
+      "Autoimmune adrenalitis",
+      "Adrenal tuberculosis",
+      "Hypothalamic-pituitary disease",
+      "Bilateral adrenal hemorrhage"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older patient on anticoagulants with significant hypotension in the past year, primary adrenal insufficiency from bilateral adrenal hemorrhage should be considered.**\n\n**A. Autoimmune adrenalitis.** Autoimmune adrenalitis is the commonest primary cause in industrialized countries but rarely occurs in older patients.\n**B. Adrenal tuberculosis.** Tuberculous adrenal destruction remains common worldwide but is very rare in older residents of industrialized countries.\n**C. Hypothalamic-pituitary disease.** Pituitary disease leaves aldosterone intact, so it would not explain a potassium of 5.8 mmol/L.\n**D. Bilateral adrenal hemorrhage.** Anticoagulation plus an episode of shock fits bilateral adrenal hemorrhage, a primary cause that explains her hyperkalemia.\n\nTrap: Autoimmune adrenalitis is the textbook cause of primary failure, but it rarely starts in older adults.\n\nReference · Hazzard 8e, ch. 97, p. 1531.",
+    "ref": "Hazzard 8e, ch. 97, p. 1531",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Autoimmune adrenalitis.** Autoimmune adrenalitis is the commonest primary cause in industrialized countries but rarely occurs in older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Adrenal tuberculosis.** Tuberculous adrenal destruction remains common worldwide but is very rare in older residents of industrialized countries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypothalamic-pituitary disease.** Pituitary disease leaves aldosterone intact, so it would not explain a potassium of 5.8 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bilateral adrenal hemorrhage.** Anticoagulation plus an episode of shock fits bilateral adrenal hemorrhage, a primary cause that explains her hyperkalemia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older patient on anticoagulants with significant hypotension in the past year, primary adrenal insufficiency from bilateral adrenal hemorrhage should be considered.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Autoimmune adrenalitis is the textbook cause of primary failure, but it rarely starts in older adults.\n\nReference · Hazzard 8e, ch. 97, p. 1531."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1531",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-4a56c336f5d25fca7fd189bb",
+    "sourceIndex": 30035,
+    "kind": "practice",
+    "q": "An 80-year-old man with secondary adrenal insufficiency takes hydrocortisone 20 mg on waking and 10 mg at 8 p.m. He reports poor sleep and 4 kg of weight gain. Blood pressure is normal. How should his regimen change?",
+    "o": [
+      "15 mg on waking and 5 mg at lunch",
+      "20 mg on waking and 10 mg at noon",
+      "10 mg on waking and 10 mg at bedtime",
+      "30 mg on waking with fludrocortisone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hydrocortisone replacement totals 15 to 20 mg daily, and higher doses cause cushingoid effects. Doses late in the day should be avoided because they disturb sleep.**\n\n**A. 15 mg on waking and 5 mg at lunch.** A total of 20 mg split between waking and lunchtime matches a typical regimen and avoids the evening dose.\n**B. 20 mg on waking and 10 mg at noon.** Moving the second dose to noon removes the sleep problem but keeps a total of 30 mg, above replacement needs.\n**C. 10 mg on waking and 10 mg at bedtime.** A bedtime dose is exactly what disturbs sleep, since late doses may cause insomnia.\n**D. 30 mg on waking with fludrocortisone.** Secondary adrenal insufficiency does not need mineralocorticoid, and 30 mg exceeds the replacement range.\n\nTrap: 20 mg on waking and 10 mg at noon fixes the timing, but the 30 mg total still drives his weight gain.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 15 mg on waking and 5 mg at lunch.** A total of 20 mg split between waking and lunchtime matches a typical regimen and avoids the evening dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 20 mg on waking and 10 mg at noon.** Moving the second dose to noon removes the sleep problem but keeps a total of 30 mg, above replacement needs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 10 mg on waking and 10 mg at bedtime.** A bedtime dose is exactly what disturbs sleep, since late doses may cause insomnia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 30 mg on waking with fludrocortisone.** Secondary adrenal insufficiency does not need mineralocorticoid, and 30 mg exceeds the replacement range."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hydrocortisone replacement totals 15 to 20 mg daily, and higher doses cause cushingoid effects. Doses late in the day should be avoided because they disturb sleep.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: 20 mg on waking and 10 mg at noon fixes the timing, but the 30 mg total still drives his weight gain.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1531–1532, Table 97-3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-ba70c98d653e558c348639cd",
+    "sourceIndex": 30036,
+    "kind": "practice",
+    "q": "A 78-year-old woman with primary adrenal insufficiency on glucocorticoid replacement has vomited every dose since this morning with gastroenteritis. She is alert, with blood pressure 112/70 mm Hg. Her husband calls from home. What should he do now?",
+    "o": [
+      "Triple her oral dose for 3 days",
+      "Give 100 mg hydrocortisone by injection",
+      "Double her oral dose until eating",
+      "Withhold doses until the vomiting has settled"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A patient with adrenal insufficiency who cannot take oral glucocorticoid during illness should take 100 mg hydrocortisone intramuscularly. Sick-day tripling applies when tablets are kept down.**\n\n**A. Triple her oral dose for 3 days.** Tripling the dose for 3 days is the plan for fever when tablets stay down, not for repeated vomiting.\n**B. Give 100 mg hydrocortisone by injection.** Vomiting every dose means oral therapy is failing, so the home intramuscular 100 mg dose is used.\n**C. Double her oral dose until eating.** Doubling is not the sick-day rule, and oral doses will not be absorbed while she vomits.\n**D. Withhold doses until the vomiting has settled.** Missing glucocorticoid during illness is dangerous, because glucocorticoids are essential for survival during severe illness.\n\nTrap: Triple her oral dose for 3 days is the familiar sick-day rule, but it fails when she cannot keep tablets down.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Triple her oral dose for 3 days.** Tripling the dose for 3 days is the plan for fever when tablets stay down, not for repeated vomiting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give 100 mg hydrocortisone by injection.** Vomiting every dose means oral therapy is failing, so the home intramuscular 100 mg dose is used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Double her oral dose until eating.** Doubling is not the sick-day rule, and oral doses will not be absorbed while she vomits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Withhold doses until the vomiting has settled.** Missing glucocorticoid during illness is dangerous, because glucocorticoids are essential for survival during severe illness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A patient with adrenal insufficiency who cannot take oral glucocorticoid during illness should take 100 mg hydrocortisone intramuscularly. Sick-day tripling applies when tablets are kept down.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Triple her oral dose for 3 days is the familiar sick-day rule, but it fails when she cannot keep tablets down.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1531–1532, Table 97-3",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-6adc21349216e41d7e409fd1",
+    "sourceIndex": 30037,
+    "kind": "practice",
+    "q": "A 75-year-old man on prednisone 15 mg daily for 8 months for giant cell arteritis develops a urinary infection with fever. He is eating and drinking, and blood pressure is 128/76 mm Hg. How should his prednisone dose be handled?",
+    "o": [
+      "Triple it to 45 mg for 3 days",
+      "Continue 15 mg daily unchanged",
+      "Double it to 30 mg until afebrile",
+      "Switch to 100 mg intramuscular"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients taking more than 10 mg of prednisone daily do not increase the dose for sick days. Lower chronic doses follow the usual sick-day rules.**\n\n**A. Triple it to 45 mg for 3 days.** Tripling is the sick-day rule for replacement doses, which his 15 mg exceeds.\n**B. Continue 15 mg daily unchanged.** At 15 mg daily he is above the 10 mg threshold, so his current dose already covers a minor febrile illness.\n**C. Double it to 30 mg until afebrile.** Doubling has no place in the sick-day rules, and his dose needs no increase.\n**D. Switch to 100 mg intramuscular.** Intramuscular hydrocortisone is for patients unable to take oral glucocorticoid, while he is eating and drinking.\n\nTrap: Triple it to 45 mg for 3 days applies the replacement rule, but prednisone above 10 mg daily needs no sick-day increase.\n\nReference · Hazzard 8e, ch. 97, p. 1532.",
+    "ref": "Hazzard 8e, ch. 97, p. 1532",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Triple it to 45 mg for 3 days.** Tripling is the sick-day rule for replacement doses, which his 15 mg exceeds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue 15 mg daily unchanged.** At 15 mg daily he is above the 10 mg threshold, so his current dose already covers a minor febrile illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Double it to 30 mg until afebrile.** Doubling has no place in the sick-day rules, and his dose needs no increase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to 100 mg intramuscular.** Intramuscular hydrocortisone is for patients unable to take oral glucocorticoid, while he is eating and drinking."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients taking more than 10 mg of prednisone daily do not increase the dose for sick days. Lower chronic doses follow the usual sick-day rules.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Triple it to 45 mg for 3 days applies the replacement rule, but prednisone above 10 mg daily needs no sick-day increase.\n\nReference · Hazzard 8e, ch. 97, p. 1532."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1532",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-cc4f5de50824a66716d69249",
+    "sourceIndex": 30038,
+    "kind": "practice",
+    "q": "A 73-year-old man has a 2.8 cm left adrenal mass found on computed tomography for abdominal pain. Unenhanced attenuation is 28 Hounsfield units. Blood pressure is 134/80 mm Hg and potassium is normal. Which test is required next?",
+    "o": [
+      "Plasma free metanephrines",
+      "Aldosterone to renin ratio",
+      "No testing as he is normotensive",
+      "Repeat imaging in 12 months"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Every adrenal incidentaloma must be evaluated for pheochromocytoma and malignancy. A mass of higher density needs plasma free metanephrines or urinary catecholamine metabolites.**\n\n**A. Plasma free metanephrines.** At 28 units the mass is not low density, so pheochromocytoma must be excluded with plasma free metanephrines.\n**B. Aldosterone to renin ratio.** Aldosterone screening is guided by hypertension or spontaneous hypokalemia, neither of which he has.\n**C. No testing as he is normotensive.** Normal blood pressure does not remove the requirement to test every incidentaloma for pheochromocytoma.\n**D. Repeat imaging in 12 months.** Follow-up imaging addresses growth, but pheochromocytoma must be excluded first because it can be fatal.\n\nTrap: No testing as he is normotensive seems reasonable, but every adrenal incidentaloma must be evaluated for pheochromocytoma.\n\nReference · Hazzard 8e, ch. 97, p. 1532.",
+    "ref": "Hazzard 8e, ch. 97, p. 1532",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Plasma free metanephrines.** At 28 units the mass is not low density, so pheochromocytoma must be excluded with plasma free metanephrines."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aldosterone to renin ratio.** Aldosterone screening is guided by hypertension or spontaneous hypokalemia, neither of which he has."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". No testing as he is normotensive.** Normal blood pressure does not remove the requirement to test every incidentaloma for pheochromocytoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat imaging in 12 months.** Follow-up imaging addresses growth, but pheochromocytoma must be excluded first because it can be fatal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Every adrenal incidentaloma must be evaluated for pheochromocytoma and malignancy. A mass of higher density needs plasma free metanephrines or urinary catecholamine metabolites.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: No testing as he is normotensive seems reasonable, but every adrenal incidentaloma must be evaluated for pheochromocytoma.\n\nReference · Hazzard 8e, ch. 97, p. 1532."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1532",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-aa51ba345500233c2f275f11",
+    "sourceIndex": 30039,
+    "kind": "practice",
+    "q": "A 72-year-old woman's blood pressure stays at 162/94 mm Hg on amlodipine, losartan and spironolactone, with potassium 3.3 mmol/L. Primary aldosteronism is suspected. What must happen before the aldosterone to renin ratio is drawn?",
+    "o": [
+      "Stop spironolactone for 4 weeks",
+      "Stop the three drugs for 2 weeks",
+      "Keep spironolactone, restrict salt",
+      "Draw it lying down before rising"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spironolactone is the one drug that must be stopped, for 4 weeks, before an aldosterone to renin ratio. Hypokalemia is corrected before the test.**\n\n**A. Stop spironolactone for 4 weeks.** Spironolactone must be withdrawn for 4 weeks, while her other antihypertensives can continue.\n**B. Stop the three drugs for 2 weeks.** Spironolactone is the drug that must be stopped, so withdrawing every drug exposes her to uncontrolled hypertension needlessly.\n**C. Keep spironolactone, restrict salt.** Spironolactone must be stopped before testing. A liberal sodium diet, not restriction, is advised for a few days beforehand.\n**D. Draw it lying down before rising.** The sample is ideally drawn in the morning after at least 2 hours out of bed.\n\nTrap: Stop the three drugs for 2 weeks seems cautious, but spironolactone is the drug that must be stopped, for 4 weeks.\n\nReference · Hazzard 8e, ch. 97, p. 1533.",
+    "ref": "Hazzard 8e, ch. 97, p. 1533",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop spironolactone for 4 weeks.** Spironolactone must be withdrawn for 4 weeks, while her other antihypertensives can continue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the three drugs for 2 weeks.** Spironolactone is the drug that must be stopped, so withdrawing every drug exposes her to uncontrolled hypertension needlessly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep spironolactone, restrict salt.** Spironolactone must be stopped before testing. A liberal sodium diet, not restriction, is advised for a few days beforehand."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Draw it lying down before rising.** The sample is ideally drawn in the morning after at least 2 hours out of bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spironolactone is the one drug that must be stopped, for 4 weeks, before an aldosterone to renin ratio. Hypokalemia is corrected before the test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the three drugs for 2 weeks seems cautious, but spironolactone is the drug that must be stopped, for 4 weeks.\n\nReference · Hazzard 8e, ch. 97, p. 1533."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1533",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-81d11a617d1c72c26bfc4ac9",
+    "sourceIndex": 30040,
+    "kind": "practice",
+    "q": "An 84-year-old woman has hypertension on three drugs, plasma aldosterone of 18 ng/dL and suppressed renin activity, with potassium 3.4 mmol/L after correction. She has moderate frailty. What is the preferred management?",
+    "o": [
+      "Adrenal venous sampling for surgery",
+      "Add a fourth antihypertensive",
+      "Screening for pheochromocytoma",
+      "Start spironolactone or eplerenone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older patients benefit less from adrenalectomy, so an aldosterone antagonist is a reasonable first choice. Surgical referral is kept for very high ratios with aldosterone above 20, severe hypertension and spontaneous hypokalemia.**\n\n**A. Adrenal venous sampling for surgery.** Surgical localization is reserved for very high ratios with aldosterone above 20 and spontaneous hypokalemia, and her value is 18.\n**B. Add a fourth antihypertensive.** Adding agents ignores the aldosterone excess, whereas an antagonist treats the cause of her resistant hypertension.\n**C. Screening for pheochromocytoma.** Pheochromocytoma is considered with new severe headaches, paroxysmal chest pain, sweating or tachycardia, none of which she has.\n**D. Start spironolactone or eplerenone.** Spironolactone or eplerenone targets the aldosterone excess without exposing a frail 84-year-old to surgery of limited benefit.\n\nTrap: Adrenal venous sampling for surgery cures some patients, but older adults benefit less from adrenalectomy and her aldosterone is below 20.\n\nReference · Hazzard 8e, ch. 97, p. 1533.",
+    "ref": "Hazzard 8e, ch. 97, p. 1533",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adrenal venous sampling for surgery.** Surgical localization is reserved for very high ratios with aldosterone above 20 and spontaneous hypokalemia, and her value is 18."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a fourth antihypertensive.** Adding agents ignores the aldosterone excess, whereas an antagonist treats the cause of her resistant hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Screening for pheochromocytoma.** Pheochromocytoma is considered with new severe headaches, paroxysmal chest pain, sweating or tachycardia, none of which she has."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start spironolactone or eplerenone.** Spironolactone or eplerenone targets the aldosterone excess without exposing a frail 84-year-old to surgery of limited benefit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Older patients benefit less from adrenalectomy, so an aldosterone antagonist is a reasonable first choice. Surgical referral is kept for very high ratios with aldosterone above 20, severe hypertension and spontaneous hypokalemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adrenal venous sampling for surgery cures some patients, but older adults benefit less from adrenalectomy and her aldosterone is below 20.\n\nReference · Hazzard 8e, ch. 97, p. 1533."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1533",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-a23a3c6491d89e038533ec82",
+    "sourceIndex": 30041,
+    "kind": "practice",
+    "q": "A 76-year-old man in intensive care with septic shock has an incidental adrenal mass. Plasma free metanephrines drawn on day 2 are raised. He has no history of paroxysmal headache or sweating. When should screening be repeated?",
+    "o": [
+      "Now, using a 24-hour urine collection",
+      "Not needed, as sepsis explains it",
+      "After he recovers, at baseline health",
+      "Before discharge from intensive care"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Catecholamine screening is valid at baseline health and not under stress, because acute illness causes false positives.**\n\n**A. Now, using a 24-hour urine collection.** A urine collection during septic shock is subject to the same stress-related false positives.\n**B. Not needed, as sepsis explains it.** Every adrenal incidentaloma still requires evaluation for pheochromocytoma once the stress has passed.\n**C. After he recovers, at baseline health.** Screening at baseline health avoids the false positives that acute illness and stress produce.\n**D. Before discharge from intensive care.** Leaving intensive care does not mean he is at baseline health, so false positives remain likely.\n\nTrap: Now, using a 24-hour urine collection changes the method, but any catecholamine test during critical illness risks a false positive.\n\nReference · Hazzard 8e, ch. 97, pp. 1532–1533.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1532–1533",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Now, using a 24-hour urine collection.** A urine collection during septic shock is subject to the same stress-related false positives."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Not needed, as sepsis explains it.** Every adrenal incidentaloma still requires evaluation for pheochromocytoma once the stress has passed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". After he recovers, at baseline health.** Screening at baseline health avoids the false positives that acute illness and stress produce."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Before discharge from intensive care.** Leaving intensive care does not mean he is at baseline health, so false positives remain likely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Catecholamine screening is valid at baseline health and not under stress, because acute illness causes false positives.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Now, using a 24-hour urine collection changes the method, but any catecholamine test during critical illness risks a false positive.\n\nReference · Hazzard 8e, ch. 97, pp. 1532–1533."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1532–1533",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-3582ecfafbe5296673bbc430",
+    "sourceIndex": 30042,
+    "kind": "practice",
+    "q": "A 78-year-old woman with mild asymptomatic primary hyperparathyroidism declines surgery. Calcium is 10.9 mg/dL. She takes hydrochlorothiazide for hypertension and limits dairy to avoid stones. Her 25-hydroxyvitamin D is 14 ng/mL. Which change best supports her management?",
+    "o": [
+      "Start cinacalcet to normalize calcium",
+      "Swap the thiazide for another agent",
+      "Keep dairy restricted to prevent stones",
+      "Withhold vitamin D to avoid hypercalcemia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Asymptomatic primary hyperparathyroidism managed without surgery requires avoiding thiazides and immobilization, keeping euvolemia, and maintaining adequate calcium and vitamin D intake.**\n\n**A. Start cinacalcet to normalize calcium.** Cinacalcet has not been shown to reduce fractures and is poorly tolerated by older patients, whereas she is asymptomatic.\n**B. Swap the thiazide for another agent.** Thiazides can worsen hypercalcemia and should be avoided, so another antihypertensive is preferred.\n**C. Keep dairy restricted to prevent stones.** Adequate calcium intake should be maintained to avoid vitamin D deficiency and secondary hyperparathyroidism.\n**D. Withhold vitamin D to avoid hypercalcemia.** Her 25-hydroxyvitamin D of 14 ng/mL needs correction, because deficiency may accompany the disease.\n\nTrap: Withhold vitamin D to avoid hypercalcemia sounds protective, but vitamin D deficiency should be avoided in this disease.\n\nReference · Hazzard 8e, ch. 97, pp. 1538–1539.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1538–1539",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start cinacalcet to normalize calcium.** Cinacalcet has not been shown to reduce fractures and is poorly tolerated by older patients, whereas she is asymptomatic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Swap the thiazide for another agent.** Thiazides can worsen hypercalcemia and should be avoided, so another antihypertensive is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep dairy restricted to prevent stones.** Adequate calcium intake should be maintained to avoid vitamin D deficiency and secondary hyperparathyroidism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Withhold vitamin D to avoid hypercalcemia.** Her 25-hydroxyvitamin D of 14 ng/mL needs correction, because deficiency may accompany the disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Asymptomatic primary hyperparathyroidism managed without surgery requires avoiding thiazides and immobilization, keeping euvolemia, and maintaining adequate calcium and vitamin D intake.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Withhold vitamin D to avoid hypercalcemia sounds protective, but vitamin D deficiency should be avoided in this disease.\n\nReference · Hazzard 8e, ch. 97, pp. 1538–1539."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1538–1539",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-86088ba3cbfe94e4866c35db",
+    "sourceIndex": 30043,
+    "kind": "practice",
+    "q": "An 86-year-old man with primary hyperparathyroidism and severe heart failure is unfit for parathyroid surgery. Calcium is 11.0 mg/dL and he is asymptomatic. The team chooses active surveillance. Which statement about his monitoring applies?",
+    "o": [
+      "Calcium is checked every 5 years",
+      "Bone density is repeated every year or two",
+      "Kidney imaging waits until renal colic occurs",
+      "Kidney function is checked every 3 years"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Surveillance includes yearly calcium, creatinine and estimated filtration, three-site bone density every 1 to 2 years, and abdominal imaging for silent stones.**\n\n**A. Calcium is checked every 5 years.** Serum calcium is measured yearly during surveillance, not every 5 years.\n**B. Bone density is repeated every year or two.** Three-site bone density every 1 to 2 years tracks the skeletal criterion for surgery.\n**C. Kidney imaging waits until renal colic occurs.** Abdominal imaging looks for an asymptomatic kidney stone rather than waiting for colic.\n**D. Kidney function is checked every 3 years.** Creatinine and estimated filtration are checked yearly, not every 3 years.\n\nTrap: Kidney imaging waits until renal colic occurs seems economical, but surveillance includes imaging to detect an asymptomatic stone.\n\nReference · Hazzard 8e, ch. 97, p. 1539.",
+    "ref": "Hazzard 8e, ch. 97, p. 1539",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Calcium is checked every 5 years.** Serum calcium is measured yearly during surveillance, not every 5 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bone density is repeated every year or two.** Three-site bone density every 1 to 2 years tracks the skeletal criterion for surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Kidney imaging waits until renal colic occurs.** Abdominal imaging looks for an asymptomatic kidney stone rather than waiting for colic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Kidney function is checked every 3 years.** Creatinine and estimated filtration are checked yearly, not every 3 years."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Surveillance includes yearly calcium, creatinine and estimated filtration, three-site bone density every 1 to 2 years, and abdominal imaging for silent stones.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Kidney imaging waits until renal colic occurs seems economical, but surveillance includes imaging to detect an asymptomatic stone.\n\nReference · Hazzard 8e, ch. 97, p. 1539."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1539",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-0a525a13942e8f80b25d8a37",
+    "sourceIndex": 30044,
+    "kind": "practice",
+    "q": "A 74-year-old woman with bipolar disorder on lithium for 20 years has calcium of 11.2 mg/dL on three tests over 2 years, with parathyroid hormone high-normal. Creatinine clearance is 68 mL/min. Which cause fits this biochemical pattern?",
+    "o": [
+      "Multiple myeloma with osteolysis",
+      "Humoral hypercalcemia of malignancy",
+      "Her long-term mood stabilizer",
+      "Vitamin D or vitamin A intoxication"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**High calcium with high or high-normal parathyroid hormone defines hormone-dependent hypercalcemia, which includes lithium-induced disease. Malignancy-related causes come with a low hormone level.**\n\n**A. Multiple myeloma with osteolysis.** Osteolytic hypercalcemia belongs to the low parathyroid hormone group, unlike her high-normal level.\n**B. Humoral hypercalcemia of malignancy.** Humoral hypercalcemia is mediated by a related peptide, and the parathyroid hormone itself is low.\n**C. Her long-term mood stabilizer.** Long-term lithium with persistent hypercalcemia and unsuppressed hormone fits lithium-induced hypercalcemia, a hormone-dependent cause.\n**D. Vitamin D or vitamin A intoxication.** Vitamin D or A intoxication raises calcium with a low parathyroid hormone, not a high-normal one.\n\nTrap: Multiple myeloma with osteolysis is common in older adults, but it suppresses parathyroid hormone.\n\nReference · Hazzard 8e, ch. 97, p. 1538, Table 97-9.",
+    "ref": "Hazzard 8e, ch. 97, p. 1538, Table 97-9",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Multiple myeloma with osteolysis.** Osteolytic hypercalcemia belongs to the low parathyroid hormone group, unlike her high-normal level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Humoral hypercalcemia of malignancy.** Humoral hypercalcemia is mediated by a related peptide, and the parathyroid hormone itself is low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her long-term mood stabilizer.** Long-term lithium with persistent hypercalcemia and unsuppressed hormone fits lithium-induced hypercalcemia, a hormone-dependent cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin D or vitamin A intoxication.** Vitamin D or A intoxication raises calcium with a low parathyroid hormone, not a high-normal one."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**High calcium with high or high-normal parathyroid hormone defines hormone-dependent hypercalcemia, which includes lithium-induced disease. Malignancy-related causes come with a low hormone level.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Multiple myeloma with osteolysis is common in older adults, but it suppresses parathyroid hormone.\n\nReference · Hazzard 8e, ch. 97, p. 1538, Table 97-9."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1538, Table 97-9",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-50246b71cddff9305d3ab535",
+    "sourceIndex": 30045,
+    "kind": "practice",
+    "q": "A 75-year-old woman with painful Paget disease of the tibia is booked for zoledronic acid. Creatinine clearance is 58 mL/min and 25-hydroxyvitamin D is 11 ng/mL. She asks how to prepare. Which statement applies to her?",
+    "o": [
+      "Her kidney function rules out the drug",
+      "She will need yearly infusions",
+      "Her vitamin D is corrected beforehand",
+      "Acetaminophen should be avoided after it"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Before zoledronic acid, calcium and vitamin D must be adequate to avoid hypocalcemia. Acetaminophen around the infusion reduces flu-like reactions.**\n\n**A. Her kidney function rules out the drug.** Bisphosphonates are contraindicated below 35 mL/min, and her clearance is 58 mL/min.\n**B. She will need yearly infusions.** A single infusion usually keeps clinical remission for 5 to 6 years or longer.\n**C. Her vitamin D is corrected beforehand.** Her 25-hydroxyvitamin D of 11 ng/mL must be corrected first to avoid hypocalcemia after the infusion.\n**D. Acetaminophen should be avoided after it.** Acetaminophen before and for a few days after the infusion may reduce flu-like symptoms.\n\nTrap: Her kidney function rules out the drug only below a clearance of 35 mL/min, and hers is well above it.\n\nReference · Hazzard 8e, ch. 97, p. 1542.",
+    "ref": "Hazzard 8e, ch. 97, p. 1542",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her kidney function rules out the drug.** Bisphosphonates are contraindicated below 35 mL/min, and her clearance is 58 mL/min."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She will need yearly infusions.** A single infusion usually keeps clinical remission for 5 to 6 years or longer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her vitamin D is corrected beforehand.** Her 25-hydroxyvitamin D of 11 ng/mL must be corrected first to avoid hypocalcemia after the infusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acetaminophen should be avoided after it.** Acetaminophen before and for a few days after the infusion may reduce flu-like symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Before zoledronic acid, calcium and vitamin D must be adequate to avoid hypocalcemia. Acetaminophen around the infusion reduces flu-like reactions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her kidney function rules out the drug only below a clearance of 35 mL/min, and hers is well above it.\n\nReference · Hazzard 8e, ch. 97, p. 1542."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1542",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-89d42f28ff252ae54a2b1594",
+    "sourceIndex": 30046,
+    "kind": "practice",
+    "q": "A 72-year-old man has an incidental pelvic radiograph showing coarse trabeculae and cortical thickening in one iliac bone. Total alkaline phosphatase is normal, and he has mild fatty liver. Which test best confirms disease activity?",
+    "o": [
+      "Serum calcium concentration",
+      "Magnetic resonance imaging of the pelvis",
+      "Repeat total alkaline phosphatase",
+      "Bone-specific alkaline phosphatase"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Alkaline phosphatase may be normal in Paget disease of a single bone. With normal levels or liver disease, bone-specific alkaline phosphatase or procollagen type 1 N-terminal propeptide confirms activity.**\n\n**A. Serum calcium concentration.** Calcium is measured to detect hypercalcemia, not to gauge the activity of the disease.\n**B. Magnetic resonance imaging of the pelvis.** Cross-sectional imaging is not necessary unless the radiographs raise suspicion of malignancy.\n**C. Repeat total alkaline phosphatase.** Total alkaline phosphatase can stay normal in single-bone disease, so repeating it adds little.\n**D. Bone-specific alkaline phosphatase.** Bone-specific alkaline phosphatase separates bone activity from his liver contribution and can confirm and monitor monostotic disease.\n\nTrap: Repeat total alkaline phosphatase is tempting after a normal result, but single-bone disease often leaves it normal.\n\nReference · Hazzard 8e, ch. 97, p. 1542.",
+    "ref": "Hazzard 8e, ch. 97, p. 1542",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum calcium concentration.** Calcium is measured to detect hypercalcemia, not to gauge the activity of the disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Magnetic resonance imaging of the pelvis.** Cross-sectional imaging is not necessary unless the radiographs raise suspicion of malignancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat total alkaline phosphatase.** Total alkaline phosphatase can stay normal in single-bone disease, so repeating it adds little."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bone-specific alkaline phosphatase.** Bone-specific alkaline phosphatase separates bone activity from his liver contribution and can confirm and monitor monostotic disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Alkaline phosphatase may be normal in Paget disease of a single bone. With normal levels or liver disease, bone-specific alkaline phosphatase or procollagen type 1 N-terminal propeptide confirms activity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat total alkaline phosphatase is tempting after a normal result, but single-bone disease often leaves it normal.\n\nReference · Hazzard 8e, ch. 97, p. 1542."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1542",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-adc0d0e71bdfbdca15adffe9",
+    "sourceIndex": 30047,
+    "kind": "practice",
+    "q": "A 77-year-old woman with Paget disease of the right proximal femur and pelvis is scheduled for elective hip replacement in 3 months. She has mild aching, and creatinine clearance is 62 mL/min. What should precede surgery?",
+    "o": [
+      "A zoledronic acid infusion beforehand",
+      "Postpone surgery until pain is severe",
+      "Magnetic resonance imaging of the hip",
+      "Denosumab because of her kidneys"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treatment of Paget disease is indicated before elective surgery at or near affected bone, such as joint replacement. Preoperative zoledronic acid should be considered.**\n\n**A. A zoledronic acid infusion beforehand.** Pagetic bone at the operative site is an indication for treatment, and zoledronic acid is the treatment of choice.\n**B. Postpone surgery until pain is severe.** Surgery near affected bone is itself an indication, so waiting for severe pain is unnecessary.\n**C. Magnetic resonance imaging of the hip.** Cross-sectional imaging is needed only if radiographs suggest malignancy.\n**D. Denosumab because of her kidneys.** Her clearance of 62 mL/min permits zoledronic acid, which is contraindicated below 35 mL/min.\n\nTrap: Postpone surgery until pain is severe sounds conservative, but elective surgery on affected bone is itself a treatment indication.\n\nReference · Hazzard 8e, ch. 97, p. 1542.",
+    "ref": "Hazzard 8e, ch. 97, p. 1542",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A zoledronic acid infusion beforehand.** Pagetic bone at the operative site is an indication for treatment, and zoledronic acid is the treatment of choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Postpone surgery until pain is severe.** Surgery near affected bone is itself an indication, so waiting for severe pain is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnetic resonance imaging of the hip.** Cross-sectional imaging is needed only if radiographs suggest malignancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Denosumab because of her kidneys.** Her clearance of 62 mL/min permits zoledronic acid, which is contraindicated below 35 mL/min."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Treatment of Paget disease is indicated before elective surgery at or near affected bone, such as joint replacement. Preoperative zoledronic acid should be considered.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Postpone surgery until pain is severe sounds conservative, but elective surgery on affected bone is itself a treatment indication.\n\nReference · Hazzard 8e, ch. 97, p. 1542."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, p. 1542",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-69d4d50bba156aa94898bf80",
+    "sourceIndex": 30048,
+    "kind": "practice",
+    "q": "A 79-year-old man with hypopituitarism years after cranial radiation takes hydrocortisone, levothyroxine and testosterone. His daughter asks which further measures matter for him. Which statement applies to him?",
+    "o": [
+      "Growth hormone replacement would help him",
+      "He should carry an adrenal alert bracelet",
+      "His prolactin deficiency needs replacing",
+      "He needs fludrocortisone for his adrenals"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Every patient with secondary hypoadrenalism should wear an alert bracelet or necklace, because the deficiency can be life-threatening.**\n\n**A. Growth hormone replacement would help him.** Growth hormone replacement is generally not beneficial in older people and needs specialist initiation.\n**B. He should carry an adrenal alert bracelet.** Secondary hypoadrenalism, although less common than other deficits, may be life-threatening, so an alert bracelet is advised.\n**C. His prolactin deficiency needs replacing.** Prolactin deficiency does not require treatment in older people.\n**D. He needs fludrocortisone for his adrenals.** Patients with secondary hypoadrenalism do not need mineralocorticoid replacement, since aldosterone is regulated by renin.\n\nTrap: Growth hormone replacement would help him sounds logical for a pituitary deficit, but it is generally not beneficial in older people.\n\nReference · Hazzard 8e, ch. 97, pp. 1529 and 1532.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1529 and 1532",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Growth hormone replacement would help him.** Growth hormone replacement is generally not beneficial in older people and needs specialist initiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". He should carry an adrenal alert bracelet.** Secondary hypoadrenalism, although less common than other deficits, may be life-threatening, so an alert bracelet is advised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His prolactin deficiency needs replacing.** Prolactin deficiency does not require treatment in older people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". He needs fludrocortisone for his adrenals.** Patients with secondary hypoadrenalism do not need mineralocorticoid replacement, since aldosterone is regulated by renin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Every patient with secondary hypoadrenalism should wear an alert bracelet or necklace, because the deficiency can be life-threatening.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Growth hormone replacement would help him sounds logical for a pituitary deficit, but it is generally not beneficial in older people.\n\nReference · Hazzard 8e, ch. 97, pp. 1529 and 1532."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1529 and 1532",
+      "outcome": "VERIFIED"
+    }
+  },
+  {
+    "id": "mcq-d697c16a4910dce19a449e37",
+    "sourceIndex": 30049,
+    "kind": "practice",
+    "q": "A 74-year-old woman has taken prednisone 20 mg daily for 7 weeks for an inflammatory flare that has now settled. She wants to stop it tomorrow. What should you advise?",
+    "o": [
+      "Stop it tomorrow as she wishes",
+      "Stop it after a cosyntropin test",
+      "Taper it over days to months",
+      "Switch to hydrocortisone 20 mg"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Corticosteroid therapy for more than 1 month must be tapered to let the hypothalamic-pituitary-adrenal axis recover and avoid adrenal crisis. Taper length depends on dose and duration.**\n\n**A. Stop it tomorrow as she wishes.** Abrupt discontinuation after more than 1 month of therapy risks adrenal crisis.\n**B. Stop it after a cosyntropin test.** Stimulation testing does not replace a taper, which is needed after more than 1 month of therapy.\n**C. Taper it over days to months.** After 7 weeks of treatment her axis may be suppressed, so a taper over days to months is needed.\n**D. Switch to hydrocortisone 20 mg.** Hydrocortisone 20 mg is a replacement dose for adrenal insufficiency, not a way to withdraw prednisone safely.\n\nTrap: Stop it tomorrow as she wishes respects her choice, but stopping after more than 1 month risks adrenal crisis.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1531–1532",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop it tomorrow as she wishes.** Abrupt discontinuation after more than 1 month of therapy risks adrenal crisis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop it after a cosyntropin test.** Stimulation testing does not replace a taper, which is needed after more than 1 month of therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Taper it over days to months.** After 7 weeks of treatment her axis may be suppressed, so a taper over days to months is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to hydrocortisone 20 mg.** Hydrocortisone 20 mg is a replacement dose for adrenal insufficiency, not a way to withdraw prednisone safely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Corticosteroid therapy for more than 1 month must be tapered to let the hypothalamic-pituitary-adrenal axis recover and avoid adrenal crisis. Taper length depends on dose and duration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop it tomorrow as she wishes respects her choice, but stopping after more than 1 month risks adrenal crisis.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "ch. 97, pp. 1531–1532",
       "outcome": "VERIFIED"
     }
   }
