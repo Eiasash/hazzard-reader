@@ -53861,17 +53861,17 @@
     "kind": "practice",
     "q": "An 82-year-old who lives alone now stays dry by tightening her pelvic muscles before she coughs. She still leaks after a sudden urge while unlocking her door. Her post-void residual is 30 mL. Which technique addresses her remaining leakage?",
     "o": [
-      "Double voiding before going out",
-      "A single squeeze before coughing",
       "Several quick successive squeezes",
+      "A single squeeze before coughing",
+      "Double voiding before going out",
       "Caregiver prompts to toilet every 2 hours"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Urge leakage is suppressed by several quick pelvic floor contractions as the urge starts. A single squeeze before a cough treats stress leakage, which she already controls.**\n\n**A. Double voiding before going out.** Voiding twice in succession helps incomplete emptying, whereas her post-void residual is only 30 mL.\n**B. A single squeeze before coughing.** This pre-emptive contraction prevents stress leakage, which she already controls, and does not suppress a sudden urge.\n**C. Several quick successive squeezes.** Rapid repeated pelvic floor contractions when the urge strikes inhibit the involuntary bladder contraction behind her leakage at the door.\n**D. Caregiver prompts to toilet every 2 hours.** Prompted toileting suits a cognitively impaired person with a caregiver, whereas she lives alone and contracts her pelvic floor on her own.\n\nTrap: A single squeeze before coughing is the technique she already uses, but it prevents stress leakage and cannot stop an urge contraction, which needs several quick squeezes.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710, 711.",
+    "explanation": "**Urge leakage is suppressed by several quick pelvic floor contractions as the urge starts. A single squeeze before a cough treats stress leakage, which she already controls.**\n\n**A. Several quick successive squeezes.** Rapid repeated pelvic floor contractions when the urge strikes inhibit the involuntary bladder contraction behind her leakage at the door.\n**B. A single squeeze before coughing.** This pre-emptive contraction prevents stress leakage, which she already controls, and does not suppress a sudden urge.\n**C. Double voiding before going out.** Voiding twice in succession helps incomplete emptying, whereas her post-void residual is only 30 mL.\n**D. Caregiver prompts to toilet every 2 hours.** Prompted toileting suits a cognitively impaired person with a caregiver, whereas she lives alone and contracts her pelvic floor on her own.\n\nTrap: A single squeeze before coughing is the technique she already uses, but it prevents stress leakage and cannot stop an urge contraction, which needs several quick squeezes.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710, 711.",
     "ref": "Hazzard 8e, Ch. 47, pp. 700, 710, 711",
     "images": [],
     "topic": 11,
@@ -53883,16 +53883,16 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 47, pp. 700, 710, 711",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B7",
+      "release": "live-811-review",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T05:09:46+00:00"
+      "changedAt": "2026-12-16T06:05:37+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Double voiding before going out.** Voiding twice in succession helps incomplete emptying, whereas her post-void residual is only 30 mL."
+          "body": ". Several quick successive squeezes.** Rapid repeated pelvic floor contractions when the urge strikes inhibit the involuntary bladder contraction behind her leakage at the door."
         }
       ],
       [
@@ -53906,7 +53906,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Several quick successive squeezes.** Rapid repeated pelvic floor contractions when the urge strikes inhibit the involuntary bladder contraction behind her leakage at the door."
+          "body": ". Double voiding before going out.** Voiding twice in succession helps incomplete emptying, whereas her post-void residual is only 30 mL."
         }
       ],
       [
@@ -106293,20 +106293,20 @@
     "id": "mcq-58b328e4cbe6658e1392e2ee",
     "sourceIndex": 1296,
     "kind": "practice",
-    "q": "A 79-year-old taking paroxetine develops new forgetfulness and two falls 3 weeks after oxybutynin is started for urgency incontinence. He follows instructions well and keeps an accurate voiding diary. Which change is best?",
+    "q": "A 79-year-old man has new forgetfulness and two falls 3 weeks after starting oxybutynin, his first treatment for urgency incontinence. Post-void residual is 40 mL. He follows instructions well and keeps an accurate voiding diary. Which change is best?",
     "o": [
-      "Move oxybutynin onto a transdermal patch",
+      "Replace oxybutynin with tamsulosin",
       "Replace oxybutynin with bladder training",
-      "Continue oxybutynin and start donepezil",
-      "Replace oxybutynin with tolterodine"
+      "Replace oxybutynin with prompted voiding",
+      "Replace oxybutynin with mirabegron"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Paroxetine and oxybutynin are both strongly anticholinergic, and combining two such drugs raises the risk of cognitive decline and falls; stop the bladder antimuscarinic and use bladder training in a man able to learn it.**\n\n**A. Move oxybutynin onto a transdermal patch.** The patch lowers the dry mouth of oral oxybutynin and would fit if that were his only complaint. It still adds an anticholinergic drug to paroxetine.\n**B. Replace oxybutynin with bladder training.** Memory loss and falls began after oxybutynin was added to paroxetine, and he can follow instructions and keep a diary, so bladder training with urge suppression replaces the drug.\n**C. Continue oxybutynin and start donepezil.** Treating a drug-induced memory change with a cholinesterase inhibitor is a prescribing cascade, and the two drugs act against each other. Donepezil fits dementia diagnosed off anticholinergic drugs.\n**D. Replace oxybutynin with tolterodine.** Tolterodine is also a strongly anticholinergic bladder antimuscarinic, so the combination with paroxetine persists. A switch within the class suits intolerance unrelated to anticholinergic load.\n\nTrap: Tolterodine tempts as a gentler bladder drug, but it is strongly anticholinergic too and leaves the combination with paroxetine in place.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Tables 5 and 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Tables 5 and 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment",
+    "explanation": "**Memory loss and falls after oxybutynin call for stopping it, and a man who follows instructions and has not yet tried behavioral treatment replaces it with bladder training, the first-line treatment for urgency incontinence.**\n\n**A. Replace oxybutynin with tamsulosin.** An alpha-blocker suits urgency with prostatic outlet obstruction, such as a weak stream and a raised post-void residual. His residual is 40 mL, and its orthostatic hypotension would add to his falls.\n**B. Replace oxybutynin with bladder training.** Oxybutynin was his first treatment, and he follows instructions and keeps an accurate diary, so bladder training with urge suppression replaces the drug that caused his memory loss and falls.\n**C. Replace oxybutynin with prompted voiding.** Prompted voiding is for people with cognitive impairment who depend on a caregiver to prompt them. His forgetfulness is a new drug effect and he keeps his own diary, so he can learn bladder training.\n**D. Replace oxybutynin with mirabegron.** Mirabegron has no anticholinergic effect and would fit if bladder training had already failed. Oxybutynin was his first treatment, so behavioral therapy comes first.\n\nTrap: Replace oxybutynin with mirabegron tempts because it carries no anticholinergic load, but oxybutynin was his first treatment and bladder training has not yet been tried.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Table 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Table 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment",
     "images": [],
     "topic": 4,
     "law": false,
@@ -106316,45 +106316,45 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Tables 5 and 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment",
+      "locator": "Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Table 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B4",
+      "release": "practice-cover-B7",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T02:26:34+00:00"
+      "changedAt": "2026-12-16T05:30:47+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Move oxybutynin onto a transdermal patch.** The patch lowers the dry mouth of oral oxybutynin and would fit if that were his only complaint. It still adds an anticholinergic drug to paroxetine."
+          "body": ". Replace oxybutynin with tamsulosin.** An alpha-blocker suits urgency with prostatic outlet obstruction, such as a weak stream and a raised post-void residual. His residual is 40 mL, and its orthostatic hypotension would add to his falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace oxybutynin with bladder training.** Memory loss and falls began after oxybutynin was added to paroxetine, and he can follow instructions and keep a diary, so bladder training with urge suppression replaces the drug."
+          "body": ". Replace oxybutynin with bladder training.** Oxybutynin was his first treatment, and he follows instructions and keeps an accurate diary, so bladder training with urge suppression replaces the drug that caused his memory loss and falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue oxybutynin and start donepezil.** Treating a drug-induced memory change with a cholinesterase inhibitor is a prescribing cascade, and the two drugs act against each other. Donepezil fits dementia diagnosed off anticholinergic drugs."
+          "body": ". Replace oxybutynin with prompted voiding.** Prompted voiding is for people with cognitive impairment who depend on a caregiver to prompt them. His forgetfulness is a new drug effect and he keeps his own diary, so he can learn bladder training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace oxybutynin with tolterodine.** Tolterodine is also a strongly anticholinergic bladder antimuscarinic, so the combination with paroxetine persists. A switch within the class suits intolerance unrelated to anticholinergic load."
+          "body": ". Replace oxybutynin with mirabegron.** Mirabegron has no anticholinergic effect and would fit if bladder training had already failed. Oxybutynin was his first treatment, so behavioral therapy comes first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Paroxetine and oxybutynin are both strongly anticholinergic, and combining two such drugs raises the risk of cognitive decline and falls; stop the bladder antimuscarinic and use bladder training in a man able to learn it.**\n"
+        "text": "**Memory loss and falls after oxybutynin call for stopping it, and a man who follows instructions and has not yet tried behavioral treatment replaces it with bladder training, the first-line treatment for urgency incontinence.**\n"
       },
       {
         "options": [
@@ -106377,7 +106377,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tolterodine tempts as a gentler bladder drug, but it is strongly anticholinergic too and leaves the combination with paroxetine in place.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Tables 5 and 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment."
+        "text": "\nTrap: Replace oxybutynin with mirabegron tempts because it carries no anticholinergic load, but oxybutynin was his first treatment and bladder training has not yet been tried.\n\nReference · Hazzard 8e, Ch. 47, pp. 710, 713 and AGS Beers Criteria 2023, Table 7, and World Falls Guidelines 2022, Urinary symptoms and incontinence assessment."
       }
     ],
     "content_changed": true
@@ -115268,17 +115268,17 @@
     "kind": "practice",
     "q": "A 75-year-old with urgency leakage benefits from immediate-release oxybutynin after completing bladder training, but dry mouth now limits eating. She is cognitively intact, her residual urine is 40 mL and her blood pressure is 186/112 mmHg on repeated checks. Which change is best?",
     "o": [
-      "Change to a skin patch formulation",
-      "Switch to daily oral mirabegron",
       "Stop drugs; resume bladder training",
+      "Switch to daily oral mirabegron",
+      "Change to a skin patch formulation",
       "Start intermittent self-catheterization"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Transdermal oxybutynin causes less dry mouth than immediate-release tablets while keeping the bladder benefit. Her blood pressure of 186/112 mmHg rules out mirabegron, which is contraindicated in severe uncontrolled hypertension.**\n\n**A. Change to a skin patch formulation.** The oxybutynin patch, applied twice weekly, keeps her response with less dry mouth. Cognition and emptying still need monitoring because its anticholinergic effects persist.\n**B. Switch to daily oral mirabegron.** Mirabegron is contraindicated at a systolic pressure of 180 mmHg or more or a diastolic pressure of 110 mmHg or more. With controlled blood pressure it would be a strong alternative.\n**C. Stop drugs; resume bladder training.** She has already completed bladder training and still needs a drug for urgency leakage. Training alone is the first step before any medication.\n**D. Start intermittent self-catheterization.** A residual of 40 mL shows adequate emptying. Catheterization would suit overflow leakage from a large residual.\n\nTrap: Daily oral mirabegron avoids anticholinergic dry mouth, but her pressure of 186/112 mmHg is a contraindication.\n\nReference · Hazzard 8e, Ch. 47, pp. 712, 713 and NICE NG123, recommendation 1.4.33, Oxytrol prescribing information, sections 2, 4 and 5, and Betmiga summary of product characteristics, section 4.3.",
+    "explanation": "**Transdermal oxybutynin causes less dry mouth than immediate-release tablets while keeping the bladder benefit. Her blood pressure of 186/112 mmHg rules out mirabegron, which is contraindicated in severe uncontrolled hypertension.**\n\n**A. Stop drugs; resume bladder training.** She has already completed bladder training and still needs a drug for urgency leakage. Training alone is the first step before any medication.\n**B. Switch to daily oral mirabegron.** Mirabegron is contraindicated at a systolic pressure of 180 mmHg or more or a diastolic pressure of 110 mmHg or more. With controlled blood pressure it would be a strong alternative.\n**C. Change to a skin patch formulation.** The oxybutynin patch, applied twice weekly, keeps her response with less dry mouth. Cognition and emptying still need monitoring because its anticholinergic effects persist.\n**D. Start intermittent self-catheterization.** A residual of 40 mL shows adequate emptying. Catheterization would suit overflow leakage from a large residual.\n\nTrap: Daily oral mirabegron avoids anticholinergic dry mouth, but her pressure of 186/112 mmHg is a contraindication.\n\nReference · Hazzard 8e, Ch. 47, pp. 712, 713 and NICE NG123, recommendation 1.4.33, Oxytrol prescribing information, sections 2, 4 and 5, and Betmiga summary of product characteristics, section 4.3.",
     "ref": "Hazzard 8e, Ch. 47, pp. 712, 713 and NICE NG123, recommendation 1.4.33, Oxytrol prescribing information, sections 2, 4 and 5, and Betmiga summary of product characteristics, section 4.3",
     "images": [],
     "topic": 11,
@@ -115290,16 +115290,16 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 47, pp. 712, 713 and NICE NG123, recommendation 1.4.33, Oxytrol prescribing information, sections 2, 4 and 5, and Betmiga summary of product characteristics, section 4.3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B7",
+      "release": "live-811-review",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T05:09:46+00:00"
+      "changedAt": "2026-12-16T06:05:37+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Change to a skin patch formulation.** The oxybutynin patch, applied twice weekly, keeps her response with less dry mouth. Cognition and emptying still need monitoring because its anticholinergic effects persist."
+          "body": ". Stop drugs; resume bladder training.** She has already completed bladder training and still needs a drug for urgency leakage. Training alone is the first step before any medication."
         }
       ],
       [
@@ -115313,7 +115313,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop drugs; resume bladder training.** She has already completed bladder training and still needs a drug for urgency leakage. Training alone is the first step before any medication."
+          "body": ". Change to a skin patch formulation.** The oxybutynin patch, applied twice weekly, keeps her response with less dry mouth. Cognition and emptying still need monitoring because its anticholinergic effects persist."
         }
       ],
       [
@@ -221625,19 +221625,19 @@
     "id": "mcq-63b5261b256797d5f7e138f9",
     "sourceIndex": 3534,
     "kind": "practice",
-    "q": "A 79-year-old woman with longstanding lumbar stenosis has occasional fecal leakage. Anal squeeze is weak, but perianal sensation and the anal reflex are intact. The rectum is dilated and full of soft stool, yet she is unaware of any need to defecate. Which statement about her applies?",
+    "q": "A 79-year-old woman with longstanding lumbar stenosis has occasional fecal leakage. Anal squeeze is weak, but perianal sensation and the anal reflex are intact. The rectum is dilated and full of soft stool, yet she is unaware of any need to defecate. What best explains her leakage?",
     "o": [
-      "Lost urge reflects rectal dysmotility",
-      "Lost urge reflects normal aging",
-      "Weak squeeze reflects a sacral lesion",
-      "Soft stool reflects intact rectal emptying"
+      "Overflow from rectal dysmotility",
+      "Overflow from hard-stool impaction",
+      "Leakage from a sacral nerve lesion",
+      "Leakage from aging sphincter weakness"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Aging weakens the anal sphincter but leaves awareness of rectal filling intact, so a dilated, loaded rectum she cannot feel points to rectal dysmotility.**\n\n**A. Lost urge reflects rectal dysmotility.** A dilated rectum full of stool that she does not perceive is impaired rectal function, not an effect of age, and warrants investigation.\n**B. Lost urge reflects normal aging.** Aging reduces sphincter strength and colonic motility, but normal aging does not abolish the sensation of rectal filling.\n**C. Weak squeeze reflects a sacral lesion.** A sacral lesion would also cause perianal numbness or loss of the anal reflex, and both are intact. With perianal anesthesia this statement would be correct.\n**D. Soft stool reflects intact rectal emptying.** A dilated rectum full of stool shows retention whatever its consistency. Soft stool can be retained and leak around as overflow.\n\nTrap: Normal aging is the tempting explanation in a 79-year-old, but aging weakens the sphincter without removing the sensation of a full rectum.\n\nReference · Hazzard 8e, Ch. 87, pp. 1357, 1364.",
+    "explanation": "**Aging weakens the anal sphincter but does not abolish awareness of rectal filling, so a dilated rectum full of soft stool that she cannot feel means overflow from rectal dysmotility.**\n\n**A. Overflow from rectal dysmotility.** Her rectum is dilated and full of soft stool she does not perceive, so impaired rectal function retains stool that leaks around as overflow.\n**B. Overflow from hard-stool impaction.** Impaction with overflow would fit a rectum packed with hard stool. Her rectum holds soft stool, which accumulates in rectal dysmotility.\n**C. Leakage from a sacral nerve lesion.** A sacral lesion would fit if perianal sensation were lost or the anal reflex absent. Both are intact despite her lumbar stenosis.\n**D. Leakage from aging sphincter weakness.** Sphincter weakness of aging explains leakage with an empty rectum and normal awareness of filling. Her rectum is dilated and loaded, and normal aging does not remove the sensation of a full rectum.\n\nTrap: Leakage from aging sphincter weakness tempts because her squeeze is weak, but aging does not abolish the sensation of a full rectum, and hers is dilated and loaded.\n\nReference · Hazzard 8e, Ch. 87, pp. 1357, 1364.",
     "ref": "Hazzard 8e, Ch. 87, pp. 1357, 1364",
     "images": [],
     "topic": 11,
@@ -221649,43 +221649,43 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 87, pp. 1357, 1364",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B4",
+      "release": "practice-cover-B7",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T02:26:34+00:00"
+      "changedAt": "2026-12-16T05:30:47+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lost urge reflects rectal dysmotility.** A dilated rectum full of stool that she does not perceive is impaired rectal function, not an effect of age, and warrants investigation."
+          "body": ". Overflow from rectal dysmotility.** Her rectum is dilated and full of soft stool she does not perceive, so impaired rectal function retains stool that leaks around as overflow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lost urge reflects normal aging.** Aging reduces sphincter strength and colonic motility, but normal aging does not abolish the sensation of rectal filling."
+          "body": ". Overflow from hard-stool impaction.** Impaction with overflow would fit a rectum packed with hard stool. Her rectum holds soft stool, which accumulates in rectal dysmotility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weak squeeze reflects a sacral lesion.** A sacral lesion would also cause perianal numbness or loss of the anal reflex, and both are intact. With perianal anesthesia this statement would be correct."
+          "body": ". Leakage from a sacral nerve lesion.** A sacral lesion would fit if perianal sensation were lost or the anal reflex absent. Both are intact despite her lumbar stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Soft stool reflects intact rectal emptying.** A dilated rectum full of stool shows retention whatever its consistency. Soft stool can be retained and leak around as overflow."
+          "body": ". Leakage from aging sphincter weakness.** Sphincter weakness of aging explains leakage with an empty rectum and normal awareness of filling. Her rectum is dilated and loaded, and normal aging does not remove the sensation of a full rectum."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aging weakens the anal sphincter but leaves awareness of rectal filling intact, so a dilated, loaded rectum she cannot feel points to rectal dysmotility.**\n"
+        "text": "**Aging weakens the anal sphincter but does not abolish awareness of rectal filling, so a dilated rectum full of soft stool that she cannot feel means overflow from rectal dysmotility.**\n"
       },
       {
         "options": [
@@ -221708,7 +221708,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal aging is the tempting explanation in a 79-year-old, but aging weakens the sphincter without removing the sensation of a full rectum.\n\nReference · Hazzard 8e, Ch. 87, pp. 1357, 1364."
+        "text": "\nTrap: Leakage from aging sphincter weakness tempts because her squeeze is weak, but aging does not abolish the sensation of a full rectum, and hers is dilated and loaded.\n\nReference · Hazzard 8e, Ch. 87, pp. 1357, 1364."
       }
     ],
     "content_changed": true
@@ -245124,19 +245124,19 @@
     "id": "mcq-7e829106d3fe239fb104491c",
     "sourceIndex": 4648,
     "kind": "practice",
-    "q": "An 80-year-old man admitted with cellulitis becomes delirious on day 2. Yesterday he started oxycodone, zolpidem, hydroxyzine and cefazolin. He has a peripheral venous cannula and albumin 3.2 g/dL, and a bladder scan showed 150 mL residual without catheterization. Which factor counts in the validated precipitating-factor model for delirium?",
+    "q": "An 80-year-old man admitted with cellulitis becomes delirious on day 2. Yesterday he started three new medicines and had a catheter inserted for retention. A bed alarm is used at night, and his albumin is 3.1 g/dL. Which factor counts in the validated precipitating-factor model for delirium?",
     "o": [
-      "His albumin of 3.2 g/dL",
-      "His peripheral cannula",
-      "His four added medicines",
-      "His bedside bladder scan"
+      "His nutritional state",
+      "His new medicines",
+      "His urinary device",
+      "His fall prevention"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The precipitating-factor model counts more than three medications added before delirium. His four new drugs cross that threshold, whatever their class.**\n\n**A. His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff.\n**B. His peripheral cannula.** The device in the model is an indwelling bladder catheter, whereas a peripheral cannula is not counted.\n**C. His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine.\n**D. His bedside bladder scan.** A bladder catheter would count, but a scan without catheterization adds no device. It would count if the residual had led to catheter insertion.\n\nTrap: His albumin of 3.2 g/dL tempts as malnutrition, but the model counts albumin only below 3.0 g/dL.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10.",
+    "explanation": "**In the precipitating-factor model a bladder catheter counts whenever one is used, while added medicines count only when more than three and albumin only below 3.0 g/dL.**\n\n**A. His nutritional state.** Malnutrition counts when albumin is below 3.0 g/dL, so his 3.1 g/dL falls just short. An albumin of 2.9 g/dL would make it count.\n**B. His new medicines.** The model counts more than three added medicines, and he started three. A fourth new drug would make this count.\n**C. His urinary device.** A bladder catheter counts in the model whatever its indication, and his was inserted the day before delirium began.\n**D. His fall prevention.** A bed alarm is not a physical restraint, so it does not count. Wrist or vest restraints used to prevent falls would count.\n\nTrap: His new medicines tempt because three drugs were started at once, but the model counts medicines only when more than three are added.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10",
     "images": [],
     "topic": 5,
@@ -245150,43 +245150,43 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
+      "release": "practice-cover-B7",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "changedAt": "2026-12-16T05:30:47+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff."
+          "body": ". His nutritional state.** Malnutrition counts when albumin is below 3.0 g/dL, so his 3.1 g/dL falls just short. An albumin of 2.9 g/dL would make it count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His peripheral cannula.** The device in the model is an indwelling bladder catheter, whereas a peripheral cannula is not counted."
+          "body": ". His new medicines.** The model counts more than three added medicines, and he started three. A fourth new drug would make this count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine."
+          "body": ". His urinary device.** A bladder catheter counts in the model whatever its indication, and his was inserted the day before delirium began."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His bedside bladder scan.** A bladder catheter would count, but a scan without catheterization adds no device. It would count if the residual had led to catheter insertion."
+          "body": ". His fall prevention.** A bed alarm is not a physical restraint, so it does not count. Wrist or vest restraints used to prevent falls would count."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The precipitating-factor model counts more than three medications added before delirium. His four new drugs cross that threshold, whatever their class.**\n"
+        "text": "**In the precipitating-factor model a bladder catheter counts whenever one is used, while added medicines count only when more than three and albumin only below 3.0 g/dL.**\n"
       },
       {
         "options": [
@@ -245209,7 +245209,7 @@
         ]
       },
       {
-        "text": "\nTrap: His albumin of 3.2 g/dL tempts as malnutrition, but the model counts albumin only below 3.0 g/dL.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10."
+        "text": "\nTrap: His new medicines tempt because three drugs were started at once, but the model counts medicines only when more than three are added.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10."
       }
     ],
     "content_changed": true
@@ -250103,16 +250103,16 @@
     "q": "A 78-year-old woman has taken solifenacin for urgency leakage for 3 years with good control. Her memory is intact, but she worries about dementia. Her last medication review was 6 months ago. When should her treatment, including its cognitive risks, next be reviewed?",
     "o": [
       "Primary-care review in 6 months",
-      "Primary-care review now",
+      "Specialist referral now",
       "Primary-care review in 4 weeks",
-      "Specialist referral now"
+      "Primary-care review now"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Women over 75 on long-term bladder medication are reviewed every 6 months rather than yearly. At 78 and 6 months after her last review she is due now, including a discussion of cognitive risk.**\n\n**A. Primary-care review in 6 months.** Waiting a further 6 months gives a yearly interval, which applies to women aged 75 or under. It would be right if she were 74.\n**B. Primary-care review now.** At 78 her review falls due 6 months after the last one, and it should weigh symptom control against the cognitive risk of long-term antimuscarinic use.\n**C. Primary-care review in 4 weeks.** A review 4 weeks after starting a new bladder medicine checks early benefit and side effects, but she has taken solifenacin for 3 years. It would fit if she had just started it.\n**D. Specialist referral now.** Referral follows failure of drug treatment, whereas her symptoms are well controlled. It would fit if leakage persisted despite medication.\n\nTrap: Primary-care review in 6 months is tempting because yearly review suits stable treatment, but she is over 75, so her interval is 6 months and she is already due.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statement 18, and NICE NG123, recommendations 1.4.38 to 1.4.42.",
+    "explanation": "**Women over 75 on long-term bladder medication are reviewed every 6 months rather than yearly. At 78 and 6 months after her last review she is due now, including a discussion of cognitive risk.**\n\n**A. Primary-care review in 6 months.** Waiting a further 6 months gives a yearly interval, which applies to women aged 75 or under. It would be right if she were 74.\n**B. Specialist referral now.** Referral follows failure of drug treatment, whereas her symptoms are well controlled. It would fit if leakage persisted despite medication.\n**C. Primary-care review in 4 weeks.** A review 4 weeks after starting a new bladder medicine checks early benefit and side effects, but she has taken solifenacin for 3 years. It would fit if she had just started it.\n**D. Primary-care review now.** At 78 her review falls due 6 months after the last one, and it should weigh symptom control against the cognitive risk of long-term antimuscarinic use.\n\nTrap: Primary-care review in 6 months is tempting because yearly review suits stable treatment, but she is over 75, so her interval is 6 months and she is already due.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statement 18, and NICE NG123, recommendations 1.4.38 to 1.4.42.",
     "ref": "Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statement 18, and NICE NG123, recommendations 1.4.38 to 1.4.42",
     "images": [],
     "topic": 11,
@@ -250134,7 +250134,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary-care review now.** At 78 her review falls due 6 months after the last one, and it should weigh symptom control against the cognitive risk of long-term antimuscarinic use."
+          "body": ". Specialist referral now.** Referral follows failure of drug treatment, whereas her symptoms are well controlled. It would fit if leakage persisted despite medication."
         }
       ],
       [
@@ -250148,7 +250148,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Specialist referral now.** Referral follows failure of drug treatment, whereas her symptoms are well controlled. It would fit if leakage persisted despite medication."
+          "body": ". Primary-care review now.** At 78 her review falls due 6 months after the last one, and it should weigh symptom control against the cognitive risk of long-term antimuscarinic use."
         }
       ]
     ],
@@ -250184,9 +250184,9 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 47, pp. 713, 714 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statement 18, and NICE NG123, recommendations 1.4.38 to 1.4.42",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B7",
+      "release": "live-811-review",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T05:09:46+00:00"
+      "changedAt": "2026-12-16T06:05:37+00:00"
     },
     "content_changed": true
   },
@@ -565557,20 +565557,20 @@
     "id": "mcq-8e209a121eb90b127a3a3025",
     "sourceIndex": 12312,
     "kind": "practice",
-    "q": "An 80-year-old woman with urgency incontinence used four pads daily despite solifenacin and underwent sacral neuromodulation. Three months later she uses no pads, has no urgency and empties well, but is constipated. What should be done with her medication?",
+    "q": "An 80-year-old woman had sacral neuromodulation after urgency incontinence persisted on solifenacin plus mirabegron. Three months later she uses one pad daily instead of four, has occasional urgency, empties well and is constipated. What should be done with her medication?",
     "o": [
-      "Switch to mirabegron",
-      "Discontinue solifenacin",
-      "Halve the solifenacin dose",
-      "Switch to trospium"
+      "Keep solifenacin, stop mirabegron",
+      "Stop solifenacin, keep mirabegron",
+      "Stop both bladder drugs",
+      "Continue both bladder drugs"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Once sacral neuromodulation leaves a patient free of urgency and leakage, the oral bladder drug is stopped, above all an anticholinergic causing adverse effects, and restarted only if symptoms return.**\n\n**A. Switch to mirabegron.** A beta-3 agonist replaces an anticholinergic when urgency persists but adverse effects such as constipation limit the anticholinergic. She has no residual urgency to treat.\n**B. Discontinue solifenacin.** She has no urgency and uses no pads after neuromodulation, so solifenacin adds anticholinergic harm, including her constipation, without benefit.\n**C. Halve the solifenacin dose.** A lower dose suits mild residual urgency with dose-related dry mouth or constipation. She has no urgency left, so any dose adds harm without benefit.\n**D. Switch to trospium.** Trospium crosses into the brain less and is chosen when confusion is the concern in someone who still needs an anticholinergic. It still causes constipation, and she needs no bladder drug.\n\nTrap: Switch to mirabegron tempts because it avoids anticholinergic constipation, but she has no remaining urgency or leakage for any bladder drug to treat.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714, 715 and American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction, Overactive Bladder guideline 2024, statement 28, p. 34.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 713, 714, 715 and American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction, Overactive Bladder guideline 2024, statement 28, p. 34",
+    "explanation": "**After neuromodulation, a bladder drug is kept only for residual urgency, and when the antimuscarinic causes constipation it is the drug stopped while the beta-3 agonist continues.**\n\n**A. Keep solifenacin, stop mirabegron.** Stopping mirabegron would fit a rise in blood pressure on it. Her problem is constipation, an antimuscarinic effect, so this keeps the drug causing it.\n**B. Stop solifenacin, keep mirabegron.** She still has occasional urgency and uses one pad daily, so one bladder drug stays useful, and stopping the antimuscarinic solifenacin removes the cause of her constipation while mirabegron continues.\n**C. Stop both bladder drugs.** Stopping both would fit if neuromodulation had left her free of urgency and leakage. She still uses one pad daily with occasional urgency, so mirabegron keeps a role.\n**D. Continue both bladder drugs.** Continuing the combination would fit residual urgency without adverse effects. Her constipation is an antimuscarinic effect that solifenacin keeps causing.\n\nTrap: Stop both bladder drugs tempts after her good response to neuromodulation, but she still uses one pad daily with occasional urgency.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714, 715 and AGS Beers Criteria 2023, Table 7.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 713, 714, 715 and AGS Beers Criteria 2023, Table 7",
     "images": [],
     "topic": 11,
     "law": false,
@@ -565579,42 +565579,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 47, pp. 713, 714, 715 and American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction, Overactive Bladder guideline 2024, statement 28, p. 34",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, pp. 713, 714, 715 and AGS Beers Criteria 2023, Table 7",
+      "outcome": "VERIFIED",
+      "release": "practice-cover-B7",
+      "route": "practice-cover",
+      "changedAt": "2026-12-16T05:30:47+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to mirabegron.** A beta-3 agonist replaces an anticholinergic when urgency persists but adverse effects such as constipation limit the anticholinergic. She has no residual urgency to treat."
+          "body": ". Keep solifenacin, stop mirabegron.** Stopping mirabegron would fit a rise in blood pressure on it. Her problem is constipation, an antimuscarinic effect, so this keeps the drug causing it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue solifenacin.** She has no urgency and uses no pads after neuromodulation, so solifenacin adds anticholinergic harm, including her constipation, without benefit."
+          "body": ". Stop solifenacin, keep mirabegron.** She still has occasional urgency and uses one pad daily, so one bladder drug stays useful, and stopping the antimuscarinic solifenacin removes the cause of her constipation while mirabegron continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Halve the solifenacin dose.** A lower dose suits mild residual urgency with dose-related dry mouth or constipation. She has no urgency left, so any dose adds harm without benefit."
+          "body": ". Stop both bladder drugs.** Stopping both would fit if neuromodulation had left her free of urgency and leakage. She still uses one pad daily with occasional urgency, so mirabegron keeps a role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to trospium.** Trospium crosses into the brain less and is chosen when confusion is the concern in someone who still needs an anticholinergic. It still causes constipation, and she needs no bladder drug."
+          "body": ". Continue both bladder drugs.** Continuing the combination would fit residual urgency without adverse effects. Her constipation is an antimuscarinic effect that solifenacin keeps causing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Once sacral neuromodulation leaves a patient free of urgency and leakage, the oral bladder drug is stopped, above all an anticholinergic causing adverse effects, and restarted only if symptoms return.**\n"
+        "text": "**After neuromodulation, a bladder drug is kept only for residual urgency, and when the antimuscarinic causes constipation it is the drug stopped while the beta-3 agonist continues.**\n"
       },
       {
         "options": [
@@ -565637,9 +565640,10 @@
         ]
       },
       {
-        "text": "\nTrap: Switch to mirabegron tempts because it avoids anticholinergic constipation, but she has no remaining urgency or leakage for any bladder drug to treat.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714, 715 and American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction, Overactive Bladder guideline 2024, statement 28, p. 34."
+        "text": "\nTrap: Stop both bladder drugs tempts after her good response to neuromodulation, but she still uses one pad daily with occasional urgency.\n\nReference · Hazzard 8e, Ch. 47, pp. 713, 714, 715 and AGS Beers Criteria 2023, Table 7."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4116f9ce3900b9d2de2af20d",
