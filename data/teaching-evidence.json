@@ -138259,17 +138259,17 @@
       "firstSix": "Older adults presenting with an acute",
       "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a"
     },
-    "question/mcq-003df542504723d03e5ab24c/option/2@038efdbea889cdd8e8ef5aa77f987a9e963652873eb9887fa48a9e2a1b9d5a01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1512",
-      "firstSix": "Causes of a prolonged PT with",
-      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8"
-    },
-    "question/mcq-003df542504723d03e5ab24c/option/3@bb2fa848b01b41dac135f3deedb7693a6fa789ea2a6ae996528088db6b03a6a9": {
+    "question/mcq-003df542504723d03e5ab24c/option/2@bb2fa848b01b41dac135f3deedb7693a6fa789ea2a6ae996528088db6b03a6a9": {
       "source": "Hazzard 8e",
       "locator": "p. 1512",
       "firstSix": "The use of subcutaneous heparin for",
       "sha256": "d166b031307cf0dd05a8126b7431be18aadb384232a3bc369afa091bd8114668"
+    },
+    "question/mcq-003df542504723d03e5ab24c/option/3@fe430adb851e0b915ec4d41018455c278f1f564a7ccbc3698df0adb6bbd05fd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Causes of a prolonged PT with",
+      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8"
     },
     "question/mcq-003df542504723d03e5ab24c/trap@fc5836b1d8ad4823077cd18c989e5ff77e8e6e51853b00c8d76e2289910c0543": {
       "source": "Hazzard 8e",
@@ -138993,11 +138993,11 @@
       "firstSix": "This includes drug-induced thrombocytopenia which is",
       "sha256": "9f1e8cd5a3ef655e0954d4cdc64c33171cf4c422bc77aeeded6a40496735503d"
     },
-    "question/mcq-1b8747bd66b1e112f9580d7e/option/0@23c803f0ce7693b9b6b68e8d4c9f9de04047ad3b0916c9f132f4884a4f8d472d": {
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/0@ab6f88f58b4aa9635122f072e9c0c917d5d9e8cff9c0de987fb7b2cf1b220b4d": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
-      "firstSix": "sepsis or an accelerated antibody-mediated clearance",
-      "sha256": "995d8385e82a720d6cddce19e1d55f2f502cb414bee499245b3b46df8e282d81"
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
     },
     "question/mcq-1b8747bd66b1e112f9580d7e/option/1@0687570dfaaaee757081db1ae5cba3d2fdd2512b1e04c1b7dddc8a0a05ec58ae": {
       "source": "Hazzard 8e",
@@ -139005,17 +139005,17 @@
       "firstSix": "While the timing severity and duration",
       "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
     },
-    "question/mcq-1b8747bd66b1e112f9580d7e/option/2@ab6f88f58b4aa9635122f072e9c0c917d5d9e8cff9c0de987fb7b2cf1b220b4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "While the timing severity and duration",
-      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
-    },
-    "question/mcq-1b8747bd66b1e112f9580d7e/option/3@29838cde044464bdd03b1379d108ef050f55b82b0757480a5f3f9bca4b3f4868": {
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/2@29838cde044464bdd03b1379d108ef050f55b82b0757480a5f3f9bca4b3f4868": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
       "firstSix": "Primary ITP is diagnosed in the",
       "sha256": "97bdee79ad50987a754de3d189fcac3b4275a1fc27ebb085e03b5310e4c5418f"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/3@19fba9360ceef0a07a5e1fb16c0740b82f775817cdd56d10693048a72a72e087": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "This can be identified by examining",
+      "sha256": "db4bae7c1f0522bea67da92b36276094d3268a945a072029157528326e0ad7ad"
     },
     "question/mcq-1b8747bd66b1e112f9580d7e/trap@522bc7c9e160f689f4c04ebf1104bcee212d2f14886d8e97f66c281577c7c855": {
       "source": "Hazzard 8e",
@@ -140967,23 +140967,23 @@
       "firstSix": "Warfarin initiation must be overlapped with",
       "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
     },
-    "question/mcq-6be0a8f68c679f087329fc61/option/0@9139f2f85f99b931d3c994e991bc08412e9e787204231e0e6db63f12c35b0ae8": {
+    "question/mcq-6be0a8f68c679f087329fc61/option/0@929ddea855dd75a3e63624bc777ca5cb5e5b21546b2632c8c328b4283ef4ef5a": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
       "firstSix": "Warfarin initiation must be overlapped with",
       "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
     },
-    "question/mcq-6be0a8f68c679f087329fc61/option/1@929ddea855dd75a3e63624bc777ca5cb5e5b21546b2632c8c328b4283ef4ef5a": {
+    "question/mcq-6be0a8f68c679f087329fc61/option/1@9139f2f85f99b931d3c994e991bc08412e9e787204231e0e6db63f12c35b0ae8": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
       "firstSix": "Warfarin initiation must be overlapped with",
       "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
     },
-    "question/mcq-6be0a8f68c679f087329fc61/option/2@e354951f42c36b34bb17c31b66f094b8068f0e1c3eec9f1b615cd6919412c14f": {
+    "question/mcq-6be0a8f68c679f087329fc61/option/2@7b25f7fb62a63282843da949a339fd00e76869071de42e054dcb364ded63b224": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
-      "firstSix": "Warfarin initiation must be overlapped with",
-      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+      "firstSix": "Warfarin's narrow therapeutic window INR 2.0",
+      "sha256": "ddfc20fb302d22a23f0a873fc447be7202cc555e3f28d0fbca6f06056136e113"
     },
     "question/mcq-6be0a8f68c679f087329fc61/option/3@699d2a9ea340b9f1f72ecd772f94d6d7eea45804832c93a11aa2cb7ab980c6ed": {
       "source": "Hazzard 8e",
@@ -141912,47 +141912,47 @@
       "firstSix": "For example maximum oxygen uptake appears",
       "sha256": "5fc6b005ad7a57a2965df21c88aafe724db2dd85407d50e8f5919daa400978e5"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/opening@210bc936d610edd766f48f71208b624892aa8c9ffe332f6cb942995c4160d753": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/opening@9b1945873c9aa2d3a6af36a705e22d8020df4551aff395d4a8d5ceccacad4824": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "aPL titers at the time of",
-      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+      "firstSix": "These patients especially those who have",
+      "sha256": "4cb26d69ba41a2d05139072dea0e2dfdc37954e9667f239699295619cafae643"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/opening@287a24d1f9c4a7a8dc0498a6fbd056dd21c7c46efa5cc7dfa699f275140e9c18": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/opening@e3a1180cc7ce366931dbddfa3880941b1f142575b07a523fcb4b6a0459af5472": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "As such guidelines recommend that an",
-      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+      "firstSix": "Myeloproliferative neoplasms including polycythemia vera and",
+      "sha256": "b948a242d0cfd2ec9f882b3a5663dc614cabf2f4bae87fdb4b1d4619dd7f0b55"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/option/0@928d0d8ef0fadea44b420e330bfb56513bea78f3231f5cce0b7e3a3a1184d858": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/0@90b981f85cb5b9650be4b99b38cd7016fb1e5b943464f132870d11fbd188a356": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "As such guidelines recommend that an",
-      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+      "firstSix": "The most commonly inherited thrombophilia is",
+      "sha256": "6cf3f136637c7c028116cac1ef260ba744561a9f312da7e324837586633a3ba7"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/option/1@ef77feb4015c2f9f3737eedcf33565e52c24ca09c917c67a49b0bb96e4c3b4e9": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/1@c63b520de0287a35abcc763fab0f07b3e246bc961e43eb3c3289d7cd56e9bc3e": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "As such guidelines recommend that an",
-      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+      "firstSix": "The prothrombin G20210A gene mutation the",
+      "sha256": "b95bcf0e1b36265f0f03bc8cda1264447812e9f8702e1a74a147e9fbf0229561"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/option/2@1ab6f374395e548292c3172e3a46ee4c83e9c4975bc006078191e0aeec574b10": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/2@5ec11c616b27c99b1ca77fcee889c4648d38e1038a229d88f7a10a1e14edd9d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "aPL titers at the time of",
-      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+      "firstSix": "As the clinical significance of aPL",
+      "sha256": "82bd4393b649ac7d92d4808b7fc0b4c77cbf5e134d8a16aeabc67fb26658e268"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/option/3@d31dbb02ca4f3379224d233331f55855b12a8f203f7149693b0ee1a5aa546647": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/3@aa1dc6007c6925056e76ed26521cd06f98fe381433a30f359ecf84815bb222d9": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "The prevalence of aPL increases with",
-      "sha256": "2d315b4cb9f0ff41a997c42b17272247750b72864ed78698f5171f4718a01488"
+      "firstSix": "These patients especially those who have",
+      "sha256": "4cb26d69ba41a2d05139072dea0e2dfdc37954e9667f239699295619cafae643"
     },
-    "question/mcq-8e971c538dcb5e4568a3d16a/trap@6e6cfe4ed53a82482d4920e98b82119e5c25c6961a939312cb5b1575d5ccb984": {
+    "question/mcq-8e971c538dcb5e4568a3d16a/trap@f225150141a36e984e00e1c13aa9c592c2f10d70e1ee5566840e2218424e08a9": {
       "source": "Hazzard 8e",
       "locator": "p. 1516",
-      "firstSix": "aPL titers at the time of",
-      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+      "firstSix": "The most commonly inherited thrombophilia is",
+      "sha256": "6cf3f136637c7c028116cac1ef260ba744561a9f312da7e324837586633a3ba7"
     },
     "question/mcq-8f17dcaf82076af1d15cd089/opening@85600c3627c76eb18d33cea5b191771dc9505a9020890b5100572ab97dcc00e7": {
       "source": "Hazzard 8e",
@@ -144289,11 +144289,11 @@
       "firstSix": "As such extended anticoagulant therapy 3",
       "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
     },
-    "question/mcq-d7ed304997c595fe2a3b0825/option/0@c0aafad3c5e0d021881535a0799cf76b6efc49dee98f4795cfe260b35e37a0cb": {
+    "question/mcq-d7ed304997c595fe2a3b0825/option/0@3efe771e95331ca1d11fd6fd8e0c392bb1f4ffffb59b70e61f4ccedacedf76a5": {
       "source": "Hazzard 8e",
       "locator": "p. 1521",
-      "firstSix": "In general VTE provoked by a",
-      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
     },
     "question/mcq-d7ed304997c595fe2a3b0825/option/1@86aba54e829fc5fac0e1723e31a086cbc44ab29c638260544fa78cfef46e4109": {
       "source": "Hazzard 8e",
@@ -145203,11 +145203,11 @@
       "firstSix": "The role of thrombolytics for patients",
       "sha256": "fed58c993fff834e8a9b109353adbb5c81bdd7ee53d372df50be7bac74205ff9"
     },
-    "question/mcq-f8a2e497cc179c1f260067b2/option/3@b6d62afe8cadcf52a68cdf3f4e6b41613d38e447038249498b6e4a534fe72757": {
+    "question/mcq-f8a2e497cc179c1f260067b2/option/3@84364a47e7008e49d2f3cc5132ff039205204984836256dbd3fb8730db44febb": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
-      "firstSix": "Warfarin initiation must be overlapped with",
-      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+      "firstSix": "UFH use is declining for VTE",
+      "sha256": "8f4cd7d036ac488402860d38e27534d46c129037d4bae1489363e9480552442e"
     },
     "question/mcq-f8a2e497cc179c1f260067b2/trap@5e3a98a302f59b68abd133e5b92b0542e67449fec8b5dac9cb11a320f9cd3f99": {
       "source": "Hazzard 8e",
