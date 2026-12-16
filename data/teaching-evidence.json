@@ -1548,18 +1548,6 @@
       "sha256": "1e4a769b1fe00eefedb34df2b4c2e1a2c702689f71635832390039d918a0b76d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-ed1df343a04cfc1858a506b1/option/0@1b3c5130c62f9021b0479dc4df8ffacf8d220959083110a14a7d50016252574a": {
-      "firstSix": "Many patients especially older patients have",
-      "locator": "p. 113",
-      "sha256": "e1eac424e7c822c7a83b52584492d9b6d6f14f2ac040de4c9fd07a99229242b2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ed1df343a04cfc1858a506b1/option/0@ae32cb2d57cc4e9d77aeed9e0e105287cf03d7ce77cbf092dbcad16866fde8c6": {
-      "firstSix": "At the same time good patientcentered",
-      "locator": "p. 113",
-      "sha256": "9ab936e20aef6c73c5fe7ba12e75d5f719a1b748c5a57e6824c0a63890a84da8",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f63ee6f470a294e257ad3c07/option/3@b2e7f0ed39c0cee3de16f29a02a90aaea631c00336c4b177ce644df6a6e20b7b": {
       "firstSix": "Muscle tone is decreased in muscle",
       "locator": "p. 146",
@@ -1672,12 +1660,6 @@
       "firstSix": "More potent narcotic medicines such as",
       "locator": "p. 788",
       "sha256": "4843aa77a7bd875d1cbe6ffa65c7667a38315d65a18fc45e842d81bdc8aabeda",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-3b5ae1e2e9727c9436fce936/trap@b9831452b223012d4ff9e0d8fd8fba852eba52d5e6938c9fab8a78deec4444ae": {
-      "firstSix": "If Mrs C lacks decisional capacity",
-      "locator": "p. 1099",
-      "sha256": "4abf9a166e643ef6dbbb797343d69a8123ca1ca8d4c79eccd26e3ca0f4ce39e0",
       "source": "Hazzard 8e"
     },
     "question/mcq-3b7d026f627bf2637993a3ca/option/0@4521f95960847466c4f2669b4793c2b00e8cacc47a831ff9bb1264e2e3fac5f3": {
@@ -2022,12 +2004,6 @@
       "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa",
       "source": "Hazzard 8e"
     },
-    "question/mcq-069b0080652fe75918fce935/option/2@67933804cc84fafa74a6552260596974eb5296697e5a1bb7f20ca7bf19e35646": {
-      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
-      "locator": "PDF p. 6",
-      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-06ca38fae66a4965da4e01c2/option/1@1d7fbed6c2afd31986b85633852a69794c0ed7d49e9367faed96c81e1f95e701": {
       "firstSix": "Age was not predictive of survival",
       "locator": "p. 1447",
@@ -2123,18 +2099,6 @@
       "locator": "p. 1460",
       "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-227512ff3c37044dac5476d5/opening@2389b8d37da034483737459f526f67ce57dd43a1c1e01916ee7656270e333edf": {
-      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
-      "locator": "PDF p. 17",
-      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-227512ff3c37044dac5476d5/opening@76e27ca4c58cf3d63aec0da478377cfea2dd15392b14a3a6b059453b12a41c4a": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-23973a673bff6e4a4c7e8ff3/option/0@5ab3abe9ed12d3f42fedcc52eaa584705575c414082abaee8328bcce13d1a840": {
       "continues": true,
@@ -2330,18 +2294,6 @@
       "locator": "PDF p. 2",
       "sha256": "cc6a96a5fdf9a202eeae90c83973ff0aedb5dd548c8c24042a1853ab066078ff",
       "source": "required-reading/10Redefiningtheobligation.pdf"
-    },
-    "question/mcq-394b09b012e422c737c9189f/opening@28c206783660add0ba5f5a71bdf0fafe09d3fab4f45b2c0b4a213413e63cead3": {
-      "firstSix": "ולהסביר לו את כל אלה בשפה",
-      "locator": "PDF p. 62",
-      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-394b09b012e422c737c9189f/option/1@19fab21b3c010c6101d227f13879b1c8b56784bde3eb7476910bdb66caf8bbe5": {
-      "firstSix": "ולהסביר לו את כל אלה בשפה",
-      "locator": "PDF p. 62",
-      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
     "question/mcq-396d8ddd14c8a2986874a6b8/option/2@94550d5a615b260557055f58b8a5214ab9510d6e0eae39e6a865feafc0072d42": {
       "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
@@ -2619,18 +2571,6 @@
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@1fa43fb652e4dd4f1807186b6d95310593dfa72073dbf2b7764422bcb2a7e88f": {
-      "firstSix": "מצומצמת מן הסמכות הנתונה להם לפי",
-      "locator": "PDF p. 74",
-      "sha256": "4aa64291f8316908268405be225e2239be92fdd72e3c592fbe9be1bbcc89cae9",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@4e95fbbbe835c7d3118e4e30dd4ca69ed1263f924533545e0b44d18922558d86": {
-      "firstSix": "א33 אלא אם כן ראה כי",
-      "locator": "PDF p. 44",
-      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
     "question/mcq-7aec9718360e589f97e6c458/option/0@2cf113a8e8b2c63da96026c89c149d9d19e186160ee229342d8442c80cf29ddc": {
       "firstSix": "HIT can occur after exposure to",
       "locator": "p. 923",
@@ -2648,12 +2588,6 @@
       "locator": "p. 449",
       "sha256": "55efd3c6bd3eff22449e3c73da4b4c80717e2a2e1117bc1c8351fe814e7ba524",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/1@acac8397a54eca415ad379d4eb8d529b07b50bc07a17edb85d7d3c2eae4b39ce": {
-      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
-      "locator": "PDF p. 9",
-      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
     "question/mcq-8bbb8e7af6f08db988ce1e38/opening@67ea5a95a123b0ccf501092584d328bc66a7067fe93ce210e50b671df5ac8e83": {
       "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
@@ -2740,36 +2674,6 @@
       "sha256": "d1721f24e96afb65d64fd5ea8218bcb4b915ab250f7c766214187a1f5b5d2784",
       "source": "Hazzard 8e"
     },
-    "question/mcq-a15ae14bc110c0be99260e45/opening@bfabb963bec8469d6f145231fbf7e3c30b6ab68f215b9fbb3f5b67cc0adef16e": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-a15ae14bc110c0be99260e45/option/0@686a5bf79b2c696e146d045ec7605fbc8e90fb5cf2e24aa0805c395546ca4d67": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-a15ae14bc110c0be99260e45/trap@fa044ca29200855a0805ef7def00b4556f02aa09de1081b31bbb18c39d05e9e1": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-a365d0ba98cfed40e81b4f77/opening@6aef043af36e6d5c2acc1b9a02e802e7beb620e47e3f7a8006110b9460faeae7": {
-      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
-      "locator": "PDF p. 12",
-      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-a365d0ba98cfed40e81b4f77/opening@a9688bbd536b76de43e003910fbcd867ac4daaef2b6eea883edea10b11d92aba": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-a4cd359ebdc75203c9ddd5a3/option/0@33cf21a451bfb6616926483cc6c9acce4134b65578f8279d4603de311dd6d617": {
       "firstSix": "Patients who relapse quickly after local",
       "locator": "p. 1415",
@@ -2799,30 +2703,6 @@
       "locator": "p. 1441",
       "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/0@866fc3eea2bd3995d9dad7aea1a48eda745f279eff23390dbbb681502f54028c": {
-      "firstSix": "א32 או מינוי על פיו בהתקיים",
-      "locator": "PDF p. 38",
-      "sha256": "01760556d43d4a947d1d70ca7bc853d266fbcb58baf7a0f5b7f55e5763d99234",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-ab195e729e368830ce84706e/opening@c58b25b5f6d24616166997e9b894ef33f275becfe1bc182a9da4ce218fcac741": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-ab195e729e368830ce84706e/option/1@db4df3345c18c94c97abacab78045c50adeb94c7bfa8196cadaf0c71c42281aa": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-ab195e729e368830ce84706e/option/2@29ddb3fcc3871c6648ae9447c0446fa0b0b60757e41252df0162e6c8c4729015": {
-      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
-      "locator": "PDF p. 67",
-      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
     "question/mcq-ac637cbe5f26dc8819470129/option/3@24a33be7a6fdc4daef00129f91cc5c762c8e4f0de8f672920d5e9d8cdff5e1b3": {
       "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
@@ -2878,13 +2758,6 @@
       "sha256": "d3ef7a17b9370bf68a10081bffce0ed1b8584e044cdf6a867bbf8fabc36cc86f",
       "source": "Harrison 22e"
     },
-    "question/mcq-cb0d50d3969668c66ebdbf99/option/2@f9c1b7866ccb392c07492af28548aea0934409fa313951d77dc5b12f86121f19": {
-      "continues": true,
-      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
-      "locator": "PDF p. 29",
-      "sha256": "f0f3015c220c82f149a3e18f85482045d7d04de3c0d8e6f95666dda947886956",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
     "question/mcq-cbd1c8cbffbb23b13cf5ab63/option/3@be4967acfb9387b292f60305e1f39b2e72a7a6a2360b224db2119b232a5110b0": {
       "firstSix": "Phlebotomy is also less expensive more",
       "locator": "p. 3337",
@@ -2932,18 +2805,6 @@
       "locator": "p. 2748",
       "sha256": "324cd1ec893b1757f48e084a0bd279c8a1437d1f3a79ad4663b948574b039e78",
       "source": "Harrison 22e"
-    },
-    "question/mcq-d27a1dbc4d4b6212a728f63f/opening@2c94701109e556cbd82b1c63f51c885c4ab111cf8e160619c58d0f50a027c6e9": {
-      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
-      "locator": "PDF p. 12",
-      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-d27a1dbc4d4b6212a728f63f/option/1@9c07f54da5a88457b7f30b7579a97d180371ecaf2713f40414b5c8707a8f0318": {
-      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
-      "locator": "PDF p. 12",
-      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-d4fd47aa770b9e610bf17b41/option/3@bc11e89fc3026d3cbb72ca691fef3068425225423e25f6dcf93811666cd53eaf": {
       "firstSix": "ב חולה בשלב סופי16 על אף",
@@ -3016,18 +2877,6 @@
       "locator": "p. 1418",
       "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e0ce5bb1476d0756e84c5f83/option/0@9caec8b7bf61762ce87ed2cd954797e9688ed6b7212c6c5cd26b0da63f09f89f": {
-      "firstSix": "אחות מוסמכת 5 על אף הוראות",
-      "locator": "PDF p. 23",
-      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
-    "question/mcq-e0ce5bb1476d0756e84c5f83/trap@6cfd9fbd8ae36982b6815ef0409e8936fd92a7859c9755b3282b86496ce81dc2": {
-      "firstSix": "אחות מוסמכת 5 על אף הוראות",
-      "locator": "PDF p. 23",
-      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
     "question/mcq-e0d4a0676133ca433fd6a245/option/1@8f2d529f8e8e90eff9f291ad00afbcee762bd2a82784ee5f413289d78d552ebe": {
       "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
@@ -16727,12 +16576,6 @@
       "firstSix": "Patients with vertebral compression fractures may",
       "sha256": "6327b5a2ad509f5ac397223923efb8ce8ff387ed29afa68acdb7b4fb2d9b9934"
     },
-    "question/mcq-84bc251181428aa940215436/option/0@45c00807ed70b6321def0d08803243b2c1ca11a714269827dc9c815f81785846": {
-      "source": "Hazzard 8e",
-      "locator": "p. 153",
-      "firstSix": "Traditional Mental Status Tools Tools commonly",
-      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63"
-    },
     "question/mcq-9bab953ea9f8a55a2b267262/option/2@1147e6f5110ecb2071d7289b1397971ed034928c494abc9531cdc80c807d5896": {
       "source": "Hazzard 8e",
       "locator": "p. 1708",
@@ -18353,12 +18196,6 @@
       "locator": "p. 2268",
       "firstSix": "Pleural fluid pH 7.20 3",
       "sha256": "d1992743ed33db0cb7ba74026a8d2990364fe133e1fa304f6e131825e91d54e1"
-    },
-    "question/mcq-df7971704247f167ddb8fe7d/option/1@505a3905692dbc9dac73a1065b13be98275eedd711d3db77085b6d3548b2e398": {
-      "source": "Hazzard 8e",
-      "locator": "p. 153",
-      "firstSix": "Traditional Mental Status Tools Tools commonly",
-      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63"
     },
     "question/mcq-e093e5a4b6fbeef11a52e246/key-note@472705dfa7caf9a69f3589f3c77bb44f7f7798c4600965916842f8642c4dc01a": {
       "source": "Harrison 22e",
@@ -55241,48 +55078,6 @@
       "firstSix": "The goal of hand feeding is",
       "locator": "section: Eating Problems",
       "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/0@bebdf1d8bd7ce8f014f2a5f70094bd623a0661483d9e00af111d28d562499219": {
-      "firstSix": "In the absence of clear directives",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/1@cc956cc6ece82909f3585f0a6039d92d451b72e448b685e901e4a0b162751c41": {
-      "firstSix": "Providers should also counsel proxies about",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "66dfbb6a006807cac42891eec8811b61f06c059f2f372cecec200ac3678b180e",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/2@f7a593fd956bc52416c7a57dbef5d38906a853d956eaac2b1f11e99cbd285657": {
-      "firstSix": "A randomized trial involving 256 residents",
-      "locator": "section: Eating Problems",
-      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/option/3@09de08d347341b9e3328e54ae083bc754114a9bde4e8847b900989dd342d1080": {
-      "firstSix": "After the provider has explained the",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/opening@b5f4f8ade61f9492990320660118d4ae35a6a051ebf3edb8f2b507f9403f716e": {
-      "firstSix": "In the absence of clear directives",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/opening@81903fd3e6bac5f94a583cf0cf4d8c2f0ca7f057a438ca084d0e960d3e167168": {
-      "firstSix": "After the provider has explained the",
-      "locator": "section: APPROACH TO DECISION MAKING",
-      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-c8e3464276f6f558f1d59f98/trap@0bc06c7df87998046f802e30dd76b24465bb7b16a4acc65572f573c894991416": {
-      "firstSix": "A randomized trial involving 256 residents",
-      "locator": "section: Eating Problems",
-      "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     },
     "question/mcq-0241d86371066f2a7f28bccd/opening@9644f926df1abb53282c2d6f5cd9988cc8271b070aea3cd2ece4ec2822f943be": {
@@ -148926,6 +148721,2762 @@
       "locator": "PDF p. 26",
       "sha256": "50414341008a0bd0757c3f251a49f8c1d67febd1afecd12e2a09f83bffebe59e",
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/3@1019c6190329cd858ca7256a3cb2c02db5fad2e066b331b895ac64106b17bd93": {
+      "firstSix": "לא הודיע הממנה על רצונו לבטל",
+      "locator": "PDF p. 34",
+      "sha256": "d0643e1c2ae5b595159f1f1abc2e2c316aba260e457cd99c335a90e45ccdb4b7",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/3@98fcd391f93d377a5b46289e76b5ab45ceaa365828393d799ceff69fbf284dbd": {
+      "firstSix": "לא הודיע הממנה על רצונו לבטל",
+      "locator": "PDF p. 34",
+      "sha256": "d0643e1c2ae5b595159f1f1abc2e2c316aba260e457cd99c335a90e45ccdb4b7",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/2@5d163006d11d14dd3cf6212a806e65ad92ce465dc37449f87bea33251fd5fcec": {
+      "firstSix": "א32 החלטה בקשר לעניינים שבייפוי הכוח",
+      "locator": "PDF p. 16",
+      "sha256": "03af584f8b2ecb33f3d3c0bc6a39d0d1ae50f6353d021dde9055eda2273eb1a4",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/2@1e18bd5e4d37a972cd785b12df5e5fd56ed980de6ff87379a18b1c57f4376268": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/opening@c7903f94f5e4a9ba9e57b540b720bf9e53c90aa034439d319500a1ec66f14e6c": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/opening@021a7ec8ad50144331e4afbd98a6e142e246e34faceb54b66b1403ea73a2e675": {
+      "firstSix": "לא הודיע הממנה על רצונו לבטל",
+      "locator": "PDF p. 34",
+      "sha256": "d0643e1c2ae5b595159f1f1abc2e2c316aba260e457cd99c335a90e45ccdb4b7",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/1@e5f43bb2616797c588ca359df19f125c122198fc776c6d69b79b77eae0da895c": {
+      "firstSix": "החלטות או פעולות בנושאים המנויים בייפוי",
+      "locator": "PDF p. 30",
+      "sha256": "1fbf71ef2fca63b9c0e5384bb189897a5cda71bf6bd7c61dacaea45f8b79a87b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/1@bb5c81bb561935ba11acd93bdbd9bee909c6018d10a142e6d245ef0dec7f8e83": {
+      "firstSix": "החלטות או פעולות בנושאים המנויים בייפוי",
+      "locator": "PDF p. 30",
+      "sha256": "1fbf71ef2fca63b9c0e5384bb189897a5cda71bf6bd7c61dacaea45f8b79a87b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/trap@8f869f77f20274094a5da73b98c84dda20ecc7f9ccc29c610a763d6375a0b616": {
+      "firstSix": "החלטות או פעולות בנושאים המנויים בייפוי",
+      "locator": "PDF p. 30",
+      "sha256": "1fbf71ef2fca63b9c0e5384bb189897a5cda71bf6bd7c61dacaea45f8b79a87b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@78076b50c5371e8abd2fb7b77d70d07ad7a3ce87bae9b6b916fc750583e82efd": {
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "locator": "PDF p. 44",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@f20f64448537e19488dae41101fe4da34c677ad6ecef25034e1736749457a491": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/0@344157934879a4bc05be8d2d7632a0c0ca8c9552cd1907d293a556dbd5349b8c": {
+      "firstSix": "א32 שמתקיימים לגביו כל אלה שנים18",
+      "locator": "PDF p. 14",
+      "sha256": "34d3becbf0404c98915e65155cc10bc073421104fc2a5e7f42cece932b6a091e",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/0@c9d2678121f392e4ac629b47818dd8f4e1dfb3854bbc276a0a0e4c46724e6dc0": {
+      "firstSix": "א32 שמתקיימים לגביו כל אלה שנים18",
+      "locator": "PDF p. 14",
+      "sha256": "34d3becbf0404c98915e65155cc10bc073421104fc2a5e7f42cece932b6a091e",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/trap@5b80d74ae2676bd508e0ed27d89ea505414bc7b762b0505a0cfdf18e1bc131c9": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/trap@3203d23bfb01e243d3f71b32adf25ed7d1b74581d6a3b8653dc05cbb5cb7023b": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/opening@f339fedc444442a22b7c5091256dd560a4058e779f2f2c0f3e77150e042fb70a": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/opening@8b9adb157e34818276ca5d86670dd13f76632e2118bd7a33af07dd229d100e4b": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/1@a9ccbf75157520e708fada3082fadba568a00d8578f3b9c218fd9bde5577aedd": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/1@339fdc8989956192045612c08d78622764433efa7f2818ce3b9acc7bdb918996": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/3@1282755f0851cd50df17d65e352c11dad7f571569a359710fa491a7fcd835d94": {
+      "firstSix": "מצומצמת מן הסמכות הנתונה להם לפי",
+      "locator": "PDF p. 74",
+      "sha256": "4aa64291f8316908268405be225e2239be92fdd72e3c592fbe9be1bbcc89cae9",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/3@f608ffc61ff7010c096415d71cc6c2172ff44d02cdfbcf8144f5a31c9cef1819": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/2@ea88d58d1b00918b97c4347871df615395b91e371d9723530e68ab92801f5019": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/option/2@b520a66550a1c5bd6400b25de994fa557787e4aabbf4f2ad8c24549eb1fbd390": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/opening@490a65302b73f338540947b888c603c30deca63bf5cb6cdfc19b6782f2578e0e": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/opening@0ff1dbb96fec1f95d4eaa35cf22ad18b2c0041a988bcc9da60322468bf90db8c": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/0@a03f675ac76569c2d34b3a27d7202e3f7f967a5ab80370d911fa2187776cb61d": {
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "locator": "PDF p. 44",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/0@2f46c475d4339e3091af6f624838858cc4287afdb4d7f54c3e02de4b4581663d": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/trap@a7a71535bdbca45f70d99f7828b3b4d14ffd42ac05e8ea58ff5043e67abbcc05": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/1@47305c117264263c9b1624592a2f45fc3a7bbc17cdfb8237f10bea2eac7f83dc": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/1@b2a2245e15f89b08e4294bf3b3b66a35f7989f57fc7b3914c35492affdecb89c": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/2@ef0a825af3e0dd4fb9d847646edf4a1750c7c27fd10ae862bcf2cf47ea46b856": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/2@c7d8522ff16c567aae3f9035cd152d41459b70d716715a9762c8edf095800516": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/3@10b057026f489fa6611e5dd0afb0128a505c59ae4e95ca67552bdbc1779135a0": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af/option/3@730671384d622c078a94af6d9093f3ab456b41c1a92373465ee17ed99b72977c": {
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "locator": "PDF p. 15",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/trap@d4354334438ae7993f27bbf56e474314b0fb87297b87aac55707ee4c85dcfb4a": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/trap@8906b8a59f2f52f20915ad50d1e9f86504a65844049bfd25d4d2b8fed7a975f6": {
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "locator": "PDF p. 18",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/3@c812db3f7d532f67cf5fd2d5e44735b7d1088ee5ebac2b17b690d9a6eae0c41c": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/3@7e89534da9ead7bc99efd029c978a5bdbdea9f6772c250c2765a156cd4211fab": {
+      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+      "locator": "PDF p. 27",
+      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/0@e823083230cda83d3841136abe169c8f493759b9a53f6e4d060feacb7638b8ed": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/0@af4b75b4fe907a998fc6902d528c0889e9b05ad9cd05767b6fbb85f48cdab185": {
+      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+      "locator": "PDF p. 27",
+      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/1@fd95d4cd25cbd33feea6710c92d130c4b45893d1deaa8d685817982ee42a6f8f": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/1@f1b97e2c3d437f3bb91a7b6f1753f41073c5be15d7ed178c9237489ff4e89377": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/opening@0cc678b8e16ca0607ec57039e74785f8a69a01fc41a0aa5d7a8469458af88f61": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/opening@f7c789f4c9a9459706355a8ea80add58d5db5a6c6f1f3e9d9e9c4833217cc5de": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/2@65564df0e39419d750339bbf769f4491dfb13279ce76f38f1be564cff6b6caa9": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038/option/2@604f2f7ae5331a3ed128416076ce8e55444c710c2be77fb34d804c8e70e3db63": {
+      "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
+      "locator": "PDF p. 18",
+      "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/3@36c1252d2d9493fa470689bdd0ee19228afcb0c49820a5744c9d72bf7826721a": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/3@07512bcfb8ba9f8da99502ec1c15fdff2693193b04d521ef57c7b7bedc4160ca": {
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "locator": "PDF p. 16",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/2@f6b107007030199483d1bcd05e6e5a3ce2fbccffec1ac006dc9d993cf602d624": {
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "locator": "PDF p. 30",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/2@8d8ea36fe49133b946ebcf626bfcd41a288dc8ccad045e782ef2ae5652c5c320": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/trap@e56c532622b552efb9e280846d9e5fd28087ffb17cf98048a968c629d5b10a53": {
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "locator": "PDF p. 30",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/opening@572bce2b431b2676fb25d7cd996e0ad4c5f36e84a505eaef626f99ef666e35a6": {
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "locator": "PDF p. 30",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/opening@d03d67fc4297b30a8a84e6b3969d7246e1c80b4ac4bd4750a127789f0f8879f1": {
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "locator": "PDF p. 44",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/1@a0afbee27b52b68d5ad6ab675298e6bdd27741107fefee55b480a217d24aa055": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/1@15e302fb26643ab37a2b8db44e066b349c25e751a5a7aba8f24785868f86e2d2": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/0@3c003652e175b11d46aff2eb6bfbb6fe887de4641793d5fe5fe6a294dd1607dd": {
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "locator": "PDF p. 30",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6/option/0@dfb71b88330c40093cc95f40d291cc176c0f51de66c8fee0d73a82cd646c4813": {
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "locator": "PDF p. 29",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/3@ed870b4caf609660def9ce4ccd1dbc009c4230e695f271e217f6df71a72b4274": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/3@097b6f738365390ba8400c340b0d378170e8e19d14ecdf7d64f699d03f4442ac": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/trap@c8eedf3afd744573c1b11e9cd4b221d97d4cf31640e7bbb5b4ca2be3ed04baf1": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/opening@95b35f4a299fb045a2794b8f7d62ea5d8ed8a0ed8bd3aafeb915dc7ecd925972": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/opening@7e1f947a2426db41608a8f0ada38864b32dc7f2b6c11cd968b66ceac920e113d": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/1@3626d2b215b78624e0f9acc745532c3e3cc5dfb4601f68e8bb61266ec9b88964": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/1@76c888d603a8de52d2271e1a92a4977afb3bd2222fba0f83193eae62242f2977": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/0@826e752903234bc34ff1a8826d9d4d0ef5470c390cb4682d532930ff836620c3": {
+      "firstSix": "לא הודיע הממנה על רצונו לבטל",
+      "locator": "PDF p. 34",
+      "sha256": "d0643e1c2ae5b595159f1f1abc2e2c316aba260e457cd99c335a90e45ccdb4b7",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/0@5ce9a13659c7751b9f5935ff928d49e9f57e1b47d864012c6067e89357cb5435": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/2@66108f8316a76d5d6d70df3b744709b6fec76bde35be7c49ea19de96c504c284": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/2@c49017c35d43b44d252af9e4a36a4f528b7cd8cf4529aca763d882c701fda964": {
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "locator": "PDF p. 35",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/opening@857e73db5157326f866116cd8d2833e78e5e580c2ca594afc49521bc11328146": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/opening@120e411c222ea93f93882c89900648b4b01ebe39f30967a2e21f0f96f8e3e85b": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/trap@126639aeab9f93fae06d4868d64387f0b29d72e904c8d26643fdba814837fffd": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/1@6a6c65d1f82246d2e635aa0d9224685ab1eaab04321bf7867d504a6439aaf5ad": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/1@478b6693339c73ece44d507364cad67b9242e5da5dd5da55a0518062658e59cd": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/2@79222e1b3a7be70e0c8c98c6aab09703ee98f1e173cb31e74b7f6ad182570909": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/2@76fb2c89f890a7db4791836317d3a98b8ac01443c2f67be6e10f91dc2ae16121": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/0@94288f1d9c57c979fb06737477b81c57388172ef2d80c63678cd57323f31d8d5": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/0@85b2e94c2fad4d65efbba82cfe73e31c1bdf24097a8433b89b10d1506d2c23bd": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/3@cdcd4e57a00790b8331685b13608c1226eaa6737c28ccc9e99eea0b7d7969cd7": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1/option/3@501d6ebe3036e122903b62292f16d3a00b7ea5fc8cc181b753f5f211826bda30": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/0@09d4db81ae4e1a32742636afaf10db0c7122b7a60be9d5e5e181c724a38ca7d2": {
+      "firstSix": "מסוגל להבין בדבר מי שמסוגל להבין",
+      "locator": "PDF p. 14",
+      "sha256": "4bf3a591b3a20cbb8e4336d30d819bc4fe95fc4cb5dd3e71a975890f98567427",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/0@2c4c686ab585b07d715cdfc2afb2c40d10d2f0e9820cd73899c47c811886d915": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/3@a51e81e8af29ff19a62190a7a5572a5d86ab9aa396a27e40484e8f4d0478c70b": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/3@d96070b355ec6971bba03e059cb519b7ff05afda6fdbd99cfde3a0376e48a232": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/2@fb6bb020ee48cba92f784627f1b9fbc5840c8db9e2e0f3f61b703b3dace95083": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/2@a5e3b3b9a719c24bdac5d4c65c6ecc0d60456339d043c4441b560c84897b26af": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/trap@8cc51e665d5c980a2aec64cdfa8d628b0db20179147f010f4ef6f8e6c504f3ec": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/opening@e21177765f031a40ad9caaa52f739a6dc7a41a48588ddab9b2bd4adbf2a76282": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/opening@557795e25ccb98913ef1927ce04a940223cb9a6400af8547207514d86bfa15b2": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/1@40ffa7a31c211e0d0da150186fe91c1355443db6fdc43d72e78e47173fb4e27e": {
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "locator": "PDF p. 44",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750/option/1@6b4b911543e997391cf151ccd2b7e58fdca9848fed30d1441af155ad36b84c45": {
+      "firstSix": "עניינים רפואיים 2 עניינים אישיים 3",
+      "locator": "PDF p. 46",
+      "sha256": "7cb0046c9c6fa6932677c428b282356bb64bcb693afdd18ec04e2203c46c296a",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/2@243c6964eea0d7d215c0a46b095be407764ac6fc2ff000fa6528af6f75c9358b": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/2@74015ecf9124a3447045d712c74800957a54e9e9c886131ab30c0f727132f68f": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/0@08920af5f72aee04471b131f5d47c85c97a3eee508dac9ca56bd26a155bdb199": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/0@32a3f2342a57b9e5946aae3478db5aaadf8a7f890ce387b17d2af0702ca27a0d": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/trap@e46cb66550891ceaf3485205394e2502b2c82262b34e352da3988632f1016875": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/trap@ea8deb1f8f5e154448112004e89835e405cbc4a581a0146c5b69da72b5c07975": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/3@115596d65e28a4bb041c622195fcf0c3324ecbb1246f4a5d4b3a748bc3d9021d": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/3@55fd952235c292826fd2625dd1a43f44f649186f0f5215e198dcfd1841cefd72": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/1@8b64f38dec189498b1a04701c7dfd769137178a23908635d1dfdd1d1874453a4": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/1@0741a36abe14e3b0d5da16d094bb023afdf5752a498453864f036f0efe1534b9": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/opening@908d28860fce64fb055bf2dd01d4d8313e070d64e9970f8362bcedf677bf8faf": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-394b09b012e422c737c9189f/opening@2da39bd535e5de821e0e873e8bea3d3e19998d708cafc9fb0a35353d984a2da3": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/2@65a241dd54c910e625cc992c032fd2e125f5aceb888978e1ccf44f659e423092": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/2@63db923ef1811f482e0569e77ae51e9dc98aa9d137b82ceaf37da0dbf97a0c2b": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/3@6940e1f313b93714a6f3e6669d8c02df6909552b68af5568eb3129e8bec870d7": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/3@f5c4bf65ded00a205ef7ebd569a730b99f4497a1086a29cef3cdd65d8f203486": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/opening@1f8ad96529de361077d1b34ba3e9ec8eaa5047c98247ffc7d0fb87d78e7a62fb": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/opening@5391f8c9613461abc50b64a55788795ea621ad3689a47a51dc86a49456bd61d8": {
+      "firstSix": "רשאים להגיש היועץ המשפטי לממשלה או",
+      "locator": "PDF p. 39",
+      "sha256": "0ab074493c58006416c9ee8a6ee99d05a1d70e40518d4d3151aff498562f84e8",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/trap@137cb2a2a207f5824ef389560fec12aae262026ee0e1091f1f247716bdf3bc2c": {
+      "firstSix": "רשאים להגיש היועץ המשפטי לממשלה או",
+      "locator": "PDF p. 39",
+      "sha256": "0ab074493c58006416c9ee8a6ee99d05a1d70e40518d4d3151aff498562f84e8",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/0@08ecc5f446c6484679da9b7885473c8fa4fddb1dccc141ff05160d553e118e32": {
+      "firstSix": "רשאים להגיש היועץ המשפטי לממשלה או",
+      "locator": "PDF p. 39",
+      "sha256": "0ab074493c58006416c9ee8a6ee99d05a1d70e40518d4d3151aff498562f84e8",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/0@1fdb2fa60a5ca9f368f19825d182ea37699862310786e504fef6fe8456d98407": {
+      "firstSix": "רשאים להגיש היועץ המשפטי לממשלה או",
+      "locator": "PDF p. 39",
+      "sha256": "0ab074493c58006416c9ee8a6ee99d05a1d70e40518d4d3151aff498562f84e8",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/1@8d7257a74c7312cc2f54b3c68c0783ae4cbe56daf973c84edf999f796274d87c": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a/option/1@68fb20ae93674ff1d68f9a6574e55f800bc32bd01802c79ab23e8c1eaec68e8f": {
+      "firstSix": "א32 בייפוי הכוח שלגביהם יוסמך מיופה",
+      "locator": "PDF p. 37",
+      "sha256": "beab351f1fd1cf6b5eee549fdfafe2a14feaa81d2e16eb8ec9c1151b9c5106fd",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/trap@3748bdfe949db8798600844cde7239805fe8c1c8a9aae5d7c8af88d107c5f7b9": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/2@0afb192e827c264e03c82b78f24c1ff8fed4d463a243333978d99dfa8f37e3bb": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/2@3491882754d92d58a84d66aef0de9d49a182ca66a2796c06ae1916dc160771a3": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/3@12478caea9baa855e2bb9b5af07b9f03c86006c72c9fcc66ef664900adbda10c": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/3@9fe82c26c325bdffc11920f984cded47961933a75065e939baed813fb019660d": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/opening@2b96ea511932d079fe9a765f9ea81933edb26d6d1df42c4f9e548004758e44ca": {
+      "firstSix": "עם מינויו יסביר האפוטרופוס לאדם מהם",
+      "locator": "PDF p. 66",
+      "sha256": "0c585430e82ec422199de3e40c43dbb8e98f7aba04f087a187a9d865b0870b66",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/opening@e648ec54e4a76920383dd68808607b1af51ed2e47c2021f3dc6b906d454e2533": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/0@36d79ffc6bc651a8885f3362c55b67355ac86b69af9df70c3115df335e5a1559": {
+      "firstSix": "זכויות החולה או לבית המשפט בבקשה",
+      "locator": "PDF p. 68",
+      "sha256": "8e1face5a00ca973d826dd2fe0b20b317617bd0be7bae35b3b0db167f8708e89",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/0@2ad86101da7b6f57d19765ef920d773b7a19446e460f67cedaa8e438dc6a15ee": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/1@249a5e7017b3d1001108c7fb8c7cefb7afc1a1b34ab83e3053f8ba5459be9095": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/1@3a2b2b48ad838cd8c68be2bc15861b9401c64dac66b03b9a718e24a3a8af5ec6": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/2@edeade6b1e54c840bf833aff2bceecec71dd71ed26fc1fa2fe69002f7c392e82": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/2@a46b648ee36fc7e35ae6c2696844844d54419227921e5af07a7687934cbd8bcd": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/opening@ff8ecabc7b1b53f41c75df1b0b9beb4b11e343ca792f549e41ff04f5ea3c237c": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/opening@54b4fb16f8d72beae37b5a85862818979264e9e890d162908f72caffa9508518": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/0@5d561b2ccdc5eda26d76af96012285312b589e74607b9eb242e19c69666be781": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/0@dd73d8ce2a5523e15c760afd92cc83f14dc21dfb74788f7d0cb1b7eba4ea2412": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/1@13a34d67c7ad6e16eefe1c4acc580d728366cd379a195398dd5bdc387ee200b2": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/1@1c6741511500be187041f656d3ae4ddc17285e0d48217c0380e6a1e74b9c980c": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/3@7f77232ed45cad594482cea0f20f6d472a85abbb3882d1a37184766533aedba5": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/option/3@5c5bd1c8b01f1b52d97a2328008c73329ffc90552165cda81e252e2dcf412f93": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-542a7b6652b48849b8dab652/trap@a58baa9924439cafa3deeafe59b44f7179b87144f962919674423b9c18acbcbe": {
+      "firstSix": "א32 הנחיות מקדימות למיופה הכוח שבהן",
+      "locator": "PDF p. 40",
+      "sha256": "d3f9b2d7df306e14321fa73e6a26c49e0a203a0583fbd9db7a88d4143b9a40d6",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/0@c3f544029766c7e697582bd9b4edc9a4b6253c597b07aadd34f83d8e5136715d": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/0@3454da594bba392cadc82a55ce99c3dfe01c2cdeab302aae9a5f39063913464e": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/1@6a04f1301fbd5eb387b78cd5fc5feb1728c4931e177f5490e413f97e0d0fd09a": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/1@bfcabcea2409b349a1529457da889e33046cf86ae0ee86f22ff1a98bbd5c5d10": {
+      "firstSix": "עם מינויו יסביר האפוטרופוס לאדם מהם",
+      "locator": "PDF p. 66",
+      "sha256": "0c585430e82ec422199de3e40c43dbb8e98f7aba04f087a187a9d865b0870b66",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/opening@15ce82348396e448236c20e6a5f1c60825481f69d2fadb6fe264d677a06e937c": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/opening@d75a12f315691ababef9bd4b43aeabed9965d5e4bd09c5a67b68fea29b19d268": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/trap@029491188e7fc5245627c84e9aeee25490860c8ed4d3e1e2fee96205d778b81f": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/3@9c47bbaa7ab0b66ce5b1debfa22a544f31225f444a6f4dd74151066fc34e9eac": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/3@8363a24d3a8b2ca8ab7c67b35222eab648ef0e2ea8916acd1005cdcf1ab2a56b": {
+      "firstSix": "שבחן את החלופות בנסיבות העניין לרבות",
+      "locator": "PDF p. 45",
+      "sha256": "d0b6ed0e059e1f9286329cd38da4ec5b7dd5c49dcd91cd27f4e0d30a1cc5470b",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/2@f10b59b2beb4feeb7a9e4aad580ac2ab50a8c751a86454ecd4c819cc642fd480": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23/option/2@60231cd038e621e2f9a3d825428e6b3af7700b34400cf3c96af150024a82a8a4": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/0@03fb3d633bbad152618b86b8cdd663d219c3186e74454567aa516286d472ae08": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/0@af890249db65102dfd612b76f31d2682fd7cfc72580bcdc598cf3f56a603fd68": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/2@a58c0145be9e9ae26ce68c5cd87471ba095dcafece6bdaa6e78c738bb400460d": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/3@2236c15d0119d31e234ab6106659c77965e2cd4f0326a814448a9917b53d0c25": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/3@77de3e1a282c747046e8367bca53db6ec3abbd7c35e7dfa6ec3d424ea2af207e": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/opening@5803c0fcc0626c42e7abca64f6eb4063342b0f15c28f68304b964abb26c28184": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/opening@67dbd0424f84dfb7e93b8f02c080ff854412e8069991b45b1d38f6ee26018188": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/trap@eb5ddc2503005b3dd5d4f4bb5fc589e5718ec505236ddb950774d694958f25a4": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/trap@591d34f45eb0112ce485580078120bb637a6b49c634e0c573b56a7a8528bcd8c": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/1@0c3e18d46b78ecf7a6250d41147287f4b1578e26dddd51ab4d35a347d752965d": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76/option/1@0e43323ca9392e3b21434a7bbcdcfefc1150475c9651a4df11b77b39a2e4e957": {
+      "firstSix": "לדין ואם בדרך אחרת וכן רשאי",
+      "locator": "PDF p. 69",
+      "sha256": "c399abc8a342c2a8d941f0e598b653b15635cb94da2930e04cd19d56ad65eb21",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/1@4a1cee7fa7c53a7e242030f1603e532d364e98db230a992703c1163c23c6b5f2": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/1@2555eef6d2788bc33470b876424dd22d71b507ff4d1de334fc68745cba32a1bc": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/3@6403a44044c2cc44c7cf71130716751576015a849ab11ad810c6e54ceabbd131": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/3@27814be51fd1ec7f954ea057a32d3db3aad520e924810da861589559b954b184": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/2@bb80d4ee8ff476b5a40f0da0a1e289aa43575e81a311534113a652caa6b037d0": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/2@b76159d7a792fb854299c5621ed99d751b409412671e07ee24d4acf64d2e7271": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/0@1e7f23c203a951e0fb00b33f842b6382b8d3c4bb907d7d522c1323c92ee2aecf": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/option/0@ca574d83d0b19d5e773c72375ab8257e215cf4457f4b0330f11c148f7fae5a80": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/trap@dba732b11f3292f720e92e1a90eb76878aadd177d8f74ee4446d6811a7a45641": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/trap@c185274bf88cfadcb939b80d2dea8c06d73d109138fbce2e5958db82533ac670": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/opening@80a9338c3657b0449859093bb02e53bd1acaf449533a15f3f656d9859445d4ff": {
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "locator": "PDF p. 13",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-4277d49611f597ee222b3159/opening@2fc19dafd5aaf77c8cd08c6eab49ea829537f208e01b979da447e77e8acf6050": {
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "locator": "PDF p. 12",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/2@18d8b0f916936196a3e6e791b0499fdb106eb503667b40356a6226ef6725867b": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/2@606127ccbedf28599d7651cfa06e8dfe296bf8a35497a911a52e2b454f7e44b7": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/trap@b22dbf4ab9ab73a9f0c58867f2f4308350bde32a4b1296ead1b4a25d1e21273a": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/0@92370de5263ee96f4245b600dcf9a25c5033d4b4430c6ce0b99f8a1fbb3b8224": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/0@62224242185e40313e191cc09001c94cf03068a4be75ee21738551e5b1a1333d": {
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "locator": "PDF p. 16",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/opening@d32aa51055f1a4ba79abfbf61b5702a8497edba7e00e1fa7c8b1134601ea94ec": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/opening@644600300c1e9a40591de14bf2074373ae8e44ad89eb47d3e52e7d91d874171e": {
+      "firstSix": "יודגש כי מתן אישור לבן משפחה",
+      "locator": "PDF p. 3",
+      "sha256": "46a810eefa7096cab2a740519624814caf7c72f0f5e27d83931755d11be579c4",
+      "source": "required-reading/7Temporarydecision.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/3@c570a2bba949f1247ccc1236d1d5ad3fcca29705bfb0309e1ac48604c9166394": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/1@c5bfa196e0f8b0542956f8291e5d783cab559503a66ef022b3f3a97ed0434071": {
+      "firstSix": "יודגש כי מתן אישור לבן משפחה",
+      "locator": "PDF p. 3",
+      "sha256": "46a810eefa7096cab2a740519624814caf7c72f0f5e27d83931755d11be579c4",
+      "source": "required-reading/7Temporarydecision.pdf"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66/option/1@16ffaeb3f3acafedc8465c4254f1d0f4357dea0e62e4d1601cbede60dd57df34": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/0@027100bf9025ed8a20fa1571bb521c84990ab53e893847c2a10c3451c1a14149": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/0@09db48f73a3e8fa85119dd01703c41c1898d2e87019b847ed5c020babf2bb8c8": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/3@af5fa307ca6ec4cbdde1298002a7ea28bed056dd4c6688a0e7615ef18dda2462": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/3@09c32407ccbd09e5bedbf66641cea3cbc868a9071f48d40973ae1ef1141e8ecd": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/trap@f14e8bb3107b8282069b52046e36f691c5a97c673fcf9a5cd5b5368112f091b0": {
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "locator": "PDF p. 2",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1",
+      "source": "required-reading/7Temporarydecision.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/1@884f188ddb157aeecd683f39714dabbbd739a1c104aacdb268201520a53d4633": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/1@ad618f018eac83e3aad7ab14fa1f2f9604e7a599b320c0be60cc146d65b60495": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/2@af30cdcf02a51d51e1d7c2c85e44a050d30c6b76c9f5f232efea15bb2d123228": {
+      "firstSix": "הובא לידיעתו של העובד הסוציאלי במוסד",
+      "locator": "PDF p. 14",
+      "sha256": "7652fd9da84f16ca74bfd97b1a86a089688586ad3f94f48504923a97ce19a8d0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/option/2@bbc2f2893f416c584ede2bca78cc73887d21982fd98034ae3e4d28a2579c7f81": {
+      "firstSix": "הובא לידיעתו של העובד הסוציאלי במוסד",
+      "locator": "PDF p. 14",
+      "sha256": "7652fd9da84f16ca74bfd97b1a86a089688586ad3f94f48504923a97ce19a8d0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/opening@289e3180e7406305bc12f23add6a4604ceb6133da658569f52c5964bf71bc9dc": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-5dc3628b27aba20802051836/opening@5e8e28576f0c34b59bf959c887e26e4589234abd0d52e8446820c5099b07d3b9": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/0@e0d1c8e74d5ad8dfcabc73abed2be9883813e180a35814c16a1d50a8480a822f": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/0@f0f7199c13eafe8b294f80c7f36fb8fa96608f1919eb214e260c7b1fb2d416ea": {
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "locator": "PDF p. 4",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/trap@66034e7eda3df354b86273d2aadd907de02f48b76f52c3eb9a3149c948b3c031": {
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "locator": "PDF p. 4",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/trap@c6e611fcf4e94fc03f7aabb427cdd1ce1c2d5296dcb2aa127d2793a8a00a90af": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/2@536cda49eaaeb42d7b350ee0b69129618d4f956287d157e4dd14101bdadb9ba0": {
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "locator": "PDF p. 4",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/2@d87819ab6e06176a026b9cbdb913607788eae51ecb5ab321319720e9c1f60ff6": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/3@44b173ef0fed938e3c1c4f9448b0db2d96f54ec047fe86b16c84cf172b120c30": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/3@f5727fd91fb6059d0a152f5be321fbad237e77567d9727e54050eede7801eb54": {
+      "firstSix": "JJ J J J J J",
+      "locator": "PDF p. 4",
+      "sha256": "db94bd6fc1c7748579e7e665256fd3989521957cfc33cb5a818eab446dee168a",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/1@354d2bbf6725dfb78e6ab36cee589a11b30f38105dfd67f15ad7e7dc61643f1b": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/option/1@5ab668c1128a55691c05e3217db188b9a74d2de35907b1945e0f533f46b551cf": {
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "locator": "PDF p. 4",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/opening@a7d1176839e135fe31fc221ab9f8f152109d7e5348f01df41aa20bf6bf3ef16f": {
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "locator": "PDF p. 4",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8/opening@b2bcb2ba3d57364543dc604a83f2e31fcfc2e7ad82387b3f12211b23db0b3e3e": {
+      "firstSix": "1 J J J JמומלץJכיJהתעודהJתיערךJעלJידיJרופאJהמומחהJבתחום JJ",
+      "locator": "PDF p. 4",
+      "sha256": "097f0d690687dccd2da044a6859d7114c35ee9e17313abae4f56de4f0280c391",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/trap@1e28a3dc7672837d194fc00fdf67f3757b1e64476234578e30309e6f3f8007bf": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/opening@559e5a06611068f20eddf704486adda6e2c9c85a358fd88dbe97ebb21736aa11": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/opening@08d5ed9e4b0392718978aa03ab7be296271a666994d6a97b78695f62eaa84e34": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/1@b87c7936a2d487b63a24e74ae58ad017b7e210a989bf3ac8d778a86bc57df461": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/1@501a59d62b31b0fdcea8b054956bf4630b61d4f6a99e52146b41c5ba4a7a0108": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/3@0b0a76b17aa32ac404b48bf6dde98ad4c3a447b742f6eda5dbc30167732a7970": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/3@e8d919f5cdd1032650b806efb1636caea300e8ad1f47f6d65d68fb57e3015a97": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/0@0459f2fb5136445fe22ec28cb822e84d1b0627af4642bb7100accaaa0e9f1f55": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/0@b81f6f23ae78588d08c6ac15dd11bd6761f981ec306cacd2707208485b262649": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/2@204472566b31332b615f4d1ebe4963cf9ec34c199ac9fec9c0eefc21a722485d": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/2@a6dde97f3265dd4f0fbfb40e4921fd0a8504a56f9ec6caca4f0268771255a571": {
+      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
+      "locator": "PDF p. 5",
+      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/1@146bdd7d9e515c3dc4cda24e3c827097dbfe72aafb86cafd0a5c17955e5cd7be": {
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "locator": "PDF p. 23",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/1@63cfeadf4ef559e4d3a519cb4097d391979a96a3ef35b7f3d3a8d031165d3e27": {
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "locator": "PDF p. 23",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/opening@abd1b25f72734e4a3fe8f9b09834fb3c826572d7a170f226752e35b7796bb1f2": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/opening@dbae0244ca2db31c5005a76675cecc9dde13054e44b4d79d2a594e2f1f594177": {
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "locator": "PDF p. 23",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/0@563ba8edb4fc27ef64a1b9557a4fd9e355b813fe0b46b310c32a13a07e6bbacd": {
+      "firstSix": "J JסמכויותJש י פוט JJ JJ",
+      "locator": "PDF p. 6",
+      "sha256": "0b1486330141f00046539878f69be9e81fc61511f3d21846cd384d4043ffc1a5",
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/0@4583323c18afcf5221a5b3a3dca9ddf8d956255adbe6c76627277354734d78b2": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/2@f234a1085ad39c469617301243edc0839dc0f7f35016414a37d2f8c9b96c9de1": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/2@7d1a2024adeb2292eb9c9a5725ff61aed8bdcd5ce6bd2edbb19787a696072c87": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/trap@ba89b1a88163a01ea4c72bbcafff09d8e5887a1550e342940504e61f19b0d290": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/trap@b639b90123b0a76c315e185f21dac56bbaccf509f8cd0e230780f8b43e3a7a0e": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/3@287438fa23820efb385f7755e37891e54bf87c3967e1b81de94485b044b5cd7a": {
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "locator": "PDF p. 23",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/1@ebda33c9fb8ac755642c0985e2fc3ddb24c25eb958de6a1f3f584d12f97824d5": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/1@81a6e2312e02c9309439539f4e8859b81c3c01c5642b3b406087fcba3f1ecdc5": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/opening@d5adaeec1934f81826f8c4025ec2331f2ab742af754a86807facfabe040e6a05": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/opening@75f6a778484952d6d46ea15feec9ee8f326759a503aca4cc7f8ffae79b635869": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/trap@ae7df650e44592148239c9fe69682b40e3238fcc1b365b6b3b4ee982c0ffa3ae": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/2@f4b9e863683619978cae3f41dcbbef0e1ceda43efcffb3f2f3899450adf40461": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/2@57009e36b4965fed1b706150374ebd6812e2325f53ffcaef725db6db321cf5b8": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/0@4db1013e951ab24bc07c61fe7b19b1fbd83bdbb51df0416eb7f4945089490fc5": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/0@114e0c2e948140a0619be6b8ee76b46c59f12cda9505e8798d27d3a431093846": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/3@598598c6364d96c9413f5a91a7a0a506fce4703bb76904169351773397d5754b": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/3@a69dee6b3cae71f55b66ee9252f737ffcf495dce5ca1bfba28fde823defbd19a": {
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "locator": "PDF p. 67",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/opening@45d595eb81a82bd91969870dd2435bfe68439a5acb9105da1c0b747359937ddc": {
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "locator": "PDF p. 2",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1",
+      "source": "required-reading/7Temporarydecision.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/opening@200b2085c49adb4b1a05e30626f042a5a9ae71d1e30c85c4aa0596ac7d97a681": {
+      "firstSix": "מקום שבו המטופל כשיר לתת הסכמה",
+      "locator": "PDF p. 2",
+      "sha256": "6524d96b2719759d3f5f5f0057f422c13e222fdc91a563b0d8cb004574f471cb",
+      "source": "required-reading/7Temporarydecision.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/3@769d58c8c574f221dbebcfbf59705ac942361349bc5652801334fbf50f588829": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/trap@c87cc00d137c1c9180a92ba620e0cdbda3709094f89dd6d88b9a83774199437d": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/trap@b7aa5c0bfb0b071f252ea041f95cb93d36b6d4dbd3b67cee0d8e2e0d0daa9201": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/2@a9607b1d67dde97b2d6143a9aaffc4091ee38c48e1eafca8f3e23a50104a8569": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/2@95105e2c652c39573926cc5e6e69ac66ba061b50c3fb0a65a1e319a3f422d250": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/0@a7f81ad9f7d9774f5ebd6e279a4550cd54e035d1eba81d39d2d345b83d69d27a": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/0@5aac15741f70e8a576b3c62d67f70337a0f648c5eab8faf0981b550de94d985e": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/1@0ba813a19d2e0009df3e3ab756810d65f8520c6bc3b0f550bd9ca3c9ba46de63": {
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "locator": "PDF p. 9",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-f510caebdca49bb0007aa350/option/1@e1d714f7d1ba97a7d32d4eeed72eb8b2d419db28531927ee54eb53b355008317": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/3@137a787529d8dbb88e88dbf5f6bfcee3855b13afc6699f3ea0a4593516cc79f3": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/3@9222bf525ea4a451d6c69045a08ef5f794573c88c8021c83c52c005a4229ff52": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/2@1374963b3e5650ca62df192b46d6369d353587c39191c9d7218cd08a2a38ff79": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/2@c400510a08812dfdcb2bf2a0915a08c6bb34901e48be6ffad6c31dffcaf2acdd": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/opening@d245c61af2299ecca3c7578622c74d0e98a8c9fe3ce175bc1a82e629f9213e7d": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/opening@afe0b4af3cc518029060c7ca23dad566da88840c32ebdf1837654f14f65f4843": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/0@1eac926ce807f64f7812790feed5de917cbd395dc6485c0934c4ff7d5dceb4bc": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/0@5b91c96fe77451992dc5abe20db54a4267fba733203cfacfbad8482d642ae9df": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/1@18383d6ee0d5ebca4c90ec6db36077ae4576f2336c9b62f299b7cdc10a901f14": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/option/1@1b8cdc2882709d988c2698fb00bbce8fa756215f992802ed2ad7eba5622e4a86": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd/trap@e49021a295947fb1a04965a9260c46e9c39f977af7164bad9fbc9954279ec2b9": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/3@9a8776fd98a4159bdc97535deeccd0ece9939a632f5f3f4515f5fb9f14a34847": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/3@071392d783f47d9b2f0ee16a60d07c24d2a39084aad2e021e8b087e6742d9c6c": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/1@33e0a5f4abffe11796f79cbc864b3763ef94af6eead0bd291e0f26ae4e1a1808": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/1@a9ef3b964a61c1e0ab8b7fd7633222c563f309fffdc912645a5f77016a4811b7": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/0@72ad5c0b84caf891cb368bd6d58085b3dab7108051d1c27d94fd89ad33772f5a": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/0@5e130bce9f6621208a15532da88d3be5596451b4c96a2c0a34c3ad7008e58168": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/trap@94f41231ddd310f8392afcb6c7a67cbe8373e5eb29ead03237b255808b3ccc3e": {
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "locator": "PDF p. 16",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/opening@125285fead65cd7b8ddb2d6a652171d710dbc1948811c4f4b011f2eb5a89d0f0": {
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "locator": "PDF p. 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/opening@7cee6bb7989355887e06f321e05268ee1b04528585ede80b50d47f4c484980b1": {
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "locator": "PDF p. 16",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/2@06c935a23cf3ddfd2c7d2b28fceef722dd3e2938b8a04199eced056b95f581a1": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/2@79046a31bb307f10481060294d44e14d233310377147a7304a8360e6c868bbe8": {
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "locator": "PDF p. 16",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/1@370ecfe3f5dd390026acd1e9c92e09d238a263da3de0933b5e5a9c5c7914e55f": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/1@3be6b5b83393481bb04d0504a7f5d07b6b93f6574f8da2a769b3864f724439ca": {
+      "firstSix": "כל הפעולות שלהלן ובלבד שהמטופל אינו",
+      "locator": "PDF p. 11",
+      "sha256": "19ac5c9d87779f2b962b31b3c753c9b7806a56843e7d0908229e6361a9d1d18a",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/3@6118afc2f141ac981011ac52a58b4c011cca334f76a429fbd421b1fb55b1fbaa": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/3@6ccec621b58f2cf29e3024e4504346ca7537cf8ec2765c086039ee719fe51f8e": {
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "locator": "PDF p. 9",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/trap@37a82c5d942937a9f3936a0ed7a7090acf3b0406e872c474619fc202eaa20a90": {
+      "firstSix": "צינתורים של כלי דם 2 דיאליזה",
+      "locator": "PDF p. 28",
+      "sha256": "f52f99a84ede089dbd97c2af1b74da6e81a00bead781bd49710efeff2104292e",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/trap@393282b09be331d9c594c76354fe378a68b1865afa1382c0c045fb7811d87500": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/2@9f87c34ac2169a21cc4a0d300c9789fc55b0bc804c846822fdb290060b9ee6a6": {
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "locator": "PDF p. 9",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/2@c87317e6d73c5b3e0c09150ecff0f1c312ab87fba9d8998eecc8333750523cd2": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/0@098964d87ff39cfcbca5fc35b42899b2b9ac2df926388c88b10caf238ed9b7ca": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/option/0@2c812b78606c2800c5ad495d0a1f177850bbac87edd1d0dace3d5bf9724c0bb5": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/opening@e5ead56e67b9d51f24e40304ab03fab427b5cdd97d4b51226d895bd1bb1785c6": {
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "locator": "PDF p. 9",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617/opening@3fe1bb6b3671216c66349f0ab6e02f59e24d3ddfae95c463f04535b771e9315a": {
+      "firstSix": "חלקים ממנה או עיון בה או",
+      "locator": "PDF p. 27",
+      "sha256": "08a0e2574ca094502a92d42605f1f6dec9193b9a48c49494f13d2cdf02ea8a78",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/1@69da3cd39912f3fdeb614234d19f8eb6dc4917e1c61b2a6c288f47cbd9594a5c": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/1@11f430a532a01ad56f43e389a601e424aaa6c5847c4f30edf01cd40a60c37a6a": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/opening@6ff2611c61784a8164426cef9ee38d8faf8ef73ff20c538a366973d405a35a2e": {
+      "firstSix": "א23 שניתן כדי להקל על כאבו",
+      "locator": "PDF p. 12",
+      "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/opening@f681f9a45e15570fd4352a6a1d0b00fb19e499b86740e1831e1e9754bff07225": {
+      "firstSix": "הטיפול למטפל אחר על פי הסדר",
+      "locator": "PDF p. 30",
+      "sha256": "33290f6c5f7df6a0f28a468ad69443c938ae18e5cc8290898c0849d2e0eb9cd7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/trap@68baf947f2a486dcdc68f5837b42274e5f496035fec642f29fafa620a6dd26dc": {
+      "firstSix": "הטיפול למטפל אחר על פי הסדר",
+      "locator": "PDF p. 30",
+      "sha256": "33290f6c5f7df6a0f28a468ad69443c938ae18e5cc8290898c0849d2e0eb9cd7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/trap@4558bf694fb6d64b090043c02aedd723753442fedcf57e70f7e95e50e3dda8e0": {
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "locator": "PDF p. 8",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/2@522520c560a21c4cca0712c36d64d16d38f0e98b82a79c14260a635d871ffc5d": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/3@dbe0e5d80bb6f5ee61b4efe03a58074a007721bf2f62fa78c93d21bcdde961f8": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/3@ccee8e449ae0ca6f36d2d882f45ae941882610d40ff0cb5fe1e119bcf46c3103": {
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "locator": "PDF p. 24",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc/option/0@43ffdd0abe7e3b6dc80843db286c17a8c1efe09cb569ff69b67cff115d13d34e": {
+      "firstSix": "החולה במוסד הרפואי והכל על פי",
+      "locator": "PDF p. 13",
+      "sha256": "eb7ee26465d48b656e6b9f891fd8c2452b9ab25d070a8fcd8dafaa331edd80bd",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/2@6be8c8a84956f4f11f694087aa395de4e0ab263724eedb3ec86ae669c52e66f3": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/2@1e9a441cf56a590452cbb1d771773141748d612bc3b71cc8e179400403b8b587": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/3@87fed514686ce4259741e7b0f520ffbcc773d6f804b63af54933eb4b1147fa14": {
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "locator": "PDF p. 18",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/opening@bd79bf728de07398029d4da6be9d83b6c0188376fb20dc4675045e39ec2bacfa": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/opening@7ac3fc2848beefadda429bba40da56deca927eeb7f41c21be8c36c813f1ade8e": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/1@8cc18aa3ba1820caf9c04a75a71609ec7cceb92cda6f4568348b1620842bd6c6": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/0@15ceab3c9c5a8249cb49ac2efe1a3d4095463bfd6fc993e5c28457243937cec4": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-069b0080652fe75918fce935/trap@26ac584ad156582249f94d222a5d9405febfb4dfb0ec6b74750defbdf8d7108c": {
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "locator": "PDF p. 21",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/option/1@bd3b998a4cfe708a35aa51938d51885bb72d6c6105ddb2e10b61f9da6e97984c": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/trap@475c2f149675613f1967a81add83039b9ccbec4c3648acc234be42c395c1c84f": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/trap@5fd10a7d992a063259b58a65a2635b8543f9a2ee48f055fd9ab5efd29fa921fa": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/option/2@f9c869b2d92d8466bd73e9ba83e64556f1e2e75b76ff80014c599540db631860": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/option/3@65a75dd77c9e7f44e8b5720753b57665b1bcbdc20d0a40f8b532017cf1d1228b": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/opening@c8296f4647bd35d9f13e04a17c699377eb33806f45033cf1b171d6265578a974": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/opening@83381576634537407831a9d33850a603ab2b6cb781062bcef896d7d7bf762374": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/option/0@2667ec829b6b732e8c3423786fb169ca8f7c7ffad1ba8d18ebfa8af5bedc69e1": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/trap@d87df49fb7b371138c06e218eb333c2416668decde58d66359c524ef8115db27": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/0@29a00700486bd9203e7d5edced3bd7e7cd03faeb36165a33f7fc8a844d104d55": {
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "locator": "PDF p. 19",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/3@e28d52f040cf7c1f31e4e086b979be16bfd7c0f1d21cab8734e7e53c25e6038e": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/3@5d3b436d8b891078e450f041e3355238e7b6b21881529a3193e011dcea3e7c83": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/1@3f1bb0688e6ac0f01594807253903374d9767257946a272e61cc07ca84e3caa1": {
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "locator": "PDF p. 20",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/opening@981abbb88bc191139c677d18c9c744a82ae0505910ac116c40348f5324d1fe1f": {
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "locator": "PDF p. 17",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/opening@b74b0df34c0ea09e5c2394c01fdcab1cdf747a273c840b7d4b78e51c495af0c7": {
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "locator": "PDF p. 19",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/2@28143c427a6e04c65d302674b5214c7124ee700382b9adfbde6c310e5a950d78": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/option/2@cced575fe874d6e2bcc8824cdff02472dbe3400356b34a8e71b43f1b8db5c470": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/1@fc76f62a12e8036f7a0c64d7c604e0579ac5f6e0151bd5651f04e554fa9391df": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/1@0a15c3e2153894d7b89facaeb4dab35ae6306dcd0718afbead5ae6ed36d77939": {
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "locator": "PDF p. 29",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/2@329ff4556d8a1ae432653632ec98bd6899d3611e46fdaf6533e7cc7905b4cc05": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/2@0b7ef35118729f43f9fe4d2142e5ba043754fd70c18cfef20d36bd02abb476b1": {
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "locator": "PDF p. 24",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/opening@f75fa58e39111662bb58cc256041f796d51ef569672f684d83b7bfde30a59259": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/opening@a2f8ba8e6027f2d5438f14daa36823c158b57530b184619a0679454c55fee9fc": {
+      "firstSix": "א23 שניתן כדי להקל על כאבו",
+      "locator": "PDF p. 12",
+      "sha256": "84f4a8df29ee8432363db930f6adfaaee58c9c8d5092209a3b2b125f2eea46b7",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/3@a46786aa1a5143a298909a60f7849a1d88b2298eebc1cab3f1e76b54ca26d500": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/trap@6ea5acc406d32039be2781aeafb6a551d79e458f8d2093f30b73d641a9a15e3a": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/trap@f8d30579f58572bfb07ffe8ab8969559e7a00d2642a51e7bf1db05795c723627": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/0@c3cb7001aced6e6fc0853e14351780a0e7cba1046386c282c6d330881a50174d": {
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "locator": "PDF p. 9",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/0@2adfefc208e940753fdea2af200282786a3ee6c4dce1740ef20f9b081b83c16e": {
+      "firstSix": "לחוק זכויות החולה17 הוראות תיעוד לפי",
+      "locator": "PDF p. 8",
+      "sha256": "4595a2ce537dbe4dd52503de5d6f443d0f7e8991af8027856154313ac572ac3f",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/1@9383bcbada4f6d6e21168f4347103b4bc341364ca03b76d6829046065b61e18e": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/2@4c6e8b1c52e98ccb42431d7b02f49023498f2e42ee7f6a006359e6d89c221e01": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/2@bbd51b238d262f9a1d840355ae17a90898e0d3fb1ab207ceb282d486fb8d70d4": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/3@d348e5efb466a12660899cf8c00f608acc34341c1308ff45d2f65221b982cd06": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/0@1022b3d704abfa858ccbe9d1b40ffe368e6be28ac2036a93a5bfd5940af98203": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/option/0@27d45d6ead76523d9fee88d1feea29cf477efdaae143fc6a7217ca7a1b59b560": {
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "locator": "PDF p. 18",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/opening@fa101b1201717ceaf2f63651d7079c624f75ce87a8af8d3db08924bc2232a05d": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/opening@bc6da0b691cba4618505537f5fad91bd0aa26e19834d57b1b7fc665206063246": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/trap@87d54d832d20a52eceb89c654495e56519fd50570b0e46e0a4e6f60736914fdd": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-506721f729c67997bb5b959b/trap@c7e38e7753110f88f9af165b948d037490dc8869f83bd4b29ed2081d4e866731": {
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "locator": "PDF p. 12",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/opening@2aae6ba7b425e125a436b3120eb24575f52f22a2791660873749b08c62e12a5f": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/opening@b0d5e326c5e0df5db43aa0ede6dc70f8c4529a92955d89cd9b4c4ea31b4aa30f": {
+      "firstSix": "חולים רופא אישי רופא שיש לו",
+      "locator": "PDF p. 5",
+      "sha256": "dac42b2bc4a3b75e8e7bc218e4e76b697b492ebf7a33cacb916cd474d7ff5c39",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/3@97379eca3b1c0fb5034daeb6b8a78805948350f2be4b521ba150a217a39009dc": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/trap@69d19be4c205bb57a7792d1bebdbd64341e21ddedf44f6441aaeb4adb4aefd64": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/2@41a44810069a9d711f53527bebaa369aab6c9380ddd3dc3a72cd3fdc99a6bb23": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/0@9c1fab21a53f9dee672eb8c4748a5ab6ceea7be0877c0e473cc28444d4c89fc8": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/0@573b6bdbd456951b3fdbd3d73b60f08ea82c71474ff92678dde1f63176291f1c": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/1@c1e41c666aa3b5657420cc85319641a8eb8b325d8c76f0737b63c6f25ab78a5d": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/option/1@e8d2692cafbe03f71c397cf80cad87e39cf10b2c69eb86292b0e786af6010e52": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/option/0@fa02dfaf3a2d7caca9a1da6d13751137a370926cd2ba1060cf7ca0a2c47a86a1": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/option/0@3f1dd2742eb31e76d3959d556bd91b694f2b362949fbb90e806f4ae4313bfeea": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/option/1@7a7b7594ef79f4312de8f8b4d639c483204a49394ccc1dbcfdaf6c700b738190": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/opening@e75d46ae302afc79c50114b079180c265fc8f38da1f2f024fc80e9ed99d9b059": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/opening@212c310190c173dbaf98b192cc1e16d25cd350aa748abec04541512d62499461": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/option/3@dac290c8f6be6832118cb85e80d3ad75e40e99f8442149ce02f93f8f445f839a": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/option/2@79eb3093b5ec9c4a90e56164656288329777664a1bb9be8a40d3549dcb5acaf2": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/trap@35a6c11f7fcb0784ff6d5c9a6b0513a7341335a144adfdc981cb3b4c8a109afa": {
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "locator": "PDF p. 10",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/3@a9eac5eb402796f16123ab6ec37e8a2ff55249e213751e08846a46db31572bb8": {
+      "firstSix": "בתקופת ההמתנה יש להקפיד על מניעת",
+      "locator": "PDF p. 6",
+      "sha256": "ed8e44d97d3c44e691e51c2b4659530b6602d16f71a129c9271b41d063595ff0",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/3@fa466ddef0229384034223a915ffbbbd9f441f305fc2cc398007b86095434c26": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/1@968e2cb79f70c66c11bbbeb0ae930e06d5e9f89a01742e826ccd42da6e93e594": {
+      "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+      "locator": "PDF p. 6",
+      "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/1@313682a07491f8eaa2277547e494f582131ea5570e59f72254f1de5043d4f231": {
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "locator": "PDF p. 6",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/0@6a08761971b0d15cc7a5798139c400e11230cc66fed84a077d932ca843470846": {
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "locator": "PDF p. 6",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/trap@da5621c08b299ddd6adeec5063b956a219fb7660a4d8051cd7d0b1f276c51144": {
+      "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+      "locator": "PDF p. 6",
+      "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/opening@13b310b8e04efd33daeeb68aae756ce392ed271441ec32b045e4df4856075e0d": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/opening@3fd641f7fa57587288833e2f228c849c35726b527c21973bf720b7a3b2b1b0d6": {
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "locator": "PDF p. 6",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-cf2296433b6043956dd542b9/option/2@4ccc156087462254d36a9353adadafd270f7f3ff432fd80cf6bdc1e491a2eb99": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/opening@852c35bc2588e178902b7c55bb344b3bebc81d9b60ac0ab0894daa93438ab5a0": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/opening@9c9931faf29ca45e3f1d2c5764a1be67453814d73c88679dc8d543f1ccdda46e": {
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "locator": "PDF p. 6",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/3@b42338ae25c1fba078bfc427faeb87a630b0cb15922b9b4e1030302b1f0cb0cf": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/1@f8a61243928ce2e1f091bcd0a588140eaef0622bd992ccdb9943994b722e0f77": {
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "locator": "PDF p. 24",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/1@7aff5dd7a8bcb242a38ac37fa5c69df219f362a64c566bae77dbc573ea36aa48": {
+      "firstSix": "מחלוקת בין אפוטרופוס לבין קטין חולה",
+      "locator": "PDF p. 25",
+      "sha256": "acfca9518ebc781c1472b39346aab361e79546f46dc92ae2ab3e348e199468e1",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/2@2c58a28088b153ac712dd646f9141e81edf9c0b66978d79e3e5ce1a59547ed89": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/2@544aad4b0979d171d1d419a4e021ed03ba4e0de733777ae94513fe0f4e606017": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/trap@787d46416b19f87a6c666b9145a41dec4ea273f98111221440c4341b0e00bae3": {
+      "firstSix": "כפי שהגדיר נותן הנחיות רפואיות מקדימות",
+      "locator": "PDF p. 4",
+      "sha256": "a9cb4a1b765bf048796b34dfa85117f0ce2346c8aad2bf7179e1cc3615b79784",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6/option/0@1b4c300115a1f7a569889d984e331503932606e9bc74f2eb02176ced7f4bb8cd": {
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "locator": "PDF p. 7",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-84bc251181428aa940215436/option/0@89eb790a1894f611b48b595182154285f3df8430ad09099a1c0e9fcbe55a5e63": {
+      "firstSix": "OTHER ISSUES OF DECISIONAL CAPACITY AND",
+      "locator": "p. 154",
+      "sha256": "fdaf8201e97ea39b67f2182d33b798660735a84ef0e60ef4f9ee19ecb3ce31ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/opening@76f4388f7c2ef2a0fe1074640abe08d1a1b82fe023c42f4685f2b295afc3739d": {
+      "continues": true,
+      "firstSix": "An individual's ability to remember what",
+      "locator": "p. 154",
+      "sha256": "c7b24eabf207af07d27879331721be089942da4408e303521a6155d9f027a367",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/opening@25409544ba5065e87e9cc61300f9f1e5ced3d9e3e759053bc648dbed1fee1923": {
+      "firstSix": "Psychologically based influences on decision making",
+      "locator": "p. 154",
+      "sha256": "503269064d1b40e4060b90aa2fa8964e43de565e12c1267310f48c569c5da1b6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/option/3@a8d4afd9cb9c4672e54c9e583671de2276233c49c1f9156149b47b59007f7b9e": {
+      "firstSix": "provides another level of assurance that",
+      "locator": "p. 152",
+      "sha256": "41dae0cb1240dc678f0324d91d46ea8f8f1e51a536ee5948c4656c80c937d670",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/trap@f6b7f80f7d10e3db9a4f1683dab6604b269c040781be894a62db970b84065754": {
+      "firstSix": "Decisional incapacity is task-specific and may",
+      "locator": "p. 151",
+      "sha256": "f0261b40d0098011511b15999976aa1bc995eac23fe662996728d7d059316327",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/option/1@42fad1601399fc2a8b9ad5b1482d2764aee044d597343cd1cb29a758fc92b310": {
+      "continues": true,
+      "firstSix": "An individual's ability to remember what",
+      "locator": "p. 154",
+      "sha256": "c7b24eabf207af07d27879331721be089942da4408e303521a6155d9f027a367",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-84bc251181428aa940215436/option/2@1e917668bbc0e1cbd0a1bbf854941285a555b36709295d06c45864c4b8d2acc5": {
+      "firstSix": "The legal definition of voluntarism is",
+      "locator": "p. 153",
+      "sha256": "083782d3c77b722818edf373bf38a5815d58779ff8b3ab98481dac16cb4951c6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/trap@a064daeec12c40df8b182158413f995bfd50ab92c68992155f7ab8d394c12792": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/trap@2c0d55509ec0e54dc8c498eae487208850cb0b9926d5ba2a4cf99f2c585485d4": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/option/3@ff078da6cbdd8d9b5b5972bb13dec7f40bdffb39405e78624b1076637bdac813": {
+      "firstSix": "Second the individual must have the",
+      "locator": "p. 152",
+      "sha256": "71a8af2294a556092b3bef99a13d9e36baeee720a33513ff5a5eb1f4c93ab074",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/option/1@c8f49b7be42102f0a3444a4cabf54bca7801632e40192f99ebc6a1f8794042a5": {
+      "firstSix": "Individuals must be able to reason",
+      "locator": "p. 152",
+      "sha256": "6cff29cc5db8ab398bc558430d22d99403ff6adc8c4698057b79833ede73c9d0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/option/0@7b92488d9684fc30c036d8c493bdc90507bf5133991d07e7b4da50e743888a29": {
+      "firstSix": "Finally the person must be able",
+      "locator": "p. 152",
+      "sha256": "da7222ec467905509fa0f5b074d7eaa18775fa7847531cb252871a0c88ddb044",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/option/2@d97ed23a82df93f06391bb9ca5842653dbf63e8d3dd03f4f600523e9a95a700f": {
+      "firstSix": "First the individual must be able",
+      "locator": "p. 152",
+      "sha256": "9b750207b57b19ddf47df50719a5aa1123f69d2f836d70870215e96e23641dcf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/opening@5142d6240ddc8320917fe56e3614695b7ccdda54ec552693879eba35fc5cdea3": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/opening@5bb95a3b434383edfe8195744271ae30bf73cfd770784f12a74ba32c8fdd75c8": {
+      "firstSix": "Although not designed to assess incapacity",
+      "locator": "section: DATA SYNTHESIS",
+      "sha256": "22afd7d5f64ddcc15361e4c42b01cf587afc685faac556aecc40d12d672ad357",
+      "source": "guidelines/PubMed-21791691-Sessums-2011-JAMA-medical-decision-making-capacity-abstract.txt"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/option/2@486ec30cd791007e2ce1996db28210ca667885c315a2802e54c21da24479362f": {
+      "firstSix": "Most often the patient's wishes to",
+      "locator": "p. 395",
+      "sha256": "ce343f5b9d3097606c4ddf7560598513df3e5312c89d2703b7408a94851028cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/option/1@d107223d8e48ffe98fd30740a591c206f536fbba85de29d5f82d7d87c2a66780": {
+      "firstSix": "Most often the patient's wishes to",
+      "locator": "p. 395",
+      "sha256": "ce343f5b9d3097606c4ddf7560598513df3e5312c89d2703b7408a94851028cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/trap@c651bed2b633687c21217d33fe96ea5263546cfeb6610e043fdbef8954a76a4e": {
+      "firstSix": "Most often the patient's wishes to",
+      "locator": "p. 395",
+      "sha256": "ce343f5b9d3097606c4ddf7560598513df3e5312c89d2703b7408a94851028cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/opening@7d541b6f73392629acb9e09aff5c4183f39eb66de6d1337d193c6f6efb377de5": {
+      "firstSix": "Most often the patient's wishes to",
+      "locator": "p. 395",
+      "sha256": "ce343f5b9d3097606c4ddf7560598513df3e5312c89d2703b7408a94851028cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/opening@1f570878d63ebfbbd9f99e1950970a88140c6f5011b78c69dcff344d804d8143": {
+      "firstSix": "The American Society of Anesthesiologists state",
+      "locator": "p. 395",
+      "sha256": "fc34761e3816cbcd787e99d1af3fa20c1183c488731827a8de5230fdfe97bf26",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/option/3@1ecc37052344163bb9d0486058c901c190a4411b0301a2fe165050f12db923ff": {
+      "firstSix": "Most often the patient's wishes to",
+      "locator": "p. 395",
+      "sha256": "ce343f5b9d3097606c4ddf7560598513df3e5312c89d2703b7408a94851028cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a21c6fe1fb50c9e77e60589/option/0@a0261ba489217e86b8c7bab5abb382639d80212e1c1df20c047522484d560343": {
+      "firstSix": "Importantly automatic suspension of the AND",
+      "locator": "p. 395",
+      "sha256": "9785e446fde4732810c5d9de7d8888f1a33ab3c9fb3fd7f39190ef52063c5e7a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/option/0@5ea16c1796f3a21e20f93cf1acb9761d80d8f10be9f2a92dac66e9805960c357": {
+      "firstSix": "When asked older persons can prioritize",
+      "locator": "p. 111",
+      "sha256": "73e886df676047d0f47d47f2841274f38ff00e5d20c96954a19e8ad28e52ca9e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/option/1@36dec8731d134ddd7076f371b134353576dd57f0401ce39756ff38fad722695a": {
+      "firstSix": "Support the person when they are",
+      "locator": "section: 1.2.11",
+      "sha256": "ef0428848d8166ebde3effefcb904206197d29d565fc0d28745d65a42d644f96",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/trap@38c7b1d64a3bfdc201614a83bfe4252096e0eb07ff8926e608d3b3de315c320b": {
+      "firstSix": "The elicitation of priorities among general",
+      "locator": "p. 113",
+      "sha256": "fe02a9f8f28288d016b022919ade0cd06e0dc79438d409e704e9f88d777abf56",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/trap@1acec9080bbe44287f173b4b652cdde6327516d1ca162b7eba845407f3e45eb9": {
+      "firstSix": "Conflicts may arise however when goals",
+      "locator": "p. 111",
+      "sha256": "a07477f4533bbe4b6a32ecf3a1c6fcf6363411c38d8f148edf2de9358a146bd3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/opening@e97f16f94f1f810301a5459e15a91844754639668d61b1c93f987ccbedba988a": {
+      "firstSix": "The elicitation of priorities among general",
+      "locator": "p. 113",
+      "sha256": "fe02a9f8f28288d016b022919ade0cd06e0dc79438d409e704e9f88d777abf56",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/opening@1678f921ef38cdffe73c8946951e832baec21d5575399a0be65bc50b21c823c9": {
+      "firstSix": "When asked older persons can prioritize",
+      "locator": "p. 111",
+      "sha256": "73e886df676047d0f47d47f2841274f38ff00e5d20c96954a19e8ad28e52ca9e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/option/3@6143de0b08bf852b99e700809bb964b2658c24576eabaa1542ae4d786129174f": {
+      "firstSix": "Ask the person if they want",
+      "locator": "section: 1.2.3",
+      "sha256": "3f9289196487107c58db2439b3aacff22c2444a82603dfb2c3528149b8e8b686",
+      "source": "guidelines/NICE-NG197-shared-decision-making-recommendations.html"
+    },
+    "question/mcq-ed1df343a04cfc1858a506b1/option/2@2913cd89faf77c78d70cbabdac1c391fb5c7a0b58a0513266c239096b618fcde": {
+      "firstSix": "Rather than having patients make every",
+      "locator": "p. 113",
+      "sha256": "87a3c7620976dd4088fb1294e2397c9249fc12cf26693e42ebb841a888a399eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/option/3@00000bac90b068a6e8ca8d8b8787652897f61bd4a1e8c4f6975c4fd04efeeb96": {
+      "firstSix": "Can the PWD state what kind",
+      "locator": "p. 1109",
+      "sha256": "5da4e6a78b2adacf39847b35d30b585b3386ec72f1db501660fddb832aea90d2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/trap@5cd450b171723b6aeaac287512f6e8322d6b6916d781e8ca84712ff9b4c0832a": {
+      "firstSix": "Able to decline unwanted sexual activity",
+      "locator": "p. 1109",
+      "sha256": "30a6d657a2f205564657e1c846f13c9f45d76c4a59306aebe11137ee96d3e42a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/option/2@1555c4a4ca2c7923443895637d4644abf9d6d3300dd9ff09c98c543f5a0df81c": {
+      "firstSix": "Can the PWD physically stop the",
+      "locator": "p. 1109",
+      "sha256": "5bf328007c18af494b7d1177321225e2db4f2472160f0c7db999e232bf4729b2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/option/1@bc63bc744320b4d351e5175c59668071a3b81b45f8b166bc249bdb481add1f5b": {
+      "firstSix": "Can the PWD accurately explain their",
+      "locator": "p. 1109",
+      "sha256": "296c1d98da5570c305f813f332a0d8bcbcc8d4a1572d6bdd599c33a048a28cdf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/option/0@b5cf949900cc5410fb1bf6c8f21d13c5e4bf079294cf890184ac3f26c08e9367": {
+      "firstSix": "Can the PWD say how this",
+      "locator": "p. 1109",
+      "sha256": "c403a864e523ab0b344d4107b007c5a5fdd62aef15010545645b7d24ab81e583",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/opening@ccc8d686799425678c947f9c533fedbc50d63e81516a83960831a8f7a5fe02b6": {
+      "firstSix": "Can the PWD say no to",
+      "locator": "p. 1109",
+      "sha256": "7ff36d4ed1d971f367b0c710bb3372b9e02da729cda2a26cdb08d044e9bce5d1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3b5ae1e2e9727c9436fce936/opening@fcefd7f00c841f8b99808df8456536120aae1ae48bb7a78b19975738ebc07537": {
+      "firstSix": "Observe partner for signs of cognitive",
+      "locator": "p. 1109",
+      "sha256": "d625494595b6855ba9f905e7738ebc90443cf85eee4858fdb03720aee522eb70",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/option/2@b4e793e0bba90ee621ef625f8af6d1bd7888455138d7d6ede1dcaa827d726bd9": {
+      "firstSix": "Can the PWD say how this",
+      "locator": "p. 1109",
+      "sha256": "c403a864e523ab0b344d4107b007c5a5fdd62aef15010545645b7d24ab81e583",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/trap@5ca0c8442ba7ddeceb2b48c0fdee4d5d6e7d541ea63a23eafffb4906d750a0b7": {
+      "firstSix": "Can the PWD accurately explain their",
+      "locator": "p. 1109",
+      "sha256": "296c1d98da5570c305f813f332a0d8bcbcc8d4a1572d6bdd599c33a048a28cdf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/option/3@a858b0babdb8d8fc9a91c2bdc77091797142275540cb22a6a1574b7eea0922e5": {
+      "firstSix": "Can the PWD state what kind",
+      "locator": "p. 1109",
+      "sha256": "5da4e6a78b2adacf39847b35d30b585b3386ec72f1db501660fddb832aea90d2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/option/0@7cb96b94d2d4c20f46ef011e3cc3670a0078633482d0f75a2472db91a61a5819": {
+      "firstSix": "Can the PWD accurately explain their",
+      "locator": "p. 1109",
+      "sha256": "296c1d98da5570c305f813f332a0d8bcbcc8d4a1572d6bdd599c33a048a28cdf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/opening@665d1bb7c75a75bb1968c25e8d941d20a1dd60cb2a85b614226ecd961bf08e31": {
+      "firstSix": "Issues of sexuality however can be",
+      "locator": "p. 549",
+      "sha256": "acce0d9a90e248a6c8dae25ed8c9b40a62cdec1221efe842faca524450af31a3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/opening@907beb4e1f3f781e40d4c97b581fca0ee63630842e805b765f64f7f9393077ac": {
+      "firstSix": "Can the PWD accurately explain their",
+      "locator": "p. 1109",
+      "sha256": "296c1d98da5570c305f813f332a0d8bcbcc8d4a1572d6bdd599c33a048a28cdf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac/option/1@9742ac7b06073ecb83518e50f8990bd0321cc9b5ed87a214e8af6d95d030a22a": {
+      "firstSix": "Can the PWD say no to",
+      "locator": "p. 1109",
+      "sha256": "7ff36d4ed1d971f367b0c710bb3372b9e02da729cda2a26cdb08d044e9bce5d1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/option/2@92b678a2d24f7aa2cb5d92df3cb96e08834c40a09cc15960fd01033554071bf6": {
+      "firstSix": "Use of empathic statements including naming",
+      "locator": "p. 1052",
+      "sha256": "da11e005bd523925bba9b428ecbd56deeb12712695254d8eb28e50d0bddd30ad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/option/1@5812f1dc331ac8e14cc7dc7eed33c3c1ed090e378086d51eac9175675af468ef": {
+      "firstSix": "Recommendation Ask permission and make a",
+      "locator": "p. 1053",
+      "sha256": "2795b3d5e837623b6e056c3ab647ce164dbe8207eacb1c2ea6fec7821ea70537",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/opening@56bcc8666e066fa8d75f34405a128421eb08ff798ef19abca758addc4505c20c": {
+      "firstSix": "Use of empathic statements including naming",
+      "locator": "p. 1052",
+      "sha256": "da11e005bd523925bba9b428ecbd56deeb12712695254d8eb28e50d0bddd30ad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/opening@ce5465cfa724131b862f2583bce305b066a98850a5e34e1befd7a3da7aa4113d": {
+      "firstSix": "In addition delivering information on prognosis",
+      "locator": "p. 1052",
+      "sha256": "77451d120fed4ce01bd3552de0b57c3a11e5abe309ed4b24453ab0f893c5e0d4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/trap@9e7ee1120d23f2f393f799c99b1918279036f33d4d64703ca332c37bc3efca28": {
+      "firstSix": "Use of empathic statements including naming",
+      "locator": "p. 1052",
+      "sha256": "da11e005bd523925bba9b428ecbd56deeb12712695254d8eb28e50d0bddd30ad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/option/0@c3a1f693f1e114f84a32a2e316d6f1941230f74f398d785549f8ea90747fd7f2": {
+      "firstSix": "When delivering prognosis it is first",
+      "locator": "p. 1051",
+      "sha256": "67a97b96580ec99efea50800b620d0ac2c6586a5cc04c1dd84f59cf3f525e524",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-454342f7a604a563273fa8fb/option/3@21dfebedc22814428b697eb53f733d65c33020e5894fcd1c49ff4eee4a903b74": {
+      "firstSix": "Care goals Patient's goals are the",
+      "locator": "p. 1053",
+      "sha256": "2712be33939f27a4dafe5edabfa1f644e7e3ba9c0b3484fa3dc02e78f5d1c442",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/option/0@0ce7878b9cb6ea29abdb5750faf410fe30c938413bc70854894229ebc81ff452": {
+      "firstSix": "What do the patient and family",
+      "locator": "p. 1102",
+      "sha256": "a25f1409f6cacba6a00438314d644bb168e18d5ecdbdc413009945270eed437b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/opening@af582b4558be590d5aae27e15a8675073035f925a2242c30bfc165da4c39e82a": {
+      "firstSix": "What do the patient and family",
+      "locator": "p. 1102",
+      "sha256": "a25f1409f6cacba6a00438314d644bb168e18d5ecdbdc413009945270eed437b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/opening@1fd4bccd06b27904aee6e56a8c57429a0db03bca8ea388202c31e19e78bf5bd0": {
+      "firstSix": "Ask the patient and family how",
+      "locator": "p. 1102",
+      "sha256": "eedb4bb3f21b00c5fa3d985e3cb68216a294a6b421587ab708cbbe80967908b0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/option/2@3f5e8ca3b641d1f00c8ffd2403d729297d6bd2f81a870482595426ae278d52f8": {
+      "firstSix": "E Addressing the patient's Emotions with",
+      "locator": "p. 1102",
+      "sha256": "a63d5af9b6f173c582486401e459f08d5809c0ebce1c9684d042b31a675fa692",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/trap@db8093f15141b7adc34e88f7005c839690abee32115a6aff22cc36f910e96b74": {
+      "firstSix": "Ask the patient and family how",
+      "locator": "p. 1102",
+      "sha256": "eedb4bb3f21b00c5fa3d985e3cb68216a294a6b421587ab708cbbe80967908b0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/option/1@b29f300fd39dc66b28d05845aab29d7f0d7a400558ba60d02f5c810eeb62e4b4": {
+      "firstSix": "Develop a clear plan for what",
+      "locator": "p. 1102",
+      "sha256": "bf509645e60f888f71213b06e4f75c5095df9b5b2316aa353069cab9d99d5ad1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd/option/3@53aed91ff922142717dd16a95d27a2bb87aa837abe0504f42c580e21bfd8079e": {
+      "firstSix": "Ask the patient and family how",
+      "locator": "p. 1102",
+      "sha256": "eedb4bb3f21b00c5fa3d985e3cb68216a294a6b421587ab708cbbe80967908b0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/option/2@efd279d30ab73da190b9b4ca5bbe43cf9064ee6c28490a5be2713139a64513ab": {
+      "firstSix": "First the individual must be able",
+      "locator": "p. 152",
+      "sha256": "9b750207b57b19ddf47df50719a5aa1123f69d2f836d70870215e96e23641dcf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/option/1@6dbc7dbe6d4bb3c86390204665c881e1fc0f9a45cc4e83a9f44af67c4d6a2e30": {
+      "firstSix": "This is different from saying that",
+      "locator": "p. 152",
+      "sha256": "5310010fdde90d8a31ad77fb62d62d339128f6a742a8ea75f828301bfd917df4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/option/3@5a79705d9524eb69c84ac97edd2268dd296dc50e0b45a1ae7b8fd668550b8185": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/option/0@83ac0cc0c29afbde38f174a7a145491bb076f4eae1443b2d6e61c2a8a4357f0e": {
+      "firstSix": "Finally the person must be able",
+      "locator": "p. 152",
+      "sha256": "da7222ec467905509fa0f5b074d7eaa18775fa7847531cb252871a0c88ddb044",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/trap@20f5b5a495f0f37c937ba05b074cb90f2f47e5b369dbd6f33fff4c08212f29b2": {
+      "firstSix": "Individuals must be able to reason",
+      "locator": "p. 152",
+      "sha256": "6cff29cc5db8ab398bc558430d22d99403ff6adc8c4698057b79833ede73c9d0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/trap@665d0aed9b116dc4fcb29d4a390d5d15ecf661504ed7f8be41e950622fd544b5": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/opening@a757501a271f52a448771528565f03fb3125ee730caaf97b56a379648aa08baa": {
+      "firstSix": "Individuals must be able to reason",
+      "locator": "p. 152",
+      "sha256": "6cff29cc5db8ab398bc558430d22d99403ff6adc8c4698057b79833ede73c9d0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506/opening@a5bf87043dad5dfe4c1357b1e158c19c5f1f260d71cb4d357e8ba3f2cb75a46e": {
+      "firstSix": "Although not designed to assess incapacity",
+      "locator": "section: DATA SYNTHESIS",
+      "sha256": "22afd7d5f64ddcc15361e4c42b01cf587afc685faac556aecc40d12d672ad357",
+      "source": "guidelines/PubMed-21791691-Sessums-2011-JAMA-medical-decision-making-capacity-abstract.txt"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/option/0@129dbf3bf2a5ae927ab5e0590870498e53b2b5a6551668f18fb5064d6495351b": {
+      "firstSix": "A reasonable approach in this scenario",
+      "locator": "p. 154",
+      "sha256": "654269080868b5fce9e5ec9917ec3131c85a6b33857d605ee4df52429e1478e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/option/3@ba29bf0b9b1bc9432719fb15f48865e220287453805522b3e63ca765abb5c610": {
+      "firstSix": "This includes both an appreciation of",
+      "locator": "p. 152",
+      "sha256": "b97102586176bf7c4a4b21e67cfb3d686e802b001339245be00c9d514a50bbe9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/option/1@7dcba69aaa3899cc88dda2c226f28be3d50a51d5c6c4762a63685f9d354b69ad": {
+      "firstSix": "Traditional Mental Status Tools Tools commonly",
+      "locator": "p. 153",
+      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/opening@0d01c55c7e856071abdd66409925e4280ca4bf3d2316498f085f25d919915478": {
+      "firstSix": "Although not designed to assess incapacity",
+      "locator": "section: DATA SYNTHESIS",
+      "sha256": "22afd7d5f64ddcc15361e4c42b01cf587afc685faac556aecc40d12d672ad357",
+      "source": "guidelines/PubMed-21791691-Sessums-2011-JAMA-medical-decision-making-capacity-abstract.txt"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/opening@67416ae8d5270ac956b966313023c5d3532fab7186bd073e383705dacad93b91": {
+      "firstSix": "The inability to plan initiate action",
+      "locator": "p. 154",
+      "sha256": "62937a2f226bb5131f7c9fbdab69ffe246eb65e8c916f1157991d42af93f66c6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/option/2@9ff2dba9bf1885f4ff356219fc7681e492ef30388516c02f087cff57ab324c4f": {
+      "firstSix": "A reasonable approach in this scenario",
+      "locator": "p. 154",
+      "sha256": "654269080868b5fce9e5ec9917ec3131c85a6b33857d605ee4df52429e1478e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/trap@ccdc020fea91551677051d606b64ba23a0fcf257c48361616a18c9b283fc8520": {
+      "firstSix": "The inability to plan initiate action",
+      "locator": "p. 154",
+      "sha256": "62937a2f226bb5131f7c9fbdab69ffe246eb65e8c916f1157991d42af93f66c6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925/trap@fa4a21cfbdd0fb5c36931d8899677281ba63292f0935ea4071b24b68f58b4152": {
+      "firstSix": "A reasonable approach in this scenario",
+      "locator": "p. 154",
+      "sha256": "654269080868b5fce9e5ec9917ec3131c85a6b33857d605ee4df52429e1478e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/option/3@2881870fc2e7b4a3fa51150041be1c04b57f522163e69f472e24d086e572eec4": {
+      "firstSix": "For patients whose comorbidities or frailty",
+      "locator": "PDF p. 48",
+      "sha256": "6923a51ecccc4dfee2c56d10e0cbf543b1b63b6923fc359374d165ffbf54de48",
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/option/0@29a3808451ca61dba4c90918729256c6ff35bfec54c834ca64af6e512d9530f8": {
+      "firstSix": "ICDs reduce mortality from sudden cardiac",
+      "locator": "p. 1184",
+      "sha256": "e624ffbd90bd1c39d88ebae0551f80f8f6d332c29af610f839af60a53abb394d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/opening@280908f9390e2cfca7a93c5c662c43f9cd5f89bfc2c684b5fe21a6a46c43dcfc": {
+      "firstSix": "For patients whose comorbidities or frailty",
+      "locator": "PDF p. 48",
+      "sha256": "6923a51ecccc4dfee2c56d10e0cbf543b1b63b6923fc359374d165ffbf54de48",
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/opening@d579c302f248ca76b19a19a50b607f855fb154de24b9b5e385ba2c2fd3b4af56": {
+      "firstSix": "In patients with nonischemic DCM or",
+      "locator": "PDF p. 47",
+      "sha256": "8b099761540cbb2680ee99f1bd2fbacd7574f3af37450ea5a27e437c8e048288",
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/option/1@22c3a495c2643c7f6440dee91c44f7db77868993aa8db963c09c941ccbbd61b9": {
+      "firstSix": "ICDs reduce mortality from sudden cardiac",
+      "locator": "p. 1184",
+      "sha256": "e624ffbd90bd1c39d88ebae0551f80f8f6d332c29af610f839af60a53abb394d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/option/2@a9e7cf667f66302718ca1ba3c78f01beae18c738a54d0de3cabf8da1fc678eee": {
+      "firstSix": "In patients with nonischemic DCM or",
+      "locator": "PDF p. 47",
+      "sha256": "8b099761540cbb2680ee99f1bd2fbacd7574f3af37450ea5a27e437c8e048288",
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e/trap@ea0323d6b29997cf752db21ce2821ce8d7aceace990a94f770cf5902c60b531d": {
+      "firstSix": "Thus the benefit-to-risk relationship is modified",
+      "locator": "p. 1184",
+      "sha256": "cb4ab4ea594be7e9ff0e8ec99f5831041bab60f6f5efdadd7c74cfa2ec8df2fe",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/opening@1fa277829be400f183528c6883f6cd474fb2b57dbd0781871cdb9badf59ea5fa": {
+      "firstSix": "In the absence of clear directives",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/opening@986c62a5244e8fbfa3b60c381907130ab039be8f7d294bf11a4edc105c52d724": {
+      "firstSix": "In the absence of clear directives",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b2af0d9184432b59865ec136bf7a2922cd17046de8969f7a899973e261adf6c6",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/3@a591c382d9714a4b95ad24704e28030bb91ac4a97ae138c2855e00be90c0127a": {
+      "firstSix": "The goal of hand feeding is",
+      "locator": "section: Eating Problems",
+      "sha256": "3e6be69dc84e90a93c43d14adee6d01941038a8a8e707561cfc39677925af59e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/trap@e62e6a3f08ba2048387b38ed9f1eca5aa2388fde4493d52c758831a8da9dbc0f": {
+      "firstSix": "After the provider has explained the",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/2@d9151f08fb8fbb53f2291b30a72098de45b0dc24038646d2d3ce3c7779aa3744": {
+      "firstSix": "Providers should educate health care proxies",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "bf690e49c5e08aabe4991e171aa3008febb65d8edb57eba69496d9fed4ec17ef",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/1@ba0ad2deae0b198b0334fb22e536529f882d79b5afb98ac00e36c26e14007c60": {
+      "firstSix": "After the provider has explained the",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "b29a69e78a88c0c34743acee29323e1b7f4a3db3e0d3efdf5b770211bb62ae0d",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98/option/0@fbbaf090260ca50476ba0975cb23572830b47e584be2d735a6c7fd29c50cac80": {
+      "firstSix": "Providers should also counsel proxies about",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "sha256": "66dfbb6a006807cac42891eec8811b61f06c059f2f372cecec200ac3678b180e",
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     }
   },
   "corrections": {
@@ -150022,8 +152573,8 @@
       "change": "3d95926c3c123635ddba4364dd8a1eaa95146ee5ca37d44cf1c98e6d60148dee"
     },
     "question/mcq-ed1df343a04cfc1858a506b1": {
-      "change": "ead4810e97bacb55c5dcdb8a5a067dc5b0dacefd4e09e421074cde561d352363",
-      "issue": "explain-q1#23"
+      "issue": "cover-30/clinical-decision-mcq-ed1df343a04cfc1858a506b1",
+      "change": "e1a2a0cefd8874004fa893704b6a9a6077703170bbb2230066c8ff7c1fb5c8f4"
     },
     "question/mcq-eec4c1f014d24403a5b5520d": {
       "issue": "B6-reviewed-mcq-eec4c1f014d24403a5b5520d",
@@ -150230,8 +152781,8 @@
       "change": "2d80cf4f762a9bce6aa33cfa7382f5024c576adb1289e894511d782fcfa76c01"
     },
     "question/mcq-3b5ae1e2e9727c9436fce936": {
-      "change": "246e98bca804078ff0639ce84409347ae30577ed18aa5bcec382dd0fd64077c7",
-      "issue": "explain-q4#32"
+      "issue": "cover-30/clinical-decision-mcq-3b5ae1e2e9727c9436fce936",
+      "change": "e98279c761aff770cda88bc31ab2bb2a9429669ee680841b45453d4c73b35022"
     },
     "question/mcq-3b7d026f627bf2637993a3ca": {
       "change": "cb5fad0f1b7fbe57ff321dceb77ee8944ffa9b2dde91e0724a4cfa37d04a63da",
@@ -150866,8 +153417,8 @@
       "issue": "depth-w2#56"
     },
     "question/mcq-069b0080652fe75918fce935": {
-      "change": "f5d261214899c1bf96a9788162d1c2e2602d58e1342a65bb6d4aa25deddbe8f9",
-      "issue": "explain-q6#31"
+      "issue": "cover-30/clinical-decision-mcq-069b0080652fe75918fce935",
+      "change": "68cefee37cea72505d340bf6e2c0afa2785998105ddca763ff4b1f8803780947"
     },
     "question/mcq-06ca38fae66a4965da4e01c2": {
       "change": "68e0e4c15f1a03c8977c82080f64d52d4f966485c0c28c60af16d998c9446b66",
@@ -150982,8 +153533,8 @@
       "change": "b53d2a1ee091a519cd0c280ec3271e6e25d515df755483c055b57cf071782bfa"
     },
     "question/mcq-227512ff3c37044dac5476d5": {
-      "change": "5b8f2d77b2125d24ef1b6994a47b3dd909d2f724bd830d46634f7869909d7df6",
-      "issue": "explain-q6#41"
+      "issue": "cover-30/clinical-decision-mcq-227512ff3c37044dac5476d5",
+      "change": "9f1f9c63c2cbbafb9fc11a0f0eb9a84b2139a2ff8e3b6367f98c72f1a850ea5f"
     },
     "question/mcq-23973a673bff6e4a4c7e8ff3": {
       "change": "6f7407e44efeb5c9de0341c5b9c08609c5e04b5c467690691ed258963c99e93c",
@@ -151058,8 +153609,8 @@
       "issue": "explain-q6#48"
     },
     "question/mcq-394b09b012e422c737c9189f": {
-      "change": "8837ca6a7d8ddd89cfe10c15d997de0e3f872a4d0002876b6f35e9f0d432a964",
-      "issue": "explain-q6#49"
+      "issue": "cover-30/clinical-decision-mcq-394b09b012e422c737c9189f",
+      "change": "f454a8b4e839182316732b7e7dcdfe3d18d9b5d8f9ca84a9cbe20e52e5310268"
     },
     "question/mcq-396c97aad9c833c90dca5a84": {
       "issue": "cover-16/clinical-decision-mcq-396c97aad9c833c90dca5a84",
@@ -151294,8 +153845,8 @@
       "issue": "depth-w16#59"
     },
     "question/mcq-77ab4a1b1336f63d7d5d7285": {
-      "change": "cfb3d7f4a661ad95efe59a517a062f20349a01c2ed0061e3d51c24a95dad0fd5",
-      "issue": "explain-q6#11"
+      "issue": "cover-30/clinical-decision-mcq-77ab4a1b1336f63d7d5d7285",
+      "change": "4f0b5a42462ead4c3035290630ac0138d78b74120d36ec843e540b4cbaf166ce"
     },
     "question/mcq-78b9dd3c11a02a439fd6c18e": {
       "issue": "cover-16/clinical-decision-mcq-78b9dd3c11a02a439fd6c18e",
@@ -151334,8 +153885,8 @@
       "issue": "depth-w2#63"
     },
     "question/mcq-8a606f8f8be548ad4507e14e": {
-      "change": "cec50775c4ec6614155c9fa8bee171a53100c8f3eebbf0ce349cbf7da21de32e",
-      "issue": "explain-q6#16"
+      "issue": "cover-30/clinical-decision-mcq-8a606f8f8be548ad4507e14e",
+      "change": "be20ffbd822ebd4df86f90bf3ce06263c429d744adc9e2aacd5f2929ef71c998"
     },
     "question/mcq-8a8da145eb1b7323c151d81f": {
       "change": "80febe854f8cc1280cf9af6b5d7468d00795326a5d40916f7cb2b1ab53a92587",
@@ -151430,12 +153981,12 @@
       "issue": "depth-w17#50"
     },
     "question/mcq-a15ae14bc110c0be99260e45": {
-      "change": "974c35c32181c6843757d5b2f8e54413ecd1b15b14e8596890bb63fd052b1cb0",
-      "issue": "explain-q6#21"
+      "issue": "cover-30/clinical-decision-mcq-a15ae14bc110c0be99260e45",
+      "change": "81bc1b059bde22779404bfec819096d2c70bec2cd755dd2a5dfc757c0df47ec4"
     },
     "question/mcq-a365d0ba98cfed40e81b4f77": {
-      "change": "26649364d0842102231913c1026178b2ae636306d7b0e9ceb405944cff066bb4",
-      "issue": "explain-q6#22"
+      "issue": "cover-30/clinical-decision-mcq-a365d0ba98cfed40e81b4f77",
+      "change": "965a273316cd9dbd66a406bacf74758ab74c8c2a7b105135f7c10f76c3bc1a90"
     },
     "question/mcq-a4cd359ebdc75203c9ddd5a3": {
       "change": "de12339e4f800d07950b4217c345611de1a250e4b111861ec14c255b1f2185ab",
@@ -151454,12 +154005,12 @@
       "issue": "explain-p1#55"
     },
     "question/mcq-a9f4a5960e8cc4a690a6a1a5": {
-      "change": "d4e10af59617cfb17cd2d8dd3564278c793e389a15a4a1228bc1ac0004e19b27",
-      "issue": "explain-q6#78"
+      "issue": "cover-30/clinical-decision-mcq-a9f4a5960e8cc4a690a6a1a5",
+      "change": "bdde6e9257c9cbe6dcb2eb0984128b196423630c7d455584038861a8b6320ff3"
     },
     "question/mcq-ab195e729e368830ce84706e": {
-      "change": "a28e65418dcf1778b48617e734b27129c992181165cfc39f3e4fcd9f41cd6856",
-      "issue": "explain-q6#23"
+      "issue": "cover-30/clinical-decision-mcq-ab195e729e368830ce84706e",
+      "change": "e91aae6fa2ac544a058cc5824e3fac022421ad49dd8d0ac52c6f421af426152d"
     },
     "question/mcq-ab9aefc361d477749238c07c": {
       "change": "02be794ee0662329cabb81f3ad37082acacec2b2111a94c3fb6798522ab34658",
@@ -151538,8 +154089,8 @@
       "issue": "explain-q6#84"
     },
     "question/mcq-cb0d50d3969668c66ebdbf99": {
-      "change": "30bcfaf7774521a62be32e31205306cb9624f9dec20c5f3fc49cb1e7bf4a69c9",
-      "issue": "explain-q6#100"
+      "issue": "cover-30/clinical-decision-mcq-cb0d50d3969668c66ebdbf99",
+      "change": "070e521f224ac66205c09105aad1177f8cd66b02600e0ffb3661e9f5daf71f49"
     },
     "question/mcq-cbd1c8cbffbb23b13cf5ab63": {
       "change": "70c396b6c5542686ce4963d004c689bf54bb5c4a9291776faf43bdeefe9db7a8",
@@ -151566,8 +154117,8 @@
       "issue": "explain-q6#86"
     },
     "question/mcq-d27a1dbc4d4b6212a728f63f": {
-      "change": "a3e19abb61260869c0af1cf4522168929250f90ab7150013c4c4b770e29e6b03",
-      "issue": "explain-p1#0"
+      "issue": "cover-30/clinical-decision-mcq-d27a1dbc4d4b6212a728f63f",
+      "change": "6be92b63dfac270d2985cbfdb9090c3d6802740086ba3518b956d3cbd97325ba"
     },
     "question/mcq-d309c52a91731eafe64b8b66": {
       "change": "69ee27f6a44290c9afb9250baef6705087bc8c4e700c2e250dd9d21c79c4271e",
@@ -151622,8 +154173,8 @@
       "change": "d62020b354cf6f58a9d62a91a8d4c52828b5e9c967303894a7e9c5147370eef7"
     },
     "question/mcq-e0ce5bb1476d0756e84c5f83": {
-      "change": "18130cee9602dbdecd9dfa7acba0b3158a5551c1fb2b275c15f24c81101d02a1",
-      "issue": "explain-p1#23"
+      "issue": "cover-30/clinical-decision-mcq-e0ce5bb1476d0756e84c5f83",
+      "change": "459f378a6b97f637f25849244f44b377ca20729a57b523004cf0dcf4d4dda1a0"
     },
     "question/mcq-e0d4a0676133ca433fd6a245": {
       "change": "0b70b3e0347a21770655486ce3256111ca0ab554fdd308b4606f4311fe4d0540",
@@ -154726,8 +157277,8 @@
       "change": "60fcb17cf60a311ff88e258cbc1100f929344275d796dfea42e76810839d0f08"
     },
     "question/mcq-0a21c6fe1fb50c9e77e60589": {
-      "issue": "depth-d2#23",
-      "change": "c6c6f1426d40e730a87680ba13998e1acc57a48e121a6384b6d8fd35234a33f2"
+      "issue": "cover-30/clinical-decision-mcq-0a21c6fe1fb50c9e77e60589",
+      "change": "2852cbb5eb7603b98c6bb7f8e210846d08d43cd8e9be10a5341deef125ce3227"
     },
     "question/mcq-1cb99f3372af2cc90f4f9375": {
       "issue": "depfix#4",
@@ -154766,8 +157317,8 @@
       "change": "cd5d279ec2b01a45bf6a30faa9bccf3917e9ac2b9e397d4d98a42edebc087f2a"
     },
     "question/mcq-84bc251181428aa940215436": {
-      "issue": "depth-d2#18",
-      "change": "c977ee6e994a378c7f79991ba8a5f84168c307a8d3a0ed594fd5de0f7e393fa4"
+      "issue": "cover-30/clinical-decision-mcq-84bc251181428aa940215436",
+      "change": "1328b6efbf869e49c4c9f55501bc8f3f3f40d26876fa6fd86f1202a8631e3199"
     },
     "question/mcq-84cd34ad1c807d0253b7c6b8": {
       "issue": "polypharmacy-over-coverage-mcq-84cd34ad1c807d0253b7c6b8",
@@ -155138,8 +157689,8 @@
       "change": "aae0ae445bcdc70e364f5db799108af9fea6daa7d4a26b6c567e9c0be4a4a806"
     },
     "question/mcq-df7971704247f167ddb8fe7d": {
-      "issue": "depth-d7#17",
-      "change": "986130861570e47751c9eae56c18c88d3a4dd3a858fb0a1d1616ca66483e7272"
+      "issue": "cover-30/clinical-decision-mcq-df7971704247f167ddb8fe7d",
+      "change": "7b2b558fa3f294efc1e6bb520d37e237a7b427eddc283d43fab2ba8a61c4cd4f"
     },
     "question/mcq-e093e5a4b6fbeef11a52e246": {
       "issue": "depth-d7#15",
@@ -161636,6 +164187,126 @@
     "question/mcq-1668e79b464e07969a73ba7b": {
       "issue": "cover-29/clinical-decision-mcq-1668e79b464e07969a73ba7b",
       "change": "0c1026aa411eb9be592816eb34648141bde2ff926cc6bd3c4f27cf3aea7fff6b"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3": {
+      "issue": "cover-30/clinical-decision-mcq-70e55248744392a2e2ea1ef3",
+      "change": "3a50513cd53eaca1b9dede270adacf9ab9c494564f3c32c433f7f5e1beeaded7"
+    },
+    "question/mcq-ae981a6eee9eea1d1890d2af": {
+      "issue": "cover-30/clinical-decision-mcq-ae981a6eee9eea1d1890d2af",
+      "change": "b328396ececae993187e0a368b8491b6ce5bc703385df657cc050429e122d1e4"
+    },
+    "question/mcq-8b0b41ba8889f806cc828038": {
+      "issue": "cover-30/clinical-decision-mcq-8b0b41ba8889f806cc828038",
+      "change": "7c2184fbcc4744352e57a08794116a2ea96e585c96998c314ce2b4ea54dd621c"
+    },
+    "question/mcq-62d7eadb5a4ad0a1d9f23fa6": {
+      "issue": "cover-30/clinical-decision-mcq-62d7eadb5a4ad0a1d9f23fa6",
+      "change": "709268c11a8c7072e61ca418034712d438d512743b14b7ae6d26eb7ed1c2393d"
+    },
+    "question/mcq-5ce75442a433f281dcac28e1": {
+      "issue": "cover-30/clinical-decision-mcq-5ce75442a433f281dcac28e1",
+      "change": "b7070c934570c56461a5371b247192cde91512f94daff653656af1ca8528ca0d"
+    },
+    "question/mcq-82a1a43cfaad7704a7d66750": {
+      "issue": "cover-30/clinical-decision-mcq-82a1a43cfaad7704a7d66750",
+      "change": "4a7a9afcc263db05bc61e3957eda233bd7ab4a1e3fece2f5dbeb1ef75d2e65ef"
+    },
+    "question/mcq-d07111d2a0a1a26bceefc98a": {
+      "issue": "cover-30/clinical-decision-mcq-d07111d2a0a1a26bceefc98a",
+      "change": "d91ee13eef33082cb3025475933acca5908265a295feaa698bfde42128c393b3"
+    },
+    "question/mcq-542a7b6652b48849b8dab652": {
+      "issue": "cover-30/clinical-decision-mcq-542a7b6652b48849b8dab652",
+      "change": "c7f8922c9fed00c98113759d6e26eee6f5777965f9e44553510e4451a90eb115"
+    },
+    "question/mcq-2125164bf4974cd8e7f0ac23": {
+      "issue": "cover-30/clinical-decision-mcq-2125164bf4974cd8e7f0ac23",
+      "change": "7789618dd09900db4fd09568d0f654a668e7d983c7c37265abe26d11ef12bdd3"
+    },
+    "question/mcq-1ff278efd95ccc0352e8fb76": {
+      "issue": "cover-30/clinical-decision-mcq-1ff278efd95ccc0352e8fb76",
+      "change": "18ed0a631182dcff1b0d0af2467d54a1928c343bc381569c14d958943097dafa"
+    },
+    "question/mcq-4277d49611f597ee222b3159": {
+      "issue": "cover-30/clinical-decision-mcq-4277d49611f597ee222b3159",
+      "change": "8e01d59163e5d9089149fe9a4a2032e01981fd8e79b78a9ee0875e926eabf97e"
+    },
+    "question/mcq-2ce44007e1f88171018bfd66": {
+      "issue": "cover-30/clinical-decision-mcq-2ce44007e1f88171018bfd66",
+      "change": "c32c212bdf96888c52d1350ffaa3c239ed1414fd5216a9e9574fa992b15fbe3f"
+    },
+    "question/mcq-5dc3628b27aba20802051836": {
+      "issue": "cover-30/clinical-decision-mcq-5dc3628b27aba20802051836",
+      "change": "8e3dd6a5cfe5695d40bbad9d5a0098c9d5def2c64461b8885163a9e2cab55df0"
+    },
+    "question/mcq-a32ef3b8eff03c8f5f4109e8": {
+      "issue": "cover-30/clinical-decision-mcq-a32ef3b8eff03c8f5f4109e8",
+      "change": "96d8280f8a3bb862ff8068b739b16348358b4f07a88855c298b3d788104ac663"
+    },
+    "question/mcq-f510caebdca49bb0007aa350": {
+      "issue": "cover-30/clinical-decision-mcq-f510caebdca49bb0007aa350",
+      "change": "c9b7c652b6327a96c0f5ce0c0e5bf57f67d79058353016bc1fcf47c72e67cd32"
+    },
+    "question/mcq-2cb2c3a1b636506003d7e4fd": {
+      "issue": "cover-30/clinical-decision-mcq-2cb2c3a1b636506003d7e4fd",
+      "change": "8bc81b351e551dafe070deb9842aa9c9232f7338b52426efa31aaed4d3bd0698"
+    },
+    "question/mcq-0e69f36ce5a765e4d9a58617": {
+      "issue": "cover-30/clinical-decision-mcq-0e69f36ce5a765e4d9a58617",
+      "change": "abae0fbb71a59ba7dbf231239727f276cd9c4108e7a18a1f1c40cac89dfaa2f8"
+    },
+    "question/mcq-346566c9e95c30f0aaf4f1dc": {
+      "issue": "cover-30/clinical-decision-mcq-346566c9e95c30f0aaf4f1dc",
+      "change": "f803eadea69e5ec35fad97ba9f10a50b1580ac3fd6fcb54ef4d0fd3dc19dd05b"
+    },
+    "question/mcq-506721f729c67997bb5b959b": {
+      "issue": "cover-30/clinical-decision-mcq-506721f729c67997bb5b959b",
+      "change": "185f08d8c5f3244adf1267b6e7666ee2932f9a60f9e332f6f0f79984f68ea745"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b": {
+      "issue": "cover-30/clinical-decision-mcq-479b867f28a240a0e95cbc5b",
+      "change": "53ebd7a3c0fb79e50b5453bc4e4c20b5bc5ed27b912c2639d1338feaa433b4bd"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169": {
+      "issue": "cover-30/clinical-decision-mcq-fe925c2381f6948c27cbe169",
+      "change": "1a42f6ca0cef6a720714371663c61cae5ffdd1c3b9644919ed2c358fc316ce1f"
+    },
+    "question/mcq-cf2296433b6043956dd542b9": {
+      "issue": "cover-30/clinical-decision-mcq-cf2296433b6043956dd542b9",
+      "change": "4ff9ac73a3c4bbdfd80cf237b29cd544f2d5270b333590db47ba97b418089874"
+    },
+    "question/mcq-68f203733ca2d4261622e4c6": {
+      "issue": "cover-30/clinical-decision-mcq-68f203733ca2d4261622e4c6",
+      "change": "7e46724c6cbbd4f07284ceb62fd4d46083720f276de98b1e7ce6b42bc3d76ea1"
+    },
+    "question/mcq-ff75dc6e0cc2a4679c9377ac": {
+      "issue": "cover-30/clinical-decision-mcq-ff75dc6e0cc2a4679c9377ac",
+      "change": "ac7e1c592d0ce743c74e042294e89e9a102a7794ea283b703f1eaef28a9dbc2a"
+    },
+    "question/mcq-454342f7a604a563273fa8fb": {
+      "issue": "cover-30/clinical-decision-mcq-454342f7a604a563273fa8fb",
+      "change": "ee87e6fcdd4ea5580a94540dc0ce6780dbaf2fa5d59219a09cfd01dfdfb272e8"
+    },
+    "question/mcq-31e451c64140b7b80d7247dd": {
+      "issue": "cover-30/clinical-decision-mcq-31e451c64140b7b80d7247dd",
+      "change": "78e083b3e1718f967f5534b4bd5772cb86aabd3bdc3ed6d32796fcbf7d86ee82"
+    },
+    "question/mcq-b405bff777bf6fa7c48f0506": {
+      "issue": "cover-30/clinical-decision-mcq-b405bff777bf6fa7c48f0506",
+      "change": "09abf75ff0942defab74e05d336e26e0699a3dc12c60839af7650af62c4d215e"
+    },
+    "question/mcq-d8e73631331c186fe16dd925": {
+      "issue": "cover-30/clinical-decision-mcq-d8e73631331c186fe16dd925",
+      "change": "27a1c06cf13cd41304e0ff9ae1e05d9a33233221f833f7930de783b53a936dd0"
+    },
+    "question/mcq-0a30b10c2c93b11198f6a67e": {
+      "issue": "cover-30/clinical-decision-mcq-0a30b10c2c93b11198f6a67e",
+      "change": "641fae3b151519b7b2229781e98c898f0d5a30f1303ed9e63382852cf371bdb3"
+    },
+    "question/mcq-c8e3464276f6f558f1d59f98": {
+      "issue": "cover-30/clinical-decision-mcq-c8e3464276f6f558f1d59f98",
+      "change": "e630fbbf133527e5e22e572e8e3f7ae734b92f5c6a9498d1528e916b9000f5b7"
     }
   }
 }
