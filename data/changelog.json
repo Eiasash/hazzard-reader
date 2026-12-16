@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v811",
+      "version": "v813",
       "date": "2026-12-16",
       "changes": [
         "If the connection drops while a question loads, the reader tries again automatically. You can keep working through the set. Short filters and page numbers are easier to tap."
+      ]
+    },
+    {
+      "version": "v811",
+      "date": "2026-12-16",
+      "changes": [
+        "Practice questions on delirium, rehabilitation and Israeli care settings rewritten so the answer cannot be guessed from the choices, plus new questions from the same lane"
       ]
     },
     {
