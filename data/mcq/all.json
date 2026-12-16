@@ -582259,19 +582259,19 @@
     "id": "mcq-e24d400d602cdbfd19fd7089",
     "sourceIndex": 30124,
     "kind": "practice",
-    "q": "A 79-year-old woman with type 2 diabetes is brought in with a core temperature of 29.6 °C and blood glucose of 412 mg/dL. Active core rewarming has begun. When should insulin be given?",
+    "q": "A 79-year-old woman with type 2 diabetes was admitted at 29.6 °C with blood glucose 22.9 mmol/L. After 3 hours of active core rewarming, her core temperature is 31.0 °C and glucose remains 21.5 mmol/L. How should her glucose be treated now?",
     "o": [
-      "Immediately as an intravenous bolus",
-      "At double the usual dose now",
-      "After she has warmed a little",
-      "When glucose rises above 500 mg/dL"
+      "Start an insulin infusion now",
+      "Start oral gliclazide now",
+      "Wait until her core reaches 35 °C",
+      "Wait until glucose exceeds 28 mmol/L"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Insulin is ineffective below 30 °C and should not be given until some rewarming has occurred. Drugs given during hypothermia can accumulate and act as the body warms.**\n\n**A. Immediately as an intravenous bolus.** An immediate bolus would not work below 30 °C, so it should wait for some rewarming.\n**B. At double the usual dose now.** Escalating doses during hypothermia accumulate and can cause problems as responsiveness returns with warming.\n**C. After she has warmed a little.** At 29.6 °C insulin would be ineffective, so it waits until rewarming has raised her temperature.\n**D. When glucose rises above 500 mg/dL.** The timing depends on a core temperature below 30 °C, not on a higher glucose value.\n\nTrap: Immediately as an intravenous bolus treats the high glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
+    "explanation": "**Insulin is ineffective below 30 °C, so it is withheld until some rewarming has occurred. Drugs given during hypothermia may accumulate as metabolism is delayed.**\n\n**A. Start an insulin infusion now.** At 31.0 °C she has rewarmed past the 30 °C level below which insulin is ineffective.\n**B. Start oral gliclazide now.** Drugs accumulate in hypothermic patients as metabolism is delayed, and their effect rises during warming.\n**C. Wait until her core reaches 35 °C.** Insulin is withheld below 30 °C, and she is already above that level.\n**D. Wait until glucose exceeds 28 mmol/L.** Her glucose is already high, and the barrier to insulin was a temperature below 30 °C, which she has passed.\n\nTrap: Wait until her core reaches 35 °C seems cautious, but insulin works once she is above 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
     "ref": "Hazzard 8e, ch. 39, p. 584",
     "images": [],
     "topic": 76,
@@ -582284,34 +582284,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediately as an intravenous bolus.** An immediate bolus would not work below 30 °C, so it should wait for some rewarming."
+          "body": ". Start an insulin infusion now.** At 31.0 °C she has rewarmed past the 30 °C level below which insulin is ineffective."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At double the usual dose now.** Escalating doses during hypothermia accumulate and can cause problems as responsiveness returns with warming."
+          "body": ". Start oral gliclazide now.** Drugs accumulate in hypothermic patients as metabolism is delayed, and their effect rises during warming."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". After she has warmed a little.** At 29.6 °C insulin would be ineffective, so it waits until rewarming has raised her temperature."
+          "body": ". Wait until her core reaches 35 °C.** Insulin is withheld below 30 °C, and she is already above that level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". When glucose rises above 500 mg/dL.** The timing depends on a core temperature below 30 °C, not on a higher glucose value."
+          "body": ". Wait until glucose exceeds 28 mmol/L.** Her glucose is already high, and the barrier to insulin was a temperature below 30 °C, which she has passed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Insulin is ineffective below 30 °C and should not be given until some rewarming has occurred. Drugs given during hypothermia can accumulate and act as the body warms.**\n"
+        "text": "**Insulin is ineffective below 30 °C, so it is withheld until some rewarming has occurred. Drugs given during hypothermia may accumulate as metabolism is delayed.**\n"
       },
       {
         "options": [
@@ -582334,7 +582334,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immediately as an intravenous bolus treats the high glucose, but insulin is ineffective below 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+        "text": "\nTrap: Wait until her core reaches 35 °C seems cautious, but insulin works once she is above 30 °C.\n\nReference · Hazzard 8e, ch. 39, p. 584."
       }
     ],
     "sourceChecked": {
@@ -582523,19 +582523,19 @@
     "id": "mcq-4e5a4f8820422efa8a780dc8",
     "sourceIndex": 30127,
     "kind": "practice",
-    "q": "An 85-year-old man with severe hypothermia has a slow but palpable pulse and spontaneous breathing. The resident asks about procedures while he is rewarmed. Which statement applies to his care?",
+    "q": "An 85-year-old man with a core temperature of 29.8 °C has a pulse of 38 beats/min, blood pressure 84/50 mm Hg and spontaneous breathing. Active core rewarming is starting in intensive care. Which measure fits his care now?",
     "o": [
-      "No compressions while the heart beats",
-      "A central line should be placed early",
-      "A pacemaker should be placed for bradycardia",
-      "Cardiac monitoring can wait until he is warm"
+      "Early central venous catheter",
+      "Temporary transvenous pacing",
+      "Chest compressions now",
+      "Continuous cardiac monitoring"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Chest compressions and pacemaker placement are avoided while a heartbeat is detectable and breathing is spontaneous. Central lines are avoided because of cardiac irritability.**\n\n**A. No compressions while the heart beats.** With a detectable heartbeat and spontaneous breathing, chest compression should be avoided because minor stimuli can trigger dysrhythmias.\n**B. A central line should be placed early.** Central lines should be avoided, given the cardiac irritability of hypothermic patients.\n**C. A pacemaker should be placed for bradycardia.** Pacemaker placement should be avoided while a heartbeat is detectable, even if it is slow.\n**D. Cardiac monitoring can wait until he is warm.** Early cardiac monitoring is essential because even minor stimuli can trigger dysrhythmias.\n\nTrap: A pacemaker should be placed for bradycardia sounds logical, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
+    "explanation": "**Early cardiac monitoring is essential in severe hypothermia because minor stimuli can trigger dysrhythmias. Chest compression or pacemaker placement is avoided while a heartbeat is detectable and the patient breathes spontaneously.**\n\n**A. Early central venous catheter.** Central lines should be avoided because the hypothermic heart is irritable.\n**B. Temporary transvenous pacing.** Pacemaker placement is avoided while a heartbeat is detectable and he breathes spontaneously.\n**C. Chest compressions now.** Compressions are avoided while a heartbeat is detectable, and his pulse is palpable.\n**D. Continuous cardiac monitoring.** Even minor stimuli can trigger dysrhythmias in the cold heart, so early monitoring is essential.\n\nTrap: Temporary transvenous pacing seems logical for a rate of 38, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584.",
     "ref": "Hazzard 8e, ch. 39, pp. 583–584",
     "images": [],
     "topic": 76,
@@ -582548,34 +582548,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No compressions while the heart beats.** With a detectable heartbeat and spontaneous breathing, chest compression should be avoided because minor stimuli can trigger dysrhythmias."
+          "body": ". Early central venous catheter.** Central lines should be avoided because the hypothermic heart is irritable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A central line should be placed early.** Central lines should be avoided, given the cardiac irritability of hypothermic patients."
+          "body": ". Temporary transvenous pacing.** Pacemaker placement is avoided while a heartbeat is detectable and he breathes spontaneously."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A pacemaker should be placed for bradycardia.** Pacemaker placement should be avoided while a heartbeat is detectable, even if it is slow."
+          "body": ". Chest compressions now.** Compressions are avoided while a heartbeat is detectable, and his pulse is palpable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cardiac monitoring can wait until he is warm.** Early cardiac monitoring is essential because even minor stimuli can trigger dysrhythmias."
+          "body": ". Continuous cardiac monitoring.** Even minor stimuli can trigger dysrhythmias in the cold heart, so early monitoring is essential."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chest compressions and pacemaker placement are avoided while a heartbeat is detectable and breathing is spontaneous. Central lines are avoided because of cardiac irritability.**\n"
+        "text": "**Early cardiac monitoring is essential in severe hypothermia because minor stimuli can trigger dysrhythmias. Chest compression or pacemaker placement is avoided while a heartbeat is detectable and the patient breathes spontaneously.**\n"
       },
       {
         "options": [
@@ -582598,7 +582598,7 @@
         ]
       },
       {
-        "text": "\nTrap: A pacemaker should be placed for bradycardia sounds logical, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
+        "text": "\nTrap: Temporary transvenous pacing seems logical for a rate of 38, but procedures are avoided while a heartbeat is detectable.\n\nReference · Hazzard 8e, ch. 39, pp. 583–584."
       }
     ],
     "sourceChecked": {
@@ -582699,19 +582699,19 @@
     "id": "mcq-92fbf8740162017115965f1c",
     "sourceIndex": 30129,
     "kind": "practice",
-    "q": "An 83-year-old man is brought in with a core temperature of 31.5 °C. His electrocardiogram shows bradycardia, a long QT interval and a small positive notch after each ventricular complex (QRS). Which finding is most specific for hypothermia?",
+    "q": "An 83-year-old man found at home is drowsy, and his oral thermometer reading is low but unreliable. A probe thermometer is being fetched, and an electrocardiogram is recorded meanwhile. Which electrocardiogram finding would most specifically support hypothermia?",
     "o": [
       "Sinus bradycardia",
-      "The prolonged QT interval",
-      "The J (Osborne) wave",
-      "A prolonged PR interval"
+      "Notched J waves",
+      "Long QT interval",
+      "Atrial fibrillation"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Abnormal J (Osborne) waves after each ventricular complex are relatively specific to hypothermia and disappear with rewarming. Bradycardia and prolonged intervals are nonspecific.**\n\n**A. Sinus bradycardia.** Bradycardia occurs in hypothermia but is a nonspecific change seen in many conditions.\n**B. The prolonged QT interval.** A prolonged QT segment is a nonspecific change of hypothermia, unlike the J wave.\n**C. The J (Osborne) wave.** The J wave following each ventricular complex is the specific change of hypothermia.\n**D. A prolonged PR interval.** PR prolongation also appears among nonspecific changes, unlike the J wave.\n\nTrap: The prolonged QT interval is striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4.",
+    "explanation": "**Abnormal J (Osborne) waves are relatively specific to hypothermia and disappear as temperature returns to normal. Bradycardia, interval prolongation and atrial fibrillation are nonspecific changes.**\n\n**A. Sinus bradycardia.** Bradycardia is listed among the nonspecific electrocardiogram changes of hypothermia, so it does not point to hypothermia specifically.\n**B. Notched J waves.** J (Osborne) waves following each ventricular complex are relatively specific to hypothermia.\n**C. Long QT interval.** A prolonged QT segment is a nonspecific change that occurs with many other causes.\n**D. Atrial fibrillation.** Atrial fibrillation is listed among the nonspecific changes and is common in older adults without hypothermia.\n\nTrap: Long QT interval is often striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4.",
     "ref": "Hazzard 8e, ch. 39, p. 583, Table 39-4",
     "images": [],
     "topic": 76,
@@ -582724,34 +582724,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sinus bradycardia.** Bradycardia occurs in hypothermia but is a nonspecific change seen in many conditions."
+          "body": ". Sinus bradycardia.** Bradycardia is listed among the nonspecific electrocardiogram changes of hypothermia, so it does not point to hypothermia specifically."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The prolonged QT interval.** A prolonged QT segment is a nonspecific change of hypothermia, unlike the J wave."
+          "body": ". Notched J waves.** J (Osborne) waves following each ventricular complex are relatively specific to hypothermia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The J (Osborne) wave.** The J wave following each ventricular complex is the specific change of hypothermia."
+          "body": ". Long QT interval.** A prolonged QT segment is a nonspecific change that occurs with many other causes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A prolonged PR interval.** PR prolongation also appears among nonspecific changes, unlike the J wave."
+          "body": ". Atrial fibrillation.** Atrial fibrillation is listed among the nonspecific changes and is common in older adults without hypothermia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Abnormal J (Osborne) waves after each ventricular complex are relatively specific to hypothermia and disappear with rewarming. Bradycardia and prolonged intervals are nonspecific.**\n"
+        "text": "**Abnormal J (Osborne) waves are relatively specific to hypothermia and disappear as temperature returns to normal. Bradycardia, interval prolongation and atrial fibrillation are nonspecific changes.**\n"
       },
       {
         "options": [
@@ -582774,7 +582774,7 @@
         ]
       },
       {
-        "text": "\nTrap: The prolonged QT interval is striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4."
+        "text": "\nTrap: Long QT interval is often striking on the tracing, but it is nonspecific, unlike the J wave.\n\nReference · Hazzard 8e, ch. 39, p. 583, Table 39-4."
       }
     ],
     "sourceChecked": {
@@ -582790,16 +582790,16 @@
     "q": "A 90-year-old woman in long-term care has had two episodes of core temperature near 34.5 °C this winter. She takes chlorpromazine for agitation, lorazepam at night and a nightly whisky. Thyroid function and glucose are normal. What is the most useful step?",
     "o": [
       "Add thyroid hormone empirically",
-      "Withdraw her sedating drugs and alcohol",
-      "Increase her daily caloric intake alone",
+      "Increase her daily calorie intake",
+      "Withdraw her sedatives and alcohol",
       "Raise the room temperature at night"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**B. Withdraw her sedating drugs and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**C. Increase her daily caloric intake alone.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
+    "explanation": "**Phenothiazines, benzodiazepines and alcohol are potentially reversible contributors to hypothermia in older people. Reversible factors need to be addressed, not only the cold.**\n\n**A. Add thyroid hormone empirically.** Hypothyroidism is a reversible contributor, but her normal thyroid function rules it out here.\n**B. Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits.\n**C. Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia.\n**D. Raise the room temperature at night.** Low ambient temperature matters, but warming the room leaves the drug causes in place.\n\nTrap: Raise the room temperature at night helps, but the sedating drugs that blunt thermoregulation remain.\n\nReference · Hazzard 8e, ch. 39, pp. 582–583, Table 39-2.",
     "ref": "Hazzard 8e, ch. 39, pp. 582–583, Table 39-2",
     "images": [],
     "topic": 76,
@@ -582819,14 +582819,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Withdraw her sedating drugs and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
+          "body": ". Increase her daily calorie intake.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase her daily caloric intake alone.** Malnutrition contributes to hypothermia, but her sedating drugs and alcohol are the clearer culprits."
+          "body": ". Withdraw her sedatives and alcohol.** Chlorpromazine, lorazepam and alcohol each appear among the medications that contribute to hypothermia."
         }
       ],
       [
@@ -582963,20 +582963,20 @@
     "id": "mcq-8e2c7062a1faccda916a2639",
     "sourceIndex": 30132,
     "kind": "practice",
-    "q": "A 72-year-old woman with controlled hypertension walks 5 km briskly every day and asks whether she is as vulnerable as her sedentary 70-year-old neighbor during summer heat waves. Which statement applies?",
+    "q": "A 72-year-old woman who walks 5 km briskly every day and her sedentary 70-year-old neighbor ask who is more vulnerable in a coming heat wave. Both have normal hearts. Which measure best predicts their sweating and skin blood flow in heat?",
     "o": [
-      "Age alone sets both women's risk",
-      "Sweating starts earlier in older adults",
-      "Older skin sheds heat more readily",
-      "Her fitness improves her heat responses"
+      "Chronological age",
+      "Basal body temperature",
+      "Maximum oxygen uptake",
+      "Resting cortisol level"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Fitness predicts sweating and skin blood flow during heat better than age. Physical activity moves older adults' heat responses toward those of the young.**\n\n**A. Age alone sets both women's risk.** Maximum oxygen uptake predicts sweat rate better than chronological age, so their risks differ.\n**B. Sweating starts earlier in older adults.** Older adults need higher core temperatures before sweating begins.\n**C. Older skin sheds heat more readily.** Older adults shunt blood to the skin less effectively because of lower cardiac output and weaker vasodilatation.\n**D. Her fitness improves her heat responses.** With increased physical activity, older adults improve their physiologic responses to heat challenge.\n\nTrap: Age alone sets both women's risk sounds fair, but fitness predicts heat responses better than chronological age.\n\nReference · Hazzard 8e, ch. 39, p. 584.",
-    "ref": "Hazzard 8e, ch. 39, p. 584",
+    "explanation": "**Maximum oxygen uptake is a much more important predictor of sweat rate and forearm flow than chronological age. With increased physical activity, older adults improve their responses to heat.**\n\n**A. Chronological age.** Age is a weaker predictor than maximum oxygen uptake, and the two women are of similar age.\n**B. Basal body temperature.** Basal body temperature remains unaltered with aging, so it does not separate their heat responses.\n**C. Maximum oxygen uptake.** It predicts sweat rate and forearm blood flow much better than age, and the two women differ in fitness.\n**D. Resting cortisol level.** Basal cortisol does not appear altered with aging, and it does not govern sweating.\n\nTrap: Chronological age seems the obvious guide, but maximum oxygen uptake predicts heat responses better.\n\nReference · Hazzard 8e, ch. 39, pp. 582 and 584.",
+    "ref": "Hazzard 8e, ch. 39, pp. 582 and 584",
     "images": [],
     "topic": 76,
     "law": false,
@@ -582988,34 +582988,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age alone sets both women's risk.** Maximum oxygen uptake predicts sweat rate better than chronological age, so their risks differ."
+          "body": ". Chronological age.** Age is a weaker predictor than maximum oxygen uptake, and the two women are of similar age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sweating starts earlier in older adults.** Older adults need higher core temperatures before sweating begins."
+          "body": ". Basal body temperature.** Basal body temperature remains unaltered with aging, so it does not separate their heat responses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Older skin sheds heat more readily.** Older adults shunt blood to the skin less effectively because of lower cardiac output and weaker vasodilatation."
+          "body": ". Maximum oxygen uptake.** It predicts sweat rate and forearm blood flow much better than age, and the two women differ in fitness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her fitness improves her heat responses.** With increased physical activity, older adults improve their physiologic responses to heat challenge."
+          "body": ". Resting cortisol level.** Basal cortisol does not appear altered with aging, and it does not govern sweating."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fitness predicts sweating and skin blood flow during heat better than age. Physical activity moves older adults' heat responses toward those of the young.**\n"
+        "text": "**Maximum oxygen uptake is a much more important predictor of sweat rate and forearm flow than chronological age. With increased physical activity, older adults improve their responses to heat.**\n"
       },
       {
         "options": [
@@ -583038,12 +583038,12 @@
         ]
       },
       {
-        "text": "\nTrap: Age alone sets both women's risk sounds fair, but fitness predicts heat responses better than chronological age.\n\nReference · Hazzard 8e, ch. 39, p. 584."
+        "text": "\nTrap: Chronological age seems the obvious guide, but maximum oxygen uptake predicts heat responses better.\n\nReference · Hazzard 8e, ch. 39, pp. 582 and 584."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "ch. 39, p. 584",
+      "locator": "ch. 39, pp. 582 and 584",
       "outcome": "VERIFIED"
     }
   },
