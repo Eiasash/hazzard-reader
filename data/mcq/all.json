@@ -254995,20 +254995,20 @@
     "id": "mcq-6ddc5ba3ad8d62cb7157abdd",
     "sourceIndex": 4753,
     "kind": "practice",
-    "q": "A 79-year-old admitted after a fall has severe proximal thigh pain. The fracture line lies entirely between 2 and 4 cm distal to the lesser trochanter. Which diagnosis belongs in the geriatric assessment?",
+    "q": "A 73-year-old started alendronate 5 years ago after a standing-height fall caused a break between the greater and lesser trochanters. She takes prednisolone 5 mg daily and fractured her wrist in a high-speed collision last year. Which finding independently supports extending alendronate to 10 years?",
     "o": [
-      "Basicervical fracture",
-      "Femoral shaft fracture",
-      "Intertrochanteric fracture",
-      "Subtrochanteric fracture"
+      "Her daily glucocorticoid dose",
+      "The fracture during treatment",
+      "Her age at treatment initiation",
+      "The site of the first injury"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A break within 5 cm below the lesser trochanter is subtrochanteric. This is an extracapsular fracture even though it lies below the region connecting the trochanters.**\n\n**A. Basicervical fracture.** A basicervical line crosses the base of the femoral neck, proximal to the described injury.\n**B. Femoral shaft fracture.** A fracture farther down the shaft would lie beyond the proximal 5 cm zone used for this classification.\n**C. Intertrochanteric fracture.** This pattern traverses the region between the greater and lesser trochanters, whereas the entire break lies farther down.\n**D. Subtrochanteric fracture.** Both ends of the break are within the first 5 cm distal to the lesser trochanter.\n\nTrap: An intertrochanteric fracture lies between the trochanters, whereas this break begins below the lesser one.\n\nReference · Hazzard 8e, Ch. 53, pp. 794, 795 and Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, Figures 1 and 2.",
-    "ref": "Hazzard 8e, Ch. 53, pp. 794, 795 and Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, Figures 1 and 2",
+    "explanation": "**A prior hip fracture favors at least 10 years of oral bisphosphonate therapy. The age criterion applies at treatment initiation, independently of the fracture history.**\n\n**A. Her daily glucocorticoid dose.** Prednisolone at 7.5 mg daily or more meets the dose criterion for longer therapy. Her daily dose is 5 mg.\n**B. The fracture during treatment.** A new fragility fracture during the first 5 years would support extending therapy if the drug were continued. The wrist injury followed high-energy trauma.\n**C. Her age at treatment initiation.** The age criterion is at least 70 when treatment begins. She was 68 then, although she is now 73.\n**D. The site of the first injury.** The original fracture was intertrochanteric, a type of hip fracture. That history independently supports extending treatment at the 5-year review.\n\nTrap: Her age at treatment initiation matters more than her age at review for this criterion. She was younger than 70 when she started, but the previous hip fracture qualifies independently.\n\nReference · Hazzard 8e, Ch. 53, pp. 794, 796 and Hazzard 8e, Ch. 51, p. 777, and NOGG 2024, sections 2 and 7, pp. 8 and 35, recommendation 1.",
+    "ref": "Hazzard 8e, Ch. 53, pp. 794, 796 and Hazzard 8e, Ch. 51, p. 777, and NOGG 2024, sections 2 and 7, pp. 8 and 35, recommendation 1",
     "images": [],
     "topic": 48,
     "law": false,
@@ -255022,34 +255022,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Basicervical fracture.** A basicervical line crosses the base of the femoral neck, proximal to the described injury."
+          "body": ". Her daily glucocorticoid dose.** Prednisolone at 7.5 mg daily or more meets the dose criterion for longer therapy. Her daily dose is 5 mg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Femoral shaft fracture.** A fracture farther down the shaft would lie beyond the proximal 5 cm zone used for this classification."
+          "body": ". The fracture during treatment.** A new fragility fracture during the first 5 years would support extending therapy if the drug were continued. The wrist injury followed high-energy trauma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intertrochanteric fracture.** This pattern traverses the region between the greater and lesser trochanters, whereas the entire break lies farther down."
+          "body": ". Her age at treatment initiation.** The age criterion is at least 70 when treatment begins. She was 68 then, although she is now 73."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subtrochanteric fracture.** Both ends of the break are within the first 5 cm distal to the lesser trochanter."
+          "body": ". The site of the first injury.** The original fracture was intertrochanteric, a type of hip fracture. That history independently supports extending treatment at the 5-year review."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A break within 5 cm below the lesser trochanter is subtrochanteric. This is an extracapsular fracture even though it lies below the region connecting the trochanters.**\n"
+        "text": "**A prior hip fracture favors at least 10 years of oral bisphosphonate therapy. The age criterion applies at treatment initiation, independently of the fracture history.**\n"
       },
       {
         "options": [
@@ -255072,16 +255072,16 @@
         ]
       },
       {
-        "text": "\nTrap: An intertrochanteric fracture lies between the trochanters, whereas this break begins below the lesser one.\n\nReference · Hazzard 8e, Ch. 53, pp. 794, 795 and Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, Figures 1 and 2."
+        "text": "\nTrap: Her age at treatment initiation matters more than her age at review for this criterion. She was younger than 70 when she started, but the previous hip fracture qualifies independently.\n\nReference · Hazzard 8e, Ch. 53, pp. 794, 796 and Hazzard 8e, Ch. 51, p. 777, and NOGG 2024, sections 2 and 7, pp. 8 and 35, recommendation 1."
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard 8e and Bhandari and Swiontkowski",
-      "locator": "Ch. 53, pp. 794, 795 and Bhandari and Swiontkowski, Management of Acute Hip Fracture, New England Journal of Medicine 2017, Figures 1 and 2",
+      "source": "Hazzard 8e and Hazzard 8e",
+      "locator": "Ch. 53, pp. 794, 796 and Hazzard 8e, Ch. 51, p. 777, and NOGG 2024, sections 2 and 7, pp. 8 and 35, recommendation 1",
       "outcome": "VERIFIED",
       "release": "practice-cover-27",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "changedAt": "2026-12-16T08:38:04+00:00"
     },
     "content_changed": true
   },
@@ -255195,7 +255195,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Match short-acting rescue analgesia to the painful activity. This preserves relief during transfers while reducing unnecessary opioid exposure during comfortable periods.**\n\n**A. Rely on paracetamol alone.** Paracetamol could suffice if she tolerated transfers comfortably, but pain during practice still needs attention.\n**B. Add a neuropathic analgesic.** A painful sensory neuropathy might justify an adjuvant, but her pain occurs during mechanical loading.\n**C. Schedule oxycodone regularly.** Regular coverage can suit continuous pain, whereas she is comfortable between sessions and experiences sedation.\n**D. Give rescue before transfers.** She has predictable incident pain, so an individualized dose ahead of movement better fits her needs than exposure throughout the day.\n\nTrap: Scheduled oxycodone helps persistent pain, but her current pattern favors targeting episodes associated with rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9.",
+    "explanation": "**Match short-acting rescue analgesia to the painful activity. This preserves relief during transfers while reducing unnecessary opioid exposure during comfortable periods.**\n\n**A. Rely on paracetamol alone.** Paracetamol could suffice if she tolerated transfers comfortably, but pain during practice still needs attention.\n**B. Add a neuropathic analgesic.** A painful sensory neuropathy might justify an adjuvant, but her pain occurs during mechanical loading.\n**C. Schedule oxycodone regularly.** Regular dosing can suit continuous pain. She tolerates the rescue dose but is comfortable between sessions, so she needs extra relief during transfers.\n**D. Give rescue before transfers.** She has predictable incident pain, so an individualized dose ahead of movement better fits her needs than exposure throughout the day.\n\nTrap: Scheduled oxycodone helps persistent pain, but her current pattern favors targeting episodes associated with rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9.",
     "ref": "Hazzard 8e, Ch. 53, p. 797 and Hazzard 8e, Ch. 68, pp. 1056, 1061–1062, 1064, and NICE CG124, recommendations 1.3.7–1.3.9",
     "images": [],
     "topic": 48,
@@ -255224,7 +255224,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Schedule oxycodone regularly.** Regular coverage can suit continuous pain, whereas she is comfortable between sessions and experiences sedation."
+          "body": ". Schedule oxycodone regularly.** Regular dosing can suit continuous pain. She tolerates the rescue dose but is comfortable between sessions, so she needs extra relief during transfers."
         }
       ],
       [
@@ -255289,7 +255289,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A level of 9 ng/mL falls below the severe deficiency threshold of 15 ng/mL. Impaired bone mineralization with secondary hyperparathyroidism can present with fractures, bone pain and proximal weakness.**\n\n**A. Nutritional osteomalacia.** The low calcium and severe deficiency support osteomalacia. Correct vitamin D deficiency before bisphosphonate therapy.\n**B. Postmenopausal osteoporosis.** Osteoporosis can coexist and explain fracture susceptibility, but alone it explains the mineral abnormalities and diffuse pain poorly.\n**C. Paget disease of bone.** Paget disease can raise alkaline phosphatase but more typically produces focal remodeling and enlargement of affected bones.\n**D. Primary hyperparathyroidism.** An elevated parathyroid hormone with hypercalcemia would suggest autonomous secretion, whereas her calcium is low.\n\nTrap: An elevated parathyroid hormone can suggest primary hyperparathyroidism, but a low calcium level points to a compensatory response.\n\nReference · Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6.",
+    "explanation": "**At 9 ng/mL, vitamin D deficiency with hypocalcemia and secondary hyperparathyroidism suggests impaired bone mineralization. Osteomalacia can account for the diffuse bone pain, weakness and fracture.**\n\n**A. Nutritional osteomalacia.** The low calcium and severe deficiency support osteomalacia. Correct vitamin D deficiency before bisphosphonate therapy.\n**B. Postmenopausal osteoporosis.** Osteoporosis can coexist and explain fracture susceptibility, but alone it explains the mineral abnormalities and diffuse pain poorly.\n**C. Paget disease of bone.** Paget disease can raise alkaline phosphatase but more typically produces focal remodeling and enlargement of affected bones.\n**D. Primary hyperparathyroidism.** An elevated parathyroid hormone with hypercalcemia would suggest autonomous secretion, whereas her calcium is low.\n\nTrap: An elevated parathyroid hormone can suggest primary hyperparathyroidism, but a low calcium level points to a compensatory response.\n\nReference · Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6.",
     "ref": "Hazzard 8e, Ch. 53, pp. 796, 798 and Hazzard 8e, Ch. 51, p. 769, Ch. 97, pp. 1537, 1539–1542, and NOGG 2024, section 6",
     "images": [],
     "topic": 48,
@@ -255331,7 +255331,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A level of 9 ng/mL falls below the severe deficiency threshold of 15 ng/mL. Impaired bone mineralization with secondary hyperparathyroidism can present with fractures, bone pain and proximal weakness.**\n"
+        "text": "**At 9 ng/mL, vitamin D deficiency with hypocalcemia and secondary hyperparathyroidism suggests impaired bone mineralization. Osteomalacia can account for the diffuse bone pain, weakness and fracture.**\n"
       },
       {
         "options": [
@@ -266425,9 +266425,9 @@
     "id": "mcq-a9b57e84609ed0e85d3f8575",
     "sourceIndex": 4875,
     "kind": "practice",
-    "q": "A 79-year-old with a prosthetic valve had documented Staphylococcus aureus bacteremia 6 weeks ago. New lumbar pain prompts magnetic resonance imaging showing disc and adjacent endplate infection. Current blood cultures are negative. He is hemodynamically stable and neurologically intact. Which step is appropriate?",
+    "q": "A 79-year-old man had documented Staphylococcus aureus bacteremia 6 weeks ago. New persistent lumbar pain prompts whole-spine magnetic resonance imaging showing disc and adjacent endplate infection. Current blood cultures are negative. He is hemodynamically stable and neurologically intact. Which step is appropriate now?",
     "o": [
-      "Start broad empiric coverage",
+      "Repeat imaging in two weeks",
       "Obtain a guided disc biopsy",
       "Arrange urgent spinal surgery",
       "Begin targeted antibiotics"
@@ -266437,8 +266437,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Compatible spinal imaging after Staphylococcus aureus bacteremia within the preceding 3 months generally supplies the microbiologic diagnosis. The prior isolate should guide treatment.**\n\n**A. Start broad empiric coverage.** Sepsis before microbiologic identification would support immediate empiric treatment. He is stable with a relevant recent isolate.\n**B. Obtain a guided disc biopsy.** Biopsy can identify the organism when cultures have not established a cause. The positive cultures six weeks earlier remain informative despite current negative samples.\n**C. Arrange urgent spinal surgery.** Cord compression or progressive neurologic deficits would warrant urgent surgical evaluation. His examination is intact.\n**D. Begin targeted antibiotics.** Use the susceptibility results from the recent bloodstream isolate. The compatible spinal changes support hematogenous infection.\n\nTrap: A guided disc biopsy is tempting because current cultures are negative, but recent Staphylococcus aureus bacteremia with compatible imaging usually removes that need.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635 and IDSA Native Vertebral Osteomyelitis guideline 2015, Executive Summary.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1635 and IDSA Native Vertebral Osteomyelitis guideline 2015, Executive Summary",
+    "explanation": "**When spinal imaging is typical of vertebral osteomyelitis, Staphylococcus aureus bacteremia within the preceding 3 months usually identifies the pathogen. The prior isolate should guide treatment.**\n\n**A. Repeat imaging in two weeks.** A second scan in 1 to 3 weeks can help if the initial study is inconclusive. The disc and adjacent vertebral changes already support infection.\n**B. Obtain a guided disc biopsy.** Biopsy helps identify the organism when blood cultures have not established a cause. The positive cultures six weeks earlier remain informative despite current negative samples.\n**C. Arrange urgent spinal surgery.** Cord compression or progressive neurologic deficits would warrant urgent surgical evaluation. His neurologic examination is intact.\n**D. Begin targeted antibiotics.** The compatible spinal changes support infection seeded from the bloodstream. Use the susceptibility results from the recent isolate to select treatment.\n\nTrap: A guided disc biopsy is tempting because current cultures are negative, but recent Staphylococcus aureus bacteremia with compatible imaging usually removes that need.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635 and Berbari et al., Infectious Diseases Society of America guideline for native vertebral osteomyelitis 2015, Executive Summary, section II evidence summary and recommendations 14–15 and 17.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1635 and Berbari et al., Infectious Diseases Society of America guideline for native vertebral osteomyelitis 2015, Executive Summary, section II evidence summary and recommendations 14–15 and 17",
     "images": [],
     "topic": 55,
     "law": false,
@@ -266448,46 +266448,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "source": "Hazzard 8e and IDSA Native Vertebral Osteomyelitis guideline 2015",
-      "locator": "Ch. 102, pp. 1631, 1635 and IDSA Native Vertebral Osteomyelitis guideline 2015, Executive Summary",
+      "source": "Hazzard 8e and Berbari et al.",
+      "locator": "Ch. 102, pp. 1631, 1635 and Berbari et al., Infectious Diseases Society of America guideline for native vertebral osteomyelitis 2015, Executive Summary, section II evidence summary and recommendations 14–15 and 17",
       "outcome": "VERIFIED",
       "release": "practice-cover-27",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "changedAt": "2026-12-16T08:38:04+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start broad empiric coverage.** Sepsis before microbiologic identification would support immediate empiric treatment. He is stable with a relevant recent isolate."
+          "body": ". Repeat imaging in two weeks.** A second scan in 1 to 3 weeks can help if the initial study is inconclusive. The disc and adjacent vertebral changes already support infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain a guided disc biopsy.** Biopsy can identify the organism when cultures have not established a cause. The positive cultures six weeks earlier remain informative despite current negative samples."
+          "body": ". Obtain a guided disc biopsy.** Biopsy helps identify the organism when blood cultures have not established a cause. The positive cultures six weeks earlier remain informative despite current negative samples."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrange urgent spinal surgery.** Cord compression or progressive neurologic deficits would warrant urgent surgical evaluation. His examination is intact."
+          "body": ". Arrange urgent spinal surgery.** Cord compression or progressive neurologic deficits would warrant urgent surgical evaluation. His neurologic examination is intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin targeted antibiotics.** Use the susceptibility results from the recent bloodstream isolate. The compatible spinal changes support hematogenous infection."
+          "body": ". Begin targeted antibiotics.** The compatible spinal changes support infection seeded from the bloodstream. Use the susceptibility results from the recent isolate to select treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Compatible spinal imaging after Staphylococcus aureus bacteremia within the preceding 3 months generally supplies the microbiologic diagnosis. The prior isolate should guide treatment.**\n"
+        "text": "**When spinal imaging is typical of vertebral osteomyelitis, Staphylococcus aureus bacteremia within the preceding 3 months usually identifies the pathogen. The prior isolate should guide treatment.**\n"
       },
       {
         "options": [
@@ -266510,7 +266510,7 @@
         ]
       },
       {
-        "text": "\nTrap: A guided disc biopsy is tempting because current cultures are negative, but recent Staphylococcus aureus bacteremia with compatible imaging usually removes that need.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635 and IDSA Native Vertebral Osteomyelitis guideline 2015, Executive Summary."
+        "text": "\nTrap: A guided disc biopsy is tempting because current cultures are negative, but recent Staphylococcus aureus bacteremia with compatible imaging usually removes that need.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635 and Berbari et al., Infectious Diseases Society of America guideline for native vertebral osteomyelitis 2015, Executive Summary, section II evidence summary and recommendations 14–15 and 17."
       }
     ],
     "content_changed": true
@@ -266519,20 +266519,20 @@
     "id": "mcq-945820b54e99f6c9d18f5934",
     "sourceIndex": 4876,
     "kind": "practice",
-    "q": "A 77-year-old man with diabetes and lumbar canal narrowing develops bilateral thigh heaviness during treadmill walking. His resting ankle-brachial index is 0.78. He pedals comfortably at comparable effort while leaning forward. Which interpretation best explains the difference between activities?",
+    "q": "A 77-year-old man with diabetes reports bilateral thigh heaviness walking downhill. Treadmill testing reproduces it, but he cycles comfortably at comparable effort. His resting ankle-brachial index is 0.78. Vibration is reduced at the toes and hip rotation is restricted but painless. What most likely limits his walking?",
     "o": [
-      "Hip arthritis impairs weight bearing",
-      "Spinal flexion relieves compression",
-      "Reduced limb blood flow limits effort",
-      "Distal sensory loss limits walking"
+      "Hip osteoarthritis",
+      "Lumbar spinal stenosis",
+      "Peripheral artery disease",
+      "Diabetic polyneuropathy"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An index of 0.78 confirms arterial disease at the abnormal cutoff of 0.90 or lower. Relief during flexed cycling suggests a superimposed neurogenic limitation.**\n\n**A. Hip arthritis impairs weight bearing.** Painful restriction of hip rotation would suggest articular disease. The reported symptom is bilateral heaviness relieved with flexion.\n**B. Spinal flexion relieves compression.** Leaning forward increases the space available to neural structures. This explains the improvement during continued exertion.\n**C. Reduced limb blood flow limits effort.** The low index establishes arterial disease, but symptoms from impaired perfusion would more often persist during comparable cycling.\n**D. Distal sensory loss limits walking.** Loss of protective sensation would support diabetic neuropathy. The change with trunk position points elsewhere.\n\nTrap: Reduced limb blood flow is a genuine concern at 0.78, but exertional symptoms that remit during flexed cycling suggest an additional spinal cause.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and ADA Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and ADA Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
+    "explanation": "**Preserved cycling tolerance despite symptoms on the treadmill suggests neurogenic claudication from lumbar stenosis. The index of 0.78 also establishes arterial disease.**\n\n**A. Hip osteoarthritis.** Internal rotation that reproduces his usual pain would favor symptomatic arthritis. Rotation is restricted but painless here.\n**B. Lumbar spinal stenosis.** Walking downhill extends the spine and can worsen leg symptoms. Cycling flexes the spine, increasing canal diameter and explaining why he tolerates similar exertion.\n**C. Peripheral artery disease.** The index is abnormal at 0.90 or lower. If ischemia explained the walking limitation, similar effort on the bicycle would more often provoke symptoms too.\n**D. Diabetic polyneuropathy.** Reduced vibration at the toes suggests large-fiber involvement. This could explain imbalance but fits the postural pattern of thigh heaviness poorly.\n\nTrap: Peripheral artery disease is present at an index of 0.78, but the ability to sustain comparable exertion on a bicycle points to a second cause of his symptoms.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
     "images": [],
     "topic": 55,
     "law": false,
@@ -266546,34 +266546,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hip arthritis impairs weight bearing.** Painful restriction of hip rotation would suggest articular disease. The reported symptom is bilateral heaviness relieved with flexion."
+          "body": ". Hip osteoarthritis.** Internal rotation that reproduces his usual pain would favor symptomatic arthritis. Rotation is restricted but painless here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Spinal flexion relieves compression.** Leaning forward increases the space available to neural structures. This explains the improvement during continued exertion."
+          "body": ". Lumbar spinal stenosis.** Walking downhill extends the spine and can worsen leg symptoms. Cycling flexes the spine, increasing canal diameter and explaining why he tolerates similar exertion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced limb blood flow limits effort.** The low index establishes arterial disease, but symptoms from impaired perfusion would more often persist during comparable cycling."
+          "body": ". Peripheral artery disease.** The index is abnormal at 0.90 or lower. If ischemia explained the walking limitation, similar effort on the bicycle would more often provoke symptoms too."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Distal sensory loss limits walking.** Loss of protective sensation would support diabetic neuropathy. The change with trunk position points elsewhere."
+          "body": ". Diabetic polyneuropathy.** Reduced vibration at the toes suggests large-fiber involvement. This could explain imbalance but fits the postural pattern of thigh heaviness poorly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An index of 0.78 confirms arterial disease at the abnormal cutoff of 0.90 or lower. Relief during flexed cycling suggests a superimposed neurogenic limitation.**\n"
+        "text": "**Preserved cycling tolerance despite symptoms on the treadmill suggests neurogenic claudication from lumbar stenosis. The index of 0.78 also establishes arterial disease.**\n"
       },
       {
         "options": [
@@ -266596,16 +266596,16 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced limb blood flow is a genuine concern at 0.78, but exertional symptoms that remit during flexed cycling suggest an additional spinal cause.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and ADA Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy."
+        "text": "\nTrap: Peripheral artery disease is present at an index of 0.78, but the ability to sustain comparable exertion on a bicycle points to a second cause of his symptoms.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 102, pp. 1632, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and ADA Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
+      "locator": "Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-27",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T04:59:35+00:00"
+      "changedAt": "2026-12-16T08:38:04+00:00"
     },
     "content_changed": true
   },
@@ -508069,7 +508069,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of pleasure extending beyond mobility and a sense of hopelessness suggest depression. Even transient symptoms after hip fracture are associated with poorer functional recovery.**\n\n**A. Depressive illness.** Her disengagement extends to previously valued activities. A mood assessment should include direct questions about suicidal thoughts.\n**B. Pain on movement.** Pain may limit participation in therapy, but would more directly affect movement than enjoyment of music.\n**C. Hypoactive delirium.** Fluctuating alertness and inattention would suggest delirium, whereas she follows the conversation closely.\n**D. Fear of falling.** Fear can lead to avoiding walking or transfers, but it accounts poorly for the loss of enjoyment during visits.\n\nTrap: Fear of falling is a common barrier to walking after fracture, but her loss of interest is evident even during seated activities.\n\nReference · Hazzard 8e, Ch. 53, pp. 799–802 and Hazzard 8e, Ch. 65, pp. 1007–1008, Ch. 58, p. 880, and NICE NG222, recommendations 1.2.1 and 1.2.8.",
+    "explanation": "**Losing interest in favorite music and family visits suggests anhedonia and warrants assessment for depression. Even transient depressive symptoms after hip fracture are associated with poorer functional recovery.**\n\n**A. Depressive illness.** Her disengagement extends to previously valued activities. A mood assessment should include direct questions about suicidal thoughts.\n**B. Pain on movement.** Pain may limit participation in therapy, but would more directly affect movement than enjoyment of music.\n**C. Hypoactive delirium.** Fluctuating alertness and inattention would suggest delirium, whereas she follows the conversation closely.\n**D. Fear of falling.** Fear can lead to avoiding walking or transfers, but it accounts poorly for the loss of enjoyment during visits.\n\nTrap: Fear of falling is a common barrier to walking after fracture, but her loss of interest is evident even during seated activities.\n\nReference · Hazzard 8e, Ch. 53, pp. 799–802 and Hazzard 8e, Ch. 65, pp. 1007–1008, Ch. 58, p. 880, and NICE NG222, recommendations 1.2.1 and 1.2.8.",
     "ref": "Hazzard 8e, Ch. 53, pp. 799–802 and Hazzard 8e, Ch. 65, pp. 1007–1008, Ch. 58, p. 880, and NICE NG222, recommendations 1.2.1 and 1.2.8",
     "images": [],
     "topic": 48,
@@ -508117,7 +508117,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Loss of pleasure extending beyond mobility and a sense of hopelessness suggest depression. Even transient symptoms after hip fracture are associated with poorer functional recovery.**\n"
+        "text": "**Losing interest in favorite music and family visits suggests anhedonia and warrants assessment for depression. Even transient depressive symptoms after hip fracture are associated with poorer functional recovery.**\n"
       },
       {
         "options": [
@@ -572109,8 +572109,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Bony changes can progress at 4 to 6 weeks despite effective therapy. A favorable clinical response with improving soft tissue findings supports completing the usual six-week course.**\n\n**A. Arrange repeat tissue sampling.** New clinical and radiographic evidence of treatment failure would justify further sampling. Here the clinical course and surrounding soft tissues have improved.\n**B. Plan three months of antibiotics.** A three-month course is recommended for most cases caused by Brucella. His documented organism is a staphylococcus.\n**C. Refer for surgical stabilization.** Progressive deformity or instability despite appropriate treatment can warrant surgery. Worsening bone appearance alone at week 4 does not meet that indication.\n**D. Complete six weeks of treatment.** Pain, mobility and laboratory findings are improving. Greater endplate erosion alone does not justify changing the usual six-week treatment course.\n\nTrap: Surgical stabilization can be necessary with progressive instability, but a worse bony image at four weeks can accompany successful treatment.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Beribari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Beribari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37",
+    "explanation": "**Bony changes can progress at 4 to 6 weeks despite effective therapy. A favorable clinical response with improving soft tissue findings supports completing the usual six-week course.**\n\n**A. Arrange repeat tissue sampling.** New clinical and radiographic evidence of treatment failure would justify further sampling. Here the clinical course and surrounding soft tissues have improved.\n**B. Plan three months of antibiotics.** A three-month course is recommended for most cases caused by Brucella. His documented organism is a staphylococcus.\n**C. Refer for surgical stabilization.** Progressive deformity or instability despite appropriate treatment can warrant surgery. Worsening bone appearance alone at week 4 does not meet that indication.\n**D. Complete six weeks of treatment.** Pain, mobility and laboratory findings are improving. Greater endplate erosion alone does not justify changing the usual six-week treatment course.\n\nTrap: Surgical stabilization can be necessary with progressive instability, but a worse bony image at four weeks can accompany successful treatment.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Berbari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Berbari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37",
     "images": [],
     "topic": 55,
     "law": false,
@@ -572118,8 +572118,8 @@
     "chapterTitle": "Back Pain and Spinal Stenosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Beribari et al.",
-      "locator": "Ch. 102, pp. 1631, 1635, 1638 and Beribari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37",
+      "source": "Hazzard 8e and Berbari et al.",
+      "locator": "Ch. 102, pp. 1631, 1635, 1638 and Berbari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -572177,7 +572177,7 @@
         ]
       },
       {
-        "text": "\nTrap: Surgical stabilization can be necessary with progressive instability, but a worse bony image at four weeks can accompany successful treatment.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Beribari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37."
+        "text": "\nTrap: Surgical stabilization can be necessary with progressive instability, but a worse bony image at four weeks can accompany successful treatment.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1635, 1638 and Berbari et al., Infectious Diseases Society of America vertebral osteomyelitis guideline 2015, recommendations 26 to 30 and 32 to 37."
       }
     ]
   },
@@ -572361,20 +572361,20 @@
     "id": "mcq-079f632fa35e9504ff8b3163",
     "sourceIndex": 12381,
     "kind": "practice",
-    "q": "A 77-year-old with degenerative scoliosis and progressive walking limitation is being evaluated for decompression. Two attempts at magnetic resonance imaging failed because of claustrophobia. Ordinary tomography shows substantial bony deformity but cannot identify which levels compromise neural structures. Which investigation would best resolve the remaining uncertainty?",
+    "q": "A 77-year-old former smoker with degenerative scoliosis has bilateral leg heaviness on standing and walking despite rehabilitation. Radiographs show multilevel degeneration. Claustrophobia interrupted two attempts at magnetic resonance imaging. Which additional study would best guide the extent of lumbar decompression?",
     "o": [
-      "Standing motion radiographs",
-      "Lower limb electromyography",
-      "Radionuclide bone imaging",
-      "Lumbar contrast myelography"
+      "Lumbar flexion-extension films",
+      "Lower extremity electromyography",
+      "Ankle pressures after exercise",
+      "Computed tomographic myelography"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Computed tomographic myelography can outline compression within a deformed canal when magnetic resonance imaging cannot be completed. It adds information about neural compromise to the existing bone detail.**\n\n**A. Standing motion radiographs.** These are useful when deciding whether adjacent vertebrae move abnormally. They do not outline the neural space at each level.\n**B. Lower limb electromyography.** Electrical testing can show active motor denervation. It does not map the anatomical extent of canal narrowing needed here.\n**C. Radionuclide bone imaging.** A bone scan can identify an occult fragility injury. Here the unresolved question is the extent of neural compression in a deformed canal.\n**D. Lumbar contrast myelography.** Contrast outlines the space around the neural structures and can reveal a severe block. This is useful in scoliosis when routine imaging is inadequate.\n\nTrap: Standing motion radiographs can reveal instability before surgery, but they leave the degree of neural compression unresolved.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Zhang et al., Clinical Guidelines for Fragility Fractures of the Pelvis 2023, question 20.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Zhang et al., Clinical Guidelines for Fragility Fractures of the Pelvis 2023, question 20",
+    "explanation": "**Computed tomographic myelography can delineate stenosis in a deformed canal when magnetic resonance imaging cannot be completed. A contrast block can identify severe narrowing.**\n\n**A. Lumbar flexion-extension films.** These views help detect instability before surgery. They do not outline the space available to the nerves at each level.\n**B. Lower extremity electromyography.** Electrical testing can distinguish active denervation from chronic motor changes. It does not show the anatomical extent of canal narrowing.\n**C. Ankle pressures after exercise.** Exercise pressures help investigate suspected arterial disease when resting indices are normal or borderline. They cannot map sites of narrowing in the spinal canal.\n**D. Computed tomographic myelography.** The study can show where the central canal or neural foramina are compromised. It is especially useful here because of the scoliosis and intolerance of magnetic resonance imaging.\n\nTrap: Flexion-extension films help identify unstable segments, but the surgeon also needs to locate the sites of neural compression in this deformed spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1",
     "images": [],
     "topic": 55,
     "law": false,
@@ -572383,7 +572383,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Gushcha et al.",
-      "locator": "Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Zhang et al., Clinical Guidelines for Fragility Fractures of the Pelvis 2023, question 20",
+      "locator": "Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -572391,34 +572391,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Standing motion radiographs.** These are useful when deciding whether adjacent vertebrae move abnormally. They do not outline the neural space at each level."
+          "body": ". Lumbar flexion-extension films.** These views help detect instability before surgery. They do not outline the space available to the nerves at each level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower limb electromyography.** Electrical testing can show active motor denervation. It does not map the anatomical extent of canal narrowing needed here."
+          "body": ". Lower extremity electromyography.** Electrical testing can distinguish active denervation from chronic motor changes. It does not show the anatomical extent of canal narrowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Radionuclide bone imaging.** A bone scan can identify an occult fragility injury. Here the unresolved question is the extent of neural compression in a deformed canal."
+          "body": ". Ankle pressures after exercise.** Exercise pressures help investigate suspected arterial disease when resting indices are normal or borderline. They cannot map sites of narrowing in the spinal canal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lumbar contrast myelography.** Contrast outlines the space around the neural structures and can reveal a severe block. This is useful in scoliosis when routine imaging is inadequate."
+          "body": ". Computed tomographic myelography.** The study can show where the central canal or neural foramina are compromised. It is especially useful here because of the scoliosis and intolerance of magnetic resonance imaging."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Computed tomographic myelography can outline compression within a deformed canal when magnetic resonance imaging cannot be completed. It adds information about neural compromise to the existing bone detail.**\n"
+        "text": "**Computed tomographic myelography can delineate stenosis in a deformed canal when magnetic resonance imaging cannot be completed. A contrast block can identify severe narrowing.**\n"
       },
       {
         "options": [
@@ -572441,7 +572441,7 @@
         ]
       },
       {
-        "text": "\nTrap: Standing motion radiographs can reveal instability before surgery, but they leave the degree of neural compression unresolved.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Zhang et al., Clinical Guidelines for Fragility Fractures of the Pelvis 2023, question 20."
+        "text": "\nTrap: Flexion-extension films help identify unstable segments, but the surgeon also needs to locate the sites of neural compression in this deformed spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1636–1637, 1639 and Gushcha et al., Acute Back Pain, World Federation of Neurosurgical Societies recommendations 2024, section 3.2.2, and Gornik et al., 2024 peripheral artery disease guideline, section 3.1."
       }
     ]
   },
@@ -572625,20 +572625,20 @@
     "id": "mcq-bc0d371199bfb320dbc9d7d5",
     "sourceIndex": 12384,
     "kind": "practice",
-    "q": "Four patients aged 68 to 79 remain limited despite initial care for low back or leg pain. Which presentation warrants consideration of an epidural injection of local anesthetic and steroid?",
+    "q": "A 74-year-old with a vertebral compression fracture, facet arthritis and central stenosis rates chronic back pain 4 out of 10 despite therapy. For 3 weeks severe pain has radiated from his right buttock down the posterior leg to the ankle even when seated. Which intervention fits the new symptoms?",
     "o": [
-      "Recent mild pain from a large disc extrusion",
-      "Severe buttock-to-ankle pain for 3 weeks",
-      "Severe lumbar extension pain for 5 months",
-      "Disabling claudication from central stenosis"
+      "Vertebral augmentation",
+      "Epidural steroid injection",
+      "Facet denervation assessment",
+      "Lumbar decompression surgery"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An epidural injection can be considered for acute, severe sciatica. This indication differs from walking-limited neurogenic claudication caused by central canal stenosis.**\n\n**A. Recent mild pain from a large disc extrusion.** The size of a disc lesion can look compelling on a scan, but mild pain does not meet the severity criterion for this referral.\n**B. Severe buttock-to-ankle pain for 3 weeks.** The radiating distribution suggests sciatica, and the disabling severity supports consideration of an injection. Three weeks is well within the acute period of less than three months.\n**C. Severe lumbar extension pain for 5 months.** Persistent localized extension pain can arise from the facets. Assessment for a facet intervention is distinct from treating acute sciatica.\n**D. Disabling claudication from central stenosis.** Central stenosis can produce severe limitations while walking. Epidural injections are not recommended for this claudication pattern.\n\nTrap: Disabling claudication from central stenosis deserves treatment, but the epidural option applies to acute severe sciatica.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1639–1640 and NICE NG59, recommendations 1.3.1 to 1.3.6 and definition of acute sciatica.",
-    "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1639–1640 and NICE NG59, recommendations 1.3.1 to 1.3.6 and definition of acute sciatica",
+    "explanation": "**Acute severe sciatica warrants consideration of an epidural injection of local anesthetic and steroid. The three-week duration of the radiating pain determines eligibility here.**\n\n**A. Vertebral augmentation.** Assessment for this procedure is reserved for persistent severe pain attributable to a fracture despite conservative care. The localized ache scores 4 and the severe new pain follows a sciatic distribution.\n**B. Epidural steroid injection.** Pain traveling down one leg from the buttock to the ankle suggests sciatica. The episode is severe and falls within the acute period of less than 3 months.\n**C. Facet denervation assessment.** This referral requires chronic localized pain rated at least 5 out of 10 despite nonsurgical care. His back pain scores 4, while the severe pain extends down his leg.\n**D. Lumbar decompression surgery.** Decompression for sciatica requires persistent symptoms despite nonsurgical care and corresponding imaging findings. The treatment failure described concerns his chronic back pain.\n\nTrap: Facet denervation may seem attractive given the arthritis, but the localized pain is below the referral threshold. The severe pain is a separate, recent episode.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631–1632, 1638–1640 and NICE NG59, recommendations 1.3.2, 1.3.5, 1.3.6 and 1.3.8 and definition of acute pain.",
+    "ref": "Hazzard 8e, Ch. 102, pp. 1631–1632, 1638–1640 and NICE NG59, recommendations 1.3.2, 1.3.5, 1.3.6 and 1.3.8 and definition of acute pain",
     "images": [],
     "topic": 55,
     "law": false,
@@ -572647,7 +572647,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG59",
-      "locator": "Ch. 102, pp. 1632, 1639–1640 and NICE NG59, recommendations 1.3.1 to 1.3.6 and definition of acute sciatica",
+      "locator": "Ch. 102, pp. 1631–1632, 1638–1640 and NICE NG59, recommendations 1.3.2, 1.3.5, 1.3.6 and 1.3.8 and definition of acute pain",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -572655,34 +572655,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recent mild pain from a large disc extrusion.** The size of a disc lesion can look compelling on a scan, but mild pain does not meet the severity criterion for this referral."
+          "body": ". Vertebral augmentation.** Assessment for this procedure is reserved for persistent severe pain attributable to a fracture despite conservative care. The localized ache scores 4 and the severe new pain follows a sciatic distribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Severe buttock-to-ankle pain for 3 weeks.** The radiating distribution suggests sciatica, and the disabling severity supports consideration of an injection. Three weeks is well within the acute period of less than three months."
+          "body": ". Epidural steroid injection.** Pain traveling down one leg from the buttock to the ankle suggests sciatica. The episode is severe and falls within the acute period of less than 3 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severe lumbar extension pain for 5 months.** Persistent localized extension pain can arise from the facets. Assessment for a facet intervention is distinct from treating acute sciatica."
+          "body": ". Facet denervation assessment.** This referral requires chronic localized pain rated at least 5 out of 10 despite nonsurgical care. His back pain scores 4, while the severe pain extends down his leg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Disabling claudication from central stenosis.** Central stenosis can produce severe limitations while walking. Epidural injections are not recommended for this claudication pattern."
+          "body": ". Lumbar decompression surgery.** Decompression for sciatica requires persistent symptoms despite nonsurgical care and corresponding imaging findings. The treatment failure described concerns his chronic back pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An epidural injection can be considered for acute, severe sciatica. This indication differs from walking-limited neurogenic claudication caused by central canal stenosis.**\n"
+        "text": "**Acute severe sciatica warrants consideration of an epidural injection of local anesthetic and steroid. The three-week duration of the radiating pain determines eligibility here.**\n"
       },
       {
         "options": [
@@ -572705,7 +572705,7 @@
         ]
       },
       {
-        "text": "\nTrap: Disabling claudication from central stenosis deserves treatment, but the epidural option applies to acute severe sciatica.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1639–1640 and NICE NG59, recommendations 1.3.1 to 1.3.6 and definition of acute sciatica."
+        "text": "\nTrap: Facet denervation may seem attractive given the arthritis, but the localized pain is below the referral threshold. The severe pain is a separate, recent episode.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631–1632, 1638–1640 and NICE NG59, recommendations 1.3.2, 1.3.5, 1.3.6 and 1.3.8 and definition of acute pain."
       }
     ]
   },
@@ -572901,7 +572901,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Proceed with general anesthesia after individual risk assessment. His filtration rate of 74 mL/min per 1.73 m² permits this approach within 36 hours of the last dose.**\n\n**A. Reverse anticoagulation now.** Life-threatening bleeding would change the need for reversal. He has no bleeding and is a candidate for timely repair without routine reversal.\n**B. Use spinal anesthesia today.** A therapeutic dose of apixaban generally calls for a 72-hour interval before a spinal block unless testing shows sufficiently low residual activity. There is no such result here.\n**C. Use general anesthesia today.** The last dose was 26 hours ago and renal function is preserved. The consensus supports prompt repair under general anesthesia in this setting.\n**D. Delay surgery for three days.** That delay would accommodate the usual neuraxial interval. Spinal anesthesia has no established survival advantage that would justify the additional wait here.\n\nTrap: The impulse to delay surgery for three days comes from the interval for spinal puncture. The same wait is unnecessary for general anesthesia in this patient.\n\nReference · Hazzard 8e, Ch. 53, pp. 795, 797 and Hazzard 8e, Ch. 96, p. 1522, international consensus on hip fracture and direct oral anticoagulants 2024, PMID 38319797, NICE CG124, recommendations 1.2.1 and 1.4.1, and regional anesthesia antithrombotic guidelines, fourth edition, section 7.1 and fifth edition, high-dose apixaban.",
+    "explanation": "**Consider general anesthesia before 36 hours have elapsed since the last apixaban dose if estimated glomerular filtration (mL/min per 1.73 m²) exceeds 60. At 26 hours, his rate of 74 meets this criterion.**\n\n**A. Reverse anticoagulation now.** Life-threatening bleeding would change the need for reversal. He has no bleeding and is a candidate for timely repair without routine reversal.\n**B. Use spinal anesthesia today.** A therapeutic dose of apixaban generally calls for a 72-hour interval before a spinal block unless testing shows sufficiently low residual activity. There is no such result here.\n**C. Use general anesthesia today.** His filtration rate of 74 mL/min per 1.73 m² exceeds the threshold for considering early repair. With no active bleeding, general anesthesia is reasonable after individual risk assessment.\n**D. Delay surgery for three days.** That delay would accommodate the usual neuraxial interval. Spinal anesthesia has no established survival advantage that would justify the additional wait here.\n\nTrap: The impulse to delay surgery for three days comes from the interval for spinal puncture. The same wait is unnecessary for general anesthesia in this patient.\n\nReference · Hazzard 8e, Ch. 53, pp. 795, 797 and Hazzard 8e, Ch. 96, p. 1522, international consensus on hip fracture and direct oral anticoagulants 2024, PMID 38319797, NICE CG124, recommendations 1.2.1 and 1.4.1, and regional anesthesia antithrombotic guidelines, fourth edition, section 7.1 and fifth edition, high-dose apixaban.",
     "ref": "Hazzard 8e, Ch. 53, pp. 795, 797 and Hazzard 8e, Ch. 96, p. 1522, international consensus on hip fracture and direct oral anticoagulants 2024, PMID 38319797, NICE CG124, recommendations 1.2.1 and 1.4.1, and regional anesthesia antithrombotic guidelines, fourth edition, section 7.1 and fifth edition, high-dose apixaban",
     "images": [],
     "topic": 48,
@@ -572933,7 +572933,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use general anesthesia today.** The last dose was 26 hours ago and renal function is preserved. The consensus supports prompt repair under general anesthesia in this setting."
+          "body": ". Use general anesthesia today.** His filtration rate of 74 mL/min per 1.73 m² exceeds the threshold for considering early repair. With no active bleeding, general anesthesia is reasonable after individual risk assessment."
         }
       ],
       [
@@ -572946,7 +572946,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Proceed with general anesthesia after individual risk assessment. His filtration rate of 74 mL/min per 1.73 m² permits this approach within 36 hours of the last dose.**\n"
+        "text": "**Consider general anesthesia before 36 hours have elapsed since the last apixaban dose if estimated glomerular filtration (mL/min per 1.73 m²) exceeds 60. At 26 hours, his rate of 74 meets this criterion.**\n"
       },
       {
         "options": [
@@ -573241,20 +573241,20 @@
     "id": "mcq-c2a2353c0c428a539d8a4999",
     "sourceIndex": 12391,
     "kind": "practice",
-    "q": "An 82-year-old with mild dementia and a hip fracture enters a ward where geriatricians and surgeons share care from admission. His family asks how this approach compares with conventional orthopedic care. Which improvement has the most consistent support across programs?",
+    "q": "An 82-year-old woman with stable coronary disease has hemoglobin 8.4 g/dL after hip fracture repair. Following adequate fluid replacement, blood pressure rises from 88/50 to 118/68 mm Hg and pulse falls from 122 to 119/min. She is pain-free and evaluation finds no other cause. Which finding supports red cell transfusion now?",
     "o": [
-      "A shorter wait for surgery",
-      "Better daily function",
-      "Better inpatient survival",
-      "Fewer readmissions at 30 days"
+      "The hemoglobin concentration",
+      "Her cardiac history",
+      "The heart rate response",
+      "The blood pressure response"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Combined orthopedic and geriatric care reduces in-hospital mortality. Other potential benefits vary with the model of care and the outcome measured.**\n\n**A. A shorter wait for surgery.** A consultation model shortened the wait in a subgroup. The combined result across care models did not establish faster surgery.\n**B. Better daily function.** Some programs have improved function, but findings varied across studies. This is less consistent than the evidence for inpatient survival.\n**C. Better inpatient survival.** The pooled evidence supports fewer deaths during hospitalization. Shared care also addresses medical complications such as delirium.\n**D. Fewer readmissions at 30 days.** Reducing readmissions is an important aim when arranging follow-up. The pooled evidence for this outcome was inconsistent.\n\nTrap: A shorter wait for surgery is a plausible result of early geriatric assessment. The benefit depended on how the service was organized.\n\nReference · Hazzard 8e, Ch. 53, pp. 795–797 and American Academy of Orthopaedic Surgeons 2021, pp. 44–45 and Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients, PMC8784368, Conclusion and Time to Surgery.",
-    "ref": "Hazzard 8e, Ch. 53, pp. 795–797 and American Academy of Orthopaedic Surgeons 2021, pp. 44–45 and Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients, PMC8784368, Conclusion and Time to Surgery",
+    "explanation": "**Unexplained tachycardia persisting despite fluid replacement can justify transfusion for symptomatic anemia after hip fracture repair. The 8 g/dL threshold applies to patients without symptoms or signs of anemia.**\n\n**A. The hemoglobin concentration.** A concentration below 8 g/dL would meet the restrictive threshold. Her value of 8.4 g/dL requires looking for clinical signs of anemia.\n**B. Her cardiac history.** Chest pain attributed to myocardial ischemia would support transfusion. Her coronary disease is stable and she is pain-free.\n**C. The heart rate response.** The rate remains 119/min after adequate volume replacement. With no other cause identified, consider giving one unit and reassessing for persistent signs of anemia.\n**D. The blood pressure response.** Persistent hypotension despite volume replacement would support transfusion. Her pressure recovered to 118/68 mm Hg with fluids.\n\nTrap: The initial blood pressure of 88/50 mm Hg is striking, but it recovered with fluid replacement. The heart rate remained high.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 802 and American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, p. 40, and FOCUS Cognitive Ancillary Study, PMC3743942, Methods, FOCUS.",
+    "ref": "Hazzard 8e, Ch. 53, pp. 797, 802 and American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, p. 40, and FOCUS Cognitive Ancillary Study, PMC3743942, Methods, FOCUS",
     "images": [],
     "topic": 48,
     "law": false,
@@ -573262,8 +573262,8 @@
     "chapterTitle": "Hip Fractures",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and American Academy of Orthopaedic Surgeons 2021",
-      "locator": "Ch. 53, pp. 795–797 and American Academy of Orthopaedic Surgeons 2021, pp. 44–45 and Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients, PMC8784368, Conclusion and Time to Surgery",
+      "source": "Hazzard 8e and American Academy of Orthopaedic Surgeons",
+      "locator": "Ch. 53, pp. 797, 802 and American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, p. 40, and FOCUS Cognitive Ancillary Study, PMC3743942, Methods, FOCUS",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -573271,34 +573271,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A shorter wait for surgery.** A consultation model shortened the wait in a subgroup. The combined result across care models did not establish faster surgery."
+          "body": ". The hemoglobin concentration.** A concentration below 8 g/dL would meet the restrictive threshold. Her value of 8.4 g/dL requires looking for clinical signs of anemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Better daily function.** Some programs have improved function, but findings varied across studies. This is less consistent than the evidence for inpatient survival."
+          "body": ". Her cardiac history.** Chest pain attributed to myocardial ischemia would support transfusion. Her coronary disease is stable and she is pain-free."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Better inpatient survival.** The pooled evidence supports fewer deaths during hospitalization. Shared care also addresses medical complications such as delirium."
+          "body": ". The heart rate response.** The rate remains 119/min after adequate volume replacement. With no other cause identified, consider giving one unit and reassessing for persistent signs of anemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fewer readmissions at 30 days.** Reducing readmissions is an important aim when arranging follow-up. The pooled evidence for this outcome was inconsistent."
+          "body": ". The blood pressure response.** Persistent hypotension despite volume replacement would support transfusion. Her pressure recovered to 118/68 mm Hg with fluids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Combined orthopedic and geriatric care reduces in-hospital mortality. Other potential benefits vary with the model of care and the outcome measured.**\n"
+        "text": "**Unexplained tachycardia persisting despite fluid replacement can justify transfusion for symptomatic anemia after hip fracture repair. The 8 g/dL threshold applies to patients without symptoms or signs of anemia.**\n"
       },
       {
         "options": [
@@ -573321,7 +573321,7 @@
         ]
       },
       {
-        "text": "\nTrap: A shorter wait for surgery is a plausible result of early geriatric assessment. The benefit depended on how the service was organized.\n\nReference · Hazzard 8e, Ch. 53, pp. 795–797 and American Academy of Orthopaedic Surgeons 2021, pp. 44–45 and Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients, PMC8784368, Conclusion and Time to Surgery."
+        "text": "\nTrap: The initial blood pressure of 88/50 mm Hg is striking, but it recovered with fluid replacement. The heart rate remained high.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 802 and American Academy of Orthopaedic Surgeons, Management of Hip Fractures in Older Adults 2021, p. 40, and FOCUS Cognitive Ancillary Study, PMC3743942, Methods, FOCUS."
       }
     ]
   },
@@ -573417,7 +573417,7 @@
     "id": "mcq-6f26d4d5add36217683324a6",
     "sourceIndex": 12393,
     "kind": "practice",
-    "q": "An 81-year-old switched from enoxaparin to argatroban on day 7 after hip fracture repair. The clinical probability of heparin-induced thrombocytopenia was intermediate. Immunoassay is negative. Platelets are now 162,000/µL. She has neither bleeding nor thrombosis. What anticoagulation plan fits now?",
+    "q": "An 81-year-old switched from enoxaparin to argatroban on day 7 after hip fracture repair. The clinical probability of heparin-induced thrombocytopenia was intermediate. On day 9 the immunoassay returns negative. Platelets are now 162,000/µL. She has neither bleeding nor thrombosis. What anticoagulation plan fits now?",
     "o": [
       "Resume preventive enoxaparin",
       "Use compression sleeves alone",
@@ -573429,8 +573429,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Return to prophylactic enoxaparin on postoperative day 7. The negative immunoassay at intermediate clinical probability supports stopping empiric argatroban.**\n\n**A. Resume preventive enoxaparin.** Her original indication remains because she is only a week into the usual month of prophylaxis. The negative immunoassay supports using heparin again.\n**B. Use compression sleeves alone.** Mechanical prophylaxis suits someone with a contraindication to medication. Neither bleeding nor a positive antibody test limits her options here.\n**C. Use therapeutic enoxaparin.** An established venous thrombosis could warrant full treatment after the negative assay. She needs prevention rather than treatment of a documented clot.\n**D. Continue therapeutic argatroban.** A positive immunoassay at this clinical probability would favor therapeutic nonheparin anticoagulation. The result here is negative.\n\nTrap: Continuing therapeutic argatroban was reasonable while the laboratory result was pending. Continuing it now would ignore the negative immunoassay.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4.",
-    "ref": "Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4",
+    "explanation": "**At intermediate clinical probability, a negative immunoassay supports stopping empiric argatroban and resuming heparin if still indicated. On day 9 she still needs postoperative thromboprophylaxis.**\n\n**A. Resume preventive enoxaparin.** She is still within the recommended month of prophylaxis after hip fracture repair. The negative immunoassay supports using heparin again.\n**B. Use compression sleeves alone.** Mechanical prophylaxis suits someone with a contraindication to medication. Neither bleeding nor a positive antibody test limits her options here.\n**C. Use therapeutic enoxaparin.** An established venous thrombosis could warrant full treatment after the negative assay. She needs prevention rather than treatment of a documented clot.\n**D. Continue therapeutic argatroban.** A positive immunoassay at this clinical probability would favor therapeutic nonheparin anticoagulation. The result here is negative.\n\nTrap: Therapeutic argatroban is reasonable while testing is pending if bleeding risk is low. The negative immunoassay now removes the reason to avoid heparin.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.4, 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4.",
+    "ref": "Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.4, 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4",
     "images": [],
     "topic": 48,
     "law": false,
@@ -573439,7 +573439,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Society of Hematology 2018",
-      "locator": "Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4",
+      "locator": "Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.4, 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -573447,7 +573447,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resume preventive enoxaparin.** Her original indication remains because she is only a week into the usual month of prophylaxis. The negative immunoassay supports using heparin again."
+          "body": ". Resume preventive enoxaparin.** She is still within the recommended month of prophylaxis after hip fracture repair. The negative immunoassay supports using heparin again."
         }
       ],
       [
@@ -573474,7 +573474,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Return to prophylactic enoxaparin on postoperative day 7. The negative immunoassay at intermediate clinical probability supports stopping empiric argatroban.**\n"
+        "text": "**At intermediate clinical probability, a negative immunoassay supports stopping empiric argatroban and resuming heparin if still indicated. On day 9 she still needs postoperative thromboprophylaxis.**\n"
       },
       {
         "options": [
@@ -573497,7 +573497,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing therapeutic argatroban was reasonable while the laboratory result was pending. Continuing it now would ignore the negative immunoassay.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4."
+        "text": "\nTrap: Therapeutic argatroban is reasonable while testing is pending if bleeding risk is low. The negative immunoassay now removes the reason to avoid heparin.\n\nReference · Hazzard 8e, Ch. 53, pp. 797, 801 and American Society of Hematology 2018, heparin-induced thrombocytopenia, recommendations 2.4, 2.7 and 2.9, and NICE NG89, recommendations 1.11.2–1.11.4."
       }
     ]
   },
@@ -573505,20 +573505,20 @@
     "id": "mcq-7528b85991b6035040c4a9b4",
     "sourceIndex": 12394,
     "kind": "practice",
-    "q": "An 86-year-old who has fallen repeatedly since hip fracture repair is returning to a nursing home. She agrees to try padded protective underwear. Her daughter asks what benefit justifies the effort of putting it on each day. Which expectation has the strongest support?",
+    "q": "An 86-year-old living at home after hip fracture repair has completed 5 weeks of progressive balance and stepping exercises at the recommended frequency. She can now attend one group class weekly and safely practice independently. How many home sessions complete the initial minimum fall prevention schedule?",
     "o": [
-      "Fewer pelvic fractures in residents",
-      "Fewer hip fractures in care homes",
-      "Fewer hip fractures at home",
-      "Fewer falls during daily activity"
+      "21 home sessions",
+      "14 home sessions",
+      "24 home sessions",
+      "7 home sessions"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Protective garments modestly reduce hip fractures in residential care. Their practical value depends on whether the resident wears them.**\n\n**A. Fewer pelvic fractures in residents.** Benefit at the hip does not extend to the pelvis. The evidence even suggests a small increase in pelvic fractures.\n**B. Fewer hip fractures in care homes.** The reduction in hip fractures was observed in nursing and residential care. Staff can address discomfort or difficulty putting on the garment.\n**C. Fewer hip fractures at home.** For people living independently in the community, studies found little or no benefit. The planned care setting is relevant to this decision.\n**D. Fewer falls during daily activity.** Padding aims to limit injury from impact. Fall frequency changed little, so she still needs attention to the causes of her falls.\n\nTrap: Fewer falls during daily activity sounds like the goal of protective equipment, but padding changes the consequence of impact more than the chance of falling.\n\nReference · Hazzard 8e, Ch. 53, pp. 798, 801 and Santesso et al., Cochrane review of hip protectors, PMID 24687239, Main Results.",
-    "ref": "Hazzard 8e, Ch. 53, pp. 798, 801 and Santesso et al., Cochrane review of hip protectors, PMID 24687239, Main Results",
+    "explanation": "**Community fall prevention programs should include at least 3 sessions per week for at least 12 weeks. The weekly class counts toward that frequency, leaving 2 home sessions each week.**\n\n**A. 21 home sessions.** Three sessions each week for the remaining 7 weeks would all need to be done at home if group classes stopped. Her weekly class counts toward the total.\n**B. 14 home sessions.** After 5 weeks she has 7 weeks of the initial program left. Two home sessions each week for that period add up to 14.\n**C. 24 home sessions.** Two home sessions per week for a full 12 weeks would fit someone starting the program now. She has already completed 5 weeks.\n**D. 7 home sessions.** One home session each week would suffice if she attended two classes weekly. She can attend only one.\n\nTrap: Counting 21 home sessions overlooks the weekly class. Group and home exercise can be combined, and continued training beyond the initial period offers further benefit.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802 and World Guidelines for Falls Prevention and Management for Older Adults 2022, PMC9523684, Hip fracture and Exercise and physical activity interventions.",
+    "ref": "Hazzard 8e, Ch. 53, pp. 801–802 and World Guidelines for Falls Prevention and Management for Older Adults 2022, PMC9523684, Hip fracture and Exercise and physical activity interventions",
     "images": [],
     "topic": 48,
     "law": false,
@@ -573526,8 +573526,8 @@
     "chapterTitle": "Hip Fractures",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Santesso et al.",
-      "locator": "Ch. 53, pp. 798, 801 and Santesso et al., Cochrane review of hip protectors, PMID 24687239, Main Results",
+      "source": "Hazzard 8e and World Guidelines for Falls Prevention and Management for Older Adults 2022",
+      "locator": "Ch. 53, pp. 801–802 and World Guidelines for Falls Prevention and Management for Older Adults 2022, PMC9523684, Hip fracture and Exercise and physical activity interventions",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -573535,34 +573535,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fewer pelvic fractures in residents.** Benefit at the hip does not extend to the pelvis. The evidence even suggests a small increase in pelvic fractures."
+          "body": ". 21 home sessions.** Three sessions each week for the remaining 7 weeks would all need to be done at home if group classes stopped. Her weekly class counts toward the total."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer hip fractures in care homes.** The reduction in hip fractures was observed in nursing and residential care. Staff can address discomfort or difficulty putting on the garment."
+          "body": ". 14 home sessions.** After 5 weeks she has 7 weeks of the initial program left. Two home sessions each week for that period add up to 14."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fewer hip fractures at home.** For people living independently in the community, studies found little or no benefit. The planned care setting is relevant to this decision."
+          "body": ". 24 home sessions.** Two home sessions per week for a full 12 weeks would fit someone starting the program now. She has already completed 5 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fewer falls during daily activity.** Padding aims to limit injury from impact. Fall frequency changed little, so she still needs attention to the causes of her falls."
+          "body": ". 7 home sessions.** One home session each week would suffice if she attended two classes weekly. She can attend only one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Protective garments modestly reduce hip fractures in residential care. Their practical value depends on whether the resident wears them.**\n"
+        "text": "**Community fall prevention programs should include at least 3 sessions per week for at least 12 weeks. The weekly class counts toward that frequency, leaving 2 home sessions each week.**\n"
       },
       {
         "options": [
@@ -573585,7 +573585,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fewer falls during daily activity sounds like the goal of protective equipment, but padding changes the consequence of impact more than the chance of falling.\n\nReference · Hazzard 8e, Ch. 53, pp. 798, 801 and Santesso et al., Cochrane review of hip protectors, PMID 24687239, Main Results."
+        "text": "\nTrap: Counting 21 home sessions overlooks the weekly class. Group and home exercise can be combined, and continued training beyond the initial period offers further benefit.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802 and World Guidelines for Falls Prevention and Management for Older Adults 2022, PMC9523684, Hip fracture and Exercise and physical activity interventions."
       }
     ]
   },
