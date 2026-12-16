@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v830",
+      "date": "2026-12-16",
+      "changes": [
+        "16 hidden practice questions on dementia, pressure injuries, continence, parkinsonism and diabetes return after a rewrite and an independent check."
+      ]
+    },
+    {
       "version": "v829",
       "date": "2026-12-16",
       "changes": [
