@@ -17754,7 +17754,9 @@
         "text": "\nTrap: Two weeks of low-dose lorazepam is tempting as a brief trial, but chronic insomnia is not an accepted indication and behavioral therapy has not been tried.\n\nReference · Hazzard 8e, ch. 44, p. 661; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The dialysis driving schedule changes neither the first-line insomnia treatment nor the near miss in mcq-8a6f048f2bce5286f39989e2."
   },
   {
     "id": "mcq-12bd8ee2ecd178423b7bd568",
@@ -28514,7 +28516,9 @@
         "text": "\nTrap: Holding diuretics until creatinine recovers is tempting because the creatinine is rising, but here the rise comes from low cardiac output with congestion rather than from fluid loss.\n\nReference · Hazzard 8e, ch. 83, pp. 1282, 1283."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "An 83-word acute cardiorenal congestion case with one heart-failure treatment option. Home medication burden is incidental."
   },
   {
     "id": "mcq-c4a823ebd7de2745986be543",
@@ -69297,7 +69301,9 @@
         "text": "\nTrap: Cholinesterase inhibition is tempting as an acetylcholine effect, but it is the opposite action.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Straight receptor recall from diphenhydramine plus the full adverse-effect cluster. mcq-e9eb3435fc763d1f678002cd tests the same hazard through an actual prescribing choice."
   },
   {
     "id": "mcq-b60a5c800b70299e766b524d",
@@ -69852,7 +69858,9 @@
         "text": "\nTrap: Adding low-dose quetiapine is tempting for evening confusion, but antipsychotics increase stroke, mortality, and falls in dementia while leaving amitriptyline active.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another amitriptyline withdrawal for cognitive symptoms and falls. mcq-ad0950450061a0eec0fdbceb more clearly anchors onset and includes a plausible antihypertensive alternative."
   },
   {
     "id": "mcq-fa9340b846871c0f09e57cbd",
@@ -72062,7 +72070,9 @@
         "text": "\nTrap: Stopping abruptly is tempting to remove the fall risk at once, but it risks withdrawal.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 68, p. 1065."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The same nightly temazepam taper after falls is covered in mcq-18af6d8bdc109874f84de1b7. Adding memantine cannot address this drug risk."
   },
   {
     "id": "mcq-7a0f4866704cdf1687ea11e7",
@@ -72800,7 +72810,9 @@
         "text": "\nTrap: Adding a stool softener and laxative tempts because constipation is the most uncomfortable symptom, but it leaves the anticholinergic drug that also causes his retention and dry mouth.\n\nReference · Hazzard 8e, pp. 702–703, 707, 713–714, Tables 47-3, 47-4, and 47-12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Oxybutynin followed by dribbling and a residual near 250 mL repeats mcq-cb3ee2dcbc4281bbfe17752b, which gives the pre-treatment residual for comparison."
   },
   {
     "id": "mcq-f1931fa1acbe4ffa8a3899eb",
@@ -73444,7 +73456,9 @@
         "text": "\nTrap: Direct brain effects are tempting as a drug mechanism, but calcium channel blockers act by lowering pressure.\n\nReference · Hazzard 8e, ch. 45, p. 671."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Naming amlodipine and dizziness on standing makes pressure reduction the only plausible mechanism. There is no measured change to interpret."
   },
   {
     "id": "mcq-7e4a2cd9400c0e8231db7ab7",
@@ -74272,7 +74286,9 @@
         "text": "\nTrap: Increasing donepezil tempts as treating the cognitive decline, but the confusion followed the new bladder drug, which is stopped on trial first.\n\nReference · Hazzard 8e, ch. 8, p. 121."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only newly added drug is the keyed bladder agent. mcq-f1589279c5d1ec00eddda651 tests withdrawal against competing neurologic prescriptions."
   },
   {
     "id": "mcq-05c5a4e9b592465450705211",
@@ -76857,7 +76873,9 @@
         "text": "\nTrap: A clearance above 30 is tempting as meeting the kidney rule, but long-term suppression alone is enough.\n\nReference · Hazzard 8e, ch. 106, p. 1708; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats the long-term nitrofurantoin warning. mcq-348866d453c07503db9bd9e7 retains the duration and renal criteria together."
   },
   {
     "id": "mcq-e1691852021214f7e2fdb282",
@@ -77410,7 +77428,9 @@
         "text": "\nTrap: 25 mg as a placebo-like dose is tempting, but that exception is for doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats amitriptyline and postural symptoms in mcq-ad0950450061a0eec0fdbceb. Naming the culprit in the question and offering a placebo-like dose gives the answer away."
   },
   {
     "id": "mcq-0423ebcb53694bba705308c1",
@@ -77778,7 +77798,9 @@
         "text": "\nTrap: Continuing nitrofurantoin while a culture is pending is tempting as finishing the course, but without infection criteria it is stopped.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1706, 1712, Figure 106-2."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Stopping antibiotics is the sole change away from antibiotic treatment. mcq-e7ac8258c9ea03300adec483 tests behavioral change with incidental bacteriuria."
   },
   {
     "id": "mcq-044fda38ec480cff8f0e5ccd",
@@ -78423,7 +78445,9 @@
         "text": "\nTrap: Stopping immediately and restarting if fatigue appears tempts as flexible care, yet 2 years of prednisone 10 mg daily suppresses adrenal reserve.\n\nReference · Hazzard 8e, ch. 97, p. 1532."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Three choices start with immediate cessation of prednisone. The taper can be guessed without using the duration or dose."
   },
   {
     "id": "mcq-597d54ec6ba3081d6aa9a32a",
@@ -81688,7 +81712,9 @@
         "text": "\nTrap: Switching to glimepiride tempts as a milder sulfonylurea, yet glimepiride is also long-acting and risks prolonged hypoglycemia.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats sulfonylurea withdrawal after severe hypoglycemia. mcq-ccdc034e4ecb697b6da24f9c also supplies glycemic control, cognition and living arrangements."
   },
   {
     "id": "mcq-2777ae61cc2bc02af8df3cf8",
@@ -82060,7 +82086,9 @@
         "text": "\nTrap: Nortriptyline is tempting as a gentler tricyclic, but it is also strongly anticholinergic and can cause orthostatic hypotension.\n\nReference · Hazzard 8e, ch. 68, p. 1064; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "A lidocaine patch is the sole nontricyclic option. mcq-09aaade3391850ab9801e2ad tests replacement for anatomically localized nerve pain."
   },
   {
     "id": "mcq-ad9d83be9e99900482b72838",
@@ -85748,7 +85776,9 @@
         "text": "\nTrap: Extended-release oxybutynin is tempting as a gentler option, yet all oxybutynin formulations remain strongly anticholinergic.\n\nReference · Hazzard 8e, ch. 22, p. 306, and ch. 47, p. 711; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Duplicates oxybutynin withdrawal for prompted voiding in mcq-06a6caa25a2e0ad69c95299b, without the communication or caregiver findings needed to choose that intervention."
   },
   {
     "id": "mcq-a93d9b13bbae2880c6d5dfc4",
@@ -86024,7 +86054,9 @@
         "text": "\nTrap: Taking it earlier is tempting as a timing fix, but its long half-life and cognitive effects remain, so it is stopped.\n\nReference · Hazzard 8e, ch. 44, p. 661."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only stop option wins against dose escalation and scheduling tricks. mcq-eec4c1f014d24403a5b5520d also tests the replacement therapy."
   },
   {
     "id": "mcq-b3d460a6362b7b9ac5c5ea9e",
@@ -86394,7 +86426,9 @@
         "text": "\nTrap: Isotonic saline with full correction to 135 mEq/L tempts as finishing the job, but chronic hyponatremia corrected by more than 8 to 10 mEq/L in 24 hours risks osmotic demyelination.\n\nReference · Hazzard 8e, pp. 586–587; Harrison 22e, p. 350."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The key combines the repeated fluid and repeated ceiling in a permutation grid. mcq-be03ba703e3a60cec057cf6b already tests saline for diarrheal volume depletion."
   },
   {
     "id": "mcq-cd3ae50636da0e5443e49921",
@@ -86578,7 +86612,9 @@
         "text": "\nTrap: Above 15 is tempting as a kidney threshold, but the nitrofurantoin threshold is 30.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same 28 mL/min and daily nitrofurantoin prophylaxis as mcq-348866d453c07503db9bd9e7. Dosing after each void is a dead distractor."
   },
   {
     "id": "mcq-08c9622c0bf583383adcfc8f",
@@ -88209,7 +88245,9 @@
         "text": "\nTrap: Halving to 5 mg is tempting as a compromise, but a lower dose is still a Z-drug in a man with falls and cognitive impairment.\n\nReference · Hazzard 8e, ch. 44, pp. 658, 660–661; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only option involving withdrawal wins by form. mcq-ceee1da037996ff638cd8881 already tests zolpidem deprescribing after falls."
   },
   {
     "id": "mcq-9bab953ea9f8a55a2b267262",
@@ -88947,7 +88985,9 @@
         "text": "\nTrap: Stopping abruptly and starting zolpidem is tempting as a quick switch, but abrupt stopping risks withdrawal.\n\nReference · Hazzard 8e, ch. 44, pp. 659–660, Table 44-5; ch. 68, p. 1065."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Three switches to other hypnotics make gradual tapering conspicuous. mcq-18af6d8bdc109874f84de1b7 tests the tougher decision of where to taper temazepam."
   },
   {
     "id": "mcq-277f8c36ed4179683df50c13",
@@ -89223,7 +89263,9 @@
         "text": "\nTrap: Celecoxib is tempting as a gentler choice, but it also causes fluid retention and worsens heart failure.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats naproxen withdrawal for symptomatic heart failure in mcq-9ab814190f15985799248cbf. The latter adds renal impairment and requires choosing alternative analgesia."
   },
   {
     "id": "mcq-acfe85489bc3eecbcf57735b",
@@ -89316,7 +89358,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats vaginal estrogen after recurrent infections in long-term care. mcq-b7b4437f160aeffe8eae6e91 also incorporates prior suppressive therapy."
   },
   {
     "id": "mcq-f1589279c5d1ec00eddda651",
@@ -89684,7 +89728,9 @@
         "text": "\nTrap: Melatonin is tempting as a safer sleep aid, but it leaves the anticholinergic in place.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same new bedtime diphenhydramine and confusion as mcq-e9eb3435fc763d1f678002cd. The timing names the culprit and three alternatives simply add or increase drugs."
   },
   {
     "id": "mcq-a5fda5af306b5794a9507532",
@@ -89868,7 +89914,9 @@
         "text": "\nTrap: The dopaminergic Parkinson drug is tempting because it can lower standing pressure, but its dose has been steady for 2 years and the dizziness followed terazosin.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 45, p. 668, and ch. 61, p. 948."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats a newly added terazosin causing symptomatic orthostasis. mcq-d395c70b56fb704455cf3e08 tests the same withdrawal with observed standing pressure."
   },
   {
     "id": "mcq-ab9aefc361d477749238c07c",
@@ -90328,7 +90376,9 @@
         "text": "\nTrap: Stopping below 60 uses the right number with the wrong action, because gabapentin is reduced.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats renal gabapentin adjustment in mcq-a68d5083701ee07b1ff1d1f7. A blood count has no connection to the stated drowsiness."
   },
   {
     "id": "mcq-44dc17d1140d56c67beb1fed",
@@ -90604,7 +90654,9 @@
         "text": "\nTrap: Major depressive episode tempts in a tearful, slowed widower, but depression does not make him doze off mid-sentence or fail 5 digits forward within 24 hours.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885, 886, Table 58-2, Table 58-4 and DSM-5-TR, Prolonged grief disorder, criterion A."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only answer recognizing acute illness competes with three depression treatments. mcq-00d77f400146c113ffb896e7 already tests the abrupt fall in arousal."
   },
   {
     "id": "mcq-b4b851368cfd1976c5e26f8c",
@@ -90788,7 +90840,9 @@
         "text": "\nTrap: Stop the thiazide diuretic tempts because thiazides cause hyponatremia, but her sodium is normal and famotidine is the new drug.\n\nReference · Hazzard 8e, Ch. 58, pp. 882–883, 889, Table 58-2 and American Geriatrics Society Beers Criteria 2023, Tables 3 and 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only new drug is also the only plausible culprit. mcq-850edf61e2f74862653cbfb5 tests famotidine neurotoxicity in renal impairment with a real treatment alternative."
   },
   {
     "id": "mcq-e6d203726e35c79503309607",
@@ -97056,7 +97110,9 @@
         "text": "\nTrap: Replacing her lunch with two supplement drinks tempts as a way round the tray she leaves, but it substitutes rather than adds; the same drinks between meals raise the total.\n\nReference · Hazzard 8e, p. 428."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Supplement timing after meal displacement belongs to nutrition. mcq-d21dbe775dc9b856a2dc43af already tests between-meal supplementation."
   },
   {
     "id": "mcq-cf67b52b58b0d4f5ae2cbdcd",
@@ -99914,7 +99970,9 @@
         "text": "\nTrap: Pyrimidine synthesis is tempting because it also limits nucleotides, but that is leflunomide.\n\nReference · Hazzard 8e, ch. 101, pp. 1614–1615."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Naming the molecular target of methotrexate tests pharmacology recall. The cytopenias never affect a prescribing decision."
   },
   {
     "id": "mcq-0437c345ef32ff27314bb684",
@@ -101204,7 +101262,9 @@
         "text": "\nTrap: Sleep hygiene advice by itself is tempting as the gentlest change, but on its own it does not treat chronic insomnia.\n\nReference · Hazzard 8e, ch. 44, pp. 661–662."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats both the nightly diphenhydramine history and the behavioral insomnia recommendation in mcq-eec4c1f014d24403a5b5520d."
   },
   {
     "id": "mcq-e3460129cd0ecb53aedeb74f",
@@ -103046,7 +103106,9 @@
         "text": "\nTrap: Continuing while the residual is modest is tempting as reassurance, but the drug may cause urinary retention, delirium and decreased cognition, which are reasons to stop it.\n\nReference · Hazzard 8e, ch. 44, p. 661; ch. 47, p. 707."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The residual of 85 mL does not guide this insomnia choice. mcq-b026c7f64739ce2d350498ce actually links antihistamine withdrawal to continence care."
   },
   {
     "id": "mcq-986832787945cc2fb45c9931",
@@ -105725,7 +105787,9 @@
         "text": "\nTrap: As-needed haloperidol tempts as the usual drug for agitated delirium, but the abrupt stop of her long-term nightly benzodiazepine makes this withdrawal, which haloperidol does not treat.\n\nReference · Hazzard 8e, ch. 58, pp. 881, 889; Girard et al., N Engl J Med 2018;379:2506–2516, abstract; AGS postoperative delirium guideline, J Am Geriatr Soc 2015;63(1):142–150, recommendation XI."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "An ICU trial-outcome question with three drug starts against a single nondrug key. mcq-7e4f6a10d55bb6470b52ab88 compares actual indications for treating delirium."
   },
   {
     "id": "mcq-9ecf51d06a3112706076a3e5",
@@ -106650,7 +106714,9 @@
         "text": "\nTrap: Benztropine is tempting for rigidity, but it is strongly anticholinergic and worsens confusion.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same antihistamine withdrawal as mcq-e9eb3435fc763d1f678002cd. Both substitution options repeat the same error and only the key stops the culprit."
   },
   {
     "id": "mcq-d79e697a99be4c891a2d61d9",
@@ -107755,7 +107821,9 @@
         "text": "\nTrap: Taking half during the night is tempting because each single dose is smaller, yet the delayed portion remains active when she stands in the morning.\n\nReference · Hazzard 8e, ch. 44, p. 660, Table 44-5."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Tests tablet timing rather than deciding how to handle sedative-related falls. mcq-6d076c5498ea91bdb7e379e2 tests trazodone risk in a prescribing decision."
   },
   {
     "id": "mcq-005ee8f87adc36c891e43a8b",
@@ -108215,7 +108283,9 @@
         "text": "\nTrap: Pinprick testing alone every 2 years tempts because pinprick is part of the neuropathy exam, but feet at risk are identified by an annual 10-g monofilament test.\n\nReference · Hazzard 8e, p. 1567."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "No medication or prescribing decision. The annual monofilament option competes with implausible examination intervals."
   },
   {
     "id": "mcq-d545b51c475b1d54ee9006f6",
@@ -113109,7 +113179,9 @@
         "text": "\nTrap: Vasoconstricting gut peptides is tempting as a gastrointestinal mechanism, yet insulin, neurotensin, and vasoactive intestinal peptide dilate vessels after meals.\n\nReference · Hazzard 8e, ch. 45, p. 668."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Postprandial pooling is the sole option without vasoconstriction. No medication is named or changed."
   },
   {
     "id": "mcq-b0740146fcdf0c6f2819b90b",
@@ -118944,7 +119016,9 @@
         "text": "\nTrap: Switching to solifenacin is tempting as a perceived bladder-selective alternative, yet it is also strongly anticholinergic and carries cognitive and fall hazards.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, p. 306."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same cognitive-risk question about switching bladder antimuscarinics as mcq-f3b21c56292fcf94ff8f824a, with an implausible promise of no cognitive risk."
   },
   {
     "id": "mcq-33c5824b3569616327dc2ce6",
@@ -120891,17 +120965,17 @@
     "kind": "practice",
     "q": "An 84-year-old with dementia is one day past hip fracture repair. On scheduled acetaminophen she still grimaces and guards her hip whenever she is helped to stand, and she cannot request or rate pain. She takes apixaban. Which addition best treats her pain while limiting delirium risk?",
     "o": [
-      "Ibuprofen 400 mg every 8 hours",
       "Oxycodone 2.5 mg every 6 hours",
+      "Ibuprofen 400 mg every 8 hours",
       "Morphine 2 mg when she asks",
       "Pregabalin 75 mg twice daily"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Untreated pain precipitates delirium, and a patient who cannot request or rate pain needs analgesia given by the clock, not on request. A low-dose scheduled opioid suits fracture pain that persists on acetaminophen.**\n\n**A. Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant.\n**B. Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant.\n**C. Morphine 2 mg when she asks.** Dosing on request depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably.\n**D. Pregabalin 75 mg twice daily.** Pregabalin treats neuropathic pain, whereas her pain comes from the repaired hip on movement, and it adds sedation and delirium risk. It would fit burning or shooting pain in a nerve distribution.\n\nTrap: Morphine 2 mg when she asks looks like cautious opioid use, but she cannot request or rate pain, so as-needed dosing leaves her fracture pain untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9.",
+    "explanation": "**Untreated pain precipitates delirium, and a patient who cannot request or rate pain needs analgesia given by the clock, not on request. A low-dose scheduled opioid suits fracture pain that persists on acetaminophen.**\n\n**A. Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant.\n**B. Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant.\n**C. Morphine 2 mg when she asks.** Dosing on request depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably.\n**D. Pregabalin 75 mg twice daily.** Pregabalin treats neuropathic pain, whereas her pain comes from the repaired hip on movement, and it adds sedation and delirium risk. It would fit burning or shooting pain in a nerve distribution.\n\nTrap: Morphine 2 mg when she asks looks like cautious opioid use, but she cannot request or rate pain, so as-needed dosing leaves her fracture pain untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9.",
     "ref": "Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9",
     "images": [],
     "topic": 5,
@@ -120922,14 +120996,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant."
+          "body": ". Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant."
+          "body": ". Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant."
         }
       ],
       [
@@ -121801,7 +121875,9 @@
         "text": "\nTrap: Stopping it and adding low-dose haloperidol tempts in dementia with acute confusion, but she is calm and accepts care, so there is no dangerous behavior to treat.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 44, p. 660, and ch. 58, pp. 881–882, 888–889."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats withdrawal of new zolpidem for inpatient delirium in mcq-98e1cdd5a7cc0e451991737a, which also addresses the sleep interruption."
   },
   {
     "id": "mcq-403f5b8bf1af1eb1f1eaba6c",
@@ -126503,7 +126579,9 @@
         "text": "\nTrap: A postvoid residual scan tempts as a quick bedside test, but the frequency-volume chart, not the residual, shows whether polyuria contributes to his nocturia. It is not required in the initial evaluation of mild to moderate symptoms. It may be considered in men taking a calcium channel blocker such as amlodipine.\n\nReference · Hazzard 8e, Ch. 38, pp. 561–562, Table 38-5."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The decision is the first investigation of nocturia. Amlodipine is incidental to the frequency-volume chart answer."
   },
   {
     "id": "mcq-43cb5bf2bd92d208aafa06e4",
@@ -126595,7 +126673,9 @@
         "text": "\nTrap: Melatonin 10 mg as a proven sleep aid tempts as the safer choice, but the review found low-certainty evidence of little or no effect on sleep in dementia.\n\nReference · Hazzard 8e, pp. 925–926, 930–931, Table 60-6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Three options promote sleep drugs against one behavioral plan. Selecting an answer depends on recalling dementia sleep trials."
   },
   {
     "id": "mcq-907c10f93ee7a50e89d9071c",
@@ -127613,7 +127693,9 @@
         "text": "\nTrap: Stopping it because clearance is below 30 is tempting, as that is right for anti-inflammatory drugs, but gabapentin only needs a lower dose.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats gabapentin dose reduction at almost the same clearance as mcq-a68d5083701ee07b1ff1d1f7, which also tests whether duloxetine is suitable."
   },
   {
     "id": "mcq-030a6db9af9bf3af2b41a762",
@@ -129371,7 +129453,9 @@
         "text": "\nTrap: Starting nitrofurantoin is tempting because confusion is often blamed on the urine, but she has no fever or urinary symptoms and the drug explains the picture.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 106, pp. 1699, 1703–1704."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Stacks dry mouth, constipation and diphenhydramine timing over the same incidental bacteriuria decision as mcq-e7ac8258c9ea03300adec483."
   },
   {
     "id": "mcq-e3f2ab93267eef5182037a65",
@@ -130388,7 +130472,9 @@
         "text": "\nTrap: Finasteride 5 mg tempts because it avoids alpha-blocker hypotension, but its relief may take 6 to 10 months, so he would lose his current benefit.\n\nReference · Hazzard 8e, Ch. 38, p. 566, Table 38-7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The symptom-relief versus orthostasis decision already appears in mcq-732f99b5e51e155790d5574d, with prostate size and low standing pressure."
   },
   {
     "id": "mcq-4098cf08461f5604a264a7c6",
@@ -131039,7 +131125,9 @@
         "text": "\nTrap: Calling tolterodine gentler on memory is tempting because harm is clearest for oxybutynin, but weaker evidence of harm is not evidence of safety.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 47, pp. 712–713."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Three assurances of drug safety compete with one cautious withdrawal. mcq-f3b21c56292fcf94ff8f824a tests the same lack of class-switch protection."
   },
   {
     "id": "mcq-1a600327d37cdbbd4ebcf0e4",
@@ -133351,7 +133439,9 @@
         "text": "\nTrap: Switching to terazosin is tempting as a change, but it keeps alpha blockade.\n\nReference · Hazzard 8e, ch. 45, pp. 668, 675."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Duplicates stopping tamsulosin for postural symptoms. mcq-ca8e6cb037726478fcb4f3f8 retains the harder choice against increasing midodrine."
   },
   {
     "id": "mcq-44460bf756cebb943172c145",
@@ -133999,7 +134089,9 @@
         "text": "\nTrap: A voiding trial once the pneumonia has resolved tempts because the acute illness looks like the whole cause, but hydronephrosis and kidney injury that improves with drainage point to obstruction needing urologic treatment first.\n\nReference · Hazzard 8e, Ch. 38, pp. 563, 565, 566, 568, and Ch. 47, p. 715."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Urinary retention with hydronephrosis chiefly tests urology referral. mcq-7e4a2cd9400c0e8231db7ab7 also covers catheter drainage and referral."
   },
   {
     "id": "mcq-721c99d34555030c0063dd8d",
@@ -135105,7 +135197,9 @@
         "text": "\nTrap: Fully suppressed antidiuretic hormone tempts as the normal response to low sodium, but suppression would dilute the urine; concentrated urine shows free water is retained.\n\nReference · Hazzard 8e, pp. 586–587."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Intact dilution and suppressed antidiuretic hormone fail the same finding. mcq-66ba0e059aa422487a69935c tests the same serotonergic-drug mechanism with volume status."
   },
   {
     "id": "mcq-6ea563a01258c3c2c29b5946",
@@ -146444,7 +146538,9 @@
         "text": "\nTrap: Halving diphenhydramine to 25 mg is tempting as a cautious compromise, yet cumulative anticholinergic burden still drives falls and delirium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Same bedtime diphenhydramine withdrawal as mcq-e9eb3435fc763d1f678002cd, with two equivalent sedating substitutes and a lone reassessment key."
   },
   {
     "id": "mcq-e706f5e097b419993dbd50c8",
@@ -160200,7 +160296,9 @@
         "text": "\nTrap: Pilocarpine and a laxative are tempting as managing side effects, but that is a prescribing cascade.\n\nReference · Hazzard 8e, ch. 22, p. 304; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeated amitriptyline toxicity after treatment of neuropathic pain. mcq-09aaade3391850ab9801e2ad requires choosing a replacement for a defined pain distribution."
   },
   {
     "id": "mcq-28deb3d15cc25d27870a9371",
@@ -160660,7 +160758,9 @@
         "text": "\nTrap: Anticholinergic toxicity is tempting because she is constipated, yet constipation stems from her opioid while lorazepam must be reviewed for cognition, dependence, and fall risk.\n\nReference · Hazzard 8e, ch. 66, pp. 1028, 1034."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Lorazepam toxicity recall with three unrelated drug-class adverse-effect lists. The constipation story is explicitly set aside."
   },
   {
     "id": "mcq-151811777aa6d8fc1d73e022",
@@ -160752,7 +160852,9 @@
         "text": "\nTrap: An oil-retention enema is tempting as gentle softening, but a firm, large rectal impaction is removed manually before enemas.\n\nReference · Hazzard 8e, ch. 87, p. 1376."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The decision is clearance of palpable fecal impaction. The same first step is tested with overflow soiling in mcq-411da01898d72ad18483f50e."
   },
   {
     "id": "mcq-e8fbf59e92a0a0a40cd5bae1",
@@ -160936,7 +161038,9 @@
         "text": "\nTrap: Blaming cholinergic excess from donepezil tempts because he takes a cholinesterase inhibitor, but cholinergic excess brings diarrhea and slowing; dry mouth and hard stools point to the new antimuscarinic.\n\nReference · Hazzard 8e, pp. 712–714, Table 47-12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The only option with a follow-up instruction gives away the key. mcq-b0d94cb18b71551a1333fa84 already tests the bladder drug mechanism."
   },
   {
     "id": "mcq-528bcc9401b7da148470b0ec",
@@ -162045,7 +162149,9 @@
         "text": "\nTrap: Nortriptyline is tempting as the gentler tricyclic, but it is still a potent anticholinergic, whereas gabapentin's listed risks are central nervous system depression, fatigue, dizziness and disorientation.\n\nReference · Hazzard 8e, ch. 68, p. 1064, Table 68-8."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Repeats changing amitriptyline for constipation. mcq-4f79446ef4862cbe3286b78c distinguishes the new exposure from established constipating drugs."
   },
   {
     "id": "mcq-cfcac3aa65af3f329a0f7f53",
@@ -163341,7 +163447,9 @@
         "text": "\nTrap: Stopping the nonselective alpha blocker terazosin tempts because it explains his standing dizziness, yet alpha blockade lowers urethral resistance while oxybutynin precipitates his 450 mL retention.\n\nReference · Hazzard 8e, pp. 703, 712–714, Tables 47-4 and 47-12."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Asks which class promotes retention after drainage. mcq-978e7beb65683db410749b4e requires recognition and management before drainage."
   },
   {
     "id": "mcq-ab464132213bcbc0624ddf8b",
@@ -173211,7 +173319,9 @@
         "text": "\nTrap: Nilotinib is tempting because second-generation drugs give faster and better responses, but it does not prolong overall survival and it causes more cardiovascular events than imatinib.\n\nReference · Hazzard 8e, ch. 95, p. 1490; Harrison 22e, pp. 568, 754, 839–841, Table 78-7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "First-line kinase inhibitor selection for chronic myeloid leukemia is subspecialty oncology. The patient takes no concurrent medicines."
   },
   {
     "id": "mcq-aa45a3d63852a3beb7e8b0b9",
@@ -174594,7 +174704,9 @@
         "text": "\nTrap: Sleep driving and sleep eating are tempting as sleeping-pill hazards, but they belong to zolpidem and its class.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 661."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Pairs confusion with an unrelated unreported retention symptom. Bedtime diphenhydramine toxicity is tested clinically in mcq-fc5a641d1fd67fa6d3d259a4."
   },
   {
     "id": "mcq-e98497a1250e0ae6cd89ec5b",
@@ -174963,7 +175075,9 @@
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "No medication review occurs. A thermometer at its lower limit directly signals the sole low-reading probe option."
   },
   {
     "id": "mcq-9de46a38d6118487095e423f",
@@ -175700,7 +175814,9 @@
         "text": "\nTrap: Adding a loop diuretic tempts because of his ankle swelling, but thiazide hyponatremia is hypovolemic, and his flat neck veins show depletion, not overload.\n\nReference · Hazzard 8e, pp. 586–589, Table 39-7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Thiazide excess, postural drop, dehydration and low sodium all point the same way. mcq-1f4c6d00d1ad4b29ed9592a2 retains the harder high urine sodium distinction."
   },
   {
     "id": "mcq-8e6c51556db4518aad3af8ab",
@@ -176068,7 +176184,9 @@
         "text": "\nTrap: A low urine sodium tempts as the usual hyponatremia test, but it suggests hypovolemia; an inappropriately high urine osmolality points to excess antidiuretic hormone.\n\nReference · Hazzard 8e, pp. 586–588, Table 39-7."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Picking the only concentrated urine result repeats the diagnostic step already embedded in mcq-66ba0e059aa422487a69935c."
   },
   {
     "id": "mcq-b34ae0744831be41342214bd",
@@ -176252,7 +176370,9 @@
         "text": "\nTrap: Lipoid pneumonia is tempting as a reason to stop a softener, but that is mineral oil, whereas docusate is stopped because it barely works.\n\nReference · Hazzard 8e, ch. 87, pp. 1373–1374, 1376, Table 87-9."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Asks which comparative trial finding disfavors docusate. The three alternatives are adverse effects of other laxatives."
   },
   {
     "id": "mcq-32a85d652e7e14aed8c2b61b",
@@ -226249,7 +226369,9 @@
         "text": "\nTrap: A short-acting benzodiazepine is tempting as a cleaner sleep aid, but it is not safer after falls.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3 (PDF pp. 6, 9, 15)."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Another nightly diphenhydramine and fall case. mcq-eec4c1f014d24403a5b5520d also tests how to treat the unresolved insomnia."
   },
   {
     "id": "mcq-62dc4da08b7f484d9dc9f087",
@@ -244947,17 +245069,17 @@
     "kind": "practice",
     "q": "An 80-year-old man admitted with cellulitis becomes delirious on day 2. Yesterday he started oxycodone, zolpidem, hydroxyzine and cefazolin. He has a peripheral venous cannula and albumin 3.2 g/dL, and a bladder scan showed 150 mL residual without catheterization. Which factor counts in the validated precipitating-factor model for delirium?",
     "o": [
-      "His albumin of 3.2 g/dL",
-      "His peripheral cannula",
       "His four added medicines",
+      "His peripheral cannula",
+      "His albumin of 3.2 g/dL",
       "His bedside bladder scan"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The precipitating-factor model counts more than three medications added before delirium. His four new drugs cross that threshold, whatever their class.**\n\n**A. His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff.\n**B. His peripheral cannula.** The device in the model is an indwelling bladder catheter, whereas a peripheral cannula is not counted.\n**C. His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine.\n**D. His bedside bladder scan.** A bladder catheter would count, but a scan without catheterization adds no device. It would count if the residual had led to catheter insertion.\n\nTrap: His albumin of 3.2 g/dL tempts as malnutrition, but the model counts albumin only below 3.0 g/dL.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10.",
+    "explanation": "**The precipitating-factor model counts more than three medications added before delirium. His four new drugs cross that threshold, whatever their class.**\n\n**A. His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine.\n**B. His peripheral cannula.** The device in the model is an indwelling bladder catheter, whereas a peripheral cannula is not counted.\n**C. His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff.\n**D. His bedside bladder scan.** A bladder catheter would count, but a scan without catheterization adds no device. It would count if the residual had led to catheter insertion.\n\nTrap: His albumin of 3.2 g/dL tempts as malnutrition, but the model counts albumin only below 3.0 g/dL.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and Inouye and Charpentier, JAMA 1996, precipitating factors model and NICE CG103, recommendation 1.4.10",
     "images": [],
     "topic": 5,
@@ -244980,7 +245102,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff."
+          "body": ". His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine."
         }
       ],
       [
@@ -244994,7 +245116,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His four added medicines.** Four new drugs exceed the threshold of more than three, and the antibiotic counts alongside the opioid, hypnotic and antihistamine."
+          "body": ". His albumin of 3.2 g/dL.** Malnutrition counts in the model when albumin falls below 3.0 g/dL, so 3.2 g/dL is just above the cutoff."
         }
       ],
       [
@@ -470578,7 +470700,9 @@
         "text": "\nTrap: Keeping the capsules for a future infection tempts as a compromise because she would phone first, but stored leftovers are what people later take without advice, so disposal is advised.\n\nReference · Hazzard 8e, p. 289."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The key alone includes review and disposal of leftover capsules. Warfarin does no work in the decision."
   },
   {
     "id": "mcq-1dda8a54c41ef7f5ca32faeb",
@@ -471223,7 +471347,9 @@
         "text": "\nTrap: Omega-3 fatty acids tempt as the standard heart supplement, but they are associated with modestly improved clinical outcomes in heart failure with reduced ejection fraction. The supplement that decreased statin-associated muscle symptoms in a meta-analysis of randomized trials is coenzyme Q10.\n\nReference · Hazzard 8e, pp. 332–335; Harrison 22e, p. 1997."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "The question asks for the supplement regimen studied for two unrelated outcomes. No prescribing interaction decides it."
   },
   {
     "id": "mcq-97c5fa0b3ec221087360f1c5",
