@@ -18,7 +18,9 @@ SHELL_DATA = {'abbreviations', 'changelog', 'home-first', 'home-question-summary
 def group_for(path, chapters):
     p = Path(path)
     chapter = chapters.get(path)
-    if path.startswith(('data/mark-units/', 'data/chapter-layout/', 'data/reader-references/', 'data/memory-aids/')):
+    # The question bank generates both the reference and stem indexes.
+    # Keep them in the references pack so a question edit can reuse the books.
+    if path.startswith(('data/mark-units/', 'data/chapter-layout/', 'data/memory-aids/')):
         chapter = p.stem if p.stem == 'articles' else p.stem.removesuffix('s')
     if chapter and chapter.isdigit():
         start = (int(chapter) - 1) // 4 * 4 + 1
@@ -39,7 +41,7 @@ def group_for(path, chapters):
         return 'drugs', None
     if path.startswith('chapters/'):
         return 'chapter-art', None  # Art linked directly from the shell.
-    return ('search' if p.stem == 'search-index' else 'references'), None
+    return ('search' if path.startswith('data/search/') else 'references'), None
 
 
 def replace_generated(path, payload):
