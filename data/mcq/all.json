@@ -15629,19 +15629,19 @@
     "id": "mcq-465a1afd6cb544dfc2a096cf",
     "sourceIndex": 199,
     "kind": "practice",
-    "q": "A 78-year-old widow is seen 3 weeks after discharge from a hospital stay for pneumonia. She bathes, dresses, feeds herself and moves from bed to chair on her own, but her daughter now buys her groceries, cooks her meals and pays her bills, and she has stopped driving. Which level of functional status has declined?",
+    "q": "A 78-year-old widow is seen 3 weeks after admission for pneumonia. She bathes, dresses, shops, cooks and pays bills unaided and reports no trouble with these, but has stopped volunteering and leading her choir. Which best describes her functional change?",
     "o": [
-      "Basic activities of daily living",
-      "Advanced activities of daily living",
-      "Instrumental activities of daily living",
-      "Physical performance on observed testing"
+      "New dependence in basic self-care",
+      "New dependence in household management",
+      "New withdrawal from community activity",
+      "New difficulty with household tasks"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.**\n\n**A. Basic activities of daily living.** Basic activities of daily living encompass fundamental self-care—bathing, dressing, toileting, continence, grooming, feeding, and transferring—all of which she still performs independently.\n**B. Advanced activities of daily living.** Advanced activities of daily living assess societal, community, family, and recreational roles to detect earlier change, whereas her new deficits involve household management.\n**C. Instrumental activities of daily living.** Maintaining an independent household requires shopping, cooking, driving or transit use, housework, medications, and finances, and losing these skills marks early functional disability.\n**D. Physical performance on observed testing.** Observed physical performance tests time or watch task execution to refine prognosis, rather than classifying the household domain she has lost.\n\nTrap: Basic activities of daily living tempt because her decline followed a hospital stay, but she manages her self-care; her losses are household tasks.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
+    "explanation": "**Stopping volunteering and choir leadership while self-care and household tasks remain independent and untroubled is a decline in advanced activities of daily living: community, family and recreational roles.**\n\n**A. New dependence in basic self-care.** She still bathes and dresses unaided. This would be right if she now needed help with tasks such as these.\n**B. New dependence in household management.** She still shops, cooks and pays her bills herself. This would be right if her daughter had taken over these tasks.\n**C. New withdrawal from community activity.** Volunteering and leading a choir are advanced activities, which can be valuable for monitoring function before disability develops.\n**D. New difficulty with household tasks.** She reports no trouble with shopping, cooking or bills. This would be right if she still did them herself but had begun to find them hard.\n\nTrap: New difficulty with household tasks tempts because perceived difficulty is an early sign of impending disability, but she reports none; what has changed is her community participation.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
     "ref": "Hazzard 8e, ch. 8, p. 123",
     "images": [],
     "topic": 2,
@@ -15650,46 +15650,46 @@
     "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "ch. 8, p. 123",
+      "locator": "Hazzard 8e, ch. 8, p. 123",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Basic activities of daily living.** Basic activities of daily living encompass fundamental self-care—bathing, dressing, toileting, continence, grooming, feeding, and transferring—all of which she still performs independently."
+          "body": ". New dependence in basic self-care.** She still bathes and dresses unaided. This would be right if she now needed help with tasks such as these."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Advanced activities of daily living.** Advanced activities of daily living assess societal, community, family, and recreational roles to detect earlier change, whereas her new deficits involve household management."
+          "body": ". New dependence in household management.** She still shops, cooks and pays her bills herself. This would be right if her daughter had taken over these tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Instrumental activities of daily living.** Maintaining an independent household requires shopping, cooking, driving or transit use, housework, medications, and finances, and losing these skills marks early functional disability."
+          "body": ". New withdrawal from community activity.** Volunteering and leading a choir are advanced activities, which can be valuable for monitoring function before disability develops."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Physical performance on observed testing.** Observed physical performance tests time or watch task execution to refine prognosis, rather than classifying the household domain she has lost."
+          "body": ". New difficulty with household tasks.** She reports no trouble with shopping, cooking or bills. This would be right if she still did them herself but had begun to find them hard."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Instrumental activities of daily living are the tasks of keeping an independent household, such as shopping, meal preparation, driving and handling finances, whereas basic activities are self-care tasks she still manages.**\n"
+        "text": "**Stopping volunteering and choir leadership while self-care and household tasks remain independent and untroubled is a decline in advanced activities of daily living: community, family and recreational roles.**\n"
       },
       {
         "options": [
@@ -15712,12 +15712,10 @@
         ]
       },
       {
-        "text": "\nTrap: Basic activities of daily living tempt because her decline followed a hospital stay, but she manages her self-care; her losses are household tasks.\n\nReference · Hazzard 8e, ch. 8, p. 123."
+        "text": "\nTrap: New difficulty with household tasks tempts because perceived difficulty is an early sign of impending disability, but she reports none; what has changed is her community participation.\n\nReference · Hazzard 8e, ch. 8, p. 123."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-adcf54cee53dc1acabd9a0c9",
@@ -16753,19 +16751,19 @@
     "id": "mcq-841c6b989a670f1f58a1b781",
     "sourceIndex": 211,
     "kind": "practice",
-    "q": "A 77-year-old man seen in a geriatric assessment clinic has stopped shopping and cooking for himself over 6 months and reports poor sleep and low energy. His Patient Health Questionnaire (PHQ-2) screen is positive, the nine-item PHQ-9 gives a score of 14, and his Mini-Cog screen is normal. How should these findings shape his care plan?",
+    "q": "An 82-year-old woman with known Alzheimer disease has been eating less and withdrawing from activities for 2 months. Her attention is unchanged, and she cannot describe how she feels. Which instrument is most appropriate next?",
     "o": [
-      "Treat the depression as a cause of his disability",
-      "Arrange home help and aids for a fixed disability",
-      "Order a dementia work-up to explain the decline",
-      "Rescreen his mood in 1 year and watch for change"
+      "Cornell Depression Scale for Dementia",
+      "Patient Health Questionnaire-9",
+      "Confusion Assessment Method short form",
+      "Rowland Universal Dementia Assessment Scale"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Depression is common, underdiagnosed and treatable, and it is associated with increased disability, so it is treated as a contributor to his decline.** A nine-item questionnaire score of more than 10 has 88% sensitivity and 88% specificity for major depression.\n\n**A. Treat the depression as a cause of his disability.** Depression is a treatable disorder associated with increased disability, and his score of 14 is above the threshold of 10 for major depression.\n**B. Arrange home help and aids for a fixed disability.** Aids and help compensate for decline, but a treatable depression linked to his disability should be treated rather than accepted as fixed.\n**C. Order a dementia work-up to explain the decline.** His cognitive screen is normal, which vastly reduces the probability of dementia, whereas his mood screen is positive.\n**D. Rescreen his mood in 1 year and watch for change.** A score above 10 already has 88% sensitivity and specificity for major depression, so waiting a year leaves a treatable cause of disability untreated.\n\nTrap: Home help and aids for a fixed disability tempt as the usual response to decline, but depression is treatable and adds to disability, so it is treated.\n\nReference · Hazzard 8e, ch. 8, pp. 121, 123.",
+    "explanation": "**When cognitive impairment may limit insight into mood, a caregiver can be asked to complete the Cornell Depression Scale for Dementia to look for depression.**\n\n**A. Cornell Depression Scale for Dementia.** She has Alzheimer disease and cannot describe her feelings, so caregiver report fits; a score of 6 or more has 93% sensitivity and 97% specificity for depression in dementia.\n**B. Patient Health Questionnaire-9.** It measures depression severity in older adults, and would be the choice if her cognition were intact and she could report her symptoms.\n**C. Confusion Assessment Method short form.** It assesses acute or fluctuating change and inattention, and would be the choice if her withdrawal had begun abruptly with fluctuating attention.\n**D. Rowland Universal Dementia Assessment Scale.** It screens cognition, and would be the choice if her cognition had not been assessed and memory impairment were the question.\n\nTrap: Patient Health Questionnaire-9 tempts as the familiar depression measure, but she cannot describe how she feels, so information from a caregiver is needed.\n\nReference · Hazzard 8e, ch. 8, pp. 121, 123.",
     "ref": "Hazzard 8e, ch. 8, pp. 121, 123",
     "images": [],
     "topic": 2,
@@ -16774,46 +16772,46 @@
     "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "ch. 8, pp. 121, 123",
+      "locator": "Hazzard 8e, ch. 8, pp. 121, 123",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat the depression as a cause of his disability.** Depression is a treatable disorder associated with increased disability, and his score of 14 is above the threshold of 10 for major depression."
+          "body": ". Cornell Depression Scale for Dementia.** She has Alzheimer disease and cannot describe her feelings, so caregiver report fits; a score of 6 or more has 93% sensitivity and 97% specificity for depression in dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange home help and aids for a fixed disability.** Aids and help compensate for decline, but a treatable depression linked to his disability should be treated rather than accepted as fixed."
+          "body": ". Patient Health Questionnaire-9.** It measures depression severity in older adults, and would be the choice if her cognition were intact and she could report her symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Order a dementia work-up to explain the decline.** His cognitive screen is normal, which vastly reduces the probability of dementia, whereas his mood screen is positive."
+          "body": ". Confusion Assessment Method short form.** It assesses acute or fluctuating change and inattention, and would be the choice if her withdrawal had begun abruptly with fluctuating attention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rescreen his mood in 1 year and watch for change.** A score above 10 already has 88% sensitivity and specificity for major depression, so waiting a year leaves a treatable cause of disability untreated."
+          "body": ". Rowland Universal Dementia Assessment Scale.** It screens cognition, and would be the choice if her cognition had not been assessed and memory impairment were the question."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Depression is common, underdiagnosed and treatable, and it is associated with increased disability, so it is treated as a contributor to his decline.** A nine-item questionnaire score of more than 10 has 88% sensitivity and 88% specificity for major depression.\n"
+        "text": "**When cognitive impairment may limit insight into mood, a caregiver can be asked to complete the Cornell Depression Scale for Dementia to look for depression.**\n"
       },
       {
         "options": [
@@ -16836,12 +16834,10 @@
         ]
       },
       {
-        "text": "\nTrap: Home help and aids for a fixed disability tempt as the usual response to decline, but depression is treatable and adds to disability, so it is treated.\n\nReference · Hazzard 8e, ch. 8, pp. 121, 123."
+        "text": "\nTrap: Patient Health Questionnaire-9 tempts as the familiar depression measure, but she cannot describe how she feels, so information from a caregiver is needed.\n\nReference · Hazzard 8e, ch. 8, pp. 121, 123."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-78798ae739e1f8d9e54c733c",
@@ -27880,19 +27876,19 @@
     "id": "mcq-bab3f8613fd50257cd211d2c",
     "sourceIndex": 445,
     "kind": "practice",
-    "q": "A 79-year-old woman in the eye clinic has atrophy at both maculae, distance acuity of 20/200 in each eye, and normal optic discs and intraocular pressure. She lives alone and asks what problems to expect at home. Which difficulty is most typical of her condition?",
+    "q": "A 79-year-old woman who lives alone has worsening sight. Eye examination shows atrophy at both maculae, with normal optic discs and intraocular pressure. Which problem should she most expect at home?",
     "o": [
-      "Reading print and recognizing people's faces",
-      "Bumping into objects at the side of her path",
-      "Failing to shave or dress one side of her body",
-      "Sudden smoky vision like a veil over one eye"
+      "Failing to recognize familiar faces",
+      "Bumping into things beside her path",
+      "Leaving one side of her body bare",
+      "Sudden spells of veiled sight"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Age-related macular degeneration produces central scotomas with loss of visual acuity and contrast sensitivity while leaving peripheral fields intact.**\n\n**A. Reading print and recognizing people's faces.** Loss of the central visual field disrupts fine-detail tasks straight ahead, impairing print reading and face recognition while leaving side mobility intact.\n**B. Bumping into objects at the side of her path.** Bumping into objects outside the path results from peripheral visual field loss in glaucoma with optic disc degeneration and elevated pressure, whereas her discs and pressure are normal.\n**C. Failing to shave or dress one side of her body.** Failing to shave or dress one side reflects visual neglect following stroke or traumatic brain injury rather than bilateral retinal atrophy.\n**D. Sudden smoky vision like a veil over one eye.** Sudden smoky vision or a dropped veil with dark strings signals vitreous hemorrhage in diabetic retinopathy rather than progressive macular atrophy.\n\nTrap: Sudden smoky vision tempts because macular disease affects the retina, but it describes bleeding in diabetic retinopathy, whereas macular atrophy impairs reading and faces.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2.",
+    "explanation": "**Bilateral macular atrophy points to macular degeneration, which takes away central vision and contrast, so fine-detail tasks such as recognizing faces suffer.**\n\n**A. Failing to recognize familiar faces.** Loss of the visual field straight ahead and of contrast sensitivity impairs face recognition and reading, which may lead her to avoid social activities.\n**B. Bumping into things beside her path.** This reflects peripheral field loss and would be expected with glaucoma, for example with optic disc degeneration and raised intraocular pressure.\n**C. Leaving one side of her body bare.** This reflects visual neglect and would be the expected problem if her visual disorder followed a stroke or traumatic brain injury with neglect.\n**D. Sudden spells of veiled sight.** Such episodes commonly follow retinal hemorrhage and would be expected if she had diabetic retinopathy with bleeding.\n\nTrap: Bumping into things beside her path tempts because macular degeneration can also make safe mobility harder, but that difficulty comes from poor depth and contrast cues, not from lost side vision.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2.",
     "ref": "Hazzard 8e, ch. 33, pp. 473–474, Table 33-2",
     "images": [],
     "topic": 37,
@@ -27901,46 +27897,46 @@
     "chapterTitle": "Low Vision: Assessment and Rehabilitation",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
-      "locator": "ch. 33, pp. 473–474, Table 33-2",
+      "locator": "Hazzard 8e, ch. 33, pp. 473–474, Table 33-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reading print and recognizing people's faces.** Loss of the central visual field disrupts fine-detail tasks straight ahead, impairing print reading and face recognition while leaving side mobility intact."
+          "body": ". Failing to recognize familiar faces.** Loss of the visual field straight ahead and of contrast sensitivity impairs face recognition and reading, which may lead her to avoid social activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bumping into objects at the side of her path.** Bumping into objects outside the path results from peripheral visual field loss in glaucoma with optic disc degeneration and elevated pressure, whereas her discs and pressure are normal."
+          "body": ". Bumping into things beside her path.** This reflects peripheral field loss and would be expected with glaucoma, for example with optic disc degeneration and raised intraocular pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Failing to shave or dress one side of her body.** Failing to shave or dress one side reflects visual neglect following stroke or traumatic brain injury rather than bilateral retinal atrophy."
+          "body": ". Leaving one side of her body bare.** This reflects visual neglect and would be the expected problem if her visual disorder followed a stroke or traumatic brain injury with neglect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sudden smoky vision like a veil over one eye.** Sudden smoky vision or a dropped veil with dark strings signals vitreous hemorrhage in diabetic retinopathy rather than progressive macular atrophy."
+          "body": ". Sudden spells of veiled sight.** Such episodes commonly follow retinal hemorrhage and would be expected if she had diabetic retinopathy with bleeding."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Age-related macular degeneration produces central scotomas with loss of visual acuity and contrast sensitivity while leaving peripheral fields intact.**\n"
+        "text": "**Bilateral macular atrophy points to macular degeneration, which takes away central vision and contrast, so fine-detail tasks such as recognizing faces suffer.**\n"
       },
       {
         "options": [
@@ -27963,12 +27959,10 @@
         ]
       },
       {
-        "text": "\nTrap: Sudden smoky vision tempts because macular disease affects the retina, but it describes bleeding in diabetic retinopathy, whereas macular atrophy impairs reading and faces.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2."
+        "text": "\nTrap: Bumping into things beside her path tempts because macular degeneration can also make safe mobility harder, but that difficulty comes from poor depth and contrast cues, not from lost side vision.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-55281d9a845c3589d652473b",
@@ -35834,20 +35828,20 @@
     "id": "mcq-3f5e94cfb742e5dbffbcb894",
     "sourceIndex": 530,
     "kind": "practice",
-    "q": "An 88-year-old woman was found on the floor after a hip fracture. Two days later, a maroon patch and a blood-filled blister appeared over the greater trochanter. Despite pressure relief, the roof separated. By day 5 the edge shows yellow lobules of fat and early granulation, but a thick central plug of adherent necrotic tissue prevents examination of the deepest part. How should the wound team classify the lesion at this visit?",
+    "q": "An 88-year-old woman lay on the floor after a fall. A maroon blister over her greater trochanter has since opened. Today fat is visible at the wound edges, and adherent eschar covers the central wound bed. How should this pressure injury be classified today?",
     "o": [
       "Deep tissue pressure injury",
-      "Stage 3 pressure injury",
+      "Stage 3 full-thickness pressure injury",
       "Unstageable pressure injury",
-      "Stage 4 pressure injury"
+      "Stage 4 full-thickness pressure injury"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Visible fat establishes full-thickness loss. The injury is unstageable because debris obscures its maximum depth.**\n\n**A. Deep tissue pressure injury.** The original maroon blister fit this category. Visible subcutaneous tissue now requires a full-thickness classification.\n**B. Stage 3 pressure injury.** Exposed fat supports this stage when the extent is clear. The central necrotic plug prevents that determination.\n**C. Unstageable pressure injury.** The center conceals the deepest plane, so the visible edge cannot establish how far the destruction extends.\n**D. Stage 4 pressure injury.** The original appearance suggests deep damage but cannot establish exposure or direct palpability of fascia or deeper supporting structures.\n\nTrap: Stage 3 is tempting from the exposed fat, but that finding establishes only the minimum depth.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2.",
-    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+    "explanation": "**Full-thickness loss whose extent is hidden by eschar is unstageable. Visible fat shows the loss is full-thickness, but not how deep it goes under the covered center.**\n\n**A. Deep tissue pressure injury.** The earlier maroon blister fitted this category, but visible fat now indicates full-thickness injury. It would be correct if the skin showed persistent maroon discoloration or a blood-filled blister with no deeper tissue visible.\n**B. Stage 3 full-thickness pressure injury.** Fat is visible, but the eschar prevents confirming that nothing deeper is involved. It would be correct if the whole wound bed could be seen and fat were the deepest exposed tissue.\n**C. Unstageable pressure injury.** Fat establishes full-thickness skin loss, while the central eschar obscures the extent of tissue damage. A stage 3 or stage 4 injury will be revealed if the eschar is removed.\n**D. Stage 4 full-thickness pressure injury.** No fascia, muscle, tendon, ligament, cartilage or bone is exposed or directly palpable. It would be correct if any of these could be seen or felt in the ulcer.\n\nTrap: Stage 3 full-thickness pressure injury is tempting because fat is visible, but the eschar-covered center may hide damage to muscle or bone.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35855,46 +35849,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Deep tissue pressure injury.** The original maroon blister fit this category. Visible subcutaneous tissue now requires a full-thickness classification."
+          "body": ". Deep tissue pressure injury.** The earlier maroon blister fitted this category, but visible fat now indicates full-thickness injury. It would be correct if the skin showed persistent maroon discoloration or a blood-filled blister with no deeper tissue visible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 3 pressure injury.** Exposed fat supports this stage when the extent is clear. The central necrotic plug prevents that determination."
+          "body": ". Stage 3 full-thickness pressure injury.** Fat is visible, but the eschar prevents confirming that nothing deeper is involved. It would be correct if the whole wound bed could be seen and fat were the deepest exposed tissue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unstageable pressure injury.** The center conceals the deepest plane, so the visible edge cannot establish how far the destruction extends."
+          "body": ". Unstageable pressure injury.** Fat establishes full-thickness skin loss, while the central eschar obscures the extent of tissue damage. A stage 3 or stage 4 injury will be revealed if the eschar is removed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stage 4 pressure injury.** The original appearance suggests deep damage but cannot establish exposure or direct palpability of fascia or deeper supporting structures."
+          "body": ". Stage 4 full-thickness pressure injury.** No fascia, muscle, tendon, ligament, cartilage or bone is exposed or directly palpable. It would be correct if any of these could be seen or felt in the ulcer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Visible fat establishes full-thickness loss. The injury is unstageable because debris obscures its maximum depth.**\n"
+        "text": "**Full-thickness loss whose extent is hidden by eschar is unstageable. Visible fat shows the loss is full-thickness, but not how deep it goes under the covered center.**\n"
       },
       {
         "options": [
@@ -35917,12 +35911,10 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 3 is tempting from the exposed fat, but that finding establishes only the minimum depth.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2."
+        "text": "\nTrap: Stage 3 full-thickness pressure injury is tempting because fat is visible, but the eschar-covered center may hide damage to muscle or bone.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ff25275340a5e8a1d0040699",
@@ -39541,19 +39533,19 @@
     "id": "mcq-af2fdd9ff0535b0616d65ba1",
     "sourceIndex": 570,
     "kind": "practice",
-    "q": "An 88-year-old man with metastatic prostate cancer receives hospice care in a nursing home, and his goal is comfort. Bone pain persists despite opioids, steroids, zoledronic acid and palliative radiation. Two opioid rotations over two weeks brought myoclonus and then hyperactive delirium, and antipsychotics helped little. Which intervention is ethically and legally appropriate now?",
+    "q": "An 88-year-old man with metastatic prostate cancer receives nursing-home hospice care for comfort. Bone pain and agitated delirium persist despite palliative radiation, opioid rotations and antipsychotics. Death is near and he lacks decisional capacity. His family and team find his suffering intolerable. Which approach is most appropriate?",
     "o": [
-      "A single large sedative dose given to end his suffering quickly",
-      "A lethal prescription that he takes himself when he chooses",
-      "Stopping food and fluids by his family's decision on his behalf",
-      "Sedation titrated to the minimum level that relieves distress"
+      "Sedation for a preset period, then lifted for reassessment",
+      "Stopping food and drink by choice, with supportive palliation",
+      "Spiritual and psychological care from an interdisciplinary team",
+      "Sedation titrated to the lightest depth that gives relief"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative sedation lowers consciousness with medication, titrated to the minimum level that relieves intractable, intolerable suffering in a terminally ill patient seeking comfort, once treatments that spare consciousness have failed.** It differs from euthanasia in intention, monitoring and method.\n\n**A. A single large sedative dose given to end his suffering quickly.** One large dose out of proportion to his suffering suggests an intention to hasten death, which marks euthanasia rather than palliative sedation.\n**B. A lethal prescription that he takes himself when he chooses.** In physician aid in dying the patient takes a lethal drug himself with the intention of ending his suffering. Only terminally ill patients who are decisionally intact and voluntarily make the request are eligible, and this man has made no such request.\n**C. Stopping food and fluids by his family's decision on his behalf.** Voluntary stopping of eating and drinking is a deliberate choice of a competent person, so his family cannot choose it on his behalf.\n**D. Sedation titrated to the minimum level that relieves distress.** Refractory delirium and pain near death, with comfort as his goal, fit palliative sedation titrated to the minimum level that relieves symptoms rather than hastening death.\n\nTrap: A single large sedative dose tempts as fast relief, but a dose out of proportion to his suffering suggests an intention to hasten death, whereas palliative sedation is titrated to symptoms.\n\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4.",
+    "explanation": "**For refractory, intolerable physical symptoms near death in a comfort-focused patient, palliative sedation is the last resort, lowering consciousness only as much as needed to relieve suffering.**\n\n**A. Sedation for a preset period, then lifted for reassessment.** This respite sedation is an alternative approach, but his refractory distress near death calls for sedation lasting as long as the symptoms are expected to last. It would fit if the agreed plan were a time-limited trial followed by reassessment.\n**B. Stopping food and drink by choice, with supportive palliation.** Voluntary stopping of eating and drinking requires a competent person with decisional capacity, which he lacks. It would be an option if he had capacity and deliberately chose it because of intractable suffering.\n**C. Spiritual and psychological care from an interdisciplinary team.** This team approach, with mental health and spiritual care experts, addresses existential suffering, whereas his distress comes from pain and delirium. It would be the answer if his suffering were existential.\n**D. Sedation titrated to the lightest depth that gives relief.** Refractory pain and agitated delirium are accepted indications once treatments that spare consciousness have failed. Titration to the minimum effective level distinguishes this from an intention to hasten death.\n\nTrap: Sedation for a preset period, then lifted for reassessment, tempts as the more cautious form of sedation, but his symptoms are refractory and death is near, so sedation should match their expected duration.\n\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4.",
     "ref": "Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4",
     "images": [],
     "topic": 28,
@@ -39562,46 +39554,46 @@
     "chapterTitle": "Ethical Issues",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 72",
-      "locator": "ch. 72, pp. 1104–1106, Table 72-4",
+      "locator": "Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A single large sedative dose given to end his suffering quickly.** One large dose out of proportion to his suffering suggests an intention to hasten death, which marks euthanasia rather than palliative sedation."
+          "body": ". Sedation for a preset period, then lifted for reassessment.** This respite sedation is an alternative approach, but his refractory distress near death calls for sedation lasting as long as the symptoms are expected to last. It would fit if the agreed plan were a time-limited trial followed by reassessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A lethal prescription that he takes himself when he chooses.** In physician aid in dying the patient takes a lethal drug himself with the intention of ending his suffering. Only terminally ill patients who are decisionally intact and voluntarily make the request are eligible, and this man has made no such request."
+          "body": ". Stopping food and drink by choice, with supportive palliation.** Voluntary stopping of eating and drinking requires a competent person with decisional capacity, which he lacks. It would be an option if he had capacity and deliberately chose it because of intractable suffering."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stopping food and fluids by his family's decision on his behalf.** Voluntary stopping of eating and drinking is a deliberate choice of a competent person, so his family cannot choose it on his behalf."
+          "body": ". Spiritual and psychological care from an interdisciplinary team.** This team approach, with mental health and spiritual care experts, addresses existential suffering, whereas his distress comes from pain and delirium. It would be the answer if his suffering were existential."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sedation titrated to the minimum level that relieves distress.** Refractory delirium and pain near death, with comfort as his goal, fit palliative sedation titrated to the minimum level that relieves symptoms rather than hastening death."
+          "body": ". Sedation titrated to the lightest depth that gives relief.** Refractory pain and agitated delirium are accepted indications once treatments that spare consciousness have failed. Titration to the minimum effective level distinguishes this from an intention to hasten death."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative sedation lowers consciousness with medication, titrated to the minimum level that relieves intractable, intolerable suffering in a terminally ill patient seeking comfort, once treatments that spare consciousness have failed.** It differs from euthanasia in intention, monitoring and method.\n"
+        "text": "**For refractory, intolerable physical symptoms near death in a comfort-focused patient, palliative sedation is the last resort, lowering consciousness only as much as needed to relieve suffering.**\n"
       },
       {
         "options": [
@@ -39624,12 +39616,10 @@
         ]
       },
       {
-        "text": "\nTrap: A single large sedative dose tempts as fast relief, but a dose out of proportion to his suffering suggests an intention to hasten death, whereas palliative sedation is titrated to symptoms.\n\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4."
+        "text": "\nTrap: Sedation for a preset period, then lifted for reassessment, tempts as the more cautious form of sedation, but his symptoms are refractory and death is near, so sedation should match their expected duration.\n\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8e03aa83677e26959c3ac715",
@@ -54299,20 +54289,20 @@
     "id": "mcq-2a4c68f31cedfe50694a3c34",
     "sourceIndex": 729,
     "kind": "practice",
-    "q": "A 79-year-old woman with Alzheimer dementia sometimes makes sexual remarks while watching television with her family. A new concern at home is that on four evenings she has tried to embrace a visiting aide intimately as he entered. Each time she called him by her late husband's name. Once he spoke, she greeted him by his own name and stopped. Attention is stable, examination is unchanged and the visits occur before the television is switched on. Which intervention most directly addresses the new behavior?",
+    "q": "A 79-year-old woman with Alzheimer dementia sometimes makes sexual remarks during evening television. Lately, before it is switched on, she tries to kiss her entering aide, calling him by her late husband's name. Attention and examination are unchanged. Which step best addresses the new behavior?",
     "o": [
-      "Choose programs without sexual content",
-      "Have the aide identify himself on entry",
-      "Redirect conversation to a familiar topic",
-      "Arrange a repetitive task for that hour"
+      "Have the aide introduce himself on arriving",
+      "Have the family screen out sexual television",
+      "Have the aide calmly change the subject",
+      "Have the aide give her towels to fold"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The change after hearing his voice suggests mistaken identity. Providing a name and role at the outset targets the recognition difficulty.**\n\n**A. Choose programs without sexual content.** This targets disinhibition associated with television, whereas the advances occur before viewing begins.\n**B. Have the aide identify himself on entry.** A spoken introduction supplies a recognition cue before she approaches the visitor.\n**C. Redirect conversation to a familiar topic.** Changing the subject can interrupt inappropriate remarks but leaves the initial error in identity unaddressed.\n**D. Arrange a repetitive task for that hour.** Structured activity targets boredom or restlessness rather than confusion about who has entered the room.\n\nTrap: Redirecting conversation is reasonable for her earlier remarks. The new episodes stop when she recognizes the visitor.\n\nReference · Hazzard 8e, ch. 60, pp. 923–926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe.",
-    "ref": "Hazzard 8e, ch. 60, pp. 923–926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
+    "explanation": "**Calling the aide by her husband's name points to mistaken identity, so the first step is a cue telling her who has come in.**\n\n**A. Have the aide introduce himself on arriving.** She is taking him for someone else, and confusion about person recognition is managed with cues and by identifying individuals.\n**B. Have the family screen out sexual television.** The advances start before the television is on. This would fit if they followed sexual scenes on screen.\n**C. Have the aide calmly change the subject.** This suits disinhibited talk but leaves the mistaken identity in place. It would fit if she knew who he was and turned the conversation to sexual topics.\n**D. Have the aide give her towels to fold.** Repetitive activity targets boredom and restlessness. It would fit if she were restless with nothing to do when he came.\n\nTrap: Asking the aide to calmly change the subject is tempting because of her sexual remarks, but the new advances arise from taking him for her husband.\n\nReference · Hazzard 8e, ch. 60, pp. 923 and 926, Table 60-6.",
+    "ref": "Hazzard 8e, ch. 60, pp. 923 and 926, Table 60-6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -54320,46 +54310,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 923–926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
+      "locator": "Hazzard 8e, ch. 60, pp. 923 and 926, Table 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Choose programs without sexual content.** This targets disinhibition associated with television, whereas the advances occur before viewing begins."
+          "body": ". Have the aide introduce himself on arriving.** She is taking him for someone else, and confusion about person recognition is managed with cues and by identifying individuals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Have the aide identify himself on entry.** A spoken introduction supplies a recognition cue before she approaches the visitor."
+          "body": ". Have the family screen out sexual television.** The advances start before the television is on. This would fit if they followed sexual scenes on screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Redirect conversation to a familiar topic.** Changing the subject can interrupt inappropriate remarks but leaves the initial error in identity unaddressed."
+          "body": ". Have the aide calmly change the subject.** This suits disinhibited talk but leaves the mistaken identity in place. It would fit if she knew who he was and turned the conversation to sexual topics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange a repetitive task for that hour.** Structured activity targets boredom or restlessness rather than confusion about who has entered the room."
+          "body": ". Have the aide give her towels to fold.** Repetitive activity targets boredom and restlessness. It would fit if she were restless with nothing to do when he came."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The change after hearing his voice suggests mistaken identity. Providing a name and role at the outset targets the recognition difficulty.**\n"
+        "text": "**Calling the aide by her husband's name points to mistaken identity, so the first step is a cue telling her who has come in.**\n"
       },
       {
         "options": [
@@ -54382,12 +54372,10 @@
         ]
       },
       {
-        "text": "\nTrap: Redirecting conversation is reasonable for her earlier remarks. The new episodes stop when she recognizes the visitor.\n\nReference · Hazzard 8e, ch. 60, pp. 923–926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe."
+        "text": "\nTrap: Asking the aide to calmly change the subject is tempting because of her sexual remarks, but the new advances arise from taking him for her husband.\n\nReference · Hazzard 8e, ch. 60, pp. 923 and 926, Table 60-6."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-9b61e2de261614cff248d584",
@@ -61204,19 +61192,19 @@
     "id": "mcq-690bf91bd18f610099d74392",
     "sourceIndex": 803,
     "kind": "practice",
-    "q": "An 85-year-old woman with heart failure and chronic obstructive pulmonary disease needs resection of a localized colon cancer. Her family prefers the nearby community hospital, which performs few colectomies a year, over a regional hospital that performs many. Where should her resection preferably be done?",
+    "q": "An 81-year-old woman had a hemicolectomy for colon cancer found during an anemia workup, without obstruction or perforation. Pathology: muscle invasion, adjacent organs free, 7 lymph nodes examined, none involved. Which statement best describes this case?",
     "o": [
-      "The community hospital, as volume effects fade in the very old",
-      "The high-volume hospital, whose benefit is largest in the oldest",
-      "The community hospital, as age rather than volume drives mortality",
-      "Either hospital, as volume matters for rectal but not colon surgery"
+      "Node yield too low; presentation uncomplicated",
+      "Node yield adequate; presentation complicated",
+      "Node yield adequate; presentation uncomplicated",
+      "Node yield too low; presentation complicated"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Perioperative mortality after colon cancer resection is lower at high-volume hospitals, and the difference is even more pronounced in adults older than 80, so the very oldest are better sent to high-volume centers.** Perioperative mortality rises gradually with age and climbs steeply after 80, which is where the choice of center matters most.\n\n**A. The community hospital, as volume effects fade in the very old.** The volume effect grows rather than fades with age, being even more pronounced in adults older than 80.\n**B. The high-volume hospital, whose benefit is largest in the oldest.** Lower perioperative mortality at high-volume hospitals was even more pronounced in adults older than 80, her age group.\n**C. The community hospital, as age rather than volume drives mortality.** Mortality does rise with age, yet within the oldest group high-volume hospitals still had lower mortality, so volume adds to age as a determinant.\n**D. Either hospital, as volume matters for rectal but not colon surgery.** The mortality difference by hospital volume was shown for colon cancer resections, the operation she needs.\n\nTrap: A volume effect that fades in the very old tempts as a reason to stay local, but the mortality difference was even more pronounced over 80.\n\nReference · Hazzard 8e, p. 1440.",
+    "explanation": "**Adequate staging of resected colon cancer requires examining at least 12 lymph nodes. Her 7 nodes fall short, and her tumor lacks obstruction, perforation or adjacent organ invasion.**\n\n**A. Node yield too low; presentation uncomplicated.** Only 7 nodes were examined, and inadequate node evaluation correlates with inferior survival. She has no obstruction, perforation or invasion of adjacent organs.\n**B. Node yield adequate; presentation complicated.** Her node count is below 12 and no complicating feature is present. This would fit at least 12 examined nodes with an obstructing tumor.\n**C. Node yield adequate; presentation uncomplicated.** Clear nodes do not make a sample of 7 sufficient. This would be right if at least 12 nodes had been examined.\n**D. Node yield too low; presentation complicated.** The sample is indeed short, but her presentation has no complicating feature. A perforated tumor would make this right.\n\nTrap: \"Node yield adequate; presentation uncomplicated\" is tempting because none of the examined nodes is involved, but adequacy depends on how many were examined.\n\nReference · Hazzard 8e, p. 1440.",
     "ref": "Hazzard 8e, p. 1440",
     "images": [],
     "topic": 26,
@@ -61225,46 +61213,46 @@
     "chapterTitle": "Gastrointestinal Malignancies",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "p. 1440",
+      "locator": "Hazzard 8e, p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The community hospital, as volume effects fade in the very old.** The volume effect grows rather than fades with age, being even more pronounced in adults older than 80."
+          "body": ". Node yield too low; presentation uncomplicated.** Only 7 nodes were examined, and inadequate node evaluation correlates with inferior survival. She has no obstruction, perforation or invasion of adjacent organs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The high-volume hospital, whose benefit is largest in the oldest.** Lower perioperative mortality at high-volume hospitals was even more pronounced in adults older than 80, her age group."
+          "body": ". Node yield adequate; presentation complicated.** Her node count is below 12 and no complicating feature is present. This would fit at least 12 examined nodes with an obstructing tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The community hospital, as age rather than volume drives mortality.** Mortality does rise with age, yet within the oldest group high-volume hospitals still had lower mortality, so volume adds to age as a determinant."
+          "body": ". Node yield adequate; presentation uncomplicated.** Clear nodes do not make a sample of 7 sufficient. This would be right if at least 12 nodes had been examined."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Either hospital, as volume matters for rectal but not colon surgery.** The mortality difference by hospital volume was shown for colon cancer resections, the operation she needs."
+          "body": ". Node yield too low; presentation complicated.** The sample is indeed short, but her presentation has no complicating feature. A perforated tumor would make this right."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Perioperative mortality after colon cancer resection is lower at high-volume hospitals, and the difference is even more pronounced in adults older than 80, so the very oldest are better sent to high-volume centers.** Perioperative mortality rises gradually with age and climbs steeply after 80, which is where the choice of center matters most.\n"
+        "text": "**Adequate staging of resected colon cancer requires examining at least 12 lymph nodes. Her 7 nodes fall short, and her tumor lacks obstruction, perforation or adjacent organ invasion.**\n"
       },
       {
         "options": [
@@ -61287,12 +61275,10 @@
         ]
       },
       {
-        "text": "\nTrap: A volume effect that fades in the very old tempts as a reason to stay local, but the mortality difference was even more pronounced over 80.\n\nReference · Hazzard 8e, p. 1440."
+        "text": "\nTrap: \"Node yield adequate; presentation uncomplicated\" is tempting because none of the examined nodes is involved, but adequacy depends on how many were examined.\n\nReference · Hazzard 8e, p. 1440."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-bdac807ba0803499904ccf9a",
@@ -61578,20 +61564,20 @@
     "id": "mcq-240525f04ec8fe2e72e6f4ae",
     "sourceIndex": 807,
     "kind": "practice",
-    "q": "An 88-year-old man with chronic lymphocytic leukemia, mild dementia and heart failure that leaves him breathless after one flight of stairs lives with his daughter and walks with a cane. A 1.5-cm red-purple scalp nodule that grew over 6 weeks shows Merkel cell carcinoma on biopsy, and the nodes in his neck feel normal. His cardiologist rates his risk under general anesthesia as high. Which plan fits him best?",
+    "q": "An 84-year-old man living independently has a 1.5-cm red-purple scalp nodule that grew over 6 weeks. Biopsy shows Merkel cell carcinoma. His neck nodes feel normal. Imaging shows a liver lesion, and its biopsy shows the same tumor. Which plan fits him best?",
     "o": [
-      "Wide excision and sentinel node biopsy under general anesthesia",
-      "Radiation therapy alone, sparing him an operation",
-      "Observation, with treatment if the nodule bleeds or hurts",
-      "Immune checkpoint inhibitor infusions as the first treatment"
+      "Wide local excision of the nodule, then radiation",
+      "Pembrolizumab infusions as the initial therapy",
+      "Radiation to the nodule, without an operation",
+      "Dabrafenib and trametinib tablets as initial therapy"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Merkel cell carcinoma is aggressive and is treated early, but the plan is tailored to comorbidity; when an operation carries high risk, radiation alone is a documented successful treatment for a tumor under 2 cm.** Even the smallest tumors carry at least a 15% to 20% risk of occult spread to the regional nodes.\n\n**A. Wide excision and sentinel node biopsy under general anesthesia.** Wide excision with sentinel node staging can cure early disease in a fit patient, but his heart failure and high anesthetic risk make the morbidity of the operation likely to outweigh its benefit.\n**B. Radiation therapy alone, sparing him an operation.** Successful treatment of Merkel cell carcinoma has been documented with radiation alone, which avoids anesthesia and suits a patient whose comorbidities make an operation hazardous.\n**C. Observation, with treatment if the nodule bleeds or hurts.** The tumor is aggressive, with at least a 15% to 20% risk of occult nodal spread even when small, so it is treated early; nonintervention is considered for patients near the end of life.\n**D. Immune checkpoint inhibitor infusions as the first treatment.** Immune checkpoint inhibitors treat distant metastases, whereas his tumor is local and under 2 cm, which is stage I disease.\n\nTrap: Wide excision with sentinel node biopsy tempts as the curative standard for early disease, but his heart failure makes an operation under general anesthesia hazardous, and radiation alone can treat the tumor.\n\nReference · Hazzard 8e, pp. 1469–1471. Harrison 22e, p. 609.",
-    "ref": "Hazzard 8e, pp. 1469–1471. Harrison 22e, p. 609",
+    "explanation": "**Merkel cell carcinoma that has reached a distant organ is stage IV disease, and distant metastases are treated with systemic therapy such as a programmed death-1 (PD-1) immune checkpoint inhibitor.**\n\n**A. Wide local excision of the nodule, then radiation.** This manages the primary tumor but leaves the liver metastasis untreated. It would fit a fit patient whose disease had not spread to distant sites.\n**B. Pembrolizumab infusions as the initial therapy.** The liver biopsy proves distant spread, and pembrolizumab is a PD-1 inhibitor, a class used for distant metastases of this tumor.\n**C. Radiation to the nodule, without an operation.** Radiation alone has treated this tumor successfully and would suit local disease when an operation is too hazardous, but it does not reach the liver.\n**D. Dabrafenib and trametinib tablets as initial therapy.** This combination is described for melanoma, including unresectable or metastatic disease, and would be considered if the biopsies had shown that tumor.\n\nTrap: Wide local excision followed by radiation tempts because the nodule is under 2 cm and the neck nodes feel normal, but the proven liver metastasis makes this stage IV disease.\n\nReference · Hazzard 8e, pp. 1469–1470.",
+    "ref": "Hazzard 8e, pp. 1469–1470",
     "images": [],
     "topic": 26,
     "law": false,
@@ -61600,46 +61586,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v739",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93; Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Hazzard pp. 1469–1471; Harrison 22e p. 609",
+      "locator": "Hazzard 8e, pp. 1469–1470",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:30:00+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wide excision and sentinel node biopsy under general anesthesia.** Wide excision with sentinel node staging can cure early disease in a fit patient, but his heart failure and high anesthetic risk make the morbidity of the operation likely to outweigh its benefit."
+          "body": ". Wide local excision of the nodule, then radiation.** This manages the primary tumor but leaves the liver metastasis untreated. It would fit a fit patient whose disease had not spread to distant sites."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Radiation therapy alone, sparing him an operation.** Successful treatment of Merkel cell carcinoma has been documented with radiation alone, which avoids anesthesia and suits a patient whose comorbidities make an operation hazardous."
+          "body": ". Pembrolizumab infusions as the initial therapy.** The liver biopsy proves distant spread, and pembrolizumab is a PD-1 inhibitor, a class used for distant metastases of this tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observation, with treatment if the nodule bleeds or hurts.** The tumor is aggressive, with at least a 15% to 20% risk of occult nodal spread even when small, so it is treated early; nonintervention is considered for patients near the end of life."
+          "body": ". Radiation to the nodule, without an operation.** Radiation alone has treated this tumor successfully and would suit local disease when an operation is too hazardous, but it does not reach the liver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Immune checkpoint inhibitor infusions as the first treatment.** Immune checkpoint inhibitors treat distant metastases, whereas his tumor is local and under 2 cm, which is stage I disease."
+          "body": ". Dabrafenib and trametinib tablets as initial therapy.** This combination is described for melanoma, including unresectable or metastatic disease, and would be considered if the biopsies had shown that tumor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Merkel cell carcinoma is aggressive and is treated early, but the plan is tailored to comorbidity; when an operation carries high risk, radiation alone is a documented successful treatment for a tumor under 2 cm.** Even the smallest tumors carry at least a 15% to 20% risk of occult spread to the regional nodes.\n"
+        "text": "**Merkel cell carcinoma that has reached a distant organ is stage IV disease, and distant metastases are treated with systemic therapy such as a programmed death-1 (PD-1) immune checkpoint inhibitor.**\n"
       },
       {
         "options": [
@@ -61662,12 +61648,10 @@
         ]
       },
       {
-        "text": "\nTrap: Wide excision with sentinel node biopsy tempts as the curative standard for early disease, but his heart failure makes an operation under general anesthesia hazardous, and radiation alone can treat the tumor.\n\nReference · Hazzard 8e, pp. 1469–1471. Harrison 22e, p. 609."
+        "text": "\nTrap: Wide local excision followed by radiation tempts because the nodule is under 2 cm and the neck nodes feel normal, but the proven liver metastasis makes this stage IV disease.\n\nReference · Hazzard 8e, pp. 1469–1470."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-9362dd733db7c14016870170",
@@ -63277,20 +63261,20 @@
     "id": "mcq-03cdb2c0087e37ebed0c89f4",
     "sourceIndex": 825,
     "kind": "practice",
-    "q": "A 74-year-old man has a 6-cm right upper lobe tumor invading the posterior chest wall, with rib pain. Biopsy shows squamous cell carcinoma; staging scans and endobronchial ultrasound sampling show one involved hilar node, clear mediastinal nodes and no distant spread. His lung function and fitness allow a lobectomy. Which approach fits?",
+    "q": "A fit, independent 74-year-old man has a 6-cm right upper lobe squamous cell carcinoma invading the chest wall. Lung function permits lobectomy. Endobronchial ultrasound sampling finds tumor in a right hilar node and a left mediastinal node; there is no distant spread. Which treatment is best?",
     "o": [
-      "Definitive concurrent chemoradiation for locally advanced disease",
-      "Surgical evaluation for en bloc resection with the chest wall",
-      "Palliative radiotherapy to the chest wall with immunotherapy",
-      "Stereotactic body radiotherapy to the primary tumor alone"
+      "Lobectomy with chest wall resection, followed by chemotherapy",
+      "Concurrent chemotherapy and radiotherapy, with no operation",
+      "Sequential chemotherapy and then radiotherapy, with no operation",
+      "Concurrent chemoradiation, followed by lobectomy and wall resection"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.**\n\n**A. Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is reserved for unresectable stage III disease with mediastinal nodal involvement, whereas his mediastinal nodes are pathologically clear.\n**B. Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with limited or no nodal spread warrants evaluation for surgical resection because of improved local control.\n**C. Palliative radiotherapy to the chest wall with immunotherapy.** Palliative radiotherapy with immunotherapy foregoes curative-intent resection in a fit patient whose tumor is localized with clear mediastinal nodes and no distant metastases.\n**D. Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic body radiotherapy targets isolated small tumors (5 cm or smaller) in patients who refuse or cannot tolerate surgery, not a 6-cm chest-wall-invading tumor in a fit surgical candidate.\n\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625.",
-    "ref": "Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625",
+    "explanation": "**With a tumor-positive mediastinal node on the opposite side, a functionally fit older patient is usually offered definitive concurrent chemoradiation instead of resection.**\n\n**A. Lobectomy with chest wall resection, followed by chemotherapy.** The left mediastinal node rules out this plan for his right-sided tumor. It would fit chest wall invasion with limited or no nodal spread.\n**B. Concurrent chemotherapy and radiotherapy, with no operation.** Contralateral mediastinal nodal disease in a functionally fit patient is usually treated this way, and his fitness supports concurrent treatment. Toxicity such as esophagitis and neutropenia still needs close attention.\n**C. Sequential chemotherapy and then radiotherapy, with no operation.** This would suit a vulnerable older adult likely to tolerate concurrent toxicity poorly. He is fit and independent.\n**D. Concurrent chemoradiation, followed by lobectomy and wall resection.** Preoperative treatment is considered for potentially resectable disease, such as limited same-side mediastinal involvement suited to lobectomy. His node is on the opposite side.\n\nTrap: Lobectomy with chest wall resection tempts because the invading tumor and his lung function seem to favor surgery, but the opposite-side mediastinal node changes the plan.\n\nReference · Hazzard 8e, p. 1426.",
+    "ref": "Hazzard 8e, p. 1426",
     "images": [],
     "topic": 26,
     "law": false,
@@ -63299,46 +63283,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Hazzard pp. 1424, 1426; Harrison pp. 623, 625",
+      "locator": "Hazzard 8e, p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:19:53+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Definitive concurrent chemoradiation for locally advanced disease.** Definitive chemoradiation is reserved for unresectable stage III disease with mediastinal nodal involvement, whereas his mediastinal nodes are pathologically clear."
+          "body": ". Lobectomy with chest wall resection, followed by chemotherapy.** The left mediastinal node rules out this plan for his right-sided tumor. It would fit chest wall invasion with limited or no nodal spread."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Surgical evaluation for en bloc resection with the chest wall.** Chest wall invasion with limited or no nodal spread warrants evaluation for surgical resection because of improved local control."
+          "body": ". Concurrent chemotherapy and radiotherapy, with no operation.** Contralateral mediastinal nodal disease in a functionally fit patient is usually treated this way, and his fitness supports concurrent treatment. Toxicity such as esophagitis and neutropenia still needs close attention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative radiotherapy to the chest wall with immunotherapy.** Palliative radiotherapy with immunotherapy foregoes curative-intent resection in a fit patient whose tumor is localized with clear mediastinal nodes and no distant metastases."
+          "body": ". Sequential chemotherapy and then radiotherapy, with no operation.** This would suit a vulnerable older adult likely to tolerate concurrent toxicity poorly. He is fit and independent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stereotactic body radiotherapy to the primary tumor alone.** Stereotactic body radiotherapy targets isolated small tumors (5 cm or smaller) in patients who refuse or cannot tolerate surgery, not a 6-cm chest-wall-invading tumor in a fit surgical candidate."
+          "body": ". Concurrent chemoradiation, followed by lobectomy and wall resection.** Preoperative treatment is considered for potentially resectable disease, such as limited same-side mediastinal involvement suited to lobectomy. His node is on the opposite side."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Non-small-cell lung cancer invading the chest wall with limited or no nodal spread is assessed for surgical resection, which improves local control; most stage III (locally advanced) disease instead has mediastinal nodes that preclude upfront surgery.**\n"
+        "text": "**With a tumor-positive mediastinal node on the opposite side, a functionally fit older patient is usually offered definitive concurrent chemoradiation instead of resection.**\n"
       },
       {
         "options": [
@@ -63361,12 +63345,10 @@
         ]
       },
       {
-        "text": "\nTrap: Definitive concurrent chemoradiation tempts because the disease is locally advanced, but chest wall invasion without mediastinal nodes is assessed for resection, which improves local control.\n\nCurrent practice: By 2025 three cycles of neoadjuvant nivolumab with chemotherapy before surgery were approved for resectable stage IB to IIIA non-small-cell lung cancer, with better event-free survival than chemotherapy alone.\n\nReference · Hazzard 8e, pp. 1424, 1426; Harrison 22e, pp. 623, 625."
+        "text": "\nTrap: Lobectomy with chest wall resection tempts because the invading tumor and his lung function seem to favor surgery, but the opposite-side mediastinal node changes the plan.\n\nReference · Hazzard 8e, p. 1426."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-bd8a8ac085f92909e5cce8f9",
@@ -101383,20 +101365,20 @@
     "id": "mcq-0a7aedd5886827aad9858504",
     "sourceIndex": 1235,
     "kind": "practice",
-    "q": "A 78-year-old woman with diabetic retinopathy has worsening vision; her daughter reports a recent burn while cooking and that she now eats only cold sandwiches. Office acuity is 20/70 in the better eye. Which next evaluation best guides safe meal preparation?",
+    "q": "A 78-year-old woman with diabetic retinopathy and 20/70 acuity in her better eye wants to resume hot meals but recently burned herself at the stove. Which next step best addresses this goal?",
     "o": [
-      "Assessing target size, distance and skills in her kitchen",
-      "A brief cognitive screening test at the next clinic visit",
-      "Repeat distance and near acuity on high-contrast charts",
-      "A depression questionnaire completed with her daughter"
+      "Interview screening for depression or adjustment disorder",
+      "Pelli-Robson chart testing of her contrast sensitivity",
+      "Clinical examination to prescribe optical low-vision devices",
+      "Home-based observation of her visual task performance"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A functional vision assessment, done in the person's daily environment when possible, uses her own goals to find the target size, target distance and visual skills a task needs.** It also reveals safety risks such as burns and the need for changes at home.\n\n**A. Assessing target size, distance and skills in her kitchen.** Observing her at the stove shows the size, distance, lighting and skills cooking needs, and reveals safety risks such as burns.\n**B. A brief cognitive screening test at the next clinic visit.** Her burn and avoidance of cooking follow worsening retinopathy, and a cognitive test does not measure how her vision performs at the stove.\n**C. Repeat distance and near acuity on high-contrast charts.** Office charts measure acuity under high contrast, whereas acuity falls drastically under the low contrast and lighting of a real kitchen.\n**D. A depression questionnaire completed with her daughter.** Depression is linked to visual loss and worth asking about, but a questionnaire does not show what she can see while cooking.\n\nTrap: Repeating distance and near acuity on charts tempts as the standard eye test, but high-contrast chart conditions miss how she performs at real tasks such as cooking.\n\nReference · Hazzard 8e, ch. 33, pp. 471, 475, 477–478, Table 33-5.",
-    "ref": "Hazzard 8e, ch. 33, pp. 471, 475, 477–478, Table 33-5",
+    "explanation": "**When a patient's goal is a daily task that has become unsafe, assess vision functionally, ideally where the task is done, to identify its visual demands and hazards.**\n\n**A. Interview screening for depression or adjustment disorder.** Physicians must ask about these, but screening does not identify the hazards at the stove. It would come first if her main problem were low mood after losing independence.\n**B. Pelli-Robson chart testing of her contrast sensitivity.** This chart measures contrast sensitivity, not how safely she cooks. It would be the choice if the question were how to measure her contrast loss.\n**C. Clinical examination to prescribe optical low-vision devices.** This suits tasks such as reading mail or recognizing street signs with a suitable device. It would be the choice if her goal were to read again.\n**D. Home-based observation of her visual task performance.** Her goal and burn call for seeing what target size, distance, lighting and visual skills cooking requires, and whether she can do it safely.\n\nTrap: The clinical examination to prescribe optical low-vision devices tempts because her acuity is reduced, but it does not show how she performs, or stays safe, while preparing food.\n\nReference · Hazzard 8e, ch. 33, pp. 475, 477–478, Table 33-5.",
+    "ref": "Hazzard 8e, ch. 33, pp. 475, 477–478, Table 33-5",
     "images": [],
     "topic": 37,
     "law": false,
@@ -101405,46 +101387,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v733",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
-      "locator": "ch. 33, pp. 471, 475, 477–478, Table 33-5",
+      "locator": "Hazzard 8e, ch. 33, pp. 475, 477–478, Table 33-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assessing target size, distance and skills in her kitchen.** Observing her at the stove shows the size, distance, lighting and skills cooking needs, and reveals safety risks such as burns."
+          "body": ". Interview screening for depression or adjustment disorder.** Physicians must ask about these, but screening does not identify the hazards at the stove. It would come first if her main problem were low mood after losing independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A brief cognitive screening test at the next clinic visit.** Her burn and avoidance of cooking follow worsening retinopathy, and a cognitive test does not measure how her vision performs at the stove."
+          "body": ". Pelli-Robson chart testing of her contrast sensitivity.** This chart measures contrast sensitivity, not how safely she cooks. It would be the choice if the question were how to measure her contrast loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat distance and near acuity on high-contrast charts.** Office charts measure acuity under high contrast, whereas acuity falls drastically under the low contrast and lighting of a real kitchen."
+          "body": ". Clinical examination to prescribe optical low-vision devices.** This suits tasks such as reading mail or recognizing street signs with a suitable device. It would be the choice if her goal were to read again."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A depression questionnaire completed with her daughter.** Depression is linked to visual loss and worth asking about, but a questionnaire does not show what she can see while cooking."
+          "body": ". Home-based observation of her visual task performance.** Her goal and burn call for seeing what target size, distance, lighting and visual skills cooking requires, and whether she can do it safely."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A functional vision assessment, done in the person's daily environment when possible, uses her own goals to find the target size, target distance and visual skills a task needs.** It also reveals safety risks such as burns and the need for changes at home.\n"
+        "text": "**When a patient's goal is a daily task that has become unsafe, assess vision functionally, ideally where the task is done, to identify its visual demands and hazards.**\n"
       },
       {
         "options": [
@@ -101467,12 +101449,10 @@
         ]
       },
       {
-        "text": "\nTrap: Repeating distance and near acuity on charts tempts as the standard eye test, but high-contrast chart conditions miss how she performs at real tasks such as cooking.\n\nReference · Hazzard 8e, ch. 33, pp. 471, 475, 477–478, Table 33-5."
+        "text": "\nTrap: The clinical examination to prescribe optical low-vision devices tempts because her acuity is reduced, but it does not show how she performs, or stays safe, while preparing food.\n\nReference · Hazzard 8e, ch. 33, pp. 475, 477–478, Table 33-5."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-bfb7f1c0236f077a9065015d",
@@ -104263,19 +104243,19 @@
     "id": "mcq-53f3f3dfba6cba7bd697a2fb",
     "sourceIndex": 1266,
     "kind": "practice",
-    "q": "An 84-year-old nursing-home resident with moderate dementia needs help to reach the toilet and has daily wet episodes. A 3-day record kept by staff shows that he is wet almost every day at about 07:30, 11:00, 15:30, and 20:00, and dry between those times. He cannot keep a record himself or remember exercises. Which caregiver method fits him best?",
+    "q": "An 84-year-old nursing-home resident with moderate dementia has daily urinary incontinence and needs help to reach the toilet. A 3-day trial of prompting brought no improvement. Staff charting shows leakage at similar times each day. Which program fits him best?",
     "o": [
-      "Taking him to the toilet every 2 to 3 hours by the clock",
-      "A toileting schedule set from his own wet and dry pattern",
-      "Asking every 2 hours if he is wet and praising dry checks",
-      "Teaching him to suppress the urge and squeeze the pelvic floor"
+      "Scheduled toileting",
+      "Habit training",
+      "Prompted voiding",
+      "Bladder training"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Habit training schedules toileting around the patient's own documented pattern of continent voids and wet episodes to prevent incontinence.**\n\n**A. Taking him to the toilet every 2 to 3 hours by the clock.** Scheduled toileting takes the resident to the toilet at fixed intervals every 2 to 3 hours during the day regardless of voiding urge. While useful, a fixed clock schedule misses the clear four-time daily pattern already captured in his 3-day staff log.\n**B. A toileting schedule set from his own wet and dry pattern.** Habit training individually adapts toileting times to his recorded wet episodes at 07:30, 11:00, 15:30, and 20:00 so he is toileted just beforehand. Like other caregiver-dependent methods, its goal is preventing wet episodes rather than curing underlying bladder dysfunction.\n**C. Asking every 2 hours if he is wet and praising dry checks.** Prompted voiding asks residents every 2 hours during the day whether they are wet or dry, prompts up to three voiding attempts, and gives social praise. Because he already shows predictable wet times, habit training directly uses his log.\n**D. Teaching him to suppress the urge and squeeze the pelvic floor.** Pelvic floor muscle exercises and urge-suppression bladder training are patient-dependent methods. They require intact memory, learning ability, and motivation that his moderate dementia prevents.\n\nTrap: Taking him to the toilet every 2 to 3 hours by the clock tempts because fixed schedules are standard caregiver care, yet habit training specifically tailors timing to the wet and dry pattern shown in his 3-day log.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10.",
+    "explanation": "**For a caregiver-dependent resident who has not responded to a 3-day trial of prompting and leaks at recurring times, habit training matches the toileting schedule to that individual voiding pattern.**\n\n**A. Scheduled toileting.** It takes him to the toilet at regular intervals, usually every 2 to 3 hours during the day, so his recurring leak times are not used. It would fit if charting showed no usable personal pattern.\n**B. Habit training.** The schedule is modified to his own pattern of continent voids and leakage, which staff charting already supplies. It works despite impaired cognition when caregivers are available and motivated, and aims to prevent wetting episodes.\n**C. Prompted voiding.** A 3-day trial identifies residents who respond well during the day, and his trial brought no improvement. It would be the choice had he responded to that trial.\n**D. Bladder training.** It requires a trained therapist, adequate cognitive and physical function, and motivation, which his moderate dementia and need for help argue against. It would fit a cognitively intact, motivated person with urgency or stress leakage.\n\nTrap: Scheduled toileting tempts because it also relies on staff and suits impaired cognition, but its intervals are routine, whereas his charted times allow an individual schedule.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10.",
     "ref": "Hazzard 8e, pp. 709–711, Table 47-10",
     "images": [],
     "topic": 8,
@@ -104284,46 +104264,46 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v690",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 709–711, Table 47-10",
+      "locator": "Hazzard 8e, pp. 709–711, Table 47-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Taking him to the toilet every 2 to 3 hours by the clock.** Scheduled toileting takes the resident to the toilet at fixed intervals every 2 to 3 hours during the day regardless of voiding urge. While useful, a fixed clock schedule misses the clear four-time daily pattern already captured in his 3-day staff log."
+          "body": ". Scheduled toileting.** It takes him to the toilet at regular intervals, usually every 2 to 3 hours during the day, so his recurring leak times are not used. It would fit if charting showed no usable personal pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A toileting schedule set from his own wet and dry pattern.** Habit training individually adapts toileting times to his recorded wet episodes at 07:30, 11:00, 15:30, and 20:00 so he is toileted just beforehand. Like other caregiver-dependent methods, its goal is preventing wet episodes rather than curing underlying bladder dysfunction."
+          "body": ". Habit training.** The schedule is modified to his own pattern of continent voids and leakage, which staff charting already supplies. It works despite impaired cognition when caregivers are available and motivated, and aims to prevent wetting episodes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Asking every 2 hours if he is wet and praising dry checks.** Prompted voiding asks residents every 2 hours during the day whether they are wet or dry, prompts up to three voiding attempts, and gives social praise. Because he already shows predictable wet times, habit training directly uses his log."
+          "body": ". Prompted voiding.** A 3-day trial identifies residents who respond well during the day, and his trial brought no improvement. It would be the choice had he responded to that trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Teaching him to suppress the urge and squeeze the pelvic floor.** Pelvic floor muscle exercises and urge-suppression bladder training are patient-dependent methods. They require intact memory, learning ability, and motivation that his moderate dementia prevents."
+          "body": ". Bladder training.** It requires a trained therapist, adequate cognitive and physical function, and motivation, which his moderate dementia and need for help argue against. It would fit a cognitively intact, motivated person with urgency or stress leakage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Habit training schedules toileting around the patient's own documented pattern of continent voids and wet episodes to prevent incontinence.**\n"
+        "text": "**For a caregiver-dependent resident who has not responded to a 3-day trial of prompting and leaks at recurring times, habit training matches the toileting schedule to that individual voiding pattern.**\n"
       },
       {
         "options": [
@@ -104346,12 +104326,10 @@
         ]
       },
       {
-        "text": "\nTrap: Taking him to the toilet every 2 to 3 hours by the clock tempts because fixed schedules are standard caregiver care, yet habit training specifically tailors timing to the wet and dry pattern shown in his 3-day log.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10."
+        "text": "\nTrap: Scheduled toileting tempts because it also relies on staff and suits impaired cognition, but its intervals are routine, whereas his charted times allow an individual schedule.\n\nReference · Hazzard 8e, pp. 709–711, Table 47-10."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-aaf24e8d64944ebaecc4ca1b",
@@ -105097,19 +105075,19 @@
     "id": "mcq-d59a9955e7025542643b2159",
     "sourceIndex": 1275,
     "kind": "practice",
-    "q": "A 78-year-old woman has vaginal dryness and painful intercourse despite lubricants. Two months ago she started estradiol 10 μg vaginal tablets twice weekly from the first dose. Her vaginal mucosa is still pale and thin with loss of rugae, the vulvar skin is normal, and she has had no bleeding. Which change in her regimen is appropriate?",
+    "q": "A 78-year-old woman has painful intercourse despite lubricants. For two months she has used 10 μg estradiol vaginal tablets, twice weekly since the first dose. Her vaginal mucosa remains pale and thin; there is no bleeding. Which treatment is most appropriate now?",
     "o": [
-      "Add oral progesterone 100 mg each night",
-      "Nightly for 2 weeks, then twice weekly",
-      "Switch to estrogen cream 2 g every day",
-      "Keep twice weekly for a further 6 months"
+      "Estradiol vaginal ring, replaced every three months",
+      "Oral ospemifene in place of the estradiol tablets",
+      "Estrogen cream, a quarter to half gram twice weekly",
+      "Tablet nightly for two weeks, then twice weekly"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Low-dose vaginal estradiol tablets need a daily start: 10 μg nightly for 2 weeks, then twice weekly, because the very low maintenance dose alone cannot remodel the mucosa.** At these doses no progestin or endometrial surveillance is needed.\n\n**A. Add oral progesterone 100 mg each night.** With these low vaginal doses, serum estradiol stays in the postmenopausal range and progestins are not required.\n**B. Nightly for 2 weeks, then twice weekly.** Daily use is required initially to stimulate mucosal remodeling, so the regimen restarts with 2 weeks of nightly tablets before twice-weekly maintenance.\n**C. Switch to estrogen cream 2 g every day.** Exact low dosing is hard to achieve with creams, and 2 g a day is a higher-dose regimen with more systemic absorption.\n**D. Keep twice weekly for a further 6 months.** Continuing the maintenance dose alone leaves the mucosa unremodeled, because that very low dose is not sufficient to start the effect.\n\nTrap: Keeping twice weekly for a further 6 months tempts as patience, but the very low maintenance dose alone cannot start mucosal remodeling; a 2-week nightly start is needed.\n\nReference · Hazzard 8e, pp. 534, 536, Table 36-3.",
+    "explanation": "**She never had the nightly start: 10 μg estradiol tablets are given nightly for 2 weeks, then twice weekly, because the very low maintenance dose alone cannot remodel the mucosa.**\n\n**A. Estradiol vaginal ring, replaced every three months.** Changing the device is not needed before her current tablet has been started correctly. The ring would suit a patient who cannot manage repeated insertions, since it stays in place for 3 months.\n**B. Oral ospemifene in place of the estradiol tablets.** This oral agent treats painful intercourse due to vaginal atrophy, but vaginal estrogen has not yet had an adequate trial. It would fit if she would not use any vaginal preparation.\n**C. Estrogen cream, a quarter to half gram twice weekly.** This does not correct the missed nightly start of a treatment she already uses. Cream would be preferred if cost were the barrier, as it is often the least costly option.\n**D. Tablet nightly for two weeks, then twice weekly.** She began at the maintenance frequency, so the daily phase that stimulates mucosal remodeling was missed. Twice-weekly use then continues indefinitely.\n\nTrap: The estradiol vaginal ring tempts because it is also a low-dose estrogen with steady release, but the fault here is the missed nightly start, not the tablet itself.\n\nReference · Hazzard 8e, pp. 534, 536, Table 36-3.",
     "ref": "Hazzard 8e, pp. 534, 536, Table 36-3",
     "images": [],
     "topic": 89,
@@ -105119,46 +105097,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 36",
-      "locator": "pp. 534, 536, Table 36-3",
+      "locator": "Hazzard 8e, pp. 534, 536, Table 36-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add oral progesterone 100 mg each night.** With these low vaginal doses, serum estradiol stays in the postmenopausal range and progestins are not required."
+          "body": ". Estradiol vaginal ring, replaced every three months.** Changing the device is not needed before her current tablet has been started correctly. The ring would suit a patient who cannot manage repeated insertions, since it stays in place for 3 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nightly for 2 weeks, then twice weekly.** Daily use is required initially to stimulate mucosal remodeling, so the regimen restarts with 2 weeks of nightly tablets before twice-weekly maintenance."
+          "body": ". Oral ospemifene in place of the estradiol tablets.** This oral agent treats painful intercourse due to vaginal atrophy, but vaginal estrogen has not yet had an adequate trial. It would fit if she would not use any vaginal preparation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to estrogen cream 2 g every day.** Exact low dosing is hard to achieve with creams, and 2 g a day is a higher-dose regimen with more systemic absorption."
+          "body": ". Estrogen cream, a quarter to half gram twice weekly.** This does not correct the missed nightly start of a treatment she already uses. Cream would be preferred if cost were the barrier, as it is often the least costly option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep twice weekly for a further 6 months.** Continuing the maintenance dose alone leaves the mucosa unremodeled, because that very low dose is not sufficient to start the effect."
+          "body": ". Tablet nightly for two weeks, then twice weekly.** She began at the maintenance frequency, so the daily phase that stimulates mucosal remodeling was missed. Twice-weekly use then continues indefinitely."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low-dose vaginal estradiol tablets need a daily start: 10 μg nightly for 2 weeks, then twice weekly, because the very low maintenance dose alone cannot remodel the mucosa.** At these doses no progestin or endometrial surveillance is needed.\n"
+        "text": "**She never had the nightly start: 10 μg estradiol tablets are given nightly for 2 weeks, then twice weekly, because the very low maintenance dose alone cannot remodel the mucosa.**\n"
       },
       {
         "options": [
@@ -105181,12 +105159,10 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping twice weekly for a further 6 months tempts as patience, but the very low maintenance dose alone cannot start mucosal remodeling; a 2-week nightly start is needed.\n\nReference · Hazzard 8e, pp. 534, 536, Table 36-3."
+        "text": "\nTrap: The estradiol vaginal ring tempts because it is also a low-dose estrogen with steady release, but the fault here is the missed nightly start, not the tablet itself.\n\nReference · Hazzard 8e, pp. 534, 536, Table 36-3."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-797161cb21a29097baed64f9",
@@ -127841,20 +127817,20 @@
     "id": "mcq-a132ea2ef16a4189accca19e",
     "sourceIndex": 1520,
     "kind": "practice",
-    "q": "A 78-year-old woman with mild Alzheimer disease was repeating injections at home. Her son now watches each injection and breakfast. On a simplified regimen for type 2 diabetes she takes 16 units of morning glargine, with a fasting goal of 90 to 150 mg/dL. Examination is unchanged. Seven consecutive supervised fasting readings are 86, 89, 150, 152, 158, 161 and 165 mg/dL. What is the smallest adjustment to the daily basal dose indicated by this week's record?",
+    "q": "An 81-year-old woman with Alzheimer disease lives alone. She misses tablets, skips meals and has stopped bathing. Asked what she would do if her kitchen caught fire, she cannot say. Which arrangement is most appropriate now?",
     "o": [
-      "14 units daily",
-      "16 units daily",
-      "17 units daily",
-      "18 units daily"
+      "A morning aide for washing and dressing",
+      "A nurse visit for each medication dose",
+      "A companion present day and night",
+      "A cook preparing every meal at home"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Four of seven fasting values exceed the upper goal, meeting the 50% threshold. The minimum increase is 2 units.**\n\n**A. 14 units daily.** Reduction requires more than two fasting values below 80 mg/dL in a week, and even her lowest reading is 86.\n**B. 16 units daily.** The reading of 150 is within range, but four others exceed the goal, enough to trigger an increase.\n**C. 17 units daily.** A one-unit increase goes in the right direction but falls below the minimum step of 2 units.\n**D. 18 units daily.** Adding the minimum increment of 2 units to the observed dose of 16 gives 18 units.\n\nTrap: Reducing to 14 units counts the readings of 86 and 89 against the target floor of 90 instead of the separate reduction threshold of 80 mg/dL.\n\nReference · Hazzard 8e, ch. 59, p. 916 and American Diabetes Association, Older Adults, Diabetes Care 2026, pp. S288–S289, Figure 13.3.",
-    "ref": "Hazzard 8e, ch. 59, p. 916 and American Diabetes Association, Older Adults, Diabetes Care 2026, pp. S288–S289, Figure 13.3",
+    "explanation": "**When a person with Alzheimer disease can no longer identify what to do in an emergency, 24-hour supervision is recommended.**\n\n**A. A morning aide for washing and dressing.** This addresses bathing but leaves her without help in an emergency at other times. It would fit if her difficulty were with bathing and she could still say how to respond to a fire.\n**B. A nurse visit for each medication dose.** Visits for medicines do not cover emergencies between doses. This would fit if missed tablets were the problem and her emergency judgment were preserved.\n**C. A companion present day and night.** She cannot say what to do in a fire, which meets the point for 24-hour supervision. A person present throughout can also help with her tablets, meals and bathing.\n**D. A cook preparing every meal at home.** Help with meal preparation leaves her alone in an emergency for much of the day. It would fit if skipped meals were the problem and she could still respond to danger.\n\nTrap: A nurse visit for each medication dose is tempting because missed tablets are a concrete risk, but it does not protect a person who cannot identify what to do in an emergency.\n\nReference · Hazzard 8e, ch. 59, p. 916.",
+    "ref": "Hazzard 8e, ch. 59, p. 916",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127862,46 +127838,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 916 and American Diabetes Association, Older Adults, Diabetes Care 2026, pp. S288–S289, Figure 13.3",
+      "locator": "Hazzard 8e, ch. 59, p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 14 units daily.** Reduction requires more than two fasting values below 80 mg/dL in a week, and even her lowest reading is 86."
+          "body": ". A morning aide for washing and dressing.** This addresses bathing but leaves her without help in an emergency at other times. It would fit if her difficulty were with bathing and she could still say how to respond to a fire."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 16 units daily.** The reading of 150 is within range, but four others exceed the goal, enough to trigger an increase."
+          "body": ". A nurse visit for each medication dose.** Visits for medicines do not cover emergencies between doses. This would fit if missed tablets were the problem and her emergency judgment were preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 17 units daily.** A one-unit increase goes in the right direction but falls below the minimum step of 2 units."
+          "body": ". A companion present day and night.** She cannot say what to do in a fire, which meets the point for 24-hour supervision. A person present throughout can also help with her tablets, meals and bathing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 18 units daily.** Adding the minimum increment of 2 units to the observed dose of 16 gives 18 units."
+          "body": ". A cook preparing every meal at home.** Help with meal preparation leaves her alone in an emergency for much of the day. It would fit if skipped meals were the problem and she could still respond to danger."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Four of seven fasting values exceed the upper goal, meeting the 50% threshold. The minimum increase is 2 units.**\n"
+        "text": "**When a person with Alzheimer disease can no longer identify what to do in an emergency, 24-hour supervision is recommended.**\n"
       },
       {
         "options": [
@@ -127924,12 +127900,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing to 14 units counts the readings of 86 and 89 against the target floor of 90 instead of the separate reduction threshold of 80 mg/dL.\n\nReference · Hazzard 8e, ch. 59, p. 916 and American Diabetes Association, Older Adults, Diabetes Care 2026, pp. S288–S289, Figure 13.3."
+        "text": "\nTrap: A nurse visit for each medication dose is tempting because missed tablets are a concrete risk, but it does not protect a person who cannot identify what to do in an emergency.\n\nReference · Hazzard 8e, ch. 59, p. 916."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-a2b1bfdffef59b162a8dbd0c",
@@ -145135,20 +145109,20 @@
     "id": "mcq-b20c0d1afd5559f8f18fad34",
     "sourceIndex": 1706,
     "kind": "practice",
-    "q": "An 82-year-old man with four falls this year has taken lorazepam 1 mg every night for 2 years, since his wife died. It was stopped on admission after his latest fall. On day 3 he is sweating, tremulous, sleepless and newly confused. His urine, chest film and electrolytes are normal, and he does not drink alcohol. What should be done?",
+    "q": "An 82-year-old man on a medical ward has distressing delirium despite nonpharmacological care. He has no dementia or Parkinson disease and is antipsychotic-naive. Small repeated haloperidol doses, 1 mg altogether, leave him awake and manageable. What haloperidol maintenance should be planned for the next 24 hours?",
     "o": [
-      "Keep lorazepam off and add haloperidol",
-      "Restart lorazepam and taper it slowly",
-      "Start sertraline for anxiety and grief",
-      "Offer fluids and repeat the tests daily"
+      "A total of 0.50 mg in divided doses",
+      "A total of 0.25 mg in divided doses",
+      "A total of 1 mg in divided doses",
+      "A total of 1.25 mg in divided doses"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
-    "t": "AGS Beers 2023",
-    "explanation": "**Suddenly stopping a benzodiazepine after long nightly use can cause sweating, tremor, delirium and seizures. The drug is restarted to control withdrawal, then tapered gradually to remove its risk of falls.**\n\n**A. Keep lorazepam off and add haloperidol.** Although benzodiazepines are avoided in general delirium, they are the treatment of choice for delirium from sedative withdrawal, whereas haloperidol does not treat withdrawal. Daily benzodiazepine use beyond 30 days builds dependence and seizure risk on abrupt cessation.\n**B. Restart lorazepam and taper it slowly.** Symptoms on day 3 after 2 years of nightly use point to withdrawal, so restarting treats them, and a gradual taper then removes the falls risk safely.\n**C. Start sertraline for anxiety and grief.** Sertraline addresses chronic anxiety or grief over weeks, not acute benzodiazepine withdrawal after 2 years of nightly lorazepam. Leaving withdrawal untreated risks progression to seizures.\n**D. Offer fluids and repeat the tests daily.** His tests are already normal and the timing explains his symptoms, so waiting on more tests leaves withdrawal untreated.\n\nTrap: Haloperidol is tempting for new confusion in hospital, but it leaves benzodiazepine withdrawal untreated.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065",
+    "t": "Hazzard",
+    "explanation": "**After a haloperidol loading dose controls agitation, the maintenance amount is one-half of that loading dose, divided over the next 24 hours.**\n\n**A. A total of 0.50 mg in divided doses.** He reached the goal of being awake but manageable with 1 mg, so half of it is given over 24 hours. Doses are then tapered over the following 48 hours as agitation resolves.\n**B. A total of 0.25 mg in divided doses.** This is one-quarter of the amount he received. It would fit if his loading dose had been 0.5 mg.\n**C. A total of 1 mg in divided doses.** This repeats his whole loading dose instead of halving it. It would fit if the loading dose had been 2 mg.\n**D. A total of 1.25 mg in divided doses.** This is half of 2.5 mg, the usual upper total loading dose for antipsychotic-naive older patients. It would fit only if he had needed that larger amount.\n\nTrap: A total of 1 mg in divided doses is tempting because that amount calmed him, but maintenance is one-half of the loading dose.\n\nReference · Hazzard 8e, ch. 58, p. 889.",
+    "ref": "Hazzard 8e, ch. 58, p. 889",
     "images": [],
     "topic": 8,
     "law": false,
@@ -145156,46 +145130,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v754",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 2; Hazzard ch. 58, p. 889; ch. 68, p. 1065",
+      "locator": "Hazzard 8e, ch. 58, p. 889",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:31:49+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep lorazepam off and add haloperidol.** Although benzodiazepines are avoided in general delirium, they are the treatment of choice for delirium from sedative withdrawal, whereas haloperidol does not treat withdrawal. Daily benzodiazepine use beyond 30 days builds dependence and seizure risk on abrupt cessation."
+          "body": ". A total of 0.50 mg in divided doses.** He reached the goal of being awake but manageable with 1 mg, so half of it is given over 24 hours. Doses are then tapered over the following 48 hours as agitation resolves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restart lorazepam and taper it slowly.** Symptoms on day 3 after 2 years of nightly use point to withdrawal, so restarting treats them, and a gradual taper then removes the falls risk safely."
+          "body": ". A total of 0.25 mg in divided doses.** This is one-quarter of the amount he received. It would fit if his loading dose had been 0.5 mg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start sertraline for anxiety and grief.** Sertraline addresses chronic anxiety or grief over weeks, not acute benzodiazepine withdrawal after 2 years of nightly lorazepam. Leaving withdrawal untreated risks progression to seizures."
+          "body": ". A total of 1 mg in divided doses.** This repeats his whole loading dose instead of halving it. It would fit if the loading dose had been 2 mg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Offer fluids and repeat the tests daily.** His tests are already normal and the timing explains his symptoms, so waiting on more tests leaves withdrawal untreated."
+          "body": ". A total of 1.25 mg in divided doses.** This is half of 2.5 mg, the usual upper total loading dose for antipsychotic-naive older patients. It would fit only if he had needed that larger amount."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suddenly stopping a benzodiazepine after long nightly use can cause sweating, tremor, delirium and seizures. The drug is restarted to control withdrawal, then tapered gradually to remove its risk of falls.**\n"
+        "text": "**After a haloperidol loading dose controls agitation, the maintenance amount is one-half of that loading dose, divided over the next 24 hours.**\n"
       },
       {
         "options": [
@@ -145218,12 +145192,10 @@
         ]
       },
       {
-        "text": "\nTrap: Haloperidol is tempting for new confusion in hospital, but it leaves benzodiazepine withdrawal untreated.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065."
+        "text": "\nTrap: A total of 1 mg in divided doses is tempting because that amount calmed him, but maintenance is one-half of the loading dose.\n\nReference · Hazzard 8e, ch. 58, p. 889."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-3267f1e72ff278ca86ea06bb",
@@ -169230,20 +169202,20 @@
     "id": "mcq-8940c3c4fa0b96a0958bc7df",
     "sourceIndex": 1967,
     "kind": "practice",
-    "q": "A 79-year-old woman with metastatic lung adenocarcinoma carrying an epidermal growth factor receptor (EGFR) exon 19 deletion is to start first-line osimertinib. She takes furosemide for leg edema and has hypokalemia of 3.2 mmol/L on today's tests. Which baseline assessment matters most before the first dose?",
+    "q": "A fit 79-year-old woman who never smoked has newly diagnosed metastatic lung adenocarcinoma. Tumor testing shows an exon 19 deletion in the epidermal growth factor receptor gene and programmed death-ligand 1 expression of 70%. Which first-line treatment is most appropriate?",
     "o": [
-      "Audiometry for hearing loss before treatment",
-      "Thyroid function tests for immune thyroiditis",
-      "Electrocardiogram and potassium correction",
-      "Nerve conduction studies for baseline neuropathy"
+      "Pembrolizumab infusion",
+      "Platinum doublet infusion",
+      "Alectinib tablets",
+      "Osimertinib tablets"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Matched targeted therapy for mutated lung cancer carries distinct organ toxicities that must be screened against baseline electrolytes and comorbidities before the first dose.**\n\n**A. Audiometry for hearing loss before treatment.** Preexisting hearing impairment, neuropathy, or reduced renal function are reasons to substitute carboplatin for cisplatin rather than osimertinib contraindications. Osimertinib's cardiac hazards are QT prolongation and cardiomyopathy rather than ototoxicity.\n**B. Thyroid function tests for immune thyroiditis.** Autoimmune thyroiditis, colitis, and hepatitis are immune-related adverse effects of checkpoint inhibitors rather than epidermal growth factor receptor inhibitors.\n**C. Electrocardiogram and potassium correction.** Osimertinib prolongs the QT interval, and hypokalemia of 3.2 mmol/L independently prolongs repolarization and primes myocardium for early afterdepolarizations leading to torsades de pointes. Obtaining a baseline electrocardiogram and repleting potassium before dosing prevents additive ventricular arrhythmia.\n**D. Nerve conduction studies for baseline neuropathy.** Peripheral neuropathic pain is characteristically caused by taxane-containing chemotherapy regimens rather than targeted kinase inhibitors.\n\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib can prolong the QT interval, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913.",
-    "ref": "Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913",
+    "explanation": "**A sensitizing epidermal growth factor receptor mutation calls for matched targeted therapy first, even when programmed death-ligand 1 expression is high.**\n\n**A. Pembrolizumab infusion.** Its initial use with expression of 50% or greater was established in patients without epidermal growth factor receptor mutations or anaplastic lymphoma kinase rearrangements. It would fit her 70% expression if neither alteration were present.\n**B. Platinum doublet infusion.** Matched targeted therapy gives longer progression-free survival and better quality of life than standard chemotherapy. A platinum doublet would suit a fit patient with no targetable alteration who could not receive immunotherapy.\n**C. Alectinib tablets.** This is matched therapy for an anaplastic lymphoma kinase rearrangement. It would be the choice if testing showed that rearrangement instead of her mutation.\n**D. Osimertinib tablets.** An exon 19 deletion is one of the two main sensitizing mutations. This third-generation tyrosine kinase inhibitor is approved as initial therapy, has a favorable toxicity profile and kept its benefit in older patients.\n\nTrap: Pembrolizumab tempts because expression of 70% passes the 50% threshold, but that threshold applies to tumors without this mutation.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2.",
+    "ref": "Hazzard 8e, pp. 1427–1428, Table 91-2",
     "images": [],
     "topic": 8,
     "law": false,
@@ -169251,46 +169223,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "unpark-v829",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Hazzard pp. 1427–1428, 1433, Table 91-2; Harrison pp. 624, 1913",
+      "locator": "Hazzard 8e, pp. 1427–1428, Table 91-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:19:53+00:00"
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Audiometry for hearing loss before treatment.** Preexisting hearing impairment, neuropathy, or reduced renal function are reasons to substitute carboplatin for cisplatin rather than osimertinib contraindications. Osimertinib's cardiac hazards are QT prolongation and cardiomyopathy rather than ototoxicity."
+          "body": ". Pembrolizumab infusion.** Its initial use with expression of 50% or greater was established in patients without epidermal growth factor receptor mutations or anaplastic lymphoma kinase rearrangements. It would fit her 70% expression if neither alteration were present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thyroid function tests for immune thyroiditis.** Autoimmune thyroiditis, colitis, and hepatitis are immune-related adverse effects of checkpoint inhibitors rather than epidermal growth factor receptor inhibitors."
+          "body": ". Platinum doublet infusion.** Matched targeted therapy gives longer progression-free survival and better quality of life than standard chemotherapy. A platinum doublet would suit a fit patient with no targetable alteration who could not receive immunotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electrocardiogram and potassium correction.** Osimertinib prolongs the QT interval, and hypokalemia of 3.2 mmol/L independently prolongs repolarization and primes myocardium for early afterdepolarizations leading to torsades de pointes. Obtaining a baseline electrocardiogram and repleting potassium before dosing prevents additive ventricular arrhythmia."
+          "body": ". Alectinib tablets.** This is matched therapy for an anaplastic lymphoma kinase rearrangement. It would be the choice if testing showed that rearrangement instead of her mutation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nerve conduction studies for baseline neuropathy.** Peripheral neuropathic pain is characteristically caused by taxane-containing chemotherapy regimens rather than targeted kinase inhibitors."
+          "body": ". Osimertinib tablets.** An exon 19 deletion is one of the two main sensitizing mutations. This third-generation tyrosine kinase inhibitor is approved as initial therapy, has a favorable toxicity profile and kept its benefit in older patients."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Matched targeted therapy for mutated lung cancer carries distinct organ toxicities that must be screened against baseline electrolytes and comorbidities before the first dose.**\n"
+        "text": "**A sensitizing epidermal growth factor receptor mutation calls for matched targeted therapy first, even when programmed death-ligand 1 expression is high.**\n"
       },
       {
         "options": [
@@ -169313,12 +169285,10 @@
         ]
       },
       {
-        "text": "\nTrap: Thyroid function tests tempt because endocrine effects are common with modern cancer drugs, but thyroiditis belongs to checkpoint inhibitors; osimertinib can prolong the QT interval, which her hypokalemia amplifies.\n\nReference · Hazzard 8e, pp. 1427–1428, 1433, Table 91-2; Harrison 22e, pp. 624, 1913."
+        "text": "\nTrap: Pembrolizumab tempts because expression of 70% passes the 50% threshold, but that threshold applies to tumors without this mutation.\n\nReference · Hazzard 8e, pp. 1427–1428, Table 91-2."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-448cf2b25c0adb298bf26ef6",
@@ -532948,20 +532918,20 @@
     "id": "mcq-dc5e56c7d334b19a12b59481",
     "sourceIndex": 7477,
     "kind": "practice",
-    "q": "A 79-year-old woman with dementia has a negative delirium screen in surgical recovery. The following afternoon on the orthopedic ward she speaks less, loses track of simple instructions and leaves lunch untouched. Her daughter says she was animated and feeding herself this morning. Which assessment plan fits the change in presentation and setting?",
+    "q": "A 79-year-old woman with dementia develops delirium after hip surgery, attributed to a urinary infection. Despite treatment, confusion persists, with repeated brief staring spells and lip smacking. She is afebrile, without focal deficits or falls. Which test is most appropriate next?",
     "o": [
-      "Repeat the intensive care checklist now",
-      "Arrange a formal dementia staging visit first",
-      "Use the ward four-item screen now",
-      "Repeat the ward screen at the next daily round"
+      "Computed tomography of the brain",
+      "Lumbar puncture, fluid analysis",
+      "Electroencephalography recording",
+      "Arterial blood gas analysis"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**New withdrawal and reduced concentration warrant assessment for hypoactive delirium now. Use the four-item delirium assessment on the ward and obtain a clinical diagnosis if it is positive.**\n\n**A. Repeat the intensive care checklist now.** The setting-specific recommendation for that instrument applies to recovery rooms and critical care, whereas she has moved to a general ward.\n**B. Arrange a formal dementia staging visit first.** With new fluctuation over hours, possible delirium takes priority over staging the underlying cognitive disorder.\n**C. Use the ward four-item screen now.** The new changes are indicators despite a reassuring recovery-room result. A positive ward screen still needs clinical confirmation.\n**D. Repeat the ward screen at the next daily round.** Daily observation is the minimum surveillance schedule, but a new change already warrants assessment.\n\nTrap: Repeating the intensive care checklist offers continuity with postoperative recovery, but instrument choice follows the current care setting.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3",
+    "explanation": "**Repeated brief staring spells with lip smacking during persisting delirium raise suspicion of subclinical seizures, which calls for electroencephalography.**\n\n**A. Computed tomography of the brain.** Brain imaging is reserved for new focal signs, head trauma or no other identifiable cause. A new focal deficit would make it the choice.\n**B. Lumbar puncture, fluid analysis.** This is indicated in a febrile delirious patient when meningitis or encephalitis is suspected. She is afebrile.\n**C. Electroencephalography recording.** Its role in delirium is limited, but it is used to detect subclinical seizure disorders, which her recurrent episodes suggest.\n**D. Arterial blood gas analysis.** This may be appropriate with a pulmonary or cardiac condition, such as new low oxygen saturation. None is described.\n\nTrap: Computed tomography of the brain is tempting because confusion persists, but she has no focal deficit or fall, and a cause has been identified.\n\nReference · Hazzard 8e, Ch. 58, p. 885.",
+    "ref": "Hazzard 8e, Ch. 58, p. 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -532970,42 +532940,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 58, p. 885",
+      "outcome": "VERIFIED",
+      "release": "unpark-v829",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat the intensive care checklist now.** The setting-specific recommendation for that instrument applies to recovery rooms and critical care, whereas she has moved to a general ward."
+          "body": ". Computed tomography of the brain.** Brain imaging is reserved for new focal signs, head trauma or no other identifiable cause. A new focal deficit would make it the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange a formal dementia staging visit first.** With new fluctuation over hours, possible delirium takes priority over staging the underlying cognitive disorder."
+          "body": ". Lumbar puncture, fluid analysis.** This is indicated in a febrile delirious patient when meningitis or encephalitis is suspected. She is afebrile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use the ward four-item screen now.** The new changes are indicators despite a reassuring recovery-room result. A positive ward screen still needs clinical confirmation."
+          "body": ". Electroencephalography recording.** Its role in delirium is limited, but it is used to detect subclinical seizure disorders, which her recurrent episodes suggest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat the ward screen at the next daily round.** Daily observation is the minimum surveillance schedule, but a new change already warrants assessment."
+          "body": ". Arterial blood gas analysis.** This may be appropriate with a pulmonary or cardiac condition, such as new low oxygen saturation. None is described."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New withdrawal and reduced concentration warrant assessment for hypoactive delirium now. Use the four-item delirium assessment on the ward and obtain a clinical diagnosis if it is positive.**\n"
+        "text": "**Repeated brief staring spells with lip smacking during persisting delirium raise suspicion of subclinical seizures, which calls for electroencephalography.**\n"
       },
       {
         "options": [
@@ -533028,11 +533001,10 @@
         ]
       },
       {
-        "text": "\nTrap: Repeating the intensive care checklist offers continuity with postoperative recovery, but instrument choice follows the current care setting.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, updated 2023, recommendations 1.3.1, 1.3.2, 1.5.1 and 1.6.1 to 1.6.3."
+        "text": "\nTrap: Computed tomography of the brain is tempting because confusion persists, but she has no focal deficit or fall, and a cause has been identified.\n\nReference · Hazzard 8e, Ch. 58, p. 885."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-007e2eb2035ebca8845945d8",
@@ -533220,20 +533192,20 @@
     "id": "mcq-1f92ab765d4715b2aedfb521",
     "sourceIndex": 7480,
     "kind": "practice",
-    "q": "An 84-year-old with dementia and new inattention receives analgesia for a suspected hip fracture. After 30 minutes she is calm at rest but cannot rate pain. Which observation best establishes that analgesia permits the movements needed for investigation?",
+    "q": "An 84-year-old woman without delirium has been admitted with cellulitis. She answers aptly when the nurse faces her but misses questions asked while the nurse looks down at the chart. Which preventive measure best fits her needs?",
     "o": [
-      "Lifting the leg against gravity",
-      "Following instructions during imaging",
-      "Remaining relaxed during palpation",
-      "Tolerating passive external rotation"
+      "Scheduled orientation activities",
+      "Assisted bedside exercise sessions",
+      "Enhanced lighting and magnification",
+      "Amplified bedside communication"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**At the first reassessment within 30 minutes, look for nonverbal pain during necessary movement. Tolerating passive external rotation is a practical test of sufficient relief.**\n\n**A. Lifting the leg against gravity.** Active lifting demands motor effort beyond the passive movement used to judge analgesic adequacy.\n**B. Following instructions during imaging.** Cooperation depends on attention and does not establish comfort when the leg is moved.\n**C. Remaining relaxed during palpation.** Local pressure does not establish that she tolerates movement of the injured leg.\n**D. Tolerating passive external rotation.** Passive external rotation tests whether analgesia permits the movement required for investigation.\n\nTrap: A relaxed response to palpation can reassure at the bedside while leaving pain on passive movement undetected.\n\nReference · Hazzard 8e, Ch. 58, pp. 887, 888 and NICE CG103, recommendation 1.4.9 and NICE CG124, recommendations 1.3.1 to 1.3.3.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 887, 888 and NICE CG103, recommendation 1.4.9 and NICE CG124, recommendations 1.3.1 to 1.3.3",
+    "explanation": "**Delirium prevention targets the risk factor present. Understanding that depends on facing the speaker points to impaired hearing, which calls for amplification and suitable communication methods.**\n\n**A. Scheduled orientation activities.** These address cognitive impairment. They would be the choice if she heard well but had known cognitive impairment and could not keep track of the date or ward.\n**B. Assisted bedside exercise sessions.** Early mobilization addresses immobility. This would be the choice if she heard well but had remained in bed since admission.\n**C. Enhanced lighting and magnification.** These address vision impairment. They would be the choice if she heard speech well but could not make out printed menus or signs.\n**D. Amplified bedside communication.** She misses speech when she cannot see the speaker's face. An amplifying device, with staff instructed in communication methods, addresses this likely hearing impairment.\n\nTrap: Scheduled orientation activities can seem suitable for any older inpatient, but her missed questions depend on whether she can see the speaker, which points to hearing rather than orientation.\n\nReference · Hazzard 8e, Ch. 58, p. 888, Table 58-5.",
+    "ref": "Hazzard 8e, Ch. 58, p. 888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -533242,42 +533214,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 887, 888 and NICE CG103, recommendation 1.4.9 and NICE CG124, recommendations 1.3.1 to 1.3.3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 58, p. 888, Table 58-5",
+      "outcome": "VERIFIED",
+      "release": "unpark-v829",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lifting the leg against gravity.** Active lifting demands motor effort beyond the passive movement used to judge analgesic adequacy."
+          "body": ". Scheduled orientation activities.** These address cognitive impairment. They would be the choice if she heard well but had known cognitive impairment and could not keep track of the date or ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Following instructions during imaging.** Cooperation depends on attention and does not establish comfort when the leg is moved."
+          "body": ". Assisted bedside exercise sessions.** Early mobilization addresses immobility. This would be the choice if she heard well but had remained in bed since admission."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Remaining relaxed during palpation.** Local pressure does not establish that she tolerates movement of the injured leg."
+          "body": ". Enhanced lighting and magnification.** These address vision impairment. They would be the choice if she heard speech well but could not make out printed menus or signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tolerating passive external rotation.** Passive external rotation tests whether analgesia permits the movement required for investigation."
+          "body": ". Amplified bedside communication.** She misses speech when she cannot see the speaker's face. An amplifying device, with staff instructed in communication methods, addresses this likely hearing impairment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At the first reassessment within 30 minutes, look for nonverbal pain during necessary movement. Tolerating passive external rotation is a practical test of sufficient relief.**\n"
+        "text": "**Delirium prevention targets the risk factor present. Understanding that depends on facing the speaker points to impaired hearing, which calls for amplification and suitable communication methods.**\n"
       },
       {
         "options": [
@@ -533300,11 +533275,10 @@
         ]
       },
       {
-        "text": "\nTrap: A relaxed response to palpation can reassure at the bedside while leaving pain on passive movement undetected.\n\nReference · Hazzard 8e, Ch. 58, pp. 887, 888 and NICE CG103, recommendation 1.4.9 and NICE CG124, recommendations 1.3.1 to 1.3.3."
+        "text": "\nTrap: Scheduled orientation activities can seem suitable for any older inpatient, but her missed questions depend on whether she can see the speaker, which points to hearing rather than orientation.\n\nReference · Hazzard 8e, Ch. 58, p. 888, Table 58-5."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-10f85fde64ba6e17b04ea2a8",
@@ -534220,20 +534194,20 @@
     "id": "mcq-51e26d4a49a3f4d4f076246f",
     "sourceIndex": 7491,
     "kind": "practice",
-    "q": "A malnourished 74-year-old with alcohol dependence and delirium receives parenteral thiamine for suspected Wernicke encephalopathy. After 48 hours he eats normally but remains confused. Which statement applies if the diagnosis remains possible?",
+    "q": "A 74-year-old admitted with pneumonia becomes inattentive and severely agitated on day 2. His daughter reports heavy daily drinking that stopped on admission. Reorientation has failed, and he keeps pulling out his intravenous line. Which drug is most appropriate?",
     "o": [
-      "Injections continue for at least 5 days",
-      "Five days by either route suffice",
-      "Eating permits immediate oral prophylaxis",
-      "Oral follow-up after 5 days is unnecessary"
+      "Start haloperidol",
+      "Start lorazepam",
+      "Start quetiapine",
+      "Start dexmedetomidine"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A return to oral intake does not exclude Wernicke encephalopathy. If suspicion persists, continue parenteral thiamine for at least 5 days before oral treatment.**\n\n**A. Injections continue for at least 5 days.** Ongoing suspicion warrants the full minimum parenteral course. Oral supplementation should follow.\n**B. Five days by either route suffice.** The 5-day minimum applies to the parenteral phase unless the diagnosis is excluded.\n**C. Eating permits immediate oral prophylaxis.** Oral prophylaxis alone does not provide the indicated treatment for suspected encephalopathy.\n**D. Oral follow-up after 5 days is unnecessary.** Oral thiamine should follow the initial parenteral course even after the minimum treatment interval.\n\nTrap: Five days by either route would count oral doses toward a specifically parenteral treatment interval.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885, 889 and NICE CG100, recommendations 1.2.1.2 to 1.2.1.4.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885, 889 and NICE CG100, recommendations 1.2.1.2 to 1.2.1.4",
+    "explanation": "**Delirium due to alcohol withdrawal is treated with a benzodiazepine. In most other delirium these drugs are not first-line, because they can cause oversedation and worsen the mental change.**\n\n**A. Start haloperidol.** His drinking stopped on admission, which points to withdrawal, where a benzodiazepine is the treatment of choice. Haloperidol would fit intractable agitation without withdrawal after nonpharmacologic measures had failed.\n**B. Start lorazepam.** Abrupt cessation of heavy drinking with new inattention and agitation indicates withdrawal delirium. A benzodiazepine such as lorazepam is the treatment of choice.\n**C. Start quetiapine.** This atypical antipsychotic does not replace a benzodiazepine in alcohol withdrawal. It would be a reasonable alternative for distressing agitation without withdrawal if haloperidol had previously caused acute dystonia.\n**D. Start dexmedetomidine.** Its supporting trials were in ventilated intensive care patients, and he is not one. It would fit such a patient without withdrawal whose delirium resisted haloperidol.\n\nTrap: Start haloperidol is tempting for dangerous agitation, but the recent stop in heavy drinking makes this a withdrawal state that calls for a benzodiazepine.\n\nReference · Hazzard 8e, Ch. 58, pp. 885 and 889.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 885 and 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -534242,42 +534216,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG100",
-      "locator": "Ch. 58, pp. 882, 885, 889 and NICE CG100, recommendations 1.2.1.2 to 1.2.1.4",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 58, pp. 885 and 889",
+      "outcome": "VERIFIED",
+      "release": "unpark-v829",
+      "route": "unpark",
+      "changedAt": "2026-12-16T18:38:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Injections continue for at least 5 days.** Ongoing suspicion warrants the full minimum parenteral course. Oral supplementation should follow."
+          "body": ". Start haloperidol.** His drinking stopped on admission, which points to withdrawal, where a benzodiazepine is the treatment of choice. Haloperidol would fit intractable agitation without withdrawal after nonpharmacologic measures had failed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Five days by either route suffice.** The 5-day minimum applies to the parenteral phase unless the diagnosis is excluded."
+          "body": ". Start lorazepam.** Abrupt cessation of heavy drinking with new inattention and agitation indicates withdrawal delirium. A benzodiazepine such as lorazepam is the treatment of choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Eating permits immediate oral prophylaxis.** Oral prophylaxis alone does not provide the indicated treatment for suspected encephalopathy."
+          "body": ". Start quetiapine.** This atypical antipsychotic does not replace a benzodiazepine in alcohol withdrawal. It would be a reasonable alternative for distressing agitation without withdrawal if haloperidol had previously caused acute dystonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral follow-up after 5 days is unnecessary.** Oral thiamine should follow the initial parenteral course even after the minimum treatment interval."
+          "body": ". Start dexmedetomidine.** Its supporting trials were in ventilated intensive care patients, and he is not one. It would fit such a patient without withdrawal whose delirium resisted haloperidol."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A return to oral intake does not exclude Wernicke encephalopathy. If suspicion persists, continue parenteral thiamine for at least 5 days before oral treatment.**\n"
+        "text": "**Delirium due to alcohol withdrawal is treated with a benzodiazepine. In most other delirium these drugs are not first-line, because they can cause oversedation and worsen the mental change.**\n"
       },
       {
         "options": [
@@ -534300,11 +534277,10 @@
         ]
       },
       {
-        "text": "\nTrap: Five days by either route would count oral doses toward a specifically parenteral treatment interval.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885, 889 and NICE CG100, recommendations 1.2.1.2 to 1.2.1.4."
+        "text": "\nTrap: Start haloperidol is tempting for dangerous agitation, but the recent stop in heavy drinking makes this a withdrawal state that calls for a benzodiazepine.\n\nReference · Hazzard 8e, Ch. 58, pp. 885 and 889."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-87fd0cf73018adb564b47251",
