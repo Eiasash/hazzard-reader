@@ -51165,18 +51165,6 @@
       "sha256": "83f95b895bbb94131ab2e189d740b828968f85063d5481dcc2a6b567095a773f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-5ddc6de002298294aecf4637/option/2@98d69becf8eb78d38db84232a6984379381fc78dfd8a054740b5bfee0f01a627": {
-      "firstSix": "Acquired hemophilia A AHA is a",
-      "locator": "p. 1512",
-      "sha256": "be5c9b1f48c012419dc4d4e8ee30ff0e016f3794c24e5d6cd812e96a28ccef3a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5ddc6de002298294aecf4637/option/3@c05e8428ee64626db096405f313ed247c6a31efb0941efe6dc04c428b7632d9f": {
-      "firstSix": "Von Willebrand disease is the most",
-      "locator": "p. 1512",
-      "sha256": "98334f1bc49d7823b999f9690cf0122083a7571c9c505be44712fa4869357b5a",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-5ddc6de002298294aecf4637/trap@f9c34ea8bbd4e13bb1252eb95c30a502a1cf052a192e22130cc0f6529fc01b10": {
       "firstSix": "The most common acquired inhibitor is",
       "locator": "p. 1512",
@@ -54419,30 +54407,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-f5cea15d5772e299289c6e05/opening@3ae645f10af8ecbc9b786a2e971535590a4c1a66f9f4c0235feb2a3a7b2580b1": {
-      "firstSix": "Edoxaban 60 mg daily AFTER 5",
-      "locator": "p. 1520",
-      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f5cea15d5772e299289c6e05/option/0@98f7c644642e80e50db409da69a4dc81b58f5bc8dd504f9ccd541ce803217cda": {
-      "firstSix": "Edoxaban 60 mg daily AFTER 5",
-      "locator": "p. 1520",
-      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f5cea15d5772e299289c6e05/option/1@36b262248bb8b942623bd1b4648c1e81650c0f00fd1d2dc07270429593a573ca": {
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "locator": "p. 1520",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f5cea15d5772e299289c6e05/option/2@b984073e691fbccd70b617e50e10d73c44ac20d557a8d687653a5fc4ad5099dd": {
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "locator": "p. 1520",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f5cea15d5772e299289c6e05/option/3@bcbff36334ad7eb169ad57289a8ddf68e2d60b49837234a74cd6db2e6098aad2": {
       "firstSix": "Edoxaban 60 mg daily AFTER 5",
       "locator": "p. 1520",
       "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
@@ -138277,6 +138241,42 @@
       "sha256": "edb8f9f41b6c91a61ca348a4ee96ed9660fc221614c454da5d6b5072c4368207",
       "source": "Hazzard 8e"
     },
+    "question/mcq-003df542504723d03e5ab24c/opening@2c3dc1d486d77b1e5a8afb97ab9d05e3d28b43a5df33c644e2a5b8c692f1993e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The use of subcutaneous heparin for",
+      "sha256": "d166b031307cf0dd05a8126b7431be18aadb384232a3bc369afa091bd8114668"
+    },
+    "question/mcq-003df542504723d03e5ab24c/option/0@d0a7a2ef1ef337551413b9286daee3a1d344874731382866aee4a19c7fc10763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The most common acquired inhibitor is",
+      "sha256": "c37de26cfa67b2af55aab02ba3195fbb46aa8b691cb1901e3f3d9a432d604350"
+    },
+    "question/mcq-003df542504723d03e5ab24c/option/1@fab759a191cca20a4b296be517e7e6abf62d32a64e4d199b591f5a662fba7d65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Older adults presenting with an acute",
+      "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a"
+    },
+    "question/mcq-003df542504723d03e5ab24c/option/2@038efdbea889cdd8e8ef5aa77f987a9e963652873eb9887fa48a9e2a1b9d5a01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Causes of a prolonged PT with",
+      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8"
+    },
+    "question/mcq-003df542504723d03e5ab24c/option/3@bb2fa848b01b41dac135f3deedb7693a6fa789ea2a6ae996528088db6b03a6a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The use of subcutaneous heparin for",
+      "sha256": "d166b031307cf0dd05a8126b7431be18aadb384232a3bc369afa091bd8114668"
+    },
+    "question/mcq-003df542504723d03e5ab24c/trap@fc5836b1d8ad4823077cd18c989e5ff77e8e6e51853b00c8d76e2289910c0543": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The most common acquired inhibitor is",
+      "sha256": "c37de26cfa67b2af55aab02ba3195fbb46aa8b691cb1901e3f3d9a432d604350"
+    },
     "question/mcq-0257a339bb0b5542b5eaab3d/opening@190ecd4ba51e6ee1525ed88117dcd9b3599eb90b3a52b7809282c8e31ef7ad97": {
       "source": "Hazzard 8e",
       "locator": "p. 1458",
@@ -138825,6 +138825,42 @@
       "firstSix": "In particular an FEV1/FVC less than",
       "sha256": "0d5e05f01a8f639d6f526dedb587de632e89b64cdd0c4fe03af691748a979664"
     },
+    "question/mcq-1662fcc9226a1cc06b398ce0/opening@dcc6b166c4c93a06f54a50476d1d907b851038d036bd21142cec374985b973ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
+    "question/mcq-1662fcc9226a1cc06b398ce0/option/0@da79924fa137a788fe28191c9b10872dcd5381a300699073f1ae75c4efcc7ad7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
+    "question/mcq-1662fcc9226a1cc06b398ce0/option/1@acea5eaac9166db603a221c252358295e2cf09a06c8bf11c014efe791a6c1b76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Reversal Agents for Anticoagulants Heparin and",
+      "sha256": "033a62a9e13cb557ee44833def8e2a4b2247b3e7cc23325eca70e6aee4ee87ae"
+    },
+    "question/mcq-1662fcc9226a1cc06b398ce0/option/2@83352e1b59e76adcd322ee209545f7c48983731a7ad9c010390c960a3bc2017e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
+    "question/mcq-1662fcc9226a1cc06b398ce0/option/3@21090a7a2f6a4341e607854a695b610598a1c04082cf9a668d5030af65779df2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Idarucizumab is a humanized monoclonal antibody",
+      "sha256": "70d8d9cbc3dd171c1e95643676ae8d1ba0d244cb9e75ec30bd6efb9348a2b291"
+    },
+    "question/mcq-1662fcc9226a1cc06b398ce0/trap@e334d7c36bd79a49075e85272ad6878459b6a079caf1cf31f9f901604d60fb74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "The anticoagulant effect of warfarin can",
+      "sha256": "08d6969b67e94a2853984a630a25fcde9a785abcf23f2f6e5f776c030de3fa3e"
+    },
     "question/mcq-194e6e67331f1d1ceb838a5b/opening@1b4974ef571b7b22f1e2906dbfb2566db246a894af8ebcfe19a5c23d459a554e": {
       "source": "Hazzard 8e",
       "locator": "p. 675",
@@ -138944,6 +138980,48 @@
       "locator": "p. 1231",
       "firstSix": "Thus the FEV1 to FVC ratio",
       "sha256": "8c0f52c25792545b4a85cf83950a4d5e40dca388c7ab6e43fd233a502a832d45"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/opening@3f3feff52e0ab5189e5f6c13ffa38aab1b4d7c4b80c3d8907a7c90891d6208fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/opening@ed0f47db0c6dc192730d33a9762d07c16cc919b9a966b40d7741a764a8d945f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "This includes drug-induced thrombocytopenia which is",
+      "sha256": "9f1e8cd5a3ef655e0954d4cdc64c33171cf4c422bc77aeeded6a40496735503d"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/0@23c803f0ce7693b9b6b68e8d4c9f9de04047ad3b0916c9f132f4884a4f8d472d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "sepsis or an accelerated antibody-mediated clearance",
+      "sha256": "995d8385e82a720d6cddce19e1d55f2f502cb414bee499245b3b46df8e282d81"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/1@0687570dfaaaee757081db1ae5cba3d2fdd2512b1e04c1b7dddc8a0a05ec58ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/2@ab6f88f58b4aa9635122f072e9c0c917d5d9e8cff9c0de987fb7b2cf1b220b4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/option/3@29838cde044464bdd03b1379d108ef050f55b82b0757480a5f3f9bca4b3f4868": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Primary ITP is diagnosed in the",
+      "sha256": "97bdee79ad50987a754de3d189fcac3b4275a1fc27ebb085e03b5310e4c5418f"
+    },
+    "question/mcq-1b8747bd66b1e112f9580d7e/trap@522bc7c9e160f689f4c04ebf1104bcee212d2f14886d8e97f66c281577c7c855": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "While the timing severity and duration",
+      "sha256": "39f38ca467f439718bbaf353045e8968a1d64974742e1c72b6654fb2f9e6b8f5"
     },
     "question/mcq-1e199ab7c7993fefc6b2c1bd/opening@2bd5b1e37ed62d4097a04679c652abb09852b92b373205cf472749034d2d320b": {
       "source": "Hazzard 8e",
@@ -140409,6 +140487,18 @@
       "firstSix": "Patients 65 years or older with",
       "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
     },
+    "question/mcq-5ddc6de002298294aecf4637/option/2@c05e8428ee64626db096405f313ed247c6a31efb0941efe6dc04c428b7632d9f": {
+      "firstSix": "Von Willebrand disease is the most",
+      "locator": "p. 1512",
+      "sha256": "98334f1bc49d7823b999f9690cf0122083a7571c9c505be44712fa4869357b5a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5ddc6de002298294aecf4637/option/3@98d69becf8eb78d38db84232a6984379381fc78dfd8a054740b5bfee0f01a627": {
+      "firstSix": "Acquired hemophilia A AHA is a",
+      "locator": "p. 1512",
+      "sha256": "be5c9b1f48c012419dc4d4e8ee30ff0e016f3794c24e5d6cd812e96a28ccef3a",
+      "source": "Hazzard 8e"
+    },
     "question/mcq-5f67fdb56e7f304741751590/opening@b058bfa5e293a5abc9bab5deafef9158fbe566a129e6475a5d113dd8bfd9e8f0": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
@@ -140871,6 +140961,42 @@
       "firstSix": "Exercise stress testing is indicated in",
       "sha256": "a5768673faaa0c806f41398c4e56215698effe5ba8b02284d3d7f0e0e3c5a54e"
     },
+    "question/mcq-6be0a8f68c679f087329fc61/opening@11fd343ad5f8687ffb9fc36276ec779bb37d72448321fc971e4854b7c2fa019b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-6be0a8f68c679f087329fc61/option/0@9139f2f85f99b931d3c994e991bc08412e9e787204231e0e6db63f12c35b0ae8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-6be0a8f68c679f087329fc61/option/1@929ddea855dd75a3e63624bc777ca5cb5e5b21546b2632c8c328b4283ef4ef5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-6be0a8f68c679f087329fc61/option/2@e354951f42c36b34bb17c31b66f094b8068f0e1c3eec9f1b615cd6919412c14f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-6be0a8f68c679f087329fc61/option/3@699d2a9ea340b9f1f72ecd772f94d6d7eea45804832c93a11aa2cb7ab980c6ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin's narrow therapeutic window INR 2.0",
+      "sha256": "ddfc20fb302d22a23f0a873fc447be7202cc555e3f28d0fbca6f06056136e113"
+    },
+    "question/mcq-6be0a8f68c679f087329fc61/trap@c442d43d0eee1fc9d66e203a26711e0ab730f47bda25bd118baa4954f0a029f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
     "question/mcq-6bef22d3f54a4ab9a474346a/opening@7a23d0e355a0d253fcfc0cdcee757ecfbe3ea7ef7bd28ec71dea711c05ac00a4": {
       "source": "Hazzard 8e",
       "locator": "p. 670",
@@ -140991,6 +141117,48 @@
       "firstSix": "This pseudonormalization of LV filling is",
       "sha256": "0660b317ba596e0326f10342bba2f732f4315459d174b6cccf058bf2cdcc85ba"
     },
+    "question/mcq-6d06d4769bd40b5cf33c539e/opening@d0a6f2e6ecab829ff8a947c12b3c4b5d02adfdf29321a522ecc97c16e3644ae2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Spurious thrombocytopenia is due to exogenous",
+      "sha256": "1853e9a83de5f7a5f6d950002d4ad974a14efb94069c920af826b60d2586ab40"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/opening@f43d9643352470f65eb44f291f2c1a88380310f3e18f3050a2e3bc00f318be92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "This can be identified by examining",
+      "sha256": "db4bae7c1f0522bea67da92b36276094d3268a945a072029157528326e0ad7ad"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/option/0@21483583bcab43f1a292a4a65ff314ec5c12d254a2f4dbee4ff80b0615218d5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "A bone marrow examination is not",
+      "sha256": "bddbf3cfbc2de2c4529d7cf7e06301fce01ee61e8825f7a5d9cfc3d8ea817620"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/option/1@ce8f2c739b652e8975c866ef83ef2c0925f15d9dd9494da68ebadcd82f22e27d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Although there is no test that",
+      "sha256": "7041c6e46a3c10a6fbba40fffb95147be9b80b69f5858b941e17276b3daf0d4a"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/option/2@dc1b80a32095a9fbc6d9ade68d4d7eaf89d1d19189136c40971d77f5a8322410": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "This can be identified by examining",
+      "sha256": "db4bae7c1f0522bea67da92b36276094d3268a945a072029157528326e0ad7ad"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/option/3@11c4c0c7da4a4c25433692b8083fd0db2bb7922283785369985bb479239e7c6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "These disorders commonly include nutrient deficiencies",
+      "sha256": "423949def8a7effc04cc366d55b4be6649d96c38d3599aaf534bd5d05df0e6c3"
+    },
+    "question/mcq-6d06d4769bd40b5cf33c539e/trap@9fe558800c627e1b947a7c92e40bb8cef595b2078df1498b59adbe779e36d734": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "Although there is no test that",
+      "sha256": "7041c6e46a3c10a6fbba40fffb95147be9b80b69f5858b941e17276b3daf0d4a"
+    },
     "question/mcq-7169d508fbc7c3516da73bc7/opening@cc9256d469caf64b468ed793883bfd32659cec36135eefedeef434756ca81b26": {
       "source": "Hazzard 8e",
       "locator": "p. 146",
@@ -141026,6 +141194,42 @@
       "locator": "p. 146",
       "firstSix": "Patients are asked to stick their",
       "sha256": "5e583d91246c02a7307affc02a9dc9bc831cd1e08c89f3ed20588da90ec40b6e"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/opening@7c24d06e0ec885632f65f731f5788ec07f679887e9ee638522c3955c8f8049cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "PT prolongation is commonly seen in",
+      "sha256": "5fb03945a46f7e1db4fd0b54a50817987b04973eacfca67d0212486cae02de38"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/option/0@65fb3ddbf233e7ec6bdfb0d144d023a4cd557b0101c94a0387d09cf9273b94a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "The use of subcutaneous heparin for",
+      "sha256": "d166b031307cf0dd05a8126b7431be18aadb384232a3bc369afa091bd8114668"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/option/1@003923f028063497cc6104e84ee24d56f880104b58c1df8f1e86d1aa8d66a10d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Causes of a prolonged PT with",
+      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/option/2@dcf0e4eabd5354312bb403ff97a1aa473fcd9935ac8626eaaed36cd8cecbf702": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1513",
+      "firstSix": "aMay be inherited or acquired",
+      "sha256": "2e4b151fbf6fed18bc29a4902e183043058e0884394c656261be827419cebaa2"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/option/3@1af0694c524041195c658c3f79a48fb844b6e495984d5a50505adaa59fde0766": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "PT prolongation is commonly seen in",
+      "sha256": "5fb03945a46f7e1db4fd0b54a50817987b04973eacfca67d0212486cae02de38"
+    },
+    "question/mcq-73ab0fbbb460bbe9088d9788/trap@156a3a0a6c9bec6ea558169e58c63278f4f679f953f4badf99741598a5b2d6b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1512",
+      "firstSix": "Causes of a prolonged PT with",
+      "sha256": "77571fa998d26c911d283bc63f81d6efc4bd6940f10584864183b015d87462e8"
     },
     "question/mcq-73c9df244f6fb4c4b5cdbdff/opening@cb962d156bfd4bef48672f7ef2681716cd71df61bb41fd36eadcd992409aa133": {
       "source": "Hazzard 8e",
@@ -141498,6 +141702,48 @@
       "firstSix": "In addition whereas AMT-4 O3DY and",
       "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
     },
+    "question/mcq-86c6fb4c451d935ff6efb087/opening@53d30d2ba67291f973a10f66a6d9ed235d1fd0ff22d19d8905d3bc74e6701e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/opening@ddd250400856faf273ac5cd141686b66d9c9ab0eb3c52db071bc7a7e9450d8af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/option/0@1e67b0fc8c7d3c9236e83eb7d4c4de8ce52253d11fb09cd6f986846914591f10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/option/1@337641ec91ffc6f0070d11918571fab8b3c2a60984a0160eac17e82199460f3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/option/2@e765f60dc966945b30e9e3b00a56d64592b6fb3af8031c675b81ffbc54b4197b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/option/3@c6e1253f8ecc6c8dbe517fcb51517a927aa1b9d3bc9229d3be7839e33f1969b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
+      "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
+    },
+    "question/mcq-86c6fb4c451d935ff6efb087/trap@98cdee75c3369af267e5a513afba7ba87f881fb71b5a36478f24acd70d020a35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As a result these bleeding risk",
+      "sha256": "372bda7bf65e6040a1f7834055629acdf295c73ac6b71ad5e2ed723493ce6efa"
+    },
     "question/mcq-87cb40a668e54a5b381be3d5/opening@53ea30fb7469f3c68e9fef080988bc47a52e55437bb9c595a049548f20510caa": {
       "source": "Hazzard 8e",
       "locator": "p. 586",
@@ -141665,6 +141911,48 @@
       "locator": "p. 584",
       "firstSix": "For example maximum oxygen uptake appears",
       "sha256": "5fc6b005ad7a57a2965df21c88aafe724db2dd85407d50e8f5919daa400978e5"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/opening@210bc936d610edd766f48f71208b624892aa8c9ffe332f6cb942995c4160d753": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "aPL titers at the time of",
+      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/opening@287a24d1f9c4a7a8dc0498a6fbd056dd21c7c46efa5cc7dfa699f275140e9c18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As such guidelines recommend that an",
+      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/0@928d0d8ef0fadea44b420e330bfb56513bea78f3231f5cce0b7e3a3a1184d858": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As such guidelines recommend that an",
+      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/1@ef77feb4015c2f9f3737eedcf33565e52c24ca09c917c67a49b0bb96e4c3b4e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "As such guidelines recommend that an",
+      "sha256": "d85a5a53ccf16be42ebc396fcb44aa47a5c4b8e67839defd080497930daef6c9"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/2@1ab6f374395e548292c3172e3a46ee4c83e9c4975bc006078191e0aeec574b10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "aPL titers at the time of",
+      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/option/3@d31dbb02ca4f3379224d233331f55855b12a8f203f7149693b0ee1a5aa546647": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "The prevalence of aPL increases with",
+      "sha256": "2d315b4cb9f0ff41a997c42b17272247750b72864ed78698f5171f4718a01488"
+    },
+    "question/mcq-8e971c538dcb5e4568a3d16a/trap@6e6cfe4ed53a82482d4920e98b82119e5c25c6961a939312cb5b1575d5ccb984": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "aPL titers at the time of",
+      "sha256": "cdd7d61b33c35620d09bc41b04e7d10a4ee55115567d4accbc99e52080d25b4f"
     },
     "question/mcq-8f17dcaf82076af1d15cd089/opening@85600c3627c76eb18d33cea5b191771dc9505a9020890b5100572ab97dcc00e7": {
       "source": "Hazzard 8e",
@@ -143407,6 +143695,48 @@
       "firstSix": "In contrast to impaired episodic recall",
       "sha256": "e5049e60b33288b3cbb0cb77211556d314cc4b31d228de7769c882339916e6c2"
     },
+    "question/mcq-bcf47bd71ffca2735e5852de/opening@98fb1e159d6f4f53af22c790354d683b924abfa0207ebab9ebc00cab79373902": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/opening@d6b84859e0664b5834b47aded19962fb3a5e5122d356f1344e4bc0c685972ff2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "In suspected PE the performance characteristics",
+      "sha256": "5d480062286e4d9f0b2dbbb5ce798d298c0191c91bf05424d89a728dd2ace5b8"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/option/0@707aa24294ada236f4074524b3bf80c1a8a4723d06ad05838cfd63fb99b1a79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/option/1@f17032f883ab47e50cef4bc911a2256a7452f2c39b4c11d1f628ef2acd1baea5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Outpatients with a low clinical probability",
+      "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/option/2@8e74aa0b15c9ec7e05983692fd26ff5c608ab6f0528be9ec0512458ab4db1185": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/option/3@9b474d3f28564c638f799fd8fb7d63c3d912650f547c1f50cca36debbd4d242d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Imaging Chest Radiography The diagnostic utility",
+      "sha256": "5bd1648d5f86d4fa51765c051dd5d71295f65ac851cdff94bcdc0d6f973fa926"
+    },
+    "question/mcq-bcf47bd71ffca2735e5852de/trap@b02bcb1fa7efeb533f8696e177c9e6702cf98888516533734d1c6ebf03bec69a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
     "question/mcq-be362aea14cc4be68cd6ec99/opening@57f3a52644be30459cb821e70e0d4f35e518c16529736553245fd167be62bc62": {
       "source": "Hazzard 8e",
       "locator": "p. 1459",
@@ -143947,6 +144277,48 @@
       "firstSix": "Magnetic resonance imaging MRI is preferred",
       "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
     },
+    "question/mcq-d7ed304997c595fe2a3b0825/opening@536488da25df529a2d9876742a7e5bdb449ae34f551befd521be1a25d54b56a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/opening@e814d2ee752b5d9b19c850fcb571c328bbd0faf63d955f2a4d176f424be7c849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/option/0@c0aafad3c5e0d021881535a0799cf76b6efc49dee98f4795cfe260b35e37a0cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/option/1@86aba54e829fc5fac0e1723e31a086cbc44ab29c638260544fa78cfef46e4109": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "In general VTE provoked by a",
+      "sha256": "a18b401f89ef371b22544d2828d82cf54d53bcd194c78479e1403cb966076b69"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/option/2@c7047810b4b3fada3871d8e25ad0e8a9221bd05e492a860cbc424b10463bbac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/option/3@5d4e86179d9f3715d3a33639c87e1a8badf28a5b639a5db328903f1d9993b89f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
+    "question/mcq-d7ed304997c595fe2a3b0825/trap@7b9b6a4eea6e569b09ba88a316ebfee4c485cec89ace1577c96dc90faf199a6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
     "question/mcq-e0bf606631d39d978d9c5c9e/opening@626101530ca347a82e5d56aabe5344bbaa2f9500be49c19ffb4fae65e3185922": {
       "source": "Hazzard 8e",
       "locator": "p. 1123",
@@ -144254,6 +144626,48 @@
       "locator": "p. 1532",
       "firstSix": "When a decision is made to",
       "sha256": "de81bde2a6529ce1e4b127e4cf57763fdb2228870e278eb0ad69766ae1be1a01"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/opening@9f81810ca5cb73fb32dc3e2785d118bfc405d4d9b67146529122c98f8494b3b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Outpatients with a low clinical probability",
+      "sha256": "61ad13837d83362349253f81758ac7aa74dea10c9ef87980e2fae9bdb1df55d8"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/opening@d799f32758ce1d7d901fd39db7d080a546b0394942f05f328b4b8f33cdd099cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The age-adjusted threshold is equal to",
+      "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/option/0@906fcacb604cb9e75d636f5328e0108484790b73f63beb625cdf1206305743fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/option/1@3a14046a913c01e24ba17c5ec93baa3a0fc71ad90a38cdc4aafb0542b7fb0577": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The age-adjusted threshold is equal to",
+      "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/option/2@985a0f33d54e84c2a4a0122fd537c71a67d61c84c98c68e4b666cd2160e29162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/option/3@c236dc0dea3af54b61906b97e2d7a30c758a1b716ed08eb393595e63357816fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Conversely a positive d-dimer result must",
+      "sha256": "8042fd2c392a6798a34394b8a51c0c56e4b9a0ca011fa7ff4bf5390711f6f3b1"
+    },
+    "question/mcq-eb262b0222becf0d8a469e15/trap@8131a3b07066191567f8bbf7fb76540df52f5a80e6c7fd25f2f40cafaad7bfef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "The age-adjusted threshold is equal to",
+      "sha256": "7b9201bb6e8afce48671ce9f582e6b0cbfd501221e23ac266fba64cbfc890422"
     },
     "question/mcq-ebc121a677a9b0662abbb08f/opening@c9eb1b16a497cbb1f03e13eda0be9da48201ddcf6fca5a12c0cd73761f8b3d71": {
       "source": "Hazzard 8e",
@@ -144693,6 +145107,30 @@
       "firstSix": "This explains the reduced β-adrenergic responsivity",
       "sha256": "fdf5f1f456d04c6495b944a6cf62fb582a94c8aabe746fe8ae0ee2f1c3422c1e"
     },
+    "question/mcq-f5cea15d5772e299289c6e05/option/0@bcbff36334ad7eb169ad57289a8ddf68e2d60b49837234a74cd6db2e6098aad2": {
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "locator": "p. 1520",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f5cea15d5772e299289c6e05/option/1@98f7c644642e80e50db409da69a4dc81b58f5bc8dd504f9ccd541ce803217cda": {
+      "firstSix": "Edoxaban 60 mg daily AFTER 5",
+      "locator": "p. 1520",
+      "sha256": "7232354f338059b83ef11ff9a83438de19d74b309305027f79acfda5a85f0563",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f5cea15d5772e299289c6e05/option/2@36b262248bb8b942623bd1b4648c1e81650c0f00fd1d2dc07270429593a573ca": {
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "locator": "p. 1520",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f5cea15d5772e299289c6e05/option/3@b984073e691fbccd70b617e50e10d73c44ac20d557a8d687653a5fc4ad5099dd": {
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "locator": "p. 1520",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
+      "source": "Hazzard 8e"
+    },
     "question/mcq-f779540fe0e0a119768488df/opening@5b5d529cdd603c1815d91bd0e294b02618c7a025f99d299c86a1e15dafac9e90": {
       "source": "Hazzard 8e",
       "locator": "p. 143",
@@ -144734,6 +145172,48 @@
       "locator": "p. 143",
       "firstSix": "Isolated abducens palsies may be a",
       "sha256": "28a839809e0203f8d7b978abb486d9289e38aa503ca67c3f86241eb89f46e6af"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/opening@36ac7ac4b6560304e3b332a1181764fe025ea0485eff16821442a55cbd496528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Thrombolytic therapy Given the high mortality",
+      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/opening@5d2c15b92dff69bc602a60a3b819ecd31ba427742ca2f178719cb829b06687a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Particularly patients older than 75 years",
+      "sha256": "3857552a4704f2378a9397fa96420051ea788fc8ed8b994d3e79d9832b498771"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/option/0@390eb1ee79978e10feebc3713d7c33cdd4e515b2fe56686caa5a2d588403ba02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "When compared to UFH for VTE",
+      "sha256": "8333fd4ebe466b5c0c804b38683c2c6e316750589e85b641cbec597c725819ef"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/option/1@38fe8784d94b85ab6bc35af2d1204d2bebee97f369784a66c7915ffdabddedf6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Thrombolytic therapy Given the high mortality",
+      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/option/2@8c52b32ad2be5630ea450b4ed4c7d8e93e00e00682b9c29a9d9a122b3bb7bf6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "The role of thrombolytics for patients",
+      "sha256": "fed58c993fff834e8a9b109353adbb5c81bdd7ee53d372df50be7bac74205ff9"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/option/3@b6d62afe8cadcf52a68cdf3f4e6b41613d38e447038249498b6e4a534fe72757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin initiation must be overlapped with",
+      "sha256": "abfe62da52c1517d1ae89041abe31326f3aa483056066a781465ee7f00478bff"
+    },
+    "question/mcq-f8a2e497cc179c1f260067b2/trap@5e3a98a302f59b68abd133e5b92b0542e67449fec8b5dac9cb11a320f9cd3f99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Thrombolytic therapy Given the high mortality",
+      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4"
     },
     "question/mcq-f8f97fba3bb65c5823b4e2d9/opening@34564d398eb4d1eb6b1ba9d52650833e9dc8db1a885d4bcd2361925e32bdeb26": {
       "source": "Hazzard 8e",
@@ -157059,6 +157539,10 @@
       "issue": "laneC-1_6/fix4-mitral-annulus",
       "change": "c2c6fd1db8f550e69006794db2289d3bd79aaeb9edab256307a33c75a866df4c"
     },
+    "question/mcq-5ddc6de002298294aecf4637": {
+      "issue": "laneC-8/trim-acquired-hemophilia",
+      "change": "25fab83b99e4c6d267affd9df2000d4efdcf9f42b61cc940d68a3daf6bbb4dd9"
+    },
     "question/mcq-64d4ad4ec18962c15d27efb3": {
       "issue": "laneC-1_6/fix4-pseudonormal",
       "change": "c0f6b53056e6ea759c980a685edc3c4befe19d2447334f761a66de1981c1a5a3"
@@ -157115,6 +157599,10 @@
       "issue": "laneC-1_6/fix3-stereognosis",
       "change": "a0609c94ef55370d49953c68344a301b5c5b1fa03b104074e5a9e5a02008a013"
     },
+    "question/mcq-c55bf217022d2261a5544f7e": {
+      "issue": "laneC-8/trim-itp-prednisone",
+      "change": "e17b64ce76c2fd593e40d43f57ddee1ea16f849fb04add3816c1dc3e6f1817ea"
+    },
     "question/mcq-e58e609b4c5c37b896499606": {
       "issue": "laneC-2/adrenal-growth-single",
       "change": "79b86512f9fb7a206748accb8fcd00b76759665efda6f5eac6c85387673b6e9d"
@@ -157130,6 +157618,10 @@
     "question/mcq-f38c7ddac35cf3704155870e": {
       "issue": "laneC-1_6/fix4-max-heart-rate",
       "change": "7f6af8e877d34d1cf1fb863e354e8f10d362bb4e018e8f9b307243da07f3ed56"
+    },
+    "question/mcq-f5cea15d5772e299289c6e05": {
+      "issue": "laneC-8/trim-edoxaban-renal",
+      "change": "4eb378885f3b3dda20c5bc114525579624f17060f9b433fb013f1b9c084384c0"
     },
     "question/mcq-fea4794b24a24e9a14a8025d": {
       "issue": "laneC-1_6/fix4-training-counselling",
