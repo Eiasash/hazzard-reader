@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v820",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane C practice questions on thin high-yield topics (cognitive aging, endocrine, neurologic examination, cardiovascular aging, syncope, skin and respiratory aging): 83 new and 20 rewritten to the question standard"
+      ]
+    },
+    {
       "version": "v819",
       "date": "2026-12-16",
       "changes": [
