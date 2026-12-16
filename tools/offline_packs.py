@@ -41,7 +41,7 @@ def group_for(path, chapters):
         return 'drugs', None
     if path.startswith('chapters/'):
         return 'chapter-art', None  # Art linked directly from the shell.
-    return ('search' if p.stem == 'search-index' else 'references'), None
+    return ('search' if path.startswith('data/search/') else 'references'), None
 
 
 def replace_generated(path, payload):
