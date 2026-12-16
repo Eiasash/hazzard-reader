@@ -30,6 +30,13 @@ window.HazzardExamAttempts=(()=>{
     const result=v.history[s.id],removedBlank=s.status==='submitted'&&!Object.hasOwn(v.history,s.id)&&!Object.keys(s.answers).length;
     return (validResult(result)||removedBlank)&&record(s.commit)&&HazzardMCQ.validStore({version:1,answers:s.commit.answers})&&Object.keys(s.commit.answers).length===size&&Object.keys(s.commit.answers).every(id=>s.ids.includes(id))&&HazzardReview.valid(s.commit.review);
   }
+  // A result saved with its sitting's answers reopens as that sitting, read-only. Entries without them keep their totals.
+  function storedSitting(id,r){
+    const size=sittingSize(r?.sitting),ids=r?.ids;
+    if(!validResult(r)||!Array.isArray(ids)||ids.length!==size||new Set(ids).size!==size||!ids.every(idOK)||!record(r.answers)||
+      !Object.entries(r.answers).every(([q,n])=>ids.includes(q)&&Number.isInteger(n)&&n>=0&&n<=4)||!Array.isArray(r.flags)||!r.flags.every(q=>ids.includes(q)))return null;
+    return {id,sitting:r.sitting,status:'submitted',startedAt:r.at-r.timeMs,deadline:r.at,ids:[...ids],answers:{...r.answers},flags:[...r.flags],position:0,at:r.at,commit:null,crossed:{}};
+  }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
   function merge(a,b){
     if(!a)return b;if(!b)return a;
@@ -50,7 +57,7 @@ window.HazzardExamAttempts=(()=>{
     }
     return {version:1,at:Math.max(a.at,b.at),session,history};
   }
-  return {KEY,empty,valid,read,merge,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,
+  return {KEY,empty,valid,read,merge,storedSitting,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,
     basicSittings:()=>Object.keys(BASIC_SITTINGS),
     appealIds:sitting=>Object.keys(BASIC_SITTINGS[sitting]?.acceptedOverrides||{})};
 })();
