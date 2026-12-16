@@ -35355,20 +35355,20 @@
     "id": "mcq-b908f69d4209b7df1626ff41",
     "sourceIndex": 527,
     "kind": "practice",
-    "q": "An 80-year-old with type 2 diabetes and body mass index 32 kg/m² reports exhaustion most days. Grip and gait are in the lowest adjusted fifths. He takes metformin, glycated hemoglobin is 7.4% and protein intake is 1.3 g/kg daily. Which outcome should define success of his lifestyle program?",
+    "q": "An 80-year-old with diabetes, obesity and physical frailty wants to visit neighbors again. Glycated hemoglobin is 7.4%. He rises from a chair using the armrests and turns steadily. On level ground he pauses repeatedly from fatigue despite stable cardiovascular findings. Which goal should guide his lifestyle program?",
     "o": [
-      "Greater walking independence",
-      "Intentional body weight loss",
-      "Higher daily protein intake",
-      "Lower average glucose levels"
+      "Longer uninterrupted outings",
+      "Better lower limb strength",
+      "Intentional weight reduction",
+      "Lower average glucose"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Exhaustion, weakness and slowness indicate physical frailty. Improving function is the principal goal of lifestyle treatment in this setting.**\n\n**A. Greater walking independence.** Maintaining mobility and preventing disability take priority once physical frailty complicates diabetes.\n**B. Intentional body weight loss.** Intentional loss would be a useful target for a fit older adult with obesity, but his physical findings shift the emphasis to function.\n**C. Higher daily protein intake.** Increasing intake is important below the general minimum of 0.8 g/kg daily, whereas he already receives 1.3 g/kg.\n**D. Lower average glucose levels.** His glycated hemoglobin of 7.4% is already below the usual individualized goal of 8% for many people with frailty.\n\nTrap: Intentional weight loss is appealing because of obesity, but his three physical deficits change the principal goal.\n\nReference · Hazzard 8e, ch. 42, pp. 619–621, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12.",
-    "ref": "Hazzard 8e, ch. 42, pp. 619–621, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12",
+    "explanation": "**In diabetes with physical frailty, prioritize functional recovery. Limited endurance makes sustained walking the main target for this patient.**\n\n**A. Longer uninterrupted outings.** He completes the transfer and turn but needs repeated rests once moving, identifying endurance as the obstacle to visiting neighbors.\n**B. Better lower limb strength.** Dependence on another person for rising would shift priority to transfers, whereas he stands using the armrests.\n**C. Intentional weight reduction.** Weight loss can be an appropriate primary goal in a fit person with diabetes and obesity, whereas established frailty favors functional goals.\n**D. Lower average glucose.** A glycated hemoglobin of 7.4% is below the suggested target of 8% for many people with frailty, so tighter control is not the immediate priority.\n\nTrap: Lower limb strength is a tempting target because he pushes on the armrests, but he can already rise without another person.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1.",
+    "ref": "Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1",
     "images": [],
     "topic": 3,
     "law": false,
@@ -35380,43 +35380,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 619–621, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12",
+      "locator": "Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Greater walking independence.** Maintaining mobility and preventing disability take priority once physical frailty complicates diabetes."
+          "body": ". Longer uninterrupted outings.** He completes the transfer and turn but needs repeated rests once moving, identifying endurance as the obstacle to visiting neighbors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intentional body weight loss.** Intentional loss would be a useful target for a fit older adult with obesity, but his physical findings shift the emphasis to function."
+          "body": ". Better lower limb strength.** Dependence on another person for rising would shift priority to transfers, whereas he stands using the armrests."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher daily protein intake.** Increasing intake is important below the general minimum of 0.8 g/kg daily, whereas he already receives 1.3 g/kg."
+          "body": ". Intentional weight reduction.** Weight loss can be an appropriate primary goal in a fit person with diabetes and obesity, whereas established frailty favors functional goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower average glucose levels.** His glycated hemoglobin of 7.4% is already below the usual individualized goal of 8% for many people with frailty."
+          "body": ". Lower average glucose.** A glycated hemoglobin of 7.4% is below the suggested target of 8% for many people with frailty, so tighter control is not the immediate priority."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exhaustion, weakness and slowness indicate physical frailty. Improving function is the principal goal of lifestyle treatment in this setting.**\n"
+        "text": "**In diabetes with physical frailty, prioritize functional recovery. Limited endurance makes sustained walking the main target for this patient.**\n"
       },
       {
         "options": [
@@ -35439,7 +35439,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intentional weight loss is appealing because of obesity, but his three physical deficits change the principal goal.\n\nReference · Hazzard 8e, ch. 42, pp. 619–621, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12."
+        "text": "\nTrap: Lower limb strength is a tempting target because he pushes on the armrests, but he can already rise without another person.\n\nReference · Hazzard 8e, ch. 42, pp. 618, 628. American Diabetes Association, Older Adults 2026, recommendations 13.7b and 13.11–13.12. Izquierdo et al., J Nutr Health Aging 2025, section 2.1."
       }
     ],
     "content_changed": true
@@ -49230,20 +49230,20 @@
     "id": "mcq-b2952aa21770b352a5cbc44b",
     "sourceIndex": 678,
     "kind": "practice",
-    "q": "An 82-year-old inpatient with frailty is recovering from pneumonia. She uses a walking frame and starts supervised exercise comfortably. Her form deteriorates on later repetitions despite stable vital signs, then recovers after rest. Which adjustment best preserves the daily prescription?",
+    "q": "An 82-year-old inpatient with frailty and knee arthritis receives morning oxycodone. During rehabilitation after pneumonia she struggles with either strengthening or balance tasks, whichever comes last, whether the appointment is before breakfast or after lunch. Vital signs remain stable. Which modification fits?",
     "o": [
-      "Split the daily training volume",
-      "Substitute seated resistance work",
-      "Reschedule around sedating medicines",
-      "Introduce supported balance drills"
+      "Split the training sessions",
+      "Use seated resistance exercises",
+      "Reschedule around the analgesic",
+      "Add supported balance practice"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When limited tolerance interrupts inpatient rehabilitation, dividing the daily program between morning and afternoon allows recovery between exercise periods.**\n\n**A. Split the daily training volume.** Her return to good performance after a rest supports completing the remaining work in a separate session.\n**B. Substitute seated resistance work.** This helps when painful weight bearing limits exercise, whereas she tolerates the same movements after resting.\n**C. Reschedule around sedating medicines.** Moving the session makes sense if drug-related drowsiness limits participation, whereas she tires only after initially exercising well.\n**D. Introduce supported balance drills.** Postural instability would justify specific balance work, whereas her technique deteriorates specifically with accumulated effort.\n\nTrap: Seated resistance work can ease painful weight bearing, but the same tasks are well tolerated again later in the day.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2.",
-    "ref": "Hazzard 8e, ch. 42, pp. 617–618. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2",
+    "explanation": "**Difficulty tied to accumulated effort across different exercises favors dividing inpatient training between morning and afternoon.**\n\n**A. Split the training sessions.** Changing the exercise order shifts which tasks become difficult, suggesting a limit on sustained effort.\n**B. Use seated resistance exercises.** Knee pain provoked by loading would favor this adaptation, whereas failure varies with task order.\n**C. Reschedule around the analgesic.** A reproducible decline during peak sedation would favor changing the appointment, whereas performance worsens with cumulative work.\n**D. Add supported balance practice.** Unsteadiness specific to standing tasks would favor balance work, whereas the difficult exercises change when their sequence changes.\n\nTrap: Rescheduling around the analgesic is tempting because opioids can impair coordination, but the deterioration tracks accumulated work.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 55, p. 821. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2.",
+    "ref": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 55, p. 821. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49255,43 +49255,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 617–618. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2",
+      "locator": "Hazzard 8e, ch. 42, pp. 617–618 and ch. 55, p. 821. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Split the daily training volume.** Her return to good performance after a rest supports completing the remaining work in a separate session."
+          "body": ". Split the training sessions.** Changing the exercise order shifts which tasks become difficult, suggesting a limit on sustained effort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Substitute seated resistance work.** This helps when painful weight bearing limits exercise, whereas she tolerates the same movements after resting."
+          "body": ". Use seated resistance exercises.** Knee pain provoked by loading would favor this adaptation, whereas failure varies with task order."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reschedule around sedating medicines.** Moving the session makes sense if drug-related drowsiness limits participation, whereas she tires only after initially exercising well."
+          "body": ". Reschedule around the analgesic.** A reproducible decline during peak sedation would favor changing the appointment, whereas performance worsens with cumulative work."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Introduce supported balance drills.** Postural instability would justify specific balance work, whereas her technique deteriorates specifically with accumulated effort."
+          "body": ". Add supported balance practice.** Unsteadiness specific to standing tasks would favor balance work, whereas the difficult exercises change when their sequence changes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When limited tolerance interrupts inpatient rehabilitation, dividing the daily program between morning and afternoon allows recovery between exercise periods.**\n"
+        "text": "**Difficulty tied to accumulated effort across different exercises favors dividing inpatient training between morning and afternoon.**\n"
       },
       {
         "options": [
@@ -49314,7 +49314,7 @@
         ]
       },
       {
-        "text": "\nTrap: Seated resistance work can ease painful weight bearing, but the same tasks are well tolerated again later in the day.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2."
+        "text": "\nTrap: Rescheduling around the analgesic is tempting because opioids can impair coordination, but the deterioration tracks accumulated work.\n\nReference · Hazzard 8e, ch. 42, pp. 617–618 and ch. 55, p. 821. Izquierdo et al., J Nutr Health Aging 2025, sections 2.1, 4.6 and 5.2."
       }
     ],
     "content_changed": true
@@ -49323,11 +49323,11 @@
     "id": "mcq-d508d06fd10848c4c580797c",
     "sourceIndex": 679,
     "kind": "practice",
-    "q": "A 79-year-old with frailty correctly demonstrates meal preparation and use of her pill organizer. She loses weight and misses refills. Both orders shrink when heating bills arrive, despite the same weekly deliveries to her apartment. Which barrier should guide the first intervention?",
+    "q": "A 79-year-old with frailty lives alone. The pharmacy and grocer deliver weekly. She prepares a full meal and sorts tablets correctly during a home visit. After increasing paid help with bathing, her weight drops and several refills lapse. Which assessment best addresses both changes?",
     "o": [
-      "Competing expenses",
-      "Transport dependence",
-      "Impaired dexterity",
+      "Household finances",
+      "Manual dexterity",
+      "Transport availability",
       "Regimen complexity"
     ],
     "c": 0,
@@ -49335,8 +49335,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Medication gaps and weight loss can both signal financial strain. Investigate food insecurity and competing expenses before attributing the change to functional decline.**\n\n**A. Competing expenses.** Both purchases decline together when other bills arrive despite access to delivery and preserved practical skills.\n**B. Transport dependence.** Inability to reach shops would limit access without delivery, but deliveries continue while the quantities change.\n**C. Impaired dexterity.** Difficulty filling the organizer or preparing food would support this explanation, whereas she performs both tasks correctly.\n**D. Regimen complexity.** Errors across multiple dosing times could reflect a complicated prescription, but that would not explain simultaneous reductions in food orders.\n\nTrap: Transport dependence can limit shopping in frailty, but free delivery leaves the timing of both shortages unexplained.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Assessment of Social Support and Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management.",
-    "ref": "Hazzard 8e, ch. 8, pp. 123–125, Assessment of Social Support and Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+    "explanation": "**New care costs can displace spending on food and medicines. Paired weight loss and missed refills justify asking about financial strain.**\n\n**A. Household finances.** The added expense of personal assistance precedes both losses, while observed performance and delivery arrangements suggest preserved practical access.\n**B. Manual dexterity.** Difficulty opening packages could affect both nutrition and dosing, but direct observation shows she can handle food and tablets.\n**C. Transport availability.** Dependence on a driver would matter if suppliers required collection, whereas both deliver to her apartment.\n**D. Regimen complexity.** Scattered omissions after adding multiple administration times would support this explanation, but the loss of weight alongside missed refills suggests a broader barrier.\n\nTrap: Transport availability can limit shopping in frailty, but both suppliers already bring goods to her home.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management.",
+    "ref": "Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49347,43 +49347,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "Hazzard 8e, ch. 8, pp. 123–125, Assessment of Social Support and Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
+      "locator": "Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Competing expenses.** Both purchases decline together when other bills arrive despite access to delivery and preserved practical skills."
+          "body": ". Household finances.** The added expense of personal assistance precedes both losses, while observed performance and delivery arrangements suggest preserved practical access."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transport dependence.** Inability to reach shops would limit access without delivery, but deliveries continue while the quantities change."
+          "body": ". Manual dexterity.** Difficulty opening packages could affect both nutrition and dosing, but direct observation shows she can handle food and tablets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Impaired dexterity.** Difficulty filling the organizer or preparing food would support this explanation, whereas she performs both tasks correctly."
+          "body": ". Transport availability.** Dependence on a driver would matter if suppliers required collection, whereas both deliver to her apartment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Regimen complexity.** Errors across multiple dosing times could reflect a complicated prescription, but that would not explain simultaneous reductions in food orders."
+          "body": ". Regimen complexity.** Scattered omissions after adding multiple administration times would support this explanation, but the loss of weight alongside missed refills suggests a broader barrier."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Medication gaps and weight loss can both signal financial strain. Investigate food insecurity and competing expenses before attributing the change to functional decline.**\n"
+        "text": "**New care costs can displace spending on food and medicines. Paired weight loss and missed refills justify asking about financial strain.**\n"
       },
       {
         "options": [
@@ -49406,7 +49406,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transport dependence can limit shopping in frailty, but free delivery leaves the timing of both shortages unexplained.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Assessment of Social Support and Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management."
+        "text": "\nTrap: Transport availability can limit shopping in frailty, but both suppliers already bring goods to her home.\n\nReference · Hazzard 8e, ch. 8, pp. 123–125, Economic Assessment, and ch. 22, p. 313. Dent et al., Journal of Nutrition, Health and Aging 2019, Recommendations for Management."
       }
     ],
     "content_changed": true
@@ -123918,20 +123918,20 @@
     "id": "mcq-87d329c905cb99a4f4653c4b",
     "sourceIndex": 1488,
     "kind": "practice",
-    "q": "An 84-year-old with prefrailty reports diminished stamina after surgery. Her basic and instrumental activity ratings remain at their preoperative ceilings. She wants a recovery measure sensitive to losses that conventional independence scores miss. Which activity should the team track?",
+    "q": "An 84-year-old with prefrailty reports slower recovery after surgery. She stands from an armless chair unaided, maintains tandem stance for 10 seconds and completes the 3 m rise, walk and return test in 11 seconds. She walks 10 m in 16 seconds. Which finding should direct further mobility assessment?",
     "o": [
-      "Organizing medications",
-      "Managing bath transfers",
-      "Using public transport",
-      "Leading local meetings"
+      "Chair rise task",
+      "Static balance",
+      "Timed Up and Go",
+      "Gait velocity"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Advanced daily activities can reveal functional decline before basic or instrumental dependence appears. These activities include sustained community responsibilities.**\n\n**A. Organizing medications.** New errors in treatment management would justify tracking this instrumental task, but it is already covered by her unchanged ratings.\n**B. Managing bath transfers.** After loss of self-care independence, transfers can track basic recovery, whereas her basic score is already maximal.\n**C. Using public transport.** Travel difficulty would make transport a useful instrumental target, but that level of function is already captured.\n**D. Leading local meetings.** Fulfilling an established community role tests function beyond the household tasks on which she still scores fully.\n\nTrap: Using public transport occurs outside the home, yet it remains an instrumental task rather than a measure of her social role.\n\nReference · Hazzard 8e, ch. 8, p. 123, Functional Assessment and Frailty, and ch. 42, pp. 617–618.",
-    "ref": "Hazzard 8e, ch. 8, p. 123, Functional Assessment and Frailty, and ch. 42, pp. 617–618",
+    "explanation": "**A 10 m walk taking more than 13 seconds signals increased risk of recurrent falls. Her speed is also below 0.8 m/s.**\n\n**A. Chair rise task.** Needing the hands to stand would suggest quadriceps weakness, whereas she rises unaided.\n**B. Static balance.** Failure to sustain the tandem position would raise concern, but she completes the 10-second trial.\n**C. Timed Up and Go.** The Timed Up and Go would prompt further evaluation above 12 seconds, whereas she finishes in 11 seconds.\n**D. Gait velocity.** Taking 16 seconds to cover 10 m identifies slowness despite her performance on the shorter composite task.\n\nTrap: The Timed Up and Go samples rising and turning as well as walking, but here it is the longer walk that reveals slowness.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm.",
+    "ref": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
     "images": [],
     "topic": 3,
     "law": false,
@@ -123942,43 +123942,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "Hazzard 8e, ch. 8, p. 123, Functional Assessment and Frailty, and ch. 42, pp. 617–618",
+      "locator": "Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Organizing medications.** New errors in treatment management would justify tracking this instrumental task, but it is already covered by her unchanged ratings."
+          "body": ". Chair rise task.** Needing the hands to stand would suggest quadriceps weakness, whereas she rises unaided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Managing bath transfers.** After loss of self-care independence, transfers can track basic recovery, whereas her basic score is already maximal."
+          "body": ". Static balance.** Failure to sustain the tandem position would raise concern, but she completes the 10-second trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Using public transport.** Travel difficulty would make transport a useful instrumental target, but that level of function is already captured."
+          "body": ". Timed Up and Go.** The Timed Up and Go would prompt further evaluation above 12 seconds, whereas she finishes in 11 seconds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Leading local meetings.** Fulfilling an established community role tests function beyond the household tasks on which she still scores fully."
+          "body": ". Gait velocity.** Taking 16 seconds to cover 10 m identifies slowness despite her performance on the shorter composite task."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advanced daily activities can reveal functional decline before basic or instrumental dependence appears. These activities include sustained community responsibilities.**\n"
+        "text": "**A 10 m walk taking more than 13 seconds signals increased risk of recurrent falls. Her speed is also below 0.8 m/s.**\n"
       },
       {
         "options": [
@@ -124001,7 +124001,7 @@
         ]
       },
       {
-        "text": "\nTrap: Using public transport occurs outside the home, yet it remains an instrumental task rather than a measure of her social role.\n\nReference · Hazzard 8e, ch. 8, p. 123, Functional Assessment and Frailty, and ch. 42, pp. 617–618."
+        "text": "\nTrap: The Timed Up and Go samples rising and turning as well as walking, but here it is the longer walk that reveals slowness.\n\nReference · Hazzard 8e, ch. 8, pp. 120–121, Balance and Gait Impairments, and ch. 42, pp. 617–618. Montero-Odasso et al., Age and Ageing 2022, Falls risk stratification and algorithm."
       }
     ],
     "content_changed": true
@@ -127241,20 +127241,20 @@
     "id": "mcq-ac463d5cca925f4ddacb4509",
     "sourceIndex": 1524,
     "kind": "practice",
-    "q": "A 78-year-old man with mild Alzheimer dementia and chronic insomnia follows a supervised sleep restriction program with his wife's help. At the weekly visit he is alert but still feels short of sleep. His wife confirms a consistent bedtime of 23:30 and rising time of 06:30. The diary shows an average of 345 minutes asleep during 420 minutes in bed, with no daytime naps. Using the older-adult protocol that initially adds 15 minutes to actual sleep time, which bedtime should be set for the next week if rising time stays fixed?",
+    "q": "A 78-year-old with mild Alzheimer dementia has completed a week on a prescribed restricted sleep window of 23:30–06:30. His caregiver's diary records 345 minutes asleep per 420 minutes in bed. He remains short of sleep but alert during the day. With rising fixed, which bedtime comes next?",
     "o": [
+      "At 23:00",
       "At 23:15",
       "At 23:30",
-      "At 00:30",
-      "At 23:00"
+      "At 00:30"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Sleep efficiency is time asleep divided by time in bed. His ratio of 345 to 420 falls within the 80% to 85% range for advancing bedtime by 15 minutes to 23:15.**\n\n**A. At 23:15.** Adding 15 minutes to his current sleep opportunity means starting at 23:15 while keeping the morning schedule fixed.\n**B. At 23:30.** Keeping the same bedtime overlooks that his sleep efficiency has already reached the range for expansion.\n**C. At 00:30.** Adding 15 minutes to the 345 minutes actually slept gives 6 hours in bed, but that calculation sets the initial schedule.\n**D. At 23:00.** This extends the current opportunity by 30 minutes, twice the increment used after consolidation.\n\nTrap: A bedtime of 00:30 repeats the initial scheduling calculation instead of adjusting an established schedule after sleep consolidates.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
-    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+    "explanation": "**Sleep efficiency is time asleep divided by time in bed. Once efficiency reaches 80% to 85%, advance the prescribed bedtime by 15 minutes.**\n\n**A. At 23:00.** That time would follow a further successful adjustment after another period of consolidation, not the first expansion from 23:30.\n**B. At 23:15.** The ratio of 345 to 420 falls within the expansion range, so the current 23:30 bedtime moves earlier by one increment.\n**C. At 23:30.** Retaining this schedule would fit inadequate consolidation, but the diary now meets the efficiency criterion for expansion.\n**D. At 00:30.** Adding 15 minutes to 345 minutes of sleep would set an initial 6-hour window ending at 06:30. He is already receiving a restricted schedule.\n\nTrap: At 00:30 the calculation would be correct for a first prescription, but this visit adjusts a window already in use.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
+    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127262,46 +127262,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
+      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". At 23:15.** Adding 15 minutes to his current sleep opportunity means starting at 23:15 while keeping the morning schedule fixed."
+          "body": ". At 23:00.** That time would follow a further successful adjustment after another period of consolidation, not the first expansion from 23:30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At 23:30.** Keeping the same bedtime overlooks that his sleep efficiency has already reached the range for expansion."
+          "body": ". At 23:15.** The ratio of 345 to 420 falls within the expansion range, so the current 23:30 bedtime moves earlier by one increment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". At 00:30.** Adding 15 minutes to the 345 minutes actually slept gives 6 hours in bed, but that calculation sets the initial schedule."
+          "body": ". At 23:30.** Retaining this schedule would fit inadequate consolidation, but the diary now meets the efficiency criterion for expansion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At 23:00.** This extends the current opportunity by 30 minutes, twice the increment used after consolidation."
+          "body": ". At 00:30.** Adding 15 minutes to 345 minutes of sleep would set an initial 6-hour window ending at 06:30. He is already receiving a restricted schedule."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sleep efficiency is time asleep divided by time in bed. His ratio of 345 to 420 falls within the 80% to 85% range for advancing bedtime by 15 minutes to 23:15.**\n"
+        "text": "**Sleep efficiency is time asleep divided by time in bed. Once efficiency reaches 80% to 85%, advance the prescribed bedtime by 15 minutes.**\n"
       },
       {
         "options": [
@@ -127324,7 +127324,7 @@
         ]
       },
       {
-        "text": "\nTrap: A bedtime of 00:30 repeats the initial scheduling calculation instead of adjusting an established schedule after sleep consolidates.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
+        "text": "\nTrap: At 00:30 the calculation would be correct for a first prescription, but this visit adjusts a window already in use.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 662, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
       }
     ],
     "content_changed": true
@@ -131234,8 +131234,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**After anticholinergic drugs and amantadine, reduce the monoamine oxidase type B inhibitor before the dopamine agonist.**\n\n**A. Direct dopamine agonist.** Pramipexole is a dopamine agonist, a class with substantial psychosis risk. Agonists follow the monoamine oxidase inhibitor in this sequence.\n**B. Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. That class comes after dopamine agonists in the reduction sequence.\n**C. Monoamine oxidase inhibitor.** Rasagiline is the monoamine oxidase type B inhibitor. It precedes agonist reduction in the stepwise approach to psychosis.\n**D. Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. It carries less psychosis risk than the dopamine agonist.\n\nTrap: The direct dopamine agonist is tempting because of its psychiatric adverse effects, but the monoamine oxidase inhibitor precedes it.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946 and Witt et al., J Neurol 2024, PMC11588934, adjustment of medication for psychosis.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–946 and Witt et al., J Neurol 2024, PMC11588934, adjustment of medication for psychosis",
+    "explanation": "**After anticholinergic drugs and amantadine, reduce the monoamine oxidase type B inhibitor before the dopamine agonist.**\n\n**A. Direct dopamine agonist.** Pramipexole is a dopamine agonist. It would be next if rasagiline had already been withdrawn.\n**B. Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. Its reduction follows withdrawal of both rasagiline and pramipexole.\n**C. Monoamine oxidase inhibitor.** Rasagiline is the monoamine oxidase type B inhibitor. It precedes agonist reduction in the stepwise approach to psychosis.\n**D. Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. Its dose can be reduced if psychosis persists after simplifying adjuncts and movement still permits reduction.\n\nTrap: The direct dopamine agonist is tempting because of its psychiatric adverse effects, but the monoamine oxidase inhibitor precedes it.\n\nKey note: Hazzard highlights greater psychosis risk with dopamine agonists than levodopa in older adults. It advises reducing dopaminergic therapy as tolerated without ranking these adjuncts. The newer German Society of Neurology guideline instead specifies reducing monoamine oxidase type B inhibitors before dopamine agonists and then methyltransferase inhibitors.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis",
     "images": [],
     "topic": 40,
     "law": false,
@@ -131243,26 +131243,26 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-7",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–946 and Witt et al., J Neurol 2024, PMC11588934, adjustment of medication for psychosis",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Direct dopamine agonist.** Pramipexole is a dopamine agonist, a class with substantial psychosis risk. Agonists follow the monoamine oxidase inhibitor in this sequence."
+          "body": ". Direct dopamine agonist.** Pramipexole is a dopamine agonist. It would be next if rasagiline had already been withdrawn."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. That class comes after dopamine agonists in the reduction sequence."
+          "body": ". Methyltransferase inhibitor.** Entacapone inhibits catechol-O-methyltransferase. Its reduction follows withdrawal of both rasagiline and pramipexole."
         }
       ],
       [
@@ -131276,7 +131276,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. It carries less psychosis risk than the dopamine agonist."
+          "body": ". Dopamine precursor therapy.** Levodopa is the most effective oral motor treatment. Its dose can be reduced if psychosis persists after simplifying adjuncts and movement still permits reduction."
         }
       ]
     ],
@@ -131305,7 +131305,7 @@
         ]
       },
       {
-        "text": "\nTrap: The direct dopamine agonist is tempting because of its psychiatric adverse effects, but the monoamine oxidase inhibitor precedes it.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946 and Witt et al., J Neurol 2024, PMC11588934, adjustment of medication for psychosis."
+        "text": "\nTrap: The direct dopamine agonist is tempting because of its psychiatric adverse effects, but the monoamine oxidase inhibitor precedes it.\n\nKey note: Hazzard highlights greater psychosis risk with dopamine agonists than levodopa in older adults. It advises reducing dopaminergic therapy as tolerated without ranking these adjuncts. The newer German Society of Neurology guideline instead specifies reducing monoamine oxidase type B inhibitors before dopamine agonists and then methyltransferase inhibitors.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944 and 946, Table 61-5. Witt et al., German Society of Neurology guideline, J Neurol 2024, PMC11588934, adjustment of medication for psychosis."
       }
     ],
     "content_changed": true
@@ -134366,20 +134366,20 @@
     "id": "mcq-ce4ac02790d86396214cba3b",
     "sourceIndex": 1601,
     "kind": "practice",
-    "q": "A 74-year-old retired rugby player has documented extensive repetitive head impacts. Despite remission of depression, he shows 3 years of progressively impaired planning and escalating impulsivity. His evaluation identifies no better explanation. He remains independent. Which conclusion should guide counseling?",
+    "q": "A 74-year-old former rugby player sustained repeated head impacts over two decades. His spouse describes increasingly explosive reactions to minor frustrations over 3 years, continuing through remission of depression. Between episodes he remains courteous and runs the household. Evaluation finds preserved memory. Which clinical diagnosis best fits?",
     "o": [
-      "Past depression excludes the clinical syndrome",
-      "Episodic memory loss is also required",
-      "The exposure establishes underlying pathology",
-      "His functional level fits the syndrome"
+      "Behavioral variant frontotemporal dementia",
+      "Intermittent explosive disorder",
+      "Depression-related behavioral change",
+      "Traumatic encephalopathy syndrome"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive executive decline after substantial repeated impacts supports traumatic encephalopathy syndrome. The underlying neuropathology remains unconfirmed during life.**\n\n**A. Past depression excludes the clinical syndrome.** A comorbid mood disorder does not exclude the syndrome when it fails to explain the progressive changes.\n**B. Episodic memory loss is also required.** Progressive executive dysfunction can fulfill the cognitive criterion without loss of episodic memory.\n**C. The exposure establishes underlying pathology.** A convincing history of repeated impacts does not demonstrate the diagnostic lesion, which requires neuropathological examination.\n**D. His functional level fits the syndrome.** Independence is a recognized functional level once the exposure, progression and clinical criteria are met.\n\nTrap: Requiring episodic memory loss overlooks the qualifying deficit in planning and the accompanying behavioral change.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000 and Katz et al., Neurology 2021, Traumatic encephalopathy syndrome criteria, Figure 1.",
-    "ref": "Hazzard 8e, ch. 64, pp. 997, 1000 and Katz et al., Neurology 2021, Traumatic encephalopathy syndrome criteria, Figure 1",
+    "explanation": "**Progressive loss of emotional control after substantial repetitive head impacts supports traumatic encephalopathy syndrome even with intact memory. This clinical pattern does not establish the underlying pathology.**\n\n**A. Behavioral variant frontotemporal dementia.** A broader change in social conduct, such as habitual rudeness without embarrassment, would favor frontal disinhibition over these episodic outbursts.\n**B. Intermittent explosive disorder.** A longstanding pattern from adolescence without adult progression would fit this diagnosis better than a new progressive change in later life.\n**C. Depression-related behavioral change.** An explanation confined to the mood disorder would fit if the outbursts resolved with it, but the behavior continued during remission.\n**D. Traumatic encephalopathy syndrome.** The late progressive outbursts after prolonged exposure fit neurobehavioral dysregulation despite preserved everyday independence.\n\nTrap: Behavioral variant frontotemporal dementia is tempting because of impulsivity, but preserved social conduct between episodes argues against pervasive disinhibition.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000. Katz et al., Neurology 2021, consensus criteria for traumatic encephalopathy syndrome, Figure 1 and Discussion.",
+    "ref": "Hazzard 8e, ch. 64, pp. 997, 1000. Katz et al., Neurology 2021, consensus criteria for traumatic encephalopathy syndrome, Figure 1 and Discussion",
     "images": [],
     "topic": 6,
     "law": false,
@@ -134388,46 +134388,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 64",
-      "locator": "Hazzard 8e, ch. 64, pp. 997, 1000 and Katz et al., Neurology 2021, Traumatic encephalopathy syndrome criteria, Figure 1",
+      "locator": "Hazzard 8e, ch. 64, pp. 997, 1000. Katz et al., Neurology 2021, consensus criteria for traumatic encephalopathy syndrome, Figure 1 and Discussion",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Past depression excludes the clinical syndrome.** A comorbid mood disorder does not exclude the syndrome when it fails to explain the progressive changes."
+          "body": ". Behavioral variant frontotemporal dementia.** A broader change in social conduct, such as habitual rudeness without embarrassment, would favor frontal disinhibition over these episodic outbursts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Episodic memory loss is also required.** Progressive executive dysfunction can fulfill the cognitive criterion without loss of episodic memory."
+          "body": ". Intermittent explosive disorder.** A longstanding pattern from adolescence without adult progression would fit this diagnosis better than a new progressive change in later life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The exposure establishes underlying pathology.** A convincing history of repeated impacts does not demonstrate the diagnostic lesion, which requires neuropathological examination."
+          "body": ". Depression-related behavioral change.** An explanation confined to the mood disorder would fit if the outbursts resolved with it, but the behavior continued during remission."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His functional level fits the syndrome.** Independence is a recognized functional level once the exposure, progression and clinical criteria are met."
+          "body": ". Traumatic encephalopathy syndrome.** The late progressive outbursts after prolonged exposure fit neurobehavioral dysregulation despite preserved everyday independence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive executive decline after substantial repeated impacts supports traumatic encephalopathy syndrome. The underlying neuropathology remains unconfirmed during life.**\n"
+        "text": "**Progressive loss of emotional control after substantial repetitive head impacts supports traumatic encephalopathy syndrome even with intact memory. This clinical pattern does not establish the underlying pathology.**\n"
       },
       {
         "options": [
@@ -134450,7 +134450,7 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring episodic memory loss overlooks the qualifying deficit in planning and the accompanying behavioral change.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000 and Katz et al., Neurology 2021, Traumatic encephalopathy syndrome criteria, Figure 1."
+        "text": "\nTrap: Behavioral variant frontotemporal dementia is tempting because of impulsivity, but preserved social conduct between episodes argues against pervasive disinhibition.\n\nReference · Hazzard 8e, ch. 64, pp. 997, 1000. Katz et al., Neurology 2021, consensus criteria for traumatic encephalopathy syndrome, Figure 1 and Discussion."
       }
     ],
     "content_changed": true
@@ -149121,20 +149121,20 @@
     "id": "mcq-1a7e15032e5248a513a9e2a4",
     "sourceIndex": 1761,
     "kind": "practice",
-    "q": "An 84-year-old with heart failure limits fluids to 1.5 L daily after dilutional hyponatremia. During a heat wave her weight falls 2 kg over 3 days. She eats normally but becomes lightheaded standing. Sodium is 144 mmol/L and neck veins are flat. Which change to her home plan best fits?",
+    "q": "An 84-year-old with heart failure records morning weights to guide an agreed rescue diuretic plan. Breathing and ankle swelling remain stable. Each interval starts at her usual weight and shows a uniform daily rise. Which diary entry meets the rapid-gain trigger for contacting her team?",
     "o": [
-      "Use the extra diuretic dose",
-      "Increase the beverage allowance",
-      "Fortify meals with extra calories",
-      "Cut sodium from prepared foods"
+      "1.6 kg over 2 days",
+      "2.3 kg over 3 days",
+      "2.8 kg over 7 days",
+      "3.6 kg over 8 days"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A fluid restriction for congestive heart failure needs adjustment during excessive heat. Falling weight and postural symptoms favor increasing intake temporarily.**\n\n**A. Use the extra diuretic dose.** Increased edema or an unexpected gain over 2 kg in 3 days would support this action, whereas her weight fell.\n**B. Increase the beverage allowance.** Her weight and examination now suggest depletion during the heat wave, despite the earlier need to restrict intake.\n**C. Fortify meals with extra calories.** Sustained weight loss with inadequate food intake would support fortification, but her meals are unchanged and the fall was rapid.\n**D. Cut sodium from prepared foods.** Excess salt can promote fluid retention with venous congestion, whereas her flat neck veins suggest low filling.\n\nTrap: An extra diuretic dose is familiar from weight-based plans, but those instructions address a rapid gain rather than the loss seen here.\n\nReference · Hazzard 8e, ch. 76, pp. 1176–1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1176–1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
+    "explanation": "**An unexpected gain of more than 2 kg within 3 days can trigger action even before breathlessness or edema increases.**\n\n**A. 1.6 kg over 2 days.** The rise is fast, but it has yet to exceed 2 kg. Continued gain on the next day could change the decision.\n**B. 2.3 kg over 3 days.** Her weight rose by more than 2 kg within the specified interval, so she should contact the team about the rescue plan.\n**C. 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but with an even daily rise no 3-day segment reaches that amount.\n**D. 3.6 kg over 8 days.** This is the largest total gain, but its gradual accumulation does not meet the rapid-change criterion in the plan.\n\nTrap: A gain of 2.8 kg over 7 days looks actionable from the total alone, but the rise extends evenly across a week.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635.",
+    "ref": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
     "images": [],
     "topic": 18,
     "law": false,
@@ -149145,43 +149145,43 @@
       "release": "practice-rewrite-15",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1176–1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
+      "locator": "Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use the extra diuretic dose.** Increased edema or an unexpected gain over 2 kg in 3 days would support this action, whereas her weight fell."
+          "body": ". 1.6 kg over 2 days.** The rise is fast, but it has yet to exceed 2 kg. Continued gain on the next day could change the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase the beverage allowance.** Her weight and examination now suggest depletion during the heat wave, despite the earlier need to restrict intake."
+          "body": ". 2.3 kg over 3 days.** Her weight rose by more than 2 kg within the specified interval, so she should contact the team about the rescue plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fortify meals with extra calories.** Sustained weight loss with inadequate food intake would support fortification, but her meals are unchanged and the fall was rapid."
+          "body": ". 2.8 kg over 7 days.** The weekly total exceeds 2 kg, but with an even daily rise no 3-day segment reaches that amount."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cut sodium from prepared foods.** Excess salt can promote fluid retention with venous congestion, whereas her flat neck veins suggest low filling."
+          "body": ". 3.6 kg over 8 days.** This is the largest total gain, but its gradual accumulation does not meet the rapid-change criterion in the plan."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A fluid restriction for congestive heart failure needs adjustment during excessive heat. Falling weight and postural symptoms favor increasing intake temporarily.**\n"
+        "text": "**An unexpected gain of more than 2 kg within 3 days can trigger action even before breathlessness or edema increases.**\n"
       },
       {
         "options": [
@@ -149204,7 +149204,7 @@
         ]
       },
       {
-        "text": "\nTrap: An extra diuretic dose is familiar from weight-based plans, but those instructions address a rapid gain rather than the loss seen here.\n\nReference · Hazzard 8e, ch. 76, pp. 1176–1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635."
+        "text": "\nTrap: A gain of 2.8 kg over 7 days looks actionable from the total alone, but the rise extends evenly across a week.\n\nReference · Hazzard 8e, ch. 76, p. 1177, Table 76-8, and McDonagh et al., European Heart Journal 2021, Table 12, p. 3635."
       }
     ],
     "content_changed": true
@@ -182228,20 +182228,20 @@
     "id": "mcq-49e04701128c9e324744461e",
     "sourceIndex": 2438,
     "kind": "practice",
-    "q": "A 77-year-old man receiving anticoagulation has just undergone limited sharp debridement of a stage 4 sacral pressure injury. The cavity is 3 cm deep with 2 cm of undermining. It produces heavy serous drainage and the surface still oozes slightly despite local pressure. Vital signs are stable. The team will use a secondary cover. Which primary material is best suited to the immediate needs of the cavity?",
+    "q": "A 77-year-old on anticoagulation has a stage 4 sacral pressure injury with 2 cm of undermining. After debridement, drainage is heavy and slight surface oozing continues despite local pressure. A secondary cover is planned. Which primary material best addresses the immediate problem?",
     "o": [
-      "Hydrofiber ribbon",
-      "Calcium alginate rope",
-      "Dextranomer granules",
-      "Polyurethane foam pad"
+      "Amorphous hydrogel",
+      "Calcium alginate",
+      "Dextranomer beads",
+      "Polyurethane foam"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Even slight oozing after debridement can call for a hemostatic dressing during anticoagulation. Calcium alginate adds hemostasis to cavity filling and fluid absorption.**\n\n**A. Hydrofiber ribbon.** A ribbon fits the cavity and absorbs large volumes, but fluid uptake alone misses the immediate need for hemostasis.\n**B. Calcium alginate rope.** The rope fills undermined spaces and absorbs moderate to heavy exudate. Its hemostatic property addresses ongoing oozing.\n**C. Dextranomer granules.** These particles swell into a gel that fills pockets and absorbs fluid rather than providing the specific hemostatic effect sought here.\n**D. Polyurethane foam pad.** Foam is absorbent and conformable, but those properties do not specifically address postprocedural bleeding.\n\nTrap: Hydrofiber ribbon fits the undermining and drainage requirements. The additional need for bleeding control favors alginate.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guideline 4.7.",
-    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guideline 4.7",
+    "explanation": "**Oozing after sharp debridement can require a hemostatic dressing, especially during anticoagulation. Calcium alginate combines hemostasis with absorption.**\n\n**A. Amorphous hydrogel.** Its moisture and autolytic action suit a relatively dry wound with limited drainage, whereas this cavity drains heavily.\n**B. Calcium alginate.** A rope can fill the undermined space and absorb heavy drainage. Its hemostatic properties address the persistent oozing.\n**C. Dextranomer beads.** These can fill an irregular draining cavity by forming a gel, but ongoing bleeding calls for a hemostatic material.\n**D. Polyurethane foam.** An absorptive pad suits a draining surface, but it does not provide the hemostatic packing required in this undermined wound.\n\nTrap: Dextranomer beads fit the undermining and drainage, but absorption alone leaves postprocedural oozing unaddressed.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 4.7.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 4.7",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182250,46 +182250,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-2",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guideline 4.7",
+      "locator": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 4.7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hydrofiber ribbon.** A ribbon fits the cavity and absorbs large volumes, but fluid uptake alone misses the immediate need for hemostasis."
+          "body": ". Amorphous hydrogel.** Its moisture and autolytic action suit a relatively dry wound with limited drainage, whereas this cavity drains heavily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Calcium alginate rope.** The rope fills undermined spaces and absorbs moderate to heavy exudate. Its hemostatic property addresses ongoing oozing."
+          "body": ". Calcium alginate.** A rope can fill the undermined space and absorb heavy drainage. Its hemostatic properties address the persistent oozing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dextranomer granules.** These particles swell into a gel that fills pockets and absorbs fluid rather than providing the specific hemostatic effect sought here."
+          "body": ". Dextranomer beads.** These can fill an irregular draining cavity by forming a gel, but ongoing bleeding calls for a hemostatic material."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Polyurethane foam pad.** Foam is absorbent and conformable, but those properties do not specifically address postprocedural bleeding."
+          "body": ". Polyurethane foam.** An absorptive pad suits a draining surface, but it does not provide the hemostatic packing required in this undermined wound."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Even slight oozing after debridement can call for a hemostatic dressing during anticoagulation. Calcium alginate adds hemostasis to cavity filling and fluid absorption.**\n"
+        "text": "**Oozing after sharp debridement can require a hemostatic dressing, especially during anticoagulation. Calcium alginate combines hemostasis with absorption.**\n"
       },
       {
         "options": [
@@ -182312,7 +182312,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrofiber ribbon fits the undermining and drainage requirements. The additional need for bleeding control favors alginate.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society 2023 update, guideline 4.7."
+        "text": "\nTrap: Dextranomer beads fit the undermining and drainage, but absorption alone leaves postprocedural oozing unaddressed.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2, and Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 4.7."
       }
     ],
     "content_changed": true
@@ -251421,20 +251421,20 @@
     "id": "mcq-a06f2f2499492064230c8ca0",
     "sourceIndex": 4717,
     "kind": "practice",
-    "q": "A 79-year-old shops independently but has become socially isolated and makes medication errors. She also reports urinary leakage. At a short clinic visit the physician wants a frailty assessment that directly captures these concerns alongside physical performance. Which instrument fits?",
+    "q": "A 79-year-old has required complete assistance with personal care for two years because of progressive frailty. Minor infections now cause lasting functional losses. Her estimated survival is 4 months. Which Clinical Frailty Scale rating best reflects her usual state?",
     "o": [
-      "Physical frailty phenotype",
-      "Edmonton Frail Scale",
-      "Clinical Frailty Scale",
-      "Gill mobility measure"
+      "Level 6",
+      "Level 7",
+      "Level 8",
+      "Level 9"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**The Edmonton Frail Scale combines functional performance with domains including continence, medication use and social support. It suits a brief general clinic assessment.**\n\n**A. Physical frailty phenotype.** This approach assesses physical vulnerability through strength, gait, activity, weight loss and exhaustion, omitting her main concerns.\n**B. Edmonton Frail Scale.** The newly reported problems are distinct domains on this scale despite her ability to shop independently.\n**C. Clinical Frailty Scale.** This provides an overall clinical grade of vulnerability, whereas the clinician needs separate information on continence and medication use.\n**D. Gill mobility measure.** Its walking and chair tasks characterize mobility limitations but do not capture her medication errors or social isolation.\n\nTrap: A physical frailty phenotype can describe strength and activity, but it misses medication adherence and urinary control.\n\nReference · Hazzard 8e, pp. 621, 623, Table 42-3 and Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 1–2.",
-    "ref": "Hazzard 8e, pp. 621, 623, Table 42-3 and Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 1–2",
+    "explanation": "**Longstanding complete dependence with little capacity for recovery near death fits level 8. Survival below 6 months points to level 9 only in someone without severe baseline frailty.**\n\n**A. Level 6.** This fits considerable household dependence with partial help bathing or dressing, whereas she requires complete personal care.\n**B. Level 7.** Complete dependence with clinical stability fits this level, but her limited prognosis and loss of recovery capacity distinguish her current state.\n**C. Level 8.** Her need for complete personal care predates the terminal decline, and minor illnesses now produce lasting losses.\n**D. Level 9.** Four months meets the prognosis criterion, but the longstanding severe frailty makes this category inappropriate.\n\nTrap: Level 9 seems attractive from the prognosis alone, but complete dependence was established long before the terminal decline.\n\nReference · Hazzard 8e, pp. 124, 621, 623, Figure 8-2 and Dalhousie University, Clinical Frailty Scale Top Tips, PDF p. 1.",
+    "ref": "Hazzard 8e, pp. 124, 621, 623, Figure 8-2 and Dalhousie University, Clinical Frailty Scale Top Tips, PDF p. 1",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251447,43 +251447,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 621, 623, Table 42-3 and Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 1–2",
+      "locator": "Hazzard 8e, pp. 124, 621, 623, Figure 8-2 and Dalhousie University, Clinical Frailty Scale Top Tips, PDF p. 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Physical frailty phenotype.** This approach assesses physical vulnerability through strength, gait, activity, weight loss and exhaustion, omitting her main concerns."
+          "body": ". Level 6.** This fits considerable household dependence with partial help bathing or dressing, whereas she requires complete personal care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Edmonton Frail Scale.** The newly reported problems are distinct domains on this scale despite her ability to shop independently."
+          "body": ". Level 7.** Complete dependence with clinical stability fits this level, but her limited prognosis and loss of recovery capacity distinguish her current state."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinical Frailty Scale.** This provides an overall clinical grade of vulnerability, whereas the clinician needs separate information on continence and medication use."
+          "body": ". Level 8.** Her need for complete personal care predates the terminal decline, and minor illnesses now produce lasting losses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gill mobility measure.** Its walking and chair tasks characterize mobility limitations but do not capture her medication errors or social isolation."
+          "body": ". Level 9.** Four months meets the prognosis criterion, but the longstanding severe frailty makes this category inappropriate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Edmonton Frail Scale combines functional performance with domains including continence, medication use and social support. It suits a brief general clinic assessment.**\n"
+        "text": "**Longstanding complete dependence with little capacity for recovery near death fits level 8. Survival below 6 months points to level 9 only in someone without severe baseline frailty.**\n"
       },
       {
         "options": [
@@ -251506,7 +251506,7 @@
         ]
       },
       {
-        "text": "\nTrap: A physical frailty phenotype can describe strength and activity, but it misses medication adherence and urinary control.\n\nReference · Hazzard 8e, pp. 621, 623, Table 42-3 and Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 1–2."
+        "text": "\nTrap: Level 9 seems attractive from the prognosis alone, but complete dependence was established long before the terminal decline.\n\nReference · Hazzard 8e, pp. 124, 621, 623, Figure 8-2 and Dalhousie University, Clinical Frailty Scale Top Tips, PDF p. 1."
       }
     ],
     "content_changed": true
@@ -251703,20 +251703,20 @@
     "id": "mcq-e1c101998a9937cc6c4f62c5",
     "sourceIndex": 4720,
     "kind": "practice",
-    "q": "A 67-year-old living independently reports reduced stamina during a telephone hypertension review. She is the sole informant. The clinic has only her medication list and recent blood pressures. Which rapid frailty screen can the clinician complete during this call?",
+    "q": "A 67-year-old with physical frailty reports missed tablets despite timely refills. She understands each indication and fills her organizer correctly. On home review, omissions cluster in the afternoon, when she takes separate doses from three prescribers. What intervention should the geriatrician prioritize?",
     "o": [
-      "Gill mobility measure",
-      "Physical frailty phenotype",
-      "Frail questionnaire",
-      "Deficit accumulation index"
+      "Arrange prescription cost assistance",
+      "Consolidate compatible dosing times",
+      "Teach supervised organizer filling",
+      "Train a caregiver to administer doses"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Frailty case finding can begin before disability. A five-item questionnaire covers fatigue, resistance, ambulation, illnesses and loss of weight using patient reports.**\n\n**A. Gill mobility measure.** This requires timed walking and an observed chair rise, neither available from the current history.\n**B. Physical frailty phenotype.** Objective grip and walking performance contribute to the phenotype, whereas she has no recent measurements.\n**C. Frail questionnaire.** She can describe stair climbing, walking, energy, medical conditions and weight history without directly observed performance tests.\n**D. Deficit accumulation index.** A detailed medical record would support estimating the burden of multiple deficits, but that information is unavailable here.\n\nTrap: The physical frailty phenotype also addresses fatigue, but completing it requires measured performance beyond the history available by telephone.\n\nReference · Hazzard 8e, pp. 617, 621, 623, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 1 and James et al., Journal of the American Heart Association 2024, Select frailty measures.",
-    "ref": "Hazzard 8e, pp. 617, 621, 623, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 1 and James et al., Journal of the American Heart Association 2024, Select frailty measures",
+    "explanation": "**Complex dosing reduces adherence. Frailty management should address polypharmacy and simplify schedules when missed doses follow a particular pattern.**\n\n**A. Arrange prescription cost assistance.** Cost barriers commonly produce missed refills, whereas she obtains the prescribed supply on time.\n**B. Consolidate compatible dosing times.** Her ability to prepare medicines is intact, but multiple separately timed doses create avoidable opportunities for missed treatment.\n**C. Teach supervised organizer filling.** Supervised preparation helps when tablets are misplaced, but she already sorts them accurately.\n**D. Train a caregiver to administer doses.** Daily assistance addresses lost capacity for self-administration, whereas she understands and prepares the regimen correctly.\n\nTrap: Supervised organizer filling sounds useful, but the errors occur after correct preparation and cluster around a complex schedule.\n\nReference · Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34.",
+    "ref": "Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34",
     "images": [],
     "topic": 3,
     "law": false,
@@ -251729,43 +251729,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, pp. 617, 621, 623, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 1 and James et al., Journal of the American Heart Association 2024, Select frailty measures",
+      "locator": "Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gill mobility measure.** This requires timed walking and an observed chair rise, neither available from the current history."
+          "body": ". Arrange prescription cost assistance.** Cost barriers commonly produce missed refills, whereas she obtains the prescribed supply on time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Physical frailty phenotype.** Objective grip and walking performance contribute to the phenotype, whereas she has no recent measurements."
+          "body": ". Consolidate compatible dosing times.** Her ability to prepare medicines is intact, but multiple separately timed doses create avoidable opportunities for missed treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Frail questionnaire.** She can describe stair climbing, walking, energy, medical conditions and weight history without directly observed performance tests."
+          "body": ". Teach supervised organizer filling.** Supervised preparation helps when tablets are misplaced, but she already sorts them accurately."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Deficit accumulation index.** A detailed medical record would support estimating the burden of multiple deficits, but that information is unavailable here."
+          "body": ". Train a caregiver to administer doses.** Daily assistance addresses lost capacity for self-administration, whereas she understands and prepares the regimen correctly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty case finding can begin before disability. A five-item questionnaire covers fatigue, resistance, ambulation, illnesses and loss of weight using patient reports.**\n"
+        "text": "**Complex dosing reduces adherence. Frailty management should address polypharmacy and simplify schedules when missed doses follow a particular pattern.**\n"
       },
       {
         "options": [
@@ -251788,7 +251788,7 @@
         ]
       },
       {
-        "text": "\nTrap: The physical frailty phenotype also addresses fatigue, but completing it requires measured performance beyond the history available by telephone.\n\nReference · Hazzard 8e, pp. 617, 621, 623, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendation 1 and James et al., Journal of the American Heart Association 2024, Select frailty measures."
+        "text": "\nTrap: Supervised organizer filling sounds useful, but the errors occur after correct preparation and cluster around a complex schedule.\n\nReference · Hazzard 8e, pp. 123–124, 313, 623, 626, Dent et al., Journal of Nutrition, Health and Aging 2019, recommendations 3–4 and NICE NG27, recommendation 1.5.34."
       }
     ],
     "content_changed": true
@@ -256969,20 +256969,20 @@
     "id": "mcq-47d08ffa501e75a45ba8faa6",
     "sourceIndex": 4776,
     "kind": "practice",
-    "q": "A 64-year-old accountant has progressive disinhibition, loss of empathy and overeating for 2 years. Copying is accurate. During recognition testing he endorses nearly every target but many distractors too. His family wonders whether the low memory score changes the suspected behavioral diagnosis. Which interpretation best fits?",
+    "q": "A 64-year-old accountant under evaluation for progressive tactlessness and compulsive routines recalls most of a learned list after a delay. His recognition score is unexpectedly poor. He identifies the original words but also endorses many unrelated alternatives. Which mechanism best explains this discrepancy?",
     "o": [
-      "Memory impairment excludes the syndrome",
-      "High target recognition proves intact memory",
-      "Executive confirmation is essential",
-      "Impulsivity undermines the result"
+      "Impaired response inhibition",
+      "Impaired initial learning",
+      "Rapid loss of stored material",
+      "Loss of word meaning"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Impulsive responding can depress verbal memory scores in behavioral variant frontotemporal dementia. Numerous false recognitions support this interpretation.**\n\n**A. Memory impairment excludes the syndrome.** Three distinct behavioral domains can support possible disease independently of the neuropsychological profile.\n**B. High target recognition proves intact memory.** Endorsing many distractors weakens the inference that correct responses reflect accurate recognition.\n**C. Executive confirmation is essential.** Characteristic early behaviors may establish the clinical threshold even when executive testing is normal.\n**D. Impulsivity undermines the result.** Accepting words that were never learned fits the characteristic intrusion and false-positive pattern.\n\nTrap: High target recognition looks reassuring, but the numerous false recognitions undermine that interpretation.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 987, 989 and Rascovsky et al., Brain 2011, Table 3.",
-    "ref": "Hazzard 8e, ch. 63, pp. 982, 987, 989 and Rascovsky et al., Brain 2011, Table 3",
+    "explanation": "**Poor response inhibition can lower verbal memory scores in behavioral variant frontotemporal dementia. False recognition despite successful recall suggests impulsive responding.**\n\n**A. Impaired response inhibition.** His errors are false endorsements of new words, while access to the original list remains relatively preserved.\n**B. Impaired initial learning.** Failure to acquire the list would impair later recall of the original words, most of which he retrieves.\n**C. Rapid loss of stored material.** Loss of learned material would impair delayed recall as well as recognition, rather than producing mainly false endorsements.\n**D. Loss of word meaning.** A semantic disorder would impair understanding of familiar words across tasks, whereas the discrepancy here concerns accepting novel alternatives.\n\nTrap: Rapid loss of stored material is tempting after a poor recognition score, but his delayed recall shows that much of the list remains available.\n\nReference · Hazzard 8e, pp. 867, 982, 989 and Rascovsky et al., Brain 2011, Table 3.",
+    "ref": "Hazzard 8e, pp. 867, 982, 989 and Rascovsky et al., Brain 2011, Table 3",
     "images": [],
     "topic": 6,
     "law": false,
@@ -256992,46 +256992,46 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "practice-rewrite-4",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 982, 987, 989 and Rascovsky et al., Brain 2011, Table 3",
+      "locator": "Hazzard 8e, pp. 867, 982, 989 and Rascovsky et al., Brain 2011, Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Memory impairment excludes the syndrome.** Three distinct behavioral domains can support possible disease independently of the neuropsychological profile."
+          "body": ". Impaired response inhibition.** His errors are false endorsements of new words, while access to the original list remains relatively preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High target recognition proves intact memory.** Endorsing many distractors weakens the inference that correct responses reflect accurate recognition."
+          "body": ". Impaired initial learning.** Failure to acquire the list would impair later recall of the original words, most of which he retrieves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Executive confirmation is essential.** Characteristic early behaviors may establish the clinical threshold even when executive testing is normal."
+          "body": ". Rapid loss of stored material.** Loss of learned material would impair delayed recall as well as recognition, rather than producing mainly false endorsements."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Impulsivity undermines the result.** Accepting words that were never learned fits the characteristic intrusion and false-positive pattern."
+          "body": ". Loss of word meaning.** A semantic disorder would impair understanding of familiar words across tasks, whereas the discrepancy here concerns accepting novel alternatives."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impulsive responding can depress verbal memory scores in behavioral variant frontotemporal dementia. Numerous false recognitions support this interpretation.**\n"
+        "text": "**Poor response inhibition can lower verbal memory scores in behavioral variant frontotemporal dementia. False recognition despite successful recall suggests impulsive responding.**\n"
       },
       {
         "options": [
@@ -257054,7 +257054,7 @@
         ]
       },
       {
-        "text": "\nTrap: High target recognition looks reassuring, but the numerous false recognitions undermine that interpretation.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 987, 989 and Rascovsky et al., Brain 2011, Table 3."
+        "text": "\nTrap: Rapid loss of stored material is tempting after a poor recognition score, but his delayed recall shows that much of the list remains available.\n\nReference · Hazzard 8e, pp. 867, 982, 989 and Rascovsky et al., Brain 2011, Table 3."
       }
     ],
     "content_changed": true
@@ -507412,20 +507412,20 @@
     "id": "mcq-6677f777758d2ad5db4e0aa7",
     "sourceIndex": 7251,
     "kind": "practice",
-    "q": "An 82-year-old with physical frailty and severe knee osteoarthritis wants to continue shopping independently. He has difficulty lifting groceries and standing from a low seat. Weight-bearing exercise aggravates knee pain. Which initial exercise prescription best addresses his functional priorities?",
+    "q": "An 82-year-old with frailty and knee osteoarthritis walks steadily to the shops. He brings both feet onto each stair despite good pain control. The affected knee bends to 78 degrees on examination. Which exercise should receive priority?",
     "o": [
-      "Seated resistance exercise",
-      "Recumbent aerobic cycling",
-      "Joint flexibility exercises",
-      "Postural stability training"
+      "Flexibility training",
+      "Resistance exercises",
+      "Balance exercises",
+      "Endurance training"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Weakness limiting transfers calls for resistance exercise adapted to painful knee arthritis. A seated program trains strength without the demands of standing exercise.**\n\n**A. Seated resistance exercise.** Progressive strengthening in a supported position addresses lifting and rising while limiting pain from weight bearing.\n**B. Recumbent aerobic cycling.** Cycling suits joint-limited patients whose main problem is reduced endurance, whereas brief forceful tasks limit him.\n**C. Joint flexibility exercises.** Loss of joint range would make stretching a priority, but the described limitation is generating force.\n**D. Postural stability training.** Loss of balance once upright would favor this focus, whereas his main difficulty is getting up and lifting loads.\n\nTrap: Recumbent aerobic cycling accommodates the arthritis but targets endurance rather than the weakness limiting his daily tasks.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 625, ch. 55, pp. 824–825, and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1–2.2 and 2.8.",
-    "ref": "Hazzard 8e, ch. 42, pp. 617 and 625, ch. 55, pp. 824–825, and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1–2.2 and 2.8",
+    "explanation": "**Alternating feet on stairs requires at least 90 degrees of knee flexion. Restricted range makes flexibility the first target here.**\n\n**A. Flexibility training.** His maximum flexion of 78 degrees falls short of the range required to advance alternate legs on successive steps.\n**B. Resistance exercises.** Poor force generation through an adequate range would favor strengthening, whereas his limited knee motion prevents the task.\n**C. Balance exercises.** Unsteadiness with weight transfer would favor this approach, whereas his measured restriction concerns joint movement.\n**D. Endurance training.** Fatigue after multiple steps would favor conditioning, but his limited range interferes with each step.\n\nTrap: Resistance exercises improve the force needed for stairs, but they do not address the measured range deficit.\n\nReference · Hazzard 8e, ch. 42, p. 617 and ch. 55, pp. 824–825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.1.",
+    "ref": "Hazzard 8e, ch. 42, p. 617 and ch. 55, pp. 824–825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.1",
     "images": [],
     "topic": 3,
     "law": false,
@@ -507436,43 +507436,43 @@
       "release": "practice-rewrite-17",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 617 and 625, ch. 55, pp. 824–825, and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1–2.2 and 2.8",
+      "locator": "Hazzard 8e, ch. 42, p. 617 and ch. 55, pp. 824–825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T00:11:50+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seated resistance exercise.** Progressive strengthening in a supported position addresses lifting and rising while limiting pain from weight bearing."
+          "body": ". Flexibility training.** His maximum flexion of 78 degrees falls short of the range required to advance alternate legs on successive steps."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recumbent aerobic cycling.** Cycling suits joint-limited patients whose main problem is reduced endurance, whereas brief forceful tasks limit him."
+          "body": ". Resistance exercises.** Poor force generation through an adequate range would favor strengthening, whereas his limited knee motion prevents the task."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Joint flexibility exercises.** Loss of joint range would make stretching a priority, but the described limitation is generating force."
+          "body": ". Balance exercises.** Unsteadiness with weight transfer would favor this approach, whereas his measured restriction concerns joint movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postural stability training.** Loss of balance once upright would favor this focus, whereas his main difficulty is getting up and lifting loads."
+          "body": ". Endurance training.** Fatigue after multiple steps would favor conditioning, but his limited range interferes with each step."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Weakness limiting transfers calls for resistance exercise adapted to painful knee arthritis. A seated program trains strength without the demands of standing exercise.**\n"
+        "text": "**Alternating feet on stairs requires at least 90 degrees of knee flexion. Restricted range makes flexibility the first target here.**\n"
       },
       {
         "options": [
@@ -507495,7 +507495,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recumbent aerobic cycling accommodates the arthritis but targets endurance rather than the weakness limiting his daily tasks.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 625, ch. 55, pp. 824–825, and Izquierdo et al., Journal of Nutrition, Health and Aging 2025, sections 2.1–2.2 and 2.8."
+        "text": "\nTrap: Resistance exercises improve the force needed for stairs, but they do not address the measured range deficit.\n\nReference · Hazzard 8e, ch. 42, p. 617 and ch. 55, pp. 824–825. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 2.1."
       }
     ],
     "content_changed": true
@@ -511384,20 +511384,20 @@
     "id": "mcq-91672b2a517f1667da868fab",
     "sourceIndex": 7295,
     "kind": "practice",
-    "q": "A 68-year-old has 2 years of progressive loss of empathy, impulsive spending and eating inedible objects. His wife now manages finances. Frontal glucose metabolism is reduced despite normal structural imaging. His father had similar symptoms. Which statement fits behavioral variant frontotemporal dementia?",
+    "q": "A 68-year-old progressively loses empathy, spends impulsively and eats inedible objects over 2 years. He lost his job and his wife manages finances. Frontal glucose metabolism is reduced despite normal structural imaging. His father had similar symptoms. What is the highest supported diagnostic category for behavioral variant frontotemporal dementia?",
     "o": [
-      "Atrophy is needed to move beyond possible disease",
-      "Probable disease requires genetic confirmation",
-      "His family history makes the diagnosis definite",
-      "Hypometabolism supports probable disease"
+      "Below threshold",
+      "Possible disease",
+      "Probable disease",
+      "Definite pathology"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**The behavioral syndrome reaches probable disease with functional decline and frontal hypometabolism. Structural atrophy is one imaging route among several.**\n\n**A. Atrophy is needed to move beyond possible disease.** Frontal hypometabolism can meet the imaging requirement before structural loss becomes evident.\n**B. Probable disease requires genetic confirmation.** Genetic confirmation is unnecessary for probable disease when both functional and imaging criteria are met.\n**C. His family history makes the diagnosis definite.** A similar family history falls short of demonstrating a pathogenic mutation or diagnostic tissue findings.\n**D. Hypometabolism supports probable disease.** Loss of financial independence and frontal hypometabolism satisfy the additional criteria beyond the behavioral syndrome.\n\nTrap: Requiring visible atrophy is tempting after a normal structural study, but frontal hypometabolism also qualifies.\n\nKey note: Hazzard lists frontotemporal atrophy or a causative mutation for probable disease. The formal criteria instead accept qualifying functional imaging in the presence of functional decline. A pathogenic mutation supports definite disease.\n\nReference · Hazzard 8e, Ch. 63, p. 982 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Schneider 2023, PMC10363282, section 15.",
-    "ref": "Hazzard 8e, Ch. 63, p. 982 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Schneider 2023, PMC10363282, section 15",
+    "explanation": "**Probable disease requires the clinical syndrome, significant functional decline and characteristic imaging. Frontal hypometabolism qualifies even without visible atrophy.**\n\n**A. Below threshold.** A nonprogressive pattern would fall short, whereas the history documents progressive behavioral deterioration.\n**B. Possible disease.** The early behavioral features meet this threshold, but functional loss and supportive imaging allow greater diagnostic certainty.\n**C. Probable disease.** Financial dependence and reduced frontal metabolism meet the additional requirements beyond a progressive behavioral syndrome.\n**D. Definite pathology.** A similar family history does not substitute for a demonstrated pathogenic mutation or diagnostic histopathology.\n\nTrap: Possible disease seems the limit with normal structural imaging, but frontal hypometabolism also qualifies.\n\nKey note: Hazzard lists frontotemporal atrophy or a causative mutation for probable disease. Formal criteria accept characteristic functional imaging with functional decline and classify a pathogenic mutation as definitive evidence.\n\nReference · Hazzard 8e, p. 982, Rascovsky et al., Brain 2011, Table 3 and Schneider 2023, section 15, Probable behavioral variant frontotemporal dementia.",
+    "ref": "Hazzard 8e, p. 982, Rascovsky et al., Brain 2011, Table 3 and Schneider 2023, section 15, Probable behavioral variant frontotemporal dementia",
     "images": [],
     "topic": 6,
     "law": false,
@@ -511405,46 +511405,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-4",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, p. 982 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Schneider 2023, PMC10363282, section 15",
+      "locator": "Hazzard 8e, p. 982, Rascovsky et al., Brain 2011, Table 3 and Schneider 2023, section 15, Probable behavioral variant frontotemporal dementia",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Atrophy is needed to move beyond possible disease.** Frontal hypometabolism can meet the imaging requirement before structural loss becomes evident."
+          "body": ". Below threshold.** A nonprogressive pattern would fall short, whereas the history documents progressive behavioral deterioration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable disease requires genetic confirmation.** Genetic confirmation is unnecessary for probable disease when both functional and imaging criteria are met."
+          "body": ". Possible disease.** The early behavioral features meet this threshold, but functional loss and supportive imaging allow greater diagnostic certainty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His family history makes the diagnosis definite.** A similar family history falls short of demonstrating a pathogenic mutation or diagnostic tissue findings."
+          "body": ". Probable disease.** Financial dependence and reduced frontal metabolism meet the additional requirements beyond a progressive behavioral syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypometabolism supports probable disease.** Loss of financial independence and frontal hypometabolism satisfy the additional criteria beyond the behavioral syndrome."
+          "body": ". Definite pathology.** A similar family history does not substitute for a demonstrated pathogenic mutation or diagnostic histopathology."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The behavioral syndrome reaches probable disease with functional decline and frontal hypometabolism. Structural atrophy is one imaging route among several.**\n"
+        "text": "**Probable disease requires the clinical syndrome, significant functional decline and characteristic imaging. Frontal hypometabolism qualifies even without visible atrophy.**\n"
       },
       {
         "options": [
@@ -511467,7 +511467,7 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring visible atrophy is tempting after a normal structural study, but frontal hypometabolism also qualifies.\n\nKey note: Hazzard lists frontotemporal atrophy or a causative mutation for probable disease. The formal criteria instead accept qualifying functional imaging in the presence of functional decline. A pathogenic mutation supports definite disease.\n\nReference · Hazzard 8e, Ch. 63, p. 982 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Schneider 2023, PMC10363282, section 15."
+        "text": "\nTrap: Possible disease seems the limit with normal structural imaging, but frontal hypometabolism also qualifies.\n\nKey note: Hazzard lists frontotemporal atrophy or a causative mutation for probable disease. Formal criteria accept characteristic functional imaging with functional decline and classify a pathogenic mutation as definitive evidence.\n\nReference · Hazzard 8e, p. 982, Rascovsky et al., Brain 2011, Table 3 and Schneider 2023, section 15, Probable behavioral variant frontotemporal dementia."
       }
     ],
     "content_changed": true
@@ -513364,20 +513364,20 @@
     "id": "mcq-644f0e046a4e607e878ab117",
     "sourceIndex": 7317,
     "kind": "practice",
-    "q": "A 68-year-old woman has progressive amnesia, impaired planning and loss of independence over 18 months. Her mother and maternal grandfather developed similar syndromes at 57 and 59. Cerebral amyloid imaging is positive. While considering an amyloid-directed treatment she learns that she carries one apolipoprotein E epsilon 4 allele. At a family meeting, which use of this specific result is justified?",
+    "q": "A 68-year-old with progressive amnesia now needs help with finances. Her mother and grandfather developed dementia before age 60. A memory clinic is investigating the cause and considering lecanemab. Testing identifies one apolipoprotein E epsilon 4 allele. Which clinical question does this result directly inform?",
     "o": [
-      "Assign definite disease by mutation",
-      "Inform the treatment risk discussion",
-      "Close the family mutation evaluation",
-      "Predict which children will be affected"
+      "Evidence of a causal mutation",
+      "Presence of cerebral plaques",
+      "Pattern of neuronal dysfunction",
+      "Treatment complication risk"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Apolipoprotein E genotype informs the safety discussion for amyloid-directed therapy. A single epsilon 4 allele cannot establish a deterministic cause in the family.**\n\n**A. Assign definite disease by mutation.** A pathogenic deterministic mutation can support this classification. The epsilon 4 variant does not meet that criterion.\n**B. Inform the treatment risk discussion.** The genotype can guide counseling on treatment safety even though its diagnostic role is limited.\n**C. Close the family mutation evaluation.** The pedigree still suggests dominant inheritance. Onset after 65 in the patient does not exclude that possibility.\n**D. Predict which children will be affected.** Susceptibility alleles and deterministic mutations have different implications. Inheriting epsilon 4 alone does not establish who will develop disease.\n\nTrap: Assigning definite disease by mutation requires a causal variant. The family pattern does not convert a risk allele into one.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11",
+    "explanation": "**An epsilon 4 allele confers susceptibility rather than proving inherited Alzheimer disease. Genotype influences the risk of amyloid-related imaging abnormalities during treatment.**\n\n**A. Evidence of a causal mutation.** A pathogenic presenilin mutation would support a familial cause, but this allele does not meet that criterion.\n**B. Presence of cerebral plaques.** A positive amyloid scan would demonstrate current deposits, whereas the genetic result cannot confirm their presence.\n**C. Pattern of neuronal dysfunction.** Fluorodeoxyglucose imaging can localize impaired brain metabolism, whereas the allele gives no regional information.\n**D. Treatment complication risk.** This result informs counseling about the chance of new brain imaging abnormalities with amyloid-directed treatment.\n\nTrap: A causal mutation is plausible given early onset in successive generations, but the family pattern does not change the meaning of this allele.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2.",
+    "ref": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2",
     "images": [],
     "topic": 6,
     "law": false,
@@ -513385,46 +513385,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11",
+      "locator": "Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assign definite disease by mutation.** A pathogenic deterministic mutation can support this classification. The epsilon 4 variant does not meet that criterion."
+          "body": ". Evidence of a causal mutation.** A pathogenic presenilin mutation would support a familial cause, but this allele does not meet that criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inform the treatment risk discussion.** The genotype can guide counseling on treatment safety even though its diagnostic role is limited."
+          "body": ". Presence of cerebral plaques.** A positive amyloid scan would demonstrate current deposits, whereas the genetic result cannot confirm their presence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Close the family mutation evaluation.** The pedigree still suggests dominant inheritance. Onset after 65 in the patient does not exclude that possibility."
+          "body": ". Pattern of neuronal dysfunction.** Fluorodeoxyglucose imaging can localize impaired brain metabolism, whereas the allele gives no regional information."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Predict which children will be affected.** Susceptibility alleles and deterministic mutations have different implications. Inheriting epsilon 4 alone does not establish who will develop disease."
+          "body": ". Treatment complication risk.** This result informs counseling about the chance of new brain imaging abnormalities with amyloid-directed treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apolipoprotein E genotype informs the safety discussion for amyloid-directed therapy. A single epsilon 4 allele cannot establish a deterministic cause in the family.**\n"
+        "text": "**An epsilon 4 allele confers susceptibility rather than proving inherited Alzheimer disease. Genotype influences the risk of amyloid-related imaging abnormalities during treatment.**\n"
       },
       {
         "options": [
@@ -513447,7 +513447,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assigning definite disease by mutation requires a causal variant. The family pattern does not convert a risk allele into one.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898, 906 and Dickerson et al., Alzheimer’s Association specialty evaluation guideline, PMC11772716, recommendation 19 and section 2.11."
+        "text": "\nTrap: A causal mutation is plausible given early onset in successive generations, but the family pattern does not change the meaning of this allele.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 898 and 906. Dickerson et al., Alzheimer's Association specialty evaluation guideline 2024, sections 2.8, 2.10 and 2.11, Box 2."
       }
     ],
     "content_changed": true
@@ -515720,20 +515720,20 @@
     "id": "mcq-8adcaa1ba871bc09926a4df1",
     "sourceIndex": 7343,
     "kind": "practice",
-    "q": "A 79-year-old woman in rehabilitation has weak grip, slow gait and exhaustion. After recovery from delirium, persistent memory impairment is confirmed on testing. She still pays bills correctly using reminders, although more slowly. She needs help bathing solely because of shoulder pain. Which interpretation best informs her rehabilitation plan?",
+    "q": "A 79-year-old in rehabilitation has weak grip, slow gait and exhaustion. After pneumonia her attention stabilizes. She reports forgetfulness and testing shows improving memory still below age norms. Despite needing bathing help for shoulder pain, she still pays bills correctly using reminders. Which diagnosis best fits?",
     "o": [
-      "The decline is purely subjective",
-      "Cognitive frailty merits consideration",
-      "Her finances establish mild dementia",
-      "Bathing assistance indicates moderate dementia"
+      "Cognitive frailty",
+      "Subjective decline",
+      "Early dementia",
+      "Persistent delirium"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n\n**A. The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint.\n**B. Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome.\n**C. Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself.\n**D. Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage.\n\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
+    "explanation": "**Three physical features meet the frailty threshold. Potentially reversible objective impairment without dementia in this setting fits cognitive frailty.**\n\n**A. Cognitive frailty.** Using reminders while independently completing financial tasks preserves cognitive independence despite physical assistance with bathing.\n**B. Subjective decline.** Normal testing despite reported forgetfulness would fit this category, whereas her testing still shows impairment.\n**C. Early dementia.** Needing someone to manage finances because of memory loss would signal cognitive dependence, but she completes payments herself.\n**D. Persistent delirium.** Continuing acute inattention after pneumonia would support delirium, whereas attention has stabilized and the residual deficit concerns memory.\n\nTrap: Early dementia may seem likely when bill payment requires reminders, but independent use of compensatory aids differs from needing another person.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
     "images": [],
     "topic": 6,
     "law": false,
@@ -515741,46 +515741,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
+      "release": "practice-rewrite-904",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow",
+      "locator": "Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:55:43+00:00"
+      "changedAt": "2026-12-16T00:28:16+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The decline is purely subjective.** Performance below the expected range on objective testing goes beyond a subjective complaint."
+          "body": ". Cognitive frailty.** Using reminders while independently completing financial tasks preserves cognitive independence despite physical assistance with bathing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive frailty merits consideration.** The three physical findings meet the frailty phenotype threshold. Potentially reversible cognitive impairment alongside frailty warrants consideration of this syndrome."
+          "body": ". Subjective decline.** Normal testing despite reported forgetfulness would fit this category, whereas her testing still shows impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her finances establish mild dementia.** Needing extra time and reminders is compatible with continued independence because she still manages the payments herself."
+          "body": ". Early dementia.** Needing someone to manage finances because of memory loss would signal cognitive dependence, but she completes payments herself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bathing assistance indicates moderate dementia.** The need for physical help reflects shoulder pain, whereas cognitive dependence in basic care would support this stage."
+          "body": ". Persistent delirium.** Continuing acute inattention after pneumonia would support delirium, whereas attention has stabilized and the residual deficit concerns memory."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cognitive independence is preserved despite physical dependence. Coexisting physical frailty and potentially reversible cognitive impairment without dementia fit cognitive frailty.**\n"
+        "text": "**Three physical features meet the frailty threshold. Potentially reversible objective impairment without dementia in this setting fits cognitive frailty.**\n"
       },
       {
         "options": [
@@ -515803,7 +515803,7 @@
         ]
       },
       {
-        "text": "\nTrap: The slower handling of finances can look like mild dementia, but she still completes transactions correctly with compensatory aids.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 915, Table 59-2. Jack et al., Alzheimer's & Dementia 2024, Table 6 and Izquierdo et al., J Nutr Health Aging 2025, section 4.1.4. Montero-Odasso et al., Age Ageing 2022, Assessment and algorithm flow."
+        "text": "\nTrap: Early dementia may seem likely when bill payment requires reminders, but independent use of compensatory aids differs from needing another person.\n\nReference · Hazzard 8e, ch. 59, pp. 896 and 907, Table 59-2, and ch. 58, p. 883. Jack et al., Alzheimer's and Dementia 2024, Table 6. Izquierdo et al., Journal of Nutrition, Health and Aging 2025, section 4.1.4 and Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow."
       }
     ],
     "content_changed": true
@@ -536096,7 +536096,7 @@
     "id": "mcq-640b5cb487a7a894289c375f",
     "sourceIndex": 12209,
     "kind": "practice",
-    "q": "A 79-year-old treated for depression takes insulin and a thiazide. After fluoxetine initiation he develops episodic confusion with tremulousness during morning walks, resolving rapidly after a snack. Meals and kidney function are unchanged. Which measurement during a spell most directly guides medication adjustment?",
+    "q": "A 79-year-old taking insulin and a thiazide recently started fluoxetine for depression. Staff report intermittent confusion and unsteadiness. Review of the incident log shows both episodes occurred on days when lunch was delayed. Which measurement during symptoms should guide the first medication review?",
     "o": [
       "Plasma sodium",
       "Blood glucose",
@@ -536108,8 +536108,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Hypoglycemia can emerge after starting fluoxetine. Document the glucose during symptoms to guide insulin adjustment.**\n\n**A. Plasma sodium.** Persistent confusion with headache or unsteadiness would suggest antidepressant-associated hyponatremia, unlike these brief spells.\n**B. Blood glucose.** The recurring exertional spells with cognitive slowing fit transient glucose deprivation, especially given prompt recovery after food.\n**C. Standing pressure.** Symptoms triggered by rising would suggest orthostatic hypotension, whereas these episodes occur during continued walking.\n**D. Cardiac rhythm.** Abrupt spells preceded by palpitations would support an arrhythmic cause more strongly than this food-responsive pattern.\n\nTrap: Plasma sodium is tempting because the thiazide increases hyponatremia risk, but recurrent spells relieved by food point first to glucose.\n\nReference · Hazzard 8e, ch. 65, p. 1012, ch. 99, p. 1583 and ch. 45, pp. 667–669, Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia.",
-    "ref": "Hazzard 8e, ch. 65, p. 1012, ch. 99, p. 1583 and ch. 45, pp. 667–669, Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia",
+    "explanation": "**Fluoxetine can precipitate hypoglycemia during insulin treatment. Document the glucose during symptoms to guide dose adjustment.**\n\n**A. Plasma sodium.** More sustained confusion with headache and unsteadiness would raise concern about hyponatremia, but these spells follow delayed meals.\n**B. Blood glucose.** Delayed meals increase hypoglycemia risk during insulin treatment. Confusion can reflect insufficient glucose reaching the brain.\n**C. Standing pressure.** Episodes on rising would suggest a postural pressure drop, whereas the consistent association here is with irregular meals.\n**D. Cardiac rhythm.** Unexplained abrupt blackouts warrant evaluation for arrhythmia, whereas the recorded episodes involve confusion when lunch is late.\n\nTrap: Plasma sodium is tempting because combining fluoxetine with a thiazide increases hyponatremia risk, but the timing also implicates the insulin regimen.\n\nReference · Hazzard 8e, ch. 65, p. 1012, ch. 99, pp. 1583–1584 and ch. 45, pp. 667–669. Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia.",
+    "ref": "Hazzard 8e, ch. 65, p. 1012, ch. 99, pp. 1583–1584 and ch. 45, pp. 667–669. Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia",
     "images": [],
     "topic": 7,
     "law": false,
@@ -536121,34 +536121,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Plasma sodium.** Persistent confusion with headache or unsteadiness would suggest antidepressant-associated hyponatremia, unlike these brief spells."
+          "body": ". Plasma sodium.** More sustained confusion with headache and unsteadiness would raise concern about hyponatremia, but these spells follow delayed meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Blood glucose.** The recurring exertional spells with cognitive slowing fit transient glucose deprivation, especially given prompt recovery after food."
+          "body": ". Blood glucose.** Delayed meals increase hypoglycemia risk during insulin treatment. Confusion can reflect insufficient glucose reaching the brain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Standing pressure.** Symptoms triggered by rising would suggest orthostatic hypotension, whereas these episodes occur during continued walking."
+          "body": ". Standing pressure.** Episodes on rising would suggest a postural pressure drop, whereas the consistent association here is with irregular meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cardiac rhythm.** Abrupt spells preceded by palpitations would support an arrhythmic cause more strongly than this food-responsive pattern."
+          "body": ". Cardiac rhythm.** Unexplained abrupt blackouts warrant evaluation for arrhythmia, whereas the recorded episodes involve confusion when lunch is late."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hypoglycemia can emerge after starting fluoxetine. Document the glucose during symptoms to guide insulin adjustment.**\n"
+        "text": "**Fluoxetine can precipitate hypoglycemia during insulin treatment. Document the glucose during symptoms to guide dose adjustment.**\n"
       },
       {
         "options": [
@@ -536171,12 +536171,12 @@
         ]
       },
       {
-        "text": "\nTrap: Plasma sodium is tempting because the thiazide increases hyponatremia risk, but recurrent spells relieved by food point first to glucose.\n\nReference · Hazzard 8e, ch. 65, p. 1012, ch. 99, p. 1583 and ch. 45, pp. 667–669, Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia."
+        "text": "\nTrap: Plasma sodium is tempting because combining fluoxetine with a thiazide increases hyponatremia risk, but the timing also implicates the insulin regimen.\n\nReference · Hazzard 8e, ch. 65, p. 1012, ch. 99, pp. 1583–1584 and ch. 45, pp. 667–669. Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, p. 1012, ch. 99, p. 1583 and ch. 45, pp. 667–669, Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia",
+      "locator": "Hazzard 8e, ch. 65, p. 1012, ch. 99, pp. 1583–1584 and ch. 45, pp. 667–669. Lam et al., Canadian Journal of Psychiatry 2024, section 3.j and fluoxetine prescribing information 2026, Glycemic Control and Hyponatremia",
       "outcome": "VERIFIED"
     }
   },
@@ -536184,20 +536184,20 @@
     "id": "mcq-132cf18f1b0acaa5173922fa",
     "sourceIndex": 12210,
     "kind": "practice",
-    "q": "A 78-year-old presents with disabling depression. He now eats and takes essential medicines only under supervision. After medical stabilization he accepts further treatment. He lives alone, and the available crisis team can visit briefly each morning. Which referral should the clinician make?",
+    "q": "A 78-year-old living alone has severe depression. Medically stable, he needs direct prompting for all meals and bedtime medicines. Nurses can visit each morning, intensive group care runs until 17:00 and supported lodging offers night supervision. Which referral best meets his needs?",
     "o": [
-      "Daily home crisis treatment",
-      "Specialist outpatient care",
-      "Collaborative primary care",
-      "Admission to inpatient care"
+      "Mobile crisis nursing",
+      "Day hospital treatment",
+      "Crisis accommodation",
+      "Psychiatric admission"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Severe self-neglect can make independent living unsafe during depression. Hospital treatment is appropriate when a crisis team cannot sustain safety at home.**\n\n**A. Daily home crisis treatment.** This can manage significant risk when sufficient support is available, but the uncovered periods remain unsafe.\n**B. Specialist outpatient care.** Persistent disability after unsuccessful treatment would favor coordinated outpatient care if essential daily needs could be met.\n**C. Collaborative primary care.** This can address depression and social isolation in an older person who remains safe between appointments.\n**D. Admission to inpatient care.** The decisive concern is loss of essential self-care during periods when adequate supervision cannot be provided.\n\nTrap: Daily home crisis treatment is appropriate for some patients with self-neglect, but the proposed coverage leaves him unsafe.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1014 and NICE guideline NG222, recommendations 1.16.6–1.16.12.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1008 and 1014 and NICE guideline NG222, recommendations 1.16.6–1.16.12",
+    "explanation": "**Self-neglect warrants intensive treatment even after medical stabilization. Inpatient psychiatric care is appropriate when crisis services cannot provide the necessary supervision.**\n\n**A. Mobile crisis nursing.** A morning visit could suffice for difficulty initiating the day, but he also misses later meals and medication without help.\n**B. Day hospital treatment.** Supervised daytime care could cover a problem confined to daytime intake, but he also needs help after 17:00.\n**C. Crisis accommodation.** Overnight support would fit a risk confined to nighttime, but he also needs prompting at daytime meals.\n**D. Psychiatric admission.** He needs repeated support through the day and evening, beyond what any available community service provides.\n\nTrap: Crisis accommodation would cover bedtime medications, but he also needs direct supervision whenever he eats during the day.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12",
     "images": [],
     "topic": 7,
     "law": false,
@@ -536209,34 +536209,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily home crisis treatment.** This can manage significant risk when sufficient support is available, but the uncovered periods remain unsafe."
+          "body": ". Mobile crisis nursing.** A morning visit could suffice for difficulty initiating the day, but he also misses later meals and medication without help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Specialist outpatient care.** Persistent disability after unsuccessful treatment would favor coordinated outpatient care if essential daily needs could be met."
+          "body": ". Day hospital treatment.** Supervised daytime care could cover a problem confined to daytime intake, but he also needs help after 17:00."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Collaborative primary care.** This can address depression and social isolation in an older person who remains safe between appointments."
+          "body": ". Crisis accommodation.** Overnight support would fit a risk confined to nighttime, but he also needs prompting at daytime meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Admission to inpatient care.** The decisive concern is loss of essential self-care during periods when adequate supervision cannot be provided."
+          "body": ". Psychiatric admission.** He needs repeated support through the day and evening, beyond what any available community service provides."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe self-neglect can make independent living unsafe during depression. Hospital treatment is appropriate when a crisis team cannot sustain safety at home.**\n"
+        "text": "**Self-neglect warrants intensive treatment even after medical stabilization. Inpatient psychiatric care is appropriate when crisis services cannot provide the necessary supervision.**\n"
       },
       {
         "options": [
@@ -536259,12 +536259,12 @@
         ]
       },
       {
-        "text": "\nTrap: Daily home crisis treatment is appropriate for some patients with self-neglect, but the proposed coverage leaves him unsafe.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1014 and NICE guideline NG222, recommendations 1.16.6–1.16.12."
+        "text": "\nTrap: Crisis accommodation would cover bedtime medications, but he also needs direct supervision whenever he eats during the day.\n\nReference · Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1008 and 1014 and NICE guideline NG222, recommendations 1.16.6–1.16.12",
+      "locator": "Hazzard 8e, ch. 65, pp. 1008 and 1019. NICE guideline NG222, recommendations 1.16.10 and 1.16.12",
       "outcome": "VERIFIED"
     }
   },
@@ -538744,11 +538744,11 @@
     "id": "mcq-867e336cb9361861244de66a",
     "sourceIndex": 12239,
     "kind": "practice",
-    "q": "A 75-year-old recovering from stroke now swallows meals safely. She takes tablets for osteoporosis, urinary urgency, hypertension and psychosis with little water while reclining. She develops pain behind the sternum on swallowing, without choking. Which medication should be withheld first while this new symptom is investigated?",
+    "q": "A 75-year-old in stroke rehabilitation takes medication for hypertension, urinary urgency, osteoporosis and psychosis. After weeks of uneventful meals she develops slow chewing and oral residue. Saliva is plentiful. Examination reveals new bilateral rigidity without new focal deficits. Which medication warrants the first review?",
     "o": [
-      "Alendronate",
-      "Oxybutynin",
       "Risperidone",
+      "Oxybutynin",
+      "Alendronate",
       "Amlodipine"
     ],
     "c": 0,
@@ -538756,8 +538756,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Painful swallowing after taking tablets with little fluid raises concern for pill-induced esophageal injury. Withhold oral alendronate pending evaluation.**\n\n**A. Alendronate.** Reclining after the dose and inadequate water increase the risk of direct esophageal injury, matching her new pain.\n**B. Oxybutynin.** Anticholinergic dryness can impair preparation of a mouthful, but her pain occurs behind the sternum during swallowing.\n**C. Risperidone.** New rigidity and impaired tongue movement would suggest an extrapyramidal effect, whereas she initiates swallowing successfully.\n**D. Amlodipine.** A calcium channel blocker can promote reflux through reduced sphincter pressure, but the timing and painful transit suggest direct mucosal injury.\n\nTrap: Amlodipine can aggravate reflux, but painful swallowing after taking tablets while reclining favors a direct irritant.\n\nReference · Hazzard 8e, pp. 446–447, 451, 712, 928, 1183, 1316, Table 85-2 and alendronate prescribing information 2026, section 5.1.",
-    "ref": "Hazzard 8e, pp. 446–447, 451, 712, 928, 1183, 1316, Table 85-2 and alendronate prescribing information 2026, section 5.1",
+    "explanation": "**New rigidity with impaired oral control suggests drug-induced parkinsonism. Antipsychotic effects on tongue and bulbar movement can compromise swallowing.**\n\n**A. Risperidone.** This antipsychotic can impair motor control, linking the new bilateral rigidity to difficulty handling food.\n**B. Oxybutynin.** Anticholinergic dry mouth impairs bolus preparation, whereas she has abundant saliva and new rigidity.\n**C. Alendronate.** Direct esophageal injury would be more concerning with painful swallowing or retrosternal discomfort than with isolated oral residue.\n**D. Amlodipine.** This calcium channel blocker can affect esophageal function. Delayed passage or reflux would fit better than her new movement abnormalities.\n\nTrap: Oxybutynin can complicate chewing through dryness, but preserved saliva and the motor examination point to a different drug.\n\nReference · Hazzard 8e, pp. 446–447, 712, 928, 1183, 1316, Tables 31-5 and 85-2.",
+    "ref": "Hazzard 8e, pp. 446–447, 712, 928, 1183, 1316, Tables 31-5 and 85-2",
     "images": [],
     "topic": 20,
     "law": false,
@@ -538769,34 +538769,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alendronate.** Reclining after the dose and inadequate water increase the risk of direct esophageal injury, matching her new pain."
+          "body": ". Risperidone.** This antipsychotic can impair motor control, linking the new bilateral rigidity to difficulty handling food."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oxybutynin.** Anticholinergic dryness can impair preparation of a mouthful, but her pain occurs behind the sternum during swallowing."
+          "body": ". Oxybutynin.** Anticholinergic dry mouth impairs bolus preparation, whereas she has abundant saliva and new rigidity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Risperidone.** New rigidity and impaired tongue movement would suggest an extrapyramidal effect, whereas she initiates swallowing successfully."
+          "body": ". Alendronate.** Direct esophageal injury would be more concerning with painful swallowing or retrosternal discomfort than with isolated oral residue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Amlodipine.** A calcium channel blocker can promote reflux through reduced sphincter pressure, but the timing and painful transit suggest direct mucosal injury."
+          "body": ". Amlodipine.** This calcium channel blocker can affect esophageal function. Delayed passage or reflux would fit better than her new movement abnormalities."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Painful swallowing after taking tablets with little fluid raises concern for pill-induced esophageal injury. Withhold oral alendronate pending evaluation.**\n"
+        "text": "**New rigidity with impaired oral control suggests drug-induced parkinsonism. Antipsychotic effects on tongue and bulbar movement can compromise swallowing.**\n"
       },
       {
         "options": [
@@ -538819,12 +538819,12 @@
         ]
       },
       {
-        "text": "\nTrap: Amlodipine can aggravate reflux, but painful swallowing after taking tablets while reclining favors a direct irritant.\n\nReference · Hazzard 8e, pp. 446–447, 451, 712, 928, 1183, 1316, Table 85-2 and alendronate prescribing information 2026, section 5.1."
+        "text": "\nTrap: Oxybutynin can complicate chewing through dryness, but preserved saliva and the motor examination point to a different drug.\n\nReference · Hazzard 8e, pp. 446–447, 712, 928, 1183, 1316, Tables 31-5 and 85-2."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31",
-      "locator": "Hazzard 8e, pp. 446–447, 451, 712, 928, 1183, 1316, Table 85-2 and alendronate prescribing information 2026, section 5.1",
+      "locator": "Hazzard 8e, pp. 446–447, 712, 928, 1183, 1316, Tables 31-5 and 85-2",
       "outcome": "VERIFIED"
     }
   },
@@ -539184,7 +539184,7 @@
     "id": "mcq-636384eceb515812121e168c",
     "sourceIndex": 12244,
     "kind": "practice",
-    "q": "A 75-year-old with residual hemiparesis after stroke walks safely with substantial support from the therapist on one side. Both hands can grip. At home he frequently needs to release his support to open doors and cannot bend to retrieve fallen objects. Which walking aid fits best?",
+    "q": "A 75-year-old in stroke rehabilitation needs firm unilateral assistance when loading his paretic leg. He completes 50 m safely with this help, including turns. Opening doors requires releasing the aid, and bending to retrieve dropped items is unsafe. Which aid best fits this patient?",
     "o": [
       "A straight cane",
       "A quad cane",
@@ -539196,7 +539196,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A quad cane provides stable unilateral support after stroke. It remains upright when released, an advantage for someone unable to retrieve dropped objects.**\n\n**A. A straight cane.** A light cane can help mild imbalance, but it provides less support and falls when released.\n**B. A quad cane.** The wider base allows greater weight bearing on the aid while preserving the unilateral assistance that proved effective.\n**C. A rigid walker.** A patient requiring substantial bilateral support or protection from weight bearing would benefit more from a fixed frame.\n**D. A rollator.** A wheeled frame with a seat suits bilateral support and frequent rest needs, whereas his deficit requires support on one side.\n\nTrap: A straight cane is attractive for unilateral weakness but supplies less stability and cannot stand independently when released.\n\nReference · Hazzard 8e, pp. 827–828, 831, Table 55-5 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF pp. 40, 53.",
+    "explanation": "**A quad cane permits substantial unilateral weight bearing. Its base keeps the aid upright when released.**\n\n**A. A straight cane.** A straight cane suits a smaller balance deficit, but provides less support and falls when released.\n**B. A quad cane.** He needs greater stability than a light balance cue while retaining the freedom of one-sided support.\n**C. A rigid walker.** A frame offers great stability for bilateral support or non-weight-bearing gait, more than he requires.\n**D. A rollator.** This offers bilateral assistance and a seat for frequent rests, whereas his limitation occurs when loading the affected leg.\n\nTrap: A rigid walker can also stand when released, but the demonstrated need is for substantial unilateral support.\n\nReference · Hazzard 8e, pp. 827–828, 831, Table 55-5 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF pp. 40, 53.",
     "ref": "Hazzard 8e, pp. 827–828, 831, Table 55-5 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF pp. 40, 53",
     "images": [],
     "topic": 20,
@@ -539209,34 +539209,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A straight cane.** A light cane can help mild imbalance, but it provides less support and falls when released."
+          "body": ". A straight cane.** A straight cane suits a smaller balance deficit, but provides less support and falls when released."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A quad cane.** The wider base allows greater weight bearing on the aid while preserving the unilateral assistance that proved effective."
+          "body": ". A quad cane.** He needs greater stability than a light balance cue while retaining the freedom of one-sided support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A rigid walker.** A patient requiring substantial bilateral support or protection from weight bearing would benefit more from a fixed frame."
+          "body": ". A rigid walker.** A frame offers great stability for bilateral support or non-weight-bearing gait, more than he requires."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A rollator.** A wheeled frame with a seat suits bilateral support and frequent rest needs, whereas his deficit requires support on one side."
+          "body": ". A rollator.** This offers bilateral assistance and a seat for frequent rests, whereas his limitation occurs when loading the affected leg."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A quad cane provides stable unilateral support after stroke. It remains upright when released, an advantage for someone unable to retrieve dropped objects.**\n"
+        "text": "**A quad cane permits substantial unilateral weight bearing. Its base keeps the aid upright when released.**\n"
       },
       {
         "options": [
@@ -539259,7 +539259,7 @@
         ]
       },
       {
-        "text": "\nTrap: A straight cane is attractive for unilateral weakness but supplies less stability and cannot stand independently when released.\n\nReference · Hazzard 8e, pp. 827–828, 831, Table 55-5 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF pp. 40, 53."
+        "text": "\nTrap: A rigid walker can also stand when released, but the demonstrated need is for substantial unilateral support.\n\nReference · Hazzard 8e, pp. 827–828, 831, Table 55-5 and Canadian Stroke Best Practice Recommendations 2025, Part 2, PDF pp. 40, 53."
       }
     ],
     "sourceChecked": {
@@ -539548,7 +539548,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Light-induced monocular dimming with narrowed retinal arteries suggests ocular ischemic syndrome. Confirmed ocular ischemia with 50% to 99% ipsilateral carotid stenosis supports referral for revascularization.**\n\n**A. Ocular ischemic syndrome.** Light-triggered loss in the eye supplied by the critically narrowed artery is characteristic of inadequate retinal flow.\n**B. Macular degeneration.** Central distortion or a fixed central blind spot would support this diagnosis more than light-triggered monocular dimming.\n**C. Diabetic retinopathy.** The hemorrhages make diabetic changes plausible. Fluctuation with changes in macular swelling would fit better than reproducible episodes on stepping outside.\n**D. Glaucomatous visual loss.** Progressive loss of peripheral fields would favor glaucoma, whereas the episodes follow abrupt changes in lighting.\n\nTrap: Diabetic retinopathy can cause fluctuating vision, but consistent dimming on exposure to bright light directs attention to retinal perfusion.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1213, and ch. 33, p. 473, Table 33-2. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 51–52, recommendation 62.",
+    "explanation": "**Reproducible monocular dimming in bright light on the side of severe carotid stenosis suggests ocular ischemic syndrome. Confirmed ocular ischemia with 50% to 99% ipsilateral narrowing supports vascular referral.**\n\n**A. Ocular ischemic syndrome.** Light-triggered loss in the eye supplied by the critically narrowed artery is characteristic of inadequate retinal flow.\n**B. Macular degeneration.** Central distortion or a fixed central blind spot would support this diagnosis more than light-triggered monocular dimming.\n**C. Diabetic retinopathy.** The hemorrhages make diabetic changes plausible. Fluctuation with changes in macular swelling would fit better than reproducible episodes on stepping outside.\n**D. Glaucomatous visual loss.** Progressive loss of peripheral fields would favor glaucoma, whereas the episodes follow abrupt changes in lighting.\n\nTrap: Diabetic retinopathy can cause fluctuating vision, but consistent dimming on exposure to bright light directs attention to retinal perfusion.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1213, and ch. 33, p. 473, Table 33-2. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 51–52, recommendation 62.",
     "ref": "Hazzard 8e, ch. 78, pp. 1212–1213, and ch. 33, p. 473, Table 33-2. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 51–52, recommendation 62",
     "images": [],
     "topic": 20,
@@ -539588,7 +539588,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Light-induced monocular dimming with narrowed retinal arteries suggests ocular ischemic syndrome. Confirmed ocular ischemia with 50% to 99% ipsilateral carotid stenosis supports referral for revascularization.**\n"
+        "text": "**Reproducible monocular dimming in bright light on the side of severe carotid stenosis suggests ocular ischemic syndrome. Confirmed ocular ischemia with 50% to 99% ipsilateral narrowing supports vascular referral.**\n"
       },
       {
         "options": [
