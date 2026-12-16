@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v814",
+      "date": "2026-12-16",
+      "changes": [
+        "Lane B practice questions on COPD, polypharmacy, diabetes and Israeli care rules rewritten so the answer cannot be guessed from the choices, plus new questions"
+      ]
+    },
+    {
       "version": "v813",
       "date": "2026-12-16",
       "changes": [
