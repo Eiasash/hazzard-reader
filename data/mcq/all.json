@@ -26305,20 +26305,20 @@
     "id": "mcq-1c5c51979a3ce1b7c7e703b2",
     "sourceIndex": 428,
     "kind": "practice",
-    "q": "An 84-year-old woman in rehabilitation had a heel pressure injury documented on hospital day 1. Perfusion was adequate. On day 8 slough was removed and sustained pressure relief began. Exposed fat was visible in a wound measuring 3 cm by 2 cm. On day 15 the dimensions and margins are unchanged, drainage remains scant and the surrounding skin has normal color and warmth. She is afebrile and pain has not increased. If these findings persist at weekly reviews, when should lack of contraction and epithelial advance first prompt assessment for occult wound infection?",
+    "q": "An 84-year-old woman in rehabilitation has a stage 3 sacral pressure injury documented on hospital day 1. The current dressing and pressure-relief plan began on day 8. Weekly reviews show unchanged size and drainage, without infection. On which hospital day should the plan first be reconsidered?",
     "o": [
-      "Hospital day 22",
       "Hospital day 15",
+      "Hospital day 36",
       "Hospital day 29",
-      "Hospital day 36"
+      "Hospital day 22"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The 2-week interval runs from debridement and effective pressure relief. Starting on day 8 puts the decision on day 22.**\n\n**A. Hospital day 22.** By then the margins will have failed to advance for 2 weeks under appropriate treatment, even without overt inflammation.\n**B. Hospital day 15.** Two weeks have passed since recognition, but just 1 week has elapsed since debridement and unloading.\n**C. Hospital day 29.** Routine assessment is weekly. This date adds an unnecessary review cycle beyond the 2-week trigger.\n**D. Hospital day 36.** The upper end of the 2 to 4 week interval for improvement in full-thickness injuries does not set the infection assessment threshold. That decision comes at 2 weeks.\n\nTrap: Hospital day 15 counts from the first wound entry and includes a week before effective pressure relief.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689, and Wound Healing Society 2023 update, guideline 3.3.",
-    "ref": "Hazzard 8e, ch. 46, pp. 680, 688–689, and Wound Healing Society 2023 update, guideline 3.3",
+    "explanation": "**A pressure injury showing no signs of healing has its treatment reconsidered at 2 weeks. For this patient, the count starts with the current plan on day 8.**\n\n**A. Hospital day 15.** The current plan has run for only one week by then. This day would be right if the wound were deteriorating at that review, since a worsening wound does not wait 2 weeks.\n**B. Hospital day 36.** This allows 4 weeks on the current plan, past the 2-week point for reconsidering it. It would be right if the plan had begun on day 22.\n**C. Hospital day 29.** This allows 3 weeks on a plan that is not producing healing. It would be right if the current plan had begun on day 15.\n**D. Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing.\n\nTrap: Hospital day 15 is 2 weeks after the injury was documented on hospital day 1, but the plan now being judged began on day 8.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689.",
+    "ref": "Hazzard 8e, ch. 46, pp. 680, 688–689",
     "images": [],
     "topic": 10,
     "law": false,
@@ -26326,46 +26326,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 680, 688–689, and Wound Healing Society 2023 update, guideline 3.3",
+      "locator": "Hazzard 8e, ch. 46, pp. 680, 688–689",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hospital day 22.** By then the margins will have failed to advance for 2 weeks under appropriate treatment, even without overt inflammation."
+          "body": ". Hospital day 15.** The current plan has run for only one week by then. This day would be right if the wound were deteriorating at that review, since a worsening wound does not wait 2 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hospital day 15.** Two weeks have passed since recognition, but just 1 week has elapsed since debridement and unloading."
+          "body": ". Hospital day 36.** This allows 4 weeks on the current plan, past the 2-week point for reconsidering it. It would be right if the plan had begun on day 22."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hospital day 29.** Routine assessment is weekly. This date adds an unnecessary review cycle beyond the 2-week trigger."
+          "body": ". Hospital day 29.** This allows 3 weeks on a plan that is not producing healing. It would be right if the current plan had begun on day 15."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hospital day 36.** The upper end of the 2 to 4 week interval for improvement in full-thickness injuries does not set the infection assessment threshold. That decision comes at 2 weeks."
+          "body": ". Hospital day 22.** The current dressing and pressure-relief plan has then run for 2 weeks, and unchanged size and drainage show no progress toward healing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The 2-week interval runs from debridement and effective pressure relief. Starting on day 8 puts the decision on day 22.**\n"
+        "text": "**A pressure injury showing no signs of healing has its treatment reconsidered at 2 weeks. For this patient, the count starts with the current plan on day 8.**\n"
       },
       {
         "options": [
@@ -26388,12 +26388,10 @@
         ]
       },
       {
-        "text": "\nTrap: Hospital day 15 counts from the first wound entry and includes a week before effective pressure relief.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689, and Wound Healing Society 2023 update, guideline 3.3."
+        "text": "\nTrap: Hospital day 15 is 2 weeks after the injury was documented on hospital day 1, but the plan now being judged began on day 8.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-fa1b58b12edfc7b28c073a16",
@@ -35640,20 +35638,20 @@
     "id": "mcq-b73262804959fc6937caaaf4",
     "sourceIndex": 528,
     "kind": "practice",
-    "q": "An 84-year-old nursing home resident is transferred with a healing sacral pressure wound. The admission photograph on 2 May shows a base hidden by eschar. On 9 May the cleaned bed showed adipose tissue and undermining. On 16 May a small area of exposed gluteal muscle was documented. By 30 May the defect had filled with red granulation and measured half its original area. Which assessment should determine the stage on the transfer summary?",
+    "q": "An 84-year-old nursing home resident is being transferred. A sacral pressure wound, covered by eschar last month, was debrided, exposing mostly fat and a small patch of muscle. Red granulation now fills the defect, and its area has halved. Which stage belongs on the transfer summary?",
     "o": [
-      "The 2 May assessment",
-      "The 16 May assessment",
-      "The 9 May assessment",
-      "The 30 May assessment"
+      "Stage 2 pressure injury",
+      "Stage 3 pressure injury",
+      "Stage 4 pressure injury",
+      "Unstageable pressure injury"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**The deepest confirmed injury was stage 4 when muscle was exposed. Healing changes the wound description but does not lower the stage.**\n\n**A. The 2 May assessment.** Eschar concealed the depth at admission, so the initial designation was unstageable pending visualization.\n**B. The 16 May assessment.** The small focus of exposed muscle establishes stage 4 even if most of the base remained at fat depth.\n**C. The 9 May assessment.** Adipose exposure with undermining can fit stage 3. Subsequent documentation of a deeper structure supersedes that assessment.\n**D. The 30 May assessment.** Granulation can make a deeper wound look like stage 3. It fills the defect without replacing the muscle that was lost.\n\nTrap: Using the 9 May assessment would retain the first measurable depth but miss the later evidence of deeper damage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1.",
-    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+    "explanation": "**The stage follows the deepest tissue exposed, here muscle, so this wound is stage 4. Filling with granulation tissue does not lower the stage.**\n\n**A. Stage 2 pressure injury.** This stage is partial-thickness loss with exposed dermis, without visible fat or granulation tissue. It would fit a wound that had never gone deeper than dermis.\n**B. Stage 3 pressure injury.** A healing deeper wound can look like this stage because granulation tissue fills it. It would be correct if debridement had exposed fat with no muscle or other deeper structure.\n**C. Stage 4 pressure injury.** Exposed muscle defines this stage, even as a small patch in a bed that is mostly fat. The injury is staged by its deepest damage and is not restaged as it fills.\n**D. Unstageable pressure injury.** This applied while eschar hid the extent of tissue loss. It would remain correct if the eschar had not been removed.\n\nTrap: Stage 3 pressure injury is tempting because the bed was mostly fat and is now granulating, but the patch of muscle sets the stage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35661,46 +35659,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The 2 May assessment.** Eschar concealed the depth at admission, so the initial designation was unstageable pending visualization."
+          "body": ". Stage 2 pressure injury.** This stage is partial-thickness loss with exposed dermis, without visible fat or granulation tissue. It would fit a wound that had never gone deeper than dermis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The 16 May assessment.** The small focus of exposed muscle establishes stage 4 even if most of the base remained at fat depth."
+          "body": ". Stage 3 pressure injury.** A healing deeper wound can look like this stage because granulation tissue fills it. It would be correct if debridement had exposed fat with no muscle or other deeper structure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The 9 May assessment.** Adipose exposure with undermining can fit stage 3. Subsequent documentation of a deeper structure supersedes that assessment."
+          "body": ". Stage 4 pressure injury.** Exposed muscle defines this stage, even as a small patch in a bed that is mostly fat. The injury is staged by its deepest damage and is not restaged as it fills."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The 30 May assessment.** Granulation can make a deeper wound look like stage 3. It fills the defect without replacing the muscle that was lost."
+          "body": ". Unstageable pressure injury.** This applied while eschar hid the extent of tissue loss. It would remain correct if the eschar had not been removed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The deepest confirmed injury was stage 4 when muscle was exposed. Healing changes the wound description but does not lower the stage.**\n"
+        "text": "**The stage follows the deepest tissue exposed, here muscle, so this wound is stage 4. Filling with granulation tissue does not lower the stage.**\n"
       },
       {
         "options": [
@@ -35723,12 +35721,10 @@
         ]
       },
       {
-        "text": "\nTrap: Using the 9 May assessment would retain the first measurable depth but miss the later evidence of deeper damage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Ulcer Advisory Panel, The Facts about Reverse Staging, 2000, p. 1."
+        "text": "\nTrap: Stage 3 pressure injury is tempting because the bed was mostly fat and is now granulating, but the patch of muscle sets the stage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-e99c86220a4824ffde49858e",
@@ -35920,20 +35916,20 @@
     "id": "mcq-ff25275340a5e8a1d0040699",
     "sourceIndex": 531,
     "kind": "practice",
-    "q": "A 79-year-old man admitted after a fall spent 6 hours on the floor. He cannot turn independently. His 07:00 comprehensive skin examination was normal. He is repositioned at 07:30, undergoes a radiological procedure from 08:00 to 09:30 and remains hemodynamically stable. Hip surgery ends at 13:30 and the next shift begins at 15:00. Which event first calls for another complete head-to-toe skin and tissue assessment?",
+    "q": "A 79-year-old man who cannot turn independently after a hip fracture has just returned to his apartment. A visiting home health nurse finds intact skin and a stable condition. Which schedule for repeating pressure injury risk assessment is most appropriate?",
     "o": [
-      "End of imaging at 09:30",
-      "The assisted turn at 07:30",
-      "Surgical recovery at 13:30",
-      "The change of shift at 15:00"
+      "Once during each nursing shift",
+      "Weekly for 4 weeks, then every other week",
+      "Weekly for 4 weeks, then once per quarter",
+      "Once per quarter, starting from this visit"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Completion of a radiological procedure warrants a comprehensive assessment on return. A normal initial skin examination can conceal deeper muscle injury.**\n\n**A. End of imaging at 09:30.** Radiology completion counts as a care transition even if the patient's condition appears unchanged.\n**B. The assisted turn at 07:30.** Turning calls for inspection of visible pressure points, which differs from the complete examination due after imaging.\n**C. Surgical recovery at 13:30.** Completion of surgery also warrants reassessment, but the radiological procedure creates an earlier indication.\n**D. The change of shift at 15:00.** Acute care requires risk reassessment each shift, but that routine interval does not replace a postprocedure check.\n\nTrap: The assisted turn is a useful opportunity to inspect exposed pressure points, but it does not replace assessment on return from imaging.\n\nReference · Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7.",
-    "ref": "Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7",
+    "explanation": "**In home health care, pressure injury risk is reassessed weekly for the first 4 weeks and then every other week, adjusted to the patient's condition and visit frequency.**\n\n**A. Once during each nursing shift.** This is the schedule for an acute care hospital; it would be right if he were still an inpatient on an acute ward.\n**B. Weekly for 4 weeks, then every other week.** He is now receiving home health care and is stable, so this schedule applies, even though his skin is intact and he remains at risk because he cannot turn himself.\n**C. Weekly for 4 weeks, then once per quarter.** This is the schedule after admission to a nursing home; it would be right if he had just moved into one.\n**D. Once per quarter, starting from this visit.** Quarterly review follows the first 4 weeks in a nursing home; it would be right for a stable resident who had lived there well beyond that period.\n\nTrap: Weekly for 4 weeks, then once per quarter is tempting because it starts the same way, but that later quarterly interval belongs to nursing home residents, not to care in his own apartment.\n\nReference · Hazzard 8e, ch. 46, p. 683.",
+    "ref": "Hazzard 8e, ch. 46, p. 683",
     "images": [],
     "topic": 10,
     "law": false,
@@ -35941,46 +35937,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7",
+      "locator": "Hazzard 8e, ch. 46, p. 683",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:41:23+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". End of imaging at 09:30.** Radiology completion counts as a care transition even if the patient's condition appears unchanged."
+          "body": ". Once during each nursing shift.** This is the schedule for an acute care hospital; it would be right if he were still an inpatient on an acute ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The assisted turn at 07:30.** Turning calls for inspection of visible pressure points, which differs from the complete examination due after imaging."
+          "body": ". Weekly for 4 weeks, then every other week.** He is now receiving home health care and is stable, so this schedule applies, even though his skin is intact and he remains at risk because he cannot turn himself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surgical recovery at 13:30.** Completion of surgery also warrants reassessment, but the radiological procedure creates an earlier indication."
+          "body": ". Weekly for 4 weeks, then once per quarter.** This is the schedule after admission to a nursing home; it would be right if he had just moved into one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The change of shift at 15:00.** Acute care requires risk reassessment each shift, but that routine interval does not replace a postprocedure check."
+          "body": ". Once per quarter, starting from this visit.** Quarterly review follows the first 4 weeks in a nursing home; it would be right for a stable resident who had lived there well beyond that period."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Completion of a radiological procedure warrants a comprehensive assessment on return. A normal initial skin examination can conceal deeper muscle injury.**\n"
+        "text": "**In home health care, pressure injury risk is reassessed weekly for the first 4 weeks and then every other week, adjusted to the patient's condition and visit frequency.**\n"
       },
       {
         "options": [
@@ -36003,12 +35999,10 @@
         ]
       },
       {
-        "text": "\nTrap: The assisted turn is a useful opportunity to inspect exposed pressure points, but it does not replace assessment on return from imaging.\n\nReference · Hazzard 8e, ch. 46, pp. 681–683 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, recommendations STA5–STA6, PDF p. 7."
+        "text": "\nTrap: Weekly for 4 weeks, then once per quarter is tempting because it starts the same way, but that later quarterly interval belongs to nursing home residents, not to care in his own apartment.\n\nReference · Hazzard 8e, ch. 46, p. 683."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-930fd8feda972c6b392004de",
@@ -74269,20 +74263,20 @@
     "id": "mcq-0483a63db9279ee11472c648",
     "sourceIndex": 943,
     "kind": "practice",
-    "q": "A 74-year-old woman at a specialist memory clinic has 18 months of worsening recall corroborated by her husband. Delayed recall is at the third percentile. After a comprehensive assessment the neurologist suspects Alzheimer pathology. Four blood assays were validated in similar referrals against amyloid imaging. For every 100 positive and 100 negative scans the laboratory reports the percentages missed and falsely positive, respectively. Which profile qualifies for triage but still requires a separate confirmatory test after a positive result?",
+    "q": "A 74-year-old woman and her husband describe 18 months of worsening recall. Delayed recall testing is at the third percentile. Household accounts now take her two evenings and written reminders instead of one evening, but remain accurate. Which classification fits best?",
     "o": [
-      "11% missed, 10% falsely positive",
-      "6% missed, 26% falsely positive",
-      "10% missed, 9% falsely positive",
-      "8% missed, 22% falsely positive"
+      "Normal cognitive aging",
+      "Subjective cognitive decline",
+      "Alzheimer disease dementia",
+      "Mild cognitive impairment"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Triage requires at least 90% sensitivity and 75% specificity. With 8% missed and 22% falsely positive, specificity falls short of the 90% needed for confirmation.**\n\n**A. 11% missed, 10% falsely positive.** Specificity reaches 90%, but sensitivity of 89% falls just below the triage threshold.\n**B. 6% missed, 26% falsely positive.** Sensitivity reaches 94%, but specificity of 74% misses even the triage requirement.\n**C. 10% missed, 9% falsely positive.** Sensitivity of 90% and specificity of 91% both reach the threshold for replacing amyloid imaging or cerebrospinal fluid testing.\n**D. 8% missed, 22% falsely positive.** Sensitivity is 92% and specificity is 78%, sufficient for triage alone.\n\nTrap: The profile with 10% missed and 9% falsely positive qualifies for confirmation because sensitivity meets 90% and specificity exceeds it.\n\nKey note: Hazzard describes blood biomarkers as an emerging field. Newer guidance allows validated tests to replace imaging or cerebrospinal fluid testing at defined accuracy thresholds.\n\nReference · Hazzard 8e, ch. 59, pp. 907–908 and Palmqvist et al., Alzheimers Dement 2025, blood biomarker clinical practice guideline, Recommendations.",
-    "ref": "Hazzard 8e, ch. 59, pp. 907–908 and Palmqvist et al., Alzheimers Dement 2025, blood biomarker clinical practice guideline, Recommendations",
+    "explanation": "**An objective deficit with preserved, though less efficient, daily function indicates mild cognitive impairment; losing the baseline level of function points to dementia.**\n\n**A. Normal cognitive aging.** Her memory testing is abnormal and her decline is persistent. This would fit slower learning of new material with normal test results and intact daily activities.\n**B. Subjective cognitive decline.** This requires performance still in the normal range on standardized tests. It would fit if she noticed the decline but her delayed recall were normal.\n**C. Alzheimer disease dementia.** She still completes her accounts accurately, so her baseline level of function is maintained. This would fit if she could no longer complete them or did them poorly because of progressive memory loss.\n**D. Mild cognitive impairment.** Her delayed recall is objectively impaired, while she keeps up her accounts by using more time and reminders. Compensating in this way is typical of this stage.\n\nTrap: Alzheimer disease dementia is tempting because of the gradual memory loss reported by her husband, but her accounts remain accurate despite the extra effort.\n\nReference · Hazzard 8e, ch. 59, p. 907.",
+    "ref": "Hazzard 8e, ch. 59, p. 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -74290,46 +74284,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 907–908 and Palmqvist et al., Alzheimers Dement 2025, blood biomarker clinical practice guideline, Recommendations",
+      "locator": "Hazzard 8e, ch. 59, p. 907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 11% missed, 10% falsely positive.** Specificity reaches 90%, but sensitivity of 89% falls just below the triage threshold."
+          "body": ". Normal cognitive aging.** Her memory testing is abnormal and her decline is persistent. This would fit slower learning of new material with normal test results and intact daily activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 6% missed, 26% falsely positive.** Sensitivity reaches 94%, but specificity of 74% misses even the triage requirement."
+          "body": ". Subjective cognitive decline.** This requires performance still in the normal range on standardized tests. It would fit if she noticed the decline but her delayed recall were normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 10% missed, 9% falsely positive.** Sensitivity of 90% and specificity of 91% both reach the threshold for replacing amyloid imaging or cerebrospinal fluid testing."
+          "body": ". Alzheimer disease dementia.** She still completes her accounts accurately, so her baseline level of function is maintained. This would fit if she could no longer complete them or did them poorly because of progressive memory loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 8% missed, 22% falsely positive.** Sensitivity is 92% and specificity is 78%, sufficient for triage alone."
+          "body": ". Mild cognitive impairment.** Her delayed recall is objectively impaired, while she keeps up her accounts by using more time and reminders. Compensating in this way is typical of this stage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Triage requires at least 90% sensitivity and 75% specificity. With 8% missed and 22% falsely positive, specificity falls short of the 90% needed for confirmation.**\n"
+        "text": "**An objective deficit with preserved, though less efficient, daily function indicates mild cognitive impairment; losing the baseline level of function points to dementia.**\n"
       },
       {
         "options": [
@@ -74352,12 +74346,10 @@
         ]
       },
       {
-        "text": "\nTrap: The profile with 10% missed and 9% falsely positive qualifies for confirmation because sensitivity meets 90% and specificity exceeds it.\n\nKey note: Hazzard describes blood biomarkers as an emerging field. Newer guidance allows validated tests to replace imaging or cerebrospinal fluid testing at defined accuracy thresholds.\n\nReference · Hazzard 8e, ch. 59, pp. 907–908 and Palmqvist et al., Alzheimers Dement 2025, blood biomarker clinical practice guideline, Recommendations."
+        "text": "\nTrap: Alzheimer disease dementia is tempting because of the gradual memory loss reported by her husband, but her accounts remain accurate despite the extra effort.\n\nReference · Hazzard 8e, ch. 59, p. 907."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-e5b268ef2e0a81d5caeb4c91",
@@ -76974,20 +76966,20 @@
     "id": "mcq-7b58f76782234650b2b31fd8",
     "sourceIndex": 972,
     "kind": "practice",
-    "q": "A 75-year-old tailor attends the memory clinic after 18 months of slower work. Her husband has managed their household accounts throughout the marriage. She still runs the shop, corrects occasional billing errors herself and delivers garments of unchanged quality using a checklist. Compared with two years earlier, delayed story recall and planning have each fallen from the middle of the normal range to the fourth percentile for age and education. Naming and copying remain normal. Which syndrome should guide counseling about her risk of progression?",
+    "q": "A 75-year-old tailor reports slower work but, using checklists, delivers garments of unchanged quality. Compared with two years ago, delayed story recall and planning have each declined to the fourth percentile for age and education. Naming and copying are normal. Which diagnosis should guide counseling about progression?",
     "o": [
-      "Multidomain amnestic mild impairment",
-      "Isolated amnestic mild impairment",
-      "Subjective cognitive decline",
-      "Mild dementia with occupational decline"
+      "Amnestic mild cognitive impairment, multiple domains",
+      "Amnestic mild cognitive impairment, single domain",
+      "Nonamnestic mild cognitive impairment, multiple domains",
+      "Nonamnestic mild cognitive impairment, single domain"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired retention and planning indicate multidomain amnestic mild cognitive impairment. Slower work and self-corrected errors are compatible with independence.**\n\n**A. Multidomain amnestic mild impairment.** Memory and executive performance have both declined into the impaired range, a pattern associated with progression to Alzheimer disease.\n**B. Isolated amnestic mild impairment.** Her impaired planning represents an additional executive deficit even though the finished work remains accurate.\n**C. Subjective cognitive decline.** This requires normal standardized testing despite concern, whereas both recall and planning now fall at the fourth percentile.\n**D. Mild dementia with occupational decline.** Her husband handled the family accounts even before symptoms began. She still manages business transactions using minimal aids.\n\nTrap: Mild dementia with occupational decline would imply new functional loss, but her compensatory routine preserves the quality of her work.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 904, 907, Table 59-2 and Albert et al., Alzheimers Dement 2011, sections 2.1.2–2.1.3.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896, 904, 907, Table 59-2 and Albert et al., Alzheimers Dement 2011, sections 2.1.2–2.1.3",
+    "explanation": "**Impaired memory and planning with preserved independence indicate amnestic mild cognitive impairment involving multiple domains.**\n\n**A. Amnestic mild cognitive impairment, multiple domains.** Delayed recall and planning have both declined, while slower work of unchanged quality is compatible with independence. Impairment in memory plus another area makes progression to Alzheimer disease more likely.\n**B. Amnestic mild cognitive impairment, single domain.** Planning is impaired in addition to memory. This would be right if delayed recall were the only impaired area.\n**C. Nonamnestic mild cognitive impairment, multiple domains.** Her delayed recall is impaired, so the pattern includes memory. This would be right if recall were normal and both planning and naming were impaired.\n**D. Nonamnestic mild cognitive impairment, single domain.** Planning is not her only deficit. This would be right if delayed recall were normal and planning alone were impaired.\n\nTrap: Amnestic mild cognitive impairment with a single domain is tempting because she has a memory deficit, but her planning has also declined to the fourth percentile.\n\nReference · Hazzard 8e, ch. 59, p. 896, Table 59-2, and p. 907.",
+    "ref": "Hazzard 8e, ch. 59, p. 896, Table 59-2, and p. 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -76995,46 +76987,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896, 904, 907, Table 59-2 and Albert et al., Alzheimers Dement 2011, sections 2.1.2–2.1.3",
+      "locator": "Hazzard 8e, ch. 59, p. 896, Table 59-2, and p. 907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Multidomain amnestic mild impairment.** Memory and executive performance have both declined into the impaired range, a pattern associated with progression to Alzheimer disease."
+          "body": ". Amnestic mild cognitive impairment, multiple domains.** Delayed recall and planning have both declined, while slower work of unchanged quality is compatible with independence. Impairment in memory plus another area makes progression to Alzheimer disease more likely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Isolated amnestic mild impairment.** Her impaired planning represents an additional executive deficit even though the finished work remains accurate."
+          "body": ". Amnestic mild cognitive impairment, single domain.** Planning is impaired in addition to memory. This would be right if delayed recall were the only impaired area."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Subjective cognitive decline.** This requires normal standardized testing despite concern, whereas both recall and planning now fall at the fourth percentile."
+          "body": ". Nonamnestic mild cognitive impairment, multiple domains.** Her delayed recall is impaired, so the pattern includes memory. This would be right if recall were normal and both planning and naming were impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mild dementia with occupational decline.** Her husband handled the family accounts even before symptoms began. She still manages business transactions using minimal aids."
+          "body": ". Nonamnestic mild cognitive impairment, single domain.** Planning is not her only deficit. This would be right if delayed recall were normal and planning alone were impaired."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impaired retention and planning indicate multidomain amnestic mild cognitive impairment. Slower work and self-corrected errors are compatible with independence.**\n"
+        "text": "**Impaired memory and planning with preserved independence indicate amnestic mild cognitive impairment involving multiple domains.**\n"
       },
       {
         "options": [
@@ -77057,12 +77049,10 @@
         ]
       },
       {
-        "text": "\nTrap: Mild dementia with occupational decline would imply new functional loss, but her compensatory routine preserves the quality of her work.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 904, 907, Table 59-2 and Albert et al., Alzheimers Dement 2011, sections 2.1.2–2.1.3."
+        "text": "\nTrap: Amnestic mild cognitive impairment with a single domain is tempting because she has a memory deficit, but her planning has also declined to the fourth percentile.\n\nReference · Hazzard 8e, ch. 59, p. 896, Table 59-2, and p. 907."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-9747ff1cfe3ca7b95087190c",
@@ -79106,20 +79096,20 @@
     "id": "mcq-1cefbbe1c52a1fadf2b84188",
     "sourceIndex": 995,
     "kind": "practice",
-    "q": "An 85-year-old woman with mild dementia scored 100 of 100 on the Barthel Index after rehabilitation. Her daughter reports worsening agitation around laundry and preparing the weekly pill box, but cannot tell whether the problem is reaching supplies, organizing the steps or both. At a home visit the patient walks steadily, transfers independently and recognizes the containers. Which instrument would best establish the specific assistance she needs to continue these activities safely?",
+    "q": "An 84-year-old woman with mild dementia has had two months of agitation while doing laundry and filling her pill box. Her daughter cannot tell what help she needs. She is attentive and physically well, with unchanged medicines. Which evaluation is most appropriate next?",
     "o": [
-      "Barthel Index repeated in the flat",
-      "Assessment of Motor and Process Skills",
-      "Neuropsychiatric Inventory–Clinician Rating",
-      "Zarit Burden Interview with her daughter"
+      "Behavior questionnaire completed by a relative",
+      "Review of medicines against the symptom timeline",
+      "Physical examination with blood and urine tests",
+      "Occupational therapy assessment of tasks at home"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Laundry and medication management are instrumental activities. In-home assessment of motor and process skills can identify support needs that basic self-care scores miss.**\n\n**A. Barthel Index repeated in the flat.** Even a score of 100 establishes independence in basic activities, leaving performance of complex household tasks unresolved.\n**B. Assessment of Motor and Process Skills.** Occupational therapy assessment during actual tasks can reveal both care needs and hazards in the home.\n**C. Neuropsychiatric Inventory–Clinician Rating.** Expanded behavioral domains can characterize the agitation but do not directly assess how she performs the tasks.\n**D. Zarit Burden Interview with her daughter.** The interview measures caregiver burden rather than the patient's ability to execute individual household tasks.\n\nTrap: Repeating the Barthel Index in the flat changes the setting, but the instrument still measures basic activities.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 925, and ch. 8, p. 123, and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures.",
-    "ref": "Hazzard 8e, ch. 60, pp. 922, 925, and ch. 8, p. 123, and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures",
+    "explanation": "**When agitation arises during household tasks and the help needed is unclear, assess her function at home, which shows her care needs and the safety of her surroundings.**\n\n**A. Behavior questionnaire completed by a relative.** It records behavioral symptoms and informant distress but does not show what help she needs with these tasks. It would fit if the aim were to measure which symptoms are present and how severe they are.\n**B. Review of medicines against the symptom timeline.** Her medicines are unchanged. This would be the priority if the agitation had begun after a medicine was started or changed.\n**C. Physical examination with blood and urine tests.** She has a two-month course and is attentive and physically well. This work-up would come first for agitation of acute onset, with inattention suggesting delirium.\n**D. Occupational therapy assessment of tasks at home.** A functional method such as the Assessment of Motor and Process Skills gives information on her care needs and on home safety. This answers the daughter's question about laundry and the pill box.\n\nTrap: A behavior questionnaire completed by a relative is tempting because agitation is the complaint, but the open question is what help she needs to carry out her tasks safely.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 925.",
+    "ref": "Hazzard 8e, ch. 60, pp. 922, 925",
     "images": [],
     "topic": 6,
     "law": false,
@@ -79127,46 +79117,46 @@
     "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 922, 925, and ch. 8, p. 123, and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures",
+      "locator": "Hazzard 8e, ch. 60, pp. 922, 925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Barthel Index repeated in the flat.** Even a score of 100 establishes independence in basic activities, leaving performance of complex household tasks unresolved."
+          "body": ". Behavior questionnaire completed by a relative.** It records behavioral symptoms and informant distress but does not show what help she needs with these tasks. It would fit if the aim were to measure which symptoms are present and how severe they are."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assessment of Motor and Process Skills.** Occupational therapy assessment during actual tasks can reveal both care needs and hazards in the home."
+          "body": ". Review of medicines against the symptom timeline.** Her medicines are unchanged. This would be the priority if the agitation had begun after a medicine was started or changed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neuropsychiatric Inventory–Clinician Rating.** Expanded behavioral domains can characterize the agitation but do not directly assess how she performs the tasks."
+          "body": ". Physical examination with blood and urine tests.** She has a two-month course and is attentive and physically well. This work-up would come first for agitation of acute onset, with inattention suggesting delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Zarit Burden Interview with her daughter.** The interview measures caregiver burden rather than the patient's ability to execute individual household tasks."
+          "body": ". Occupational therapy assessment of tasks at home.** A functional method such as the Assessment of Motor and Process Skills gives information on her care needs and on home safety. This answers the daughter's question about laundry and the pill box."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Laundry and medication management are instrumental activities. In-home assessment of motor and process skills can identify support needs that basic self-care scores miss.**\n"
+        "text": "**When agitation arises during household tasks and the help needed is unclear, assess her function at home, which shows her care needs and the safety of her surroundings.**\n"
       },
       {
         "options": [
@@ -79189,12 +79179,10 @@
         ]
       },
       {
-        "text": "\nTrap: Repeating the Barthel Index in the flat changes the setting, but the instrument still measures basic activities.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 925, and ch. 8, p. 123, and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures."
+        "text": "\nTrap: A behavior questionnaire completed by a relative is tempting because agitation is the complaint, but the open question is what help she needs to carry out her tasks safely.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 925."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6d076c5498ea91bdb7e379e2",
@@ -81130,20 +81118,20 @@
     "id": "mcq-399e93505b020503a5024580",
     "sourceIndex": 1017,
     "kind": "practice",
-    "q": "An 82-year-old with dementia shouted during five of seven evening meals. An aide records the noise, available choices, exact words shouted, consequences and her own frustration. The patient can speak in short sentences. Which detail completes the description phase of a structured behavioral assessment?",
+    "q": "An 82-year-old with dementia shouts at supper. His daughter agreed to offer two food choices and switch off the radio. Two weeks later the shouting is unchanged, and she says she has done neither. What should the clinician explore with her next?",
     "o": [
-      "The resident's own distress",
-      "A hearing deficit as a trigger",
-      "A plan to limit menu choices",
-      "The effect of a quieter table"
+      "Which events surround the shouting",
+      "Which illnesses may underlie the shouting",
+      "Which obstacles blocked the plan",
+      "Which effects the plan produced"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A description includes the patient's perspective and the distress caused alongside the observed sequence of events.**\n\n**A. The resident's own distress.** Her account adds information that a record of observable behavior and the aide's frustration cannot supply.\n**B. A hearing deficit as a trigger.** A sensory deficit is a possible cause to investigate once the behavior has been characterized.\n**C. A plan to limit menu choices.** Reducing competing demands is part of creating a targeted intervention after the assessment.\n**D. The effect of a quieter table.** Determining whether an intervention worked belongs to evaluation after implementation.\n\nTrap: A hearing deficit could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe.",
-    "ref": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
+    "explanation": "**When a caregiver has not carried out an agreed intervention, the clinician first seeks to understand the barriers and works out solutions with that caregiver.**\n\n**A. Which events surround the shouting.** Context belongs to describing the behavior, and returning to it would fit if she could not yet say when or in what setting he shouts.\n**B. Which illnesses may underlie the shouting.** A search for medical causes would come first if the shouting had changed suddenly alongside signs such as those of an infection.\n**C. Which obstacles blocked the plan.** She has done neither step, so finding what stood in the way and solving it with her is the next move.\n**D. Which effects the plan produced.** This would be right if she had carried out both steps, but a plan that was not tried cannot be judged for effect.\n\nTrap: \"Which effects the plan produced\" is tempting because follow-up includes judging effectiveness, but the clinician must also check whether the steps were attempted, and here they were not.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6.",
+    "ref": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -81154,46 +81142,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe",
+      "locator": "Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:55:43+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The resident's own distress.** Her account adds information that a record of observable behavior and the aide's frustration cannot supply."
+          "body": ". Which events surround the shouting.** Context belongs to describing the behavior, and returning to it would fit if she could not yet say when or in what setting he shouts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A hearing deficit as a trigger.** A sensory deficit is a possible cause to investigate once the behavior has been characterized."
+          "body": ". Which illnesses may underlie the shouting.** A search for medical causes would come first if the shouting had changed suddenly alongside signs such as those of an infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A plan to limit menu choices.** Reducing competing demands is part of creating a targeted intervention after the assessment."
+          "body": ". Which obstacles blocked the plan.** She has done neither step, so finding what stood in the way and solving it with her is the next move."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The effect of a quieter table.** Determining whether an intervention worked belongs to evaluation after implementation."
+          "body": ". Which effects the plan produced.** This would be right if she had carried out both steps, but a plan that was not tried cannot be judged for effect."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A description includes the patient's perspective and the distress caused alongside the observed sequence of events.**\n"
+        "text": "**When a caregiver has not carried out an agreed intervention, the clinician first seeks to understand the barriers and works out solutions with that caregiver.**\n"
       },
       {
         "options": [
@@ -81216,12 +81204,10 @@
         ]
       },
       {
-        "text": "\nTrap: A hearing deficit could make a noisy room harder to manage, but checking for a sensory contributor belongs to investigation.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6, and Kales et al., Journal of the American Geriatrics Society 2014, Step 1, Describe."
+        "text": "\nTrap: \"Which effects the plan produced\" is tempting because follow-up includes judging effectiveness, but the clinician must also check whether the steps were attempted, and here they were not.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 926, Tables 60-4 and 60-6."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-11cda3cf800da67d87b7ef1e",
@@ -105355,20 +105341,20 @@
     "id": "mcq-ce043786bc59c6dd626e32b5",
     "sourceIndex": 1278,
     "kind": "practice",
-    "q": "An 85-year-old man with advanced cancer and retention has chosen a chronic indwelling urethral catheter for comfort at home. It works well, without pain, leakage, or blockage. The home-care nurse proposes monthly catheter changes, a weekly bladder washout, and daily povidone-iodine cleaning of the meatus. Which catheter-care measure is recommended?",
+    "q": "An 85-year-old man with advanced cancer has a long-term urethral catheter for retention because intermittent drainage proved impractical. At a home visit, the nurse finds the bag tubing detached. What is the best next step?",
     "o": [
-      "The monthly catheter change on a fixed schedule",
-      "The weekly bladder washout to keep the catheter patent",
-      "A closed drainage system, replaced when it is broken or fails",
-      "The daily cleaning of the urethral meatus with povidone-iodine"
+      "Irrigate the catheter with a syringe to clear any blockage",
+      "Leave the present catheter and bag in place with routine care",
+      "Replace the catheter and collecting system with sterile equipment",
+      "Remove the catheter and begin scheduled intermittent catheterization"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic catheter care rests on closed sterile drainage and unobstructed flow, replacing the system when closed drainage is broken.**\n\n**A. The monthly catheter change on a fixed schedule.** Arbitrary fixed-interval catheter changes are not recommended, and catheters are replaced instead for obstruction, leakage, pain, or broken sterility.\n**B. The weekly bladder washout to keep the catheter patent.** Routine bladder washouts are avoided because breaching the sterile system risks infection and irrigation is reserved only to prevent or relieve catheter obstruction.\n**C. A closed drainage system, replaced when it is broken or fails.** Maintaining a closed sterile drainage system with unobstructed urine flow—and replacing the catheter and collector aseptically when closed drainage is broken—is the core recommendation.\n**D. The daily cleaning of the urethral meatus with povidone-iodine.** Daily urethral meatal cleaning with povidone-iodine solution is explicitly discouraged because it may increase rather than decrease catheter-associated infection rates.\n\nTrap: The monthly catheter change is tempting because it is common practice, but fixed-interval changes are not recommended, whereas a closed system is replaced when broken.\n\nReference · Hazzard 8e, ch. 47, pp. 715–716, Table 47-14.",
-    "ref": "Hazzard 8e, ch. 47, pp. 715–716, Table 47-14",
+    "explanation": "**A detached bag means closed sterile drainage has been broken, so the catheter and collecting system are replaced using aseptic technique and sterile equipment.**\n\n**A. Irrigate the catheter with a syringe to clear any blockage.** A detached bag does not show obstruction, and irrigation is avoided otherwise. It would be right if it were needed to prevent or relieve a blockage.\n**B. Leave the present catheter and bag in place with routine care.** This accepts a system whose sterile closure has been lost. It would be right if the closed drainage were intact and urine flowed freely.\n**C. Replace the catheter and collecting system with sterile equipment.** Violation of closed sterile drainage is the reason for replacement here, carried out with aseptic technique.\n**D. Remove the catheter and begin scheduled intermittent catheterization.** Intermittent catheterization has already proved impractical for him. It would be right if a patient or caregiver could now carry it out practically.\n\nTrap: Leave the present catheter and bag in place is tempting because catheters should not be changed at arbitrary fixed intervals, but a break in closed drainage is a specific reason to replace.\n\nReference · Hazzard 8e, ch. 47, pp. 715–716, Tables 47-13 and 47-14.",
+    "ref": "Hazzard 8e, ch. 47, pp. 715–716, Tables 47-13 and 47-14",
     "images": [],
     "topic": 28,
     "law": false,
@@ -105376,46 +105362,46 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v722",
-      "route": "fix78-harden",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "ch. 47, pp. 715–716, Table 47-14",
+      "locator": "Hazzard 8e, ch. 47, pp. 715–716, Tables 47-13 and 47-14",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T17:01:20+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The monthly catheter change on a fixed schedule.** Arbitrary fixed-interval catheter changes are not recommended, and catheters are replaced instead for obstruction, leakage, pain, or broken sterility."
+          "body": ". Irrigate the catheter with a syringe to clear any blockage.** A detached bag does not show obstruction, and irrigation is avoided otherwise. It would be right if it were needed to prevent or relieve a blockage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The weekly bladder washout to keep the catheter patent.** Routine bladder washouts are avoided because breaching the sterile system risks infection and irrigation is reserved only to prevent or relieve catheter obstruction."
+          "body": ". Leave the present catheter and bag in place with routine care.** This accepts a system whose sterile closure has been lost. It would be right if the closed drainage were intact and urine flowed freely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A closed drainage system, replaced when it is broken or fails.** Maintaining a closed sterile drainage system with unobstructed urine flow—and replacing the catheter and collector aseptically when closed drainage is broken—is the core recommendation."
+          "body": ". Replace the catheter and collecting system with sterile equipment.** Violation of closed sterile drainage is the reason for replacement here, carried out with aseptic technique."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The daily cleaning of the urethral meatus with povidone-iodine.** Daily urethral meatal cleaning with povidone-iodine solution is explicitly discouraged because it may increase rather than decrease catheter-associated infection rates."
+          "body": ". Remove the catheter and begin scheduled intermittent catheterization.** Intermittent catheterization has already proved impractical for him. It would be right if a patient or caregiver could now carry it out practically."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic catheter care rests on closed sterile drainage and unobstructed flow, replacing the system when closed drainage is broken.**\n"
+        "text": "**A detached bag means closed sterile drainage has been broken, so the catheter and collecting system are replaced using aseptic technique and sterile equipment.**\n"
       },
       {
         "options": [
@@ -105438,12 +105424,10 @@
         ]
       },
       {
-        "text": "\nTrap: The monthly catheter change is tempting because it is common practice, but fixed-interval changes are not recommended, whereas a closed system is replaced when broken.\n\nReference · Hazzard 8e, ch. 47, pp. 715–716, Table 47-14."
+        "text": "\nTrap: Leave the present catheter and bag in place is tempting because catheters should not be changed at arbitrary fixed intervals, but a break in closed drainage is a specific reason to replace.\n\nReference · Hazzard 8e, ch. 47, pp. 715–716, Tables 47-13 and 47-14."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-cd622a8eb755e967e6603da4",
@@ -115747,20 +115731,20 @@
     "id": "mcq-4ffaaaf7e18c4ea72232aa40",
     "sourceIndex": 1390,
     "kind": "practice",
-    "q": "An 80-year-old man had his indwelling catheter removed 10 days ago after treatment for urosepsis. He now voids every 90 minutes by day, wakes four times at night, and leaks twice a day. His furosemide was doubled last week, and his glucose readings are 250 to 300 mg/dL. His wife asks for a bladder pill. What comes before a trial of a bladder relaxant?",
+    "q": "An 82-year-old woman had a catheter removed 10 days ago after urosepsis. She now wakes four times nightly with urgency. Urinalysis and glucose are normal, her legs are not swollen, and residual urine is 40 mL. She takes furosemide daily at 20:00. What is the best next step?",
     "o": [
-      "Starting the relaxant now and reviewing his other medicines next month",
-      "Excluding reversible causes and checking his residual",
-      "Lengthening the gap between voids, accepting more leakage for a while",
-      "Reinserting a catheter until the frequency and nocturia have settled"
+      "Move her diuretic dose to early in the day",
+      "Start a low dose of a bladder relaxant",
+      "Give a further short course of antibiotics",
+      "Fit compression stockings for daytime wear"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In the retraining protocol, persistent frequency and nocturia call first for ruling out reversible causes, such as urinary infection, medication effects, hyperglycemia, and heart failure; a bladder relaxant is tried only if the residual is low.** Men with outflow obstruction are at highest risk of retention on a relaxant.\n\n**A. Starting the relaxant now and reviewing his other medicines next month.** Starting a relaxant before the residual is known risks retention, and his doubled diuretic and high glucose are left in place.\n**B. Excluding reversible causes and checking his residual.** His doubled furosemide and glucose of 250 to 300 mg/dL each drive frequency, and a low residual must be confirmed before a relaxant.\n**C. Lengthening the gap between voids, accepting more leakage for a while.** Encouraging the patient to delay voiding as long as possible is an early step in the protocol. If frequency and nocturia continue, other reversible causes such as medication effects and hyperglycemia are ruled out, so delay alone leaves his diuretic and glucose untreated.\n**D. Reinserting a catheter until the frequency and nocturia have settled.** Catheters are removed as soon as possible; frequency is not an indication to replace one.\n\nTrap: Starting the relaxant now tempts because his symptoms sound like an overactive bladder, but his doubled diuretic and high glucose are reversible causes, and the residual must be known first.\n\nReference · Hazzard 8e, pp. 702, 710–711, 713–714, Tables 47-3 and 47-11.",
-    "ref": "Hazzard 8e, pp. 702, 710–711, 713–714, Tables 47-3 and 47-11",
+    "explanation": "**Reversible causes of frequent voiding are corrected before a bladder relaxant is tried; her evening loop diuretic is such a cause.**\n\n**A. Move her diuretic dose to early in the day.** Rapid-acting diuretics can precipitate urinary symptoms, and changing their schedule may help. A dose at 20:00 drives urine output into her night.\n**B. Start a low dose of a bladder relaxant.** Her residual is low, but a medication effect is still uncorrected. This would be the next step if symptoms persisted with no reversible cause left.\n**C. Give a further short course of antibiotics.** Her urinalysis is normal, so there is no sign of persisting infection. It would be right for symptomatic urinary infection with an abnormal urine test.\n**D. Fit compression stockings for daytime wear.** Stockings address night-time urine output from venous insufficiency with edema. Her legs are not swollen.\n\nTrap: A bladder relaxant tempts because of the urgency and low residual, but the evening furosemide is a reversible cause that comes first.\n\nReference · Hazzard 8e, pp. 702, 711, Tables 47-3 and 47-11.",
+    "ref": "Hazzard 8e, pp. 702, 711, Tables 47-3 and 47-11",
     "images": [],
     "topic": 11,
     "law": false,
@@ -115768,46 +115752,46 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v690",
-      "route": "fix78-harden",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 702, 710–711, 713–714, Tables 47-3 and 47-11",
+      "locator": "Hazzard 8e, pp. 702, 711, Tables 47-3 and 47-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Starting the relaxant now and reviewing his other medicines next month.** Starting a relaxant before the residual is known risks retention, and his doubled diuretic and high glucose are left in place."
+          "body": ". Move her diuretic dose to early in the day.** Rapid-acting diuretics can precipitate urinary symptoms, and changing their schedule may help. A dose at 20:00 drives urine output into her night."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Excluding reversible causes and checking his residual.** His doubled furosemide and glucose of 250 to 300 mg/dL each drive frequency, and a low residual must be confirmed before a relaxant."
+          "body": ". Start a low dose of a bladder relaxant.** Her residual is low, but a medication effect is still uncorrected. This would be the next step if symptoms persisted with no reversible cause left."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lengthening the gap between voids, accepting more leakage for a while.** Encouraging the patient to delay voiding as long as possible is an early step in the protocol. If frequency and nocturia continue, other reversible causes such as medication effects and hyperglycemia are ruled out, so delay alone leaves his diuretic and glucose untreated."
+          "body": ". Give a further short course of antibiotics.** Her urinalysis is normal, so there is no sign of persisting infection. It would be right for symptomatic urinary infection with an abnormal urine test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reinserting a catheter until the frequency and nocturia have settled.** Catheters are removed as soon as possible; frequency is not an indication to replace one."
+          "body": ". Fit compression stockings for daytime wear.** Stockings address night-time urine output from venous insufficiency with edema. Her legs are not swollen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In the retraining protocol, persistent frequency and nocturia call first for ruling out reversible causes, such as urinary infection, medication effects, hyperglycemia, and heart failure; a bladder relaxant is tried only if the residual is low.** Men with outflow obstruction are at highest risk of retention on a relaxant.\n"
+        "text": "**Reversible causes of frequent voiding are corrected before a bladder relaxant is tried; her evening loop diuretic is such a cause.**\n"
       },
       {
         "options": [
@@ -115830,12 +115814,10 @@
         ]
       },
       {
-        "text": "\nTrap: Starting the relaxant now tempts because his symptoms sound like an overactive bladder, but his doubled diuretic and high glucose are reversible causes, and the residual must be known first.\n\nReference · Hazzard 8e, pp. 702, 710–711, 713–714, Tables 47-3 and 47-11."
+        "text": "\nTrap: A bladder relaxant tempts because of the urgency and low residual, but the evening furosemide is a reversible cause that comes first.\n\nReference · Hazzard 8e, pp. 702, 711, Tables 47-3 and 47-11."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-e0bdc251ee2d28c1c47b0686",
@@ -133033,20 +133015,20 @@
     "id": "mcq-cbe5a4a09d9470ced453b3c3",
     "sourceIndex": 1576,
     "kind": "practice",
-    "q": "An 81-year-old man has progressive dementia and no spontaneous motor signs, visual hallucinations, fluctuations or dream enactment. Dopamine transporter imaging shows reduced striatal uptake, and cardiac scintigraphy confirms sympathetic denervation. Confounders have been excluded. Which statement best describes the diagnostic weight of these results?",
+    "q": "An 81-year-old man developed cognitive decline 8 months ago and slowness with limb rigidity 3 months later. He has recurrent visual hallucinations and fluctuating attention. Eye movements and coordination are normal. Which diagnosis best fits?",
     "o": [
-      "They establish probable Lewy body dementia",
-      "They support possible Lewy body dementia",
-      "They establish Parkinson disease dementia",
-      "They count as two core clinical features"
+      "Dementia with Lewy bodies",
+      "Progressive supranuclear palsy",
+      "Multiple system atrophy",
+      "Parkinson disease dementia"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Two indicative biomarkers without a core clinical feature support possible dementia with Lewy bodies. Biomarkers alone cannot establish probable disease.**\n\n**A. They establish probable Lewy body dementia.** Adding a second indicative biomarker does not remove the need for a clinical feature.\n**B. They support possible Lewy body dementia.** The scans provide indicative evidence despite the absence of a clinical core feature.\n**C. They establish Parkinson disease dementia.** This diagnosis requires established motor disease preceding dementia by more than 1 year.\n**D. They count as two core clinical features.** An indicative biomarker can substitute for one core feature, leaving another to be demonstrated clinically.\n\nTrap: Probable Lewy body dementia looks plausible with two abnormal scans, but neither is a clinical feature.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers.",
-    "ref": "Hazzard 8e, ch. 61, pp. 939, 942 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers",
+    "explanation": "**When cognitive and motor symptoms emerge within a year of each other, with hallucinations and fluctuations, the diagnosis is dementia with Lewy bodies rather than Parkinson disease dementia.**\n\n**A. Dementia with Lewy bodies.** Motor signs followed cognitive decline by only 3 months, and parkinsonism, visual hallucinations and cognitive fluctuations are all core features.\n**B. Progressive supranuclear palsy.** This would fit if he had lost downward eye movements, but his eye movements are normal.\n**C. Multiple system atrophy.** This would fit if cerebellar ataxia and very prominent autonomic failure, such as postural hypotension, accompanied the parkinsonism.\n**D. Parkinson disease dementia.** This requires motor symptoms to precede cognitive symptoms by more than 1 year, for example rigidity starting several years before the decline.\n\nTrap: Parkinson disease dementia is tempting because it shares hallucinations and fluctuations, but it requires motor symptoms to come more than 1 year before the cognitive symptoms.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939, 942",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133054,46 +133036,46 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "unpark-v830",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 939, 942 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers",
+      "locator": "Hazzard 8e, ch. 61, pp. 939, 942",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". They establish probable Lewy body dementia.** Adding a second indicative biomarker does not remove the need for a clinical feature."
+          "body": ". Dementia with Lewy bodies.** Motor signs followed cognitive decline by only 3 months, and parkinsonism, visual hallucinations and cognitive fluctuations are all core features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". They support possible Lewy body dementia.** The scans provide indicative evidence despite the absence of a clinical core feature."
+          "body": ". Progressive supranuclear palsy.** This would fit if he had lost downward eye movements, but his eye movements are normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". They establish Parkinson disease dementia.** This diagnosis requires established motor disease preceding dementia by more than 1 year."
+          "body": ". Multiple system atrophy.** This would fit if cerebellar ataxia and very prominent autonomic failure, such as postural hypotension, accompanied the parkinsonism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". They count as two core clinical features.** An indicative biomarker can substitute for one core feature, leaving another to be demonstrated clinically."
+          "body": ". Parkinson disease dementia.** This requires motor symptoms to precede cognitive symptoms by more than 1 year, for example rigidity starting several years before the decline."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Two indicative biomarkers without a core clinical feature support possible dementia with Lewy bodies. Biomarkers alone cannot establish probable disease.**\n"
+        "text": "**When cognitive and motor symptoms emerge within a year of each other, with hallucinations and fluctuations, the diagnosis is dementia with Lewy bodies rather than Parkinson disease dementia.**\n"
       },
       {
         "options": [
@@ -133116,12 +133098,10 @@
         ]
       },
       {
-        "text": "\nTrap: Probable Lewy body dementia looks plausible with two abnormal scans, but neither is a clinical feature.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers."
+        "text": "\nTrap: Parkinson disease dementia is tempting because it shares hallucinations and fluctuations, but it requires motor symptoms to come more than 1 year before the cognitive symptoms.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 942."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-62e034fe2973e3026646f2e3",
@@ -510466,20 +510446,20 @@
     "id": "mcq-2fb468c34a135e8ff668c304",
     "sourceIndex": 7220,
     "kind": "practice",
-    "q": "A 78-year-old woman with long-standing diabetes, postural symptoms and resting tachycardia reports early satiety and erratic postprandial glucose. Symptoms began soon after starting an opioid for back pain. Endoscopy showed neither obstruction nor peptic ulceration. Which next step best establishes whether diabetic autonomic dysfunction is responsible while avoiding a misleading result?",
+    "q": "A 78-year-old woman with long-standing diabetes can no longer manage her usual walk. Her resting pulse is persistently 106 per minute. Anemia and thyroid disease have been excluded. For which complication is this picture a particular warning?",
     "o": [
-      "Change analgesia then image a liquid meal for two hours",
-      "Order a gastric emptying breath test on usual therapy",
-      "Review analgesia before solid-meal scintigraphy",
-      "Perform a four-hour solid study on usual therapy"
+      "Silent myocardial ischemia",
+      "Neuropathic foot ulceration",
+      "Vitreous hemorrhage",
+      "Recurrent accidental falls"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Exclude medication-induced gastric slowing before attributing symptoms to diabetic gastroparesis. If symptoms persist, a four-hour solid-meal emptying study is the reference test.**\n\n**A. Change analgesia then image a liquid meal for two hours.** The reference protocol follows digestible solids for 4 hours after ingestion, rather than a short liquid study.\n**B. Order a gastric emptying breath test on usual therapy.** A breath test is an alternative method but it cannot distinguish a drug effect while the exposure persists.\n**C. Review analgesia before solid-meal scintigraphy.** Opioids are a reversible cause of delayed emptying and need assessment before specialized testing.\n**D. Perform a four-hour solid study on usual therapy.** The protocol is appropriate but ongoing exposure could reproduce the suspected abnormality independently of diabetes.\n\nTrap: A four-hour solid study on usual therapy could document impaired emptying without resolving whether the opioid caused it.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies",
+    "explanation": "**Resting tachycardia with exercise intolerance in long-standing diabetes points to cardiovascular autonomic dysfunction, which raises the risk of silent myocardial ischemia and death.**\n\n**A. Silent myocardial ischemia.** Her two findings are manifestations of diabetic autonomic neuropathy, and cardiovascular involvement is linked to ischemia that occurs silently.\n**B. Neuropathic foot ulceration.** This would be the leading concern if the presentation were neuropathy affecting the feet, but her findings are a fast resting pulse and reduced exercise tolerance.\n**C. Vitreous hemorrhage.** This follows proliferative retinopathy, and would be the concern if eye examination showed new vessels on the retina.\n**D. Recurrent accidental falls.** Diabetic neuropathy raises fall risk through poor balance and muscle atrophy, so this would fit if she had unsteadiness and leg wasting.\n\nTrap: Recurrent accidental falls is tempting because walking has declined, but no balance problem is described, and the persistent fast pulse points to the heart's autonomic supply.\n\nReference · Hazzard 8e, Ch. 99, p. 1573.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573",
     "images": [],
     "topic": 22,
     "law": false,
@@ -510488,42 +510468,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 99, p. 1573",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Change analgesia then image a liquid meal for two hours.** The reference protocol follows digestible solids for 4 hours after ingestion, rather than a short liquid study."
+          "body": ". Silent myocardial ischemia.** Her two findings are manifestations of diabetic autonomic neuropathy, and cardiovascular involvement is linked to ischemia that occurs silently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Order a gastric emptying breath test on usual therapy.** A breath test is an alternative method but it cannot distinguish a drug effect while the exposure persists."
+          "body": ". Neuropathic foot ulceration.** This would be the leading concern if the presentation were neuropathy affecting the feet, but her findings are a fast resting pulse and reduced exercise tolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review analgesia before solid-meal scintigraphy.** Opioids are a reversible cause of delayed emptying and need assessment before specialized testing."
+          "body": ". Vitreous hemorrhage.** This follows proliferative retinopathy, and would be the concern if eye examination showed new vessels on the retina."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Perform a four-hour solid study on usual therapy.** The protocol is appropriate but ongoing exposure could reproduce the suspected abnormality independently of diabetes."
+          "body": ". Recurrent accidental falls.** Diabetic neuropathy raises fall risk through poor balance and muscle atrophy, so this would fit if she had unsteadiness and leg wasting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exclude medication-induced gastric slowing before attributing symptoms to diabetic gastroparesis. If symptoms persist, a four-hour solid-meal emptying study is the reference test.**\n"
+        "text": "**Resting tachycardia with exercise intolerance in long-standing diabetes points to cardiovascular autonomic dysfunction, which raises the risk of silent myocardial ischemia and death.**\n"
       },
       {
         "options": [
@@ -510546,11 +510529,10 @@
         ]
       },
       {
-        "text": "\nTrap: A four-hour solid study on usual therapy could document impaired emptying without resolving whether the opioid caused it.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and American Diabetes Association, Standards of Care 2026, section 12, Gastrointestinal Neuropathies."
+        "text": "\nTrap: Recurrent accidental falls is tempting because walking has declined, but no balance problem is described, and the persistent fast pulse points to the heart's autonomic supply.\n\nReference · Hazzard 8e, Ch. 99, p. 1573."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0d2f460da84ffe9787e50a63",
@@ -535382,20 +535364,20 @@
     "id": "mcq-484a920a9e33e7d1c27de3f3",
     "sourceIndex": 7504,
     "kind": "practice",
-    "q": "A 79-year-old with trigeminal neuralgia and depression develops fluctuating attention after carbamazepine is increased and sertraline is added. Baseline chemistries were normal. Which new abnormality is a recognized shared risk requiring close surveillance after these changes?",
+    "q": "A 79-year-old develops fluctuating attention one week after carbamazepine is increased for trigeminal neuralgia. Examination is nonfocal. Blood count, chemistries, glucose, renal and liver tests and urinalysis are unremarkable. Which additional blood test is most appropriate now?",
     "o": [
-      "A rise in blood urea",
-      "A rise in serum calcium",
-      "A fall in plasma sodium",
-      "A fall in serum glucose"
+      "Thyroid-stimulating hormone concentration",
+      "Serum cortisol concentration",
+      "Antiepileptic drug concentration",
+      "Plasma ammonia concentration"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Both carbamazepine and selective serotonin reuptake inhibitors can cause inappropriate antidiuresis. Check sodium promptly after initiation or a dose change when confusion appears.**\n\n**A. A rise in blood urea.** Elevated urea can accompany delirium. The shared drug effect prompting close monitoring is impaired water excretion with falling sodium.\n**B. A rise in serum calcium.** Hypercalcemia can precipitate confusion. The shared warning with these prescriptions concerns sodium rather than calcium.\n**C. A fall in plasma sodium.** Either prescription can precipitate hyponatremia, a reversible contributor to delirium. A normal baseline does not exclude a subsequent fall.\n**D. A fall in serum glucose.** Hypoglycemia warrants prompt exclusion in acute confusion. The specific shared monitoring advice for these drugs concerns sodium.\n\nTrap: A fall in glucose is important to exclude at the bedside, but the recent medication changes also mandate targeted sodium surveillance.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and AGS Beers Criteria 2023, Table 4, medications to use with caution.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885 and AGS Beers Criteria 2023, Table 4, medications to use with caution",
+    "explanation": "**When focused testing is unrevealing, further tests follow the presentation. Delirium soon after this dose increase makes the drug level the most relevant next test.**\n\n**A. Thyroid-stimulating hormone concentration.** Thyroid disorders can contribute to delirium, but the history points to a recent medication change. This would lead if the presentation suggested thyroid disease.\n**B. Serum cortisol concentration.** Adrenal disorders can contribute to delirium, but nothing here points to one. This would lead if the presentation suggested adrenal disease.\n**C. Antiepileptic drug concentration.** Attention began fluctuating one week after carbamazepine was increased, so this presentation directly supports checking its level.\n**D. Plasma ammonia concentration.** Liver tests are unremarkable and the timing points to the medicine. This would lead if the presentation suggested liver failure.\n\nTrap: Plasma ammonia concentration may seem a natural next step in unexplained delirium, but additional tests are chosen by the clinical presentation, which here points to the dose increase. A drug level within the therapeutic range still does not exclude a harmful psychoactive effect.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -535404,42 +535386,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and AGS Beers Criteria 2023",
-      "locator": "Ch. 58, pp. 882, 885 and AGS Beers Criteria 2023, Table 4, medications to use with caution",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 885",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A rise in blood urea.** Elevated urea can accompany delirium. The shared drug effect prompting close monitoring is impaired water excretion with falling sodium."
+          "body": ". Thyroid-stimulating hormone concentration.** Thyroid disorders can contribute to delirium, but the history points to a recent medication change. This would lead if the presentation suggested thyroid disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A rise in serum calcium.** Hypercalcemia can precipitate confusion. The shared warning with these prescriptions concerns sodium rather than calcium."
+          "body": ". Serum cortisol concentration.** Adrenal disorders can contribute to delirium, but nothing here points to one. This would lead if the presentation suggested adrenal disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A fall in plasma sodium.** Either prescription can precipitate hyponatremia, a reversible contributor to delirium. A normal baseline does not exclude a subsequent fall."
+          "body": ". Antiepileptic drug concentration.** Attention began fluctuating one week after carbamazepine was increased, so this presentation directly supports checking its level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A fall in serum glucose.** Hypoglycemia warrants prompt exclusion in acute confusion. The specific shared monitoring advice for these drugs concerns sodium."
+          "body": ". Plasma ammonia concentration.** Liver tests are unremarkable and the timing points to the medicine. This would lead if the presentation suggested liver failure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both carbamazepine and selective serotonin reuptake inhibitors can cause inappropriate antidiuresis. Check sodium promptly after initiation or a dose change when confusion appears.**\n"
+        "text": "**When focused testing is unrevealing, further tests follow the presentation. Delirium soon after this dose increase makes the drug level the most relevant next test.**\n"
       },
       {
         "options": [
@@ -535462,11 +535447,10 @@
         ]
       },
       {
-        "text": "\nTrap: A fall in glucose is important to exclude at the bedside, but the recent medication changes also mandate targeted sodium surveillance.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and AGS Beers Criteria 2023, Table 4, medications to use with caution."
+        "text": "\nTrap: Plasma ammonia concentration may seem a natural next step in unexplained delirium, but additional tests are chosen by the clinical presentation, which here points to the dose increase. A drug level within the therapeutic range still does not exclude a harmful psychoactive effect.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f8bddda32b10c3e542ea120b",
@@ -535838,20 +535822,20 @@
     "id": "mcq-74fc6bf2aecc3e4dca39e59b",
     "sourceIndex": 7509,
     "kind": "practice",
-    "q": "An 82-year-old develops delirium, new oxygen need and bilateral lung opacities. Pulmonary edema and sepsis from pneumonia are equally plausible. Blood pressure is 128/72 mmHg, perfusion is normal, and initial procalcitonin is low. Which approach should guide antimicrobial treatment during stabilization?",
+    "q": "An 84-year-old woman with cirrhosis and heart failure has been inattentive since this morning. She has a coarse tremor, and her right arm, previously strong, now drifts downward. Which investigation should be arranged first?",
     "o": [
-      "Classify the infection as probable",
-      "Defer treatment until cultures return",
-      "Use procalcitonin to defer treatment",
-      "Investigate both causes promptly"
+      "Blood ammonia measurement",
+      "Cranial computed tomography",
+      "Arterial blood gas analysis",
+      "Electroencephalography"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Possible sepsis without shock permits rapid investigation of competing causes. If infection remains a concern, give antimicrobials within 3 hours of first suspicion.**\n\n**A. Classify the infection as probable.** Probable sepsis requires the alternative to be less likely, whereas edema and infection are equally plausible.\n**B. Defer treatment until cultures return.** Persistent concern warrants antibiotics within 3 hours of first suspicion even if cultures remain pending.\n**C. Use procalcitonin to defer treatment.** A low result cannot substitute for clinical assessment when deciding whether to start antimicrobials.\n**D. Investigate both causes promptly.** An equally plausible alternative makes sepsis possible, allowing a brief evaluation while supportive care proceeds.\n\nTrap: Low procalcitonin can appear reassuring, but it should not determine whether an older patient with new delirium receives antibiotics.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Surviving Sepsis Campaign 2026, Table 3 and recommendations 17–19 and 22, pp. 12, 19 and 22.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885 and Surviving Sepsis Campaign 2026, Table 3 and recommendations 17–19 and 22, pp. 12, 19 and 22",
+    "explanation": "**A new focal neurologic deficit in a delirious patient raises suspicion of stroke or subdural hematoma, so brain imaging comes first, even when liver or heart disease offers another explanation.**\n\n**A. Blood ammonia measurement.** This test is chosen according to the clinical presentation and could lead if liver failure were the likely explanation and arm strength were unchanged. It would not assess the new arm weakness.\n**B. Cranial computed tomography.** Her previously strong right arm now drifts, which is a new focal sign. This calls for brain imaging to look for an acute cerebrovascular event or subdural hematoma.\n**C. Arterial blood gas analysis.** It may be appropriate with cardiac or pulmonary disease and would lead with reduced oxygen saturation and no new focal sign. Here it does not address the arm weakness.\n**D. Electroencephalography.** It has a limited role and is mostly used to detect subclinical seizures or to separate delirium from psychiatric illness. It would be right if silent seizure activity were the main suspicion.\n\nTrap: The coarse tremor makes blood ammonia measurement tempting, but tremor can be a nonspecific finding in delirium, whereas new drift of one arm points to a focal brain process.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -535860,42 +535844,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Surviving Sepsis Campaign 2026",
-      "locator": "Ch. 58, pp. 882, 885 and Surviving Sepsis Campaign 2026, Table 3 and recommendations 17–19 and 22, pp. 12, 19 and 22",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 885",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Classify the infection as probable.** Probable sepsis requires the alternative to be less likely, whereas edema and infection are equally plausible."
+          "body": ". Blood ammonia measurement.** This test is chosen according to the clinical presentation and could lead if liver failure were the likely explanation and arm strength were unchanged. It would not assess the new arm weakness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer treatment until cultures return.** Persistent concern warrants antibiotics within 3 hours of first suspicion even if cultures remain pending."
+          "body": ". Cranial computed tomography.** Her previously strong right arm now drifts, which is a new focal sign. This calls for brain imaging to look for an acute cerebrovascular event or subdural hematoma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use procalcitonin to defer treatment.** A low result cannot substitute for clinical assessment when deciding whether to start antimicrobials."
+          "body": ". Arterial blood gas analysis.** It may be appropriate with cardiac or pulmonary disease and would lead with reduced oxygen saturation and no new focal sign. Here it does not address the arm weakness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Investigate both causes promptly.** An equally plausible alternative makes sepsis possible, allowing a brief evaluation while supportive care proceeds."
+          "body": ". Electroencephalography.** It has a limited role and is mostly used to detect subclinical seizures or to separate delirium from psychiatric illness. It would be right if silent seizure activity were the main suspicion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Possible sepsis without shock permits rapid investigation of competing causes. If infection remains a concern, give antimicrobials within 3 hours of first suspicion.**\n"
+        "text": "**A new focal neurologic deficit in a delirious patient raises suspicion of stroke or subdural hematoma, so brain imaging comes first, even when liver or heart disease offers another explanation.**\n"
       },
       {
         "options": [
@@ -535918,11 +535905,10 @@
         ]
       },
       {
-        "text": "\nTrap: Low procalcitonin can appear reassuring, but it should not determine whether an older patient with new delirium receives antibiotics.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Surviving Sepsis Campaign 2026, Table 3 and recommendations 17–19 and 22, pp. 12, 19 and 22."
+        "text": "\nTrap: The coarse tremor makes blood ammonia measurement tempting, but tremor can be a nonspecific finding in delirium, whereas new drift of one arm points to a focal brain process.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-997f512330af9d5ca8209b46",
@@ -536020,20 +536006,20 @@
     "id": "mcq-94e84a40e8ac550ca60e108f",
     "sourceIndex": 12027,
     "kind": "practice",
-    "q": "A 74-year-old with reduced facial expression and left arm swing has definite rigidity. Painful finger arthritis limits rapid hand testing. Toe tapping is slow initially and becomes smaller, with progressive pauses despite full strength. Which observation completes the motor syndrome of parkinsonism?",
+    "q": "A 74-year-old woman has worsening slowness and rigidity despite adequate levodopa. With eyes closed, she cannot identify a key placed in her left hand, although light touch is intact. Which diagnosis best fits?",
     "o": [
-      "Reduced facial animation",
-      "Diminishing foot movement",
-      "Pain-limited finger speed",
-      "Asymmetric arm swing"
+      "Progressive supranuclear palsy",
+      "Corticobasal syndrome",
+      "Multiple system atrophy",
+      "Dementia with Lewy bodies"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Slowness with progressively smaller movements establishes limb bradykinesia. In combination with rigidity, the toe movements establish parkinsonism despite an unreliable hand examination.**\n\n**A. Reduced facial animation.** Facial bradykinesia is suggestive but cannot replace evidence of bradykinesia during a limb task.\n**B. Diminishing foot movement.** Toe tapping is a valid limb task and shows progressive decrement in addition to slowness.\n**C. Pain-limited finger speed.** Slow finger movements without demonstrable decrement are insufficient, particularly when movement hurts.\n**D. Asymmetric arm swing.** Reduced swing is a useful clue but cannot by itself demonstrate progressive slowing or loss of amplitude during repetition.\n\nTrap: Pain-limited finger speed can mimic bradykinesia, but the additional decrement is demonstrable at the foot.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism.",
-    "ref": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism",
+    "explanation": "**Parkinsonism that responds poorly to levodopa, with a cortical sensory deficit in one hand, points to corticobasal syndrome.**\n\n**A. Progressive supranuclear palsy.** Poor levodopa response fits, but the hand finding does not point here. Loss of downward eye movements in its place would make this the answer.\n**B. Corticobasal syndrome.** Failure to recognize an object by feel despite intact touch is a cortical sensory deficit, a characteristic feature of this syndrome.\n**C. Multiple system atrophy.** This can also respond poorly to levodopa. Cerebellar ataxia or prominent autonomic failure, instead of the sensory finding, would favor it.\n**D. Dementia with Lewy bodies.** No cognitive change or hallucinations are described. Dementia within 1 year of the motor onset, in place of the hand finding, would support it.\n\nTrap: Multiple system atrophy is tempting because levodopa has failed, but poor response is shared among atypical syndromes; the cortical sensory deficit is what separates them here.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939–941",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536045,34 +536031,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced facial animation.** Facial bradykinesia is suggestive but cannot replace evidence of bradykinesia during a limb task."
+          "body": ". Progressive supranuclear palsy.** Poor levodopa response fits, but the hand finding does not point here. Loss of downward eye movements in its place would make this the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diminishing foot movement.** Toe tapping is a valid limb task and shows progressive decrement in addition to slowness."
+          "body": ". Corticobasal syndrome.** Failure to recognize an object by feel despite intact touch is a cortical sensory deficit, a characteristic feature of this syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pain-limited finger speed.** Slow finger movements without demonstrable decrement are insufficient, particularly when movement hurts."
+          "body": ". Multiple system atrophy.** This can also respond poorly to levodopa. Cerebellar ataxia or prominent autonomic failure, instead of the sensory finding, would favor it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Asymmetric arm swing.** Reduced swing is a useful clue but cannot by itself demonstrate progressive slowing or loss of amplitude during repetition."
+          "body": ". Dementia with Lewy bodies.** No cognitive change or hallucinations are described. Dementia within 1 year of the motor onset, in place of the hand finding, would support it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Slowness with progressively smaller movements establishes limb bradykinesia. In combination with rigidity, the toe movements establish parkinsonism despite an unreliable hand examination.**\n"
+        "text": "**Parkinsonism that responds poorly to levodopa, with a cortical sensory deficit in one hand, points to corticobasal syndrome.**\n"
       },
       {
         "options": [
@@ -536095,16 +536081,18 @@
         ]
       },
       {
-        "text": "\nTrap: Pain-limited finger speed can mimic bradykinesia, but the additional decrement is demonstrable at the foot.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism."
+        "text": "\nTrap: Multiple system atrophy is tempting because levodopa has failed, but poor response is shared among atypical syndromes; the cortical sensory deficit is what separates them here.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, Bradykinesia, PDF p. 5 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 939–941",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-4293bc4cf7ea2b3fc5d2e92f",
@@ -566058,20 +566046,20 @@
     "id": "mcq-b929b3d7a73967a0c1a1d05c",
     "sourceIndex": 7596,
     "kind": "practice",
-    "q": "A 69-year-old reports new wetness several weeks after hysterectomy. She voids normal amounts but finds fresh moisture in her pad between voids, even while lying still overnight. Urinalysis is unremarkable and the residual is 40 mL. Which diagnosis should guide referral?",
+    "q": "A 69-year-old reports new urine leakage since a hysterectomy two months ago. Urinalysis is normal and postvoid residual volume is 40 mL. What is the most appropriate next step?",
     "o": [
-      "Detrusor overactivity after surgery",
-      "Reduced urethral closure on exertion",
-      "Retention with overflow leakage",
-      "A postoperative urogenital fistula"
+      "A bladder diary and behavioral therapy",
+      "Urine culture and targeted treatment",
+      "Serum glucose and calcium testing",
+      "Referral for gynecologic evaluation"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent leakage independent of voiding or exertion after pelvic surgery suggests a urinary fistula. A small residual does not exclude an abnormal drainage route.**\n\n**A. Detrusor overactivity after surgery.** Urgency leakage usually accompanies a compelling need to void, whereas her pad becomes wet even between ordinary voids.\n**B. Reduced urethral closure on exertion.** Stress leakage is linked to rises in abdominal pressure and fits poorly with persistent wetness while resting.\n**C. Retention with overflow leakage.** A 40 mL residual after an easy void argues against the bladder distension that produces overflow leakage.\n**D. A postoperative urogenital fistula.** New leakage between normal voids after hysterectomy warrants specialist assessment for a connection between the urinary and genital tracts.\n\nTrap: Detrusor overactivity after surgery explains urgency, but persistent leakage at rest between normal voids points toward an abnormal drainage route.\n\nReference · Hazzard 8e, Ch. 47, pp. 704, 705, 707, 708 and NICE NG123, recommendation 1.3.20 and Update on vesicovaginal fistula, 2019, PMC6583748, Introduction and Diagnosis.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 704, 705, 707, 708 and NICE NG123, recommendation 1.3.20 and Update on vesicovaginal fistula, 2019, PMC6583748, Introduction and Diagnosis",
+    "explanation": "**New incontinence after recent pelvic surgery warrants referral to look for a structural abnormality related to the procedure, even when initial tests are unremarkable.**\n\n**A. A bladder diary and behavioral therapy.** Her operation two months ago calls for a structural cause to be sought first. This would suit new leakage with the same normal findings and no recent pelvic surgery or other referral criterion.\n**B. Urine culture and targeted treatment.** Her normal urinalysis gives no sign of infection. This would fit if she had painful voiding and bacteria in the urine instead of a recent operation.\n**C. Serum glucose and calcium testing.** These tests are done when indicated, and nothing here points to a metabolic cause. They would fit if new thirst and glucose in the urine replaced the surgical history.\n**D. Referral for gynecologic evaluation.** Pelvic surgery within the past 6 to 12 months is a referral criterion, and her hysterectomy was two months ago.\n\nTrap: A bladder diary and behavioral therapy is a reasonable start for many older people after a basic evaluation, but recent pelvic surgery is a reason to refer for a structural abnormality.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 708.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 705, 707, 708",
     "images": [],
     "topic": 11,
     "law": false,
@@ -566080,42 +566068,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, pp. 704, 705, 707, 708 and NICE NG123, recommendation 1.3.20 and Update on vesicovaginal fistula, 2019, PMC6583748, Introduction and Diagnosis",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, pp. 705, 707, 708",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Detrusor overactivity after surgery.** Urgency leakage usually accompanies a compelling need to void, whereas her pad becomes wet even between ordinary voids."
+          "body": ". A bladder diary and behavioral therapy.** Her operation two months ago calls for a structural cause to be sought first. This would suit new leakage with the same normal findings and no recent pelvic surgery or other referral criterion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced urethral closure on exertion.** Stress leakage is linked to rises in abdominal pressure and fits poorly with persistent wetness while resting."
+          "body": ". Urine culture and targeted treatment.** Her normal urinalysis gives no sign of infection. This would fit if she had painful voiding and bacteria in the urine instead of a recent operation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Retention with overflow leakage.** A 40 mL residual after an easy void argues against the bladder distension that produces overflow leakage."
+          "body": ". Serum glucose and calcium testing.** These tests are done when indicated, and nothing here points to a metabolic cause. They would fit if new thirst and glucose in the urine replaced the surgical history."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A postoperative urogenital fistula.** New leakage between normal voids after hysterectomy warrants specialist assessment for a connection between the urinary and genital tracts."
+          "body": ". Referral for gynecologic evaluation.** Pelvic surgery within the past 6 to 12 months is a referral criterion, and her hysterectomy was two months ago."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent leakage independent of voiding or exertion after pelvic surgery suggests a urinary fistula. A small residual does not exclude an abnormal drainage route.**\n"
+        "text": "**New incontinence after recent pelvic surgery warrants referral to look for a structural abnormality related to the procedure, even when initial tests are unremarkable.**\n"
       },
       {
         "options": [
@@ -566138,11 +566129,10 @@
         ]
       },
       {
-        "text": "\nTrap: Detrusor overactivity after surgery explains urgency, but persistent leakage at rest between normal voids points toward an abnormal drainage route.\n\nReference · Hazzard 8e, Ch. 47, pp. 704, 705, 707, 708 and NICE NG123, recommendation 1.3.20 and Update on vesicovaginal fistula, 2019, PMC6583748, Introduction and Diagnosis."
+        "text": "\nTrap: A bladder diary and behavioral therapy is a reasonable start for many older people after a basic evaluation, but recent pelvic surgery is a reason to refer for a structural abnormality.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 708."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-3b97a125f61107a4640a8723",
@@ -566238,20 +566228,20 @@
     "id": "mcq-8dec122d4e3f724b0ac93e06",
     "sourceIndex": 7598,
     "kind": "practice",
-    "q": "A 76-year-old with urgency leakage learns to contract her pelvic floor as soon as urgency begins. She can now wait for assistance without leaking. Which change during the maneuver helps suppress the urge itself?",
+    "q": "A 76-year-old woman with urgency leakage squeezes her pelvic floor when a sudden urge strikes. The urge fades, and she reaches the toilet dry. Which effect of the squeeze best explains the fading urge?",
     "o": [
-      "Sympathetic bladder neck tone falls",
-      "Parasympathetic bladder drive falls",
-      "Detrusor cholinergic activity rises",
-      "Somatic sphincter activity decreases"
+      "Firmer somatic closure of the striated urethral sphincter",
+      "Stronger inhibition of parasympathetic nerve outflow",
+      "Greater sympathetic contraction of the bladder neck",
+      "Greater adrenergic relaxation of the bladder dome"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A voluntary pelvic contraction inhibits parasympathetic drive to the detrusor. Somatic activity simultaneously supports closure of the striated outlet.**\n\n**A. Sympathetic bladder neck tone falls.** Relaxation at the bladder neck facilitates emptying, whereas she is successfully delaying it.\n**B. Parasympathetic bladder drive falls.** Reducing cholinergic input helps interrupt the detrusor contraction responsible for her urgency.\n**C. Detrusor cholinergic activity rises.** Increasing this input promotes detrusor contraction, the opposite of suppressing her urge.\n**D. Somatic sphincter activity decreases.** Somatic activity supports the striated outlet during storage and falls when voiding starts.\n\nTrap: Reduced somatic sphincter activity belongs to voiding, whereas a voluntary squeeze supports storage and inhibits the detrusor.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710 and Hardy et al., Aging and Urinary Control 2023, Neural Control of Micturition.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 700, 710 and Hardy et al., Aging and Urinary Control 2023, Neural Control of Micturition",
+    "explanation": "**A voluntary pelvic floor contraction inhibits parasympathetic tone. Her fading urge points to this reduced drive for bladder contraction, beyond simply holding the outlet shut.**\n\n**A. Firmer somatic closure of the striated urethral sphincter.** This helps hold urine in but does not itself explain why the urge subsides. It would be the answer if the urge stayed strong while she remained dry.\n**B. Stronger inhibition of parasympathetic nerve outflow.** Parasympathetic cholinergic impulses contract the bladder, and a voluntary pelvic floor contraction inhibits this tone, which fits an urge that fades with the squeeze.\n**C. Greater sympathetic contraction of the bladder neck.** This is part of the sympathetic control of storage, not the effect attributed to the voluntary squeeze. It would be the answer if the question asked what closes the bladder neck during ordinary filling.\n**D. Greater adrenergic relaxation of the bladder dome.** Adrenergic tone belongs to sympathetic control of storage rather than to the voluntary squeeze. It would be the answer if the question asked how increased adrenergic tone helps the filling bladder accommodate urine.\n\nTrap: Somatic closure of the striated urethral sphincter is tempting because she stays dry, but the deciding finding is that the urge itself fades.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 700, 710",
     "images": [],
     "topic": 11,
     "law": false,
@@ -566260,42 +566250,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hardy et al.",
-      "locator": "Ch. 47, pp. 700, 710 and Hardy et al., Aging and Urinary Control 2023, Neural Control of Micturition",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, pp. 700, 710",
+      "outcome": "VERIFIED",
+      "release": "unpark-v830",
+      "route": "unpark",
+      "changedAt": "2026-12-16T19:24:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sympathetic bladder neck tone falls.** Relaxation at the bladder neck facilitates emptying, whereas she is successfully delaying it."
+          "body": ". Firmer somatic closure of the striated urethral sphincter.** This helps hold urine in but does not itself explain why the urge subsides. It would be the answer if the urge stayed strong while she remained dry."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Parasympathetic bladder drive falls.** Reducing cholinergic input helps interrupt the detrusor contraction responsible for her urgency."
+          "body": ". Stronger inhibition of parasympathetic nerve outflow.** Parasympathetic cholinergic impulses contract the bladder, and a voluntary pelvic floor contraction inhibits this tone, which fits an urge that fades with the squeeze."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Detrusor cholinergic activity rises.** Increasing this input promotes detrusor contraction, the opposite of suppressing her urge."
+          "body": ". Greater sympathetic contraction of the bladder neck.** This is part of the sympathetic control of storage, not the effect attributed to the voluntary squeeze. It would be the answer if the question asked what closes the bladder neck during ordinary filling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Somatic sphincter activity decreases.** Somatic activity supports the striated outlet during storage and falls when voiding starts."
+          "body": ". Greater adrenergic relaxation of the bladder dome.** Adrenergic tone belongs to sympathetic control of storage rather than to the voluntary squeeze. It would be the answer if the question asked how increased adrenergic tone helps the filling bladder accommodate urine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A voluntary pelvic contraction inhibits parasympathetic drive to the detrusor. Somatic activity simultaneously supports closure of the striated outlet.**\n"
+        "text": "**A voluntary pelvic floor contraction inhibits parasympathetic tone. Her fading urge points to this reduced drive for bladder contraction, beyond simply holding the outlet shut.**\n"
       },
       {
         "options": [
@@ -566318,11 +566311,10 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced somatic sphincter activity belongs to voiding, whereas a voluntary squeeze supports storage and inhibits the detrusor.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710 and Hardy et al., Aging and Urinary Control 2023, Neural Control of Micturition."
+        "text": "\nTrap: Somatic closure of the striated urethral sphincter is tempting because she stays dry, but the deciding finding is that the urge itself fades.\n\nReference · Hazzard 8e, Ch. 47, pp. 700, 710."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-21822b29cb0f292b96aca686",
