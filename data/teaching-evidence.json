@@ -114676,12 +114676,6 @@
       "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
       "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
     },
-    "question/mcq-40559ed4acb62c9fbd2e6954/option/0@f52b45e653d9f9ef11d56df214a20cf5dfb70179d5ce5df2c87d4e9119949990": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
-      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
-    },
     "question/mcq-40559ed4acb62c9fbd2e6954/option/1@26ca110b11d228dc6e3c1c4b2c1555d88bf1ec2778450348538ffb9b376ce04b": {
       "source": "law/ng-0-2-1.pdf",
       "locator": "PDF p. 4",
@@ -114693,12 +114687,6 @@
       "locator": "PDF p. 4",
       "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
       "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca"
-    },
-    "question/mcq-40559ed4acb62c9fbd2e6954/option/2@5a864365bbd37c0a471bce6d591e45ea3ad0c59449b5a9c286d9b4d0159bcc3a": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
-      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
     },
     "question/mcq-40559ed4acb62c9fbd2e6954/option/3@1996afe5491347dceceeafd80f4308c8527d1daf75f965bd3a123bc2627ffe88": {
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
@@ -115701,6 +115689,18 @@
       "locator": "PDF p. 2",
       "firstSix": "לאחרJתוםJשהותJשלJלפחותJ30JיוםJבבי חJכללי",
       "sha256": "30d7719525786254fe16ce8e1df04b5a8d1cacf164aa3a3ee3e690b0eee3346e"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/0@5a864365bbd37c0a471bce6d591e45ea3ad0c59449b5a9c286d9b4d0159bcc3a": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
+    },
+    "question/mcq-40559ed4acb62c9fbd2e6954/option/2@f52b45e653d9f9ef11d56df214a20cf5dfb70179d5ce5df2c87d4e9119949990": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "קוויםJמ נחיםJבשיקוליםJלמתןJשיקו ם א מצבJויציבותJרפואיתJ JJישקלוJהתוויותJנגדJJכבעיותJחריפותJחמורותJהמונעות",
+      "sha256": "2a7a92525a699a7a22abeb57d2e9636c99a3f4d9e541186a3348d0271793f3de"
     }
   },
   "corrections": {
