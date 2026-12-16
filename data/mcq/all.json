@@ -564053,15 +564053,15 @@
     "o": [
       "Caregiver skills training",
       "Counseling for low mood",
-      "Regular respite care",
-      "Carers' support group"
+      "Carers' support group",
+      "Regular respite care"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Caregiver assessment covers the carer's own health. When caring repeatedly displaces her own medical care, scheduled respite gives her protected time.**\n\n**A. Caregiver skills training.** Coaching suits a carer who handles transfers or medicines unsafely, whereas she performs each task safely.\n**B. Counseling for low mood.** This suits a carer with depressive symptoms, whereas her depression screen is negative.\n**C. Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments.\n**D. Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group.\n\nTrap: Skills training is the usual response to a stretched carer, but she performs each task safely and her problem is lack of time.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34.",
+    "explanation": "**Caregiver assessment covers the carer's own health. When caring repeatedly displaces her own medical care, scheduled respite gives her protected time.**\n\n**A. Caregiver skills training.** Coaching suits a carer who handles transfers or medicines unsafely, whereas she performs each task safely.\n**B. Counseling for low mood.** This suits a carer with depressive symptoms, whereas her depression screen is negative.\n**C. Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group.\n**D. Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments.\n\nTrap: Skills training is the usual response to a stretched carer, but she performs each task safely and her problem is lack of time.\n\nReference · Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34.",
     "ref": "Hazzard 8e, ch. 42, p. 626 and ch. 17, pp. 237 and 241 and ch. 30, p. 427. NICE NG27, recommendations 1.5.18, 1.5.31, 1.5.33 and 1.5.34",
     "images": [],
     "topic": 3,
@@ -564088,14 +564088,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments."
+          "body": ". Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Carers' support group.** Peer support suits an isolated carer, whereas she already attends a weekly group."
+          "body": ". Regular respite care.** Planned relief covers her mother's needs while the daughter attends her own appointments."
         }
       ]
     ],
