@@ -3984,18 +3984,11 @@ function notebookQuestionGroup(q,articles,sources){
   return ['unassigned','Questions without a chapter'];
 }
 async function loadNotebookChunks(ids){
-  const keys=[...new Set(ids.filter(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)).map(id=>id.slice(4,6)))];
-  if(!keys.length)return new Map();
-  const [assignments,...chunks]=await Promise.all([
-    readingJSON('data/mcq/reader-chapters.json'),
-    ...keys.map(key=>readingJSON('data/mcq/chunks/'+key+'.json'))
-  ]);
-  const map=new Map();
-  for(const rows of chunks)for(const q of rows){
-    const assignment=assignments[q.id];
-    map.set(q.id,assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q);
-  }
-  return map;
+  const rows=ids.filter(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)).map(id=>({id}));
+  if(!rows.length)return new Map();
+  await scripts(['question-data']);
+  await HazzardQuestionData.loadStems(rows);
+  return new Map(rows.map(q=>[q.id,q]));
 }
 function scrollFromReadingGutter(event){
   if(event.defaultPrevented||event.ctrlKey||event.shiftKey||readerScroll.hidden||readerScroll.inert||panel.open||media?.zoom.open)return;
