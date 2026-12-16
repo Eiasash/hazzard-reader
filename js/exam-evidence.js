@@ -728,21 +728,34 @@ window.HazzardEvidence = (() => {
   function priorEditionAsides(text){return [...text.matchAll(oldEditionAside)];}
   function splitReferenceClausesWithSpans(rest,baseOffset=0){
     const parts=[];let start=0;
+    const cut=(end,next)=>{parts.push({start:baseOffset+start,end:baseOffset+end,text:rest.slice(start,end)});start=next;};
     for(let i=0;i<rest.length;i++){
       const ch=rest[i];
-      if(ch===';'||ch==='\u00b7'){parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;}
+      if(ch===';'||ch==='\u00b7'){cut(i,i+1);continue;}
+      // A named work can follow a locator with "and" or just a comma.
+      // Keep joined book locators and plain section titles in the same span.
+      if((ch===','||ch===' ')&&/\d[a-z]?$/i.test(rest.slice(start,i))){
+        const join=rest.slice(i).match(/^(?:,\s*(?:and\s+)?|\s+and\s+)(?=\p{Lu})/u);
+        if(join){
+          const next=rest.slice(i+join[0].length);
+          const bookPart=/^(?:Hazzard|Ch(?:apter)?s?|Tables?|Fig(?:ure)?s?|Box(?:es)?|Sections?|pp?|Pages?|Printed|AccessMedicine)\b/i;
+          if(!bookPart.test(next)&&(join[0].includes('and')||/\b(?:PDF|et al\.|(?:19|20)\d{2}\b)/i.test(next.split(/[;\u00b7]/u,1)[0]))){
+            cut(i,i+join[0].length);i=start-1;continue;
+          }
+        }
+      }
       if(ch===','&&i+1<rest.length&&/^\s+\u05d5?(?:\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc)(?=\s|$)/.test(rest.slice(i+1))){
-        parts.push({start:baseOffset+start,end:baseOffset+i,text:rest.slice(start,i)});start=i+1;continue;
+        cut(i,i+1);continue;
       }
       if(ch==='.'&&i+1<rest.length&&/\s/.test(rest[i+1])){
         const after=rest.slice(i+1).replace(/^\s+/,'');
         if(!/^[A-Z0-9\u05d0-\u05ea]/.test(after))continue;
         const prevWord=(rest.slice(start,i).match(/([A-Za-z.]+)$/)?.[1]||'').toLowerCase();
         if(['p','pp','ch','fig','ed','al','vs','no','dr','st'].includes(prevWord))continue;
-        parts.push({start:baseOffset+start,end:baseOffset+i+1,text:rest.slice(start,i+1)});start=i+1;
+        cut(i+1,i+1);
       }
     }
-    parts.push({start:baseOffset+start,end:baseOffset+rest.length,text:rest.slice(start)});
+    cut(rest.length,rest.length);
     return parts;
   }
   function splitReferenceLine(text){
@@ -857,7 +870,8 @@ window.HazzardEvidence = (() => {
     // can index the reader. Keep the named chapters and objects even when there is no printed page.
     const chapterPDF=/\bAccessMedicine\b/i.test(clause);
     for(const m of stripped.matchAll(pageListRe)){
-      if(chapterPDF&&!/\bprinted\s*$/i.test(stripped.slice(0,m.index)))continue;
+      const prefix=stripped.slice(0,m.index);
+      if(/\bPDF\s*$/i.test(prefix)||chapterPDF&&!/\bprinted\s*$/i.test(prefix))continue;
       for(const seg of m[1].split(/,|\band\b/i)){
         const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
         if(!ds.length)continue;

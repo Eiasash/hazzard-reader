@@ -4209,16 +4209,6 @@ async function loadArticle(id,force,isCurrent,superseded){
   const questionsOnly=readingRoute&&!reusable&&currentMode==='questions';
   let articleRequest=reusable?cached.copy:null;
   if(!articleRequest&&readingRoute&&!questionsOnly){
-    const entry=manifestChapters.find(chapter=>String(chapter.number)===id);
-    if(entry){
-      loadChapterText(entry).catch(()=>{});
-      if(entry.textLayout)readingJSON(entry.textLayout).catch(()=>{});
-    }
-    HazzardLoadScript('js/image-dimensions.js').catch(()=>{});
-    if(/^(?:\d+s|laws)$/.test(id)){
-      HazzardLoadScript('js/memory-aids.js').then(()=>HazzardMemoryAids.forChapter(id)).catch(()=>{});
-      HazzardLoadScript('js/cram.js').catch(()=>{});
-    }
     articleRequest=loadReadingModules(/^(?:\d+s|laws|articles)$/.test(id)).then(()=>isCurrent()?chapterArticle(id,true):null);
   }
   const metadataRequest=!reusable&&readingRoute&&!questionsOnly?Promise.all([
@@ -4464,13 +4454,20 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   const books=!opensOnHome&&!stats&&readingChapterId(routeChapter);
   const medicines=!opensOnHome&&!stats&&routeChapter==='drugs';
   const modules=[];
-  if(books&&!questions&&/^(?:laws?|articles)$/.test(routeChapter)){
-    HazzardStartRequiredReading(routeChapter,launchParams);
+  // Fetch the selected chapter alongside its controls. The article owns any error.
+  if(books&&!questions){
+    if(/^(?:laws?|articles)$/.test(routeChapter))HazzardStartRequiredReading(routeChapter,launchParams);
     const entry=manifestChapters.find(row=>String(row.number)===routeChapter);
     if(entry){
       loadChapterText(entry).catch(()=>{});
       if(entry.textLayout)readingJSON(entry.textLayout).catch(()=>{});
       chapterMarkUnits(routeChapter).catch(()=>{});
+    }
+    HazzardLoadScript('js/image-dimensions.js').catch(()=>{});
+    if(/^\d+s?$/.test(routeChapter))HazzardLoadScript('js/exam-evidence.js')
+      .then(()=>HazzardEvidence.forChapter(routeChapter)).catch(()=>{});
+    if(/^(?:\d+s|laws)$/.test(routeChapter)){
+      HazzardLoadScript('js/memory-aids.js').then(()=>HazzardMemoryAids.forChapter(routeChapter)).catch(()=>{});
     }
   }
   if(questions||books||medicines||stats||hub||tab==='chapters'||pane==='notebook'||pane==='flashcards')modules.push(HazzardMCQ.loadAliases());
@@ -4487,7 +4484,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(questions||books||medicines)modules.push(scripts(readerContentNames));
   if(questions||books||medicines||pane==='notebook')modules.push(loadMedia(),loadPassages());
   if(pane==='whatsNew'||screen[0]==='desk'&&!pane&&!stats)modules.push(HazzardLoadScript('js/reader-whats-new.js'));
-  if(stats||questions)HazzardStudyHome.reviewContext().catch(()=>{});
+  if(stats||questions&&!readerFullPaper(launchParams))HazzardStudyHome.reviewContext().catch(()=>{});
   if(stats){
     modules.push(scripts(['search-terms','mistake-cards']),
       HazzardLoadScript('js/practice-directory.js').then(()=>{HazzardPracticeDirectory.startStems();}));
@@ -4498,7 +4495,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(books&&!questions||pane==='revision'||pane==='cram'){
     modules.push(loadReadingModules(currentMode==='study'||pane==='revision'||pane==='cram'),loadChapter());
   }
-  if(questions)modules.push(scripts([...readerQuestionNames,...readerAnswerNames,'flashcard-reading','changed-questions',launchParams.get('simulation')==='1'?'exam-simulation':'mcq-view']));
+  if(questions)modules.push(scripts(readerQuestionNames(launchParams)));
   if(medicines){
     const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
     if(!window.HazzardDrugs&&early&&!early.has(path)){
@@ -4537,15 +4534,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   }
   if(!isCurrent())return;
   const panelName=launchParams.get('panel')||(stats?null:screen[1]);
-  if(!panelName&&!opensOnHome&&!stats&&currentMode==='study'&&/^\d+s$/.test(routeChapter)){
-    const book=manifestChapters.find(ch=>String(ch.number)===baseChapterId(routeChapter));
-    if(book){
-       const low={priority:'low'};
-       loadChapterText(book,low).catch(()=>{});
-       if(book.textLayout)readingJSON(book.textLayout,low).catch(()=>{});
-       if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
-    }
-  }
   if(!stats&&currentMode!=='questions'&&!['bank','mock'].includes(routeChapter)||opensOnHome)disposeQuestions();
   const restored={...state,hazzardView:screen[0],hazzardPane:panelName,hazzardStats:stats,hazzardFind:launchParams.get('find')==='1',hazzardExam:launchParams.get('examPages')==='1'};
   closingHistory=false;
@@ -4582,7 +4570,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(revealReadingPage&&lastReaderY)scrollReadingTo(lastReaderY);
     if(showQuestions&&!copy.dataset.notLoaded){
       if(launchParams.get('simulation')==='1')await loadPastExams();
-      await Promise.all([
+      if(!readerChapterList(launchParams))await Promise.all([
         HazzardLoadScript('js/image-dimensions.js'),
         HazzardAnswerHighlights.items().length?HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{}):null
       ]);
@@ -4689,6 +4677,17 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       if(!isCurrent()||loadingRoute)return;
       for(const image of copy.querySelectorAll('img[data-deferred-plate][data-src]'))visiblePlates.observe(image);
     },1000);
+  }
+  if(!panelName&&!opensOnHome&&!stats&&currentMode==='study'&&/^\d+s$/.test(routeChapter)){
+    const book=manifestChapters.find(ch=>String(ch.number)===baseChapterId(routeChapter));
+    // A speculative Book request must not compete with the current passage or table.
+    if(book)setTimeout(()=>{
+       if(!isCurrent()||loadingRoute)return;
+       const low={priority:'low'};
+       loadChapterText(book,low).catch(()=>{});
+       if(book.textLayout)readingJSON(book.textLayout,low).catch(()=>{});
+       if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
+    },600);
   }
   document.dispatchEvent(new CustomEvent('reader-route-ready',{detail:{chapter:mountedId,mode:currentMode,url:url.href}}));
   }finally{
