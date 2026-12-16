@@ -17852,20 +17852,20 @@
     "id": "mcq-f7904762d92d23812211736d",
     "sourceIndex": 223,
     "kind": "practice",
-    "q": "An 84-year-old with heart failure and ejection fraction 62% remains breathless on stairs after edema and orthopnea resolve. Metoprolol treats uncomplicated hypertension. At maximal exercise her sinus rate rises from 58 to 69 beats/min without ischemia. Blood pressure is controlled. Which change merits discussion?",
+    "q": "An 84-year-old with heart failure and ejection fraction 62% remains breathless on stairs after edema and orthopnea resolve. Metoprolol treats uncomplicated hypertension. At maximal exercise her sinus rate rises from 58 to 69 beats/min with normal perfusion imaging and stable pressure. Which mechanism best explains her residual symptoms?",
     "o": [
-      "Increase loop diuresis",
-      "Review beta-blocker dosing",
-      "Start oral nitrate therapy",
-      "Add low-dose ivabradine"
+      "Persistent lung congestion",
+      "Chronotropic incompetence",
+      "Inducible myocardial ischemia",
+      "Excessive preload reduction"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The limited exercise heart rate response suggests chronotropic incompetence. Reconsider beta blockade when its original indication was uncomplicated hypertension.**\n\n**A. Increase loop diuresis.** Congestion has subsided, and further volume removal can lower stroke volume in this sensitive ventricle.\n**B. Review beta-blocker dosing.** Beta blockade can further limit the heart rate rise needed during exertion despite acceptable resting measurements.\n**C. Start oral nitrate therapy.** Routine nitrates do not improve exercise capacity in this phenotype, and testing shows no ischemia.\n**D. Add low-dose ivabradine.** A resting rate of 58 and preserved ejection fraction do not support additional sinus slowing with this drug.\n\nTrap: Increasing diuresis treats congestive dyspnea but misses the markedly limited pulse response once congestion has resolved.\n\nReference · Hazzard 8e, ch. 76, pp. 1183, 1186–1188 and Heidenreich et al., Circulation 2022, pp. e950, e952.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1183, 1186–1188 and Heidenreich et al., Circulation 2022, pp. e950, e952",
+    "explanation": "**A limited pulse rise with maximal exertion suggests chronotropic incompetence. Beta blockade can aggravate this limitation in patients with preserved ejection fraction.**\n\n**A. Persistent lung congestion.** Ongoing orthopnea or edema would favor residual congestion, but both resolved while her exercise limitation persisted.\n**B. Chronotropic incompetence.** Her pulse rises by only 11 beats/min at maximal effort, and further limiting that response can restrict exercise capacity.\n**C. Inducible myocardial ischemia.** Angina or an exercise perfusion defect would favor this mechanism, whereas her perfusion study is normal.\n**D. Excessive preload reduction.** Hypotension with fatigue after diuresis would support reduced filling, but pressure remains stable and her pulse barely rises.\n\nTrap: Persistent lung congestion is tempting as an explanation for breathlessness, but edema and orthopnea have resolved while the pulse response remains limited.\n\nReference · Hazzard 8e, ch. 76, pp. 1175, 1186–1187, and Heidenreich et al., Circulation 2022, pp. e950, e952.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1175, 1186–1187, and Heidenreich et al., Circulation 2022, pp. e950, e952",
     "images": [],
     "topic": 18,
     "law": false,
@@ -17876,43 +17876,43 @@
       "release": "practice-rewrite-15",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1183, 1186–1188 and Heidenreich et al., Circulation 2022, pp. e950, e952",
+      "locator": "Hazzard 8e, ch. 76, pp. 1175, 1186–1187, and Heidenreich et al., Circulation 2022, pp. e950, e952",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:27:59+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase loop diuresis.** Congestion has subsided, and further volume removal can lower stroke volume in this sensitive ventricle."
+          "body": ". Persistent lung congestion.** Ongoing orthopnea or edema would favor residual congestion, but both resolved while her exercise limitation persisted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review beta-blocker dosing.** Beta blockade can further limit the heart rate rise needed during exertion despite acceptable resting measurements."
+          "body": ". Chronotropic incompetence.** Her pulse rises by only 11 beats/min at maximal effort, and further limiting that response can restrict exercise capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral nitrate therapy.** Routine nitrates do not improve exercise capacity in this phenotype, and testing shows no ischemia."
+          "body": ". Inducible myocardial ischemia.** Angina or an exercise perfusion defect would favor this mechanism, whereas her perfusion study is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add low-dose ivabradine.** A resting rate of 58 and preserved ejection fraction do not support additional sinus slowing with this drug."
+          "body": ". Excessive preload reduction.** Hypotension with fatigue after diuresis would support reduced filling, but pressure remains stable and her pulse barely rises."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The limited exercise heart rate response suggests chronotropic incompetence. Reconsider beta blockade when its original indication was uncomplicated hypertension.**\n"
+        "text": "**A limited pulse rise with maximal exertion suggests chronotropic incompetence. Beta blockade can aggravate this limitation in patients with preserved ejection fraction.**\n"
       },
       {
         "options": [
@@ -17935,7 +17935,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing diuresis treats congestive dyspnea but misses the markedly limited pulse response once congestion has resolved.\n\nReference · Hazzard 8e, ch. 76, pp. 1183, 1186–1188 and Heidenreich et al., Circulation 2022, pp. e950, e952."
+        "text": "\nTrap: Persistent lung congestion is tempting as an explanation for breathlessness, but edema and orthopnea have resolved while the pulse response remains limited.\n\nReference · Hazzard 8e, ch. 76, pp. 1175, 1186–1187, and Heidenreich et al., Circulation 2022, pp. e950, e952."
       }
     ],
     "content_changed": true
@@ -83814,19 +83814,19 @@
     "id": "mcq-5e6a651aa59f280ac04bcc4e",
     "sourceIndex": 1053,
     "kind": "practice",
-    "q": "An 80-year-old widower with depression reports thoughts of death during flares of arthritis. He describes no intent, and a safety plan with his daughter and close follow-up are in place. His screening scale suggests low risk. Which conclusion should guide care?",
+    "q": "An 80-year-old widower receiving depression care lives alone and drinks wine most nights. Passive death wishes recur during arthritis flares, even when staying with his daughter and abstaining. Urgent assessment supports outpatient care with a safety plan. Which intervention most directly addresses the recurring precipitant?",
     "o": [
-      "The scale permits less supervision",
-      "Widowhood implies inadequate support",
-      "The pattern reflects physical distress alone",
-      "Pain control belongs in the plan"
+      "Expand family support",
+      "Treat harmful drinking",
+      "Arrange inpatient care",
+      "Optimize pain control"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Uncontrolled pain is a modifiable concern in older men with suicidal thoughts. A reassuring scale cannot substitute for clinical assessment.**\n\n**A. The scale permits less supervision.** Limited predictive accuracy prevents a screening result from determining the intensity of support on its own.\n**B. Widowhood implies inadequate support.** The quality of help his daughter can provide matters more than his marital status alone.\n**C. The pattern reflects physical distress alone.** Even thoughts expressed during painful episodes warrant continuing attention to safety and emotional distress.\n**D. Pain control belongs in the plan.** The thoughts recur when arthritis flares, linking his distress to a treatable contributor to suicide risk.\n\nTrap: The reassuring scale may suggest less supervision, but its predictive limits matter when thoughts recur.\n\nReference · Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2.",
+    "explanation": "**Uncontrolled pain is a modifiable contributor to suicidal thoughts, especially in older men. Address arthritis symptoms alongside ongoing depression care and safety follow-up.**\n\n**A. Expand family support.** Isolation could justify this priority, but the episodes persist even during supported stays with his daughter.\n**B. Treat harmful drinking.** Alcohol misuse can amplify risk, but the episodes also occur while he is abstinent.\n**C. Arrange inpatient care.** Current intent or psychotic symptoms would support urgent hospital care, whereas his assessed risk permits supported follow-up.\n**D. Optimize pain control.** The repeated link between joint symptoms and distress identifies a treatable source of suffering even without current intent.\n\nTrap: Expanding family support may seem natural after bereavement, but the same distress recurs during family stays when joint symptoms flare.\n\nReference · Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2.",
     "ref": "Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2",
     "images": [],
     "topic": 7,
@@ -83840,41 +83840,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
       "locator": "Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:49:58+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The scale permits less supervision.** Limited predictive accuracy prevents a screening result from determining the intensity of support on its own."
+          "body": ". Expand family support.** Isolation could justify this priority, but the episodes persist even during supported stays with his daughter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Widowhood implies inadequate support.** The quality of help his daughter can provide matters more than his marital status alone."
+          "body": ". Treat harmful drinking.** Alcohol misuse can amplify risk, but the episodes also occur while he is abstinent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The pattern reflects physical distress alone.** Even thoughts expressed during painful episodes warrant continuing attention to safety and emotional distress."
+          "body": ". Arrange inpatient care.** Current intent or psychotic symptoms would support urgent hospital care, whereas his assessed risk permits supported follow-up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pain control belongs in the plan.** The thoughts recur when arthritis flares, linking his distress to a treatable contributor to suicide risk."
+          "body": ". Optimize pain control.** The repeated link between joint symptoms and distress identifies a treatable source of suffering even without current intent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Uncontrolled pain is a modifiable concern in older men with suicidal thoughts. A reassuring scale cannot substitute for clinical assessment.**\n"
+        "text": "**Uncontrolled pain is a modifiable contributor to suicidal thoughts, especially in older men. Address arthritis symptoms alongside ongoing depression care and safety follow-up.**\n"
       },
       {
         "options": [
@@ -83897,7 +83897,7 @@
         ]
       },
       {
-        "text": "\nTrap: The reassuring scale may suggest less supervision, but its predictive limits matter when thoughts recur.\n\nReference · Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2."
+        "text": "\nTrap: Expanding family support may seem natural after bereavement, but the same distress recurs during family stays when joint symptoms flare.\n\nReference · Hazzard 8e, ch. 65, pp. 1017–1018 and Lam et al., Canadian Journal of Psychiatry 2024, section 2.c and Table 2.2."
       }
     ],
     "content_changed": true
@@ -98900,20 +98900,20 @@
     "id": "mcq-eb632e618b15f7d9c30f0214",
     "sourceIndex": 1217,
     "kind": "practice",
-    "q": "A 76-year-old has taken sertraline for 3 weeks. Since an increase from 25 to 50 mg she paces for hours and sleeps poorly despite some improvement. Mood remains subdued and orientation intact. Which statement should guide treatment today?",
+    "q": "A 76-year-old with major depression starts pacing for hours after fluoxetine is increased from 10 to 20 mg. She is tired after sleeping poorly. Speech and attention are unchanged, temperature is 36.8 °C and reflexes are normal. Which interpretation guides prompt medication and safety assessment?",
     "o": [
-      "Agitation warrants treatment review",
-      "Mood gains justify titration",
-      "Residual insomnia signals failure",
-      "Observation by family is sufficient"
+      "Drug-induced activation",
+      "Emerging mixed features",
+      "Acute serotonin toxicity",
+      "Drug withdrawal syndrome"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Marked agitation after an antidepressant increase warrants prompt treatment review. Ask directly about suicidal thoughts and intent.**\n\n**A. Agitation warrants treatment review.** Severe agitation calls for reassessing the medication now even though some depressive symptoms have improved.\n**B. Mood gains justify titration.** Monitoring early efficacy also requires checking for harm, and agitation weighs against simply increasing exposure.\n**C. Residual insomnia signals failure.** The trigger to investigate complete nonresponse after 4 weeks does not describe partial improvement at week 3.\n**D. Observation by family is sufficient.** Family vigilance matters especially during medication changes, but pronounced symptoms need clinical review.\n\nTrap: Observation by family can detect early changes, but severe restlessness already calls for direct review.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1015, and NICE guideline NG222, recommendations 1.2.8, 1.2.10–1.2.11, 1.4.3 and 1.9.1.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1012 and 1015, and NICE guideline NG222, recommendations 1.2.8, 1.2.10–1.2.11, 1.4.3 and 1.9.1",
+    "explanation": "**New restlessness and insomnia after increasing fluoxetine fit antidepressant activation. Assess immediate safety and review the prescription promptly.**\n\n**A. Drug-induced activation.** New motor restlessness and insomnia can accompany early antidepressant treatment. A recent dose increase sharpens concern about this change.\n**B. Emerging mixed features.** Racing thoughts and reduced need for sleep would favor manic features, whereas she is tired after sleep loss.\n**C. Acute serotonin toxicity.** Fever, brisk reflexes and autonomic disturbance would strengthen this explanation beyond isolated restlessness.\n**D. Drug withdrawal syndrome.** Abrupt cessation or a dose reduction would fit withdrawal, whereas her symptoms followed escalation.\n\nTrap: Mixed features are tempting when sleep shortens, but she still needs sleep and shows no accompanying change in speech or energy.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1015, NICE guideline NG222, recommendations 1.2.8–1.2.11 and 1.4.19, Lam et al., Canadian Journal of Psychiatry 2024, Table 3.6, and antidepressant class warnings in fluoxetine prescribing information 2026, sections 5.1–5.2.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1012 and 1015, NICE guideline NG222, recommendations 1.2.8–1.2.11 and 1.4.19, Lam et al., Canadian Journal of Psychiatry 2024, Table 3.6, and antidepressant class warnings in fluoxetine prescribing information 2026, sections 5.1–5.2",
     "images": [],
     "topic": 7,
     "law": false,
@@ -98924,43 +98924,43 @@
       "release": "practice-rewrite-11",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1012 and 1015, and NICE guideline NG222, recommendations 1.2.8, 1.2.10–1.2.11, 1.4.3 and 1.9.1",
+      "locator": "Hazzard 8e, ch. 65, pp. 1012 and 1015, NICE guideline NG222, recommendations 1.2.8–1.2.11 and 1.4.19, Lam et al., Canadian Journal of Psychiatry 2024, Table 3.6, and antidepressant class warnings in fluoxetine prescribing information 2026, sections 5.1–5.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:49:58+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Agitation warrants treatment review.** Severe agitation calls for reassessing the medication now even though some depressive symptoms have improved."
+          "body": ". Drug-induced activation.** New motor restlessness and insomnia can accompany early antidepressant treatment. A recent dose increase sharpens concern about this change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mood gains justify titration.** Monitoring early efficacy also requires checking for harm, and agitation weighs against simply increasing exposure."
+          "body": ". Emerging mixed features.** Racing thoughts and reduced need for sleep would favor manic features, whereas she is tired after sleep loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Residual insomnia signals failure.** The trigger to investigate complete nonresponse after 4 weeks does not describe partial improvement at week 3."
+          "body": ". Acute serotonin toxicity.** Fever, brisk reflexes and autonomic disturbance would strengthen this explanation beyond isolated restlessness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observation by family is sufficient.** Family vigilance matters especially during medication changes, but pronounced symptoms need clinical review."
+          "body": ". Drug withdrawal syndrome.** Abrupt cessation or a dose reduction would fit withdrawal, whereas her symptoms followed escalation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Marked agitation after an antidepressant increase warrants prompt treatment review. Ask directly about suicidal thoughts and intent.**\n"
+        "text": "**New restlessness and insomnia after increasing fluoxetine fit antidepressant activation. Assess immediate safety and review the prescription promptly.**\n"
       },
       {
         "options": [
@@ -98983,7 +98983,7 @@
         ]
       },
       {
-        "text": "\nTrap: Observation by family can detect early changes, but severe restlessness already calls for direct review.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1015, and NICE guideline NG222, recommendations 1.2.8, 1.2.10–1.2.11, 1.4.3 and 1.9.1."
+        "text": "\nTrap: Mixed features are tempting when sleep shortens, but she still needs sleep and shows no accompanying change in speech or energy.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1015, NICE guideline NG222, recommendations 1.2.8–1.2.11 and 1.4.19, Lam et al., Canadian Journal of Psychiatry 2024, Table 3.6, and antidepressant class warnings in fluoxetine prescribing information 2026, sections 5.1–5.2."
       }
     ],
     "content_changed": true
@@ -136842,20 +136842,20 @@
     "id": "mcq-f1c3a5bc15d26f12564b740c",
     "sourceIndex": 1628,
     "kind": "practice",
-    "q": "An 82-year-old developed bilateral slowness and cogwheel rigidity after 4 months of metoclopramide. It was stopped 5 weeks ago. Examination shows improvement but persistent rigidity. There were no earlier motor symptoms. Which interpretation best guides follow-up?",
+    "q": "An 82-year-old woman developed bilateral slowness and cogwheel rigidity after 4 months of metoclopramide. Five weeks after stopping it she dresses faster but remains stiff. Her family recalls normal movement before treatment. Which explanation best fits the residual findings?",
     "o": [
-      "Onset was too late for this reaction",
-      "Recovery is still within the usual window",
-      "Persistence establishes underlying disease",
-      "The residual signs indicate tardive dyskinesia"
+      "Medication-related akathisia",
+      "Drug-induced parkinsonism",
+      "Unmasked Parkinson disease",
+      "Persistent tardive dyskinesia"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Metoclopramide can cause parkinsonism during the first 6 months. Recovery often takes 2 to 3 months after withdrawal, so persistent signs at week 5 remain compatible.**\n\n**A. Onset was too late for this reaction.** The onset after 4 months falls within the common first 6 months of exposure.\n**B. Recovery is still within the usual window.** Five weeks is shorter than the usual 2 to 3 months for parkinsonian symptoms to subside.\n**C. Persistence establishes underlying disease.** A much longer course after complete withdrawal could suggest unmasked Parkinson disease, whereas she is already improving.\n**D. The residual signs indicate tardive dyskinesia.** Tardive dyskinesia produces involuntary movements, rather than a residual syndrome of slowness and rigidity.\n\nTrap: Persistence can suggest underlying disease after prolonged withdrawal, but the current course is short and improving.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8.",
-    "ref": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8",
+    "explanation": "**Metoclopramide can cause parkinsonism within the first 6 months. The usual recovery period after withdrawal is 2 to 3 months.**\n\n**A. Medication-related akathisia.** Restlessness with pacing or inability to sit still would suggest akathisia, whereas her movements have slowed.\n**B. Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal.\n**C. Unmasked Parkinson disease.** Persistence well beyond the expected recovery period would favor an underlying disorder, but she is improving early in that period.\n**D. Persistent tardive dyskinesia.** Involuntary movements of the mouth, tongue or limbs would support this syndrome instead of slowness with cogwheel rigidity.\n\nTrap: Unmasked Parkinson disease is tempting while stiffness persists, but an improving examination after just 5 weeks favors a medication effect.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8.",
+    "ref": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8",
     "images": [],
     "topic": 40,
     "law": false,
@@ -136866,43 +136866,43 @@
       "release": "practice-rewrite-8",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8",
+      "locator": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:33:17+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Onset was too late for this reaction.** The onset after 4 months falls within the common first 6 months of exposure."
+          "body": ". Medication-related akathisia.** Restlessness with pacing or inability to sit still would suggest akathisia, whereas her movements have slowed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recovery is still within the usual window.** Five weeks is shorter than the usual 2 to 3 months for parkinsonian symptoms to subside."
+          "body": ". Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Persistence establishes underlying disease.** A much longer course after complete withdrawal could suggest unmasked Parkinson disease, whereas she is already improving."
+          "body": ". Unmasked Parkinson disease.** Persistence well beyond the expected recovery period would favor an underlying disorder, but she is improving early in that period."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The residual signs indicate tardive dyskinesia.** Tardive dyskinesia produces involuntary movements, rather than a residual syndrome of slowness and rigidity."
+          "body": ". Persistent tardive dyskinesia.** Involuntary movements of the mouth, tongue or limbs would support this syndrome instead of slowness with cogwheel rigidity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Metoclopramide can cause parkinsonism during the first 6 months. Recovery often takes 2 to 3 months after withdrawal, so persistent signs at week 5 remain compatible.**\n"
+        "text": "**Metoclopramide can cause parkinsonism within the first 6 months. The usual recovery period after withdrawal is 2 to 3 months.**\n"
       },
       {
         "options": [
@@ -136925,7 +136925,7 @@
         ]
       },
       {
-        "text": "\nTrap: Persistence can suggest underlying disease after prolonged withdrawal, but the current course is short and improving.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2 and Postuma et al., Mov Disord 2015, PDF p. 8."
+        "text": "\nTrap: Unmasked Parkinson disease is tempting while stiffness persists, but an improving examination after just 5 weeks favors a medication effect.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8."
       }
     ],
     "content_changed": true
@@ -151041,20 +151041,20 @@
     "id": "mcq-45e3a5e9829e912ef856d828",
     "sourceIndex": 1782,
     "kind": "practice",
-    "q": "An 82-year-old with chronic kidney disease and systolic heart failure receives dapagliflozin for cardiac protection. She is admitted with bowel obstruction and prolonged fasting is expected. Blood pressure and kidney function are stable, glucose 108 mg/dL. Which statement should guide her medication review?",
+    "q": "An 82-year-old with systolic heart failure and stage 2 kidney disease faces prolonged fasting but can take essential tablets. She is euvolemic. Pulse is 68 beats/min, blood pressure 126/74 mm Hg, potassium 4.5 mmol/L, glucose 108 mg/dL and filtration rate unchanged. Which maintenance drug should be withheld?",
     "o": [
-      "Normal glucose excludes metabolic risk",
-      "Reduced intake warrants interruption",
-      "Stable filtration permits continuation",
-      "Recovery ends the cardiac indication"
+      "Bisoprolol",
+      "Dapagliflozin",
+      "Lisinopril",
+      "Spironolactone"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prolonged fasting favors temporarily withholding dapagliflozin because of ketosis risk. Ketoacidosis can occur with an unremarkable glucose concentration.**\n\n**A. Normal glucose excludes metabolic risk.** Ketoacidosis can occur without marked hyperglycemia during treatment with a sodium-glucose cotransporter 2 inhibitor.\n**B. Reduced intake warrants interruption.** Her anticipated prolonged period without nutrition creates a metabolic risk independent of the reason for prescribing.\n**C. Stable filtration permits continuation.** Renal tolerance does not remove the separate concern about ketosis during prolonged fasting.\n**D. Recovery ends the cardiac indication.** After recovery the heart failure benefit remains relevant even if she has no indication for glucose lowering.\n\nTrap: Normal glucose looks reassuring, but it cannot exclude the risk of ketoacidosis during this illness.\n\nReference · Hazzard 8e, ch. 76, p. 1181, KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2 and Heidenreich et al., Circulation 2022, PDF pp. 38–39.",
-    "ref": "Hazzard 8e, ch. 76, p. 1181, KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2 and Heidenreich et al., Circulation 2022, PDF pp. 38–39",
+    "explanation": "**Prolonged fasting increases ketosis risk during treatment with a sodium-glucose cotransporter 2 inhibitor. Temporarily withhold dapagliflozin even with normal blood glucose.**\n\n**A. Bisoprolol.** Marked bradycardia below 50 beats/min would argue against beta blockade, whereas her pulse is 68.\n**B. Dapagliflozin.** The prolonged interruption of food intake creates the risk, even though she takes this drug for heart failure.\n**C. Lisinopril.** Symptomatic hypotension would support withholding this drug, but she has adequate pressure and preserved volume.\n**D. Spironolactone.** Hyperkalemia would make continued mineralocorticoid receptor blockade hazardous, whereas her potassium is normal and filtration is stable.\n\nTrap: Withholding spironolactone targets potassium retention, but the distinctive risk during fasting is ketoacidosis even with glucose of 108 mg/dL.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181. KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2, and Heidenreich et al., Circulation 2022, PDF pp. 38–39.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1179–1181. KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2, and Heidenreich et al., Circulation 2022, PDF pp. 38–39",
     "images": [],
     "topic": 18,
     "law": false,
@@ -151065,43 +151065,43 @@
       "release": "practice-rewrite-16",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, p. 1181, KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2 and Heidenreich et al., Circulation 2022, PDF pp. 38–39",
+      "locator": "Hazzard 8e, ch. 76, pp. 1179–1181. KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2, and Heidenreich et al., Circulation 2022, PDF pp. 38–39",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:29:30+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal glucose excludes metabolic risk.** Ketoacidosis can occur without marked hyperglycemia during treatment with a sodium-glucose cotransporter 2 inhibitor."
+          "body": ". Bisoprolol.** Marked bradycardia below 50 beats/min would argue against beta blockade, whereas her pulse is 68."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced intake warrants interruption.** Her anticipated prolonged period without nutrition creates a metabolic risk independent of the reason for prescribing."
+          "body": ". Dapagliflozin.** The prolonged interruption of food intake creates the risk, even though she takes this drug for heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stable filtration permits continuation.** Renal tolerance does not remove the separate concern about ketosis during prolonged fasting."
+          "body": ". Lisinopril.** Symptomatic hypotension would support withholding this drug, but she has adequate pressure and preserved volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recovery ends the cardiac indication.** After recovery the heart failure benefit remains relevant even if she has no indication for glucose lowering."
+          "body": ". Spironolactone.** Hyperkalemia would make continued mineralocorticoid receptor blockade hazardous, whereas her potassium is normal and filtration is stable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prolonged fasting favors temporarily withholding dapagliflozin because of ketosis risk. Ketoacidosis can occur with an unremarkable glucose concentration.**\n"
+        "text": "**Prolonged fasting increases ketosis risk during treatment with a sodium-glucose cotransporter 2 inhibitor. Temporarily withhold dapagliflozin even with normal blood glucose.**\n"
       },
       {
         "options": [
@@ -151124,7 +151124,7 @@
         ]
       },
       {
-        "text": "\nTrap: Normal glucose looks reassuring, but it cannot exclude the risk of ketoacidosis during this illness.\n\nReference · Hazzard 8e, ch. 76, p. 1181, KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2 and Heidenreich et al., Circulation 2022, PDF pp. 38–39."
+        "text": "\nTrap: Withholding spironolactone targets potassium retention, but the distinctive risk during fasting is ketoacidosis even with glucose of 108 mg/dL.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181. KDIGO chronic kidney disease guideline 2024, PDF p. 44, practice point 3.7.2, and Heidenreich et al., Circulation 2022, PDF pp. 38–39."
       }
     ],
     "content_changed": true
@@ -509487,20 +509487,20 @@
     "id": "mcq-1c9bbdb11dad135a3eb214e4",
     "sourceIndex": 7275,
     "kind": "practice",
-    "q": "An 87-year-old with advanced dementia and painful hip arthritis cannot rate discomfort. After analgesia was increased she shouts less during transfers but sleeps through breakfast and still stiffens on standing. Which conclusion should guide the next medication review?",
+    "q": "An 87-year-old with advanced dementia takes regular oral morphine for metastatic bone pain. After titration she sleeps through meals for a week. Respirations remain normal. Repeated behavioral assessments still show distress at rest and during transfers. Clinical examination identifies no new illness. Which change fits?",
     "o": [
-      "Continue medication for quieter care",
-      "Escalate for residual guarding",
-      "Treat aggression separately",
-      "Reassess treatment tolerability"
+      "Reduce the current dose",
+      "Continue unchanged and observe",
+      "Add rescue morphine for transfers",
+      "Change the maintenance opioid"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Reduced vocalization may conceal sedation rather than adequate analgesia. Reassess pain and adverse effects after changing treatment.**\n\n**A. Continue medication for quieter care.** Less shouting alone cannot establish net benefit when she now sleeps through meals.\n**B. Escalate for residual guarding.** Persistent stiffness warrants another pain assessment before increasing a regimen already associated with sleepiness.\n**C. Treat aggression separately.** Resistance during painful movement without dangerous behavior calls for assessment of discomfort before psychotropic treatment.\n**D. Reassess treatment tolerability.** Use structured behavioral observation alongside examination during movement. Balance any remaining discomfort against the new drowsiness.\n\nTrap: Continuing medication for quieter care overlooks the new loss of alertness accompanying quieter transfers.\n\nReference · Hazzard 8e, ch. 60, pp. 922 and 924–925 and NICE guideline NG97, recommendations 1.8.3–1.8.5, PDF p. 30.",
-    "ref": "Hazzard 8e, ch. 60, pp. 922 and 924–925 and NICE guideline NG97, recommendations 1.8.3–1.8.5, PDF p. 30",
+    "explanation": "**Persistent opioid sedation with inadequate pain relief favors switching opioids. Dose reduction is more suitable when analgesia is already effective.**\n\n**A. Reduce the current dose.** This would better fit persistent sedation with good pain control, whereas distress remains prominent at rest.\n**B. Continue unchanged and observe.** Mild transient drowsiness can settle after titration, but a week of missed meals signifies consequential toxicity.\n**C. Add rescue morphine for transfers.** Rescue treatment fits brief breakthrough pain during movement when background pain is controlled, unlike her persistent distress.\n**D. Change the maintenance opioid.** Distress at rest indicates inadequate background relief despite sedation that now interferes with eating.\n\nTrap: Reducing the current dose could improve alertness, but ongoing distress at rest means analgesia is already inadequate.\n\nReference · Hazzard 8e, ch. 60, pp. 922 and 924 and ch. 68, p. 1060, NICE guidelines NG97, PDF p. 30, recommendations 1.8.3–1.8.5, and CG140, recommendations 1.1.14 and 1.1.24–1.1.25.",
+    "ref": "Hazzard 8e, ch. 60, pp. 922 and 924 and ch. 68, p. 1060, NICE guidelines NG97, PDF p. 30, recommendations 1.8.3–1.8.5, and CG140, recommendations 1.1.14 and 1.1.24–1.1.25",
     "images": [],
     "topic": 49,
     "law": false,
@@ -509511,43 +509511,43 @@
       "release": "practice-rewrite-12",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 922 and 924–925 and NICE guideline NG97, recommendations 1.8.3–1.8.5, PDF p. 30",
+      "locator": "Hazzard 8e, ch. 60, pp. 922 and 924 and ch. 68, p. 1060, NICE guidelines NG97, PDF p. 30, recommendations 1.8.3–1.8.5, and CG140, recommendations 1.1.14 and 1.1.24–1.1.25",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-16T00:15:14+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue medication for quieter care.** Less shouting alone cannot establish net benefit when she now sleeps through meals."
+          "body": ". Reduce the current dose.** This would better fit persistent sedation with good pain control, whereas distress remains prominent at rest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Escalate for residual guarding.** Persistent stiffness warrants another pain assessment before increasing a regimen already associated with sleepiness."
+          "body": ". Continue unchanged and observe.** Mild transient drowsiness can settle after titration, but a week of missed meals signifies consequential toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Treat aggression separately.** Resistance during painful movement without dangerous behavior calls for assessment of discomfort before psychotropic treatment."
+          "body": ". Add rescue morphine for transfers.** Rescue treatment fits brief breakthrough pain during movement when background pain is controlled, unlike her persistent distress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassess treatment tolerability.** Use structured behavioral observation alongside examination during movement. Balance any remaining discomfort against the new drowsiness."
+          "body": ". Change the maintenance opioid.** Distress at rest indicates inadequate background relief despite sedation that now interferes with eating."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reduced vocalization may conceal sedation rather than adequate analgesia. Reassess pain and adverse effects after changing treatment.**\n"
+        "text": "**Persistent opioid sedation with inadequate pain relief favors switching opioids. Dose reduction is more suitable when analgesia is already effective.**\n"
       },
       {
         "options": [
@@ -509570,7 +509570,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing medication for quieter care overlooks the new loss of alertness accompanying quieter transfers.\n\nReference · Hazzard 8e, ch. 60, pp. 922 and 924–925 and NICE guideline NG97, recommendations 1.8.3–1.8.5, PDF p. 30."
+        "text": "\nTrap: Reducing the current dose could improve alertness, but ongoing distress at rest means analgesia is already inadequate.\n\nReference · Hazzard 8e, ch. 60, pp. 922 and 924 and ch. 68, p. 1060, NICE guidelines NG97, PDF p. 30, recommendations 1.8.3–1.8.5, and CG140, recommendations 1.1.14 and 1.1.24–1.1.25."
       }
     ],
     "content_changed": true
@@ -522103,20 +522103,20 @@
     "id": "mcq-6e064ae202c17d739a5e116b",
     "sourceIndex": 12051,
     "kind": "practice",
-    "q": "An 80-year-old man with Parkinson disease scores high on a depression questionnaire because of slowing, fatigue and disturbed sleep. He rarely initiates activities but enjoys visits and describes his mood as good. Which interpretation best guides assessment before prescribing?",
+    "q": "An 80-year-old with Parkinson disease scores highly on a depression screen because of disturbed sleep and slowing. He describes a good mood. Without prompting he leaves hobbies untouched. Once invited, he organizes the materials and enjoys the activity for hours. Which symptom predominates?",
     "o": [
-      "Apathy warrants its own evaluation",
-      "The score establishes depression",
-      "Low initiative establishes anhedonia",
-      "Fatigue and apathy are interchangeable"
+      "Reduced motivation",
+      "Loss of pleasure",
+      "Impaired planning",
+      "Physical exhaustion"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Somatic symptoms can inflate a depression score in Parkinson disease. Reduced initiative warrants separate assessment for apathy.**\n\n**A. Apathy warrants its own evaluation.** Reduced initiative can occur without depression, so the clinician should assess motivation separately from mood.\n**B. The score establishes depression.** Motor and vegetative symptoms can raise a screening score even without sadness, loss of interest or pleasure.\n**C. Low initiative establishes anhedonia.** Anhedonia is loss of enjoyment, whereas he still enjoys visits once engaged.\n**D. Fatigue and apathy are interchangeable.** These can coexist, but low energy and reduced motivation require separate assessment.\n\nTrap: Anhedonia can accompany reduced initiative, but his preserved enjoyment argues against equating the two.\n\nReference · Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history.",
-    "ref": "Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history",
+    "explanation": "**Motor and vegetative symptoms can inflate depression scores in Parkinson disease. Poor spontaneous engagement despite sustained enjoyment points to apathy.**\n\n**A. Reduced motivation.** He needs prompting to begin despite having the ability and inclination to participate once engaged.\n**B. Loss of pleasure.** Anhedonia would diminish enjoyment during the activity itself, whereas he enjoys his hobbies once involved.\n**C. Impaired planning.** Executive dysfunction can hinder organization after a decision to participate, but he assembles everything he needs.\n**D. Physical exhaustion.** Fatigue would limit sustained participation, whereas he continues for hours after the initial prompt.\n\nTrap: Loss of pleasure is easy to infer from abandoned hobbies, but direct questioning reveals preserved enjoyment.\n\nReference · Hazzard 8e, ch. 61, pp. 947–949, and Kalbe et al., Journal of Neurology 2024, Diagnosis of affective disorders and medical history.",
+    "ref": "Hazzard 8e, ch. 61, pp. 947–949, and Kalbe et al., Journal of Neurology 2024, Diagnosis of affective disorders and medical history",
     "images": [],
     "topic": 40,
     "law": false,
@@ -522128,34 +522128,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Apathy warrants its own evaluation.** Reduced initiative can occur without depression, so the clinician should assess motivation separately from mood."
+          "body": ". Reduced motivation.** He needs prompting to begin despite having the ability and inclination to participate once engaged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The score establishes depression.** Motor and vegetative symptoms can raise a screening score even without sadness, loss of interest or pleasure."
+          "body": ". Loss of pleasure.** Anhedonia would diminish enjoyment during the activity itself, whereas he enjoys his hobbies once involved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low initiative establishes anhedonia.** Anhedonia is loss of enjoyment, whereas he still enjoys visits once engaged."
+          "body": ". Impaired planning.** Executive dysfunction can hinder organization after a decision to participate, but he assembles everything he needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fatigue and apathy are interchangeable.** These can coexist, but low energy and reduced motivation require separate assessment."
+          "body": ". Physical exhaustion.** Fatigue would limit sustained participation, whereas he continues for hours after the initial prompt."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Somatic symptoms can inflate a depression score in Parkinson disease. Reduced initiative warrants separate assessment for apathy.**\n"
+        "text": "**Motor and vegetative symptoms can inflate depression scores in Parkinson disease. Poor spontaneous engagement despite sustained enjoyment points to apathy.**\n"
       },
       {
         "options": [
@@ -522178,12 +522178,12 @@
         ]
       },
       {
-        "text": "\nTrap: Anhedonia can accompany reduced initiative, but his preserved enjoyment argues against equating the two.\n\nReference · Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history."
+        "text": "\nTrap: Loss of pleasure is easy to infer from abandoned hobbies, but direct questioning reveals preserved enjoyment.\n\nReference · Hazzard 8e, ch. 61, pp. 947–949, and Kalbe et al., Journal of Neurology 2024, Diagnosis of affective disorders and medical history."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 947–949 and Kalbe et al., J Neurol 2024, PMC11561078, Diagnosis of affective disorders and medical history",
+      "locator": "Hazzard 8e, ch. 61, pp. 947–949, and Kalbe et al., Journal of Neurology 2024, Diagnosis of affective disorders and medical history",
       "outcome": "VERIFIED"
     }
   },
@@ -522191,20 +522191,20 @@
     "id": "mcq-89b9366a46b2b018e395e184",
     "sourceIndex": 12052,
     "kind": "practice",
-    "q": "A 63-year-old electrician with early Parkinson disease can no longer fasten connectors because of right-hand slowness and rigidity. He wants to postpone levodopa for 3 years to protect his future mobility. Which statement should guide the decision?",
+    "q": "A 63-year-old electrician with early Parkinson disease can no longer fasten connectors because of hand slowness and rigidity. He previously needed treatment for compulsive gambling. Preserving employment is his priority. Which initial medication best fits his motor needs and behavioral history?",
     "o": [
-      "Deferral prevents later motor fluctuations",
-      "Prompt treatment slows neurodegeneration",
-      "Long-acting treatment prevents dyskinesia",
-      "His work impairment favors starting now"
+      "Rasagiline",
+      "Pramipexole",
+      "Amantadine",
+      "Levodopa"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Function-limiting symptoms can justify levodopa even before age 65. Deferring treatment has not been shown to prevent later motor complications.**\n\n**A. Deferral prevents later motor fluctuations.** Disease duration and daily dose influence fluctuation risk more than the date treatment begins.\n**B. Prompt treatment slows neurodegeneration.** Levodopa improves symptoms, but evidence does not establish a change in disease progression.\n**C. Long-acting treatment prevents dyskinesia.** Starting with extended release has shown no advantage over immediate release for preventing dyskinesia.\n**D. His work impairment favors starting now.** Fine hand movements and rigidity usually respond well. Loss of occupational function weighs in favor of treatment even in a younger adult.\n\nTrap: Deferral sounds protective because complications often appear after years of treatment, but that timing does not prove drug toxicity.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2.",
-    "ref": "Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2",
+    "explanation": "**Disabling symptoms favor levodopa even before age 65. A history of compulsive gambling adds a reason to avoid a dopamine agonist.**\n\n**A. Rasagiline.** Its modest symptomatic effect makes it useful for mild limitations but less attractive when hand dysfunction threatens employment.\n**B. Pramipexole.** An agonist can be used in selected younger patients, but his history makes the risk of an impulse control disorder particularly important.\n**C. Amantadine.** This drug has a role in treating dyskinesia during therapy, whereas his current problem is disabling untreated slowness.\n**D. Levodopa.** Fine hand dexterity and rigidity are especially responsive, directly addressing the impairment that threatens his job.\n\nTrap: Pramipexole looks attractive at his age, but the history of gambling makes agonist-related behavioral toxicity especially concerning.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 944, and Mittal et al., Frontiers in Neurology 2026, section 4.2, Age-stratified initial therapy.",
+    "ref": "Hazzard 8e, ch. 61, pp. 939, 944, and Mittal et al., Frontiers in Neurology 2026, section 4.2, Age-stratified initial therapy",
     "images": [],
     "topic": 40,
     "law": false,
@@ -522216,34 +522216,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Deferral prevents later motor fluctuations.** Disease duration and daily dose influence fluctuation risk more than the date treatment begins."
+          "body": ". Rasagiline.** Its modest symptomatic effect makes it useful for mild limitations but less attractive when hand dysfunction threatens employment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prompt treatment slows neurodegeneration.** Levodopa improves symptoms, but evidence does not establish a change in disease progression."
+          "body": ". Pramipexole.** An agonist can be used in selected younger patients, but his history makes the risk of an impulse control disorder particularly important."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Long-acting treatment prevents dyskinesia.** Starting with extended release has shown no advantage over immediate release for preventing dyskinesia."
+          "body": ". Amantadine.** This drug has a role in treating dyskinesia during therapy, whereas his current problem is disabling untreated slowness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His work impairment favors starting now.** Fine hand movements and rigidity usually respond well. Loss of occupational function weighs in favor of treatment even in a younger adult."
+          "body": ". Levodopa.** Fine hand dexterity and rigidity are especially responsive, directly addressing the impairment that threatens his job."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Function-limiting symptoms can justify levodopa even before age 65. Deferring treatment has not been shown to prevent later motor complications.**\n"
+        "text": "**Disabling symptoms favor levodopa even before age 65. A history of compulsive gambling adds a reason to avoid a dopamine agonist.**\n"
       },
       {
         "options": [
@@ -522266,12 +522266,12 @@
         ]
       },
       {
-        "text": "\nTrap: Deferral sounds protective because complications often appear after years of treatment, but that timing does not prove drug toxicity.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2."
+        "text": "\nTrap: Pramipexole looks attractive at his age, but the history of gambling makes agonist-related behavioral toxicity especially concerning.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 944, and Mittal et al., Frontiers in Neurology 2026, section 4.2, Age-stratified initial therapy."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 939, 943, Höllerhage et al., Journal of Neurology 2024, Initial monotherapy, and Mittal et al., Frontiers in Neurology 2026, sections 4.1–4.2",
+      "locator": "Hazzard 8e, ch. 61, pp. 939, 944, and Mittal et al., Frontiers in Neurology 2026, section 4.2, Age-stratified initial therapy",
       "outcome": "VERIFIED"
     }
   },
@@ -523863,20 +523863,20 @@
     "id": "mcq-959ef926c69993fddf35e106",
     "sourceIndex": 12071,
     "kind": "practice",
-    "q": "A 78-year-old with progressive dementia and spontaneous bradykinesia has low cardiac sympathetic tracer uptake. His eye movements are full. He has ischemic cardiomyopathy, diabetic neuropathy and takes labetalol. What should the team do before increasing confidence in a Lewy body diagnosis?",
+    "q": "A 78-year-old developed dementia before spontaneous bradykinesia. His wife reports steady attention, normal perceptions and quiet sleep. Brain magnetic resonance scans were unremarkable. He has ischemic cardiomyopathy and takes labetalol. Which study would best distinguish Lewy body disease from Alzheimer disease here?",
     "o": [
-      "Assess disease and medication confounders",
-      "Classify probable disease from the scan",
-      "Substitute medial temporal preservation",
-      "Use the scan to confirm motor denervation"
+      "Striatal transporter imaging",
+      "Myocardial sympathetic study",
+      "Overnight polysomnography",
+      "Cortical perfusion scanning"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Heart disease, diabetic neuropathy and labetalol can reduce cardiac sympathetic tracer uptake. Review competing explanations before relying on this result.**\n\n**A. Assess disease and medication confounders.** His illness and medication can mimic the abnormal tracer uptake associated with Lewy body disease.\n**B. Classify probable disease from the scan.** A reliable indicative biomarker can complement a core motor sign, but this result has several competing explanations.\n**C. Substitute medial temporal preservation.** Relative preservation of these structures is supportive rather than a replacement for an indicative biomarker.\n**D. Use the scan to confirm motor denervation.** The tracer assesses postganglionic innervation of the heart rather than the striatal dopaminergic pathway.\n\nTrap: Classifying probable disease from the scan ignores medical and pharmacologic causes of low uptake in this patient.\n\nKey note: Hazzard lists abnormal cardiac scintigraphy as supportive. Current criteria instead treat reliable cardiac sympathetic denervation as an indicative biomarker.\n\nReference · Hazzard 8e, ch. 63, p. 984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers.",
-    "ref": "Hazzard 8e, ch. 63, p. 984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers",
+    "explanation": "**Reduced striatal dopamine transporter uptake can support probable Lewy body dementia when parkinsonism is the sole core feature. His cardiac disease and medication confound myocardial imaging.**\n\n**A. Striatal transporter imaging.** This study helps distinguish Lewy body dementia from Alzheimer disease. Abnormal uptake complements his spontaneous motor signs once other causes of parkinsonism are excluded.\n**B. Myocardial sympathetic study.** Cardiac denervation can be informative, but ischemic heart disease and labetalol can each reduce uptake independently.\n**C. Overnight polysomnography.** A history of dream enactment would make confirmation of lost muscle atonia during rapid eye movement sleep particularly useful.\n**D. Cortical perfusion scanning.** Reduced parieto-occipital perfusion can support the diagnosis. It carries less diagnostic weight than an indicative biomarker alongside a core motor feature.\n\nTrap: A myocardial sympathetic study is tempting because cardiac denervation accompanies Lewy body disease, but a low result has competing explanations here.\n\nKey note: Hazzard lists abnormal cardiac scintigraphy as supportive. Current criteria instead treat reliable cardiac sympathetic denervation as an indicative biomarker.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers.",
+    "ref": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers",
     "images": [],
     "topic": 40,
     "law": false,
@@ -523888,34 +523888,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assess disease and medication confounders.** His illness and medication can mimic the abnormal tracer uptake associated with Lewy body disease."
+          "body": ". Striatal transporter imaging.** This study helps distinguish Lewy body dementia from Alzheimer disease. Abnormal uptake complements his spontaneous motor signs once other causes of parkinsonism are excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Classify probable disease from the scan.** A reliable indicative biomarker can complement a core motor sign, but this result has several competing explanations."
+          "body": ". Myocardial sympathetic study.** Cardiac denervation can be informative, but ischemic heart disease and labetalol can each reduce uptake independently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Substitute medial temporal preservation.** Relative preservation of these structures is supportive rather than a replacement for an indicative biomarker."
+          "body": ". Overnight polysomnography.** A history of dream enactment would make confirmation of lost muscle atonia during rapid eye movement sleep particularly useful."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use the scan to confirm motor denervation.** The tracer assesses postganglionic innervation of the heart rather than the striatal dopaminergic pathway."
+          "body": ". Cortical perfusion scanning.** Reduced parieto-occipital perfusion can support the diagnosis. It carries less diagnostic weight than an indicative biomarker alongside a core motor feature."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heart disease, diabetic neuropathy and labetalol can reduce cardiac sympathetic tracer uptake. Review competing explanations before relying on this result.**\n"
+        "text": "**Reduced striatal dopamine transporter uptake can support probable Lewy body dementia when parkinsonism is the sole core feature. His cardiac disease and medication confound myocardial imaging.**\n"
       },
       {
         "options": [
@@ -523938,12 +523938,12 @@
         ]
       },
       {
-        "text": "\nTrap: Classifying probable disease from the scan ignores medical and pharmacologic causes of low uptake in this patient.\n\nKey note: Hazzard lists abnormal cardiac scintigraphy as supportive. Current criteria instead treat reliable cardiac sympathetic denervation as an indicative biomarker.\n\nReference · Hazzard 8e, ch. 63, p. 984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers."
+        "text": "\nTrap: A myocardial sympathetic study is tempting because cardiac denervation accompanies Lewy body disease, but a low result has competing explanations here.\n\nKey note: Hazzard lists abnormal cardiac scintigraphy as supportive. Current criteria instead treat reliable cardiac sympathetic denervation as an indicative biomarker.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, p. 984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers",
+      "locator": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Indicative biomarkers",
       "outcome": "VERIFIED"
     }
   },
@@ -524215,20 +524215,20 @@
     "id": "mcq-a1d9848c4b75328485f810e5",
     "sourceIndex": 12075,
     "kind": "practice",
-    "q": "A 74-year-old with 2 years of worsening praxis and language has marked left limb dystonia, reflex myoclonus and right frontoparietal atrophy. Dopamine transporter imaging is normal. Which conclusion best reconciles the clinical and imaging findings?",
+    "q": "A 74-year-old woman develops progressive difficulty demonstrating tool use despite preserved strength. Examination reveals asymmetric limb rigidity and jerks elicited by touch. Imaging shows contralateral frontoparietal atrophy but normal presynaptic dopamine transporter uptake. Which diagnosis best reconciles these findings?",
     "o": [
-      "Idiopathic Parkinson disease is favored",
-      "Corticobasal syndrome remains plausible",
-      "The scan establishes a functional disorder",
-      "The scan establishes Alzheimer pathology"
+      "Idiopathic Parkinson disease",
+      "Corticobasal syndrome",
+      "Progressive supranuclear palsy",
+      "Multiple system atrophy"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Normal striatal transporter imaging can occur in corticobasal syndrome. The asymmetric cortical and motor deficits still support this diagnosis.**\n\n**A. Idiopathic Parkinson disease is favored.** Normal presynaptic dopamine imaging is an exclusion for the clinical diagnosis of Parkinson disease.\n**B. Corticobasal syndrome remains plausible.** Presynaptic imaging may be normal despite the combination of limb dystonia, apraxia and contralateral cortical atrophy.\n**C. The scan establishes a functional disorder.** A normal study is compatible with a functional mimic, but it cannot explain progressive cortical dysfunction and atrophy.\n**D. The scan establishes Alzheimer pathology.** Alzheimer disease can underlie corticobasal syndrome, but a normal dopamine study cannot identify the underlying proteinopathy.\n\nTrap: A functional disorder is tempting with a normal scan, but corticobasal syndrome can produce this imaging result despite progressive deficits.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Curr Neurol Neurosci Rep 2026, Dopamine transporter imaging and Postuma et al., Mov Disord 2015, PDF p. 8.",
-    "ref": "Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Curr Neurol Neurosci Rep 2026, Dopamine transporter imaging and Postuma et al., Mov Disord 2015, PDF p. 8",
+    "explanation": "**Asymmetric rigidity with myoclonus and a cortical motor deficit suggests corticobasal syndrome. A normal transporter scan is compatible with this presentation.**\n\n**A. Idiopathic Parkinson disease.** Asymmetry is typical, but a normal presynaptic dopamine study excludes this clinical diagnosis.\n**B. Corticobasal syndrome.** The cortical deficit and asymmetric motor findings remain coherent despite preserved striatal uptake.\n**C. Progressive supranuclear palsy.** Early downward gaze impairment with axial rigidity and instability would fit the classic syndrome better than this lateralized cortical pattern.\n**D. Multiple system atrophy.** Prominent autonomic failure would favor this diagnosis, whereas her disability centers on skilled limb actions.\n\nTrap: Idiopathic Parkinson disease often starts asymmetrically, but asymmetric rigidity also occurs with the cortical signs seen here.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Current Neurology and Neuroscience Reports 2026, Dopamine transporter imaging, and Postuma et al., Movement Disorders 2015, PDF p. 8.",
+    "ref": "Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Current Neurology and Neuroscience Reports 2026, Dopamine transporter imaging, and Postuma et al., Movement Disorders 2015, PDF p. 8",
     "images": [],
     "topic": 40,
     "law": false,
@@ -524240,34 +524240,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Idiopathic Parkinson disease is favored.** Normal presynaptic dopamine imaging is an exclusion for the clinical diagnosis of Parkinson disease."
+          "body": ". Idiopathic Parkinson disease.** Asymmetry is typical, but a normal presynaptic dopamine study excludes this clinical diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Corticobasal syndrome remains plausible.** Presynaptic imaging may be normal despite the combination of limb dystonia, apraxia and contralateral cortical atrophy."
+          "body": ". Corticobasal syndrome.** The cortical deficit and asymmetric motor findings remain coherent despite preserved striatal uptake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The scan establishes a functional disorder.** A normal study is compatible with a functional mimic, but it cannot explain progressive cortical dysfunction and atrophy."
+          "body": ". Progressive supranuclear palsy.** Early downward gaze impairment with axial rigidity and instability would fit the classic syndrome better than this lateralized cortical pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The scan establishes Alzheimer pathology.** Alzheimer disease can underlie corticobasal syndrome, but a normal dopamine study cannot identify the underlying proteinopathy."
+          "body": ". Multiple system atrophy.** Prominent autonomic failure would favor this diagnosis, whereas her disability centers on skilled limb actions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Normal striatal transporter imaging can occur in corticobasal syndrome. The asymmetric cortical and motor deficits still support this diagnosis.**\n"
+        "text": "**Asymmetric rigidity with myoclonus and a cortical motor deficit suggests corticobasal syndrome. A normal transporter scan is compatible with this presentation.**\n"
       },
       {
         "options": [
@@ -524290,12 +524290,12 @@
         ]
       },
       {
-        "text": "\nTrap: A functional disorder is tempting with a normal scan, but corticobasal syndrome can produce this imaging result despite progressive deficits.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Curr Neurol Neurosci Rep 2026, Dopamine transporter imaging and Postuma et al., Mov Disord 2015, PDF p. 8."
+        "text": "\nTrap: Idiopathic Parkinson disease often starts asymmetrically, but asymmetric rigidity also occurs with the cortical signs seen here.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Current Neurology and Neuroscience Reports 2026, Dopamine transporter imaging, and Postuma et al., Movement Disorders 2015, PDF p. 8."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Curr Neurol Neurosci Rep 2026, Dopamine transporter imaging and Postuma et al., Mov Disord 2015, PDF p. 8",
+      "locator": "Hazzard 8e, ch. 63, pp. 991–992 and ch. 61, pp. 940–941, 943. Gelyana et al., Current Neurology and Neuroscience Reports 2026, Dopamine transporter imaging, and Postuma et al., Movement Disorders 2015, PDF p. 8",
       "outcome": "VERIFIED"
     }
   },
@@ -527999,20 +527999,20 @@
     "id": "mcq-4ce962ba90ad6503afaba732",
     "sourceIndex": 12118,
     "kind": "practice",
-    "q": "A 74-year-old with deeply pigmented skin is recovering from shock. During sacral inspection, staff cannot distinguish a color change, but the area feels cooler and firmer than adjacent tissue. An adjunctive assessment confirms focal subepidermal edema. Which interpretation should guide documentation?",
+    "q": "A 74-year-old with deeply pigmented skin has been immobile after shock. An intact sacral patch is firm with focal edema. After unloading, its bright red center retains its color on palpation while the pink margin briefly pales. How should it be documented?",
     "o": [
-      "Edema establishes the first stage",
-      "Coolness establishes deep tissue injury",
-      "Clinical reassessment is still indicated",
-      "Preserved color excludes pressure damage"
+      "Stage 2 pressure injury",
+      "Deep tissue pressure injury",
+      "Stage 1 pressure injury",
+      "Reactive hyperemia"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Changes in firmness and temperature can precede visible damage. Focal edema supports concern for early injury but does not independently establish stage 1.**\n\n**A. Edema establishes the first stage.** Stage 1 requires localized nonblanchable erythema, which the examination has yet to establish.\n**B. Coolness establishes deep tissue injury.** Temperature change alone does not document the characteristic discoloration or epidermal separation over a dark bed.\n**C. Clinical reassessment is still indicated.** Edema detection complements inspection and palpation, especially when color differences are difficult to appreciate.\n**D. Preserved color excludes pressure damage.** Underlying edema can appear before erythema becomes clinically evident.\n\nTrap: Assigning the first stage from edema alone confuses an early warning sign with the required visible skin finding.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8",
+    "explanation": "**Persistent nonblanchable erythema of intact skin identifies a stage 1 pressure injury. Temperature and firmness changes can precede this finding.**\n\n**A. Stage 2 pressure injury.** Exposed pink dermis or a clear serum blister would indicate partial thickness injury. Neither is present.\n**B. Deep tissue pressure injury.** Dark red, maroon or purple discoloration or a blood-filled blister would support deep injury, whereas the present finding is ordinary red erythema.\n**C. Stage 1 pressure injury.** The localized red patch remains visible under pressure despite intact skin, establishing the first stage.\n**D. Reactive hyperemia.** A blanching patch after relief can reflect reperfusion, but this area fails to lighten during examination.\n\nTrap: Deep tissue injury is tempting after shock and focal firmness, but temperature alone cannot substitute for the characteristic skin findings.\n\nReference · Hazzard 8e, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure injury stages 2016, PDF pp. 1–2.",
+    "ref": "Hazzard 8e, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure injury stages 2016, PDF pp. 1–2",
     "images": [],
     "topic": 10,
     "law": false,
@@ -528024,34 +528024,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Edema establishes the first stage.** Stage 1 requires localized nonblanchable erythema, which the examination has yet to establish."
+          "body": ". Stage 2 pressure injury.** Exposed pink dermis or a clear serum blister would indicate partial thickness injury. Neither is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Coolness establishes deep tissue injury.** Temperature change alone does not document the characteristic discoloration or epidermal separation over a dark bed."
+          "body": ". Deep tissue pressure injury.** Dark red, maroon or purple discoloration or a blood-filled blister would support deep injury, whereas the present finding is ordinary red erythema."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinical reassessment is still indicated.** Edema detection complements inspection and palpation, especially when color differences are difficult to appreciate."
+          "body": ". Stage 1 pressure injury.** The localized red patch remains visible under pressure despite intact skin, establishing the first stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Preserved color excludes pressure damage.** Underlying edema can appear before erythema becomes clinically evident."
+          "body": ". Reactive hyperemia.** A blanching patch after relief can reflect reperfusion, but this area fails to lighten during examination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Changes in firmness and temperature can precede visible damage. Focal edema supports concern for early injury but does not independently establish stage 1.**\n"
+        "text": "**Persistent nonblanchable erythema of intact skin identifies a stage 1 pressure injury. Temperature and firmness changes can precede this finding.**\n"
       },
       {
         "options": [
@@ -528074,12 +528074,12 @@
         ]
       },
       {
-        "text": "\nTrap: Assigning the first stage from edema alone confuses an early warning sign with the required visible skin finding.\n\nReference · Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8."
+        "text": "\nTrap: Deep tissue injury is tempting after shock and focal firmness, but temperature alone cannot substitute for the characteristic skin findings.\n\nReference · Hazzard 8e, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure injury stages 2016, PDF pp. 1–2."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 685–688 and International Pressure Injury Guideline, 4th edition, September 2026, Skin and Tissue Assessment, PDF pp. 6–8",
+      "locator": "Hazzard 8e, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure injury stages 2016, PDF pp. 1–2",
       "outcome": "VERIFIED"
     }
   },
@@ -528351,20 +528351,20 @@
     "id": "mcq-2344ac2b4c802ce290f8a8ee",
     "sourceIndex": 12122,
     "kind": "practice",
-    "q": "An 83-year-old man with diabetes has a nonhealing lateral foot pressure injury despite effective unloading. The ankle-brachial index is 1.08. Pedal pulses are weak, toe pressure is 26 mm Hg and transcutaneous oxygen pressure is 24 mm Hg. Which assessment should guide the healing plan?",
+    "q": "An 83-year-old with diabetes has an open foot pressure injury after 4 weeks in a heel suspension device. The ankle-brachial index is 1.08, but toe pressure is 26 mm Hg. The bed is clean, surrounding skin dry and intact, and foot pulses weak. Which problem most threatens healing?",
     "o": [
-      "Severe ischemia threatens healing",
-      "Normal ankle pressure excludes ischemia",
-      "Local oxygen predicts adequate healing",
-      "Ankle vessels are noncompressible"
+      "Severe distal ischemia",
+      "Residual mechanical loading",
+      "Underlying osteomyelitis",
+      "Moisture-related breakdown"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Toe pressure below 30 mm Hg indicates severe ischemia and reduced healing potential despite an apparently normal ankle-brachial index.**\n\n**A. Severe ischemia threatens healing.** The toe pressure of 26 mm Hg is below the threshold associated with poor healing even when ankle measurements appear normal.\n**B. Normal ankle pressure excludes ischemia.** An index of 1.08 falls in the normal reporting range. It cannot reliably exclude severe distal hypoperfusion.\n**C. Local oxygen predicts adequate healing.** A transcutaneous oxygen pressure above 30 mm Hg supports healing potential, whereas his measurement is 24 mm Hg.\n**D. Ankle vessels are noncompressible.** An ankle-brachial index above 1.40 supports noncompressibility, whereas his recorded value is 1.08.\n\nTrap: Normal ankle pressure is reassuring in isolation, but severe distal ischemia can coexist with that result.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing.",
-    "ref": "Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing",
+    "explanation": "**Toe pressure below 30 mm Hg indicates severe distal ischemia and reduced healing potential even with a normal ankle-brachial index.**\n\n**A. Severe distal ischemia.** His toe pressure falls below 30 mm Hg, identifying deficient tissue perfusion that unloading alone cannot correct.\n**B. Residual mechanical loading.** Persistent direct contact could delay healing even with adequate blood flow, but weak pulses and the abnormal toe pressure identify impaired perfusion.\n**C. Underlying osteomyelitis.** Visible or rough palpable bone would strongly suggest bone infection, but the available findings instead document poor perfusion.\n**D. Moisture-related breakdown.** Persistent wetness would impair tissue tolerance, whereas the surrounding skin remains dry and intact.\n\nTrap: Residual mechanical loading would explain failure despite a normal ankle index, but the toe pressure of 26 mm Hg reveals severe distal ischemia.\n\nReference · Hazzard 8e, pp. 682, 689, 695–696 and Gornik et al., Circulation 2024, Resting ankle-brachial index and additional physiological testing.",
+    "ref": "Hazzard 8e, pp. 682, 689, 695–696 and Gornik et al., Circulation 2024, Resting ankle-brachial index and additional physiological testing",
     "images": [],
     "topic": 10,
     "law": false,
@@ -528376,34 +528376,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Severe ischemia threatens healing.** The toe pressure of 26 mm Hg is below the threshold associated with poor healing even when ankle measurements appear normal."
+          "body": ". Severe distal ischemia.** His toe pressure falls below 30 mm Hg, identifying deficient tissue perfusion that unloading alone cannot correct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Normal ankle pressure excludes ischemia.** An index of 1.08 falls in the normal reporting range. It cannot reliably exclude severe distal hypoperfusion."
+          "body": ". Residual mechanical loading.** Persistent direct contact could delay healing even with adequate blood flow, but weak pulses and the abnormal toe pressure identify impaired perfusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Local oxygen predicts adequate healing.** A transcutaneous oxygen pressure above 30 mm Hg supports healing potential, whereas his measurement is 24 mm Hg."
+          "body": ". Underlying osteomyelitis.** Visible or rough palpable bone would strongly suggest bone infection, but the available findings instead document poor perfusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ankle vessels are noncompressible.** An ankle-brachial index above 1.40 supports noncompressibility, whereas his recorded value is 1.08."
+          "body": ". Moisture-related breakdown.** Persistent wetness would impair tissue tolerance, whereas the surrounding skin remains dry and intact."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Toe pressure below 30 mm Hg indicates severe ischemia and reduced healing potential despite an apparently normal ankle-brachial index.**\n"
+        "text": "**Toe pressure below 30 mm Hg indicates severe distal ischemia and reduced healing potential even with a normal ankle-brachial index.**\n"
       },
       {
         "options": [
@@ -528426,12 +528426,12 @@
         ]
       },
       {
-        "text": "\nTrap: Normal ankle pressure is reassuring in isolation, but severe distal ischemia can coexist with that result.\n\nReference · Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing."
+        "text": "\nTrap: Residual mechanical loading would explain failure despite a normal ankle index, but the toe pressure of 26 mm Hg reveals severe distal ischemia.\n\nReference · Hazzard 8e, pp. 682, 689, 695–696 and Gornik et al., Circulation 2024, Resting ankle-brachial index and additional physiological testing."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 681–682, 696. Gornik et al., Circulation 2024, Peripheral artery disease guideline, Resting ankle-brachial index and additional physiological testing",
+      "locator": "Hazzard 8e, pp. 682, 689, 695–696 and Gornik et al., Circulation 2024, Resting ankle-brachial index and additional physiological testing",
       "outcome": "VERIFIED"
     }
   },
@@ -528703,20 +528703,20 @@
     "id": "mcq-e99c70e470ddb1d38dea9c3e",
     "sourceIndex": 12126,
     "kind": "practice",
-    "q": "A 78-year-old man awaiting closure of a clean sacral pressure ulcer has repeated fecal contamination despite prompt cleansing and barrier protection. Examination finds no fistula. Management has focused on containment. He wishes to avoid additional surgery. What should the team propose first?",
+    "q": "A 78-year-old with a healing sacral pressure injury has unpredictable bowel movements that repeatedly soil the wound despite prompt cleansing and skin protection. The rectum is empty after formed stools. Examination shows intact surrounding skin without spreading erythema or a fistula. Which change should be made first?",
     "o": [
-      "Require colostomy before closure",
-      "Consider a scheduled bowel regimen",
-      "Intensify cleansing after soiling",
-      "Start ongoing systemic antibiotics"
+      "Refer for surgical diversion",
+      "Schedule assisted evacuation",
+      "Clear retained rectal stool",
+      "Give systemic antibiotics"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Without a fistula, surgical diversion is not routinely necessary for healing. A bowel program can reduce wound contamination while avoiding the burden of another operation.**\n\n**A. Require colostomy before closure.** Diversion can help selected patients but carries substantial risk and is not a prerequisite in this setting.\n**B. Consider a scheduled bowel regimen.** A nonsurgical continence strategy has yet to be tried and can reduce exposure of the ulcer to stool.\n**C. Intensify cleansing after soiling.** Cleansing protects perineal skin but occurs after exposure, which remains recurrent despite prompt care.\n**D. Start ongoing systemic antibiotics.** Contamination alone lacks the indications for systemic treatment, such as spreading cellulitis, sepsis or bone infection.\n\nTrap: Requiring colostomy before closure overlooks the absence of a fistula and the potential for effective nonsurgical management.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6.",
-    "ref": "Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6",
+    "explanation": "**A scheduled bowel program can reduce fecal exposure of a sacral wound when containment alone fails and there is no fistula.**\n\n**A. Refer for surgical diversion.** A fistulous connection would change the case for diversion, but without one a nonsurgical regimen should be tried first.\n**B. Schedule assisted evacuation.** Predictable emptying addresses recurrent exposure to formed stool before it reaches the wound.\n**C. Clear retained rectal stool.** Impaction can cause leakage, but formed stools followed by an empty rectum argue against retained stool as the explanation.\n**D. Give systemic antibiotics.** Spreading cellulitis would warrant antibiotics, whereas soiling of a healing wound alone does not establish infection.\n\nTrap: Surgical diversion might reduce contamination, but the absence of a fistula favors a bowel program before accepting operative risk.\n\nReference · Hazzard 8e, pp. 685, 695, 716 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 6.3 and 6.6.",
+    "ref": "Hazzard 8e, pp. 685, 695, 716 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 6.3 and 6.6",
     "images": [],
     "topic": 10,
     "law": false,
@@ -528728,34 +528728,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Require colostomy before closure.** Diversion can help selected patients but carries substantial risk and is not a prerequisite in this setting."
+          "body": ". Refer for surgical diversion.** A fistulous connection would change the case for diversion, but without one a nonsurgical regimen should be tried first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consider a scheduled bowel regimen.** A nonsurgical continence strategy has yet to be tried and can reduce exposure of the ulcer to stool."
+          "body": ". Schedule assisted evacuation.** Predictable emptying addresses recurrent exposure to formed stool before it reaches the wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intensify cleansing after soiling.** Cleansing protects perineal skin but occurs after exposure, which remains recurrent despite prompt care."
+          "body": ". Clear retained rectal stool.** Impaction can cause leakage, but formed stools followed by an empty rectum argue against retained stool as the explanation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start ongoing systemic antibiotics.** Contamination alone lacks the indications for systemic treatment, such as spreading cellulitis, sepsis or bone infection."
+          "body": ". Give systemic antibiotics.** Spreading cellulitis would warrant antibiotics, whereas soiling of a healing wound alone does not establish infection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Without a fistula, surgical diversion is not routinely necessary for healing. A bowel program can reduce wound contamination while avoiding the burden of another operation.**\n"
+        "text": "**A scheduled bowel program can reduce fecal exposure of a sacral wound when containment alone fails and there is no fistula.**\n"
       },
       {
         "options": [
@@ -528778,12 +528778,12 @@
         ]
       },
       {
-        "text": "\nTrap: Requiring colostomy before closure overlooks the absence of a fistula and the potential for effective nonsurgical management.\n\nReference · Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6."
+        "text": "\nTrap: Surgical diversion might reduce contamination, but the absence of a fistula favors a bowel program before accepting operative risk.\n\nReference · Hazzard 8e, pp. 685, 695, 716 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 6.3 and 6.6."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 685, 695 and Wound Healing Society guidelines, 2023 update, guidelines 6.3 and 6.6",
+      "locator": "Hazzard 8e, pp. 685, 695, 716 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 6.3 and 6.6",
       "outcome": "VERIFIED"
     }
   },
@@ -528967,20 +528967,20 @@
     "id": "mcq-2ba6ccd180e74453d0fc3a12",
     "sourceIndex": 12129,
     "kind": "practice",
-    "q": "A 78-year-old arrives in rehabilitation with a stage 3 trochanteric pressure injury. The area appears larger than last week's record, but the new team measured along a different axis. Drainage has decreased and healthy granulation replaces slough. Which interpretation should guide management?",
+    "q": "A 78-year-old is reviewed 6 days after debridement of a trochanteric pressure injury. Serial assessments using the same method show enlargement, increasing drainage and friable granulation despite reliable offloading. The surrounding skin remains normal, bone is covered and he is afebrile. Which step should the physician take now?",
     "o": [
-      "The larger area confirms deterioration",
-      "Less drainage establishes closure",
-      "Healthy tissue supports stage 2",
-      "The size comparison is unreliable"
+      "Start systemic antibiotics",
+      "Request bone biopsy and culture",
+      "Verify comparability of wound size",
+      "Culture viable wound tissue"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Reassess the apparent enlargement with a consistent measurement method. The improving wound bed and reduced drainage support healing.**\n\n**A. The larger area confirms deterioration.** Deterioration warrants prompt review, but the different technique prevents a reliable conclusion from size alone.\n**B. Less drainage establishes closure.** Decreased exudate is favorable, but closure requires a continuous covering of new epithelium.\n**C. Healthy tissue supports stage 2.** Visible granulation is incompatible with stage 2 and cannot justify lowering the recorded stage.\n**D. The size comparison is unreliable.** Changing how dimensions are taken can distort the apparent trend even when the same units are used.\n\nTrap: Treating the larger area as deterioration overlooks the change in measurement method and the favorable wound findings.\n\nReference · Hazzard 8e, ch. 46, pp. 686–690. International Pressure Injury Guideline, September 2026, WC1, PDF p. 21 and National Pressure Injury Advisory Panel staging definitions, p. 1.",
-    "ref": "Hazzard 8e, ch. 46, pp. 686–690. International Pressure Injury Guideline, September 2026, WC1, PDF p. 21 and National Pressure Injury Advisory Panel staging definitions, p. 1",
+    "explanation": "**Deterioration warrants investigation even before the usual 2-week review for failure to heal. Obtain tissue for culture when local infection is suspected.**\n\n**A. Start systemic antibiotics.** Spreading cellulitis or systemic infection would support immediate treatment, but neither is apparent here.\n**B. Request bone biopsy and culture.** Visible or rough palpable bone would direct attention to underlying osteomyelitis, a finding absent at this review.\n**C. Verify comparability of wound size.** Changing measurement methods can distort a size trend, but consistent measurements and new tissue changes support genuine deterioration.\n**D. Culture viable wound tissue.** The combination of increasing area, drainage and friable granulation raises suspicion of local infection despite the absence of fever.\n\nTrap: Verifying comparability alone would overlook corroborating tissue changes that justify acting before the routine review.\n\nReference · Hazzard 8e, pp. 688–690, 695 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 3.3 and 6.3.",
+    "ref": "Hazzard 8e, pp. 688–690, 695 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 3.3 and 6.3",
     "images": [],
     "topic": 10,
     "law": false,
@@ -528992,34 +528992,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The larger area confirms deterioration.** Deterioration warrants prompt review, but the different technique prevents a reliable conclusion from size alone."
+          "body": ". Start systemic antibiotics.** Spreading cellulitis or systemic infection would support immediate treatment, but neither is apparent here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Less drainage establishes closure.** Decreased exudate is favorable, but closure requires a continuous covering of new epithelium."
+          "body": ". Request bone biopsy and culture.** Visible or rough palpable bone would direct attention to underlying osteomyelitis, a finding absent at this review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Healthy tissue supports stage 2.** Visible granulation is incompatible with stage 2 and cannot justify lowering the recorded stage."
+          "body": ". Verify comparability of wound size.** Changing measurement methods can distort a size trend, but consistent measurements and new tissue changes support genuine deterioration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The size comparison is unreliable.** Changing how dimensions are taken can distort the apparent trend even when the same units are used."
+          "body": ". Culture viable wound tissue.** The combination of increasing area, drainage and friable granulation raises suspicion of local infection despite the absence of fever."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reassess the apparent enlargement with a consistent measurement method. The improving wound bed and reduced drainage support healing.**\n"
+        "text": "**Deterioration warrants investigation even before the usual 2-week review for failure to heal. Obtain tissue for culture when local infection is suspected.**\n"
       },
       {
         "options": [
@@ -529042,12 +529042,12 @@
         ]
       },
       {
-        "text": "\nTrap: Treating the larger area as deterioration overlooks the change in measurement method and the favorable wound findings.\n\nReference · Hazzard 8e, ch. 46, pp. 686–690. International Pressure Injury Guideline, September 2026, WC1, PDF p. 21 and National Pressure Injury Advisory Panel staging definitions, p. 1."
+        "text": "\nTrap: Verifying comparability alone would overlook corroborating tissue changes that justify acting before the routine review.\n\nReference · Hazzard 8e, pp. 688–690, 695 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 3.3 and 6.3."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 686–690. International Pressure Injury Guideline, September 2026, WC1, PDF p. 21 and National Pressure Injury Advisory Panel staging definitions, p. 1",
+      "locator": "Hazzard 8e, pp. 688–690, 695 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 3.3 and 6.3",
       "outcome": "VERIFIED"
     }
   },
@@ -531343,20 +531343,20 @@
     "id": "mcq-b6e323a2671c0eac63588c07",
     "sourceIndex": 12156,
     "kind": "practice",
-    "q": "An 88-year-old with multiorgan failure develops rapidly spreading sacral discoloration in his final hours. Records document regular pressure redistribution and reassessment. The family asks whether a high pressure injury risk score establishes what caused the skin loss. Which conclusion is justified?",
+    "q": "An 88-year-old receiving comfort care has a sacral pressure injury. Pain occurs when soaked coverings are changed several times each night, although removal is atraumatic. He is comfortable when repositioned. The wound has little odor and no surrounding inflammation. Which change best preserves uninterrupted rest?",
     "o": [
-      "The score identifies skin failure",
-      "The timing shows prevention failed",
-      "Consider terminal hypoperfusion",
-      "Named terminal lesions are distinct"
+      "Apply topical metronidazole",
+      "Premedicate before repositioning",
+      "Use a highly absorbent dressing",
+      "Soak the covering before removal"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Skin failure near death deserves consideration alongside pressure injury. A pressure injury risk score cannot establish the cause.**\n\n**A. The score identifies skin failure.** No validated risk score establishes skin failure, even when pressure injury risk is high.\n**B. The timing shows prevention failed.** Uncertainty about how terminal skin failure relates to pressure injury prevents judging preventability from timing alone.\n**C. Consider terminal hypoperfusion.** Terminal skin breakdown has been attributed in part to impaired perfusion, a plausible contributor in multiorgan failure.\n**D. Named terminal lesions are distinct.** It remains uncertain whether the named terminal skin changes are separate disorders or form a continuum.\n\nTrap: The score addresses susceptibility to pressure injury but cannot confirm terminal skin failure.\n\nReference · Hazzard 8e, ch. 46, pp. 682–683, 698 and Wound Healing Society 2023 update, guideline 8.12.",
-    "ref": "Hazzard 8e, ch. 46, pp. 682–683, 698 and Wound Healing Society 2023 update, guideline 8.12",
+    "explanation": "**For a heavily draining wound near the end of life, a highly absorbent dressing reduces the need for painful changes.**\n\n**A. Apply topical metronidazole.** This controls troublesome malodor, which is not driving his distress or the frequency of wound care.\n**B. Premedicate before repositioning.** Analgesia before turning helps with movement-related pain, whereas his discomfort is limited to changes of soaked coverings.\n**C. Use a highly absorbent dressing.** Repeated saturation prompts painful nighttime care, so containing more drainage directly addresses the reason for waking him.\n**D. Soak the covering before removal.** Moistening helps when adherence causes pain on removal, whereas the covering already lifts without trauma.\n\nTrap: Soaking before removal targets adherence, but frequent saturation is the reason painful care keeps recurring.\n\nReference · Hazzard 8e, pp. 693–694, 698 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 8.4, 8.9 and 8.10.",
+    "ref": "Hazzard 8e, pp. 693–694, 698 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 8.4, 8.9 and 8.10",
     "images": [],
     "topic": 10,
     "law": false,
@@ -531368,34 +531368,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The score identifies skin failure.** No validated risk score establishes skin failure, even when pressure injury risk is high."
+          "body": ". Apply topical metronidazole.** This controls troublesome malodor, which is not driving his distress or the frequency of wound care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The timing shows prevention failed.** Uncertainty about how terminal skin failure relates to pressure injury prevents judging preventability from timing alone."
+          "body": ". Premedicate before repositioning.** Analgesia before turning helps with movement-related pain, whereas his discomfort is limited to changes of soaked coverings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Consider terminal hypoperfusion.** Terminal skin breakdown has been attributed in part to impaired perfusion, a plausible contributor in multiorgan failure."
+          "body": ". Use a highly absorbent dressing.** Repeated saturation prompts painful nighttime care, so containing more drainage directly addresses the reason for waking him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Named terminal lesions are distinct.** It remains uncertain whether the named terminal skin changes are separate disorders or form a continuum."
+          "body": ". Soak the covering before removal.** Moistening helps when adherence causes pain on removal, whereas the covering already lifts without trauma."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Skin failure near death deserves consideration alongside pressure injury. A pressure injury risk score cannot establish the cause.**\n"
+        "text": "**For a heavily draining wound near the end of life, a highly absorbent dressing reduces the need for painful changes.**\n"
       },
       {
         "options": [
@@ -531418,12 +531418,12 @@
         ]
       },
       {
-        "text": "\nTrap: The score addresses susceptibility to pressure injury but cannot confirm terminal skin failure.\n\nReference · Hazzard 8e, ch. 46, pp. 682–683, 698 and Wound Healing Society 2023 update, guideline 8.12."
+        "text": "\nTrap: Soaking before removal targets adherence, but frequent saturation is the reason painful care keeps recurring.\n\nReference · Hazzard 8e, pp. 693–694, 698 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 8.4, 8.9 and 8.10."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 682–683, 698 and Wound Healing Society 2023 update, guideline 8.12",
+      "locator": "Hazzard 8e, pp. 693–694, 698 and Wound Healing Society pressure ulcer guidelines, 2023 update, guidelines 8.4, 8.9 and 8.10",
       "outcome": "VERIFIED"
     }
   },
@@ -532135,20 +532135,20 @@
     "id": "mcq-5d00397b907cd81e511c9466",
     "sourceIndex": 12165,
     "kind": "practice",
-    "q": "A 74-year-old receiving chemotherapy reports fatigue, poor sleep, appetite loss and impaired concentration. Her nine-item Patient Health Questionnaire score is 12. She still looks forward to visits and enjoys them. She describes a good mood. Which interpretation best guides the oncology team?",
+    "q": "A 74-year-old receiving curative chemotherapy has fatigue, poor sleep, reduced appetite and impaired concentration. Her nine-item Patient Health Questionnaire score is 12. Interview confirms preserved enjoyment and normal mood. Hemoglobin, nutritional and metabolic assessments are satisfactory. Which initial intervention best addresses her disabling fatigue?",
     "o": [
-      "The score establishes major depression",
-      "The result warrants further evaluation",
-      "Chemotherapy explains the entire score",
-      "Assessment should follow chemotherapy"
+      "Start antidepressant medication",
+      "Start tailored exercise therapy",
+      "Target nutritional depletion",
+      "Offer corticosteroid treatment"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A score of 12 warrants assessment. The symptom pattern lacks the depressed mood or loss of interest needed for a major depressive syndrome.**\n\n**A. The score establishes major depression.** Even substantial physical symptoms cannot substitute for depressed mood or loss of interest in the diagnostic pattern.\n**B. The result warrants further evaluation.** Cancer treatment can produce overlapping symptoms, so the team should assess their source and functional impact.\n**C. Chemotherapy explains the entire score.** Cancer fatigue can have several contributors, including depression, anemia, pain and medication effects.\n**D. Assessment should follow chemotherapy.** Physical illness and depression can reinforce one another, making concurrent evaluation appropriate despite symptom overlap.\n\nTrap: A score of 10 or more suggests a possible clinical disorder, but calling this major depression from the total overlooks the missing core symptom.\n\nReference · Hazzard 8e, ch. 65, pp. 1010–1012 and ch. 88, p. 1392. Lam et al., Can J Psychiatry 2024, sections 1c and 3n.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1010–1012 and ch. 88, p. 1392. Lam et al., Can J Psychiatry 2024, sections 1c and 3n",
+    "explanation": "**A positive symptom score without low mood or loss of interest does not establish major depression. Physical activity is effective for cancer-related fatigue.**\n\n**A. Start antidepressant medication.** Antidepressants are not indicated for cancer fatigue itself. Sustained loss of interest alongside these symptoms would change the mood assessment.\n**B. Start tailored exercise therapy.** Cancer-related fatigue during active treatment responds to exercise even when symptoms overlap with depression.\n**C. Target nutritional depletion.** Poor nutrition can drive cancer fatigue and would justify targeted support, but her assessment is satisfactory despite appetite loss.\n**D. Offer corticosteroid treatment.** Corticosteroids can be offered for fatigue near the end of life, a different setting from potentially curative treatment.\n\nTrap: Starting an antidepressant on the strength of a score of 12 mistakes screening for diagnosis. The interview identifies neither core mood symptom.\n\nReference · Hazzard 8e, ch. 65, pp. 1011–1012 and ch. 88, p. 1392, Lam et al., Canadian Journal of Psychiatry 2024, section 1.c, and Bower et al., Journal of Clinical Oncology 2024, Recommendations.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1011–1012 and ch. 88, p. 1392, Lam et al., Canadian Journal of Psychiatry 2024, section 1.c, and Bower et al., Journal of Clinical Oncology 2024, Recommendations",
     "images": [],
     "topic": 7,
     "law": false,
@@ -532160,34 +532160,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The score establishes major depression.** Even substantial physical symptoms cannot substitute for depressed mood or loss of interest in the diagnostic pattern."
+          "body": ". Start antidepressant medication.** Antidepressants are not indicated for cancer fatigue itself. Sustained loss of interest alongside these symptoms would change the mood assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The result warrants further evaluation.** Cancer treatment can produce overlapping symptoms, so the team should assess their source and functional impact."
+          "body": ". Start tailored exercise therapy.** Cancer-related fatigue during active treatment responds to exercise even when symptoms overlap with depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Chemotherapy explains the entire score.** Cancer fatigue can have several contributors, including depression, anemia, pain and medication effects."
+          "body": ". Target nutritional depletion.** Poor nutrition can drive cancer fatigue and would justify targeted support, but her assessment is satisfactory despite appetite loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assessment should follow chemotherapy.** Physical illness and depression can reinforce one another, making concurrent evaluation appropriate despite symptom overlap."
+          "body": ". Offer corticosteroid treatment.** Corticosteroids can be offered for fatigue near the end of life, a different setting from potentially curative treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A score of 12 warrants assessment. The symptom pattern lacks the depressed mood or loss of interest needed for a major depressive syndrome.**\n"
+        "text": "**A positive symptom score without low mood or loss of interest does not establish major depression. Physical activity is effective for cancer-related fatigue.**\n"
       },
       {
         "options": [
@@ -532210,12 +532210,12 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 10 or more suggests a possible clinical disorder, but calling this major depression from the total overlooks the missing core symptom.\n\nReference · Hazzard 8e, ch. 65, pp. 1010–1012 and ch. 88, p. 1392. Lam et al., Can J Psychiatry 2024, sections 1c and 3n."
+        "text": "\nTrap: Starting an antidepressant on the strength of a score of 12 mistakes screening for diagnosis. The interview identifies neither core mood symptom.\n\nReference · Hazzard 8e, ch. 65, pp. 1011–1012 and ch. 88, p. 1392, Lam et al., Canadian Journal of Psychiatry 2024, section 1.c, and Bower et al., Journal of Clinical Oncology 2024, Recommendations."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1010–1012 and ch. 88, p. 1392. Lam et al., Can J Psychiatry 2024, sections 1c and 3n",
+      "locator": "Hazzard 8e, ch. 65, pp. 1011–1012 and ch. 88, p. 1392, Lam et al., Canadian Journal of Psychiatry 2024, section 1.c, and Bower et al., Journal of Clinical Oncology 2024, Recommendations",
       "outcome": "VERIFIED"
     }
   },
@@ -532487,20 +532487,20 @@
     "id": "mcq-1a2a9050f1fd186c671da7c8",
     "sourceIndex": 12169,
     "kind": "practice",
-    "q": "A 71-year-old has a confirmed mild major depressive episode with low safety risk. She remains independent but finds work difficult. After discussing benefits, adverse effects and readily available psychological therapy, she prefers medication. Which statement best guides initial treatment?",
+    "q": "A 71-year-old has a confirmed mild major depressive episode that continues to limit work. Safety risk is low. She has osteoporosis and two recent falls. Counseling and medication are equally accessible and acceptable to her. Which initial treatment has the best risk–benefit balance?",
     "o": [
-      "Guided self-help should precede medication",
-      "Her symptoms fall below drug indications",
-      "Combined treatment is indicated initially",
-      "Medication is a reasonable first choice"
+      "Sertraline as sole agent",
+      "Active mood monitoring",
+      "Combined treatment plan",
+      "Structured psychotherapy"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An informed preference can justify initial antidepressant treatment in a mild major depressive episode despite the usual preference for lower-intensity approaches.**\n\n**A. Guided self-help should precede medication.** The least intrusive option merits discussion, but patients need not complete it before choosing another treatment.\n**B. Her symptoms fall below drug indications.** The limited medication benefit in subthreshold symptoms does not directly apply to a mild episode meeting major depression criteria.\n**C. Combined treatment is indicated initially.** A stronger indication for combination treatment would be severe illness with significant safety concerns.\n**D. Medication is a reasonable first choice.** Psychotherapy often has the better risk balance, but her informed preference supports medication for this confirmed episode.\n\nTrap: Assuming her symptoms fall below drug indications confuses a mild major episode with subthreshold depression.\n\nReference · Hazzard 8e, ch. 65, pp. 1012, 1015. NICE NG222, 2022, recommendations 1.5.2–1.5.3 and Lam et al., Can J Psychiatry 2024, section 3a.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1012, 1015. NICE NG222, 2022, recommendations 1.5.2–1.5.3 and Lam et al., Can J Psychiatry 2024, section 3a",
+    "explanation": "**Structured psychotherapy is preferred for mild major depression when readily available. Recent falls and osteoporosis add weight to avoiding medication-related fall and fracture risk.**\n\n**A. Sertraline as sole agent.** An informed preference for medication would support this choice. Recent falls make its added fracture risk relevant in the absence of that preference.\n**B. Active mood monitoring.** A patient whose symptoms are improving or who declines treatment could start with observation, whereas her impairment persists.\n**C. Combined treatment plan.** Severe nonpsychotic illness with substantial safety concerns would more strongly favor starting complementary treatments together.\n**D. Structured psychotherapy.** This is effective in later life. Comparable efficacy with a favorable safety profile supports starting here.\n\nTrap: Sertraline as sole agent fits a clear preference for medication. Here the options are equally acceptable and fracture risk distinguishes them.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1014, NICE guideline NG222, recommendations 1.5.1–1.5.3, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a and 3.j.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1012 and 1014, NICE guideline NG222, recommendations 1.5.1–1.5.3, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a and 3.j",
     "images": [],
     "topic": 7,
     "law": false,
@@ -532512,34 +532512,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Guided self-help should precede medication.** The least intrusive option merits discussion, but patients need not complete it before choosing another treatment."
+          "body": ". Sertraline as sole agent.** An informed preference for medication would support this choice. Recent falls make its added fracture risk relevant in the absence of that preference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her symptoms fall below drug indications.** The limited medication benefit in subthreshold symptoms does not directly apply to a mild episode meeting major depression criteria."
+          "body": ". Active mood monitoring.** A patient whose symptoms are improving or who declines treatment could start with observation, whereas her impairment persists."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combined treatment is indicated initially.** A stronger indication for combination treatment would be severe illness with significant safety concerns."
+          "body": ". Combined treatment plan.** Severe nonpsychotic illness with substantial safety concerns would more strongly favor starting complementary treatments together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Medication is a reasonable first choice.** Psychotherapy often has the better risk balance, but her informed preference supports medication for this confirmed episode."
+          "body": ". Structured psychotherapy.** This is effective in later life. Comparable efficacy with a favorable safety profile supports starting here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An informed preference can justify initial antidepressant treatment in a mild major depressive episode despite the usual preference for lower-intensity approaches.**\n"
+        "text": "**Structured psychotherapy is preferred for mild major depression when readily available. Recent falls and osteoporosis add weight to avoiding medication-related fall and fracture risk.**\n"
       },
       {
         "options": [
@@ -532562,12 +532562,12 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming her symptoms fall below drug indications confuses a mild major episode with subthreshold depression.\n\nReference · Hazzard 8e, ch. 65, pp. 1012, 1015. NICE NG222, 2022, recommendations 1.5.2–1.5.3 and Lam et al., Can J Psychiatry 2024, section 3a."
+        "text": "\nTrap: Sertraline as sole agent fits a clear preference for medication. Here the options are equally acceptable and fracture risk distinguishes them.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1014, NICE guideline NG222, recommendations 1.5.1–1.5.3, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a and 3.j."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1012, 1015. NICE NG222, 2022, recommendations 1.5.2–1.5.3 and Lam et al., Can J Psychiatry 2024, section 3a",
+      "locator": "Hazzard 8e, ch. 65, pp. 1012 and 1014, NICE guideline NG222, recommendations 1.5.1–1.5.3, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a and 3.j",
       "outcome": "VERIFIED"
     }
   },
@@ -536447,20 +536447,20 @@
     "id": "mcq-d54fb61dd6b49a1686b2e123",
     "sourceIndex": 12214,
     "kind": "practice",
-    "q": "A 75-year-old man with a previous ischemic stroke has sustained typical atrial flutter. His ventricular rate is 72 beats/min on treatment. Previous recordings show sinus rhythm. His bleeding risk is low. Which statement best guides long-term stroke prevention?",
+    "q": "A 75-year-old woman with a previous ischemic stroke develops typical atrial flutter. The ventricular rate is 72 beats/min on treatment. Echocardiography shows moderate rheumatic mitral stenosis. Kidney function is normal. Which medication should provide long-term protection against embolism?",
     "o": [
-      "His history warrants anticoagulation",
-      "Rate control supplies adequate protection",
-      "Combined antiplatelets are sufficient",
-      "Treatment awaits documented fibrillation"
+      "Warfarin",
+      "Apixaban",
+      "Aspirin",
+      "Ticagrelor"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Typical atrial flutter calls for the same thromboembolic risk assessment as atrial fibrillation. His prior stroke supports oral anticoagulation.**\n\n**A. His history warrants anticoagulation.** Age and previous stroke indicate substantial embolic risk. This risk guides treatment even with flutter alone.\n**B. Rate control supplies adequate protection.** Slowing ventricular conduction addresses the tachycardia without replacing separate stroke prevention.\n**C. Combined antiplatelets are sufficient.** Aspirin with clopidogrel is not an effective substitute when anticoagulation is indicated for atrial arrhythmia.\n**D. Treatment awaits documented fibrillation.** Flutter itself calls for prevention based on the patient's embolic risk, regardless of whether fibrillation has been recorded.\n\nTrap: Rate control makes the pulse reassuring. It does not remove the separate decision about thromboembolic prevention.\n\nReference · Hazzard 8e, ch. 77, pp. 1202 and 1206 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Anticoagulation of Typical AFL.",
-    "ref": "Hazzard 8e, ch. 77, pp. 1202 and 1206 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Anticoagulation of Typical AFL",
+    "explanation": "**Stroke prevention in atrial flutter follows the same principles as in atrial fibrillation. Moderate rheumatic mitral stenosis favors warfarin over a direct oral anticoagulant.**\n\n**A. Warfarin.** The rheumatic valve lesion changes the agent of choice despite normal kidney function and good rate control.\n**B. Apixaban.** This would be preferred for an eligible patient without a mechanical valve or significant rheumatic mitral stenosis.\n**C. Aspirin.** Platelet inhibition suits a carotid source. It cannot replace anticoagulation in a stroke survivor with sustained flutter.\n**D. Ticagrelor.** This can be used for symptomatic carotid disease when aspirin and clopidogrel are unsuitable, a different indication from preventing atrial embolism.\n\nTrap: Apixaban is tempting given normal renal function, but moderate rheumatic mitral stenosis determines the drug choice.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, 1206, and ch. 78, p. 1213. Joglar et al., Circulation 2024, Antithrombotic Therapy, Atrial Fibrillation in Valvular Heart Disease and Anticoagulation of Typical Atrial Flutter. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 31, recommendation 24.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1202–1203, 1206, and ch. 78, p. 1213. Joglar et al., Circulation 2024, Antithrombotic Therapy, Atrial Fibrillation in Valvular Heart Disease and Anticoagulation of Typical Atrial Flutter. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 31, recommendation 24",
     "images": [],
     "topic": 20,
     "law": false,
@@ -536472,34 +536472,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His history warrants anticoagulation.** Age and previous stroke indicate substantial embolic risk. This risk guides treatment even with flutter alone."
+          "body": ". Warfarin.** The rheumatic valve lesion changes the agent of choice despite normal kidney function and good rate control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rate control supplies adequate protection.** Slowing ventricular conduction addresses the tachycardia without replacing separate stroke prevention."
+          "body": ". Apixaban.** This would be preferred for an eligible patient without a mechanical valve or significant rheumatic mitral stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combined antiplatelets are sufficient.** Aspirin with clopidogrel is not an effective substitute when anticoagulation is indicated for atrial arrhythmia."
+          "body": ". Aspirin.** Platelet inhibition suits a carotid source. It cannot replace anticoagulation in a stroke survivor with sustained flutter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treatment awaits documented fibrillation.** Flutter itself calls for prevention based on the patient's embolic risk, regardless of whether fibrillation has been recorded."
+          "body": ". Ticagrelor.** This can be used for symptomatic carotid disease when aspirin and clopidogrel are unsuitable, a different indication from preventing atrial embolism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Typical atrial flutter calls for the same thromboembolic risk assessment as atrial fibrillation. His prior stroke supports oral anticoagulation.**\n"
+        "text": "**Stroke prevention in atrial flutter follows the same principles as in atrial fibrillation. Moderate rheumatic mitral stenosis favors warfarin over a direct oral anticoagulant.**\n"
       },
       {
         "options": [
@@ -536522,12 +536522,12 @@
         ]
       },
       {
-        "text": "\nTrap: Rate control makes the pulse reassuring. It does not remove the separate decision about thromboembolic prevention.\n\nReference · Hazzard 8e, ch. 77, pp. 1202 and 1206 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Anticoagulation of Typical AFL."
+        "text": "\nTrap: Apixaban is tempting given normal renal function, but moderate rheumatic mitral stenosis determines the drug choice.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, 1206, and ch. 78, p. 1213. Joglar et al., Circulation 2024, Antithrombotic Therapy, Atrial Fibrillation in Valvular Heart Disease and Anticoagulation of Typical Atrial Flutter. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 31, recommendation 24."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
-      "locator": "Hazzard 8e, ch. 77, pp. 1202 and 1206 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Anticoagulation of Typical AFL",
+      "locator": "Hazzard 8e, ch. 77, pp. 1202–1203, 1206, and ch. 78, p. 1213. Joglar et al., Circulation 2024, Antithrombotic Therapy, Atrial Fibrillation in Valvular Heart Disease and Anticoagulation of Typical Atrial Flutter. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 31, recommendation 24",
       "outcome": "VERIFIED"
     }
   },
@@ -536623,20 +536623,20 @@
     "id": "mcq-fb34425c12df7c5402abe4fa",
     "sourceIndex": 12216,
     "kind": "practice",
-    "q": "An independent 81-year-old with nonvalvular atrial fibrillation and prior embolic stroke has survived recurrent spontaneous lobar hemorrhages. Imaging shows extensive cortical superficial siderosis. Neurology considers long-term anticoagulation unsafe, although brief antithrombotic treatment is feasible. Which strategy best addresses both risks?",
+    "q": "An independent 81-year-old with nonvalvular atrial fibrillation and a prior embolic stroke has survived recurrent spontaneous lobar hemorrhages. Imaging shows extensive cortical superficial siderosis. Neurology advises against long-term anticoagulation, although brief antithrombotic treatment is feasible. Which strategy best addresses his stroke risk?",
     "o": [
       "Atrioventricular node ablation",
       "Dual antiplatelet treatment",
       "A direct oral anticoagulant",
-      "Appendage closure evaluation"
+      "Percutaneous appendage closure"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent lobar hemorrhage with cortical superficial siderosis suggests cerebral amyloid angiopathy. Left atrial appendage closure can be considered when long-term anticoagulation is unsafe.**\n\n**A. Atrioventricular node ablation.** Controlling ventricular rate in this way leaves atrial fibrillation and its embolic risk in place.\n**B. Dual antiplatelet treatment.** Aspirin with clopidogrel does not provide equivalent protection against embolism associated with atrial fibrillation.\n**C. A direct oral anticoagulant.** Intracranial bleeding is less frequent with these agents than with warfarin. Recurrent spontaneous hemorrhage still makes chronic exposure unsafe here.\n**D. Appendage closure evaluation.** Excluding this source of cardiac emboli offers a prevention strategy despite a lasting contraindication to anticoagulation.\n\nTrap: A direct oral anticoagulant looks attractive compared with warfarin, but the underlying hemorrhage risk calls for a strategy that avoids long-term exposure.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Patients With AF and ICH.",
-    "ref": "Hazzard 8e, ch. 77, pp. 1201–1203 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Patients With AF and ICH",
+    "explanation": "**Recurrent lobar hemorrhage with cortical superficial siderosis suggests cerebral amyloid angiopathy. Appendage closure can reduce embolic risk without continuous anticoagulation.**\n\n**A. Atrioventricular node ablation.** This can address refractory rapid ventricular rates. It leaves the atrial source of emboli in place.\n**B. Dual antiplatelet treatment.** Combined platelet inhibition is indicated after carotid stenting. It cannot substitute for prevention of atrial embolism here.\n**C. A direct oral anticoagulant.** These drugs reduce intracranial bleeding relative to warfarin. His recurrent spontaneous hemorrhages still make long-term exposure unsafe.\n**D. Percutaneous appendage closure.** His persistent risk of recurrent cerebral bleeding makes long-term anticoagulation unsafe despite substantial embolic risk.\n\nTrap: A direct oral anticoagulant has a bleeding advantage over warfarin, but the lobar pattern and superficial siderosis indicate a continuing cerebral risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Atrial Fibrillation with Intracranial Hemorrhage. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 32, recommendation 31.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1201–1203, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Atrial Fibrillation with Intracranial Hemorrhage. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 32, recommendation 31",
     "images": [],
     "topic": 20,
     "law": false,
@@ -536648,34 +536648,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Atrioventricular node ablation.** Controlling ventricular rate in this way leaves atrial fibrillation and its embolic risk in place."
+          "body": ". Atrioventricular node ablation.** This can address refractory rapid ventricular rates. It leaves the atrial source of emboli in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dual antiplatelet treatment.** Aspirin with clopidogrel does not provide equivalent protection against embolism associated with atrial fibrillation."
+          "body": ". Dual antiplatelet treatment.** Combined platelet inhibition is indicated after carotid stenting. It cannot substitute for prevention of atrial embolism here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A direct oral anticoagulant.** Intracranial bleeding is less frequent with these agents than with warfarin. Recurrent spontaneous hemorrhage still makes chronic exposure unsafe here."
+          "body": ". A direct oral anticoagulant.** These drugs reduce intracranial bleeding relative to warfarin. His recurrent spontaneous hemorrhages still make long-term exposure unsafe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Appendage closure evaluation.** Excluding this source of cardiac emboli offers a prevention strategy despite a lasting contraindication to anticoagulation."
+          "body": ". Percutaneous appendage closure.** His persistent risk of recurrent cerebral bleeding makes long-term anticoagulation unsafe despite substantial embolic risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recurrent lobar hemorrhage with cortical superficial siderosis suggests cerebral amyloid angiopathy. Left atrial appendage closure can be considered when long-term anticoagulation is unsafe.**\n"
+        "text": "**Recurrent lobar hemorrhage with cortical superficial siderosis suggests cerebral amyloid angiopathy. Appendage closure can reduce embolic risk without continuous anticoagulation.**\n"
       },
       {
         "options": [
@@ -536698,12 +536698,12 @@
         ]
       },
       {
-        "text": "\nTrap: A direct oral anticoagulant looks attractive compared with warfarin, but the underlying hemorrhage risk calls for a strategy that avoids long-term exposure.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Patients With AF and ICH."
+        "text": "\nTrap: A direct oral anticoagulant has a bleeding advantage over warfarin, but the lobar pattern and superficial siderosis indicate a continuing cerebral risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Atrial Fibrillation with Intracranial Hemorrhage. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 32, recommendation 31."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 77",
-      "locator": "Hazzard 8e, ch. 77, pp. 1201–1203 and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Patients With AF and ICH",
+      "locator": "Hazzard 8e, ch. 77, pp. 1201–1203, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Management of Atrial Fibrillation with Intracranial Hemorrhage. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF p. 32, recommendation 31",
       "outcome": "VERIFIED"
     }
   },
@@ -537327,20 +537327,20 @@
     "id": "mcq-c097a4ee0e4ce1d2692e5bb9",
     "sourceIndex": 12224,
     "kind": "practice",
-    "q": "A 77-year-old started warfarin after a stroke attributed to atrial fibrillation. He has since had recurrent transient aphasia and right arm weakness. The international normalized ratio remains between 2.2 and 2.8. Imaging confirms 65% left internal carotid stenosis. Which step now deserves priority?",
+    "q": "A 77-year-old started warfarin after an ischemic stroke attributed to atrial fibrillation. He has since experienced recurrent transient aphasia and right arm weakness. The international normalized ratio remains between 2.2 and 2.8. Imaging confirms 65% left internal carotid stenosis. Which next step takes priority?",
     "o": [
-      "Seek vascular surgery review",
-      "Raise the warfarin target",
+      "Refer for revascularization",
+      "Increase the weekly warfarin dose",
       "Change to a direct anticoagulant",
-      "Replace warfarin with antiplatelets"
+      "Refer for appendage occlusion"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent left hemispheric ischemia despite therapeutic anticoagulation points back to the ipsilateral carotid lesion. A symptomatic narrowing in the 50% to 99% range warrants evaluation for revascularization here.**\n\n**A. Seek vascular surgery review.** Repeated events confined to the corresponding territory despite therapeutic anticoagulation justify reconsidering the original cardiac explanation.\n**B. Raise the warfarin target.** His results already fall within the usual target range of 2 to 3 for atrial fibrillation.\n**C. Change to a direct anticoagulant.** A switch addresses difficulty maintaining therapeutic warfarin levels, which his repeated measurements do not demonstrate.\n**D. Replace warfarin with antiplatelets.** Carotid disease now merits treatment, but replacing anticoagulation would sacrifice protection against embolism from atrial fibrillation.\n\nTrap: Changing to a direct anticoagulant would be tempting with unstable warfarin control, but his values are consistently therapeutic.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214 and ch. 77, p. 1203, Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Considerations in Managing Anticoagulants.",
-    "ref": "Hazzard 8e, ch. 78, pp. 1212–1214 and ch. 77, p. 1203, Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Considerations in Managing Anticoagulants",
+    "explanation": "**Recurrent ischemia in the territory of a 50% to 99% carotid stenosis despite therapeutic anticoagulation is an indication for referral for revascularization.**\n\n**A. Refer for revascularization.** Each recurrence localizes to the left carotid territory despite therapeutic warfarin, making the ipsilateral 65% lesion clinically relevant.\n**B. Increase the weekly warfarin dose.** Subtherapeutic exposure would justify adjustment, but his repeated values fall within the usual range of 2 to 3.\n**C. Change to a direct anticoagulant.** Unstable anticoagulation would support switching agents, whereas his therapeutic control is consistent.\n**D. Refer for appendage occlusion.** A lasting contraindication to oral anticoagulation could justify closure, but it would not address the symptomatic carotid lesion.\n\nTrap: Changing to a direct anticoagulant addresses difficulty maintaining the target ratio, whereas the recurrent events here consistently involve one arterial territory.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214, and ch. 77, p. 1203. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64. Joglar et al., Circulation 2024, Considerations in Managing Anticoagulants.",
+    "ref": "Hazzard 8e, ch. 78, pp. 1212–1214, and ch. 77, p. 1203. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64. Joglar et al., Circulation 2024, Considerations in Managing Anticoagulants",
     "images": [],
     "topic": 20,
     "law": false,
@@ -537352,34 +537352,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seek vascular surgery review.** Repeated events confined to the corresponding territory despite therapeutic anticoagulation justify reconsidering the original cardiac explanation."
+          "body": ". Refer for revascularization.** Each recurrence localizes to the left carotid territory despite therapeutic warfarin, making the ipsilateral 65% lesion clinically relevant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Raise the warfarin target.** His results already fall within the usual target range of 2 to 3 for atrial fibrillation."
+          "body": ". Increase the weekly warfarin dose.** Subtherapeutic exposure would justify adjustment, but his repeated values fall within the usual range of 2 to 3."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change to a direct anticoagulant.** A switch addresses difficulty maintaining therapeutic warfarin levels, which his repeated measurements do not demonstrate."
+          "body": ". Change to a direct anticoagulant.** Unstable anticoagulation would support switching agents, whereas his therapeutic control is consistent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace warfarin with antiplatelets.** Carotid disease now merits treatment, but replacing anticoagulation would sacrifice protection against embolism from atrial fibrillation."
+          "body": ". Refer for appendage occlusion.** A lasting contraindication to oral anticoagulation could justify closure, but it would not address the symptomatic carotid lesion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recurrent left hemispheric ischemia despite therapeutic anticoagulation points back to the ipsilateral carotid lesion. A symptomatic narrowing in the 50% to 99% range warrants evaluation for revascularization here.**\n"
+        "text": "**Recurrent ischemia in the territory of a 50% to 99% carotid stenosis despite therapeutic anticoagulation is an indication for referral for revascularization.**\n"
       },
       {
         "options": [
@@ -537402,12 +537402,12 @@
         ]
       },
       {
-        "text": "\nTrap: Changing to a direct anticoagulant would be tempting with unstable warfarin control, but his values are consistently therapeutic.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214 and ch. 77, p. 1203, Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Considerations in Managing Anticoagulants."
+        "text": "\nTrap: Changing to a direct anticoagulant addresses difficulty maintaining the target ratio, whereas the recurrent events here consistently involve one arterial territory.\n\nReference · Hazzard 8e, ch. 78, pp. 1212–1214, and ch. 77, p. 1203. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64. Joglar et al., Circulation 2024, Considerations in Managing Anticoagulants."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
-      "locator": "Hazzard 8e, ch. 78, pp. 1212–1214 and ch. 77, p. 1203, Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64, and Joglar et al., Circulation 2024, Antithrombotic Therapy and Considerations in Managing Anticoagulants",
+      "locator": "Hazzard 8e, ch. 78, pp. 1212–1214, and ch. 77, p. 1203. Naylor et al., European Journal of Vascular and Endovascular Surgery 2023, PDF pp. 52–53, recommendation 64. Joglar et al., Circulation 2024, Considerations in Managing Anticoagulants",
       "outcome": "VERIFIED"
     }
   },
@@ -540855,20 +540855,20 @@
     "id": "mcq-450e96358cf19520498e3e31",
     "sourceIndex": 12264,
     "kind": "practice",
-    "q": "An 81-year-old with chronic kidney disease and permanent atrial fibrillation develops acute breathlessness. The chest radiograph is equivocal. N-terminal pro-B-type natriuretic peptide is 1320 pg/mL. She has no peripheral edema. Which interpretation should guide emergency assessment?",
+    "q": "An 81-year-old with atrial fibrillation and chronic kidney disease develops acute dyspnea. The chest film is equivocal. N-terminal pro-B-type natriuretic peptide is 1320 pg/mL. Electrocardiography shows a controlled ventricular rate without ischemia. Which imaging study should clarify whether acute heart failure explains her symptoms?",
     "o": [
-      "The age-specific threshold is met",
-      "Acute cardiac congestion is excluded",
-      "The elevation establishes a renal cause",
-      "The result lies between decision limits"
+      "Coronary angiography",
+      "Cardiac magnetic resonance",
+      "Radionuclide ventriculography",
+      "Doppler echocardiography"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The acute exclusion threshold is 300 pg/mL. Above age 75 the concentration supporting a diagnosis of acute heart failure exceeds 1800 pg/mL.**\n\n**A. The age-specific threshold is met.** The 900 pg/mL threshold applies from age 55 through 75, whereas she is in the older group.\n**B. Acute cardiac congestion is excluded.** The exclusion threshold is below 300 pg/mL, well below the observed concentration.\n**C. The elevation establishes a renal cause.** Kidney disease reduces specificity, but it does not establish that renal impairment alone accounts for her breathlessness.\n**D. The result lies between decision limits.** Her result falls between the acute thresholds, so echocardiography should help resolve the diagnosis. Atrial fibrillation and impaired kidney function can both raise this peptide.\n\nTrap: The age-specific threshold seems satisfied if the 900 pg/mL value is applied without adjusting for her age.\n\nReference · Hazzard 8e, pp. 1173–1175 and European Society of Cardiology heart failure guideline 2021, section 11.1, Figure 6, PDF p. 47.",
-    "ref": "Hazzard 8e, pp. 1173–1175 and European Society of Cardiology heart failure guideline 2021, section 11.1, Figure 6, PDF p. 47",
+    "explanation": "**At age 81, a concentration of 1320 pg/mL falls below the acute rule-in value of 1800 pg/mL. Echocardiography should clarify cardiac function and filling.**\n\n**A. Coronary angiography.** Angina or significant ischemia would direct investigation toward coronary disease, but the immediate question is cardiac function.\n**B. Cardiac magnetic resonance.** Suspected myocardial inflammation or scar would favor tissue characterization, whereas the first study here should also assess diastolic function.\n**C. Radionuclide ventriculography.** Inadequate acoustic windows can prevent assessment by ultrasound. A radionuclide study then provides an alternative measure of ventricular function.\n**D. Doppler echocardiography.** This assesses systolic and diastolic function as well as valve disease. Both the arrhythmia and renal impairment can elevate the peptide independently.\n\nTrap: Radionuclide ventriculography can quantify systolic function, but the initial examination also needs to assess filling and valve function.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6",
     "images": [],
     "topic": 18,
     "law": false,
@@ -540880,34 +540880,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The age-specific threshold is met.** The 900 pg/mL threshold applies from age 55 through 75, whereas she is in the older group."
+          "body": ". Coronary angiography.** Angina or significant ischemia would direct investigation toward coronary disease, but the immediate question is cardiac function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute cardiac congestion is excluded.** The exclusion threshold is below 300 pg/mL, well below the observed concentration."
+          "body": ". Cardiac magnetic resonance.** Suspected myocardial inflammation or scar would favor tissue characterization, whereas the first study here should also assess diastolic function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The elevation establishes a renal cause.** Kidney disease reduces specificity, but it does not establish that renal impairment alone accounts for her breathlessness."
+          "body": ". Radionuclide ventriculography.** Inadequate acoustic windows can prevent assessment by ultrasound. A radionuclide study then provides an alternative measure of ventricular function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The result lies between decision limits.** Her result falls between the acute thresholds, so echocardiography should help resolve the diagnosis. Atrial fibrillation and impaired kidney function can both raise this peptide."
+          "body": ". Doppler echocardiography.** This assesses systolic and diastolic function as well as valve disease. Both the arrhythmia and renal impairment can elevate the peptide independently."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The acute exclusion threshold is 300 pg/mL. Above age 75 the concentration supporting a diagnosis of acute heart failure exceeds 1800 pg/mL.**\n"
+        "text": "**At age 81, a concentration of 1320 pg/mL falls below the acute rule-in value of 1800 pg/mL. Echocardiography should clarify cardiac function and filling.**\n"
       },
       {
         "options": [
@@ -540930,12 +540930,12 @@
         ]
       },
       {
-        "text": "\nTrap: The age-specific threshold seems satisfied if the 900 pg/mL value is applied without adjusting for her age.\n\nReference · Hazzard 8e, pp. 1173–1175 and European Society of Cardiology heart failure guideline 2021, section 11.1, Figure 6, PDF p. 47."
+        "text": "\nTrap: Radionuclide ventriculography can quantify systolic function, but the initial examination also needs to assess filling and valve function.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, pp. 1173–1175 and European Society of Cardiology heart failure guideline 2021, section 11.1, Figure 6, PDF p. 47",
+      "locator": "Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6",
       "outcome": "VERIFIED"
     }
   },
