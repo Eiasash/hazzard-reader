@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v825",
+      "date": "2026-12-16",
+      "changes": [
+        "Topics now cover every question: questions filed under Harrison have their own Harrison topics, and one tap on a topic from All topics chooses it."
+      ]
+    },
+    {
       "version": "v824",
       "date": "2026-12-16",
       "changes": [
