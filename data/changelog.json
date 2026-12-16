@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v828",
+      "date": "2026-12-16",
+      "changes": [
+        "24 practice questions on delirium, rehabilitation, dementia, lung disease and Israeli law are rewritten so that the answer depends on the case, after an independent audit."
+      ]
+    },
+    {
       "version": "v827",
       "date": "2026-12-16",
       "changes": [
