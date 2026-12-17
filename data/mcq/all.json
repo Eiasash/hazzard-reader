@@ -36064,20 +36064,20 @@
     "id": "mcq-1adb6772dae7443482a4a8f2",
     "sourceIndex": 533,
     "kind": "practice",
-    "q": "An 80-year-old man with a stage 4 sacral pressure injury underwent debridement of infected bone and flap coverage. Histology showed osteomyelitis extending beyond the cortex. A previous drainage swab grew susceptible Proteus, but operative bone cultures grew methicillin-resistant Staphylococcus aureus. He has completed 3 weeks of effective treatment since surgery. The flap is viable and he is afebrile. What additional duration completes the organism-specific course recommended for this pressure injury complication?",
+    "q": "An 80-year-old man had flap closure of a stage 4 sacral pressure injury 2 days ago. Today the flap is dusky and cool. Which adjunct is most appropriate now?",
     "o": [
-      "3 more weeks",
-      "6 more weeks",
-      "8 more weeks",
-      "5 more weeks"
+      "Cadexomer iodine dressing",
+      "Antibiotics for six weeks",
+      "Hyperbaric oxygen therapy",
+      "Fecal diversion with a colostomy"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Methicillin-resistant Staphylococcus aureus osteomyelitis calls for 8 weeks of treatment. Three completed weeks leave 5 more.**\n\n**A. 3 more weeks.** This would complete the usual 6-week course. The earlier drainage swab cannot establish which organism infected the bone.\n**B. 6 more weeks.** Six weeks describes a usual total course rather than an additional period following effective treatment.\n**C. 8 more weeks.** The 8 weeks include the effective postoperative therapy already given, so this would count the first 3 weeks twice.\n**D. 5 more weeks.** The operative bone specimen identifies the relevant organism. Its resistance pattern extends the recommended total to 8 weeks.\n\nTrap: 3 more weeks would complete a 6-week course. The resistant staphylococcal isolate warrants 8 weeks in total.\n\nReference · Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.7–3.8.",
-    "ref": "Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.7–3.8",
+    "explanation": "**A dusky, cool flap after reconstruction of an advanced pressure injury is a perfusion problem, and hyperbaric oxygen therapy can improve perfusion in failing or threatened soft tissue flaps.**\n\n**A. Cadexomer iodine dressing.** It retards new biofilm after debridement but does not restore flap perfusion. It would be right for a chronic, non-healing wound with suspected biofilm after complete debridement.\n**B. Antibiotics for six weeks.** Osteomyelitis is managed with surgical debridement plus antibiotics, but a dusky, cool flap is a perfusion finding, not an infection finding. It would be right if bone biopsy showed osteomyelitis, where infection limited to cortical bone may not require a full 6 weeks.\n**C. Hyperbaric oxygen therapy.** It can improve perfusion in failing or threatened soft tissue flaps after surgical reconstruction of advanced pressure injury, which is this patient's situation.\n**D. Fecal diversion with a colostomy.** It is considered when exposure to fecal matter cannot be controlled and the injury is contaminated. A dusky flap points to failing perfusion, not stool contamination.\n\nTrap: Antibiotics for six weeks is tempting after surgery on a sacral injury, but a dusky, cool flap signals failing perfusion, which antibiotics do not correct.\n\nReference · Hazzard 8e, ch. 46, p. 695.",
+    "ref": "Hazzard 8e, ch. 46, p. 695",
     "images": [],
     "topic": 10,
     "law": false,
@@ -36085,46 +36085,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.7–3.8",
+      "locator": "Hazzard 8e, ch. 46, p. 695",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 3 more weeks.** This would complete the usual 6-week course. The earlier drainage swab cannot establish which organism infected the bone."
+          "body": ". Cadexomer iodine dressing.** It retards new biofilm after debridement but does not restore flap perfusion. It would be right for a chronic, non-healing wound with suspected biofilm after complete debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 6 more weeks.** Six weeks describes a usual total course rather than an additional period following effective treatment."
+          "body": ". Antibiotics for six weeks.** Osteomyelitis is managed with surgical debridement plus antibiotics, but a dusky, cool flap is a perfusion finding, not an infection finding. It would be right if bone biopsy showed osteomyelitis, where infection limited to cortical bone may not require a full 6 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 8 more weeks.** The 8 weeks include the effective postoperative therapy already given, so this would count the first 3 weeks twice."
+          "body": ". Hyperbaric oxygen therapy.** It can improve perfusion in failing or threatened soft tissue flaps after surgical reconstruction of advanced pressure injury, which is this patient's situation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 5 more weeks.** The operative bone specimen identifies the relevant organism. Its resistance pattern extends the recommended total to 8 weeks."
+          "body": ". Fecal diversion with a colostomy.** It is considered when exposure to fecal matter cannot be controlled and the injury is contaminated. A dusky flap points to failing perfusion, not stool contamination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Methicillin-resistant Staphylococcus aureus osteomyelitis calls for 8 weeks of treatment. Three completed weeks leave 5 more.**\n"
+        "text": "**A dusky, cool flap after reconstruction of an advanced pressure injury is a perfusion problem, and hyperbaric oxygen therapy can improve perfusion in failing or threatened soft tissue flaps.**\n"
       },
       {
         "options": [
@@ -36147,12 +36147,10 @@
         ]
       },
       {
-        "text": "\nTrap: 3 more weeks would complete a 6-week course. The resistant staphylococcal isolate warrants 8 weeks in total.\n\nReference · Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.7–3.8."
+        "text": "\nTrap: Antibiotics for six weeks is tempting after surgery on a sacral injury, but a dusky, cool flap signals failing perfusion, which antibiotics do not correct.\n\nReference · Hazzard 8e, ch. 46, p. 695."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-df5b7b8f0514651c670b3fdc",
@@ -36252,20 +36250,20 @@
     "id": "mcq-b2c8bbe2c49a7ecb853a5fb3",
     "sourceIndex": 535,
     "kind": "practice",
-    "q": "An 83-year-old man in long-term care takes warfarin for atrial fibrillation. His international normalized ratio is 2.6. He has adequate nutrition and intact immunity. A shallow ulcer over the sacrum has a thin layer of slough over a perfused bed and normal surrounding skin. A larger trochanteric ulcer has deep tunnels requiring packing. The left heel has stable dry eschar and poor arterial flow. A right ankle ulcer has slough with spreading redness and warmth awaiting treatment. At which site would an occlusive dressing that promotes autolysis be most appropriate?",
+    "q": "An 82-year-old woman in long-term care has a sacral pressure injury that has stalled for 6 weeks under adherent yellow slough. The bed is perfused, the surrounding skin is normal and exudate is scant. Her nutrition assessment shows severe malnutrition. Which debridement plan is most appropriate?",
     "o": [
-      "The sacral ulcer",
-      "The trochanteric ulcer",
-      "The left heel ulcer",
-      "The right ankle ulcer"
+      "Occlusive hydrocolloid dressing to enable autolysis",
+      "Collagenase ointment applied to the necrotic tissue",
+      "Sharp surgical excision of the necrotic tissue",
+      "Continue the present dressing and defer debridement"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Autolysis suits limited slough in a perfused wound without active infection or deep tracts. The sacral ulcer meets these conditions.**\n\n**A. The sacral ulcer.** Moist occlusion allows endogenous enzymes to digest the limited slough. Anticoagulation also makes sharp debridement less attractive.\n**B. The trochanteric ulcer.** The deep cavity requires packing, which makes occlusive autolysis unsuitable for this wound.\n**C. The left heel ulcer.** Stable dry eschar over an ischemic heel should remain intact because insufficient flow limits healing.\n**D. The right ankle ulcer.** Spreading inflammation suggests untreated infection, a contraindication to relying on occlusive autolysis.\n\nTrap: The trochanteric ulcer also needs local care, but its deep tunnels require packing and rule out occlusive autolysis.\n\nReference · Hazzard 8e, ch. 46, p. 696, and Wound Healing Society 2023 update, guidelines 3.9 and 4.4.",
-    "ref": "Hazzard 8e, ch. 46, p. 696, and Wound Healing Society 2023 update, guidelines 3.9 and 4.4",
+    "explanation": "**Autolytic debridement is contraindicated in severe malnutrition, so a perfused, stalled sacral injury with slough in long-term care is debrided conservatively with an enzymatic agent such as collagenase.**\n\n**A. Occlusive hydrocolloid dressing to enable autolysis.** Occlusion lets enzymes in wound fluid digest necrotic tissue, but autolysis is slower and is contraindicated in severe malnutrition. It would be right with adequate nutrition and intact immunity.\n**B. Collagenase ointment applied to the necrotic tissue.** Enzymatic debridement is faster than autolysis and more conservative than sharp debridement, which suits a stagnant, perfused wound in long-term care when severe malnutrition rules out autolysis.\n**C. Sharp surgical excision of the necrotic tissue.** Surgical debridement is for extensive debridement need, tunneling that cannot be determined, advancing cellulitis, bone removal or sepsis from the injury. It would be right if cellulitis were advancing or the patient were septic.\n**D. Continue the present dressing and defer debridement.** The bed is perfused, so debridement can be done and the wound can heal. Deferral fits stable eschar on an ischemic limb without arterial supply, or a patient at the end of life in whom healing is not possible.\n\nTrap: Occlusive hydrocolloid dressing to enable autolysis is the usual conservative choice for stalled slough in long-term care, but severe malnutrition contraindicates autolytic debridement.\n\nReference · Hazzard 8e, ch. 46, p. 696.",
+    "ref": "Hazzard 8e, ch. 46, p. 696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -36273,46 +36271,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 696, and Wound Healing Society 2023 update, guidelines 3.9 and 4.4",
+      "locator": "Hazzard 8e, ch. 46, p. 696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The sacral ulcer.** Moist occlusion allows endogenous enzymes to digest the limited slough. Anticoagulation also makes sharp debridement less attractive."
+          "body": ". Occlusive hydrocolloid dressing to enable autolysis.** Occlusion lets enzymes in wound fluid digest necrotic tissue, but autolysis is slower and is contraindicated in severe malnutrition. It would be right with adequate nutrition and intact immunity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The trochanteric ulcer.** The deep cavity requires packing, which makes occlusive autolysis unsuitable for this wound."
+          "body": ". Collagenase ointment applied to the necrotic tissue.** Enzymatic debridement is faster than autolysis and more conservative than sharp debridement, which suits a stagnant, perfused wound in long-term care when severe malnutrition rules out autolysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The left heel ulcer.** Stable dry eschar over an ischemic heel should remain intact because insufficient flow limits healing."
+          "body": ". Sharp surgical excision of the necrotic tissue.** Surgical debridement is for extensive debridement need, tunneling that cannot be determined, advancing cellulitis, bone removal or sepsis from the injury. It would be right if cellulitis were advancing or the patient were septic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The right ankle ulcer.** Spreading inflammation suggests untreated infection, a contraindication to relying on occlusive autolysis."
+          "body": ". Continue the present dressing and defer debridement.** The bed is perfused, so debridement can be done and the wound can heal. Deferral fits stable eschar on an ischemic limb without arterial supply, or a patient at the end of life in whom healing is not possible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Autolysis suits limited slough in a perfused wound without active infection or deep tracts. The sacral ulcer meets these conditions.**\n"
+        "text": "**Autolytic debridement is contraindicated in severe malnutrition, so a perfused, stalled sacral injury with slough in long-term care is debrided conservatively with an enzymatic agent such as collagenase.**\n"
       },
       {
         "options": [
@@ -36335,12 +36333,10 @@
         ]
       },
       {
-        "text": "\nTrap: The trochanteric ulcer also needs local care, but its deep tunnels require packing and rule out occlusive autolysis.\n\nReference · Hazzard 8e, ch. 46, p. 696, and Wound Healing Society 2023 update, guidelines 3.9 and 4.4."
+        "text": "\nTrap: Occlusive hydrocolloid dressing to enable autolysis is the usual conservative choice for stalled slough in long-term care, but severe malnutrition contraindicates autolytic debridement.\n\nReference · Hazzard 8e, ch. 46, p. 696."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8ed6c384a6d2158995ac8e76",
@@ -90003,20 +89999,20 @@
     "id": "mcq-2b4b6a24ee075c661b8800bf",
     "sourceIndex": 1114,
     "kind": "practice",
-    "q": "An 82-year-old nursing home resident with advanced Alzheimer dementia depends on staff for basic care. She has a regular pulse of 68 per minute. Frightening delusions improved on a cholinesterase inhibitor. Shouting returned during withdrawal of an N-methyl-D-aspartate receptor antagonist and subsided when it was restarted. An antidepressant has reduced distress from recurrent major depression. Since a separate appetite stimulant was added, weight has risen from 51 to 52 kg over 8 weeks. Her family wants to simplify treatment while preserving comfort. Which medicine should be prioritized for withdrawal?",
+    "q": "An 80-year-old nursing home resident with Alzheimer dementia takes a cholinesterase inhibitor (delusions improved), an N-methyl-D-aspartate receptor antagonist (shouting recurred when stopped), an antidepressant for recurrent major depression and a long-term proton-pump inhibitor for erosive esophagitis. Her pulse is 42 per minute. Which medicine should be withdrawn?",
     "o": [
       "Donepezil",
-      "Memantine",
       "Mirtazapine",
-      "Megestrol"
+      "Memantine",
+      "Omeprazole"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A small gain on megestrol does not establish a quality-of-life benefit. Thrombotic risk favors withdrawing it despite the increase in weight.**\n\n**A. Donepezil.** Dependence in basic care prompts review, but relief of distressing psychosis favors continued cholinesterase inhibition.\n**B. Memantine.** The return of shouting during withdrawal and improvement on restarting support a meaningful behavioral benefit.\n**C. Mirtazapine.** Its role as an appetite stimulant alone is poorly supported, whereas she has a documented response to treatment of major depression.\n**D. Megestrol.** The 1 kg gain is compatible with its modest effect on weight, but a benefit in quality of life or survival has not been shown.\n\nTrap: Withdrawing donepezil because of advanced dependence overlooks the reduction in frightening delusions, a specific reason to continue treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, Herrmann et al., Alzheimer's & Dementia: Translational Research & Clinical Interventions 2022, recommendations 6 and 9, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2.",
-    "ref": "Hazzard 8e, ch. 59, pp. 911, 916, Herrmann et al., Alzheimer's & Dementia: Translational Research & Clinical Interventions 2022, recommendations 6 and 9, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2",
+    "explanation": "**Bradycardia is an adverse effect of cholinesterase inhibitors that triggers deprescribing. A pulse of 42 per minute therefore points to stopping that drug even though delusions improved.**\n\n**A. Donepezil.** The pulse of 42 per minute is bradycardia, an adverse effect of cholinesterase inhibitors that triggers deprescribing even though her delusions improved.\n**B. Mirtazapine.** It treats her recurrent major depression, a clear indication. It would be the one to withdraw if it were given only to promote appetite and weight without depression, because that use has little evidence.\n**C. Memantine.** Shouting recurred when it was stopped, which shows a behavioral benefit worth keeping. It would be the one to withdraw if she could no longer engage in social interactions or self-care and stopping it changed nothing.\n**D. Omeprazole.** Scheduled use beyond 8 weeks is avoided unless there is a listed indication, and erosive esophagitis is one. It would be the one to withdraw if she had no such indication.\n\nTrap: Choosing omeprazole because scheduled use beyond 8 weeks is usually avoided is tempting, but erosive esophagitis is a listed exception, and only the slow pulse points to the cholinesterase inhibitor.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2",
     "images": [],
     "topic": 28,
     "law": false,
@@ -90024,46 +90020,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 911, 916, Herrmann et al., Alzheimer's & Dementia: Translational Research & Clinical Interventions 2022, recommendations 6 and 9, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2",
+      "locator": "Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Donepezil.** Dependence in basic care prompts review, but relief of distressing psychosis favors continued cholinesterase inhibition."
+          "body": ". Donepezil.** The pulse of 42 per minute is bradycardia, an adverse effect of cholinesterase inhibitors that triggers deprescribing even though her delusions improved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Memantine.** The return of shouting during withdrawal and improvement on restarting support a meaningful behavioral benefit."
+          "body": ". Mirtazapine.** It treats her recurrent major depression, a clear indication. It would be the one to withdraw if it were given only to promote appetite and weight without depression, because that use has little evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mirtazapine.** Its role as an appetite stimulant alone is poorly supported, whereas she has a documented response to treatment of major depression."
+          "body": ". Memantine.** Shouting recurred when it was stopped, which shows a behavioral benefit worth keeping. It would be the one to withdraw if she could no longer engage in social interactions or self-care and stopping it changed nothing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Megestrol.** The 1 kg gain is compatible with its modest effect on weight, but a benefit in quality of life or survival has not been shown."
+          "body": ". Omeprazole.** Scheduled use beyond 8 weeks is avoided unless there is a listed indication, and erosive esophagitis is one. It would be the one to withdraw if she had no such indication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A small gain on megestrol does not establish a quality-of-life benefit. Thrombotic risk favors withdrawing it despite the increase in weight.**\n"
+        "text": "**Bradycardia is an adverse effect of cholinesterase inhibitors that triggers deprescribing. A pulse of 42 per minute therefore points to stopping that drug even though delusions improved.**\n"
       },
       {
         "options": [
@@ -90086,12 +90082,10 @@
         ]
       },
       {
-        "text": "\nTrap: Withdrawing donepezil because of advanced dependence overlooks the reduction in frightening delusions, a specific reason to continue treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, Herrmann et al., Alzheimer's & Dementia: Translational Research & Clinical Interventions 2022, recommendations 6 and 9, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2."
+        "text": "\nTrap: Choosing omeprazole because scheduled use beyond 8 weeks is usually avoided is tempting, but erosive esophagitis is a listed exception, and only the slow pulse points to the cholinesterase inhibitor.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ad0950450061a0eec0fdbceb",
@@ -108625,20 +108619,20 @@
     "id": "mcq-8fb2b1e6b28950aa111c4fbe",
     "sourceIndex": 1314,
     "kind": "practice",
-    "q": "An 82-year-old man with moderate Alzheimer dementia developed recurrent fainting with documented sinus rates of 40 per minute on donepezil. After withdrawal his pulse returned to 70 per minute. He took immediate-release memantine 5 mg at breakfast for 7 days. He has tolerated an additional 5 mg with supper for the last 4 days. His creatinine clearance is 32 mL/min. During reconciliation the rehabilitation team finds conflicting orders. Which memantine regimen should he receive tomorrow?",
+    "q": "An 82-year-old man with moderate Alzheimer dementia stopped donepezil after syncope with a sinus rate of 40 per minute. Memantine began as 5 mg at breakfast on days 1 to 7, then 5 mg at breakfast and supper from day 8. Today is day 12. What should his total memantine dose be tomorrow?",
     "o": [
-      "5 mg every morning",
-      "5 mg twice daily",
-      "15 mg in divided doses",
-      "10 mg twice daily"
+      "5 mg a day",
+      "10 mg a day",
+      "15 mg a day",
+      "20 mg each day"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine is an alternative after cholinesterase inhibitor intolerance from bradycardia. Each titration step requires at least 1 week, so continue 5 mg twice daily.**\n\n**A. 5 mg every morning.** This is the initial regimen, which he has completed. His clearance also lies above the 5 to 29 mL/min renal adjustment range.\n**B. 5 mg twice daily.** Tomorrow will be day 5 at the current dose, still within the second week of titration.\n**C. 15 mg in divided doses.** This is the next daily total. He must first complete a week at the preceding dose.\n**D. 10 mg twice daily.** This is the usual maintenance dose after a further week at 10 mg in the morning and 5 mg in the evening.\n\nTrap: Advancing to 15 mg in divided doses counts the week at the starting dose toward the required week at the current dose.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2.",
-    "ref": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2",
+    "explanation": "**Memantine is raised one step each week. Days 8 to 14 are the 5 mg twice daily step, so on day 13 he stays on 10 mg a day.**\n\n**A. 5 mg a day.** This is the first step, days 1 to 7, which he completed on day 7. It would be right if today were still within the first week, before day 8.\n**B. 10 mg a day.** Memantine suits him because a cholinesterase inhibitor caused bradycardia and syncope. Its second step, 5 mg twice daily, lasts 1 week from day 8 through day 14, so tomorrow (day 13) changes nothing.\n**C. 15 mg a day.** This is 10 mg in the morning plus 5 mg in the evening, the third step, which begins only after 14 days. It would be right if today were day 14.\n**D. 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had already finished the third step.\n\nTrap: Moving to 15 mg a day is tempting because he is already 12 days into memantine, but he has taken twice-daily dosing for only 5 days, and the third step starts only after 14 days.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7",
     "images": [],
     "topic": 8,
     "law": false,
@@ -108646,46 +108640,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2",
+      "locator": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:40:42+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 5 mg every morning.** This is the initial regimen, which he has completed. His clearance also lies above the 5 to 29 mL/min renal adjustment range."
+          "body": ". 5 mg a day.** This is the first step, days 1 to 7, which he completed on day 7. It would be right if today were still within the first week, before day 8."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 5 mg twice daily.** Tomorrow will be day 5 at the current dose, still within the second week of titration."
+          "body": ". 10 mg a day.** Memantine suits him because a cholinesterase inhibitor caused bradycardia and syncope. Its second step, 5 mg twice daily, lasts 1 week from day 8 through day 14, so tomorrow (day 13) changes nothing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 15 mg in divided doses.** This is the next daily total. He must first complete a week at the preceding dose."
+          "body": ". 15 mg a day.** This is 10 mg in the morning plus 5 mg in the evening, the third step, which begins only after 14 days. It would be right if today were day 14."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 10 mg twice daily.** This is the usual maintenance dose after a further week at 10 mg in the morning and 5 mg in the evening."
+          "body": ". 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had already finished the third step."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Memantine is an alternative after cholinesterase inhibitor intolerance from bradycardia. Each titration step requires at least 1 week, so continue 5 mg twice daily.**\n"
+        "text": "**Memantine is raised one step each week. Days 8 to 14 are the 5 mg twice daily step, so on day 13 he stays on 10 mg a day.**\n"
       },
       {
         "options": [
@@ -108708,12 +108702,10 @@
         ]
       },
       {
-        "text": "\nTrap: Advancing to 15 mg in divided doses counts the week at the starting dose toward the required week at the current dose.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2."
+        "text": "\nTrap: Moving to 15 mg a day is tempting because he is already 12 days into memantine, but he has taken twice-daily dosing for only 5 days, and the third step starts only after 14 days.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-76902160413fc3c378347092",
@@ -126429,20 +126421,20 @@
     "id": "mcq-7ff91cbaabdeca004df817ed",
     "sourceIndex": 1506,
     "kind": "practice",
-    "q": "A 76-year-old man with Alzheimer disease returns to the memory clinic. His wife took over shopping and bank payments after he made repeated errors. He still manages bathing, dressing, eating and toileting independently. His Mini-Mental State Examination score has stabilized at 22 of 30 on immediate-release galantamine 8 mg twice daily for 6 months. His pulse is 72 per minute and creatinine clearance is 58 mL/min. His family requests once-daily treatment and asks about switching to memantine. Which regimen should replace the tablets tomorrow morning?",
+    "q": "A 76-year-old man with mild Alzheimer disease has taken galantamine tablets 12 mg twice daily for 6 months, tolerating them well. His creatinine clearance is 85 mL/min. His family asks for a once-daily regimen. Which should he start tomorrow morning, after tonight's last tablet?",
     "o": [
-      "Long-acting galantamine 8 mg",
-      "Long-acting galantamine 16 mg",
-      "Long-acting galantamine 24 mg",
-      "Long-acting memantine 7 mg"
+      "Galantamine extended-release 16 mg",
+      "Memantine extended-release 28 mg",
+      "Galantamine extended-release 24 mg",
+      "Galantamine extended-release 8 mg"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Once-daily galantamine should preserve the current daily total of 16 mg. This is also the renal dose limit at his clearance.**\n\n**A. Long-acting galantamine 8 mg.** The 8 mg dose is for initiation. A continuous switch preserves the total daily intake rather than the strength of one tablet.\n**B. Long-acting galantamine 16 mg.** His two 8 mg doses convert directly to 16 mg the morning after his last evening tablet.\n**C. Long-acting galantamine 24 mg.** The usual upper dose exceeds the 16 mg daily limit for a creatinine clearance of 9 to 59 mL/min.\n**D. Long-acting memantine 7 mg.** His impairment of instrumental activities with preserved basic self-care indicates mild dementia. Memantine is indicated from moderate dementia onward.\n\nTrap: Memantine is tempting when someone else takes over finances, but he remains independent in basic care. Even the option of monotherapy for intolerance to cholinesterase inhibitors requires at least moderate disease.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7, galantamine extended-release prescribing information 2025, sections 2.1, 2.3 and 2.5, Jack et al., Alzheimer's & Dementia 2024, Table 6, and NICE NG97, recommendation 1.5.3, PDF p. 23.",
-    "ref": "Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7, galantamine extended-release prescribing information 2025, sections 2.1, 2.3 and 2.5, Jack et al., Alzheimer's & Dementia 2024, Table 6, and NICE NG97, recommendation 1.5.3, PDF p. 23",
+    "explanation": "**Tablets convert to extended-release galantamine at the same daily dosage. His 12 mg twice daily totals 24 mg a day, so he takes 24 mg as one capsule each morning.**\n\n**A. Galantamine extended-release 16 mg.** This is the lower end of the 16 to 24 mg effective range, but it cuts his daily total by one third. It would be right if his tablets were 8 mg twice daily.\n**B. Memantine extended-release 28 mg.** Memantine is approved for moderate-to-severe disease, and his disease is mild. This capsule is the switch for a patient already taking memantine 10 mg twice daily, which would make it right.\n**C. Galantamine extended-release 24 mg.** Conversion keeps the same daily dosage, and 12 mg twice daily is 24 mg. His clearance of 85 mL/min lies above the 9 to 59 mL/min range that limits the daily dose to 16 mg, so 24 mg is allowed.\n**D. Galantamine extended-release 8 mg.** This is the starting capsule. It would be right if his tablets were 4 mg twice daily, which total 8 mg a day.\n\nTrap: Galantamine extended-release 16 mg is tempting because it is the usual effective dose, but conversion preserves the daily total, and his tablets already total 24 mg.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7",
     "images": [],
     "topic": 6,
     "law": false,
@@ -126450,46 +126442,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7, galantamine extended-release prescribing information 2025, sections 2.1, 2.3 and 2.5, Jack et al., Alzheimer's & Dementia 2024, Table 6, and NICE NG97, recommendation 1.5.3, PDF p. 23",
+      "locator": "Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Long-acting galantamine 8 mg.** The 8 mg dose is for initiation. A continuous switch preserves the total daily intake rather than the strength of one tablet."
+          "body": ". Galantamine extended-release 16 mg.** This is the lower end of the 16 to 24 mg effective range, but it cuts his daily total by one third. It would be right if his tablets were 8 mg twice daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Long-acting galantamine 16 mg.** His two 8 mg doses convert directly to 16 mg the morning after his last evening tablet."
+          "body": ". Memantine extended-release 28 mg.** Memantine is approved for moderate-to-severe disease, and his disease is mild. This capsule is the switch for a patient already taking memantine 10 mg twice daily, which would make it right."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Long-acting galantamine 24 mg.** The usual upper dose exceeds the 16 mg daily limit for a creatinine clearance of 9 to 59 mL/min."
+          "body": ". Galantamine extended-release 24 mg.** Conversion keeps the same daily dosage, and 12 mg twice daily is 24 mg. His clearance of 85 mL/min lies above the 9 to 59 mL/min range that limits the daily dose to 16 mg, so 24 mg is allowed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Long-acting memantine 7 mg.** His impairment of instrumental activities with preserved basic self-care indicates mild dementia. Memantine is indicated from moderate dementia onward."
+          "body": ". Galantamine extended-release 8 mg.** This is the starting capsule. It would be right if his tablets were 4 mg twice daily, which total 8 mg a day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Once-daily galantamine should preserve the current daily total of 16 mg. This is also the renal dose limit at his clearance.**\n"
+        "text": "**Tablets convert to extended-release galantamine at the same daily dosage. His 12 mg twice daily totals 24 mg a day, so he takes 24 mg as one capsule each morning.**\n"
       },
       {
         "options": [
@@ -126512,12 +126504,10 @@
         ]
       },
       {
-        "text": "\nTrap: Memantine is tempting when someone else takes over finances, but he remains independent in basic care. Even the option of monotherapy for intolerance to cholinesterase inhibitors requires at least moderate disease.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7, galantamine extended-release prescribing information 2025, sections 2.1, 2.3 and 2.5, Jack et al., Alzheimer's & Dementia 2024, Table 6, and NICE NG97, recommendation 1.5.3, PDF p. 23."
+        "text": "\nTrap: Galantamine extended-release 16 mg is tempting because it is the usual effective dose, but conversion preserves the daily total, and his tablets already total 24 mg.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-639049ea12e45e22f5ae1938",
@@ -182480,20 +182470,20 @@
     "id": "mcq-63ebb23696fba0e2f17b3ab3",
     "sourceIndex": 2427,
     "kind": "practice",
-    "q": "A 79-year-old woman remains immobile for 4 days after hip fracture repair. Examination shows an intact blood-filled blister on a persistently purple heel, a ruptured clear blister with a moist pink bed where a rigid splint pressed against the calf, a pink forearm erosion produced when dressing tape was stripped away, and confluent superficial denudation around the anus after repeated diarrhea. Which lesion should enter the pressure injury register as stage 2?",
+    "q": "A 79-year-old woman remains bedbound 4 days after hip fracture repair. A clear-fluid sacral blister has ruptured; the wound bed is moist and pink at the margins, and fat is visible centrally. Which stage best describes this pressure injury?",
     "o": [
-      "The heel blister",
-      "The arm erosion",
-      "The perianal loss",
-      "The calf blister"
+      "Stage 2 pressure injury",
+      "Unstageable pressure injury",
+      "Deep tissue pressure injury",
+      "Stage 3 pressure injury"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A ruptured serum blister over viable dermis can represent stage 2. A device causing sustained pressure on skin does not change the staging criteria.**\n\n**A. The heel blister.** Persistent purple discoloration with a dark blister suggests deep tissue damage despite the intact roof.\n**B. The arm erosion.** The immediate stripping injury identifies adhesive trauma, which lies outside pressure injury staging.\n**C. The perianal loss.** The distribution after repeated stool exposure supports moisture-associated dermatitis rather than a focal pressure lesion.\n**D. The calf blister.** Clear fluid and a moist pink bed over a pressure point fit partial-thickness loss with viable exposed dermis.\n\nTrap: The heel blister resembles a superficial injury, but persistent purple discoloration distinguishes it from a simple serum blister.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 682, 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8",
+    "explanation": "**Stage is set by the deepest tissue visible in the wound bed: fat in the ulcer means full-thickness loss, stage 3, while stage 2 requires that no fat be visible. Mixed tissue types are staged to the worst level.**\n\n**A. Stage 2 pressure injury.** Stage 2 is partial-thickness loss with exposed dermis, a viable pink moist bed and no visible adipose tissue; the ruptured serum-filled blister and pink margin fit it, but visible fat excludes it. It would be right if no fat were visible anywhere in the bed.\n**B. Unstageable pressure injury.** This label applies when slough or eschar obscures the extent of tissue loss, so stage 3 or stage 4 cannot be determined; here the fat is directly visible. It would be right if slough or eschar covered the wound bed.\n**C. Deep tissue pressure injury.** This requires persistent deep red, maroon or purple discoloration, or a dark wound bed or blood-filled blister, and visible subcutaneous tissue already indicates a full-thickness injury. It would be right if the blister held blood over a dark base instead of clear fluid over a pink moist margin.\n**D. Stage 3 pressure injury.** Full-thickness skin loss with fat visible in the ulcer is stage 3, and the pink moist margin does not lower the stage because a wound with more than one tissue type is staged to its highest level of damage.\n\nTrap: Stage 2 pressure injury is tempting because a ruptured clear-fluid blister with a moist pink margin is the usual stage 2 picture, but visible fat means full-thickness loss, so stage 2 is excluded.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182502,46 +182492,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 682, 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The heel blister.** Persistent purple discoloration with a dark blister suggests deep tissue damage despite the intact roof."
+          "body": ". Stage 2 pressure injury.** Stage 2 is partial-thickness loss with exposed dermis, a viable pink moist bed and no visible adipose tissue; the ruptured serum-filled blister and pink margin fit it, but visible fat excludes it. It would be right if no fat were visible anywhere in the bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The arm erosion.** The immediate stripping injury identifies adhesive trauma, which lies outside pressure injury staging."
+          "body": ". Unstageable pressure injury.** This label applies when slough or eschar obscures the extent of tissue loss, so stage 3 or stage 4 cannot be determined; here the fat is directly visible. It would be right if slough or eschar covered the wound bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The perianal loss.** The distribution after repeated stool exposure supports moisture-associated dermatitis rather than a focal pressure lesion."
+          "body": ". Deep tissue pressure injury.** This requires persistent deep red, maroon or purple discoloration, or a dark wound bed or blood-filled blister, and visible subcutaneous tissue already indicates a full-thickness injury. It would be right if the blister held blood over a dark base instead of clear fluid over a pink moist margin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The calf blister.** Clear fluid and a moist pink bed over a pressure point fit partial-thickness loss with viable exposed dermis."
+          "body": ". Stage 3 pressure injury.** Full-thickness skin loss with fat visible in the ulcer is stage 3, and the pink moist margin does not lower the stage because a wound with more than one tissue type is staged to its highest level of damage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A ruptured serum blister over viable dermis can represent stage 2. A device causing sustained pressure on skin does not change the staging criteria.**\n"
+        "text": "**Stage is set by the deepest tissue visible in the wound bed: fat in the ulcer means full-thickness loss, stage 3, while stage 2 requires that no fat be visible. Mixed tissue types are staged to the worst level.**\n"
       },
       {
         "options": [
@@ -182564,12 +182554,10 @@
         ]
       },
       {
-        "text": "\nTrap: The heel blister resembles a superficial injury, but persistent purple discoloration distinguishes it from a simple serum blister.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, pp. 1–2 and International Pressure Injury Guideline, 4th edition, September 2026, Classification, PDF p. 8."
+        "text": "\nTrap: Stage 2 pressure injury is tempting because a ruptured clear-fluid blister with a moist pink margin is the usual stage 2 picture, but visible fat means full-thickness loss, so stage 2 is excluded.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d865fdc7f549950c6ed3297b",
@@ -227860,20 +227848,20 @@
     "id": "mcq-915e246fbcac9a6b7d47d12c",
     "sourceIndex": 3679,
     "kind": "practice",
-    "q": "A hospital wants to reduce readmissions with a home-visit transitional care program. What feature do Coleman's Care Transitions Intervention and Naylor's Transitional Care Model share?",
+    "q": "A 79-year-old woman with heart failure is going home after her third admission this year. She refuses anyone entering her house. Which transitional care approach fits best?",
     "o": [
-      "Post-hospital home visits by a nurse practitioner to educate patients",
-      "Post-hospital telephone calls by a nurse case manager to coordinate care",
-      "Inpatient teaching by hospital staff before discharge",
-      "Post-hospital clinic visits with a physician for follow-up"
+      "Nurse case manager telephone calls to coordinate her care",
+      "Nurse practitioner teaching at her home about warning signs",
+      "Extra teaching by ward staff on medicines before leaving",
+      "Decision support tool to choose her postacute care setting"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Coleman's and Naylor's programs both use post-hospital home visits with a nurse practitioner to teach high-risk patients about medicines, follow-up, warning signs and whom to contact; they cut rehospitalization by about one-third.**\n\n**A. Post-hospital home visits by a nurse practitioner to educate patients.** Both Coleman's Care Transitions Intervention and Naylor's Transitional Care Model send a nurse practitioner to the home after discharge to teach high-risk patients about medications, follow-up, warning signs, and contact details.\n**B. Post-hospital telephone calls by a nurse case manager to coordinate care.** Protocol-driven inpatient visits plus intensive post-hospital telephone calls by a nurse case manager characterize the Coordinated-Transitional Care program, built for patients who refuse or live too far for home visits.\n**C. Inpatient teaching by hospital staff before discharge.** Enhanced inpatient discharge education defines Project Re-Engineered Discharge, which cut 30-day emergency visits without significantly reducing rehospitalizations.\n**D. Post-hospital clinic visits with a physician for follow-up.** Post-hospital physician clinic visits do not represent the shared mechanism of Coleman's and Naylor's trials. Their sustained 180-day reduction in rehospitalizations rests on nurse practitioner home education.\n\nTrap: Telephone calls by a nurse case manager tempt as a transitional program, but that is C-TraC; Coleman and Naylor use home visits.\n\nReference · Hazzard 8e, p. 258.",
-    "ref": "Hazzard Ch 18 — TRANSITIONS OF CARE",
+    "explanation": "**A patient who refuses in-home support cannot use a home-visit program; the nurse case manager telephone program was built for patients who refuse home visits or live too far for them.**\n\n**A. Nurse case manager telephone calls to coordinate her care.** The Coordinated-Transitional Care program is low-cost and telephone-based, with protocol-driven in-hospital visits, intensive posthospital phone calls and integration with clinical teams, and it targets patients who refuse home visits. Preliminary testing reduced 30-day rehospitalizations by one-third, though more rigorous testing is needed.\n**B. Nurse practitioner teaching at her home about warning signs.** Both home-visit programs reduce rehospitalizations by about one-third, but both are limited to patients who agree to in-home supports and live within geographic reach, and she refuses. It would be right for a patient who accepts visits.\n**C. Extra teaching by ward staff on medicines before leaving.** In a randomized trial, enhanced in-hospital discharge teaching decreased 30-day emergency room visits but had no significant effect on rehospitalizations, which is her problem. It would fit a younger patient whose aim is fewer emergency visits.\n**D. Decision support tool to choose her postacute care setting.** Such tools help direct clinicians to the best postacute setting and may reduce rehospitalizations when used to build the discharge plan, but her destination is already home. It would be right for a patient whose next care setting is undecided.\n\nTrap: Nurse practitioner teaching at her home about warning signs tempts as the home-visit model tested in randomized trials, but such programs are limited to patients who agree to in-home supports, and she refuses.\n\nReference · Hazzard 8e, ch. 18, pp. 258–259",
+    "ref": "Hazzard 8e, ch. 18, pp. 258–259",
     "images": [],
     "topic": 45,
     "law": false,
@@ -227881,46 +227869,46 @@
     "chapterTitle": "Transitions of Care",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 18",
-      "locator": "p. 258",
+      "locator": "Hazzard 8e, ch. 18, pp. 258–259",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Post-hospital home visits by a nurse practitioner to educate patients.** Both Coleman's Care Transitions Intervention and Naylor's Transitional Care Model send a nurse practitioner to the home after discharge to teach high-risk patients about medications, follow-up, warning signs, and contact details."
+          "body": ". Nurse case manager telephone calls to coordinate her care.** The Coordinated-Transitional Care program is low-cost and telephone-based, with protocol-driven in-hospital visits, intensive posthospital phone calls and integration with clinical teams, and it targets patients who refuse home visits. Preliminary testing reduced 30-day rehospitalizations by one-third, though more rigorous testing is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Post-hospital telephone calls by a nurse case manager to coordinate care.** Protocol-driven inpatient visits plus intensive post-hospital telephone calls by a nurse case manager characterize the Coordinated-Transitional Care program, built for patients who refuse or live too far for home visits."
+          "body": ". Nurse practitioner teaching at her home about warning signs.** Both home-visit programs reduce rehospitalizations by about one-third, but both are limited to patients who agree to in-home supports and live within geographic reach, and she refuses. It would be right for a patient who accepts visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inpatient teaching by hospital staff before discharge.** Enhanced inpatient discharge education defines Project Re-Engineered Discharge, which cut 30-day emergency visits without significantly reducing rehospitalizations."
+          "body": ". Extra teaching by ward staff on medicines before leaving.** In a randomized trial, enhanced in-hospital discharge teaching decreased 30-day emergency room visits but had no significant effect on rehospitalizations, which is her problem. It would fit a younger patient whose aim is fewer emergency visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Post-hospital clinic visits with a physician for follow-up.** Post-hospital physician clinic visits do not represent the shared mechanism of Coleman's and Naylor's trials. Their sustained 180-day reduction in rehospitalizations rests on nurse practitioner home education."
+          "body": ". Decision support tool to choose her postacute care setting.** Such tools help direct clinicians to the best postacute setting and may reduce rehospitalizations when used to build the discharge plan, but her destination is already home. It would be right for a patient whose next care setting is undecided."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Coleman's and Naylor's programs both use post-hospital home visits with a nurse practitioner to teach high-risk patients about medicines, follow-up, warning signs and whom to contact; they cut rehospitalization by about one-third.**\n"
+        "text": "**A patient who refuses in-home support cannot use a home-visit program; the nurse case manager telephone program was built for patients who refuse home visits or live too far for them.**\n"
       },
       {
         "options": [
@@ -227943,12 +227931,10 @@
         ]
       },
       {
-        "text": "\nTrap: Telephone calls by a nurse case manager tempt as a transitional program, but that is C-TraC; Coleman and Naylor use home visits.\n\nReference · Hazzard 8e, p. 258."
+        "text": "\nTrap: Nurse practitioner teaching at her home about warning signs tempts as the home-visit model tested in randomized trials, but such programs are limited to patients who agree to in-home supports, and she refuses.\n\nReference · Hazzard 8e, ch. 18, pp. 258–259"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f2dca2721395c791023099bd",
@@ -262094,20 +262080,20 @@
     "id": "mcq-5d2cf4fa8dabff9111ae065d",
     "sourceIndex": 4816,
     "kind": "practice",
-    "q": "An 84-year-old woman in the clinic has 2+ proteinuria on 3 urinalyses over 6 months, without leukocytes, nitrites or blood. Her serum creatinine is normal and she has no symptoms. What is the best next step?",
+    "q": "An 84-year-old woman has 2+ proteinuria on three urinalyses over six months, without blood or leukocytes. Her estimated filtration is 94 mL/min per 1.73 m², and she has no symptoms. Which classification best fits her?",
     "o": [
-      "Record an aging change and recheck if her creatinine rises",
-      "Treat a presumed urinary infection and repeat the test",
-      "Look for an underlying cause with a full work-up now",
-      "Repeat the urinalysis and serum creatinine in one year"
+      "Stage 2 with kidney damage and a mild decrease",
+      "Stage 4 with kidney damage and severe decrease",
+      "Stage 1 with kidney damage and normal function",
+      "Stage 3A with kidney damage and moderate decrease"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n\n**A. Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis.\n**B. Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months.\n**C. Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now.\n**D. Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay.\n\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269.",
-    "ref": "Hazzard 8e, ch. 82, p. 1269",
+    "explanation": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n\n**A. Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89.\n**B. Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due.\n**C. Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94.\n**D. Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59.\n\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
+    "ref": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
     "images": [],
     "topic": 24,
     "law": false,
@@ -262117,46 +262103,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "v839",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
-      "locator": "ch. 82, p. 1269",
+      "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:33:00+00:00"
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis."
+          "body": ". Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months."
+          "body": ". Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now."
+          "body": ". Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay."
+          "body": ". Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n"
+        "text": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n"
       },
       {
         "options": [
@@ -262179,12 +262165,10 @@
         ]
       },
       {
-        "text": "\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269."
+        "text": "\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2332670d03255247e87aab6f",
@@ -536174,20 +536158,20 @@
     "id": "mcq-c101e21709bfcd156a3906d1",
     "sourceIndex": 12030,
     "kind": "practice",
-    "q": "A 73-year-old with Parkinson disease has disabling fluctuations despite optimized oral therapy. Pramipexole caused severe gambling that resolved on withdrawal. He wants continuous treatment, declines gastrostomy and wishes to avoid the offending drug class. Which available regimen best meets his goals?",
+    "q": "A 69-year-old with Parkinson disease takes his tablets five times daily. Severe stiffness now appears within minutes at unpredictable times, unrelated to dose timing. Subcutaneous apomorphine injection previously caused intense nausea. Which addition best treats these episodes?",
     "o": [
-      "Continuous apomorphine infusion",
-      "Intestinal levodopa–carbidopa gel",
-      "Foslevodopa–foscarbidopa infusion",
-      "Transdermal rotigotine patch"
+      "Inhaled levodopa as needed",
+      "Sublingual apomorphine film as needed",
+      "Entacapone with every levodopa dose",
+      "Continuous-release levodopa tablets"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Subcutaneous foslevodopa with foscarbidopa provides continuous levodopa therapy without a gastrointestinal tube or a dopamine agonist.**\n\n**A. Continuous apomorphine infusion.** Subcutaneous delivery fits his procedural preference, but apomorphine belongs to the dopamine agonist class implicated in his gambling.\n**B. Intestinal levodopa–carbidopa gel.** This provides continuous dopaminergic treatment but requires a gastrostomy with a jejunal extension for ongoing delivery.\n**C. Foslevodopa–foscarbidopa infusion.** The pump delivers levodopa and carbidopa prodrugs through the skin over 24 hours.\n**D. Transdermal rotigotine patch.** The patch avoids gastrointestinal access but provides another dopamine agonist despite his previous behavioral complication.\n\nTrap: Apomorphine infusion avoids gastrostomy but retains the drug class associated with compulsive gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies",
+    "explanation": "**Sudden, unpredictable \"off\" episodes that develop over minutes need a fast rescue; inhaled levodopa may act within 10 to 30 minutes and avoids the intense nausea he had with apomorphine.**\n\n**A. Inhaled levodopa as needed.** A short-acting levodopa inhaler may start working within 10 to 30 minutes, which fits sudden offs, and it is levodopa rather than apomorphine. Its efficacy depends on inhaler technique.\n**B. Sublingual apomorphine film as needed.** The film suits precipitous motor fluctuations, but apomorphine can cause intense nausea, which he already had with the injection. It would be right if he could not use an inhaler correctly.\n**C. Entacapone with every levodopa dose.** Entacapone is very short acting and prolongs each levodopa dose, so it treats wearing-off tied to dosing; his offs are unrelated to dose timing. It would be right if his offs reliably preceded one specific dose, when it can be given with that dose.\n**D. Continuous-release levodopa tablets.** These can help mild wearing-off but do not rescue a deep off that develops over minutes. They would be right if his offs were mild and came at the end of each dose.\n\nTrap: Sublingual apomorphine film is tempting as the most powerful rescue for precipitous offs, but apomorphine can cause intense nausea and he already had this with the injection.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945.",
+    "ref": "Hazzard 8e, ch. 61, pp. 944–945",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536199,34 +536183,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continuous apomorphine infusion.** Subcutaneous delivery fits his procedural preference, but apomorphine belongs to the dopamine agonist class implicated in his gambling."
+          "body": ". Inhaled levodopa as needed.** A short-acting levodopa inhaler may start working within 10 to 30 minutes, which fits sudden offs, and it is levodopa rather than apomorphine. Its efficacy depends on inhaler technique."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intestinal levodopa–carbidopa gel.** This provides continuous dopaminergic treatment but requires a gastrostomy with a jejunal extension for ongoing delivery."
+          "body": ". Sublingual apomorphine film as needed.** The film suits precipitous motor fluctuations, but apomorphine can cause intense nausea, which he already had with the injection. It would be right if he could not use an inhaler correctly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Foslevodopa–foscarbidopa infusion.** The pump delivers levodopa and carbidopa prodrugs through the skin over 24 hours."
+          "body": ". Entacapone with every levodopa dose.** Entacapone is very short acting and prolongs each levodopa dose, so it treats wearing-off tied to dosing; his offs are unrelated to dose timing. It would be right if his offs reliably preceded one specific dose, when it can be given with that dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transdermal rotigotine patch.** The patch avoids gastrointestinal access but provides another dopamine agonist despite his previous behavioral complication."
+          "body": ". Continuous-release levodopa tablets.** These can help mild wearing-off but do not rescue a deep off that develops over minutes. They would be right if his offs were mild and came at the end of each dose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Subcutaneous foslevodopa with foscarbidopa provides continuous levodopa therapy without a gastrointestinal tube or a dopamine agonist.**\n"
+        "text": "**Sudden, unpredictable \"off\" episodes that develop over minutes need a fast rescue; inhaled levodopa may act within 10 to 30 minutes and avoids the intense nausea he had with apomorphine.**\n"
       },
       {
         "options": [
@@ -536249,16 +536233,18 @@
         ]
       },
       {
-        "text": "\nTrap: Apomorphine infusion avoids gastrostomy but retains the drug class associated with compulsive gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies."
+        "text": "\nTrap: Sublingual apomorphine film is tempting as the most powerful rescue for precipitous offs, but apomorphine can cause intense nausea and he already had this with the injection.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 944–945",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-7f78a0078b0df8fd599d2b8c",
@@ -536354,20 +536340,20 @@
     "id": "mcq-62f9aef30b1d0e735705013e",
     "sourceIndex": 12032,
     "kind": "practice",
-    "q": "A 73-year-old man with 2 years of asymmetric parkinsonism develops severe urinary retention and erectile dysfunction. Ultrasound also shows prostatic enlargement. He has preserved mobility and cognition. What should the team establish before interpreting the retention as early autonomic failure?",
+    "q": "A 72-year-old man has had slowness, rigidity and rest tremor for 2 years. Light-headedness on standing and urinary retention began a week after a new medication was started and settled when it was stopped. Which diagnosis is most likely?",
     "o": [
-      "Whether erectile symptoms came first",
-      "Whether urgency came before retention",
-      "Whether obstruction is responsible",
-      "Whether blood pressure falls upright"
+      "Corticobasal syndrome",
+      "Multiple system atrophy",
+      "Parkinson disease",
+      "Dementia with Lewy bodies"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe urinary retention within 5 years raises concern for autonomic failure. In men this requires associated erectile dysfunction and exclusion of prostatic obstruction.**\n\n**A. Whether erectile symptoms came first.** The criterion requires associated erectile dysfunction, without specifying that it precede the urinary symptoms.\n**B. Whether urgency came before retention.** Severe retention itself can qualify after alternative causes have been excluded, without a prior incontinent phase.\n**C. Whether obstruction is responsible.** Prostatic obstruction can explain retention independently of neurological disease and must be assessed before attribution.\n**D. Whether blood pressure falls upright.** Orthostatic hypotension is an alternative manifestation of autonomic failure and cannot establish the cause of his retention.\n\nTrap: Checking whether blood pressure falls upright can reveal another autonomic sign, but it cannot identify the mechanism of retention.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3.",
-    "ref": "Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3",
+    "explanation": "**Dysautonomia only in relation to medications counts against multiple system atrophy. His autonomic symptoms track a new drug, so Parkinson disease remains the best fit.**\n\n**A. Corticobasal syndrome.** Asymmetric rigidity with myoclonus, alien-limb movements and cortical sensory loss characterize it, and none appear here. It would be the key if one limb made semipurposeful movements he did not intend.\n**B. Multiple system atrophy.** Prominent dysautonomia, including urinary dysfunction and orthostatic light-headedness, is its hallmark, but dysautonomia only in relation to medications is an exclusion criterion. It would be the key if the autonomic symptoms persisted independent of any drug.\n**C. Parkinson disease.** Bradykinesia, rigidity and rest tremor are inclusion features, and only severe dysautonomia unrelated to medications counts against it. His autonomic symptoms settled when the drug was stopped.\n**D. Dementia with Lewy bodies.** Dementia within 1 year of motor onset, hallucinations and fluctuating alertness define it, and none appear here. It would be the key if he had hallucinations and cognitive decline within 1 year of the motor features.\n\nTrap: Multiple system atrophy is tempting because urinary retention and orthostatic light-headedness are its prominent dysautonomia, but dysautonomia only in relation to medications is an exclusion criterion for it.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943.",
+    "ref": "Hazzard 8e, ch. 61, pp. 941, 943",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536379,34 +536365,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Whether erectile symptoms came first.** The criterion requires associated erectile dysfunction, without specifying that it precede the urinary symptoms."
+          "body": ". Corticobasal syndrome.** Asymmetric rigidity with myoclonus, alien-limb movements and cortical sensory loss characterize it, and none appear here. It would be the key if one limb made semipurposeful movements he did not intend."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Whether urgency came before retention.** Severe retention itself can qualify after alternative causes have been excluded, without a prior incontinent phase."
+          "body": ". Multiple system atrophy.** Prominent dysautonomia, including urinary dysfunction and orthostatic light-headedness, is its hallmark, but dysautonomia only in relation to medications is an exclusion criterion. It would be the key if the autonomic symptoms persisted independent of any drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Whether obstruction is responsible.** Prostatic obstruction can explain retention independently of neurological disease and must be assessed before attribution."
+          "body": ". Parkinson disease.** Bradykinesia, rigidity and rest tremor are inclusion features, and only severe dysautonomia unrelated to medications counts against it. His autonomic symptoms settled when the drug was stopped."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Whether blood pressure falls upright.** Orthostatic hypotension is an alternative manifestation of autonomic failure and cannot establish the cause of his retention."
+          "body": ". Dementia with Lewy bodies.** Dementia within 1 year of motor onset, hallucinations and fluctuating alertness define it, and none appear here. It would be the key if he had hallucinations and cognitive decline within 1 year of the motor features."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe urinary retention within 5 years raises concern for autonomic failure. In men this requires associated erectile dysfunction and exclusion of prostatic obstruction.**\n"
+        "text": "**Dysautonomia only in relation to medications counts against multiple system atrophy. His autonomic symptoms track a new drug, so Parkinson disease remains the best fit.**\n"
       },
       {
         "options": [
@@ -536429,16 +536415,18 @@
         ]
       },
       {
-        "text": "\nTrap: Checking whether blood pressure falls upright can reveal another autonomic sign, but it cannot identify the mechanism of retention.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3."
+        "text": "\nTrap: Multiple system atrophy is tempting because urinary retention and orthostatic light-headedness are its prominent dysautonomia, but dysautonomia only in relation to medications is an exclusion criterion for it.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 941, 943. Postuma et al., Mov Disord 2015, PDF p. 8 and Wenning et al., Mov Disord 2022, Table 3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 941, 943",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-65ea67d97df7bcf539d951d8",
@@ -536536,20 +536524,20 @@
     "id": "mcq-e18676d21b0ab30b7a7e2180",
     "sourceIndex": 12034,
     "kind": "practice",
-    "q": "A 79-year-old with hypertension has 4 years of progressive bilateral leg bradykinesia, rigidity and freezing. Arm movements and downgaze remain normal. Brain imaging shows multiple basal ganglia lacunes with extensive small-vessel disease, preserved ventricular proportions and normal midbrain volume. Levodopa has offered little benefit. Which diagnosis fits best?",
+    "q": "A 79-year-old man has had 3 years of slowed, shuffling walking with bilateral limb rigidity and bradykinesia. Brain imaging shows multiple lacunar infarcts; the remainder of the study is unremarkable. Which diagnosis fits best?",
     "o": [
       "Idiopathic Parkinson disease",
-      "Vascular parkinsonism",
+      "Progressive supranuclear palsy",
       "Normal pressure hydrocephalus",
-      "Progressive supranuclear palsy"
+      "Vascular parkinsonism"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Symmetric leg-predominant parkinsonism with ischemic lesions favors vascular parkinsonism. Restriction to the legs beyond 3 years argues against idiopathic Parkinson disease.**\n\n**A. Idiopathic Parkinson disease.** Continued restriction to the lower limbs for more than 3 years is an exclusion criterion.\n**B. Vascular parkinsonism.** The distribution of symptoms and the documented ischemic burden support a vascular contribution.\n**C. Normal pressure hydrocephalus.** Freezing can occur, but the expected ventricular enlargement is absent and the scan instead shows extensive lacunar disease.\n**D. Progressive supranuclear palsy.** Early freezing can suggest this disorder, but downgaze remains intact and the distribution of infarcts supports a vascular cause.\n\nTrap: Normal pressure hydrocephalus can resemble this gait syndrome, but lacunes rather than ventricular enlargement dominate the imaging.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism.",
-    "ref": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism",
+    "explanation": "**Lacunar infarcts on neuroimaging in a patient with parkinsonian features exclude Parkinson disease in favor of vascular parkinsonism, when the rest of the study shows no other cause.**\n\n**A. Idiopathic Parkinson disease.** Lacunar infarcts are a listed neuroimaging finding that excludes Parkinson disease in favor of another cause. It would fit if imaging showed no lesion, with asymmetric onset and a good response to dopaminergic therapy.\n**B. Progressive supranuclear palsy.** Its imaging clue is atrophy of the midbrain or brain stem, or the hummingbird sign on sagittal imaging, and the remainder of this study is unremarkable. Midbrain atrophy on imaging would make it the answer.\n**C. Normal pressure hydrocephalus.** Its imaging clue is capacious cerebral ventricles, which this study does not show. Enlarged ventricles on imaging would make it the answer.\n**D. Vascular parkinsonism.** Lacunar infarcts are the listed neuroimaging finding for vascular parkinsonism, and the unremarkable remainder of the study offers no competing cause.\n\nTrap: Idiopathic Parkinson disease is the usual diagnosis for slowed walking with rigidity and bradykinesia at this age, but lacunar infarcts on imaging exclude it in favor of vascular parkinsonism.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4.",
+    "ref": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536561,34 +536549,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Idiopathic Parkinson disease.** Continued restriction to the lower limbs for more than 3 years is an exclusion criterion."
+          "body": ". Idiopathic Parkinson disease.** Lacunar infarcts are a listed neuroimaging finding that excludes Parkinson disease in favor of another cause. It would fit if imaging showed no lesion, with asymmetric onset and a good response to dopaminergic therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vascular parkinsonism.** The distribution of symptoms and the documented ischemic burden support a vascular contribution."
+          "body": ". Progressive supranuclear palsy.** Its imaging clue is atrophy of the midbrain or brain stem, or the hummingbird sign on sagittal imaging, and the remainder of this study is unremarkable. Midbrain atrophy on imaging would make it the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Normal pressure hydrocephalus.** Freezing can occur, but the expected ventricular enlargement is absent and the scan instead shows extensive lacunar disease."
+          "body": ". Normal pressure hydrocephalus.** Its imaging clue is capacious cerebral ventricles, which this study does not show. Enlarged ventricles on imaging would make it the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressive supranuclear palsy.** Early freezing can suggest this disorder, but downgaze remains intact and the distribution of infarcts supports a vascular cause."
+          "body": ". Vascular parkinsonism.** Lacunar infarcts are the listed neuroimaging finding for vascular parkinsonism, and the unremarkable remainder of the study offers no competing cause."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Symmetric leg-predominant parkinsonism with ischemic lesions favors vascular parkinsonism. Restriction to the legs beyond 3 years argues against idiopathic Parkinson disease.**\n"
+        "text": "**Lacunar infarcts on neuroimaging in a patient with parkinsonian features exclude Parkinson disease in favor of vascular parkinsonism, when the rest of the study shows no other cause.**\n"
       },
       {
         "options": [
@@ -536611,35 +536599,37 @@
         ]
       },
       {
-        "text": "\nTrap: Normal pressure hydrocephalus can resemble this gait syndrome, but lacunes rather than ventricular enlargement dominate the imaging.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism."
+        "text": "\nTrap: Idiopathic Parkinson disease is the usual diagnosis for slowed walking with rigidity and bradykinesia at this age, but lacunar infarcts on imaging exclude it in favor of vascular parkinsonism.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4. Postuma et al., Mov Disord 2015, PDF p. 8 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Vascular parkinsonism",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 940–941, Tables 61-3 and 61-4",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f0667686cfb0ca76d89a2b4b",
     "sourceIndex": 12035,
     "kind": "practice",
-    "q": "A 78-year-old with Parkinson disease has severe neurogenic orthostatic hypotension despite treatment. He tolerates moderate exertion sitting but becomes presyncopal on standing, particularly after exercise or in the heat. Which supervised aerobic plan best limits this risk during exercise and recovery?",
+    "q": "A 78-year-old man has had Parkinson disease for 11 years and sits most of the day. He wants to become more active. He fell twice this year and fractured a wrist. Which program should he be prescribed?",
     "o": [
-      "Swimming in a heated therapy pool",
-      "Recumbent cycling with a seated rest",
-      "Upright cycling with coasting breaks",
-      "Walking with poles on level ground"
+      "Supervised gait retraining",
+      "Supervised aerobic classes",
+      "Supervised weight training",
+      "Supervised stretching"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Recumbent cycling minimizes orthostatic stress. Maintain support during recovery because blood pressure may fall after exercise.**\n\n**A. Swimming in a heated therapy pool.** Immersion can be well tolerated, but leaving warm water may provoke the symptoms he already experiences.\n**B. Recumbent cycling with a seated rest.** This permits aerobic training with little gravitational stress and avoids standing immediately after exertion.\n**C. Upright cycling with coasting breaks.** Freewheeling can provoke orthostatic symptoms despite reducing the effort needed to pedal.\n**D. Walking with poles on level ground.** Poles allow a forward lean that can improve tolerance, but he becomes presyncopal even on standing.\n\nTrap: Swimming may seem protective during immersion, but exiting a heated pool adds a hazard during recovery.\n\nReference · Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning.",
-    "ref": "Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning",
+    "explanation": "**After injurious falls in established Parkinson disease, formal physical therapy with gait training is more valuable than general fitness work. It guides independent mobility and prevents further injurious falls.**\n\n**A. Supervised gait retraining.** Formal physical therapy gives guidance on remaining independent in mobility, particularly gait training, and prevents injurious falls. His repeated falls with a fractured wrist make this the deciding need.\n**B. Supervised aerobic classes.** Cardiovascular exercise increases aerobic capacity and is useful in all stages, but it does not address his gait or his falls. It would be the key if he were newly diagnosed and wanted fitness.\n**C. Supervised weight training.** Weight-based exercise increases muscle strength and is useful in all stages, but it does not teach gait. It would be the key if he were newly diagnosed and wanted strength.\n**D. Supervised stretching.** Stretching compensates for the tendency to reduced range of motion, but it does not retrain gait. It would be the key if stiff joints limiting reach were his main problem and he had not fallen.\n\nTrap: Supervised aerobic classes is tempting because regular cardiovascular exercise is useful in all stages and is advised from diagnosis, but after repeated falls with a fracture, gait training is the more valuable step.\n\nReference · Hazzard 8e, ch. 61, p. 948.",
+    "ref": "Hazzard 8e, ch. 61, p. 948",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536651,34 +536641,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Swimming in a heated therapy pool.** Immersion can be well tolerated, but leaving warm water may provoke the symptoms he already experiences."
+          "body": ". Supervised gait retraining.** Formal physical therapy gives guidance on remaining independent in mobility, particularly gait training, and prevents injurious falls. His repeated falls with a fractured wrist make this the deciding need."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recumbent cycling with a seated rest.** This permits aerobic training with little gravitational stress and avoids standing immediately after exertion."
+          "body": ". Supervised aerobic classes.** Cardiovascular exercise increases aerobic capacity and is useful in all stages, but it does not address his gait or his falls. It would be the key if he were newly diagnosed and wanted fitness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Upright cycling with coasting breaks.** Freewheeling can provoke orthostatic symptoms despite reducing the effort needed to pedal."
+          "body": ". Supervised weight training.** Weight-based exercise increases muscle strength and is useful in all stages, but it does not teach gait. It would be the key if he were newly diagnosed and wanted strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Walking with poles on level ground.** Poles allow a forward lean that can improve tolerance, but he becomes presyncopal even on standing."
+          "body": ". Supervised stretching.** Stretching compensates for the tendency to reduced range of motion, but it does not retrain gait. It would be the key if stiff joints limiting reach were his main problem and he had not fallen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Recumbent cycling minimizes orthostatic stress. Maintain support during recovery because blood pressure may fall after exercise.**\n"
+        "text": "**After injurious falls in established Parkinson disease, formal physical therapy with gait training is more valuable than general fitness work. It guides independent mobility and prevents further injurious falls.**\n"
       },
       {
         "options": [
@@ -536701,35 +536691,37 @@
         ]
       },
       {
-        "text": "\nTrap: Swimming may seem protective during immersion, but exiting a heated pool adds a hazard during recovery.\n\nReference · Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning."
+        "text": "\nTrap: Supervised aerobic classes is tempting because regular cardiovascular exercise is useful in all stages and is advised from diagnosis, but after repeated falls with a fracture, gait training is the more valuable step.\n\nReference · Hazzard 8e, ch. 61, p. 948."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, p. 948",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-23225100d7af2663de6c634f",
     "sourceIndex": 12036,
     "kind": "practice",
-    "q": "A 77-year-old man with Parkinson disease has daytime urge leakage despite bladder training. Testing shows detrusor overactivity with unobstructed flow and a residual of 30 mL. Two antimuscarinics caused intolerable constipation. Blood pressure is 128/72 mm Hg. Which oral agent fits best?",
+    "q": "A 77-year-old man with Parkinson disease wakes about 03:00 most nights. His last levodopa dose is at 18:00. His wife says he shouts and punches the wall while asleep. Which addition fits best?",
     "o": [
-      "Tamsulosin",
-      "Mirabegron",
-      "Desmopressin",
-      "Solifenacin"
+      "Slow-release levodopa given at bedtime",
+      "Clonazepam given at bedtime",
+      "Mirtazapine given at bedtime",
+      "Gabapentin given at bedtime"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Mirabegron treats detrusor overactivity after antimuscarinic intolerance. Check blood pressure during treatment.**\n\n**A. Tamsulosin.** Relaxing urethral and prostatic smooth muscle targets outlet resistance, whereas his flow is unobstructed.\n**B. Mirabegron.** This bladder relaxant targets his urgency through a different mechanism after repeated intolerance.\n**C. Desmopressin.** This targets nocturnal polyuria, whereas his documented problem is daytime leakage from involuntary bladder contractions.\n**D. Solifenacin.** This treats detrusor overactivity but belongs to the class that repeatedly caused intolerable constipation.\n\nTrap: Solifenacin matches the bladder disorder, but constipation is a recognized systemic adverse effect of this class.\n\nReference · Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4.",
-    "ref": "Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4",
+    "explanation": "**Shouting and punching during sleep is dream enactment behavior. Bedtime clonazepam is the mainstay of treatment, whereas dopaminergic therapy probably has little or no effect on it.**\n\n**A. Slow-release levodopa given at bedtime.** Bedtime extended-release levodopa treats loss of levodopa effect in the middle of the night with worsening bradykinesia, but dopaminergic therapy probably has little or no effect on dream enactment. It would be right if he woke at 03:00 stiff and unable to turn in bed.\n**B. Clonazepam given at bedtime.** Clonazepam at the hour of bedtime, 0.5–2 mg, is the mainstay for dream enactment and is tolerated well by most patients, which fits his shouting and punching. It needs caution for cognitive effects and falls.\n**C. Mirtazapine given at bedtime.** Low-dose mirtazapine is a conventional treatment for sleep-onset insomnia, whereas his problem is dream enactment, not trouble falling asleep. It would be right if he lay awake for hours at bedtime.\n**D. Gabapentin given at bedtime.** Nocturnal gabapentin may help sleep-maintenance insomnia from bladder dysfunction, but his awakening comes with dream enactment, not urinary symptoms. It would be right if urgency and incontinence woke him.\n\nTrap: Slow-release levodopa given at bedtime is tempting because his last dose is at 18:00 and he wakes at 03:00, but dopaminergic therapy probably has little or no effect on dream enactment.\n\nReference · Hazzard 8e, ch. 61, p. 947.",
+    "ref": "Hazzard 8e, ch. 61, p. 947",
     "images": [],
     "topic": 40,
     "law": false,
@@ -536741,34 +536733,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tamsulosin.** Relaxing urethral and prostatic smooth muscle targets outlet resistance, whereas his flow is unobstructed."
+          "body": ". Slow-release levodopa given at bedtime.** Bedtime extended-release levodopa treats loss of levodopa effect in the middle of the night with worsening bradykinesia, but dopaminergic therapy probably has little or no effect on dream enactment. It would be right if he woke at 03:00 stiff and unable to turn in bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mirabegron.** This bladder relaxant targets his urgency through a different mechanism after repeated intolerance."
+          "body": ". Clonazepam given at bedtime.** Clonazepam at the hour of bedtime, 0.5–2 mg, is the mainstay for dream enactment and is tolerated well by most patients, which fits his shouting and punching. It needs caution for cognitive effects and falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Desmopressin.** This targets nocturnal polyuria, whereas his documented problem is daytime leakage from involuntary bladder contractions."
+          "body": ". Mirtazapine given at bedtime.** Low-dose mirtazapine is a conventional treatment for sleep-onset insomnia, whereas his problem is dream enactment, not trouble falling asleep. It would be right if he lay awake for hours at bedtime."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Solifenacin.** This treats detrusor overactivity but belongs to the class that repeatedly caused intolerable constipation."
+          "body": ". Gabapentin given at bedtime.** Nocturnal gabapentin may help sleep-maintenance insomnia from bladder dysfunction, but his awakening comes with dream enactment, not urinary symptoms. It would be right if urgency and incontinence woke him."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mirabegron treats detrusor overactivity after antimuscarinic intolerance. Check blood pressure during treatment.**\n"
+        "text": "**Shouting and punching during sleep is dream enactment behavior. Bedtime clonazepam is the mainstay of treatment, whereas dopaminergic therapy probably has little or no effect on it.**\n"
       },
       {
         "options": [
@@ -536791,16 +536783,18 @@
         ]
       },
       {
-        "text": "\nTrap: Solifenacin matches the bladder disorder, but constipation is a recognized systemic adverse effect of this class.\n\nReference · Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4."
+        "text": "\nTrap: Slow-release levodopa given at bedtime is tempting because his last dose is at 18:00 and he wakes at 03:00, but dopaminergic therapy probably has little or no effect on dream enactment.\n\nReference · Hazzard 8e, ch. 61, p. 947."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, p. 947",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-9ab96b9c21961d8e36b9973e",
@@ -566314,20 +566308,20 @@
     "id": "mcq-8843892d0697b9c7426633fb",
     "sourceIndex": 7600,
     "kind": "practice",
-    "q": "A 67-year-old develops worse mixed leakage after beginning oral conjugated estrogen with a progestin. Examination shows healthy vaginal mucosa without dryness or irritation. Which interpretation should guide medication review?",
+    "q": "A 67-year-old woman leaks with coughing and with sudden urgency. Leakage began 6 weeks after she started oral conjugated estrogen with a progestin for hot flushes. She has taken doxazosin for blood pressure for 4 years. Vaginal mucosa is moist and pink. What is the best next step?",
     "o": [
-      "A systemic patch treats mixed leakage",
-      "Her oral regimen raises leakage risk",
-      "Vaginal therapy fits her examination",
-      "The progestin protects bladder control"
+      "Add vaginal estrogen cream nightly",
+      "Stop her oral hormone tablets",
+      "Stop her alpha-blocker doxazosin",
+      "Add a bladder relaxant for urgency"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Systemic conjugated estrogen can worsen incontinence with or without a progestin. Review its indication independently of any treatment for urinary leakage.**\n\n**A. A systemic patch treats mixed leakage.** Transdermal systemic estrogen is also unsuitable as a treatment for urinary incontinence.\n**B. Her oral regimen raises leakage risk.** Both combined and unopposed oral estrogen have been associated with worsening or new incontinence.\n**C. Vaginal therapy fits her examination.** Local estrogen is useful for urgency with menopausal genitourinary changes, which her examination and history do not suggest.\n**D. The progestin protects bladder control.** Worsening can occur with combined estrogen therapy, so the added progestin does not establish protection.\n\nTrap: A systemic patch changes delivery without providing the local treatment used for symptomatic atrophic changes.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.4.36 and 1.4.37, and AGS Beers Criteria 2023, Table 3.",
-    "ref": "Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.4.36 and 1.4.37, and AGS Beers Criteria 2023, Table 3",
+    "explanation": "**Oral conjugated estrogen, with or without a progestin, raises the risk of developing or worsening incontinence, and her leakage began after it was started, so withdrawing it is the targeted step.**\n\n**A. Add vaginal estrogen cream nightly.** Topical estrogen helps urgency incontinence in women with atrophic vaginitis and urethritis, and her moist, pink mucosa does not show these. It would be right if her mucosa were thin and irritated and no systemic estrogen had been started.\n**B. Stop her oral hormone tablets.** Oral conjugated estrogen, opposed or unopposed, increases the risk of developing or worsening incontinence, and her leakage began 6 weeks after she started it while doxazosin had been unchanged for 4 years.\n**C. Stop her alpha-blocker doxazosin.** Non-selective alpha-1 blockers such as doxazosin can aggravate incontinence in women, but hers was unchanged for 4 years before the leakage began. It would be right if the leakage had started after doxazosin was begun and the estrogen were long-standing.\n**D. Add a bladder relaxant for urgency.** Bladder relaxants treat urgency incontinence, but starting one leaves the likely offending drug in place and adds a retention risk. It would be right if the leakage were unrelated to her medicines and urgency were her most bothersome symptom.\n\nTrap: Stopping the alpha-blocker doxazosin is tempting because non-selective alpha-1 blockers also aggravate incontinence in women, but her doxazosin was unchanged for 4 years and the leakage began only after the estrogen was started.\n\nReference · Hazzard 8e, Ch. 47, p. 714; AGS Beers Criteria 2023, Table 3, p. 2067.",
+    "ref": "Hazzard 8e, Ch. 47, p. 714; AGS Beers Criteria 2023, Table 3, p. 2067",
     "images": [],
     "topic": 11,
     "law": false,
@@ -566336,42 +566330,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, p. 714 and NICE NG123, recommendations 1.4.36 and 1.4.37, and AGS Beers Criteria 2023, Table 3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, p. 714; AGS Beers Criteria 2023, Table 3, p. 2067",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A systemic patch treats mixed leakage.** Transdermal systemic estrogen is also unsuitable as a treatment for urinary incontinence."
+          "body": ". Add vaginal estrogen cream nightly.** Topical estrogen helps urgency incontinence in women with atrophic vaginitis and urethritis, and her moist, pink mucosa does not show these. It would be right if her mucosa were thin and irritated and no systemic estrogen had been started."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her oral regimen raises leakage risk.** Both combined and unopposed oral estrogen have been associated with worsening or new incontinence."
+          "body": ". Stop her oral hormone tablets.** Oral conjugated estrogen, opposed or unopposed, increases the risk of developing or worsening incontinence, and her leakage began 6 weeks after she started it while doxazosin had been unchanged for 4 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vaginal therapy fits her examination.** Local estrogen is useful for urgency with menopausal genitourinary changes, which her examination and history do not suggest."
+          "body": ". Stop her alpha-blocker doxazosin.** Non-selective alpha-1 blockers such as doxazosin can aggravate incontinence in women, but hers was unchanged for 4 years before the leakage began. It would be right if the leakage had started after doxazosin was begun and the estrogen were long-standing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The progestin protects bladder control.** Worsening can occur with combined estrogen therapy, so the added progestin does not establish protection."
+          "body": ". Add a bladder relaxant for urgency.** Bladder relaxants treat urgency incontinence, but starting one leaves the likely offending drug in place and adds a retention risk. It would be right if the leakage were unrelated to her medicines and urgency were her most bothersome symptom."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Systemic conjugated estrogen can worsen incontinence with or without a progestin. Review its indication independently of any treatment for urinary leakage.**\n"
+        "text": "**Oral conjugated estrogen, with or without a progestin, raises the risk of developing or worsening incontinence, and her leakage began after it was started, so withdrawing it is the targeted step.**\n"
       },
       {
         "options": [
@@ -566394,11 +566391,10 @@
         ]
       },
       {
-        "text": "\nTrap: A systemic patch changes delivery without providing the local treatment used for symptomatic atrophic changes.\n\nReference · Hazzard 8e, Ch. 47, p. 714 and NICE NG123, recommendations 1.4.36 and 1.4.37, and AGS Beers Criteria 2023, Table 3."
+        "text": "\nTrap: Stopping the alpha-blocker doxazosin is tempting because non-selective alpha-1 blockers also aggravate incontinence in women, but her doxazosin was unchanged for 4 years and the leakage began only after the estrogen was started.\n\nReference · Hazzard 8e, Ch. 47, p. 714; AGS Beers Criteria 2023, Table 3, p. 2067."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-dff5a1f3fb24112f931fc78a",
@@ -566496,20 +566492,20 @@
     "id": "mcq-dd3161132f04586c684ae231",
     "sourceIndex": 7602,
     "kind": "practice",
-    "q": "A 72-year-old had her first bladder wall botulinum toxin injection for refractory urgency incontinence 2 weeks ago. Leakage persists and she now passes small amounts with a weak stream. Her preprocedure residual was 35 mL. Which assessment comes first?",
+    "q": "A 77-year-old woman reports leakage with coughing. A scan before her standing cough test shows 40 mL in the bladder. She coughs vigorously once, then three more times, and stays dry. What is the best next step?",
     "o": [
-      "Urine culture and a pad count",
-      "Postvoid scan and urinalysis",
-      "Voiding diary and symptom score",
-      "Repeat filling cystometry"
+      "Begin pelvic floor muscle exercises",
+      "Observe a spontaneous void in clinic",
+      "Manage as bladder-driven leakage",
+      "Repeat the test at half capacity"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Retention risk peaks about 2 weeks after the first injection. Check residual urine and urinalysis because incomplete emptying and infection can both mimic treatment failure.**\n\n**A. Urine culture and a pad count.** Culture may follow abnormal urine testing, but neither measurement establishes how much urine remains after voiding.\n**B. Postvoid scan and urinalysis.** New weak flow warrants a fresh emptying assessment alongside testing for infection, despite the earlier low residual.\n**C. Voiding diary and symptom score.** These quantify response but cannot rule out new retention during the peak risk period at 2 weeks.\n**D. Repeat filling cystometry.** Persistent urgency may ultimately need further evaluation, but the immediate issue is excluding retention and infection.\n\nTrap: A voiding diary could document persistent leakage, but it cannot show whether the bladder now empties poorly.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 714, 715 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, pp. 33 and 34.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 705, 707, 714, 715 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, pp. 33 and 34",
+    "explanation": "**The cough stress test is insensitive when bladder volume is low, so a dry result at 40 mL does not exclude stress incontinence. Repeat it when she holds about half capacity, 200 mL.**\n\n**A. Begin pelvic floor muscle exercises.** A test that stays dry at 40 mL has not corroborated stress incontinence. It would be right if she leaked at the moment of coughing with about 200 mL in the bladder.\n**B. Observe a spontaneous void in clinic.** Observed voiding is a simple test, but the cough test is insensitive from poor cooperation only, and she coughed vigorously. It would be right if she could not follow commands to cough.\n**C. Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, with a fuller bladder, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction.\n**D. Repeat the test at half capacity.** Sensitivity needs a comfortably full bladder of about 200 mL, and she holds only 40 mL. She was already standing, which is the most sensitive position, and she coughed vigorously each time, so volume is the flaw.\n\nTrap: Managing it as bladder-driven leakage is tempting because repeated vigorous coughs produced no leak, but at 40 mL the test is insensitive, so a dry result does not exclude stress incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 705",
+    "ref": "Hazzard 8e, Ch. 47, p. 705",
     "images": [],
     "topic": 11,
     "law": false,
@@ -566518,42 +566514,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024",
-      "locator": "Ch. 47, pp. 705, 707, 714, 715 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, pp. 33 and 34",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, p. 705",
+      "outcome": "VERIFIED",
+      "release": "v839",
+      "route": "unpark",
+      "changedAt": "2026-12-17T13:22:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urine culture and a pad count.** Culture may follow abnormal urine testing, but neither measurement establishes how much urine remains after voiding."
+          "body": ". Begin pelvic floor muscle exercises.** A test that stays dry at 40 mL has not corroborated stress incontinence. It would be right if she leaked at the moment of coughing with about 200 mL in the bladder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postvoid scan and urinalysis.** New weak flow warrants a fresh emptying assessment alongside testing for infection, despite the earlier low residual."
+          "body": ". Observe a spontaneous void in clinic.** Observed voiding is a simple test, but the cough test is insensitive from poor cooperation only, and she coughed vigorously. It would be right if she could not follow commands to cough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Voiding diary and symptom score.** These quantify response but cannot rule out new retention during the peak risk period at 2 weeks."
+          "body": ". Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, with a fuller bladder, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat filling cystometry.** Persistent urgency may ultimately need further evaluation, but the immediate issue is excluding retention and infection."
+          "body": ". Repeat the test at half capacity.** Sensitivity needs a comfortably full bladder of about 200 mL, and she holds only 40 mL. She was already standing, which is the most sensitive position, and she coughed vigorously each time, so volume is the flaw."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Retention risk peaks about 2 weeks after the first injection. Check residual urine and urinalysis because incomplete emptying and infection can both mimic treatment failure.**\n"
+        "text": "**The cough stress test is insensitive when bladder volume is low, so a dry result at 40 mL does not exclude stress incontinence. Repeat it when she holds about half capacity, 200 mL.**\n"
       },
       {
         "options": [
@@ -566576,11 +566575,10 @@
         ]
       },
       {
-        "text": "\nTrap: A voiding diary could document persistent leakage, but it cannot show whether the bladder now empties poorly.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 707, 714, 715 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, pp. 33 and 34."
+        "text": "\nTrap: Managing it as bladder-driven leakage is tempting because repeated vigorous coughs produced no leak, but at 40 mL the test is insensitive, so a dry result does not exclude stress incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 705"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-7674096b2cdddec3b3ef7909",

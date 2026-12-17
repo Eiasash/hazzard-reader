@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v839",
+      "date": "2026-12-17",
+      "changes": [
+        "Fifteen parked questions return after rewriting and testing: dementia drugs, pressure injuries, Parkinson disease, incontinence, kidney stages and care after discharge."
+      ]
+    },
+    {
       "version": "v838",
       "date": "2026-12-17",
       "changes": [
