@@ -25727,20 +25727,20 @@
     "id": "mcq-1bb58ede597bcaa0792a5057",
     "sourceIndex": 422,
     "kind": "practice",
-    "q": "An 84-year-old with diabetes and a prior stroke had witnessed sudden right arm weakness and aphasia 4 hours 8 minutes ago. The arm has recovered and his stroke score fell from 8 to 3, but he speaks only fragments and cannot ask for water. Imaging shows no hemorrhage and patent proximal arteries. Which treatment?",
+    "q": "An 84-year-old man with diabetes and a remote stroke develops abrupt right arm weakness and difficulty speaking during a family meal. At 4 hours 8 minutes the arm has recovered, but he can produce only fragments of speech and cannot communicate basic needs. His National Institutes of Health Stroke Scale score has fallen from 8 to 3. Blood pressure after labetalol is stable at 182/108 mm Hg. Glucose is 152 mg/dL. Noncontrast head computed tomography shows neither hemorrhage nor established infarction. Angiography shows patent proximal vessels. Which treatment should the stroke team prioritize?",
     "o": [
-      "Aspirin on the stroke unit",
-      "Mechanical thrombectomy",
-      "Perfusion-guided thrombolysis",
-      "Intravenous alteplase"
+      "Defer lysis until below 180/105 mm Hg",
+      "Obtain perfusion imaging before lysis",
+      "Give intravenous alteplase now",
+      "Start aspirin and clopidogrel instead"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Within 4.5 hours of witnessed onset, a disabling deficit without hemorrhage or established infarct warrants intravenous thrombolysis. Persisting loss of useful speech is disabling despite a stroke score of 3.**\n\n**A. Aspirin on the stroke unit.** Aspirin was the comparator in the trial of deficits that do not interfere with daily life, where alteplase showed no benefit; his inability to ask for water does interfere with daily life. It would be right if the residual deficit were nondisabling.\n**B. Mechanical thrombectomy.** The thrombectomy trials required occlusion of the intracranial internal carotid artery or the proximal middle cerebral artery, and his proximal arteries are patent. It would be right if angiography showed such an occlusion.\n**C. Perfusion-guided thrombolysis.** Perfusion or magnetic resonance selection serves patients who woke with symptoms or whose last known well time is beyond 4.5 hours; his witnessed onset lies within 4.5 hours, and earlier treatment gives better outcomes, so waiting for it only delays care. It would be right if he had woken with symptoms.\n**D. Intravenous alteplase.** At 4 hours 8 minutes he is inside the 4.5-hour limit with a disabling deficit and no hemorrhage or established infarct. Age over 80, or previous stroke with diabetes, excluded patients from the 3 to 4.5-hour trial, but guidelines ask for individual assessment of risk and benefit rather than automatic exclusion.\n\nTrap: Aspirin on the stroke unit looks safe for an 84-year-old whose stroke score fell from 8 to 3, but he cannot ask for water, so the deficit is still disabling and alteplase remains indicated.\n\nReference · Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3.",
-    "ref": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
+    "explanation": "**Persistent loss of useful speech is disabling despite a low score. Within 4.5 hours, blood pressure below 185/110 mm Hg permits intravenous thrombolysis in an otherwise eligible patient.**\n\n**A. Defer lysis until below 180/105 mm Hg.** The lower target applies for at least 24 hours following thrombolysis. His treated pressure of 182/108 already meets the pretreatment limit.\n**B. Obtain perfusion imaging before lysis.** Perfusion imaging can guide treatment between 4.5 and 9 hours. At a witnessed 4 hours 8 minutes he is still inside the conventional 4.5-hour window.\n**C. Give intravenous alteplase now.** Age over 80 and previous stroke with diabetes were exclusions from the trial extending treatment beyond 3 hours. They warrant individual assessment rather than automatic exclusion.\n**D. Start aspirin and clopidogrel instead.** His inability to express basic needs interferes with daily life, so he falls outside the group with nondisabling symptoms.\n\nTrap: Deferring lysis until below 180/105 mm Hg confuses the post-treatment target with the pressure needed to begin.\n\nReference · Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1.",
+    "ref": "Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1",
     "images": [],
     "topic": 20,
     "law": false,
@@ -25752,34 +25752,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin on the stroke unit.** Aspirin was the comparator in the trial of deficits that do not interfere with daily life, where alteplase showed no benefit; his inability to ask for water does interfere with daily life. It would be right if the residual deficit were nondisabling."
+          "body": ". Defer lysis until below 180/105 mm Hg.** The lower target applies for at least 24 hours following thrombolysis. His treated pressure of 182/108 already meets the pretreatment limit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mechanical thrombectomy.** The thrombectomy trials required occlusion of the intracranial internal carotid artery or the proximal middle cerebral artery, and his proximal arteries are patent. It would be right if angiography showed such an occlusion."
+          "body": ". Obtain perfusion imaging before lysis.** Perfusion imaging can guide treatment between 4.5 and 9 hours. At a witnessed 4 hours 8 minutes he is still inside the conventional 4.5-hour window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Perfusion-guided thrombolysis.** Perfusion or magnetic resonance selection serves patients who woke with symptoms or whose last known well time is beyond 4.5 hours; his witnessed onset lies within 4.5 hours, and earlier treatment gives better outcomes, so waiting for it only delays care. It would be right if he had woken with symptoms."
+          "body": ". Give intravenous alteplase now.** Age over 80 and previous stroke with diabetes were exclusions from the trial extending treatment beyond 3 hours. They warrant individual assessment rather than automatic exclusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous alteplase.** At 4 hours 8 minutes he is inside the 4.5-hour limit with a disabling deficit and no hemorrhage or established infarct. Age over 80, or previous stroke with diabetes, excluded patients from the 3 to 4.5-hour trial, but guidelines ask for individual assessment of risk and benefit rather than automatic exclusion."
+          "body": ". Start aspirin and clopidogrel instead.** His inability to express basic needs interferes with daily life, so he falls outside the group with nondisabling symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Within 4.5 hours of witnessed onset, a disabling deficit without hemorrhage or established infarct warrants intravenous thrombolysis. Persisting loss of useful speech is disabling despite a stroke score of 3.**\n"
+        "text": "**Persistent loss of useful speech is disabling despite a low score. Within 4.5 hours, blood pressure below 185/110 mm Hg permits intravenous thrombolysis in an otherwise eligible patient.**\n"
       },
       {
         "options": [
@@ -25802,18 +25802,20 @@
         ]
       },
       {
-        "text": "\nTrap: Aspirin on the stroke unit looks safe for an 84-year-old whose stroke score fell from 8 to 3, but he cannot ask for water, so the deficit is still disabling and alteplase remains indicated.\n\nReference · Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3."
+        "text": "\nTrap: Deferring lysis until below 180/105 mm Hg confuses the post-treatment target with the pressure needed to begin.\n\nReference · Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1."
       }
     ],
     "sourceChecked": {
-      "release": "v846",
-      "route": "unpark",
+      "release": "practice-rewrite-1",
+      "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
-      "locator": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
+      "locator": "Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T21:12:57+00:00"
+      "changedAt": "2026-12-15T21:24:27+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
   },
   {
     "id": "mcq-fb203b324e8a2bd294d852d4",
