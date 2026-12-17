@@ -150216,6 +150216,378 @@
       "locator": "PDF p. 7",
       "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
       "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-307846f82150c210c121d51a/opening@1f8eb49f501a73570b252656eb95b0e98531d3d86a0855b0004233ecf5e1a65d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/0@162208b0ac8e725eba2e4a94936a43e98c1ff8f5c61a61947e4497bd905e767e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/0@aca7cffce63a97aff78cca8aa5b32c6e7664d8bd48597eff9df67db5bc9f43e4": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/1@6994bb35659e394f915c6fb3550136fbc9a9896b8252e3302111babfb40cf912": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/1@7e07f9ba6b8d85c745ea29e6e2dd7426c6053be9b0c5d77d47a99cad0a6e1fc3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/2@2b567e1620cb2f0d46f02c9e41c14394a081fbaeb96c088ab665cbcb5ecfcd87": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/2@9e8081ea59d122662399dd7209d6db3eb600ab044c7a17e31a66eefa884ad09d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/3@7231a1ba4cab2b57b58826bc148f40b02e3f983b8b944069655b55ce0f5a01c6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-307846f82150c210c121d51a/option/3@a2c8327d9b0346181574e51bf90913d951c561a106ab02ab579001b318bba451": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-307846f82150c210c121d51a/trap@324c4d47a7d50d7de2ce59cab363e33063524dbe7ff8ce43de35d53b5053e377": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/opening@38e5dd821c0392947fefb6f816413e9f9eec0869ffa74cd5f4f8f6dc311dc009": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/opening@88e4a237f9e1d545bb70abc5a218016e6684e44a1a54c3665186d84ac5ac5e49": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/0@21dc2d17c2e0bfa9ccad8734554b11a275c3ea6a43c8ba6aec0e48416ca40b71": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/0@6f586a1b692410852a3eafbd0902a350de8b8800fb863e12d58c26fb9fa114d1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/1@38fc1173f7bf5133a11cd023bdd7497b73e2f903262d880f8b4382a9b9db529b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/1@d368ad4ba8b283e2b12b29ce8bd8801b3583e6a7b3d2495bf6b593c322a0483a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/2@dc15b5f46965a6257608d3829ae2f44082c5d58d7689a866abd909923c4bbdc8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/2@de6867bac9436e7ff31dca1765eb8a1b4b0673589ca37517557d7d1066db6908": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/3@0cf477ac92485dfee5dbb4bc0d9137bbf031f8275e4c5f93f287b3260bd9b851": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/option/3@e0c9a5aacc41b1712a6c75e001c46eb0b4556bd1e1977046d7b20c44b6367a8d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+    },
+    "question/mcq-9029f6dd695ab5471f2a80a7/trap@0ac7d92816899b9ef62c6e85e0e4c39dac722d9a5fbcde50b57312891a705a9c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "הוועדה המוסדית שמיופה הכוח פועל ממניעים",
+      "sha256": "f6edb83d4be0621d09d4a221be193755365cd2df692e06adcc3af1bc39a75d2a"
+    },
+    "question/mcq-90eb211969895f203daf145e/opening@585bbda3102d2862bd625e4a55b66ceb4b0017e3cdd9792f3e2b403dfe16c71f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/opening@d4e3ace90d66dc96469f689b1102d1095c94f1aba367269f2680c1d62a5b19a6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/0@146b40f991a652b93cc12d4a9e7bf00b950f0119f0275c84c4763d1c167cf613": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/1@65aeb6f4bf072a9f7367e2010156e66b7ba268441c29838ddc01055ea2558ef9": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/1@a62f3abcca36301089461ab7f7a7aad61a63db90304a7fd59f2e3e2350b2bfb0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/2@2bc400dbcd03569a757de55815506e0de203a9e2e84fd80566c7a47da71fe06a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/2@3b1d8f046487be64b3800e7bae3cfec6a4ff69bb683a004fa8a5250a76e2adfd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/3@217551f6ccd56128970b4f81de84973788272686cfde083fe3945e737166d937": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/option/3@22e5a1e840693af648a7e77cbfe6c5ec34f153708c2207a6db81c121a3109291": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-90eb211969895f203daf145e/trap@b2267d43a0086899fe836ba0d4695a260eac461114c8489fb27c4df2936dbfee": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-c41eb259799167a6221bb890/opening@54a9121fc7d21f86ce8f10f3bdfb0f764b9356c9dfa2996ebe879ed0e787cb99": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "1 בריאות ממלכתי תושב כמשמעו בחוק",
+      "sha256": "50fee69ee36f2318938f9a7db79a70a9aa402a15451712faadf36c257cf51d61"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/0@39a6450381781349f9cb9c1e9b29e3925f29b0511aaec44eaa78c29b165dcb7b": {
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/0@65ee4f9f83643dacfd36c9d8fd0dc41187442a536561c0a5c06cfa04f05d01ad": {
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
+      "sha256": "c26255f835f9082b138ce9daea6fc82792b9a2256a1f010d18e2691eb8c62544"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/1@2dd69ca9a933f4d75379dc2bc066faf540c030af51704e88b0bef746ae39cddc": {
+      "source": "guidelines/MoH-other-hospitalization-funding-eligibility-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "יש לציין כי כספי הביטוח הסיעודי",
+      "sha256": "86d4a4174108084f0034ed8173ddd8cabcbd2910c20f6b6f8f258bc0beb155bd"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/1@5772a51ef2636b90458c58f9b34c962382ffe46de7739baff739eac3b6abee5a": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "1 בריאות ממלכתי תושב כמשמעו בחוק",
+      "sha256": "50fee69ee36f2318938f9a7db79a70a9aa402a15451712faadf36c257cf51d61"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/2@34c56ccd705266e5f7ed8992d14f7d87ad4ab29ca681d9693c3ef2b2b37d2c12": {
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "יש לפנות לקופת החולים חודשים ספורים",
+      "sha256": "29079077225d3ec2d3fd5e866832338d856665124134617dd35e3b2945927d32"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/2@af1c956110cd4442370cd8cc212a7b7f5ea3db46443ba9af171b88b520b54b4f": {
+      "source": "guidelines/MoH-NoHospitalizationClassifications-table-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "לדוגמא פצע לחץ עמוק בעיות נשימתיות",
+      "sha256": "4a5f697c0704df0876aead435fc3fa0f8d82f20526279b08d97bfee7ae5dc650"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/3@782db98015c9530060e73da3a6b4a24dbdfe59552f8e2ed28d5bae0f48c5f9e8": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הפונה אינו זכאי לשירות אשפוז סיעודי",
+      "sha256": "519a6f9f175454eb953a85ce8f4169ef645807bdafd87e64091d3032321950e9"
+    },
+    "question/mcq-c41eb259799167a6221bb890/option/3@7ebb0b28e18d1b6f67e63b680acbb0cabb8f8ccecdbc3cf4d1947c863f4a797f": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הפונה אינו זכאי לשירות אשפוז סיעודי",
+      "sha256": "519a6f9f175454eb953a85ce8f4169ef645807bdafd87e64091d3032321950e9"
+    },
+    "question/mcq-c41eb259799167a6221bb890/trap@7f5e9dd92b4855252118d8e8c18cb890736937dd61157bb139e5a5036f99325a": {
+      "source": "law/files_circulars_mk_MK08_2018.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הפונה אינו זכאי לשירות אשפוז סיעודי",
+      "sha256": "519a6f9f175454eb953a85ce8f4169ef645807bdafd87e64091d3032321950e9"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/opening@5b7ca32ba74b130683a20b92de2d69dca1b5390c0b6290923416c10b1739cb5b": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: איך מגישים בקשה לבדיקה מחדש?",
+      "firstSix": "שימו לב אם אתה מקבל קצבה",
+      "sha256": "4c0efb15c7a5e34c6f12a4a4bac301fb1b263004c0658e0f1a65fa2b2988efb1"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/opening@fe8bffba152966e57c20a347286956844ce88aa68d0d76da5845d82a583aac1b": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "firstSix": "אם חלה החמרה במצבך הבריאותי מהבדיקה",
+      "sha256": "dceff0168f1b083b1a84ac107d26a8389118bd2eb1ef22a243f7b0cd5aae5bc6"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/0@1040f7c0415ac646716590277ee7aaf64e043843438a0af5d5d89f90f0dadb0b": {
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "firstSix": "אם אתה מקבל אחת מהקצבאות הבאות",
+      "sha256": "f7662e632fc11605f8ad18d7024e3ab9f377c28d966872415edf812760f9fa36"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/0@cc523301712e700989765d0e098069ec222e49cd45932134f127ab839d605820": {
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html",
+      "locator": "section: תנאי חמישי – אתה לא מקבל גמלה סיעודית אחרת מגוף ממשלתי",
+      "firstSix": "אם אתה מקבל אחת מהקצבאות הבאות",
+      "sha256": "f7662e632fc11605f8ad18d7024e3ab9f377c28d966872415edf812760f9fa36"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/1@3cb996708dca6ad5953cbbf3633e993347225725c163873db7db0b0ff0c1572e": {
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html",
+      "locator": "section: אשפוז בבית חולים",
+      "firstSix": "אם אינך מקבל גמלת סיעוד והתאשפזת",
+      "sha256": "0f5a97b8fa6f8f597bf9f92ea0084746f677b20fce72aa56bdd771ebc79f5c8a"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/1@a4293a0bcb4afd99f9eadaf9b9239894f75262813e23b9c84b6053598754a7f1": {
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html",
+      "locator": "section: אשפוז בבית חולים",
+      "firstSix": "אם אינך מקבל גמלת סיעוד והתאשפזת",
+      "sha256": "0f5a97b8fa6f8f597bf9f92ea0084746f677b20fce72aa56bdd771ebc79f5c8a"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/2@0b69fd019cfe65789ad82b92abc552e2b0e2899387eacde4c0763cdf838c7b6d": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: בדיקה מחדש  בשל החמרה במצב הבריאותי",
+      "firstSix": "אם תיקבע לך רמת זכאות גבוהה",
+      "sha256": "864b84d512a4e07231a91d9ac5f88ad5dd384927d981b1b87c576c79eff14224"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/2@c7b03a209d982ab68d1f1c2a3d5b881a30d9cc972a40526c85265d345d3f7d11": {
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html",
+      "locator": "section: איך מגישים בקשה לבדיקה מחדש?",
+      "firstSix": "שימו לב אם אתה מקבל קצבה",
+      "sha256": "4c0efb15c7a5e34c6f12a4a4bac301fb1b263004c0658e0f1a65fa2b2988efb1"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/3@835664362203d7620ba5868339744ec646dbfc315b195d2c00bfcda72011ed07": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: אפשרות לקבל קצבה בכסף",
+      "firstSix": "זכאי לקצבת סיעוד יכול לקבל חלק",
+      "sha256": "e2325be13475fc3ee733b46db4f01194f4031be76c96d828046997470075f23b"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/3@97c83f2e648860387a7825c559e3516c82987f1f5e70aed3018656063d673885": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: אפשרות לקבל קצבה בכסף",
+      "firstSix": "זכאי לקצבת סיעוד יכול לקבל חלק",
+      "sha256": "e2325be13475fc3ee733b46db4f01194f4031be76c96d828046997470075f23b"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/trap@9f3854f515b2aa9aeb23fed249f62579fd00182ee5e85bafaeac6a35c1c734bf": {
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html",
+      "locator": "section: אשפוז בבית חולים",
+      "firstSix": "לבקשה יש לצרף אישור רפואי הנקרא",
+      "sha256": "3af179a6d543141ce5f707842025857f27a945b080c76a7b8bb2b09ead666cea"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/opening@01dc6230e34530b74c2fd0e5c391d1c3200c4686612f4075bda18956d68be1fa": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/opening@1c17cb8ec4d70c8b37498aedbf8dc4dc1be8a42997cb9ca62fe8ebdabe4cb195": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/0@125efb7bf2028d9b93f044d8db1b84df6351bec28160a126d0a10a2c4d7bfcc7": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/0@d7003ecf6e8f4eecba1aa2c5c8dcb0e5c53e1cf3b6dfb3533e4bbc8e703228e8": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/1@0b5f14cd5265451aeea9ec594dc896c0d10bf330545406c7f5ee49875c2a8436": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/2@477af9524eb9592e540e6395ad85e02c296b6eea8577a24e35f23fb8279c4d28": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/2@762fee2e03818d8f6d89b7f063c64b198aa40e502d6cdf7ef741fe2bb7f15361": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/3@4113c55081d8a580c6f6fb7725714b2b3f00ed9dfc53e31d2370c2a7a5ee84ef": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/option/3@cee136fe6ff50bcf673a749a4abb034e72d9d44ec7fdb3661729f2bb9e4199c8": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca"
+    },
+    "question/mcq-f2e7b17610f906e2bfcc60d2/trap@450264ab69e749445dc35887f78fbfffc76bf03c2a962279050b2c7c1e1afa29": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
     }
   },
   "corrections": {
