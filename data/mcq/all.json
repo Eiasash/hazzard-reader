@@ -49705,7 +49705,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8 and Ch. 42",
       "locator": "Hazzard 8e, p. 125 (Table 8-5); pp. 619–621 (Tables 42-2 and 42-3)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
@@ -134363,7 +134363,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, pp. 988, 991–992",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
@@ -511060,7 +511060,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
@@ -511416,8 +511416,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A person at risk who sits in a chair needs repositioning every hour, because seated posture puts extreme pressure on the ischial tuberosities or sacrum. The 2 to 3 hour interval applies to turning in bed.**\n\n**A. Every 3 hours.** This is the upper end of the bed-turning range, which fits a patient lying on an improved pressure-reducing surface. It does not fit sitting, which loads the ischial tuberosities and sacrum more.\n**B. Every 2 hours.** This is the traditional bed-turning interval, and she is no longer in bed. It would be right if she stayed in bed, where turning every 2 to 3 hours is recommended depending on her profile and support surface.\n**C. Every hour.** She cannot move independently and is now seated, where pressure is extremely high on the ischial tuberosities when upright and on the sacrum when reclined or slouched. Staff must therefore change her position every hour.\n**D. Every 15 min.** Weight shifts at this interval are taught to individuals who are able to do them, and she cannot move independently. It would be right if she could be taught to shift her own weight.\n\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, p. 684",
-    "ref": "Hazzard 8e, Ch. 46, p. 684",
+    "explanation": "**A person at risk who sits in a chair needs repositioning every hour, because seated posture puts extreme pressure on the ischial tuberosities or sacrum. The 2 to 3 hour interval applies to turning in bed.**\n\n**A. Every 3 hours.** This is the upper end of the bed-turning range, which fits a patient lying on an improved pressure-reducing surface. It does not fit sitting, which loads the ischial tuberosities and sacrum more.\n**B. Every 2 hours.** This is the traditional bed-turning interval, and she is no longer in bed. It would be right if she stayed in bed, where turning every 2 to 3 hours is recommended depending on her profile and support surface.\n**C. Every hour.** She cannot move independently and is now seated, where pressure is extremely high on the ischial tuberosities when upright and on the sacrum when reclined or slouched. Staff must therefore change her position every hour.\n**D. Every 15 min.** Weight shifts at this interval are taught to individuals who are able to do them, and she cannot move independently. It would be right if she could be taught to shift her own weight.\n\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684",
+    "ref": "Hazzard 8e, Ch. 46, pp. 683–684",
     "images": [],
     "topic": 10,
     "law": false,
@@ -511426,11 +511426,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and International Pressure Injury Guideline",
-      "locator": "Hazzard 8e, Ch. 46, p. 684",
+      "locator": "Hazzard 8e, Ch. 46, pp. 683–684",
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
@@ -511487,7 +511487,7 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, p. 684"
+        "text": "\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684"
       }
     ],
     "content_changed": true
@@ -537954,7 +537954,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -540666,7 +540666,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -554200,7 +554200,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -556552,7 +556552,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -556734,7 +556734,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -581218,7 +581218,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Passing the open washroom door twice without entering shows he cannot recognize the place he needs. Simple visual reminders, such as pictures and arrows pointing to the bathroom, address this disorientation.**\n\n**A. Introduce each carer by name.** Naming individuals helps when a patient does not remember names or has aphasia. It would be right if he failed to recognize the carer walking with him and refused to follow.\n**B. Keep the blinds raised during the day.** Raised daytime blinds are an environmental cue for time orientation. It would be right if he slept through the day, stayed awake all night and reached the washroom without hesitation.\n**C. Mark the way with pictures and arrows.** He walks past the open washroom door without entering, a failure to recognize the place, and pictures and arrows pointing to the bathroom are the simple visual reminders meant for this.\n**D. Keep task items in labeled containers.** Labeled containers help when objects needed for a task are not recognized. It would be right if he entered the washroom and then used the soap or denture pot wrongly.\n\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognising the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6",
+    "explanation": "**Passing the open washroom door twice without entering shows he cannot recognize the place he needs. Simple visual reminders, such as pictures and arrows pointing to the bathroom, address this disorientation.**\n\n**A. Introduce each carer by name.** Naming individuals helps when a patient does not remember names or has aphasia. It would be right if he failed to recognize the carer walking with him and refused to follow.\n**B. Keep the blinds raised during the day.** Raised daytime blinds are an environmental cue for time orientation. It would be right if he slept through the day, stayed awake all night and reached the washroom without hesitation.\n**C. Mark the way with pictures and arrows.** He walks past the open washroom door without entering, a failure to recognize the place, and pictures and arrows pointing to the bathroom are the simple visual reminders meant for this.\n**D. Keep task items in labeled containers.** Labeled containers help when objects needed for a task are not recognized. It would be right if he entered the washroom and then used the soap or denture pot wrongly.\n\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognizing the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6",
     "ref": "Hazzard 8e, ch. 60, p. 926, Table 60-6",
     "images": [],
     "topic": 49,
@@ -581281,7 +581281,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognising the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6"
+        "text": "\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognizing the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6"
       }
     ],
     "sourceChecked": {
@@ -581290,7 +581290,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -581382,7 +581382,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
@@ -581582,7 +581582,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A medication review relates the time course of symptoms to recent changes. Entacapone, a catechol-O-methyl transferase inhibitor, can exacerbate hallucinations and delusions, and it is the only drug added before the psychosis began.**\n\n**A. Stop benztropine.** Anticholinergics can exacerbate psychotic symptoms, but this drug was unchanged for years before the hallucinations began; it would be the first to stop if it had been the drug added 10 days ago.\n**B. Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other four drugs were unchanged, so it is the first to stop.\n**C. Stop pramipexole.** Dopaminergic agents can exacerbate psychotic symptoms, but this agonist was unchanged for years; it would be the key if it had been started 10 days ago.\n**D. Stop amantadine.** Amantadine can exacerbate hallucinations and delusions, yet it was unchanged for years and does not fit the onset after the new drug; it would be the key if it had been the new addition 10 days ago.\n\nTrap: Stop benztropine is tempting because anticholinergics head the list of Parkinson disease drugs that can exacerbate psychosis, but it was unchanged for years and the symptoms followed the entacapone addition 10 days earlier.\n\nReference · Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
+    "explanation": "**A medication review relates the time course of symptoms to recent changes. Entacapone, a catechol-O-methyl transferase inhibitor, can exacerbate hallucinations and delusions, and it is the only drug added before the psychosis began.**\n\n**A. Stop benztropine.** Anticholinergics can exacerbate psychotic symptoms, but this drug was unchanged for years before the hallucinations began; it would be the first to stop if it had been the drug added 10 days ago.\n**B. Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other drugs were unchanged, so it is the first to stop.\n**C. Stop pramipexole.** Dopaminergic agents can exacerbate psychotic symptoms, but this agonist was unchanged for years; it would be the key if it had been started 10 days ago.\n**D. Stop amantadine.** Amantadine can exacerbate hallucinations and delusions, yet it was unchanged for years and does not fit the onset after the new drug; it would be the key if it had been the new addition 10 days ago.\n\nTrap: Stop benztropine is tempting because anticholinergics head the list of Parkinson disease drugs that can exacerbate psychosis, but it was unchanged for years and the symptoms followed the entacapone addition 10 days earlier.\n\nReference · Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
     "ref": "Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
     "images": [],
     "topic": 49,
@@ -581602,7 +581602,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other four drugs were unchanged, so it is the first to stop."
+          "body": ". Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other drugs were unchanged, so it is the first to stop."
         }
       ],
       [
@@ -581654,7 +581654,7 @@
       "outcome": "VERIFIED",
       "release": "v842",
       "route": "unpark",
-      "changedAt": "2026-12-17T16:14:50+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "content_changed": true
   },
