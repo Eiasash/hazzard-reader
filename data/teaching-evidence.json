@@ -150588,6 +150588,384 @@
       "locator": "PDF p. 4",
       "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
       "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-32215785006098654c6df570/opening@0b42be4545f47c64ed9bf4aba730a4889a4c063a6deeb59d09e651706d12ec45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/0@16c04b791821ca6ab6f122955d334b32bdc515bc000056e60ac6011d28b144ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/0@2f12fb6e45b2fb4fcb31963e09618858d24bc547daaaa4ce807eab16f58cebd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/1@4751debabba52d43c5bdf722d5620bf5455804c3f2f2bacab51c0b7166651eb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/1@63b3dda68de28f3798d4d3de960cfac9bc806ce1229c3badae1efeba6f2f8dee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/2@5d6b5e6d0c0f714207960a9f529f4f8c7219cbfcd478eec0ccdc480fdb6076f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/2@bdc4ef3eb6905bb07f95dce8dc8ee362ed923f332a67ceb14b0800a53ca3ab27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/3@400540748fafcf5add9e992b21c74cf4c9479abc447fa4568bd9e5d4620e60e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/option/3@65de19fa2736590d70b779b6a93967737e3592ae5a837d798a946675c8de17f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-32215785006098654c6df570/trap@9ae4dead5051d8bc8e21205e01c8fa7ae0247f0c27a1bd7cb456dcd630471acb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "Lymphocytosis only 1 Intermediate Lymphs plus",
+      "sha256": "b211b26736ab4e2dc93aef87b3ca8cbe9b399fc9316c82728d26be79a5bf0d80"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/opening@c4c5f8201cc186433f16db9a92a106036846009fa9f1607531550fca55f17a6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/0@83af09d6dc72ed7d068e8ec9edd58c11472ea7fe1c3e6d8cebb3b2324bcffb1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The median PFS was significantly longer",
+      "sha256": "6ef2c56083624b21b316664c91d6edeab1f39bd1025fa80a0a98b80f6539c28c"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/0@f1bfa30f23915d9627c76ce8c3bed722f010ce24f98a2da7cde8599f64b8b2bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/1@4d89716ea8d930881200ee6b40e975f498449a30daffffac853352cf3363e408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/1@6f95ef78c541024bb0012a7435f554dce46b392e784c8b2b8d6b4e6abc939af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Median OS was 8.5 months in",
+      "sha256": "d30d01f1bcbb4752c98da1b4e8545bb4edd8d57e4037949d4275f64e0c9f3f3f"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/2@6c5276f40b1fe8df39ed4631c5b61bc88867b621f5eee67714be37fbb539840e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The median PFS was significantly longer",
+      "sha256": "6ef2c56083624b21b316664c91d6edeab1f39bd1025fa80a0a98b80f6539c28c"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/2@dae765b68fc02a1e5c2e58236cfdf9889415c181329114f6ecb90cd3f77b40e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "In this study patients who received",
+      "sha256": "72155aa92bfe10d5c47b016d8a7d8e276c99faf6307f607b5eb1d53b32db1beb"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/3@09a0e92ab0c06f2696064b958c54785a850f35d6c8f0593eacc320247ca89b3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "In 2019 the New England Journal",
+      "sha256": "be16acf0f403876816374b7a0c738463881a49ecdab4ede598d195bf9e2b5ccb"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/option/3@0af4a8f7dd8e8d1272ad5e651f66de41b9286890504a13bebe1a8b5537f987fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+    },
+    "question/mcq-3b20d76df450c9e9db11a8e2/trap@af169930e6fd68e315ccfc279f09186270690c3dab77371a76e123dd2ddc343e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Following at least 16 weeks of",
+      "sha256": "019721fdfa02c636548a3bdcd173742f1efa33dd5c188a71f513b710df488665"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/opening@7d31db650d2913187582a299bed9456617f06fc4b0173ae61d4e08fbb220e980": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/option/0@7d2ea80edfa940386075081853d7740b1c4433d2f4d1f3edcddcca1806ef4e46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/option/1@4c7197933d9d80491557d6c223c828d72ea2ed44701d868bbcf4e046dd6f41bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The added toxicity of nab-paclitaxel includes",
+      "sha256": "a4177a399d938aa0fbb859b48fb3562c0b705563a98069cdeb7b90afba52303e"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/option/2@2b0952648046013cfb7edee70b64d2f038603402b471eab56efed16f26755342": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "The added toxicity of nab-paclitaxel includes",
+      "sha256": "a4177a399d938aa0fbb859b48fb3562c0b705563a98069cdeb7b90afba52303e"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/option/3@5fd4a99cb8a92a1159e2723152818d29be83a68651e8d1b6f4c84e0b7d8b1859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014/trap@19047f7059216d6bc1fbb0541ddc33a486756893c65417a07532db3c498b46dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/opening@0fb59f5ea1891ab5c511319935fcba9046eb18210f04315f369069e121f00efe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Atrial septum The atrial septum thickens",
+      "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/0@7165a866250e37f74a34f7d04802771127dc383166929387cd96833067ccfcfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "If on echocardiography a thin hypermobile",
+      "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/0@ffc6abfedeca8d195f45ce52a827dd20a6a425f4deb972b1f0df66a02f58da8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "If on echocardiography a thin hypermobile",
+      "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/1@a414905fe3e74447f8a2a91e1c61203d7b092764962cf2f0466260269f5ba1eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The atrial septum becomes less mobile",
+      "sha256": "06a9ae7d3594c711ec7f4b0abd7337913a5a8f398def9462fcb2c51ec56ea9e4"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/1@dd8e8c144a90e48125106ee33b64f0326c1490dcae82ca68f0105f5b0cdd07cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Atrial septum The atrial septum thickens",
+      "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/2@2479263cffb0611a0f2541681993c5cb0dead79cc8bab6279936bc509b92aa14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/2@89073a4eb8f046dcc6561241e4497e59707fe615aeba47b7d065df3f652e8cab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "An exaggerated form of the age-related",
+      "sha256": "d2fa227e2d80959ef3ded999e7feaa17b289ac86b16878398829199f9be52506"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/3@34319fbf059055aaf582007536e32b849938ab042e66a820b726d9c94777eb92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/3@cdafc2c5c1af7e703bb85668cf171f1a2625a7853159f5d2af4516b91d5bd0a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It can mimic an intracardiac tumor",
+      "sha256": "a3dee97f570014bffe59ef83c5d31a72d21dc44b3f3a2fbc1a8824642f986fd7"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/trap@7971958d0c68c591c1141d260e98af3b5dc1489fde2ae9c54876cddf5b3f6071": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "An exaggerated form of the age-related",
+      "sha256": "d2fa227e2d80959ef3ded999e7feaa17b289ac86b16878398829199f9be52506"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/opening@ec3ddf3d9f778c26d72416a70280b5fdff83106fa6aaec75e6a46da789e01ac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/option/0@17110ed4a4bdec9234a4b233176141db0234996d31ac150e30af8a83151e9fc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "However stage II cancers with high-risk",
+      "sha256": "185a322d4a7a07dac46d899ada262f1d94a71da960fb5b67af18b109aa7db55f"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/option/1@2633bc8455cb9e909354a17aeede8b16b03bf3f8ac31d0b80efad22db78600c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "A benefit for postoperative chemotherapy has",
+      "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/option/2@b803a607a7d5df33d1dd2b0ba98ab97b8a1deca462f0024196be7f50815413e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "Adjuvant therapy localized colon cancer Since",
+      "sha256": "cbc01c9484964047790a6c5fe43201de1cc4898a50a90b917a0a5fe0413954a8"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/option/3@3bfb5af59a137d788c8c96a944f0d529be719e3b7251775f7c924640ea54f75f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "However stage II cancers with high-risk",
+      "sha256": "185a322d4a7a07dac46d899ada262f1d94a71da960fb5b67af18b109aa7db55f"
+    },
+    "question/mcq-a507aad92ccdf6036f58238e/trap@d5602e718942e9cec8b452303b9a3ec6f34756c97054645d7aa5a79873e1f8e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "A benefit for postoperative chemotherapy has",
+      "sha256": "ab12d0db9596c490ed1a3b0590f976334dfd4de7c72e72ae7226d58f8f4f0498"
+    },
+    "question/mcq-e287134451d352d667a7ec85/opening@69ffd73bfa47d483946af60ced116828123fe774e7f6fe38f09fb5402dc1bb9d": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/opening@d2ec322f11073fe2f4ca5418bf4e9b41721de3164acc1ffcc7c13eab318f52e7": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "אם אתה מעסיק עובד זר אתה",
+      "sha256": "e8f8ffb76d8ef7a75e2f1209d626cb324a7f64386ece9e7d599e037c7d3592f5"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/0@2b17c0760c16b4b06fa335554854cd539fe9045a791e587d8e7ae89d391b549d": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "המטפל אינו בן משפחה",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/0@90727b91d96f9860162a5becb2c6922e95628090ab3fbc34eab67e1fdaa828cd": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "המטפל אינו בן משפחה",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/1@bf5b2add80c6495b9585263314b6ab8466999dc7bcc61a98f0a70ddfd01d26e2": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/1@d5348fabeea6a791d41439064c4036d4e2032c02b8fc83b073904e033a28e5eb": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/2@08e71988bd48d2e4fd2e0ad986a241d4dbae230f0475df213d0ea32631f6c795": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/2@78d5f0db1c8c8d04885c4d256fd8e6aeb1106aae582ee3e5cd69b556662bb13f": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/3@c0834ecd39210bc68d7678a3c8d1d1e7527b044ee08137b812cc0046ec804ad0": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "תוכל לקבל את כל קצבת הסיעוד",
+      "sha256": "0f185e85442f686eab66552209dcacc47d19807cdb51bb79b0de794be2d757bf"
+    },
+    "question/mcq-e287134451d352d667a7ec85/trap@903bd8079f53c43c0b9274c6df4ea3f16a832e3749e45e02698139041af988e7": {
+      "source": "guidelines/BTL-2026-long-term-care-cash-benefit-Hebrew.html",
+      "locator": "section: קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד",
+      "firstSix": "המטפל אינו בן משפחה",
+      "sha256": "0239e3c3b5edb4997779b25bf42d959da3035edc1b8bcedaa8385cefdb3bba2c"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/opening@9f880b4220d500909febd96f7395ff20cc8400c60b98dad0e4c00daebe7387ae": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/opening@c3abc5b1176a8662cb15daeb911006161e689ec1c4dccd89a20888274421d029": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/0@a1f3c026f747481fffe4ecf832d2e6644026ebb9e10769cf13aba4cb61181c3c": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/0@ad390d94a9b34b0f50a9286ed2be29c61a25209f335ea068a1c25ff98002100f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/1@9e3df203832c442925d6f30a471682f7cd50cf9b7e26da08158d87c6998a6174": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/2@5b5428778a58cd724960d09626765106df7e67c63b2a48e992d3cfa828c236e4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בקרב הגברים65.5 עבדו במשרה מלאה ו",
+      "sha256": "f153290285da24b2cb454aeb0ead14ab0998072c24dcc1ff8fcef83c0eaa5d68"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/2@9f45d5545a729395e0c6bdbd7af194fd3cbd12706ad13a1206dcdd75095615d5": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בקרב הגברים65.5 עבדו במשרה מלאה ו",
+      "sha256": "f153290285da24b2cb454aeb0ead14ab0998072c24dcc1ff8fcef83c0eaa5d68"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/3@42fa201c7c5aa06ebdac3687848e581593b80aabe7dbe1d2c5d6b3b4766519de": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/option/3@6a0df3271c5f83ce2f8eb44da678856e2c9a2bde71d62eb5f99227d2cf1a6f47": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/trap@0a41dce61acdcc41806ea3448a3e06acea02a8229d9e4793b3dd7e23be5e0255": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-e7fdd928011c4c37fd43d628/trap@534d73796e9d559d7a66b6412168433f5fab5c1ea2f54259cce74863fdfd0976": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
     }
   },
   "corrections": {
