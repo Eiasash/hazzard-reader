@@ -132687,7 +132687,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7 (rivastigmine capsules or oral solution, dose range and titration)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -133990,7 +133990,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
       "locator": "Hazzard 8e, ch. 60, p. 921, Table 60-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -154230,7 +154230,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
       "locator": "Hazzard 8e, p. 1182",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -182867,7 +182867,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, p. 695",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -182960,7 +182960,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 695–696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -183144,7 +183144,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 697–698",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -183330,7 +183330,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -517604,7 +517604,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 (McKhann et al., Alzheimers Dement 2011)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -524926,7 +524926,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "topics": [
       49
@@ -537050,7 +537050,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "content_changed": true
   },
@@ -537160,7 +537160,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A residual of 450 mL on three visits exceeds the 200–300 mL range of high residual urine, where drugs usually fail; his intact hand function makes intermittent catheterization the next step.**\n\n**A. Intermittent catheterization.** It manages retention with overflow incontinence, done by the patient or a caregiver two to four or more times daily, aiming for a residual below about 300 to 400 mL. His 450 mL exceeds that, and his hand function makes it practical.\n**B. Trial of mirabegron therapy.** Drug treatment of incontinence with a high residual is usually not efficacious. A beta-3 agonist would suit urgency with a low residual and controlled blood pressure.\n**C. Alpha-adrenergic blocker use.** Alpha blockers can be first-line for urgency in older men, but with residuals consistently above 200–300 mL they may not avoid catheter drainage. They would be right with a low residual and prostatic symptoms.\n**D. Chronic indwelling catheter.** It is reserved for retention that cannot be managed practically with intermittent catheterization and carries higher risks. It would be right if he had no hand function or help to catheterize.\n\nTrap: Alpha-adrenergic blocker use is tempting because it is a preferred first-line drug for urgency in older men, but with a consistently high residual such drugs usually fail and catheter drainage is still needed.\n\nReference · Hazzard 8e, pp. 714–715, 947.",
+    "explanation": "**A residual of 450 mL on three visits exceeds the 200–300 mL range of high residual urine, where drugs usually fail; his intact hand function makes intermittent catheterization the next step.**\n\n**A. Intermittent catheterization.** It aims to keep the residual below about 300 to 400 mL, and his 450 mL exceeds that. He can do it himself two to four or more times daily, because his hand function is intact.\n**B. Trial of mirabegron therapy.** Drug treatment of incontinence with a high residual is usually not efficacious. A beta-3 agonist would suit urgency with a low residual and controlled blood pressure.\n**C. Alpha-adrenergic blocker use.** Alpha blockers can be first-line for urgency in older men, but with residuals consistently above 200–300 mL they may not avoid catheter drainage. They would be right with a low residual and prostatic symptoms.\n**D. Chronic indwelling catheter.** It is reserved for retention that cannot be managed practically with intermittent catheterization and carries higher risks. It would be right if he had no hand function or help to catheterize.\n\nTrap: Alpha-adrenergic blocker use is tempting because it is a preferred first-line drug for urgency in older men, but with a consistently high residual such drugs usually fail and catheter drainage is still needed.\n\nReference · Hazzard 8e, pp. 714–715, 947.",
     "ref": "Hazzard 8e, pp. 714–715, 947",
     "images": [],
     "topic": 40,
@@ -537173,7 +537173,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intermittent catheterization.** It manages retention with overflow incontinence, done by the patient or a caregiver two to four or more times daily, aiming for a residual below about 300 to 400 mL. His 450 mL exceeds that, and his hand function makes it practical."
+          "body": ". Intermittent catheterization.** It aims to keep the residual below about 300 to 400 mL, and his 450 mL exceeds that. He can do it himself two to four or more times daily, because his hand function is intact."
         }
       ],
       [
@@ -537232,7 +537232,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "content_changed": true
   },
@@ -537324,7 +537324,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "content_changed": true
   },
@@ -564426,7 +564426,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -565420,7 +565420,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
@@ -566966,7 +566966,7 @@
       "outcome": "VERIFIED",
       "release": "v840",
       "route": "unpark",
-      "changedAt": "2026-12-17T14:15:17+00:00"
+      "changedAt": "2026-12-17T14:17:43+00:00"
     },
     "optionRationales": [
       [
