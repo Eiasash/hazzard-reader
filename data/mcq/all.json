@@ -25811,7 +25811,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
       "locator": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -486308,7 +486308,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -508212,7 +508212,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Unexpected hyperkalemia with a creatinine rise that corrects easily with parenteral saline should prompt consideration of adrenal insufficiency, which in older adults may present episodically with fatigue as the only symptom.**\n\n**A. Hemolysis during difficult phlebotomy.** Spurious hyperkalemia from a hemolysed sample does not produce a creatinine rise that corrects with saline on three occasions. It would be right if the plasma potassium were normal while the serum result stayed high.\n**B. Episodic adrenal insufficiency.** Modest adrenal insufficiency in older adults presents episodically with volume depletion, acute kidney injury and hyperkalemia that correct easily with parenteral sodium chloride, often with fatigue as the only symptom. This matches her three saline-responsive episodes.\n**C. Progressive chronic kidney disease.** Reduced kidney function makes older adults prone to hyperkalemia, but a fixed loss of function would not normalize within 48 hours of saline. It would be right if creatinine and potassium stayed high between saline infusions.\n**D. Dual renin-angiotensin system blockade.** Two inhibitors of this axis are a high-risk situation for severe hyperkalemia, but she takes one, lisinopril, and it was continued while values normalized. It would be right if she also took a second inhibitor and potassium fell on withdrawing it.\n\nTrap: Dual renin-angiotensin system blockade tempts because she takes lisinopril, but she takes a single inhibitor that was continued, and the normalization with saline is the pattern of adrenal insufficiency.\n\nReference · Hazzard 8e, Ch. 82, p. 1271",
+    "explanation": "**Unexpected hyperkalemia with a creatinine rise that corrects easily with parenteral saline should prompt consideration of adrenal insufficiency, which in older adults may present episodically with fatigue as the only symptom.**\n\n**A. Hemolysis during difficult phlebotomy.** Spurious hyperkalemia from a hemolyzed sample does not produce a creatinine rise that corrects with saline on three occasions. It would be right if the plasma potassium were normal while the serum result stayed high.\n**B. Episodic adrenal insufficiency.** Modest adrenal insufficiency in older adults presents episodically with volume depletion, acute kidney injury and hyperkalemia that correct easily with parenteral sodium chloride, often with fatigue as the only symptom. This matches her three saline-responsive episodes.\n**C. Progressive chronic kidney disease.** Reduced kidney function makes older adults prone to hyperkalemia, but a fixed loss of function would not normalize within 48 hours of saline. It would be right if creatinine and potassium stayed high between saline infusions.\n**D. Dual renin-angiotensin system blockade.** Two inhibitors of this axis are a high-risk situation for severe hyperkalemia, but she takes one, lisinopril, and it was continued while values normalized. It would be right if she also took a second inhibitor and potassium fell on withdrawing it.\n\nTrap: Dual renin-angiotensin system blockade tempts because she takes lisinopril, but she takes a single inhibitor that was continued, and the normalization with saline is the pattern of adrenal insufficiency.\n\nReference · Hazzard 8e, Ch. 82, p. 1271",
     "ref": "Hazzard 8e, Ch. 82, p. 1271",
     "images": [],
     "topic": 69,
@@ -508226,14 +508226,14 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hemolysis during difficult phlebotomy.** Spurious hyperkalemia from a hemolysed sample does not produce a creatinine rise that corrects with saline on three occasions. It would be right if the plasma potassium were normal while the serum result stayed high."
+          "body": ". Hemolysis during difficult phlebotomy.** Spurious hyperkalemia from a hemolyzed sample does not produce a creatinine rise that corrects with saline on three occasions. It would be right if the plasma potassium were normal while the serum result stayed high."
         }
       ],
       [
@@ -509050,7 +509050,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -519620,7 +519620,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -520176,7 +520176,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 911 and Table 59-7, p. 912",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -522482,7 +522482,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -531880,7 +531880,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -539678,7 +539678,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -541310,7 +541310,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -543118,7 +543118,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -547918,7 +547918,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When a specified plan involves a firearm kept at home and is not imminent, removing the means lowers immediate risk, and this may involve contacting someone in the patient's life.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** Hospitalization is considered when the plan is imminent and means are readily available, but his plan depends on worsening pain, not on acting soon. It would be right if he said he intended to act tonight.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son visits weekly and can be contacted to help with this.\n\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand ... but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018.",
+    "explanation": "**When a specified plan involves a firearm kept at home and is not imminent, removing the means lowers immediate risk, and this may involve contacting someone in the patient's life.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** Hospitalization is considered when the plan is imminent and means are readily available, but his plan depends on worsening pain, not on acting soon. It would be right if he said he intended to act tonight.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son visits weekly and can be contacted to help with this.\n\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand, but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018.",
     "ref": "Hazzard 8e, ch. 65, pp. 1008, 1018",
     "images": [],
     "topic": 7,
@@ -547981,7 +547981,7 @@
         ]
       },
       {
-        "text": "\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand ... but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018."
+        "text": "\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand, but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018."
       }
     ],
     "sourceChecked": {
@@ -547990,7 +547990,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -548082,7 +548082,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -552406,7 +552406,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -552588,7 +552588,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -558930,7 +558930,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -559112,7 +559112,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -560238,7 +560238,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -560330,7 +560330,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -574080,7 +574080,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -574172,7 +574172,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -578644,7 +578644,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -578936,7 +578936,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When both first-line classes, dopamine agonists and alpha-2-delta calcium channel ligands, have given no relief, low-dose opiates including methadone are an option for refractory restless legs syndrome.**\n\n**A. Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist.\n**B. Gabapentin enacarbil.** It belongs to the same alpha-2-delta class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Benzodiazepines have long been used for intermittent restless legs syndrome on a limited evidence base, and her symptoms are nightly. It would be right if symptoms were intermittent.\n\nTrap: Gabapentin enacarbil is tempting as the only drug approved for restless legs syndrome, but it is a calcium channel ligand like the pregabalin that has already failed.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653",
+    "explanation": "**When both first-line classes, dopamine agonists and calcium channel ligands, have given no relief, low-dose opiates including methadone are an option for refractory restless legs syndrome.**\n\n**A. Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist.\n**B. Gabapentin enacarbil.** It belongs to the same calcium channel ligand class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Benzodiazepines have long been used for intermittent restless legs syndrome on a limited evidence base, and her symptoms are nightly. It would be right if symptoms were intermittent.\n\nTrap: Gabapentin enacarbil is tempting as the only drug approved for restless legs syndrome, but it is a calcium channel ligand like the pregabalin that has already failed.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653",
     "ref": "Hazzard 8e, ch. 44, pp. 652–653",
     "images": [],
     "topic": 13,
@@ -578956,7 +578956,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gabapentin enacarbil.** It belongs to the same alpha-2-delta class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried."
+          "body": ". Gabapentin enacarbil.** It belongs to the same calcium channel ligand class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried."
         }
       ],
       [
@@ -578976,7 +578976,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**When both first-line classes, dopamine agonists and alpha-2-delta calcium channel ligands, have given no relief, low-dose opiates including methadone are an option for refractory restless legs syndrome.**\n"
+        "text": "**When both first-line classes, dopamine agonists and calcium channel ligands, have given no relief, low-dose opiates including methadone are an option for refractory restless legs syndrome.**\n"
       },
       {
         "options": [
@@ -579008,7 +579008,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -582914,7 +582914,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Inability to close the eyes tightly or whistle is facial weakness, the typical start of facioscapulohumeral dystrophy, which spares the extraocular and pharyngeal muscles and later reaches the shoulder and pelvic girdles.**\n\n**A. Oculopharyngeal dystrophy.** It begins in the fifth or sixth decade with bilateral ptosis, which can be asymmetric, and dysphagia, and limb weakness is a late finding; it would be right if eyelid drooping and swallowing difficulty had preceded the limb weakness.\n**B. Inclusion body myositis.** Asymmetric weakness, or distal as well as proximal weakness, points to this disorder; it would be right if the weakness were asymmetric or involved the distal muscles instead of both shoulders and hips.\n**C. Facioscapulohumeral dystrophy.** It is autosomal dominant and typically begins with facial weakness, such as inability to tightly close the eyes or whistle, then proceeds caudally to the shoulder and pelvic girdles. Mildly raised creatine kinase and a nonspecific myopathic pattern fit, and the diagnosis is made by molecular genetic testing of blood.\n**D. Late-onset limb-girdle dystrophy.** Its description centres on scapular and pelvic girdle weakness with the legs affected earlier and more severely than the arms; it would be right if leg weakness clearly preceded and exceeded arm weakness with no facial involvement.\n\nTrap: Late-onset limb-girdle dystrophy is tempting because shoulder and hip weakness with mildly raised creatine kinase and a nonspecific myopathic pattern fits every late-onset dystrophy, but being unable to close the eyes tightly is facial weakness, which marks the onset of facioscapulohumeral dystrophy.\n\nReference · Hazzard 8e, ch. 100, pp. 1590 and 1599.",
+    "explanation": "**Inability to close the eyes tightly or whistle is facial weakness, the typical start of facioscapulohumeral dystrophy, which spares the extraocular and pharyngeal muscles and later reaches the shoulder and pelvic girdles.**\n\n**A. Oculopharyngeal dystrophy.** It begins in the fifth or sixth decade with bilateral ptosis, which can be asymmetric, and dysphagia, and limb weakness is a late finding; it would be right if eyelid drooping and swallowing difficulty had preceded the limb weakness.\n**B. Inclusion body myositis.** Asymmetric weakness, or distal as well as proximal weakness, points to this disorder; it would be right if the weakness were asymmetric or involved the distal muscles instead of both shoulders and hips.\n**C. Facioscapulohumeral dystrophy.** It is autosomal dominant and typically begins with facial weakness, such as inability to tightly close the eyes or whistle, then proceeds caudally to the shoulder and pelvic girdles. Mildly raised creatine kinase and a nonspecific myopathic pattern fit, and the diagnosis is made by molecular genetic testing of blood.\n**D. Late-onset limb-girdle dystrophy.** Its description centers on scapular and pelvic girdle weakness with the legs affected earlier and more severely than the arms; it would be right if leg weakness clearly preceded and exceeded arm weakness with no facial involvement.\n\nTrap: Late-onset limb-girdle dystrophy is tempting because shoulder and hip weakness with mildly raised creatine kinase and a nonspecific myopathic pattern fits every late-onset dystrophy, but being unable to close the eyes tightly is facial weakness, which marks the onset of facioscapulohumeral dystrophy.\n\nReference · Hazzard 8e, ch. 100, pp. 1590 and 1599.",
     "ref": "Hazzard 8e, ch. 100, pp. 1590 and 1599",
     "images": [],
     "topic": 56,
@@ -582948,7 +582948,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Late-onset limb-girdle dystrophy.** Its description centres on scapular and pelvic girdle weakness with the legs affected earlier and more severely than the arms; it would be right if leg weakness clearly preceded and exceeded arm weakness with no facial involvement."
+          "body": ". Late-onset limb-girdle dystrophy.** Its description centers on scapular and pelvic girdle weakness with the legs affected earlier and more severely than the arms; it would be right if leg weakness clearly preceded and exceeded arm weakness with no facial involvement."
         }
       ]
     ],
@@ -582986,7 +582986,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -584358,7 +584358,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Healthy older adults learn more slowly and reach a lower total, but the proportion of what they learned that they keep stays stable, here 6 of 7 words at the 30-minute delay. Rapid forgetting is the Alzheimer pattern.**\n\n**A. Rapid forgetting, impaired storage.** Rapid forgetting would leave her with few of the 7 learned words after the delay, whereas she kept 6 of 7. It would be the key if she recalled only a few words and recognition were also poor.\n**B. Retrieval failure, preserved storage.** Retrieval failure would show as weak delayed recall, whereas she recalled 6 of 7 words. It would be the key if she recalled only a few of the 7 words despite adequate learning.\n**C. Working memory deficit, poor encoding.** A working memory deficit shows on tasks of divided or complex attention, and she kept 6 of the 7 words she learned. It would be the key if she failed complex attention tasks while simple span held.\n**D. Slow acquisition, intact retention.** Reaching 7 words, fewer than younger adults, fits the slower learning curve and lower total of healthy ageing. She kept 6 of the 7 words at the delay, so the proportion retained is stable.\n\nTrap: Rapid forgetting, impaired storage is tempting because she misplaces items and her total of 7 words is low, but the deciding measure is the 6 of 7 words kept after the delay.\n\nReference · Hazzard 8e, ch. 57, pp. 855 and 867.",
+    "explanation": "**Healthy older adults learn more slowly and reach a lower total, but the proportion of what they learned that they keep stays stable, here 6 of 7 words at the 30-minute delay. Rapid forgetting is the Alzheimer pattern.**\n\n**A. Rapid forgetting, impaired storage.** Rapid forgetting would leave her with few of the 7 learned words after the delay, whereas she kept 6 of 7. It would be the key if she recalled only a few words and recognition were also poor.\n**B. Retrieval failure, preserved storage.** Retrieval failure would show as weak delayed recall, whereas she recalled 6 of 7 words. It would be the key if she recalled only a few of the 7 words despite adequate learning.\n**C. Working memory deficit, poor encoding.** A working memory deficit shows on tasks of divided or complex attention, and she kept 6 of the 7 words she learned. It would be the key if she failed complex attention tasks while simple span held.\n**D. Slow acquisition, intact retention.** Reaching 7 words, fewer than younger adults, fits the slower learning curve and lower total of healthy aging. She kept 6 of the 7 words at the delay, so the proportion retained is stable.\n\nTrap: Rapid forgetting, impaired storage is tempting because she misplaces items and her total of 7 words is low, but the deciding measure is the 6 of 7 words kept after the delay.\n\nReference · Hazzard 8e, ch. 57, pp. 855 and 867.",
     "ref": "Hazzard 8e, ch. 57, pp. 855 and 867",
     "images": [],
     "topic": 75,
@@ -584392,7 +584392,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Slow acquisition, intact retention.** Reaching 7 words, fewer than younger adults, fits the slower learning curve and lower total of healthy ageing. She kept 6 of the 7 words at the delay, so the proportion retained is stable."
+          "body": ". Slow acquisition, intact retention.** Reaching 7 words, fewer than younger adults, fits the slower learning curve and lower total of healthy aging. She kept 6 of the 7 words at the delay, so the proportion retained is stable."
         }
       ]
     ],
@@ -584430,7 +584430,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -584540,7 +584540,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive changes in chronic obstructive pulmonary disease appear due to hypoxemia, and most studies show modest cognitive improvement with oxygen therapy. His saturation of 86% on room air shows the hypoxemia to correct.**\n\n**A. Long-term home oxygen treatment.** His saturation of 86% on room air shows hypoxemia, the cause of the cognitive changes in chronic obstructive pulmonary disease, and most studies show modest cognitive improvement with oxygen therapy.\n**B. Daily replacement of B vitamins.** Repletion is recommended when applicable, such as a documented low level, but supplementation lowers homocysteine without widely reported cognitive benefit; it would be right if his B12 were low.\n**C. Positive airway pressure.** It may improve some aspects of cognition in some patients with obstructive sleep apnea, but his deficits follow hypoxemia from lung disease; it would be right if a sleep study showed sleep apnea and his awake saturation were normal.\n**D. Tighter type 2 diabetes control.** Successful treatment of type 2 diabetes has been shown to improve cognitive function, but his diabetes is not described as poorly controlled; it would be right if hyperglycemia were documented and his saturation were normal.\n\nTrap: Daily replacement of B vitamins looks routine for any older adult with cognitive complaints, but it is recommended when applicable and brings no widely reported cognitive benefit, whereas his documented problem is hypoxemia.\n\nReference · Hazzard 8e, ch. 57, p. 860.",
+    "explanation": "**Cognitive changes in chronic obstructive pulmonary disease appear due to hypoxemia, and most studies show modest cognitive improvement with oxygen therapy. His saturation of 86% on room air shows the hypoxemia to correct.**\n\n**A. Long-term home oxygen treatment.** His saturation of 86% on room air shows hypoxemia, the cause of the cognitive changes in chronic obstructive pulmonary disease, and most studies show modest cognitive improvement with oxygen therapy.\n**B. Daily replacement of B vitamins.** Repletion is recommended when applicable, such as a documented low level, but supplementation lowers homocysteine without widely reported cognitive benefit; it would be right if a low vitamin level were found.\n**C. Positive airway pressure.** It may improve some aspects of cognition in some patients with obstructive sleep apnea, but his deficits follow hypoxemia from lung disease; it would be right if a sleep study showed sleep apnea and his awake saturation were normal.\n**D. Tighter type 2 diabetes control.** Successful treatment of type 2 diabetes has been shown to improve cognitive function, but his diabetes is not described as poorly controlled; it would be right if hyperglycemia were documented and his saturation were normal.\n\nTrap: Daily replacement of B vitamins looks routine for any older adult with cognitive complaints, but it is recommended when applicable and brings no widely reported cognitive benefit, whereas his documented problem is hypoxemia.\n\nReference · Hazzard 8e, ch. 57, p. 860.",
     "ref": "Hazzard 8e, ch. 57, p. 860",
     "images": [],
     "topic": 75,
@@ -584560,7 +584560,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily replacement of B vitamins.** Repletion is recommended when applicable, such as a documented low level, but supplementation lowers homocysteine without widely reported cognitive benefit; it would be right if his B12 were low."
+          "body": ". Daily replacement of B vitamins.** Repletion is recommended when applicable, such as a documented low level, but supplementation lowers homocysteine without widely reported cognitive benefit; it would be right if a low vitamin level were found."
         }
       ],
       [
@@ -584612,7 +584612,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -585064,7 +585064,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -585516,7 +585516,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -585788,7 +585788,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -589300,7 +589300,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "content_changed": true
   },
@@ -591314,7 +591314,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -591406,7 +591406,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -591678,7 +591678,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
@@ -593480,7 +593480,7 @@
       "outcome": "VERIFIED",
       "release": "v846",
       "route": "unpark",
-      "changedAt": "2026-12-17T21:09:25+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
     "optionRationales": [
       [
