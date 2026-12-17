@@ -261067,7 +261067,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "Hazzard 8e, ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     }
   },
   {
@@ -262122,7 +262122,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
       "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "optionRationales": [
       [
@@ -264557,7 +264557,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -265093,7 +265093,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, ch. 92, pp. 1445–1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "content_changed": true
   },
@@ -265187,7 +265187,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "content_changed": true
   },
@@ -265774,7 +265774,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100,000 per microliter.**\n\n**A. Stage 1, intermediate risk.** Stage 1 is lymphocytosis with enlarged nodes alone, but her palpable spleen moves her to stage 2. It would be right if neither her spleen nor her liver were enlarged.\n**B. Stage 2, intermediate risk.** Lymphocytosis plus an enlarged spleen defines stage 2, with or without enlarged nodes. Her hemoglobin of 12.1 g/dL and platelets of 130,000 per microliter exclude the higher stages.\n**C. Stage 3, with high-risk disease.** Stage 3 requires hemoglobin below 11 g/dL, and hers is 12.1 g/dL. It would be right if her hemoglobin were below 11 g/dL, even with the enlarged spleen.\n**D. Stage 4, with high-risk disease.** Stage 4 requires platelets below 100,000 per microliter, and hers are 130,000. It would be right if her platelet count were below 100,000 per microliter.\n\nTrap: Stage 1, intermediate risk tempts because enlarged cervical nodes alone define stage 1, but her palpable spleen places her in stage 2.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7.",
+    "explanation": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100 thousand per microliter.**\n\n**A. Stage 1, intermediate risk.** Stage 1 is lymphocytosis with enlarged nodes alone, but her palpable spleen moves her to stage 2. It would be right if neither her spleen nor her liver were enlarged.\n**B. Stage 2, intermediate risk.** Lymphocytosis plus an enlarged spleen defines stage 2, with or without enlarged nodes. Her hemoglobin of 12.1 g/dL and platelets of 130,000 per microliter exclude the higher stages.\n**C. Stage 3, with high-risk disease.** Stage 3 requires hemoglobin below 11 g/dL, and hers is 12.1 g/dL. It would be right if her hemoglobin were below 11 g/dL, even with the enlarged spleen.\n**D. Stage 4, with high-risk disease.** Stage 4 requires platelets below 100 thousand per microliter, and hers are above that. It would be right if her platelet count were below 100 thousand per microliter.\n\nTrap: Stage 1, intermediate risk tempts because enlarged cervical nodes alone define stage 1, but her palpable spleen places her in stage 2.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7.",
     "ref": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
     "images": [],
     "topic": 53,
@@ -265790,7 +265790,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 95, Table 95-7",
       "locator": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "optionRationales": [
       [
@@ -265818,13 +265818,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stage 4, with high-risk disease.** Stage 4 requires platelets below 100,000 per microliter, and hers are 130,000. It would be right if her platelet count were below 100,000 per microliter."
+          "body": ". Stage 4, with high-risk disease.** Stage 4 requires platelets below 100 thousand per microliter, and hers are above that. It would be right if her platelet count were below 100 thousand per microliter."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100,000 per microliter.**\n"
+        "text": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100 thousand per microliter.**\n"
       },
       {
         "options": [
@@ -571040,7 +571040,7 @@
       "outcome": "VERIFIED",
       "release": "v838",
       "route": "unpark",
-      "changedAt": "2026-12-17T11:45:10+00:00"
+      "changedAt": "2026-12-17T11:45:36+00:00"
     },
     "optionRationales": [
       [
