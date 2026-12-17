@@ -261067,7 +261067,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "Hazzard 8e, ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     }
   },
   {
@@ -262122,7 +262122,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
       "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "optionRationales": [
       [
@@ -264557,7 +264557,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -265093,7 +265093,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, ch. 92, pp. 1445–1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "content_changed": true
   },
@@ -265113,7 +265113,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n\n**A. Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks.\n**B. Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX.\n**C. Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone in a 2017 study. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival.\n**D. Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied.\n\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446.",
+    "explanation": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n\n**A. Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks.\n**B. Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX.\n**C. Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival.\n**D. Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied.\n\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446.",
     "ref": "Hazzard 8e, p. 1446",
     "images": [],
     "topic": 26,
@@ -265142,7 +265142,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone in a 2017 study. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival."
+          "body": ". Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival."
         }
       ],
       [
@@ -265187,7 +265187,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "content_changed": true
   },
@@ -265790,7 +265790,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 95, Table 95-7",
       "locator": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "optionRationales": [
       [
@@ -571026,7 +571026,7 @@
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n\n**א. נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת.\n**ב. שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע.\n**ג. עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ-12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה.\n**ד. עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ-12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות.\n\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו-7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026.",
+    "explanation": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n\n**א. נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת.\n**ב. שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע.\n**ג. עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ־12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה.\n**ד. עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ־12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות.\n\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו־7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026.",
     "ref": "המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026",
     "images": [],
     "topic": 35,
@@ -571040,7 +571040,7 @@
       "outcome": "VERIFIED",
       "release": "v838",
       "route": "unpark",
-      "changedAt": "2026-12-17T11:44:01+00:00"
+      "changedAt": "2026-12-17T11:45:10+00:00"
     },
     "optionRationales": [
       [
@@ -571061,14 +571061,14 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ-12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה."
+          "body": ". עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ־12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ-12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות."
+          "body": ". עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ־12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות."
         }
       ]
     ],
@@ -571097,7 +571097,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו-7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026."
+        "text": "\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו־7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026."
       }
     ],
     "content_changed": true
