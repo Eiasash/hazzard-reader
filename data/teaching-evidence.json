@@ -157488,6 +157488,444 @@
       "locator": "p. 1202",
       "firstSix": "DOACs are recommended as first-line therapy",
       "sha256": "cc213d7e281a82ac73dfbdfad1b63dd28459fa541595582cb824fc2f23c04412"
+    },
+    "question/mcq-22606525c0561b696fa074df/opening@44502b16f5de6c2fafecefe110286b0759402e0d22fc94dd39b67eb5e4030f07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "pivotal studies in adults with advanced",
+      "sha256": "54eddd255a7d915ec344a101eb7f4903245d19b09ab9f474b89a7cdd01358e83"
+    },
+    "question/mcq-22606525c0561b696fa074df/opening@6325a14e8501886ebdd5be7885a9d711280eb6c3ce74f162a4bf09007baae8ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/0@410d2f3c2b732eeab5b4d68a69cd5c5e1ef0e3514d0d057f4b68a261a66369c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/0@776b90590e8085fee8ea3cafdde2bea10f1e3d1374c981251977a434e1ed65a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "The targeted agents had comparable benefits",
+      "sha256": "8f69c6c142d4e3fd63db0f435e6067983ac445b2909cf65bf5d07b242e208da8"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/1@16bfe43482cbbed62d9643c9962a869bbc3c0923f1a0e73112ca3a8adfe5ec17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "The adults receiving regorafenib had a",
+      "sha256": "d9dd861f3a032f6bdcbd303035cb0b9789407f75cbeff9447e7d2c385d7a86d8"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/1@dfeabf1342143cf39f0ff6b419dfb706630f5c65dea2a18de0c43f7f938368b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "In the phase III international CORRECT",
+      "sha256": "c7ccd1862df3278ce4c09c74d7d6681132507c6ff9a8b4fea9b6fde07a98ba44"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/2@7bd403a9fe31eb52b8e63b680f19ddd6df4065e8b2e3923523f96704ad57d505": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/2@9fa4dd8b3613cb91d1887c229eb704f49f178f0d87693a140dacfcef30cc84af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "pivotal studies in adults with advanced",
+      "sha256": "54eddd255a7d915ec344a101eb7f4903245d19b09ab9f474b89a7cdd01358e83"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/3@565fe405be48df00fefa177c137ffd193300d0f79b73605c1f9e1d8acd189800": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Pembrolizumab Checkpoint inhibitor therapy has been",
+      "sha256": "d85ecdd41702d675215960e1a6d9de6837d5d510b86632a47ac225a04c33c8ad"
+    },
+    "question/mcq-22606525c0561b696fa074df/option/3@ea43c58e4a723ec43c5d91fc3fd5ca6209d45785ea49538db168e0e2d57168c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "Pembrolizumab Checkpoint inhibitor therapy has been",
+      "sha256": "d85ecdd41702d675215960e1a6d9de6837d5d510b86632a47ac225a04c33c8ad"
+    },
+    "question/mcq-22606525c0561b696fa074df/trap@a45d2ab93e62a63209fd28782dd023ab3567747c937f813a2b1615a66a126d33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "For adults with metastatic CRC if",
+      "sha256": "ee7e4557247b35ae103d6b8e3b8664158aeaffd771b42233f4911017b27992be"
+    },
+    "question/mcq-254179300c957a87a5de164a/opening@3786a8d90115f3545d098ca64374b941c7faaeec8636d46213ee6555267617ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Certain patient characteristics such as advanced",
+      "sha256": "908973b46013baf5f02f4cd2ab45a95135e616ca0fde5a2c43ceef559b98fc89"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/0@99befd2bd4f82dd88a026dbfecc41ed91bec0e1a6d072f542d9283de4750e06c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "More than three injections within a",
+      "sha256": "e76368c4cd470d6ba9e577d2868441d0fe1a163d7dc4eca1606354d8f759659c"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/0@c205387ebb682ce04e7cab288f37469fbd3cf7f0bd7a29d1c96b908098e49104": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "More than three injections within a",
+      "sha256": "e76368c4cd470d6ba9e577d2868441d0fe1a163d7dc4eca1606354d8f759659c"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/1@75188bf4ca606daeb6fc7ae21df528bf5f4ba56f21362ce484e7d21659acea26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Certain patient characteristics such as advanced",
+      "sha256": "908973b46013baf5f02f4cd2ab45a95135e616ca0fde5a2c43ceef559b98fc89"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/1@78ed9f6b9bdcfac9ed46e915b2a23f6d6fbd8fdfcd7c882c87958b21cb086256": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Surgical Interventions Surgical intervention should be",
+      "sha256": "12104ae47772ba131f3328a81135b567a08b51bdd0b208804947329529df43ca"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/2@0d671807f7cd5e3764c3718d7de1bbf4599759d792cece6fb3e933a6417cbeca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "It may be considered in patients",
+      "sha256": "00706dc632dca59c52aa54e975e2be06b12e2ecc518fd3a6e65d3c8a07bb76b5"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/2@7e47efcd8ee5055689db5f5be558738b5070b297170ab5a3a4346ef4023e6f4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "It may be considered in patients",
+      "sha256": "00706dc632dca59c52aa54e975e2be06b12e2ecc518fd3a6e65d3c8a07bb76b5"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/3@98bfe27beffe235aeb232bea40f3ae299420a4543678c71053a60e2a58cffe6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Patients must also be healthy enough",
+      "sha256": "c73f68207de64bed7ff8049cc3443e6b446ce85b9081327b69afbd0c48fa6c28"
+    },
+    "question/mcq-254179300c957a87a5de164a/option/3@d72cf63ab0ad78a0243bbab459a4eab6c9d01be509c7a2dfd2c4add8fefb2a6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Patients must also be healthy enough",
+      "sha256": "c73f68207de64bed7ff8049cc3443e6b446ce85b9081327b69afbd0c48fa6c28"
+    },
+    "question/mcq-254179300c957a87a5de164a/trap@42483a45024118f7005f2b035c4d88d814876599e52d769b949442b0082cefec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 789",
+      "firstSix": "Certain patient characteristics such as advanced",
+      "sha256": "908973b46013baf5f02f4cd2ab45a95135e616ca0fde5a2c43ceef559b98fc89"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/opening@7b9ec8681360269950baab81fb5a80b2fc0fa6d8a40e013d9c8f5b213ba468dc": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/opening@d5b35c15762dff06c575f8d242e9690c535e0db685684cb366e8e97f1aceb10e": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/0@7da71257af07da7f619816c72324a1968397f0549d4bd106d7f729b08e8ea540": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/0@be7bc0f9c66e082e31b166739458f7b6c0316b9df9caabb29b849812bd3e8094": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/1@730969f5b31b70e57895d1d0c064d91b85207a80d7c03430fb1f0527f7643845": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/1@a923bc069e585fb9d7268e5d62f2318901e8fa5726bfd4d49ea51abd25c9ba42": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Jלא Jניתן Jלתת Jשיקום Jנאות Jבקהילה",
+      "sha256": "f07da56cd2f95fd6b4537ab0a8812aad9c14f1ef2bb29288898046af59a278e1"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/2@297676c55a15e9261732276dcc0a6555c885dbd13733883198d8ba4022d84599": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
+      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/2@613f711ecc8dc009d5c06e5405ae804c9a95431e58aa04577d14c586e5715230": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JלאחרJקטיעתJגפיים J J",
+      "sha256": "dfb51aa718d031e8820e546bfaadbcbf2a4fbae536a1201101c5b593faccec34"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/3@7aef9fa87796d7e234f636e38b696e65738e9d9e194e3ccd9048d9c67ecdce5e": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/option/3@989b7fef1a510b7d78ab1c83f247716d8159ecd3951457709fa35a8f31fd6b7e": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4"
+    },
+    "question/mcq-5e5f55bf19cc80f1c05a891f/trap@aa1f4a6679a6ad4434e6bea89e9b41fe706b5da46b3b59bd349ce929c4e32a1d": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/opening@14f5229ae1abc7e7182c0c5922af0c64bfceaa2f352394f11afb4c8024a190e0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/0@874877af8a52d49f27e40d22178ac796c81bc1e854b00b2b1e7b962335d56385": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/0@9b3535929b24839e848f6ba22bc826c57fb19bef082cfe42f5c4a6866406d3cc": {
+      "source": "law-sources-2026/amend16.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "ניתן אישור מקבל החלטות זמני רשאי",
+      "sha256": "d44a8627db6c1cd370e4817ce7ed91c5bf4466df8b8d73e3afa49dc91722cc1f"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/1@c5a1e708b5f010f337fda1251a8b01a9d221c74f454371ced7664539aba70eb3": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/1@ef7ae233006ed9fc4bf070e664f4494111d13b5083725bab08d9676408f09b50": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/2@a8343d9537c66eda69f6c619d84d6ecbc72f1750424bc45309e3889baed41101": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/2@cb3484df62c4d27963c40140f9f9d3f18e78658895d8a16aa9eb9f2525af93d5": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/3@06f398ff493fc229e416c86ea1be6e5a3a5ae704a3779e884d3cf0d4a96fb426": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/option/3@4f9931370fa20977d727d9c9275c62ca1bca70f4a43283120838ea9e5386f143": {
+      "source": "law-sources-2026/amend16.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "481 ספר החוקיספז 9413 םיקוחה רספר",
+      "sha256": "253b1f2f425f0eba1155d279599f1d38400a25974e9068275d57ca9a094cd901"
+    },
+    "question/mcq-65787d0b3cf396198fbda2f4/trap@168017cedb06a4ebb144933f85bc574b2b92b286ebbc71f6e747e8a25a96f3fa": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/opening@976457d38a29e46ead11b6d49125a3fa3922541f20c562b1370d700bf54affbd": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/opening@9999032e43edba27d4a893a1ec88f8fa4657ae80a50541a1e1bbe39065472c52": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/0@10d6342b0776103987571088b967799d86dd0a1f8908728e3e37356b5b39f3b8": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
+      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/0@4c58dc1d77839dfe9d3b7bd9057fa4717543ecd9b2b9c660e757c3ddf05fd9ec": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/1@85af3fe71cef217cbae3d552b3c248e96f344765fb407a5600734968136e2e81": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/1@b240ca490c9159bbd896aaf1d5b5bb7ede90f6f7ca37c7d86dbdb55804286acd": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "10 מטופל בהנשמה ממושכת חולה הזקוק",
+      "sha256": "31b6e4665e9d8607aa929d3dd4bd8c0af8aa8e77c909f92de13a212f7223a175"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/2@5141fb61964abc18064c4d5f336a176ea5c22e8fdf4d2852094583a1968906b0": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/2@d2be290de9e980d0be5bdcdff136b19bf5a871c2be36282db3519700ce6ba4a8": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/3@0857794255258f9e97060fb551e4978ed8296ecbe458e7747cb572a3d1b36f83": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/option/3@97d4a5a6f7c80cc25c82daaedc7f5e02a8a27053d05919799ae3599b76d8d168": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119"
+    },
+    "question/mcq-8dc6ad6e3dad26549ca6e5d3/trap@156dc7981d0cc47b5be9358dd01584976f7ecdd2bb62680a7a786c2f9b76673b": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ ב מטופלJתת-אקוטי JשאינוJסיעודיJ J תשושJנפשJבאופןJקבועJוהינוJ",
+      "sha256": "968ff30cf3108bc39dcb10713424f4c2f130b634520b7dd2d550ae7666d633d5"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/opening@67df8747af395834e3d90bf033116b321e670ef9f63dfddad3257445c4571d5e": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "דיווח ל מכון הרפואי לבטיחות בדרכים",
+      "sha256": "c475980746130a031cbe590207b01a5d219dd210b621e2794679fcd6a339ea71"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/opening@fbb9b686931149486b037162510c6025055b1d51daf634ab6e5a7f6b5a749a9f": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/0@402a29adbee0556cfa7b6ef1097004d7b50a68a26834ac6ae5172815ef399f02": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/0@8760b74f7f2c5375e98424963fb88f3b6629be974f88ec99df29aaf5952f3e59": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "דיווח ל מכון הרפואי לבטיחות בדרכים",
+      "sha256": "c475980746130a031cbe590207b01a5d219dd210b621e2794679fcd6a339ea71"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/1@3d36500809890cfecc4e60465340663ddba150f9885ca0d25926a363f19968f6": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אירוע לבבי עם פרוגנוזה חיובית וחזרה",
+      "sha256": "4e356889dbe0824dd4f1f9dfbbcc08efb5c890c6efa5c86af14093dc47ce6a8e"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/1@a7c57ca840d80bf91dd2125f6eb08064680fc6e3cd21433cbaa81f64a58c6808": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/2@50ebe03b8edc46a31f0d0a6543ad147b6e367f4651a10dee42a8bb86d14870bf": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/2@e601e310b4934c57ba04f995dfe86773ae4d608e52b20a6224aa7b2842999407": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/3@cd6faf80bf42242ca7147d669e0b9b622078728bf3f99de658fd70c980098561": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אין לדווח על מצבים אקוטיים זמניים",
+      "sha256": "b923f2db28c3939bbdc568992501b85d40ce63a743e94ad4e0751eca90a8ae3a"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/option/3@d64f80024d1647d25487b98f784dfdce81b4330ec231dd65ecb717ed54e11e3c": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "תחילת נטילת תרופה עם השפעה זמנית",
+      "sha256": "bbb0e2af1448b43608fcb3617b44c3bfe179aad938fd0608ce0095431244a698"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66/trap@eb91683fc4c266867191efecd63f71ab2ed01bbc4cf83ceacf222ae75ad79955": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במקביל לדיווח יש להבהיר לנבדק כי",
+      "sha256": "74630c464080e7d64d708a9f45b6aea443eccae5130e9f2069fc637ad4f6f51d"
+    },
+    "question/mcq-ede243a9ac371de617feac44/opening@7f6d0d1c9edc41812a65681deb646002f63b13339ab000247d447e93fa47d4e1": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/0@6c9326b140445c9a0feaf1ee0fec0189f8d1ef8ccb85f0b3a265c23444493df5": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/0@950ba826f09494150bf520797f2218217df9846ebb55690a2229dc3f9311ec16": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/1@7bdfae27ca0b756542d5683d04bdd15ea7163b39ba805d83c48f0b1b2b8d9e01": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/1@a1034c20c234d3020cec1c1a5c79999b8bd9b881a6ccf001fa38fa3acef68c33": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2 הנחיות הקשורות לאופק אישפוז פרוגנוזה",
+      "sha256": "da5831831057ab378a803a858d67a3557d8af3d5a75ccd9c2d1e8592427ccbed"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/2@22126b92478a21332a2ad1a1a6dc5b4fe696c2f7302755f574eb884ccd7261ba": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/2@c6555f86a479af5e8b90e3cff27d2743a0850dd73c2a828c0bf733568e462a0f": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "משרד הב ריאות האגף לגריאטריה נהלי",
+      "sha256": "fca3991db2252f4bb138d9b295c64c14756e5bd54922363de2b478d33de8174e"
+    },
+    "question/mcq-ede243a9ac371de617feac44/option/3@abae9c09e99790c5148a82d75a965cff469e08cf2f83907449916ff88534c2e7": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
+    },
+    "question/mcq-ede243a9ac371de617feac44/trap@729830cf5f55f91f7576ee0de9073b1ddbb27fa3cdc7578e4e35126d6db55aa1": {
+      "source": "guidelines/MoH-ng-0-1-2-geriatric-procedure-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "2.2 במידה ומטופל סופני עם אופק",
+      "sha256": "470207417859073b5b0f779b33dc12ddd8d607f3aad95e7f14f924bc17b90739"
     }
   },
   "corrections": {
