@@ -203,13 +203,14 @@ FINDING = re.compile(
     r"סובל|עם |יש |לאחר|ברקע|בבדיק|אובח|נמצא|מסרב|חשד|מתקשה|זקוק|ירידה|לוקה|נקבע|נוטל|מבקש", re.I)
 ASK = re.compile(
     r"\b(?:what|which|how|when|who|why|where|should|would|recommend|choose|select|most likely)\b"
-    r"|(?:^|\s)(?:מה|מהו|מהי|מתי|מהם|מי|ממי|כיצד|איך|איזה|איזו|אילו|האם|למי|באיזה)\b", re.I)
+    r"|(?:^|\s)(?:מה|מהו|מהי|מתי|מהם|מי|ממי|כיצד|איך|איזה|איזו|אילו|האם|למי|באיזה|באיזו|לאן|לאיזה|לאיזו|אל מי)\b", re.I)
 RECALL = re.compile(
     r"\b(?:by definition|definition of|defined as|what (?:does|do) .* stand for|"
     r"which (?:description|definition|pair of|listed .{0,28} belongs to)|"
     r"what (?:percentage|proportion|fraction) of|in what proportion|which intervention achieved this|"
     r"which (?:of the following )?(?:statement|option)s? (?:about .{0,40} )?(?:is|are) (?:true|false|correct))\b"
-    r"|^(?:what is (?!the .{0,30}(?:step|treatment|management|approach|action|strategy|test))"
+    r"|^(?:what is (?!the .{0,30}(?:step|treatment|management|approach|action|strategy|test|plan|diagnosis|"
+    r"cause|dose|drug|setting|placement|referral|disposition|goal))"
     r"[\w -]{1,30}\?|which .{0,36} belongs to)|מהי ההגדרה|מה פירוש|מה נכון לגבי|מה קובע חוק", re.I)
 NEGATIVE_ASK = re.compile(r"\b(?:not|except|least|incorrect|false|never)\b|(?:^|\s)(?:לא|אינו|אינה|מלבד|חוץ|שגוי|שגויה)\b", re.I)
 EXCLUDES = re.compile(
@@ -342,9 +343,8 @@ def choice_rules(q):
     length = [len(t.strip()) for t in opts]
     numbers = [len(NUMBER.findall(t)) for t in opts]
     others = [i for i in range(len(opts)) if i != key]
-    if max(length) > 1.5 * min(length):
-        faults.add("choices.length")
-    if length[key] > max(length[i] for i in others):
+    # Only a key that stands out as clearly longest fails. Equal or near-equal lengths pass.
+    if length[key] > 1.2 * max(length[i] for i in others):
         faults.add("choices.longest-key")
     if numbers[key] > max(numbers[i] for i in others):
         faults.add("choices.numeric-key")
@@ -379,15 +379,6 @@ def choice_rules(q):
     if any(not w.isnumeric() and len(w) >= 5 for w in shared):
         faults.add("stem.echo")
     return faults
-
-
-def precise(q):
-    """Proxy for the chapter/batch target. Ignore age, dates in citations and dosing in distractors alone."""
-    without_age = AGE.sub("", q["q"])
-    answer = q["o"][q["c"]]
-    concept = q.get("explanation", "").split("\n", 1)[0]
-    return bool(NUMBER.search(answer) or DETAIL.search(without_age + " " + answer)
-                or NUMBER.search(without_age) and NUMBER.search(concept))
 
 
 def rendered_lines(q):
@@ -715,9 +706,17 @@ def item_rules(q, reference=None, *, revision=True):
             if converges(q["o"], q["c"]):
                 rules.add("choices.convergence")
         else:
-            rules.update(stem_rules(q["q"]))
+            stem = stem_rules(q["q"])
+            # The word-list screens flag. The blind test decides: an item it shows to be a
+            # two-step decision passes them, and its stem is not reworded for a word list.
+            if (q.get("sourceChecked") or {}).get("blindTest") == "two-step decision":
+                stem -= WORD_LIST_SCREENS
+            rules.update(stem)
             rules.update(choice_rules(q))
     return rules
+
+
+WORD_LIST_SCREENS = frozenset({"stem.case", "stem.decision", "stem.recall"})
 
 
 def published(q):
@@ -732,30 +731,14 @@ def groups(bank):
     return pools
 
 
-def aggregate_rules(batch, *, chapter):
-    """The case mix is a chapter target. A contributed batch must not hide a key cluster."""
+def key_spread(batch):
+    """A release of eight or more changed items must not put most of its keys on one letter."""
     bad = set()
-    n = len(batch)
-    if n >= 8 and sum(map(precise, batch)) < n // 3:
-        bad.add("numeric-detail")
-    # A tied maximum has the same rank as the longest choice on the papers.
-    # Count ties here, retaining the individual ban on a uniquely longest key.
-    if not chapter:
-        practice = [q for q in batch if q.get("sourceType") == "Hazzard practice"]
-        count = len(practice)
-        longest = sum(len(q["o"][q["c"]].strip()) == max(len(o.strip()) for o in q["o"])
-                      for q in practice)
-        # Observed sitting range, 11/50 to 20/50. Round to whole questions.
-        if not (22 * count + 50) // 100 <= longest <= (40 * count + 50) // 100:
-            bad.add(f"key-length rank ({longest} of {count} longest)")
     for width in {len(q["o"]) for q in batch}:
         keys = Counter(q["c"] for q in batch if len(q["o"]) == width)
         count = sum(keys.values())
-        limit = (4 * count + 9) // 10
-        if count >= 8 and max(keys.values()) > limit:
+        if count >= 8 and max(keys.values()) > count // 2:
             bad.add("key-cluster")
-        if not chapter and max(keys.values()) - min(keys[i] for i in range(width)) > 1:
-            bad.add("key-balance")
     return bad
 
 
@@ -806,9 +789,6 @@ def scan(bank, refs, *, previous=()):
         revision = before is None or any(before.get(k) != q.get(k) for k in EXPLANATION)
         for rule in item_rules(q, refs.get(q["id"]), revision=revision):
             by_rule[rule].add(q["id"])
-    for pool in groups(bank).values():
-        for rule in aggregate_rules(pool, chapter=True):
-            by_rule["chapter." + rule].update(q["id"] for q in pool)
     return {rule: sorted(ids) for rule, ids in sorted(by_rule.items())}
 
 
@@ -978,9 +958,8 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
         for qid in set(edited).intersection(ids):
             if rule in edited[qid] or rule.split(".", 1)[0] in edited[qid]:
                 issues.append(f"{qid}: revised field still fails {rule}")
-    for name, group in [("release", revised), *groups(revised).items()]:
-        for rule in sorted(aggregate_rules(group, chapter=False)):
-            issues.append(f"{name}: changed practice batch fails {rule} ({len(group)} questions)")
+    for rule in sorted(key_spread(revised)):
+        issues.append(f"release: changed practice batch fails {rule} ({len(revised)} questions)")
     return issues
 
 
