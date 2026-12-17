@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v838",
+      "date": "2026-12-17",
+      "changes": [
+        "Seven parked questions return after rewriting and testing: bowel and pancreatic cancer, the atrial septum, leukemia staging, the nursing benefit in cash and who lives alone."
+      ]
+    },
+    {
       "version": "v837",
       "date": "2026-12-17",
       "changes": [
