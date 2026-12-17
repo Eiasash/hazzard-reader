@@ -155034,6 +155034,558 @@
       "locator": "p. 872",
       "firstSix": "VaD subtypes include poststroke dementia the",
       "sha256": "1ac3c502b528d6089057625486509a4414eaac6fdd1d043312d6c418a48fbc66"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/opening@04ac7c6d39f07fea053c10813e6117f953c1af4cea224dbd4febdb61a55b7d79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/0@17505af09931361969df6ba80180f57b1f52f056a669063245b51be95135d770": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "However cure using these methods requires",
+      "sha256": "d13fbee7b16acac3f6d87c44aa4caeb4a89315837347dc4b42c1735a8a948a03"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/0@ebadd4452444c6a31829ae9e5764f36bc9df996f961be29d8cc9f45f0bb76826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/1@146b424783c40baf3f94f52c3c7b9a99c854a279271837548391505e74fe966b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/1@2403c52f343c3ec6a8276071149b9a8aaefbd88555b0286c8785c95f3f45b704": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "Cure may be difficult with the",
+      "sha256": "603f0f4590dd247515a9477e6d7cede0ec1bd5935105a07513622bae971a92e1"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/2@7052e547bde753da5384df3020bd15330ec4df9e5ea6f9cd3437daeb4436319c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "Although many factors may mitigate enthusiasm",
+      "sha256": "14509b74636a274629c06d33fd9849a30b29845418af83084c447de95be488d9"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/2@a4ae255ae2ac65b83438a7a1353cd33df5a60a349702ec66b2149b41cdf0f4ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/3@1bbaca18c2dd37d7c4ab92aa1c255a9dbb3e726d292c7ede0657bb7fd1ea382c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/option/3@34aaeae6f47a8ccec661fdc12d337e6d4ca6ea17d662cbe6388046942ac3acb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776/trap@c26e2190a9f42f9f149db6545e457878f6d1f20fe0a085e205e09e0cd8e31997": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/opening@257a8826024c846f65b2373e3fc31e80d882db5bf922e23895754d8e115ef5d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For example a second class of",
+      "sha256": "0333bb46f925ea5aa451e0cbe6c1e022e17e60cbac53d0fba7c756080a2699f6"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/0@6c027601595956240c7b53441cada45213a1404d253de89192c6055e9e778a7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For example a second class of",
+      "sha256": "0333bb46f925ea5aa451e0cbe6c1e022e17e60cbac53d0fba7c756080a2699f6"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/0@ba5c538955a386f7391b866e8772c51c3fd29a28df774c6a1bb93e7ce1bfbfbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For example a second class of",
+      "sha256": "0333bb46f925ea5aa451e0cbe6c1e022e17e60cbac53d0fba7c756080a2699f6"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/1@c28f3acc1457aea4727b2f18cb1f06c0f4c31e863d7de324984495a847454781": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "As recovery ensues the patient is",
+      "sha256": "12b6eecbac067e408da3cf98d59281692f247a2217ca499af5a26a243c4c77e8"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/1@db0ce88552ecbd5c18d46a2ccfd5b46a591608526bbcc4ec0919653602af0ce1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For example a second class of",
+      "sha256": "0333bb46f925ea5aa451e0cbe6c1e022e17e60cbac53d0fba7c756080a2699f6"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/2@30615e6d8882cd933672f8c312bf4b28cd1cf8886d35e98b6bf461117600f30b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "Escalation of inhaled medications Escalation of",
+      "sha256": "87d7c0f13bf1891562b940d356d96030acc3aa86ca0f3df54ce1b4354aee1157"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/2@fd4c0aced3166e4ed3519386c9ee47edae28390cdd211eebe151d8fe70aeb43c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "Escalation of inhaled medications Escalation of",
+      "sha256": "87d7c0f13bf1891562b940d356d96030acc3aa86ca0f3df54ce1b4354aee1157"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/3@14d4d7edfdd2355446012a8a4b3839cc4d1a2ae4f6abcdf76d4608c25351f0ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "Usual maintenance therapies such as long-acting",
+      "sha256": "5c38f232289a961be2e7a5f33c03011368f4974fac1749e2c8d488b08dbc7abd"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/option/3@5755e755d49a7218be5ec54cc22244c39fb4bc3cec27d8cfede46fd5d8ee9c65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "Those with history of two or",
+      "sha256": "3abbf0d7e0fe7bc89094a9367f6f9b1735da2cac21f2f9a47547653936ba8d74"
+    },
+    "question/mcq-28e79ddab051fe22e8829584/trap@ea895ec052bd408039b4e2305a23201bbc528a5e25605e2569993437b2087646": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For example a second class of",
+      "sha256": "0333bb46f925ea5aa451e0cbe6c1e022e17e60cbac53d0fba7c756080a2699f6"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/opening@e4253b7e6784f7978726541436a195c0ea025c7b4da22840e1c99bee9dabeab7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "Assessment for rehabilitation potential needs to",
+      "sha256": "4dfb455ca41977da070f0a853a6ac510da49172f76c06677cdf27f98e5113c96"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/opening@fd9045c2cfe5d1a8d80650a852064cfec7669374eaaec5cdd3c04219a32480b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "A patient with a hip fracture",
+      "sha256": "a4469df3d37bad310a8a22f524d9f35b07cf9b6e81050a22e21f1084e5b9d1a0"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/option/0@39e1f384001595307bad628ec93f212bc25027ef50cf213e0cfe29b02cfcfb03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/option/1@a6e39ea3bd33ca34fee9c98e40774cd825f1ce1305295f8e5302ebb1d2b123a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "A patient with a hip fracture",
+      "sha256": "a4469df3d37bad310a8a22f524d9f35b07cf9b6e81050a22e21f1084e5b9d1a0"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/option/2@81652816d913a1e94a94a40d3ecb5a2c3827d7e361008a4ebff61752aeaa4d18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "Other determinants of rehabilitation benefit include",
+      "sha256": "b8caed6fb0e806b30d92a1d9df772495ca85e607f1b0e2eb47b092f44d7e4b67"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/option/3@8c60fb9bf6805e05703aedc317af96f52ba9515d2ce1453e48ee25217034db2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
+    },
+    "question/mcq-6a182a72cf438d06a14a002b/trap@ab6eef55114ea0c577bfbe1a2ea7f9c9482cc78053e890c245c57500b04820b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/opening@89141c216b7a53b2c26f5cbe1ac62def2c8434d3fc773535b3c6c07c31142b21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "Modafinil and armodafinil central nervous system",
+      "sha256": "141dccc48017f4679ab645638ad055e821097e1850300980ec3eaf20855cd744"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/0@8e98e66a53cd8c2977090e54db98388261e1a810ad8acaeb57f10ca7d7824567": {
+      "source": "Hazzard 8e",
+      "locator": "p. 650",
+      "firstSix": "Modafinil and armodafinil central nervous system",
+      "sha256": "141dccc48017f4679ab645638ad055e821097e1850300980ec3eaf20855cd744"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/1@6844373479c7b0a134b1675e49a5d4e475f213e668b519ab3783d0b67e8f4f3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Factors that may improve CPAP adherence",
+      "sha256": "76c5de8979126fffdb698e761824acab16bb12631cbd6bf344c889d3dedafdea"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/1@9eaf8dae7780ae1b36d197d77e200ab059991d80042b9fbadb9181fbb20aa3d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Factors that may improve CPAP adherence",
+      "sha256": "76c5de8979126fffdb698e761824acab16bb12631cbd6bf344c889d3dedafdea"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/2@30dff8002c2d8406c26bec7b91c868c12cd24772c819bf12c55f5fafb4079ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "CPAP is usually effective in eliminating",
+      "sha256": "4748edefdd3965bd9ea064d8b50a86a0319948b7b254b9b4731f2d7ac6fabb10"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/2@9b5d6f366674170c6f4cef29e77d71c185fafb71e714d4d185c454840331f08f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Traditionally the amount of air pressure",
+      "sha256": "c7461ddc5706195d5606ea806215fbbccfeed2296d46bef98236eae065e749d4"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/3@7c4d4ff3515e0a3eb30b7ced9a5a95a7e5caba4260d77287a8494fbaaed25a8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "One of the major limiting factors",
+      "sha256": "f6b9a85198c2c0758a7036c07df5dc258d94b9413b281024bf94727cdc476398"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/option/3@b8702030d44685d19b15e9a55d9356c9a0afbfecc8218d00897c23cee04ee551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "In general mandibular advancement therapy does",
+      "sha256": "5ee4caa299fba195fb64eec2ea0332a93fe56f437861c0d63f1eb91e127ef233"
+    },
+    "question/mcq-8f325f60dbd2a6792080aaa0/trap@d2dcc98b9b34f94fbd19cd777400a74b544f3e9e2eace4cb78fddb22f402c41b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "CPAP is usually effective in eliminating",
+      "sha256": "4748edefdd3965bd9ea064d8b50a86a0319948b7b254b9b4731f2d7ac6fabb10"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/opening@4ca4d5f639d4100ed30db3e3e0dbff9ff52c600ad09a52d6e158320ebb0bc4e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/opening@c835aaaa846b9d204341a523a36b9a16e0a2f4ff6421c9a2b5ea6af8ec02adc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/0@a00964e94a63b95e151a4d8a21ec77d85d856435e3001e5cbdb53ea502882f35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/0@f0276f788c8a4a8207cbaba9339a89f167b80084c14c52cd3c67ffc9dd51645f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/1@1ba5273c98419de576ee05bc4d1e6a4dfb092e5620d485a493a73a2a31257a3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "A biological diagnosis of AD which",
+      "sha256": "40388242f9b38f90a802aa983000161997b492979fff913882ec8abb8f0b06dd"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/1@dd866b67829ae5728cad0febb0fbda9760824ccee0b587b1e86628bbb50b1eca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "A biological diagnosis of AD which",
+      "sha256": "40388242f9b38f90a802aa983000161997b492979fff913882ec8abb8f0b06dd"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/2@aa2b39d0bc676847d78a698ca35eff8764bdfccea65b23877e11ed8e93a04428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/2@f8e573ec8c96a1560bc6c401f374bf42f0ceb4a76baea367035000c238be81e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/3@01c4618693d124fe0726365fc4a9d1cb688ff578411ac58192d38c68189e5dc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/option/3@c2f05e7b995953949667c32f8e6c9887c0fa533bf8d0611119f84f8910325072": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-906dd2b6568804b1e8cc6b83/trap@92a5fd8ccedd2c79cb639813c5bc4ca9d06dfe000ec643ec184daf14d2c69db3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "The level of confidence in this",
+      "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/opening@9f5dd00bcd1a10eeb5b8f78558dfb49519c90fff65acbfeb1e9eb4070eae1bf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "International consensus definitions of cachexia may",
+      "sha256": "db1ce87b80fef4d466727d76e71b05326ee5d25ab1d7ee2342100e8a9e74c2db"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/opening@ff41f5c449f446975d6b84e6a488d3c5acd43cd9435d301d4a58c98231b2a624": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Cachexia is a term used to",
+      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/0@0a57dd5387755ec7ede76ea6038a16d8f120e85643999c02ad3461a21f56e595": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When both low muscle mass and",
+      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/0@bb22979cd0e0afede17d11da0c1fcb173dcff4e60ee3e03183237b0d9f48a75d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "TABLE 49-5 FREQUENT UNDERLYING CAUSES OF",
+      "sha256": "4b21c4fd6f80d8465b8eafb161a88fc0c496be854c387bb6586c132f49ce7537"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/1@37620868c66e2e5cd4045b0943f4cf213c6cb38e8582509b059bcae144c1aec1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When both low muscle mass and",
+      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/1@404452d70c293b4a993ddc068c7be04d7bbd9d701b2ef454bb1de56da5a884df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Thus when low muscle mass is",
+      "sha256": "2551799b874a8ab9eb85245b5087715fe5822f7de1e6c85d6c652851087e7d52"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/2@179c2413bfe00217bd35975a3dbe8576ef7d39aac2950e6ac626496092bc2214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When no evident cause of a",
+      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/2@19a505827b0ca0d95d259819cb8940102be07d559647981e7088fbe7b87ba506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When no evident cause of a",
+      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/3@904b9f66a2e22e46e19347fd5b7a5fc8ed2b340abd01f46cf92bc9756a234c27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Cachexia has a complex pathophysiology including",
+      "sha256": "385cfc065f79f5d2888c7549c1d39a911e1dbe01775254988f4d58ba64e59cb2"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/option/3@ad1e00870ca44db3ce0c87b78b43664a19cdc3743e00f5bc6d7ed3da245ab9a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "Cachexia is a term used to",
+      "sha256": "ddf3e4517269fce82026b2cf6c091eb4fcc2c64907151df285ac4c954ae33dcc"
+    },
+    "question/mcq-a68de385a542f021e5f4093e/trap@28acde1f16f8d937deacce7b94e4a9f2a4b9e391956de05ece331ddb646712d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When no evident cause of a",
+      "sha256": "7b2ed72529c84f1c09798e813e68a788302cb4b253cfe59dabd92879eb15f29c"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/opening@2bdcb00d12ff79875a9df23cdfd291a1078be8ff0961128b11ee4db6dbe7aeab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "A delay in muscle relaxation after",
+      "sha256": "2a910c177f03239dee5309fc14cf89a8bac809e5fc97eaa8fd8a9b9631494bc0"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/opening@543d793dd66ae4cc545760d64b097584b0df67b9e8bb50b9a37c4b8352ed0c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "Muscle biopsy may be normal may",
+      "sha256": "225115a50fbdeb229ef913e129cd795c5cc39812f3b91514bad73ee0ed3991c0"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/0@46599b27b9debc420d4a2509cf770366cb478ffd08d7d72e5c4dc62ab9b5400d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "A characteristic pattern of often asymmetric",
+      "sha256": "35ffe4998ee16a0caf8b3a477a3b92718ed7211dceac4c496041f20613798002"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/0@d9042b65c004110c32db7a6da345600fb07f34b6477e7080afff40f146400154": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "A characteristic pattern of often asymmetric",
+      "sha256": "35ffe4998ee16a0caf8b3a477a3b92718ed7211dceac4c496041f20613798002"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/1@64541c6f93bc7b40b081acafb988273088cd4dfafba6875260126381bf803981": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "A delay in muscle relaxation after",
+      "sha256": "2a910c177f03239dee5309fc14cf89a8bac809e5fc97eaa8fd8a9b9631494bc0"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/2@03b03242826df428392fa7f4745ecb61194fd6cd6c03a4857def7144f84c445e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/2@e770f71e0a896de539201ca98eb73bbb8c74d17be3ea760be6449609ead98b46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/3@47b5e689086154c798a35127c0d0f2b7d2c5d1ea95cf5d0d446ec9cf4ddc82a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Typical findings include normal serum CK",
+      "sha256": "47374dcb775446202a0ad650a93126a28bf92324d9bf11249167c81d34346b7f"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/option/3@fb66fa0bf808f529539a91ce478758aa94a7f903c7a9e50fc83d9fe28f7639de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "These conditions share to varying degrees",
+      "sha256": "79ac51ef3ff80362f220087aa9248a5846c9cc22b6b4c9130650952591145be4"
+    },
+    "question/mcq-b7c3c720cd165e10e29dc5aa/trap@9c5d45374bd1e1dcefaaabf0e0453ac0f516ca98cd74e057f6a145cce8f7c7bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "Symptomatic patients may present with myalgias",
+      "sha256": "967558ad573a653b023e7628cba24d0cd72bd9ed0faab23b9847bdab91e3a4d6"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/opening@0a7386c01e68146b60df925fc1a122ef236b75744815340e27bd51dd44376672": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/option/0@77918235695a03d858d8653aaf584ce58934cda598da0a4d602e2d0a133d07b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/option/1@10f275033bdf323fc66d0a5497eecad9052f0088d4bba2ea4c8256ee257c4bda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/option/2@2b4b3fd6c1ee730b23853441f14fe07e343b6c909f8ed92802deb94ed1300f68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/option/3@5a1aeeeee52d55dc9614c7b43a017100d450efcaa273b41eb572cd2bece7341e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-c9e0f89ee746f1a565db0e31/trap@30aee4896744e7aa35944932d65f1e4c86067b6a3ffa2282032428b9f90e4780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/opening@447a36389a9dc76d6cb0a9eebb736020e63b4090fec04a22d98261a251658b7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the patient refuses to stay",
+      "sha256": "fd7ddfd975153dcf38ef6a7ceda9f1fe7d9abae8675be1ba76eaa6b2c380b858"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/opening@65e407cd3505fcf43b195be704c230a21d4f0f13578accb670c57a32c0533205": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "These devices do not replace turning",
+      "sha256": "3fa618cdcd58ea475824618e324d0a8a85f0453d5148b1cb7308bc1bba715cbc"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/option/0@68935b30c3e658a94b9763f11dc0e75a51fbc18dc9340250a3084520b3dd1876": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the patient refuses to stay",
+      "sha256": "fd7ddfd975153dcf38ef6a7ceda9f1fe7d9abae8675be1ba76eaa6b2c380b858"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/option/1@ab72b476ad6e13f0e70d610d3c5c203b6f1b2a8f0a1a2dc4372bf8f5bb32616e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/option/2@ec3488683b1452ef7f163c952b67ef648db5e0321ac8bb654717e5ab346950a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "When PI occurs on the ischium",
+      "sha256": "e49193a5f390c02813f78b75014997d9e3d81ffb72b3255ed8f8d4331ff74c56"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/option/3@8a8cbcee07daadcbd8dfe1f4d5795be4eaf230bd3a56762ab7c249b301721885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "PI on the heel should be",
+      "sha256": "831d3c8d185dd3d6d80e076015cf39268e0d0028d1436e88056c12e4244d53fb"
+    },
+    "question/mcq-cdbc8175fad9b101c52089e4/trap@7ec036028825df759d946ec8df8a26155a64d70f0b1e47d2d4c8160807d2bb36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/opening@636b2ed08c7470d1be919c615aee795cc6a29ea318ffeed0a137495a171d49b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/opening@8ed2288e39bef2615aca0f9e5f5a45011b62c7d527e2a52c5d2ec13282ea2605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Active cancer 1.0 Total points aTotal",
+      "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/0@0ea10a0933825b9f4b8ce17d3f54ac131ae97aa4f1048645200e6fd57d9080c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/0@397505cd406f57e21369b96a15f3bd7c38df8ce08a5911fbb80ab3b5ca1904dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Imaging Chest Radiography The diagnostic utility",
+      "sha256": "5bd1648d5f86d4fa51765c051dd5d71295f65ac851cdff94bcdc0d6f973fa926"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/1@46ecd48862a4946a60d200aa37bd565149e1eadfd27d7b343a8ebe50f8138650": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/1@c920e16924402b6998cef6c88b2741cd210883d4260122334c42b9b8c75eaf0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/2@8859ebe1517a75a5ccc6944a98df1d8d8c42b393b387419ccdfddf5cec75e602": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "For example a patient with high",
+      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/2@de057b939db10a3fdd20118ec422282bcea7efc2fea1cfad89c81681f51844f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "For example a patient with high",
+      "sha256": "773677b51eaae80b42bacea352869c1de82fac618aada23084de5a368b70ca95"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/3@3a6ec9366d8249ca2044aa67577b190f37138b853075b4fc92f9bdb60e7eb1eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Active cancer 1.0 Total points aTotal",
+      "sha256": "452eac8f44e2ce96914d1999d993e1d8fbe26424ad8ea76f528d2fc4bf70868b"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/option/3@72d113cf15d15018b8a1d249f951ef5ed96492518d93a929860020cfd2c2aedf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "However V/Q lung scanning remains clinically",
+      "sha256": "c6a7daffca10139ff66820fbf4bbb89ee8075269cee8b3e401336f83fe9a3324"
+    },
+    "question/mcq-ed093188788b9cde66b841a0/trap@14d54c47d8a1cd751118d624e376e00a08c332364628740a88ad2a89d9bf15a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1519",
+      "firstSix": "Computed Tomographic Pulmonary Angiography Widespread availability",
+      "sha256": "1eab9f64b0ef69811d8e346b2aaa1cc0492b2f28aa23eee38c88097c5116efe5"
     }
   },
   "corrections": {
