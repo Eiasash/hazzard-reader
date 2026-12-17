@@ -149172,6 +149172,1050 @@
       "locator": "p. 898",
       "firstSix": "For example presence of one copy",
       "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/opening@c7343cd33da6a02761f0f19be3cf6999e8fb5d7c355e3d501987e224790ef650": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Regulation of Attention by Cerebral Hemisphere",
+      "sha256": "661d16daa339b8194c7661e076c3f579ce32d71ea4afbd9b32a05ed7f5cc0558"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/opening@eccba247a559fd56046e7bc383f996e4c89cc46e320b2226d63862bab6170eeb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "They also frequently deny their hemiplegia",
+      "sha256": "ffaa191bf1d923484e2ac278f0f70b46d2b0fed6f8ebb95d911a105741444c5d"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/0@b4a9a28e495207d7585cf414cc97d5dc0129e7f2c3509f0d912b68ffaf3a188b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "They also frequently deny their hemiplegia",
+      "sha256": "ffaa191bf1d923484e2ac278f0f70b46d2b0fed6f8ebb95d911a105741444c5d"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/0@d8d18a7c67009dfd6be525550ca5b8f23b4f6aa2f3ba76c04e7d3ebc0de37d7e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Regulation of Attention by Cerebral Hemisphere",
+      "sha256": "661d16daa339b8194c7661e076c3f579ce32d71ea4afbd9b32a05ed7f5cc0558"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/1@3377e7206aaba052964b757b3d9a985b231f0ebfecfed52f2ea551911c6a0fec": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "More obvious forms of neglect involve",
+      "sha256": "dc3cb530fdb27b2e290c8986b05d8c815cbd893439a93f96798e68c0fc82ca8a"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/1@e17000d50e656389bfb9c81573174d800b1ca77341fdcabab5a709ee9ec2eb43": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Unilateral Spatial Neglect USN USN a",
+      "sha256": "7a7ee11cab58f7beb338f4a5d27dbb537c1bb61dd1fa801f7d72f224f05ae252"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/2@b92c997c00193b5cc8804c58a33b8ac023ecdc7aebefc938213e05e6f322ad24": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/2@f5e54489c9040953f97961697463569c6d5b0f7cdccd0e65eb4d028f1b8fedfd": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/3@12dad58643f7ceca77d50d596edfba968ea9c9290725dd4da5b9035d1aebf55b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/option/3@5e3f52d8c2812ff38d7f256cd0b25b5bb40486801a37e170a2d88f0c322990b2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-0f5bf3163ae7ca048878ab63/trap@c95e0c4b92886b3b331db6fd16a8d722a8e69a19cbaa4e363bdccf986b2fc784": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Difficulties generally labeled as emotionally related",
+      "sha256": "e86044e3eed0ec1e9cdfd09cf31ee98194484d17df8ee53dcb2efaa137c2e366"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/opening@02923ac623a1cc210adc744291f42c3f13931b6a419fb5d6872ab69371e66b74": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Spasticity as demonstrated by resistance to",
+      "sha256": "f9a277feb89bc4d483d9fb80503eefbbabf5259daa63be7320a656951f26a349"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/opening@4190c5a842546850a30fae7d561e0259d5fda13304bdbafbaffe3f752de14fe7": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "5 Spasticity wanes but is evident",
+      "sha256": "0b371853a3c75e4dc8e5d6cee57822ac83abfabc7d9df1da80704f45638366d3"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/0@68cc3bae721a90869a9fcf70ea9b381fd806d0f81da4b6e4aa76aae855f7293e": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Synergy patterns can be reversed if",
+      "sha256": "237a5377d05276840ca095aaa6b7746331dd490813fa4657ede9f8257e62ae24"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/0@b5c3b04d83fb919c96ffca4278b9001a8c6c37cbd97e98abf9882d3934a5ef7d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Synergy patterns can be reversed if",
+      "sha256": "237a5377d05276840ca095aaa6b7746331dd490813fa4657ede9f8257e62ae24"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/1@1461c55e8ed7bdf589c9accafe261dca0ca7817a2671261ae54fa7634a0c9371": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The synergistic movements can be elicited",
+      "sha256": "dfed77db279d612b5d88b21f408c53db43402f78a52e3dbf55a46d421248ea07"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/1@5b11e2fcf7657085c331ad790a0cef85a950077e9a6a3545a009ecf4d417b967": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The synergistic movements can be elicited",
+      "sha256": "dfed77db279d612b5d88b21f408c53db43402f78a52e3dbf55a46d421248ea07"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/2@07327170a7f66dd00785dd50a93f4986b09493b8c3843c0a557cbd51e19b328f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Movements that utilize the weak components",
+      "sha256": "eec881fc13d025aa454163963c1c758c81b209c05bea8e1bf00932d5508c84f1"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/2@376b1a50415ab6097cc64bbe4ca19c72117b985fcae6456b7d919348d40041e3": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "5 Spasticity wanes but is evident",
+      "sha256": "0b371853a3c75e4dc8e5d6cee57822ac83abfabc7d9df1da80704f45638366d3"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/3@3a3e46ee00b72ef68d1722f2ff726dbf4e1e08004db67a96b520777d240723d9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Spasticity as demonstrated by resistance to",
+      "sha256": "f9a277feb89bc4d483d9fb80503eefbbabf5259daa63be7320a656951f26a349"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/option/3@d6dd85a90b269f6951b501edbfddec372a23e3a9ff2902b4bd5966dead2682f4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Spasticity as demonstrated by resistance to",
+      "sha256": "f9a277feb89bc4d483d9fb80503eefbbabf5259daa63be7320a656951f26a349"
+    },
+    "question/mcq-1e0e68d8661ceead80e58999/trap@e5537e5a730c5a2ce033a5b061cc69ef131968dafa29c9a6a8a4403655d4082f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Spasticity as demonstrated by resistance to",
+      "sha256": "f9a277feb89bc4d483d9fb80503eefbbabf5259daa63be7320a656951f26a349"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/opening@d7d15a5265c0f7c8c63dd60bdbfff64317e087130322c70eab201573e1c5cec9": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Key Points",
+      "firstSix": "MeaningThese findings suggest that intensive blood",
+      "sha256": "1cafccc5b62a9d7f2357ca20c94646f6ea43d9ad027b9dcd0863ea3ec0c38e94"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/0@09334fb9948c9436f765d66dc2247ddbb3c9af88e23d4a36c9b5ae2a695673b6": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Key Points",
+      "firstSix": "MeaningThese findings suggest that intensive blood",
+      "sha256": "1cafccc5b62a9d7f2357ca20c94646f6ea43d9ad027b9dcd0863ea3ec0c38e94"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/0@1f4bd5ccc39257e864447dc26200781eb1d7a9bfcdff13a87422b938035acba4": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Importance",
+      "firstSix": "However harms from intensive BP treatments",
+      "sha256": "119fd2bb7a80eb8e3c59090487238f282a8b743503e8f5b299d5758d184a7eef"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/1@76e2e4e174ff020d69b99a079f276caab7ce4e6d9983a925189026a1e93fda2f": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Key Points",
+      "firstSix": "FindingsIn this analysis of 6 randomized",
+      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/1@8bc6394152e840d7768f5dba5b689f1ef634b120857801b483061d725d8c3d19": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Based on our analysis among populations",
+      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/2@1076b6c9c08cb65ac723b7703373e0c8734d7096825d74d12c40a77ab3bad21d": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Importance",
+      "firstSix": "However harms from intensive BP treatments",
+      "sha256": "119fd2bb7a80eb8e3c59090487238f282a8b743503e8f5b299d5758d184a7eef"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/2@58ce743c5baa7bc907e38662b56ecaf8bb3ac3f704649be3f3a95a35c94667f2": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Introduction",
+      "firstSix": "Thus clinicians need to individually weigh",
+      "sha256": "dfb37f37b72f1f3239efaa0fe1725cb81ab244d18294f47240dfcfafaa0fd181"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/3@a383696ceb30c9b38005ad91e2202a2317e703f4b8161d28cc983da19f669412": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Finally harms such as injurious fall",
+      "sha256": "a4facdf2bb84910bc9c806123dddc3843420a1a3d939c660d7b5c3f5ff041a26"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/option/3@d122ddfc565f84eb3aa726a422e2417d7e709e5c657e357ae59db6febf828d9e": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Based on our analysis among populations",
+      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b"
+    },
+    "question/mcq-202c9d1be1d71e51fa740ff4/trap@9611faa5bea19952fbd34863f1b15f701c3503892bddd18b93ee15c73b5cfd11": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Based on our analysis among populations",
+      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/opening@dcba1ce7f4d78f28f9253278dd20401cf7b358aad97b483cad7dd7068a798b07": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/0@1eceae471630f332260bc2e10dba470e61c614ea70ceeb45bff421888de40655": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/0@3e0ad5f89a21160f9b22b5d08ba93a10ce59e2a5bc0038b3deddcfa4568ecb22": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/1@37d0f6f97edf5df79c7e39ae1a9b983ec52656b8298e47108896e660fef78c78": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/1@55cac7d4d6d794a3192139b5e70ccc3f60e56fc44f4b629f448522c4cf06f857": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/2@0a5a12cf985df675d96b112bdd229ea4a32dd4a34d7e1d7ba40df4970eca3fdf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/2@fb77033ab4a28f30c5a9b8114a839bdc1349ad62d5ce18d1789286fd4e974950": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/3@05898ff2553bac90f622a4a0686000b804b193ac7688dabe92a41f148ab51c3c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/option/3@6b1a12c92dfb6649a72475eb07a5ab9bff317f6fd23e4b83f2085a137b40b9d1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-3339f98935452011d91a2a0c/trap@32091d6795654c841ac0de62311426eb029d367fb96b5336b5955fe4dfa321fe": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/opening@792244687d688b15d182750521a73b0c04bb0ca6d1d604203409338860b9fa00": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/opening@c2261f7cb8c5a0682036707401d63304024da8086a0f9c67ab28931113d03988": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/0@9072648c5be95e837502bbd78df36265b2831e0a2fe7b201813c8565352e64bf": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Effective alternatives include strategies to prevent",
+      "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/0@b0f49229eac33b7a5c27ad484a3ae272990dab8d9140ed6a891dd5d74565663e": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/1@34937d1c25edaa4faf85ffabf8e869a28ded87eb24b7f13119e9c8e433dd9bdd": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/1@df9b703c264e4fcc180d83d26a3fc156861aa5eafb50498bd0377713670ecb06": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/2@368e076ae28e41219375050c9fa3d7d2da91362efc0dd10fe40bbe7aad224504": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This approach includes continuous observation trying",
+      "sha256": "2741c3ce9f3fab01818a6dc78e348e08cba9da8360e4b24af1f20f8a091e9d75"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/2@40b62f71327749bc565f8104581eba923f06dc9f6bc448a6b80aa5378d4b7b62": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Effective alternatives include strategies to prevent",
+      "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/3@24b2d6b395a372f0ab16677e8112df4d9ff876396077138539c624f475a96b1a": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Effective alternatives include strategies to prevent",
+      "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/option/3@e4a26baac2f390dfbf7f0f94a3e74324bc313300a223742284ee5dc640ac090d": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Effective alternatives include strategies to prevent",
+      "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+    },
+    "question/mcq-4e25c3eff12e941516a70d35/trap@01b756193e60aebc6334f460cbee23698d2a097a94a269e5c1eb416b480cbe55": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Effective alternatives include strategies to prevent",
+      "sha256": "bdda951058f133386cc2bb7b946cc94b085c190a28e4cfd6361d517164af5653"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/opening@982c90cdf26c672d434ad307348d830bfef4ae151ae40c94b12137fef45b865d": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/0@30d30db96deace3a428d801d54229932a2c1f92c68a5efff899fb93cfeaa2258": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't use antimicrobials to treat bacteriuria",
+      "sha256": "a77d52d9b1151c88bc98f37544f8c861822ccf52b02fbf16dfa8f9d9c7754cee"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/0@f2a2348da9d2932a9451c4a9ba6c920f20c6d9d83b19427584d51fcd039323db": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't use antimicrobials to treat bacteriuria",
+      "sha256": "a77d52d9b1151c88bc98f37544f8c861822ccf52b02fbf16dfa8f9d9c7754cee"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/1@38f88c0795daab4fb8aaecfdedbee73afdc5e229838ed4b739f09e54964b11d6": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/1@4c3e6628854106814eb71773f94023187291f85304f181a904b48498d0060321": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/2@042da64b94193843b5cf739d663dc6c209272f7f124676e8c1b4a6b148cb4d5f": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/2@2e15e42cc4b11ccabd6c1121f9ca790db3be6dcc985b3707f443f7965ee43d96": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/3@c30c424a0eef6f6b1ac7f5aaabce9da0a402d90a80d20d063d01ecfcbdb60d61": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/option/3@c6a1e0e0fee1b65aa2fb14d78c405990cd0956601e0668d353ea6f04316d1661": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't use antimicrobials to treat bacteriuria",
+      "sha256": "a77d52d9b1151c88bc98f37544f8c861822ccf52b02fbf16dfa8f9d9c7754cee"
+    },
+    "question/mcq-57cdb2efe7340e88c6c80a52/trap@feeb9ef61a9ae9892101952f23ce5a08dc74003b973c4fc06b89b77570239524": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Screening for and treatment of asymptomatic",
+      "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/opening@730b70118b2d1bf65a6a7410366c1cb2b304f02988b832083b73f1b07de98461": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/0@5867e11dceb46f0c1956163849ed7477c981acbfb9b808748b9ccb6e88fc5b8e": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/0@d5336dec653df54812ad775eb2c98aaf7c0b54c1738cc8dedd81e89020f60bcb": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/1@0e23834404d8a471014917e799ae6071344bbdc2be90f15f6383ccaf726a4b73": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/1@20c836abddf6a36e6d7966224e3aba90b50e5f92622b612da182b795cb4c03be": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/2@2589b7de3584b65458a9cf0ad65c8c493fcb6e93043897f54fadd7418089b57d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/2@6ee949145e4a9a7d3715b4ee3be4792fd2e80bc235be2b7eb730c05289cd3a27": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/3@804c3b50c2936f6e0cef3993b88e031612d5e2ded62ab38dbedc1f605c425883": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א14 בדרך של התנהגות 9/20/26 6",
+      "sha256": "ccaf654ba25fed08bc02b08790ec8393762327ded73482901dcd811692cf8540"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/3@ced7b804d6d176d3df712018da47f8d383855942e3959c938380c11649551ad0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א14 בדרך של התנהגות 9/20/26 6",
+      "sha256": "ccaf654ba25fed08bc02b08790ec8393762327ded73482901dcd811692cf8540"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/trap@1c6577955851eea3c37201d88ee305a78cd394e575682a2824c2135c3bc20b18": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/opening@b5d0dedbe59779317c7a67cdc0f78baeb7ade77fceea188f768fcd78ca555c38": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/0@1b7451d6847b15dc09a3deb1663223f7a297c4f7e7b747510d50729cf7ce718f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/0@2918575250e9749a09b42b4b8bf78cb41fdd73996f6158d76d1230a645e284ac": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "להנחיות רפואיות מקדימות שנתן החולה הנוטה",
+      "sha256": "c679574605e1537807287ab000ca672ba9f2971c48a80046d9721833353f6044"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/1@603935b29e684b3777f083e54da2f689c99a11a8cb2e127bb50e56569f410b26": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/1@7be29ba848f2401df5e48cdc425734c1c46466dad51fee41e4a60710b4291599": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/2@080ed1166b16f8a0d74ca2bb820dd5338835832f5a12a42c4640dd43373a72e1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/2@e8fac8d96a5fd3319cd1e5ac5825e755bf708d85b084c5254f4e4b046f648810": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "א47 שבהם קיימת מחלוקת בין הנוגעים",
+      "sha256": "cae562a5a257272da4d55c36ed0cfa6a8bf24507e955c327c680713732891724"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/option/3@79cf40c841a1208569ba1e240a4bb396d31aabf4ef3fc047ba9cee526c079a75": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-6e416f49b0bc632f7678c3ea/trap@faf29b7d5d215accdf56c0df98fdbff726fd580944a70a9bb607303dc042711d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/opening@308abdf1904936608469c7403eb67939b62e7b74c4592017eec1d970ed739f5b": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/0@32d9c14b36c0b8abede9d8e4c2299abb76875ee9316d166786a39dee2f5bb3c1": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/0@f8c5a17323f5ddf61affc8648b539ea3a08e2af679eea7bff5893451e78e499b": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "בהסכמת שלושה רופאים אלא אם כן",
+      "sha256": "b8a5398e202f9452337b0c7698d1cec676a915b07a3d746a80f72f8e3426aac8"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/1@afe0f400f37664a93b20c33301530206192efa69819a581e0ea6366fa9a1b4fd": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מקום שבו המטופל כשיר לתת הסכמה",
+      "sha256": "6524d96b2719759d3f5f5f0057f422c13e222fdc91a563b0d8cb004574f471cb"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/1@dec2056ab05c15eb021f17f4d1501ef666e93bc66ecfeaa4f0ae040f2a8d0a27": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/2@15efd3b94ee67990545fc48875932819a8cde1dcbf1a0ebd6aa093e81c8fb6d0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/2@3df35d4dc9d69f406fd39b5b2854ff648fb0b333248dea71c5e1f36580b60da0": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תיקון החוק נועד לתת חלופה לפניה",
+      "sha256": "2720b281eb1675587e660026bb1e3a49c52f4a390881ebd7ae46cfccbc020f73"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/3@a31c8ffb787cac7af7b650b8764bc0260ca96954e175f311eeee53ec148ccb09": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/option/3@f3757bbebfdb4a2da478914267f0a7bf61284085de04c7bf92e57c82255bcd1a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-86a94c9168328a53c8066e7a/trap@865d15841aaebc7b7c24438394329d69ebc43d6c5a3a679a9352c650057a6b3c": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תיקון החוק נועד לתת חלופה לפניה",
+      "sha256": "2720b281eb1675587e660026bb1e3a49c52f4a390881ebd7ae46cfccbc020f73"
+    },
+    "question/mcq-90affc0029710751b06319f5/opening@bc3c9184ebe13109cc46ffb8e076e880aa26dd03be63f51725f3ef7264f57bdf": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
+      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/0@638e5b199a4aac3a8b9a3bd018a44d26f23082deb32646e0f3a9bb870fe376f8": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אם אושפז אדם בבית חולים במחלקה",
+      "sha256": "ad10404feb666a8dfdf55d358ea4bacb841fafb855ab51314fc5af647eff99bc"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/0@a32196ef1c3ad71d588da731ffc85d1ff19727af1be31b7a52d2da4a0bec1c1d": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אם אושפז אדם בבית חולים במחלקה",
+      "sha256": "ad10404feb666a8dfdf55d358ea4bacb841fafb855ab51314fc5af647eff99bc"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/1@ce5936a109ee80ec6f26dd562bd51398fb06d4ccb117ebe5bc3e0af34e42a17d": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/1@fff95e0b29dca4da0ac8050c3feca7b934d22debd2bd8beed68b2e8b1003eb06": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/2@715666f08bc586143874591fd556cbddd4752a5876a143253d397ead228f0a72": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/2@731355816e0c4a8d0c4379c0888c1276e58d724bb73c95ce64bf86121cee65ae": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/3@2d0da4b0fdac20452059b59cb852d3e9b9c8bc6818838d4bee4b5597b42f01a9": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
+    },
+    "question/mcq-90affc0029710751b06319f5/option/3@39c4ebb572479a9cb7de71c7051a35ff78e8bb5c133d639b21e90340836511e9": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "העקרון המנח ה לצורך בדיווח בא",
+      "sha256": "3c4a91167a9298f451054fa5c310a44580c6502e078ba654a15b929836300503"
+    },
+    "question/mcq-90affc0029710751b06319f5/trap@ca234ca47e9a99561e7081d38131ca13f15bf4bbd62a98fed2dbf282565250ae": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/opening@480f96c62dba1d43b03bd8b1503244b8f9b98f014b821503875a6d87187ddce8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/0@7968b70a71e3794419e4adcb261eaa953b2b0d666cf29fcd59d9938ffb907adf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/0@ac7fc4813a5315fe15e1cb37477db72509d799dd08975ba09cbe95a58fadb638": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/1@1134e5f67519e8aa1b8db242084a76121e0c3db1d4175ba4b43a8542dd9a13fb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/1@11fda8a79ccae8372390f76b77567e503c83a7d91a3543844deaf8e8436ac548": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/2@95f8ef6cabb8c5949938756b8b9e64e365228c49985037a0ded312fe93f935e8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Unilateral Spatial Neglect USN USN a",
+      "sha256": "7a7ee11cab58f7beb338f4a5d27dbb537c1bb61dd1fa801f7d72f224f05ae252"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/2@f590800be757280782c70e3857b88224120b2607a461f6f23de2bf32b80badac": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Unilateral Spatial Neglect USN USN a",
+      "sha256": "7a7ee11cab58f7beb338f4a5d27dbb537c1bb61dd1fa801f7d72f224f05ae252"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/3@28f8def1535b629d0b8833df085e8bcd1c39dd448ddff941eea6cd0511045acf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/option/3@d8bba347dfd8255e10a79e5f627ea2cda9a26c3e5f7e831b0bae262cfcea3812": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Constructional Either parietal lobe right left",
+      "sha256": "0d164bee6174bd9b358e66843fd536f299ff660278af1357c0ee33aa5ae11119"
+    },
+    "question/mcq-9a19500080bb2aac7677ab78/trap@70a54d59ecb1439a01b6bf04314249491cc5d5aeec3e503d5808019a927158b6": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "USN is more common in patients",
+      "sha256": "4641ff3e0622dbdcb9751de7b376567ea5fabb85595943d6b0ee9728f0c5116d"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/opening@6093a2528e2a9c0657292279adbb4c9babbb27fafc290f99f2173bc43d42b2f0": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Jכאשר מטופלJהופנהJ עלJפיJרצונוJובהסכמתוJבכתבJ לשיקוםJבקהילהJלמרותJההתוויותJ שלעילJ סעיףJ7",
+      "sha256": "3de3c64846d9143473ec1a60f392203cb995af43366013f55f152b8459a6b634"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/0@2e967ad4b7fabf07a12e2cacf2cf9df49baa122d42cf65481a5c954c8d693222": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/0@94c953037aded2f8b0a92e5d89e913256136d8b42908835f63a4b1823ad7dfad": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/1@37c16f720b806740abfeed0a763ca888bc56c8bbaffc7745153a15c50536b8e1": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6JחודשיםJלאחרJסיוםJהשיקום J יעריךJרופאJהמשפחהJאתJתפקודוJשלJהמטופ J ל זאתJJJ",
+      "sha256": "1f22edbf29f7044d39fb8ea51389919332fe832aaed8c96fa4caed2a580a4a16"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/1@c7d627e0ee5eee14e83833f3fe2e01c2ea713c580d9df7007592b18ab3a06479": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "6JחודשיםJלאחרJסיוםJהשיקום J יעריךJרופאJהמשפחהJאתJתפקודוJשלJהמטופ J ל זאתJJJ",
+      "sha256": "1f22edbf29f7044d39fb8ea51389919332fe832aaed8c96fa4caed2a580a4a16"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/2@a794ef63c6fd91b412d38769bb0c65a05851fef47efb4e77bc41b0913115a14a": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Jכאשר מטופלJהופנהJ עלJפיJרצונוJובהסכמתוJבכתבJ לשיקוםJבקהילהJלמרותJההתוויותJ שלעילJ סעיףJ7",
+      "sha256": "3de3c64846d9143473ec1a60f392203cb995af43366013f55f152b8459a6b634"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/2@bd93d018fce3eb9fa24805ec12630bff4e7f1890d350e42fb3ba45ac71ec8fce": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Jכאשר מטופלJהופנהJ עלJפיJרצונוJובהסכמתוJבכתבJ לשיקוםJבקהילהJלמרותJההתוויותJ שלעילJ סעיףJ7",
+      "sha256": "3de3c64846d9143473ec1a60f392203cb995af43366013f55f152b8459a6b634"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/3@4eee0fe91fe9d5a3cab6edf1ad54b44ad6d7be51a028dc751daad751930df870": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "הטיפולJJהשיקומיJבקהילהJיסתייםJעםJהשגתJהיעדיםJשנקבעוJו אוJירידהJמשמעותיתJ בקצבJההתקדמותJ פלאטו J J",
+      "sha256": "bcd5a9ab9479909f206ed39c82dab192d1dc0fce753de208c048d1f588412cae"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/3@df9cd12f92b378cda5411f3a6068407ea365aa101ca2c4ae11984e1c2c5ba121": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "הטיפולJJהשיקומיJבקהילהJיסתייםJעםJהשגתJהיעדיםJשנקבעוJו אוJירידהJמשמעותיתJ בקצבJההתקדמותJ פלאטו J J",
+      "sha256": "bcd5a9ab9479909f206ed39c82dab192d1dc0fce753de208c048d1f588412cae"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/trap@d56c93dc8f2fbe3d297d596db0e0f2d7cc476a834f21522aa171cd256dee4ad6": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/opening@4c7e4e8c5d057506e06f444fc8a1e782339ed0790fdca46005e726613d55d522": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/0@21fe7a4a67e84544cb8f7f938d4a27551d6016cd638cfb1b08c7f8249abfbc92": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/0@7033be4a7207d2b92c15ab46b54d22d4def397ef7aec654010815a896a2de5cc": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/1@8c2e8e5ece5366c27f897e1d83d0a24efb042f65b50a9bee3739013c77e8a9ba": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/1@df67df78e398966ee6c905262e6ba18039f44c0771ffb7e54729938c2957ff82": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "If prolongation of life is the",
+      "sha256": "2869e59d1b11a955af75ac529713a3ae063cafdb86d9abde87656724109d2065"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/2@4aa402bb107773f4ed28e8bcb607eebbb290e6f1c4d471baa100cfc22b3565b5": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CONCLUSIONS AND RECOMMENDATIONS",
+      "firstSix": "If the daughter after judicious counseling",
+      "sha256": "259e840b3f6e61317056160f2e596d18d0dca918dea9b49612fc774449324a3b"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/2@bcd0c0f9a698dd5b3e2fe8ec23e53099eafffda0432d991f2b53c2c85b6c3c1f": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "If comfort is the goal with",
+      "sha256": "aa05d91440436a8cf29aa58aa90ac7fe0b55deb8b0f235bd67e7a53f379558f4"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/3@67a732c00e9f0aad356b1d383fdc4e4bdbb5d74dd5a5a5a2d5e1d7f6c448e9e3": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: PALLIATIVE AND HOSPICE CARE",
+      "firstSix": "Unfortunately formal palliative care services are",
+      "sha256": "5201b25e545e6dedf03cdf120e32002c8b850328614a3bac03c0f433f98ac639"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/option/3@fe732bcbfba3d02f5d9558f59945f3e7dd465ab0c5e7d6be49c22d6907af3a16": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: HOSPITALIZATION",
+      "firstSix": "Of persons in the United States",
+      "sha256": "60499ac2a62529c6287e92279afa02c7879cbea8034c7c15ca1ff50e9a46dcd6"
+    },
+    "question/mcq-c27e7a31e944deedbcd0750e/trap@61bc8d38a3954d616173a9625f5c0d569b5cdb9d686861d72b68e99358422d41": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: HOSPITALIZATION",
+      "firstSix": "Hospitalization may make sense if prolongation",
+      "sha256": "71624d9c152c454ab9d7b34aef2dd10cd55f8b33e3825923a3704e0232f1ced0"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/opening@a22730912e92b964f510f425dcc84654a91cb00df558f2e647aac024e5427f0f": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/opening@fd25eb22085f9a8993ee78625a592779c4e63df3359dce2026337bcb3a7ae848": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Distance from the speech source competing",
+      "sha256": "891e2fb76bf2f607c6cc63494976f38ad500497faa7186c662642f4b14116a9b"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/0@830b899a7494a30ddc3842faf713c180033421dda9f8d8c530d3e4324c9bc881": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/0@fb0a9704e91f4afab3e13502e45097904ef15cae5df8b26242bfe3983912234f": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/1@0c9bf528fd460875242588dc7c336207e7c66fdedd15fa94d6d9303d60d31a38": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/1@e72380fb993994ce93c0ceefa122ae59327ab1de73478b913d73a4a5c6dd62e4": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Distance from the speech source competing",
+      "sha256": "891e2fb76bf2f607c6cc63494976f38ad500497faa7186c662642f4b14116a9b"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/2@24211798fbd811aec91ea702e5d02be3967dddfc8045b011ef0c9d3b0d914216": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Communication strategies include encouraging persons to",
+      "sha256": "e78141f7346ab745b41fee2c32a7b56436cd28942f5fec16a62edadd36917cc2"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/2@cab58c27d1486e0a9656d6a0171415f275bcf1dc2de6ebf60666992b8772f12e": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Communication strategies include encouraging persons to",
+      "sha256": "e78141f7346ab745b41fee2c32a7b56436cd28942f5fec16a62edadd36917cc2"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/3@5ea2909f441fad048500309a611e61ef9adfc51b6858dec9c02754351fbac96e": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/option/3@88a7e08edac4cc49ee30552d10d96edb9af00e5fb58af63b8064fef56092b2f4": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e28e1422caebee408f6de4f0/trap@01774d4900725ab5bb4bfc27854c7d1fbfef47accf115258dcdc9e0d08376871": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "PTA4 Range B A Strategy or",
+      "sha256": "8eb9bdf3e5670b42e0f483ba0ca73c613a1782e65fb56bc9d6d2fa1760e73014"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/opening@efcd0f638a700151429fa85a7420d99dd6338fc721e6fc45bf03d78d6e11ae64": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/0@6f9feda3fc21620c8c54366d1f21350a92f413a637db8972b934c1d6d071fdce": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/0@d9fb8e0dc4340a250045777d57933c4f23bdb3c11b772bcd34cd97378ced9130": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/1@5d9abb3113d8c3d21dbab8fe921dde8cadff9bcdd4f46f5b657be31b996e32ea": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/1@b0d1dd10398501cbd6653664c625eead403fbfd47a580095c068c37d50a08152": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/2@2e13af5255c83e85e1e2d3322b3e6a43292d0690af4a3596f991e486887ed440": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/2@bfa234da767a46f19f4b147244a784e575f69019d056ccc73c1f86d4a1446bbf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/3@2ccfb56ae0076957e7a25e6d400b4977352339bd9efe93f5890f13e1a3a23e52": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/option/3@be51586ea46d74042ecabe8046e344f7e82288d4556b70795649796158c8f3d6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-e9da5f70fa5cc83eb35a5aa6/trap@516d7da5643be3e08f6b3ec61faed0230c70729d66426b03ffd717a8bb594221": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/opening@4b416757d704c2395bfae47c2a124ff47984cdf0ca254a5825112476b263b18b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Canadian Best Practice Guidelines Canadian Best",
+      "sha256": "574284fabf1a2aee704268df1f613ab43857432874ba9781fb7a5bd0395a3436"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/0@226e4f9ebdf78a3489ecf2a42ff824e5f2175d262d816d5e408abcc4670bf67f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Obvious signs of choking or wet",
+      "sha256": "90fa86055f3753a5c0e7d3e7f21c4a5469c1dae77d7d7de8801fd0e17a34757e"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/0@b1738f02f12356ea579d3fecbd910260a592c97ca408fc11d991fb755f350b24": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Video-fluroscopic Modified Barium Swallow VMBS VMBS",
+      "sha256": "46dcef55f5d23f9aeed9b2f65ae0b224766b9097a24c5694adc4cc1306b55554"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/1@3bf627508bd346065496007bc80406c829e6ecc33cfbe634bcbf5d73b9765d1c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "The procedure involves passing a very",
+      "sha256": "d7578eae405562eef2cbcf1e020dfeccabbedc25b78daf8b5200aa5f48e50ea4"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/1@ce454a46fd34780e659703b95c6e33ff6b68ad9943831cdc147b5098440b4e6b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Flexible endoscopic examination of swallowing FEES",
+      "sha256": "341ba084cecb5d6d0064717f0faa9968357957e4cfbf3a12c81e497c127e85a0"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/2@5212649ad5f9ba45bf8f0186c03055c31ba3b2637ac38b401b6cd87ead649628": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Clinical bedside screening should be conducted",
+      "sha256": "03e44e6517073022f0c20f10c96e4156d75fd5196446206fdcc48f065f2fb266"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/2@d9aef29006d1e6cd83b50f3f1daf42f58599cbc9bc831d40ea86247a7a8e4cfc": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Reliability of clinical assessment can be",
+      "sha256": "d2f0b0f19d86b332dc5bbc29ee84baa2dfee3d8e3f9a759797209b977de786ac"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/3@be90f09e30a1a7c93499a9ee7e9b83dc5cf4d59abbc50b0a338779352bb9dd66": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "While the WST is the major",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/option/3@fe8d8b08046b069a0c9167d443386f7e4bcc4902c4885c1e6d2b25e5fa66a5e2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "While the WST is the major",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506"
+    },
+    "question/mcq-f10a2bec4877e1920aecd0b6/trap@ac29670d56c472d351fd1f9642522b89030c04ed34889e0e4cb586c1fb92e93a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Video-fluroscopic Modified Barium Swallow VMBS VMBS",
+      "sha256": "46dcef55f5d23f9aeed9b2f65ae0b224766b9097a24c5694adc4cc1306b55554"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/opening@444e9d9de999893e037597310295572e077145ab49bf2afa6e6c62f2658292d6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/opening@fb946be350e77fca69500ff4291826ea5fa2b2bb02d02dd09c2d49e7623fb79f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/0@23dafe922d98e550b4a247d58ed4af665692aa9deecf173301ef84f1fd6b935b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/0@acb84374f861dea44d1f6e3fb63f38d19ac36475b62ffeeb5c9b243c669a08ab": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/1@4fdddfa0fb5293a4f95350f98d6e70322e7448655845937f8f3479cfc6db5688": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/1@b52e49bf291bb81767eb3da065f3f3f89e5205e0e89cd4e4da57753675bb3f89": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/2@b5821be0c0e17496be55958d30f24af7ec3e94d245012eb9e312ba9eb27f29ff": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/2@b5824cef1d962c018d9de49d5ca378e9eeb7f08f6b80de5997e1a9594562a759": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "א10 למות שאינו בעל כשרות יודיע",
+      "sha256": "4e2be85ba34289037850be59c76c610e751ffcaf19863eea0646de38e53f77f0"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/3@97a2a7dfbf4a0cdb273402c69fb0d77ab084d1d8a0ebc00da75a9d76102806d5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/option/3@bc28c799ce010ec2e89292d25405f05631fc4185459efe6342027cfd83284d64": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-f125685f5421d96340db5a8a/trap@2be634401f6eb6ab5ec96c68429c7ce70e51cb4b9cba82ebbbc5218030d79e4b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
     }
   },
   "corrections": {

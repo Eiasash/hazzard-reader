@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v836",
+      "date": "2026-12-17",
+      "changes": [
+        "Eighteen parked questions on Israeli law, Ministry circulars and required articles return after rewriting and testing."
+      ]
+    },
+    {
       "version": "v835",
       "date": "2026-12-17",
       "changes": [
