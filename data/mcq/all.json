@@ -133121,7 +133121,7 @@
     "id": "mcq-def61e8caade30d13b59cd2e",
     "sourceIndex": 1578,
     "kind": "practice",
-    "q": "A 64-year-old man with behavioral variant frontotemporal dementia has counted aloud and craved sweets for 3 years. Relatives bring him now because over 2 months he insists he is a government envoy and threatens neighbours who disagree. Which drug is the best next step?",
+    "q": "A 64-year-old man with behavioral variant frontotemporal dementia has counted aloud and craved sweets for 3 years. Relatives bring him now because over 2 months he insists he is a government envoy and threatens neighbors who disagree. Which drug is the best next step?",
     "o": [
       "Start riluzole to extend survival",
       "Add a serotonin uptake inhibitor",
@@ -133133,7 +133133,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A fixed grandiose belief that drives threats is a problematic delusion, the situation in which atypical neuroleptics can be considered in frontotemporal dementia. His long-standing craving and counting do not change that choice.**\n\n**A. Start riluzole to extend survival.** Riluzole is approved for amyotrophic lateral sclerosis, which about 15% of patients with frontotemporal lobar degeneration develop, but it would be right only with hand wasting, fasciculations and upper motor neuron signs, which are not described here.\n**B. Add a serotonin uptake inhibitor.** These drugs may help carbohydrate craving and compulsions, which he has had for 3 years, but they do not treat a delusion; they would be right if the craving or compulsions were what prompted the visit.\n**C. Start a cholinesterase inhibitor.** There is no theoretical basis for this class in frontotemporal dementia and it can aggravate agitation; it would be considered only if the diagnosis were a different dementia such as Alzheimer disease.\n**D. Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbours make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome.\n\nTrap: Adding a serotonin uptake inhibitor is tempting because he has had craving and counting for 3 years, but these drugs target craving and compulsions, whereas the threats come from a delusion.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991.",
+    "explanation": "**A fixed grandiose belief that drives threats is a problematic delusion, the situation in which atypical neuroleptics can be considered in frontotemporal dementia. His long-standing craving and counting do not change that choice.**\n\n**A. Start riluzole to extend survival.** Riluzole is approved for amyotrophic lateral sclerosis, which about 15% of patients with frontotemporal lobar degeneration develop, but it would be right only with hand wasting, fasciculations and upper motor neuron signs, which are not described here.\n**B. Add a serotonin uptake inhibitor.** These drugs may help carbohydrate craving and compulsions, which he has had for 3 years, but they do not treat a delusion; they would be right if the craving or compulsions were what prompted the visit.\n**C. Start a cholinesterase inhibitor.** There is no theoretical basis for this class in frontotemporal dementia and it can aggravate agitation; it would be considered only if the diagnosis were a different dementia such as Alzheimer disease.\n**D. Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbors make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome.\n\nTrap: Adding a serotonin uptake inhibitor is tempting because he has had craving and counting for 3 years, but these drugs target craving and compulsions, whereas the threats come from a delusion.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991.",
     "ref": "Hazzard 8e, ch. 63, pp. 989, 991",
     "images": [],
     "topic": 6,
@@ -133148,7 +133148,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, pp. 989, 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "optionRationales": [
       [
@@ -133176,7 +133176,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbours make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome."
+          "body": ". Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbors make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome."
         }
       ]
     ],
@@ -133704,7 +133704,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, pp. 987–988 and Table 63-5, p. 993",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "optionRationales": [
       [
@@ -183699,7 +183699,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, p. 692",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "optionRationales": [
       [
@@ -517964,7 +517964,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 904, 907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "optionRationales": [
       [
@@ -537408,7 +537408,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -537590,7 +537590,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -537772,7 +537772,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -555908,7 +555908,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -556092,7 +556092,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -556184,7 +556184,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
@@ -565684,7 +565684,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A previous stroke is a high-risk feature for which a lower blood pressure target such as 130/80 mm Hg can be considered. Most older adults with diabetes aim for below 140/90 mm Hg.**\n\n**A. Below 140/90 mm Hg, because most older adults share it.** This is the usual target, but a previous stroke is a named high-risk feature that supports a lower one. It would be the key if he had no stroke and no progressing kidney disease.\n**B. A higher systolic value, because of his poor health.** A higher systolic target may suit patients in poor health, but he is independent in daily activities. It would be the key if poor health, rather than a stroke, described him.\n**C. 130/80 mm Hg, because of prior cerebrovascular disease.** A stroke 14 months ago is a named high-risk feature, so a target of 130/80 mm Hg can be considered. Standing pressures must then be monitored to avoid orthostatic hypotension.\n**D. 130/80 mm Hg, because of progressing chronic kidney disease.** Progressing chronic kidney disease is also a named high-risk feature, but his kidney function and albuminuria are unchanged from last year. It would be the key if filtration were falling and albuminuria rising.\n\nTrap: Choosing below 140/90 mm Hg because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572",
+    "explanation": "**A previous stroke is a high-risk feature for which a lower blood pressure target such as 130/80 mm Hg can be considered. Most older adults with diabetes aim for below 140/90 mm Hg.**\n\n**A. Below 140/90 mm Hg, because most older adults share it.** This is the usual target, but a previous stroke is a named high-risk feature that supports a lower one. It would be the key if he had no stroke and no progressing kidney disease.\n**B. A higher systolic value, because of his poor health.** A higher systolic target may suit patients in poor health, but he is independent in daily activities. It would be the key if poor health, rather than a stroke, described him.\n**C. 130/80 mm Hg, because of prior cerebrovascular disease.** A stroke 14 months ago is a named high-risk feature, so a target of 130/80 mm Hg can be considered. Standing pressures must then be monitored to avoid orthostatic hypotension.\n**D. 130/80 mm Hg, because of progressing chronic kidney disease.** Progressing chronic kidney disease is also a named high-risk feature, but his kidney function and albuminuria are unchanged from last year. It would be the key if filtration were falling and albuminuria rising.\n\nTrap: Choosing below 140/90 mm Hg is tempting because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572",
     "ref": "Hazzard 8e, Ch. 99, p. 1572",
     "images": [],
     "topic": 22,
@@ -565698,7 +565698,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "optionRationales": [
       [
@@ -565755,7 +565755,7 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing below 140/90 mm Hg because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572"
+        "text": "\nTrap: Choosing below 140/90 mm Hg is tempting because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572"
       }
     ],
     "content_changed": true
@@ -581008,7 +581008,7 @@
       "outcome": "VERIFIED",
       "release": "v841",
       "route": "unpark",
-      "changedAt": "2026-12-17T15:21:50+00:00"
+      "changedAt": "2026-12-17T15:34:10+00:00"
     },
     "content_changed": true
   },
