@@ -49679,20 +49679,20 @@
     "id": "mcq-b02034474131921b67085132",
     "sourceIndex": 680,
     "kind": "practice",
-    "q": "An 85-year-old woman in a geriatric clinic weighed 66 kg a year ago and now weighs 64 kg, and the loss was unintentional. Her grip strength is in the lowest 20% for her sex and body mass index, and her timed walk is in the slowest 20% for her sex and height. She denies exhaustion and her weekly activity is average for her age. How should she be classified?",
+    "q": "An 84-year-old woman has body mass index 27 kg/m², grip strength 18 kg and an average walking time. She unintentionally lost 2 kg this year, from 62 kg. Everything felt like an effort on 3 to 4 days last week; leisure activity expends 250 kcal weekly. How should she be classified?",
     "o": [
-      "Frail, meeting the weight, grip and gait criteria",
-      "Robust, as performance measures alone do not score",
-      "Frail, as any unintentional weight loss is scored",
-      "Prefrail, meeting the grip and gait criteria"
+      "Prefrail, with grip and exhaustion criteria",
+      "Frail, with grip, exhaustion and activity criteria",
+      "Frail, with weight, grip, exhaustion and activity criteria",
+      "Prefrail, with exhaustion and activity criteria"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Unintentional weight loss scores when it passes a fixed limit of a few kilograms or 5% of body weight in a year, and hers is below both. Weak grip and slow walking make two criteria, which is prefrailty.**\n\n**A. Frail, meeting the weight, grip and gait criteria.** Her loss is below both the fixed limit and 5% of body weight, so it does not score. That leaves two criteria, and frailty needs at least three.\n**B. Robust, as performance measures alone do not score.** Robust means no criteria present, whereas grip in the lowest 20% and a walk in the slowest 20% are two scored criteria.\n**C. Frail, as any unintentional weight loss is scored.** The criterion requires unintentional loss above a fixed limit or 5% of body weight in a year, so a loss below both limits is not scored.\n**D. Prefrail, meeting the grip and gait criteria.** Weak grip and slow walking make two of five criteria, and one or two criteria define the intermediate or prefrail state.\n\nTrap: Frail with weight, grip and gait criteria tempts because she has lost weight unintentionally, but the loss is under 5% of her body weight and under the fixed limit.\n\nReference · Hazzard 8e, pp. 125, 619–621, Tables 8-5, 42-2 and 42-3.",
-    "ref": "Hazzard 8e, pp. 125, 619–621, Tables 8-5, 42-2 and 42-3",
+    "explanation": "**Frailty needs at least three of five criteria. Grip of 18 kg meets the female cutoff at body mass index 26 to 29, and exhaustion on 3 to 4 days and 250 kcal weekly meet two more.**\n\n**A. Prefrail, with grip and exhaustion criteria.** Her 250 kcal weekly is below the female cutoff of 270, so low activity counts as a third criterion. This would be right if she expended 270 kcal or more weekly.\n**B. Frail, with grip, exhaustion and activity criteria.** Grip of 18 kg reaches the female limit of 18 kg for body mass index 26 to 29, exhaustion on 3 to 4 days scores 2, which meets the criterion, and 250 kcal weekly is below 270. Three of five criteria define frailty.\n**C. Frail, with weight, grip, exhaustion and activity criteria.** Her loss of 2 kg is below 5% of 62 kg, which is 3.1 kg, so weight does not count. This would be right if she had lost more than 3.1 kg unintentionally.\n**D. Prefrail, with exhaustion and activity criteria.** Grip of 18 kg is within the female limit of 18 kg for body mass index 26 to 29, so weakness is a third criterion. This would be right if grip were above 18 kg.\n\nTrap: Prefrail, with exhaustion and activity criteria tempts because 18 kg sounds only mildly low, but it reaches the female limit of 18 kg at body mass index 26 to 29, so weakness is scored and three criteria make her frail.\n\nReference · Hazzard 8e, p. 125 (Table 8-5); pp. 619–621 (Tables 42-2 and 42-3).",
+    "ref": "Hazzard 8e, p. 125 (Table 8-5); pp. 619–621 (Tables 42-2 and 42-3)",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49700,46 +49700,46 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v778",
-      "route": "fix778-p1",
+      "release": "v842",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8 and Ch. 42",
-      "locator": "pp. 125, 619–621, Tables 8-5, 42-2 and 42-3",
+      "locator": "Hazzard 8e, p. 125 (Table 8-5); pp. 619–621 (Tables 42-2 and 42-3)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T18:05:00+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Frail, meeting the weight, grip and gait criteria.** Her loss is below both the fixed limit and 5% of body weight, so it does not score. That leaves two criteria, and frailty needs at least three."
+          "body": ". Prefrail, with grip and exhaustion criteria.** Her 250 kcal weekly is below the female cutoff of 270, so low activity counts as a third criterion. This would be right if she expended 270 kcal or more weekly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Robust, as performance measures alone do not score.** Robust means no criteria present, whereas grip in the lowest 20% and a walk in the slowest 20% are two scored criteria."
+          "body": ". Frail, with grip, exhaustion and activity criteria.** Grip of 18 kg reaches the female limit of 18 kg for body mass index 26 to 29, exhaustion on 3 to 4 days scores 2, which meets the criterion, and 250 kcal weekly is below 270. Three of five criteria define frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Frail, as any unintentional weight loss is scored.** The criterion requires unintentional loss above a fixed limit or 5% of body weight in a year, so a loss below both limits is not scored."
+          "body": ". Frail, with weight, grip, exhaustion and activity criteria.** Her loss of 2 kg is below 5% of 62 kg, which is 3.1 kg, so weight does not count. This would be right if she had lost more than 3.1 kg unintentionally."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prefrail, meeting the grip and gait criteria.** Weak grip and slow walking make two of five criteria, and one or two criteria define the intermediate or prefrail state."
+          "body": ". Prefrail, with exhaustion and activity criteria.** Grip of 18 kg is within the female limit of 18 kg for body mass index 26 to 29, so weakness is a third criterion. This would be right if grip were above 18 kg."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unintentional weight loss scores when it passes a fixed limit of a few kilograms or 5% of body weight in a year, and hers is below both. Weak grip and slow walking make two criteria, which is prefrailty.**\n"
+        "text": "**Frailty needs at least three of five criteria. Grip of 18 kg meets the female cutoff at body mass index 26 to 29, and exhaustion on 3 to 4 days and 250 kcal weekly meet two more.**\n"
       },
       {
         "options": [
@@ -49762,12 +49762,10 @@
         ]
       },
       {
-        "text": "\nTrap: Frail with weight, grip and gait criteria tempts because she has lost weight unintentionally, but the loss is under 5% of her body weight and under the fixed limit.\n\nReference · Hazzard 8e, pp. 125, 619–621, Tables 8-5, 42-2 and 42-3."
+        "text": "\nTrap: Prefrail, with exhaustion and activity criteria tempts because 18 kg sounds only mildly low, but it reaches the female limit of 18 kg at body mass index 26 to 29, so weakness is scored and three criteria make her frail.\n\nReference · Hazzard 8e, p. 125 (Table 8-5); pp. 619–621 (Tables 42-2 and 42-3)."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0d9c67b9956bfdeaad3acc11",
@@ -134339,20 +134337,20 @@
     "id": "mcq-19cb2ed05f8aa844824c810d",
     "sourceIndex": 1591,
     "kind": "practice",
-    "q": "An 81-year-old with 3 years of agrammatism and distorted speech develops painful asymmetric arm posturing. Her fingers remain flexed around her thumb, and the arm sometimes grasps her sleeve involuntarily. Stretching and oral muscle relaxants provide little relief. Which treatment best targets the sustained posturing?",
+    "q": "An 81-year-old woman has had 3 years of effortful speech with dropped small words. Her right arm is now stiff and clumsy, and she cannot name numbers traced on that palm. Percussing her fingertips triggers brief, repeated finger jerks. Which treatment is most appropriate?",
     "o": [
-      "Bedtime clonazepam",
-      "Levodopa titration",
-      "Cholinesterase inhibition",
-      "Local botulinum toxin"
+      "Botulinum toxin injections",
+      "Levodopa dose titration",
+      "Muscle relaxant and stretching",
+      "Clonazepam taken at night"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent flexion around the thumb suggests limb dystonia in a corticobasal syndrome. Focal botulinum toxin treatment can help this manifestation.**\n\n**A. Bedtime clonazepam.** This can help myoclonus, which produces brief jerks rather than a maintained posture.\n**B. Levodopa titration.** A minority benefit from dopaminergic treatment for parkinsonism, but her disabling problem is focal dystonia.\n**C. Cholinesterase inhibition.** The earlier language syndrome does not establish an indication for this treatment in corticobasal degeneration.\n**D. Local botulinum toxin.** The treatment targets the focal dystonia responsible for sustained wrist and finger flexion.\n\nTrap: Bedtime clonazepam can help jerking movements, but the contracted hand reflects sustained dystonia.\n\nReference · Hazzard 8e, ch. 63, pp. 988, 991–992 and Gorno-Tempini et al., Neurology 2011, Nonfluent variant primary progressive aphasia.",
-    "ref": "Hazzard 8e, ch. 63, pp. 988, 991–992 and Gorno-Tempini et al., Neurology 2011, Nonfluent variant primary progressive aphasia",
+    "explanation": "**Brief finger jerks elicited by fingertip percussion are focal reflex myoclonus in corticobasal degeneration, which follows the earlier nonfluent aphasia. Clonazepam is the symptomatic treatment for myoclonus; stiffness, fixed posture or parkinsonism would call for other measures.**\n\n**A. Botulinum toxin injections.** It is considered only occasionally for dystonic limbs. It would be right if the hand were held in a sustained posture with the fingers clutching the thumb and the wrist flexed, but here the finding is brief jerks.\n**B. Levodopa dose titration.** It benefits only a minority of patients and does not treat jerks. It would be a reasonable trial if slow, rigid parkinsonism of the arm were the disabling problem.\n**C. Muscle relaxant and stretching.** Muscle relaxants with range-of-motion exercises can help a stiff limb but do not suppress myoclonus. They would be right if limb stiffness alone were the problem, without jerks.\n**D. Clonazepam taken at night.** Clonazepam may be instituted for myoclonus, and jerks that begin in the fingers and are elicited by distal percussion are focal reflex myoclonus, which fits this patient.\n\nTrap: Botulinum toxin injections suit a dystonic limb, and a stiff clumsy arm tempts that choice, but this arm shows brief jerks on percussion rather than a sustained posture.\n\nReference · Hazzard 8e, ch. 63, pp. 988, 991–992",
+    "ref": "Hazzard 8e, ch. 63, pp. 988, 991–992",
     "images": [],
     "topic": 6,
     "law": false,
@@ -134360,46 +134358,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "v842",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 988, 991–992 and Gorno-Tempini et al., Neurology 2011, Nonfluent variant primary progressive aphasia",
+      "locator": "Hazzard 8e, ch. 63, pp. 988, 991–992",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bedtime clonazepam.** This can help myoclonus, which produces brief jerks rather than a maintained posture."
+          "body": ". Botulinum toxin injections.** It is considered only occasionally for dystonic limbs. It would be right if the hand were held in a sustained posture with the fingers clutching the thumb and the wrist flexed, but here the finding is brief jerks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Levodopa titration.** A minority benefit from dopaminergic treatment for parkinsonism, but her disabling problem is focal dystonia."
+          "body": ". Levodopa dose titration.** It benefits only a minority of patients and does not treat jerks. It would be a reasonable trial if slow, rigid parkinsonism of the arm were the disabling problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cholinesterase inhibition.** The earlier language syndrome does not establish an indication for this treatment in corticobasal degeneration."
+          "body": ". Muscle relaxant and stretching.** Muscle relaxants with range-of-motion exercises can help a stiff limb but do not suppress myoclonus. They would be right if limb stiffness alone were the problem, without jerks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Local botulinum toxin.** The treatment targets the focal dystonia responsible for sustained wrist and finger flexion."
+          "body": ". Clonazepam taken at night.** Clonazepam may be instituted for myoclonus, and jerks that begin in the fingers and are elicited by distal percussion are focal reflex myoclonus, which fits this patient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent flexion around the thumb suggests limb dystonia in a corticobasal syndrome. Focal botulinum toxin treatment can help this manifestation.**\n"
+        "text": "**Brief finger jerks elicited by fingertip percussion are focal reflex myoclonus in corticobasal degeneration, which follows the earlier nonfluent aphasia. Clonazepam is the symptomatic treatment for myoclonus; stiffness, fixed posture or parkinsonism would call for other measures.**\n"
       },
       {
         "options": [
@@ -134422,12 +134420,10 @@
         ]
       },
       {
-        "text": "\nTrap: Bedtime clonazepam can help jerking movements, but the contracted hand reflects sustained dystonia.\n\nReference · Hazzard 8e, ch. 63, pp. 988, 991–992 and Gorno-Tempini et al., Neurology 2011, Nonfluent variant primary progressive aphasia."
+        "text": "\nTrap: Botulinum toxin injections suit a dystonic limb, and a stiff clumsy arm tempts that choice, but this arm shows brief jerks on percussion rather than a sustained posture.\n\nReference · Hazzard 8e, ch. 63, pp. 988, 991–992"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f55fcdf16887e85895bc2e10",
@@ -511038,19 +511034,19 @@
     "id": "mcq-f60f01d0ad546958eb197920",
     "sourceIndex": 7228,
     "kind": "practice",
-    "q": "An 86-year-old woman returns for weekly review of a sacral wound. The greatest head-to-toe length is 4 cm and the widest transverse measurement is 3 cm. The dressing shows moderate exudate. Most of the bed is red granulation tissue with a small strand of adherent yellow slough and no eschar. Which total should be plotted on the Pressure Ulcer Scale for Healing?",
+    "q": "An 86-year-old woman's sacral pressure injury measures 3.5 cm head to toe and 3.4 cm side to side. The removed dressing shows light drainage. The bed is red and granular, with one thin yellow string adhering at the edge. Which Pressure Ulcer Scale for Healing total applies?",
     "o": [
-      "14 points",
       "11 points",
       "12 points",
-      "13 points"
+      "13 points",
+      "14 points"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**An area of 12 square centimetres stays in the 8-point band. Even a small strand of slough raises the tissue score to 3, giving a total of 13.**\n\n**A. 14 points.** The 9-point area band starts at 12.1 square centimetres, just above this wound's measured area.\n**B. 11 points.** Using the length of 4 cm as the area gives 6 points and overlooks the transverse measurement.\n**C. 12 points.** Giving 2 points for granulation requires a clean bed without the yellow strand of slough.\n**D. 13 points.** Multiplying 4 by 3 gives 12 square centimetres. The area contributes 8 points, moderate exudate adds 2 and slough adds 3.\n\nTrap: A score of 12 points follows the predominant tissue, but slough takes precedence over granulation even when it covers little of the bed.\n\nReference · Hazzard 8e, Ch. 46, p. 690.",
+    "explanation": "**An area of 11.9 square centimeters scores 8, light drainage scores 1, and any slough without necrotic tissue scores 3, so the total is 12.**\n\n**A. 11 points.** This total scores the bed as granulation (2 points). That is correct only for a clean bed with no yellow slough, and the adherent yellow string excludes it.\n**B. 12 points.** Multiplying 3.5 by 3.4 gives 11.9 square centimeters, in the 8.1 to 12.0 band (8 points). Light drainage adds 1 and slough adds 3, for 12.\n**C. 13 points.** The area would need to be at least 12.1 square centimeters to reach the 9-point band. At 11.9 the area stays in the 8-point band.\n**D. 14 points.** Heavy drainage scores 3 and would give 8 plus 3 plus 3. Light drainage scores only 1.\n\nTrap: 11 points follows the predominant red granulation tissue, but any amount of slough scores 3 when necrotic tissue is absent.\n\nReference · Hazzard 8e, Ch. 46, p. 690.",
     "ref": "Hazzard 8e, Ch. 46, p. 690",
     "images": [],
     "topic": 10,
@@ -511060,42 +511056,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 46, p. 690",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 46, p. 690",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 14 points.** The 9-point area band starts at 12.1 square centimetres, just above this wound's measured area."
+          "body": ". 11 points.** This total scores the bed as granulation (2 points). That is correct only for a clean bed with no yellow slough, and the adherent yellow string excludes it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 11 points.** Using the length of 4 cm as the area gives 6 points and overlooks the transverse measurement."
+          "body": ". 12 points.** Multiplying 3.5 by 3.4 gives 11.9 square centimeters, in the 8.1 to 12.0 band (8 points). Light drainage adds 1 and slough adds 3, for 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 12 points.** Giving 2 points for granulation requires a clean bed without the yellow strand of slough."
+          "body": ". 13 points.** The area would need to be at least 12.1 square centimeters to reach the 9-point band. At 11.9 the area stays in the 8-point band."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 13 points.** Multiplying 4 by 3 gives 12 square centimetres. The area contributes 8 points, moderate exudate adds 2 and slough adds 3."
+          "body": ". 14 points.** Heavy drainage scores 3 and would give 8 plus 3 plus 3. Light drainage scores only 1."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An area of 12 square centimetres stays in the 8-point band. Even a small strand of slough raises the tissue score to 3, giving a total of 13.**\n"
+        "text": "**An area of 11.9 square centimeters scores 8, light drainage scores 1, and any slough without necrotic tissue scores 3, so the total is 12.**\n"
       },
       {
         "options": [
@@ -511118,11 +511117,10 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 12 points follows the predominant tissue, but slough takes precedence over granulation even when it covers little of the bed.\n\nReference · Hazzard 8e, Ch. 46, p. 690."
+        "text": "\nTrap: 11 points follows the predominant red granulation tissue, but any amount of slough scores 3 when necrotic tissue is absent.\n\nReference · Hazzard 8e, Ch. 46, p. 690."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2f8da343ae2ab11feac7d2d0",
@@ -511406,20 +511404,20 @@
     "id": "mcq-991fb116c6038fc9c339869f",
     "sourceIndex": 7232,
     "kind": "practice",
-    "q": "A 77-year-old man in intensive care becomes hypotensive during full turns despite a pressure-redistributing mattress. Small shifts are tolerated. Eight hours after the last trial his circulation permits a further attempt and there is no spinal restriction. Five minutes into a slow turn his oxygenation is improving toward baseline with stable blood pressure. Which plan best tests readiness to resume regular turns?",
+    "q": "An 84-year-old nursing home resident with dementia cannot move independently and has intact skin. Overnight she lay on a foam mattress and was turned on schedule. This morning she is seated in a chair for the day. How often should staff reposition her now?",
     "o": [
-      "Return to small shifts and retry in 12 hours",
-      "Return to regular turns after 5 minutes",
-      "Continue monitoring for another 5 minutes",
-      "Keep the new position until the next routine turn"
+      "Every 3 hours",
+      "Every 2 hours",
+      "Every hour",
+      "Every 15 min"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**During instability, supplement small shifts with a full-turn trial at least every 8 hours when safe. Allow at least 10 minutes for circulatory and oxygenation changes to settle before judging tolerance.**\n\n**A. Return to small shifts and retry in 12 hours.** An interval of 12 hours exceeds the 8-hour trial interval when there is no clinical contraindication.\n**B. Return to regular turns after 5 minutes.** An improving trend at 5 minutes precedes the recommended interval for judging whether the position is tolerated.\n**C. Continue monitoring for another 5 minutes.** His improving oxygenation and stable pressure allow observation through the minimum 10-minute equilibration period.\n**D. Keep the new position until the next routine turn.** A routine interval presumes tolerance before oxygenation and circulation have been reassessed at equilibrium.\n\nTrap: Resuming regular turns on the 5-minute reading confuses early recovery with a sustained response to the new position.\n\nReference · Hazzard 8e, Ch. 46, pp. 683, 684 and International Pressure Injury Guideline, 4th edition, Repositioning, R6 and R9, 2026.",
-    "ref": "Hazzard 8e, Ch. 46, pp. 683, 684 and International Pressure Injury Guideline, 4th edition, Repositioning, R6 and R9, 2026",
+    "explanation": "**A person at risk who sits in a chair needs repositioning every hour, because seated posture puts extreme pressure on the ischial tuberosities or sacrum. The 2 to 3 hour interval applies to turning in bed.**\n\n**A. Every 3 hours.** This is the upper end of the bed-turning range, which fits a patient lying on an improved pressure-reducing surface. It does not fit sitting, which loads the ischial tuberosities and sacrum more.\n**B. Every 2 hours.** This is the traditional bed-turning interval, and she is no longer in bed. It would be right if she stayed in bed, where turning every 2 to 3 hours is recommended depending on her profile and support surface.\n**C. Every hour.** She cannot move independently and is now seated, where pressure is extremely high on the ischial tuberosities when upright and on the sacrum when reclined or slouched. Staff must therefore change her position every hour.\n**D. Every 15 min.** Weight shifts at this interval are taught to individuals who are able to do them, and she cannot move independently. It would be right if she could be taught to shift her own weight.\n\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684",
+    "ref": "Hazzard 8e, Ch. 46, pp. 683–684",
     "images": [],
     "topic": 10,
     "law": false,
@@ -511428,42 +511426,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and International Pressure Injury Guideline",
-      "locator": "Ch. 46, pp. 683, 684 and International Pressure Injury Guideline, 4th edition, Repositioning, R6 and R9, 2026",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 46, pp. 683–684",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Return to small shifts and retry in 12 hours.** An interval of 12 hours exceeds the 8-hour trial interval when there is no clinical contraindication."
+          "body": ". Every 3 hours.** This is the upper end of the bed-turning range, which fits a patient lying on an improved pressure-reducing surface. It does not fit sitting, which loads the ischial tuberosities and sacrum more."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Return to regular turns after 5 minutes.** An improving trend at 5 minutes precedes the recommended interval for judging whether the position is tolerated."
+          "body": ". Every 2 hours.** This is the traditional bed-turning interval, and she is no longer in bed. It would be right if she stayed in bed, where turning every 2 to 3 hours is recommended depending on her profile and support surface."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue monitoring for another 5 minutes.** His improving oxygenation and stable pressure allow observation through the minimum 10-minute equilibration period."
+          "body": ". Every hour.** She cannot move independently and is now seated, where pressure is extremely high on the ischial tuberosities when upright and on the sacrum when reclined or slouched. Staff must therefore change her position every hour."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep the new position until the next routine turn.** A routine interval presumes tolerance before oxygenation and circulation have been reassessed at equilibrium."
+          "body": ". Every 15 min.** Weight shifts at this interval are taught to individuals who are able to do them, and she cannot move independently. It would be right if she could be taught to shift her own weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**During instability, supplement small shifts with a full-turn trial at least every 8 hours when safe. Allow at least 10 minutes for circulatory and oxygenation changes to settle before judging tolerance.**\n"
+        "text": "**A person at risk who sits in a chair needs repositioning every hour, because seated posture puts extreme pressure on the ischial tuberosities or sacrum. The 2 to 3 hour interval applies to turning in bed.**\n"
       },
       {
         "options": [
@@ -511486,11 +511487,10 @@
         ]
       },
       {
-        "text": "\nTrap: Resuming regular turns on the 5-minute reading confuses early recovery with a sustained response to the new position.\n\nReference · Hazzard 8e, Ch. 46, pp. 683, 684 and International Pressure Injury Guideline, 4th edition, Repositioning, R6 and R9, 2026."
+        "text": "\nTrap: Choosing every 3 hours carries the bed-turning interval of 2 to 3 hours over to sitting, but extreme pressure on the ischial tuberosities when seated shortens the interval to every hour.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-db76ee0a4a0d9490d3348f76",
@@ -537870,20 +537870,20 @@
     "id": "mcq-377694c344f2e388d776ad70",
     "sourceIndex": 12049,
     "kind": "practice",
-    "q": "A 70-year-old woman with Parkinson disease avoids outings for fear of deteriorating in public. A 2-week diary shows anxiety on waking and throughout the day, including periods of excellent mobility. Panic is unrelated to medication timing. Which treatment best addresses the pattern?",
+    "q": "A 77-year-old woman with Parkinson disease has low mood and loss of interest for two months. She has trouble falling asleep each evening but then sleeps until morning. Levodopa keeps her moving well all day. Which drug is best to add?",
     "o": [
-      "Try cognitive behavioral therapy",
-      "Add a daytime dopamine agonist",
-      "Add entacapone at selected doses",
-      "Prescribe supervised exercise"
+      "Sertraline taken every morning",
+      "Low-dose quetiapine at night",
+      "Extended-release levodopa",
+      "Low-dose mirtazapine at night"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Constant anxiety without fluctuations should not prompt dopaminergic escalation. Cognitive behavioral therapy addresses anxiety and fear of progression.**\n\n**A. Try cognitive behavioral therapy.** Her persistent fear and avoidance are appropriate targets even when motor control is good.\n**B. Add a daytime dopamine agonist.** Agonists can help anxiety associated with affective fluctuations, whereas her symptoms persist throughout the cycle.\n**C. Add entacapone at selected doses.** This targets predictable wearing-off, which the diary does not link to her anxiety.\n**D. Prescribe supervised exercise.** Exercise can help other nonmotor symptoms, but evidence is insufficient for a specific recommendation for anxiety.\n\nTrap: A daytime dopamine agonist is tempting for panic during Parkinson disease, but the absence of fluctuations changes treatment.\n\nReference · Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety.",
-    "ref": "Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety",
+    "explanation": "**In Parkinson disease, low mood with trouble falling asleep is best treated by an antidepressant that is also soporific, such as low-dose mirtazapine, which treats both problems with one drug.**\n\n**A. Sertraline taken every morning.** Selective serotonin reuptake inhibitors are useful antidepressants in Parkinson disease, but this drug leaves her sleep-onset insomnia untreated. It would be right if she slept normally.\n**B. Low-dose quetiapine at night.** It is used for night-time neurobehavioral disturbance in demented patients, and it is listed for psychosis and insomnia, not for depression. It would be right if she were demented with disturbed behavior at night.\n**C. Extended-release levodopa.** This helps sleep-maintenance insomnia caused by loss of levodopa effect in the middle of the night, with worsening bradykinesia and arousals. She sleeps until morning and moves well, so it would be right if she woke at night with stiffness.\n**D. Low-dose mirtazapine at night.** A soporific antidepressant is doubly advantageous when insomnia accompanies depression, and low-dose mirtazapine is named as a good option. It treats her mood and her difficulty falling asleep together.\n\nTrap: Sertraline taken every morning is the usual first antidepressant and treats the low mood, but it ignores her trouble falling asleep, which calls for a soporific antidepressant.\n\nReference · Hazzard 8e, p. 947",
+    "ref": "Hazzard 8e, p. 947",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537895,34 +537895,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Try cognitive behavioral therapy.** Her persistent fear and avoidance are appropriate targets even when motor control is good."
+          "body": ". Sertraline taken every morning.** Selective serotonin reuptake inhibitors are useful antidepressants in Parkinson disease, but this drug leaves her sleep-onset insomnia untreated. It would be right if she slept normally."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add a daytime dopamine agonist.** Agonists can help anxiety associated with affective fluctuations, whereas her symptoms persist throughout the cycle."
+          "body": ". Low-dose quetiapine at night.** It is used for night-time neurobehavioral disturbance in demented patients, and it is listed for psychosis and insomnia, not for depression. It would be right if she were demented with disturbed behavior at night."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add entacapone at selected doses.** This targets predictable wearing-off, which the diary does not link to her anxiety."
+          "body": ". Extended-release levodopa.** This helps sleep-maintenance insomnia caused by loss of levodopa effect in the middle of the night, with worsening bradykinesia and arousals. She sleeps until morning and moves well, so it would be right if she woke at night with stiffness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prescribe supervised exercise.** Exercise can help other nonmotor symptoms, but evidence is insufficient for a specific recommendation for anxiety."
+          "body": ". Low-dose mirtazapine at night.** A soporific antidepressant is doubly advantageous when insomnia accompanies depression, and low-dose mirtazapine is named as a good option. It treats her mood and her difficulty falling asleep together."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Constant anxiety without fluctuations should not prompt dopaminergic escalation. Cognitive behavioral therapy addresses anxiety and fear of progression.**\n"
+        "text": "**In Parkinson disease, low mood with trouble falling asleep is best treated by an antidepressant that is also soporific, such as low-dose mirtazapine, which treats both problems with one drug.**\n"
       },
       {
         "options": [
@@ -537945,16 +537945,18 @@
         ]
       },
       {
-        "text": "\nTrap: A daytime dopamine agonist is tempting for panic during Parkinson disease, but the absence of fluctuations changes treatment.\n\nReference · Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety."
+        "text": "\nTrap: Sertraline taken every morning is the usual first antidepressant and treats the low mood, but it ignores her trouble falling asleep, which calls for a soporific antidepressant.\n\nReference · Hazzard 8e, p. 947"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 945, 947, Höglinger et al., Neurol Res Pract 2024, Affective disorders and Kalbe et al., J Neurol 2024, nonpharmacological treatment of anxiety",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, p. 947",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d89fa2383bca9da57c29ff7b",
@@ -540580,20 +540582,20 @@
     "id": "mcq-7d51b68442cb67468a8f5a03",
     "sourceIndex": 12081,
     "kind": "practice",
-    "q": "A 79-year-old woman with Parkinson disease has weak transfers and poor coordination. Treatment is helping, but transportation limits supervised physiotherapy to 2 hours weekly. Her therapist confirms safe independent practice of selected tasks. Which plan best preserves the rehabilitation goals?",
+    "q": "A 77-year-old woman with Parkinson disease walks slowly. Her handwriting, arm swing and voice are all reduced in size and volume. She wants to improve her motor performance. Which exercise program is the best treatment for her?",
     "o": [
-      "Limit therapy to supervised visits",
-      "Replace coordination work with weights",
-      "Add prescribed home sessions",
-      "Defer extra work until travel resumes"
+      "Repetitive high-amplitude movement training",
+      "Treadmill gait training with rhythmic cueing",
+      "Resistive and flexibility exercise program",
+      "Walking stick and visual floor cues"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Aim for at least 3 hours of physiotherapy weekly. Independent practice can replace part of supervised treatment when access is limited and performance is safe.**\n\n**A. Limit therapy to supervised visits.** Reducing the total to the available supervised time leaves her below the 3-hour recommendation.\n**B. Replace coordination work with weights.** Strength training addresses one deficit, but the program should also remain tailored to impaired coordination.\n**C. Add prescribed home sessions.** Her demonstrated ability allows self-training to fill the gap created by transport limitations.\n**D. Defer extra work until travel resumes.** A capable patient may perform part of the program independently when regular attendance is impractical.\n\nTrap: Keeping just the supervised hours confuses the available supervised time with the intended treatment dose.\n\nKey note: Hazzard describes a lack of accepted rehabilitation guidance in Parkinson disease. The later guideline instead recommends at least 3 hours of physiotherapy weekly.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832 and ch. 61, pp. 948–949. Höglinger et al., Neurol Res Pract 2024, Activating procedures.",
-    "ref": "Hazzard 8e, ch. 55, pp. 831–832 and ch. 61, pp. 948–949. Höglinger et al., Neurol Res Pract 2024, Activating procedures",
+    "explanation": "**Repetitive high-amplitude movement training suits a patient whose movements and voice are all reduced in size; the other programs address general function, gait pattern or freezing.**\n\n**A. Repetitive high-amplitude movement training.** This program improves motor performance through repetitive high-amplitude movements and was originally used to amplify voice, which fits her small movements and quiet voice; studies report better gait speed and other functional measures.\n**B. Treadmill gait training with rhythmic cueing.** It builds on rhythmic cueing to improve gait speed, stride length and walking distance; it would be right if a short stride and limited walking distance that responds to rhythmic cues were her problem.\n**C. Resistive and flexibility exercise program.** It improves physical function in general rather than the reduced size of movements and voice; it would be right if weakness and stiffness were her main limits.\n**D. Walking stick and visual floor cues.** External cues can improve gait and decrease freezing for some patients; they would be right if she froze while walking.\n\nTrap: Treadmill gait training with rhythmic cueing is tempting because her slow gait points to a gait-pattern treatment, but it does not address the reduced size of her handwriting, arm swing and voice.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832.",
+    "ref": "Hazzard 8e, ch. 55, pp. 831–832",
     "images": [],
     "topic": 40,
     "law": false,
@@ -540605,34 +540607,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Limit therapy to supervised visits.** Reducing the total to the available supervised time leaves her below the 3-hour recommendation."
+          "body": ". Repetitive high-amplitude movement training.** This program improves motor performance through repetitive high-amplitude movements and was originally used to amplify voice, which fits her small movements and quiet voice; studies report better gait speed and other functional measures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace coordination work with weights.** Strength training addresses one deficit, but the program should also remain tailored to impaired coordination."
+          "body": ". Treadmill gait training with rhythmic cueing.** It builds on rhythmic cueing to improve gait speed, stride length and walking distance; it would be right if a short stride and limited walking distance that responds to rhythmic cues were her problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add prescribed home sessions.** Her demonstrated ability allows self-training to fill the gap created by transport limitations."
+          "body": ". Resistive and flexibility exercise program.** It improves physical function in general rather than the reduced size of movements and voice; it would be right if weakness and stiffness were her main limits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer extra work until travel resumes.** A capable patient may perform part of the program independently when regular attendance is impractical."
+          "body": ". Walking stick and visual floor cues.** External cues can improve gait and decrease freezing for some patients; they would be right if she froze while walking."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aim for at least 3 hours of physiotherapy weekly. Independent practice can replace part of supervised treatment when access is limited and performance is safe.**\n"
+        "text": "**Repetitive high-amplitude movement training suits a patient whose movements and voice are all reduced in size; the other programs address general function, gait pattern or freezing.**\n"
       },
       {
         "options": [
@@ -540655,16 +540657,18 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping just the supervised hours confuses the available supervised time with the intended treatment dose.\n\nKey note: Hazzard describes a lack of accepted rehabilitation guidance in Parkinson disease. The later guideline instead recommends at least 3 hours of physiotherapy weekly.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832 and ch. 61, pp. 948–949. Höglinger et al., Neurol Res Pract 2024, Activating procedures."
+        "text": "\nTrap: Treadmill gait training with rhythmic cueing is tempting because her slow gait points to a gait-pattern treatment, but it does not address the reduced size of her handwriting, arm swing and voice.\n\nReference · Hazzard 8e, ch. 55, pp. 831–832."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 55",
-      "locator": "Hazzard 8e, ch. 55, pp. 831–832 and ch. 61, pp. 948–949. Höglinger et al., Neurol Res Pract 2024, Activating procedures",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 55, pp. 831–832",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-049b9ddc025b8cdb42f9eb0c",
@@ -554112,20 +554116,20 @@
     "id": "mcq-3c6da8103860b1ef497a82b1",
     "sourceIndex": 12236,
     "kind": "practice",
-    "q": "A 74-year-old after bilateral posterior cerebral infarcts copies the shape of a key accurately but cannot identify it or describe its purpose by sight. With eyes closed she recognizes it by touch, names it and demonstrates its use. Which deficit explains her difficulty selecting utensils?",
+    "q": "A 74-year-old woman, 5 days after a left posterior cerebral artery infarct with right homonymous hemianopsia, struggles at meals. Shown a fork, she cannot name it. Blindfolded and given the fork to hold, she names it at once. Which deficit best explains her difficulty?",
     "o": [
-      "Anomic language disorder",
-      "Ideomotor apraxia",
-      "Constructional apraxia",
-      "Visual object agnosia"
+      "Anomic aphasia",
+      "Isolated alexia",
+      "Visual agnosia",
+      "Ideomotor apraxia"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Visual agnosia impairs recognition through sight despite retained knowledge of the object. Bilateral posterior cerebral infarction can cause this deficit.**\n\n**A. Anomic language disorder.** Word retrieval difficulty could impair naming, but it would not explain inability to recognize the object's purpose specifically by sight.\n**B. Ideomotor apraxia.** She correctly demonstrates the key's use on request once she identifies it, showing that the learned action remains available.\n**C. Constructional apraxia.** This impairs assembly of spatial elements into a whole, whereas her accurate drawing demonstrates preserved construction.\n**D. Visual object agnosia.** She sees enough to copy the shape, but access to the object's identity returns when she handles it.\n\nTrap: Anomic language disorder explains difficulty finding a word, but the additional failure to recognize use by sight goes beyond naming.\n\nReference · Hazzard 8e, pp. 139, 831 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 23.",
-    "ref": "Hazzard 8e, pp. 139, 831 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 23",
+    "explanation": "**Failure to name an object shown by sight, with naming intact when she holds it, is visual agnosia, a recognized result of posterior cerebral artery infarction.**\n\n**A. Anomic aphasia.** A left posterior cerebral infarct can cause word-finding difficulty, but her naming returns through touch, so the failure is tied to sight rather than to finding the word. It would fit if she also could not name the fork while holding it.\n**B. Isolated alexia.** This is reading difficulty with otherwise intact language, and she is tested with an object, not with words. It would fit if she named the fork by sight but could not read the menu card.\n**C. Visual agnosia.** Visual agnosia is inability to name or recognize objects presented visually, and posterior cerebral artery infarction with medial temporal and occipital damage can cause object agnosia. She names the fork at once by touch, so recognition is lost only through sight.\n**D. Ideomotor apraxia.** This is the ability to perform a movement automatically but not on command, a disorder of carrying out action rather than of recognizing the object. It would fit if she named the fork by sight and used it automatically at meals but could not mime its use when asked.\n\nTrap: Anomic aphasia is tempting because she cannot name the fork and a left posterior cerebral infarct can cause anomia, but she names it at once when holding it, so the failure lies in sight and not in word finding.\n\nReference · Hazzard 8e, p. 139; Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 16, 23",
+    "ref": "Hazzard 8e, p. 139; Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 16, 23",
     "images": [],
     "topic": 20,
     "law": false,
@@ -554137,34 +554141,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anomic language disorder.** Word retrieval difficulty could impair naming, but it would not explain inability to recognize the object's purpose specifically by sight."
+          "body": ". Anomic aphasia.** A left posterior cerebral infarct can cause word-finding difficulty, but her naming returns through touch, so the failure is tied to sight rather than to finding the word. It would fit if she also could not name the fork while holding it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ideomotor apraxia.** She correctly demonstrates the key's use on request once she identifies it, showing that the learned action remains available."
+          "body": ". Isolated alexia.** This is reading difficulty with otherwise intact language, and she is tested with an object, not with words. It would fit if she named the fork by sight but could not read the menu card."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Constructional apraxia.** This impairs assembly of spatial elements into a whole, whereas her accurate drawing demonstrates preserved construction."
+          "body": ". Visual agnosia.** Visual agnosia is inability to name or recognize objects presented visually, and posterior cerebral artery infarction with medial temporal and occipital damage can cause object agnosia. She names the fork at once by touch, so recognition is lost only through sight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Visual object agnosia.** She sees enough to copy the shape, but access to the object's identity returns when she handles it."
+          "body": ". Ideomotor apraxia.** This is the ability to perform a movement automatically but not on command, a disorder of carrying out action rather than of recognizing the object. It would fit if she named the fork by sight and used it automatically at meals but could not mime its use when asked."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Visual agnosia impairs recognition through sight despite retained knowledge of the object. Bilateral posterior cerebral infarction can cause this deficit.**\n"
+        "text": "**Failure to name an object shown by sight, with naming intact when she holds it, is visual agnosia, a recognized result of posterior cerebral artery infarction.**\n"
       },
       {
         "options": [
@@ -554187,16 +554191,18 @@
         ]
       },
       {
-        "text": "\nTrap: Anomic language disorder explains difficulty finding a word, but the additional failure to recognize use by sight goes beyond naming.\n\nReference · Hazzard 8e, pp. 139, 831 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 23."
+        "text": "\nTrap: Anomic aphasia is tempting because she cannot name the fork and a left posterior cerebral infarct can cause anomia, but she names it at once when holding it, so the failure lies in sight and not in word finding.\n\nReference · Hazzard 8e, p. 139; Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 16, 23"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 55",
-      "locator": "Hazzard 8e, pp. 139, 831 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 23",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, p. 139; Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, PDF pp. 13, 15, 16, 23",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-4a5f2e2fe73a428e58bbc3e5",
@@ -556462,20 +556468,20 @@
     "id": "mcq-425a06381c115aca13c7457b",
     "sourceIndex": 12262,
     "kind": "practice",
-    "q": "A 78-year-old with type 2 diabetes, albuminuric kidney disease and symptomatic heart failure has an ejection fraction of 52%. He takes valsartan, empagliflozin and spironolactone. Finerenone is proposed. Potassium is 4.4 mmol/L and estimated glomerular filtration rate 48 mL/min/1.73 m². Which statement guides prescribing?",
+    "q": "A 79-year-old man has heart failure with ejection fraction 56% and sinus rhythm. Weight is stable on furosemide, but he stops to rest after one flight of stairs. Blood pressure is 158/92 mm Hg and heart rate 70 beats/min. Which drug is best added?",
     "o": [
-      "Normal potassium permits the combination",
-      "Stop the angiotensin receptor blocker",
-      "Use one aldosterone antagonist",
-      "Withdraw the glucose transport inhibitor"
+      "Daily oral nitrate",
+      "Daily metoprolol",
+      "Daily diltiazem",
+      "Daily perindopril"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Finerenone is an option in diabetes with symptomatic heart failure and ejection fraction above 40%. Avoid combining steroidal and nonsteroidal mineralocorticoid receptor antagonists.**\n\n**A. Normal potassium permits the combination.** Normal potassium is relevant to safe initiation but does not justify simultaneous exposure to both antagonists.\n**B. Stop the angiotensin receptor blocker.** Finerenone can be used with tolerated receptor blockade in albuminuric diabetic kidney disease.\n**C. Use one aldosterone antagonist.** The existing regimen already contains a steroidal antagonist, so finerenone cannot simply be added alongside it.\n**D. Withdraw the glucose transport inhibitor.** A nonsteroidal antagonist can accompany sodium-glucose cotransporter 2 inhibition in diabetic kidney disease.\n\nTrap: Normal potassium is reassuring for initial safety, but it does not make the proposed combination appropriate.\n\nReference · Hazzard 8e, ch. 76, pp. 1181 and 1187, American Diabetes Association, Diabetes Care 2026, PDF pp. 16 and 20–21, recommendation 10.44h and KDIGO chronic kidney disease guideline 2024, PDF p. 45.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1181 and 1187, American Diabetes Association, Diabetes Care 2026, PDF pp. 16 and 20–21, recommendation 10.44h and KDIGO chronic kidney disease guideline 2024, PDF p. 45",
+    "explanation": "**In heart failure with preserved ejection fraction, an angiotensin-converting enzyme inhibitor is a reasonable addition when blood pressure is elevated, and perindopril improved symptoms and exercise tolerance in patients aged 70 or older.**\n\n**A. Daily oral nitrate.** Nitrates are venodilators that serve as an adjunct to diuretics against pulmonary congestion, particularly orthopnea, but they can also reduce venous return and stroke volume. It would fit if he needed extra pillows to sleep and his blood pressure were not the problem.\n**B. Daily metoprolol.** At an ejection fraction of at least 50%, beta-blocker benefit is not observed and the data suggest more all-cause deaths, although not significantly. It would fit if he also had coronary artery disease or atrial fibrillation, where beta-blockers have shown benefit.\n**C. Daily diltiazem.** No large trials have tested calcium channel blockers for this condition, and they may worsen cardiac output by impairing chronotropy and inotropy. It would be considered if concurrent atrial fibrillation needed treatment.\n**D. Daily perindopril.** Angiotensin-converting enzyme inhibitors may improve symptoms in this condition by improving diastolic function and regressing left ventricular hypertrophy, and their use is reasonable especially when blood pressure is elevated, as at 158/92 mm Hg. In patients aged 70 or older, perindopril improved functional class and exercise tolerance during the first year.\n\nTrap: Daily metoprolol tempts as the usual heart failure drug, but at an ejection fraction of 56% beta-blocker benefit is not observed, so it needs another indication such as coronary artery disease or atrial fibrillation.\n\nReference · Hazzard 8e, ch. 76, p. 1187.",
+    "ref": "Hazzard 8e, ch. 76, p. 1187",
     "images": [],
     "topic": 18,
     "law": false,
@@ -556487,34 +556493,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Normal potassium permits the combination.** Normal potassium is relevant to safe initiation but does not justify simultaneous exposure to both antagonists."
+          "body": ". Daily oral nitrate.** Nitrates are venodilators that serve as an adjunct to diuretics against pulmonary congestion, particularly orthopnea, but they can also reduce venous return and stroke volume. It would fit if he needed extra pillows to sleep and his blood pressure were not the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the angiotensin receptor blocker.** Finerenone can be used with tolerated receptor blockade in albuminuric diabetic kidney disease."
+          "body": ". Daily metoprolol.** At an ejection fraction of at least 50%, beta-blocker benefit is not observed and the data suggest more all-cause deaths, although not significantly. It would fit if he also had coronary artery disease or atrial fibrillation, where beta-blockers have shown benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use one aldosterone antagonist.** The existing regimen already contains a steroidal antagonist, so finerenone cannot simply be added alongside it."
+          "body": ". Daily diltiazem.** No large trials have tested calcium channel blockers for this condition, and they may worsen cardiac output by impairing chronotropy and inotropy. It would be considered if concurrent atrial fibrillation needed treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withdraw the glucose transport inhibitor.** A nonsteroidal antagonist can accompany sodium-glucose cotransporter 2 inhibition in diabetic kidney disease."
+          "body": ". Daily perindopril.** Angiotensin-converting enzyme inhibitors may improve symptoms in this condition by improving diastolic function and regressing left ventricular hypertrophy, and their use is reasonable especially when blood pressure is elevated, as at 158/92 mm Hg. In patients aged 70 or older, perindopril improved functional class and exercise tolerance during the first year."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Finerenone is an option in diabetes with symptomatic heart failure and ejection fraction above 40%. Avoid combining steroidal and nonsteroidal mineralocorticoid receptor antagonists.**\n"
+        "text": "**In heart failure with preserved ejection fraction, an angiotensin-converting enzyme inhibitor is a reasonable addition when blood pressure is elevated, and perindopril improved symptoms and exercise tolerance in patients aged 70 or older.**\n"
       },
       {
         "options": [
@@ -556537,16 +556543,18 @@
         ]
       },
       {
-        "text": "\nTrap: Normal potassium is reassuring for initial safety, but it does not make the proposed combination appropriate.\n\nReference · Hazzard 8e, ch. 76, pp. 1181 and 1187, American Diabetes Association, Diabetes Care 2026, PDF pp. 16 and 20–21, recommendation 10.44h and KDIGO chronic kidney disease guideline 2024, PDF p. 45."
+        "text": "\nTrap: Daily metoprolol tempts as the usual heart failure drug, but at an ejection fraction of 56% beta-blocker benefit is not observed, so it needs another indication such as coronary artery disease or atrial fibrillation.\n\nReference · Hazzard 8e, ch. 76, p. 1187."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1181 and 1187, American Diabetes Association, Diabetes Care 2026, PDF pp. 16 and 20–21, recommendation 10.44h and KDIGO chronic kidney disease guideline 2024, PDF p. 45",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, p. 1187",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f1479e80b1cd341e053326eb",
@@ -556642,20 +556650,20 @@
     "id": "mcq-450e96358cf19520498e3e31",
     "sourceIndex": 12264,
     "kind": "practice",
-    "q": "An 81-year-old with atrial fibrillation and chronic kidney disease develops acute dyspnea. The chest film is equivocal. N-terminal pro-B-type natriuretic peptide is 1320 pg/mL. Electrocardiography shows a controlled ventricular rate without ischemia. Which imaging study should clarify whether acute heart failure explains her symptoms?",
+    "q": "An 84-year-old woman has new exertional dyspnea; natriuretic peptide is raised and a chest film shows pleural effusions. Ultrasound with a contrast agent could not outline the endocardium. Estimated glomerular filtration rate is 24 mL/min/1.73 m². Which test should measure her ventricular function?",
     "o": [
-      "Coronary angiography",
-      "Cardiac magnetic resonance",
-      "Radionuclide ventriculography",
-      "Doppler echocardiography"
+      "Gated radionuclide angiography",
+      "Contrast magnetic resonance",
+      "Transthoracic echocardiography",
+      "Invasive coronary angiography"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**At age 81, a concentration of 1320 pg/mL falls below the acute rule-in value of 1800 pg/mL. Echocardiography should clarify cardiac function and filling.**\n\n**A. Coronary angiography.** Angina or significant ischemia would direct investigation toward coronary disease, but the immediate question is cardiac function.\n**B. Cardiac magnetic resonance.** Suspected myocardial inflammation or scar would favor tissue characterization, whereas the first study here should also assess diastolic function.\n**C. Radionuclide ventriculography.** Inadequate acoustic windows can prevent assessment by ultrasound. A radionuclide study then provides an alternative measure of ventricular function.\n**D. Doppler echocardiography.** This assesses systolic and diastolic function as well as valve disease. Both the arrhythmia and renal impairment can elevate the peptide independently.\n\nTrap: Radionuclide ventriculography can quantify systolic function, but the initial examination also needs to assess filling and valve function.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6",
+    "explanation": "**When ultrasound with a contrast agent cannot visualize the heart, radionuclide angiography gives an accurate assessment of left ventricular function. Her impaired renal function argues against magnetic resonance contrast.**\n\n**A. Gated radionuclide angiography.** It gives an accurate assessment of left ventricular function, with information on cavity size and regurgitant valve lesions. It is the alternative when ultrasound cannot visualize the heart adequately, as in her case.\n**B. Contrast magnetic resonance.** It shows more myocardial detail (scar, inflammation, edema), but some types of contrast are contraindicated in impaired renal function such as her estimated glomerular filtration rate of 24 mL/min/1.73 m². It would be right if renal function were preserved and the question concerned scar or inflammation.\n**C. Transthoracic echocardiography.** It is the usual first technique, but adequate visualization was unobtainable even with a contrast agent, so repeating it adds little here. It would be right if no ultrasound had yet been attempted or if the endocardium had been outlined.\n**D. Invasive coronary angiography.** It is appropriate for angina or significant ischemia on noninvasive testing in a patient suitable for revascularization, and in an older patient with kidney disease it risks precipitating dialysis-dependent kidney failure. It would be right if she had angina or significant ischemia and was a revascularization candidate.\n\nTrap: Transthoracic echocardiography is the usual first test of ventricular function, but ultrasound with a contrast agent had already failed to outline the endocardium here, and magnetic resonance is the tempting second step but her renal function argues against its contrast.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
+    "ref": "Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
     "images": [],
     "topic": 18,
     "law": false,
@@ -556667,34 +556675,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Coronary angiography.** Angina or significant ischemia would direct investigation toward coronary disease, but the immediate question is cardiac function."
+          "body": ". Gated radionuclide angiography.** It gives an accurate assessment of left ventricular function, with information on cavity size and regurgitant valve lesions. It is the alternative when ultrasound cannot visualize the heart adequately, as in her case."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cardiac magnetic resonance.** Suspected myocardial inflammation or scar would favor tissue characterization, whereas the first study here should also assess diastolic function."
+          "body": ". Contrast magnetic resonance.** It shows more myocardial detail (scar, inflammation, edema), but some types of contrast are contraindicated in impaired renal function such as her estimated glomerular filtration rate of 24 mL/min/1.73 m². It would be right if renal function were preserved and the question concerned scar or inflammation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Radionuclide ventriculography.** Inadequate acoustic windows can prevent assessment by ultrasound. A radionuclide study then provides an alternative measure of ventricular function."
+          "body": ". Transthoracic echocardiography.** It is the usual first technique, but adequate visualization was unobtainable even with a contrast agent, so repeating it adds little here. It would be right if no ultrasound had yet been attempted or if the endocardium had been outlined."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Doppler echocardiography.** This assesses systolic and diastolic function as well as valve disease. Both the arrhythmia and renal impairment can elevate the peptide independently."
+          "body": ". Invasive coronary angiography.** It is appropriate for angina or significant ischemia on noninvasive testing in a patient suitable for revascularization, and in an older patient with kidney disease it risks precipitating dialysis-dependent kidney failure. It would be right if she had angina or significant ischemia and was a revascularization candidate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At age 81, a concentration of 1320 pg/mL falls below the acute rule-in value of 1800 pg/mL. Echocardiography should clarify cardiac function and filling.**\n"
+        "text": "**When ultrasound with a contrast agent cannot visualize the heart, radionuclide angiography gives an accurate assessment of left ventricular function. Her impaired renal function argues against magnetic resonance contrast.**\n"
       },
       {
         "options": [
@@ -556717,16 +556725,18 @@
         ]
       },
       {
-        "text": "\nTrap: Radionuclide ventriculography can quantify systolic function, but the initial examination also needs to assess filling and valve function.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6."
+        "text": "\nTrap: Transthoracic echocardiography is the usual first test of ventricular function, but ultrasound with a contrast agent had already failed to outline the endocardium here, and magnetic resonance is the tempting second step but her renal function argues against its contrast.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1174–1175, and McDonagh et al., European Heart Journal 2021, p. 3645, section 11.1, Figure 6",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6d7afc95e11c5c345c1d4395",
@@ -581196,110 +581206,20 @@
     "id": "mcq-9724ab48ce97d30511553d4f",
     "sourceIndex": 12328,
     "kind": "practice",
-    "q": "An 84-year-old with vascular dementia starts rattling bedroom doors overnight after moving to another wing. Staff find him wet near a utility cupboard on several occasions. When escorted to the bathroom he toilets independently. Which explanation should guide the environmental intervention?",
+    "q": "An 84-year-old with vascular dementia is restless most nights and wet by morning. Walking with staff after midnight, he passes the open washroom door twice without entering. Which intervention fits best?",
     "o": [
-      "He struggles to find his way",
-      "He struggles with fasteners",
-      "Staff rounds disturb his sleep",
-      "He confuses toiletry items"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Hazzard",
-    "explanation": "**Disorientation can appear as nighttime agitation. Simple visual cues along the route to the toilet address the likely unmet need while preserving independence.**\n\n**A. He struggles to find his way.** Independent toileting once escorted suggests a navigation problem, so directional picture signs could guide him to the bathroom.\n**B. He struggles with fasteners.** Difficulty undressing before voiding would favor a clothing change, whereas he manages the task when taken to the right room.\n**C. Staff rounds disturb his sleep.** Awakenings associated with staff activity would favor reducing nighttime noise, but his apparent search ends at the wrong doorway.\n**D. He confuses toiletry items.** Labeled containers could help if he confused objects during a familiar task, whereas his error occurs before reaching the bathroom.\n\nTrap: Trouble with fasteners can cause accidents during undressing, but his repeated appearance near the cupboard points to difficulty locating the toilet.\n\nReference · Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Kales et al., J Am Geriatr Soc 2014, Environmental Considerations. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Toileting.",
-    "ref": "Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Kales et al., J Am Geriatr Soc 2014, Environmental Considerations. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Toileting",
-    "images": [],
-    "topic": 49,
-    "law": false,
-    "chapter": "60",
-    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". He struggles to find his way.** Independent toileting once escorted suggests a navigation problem, so directional picture signs could guide him to the bathroom."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". He struggles with fasteners.** Difficulty undressing before voiding would favor a clothing change, whereas he manages the task when taken to the right room."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Staff rounds disturb his sleep.** Awakenings associated with staff activity would favor reducing nighttime noise, but his apparent search ends at the wrong doorway."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". He confuses toiletry items.** Labeled containers could help if he confused objects during a familiar task, whereas his error occurs before reaching the bathroom."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Disorientation can appear as nighttime agitation. Simple visual cues along the route to the toilet address the likely unmet need while preserving independence.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Trouble with fasteners can cause accidents during undressing, but his repeated appearance near the cupboard points to difficulty locating the toilet.\n\nReference · Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Kales et al., J Am Geriatr Soc 2014, Environmental Considerations. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Toileting."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Kales et al., J Am Geriatr Soc 2014, Environmental Considerations. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Toileting",
-      "outcome": "VERIFIED"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
-  },
-  {
-    "id": "mcq-cef19db13433fea025f16b80",
-    "sourceIndex": 12329,
-    "kind": "practice",
-    "q": "A 75-year-old with mild Alzheimer dementia stops attending a neighborhood class after making mistakes in front of friends. She describes mounting tension before meetings and rehearses possible embarrassing exchanges for hours. Her husband accompanies her, but avoidance persists. Which referral best addresses the limiting symptom?",
-    "o": [
-      "Group cognitive stimulation",
-      "Cognitive rehabilitation",
-      "Individual psychotherapy",
-      "Structured adult day care"
+      "Introduce each carer by name",
+      "Keep the blinds raised during the day",
+      "Mark the way with pictures and arrows",
+      "Keep task items in labeled containers"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Psychological treatment is appropriate for anxiety in mild to moderate dementia. Here fear of embarrassment is limiting participation while she can still describe the problem.**\n\n**A. Group cognitive stimulation.** Group activities can help broad cognitive and social functioning, but her fear remains a barrier even with company.\n**B. Cognitive rehabilitation.** Loss of a specific everyday skill would favor compensatory strategies, whereas her avoidance centers on anticipated embarrassment.\n**C. Individual psychotherapy.** She can identify the distressing expectations behind her avoidance, allowing treatment directed at anxiety and demoralization.\n**D. Structured adult day care.** A lack of social opportunities could favor day programming, but an activity is already available and she fears attending it.\n\nTrap: Structured adult day care provides another social opportunity, but without addressing anxiety she may avoid that activity as well.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and 925. NICE NG97, recommendations 1.4.2–1.4.4 and 1.7.11, Terms used in this guideline.",
-    "ref": "Hazzard 8e, ch. 60, pp. 921, 923 and 925. NICE NG97, recommendations 1.4.2–1.4.4 and 1.7.11, Terms used in this guideline",
+    "explanation": "**Passing the open washroom door twice without entering shows he cannot recognize the place he needs. Simple visual reminders, such as pictures and arrows pointing to the bathroom, address this disorientation.**\n\n**A. Introduce each carer by name.** Naming individuals helps when a patient does not remember names or has aphasia. It would be right if he failed to recognize the carer walking with him and refused to follow.\n**B. Keep the blinds raised during the day.** Raised daytime blinds are an environmental cue for time orientation. It would be right if he slept through the day, stayed awake all night and reached the washroom without hesitation.\n**C. Mark the way with pictures and arrows.** He walks past the open washroom door without entering, a failure to recognize the place, and pictures and arrows pointing to the bathroom are the simple visual reminders meant for this.\n**D. Keep task items in labeled containers.** Labeled containers help when objects needed for a task are not recognized. It would be right if he entered the washroom and then used the soap or denture pot wrongly.\n\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognizing the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6",
+    "ref": "Hazzard 8e, ch. 60, p. 926, Table 60-6",
     "images": [],
     "topic": 49,
     "law": false,
@@ -581311,34 +581231,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Group cognitive stimulation.** Group activities can help broad cognitive and social functioning, but her fear remains a barrier even with company."
+          "body": ". Introduce each carer by name.** Naming individuals helps when a patient does not remember names or has aphasia. It would be right if he failed to recognize the carer walking with him and refused to follow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive rehabilitation.** Loss of a specific everyday skill would favor compensatory strategies, whereas her avoidance centers on anticipated embarrassment."
+          "body": ". Keep the blinds raised during the day.** Raised daytime blinds are an environmental cue for time orientation. It would be right if he slept through the day, stayed awake all night and reached the washroom without hesitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Individual psychotherapy.** She can identify the distressing expectations behind her avoidance, allowing treatment directed at anxiety and demoralization."
+          "body": ". Mark the way with pictures and arrows.** He walks past the open washroom door without entering, a failure to recognize the place, and pictures and arrows pointing to the bathroom are the simple visual reminders meant for this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Structured adult day care.** A lack of social opportunities could favor day programming, but an activity is already available and she fears attending it."
+          "body": ". Keep task items in labeled containers.** Labeled containers help when objects needed for a task are not recognized. It would be right if he entered the washroom and then used the soap or denture pot wrongly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Psychological treatment is appropriate for anxiety in mild to moderate dementia. Here fear of embarrassment is limiting participation while she can still describe the problem.**\n"
+        "text": "**Passing the open washroom door twice without entering shows he cannot recognize the place he needs. Simple visual reminders, such as pictures and arrows pointing to the bathroom, address this disorientation.**\n"
       },
       {
         "options": [
@@ -581361,16 +581281,110 @@
         ]
       },
       {
-        "text": "\nTrap: Structured adult day care provides another social opportunity, but without addressing anxiety she may avoid that activity as well.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and 925. NICE NG97, recommendations 1.4.2–1.4.4 and 1.7.11, Terms used in this guideline."
+        "text": "\nTrap: Keeping the blinds raised during the day is tempting because he is restless at night, but he passes the washroom door twice; his failure is recognizing the place, not the time of day.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 921, 923 and 925. NICE NG97, recommendations 1.4.2–1.4.4 and 1.7.11, Terms used in this guideline",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, p. 926, Table 60-6",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
+  },
+  {
+    "id": "mcq-cef19db13433fea025f16b80",
+    "sourceIndex": 12329,
+    "kind": "practice",
+    "q": "A 74-year-old with mild Alzheimer dementia has stopped attending her weekly senior-center class. For days beforehand she feels tense and rehearses embarrassing exchanges with friends, yet she still enjoys cooking with her daughter. Which treatment is best now?",
+    "o": [
+      "Individual psychotherapy",
+      "Antipsychotic medication",
+      "Adult day care program",
+      "Antidepressant medication"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Psychotherapy is useful in early-stage dementia when the patient is anxious or demoralized. Her days of tension before a planned event, with avoidance of the class, are anxiety, so psychotherapy is the treatment.**\n\n**A. Individual psychotherapy.** Worry about planned events and avoidance of situations are listed anxiety features, and in mild dementia she can still voice her fears, which is the setting where psychotherapy helps.\n**B. Antipsychotic medication.** Psychotropics follow other efforts, except for psychosis or aggression causing harm or risk of harm, and she has neither. It would be right if she held a fixed false belief that friends meant to harm her and had struck out at them.\n**C. Adult day care program.** Day care supplies meaningful activities and socialization, which helps a patient with nothing to attend. She already has a class and avoids it from dread, so a new venue leaves the anxiety untreated.\n**D. Antidepressant medication.** A drug before other efforts is allowed for clear-cut major depression, shown by low mood, changed sleep or appetite, or self-critical thoughts. She still enjoys cooking with her daughter, so that picture is absent.\n\nTrap: Adult day care program is tempting because dementia care promotes socialization, but she already has a class she avoids from anticipatory dread, so another venue leaves the anxiety untreated.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and 925.",
+    "ref": "Hazzard 8e, ch. 60, pp. 921, 923 and 925",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Individual psychotherapy.** Worry about planned events and avoidance of situations are listed anxiety features, and in mild dementia she can still voice her fears, which is the setting where psychotherapy helps."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antipsychotic medication.** Psychotropics follow other efforts, except for psychosis or aggression causing harm or risk of harm, and she has neither. It would be right if she held a fixed false belief that friends meant to harm her and had struck out at them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adult day care program.** Day care supplies meaningful activities and socialization, which helps a patient with nothing to attend. She already has a class and avoids it from dread, so a new venue leaves the anxiety untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Antidepressant medication.** A drug before other efforts is allowed for clear-cut major depression, shown by low mood, changed sleep or appetite, or self-critical thoughts. She still enjoys cooking with her daughter, so that picture is absent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Psychotherapy is useful in early-stage dementia when the patient is anxious or demoralized. Her days of tension before a planned event, with avoidance of the class, are anxiety, so psychotherapy is the treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adult day care program is tempting because dementia care promotes socialization, but she already has a class she avoids from anticipatory dread, so another venue leaves the anxiety untreated.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and 925."
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
+      "locator": "Hazzard 8e, ch. 60, pp. 921, 923 and 925",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-7222717b99015958214d03ba",
@@ -581556,20 +581570,20 @@
     "id": "mcq-66cee301d820fbd34bbaf003",
     "sourceIndex": 12332,
     "kind": "practice",
-    "q": "A 77-year-old with Parkinson disease dementia receives clozapine 37.5 mg nightly from her specialist for disabling hallucinations. After a hospital stay she develops marked drowsiness. Her plasma drug concentration has risen sharply despite supervised dosing. Which new prescription best explains the change?",
+    "q": "A 76-year-old with Parkinson disease dementia takes levodopa, pramipexole, amantadine, benztropine and a catechol-O-methyl transferase inhibitor. The catechol-O-methyl transferase inhibitor was added 10 days ago; the others are unchanged for years. She now sees children in the room and believes her husband is an impostor. What is the best next step for this patient?",
     "o": [
-      "Carbamazepine",
-      "Benztropine",
-      "Ciprofloxacin",
-      "Furosemide"
+      "Stop benztropine",
+      "Stop entacapone",
+      "Stop pramipexole",
+      "Stop amantadine"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Ciprofloxacin inhibits clozapine metabolism, increasing exposure at the established 37.5 mg dose. If coadministration is unavoidable, reduce clozapine to one-third of the original dose under specialist supervision.**\n\n**A. Carbamazepine.** Starting an enzyme inducer would favor lower exposure with breakthrough hallucinations. Carbamazepine induces metabolism, unlike the inhibitor implicated here.\n**B. Benztropine.** New constipation or urinary retention would suggest additive anticholinergic toxicity, but that mechanism does not explain the increased concentration.\n**C. Ciprofloxacin.** Inhibition increases exposure at the same prescribed dose, providing a reason for new sedation despite supervised administration.\n**D. Furosemide.** New urinary frequency disrupting sleep would favor a diuretic effect, whereas the measured concentration identifies a drug exposure problem.\n\nTrap: Benztropine can add anticholinergic toxicity, but additive effects do not account for the measured change in concentration.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 926 and 928 and ch. 47, p. 703, Table 47-4. Clozapine prescribing information 2025, sections 2.7, 5.15–5.16 and 7.1.",
-    "ref": "Hazzard 8e, ch. 60, pp. 922, 926 and 928 and ch. 47, p. 703, Table 47-4. Clozapine prescribing information 2025, sections 2.7, 5.15–5.16 and 7.1",
+    "explanation": "**A medication review relates the time course of symptoms to recent changes. Entacapone, a catechol-O-methyl transferase inhibitor, can exacerbate hallucinations and delusions, and it is the only drug added before the psychosis began.**\n\n**A. Stop benztropine.** Anticholinergics can exacerbate psychotic symptoms, but this drug was unchanged for years before the hallucinations began; it would be the first to stop if it had been the drug added 10 days ago.\n**B. Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other drugs were unchanged, so it is the first to stop.\n**C. Stop pramipexole.** Dopaminergic agents can exacerbate psychotic symptoms, but this agonist was unchanged for years; it would be the key if it had been started 10 days ago.\n**D. Stop amantadine.** Amantadine can exacerbate hallucinations and delusions, yet it was unchanged for years and does not fit the onset after the new drug; it would be the key if it had been the new addition 10 days ago.\n\nTrap: Stop benztropine is tempting because anticholinergics head the list of Parkinson disease drugs that can exacerbate psychosis, but it was unchanged for years and the symptoms followed the entacapone addition 10 days earlier.\n\nReference · Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
+    "ref": "Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
     "images": [],
     "topic": 49,
     "law": false,
@@ -581581,34 +581595,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carbamazepine.** Starting an enzyme inducer would favor lower exposure with breakthrough hallucinations. Carbamazepine induces metabolism, unlike the inhibitor implicated here."
+          "body": ". Stop benztropine.** Anticholinergics can exacerbate psychotic symptoms, but this drug was unchanged for years before the hallucinations began; it would be the first to stop if it had been the drug added 10 days ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Benztropine.** New constipation or urinary retention would suggest additive anticholinergic toxicity, but that mechanism does not explain the increased concentration."
+          "body": ". Stop entacapone.** Catechol-O-methyl transferase inhibitors can exacerbate psychotic symptoms, and the hallucinations followed its addition 10 days ago while the other drugs were unchanged, so it is the first to stop."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ciprofloxacin.** Inhibition increases exposure at the same prescribed dose, providing a reason for new sedation despite supervised administration."
+          "body": ". Stop pramipexole.** Dopaminergic agents can exacerbate psychotic symptoms, but this agonist was unchanged for years; it would be the key if it had been started 10 days ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Furosemide.** New urinary frequency disrupting sleep would favor a diuretic effect, whereas the measured concentration identifies a drug exposure problem."
+          "body": ". Stop amantadine.** Amantadine can exacerbate hallucinations and delusions, yet it was unchanged for years and does not fit the onset after the new drug; it would be the key if it had been the new addition 10 days ago."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ciprofloxacin inhibits clozapine metabolism, increasing exposure at the established 37.5 mg dose. If coadministration is unavoidable, reduce clozapine to one-third of the original dose under specialist supervision.**\n"
+        "text": "**A medication review relates the time course of symptoms to recent changes. Entacapone, a catechol-O-methyl transferase inhibitor, can exacerbate hallucinations and delusions, and it is the only drug added before the psychosis began.**\n"
       },
       {
         "options": [
@@ -581631,16 +581645,18 @@
         ]
       },
       {
-        "text": "\nTrap: Benztropine can add anticholinergic toxicity, but additive effects do not account for the measured change in concentration.\n\nReference · Hazzard 8e, ch. 60, pp. 922, 926 and 928 and ch. 47, p. 703, Table 47-4. Clozapine prescribing information 2025, sections 2.7, 5.15–5.16 and 7.1."
+        "text": "\nTrap: Stop benztropine is tempting because anticholinergics head the list of Parkinson disease drugs that can exacerbate psychosis, but it was unchanged for years and the symptoms followed the entacapone addition 10 days earlier.\n\nReference · Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 922, 926 and 928 and ch. 47, p. 703, Table 47-4. Clozapine prescribing information 2025, sections 2.7, 5.15–5.16 and 7.1",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, p. 922 (Medication Review; Table 60-3)",
+      "outcome": "VERIFIED",
+      "release": "v842",
+      "route": "unpark",
+      "changedAt": "2026-12-17T16:17:52+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-55e59206f04f60efdbbeeb39",

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v842",
+      "date": "2026-12-17",
+      "changes": [
+        "Twelve parked questions return after rewriting and testing: pressure injuries, Parkinson disease, behavior in dementia, frailty, heart failure and stroke."
+      ]
+    },
+    {
       "version": "v841",
       "date": "2026-12-17",
       "changes": [

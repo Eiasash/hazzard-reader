@@ -153408,6 +153408,702 @@
       "locator": "p. 991",
       "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
       "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/opening@cb223f06b54f5a0f851fa170bdd805028b264a8db1e2d34d1265926c46843d0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Focal reflex myoclonus that is typically",
+      "sha256": "5ec9ce0b24e851ac5da2aa59eee76171f42ae3a5cf07e280a617e2b2a8c208cc"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/opening@d1c11eae69ca4044ca710b71924a65065da8a7419d92ac7674679284701ec016": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Clonazepam may be instituted for myoclonus",
+      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/0@d92ad4502b86d356b22b9511af3cf589235ece98666e53dd20ebd21f5dd00a45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Severe upper limb dystonia can result",
+      "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/0@f523bea2ea6dbcc2f2bd0ffbd274786b0741b288d05b18402c7e9efa0b774d17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/1@7d5da23dcf0d7a69c414512268c0b7e5a631f40a756165f21a955e504fe45da5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa is beneficial in the minority",
+      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/1@ce1e692b178f67837d59811532130ed0b809ff8970397cb7c7508d3b9ee67ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa is beneficial in the minority",
+      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/2@8d29ea25ccfe3a1d6cbed31d075986d2f44174d5ba0e4ed5c31aa0b6d626544f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/2@d122e92be877fbfb35144ed9492c4468c696e97652729bcc528f642c8f10d54b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/option/3@0eb5d3f71bce942166107b32d4186168aac1878bbe2b0f289f06e0904cf0f753": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Clonazepam may be instituted for myoclonus",
+      "sha256": "ab7ed0fa47f74c0deb59413bbb9b493640e6a0ab4012c2019195665d04b1d059"
+    },
+    "question/mcq-19cb2ed05f8aa844824c810d/trap@5310d8a59fe8eb380c53a484f79585a14860bc47c43955b57e116a260625beb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Muscle relaxants and physical therapy with",
+      "sha256": "8848501892cfe1b1ae5820fb36bb6af69e488a08e9555c83d8fd9be0a14b807c"
+    },
+    "question/mcq-377694c344f2e388d776ad70/opening@e69332873229b3e4608fcce69099eb403813c7c954a198bf2134f6efc1e9f2e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "If insomnia is a problem for",
+      "sha256": "54387cbf70921a4c5e77159f6cedce4d798a394b7bcb60fcf74fb0d0e8d55e6d"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/0@440385aa30be5e9ce74e291b4053ff607e29a8f9bf7c4e0bfd5b2d476912ef07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Selective serotonin reuptake inhibitors SSRIs serotonin-norepinephrine",
+      "sha256": "cee8e6c752398c6ee56e56c5623537c23d70d813c4af11d0869367592c053f0d"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/0@d43e30267f4f1942b04320d179a44555b05b07cfeee07e9a33170caaae3be5e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Selective serotonin reuptake inhibitors SSRIs serotonin-norepinephrine",
+      "sha256": "cee8e6c752398c6ee56e56c5623537c23d70d813c4af11d0869367592c053f0d"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/1@7dcbbfb72f81489b2699d460ec85c3c41d4460610d916efebfd10977e18b411e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "In demented patients low nighttime doses",
+      "sha256": "f9e7cdda454870846459891d3a79ba3b400b3a4f7a98086650f3739c2c2019ea"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/1@c383fa111cd9c9406b27148182f68ade61a85258b6aecaa92c963a3d85257cda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "In demented patients low nighttime doses",
+      "sha256": "f9e7cdda454870846459891d3a79ba3b400b3a4f7a98086650f3739c2c2019ea"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/2@659c8a2f02121b9e31a90980cfe54bc070816b64bef72a4899be880b6170679e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Levodopa has a relatively short serum",
+      "sha256": "2244f2cf625d0c4efb1a773f8b881d06d04948a97d20b2e353ad7888a3905701"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/2@b255115a8a98ec7826779dc8233417f1fe009f5b788f1b8d4cc469d567e306c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Levodopa has a relatively short serum",
+      "sha256": "2244f2cf625d0c4efb1a773f8b881d06d04948a97d20b2e353ad7888a3905701"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/3@b11a1425fc3ae0b450048c0b9a71dd7a889640b6760c81f573b3e3c5a031a880": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "If insomnia is a problem for",
+      "sha256": "54387cbf70921a4c5e77159f6cedce4d798a394b7bcb60fcf74fb0d0e8d55e6d"
+    },
+    "question/mcq-377694c344f2e388d776ad70/option/3@f0a3edc4e5fe7b019e7d58a368e8ac3aeb3f95bf52717b048f996f3caba0fc7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "If insomnia is a problem for",
+      "sha256": "54387cbf70921a4c5e77159f6cedce4d798a394b7bcb60fcf74fb0d0e8d55e6d"
+    },
+    "question/mcq-377694c344f2e388d776ad70/trap@556a192c33bce01501ffc6a84ce50cac57285a70d83f8825c900aefbab4b26c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "If insomnia is a problem for",
+      "sha256": "54387cbf70921a4c5e77159f6cedce4d798a394b7bcb60fcf74fb0d0e8d55e6d"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/opening@f46c6c308f98921546f93db25803a0855efd263cc968c9a940e2a88f1ff5437f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/0@42550c8623b375f9debf26324ed89c09b0f991584479a6d8897ec0346a8f693d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Patiens with an anomic aphasis with",
+      "sha256": "ac823de9a86f7d1d294e2bf2db8875ffe5134c330981df85814302cc186677fc"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/0@42939cf43c7c867d0dfc9d20fd7c23a5c69be3d5bdf2ec5f2ebb7fa84eccd7c1": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Patiens with an anomic aphasis with",
+      "sha256": "ac823de9a86f7d1d294e2bf2db8875ffe5134c330981df85814302cc186677fc"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/1@dd6eebec8cd63394cf2869eecf0ed5bb53a3133a33ad9263dea33e61fe91f605": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/1@e7ba8d5196fc2be44bbc0910d9a7b859c32a741c9aab9c95b967cd872f3cee09": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/2@8561e2badbc73fd456ceb142d1b366cd8089d4d5b57feff979d909917c1a01eb": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Memory loss can be associated with",
+      "sha256": "4e319edda2414ffc1161adaeca5ccaf1d37e9fbae5653a61e4b98335b8b45bd9"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/2@d83d64cc01fbf252ff6dc4c71c3e831c420ab8cd6f1f58f47747de7873d88358": {
+      "source": "Hazzard 8e",
+      "locator": "p. 139",
+      "firstSix": "Bilateral temporal lobe atrophy and hypoperfusion",
+      "sha256": "989469a9d1bc82209f7b8fc2e77f822a033c555d78836390de931a14ec2cb93c"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/3@3fac564da5fd8716cefb37046a9f5707b1ee0619ffb3a9a4d6c4027007d3ab13": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/option/3@a3c56672dcafa1122078518da78d459ea4971fb17269383425b238be73ccce42": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Classification of Apraxias Type Site of",
+      "sha256": "3b391fbc2ab0bbc2dd2c6294ca26b3906dbf5f0d70de665edc39ae6158500882"
+    },
+    "question/mcq-3c6da8103860b1ef497a82b1/trap@f6d160589229b20224234b7045e83c58530c9d237a27532f51376a1d76767e1d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Patiens with an anomic aphasis with",
+      "sha256": "ac823de9a86f7d1d294e2bf2db8875ffe5134c330981df85814302cc186677fc"
+    },
+    "question/mcq-425a06381c115aca13c7457b/opening@7920415c76019d30698e5afc6ce80cb81bb8d975b6dc32a07e23d71c9bf3268e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "Perindopril is not approved for the",
+      "sha256": "0cde57e5fc30e4b505b8c03b481ac6a9c59753c4c0e6e3126158e441bb9887ad"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/0@6fcbf26bf86f505bd74eb2cf405ece8d077ee65749b504d3253d57c5d3a16b86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "However nitrates also have the potential",
+      "sha256": "5bbd48ee7943e065571e26c8bdb494295b776d0c35efe2946a6246653793c45e"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/0@ab52823d2e0cbdb32fca6e14cf71b2642d525a766f941dedcf6d01394fd2edf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "For these reasons nitrates may serve",
+      "sha256": "e8c0dda2cf00b47e5a291cca03676eea220693988165754e602e0f1e1ef36fab"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/1@20a73ef8e17c2baf24124c9f70826a2d0006baf6f1a8ef73f96288988e4e80d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "On the other hand patients with",
+      "sha256": "82fc452fe306972a675cd4b3deff08bdb727f6aae19ab962f6de27751cc60ab3"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/1@9d8b1825cc51187e90597f1b874f1aa867a5fd58e87c3911a30a6b2195199661": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "When examining the effects of β-blockers",
+      "sha256": "c3f97b08cd0eed1508c034b3ada309b8c3e8f8503fe09d9887052b4d270614dd"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/2@828def90bc78d8a83b13de9a94b02beca972c404bbe4dbcb4479b54f20810cbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "However there have been no large",
+      "sha256": "d69ae36dfbb43ba6da10c7e5bdaf4b88cfa96a531014383bd6eaa41e6129a2fa"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/2@d92640a4c139bbb0cbc2316d5081cfc51965fdde08ef4732fe2964d7d3118f43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "While calcium channel antagonists are not",
+      "sha256": "58a536aebd484faf6b919bb3f59f6f4093c8da2dcef8ffc1b3a5210b1725a94c"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/3@429dee77353690a59909559ebc91b569f6add5601da1b2c0496a93e769639367": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "Relative to placebo perindopril-treated patients also",
+      "sha256": "dbcf77f473efeed39bfdaf10dc181ca359dc38ae600345c8552ba30c4f483fef"
+    },
+    "question/mcq-425a06381c115aca13c7457b/option/3@62d7317a631b5bdbbda971364c11fe86f5c0c7f29f6d5151f3d1fab30f64b30a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "ACE inhibitors ACE inhibitors may improve",
+      "sha256": "d778214924b2fe9e665d9f68ff4510db40226ceddf32c192d3c87701cb2eca65"
+    },
+    "question/mcq-425a06381c115aca13c7457b/trap@cccddd6bfbfa18f0846cdf1137a2d449a688104cbf09421685032a119aa2ac1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1187",
+      "firstSix": "When examining the effects of β-blockers",
+      "sha256": "c3f97b08cd0eed1508c034b3ada309b8c3e8f8503fe09d9887052b4d270614dd"
+    },
+    "question/mcq-450e96358cf19520498e3e31/opening@6699e7014062c79658dc0964e7187e307235a6b5760253a84dd9448f0580ad79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Alternatively radionuclide angiography can provide an",
+      "sha256": "96e6c1eb8cc1f09f8ab7b0705ed26e613f1910558a3118e5b697585fd21f5522"
+    },
+    "question/mcq-450e96358cf19520498e3e31/opening@9eed5bb6674d983dbd35d15de698794765013b040e87641b9bd34722007d08a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Magnetic resonance imaging provides more detail",
+      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/0@419b4da3e7bf5daa858e5e702e582872039188f299abdb9c8dcf83463abb6537": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "The principal limitation of echocardiography is",
+      "sha256": "ba1d1fe0aad567236eecf754e08a13bc1f993ffa5b47a6451b3f51da52621964"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/0@66feded0a310eaf3ee97cfafc74cf6aa0cd571c5e8fe31ba13bd5066ae5f25c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Alternatively radionuclide angiography can provide an",
+      "sha256": "96e6c1eb8cc1f09f8ab7b0705ed26e613f1910558a3118e5b697585fd21f5522"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/1@489878f65aea4762b2114413ca09d52301071f6f9a95888d46812e7e35342a44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Magnetic resonance imaging provides more detail",
+      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/1@ba086ac6007a9e85771889721619584b9d57b735cf8ae724f2d748b6fe0a4769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Magnetic resonance imaging provides more detail",
+      "sha256": "dbdb4a89c94bab06035d73333375cf31e32150ad3cb3e4222bdd3b277269a762"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/2@3fa3573661c59f6d707bbfe417ff87de69cfcb61e5a54a1fe150399087737be1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "In general transthoracic echocardiography is the",
+      "sha256": "3842c9d2a7839a75e9eb79fdf7663a805efe7e8e43f4cfedde8a297348688ca5"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/2@7e47aedc36e4c5f40f1d3b8cc162702d94ca482f843869a544e11689c2966c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "The principal limitation of echocardiography is",
+      "sha256": "ba1d1fe0aad567236eecf754e08a13bc1f993ffa5b47a6451b3f51da52621964"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/3@c7d220aad4fa682d87c1bb791c6465ea015cb172b232fa76fb3552ce178fe9a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Cardiac catheterization and coronary angiography are",
+      "sha256": "003775a823d8f3ee1a6e58be08aff353e2664ed8901bf7960a9133895fa7d7d1"
+    },
+    "question/mcq-450e96358cf19520498e3e31/option/3@ebb29611784b0ac85bb66dcb5fc905eef8a433a5b03e22fc3c0ea696cbac729a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Cardiac catheterization and coronary angiography are",
+      "sha256": "003775a823d8f3ee1a6e58be08aff353e2664ed8901bf7960a9133895fa7d7d1"
+    },
+    "question/mcq-450e96358cf19520498e3e31/trap@de4a3f0fd38cf38791c539aa5369dff1f9a52ce4634f67bbda43fb4e582cfa4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "The principal limitation of echocardiography is",
+      "sha256": "ba1d1fe0aad567236eecf754e08a13bc1f993ffa5b47a6451b3f51da52621964"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/opening@e03194e2bc170397c31b3e9fa4fb85f6f8e690d8f66b752d8c691ccb5aa5682a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/opening@ea7d901bd861be94e543938cad397db1a0869a739314412b80c23b1cce753e58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Medication Review A careful review of",
+      "sha256": "53af3c32c65d2b81c80483f359baac3a0682880f23b4fce06f7df49a372bdcd8"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/option/0@1d1e681d1a135ccaf19ece3071738574449f8ce1305ee9f598d19a585fb5c14e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/option/1@561b4d40b9e103fb658b0b8f8193fcdc89421bd731b4da71f6743c165d711f26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/option/2@883173a6dce2986a0a9d5f3dcc3cb8fd67c82bb0392d011089fec48b57aa1d7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/option/3@51f17e8154f9f3c16421e2c5830ce942c5f2ce81d4491d9567612df5b683e48d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-66cee301d820fbd34bbaf003/trap@d96117467643907c100e408ceca64a27c158d85865db5cf14b59e9c2ef16a613": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Anticholinergics amantadine dopaminergic agents and catechol-O-methyl",
+      "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/opening@7f8663dcde4ce33a937e8873da0d0bb07f62f19aa915ba30413d0c2c10ef266e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "The Training Big program is being",
+      "sha256": "5997461dc000c669adcefd7b9384c16f95429e845b365d6a6f0d6c17eef810b2"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/0@9e49e8d04f6ce8156ecc44431f6fe59c4c8f1cb5a9185564cc674b9cbbbbe980": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Originally used to amplify voice studies",
+      "sha256": "7a9858690cca3206d53f2e6974d5ed0b6c08db024ba69c15d2a69ac5bb7bf242"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/1@a91dffffd2a8a2a8f07f2d1ec4fc119414f14fd879e09bb0ef5cdd0524f8529f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Results from a systematic review are",
+      "sha256": "c8d63967ded4480091227fe9cc743d296ab975a29fcc0e06973d591cb0557c3c"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/2@fd7ac655cff289454209983a9b77a9eb146147ea22144fe7ce2990b595a18f9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "flexibility exercises can improve physical function",
+      "sha256": "4bf56f18706d09fec341cae0b2c485b7c350a558222b23f1d39dc05d5195511f"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/option/3@d78e812efe355c09ba0083acc14a08902b9ab6f06d40335d9489ce3ec2ccc57e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Another commonly used technique is an",
+      "sha256": "ee05e4b95ff460b027c45a5e4afb54ff02c245020b01eda986c131e8454da4cc"
+    },
+    "question/mcq-7d51b68442cb67468a8f5a03/trap@eac5c3f48a4d5c8cfc7d9edaac4a14fcb4610f396bc2716bd25d92cfb2e0f26c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Because of the success of rhythmic",
+      "sha256": "045656118fde95d43effda2c73eafdd315e82c671fd098bc5b9b615ce0917a97"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/opening@15cec5ee1206b60b1fcdf4df5da2fdd827cf26776ed082fd02e5da0ae31195a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/opening@aa64508afc0ebdbb0d6ea93bec0bf34e9b48825b140cf39fd4ad9d8de2f38850": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/0@07d6a2a686cde1dcf694221d329b85f68e1f3b01d91996bb681ea9f91db67e8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/0@a72183de0e5d8fffcdf0e3d2f3a0b800711bba3395800d50bb05ee0ac392403b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/1@d43ba9f47ca4a818b3d6c61adb6a1d96db08939dbc42c45af9bc7d237fd75888": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/1@f6d048ebe487c5aba2b4e2595a52e2e23817c92caf2ef003cf90cc142b516736": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/2@56fbedea91cc8cb0fdbae7a010e903c7ae3ffd50e4e5d391fbf64a804002e230": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/3@bd89ae2c6c0cf27c02954793f624ccb2c7dcbe07fb795faba8370d737043fa4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/option/3@ec6290a09fdcebe03574d74d84e266e08e42462f6404f28d2d4f281c812c8241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-9724ab48ce97d30511553d4f/trap@f03640ed2ee27a9ffffdef13be93d0b402be1be18619e5c9423c6eefdb07ab1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/opening@9cba2db842a50b2ed73eddd23798cb746faad18b589f0b2de776450a22418a9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Individuals at risk for PI development",
+      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/opening@e49efd7ea007b01d16334c98477130ebd987eddd1bbb85ce8b37b9776def8320": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/0@4298aec3fedbaa7d442dd588421af0bdb4bf3a665e9016f8aecbf76a03c4dca9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/0@6312d37fec570126f03bb5ae231182702114a45d503088006367fd6ca2f5e9f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "The rationale behind the shorter time",
+      "sha256": "98ff83c39db9b4b99a4c95940958031255aaa9518855bbbb0702583e43cafe65"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/1@29b5f7faae7bb0da81ad57820f032f8fe3f0963575b73b7f76bc79ec0ce88142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "An old practice of turning patients",
+      "sha256": "b77053252bbec141a8dadc0540c0cf0b9fec1a4a5413c1324eec113987c060bd"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/1@8e1393bb07410040b2bc00d80132648e6af8ea9de53b10db5fd410d359a3be95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/2@31bd03c605c5ea1ed773a8807bffaa1a2aece3a711fb38cd0c4b9d4a28222041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "The rationale behind the shorter time",
+      "sha256": "98ff83c39db9b4b99a4c95940958031255aaa9518855bbbb0702583e43cafe65"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/2@50688248f2c0e9744dc356aa24d0deffdfd60600848523cb5103b8fda4822c64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Individuals at risk for PI development",
+      "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/3@9205e70d784f241e16c423aebab0cbf42992ac5554fdfebe85c6edda97553615": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/option/3@e1bdd9b1dd0bf2e022f001c488bb649efe203455230e3b2574f5c561892f6892": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "question/mcq-991fb116c6038fc9c339869f/trap@337c0d5aee0f249f1724300a398e0509adc5fd1442649ca821707a0579746ee5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "The recommended time interval for full",
+      "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
+    },
+    "question/mcq-b02034474131921b67085132/opening@44fa0a11788965fcccb1fabc086bf2cf62e84a48c5be71c3f9f60883582fc0ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Females 270 Kcals/wk expended Frailty 3/5",
+      "sha256": "ff84ffbfd11412b6d31454e8ce9f25b518e511a868ebb279a25b1e5f5bac775b"
+    },
+    "question/mcq-b02034474131921b67085132/opening@4f7219720b3d59c3ccb04f44de4446b49b2e430cda4dbd0b058bec9671e904ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "BMI 26 29 18 BMI 29",
+      "sha256": "f8189eb8eb2c3ea90ec6c05631277cadedd58e913a95f5f6a246783fddf19767"
+    },
+    "question/mcq-b02034474131921b67085132/option/0@1147204b32bd64b0b5607f1eb4e1a62747dc8f9a559c25f32723ef21260fe9f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Females 270 Kcals/wk expended Frailty 3/5",
+      "sha256": "ff84ffbfd11412b6d31454e8ce9f25b518e511a868ebb279a25b1e5f5bac775b"
+    },
+    "question/mcq-b02034474131921b67085132/option/0@8badd96d70afe6e5b9574c8e7e6ec9f111f4ebf605b89251cec53629727bca5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Females 270 Kcals/wk expended Frailty 3/5",
+      "sha256": "ff84ffbfd11412b6d31454e8ce9f25b518e511a868ebb279a25b1e5f5bac775b"
+    },
+    "question/mcq-b02034474131921b67085132/option/1@4cfe644f66dd25f6f1383f7b05ec67f7beb52e2fee3bda6ec7994e60a950dc12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "TABLE 8-5 PHYSICAL FRAILTY PHENOTYPE CHARACTERISTIC",
+      "sha256": "c3a865a57647e528ec9bf9441bfd5fc60150d6c55950ec44e95ee18d0c8705f4"
+    },
+    "question/mcq-b02034474131921b67085132/option/1@cea3395a08577493e2a22ade94e9aa01f4d21d26a64283c0c0cc5e7eee24be8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Females 270 Kcals/wk expended Frailty 3/5",
+      "sha256": "ff84ffbfd11412b6d31454e8ce9f25b518e511a868ebb279a25b1e5f5bac775b"
+    },
+    "question/mcq-b02034474131921b67085132/option/2@f8c7b3620956b353fc6c191441e14e95b9c6523bcdde921f8e7b5dc40a004e80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "TABLE 8-5 PHYSICAL FRAILTY PHENOTYPE CHARACTERISTIC",
+      "sha256": "c3a865a57647e528ec9bf9441bfd5fc60150d6c55950ec44e95ee18d0c8705f4"
+    },
+    "question/mcq-b02034474131921b67085132/option/2@f9cf15c3cde131398ef49feda15563e20b2c9227be3be886a70286bd7083d2a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "TABLE 8-5 PHYSICAL FRAILTY PHENOTYPE CHARACTERISTIC",
+      "sha256": "c3a865a57647e528ec9bf9441bfd5fc60150d6c55950ec44e95ee18d0c8705f4"
+    },
+    "question/mcq-b02034474131921b67085132/option/3@226728a20ddf247461bc047f6be0fea5583a11d8ddf7a054edab0b9bf96e3015": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "BMI 26 29 18 BMI 29",
+      "sha256": "f8189eb8eb2c3ea90ec6c05631277cadedd58e913a95f5f6a246783fddf19767"
+    },
+    "question/mcq-b02034474131921b67085132/option/3@5da232435bc2e08e5ad35c061008fb36066f3218dd670817709a669c8f01c45d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "BMI 26 29 18 BMI 29",
+      "sha256": "f8189eb8eb2c3ea90ec6c05631277cadedd58e913a95f5f6a246783fddf19767"
+    },
+    "question/mcq-b02034474131921b67085132/trap@e329db3fc2eb238f5b34c1ee4ca0eab65e415aaf458f1d527ac5fdc9748e7883": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "BMI 26 29 18 BMI 29",
+      "sha256": "f8189eb8eb2c3ea90ec6c05631277cadedd58e913a95f5f6a246783fddf19767"
+    },
+    "question/mcq-cef19db13433fea025f16b80/opening@299b0cb7c6635b4b358624383874b8f55d1d90936d6e6e417c05f2ca51e623a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotherapy can be useful particularly for",
+      "sha256": "640716774daebbf885b5d37d0749955d86e421fe3f1c094286fdaae134a5e9b9"
+    },
+    "question/mcq-cef19db13433fea025f16b80/opening@938d2e94c60cf05e7d2b5b401939dd06c34a5937486a64058ad6bf42cb437d6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotherapy can be useful particularly for",
+      "sha256": "640716774daebbf885b5d37d0749955d86e421fe3f1c094286fdaae134a5e9b9"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/0@0d0ade04a83b49bc141b59bd59fb29d3ba635b781cd1a308e470bed378755e23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "684019ad089174a3f80a1528edac124de5090a6e787399f5de02129a45b24216"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/1@8ce13c0430a278f14b38413b15a840afcac0a6d2dea58348302c6aca6bf2d20c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/1@d6ad73ebdf10e677b7c63c88c9963364c52355ac84416704283aa59e142b9e1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/2@07cd27ae2f0d8a9acc1937b5bef7463d71b86a0345bb61bf87b1d819b14a8f4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "This may be achieved through adult",
+      "sha256": "691b5862b4f5b95e9b7f570d8346c3265049b8b12808af467edd3d1c8be2af07"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/2@d2c4d1d7dde23a070c7f5a7aaba34e3a51cbe425c52380e84027357183d83379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "This may be achieved through adult",
+      "sha256": "691b5862b4f5b95e9b7f570d8346c3265049b8b12808af467edd3d1c8be2af07"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/3@af3ca30a62911ff7f6b31c19643c36d8be26f2aa340cd557d62031d4167e00da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Symptoms include sleep disturbance reduced energy",
+      "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26"
+    },
+    "question/mcq-cef19db13433fea025f16b80/option/3@b9a33999de5b954ba110fb1e61bfc98a8b9819c185d0fb03a29aac53f9b50707": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-cef19db13433fea025f16b80/trap@e4eacfe68484adb2b12701bfa838d45e00570c5eb86d8a0f636a92563083d539": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "This may be achieved through adult",
+      "sha256": "691b5862b4f5b95e9b7f570d8346c3265049b8b12808af467edd3d1c8be2af07"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/opening@9228b4563ee743da2d2bf09eb8039b892a0f0d582dced439a83152a4d63f0768": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Add the subscores to obtain the",
+      "sha256": "b0d799fdf93ee272225d02df6a429d734a1f1009bcf034a84e1fdf835b62aab7"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/0@22346f983cb6aa1e418eaa2a1ba4f1a988ac56ff31fdea851431618f1911b385": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Score as a 2 if the",
+      "sha256": "723ac400ffad47ebad16a8f464ec55269f446e4f5072cf18acacfc3974ea14b4"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/0@c0a4264d8b2ece4c851d46b5f7bb9c0f0428e8f4c143b2ebbdd671d1c9a0e77e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Score as a 2 if the",
+      "sha256": "723ac400ffad47ebad16a8f464ec55269f446e4f5072cf18acacfc3974ea14b4"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/1@598e0a141e0a39bca6e1a87a610544cadc2ea71ad190ca57027a9c3f9ecc52ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/1@855bccf624d8e2b0cfa5cd4e549b6490bd38c00d45a162a1dec956b336c19415": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Score as a 3 if there",
+      "sha256": "5673161b7183ea4c82a2fde949892112f41409ae00c7a811dc4cd201513cab8b"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/2@ef0ab11e16b1715b21749980ee5eb4deab746fd56f612783045793d4767d311d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/2@fc9142c161a61fb918bf19462195b704a1b980d2f9f5348fb7867eebb57687e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/3@b0bf7f4976c8f5cecba95c51332aad5afdde783ec23de4cde918850246bf2413": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/option/3@e06e66b1c69fd7e03e492f6c138ea9c2d169d5df1804801a9bf87c5bc0acefd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Pressure redistribution in these patients is",
+      "sha256": "1967821f83bd527678959b0e5ee6fe0384780bff80c57819a3fed32851ae7242"
+    },
+    "question/mcq-f60f01d0ad546958eb197920/trap@e12106acd112018d6aecaade4a7c102ec9fc7610b8351e9f3eb12114e7f95cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "Score as a 3 if there",
+      "sha256": "5673161b7183ea4c82a2fde949892112f41409ae00c7a811dc4cd201513cab8b"
     }
   },
   "corrections": {
