@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v843",
+      "date": "2026-12-17",
+      "changes": [
+        "Nineteen parked questions return after rewriting and testing: Parkinson disease, heart failure, heart valves, thyroid, pressure injuries, dementia, frailty and braces."
+      ]
+    },
+    {
       "version": "v842",
       "date": "2026-12-17",
       "changes": [
