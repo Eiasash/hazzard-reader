@@ -479260,20 +479260,20 @@
     "id": "mcq-542c479eb36a4c92e50fbdb4",
     "sourceIndex": 6884,
     "kind": "practice",
-    "q": "A 71-year-old man seen in valve clinic wants to return to cycling and prolonged maximal static strength exercises. His office blood pressure is 164/62 mm Hg but the 24-hour average is 123/59 mm Hg and home readings agree. He has a diastolic murmur, aortic regurgitant volume of 45 mL per beat, ejection fraction of 63% and end-systolic diameter of 35 mm. He completes a supervised bicycle test at the planned workload comfortably. Which advice best fits his exercise and ambulatory results?",
+    "q": "A 76-year-old independent woman with severe aortic regurgitation cycles 20 km weekly without limitation. Two consecutive echocardiograms show ejection fraction 58% and left ventricular end-systolic diameter 52 mm. Blood pressure is 128/62 mm Hg. What is the best next step?",
     "o": [
-      "Resume both activities at the planned intensity",
-      "Resume dynamic training and omit isometric work",
-      "Add a calcium channel blocker and permit both",
-      "Restrict endurance work pending repeat testing"
+      "Begin vasodilator therapy",
+      "Early valve replacement",
+      "Echocardiography in 1 year",
+      "Echocardiography in 3 years"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic aortic regurgitation with preserved function permits dynamic exercise but calls for avoiding isometric strain. Normal ambulatory pressure removes the usual indication for a vasodilator.**\n\n**A. Resume both activities at the planned intensity.** Demonstrating aerobic capacity does not establish safety for maximal isometric work in aortic insufficiency.\n**B. Resume dynamic training and omit isometric work.** He tolerates dynamic exercise with normal ventricular function, while prolonged static effort is isometric.\n**C. Add a calcium channel blocker and permit both.** A vasodilator lacks a preventive indication in a normotensive patient with preserved function.\n**D. Restrict endurance work pending repeat testing.** He has already demonstrated tolerance at the intended level of aerobic activity.\n\nTrap: Resuming both activities overextends the reassuring exercise result to sustained isometric effort.\n\nReference · Hazzard 8e, Ch. 75, p. 1155.",
-    "ref": "Hazzard 8e, Ch. 75, p. 1155",
+    "explanation": "**In asymptomatic severe aortic regurgitation with normal ejection fraction, a left ventricular end-systolic diameter above 50 mm makes the patient a candidate for early valve replacement, so aortic valve surgery is the next step.**\n\n**A. Begin vasodilator therapy.** Vasodilators are not indicated for an asymptomatic normotensive patient with normal ventricular function; they would be right if comorbidity made her a non-surgical candidate.\n**B. Early valve replacement.** Her end-systolic diameter of 52 mm exceeds 50 mm on two consecutive studies with ejection fraction 58%, and she has no comorbidity that contraindicates surgery.\n**C. Echocardiography in 1 year.** Annual imaging fits severe regurgitation with less ventricular dilatation; it would be right if her end-systolic diameter were not above 50 mm.\n**D. Echocardiography in 3 years.** Triennial imaging suits mild regurgitation with normal ventricular function; her regurgitation is severe with a dilated ventricle.\n\nTrap: Echocardiography in 1 year feels right because she is active with normal ejection fraction, but an end-systolic diameter above 50 mm moves her from surveillance to early valve replacement.\n\nReference · Hazzard 8e, Ch. 75, p. 1155 (text and Table 75-6)",
+    "ref": "Hazzard 8e, Ch. 75, p. 1155 (text and Table 75-6)",
     "images": [],
     "topic": 52,
     "law": false,
@@ -479282,42 +479282,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 75, p. 1155",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 75, p. 1155 (text and Table 75-6)",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resume both activities at the planned intensity.** Demonstrating aerobic capacity does not establish safety for maximal isometric work in aortic insufficiency."
+          "body": ". Begin vasodilator therapy.** Vasodilators are not indicated for an asymptomatic normotensive patient with normal ventricular function; they would be right if comorbidity made her a non-surgical candidate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Resume dynamic training and omit isometric work.** He tolerates dynamic exercise with normal ventricular function, while prolonged static effort is isometric."
+          "body": ". Early valve replacement.** Her end-systolic diameter of 52 mm exceeds 50 mm on two consecutive studies with ejection fraction 58%, and she has no comorbidity that contraindicates surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add a calcium channel blocker and permit both.** A vasodilator lacks a preventive indication in a normotensive patient with preserved function."
+          "body": ". Echocardiography in 1 year.** Annual imaging fits severe regurgitation with less ventricular dilatation; it would be right if her end-systolic diameter were not above 50 mm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restrict endurance work pending repeat testing.** He has already demonstrated tolerance at the intended level of aerobic activity."
+          "body": ". Echocardiography in 3 years.** Triennial imaging suits mild regurgitation with normal ventricular function; her regurgitation is severe with a dilated ventricle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic aortic regurgitation with preserved function permits dynamic exercise but calls for avoiding isometric strain. Normal ambulatory pressure removes the usual indication for a vasodilator.**\n"
+        "text": "**In asymptomatic severe aortic regurgitation with normal ejection fraction, a left ventricular end-systolic diameter above 50 mm makes the patient a candidate for early valve replacement, so aortic valve surgery is the next step.**\n"
       },
       {
         "options": [
@@ -479340,11 +479343,10 @@
         ]
       },
       {
-        "text": "\nTrap: Resuming both activities overextends the reassuring exercise result to sustained isometric effort.\n\nReference · Hazzard 8e, Ch. 75, p. 1155."
+        "text": "\nTrap: Echocardiography in 1 year feels right because she is active with normal ejection fraction, but an end-systolic diameter above 50 mm moves her from surveillance to early valve replacement.\n\nReference · Hazzard 8e, Ch. 75, p. 1155 (text and Table 75-6)"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-82d4df7e4d93fbfb6cffce2a",
@@ -480172,19 +480174,19 @@
     "id": "mcq-a137f6d97b3ee01aa90f21b4",
     "sourceIndex": 6894,
     "kind": "practice",
-    "q": "An active 76-year-old man attends anticoagulation clinic 5 years after implantation of a standard bileaflet mechanical aortic valve. His prosthetic sounds are crisp and he remains in sinus rhythm. Following an anterior infarction his ejection fraction has remained 27% on two examinations. His international normalized ratio on warfarin is 2.2. Which therapeutic range now best reflects his valve and ventricular function?",
+    "q": "A 76-year-old man in sinus rhythm has a standard bileaflet mechanical aortic valve implanted 5 years ago, with crisp prosthetic sounds. After an anterior infarction his ejection fraction is 27%. His international normalized ratio on warfarin is 2.2. Which plan is now appropriate?",
     "o": [
-      "Keep between 3 and 4",
-      "Keep between 2.5 and 3.5",
-      "Keep between 1.5 and 2.0",
-      "Keep between 2 and 3"
+      "Warfarin to ratio 1.5 to 2.0 with aspirin",
+      "Warfarin to ratio 2 to 3 with aspirin",
+      "Warfarin to ratio 2.5 to 3.5 with aspirin",
+      "Warfarin 3 months to ratio 2 to 3, then aspirin alone"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**With a mechanical aortic valve, an ejection fraction of 27% raises thromboembolic risk and warrants an international normalized ratio of 2.5 to 3.5.**\n\n**A. Keep between 3 and 4.** Even with additional risk factors, the recommended upper boundary for this mechanical aortic prosthesis is 3.5.\n**B. Keep between 2.5 and 3.5.** Persistent ventricular dysfunction increases thromboembolic risk and warrants this higher range even in sinus rhythm.\n**C. Keep between 1.5 and 2.0.** Lower intensity with aspirin after 3 months is a device-specific strategy for selected prostheses such as On-X.\n**D. Keep between 2 and 3.** This usual aortic range would include 2.2 but overlooks the additional thromboembolic risk.\n\nTrap: Keeping the ratio between 2 and 3 on the basis of aortic position alone overlooks his ventricular dysfunction.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162.",
+    "explanation": "**An ejection fraction below 30% counts as a risk factor, so a mechanical aortic valve needs a target ratio of 2.5 to 3.5 with aspirin instead of the usual 2 to 3.**\n\n**A. Warfarin to ratio 1.5 to 2.0 with aspirin.** This lower range is allowed only for certain mechanical valves such as On-X after 3 months; a standard bileaflet valve does not qualify, so it would be right only if his prosthesis were of that type.\n**B. Warfarin to ratio 2 to 3 with aspirin.** This is the usual mechanical aortic range and his ratio of 2.2 lies inside it, but an ejection fraction of 27% is below 30%; it would be right if his ventricular function were normal and he had no other risk factor.\n**C. Warfarin to ratio 2.5 to 3.5 with aspirin.** Left ventricular dysfunction with an ejection fraction below 30% is a listed risk factor, so his target rises to 2.5 to 3.5 together with aspirin 75 to 325 mg daily, even though he is in sinus rhythm.\n**D. Warfarin 3 months to ratio 2 to 3, then aspirin alone.** Stopping warfarin after 3 months applies to a bioprosthetic aortic valve without risk factors; mechanical valves need lifelong warfarin, so it would be right only for a bioprosthesis in a patient with a normal ejection fraction.\n\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162.",
     "ref": "Hazzard 8e, Ch. 75, pp. 1161, 1162",
     "images": [],
     "topic": 52,
@@ -480194,42 +480196,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 75, pp. 1161, 1162",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 75, pp. 1161, 1162",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep between 3 and 4.** Even with additional risk factors, the recommended upper boundary for this mechanical aortic prosthesis is 3.5."
+          "body": ". Warfarin to ratio 1.5 to 2.0 with aspirin.** This lower range is allowed only for certain mechanical valves such as On-X after 3 months; a standard bileaflet valve does not qualify, so it would be right only if his prosthesis were of that type."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep between 2.5 and 3.5.** Persistent ventricular dysfunction increases thromboembolic risk and warrants this higher range even in sinus rhythm."
+          "body": ". Warfarin to ratio 2 to 3 with aspirin.** This is the usual mechanical aortic range and his ratio of 2.2 lies inside it, but an ejection fraction of 27% is below 30%; it would be right if his ventricular function were normal and he had no other risk factor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Keep between 1.5 and 2.0.** Lower intensity with aspirin after 3 months is a device-specific strategy for selected prostheses such as On-X."
+          "body": ". Warfarin to ratio 2.5 to 3.5 with aspirin.** Left ventricular dysfunction with an ejection fraction below 30% is a listed risk factor, so his target rises to 2.5 to 3.5 together with aspirin 75 to 325 mg daily, even though he is in sinus rhythm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep between 2 and 3.** This usual aortic range would include 2.2 but overlooks the additional thromboembolic risk."
+          "body": ". Warfarin 3 months to ratio 2 to 3, then aspirin alone.** Stopping warfarin after 3 months applies to a bioprosthetic aortic valve without risk factors; mechanical valves need lifelong warfarin, so it would be right only for a bioprosthesis in a patient with a normal ejection fraction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**With a mechanical aortic valve, an ejection fraction of 27% raises thromboembolic risk and warrants an international normalized ratio of 2.5 to 3.5.**\n"
+        "text": "**An ejection fraction below 30% counts as a risk factor, so a mechanical aortic valve needs a target ratio of 2.5 to 3.5 with aspirin instead of the usual 2 to 3.**\n"
       },
       {
         "options": [
@@ -480252,11 +480257,10 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the ratio between 2 and 3 on the basis of aortic position alone overlooks his ventricular dysfunction.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162."
+        "text": "\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-51f2e7d9aade11b1086767a5",
@@ -489494,19 +489498,19 @@
     "id": "mcq-6d946dc50b7a8031a5e1f7dd",
     "sourceIndex": 6996,
     "kind": "practice",
-    "q": "A 68-year-old violinist attends a cognitive clinic after 18 months of pauses in conversation. She explains the use of several common tools and writes grammatically correct notes. She repeats 9 of 10 single nouns, yet loses the middle of longer sentences. Articulation is clear. Which impairment should guide the next language assessment?",
+    "q": "A 68-year-old violinist has 18 months of word-finding pauses in conversation and clear articulation. She echoes 9 of 10 single nouns, but loses the middle of long sentences. Which impairment best explains the sentence failure?",
     "o": [
-      "Degraded conceptual knowledge",
-      "Faulty grammatical processing",
-      "Limited verbal working memory",
-      "Impaired motor speech planning"
+      "Impaired semantic knowledge of objects",
+      "Impaired syntactic processing of utterances",
+      "Impaired motor planning of speech",
+      "Impaired short-term working memory"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The length effect in logopenic aphasia suggests a deficit in verbal working memory that spares repetition of individual words.**\n\n**A. Degraded conceptual knowledge.** Semantic aphasia erodes the meaning of words and objects, yet she can describe the tools accurately.\n**B. Faulty grammatical processing.** Nonfluent aphasia impairs comprehension of syntactically difficult phrases, while the demonstrated failure here is length-dependent repetition.\n**C. Limited verbal working memory.** The load rises with sentence length, explaining the striking discrepancy despite near-normal word repetition.\n**D. Impaired motor speech planning.** A speech apraxia would favor the nonfluent variant, whereas she articulates the words clearly.\n\nTrap: Impaired motor speech planning can sound like hesitant word retrieval, but clear articulation and accurate grammar favor the logopenic pattern.\n\nReference · Hazzard 8e, Ch. 57, pp. 873, 874.",
+    "explanation": "**Accurate echoing of single nouns with failure on long sentences is the logopenic pattern, whose sentence repetition deficit is attributed to impaired short-term working memory, because single words need minimal working memory.**\n\n**A. Impaired semantic knowledge of objects.** Semantic dementia loses the meaning of words and objects, with marked naming deficits; it would be right if she could not say what a familiar object is for.\n**B. Impaired syntactic processing of utterances.** Progressive nonfluent aphasia brings agrammatism and poor comprehension of complex or syntactically irregular phrases; it would be right if her grammar were faulty and complex phrases were misunderstood.\n**C. Impaired motor planning of speech.** Apraxia of speech with labored articulation accompanies the nonfluent variant, and her articulation is clear; it would be right if her speech were effortful with distorted sounds.\n**D. Impaired short-term working memory.** Sentence repetition fails as length increases while single nouns are repeated well (9 of 10), which is the logopenic mechanism.\n\nTrap: Impaired motor planning of speech is tempting because pauses and dropped sentence parts can look like labored output, but accurate single nouns with clear articulation point to a working memory limit, not a motor planning fault.\n\nReference · Hazzard 8e, Ch. 57, pp. 873, 874.",
     "ref": "Hazzard 8e, Ch. 57, pp. 873, 874",
     "images": [],
     "topic": 6,
@@ -489516,42 +489520,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, pp. 873, 874",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 57, pp. 873, 874",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Degraded conceptual knowledge.** Semantic aphasia erodes the meaning of words and objects, yet she can describe the tools accurately."
+          "body": ". Impaired semantic knowledge of objects.** Semantic dementia loses the meaning of words and objects, with marked naming deficits; it would be right if she could not say what a familiar object is for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Faulty grammatical processing.** Nonfluent aphasia impairs comprehension of syntactically difficult phrases, while the demonstrated failure here is length-dependent repetition."
+          "body": ". Impaired syntactic processing of utterances.** Progressive nonfluent aphasia brings agrammatism and poor comprehension of complex or syntactically irregular phrases; it would be right if her grammar were faulty and complex phrases were misunderstood."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Limited verbal working memory.** The load rises with sentence length, explaining the striking discrepancy despite near-normal word repetition."
+          "body": ". Impaired motor planning of speech.** Apraxia of speech with labored articulation accompanies the nonfluent variant, and her articulation is clear; it would be right if her speech were effortful with distorted sounds."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Impaired motor speech planning.** A speech apraxia would favor the nonfluent variant, whereas she articulates the words clearly."
+          "body": ". Impaired short-term working memory.** Sentence repetition fails as length increases while single nouns are repeated well (9 of 10), which is the logopenic mechanism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The length effect in logopenic aphasia suggests a deficit in verbal working memory that spares repetition of individual words.**\n"
+        "text": "**Accurate echoing of single nouns with failure on long sentences is the logopenic pattern, whose sentence repetition deficit is attributed to impaired short-term working memory, because single words need minimal working memory.**\n"
       },
       {
         "options": [
@@ -489574,29 +489581,28 @@
         ]
       },
       {
-        "text": "\nTrap: Impaired motor speech planning can sound like hesitant word retrieval, but clear articulation and accurate grammar favor the logopenic pattern.\n\nReference · Hazzard 8e, Ch. 57, pp. 873, 874."
+        "text": "\nTrap: Impaired motor planning of speech is tempting because pauses and dropped sentence parts can look like labored output, but accurate single nouns with clear articulation point to a working memory limit, not a motor planning fault.\n\nReference · Hazzard 8e, Ch. 57, pp. 873, 874."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f251a6ee3048289660fa7a8e",
     "sourceIndex": 6997,
     "kind": "practice",
-    "q": "A 73-year-old man with hypertension has lost track of invoices gradually over 2 years. Examination shows slow responses and brisk leg reflexes. Imaging shows extensive small vessel disease and some hippocampal atrophy. List learning and trail making are both below average. Which additional result favors a vascular contribution over a typical early Alzheimer profile?",
+    "q": "A 74-year-old woman with hypertension had a left parietal infarct. Within weeks her thinking slowed, and she now misses medications and unpaid bills; she dresses and walks unaided. Which diagnosis best fits?",
     "o": [
-      "Poor Wisconsin Card Sorting Test performance",
-      "Marked errors on the Stroop interference test",
-      "Frequent intrusions on a verbal learning test",
-      "Poor retention on a narrative memory subtest"
+      "Mild vascular cognitive impairment",
+      "Poststroke vascular dementia",
+      "Subcortical ischemic dementia",
+      "Mixed vascular and Alzheimer dementia"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Disproportionate difficulty shifting sorting rules favors early vascular dementia in comparisons with Alzheimer disease.**\n\n**A. Poor Wisconsin Card Sorting Test performance.** This executive measure showed greater impairment in early vascular dementia, fitting his slow planning and extensive ischemic changes.\n**B. Marked errors on the Stroop interference test.** Although this task demands selective attention, early vascular and Alzheimer groups performed similarly on it.\n**C. Frequent intrusions on a verbal learning test.** The vascular group made fewer intrusions during verbal learning, so this pattern points in the other direction.\n**D. Poor retention on a narrative memory subtest.** Story recall was relatively better in early vascular dementia, making this finding more consistent with Alzheimer disease.\n\nTrap: The Stroop interference test taxes executive control but did not separate the early dementia groups in comparative studies.\n\nReference · Hazzard 8e, Ch. 57, p. 872.",
+    "explanation": "**Poststroke dementia is the only vascular dementia subtype requiring a clear temporal relationship between the vascular event and cognitive decline; her decline began within weeks of the infarct and impairs daily tasks independent of any motor deficit.**\n\n**A. Mild vascular cognitive impairment.** This diagnosis requires mild or no impairment in daily activities independent of motor or sensory effects, but she misses medications and bills while moving unaided, so the loss is cognitive and reaches the major level. It would be right if she needed help only because of weakness.\n**B. Poststroke vascular dementia.** Significant cognitive deficit with daily-task failure independent of motor effects defines major impairment, and the decline followed the infarct closely, which is the temporal link this subtype requires.\n**C. Subcortical ischemic dementia.** This subtype does not need a vascular event, and continuous small vessel insults can cause slowly progressive decline. It would be right if her decline had been gradual with no discrete infarct preceding it.\n**D. Mixed vascular and Alzheimer dementia.** Mixed dementia combines suspected vascular disease with a neurodegenerative disease such as Alzheimer disease or Lewy body disease. It would be right if memory loss had been progressing for years before the infarct.\n\nTrap: Subcortical ischemic dementia tempts because hypertension and slowed thinking suggest small vessel disease, but a discrete infarct followed within weeks by decline fits the one subtype that requires that temporal link.\n\nReference · Hazzard 8e, Ch. 57, p. 872",
     "ref": "Hazzard 8e, Ch. 57, p. 872",
     "images": [],
     "topic": 6,
@@ -489606,42 +489612,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 57, p. 872",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 57, p. 872",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Poor Wisconsin Card Sorting Test performance.** This executive measure showed greater impairment in early vascular dementia, fitting his slow planning and extensive ischemic changes."
+          "body": ". Mild vascular cognitive impairment.** This diagnosis requires mild or no impairment in daily activities independent of motor or sensory effects, but she misses medications and bills while moving unaided, so the loss is cognitive and reaches the major level. It would be right if she needed help only because of weakness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Marked errors on the Stroop interference test.** Although this task demands selective attention, early vascular and Alzheimer groups performed similarly on it."
+          "body": ". Poststroke vascular dementia.** Significant cognitive deficit with daily-task failure independent of motor effects defines major impairment, and the decline followed the infarct closely, which is the temporal link this subtype requires."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Frequent intrusions on a verbal learning test.** The vascular group made fewer intrusions during verbal learning, so this pattern points in the other direction."
+          "body": ". Subcortical ischemic dementia.** This subtype does not need a vascular event, and continuous small vessel insults can cause slowly progressive decline. It would be right if her decline had been gradual with no discrete infarct preceding it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Poor retention on a narrative memory subtest.** Story recall was relatively better in early vascular dementia, making this finding more consistent with Alzheimer disease."
+          "body": ". Mixed vascular and Alzheimer dementia.** Mixed dementia combines suspected vascular disease with a neurodegenerative disease such as Alzheimer disease or Lewy body disease. It would be right if memory loss had been progressing for years before the infarct."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Disproportionate difficulty shifting sorting rules favors early vascular dementia in comparisons with Alzheimer disease.**\n"
+        "text": "**Poststroke dementia is the only vascular dementia subtype requiring a clear temporal relationship between the vascular event and cognitive decline; her decline began within weeks of the infarct and impairs daily tasks independent of any motor deficit.**\n"
       },
       {
         "options": [
@@ -489664,11 +489673,10 @@
         ]
       },
       {
-        "text": "\nTrap: The Stroop interference test taxes executive control but did not separate the early dementia groups in comparative studies.\n\nReference · Hazzard 8e, Ch. 57, p. 872."
+        "text": "\nTrap: Subcortical ischemic dementia tempts because hypertension and slowed thinking suggest small vessel disease, but a discrete infarct followed within weeks by decline fits the one subtype that requires that temporal link.\n\nReference · Hazzard 8e, Ch. 57, p. 872"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-c775f4a6b0a67768a1e99c64",
@@ -511496,20 +511504,20 @@
     "id": "mcq-db76ee0a4a0d9490d3348f76",
     "sourceIndex": 7233,
     "kind": "practice",
-    "q": "A 79-year-old woman has two pressure wounds after prolonged immobility. The ischial wound is 3 cm deep with visible fat and a tunnel whose full extent is seen. A narrow rim of slough spares the base. Neither fascia nor deeper structures are exposed or palpable there. The shallower lateral ankle wound has a directly palpable tendon beneath its edge. The referral lists both wounds as stage 3. How should the team complete the staging record?",
+    "q": "Sacral skin of a bedbound 83-year-old woman was intact until taped gauze was pulled off 2 days ago. It now shows a 3 cm open area with moist pink exposed dermis. How should the wound be classified?",
     "o": [
-      "Mark the ischium unstageable",
-      "Record stage 4 at both sites",
-      "Upgrade the ankle to stage 4",
-      "Keep stage 3 at the ankle"
+      "Partial-thickness stage 2 pressure injury",
+      "Incontinence-associated dermatitis",
+      "Skin tear from friction trauma",
+      "Medical adhesive–related skin injury"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Direct palpation of tendon establishes stage 4 at the ankle. The fully assessed ischial wound remains stage 3 because the deepest tissue involved is fat.**\n\n**A. Mark the ischium unstageable.** Slough prevents staging when it hides the extent of tissue loss, whereas this rim leaves the base visible.\n**B. Record stage 4 at both sites.** A tunnel can occur in stage 3 and does not establish involvement beyond fat in the ischial wound.\n**C. Upgrade the ankle to stage 4.** Direct contact with tendon meets the deep structure criterion even when the tendon is outside the line of sight.\n**D. Keep stage 3 at the ankle.** The shallower defect reaches tendon, so its anatomical injury exceeds stage 3 despite its smaller dimensions.\n\nTrap: Marking the ischium unstageable would give the slough more weight than the fully visible depth.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1.",
-    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1",
+    "explanation": "**Stage 2 is not used for medical adhesive–related skin injury, so skin that was intact until tape was removed is not a stage 2 pressure injury even though dermis is exposed.**\n\n**A. Partial-thickness stage 2 pressure injury.** Moist pink exposed dermis fits the stage 2 description, but that stage is not used for medical adhesive–related skin injury. It would be right if pressure and shear produced the wound, such as a ruptured serum-filled blister, with no tape trauma.\n**B. Incontinence-associated dermatitis.** It is also moisture-associated skin damage that stage 2 excludes, but here the damage followed tape removal, not wetness. It would be right if the sacral skin had broken down under repeated wetness from incontinence.\n**C. Skin tear from friction trauma.** Skin tears are traumatic wounds and are also excluded from stage 2, but this wound followed tape removal rather than a tear from trauma. It would be right if the skin had been torn during a transfer.\n**D. Medical adhesive–related skin injury.** Stage 2 must not be used to describe this entity. The skin was intact until the tape was pulled off, so the open dermis is classified by this name and not staged as a pressure injury.\n\nTrap: Partial-thickness stage 2 pressure injury tempts because moist pink exposed dermis over the sacrum of a bedbound patient fits the stage 2 description, but stage 2 is not used for medical adhesive–related skin injury.\n\nReference · Hazzard 8e, ch. 46, p. 687 (Figure 46-1, stage 2)",
+    "ref": "Hazzard 8e, ch. 46, p. 687 (Figure 46-1, stage 2)",
     "images": [],
     "topic": 10,
     "law": false,
@@ -511517,46 +511525,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v843",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1",
+      "locator": "Hazzard 8e, ch. 46, p. 687 (Figure 46-1, stage 2)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:27:05+00:00"
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mark the ischium unstageable.** Slough prevents staging when it hides the extent of tissue loss, whereas this rim leaves the base visible."
+          "body": ". Partial-thickness stage 2 pressure injury.** Moist pink exposed dermis fits the stage 2 description, but that stage is not used for medical adhesive–related skin injury. It would be right if pressure and shear produced the wound, such as a ruptured serum-filled blister, with no tape trauma."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Record stage 4 at both sites.** A tunnel can occur in stage 3 and does not establish involvement beyond fat in the ischial wound."
+          "body": ". Incontinence-associated dermatitis.** It is also moisture-associated skin damage that stage 2 excludes, but here the damage followed tape removal, not wetness. It would be right if the sacral skin had broken down under repeated wetness from incontinence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Upgrade the ankle to stage 4.** Direct contact with tendon meets the deep structure criterion even when the tendon is outside the line of sight."
+          "body": ". Skin tear from friction trauma.** Skin tears are traumatic wounds and are also excluded from stage 2, but this wound followed tape removal rather than a tear from trauma. It would be right if the skin had been torn during a transfer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep stage 3 at the ankle.** The shallower defect reaches tendon, so its anatomical injury exceeds stage 3 despite its smaller dimensions."
+          "body": ". Medical adhesive–related skin injury.** Stage 2 must not be used to describe this entity. The skin was intact until the tape was pulled off, so the open dermis is classified by this name and not staged as a pressure injury."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Direct palpation of tendon establishes stage 4 at the ankle. The fully assessed ischial wound remains stage 3 because the deepest tissue involved is fat.**\n"
+        "text": "**Stage 2 is not used for medical adhesive–related skin injury, so skin that was intact until tape was removed is not a stage 2 pressure injury even though dermis is exposed.**\n"
       },
       {
         "options": [
@@ -511579,12 +511587,10 @@
         ]
       },
       {
-        "text": "\nTrap: Marking the ischium unstageable would give the slough more weight than the fully visible depth.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1 and National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1."
+        "text": "\nTrap: Partial-thickness stage 2 pressure injury tempts because moist pink exposed dermis over the sacrum of a bedbound patient fits the stage 2 description, but stage 2 is not used for medical adhesive–related skin injury.\n\nReference · Hazzard 8e, ch. 46, p. 687 (Figure 46-1, stage 2)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-c6ed4f5c724efa47c326b9fe",
@@ -511774,20 +511780,20 @@
     "id": "mcq-307beeb19c1f1582a68bc404",
     "sourceIndex": 7236,
     "kind": "practice",
-    "q": "A 76-year-old woman in long-term care has a perfused sacral pressure injury despite adequate nutrition and documented pressure relief. Over 4 weeks the bed has repeatedly looked clean immediately after sharp removal of dead tissue, then developed adherent slough again within days. Tissue samples collected after cleaning show a heavy mixed bacterial burden. She is afebrile with stable vital signs, intact surrounding skin and healthy underlying bone. Which change to local management best addresses the pattern of recurrence?",
+    "q": "A 76-year-old woman in long-term care has a stage 4 sacral pressure injury. After each weekly sharp debridement the bed is clean, yet adherent slough returns within 3 days. Tissue biopsy shows heavy mixed growth; temperature is 36.7 °C and white cell count 7,000 per microliter. Which addition is best?",
     "o": [
-      "Replace sharp debridement with topical silver",
-      "Increase the frequency of sharp treatment",
-      "Add growth factors to the recurrent slough",
-      "Apply cadexomer iodine after debridement"
+      "Cadexomer iodine dressing at each visit",
+      "Recombinant human platelet-derived growth factor",
+      "Broad-spectrum systemic antibiotic course",
+      "Negative pressure therapy over the wound bed"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Rapid recurrence with heavy mixed growth suggests biofilm. Prompt topical suppression after mechanical disruption limits regrowth.**\n\n**A. Replace sharp debridement with topical silver.** Silver can limit regrowth, but an established matrix impedes antimicrobial action until disrupted.\n**B. Increase the frequency of sharp treatment.** Mechanical disruption reduces bacterial burden but leaves enough biofilm for rapid reformation without adjunctive treatment.\n**C. Add growth factors to the recurrent slough.** Growth factor therapy requires a clean bed free of infection, whereas devitalized tissue keeps recurring.\n**D. Apply cadexomer iodine after debridement.** Cadexomer iodine can retard formation of new biofilm. Applying it promptly exploits the period after disruption of the protective matrix.\n\nTrap: Topical silver can slow new biofilm formation. Replacing debridement with silver leaves the existing matrix intact.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697, and Wound Healing Society 2023 update, guidelines 3.10 and 4.8.",
-    "ref": "Hazzard 8e, ch. 46, pp. 695, 697, and Wound Healing Society 2023 update, guidelines 3.10 and 4.8",
+    "explanation": "**Slough that returns within days of debridement, with heavy growth in tissue and no systemic signs, points to biofilm. A topical antiseptic such as cadexomer iodine, started after debridement, retards new biofilm.**\n\n**A. Cadexomer iodine dressing at each visit.** Timely, complete debridement followed by topical therapy is the best way to prevent biofilm, and cadexomer iodine is a preferred antiseptic for full-thickness injuries that retards new biofilm. Biofilm reforms whatever the topical agent, so maintenance debridement continues.\n**B. Recombinant human platelet-derived growth factor.** Growth factors are used when the bed is clean and free of infection; heavy mixed growth with recurring slough means this bed does not meet that condition.\n**C. Broad-spectrum systemic antibiotic course.** Systemic antibiotics are indicated for sepsis or cellulitis with fever and a raised white cell count; a temperature of 36.7 °C and a white cell count of 7,000 per microliter show no systemic infection, and biofilm resists antibiotics.\n**D. Negative pressure therapy over the wound bed.** It is meant for injuries free of necrotic tissue and starts after debridement; it fits a clean bed with poor granulation or excess exudate despite standard moist care, not slough that keeps returning.\n\nTrap: The broad-spectrum systemic antibiotic course tempts because tissue biopsy shows heavy mixed growth, but with a normal temperature and white cell count it is not indicated, and biofilm is very resistant to antibiotics.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697",
+    "ref": "Hazzard 8e, ch. 46, pp. 695, 697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -511795,46 +511801,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v843",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 695, 697, and Wound Healing Society 2023 update, guidelines 3.10 and 4.8",
+      "locator": "Hazzard 8e, ch. 46, pp. 695, 697",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace sharp debridement with topical silver.** Silver can limit regrowth, but an established matrix impedes antimicrobial action until disrupted."
+          "body": ". Cadexomer iodine dressing at each visit.** Timely, complete debridement followed by topical therapy is the best way to prevent biofilm, and cadexomer iodine is a preferred antiseptic for full-thickness injuries that retards new biofilm. Biofilm reforms whatever the topical agent, so maintenance debridement continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase the frequency of sharp treatment.** Mechanical disruption reduces bacterial burden but leaves enough biofilm for rapid reformation without adjunctive treatment."
+          "body": ". Recombinant human platelet-derived growth factor.** Growth factors are used when the bed is clean and free of infection; heavy mixed growth with recurring slough means this bed does not meet that condition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add growth factors to the recurrent slough.** Growth factor therapy requires a clean bed free of infection, whereas devitalized tissue keeps recurring."
+          "body": ". Broad-spectrum systemic antibiotic course.** Systemic antibiotics are indicated for sepsis or cellulitis with fever and a raised white cell count; a temperature of 36.7 °C and a white cell count of 7,000 per microliter show no systemic infection, and biofilm resists antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apply cadexomer iodine after debridement.** Cadexomer iodine can retard formation of new biofilm. Applying it promptly exploits the period after disruption of the protective matrix."
+          "body": ". Negative pressure therapy over the wound bed.** It is meant for injuries free of necrotic tissue and starts after debridement; it fits a clean bed with poor granulation or excess exudate despite standard moist care, not slough that keeps returning."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rapid recurrence with heavy mixed growth suggests biofilm. Prompt topical suppression after mechanical disruption limits regrowth.**\n"
+        "text": "**Slough that returns within days of debridement, with heavy growth in tissue and no systemic signs, points to biofilm. A topical antiseptic such as cadexomer iodine, started after debridement, retards new biofilm.**\n"
       },
       {
         "options": [
@@ -511857,12 +511863,10 @@
         ]
       },
       {
-        "text": "\nTrap: Topical silver can slow new biofilm formation. Replacing debridement with silver leaves the existing matrix intact.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697, and Wound Healing Society 2023 update, guidelines 3.10 and 4.8."
+        "text": "\nTrap: The broad-spectrum systemic antibiotic course tempts because tissue biopsy shows heavy mixed growth, but with a normal temperature and white cell count it is not indicated, and biofilm is very resistant to antibiotics.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-57e54c2869e44b318d269568",
@@ -538502,20 +538506,20 @@
     "id": "mcq-d0c5d42627ea2f42a7ec99e4",
     "sourceIndex": 12056,
     "kind": "practice",
-    "q": "A 71-year-old with Parkinson disease takes ropinirole and carbidopa–levodopa. After ciprofloxacin begins, she develops daytime sleepiness and new ankle edema despite unchanged motor control and normal kidney function. Which drug interaction should guide the antiparkinsonian medication review?",
+    "q": "A 76-year-old man with Parkinson disease takes carbidopa-levodopa. He has sudden severe stiffness developing within minutes, unrelated to dose timing. Despite repeated teaching, he cannot coordinate a deep breath with the device. Which treatment best relieves these episodes?",
     "o": [
-      "Reduced levodopa absorption",
-      "Increased agonist exposure",
-      "Weaker peripheral protection",
-      "Prolonged levodopa action"
+      "Inhaled levodopa at episode onset",
+      "Apomorphine film under the tongue",
+      "Entacapone with levodopa doses",
+      "Istradefylline once every morning"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Ciprofloxacin can increase ropinirole exposure. Sleepiness and ankle edema are characteristic dopamine agonist adverse effects.**\n\n**A. Reduced levodopa absorption.** Competition with dietary protein can impair levodopa benefit, whereas her motor control is unchanged.\n**B. Increased agonist exposure.** Monitor for ropinirole toxicity and review its dose during and shortly after ciprofloxacin treatment.\n**C. Weaker peripheral protection.** Reduced peripheral decarboxylase inhibition would favor gastrointestinal intolerance rather than this combination of sleepiness and edema.\n**D. Prolonged levodopa action.** Entacapone prolongs levodopa action, but the new prescription instead interacts with her dopamine agonist.\n\nTrap: Prolonged levodopa action might suggest excessive dopaminergic treatment, but the antibiotic increases exposure to ropinirole.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction",
+    "explanation": "**Sudden, unpredictable offs call for a rapid rescue treatment. Inhaled levodopa depends on inhaler technique, so a film placed under the tongue suits a man who cannot coordinate inhalation.**\n\n**A. Inhaled levodopa at episode onset.** It may start working within 10 to 30 minutes, but its efficacy is altered by inhaler technique, which he cannot manage. It would be right if he could coordinate the inhalation reliably.\n**B. Apomorphine film under the tongue.** This newly developed apomorphine formulation is useful for precipitous motor fluctuations, and it is dissolved rather than inhaled, so his poor inhalation technique does not limit it.\n**C. Entacapone with levodopa doses.** It prolongs the action of each levodopa dose and reduces wearing-off, but his offs are not synchronized with dosing and it does not rescue a sudden off. It would be right if stiffness returned predictably as each dose faded.\n**D. Istradefylline once every morning.** It is a once-daily add-on that reduces off-time with carbidopa-levodopa, but it lowers total off-time rather than relieving a single episode. It would be right if the aim were fewer daily off hours.\n\nTrap: Inhaled levodopa at episode onset is tempting because it is the rapid rescue for precipitous offs, but its efficacy depends on inhaler technique, which he cannot manage.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945.",
+    "ref": "Hazzard 8e, ch. 61, pp. 944–945",
     "images": [],
     "topic": 40,
     "law": false,
@@ -538527,34 +538531,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced levodopa absorption.** Competition with dietary protein can impair levodopa benefit, whereas her motor control is unchanged."
+          "body": ". Inhaled levodopa at episode onset.** It may start working within 10 to 30 minutes, but its efficacy is altered by inhaler technique, which he cannot manage. It would be right if he could coordinate the inhalation reliably."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increased agonist exposure.** Monitor for ropinirole toxicity and review its dose during and shortly after ciprofloxacin treatment."
+          "body": ". Apomorphine film under the tongue.** This newly developed apomorphine formulation is useful for precipitous motor fluctuations, and it is dissolved rather than inhaled, so his poor inhalation technique does not limit it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weaker peripheral protection.** Reduced peripheral decarboxylase inhibition would favor gastrointestinal intolerance rather than this combination of sleepiness and edema."
+          "body": ". Entacapone with levodopa doses.** It prolongs the action of each levodopa dose and reduces wearing-off, but his offs are not synchronized with dosing and it does not rescue a sudden off. It would be right if stiffness returned predictably as each dose faded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prolonged levodopa action.** Entacapone prolongs levodopa action, but the new prescription instead interacts with her dopamine agonist."
+          "body": ". Istradefylline once every morning.** It is a once-daily add-on that reduces off-time with carbidopa-levodopa, but it lowers total off-time rather than relieving a single episode. It would be right if the aim were fewer daily off hours."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ciprofloxacin can increase ropinirole exposure. Sleepiness and ankle edema are characteristic dopamine agonist adverse effects.**\n"
+        "text": "**Sudden, unpredictable offs call for a rapid rescue treatment. Inhaled levodopa depends on inhaler technique, so a film placed under the tongue suits a man who cannot coordinate inhalation.**\n"
       },
       {
         "options": [
@@ -538577,16 +538581,18 @@
         ]
       },
       {
-        "text": "\nTrap: Prolonged levodopa action might suggest excessive dopaminergic treatment, but the antibiotic increases exposure to ropinirole.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction."
+        "text": "\nTrap: Inhaled levodopa at episode onset is tempting because it is the rapid rescue for precipitous offs, but its efficacy depends on inhaler technique, which he cannot manage.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–945, ciprofloxacin prescribing information 2025, sections 5.16 and 7, and Mittal et al., Frontiers in Neurology 2026, Protein–levodopa interaction",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 944–945",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-7e402e62e766c4a7a7a59955",
@@ -538774,20 +538780,20 @@
     "id": "mcq-d78e1fb15d5d7118efa92db9",
     "sourceIndex": 12059,
     "kind": "practice",
-    "q": "A 75-year-old taking immediate-release levodopa changed to conventional controlled-release tablets to extend benefit. Her first morning dose now takes much longer to relieve stiffness, but dexterity eventually returns and remains good until lunch. Which explanation best guides her next prescription?",
+    "q": "A 76-year-old with Parkinson disease switched to a slower-acting levodopa formulation to lengthen each dose. Her first morning dose now takes about 90 minutes to relieve stiffness, after which dexterity holds through lunch. Which change is best?",
     "o": [
-      "Her dose is wearing off prematurely",
-      "A sudden off state is developing",
-      "Diphasic dyskinesia delays benefit",
-      "The dose reaches its peak later"
+      "Add entacapone to every levodopa dose",
+      "Give sublingual apomorphine each morning",
+      "Add immediate-release levodopa on waking",
+      "Increase the amount in each levodopa dose"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Controlled-release levodopa has a slower, less predictable onset. The eventual return of dexterity shows a preserved response.**\n\n**A. Her dose is wearing off prematurely.** Wearing off is a return of symptoms after benefit, whereas she is waiting for the initial improvement.\n**B. A sudden off state is developing.** Sudden off periods interrupt mobility unpredictably over minutes rather than consistently delaying morning benefit.\n**C. Diphasic dyskinesia delays benefit.** Diphasic dyskinesia causes involuntary movements as drug effect rises and falls, not isolated stiffness before benefit.\n**D. The dose reaches its peak later.** Delayed absorption can leave her rigid early in the morning despite an adequate later response.\n\nTrap: Premature wearing off shortens an established period of improvement, but the delay here precedes that period.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa",
+    "explanation": "**A slower-acting formulation brings a slower, less predictable onset, so the first dose needs a rapid-onset partner. Combining immediate-release and extended-release levodopa smooths the onset while keeping the longer effect.**\n\n**A. Add entacapone to every levodopa dose.** Entacapone treats wearing-off, where an adequate dose does not last at least 6 hours; her relief holds through lunch, and her problem comes before it. It would be right if benefit ended before the next dose with prompt onset.\n**B. Give sublingual apomorphine each morning.** Sublingual apomorphine is for precipitous motor fluctuations and disabling off states; her relief is reliable once it arrives. It would be right if sudden deep off episodes developed over minutes, unrelated to dose timing.\n**C. Add immediate-release levodopa on waking.** Immediate-release levodopa gives a more rapid and predictable onset, and the extended form keeps the longer effect, so combining them corrects the 90-minute delay.\n**D. Increase the amount in each levodopa dose.** A higher dose may be needed when benefit is insufficient or short, but her dexterity returns fully and lasts, so more drug does not hasten onset. It would be right if relief remained only partial at its peak.\n\nTrap: Adding entacapone to every levodopa dose is tempting for any fluctuation, but it extends a dose that ends too early, and her dose lasts until lunch while her delay comes before it.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–945",
     "images": [],
     "topic": 40,
     "law": false,
@@ -538799,34 +538805,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her dose is wearing off prematurely.** Wearing off is a return of symptoms after benefit, whereas she is waiting for the initial improvement."
+          "body": ". Add entacapone to every levodopa dose.** Entacapone treats wearing-off, where an adequate dose does not last at least 6 hours; her relief holds through lunch, and her problem comes before it. It would be right if benefit ended before the next dose with prompt onset."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A sudden off state is developing.** Sudden off periods interrupt mobility unpredictably over minutes rather than consistently delaying morning benefit."
+          "body": ". Give sublingual apomorphine each morning.** Sublingual apomorphine is for precipitous motor fluctuations and disabling off states; her relief is reliable once it arrives. It would be right if sudden deep off episodes developed over minutes, unrelated to dose timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diphasic dyskinesia delays benefit.** Diphasic dyskinesia causes involuntary movements as drug effect rises and falls, not isolated stiffness before benefit."
+          "body": ". Add immediate-release levodopa on waking.** Immediate-release levodopa gives a more rapid and predictable onset, and the extended form keeps the longer effect, so combining them corrects the 90-minute delay."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The dose reaches its peak later.** Delayed absorption can leave her rigid early in the morning despite an adequate later response."
+          "body": ". Increase the amount in each levodopa dose.** A higher dose may be needed when benefit is insufficient or short, but her dexterity returns fully and lasts, so more drug does not hasten onset. It would be right if relief remained only partial at its peak."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Controlled-release levodopa has a slower, less predictable onset. The eventual return of dexterity shows a preserved response.**\n"
+        "text": "**A slower-acting formulation brings a slower, less predictable onset, so the first dose needs a rapid-onset partner. Combining immediate-release and extended-release levodopa smooths the onset while keeping the longer effect.**\n"
       },
       {
         "options": [
@@ -538849,35 +538855,37 @@
         ]
       },
       {
-        "text": "\nTrap: Premature wearing off shortens an established period of improvement, but the delay here precedes that period.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa."
+        "text": "\nTrap: Adding entacapone to every levodopa dose is tempting for any fluctuation, but it extends a dose that ends too early, and her dose lasts until lunch while her delay comes before it.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–946, and Höllerhage et al., Journal of Neurology 2024, Extended-release levodopa",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 943–945",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2bf2b1712cd89c87cea24969",
     "sourceIndex": 12060,
     "kind": "practice",
-    "q": "A 76-year-old with advanced Parkinson disease takes six daily levodopa doses. Some doses produce prompt mobility lasting several hours. On other occasions a correctly taken dose produces no improvement at any point. There are no involuntary movements. Which explanation best guides assessment?",
+    "q": "A 77-year-old with Parkinson disease takes levodopa six times daily. Benefit fades before the next dose. Several doses each day produce no benefit although taken on time and swallowed. Which change is best?",
     "o": [
-      "End-of-dose wearing off",
-      "Sudden unpredictable offs",
-      "Diphasic dyskinesia",
-      "Erratic gastric emptying"
+      "Add entacapone to each levodopa dose",
+      "Change to continuous-release levodopa",
+      "Give levodopa doses closer together",
+      "Move to duodenal levodopa infusion"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An entire missed motor response despite correct dosing suggests dose failure. Poor gastric emptying can make levodopa delivery unreliable.**\n\n**A. End-of-dose wearing off.** Wearing off requires an initial benefit that fades, whereas the affected doses never produce one.\n**B. Sudden unpredictable offs.** These episodes interrupt mobility over minutes rather than presenting as failure to improve after a dose.\n**C. Diphasic dyskinesia.** This complication produces abnormal movements as a dose starts and ends, absent in this diary.\n**D. Erratic gastric emptying.** Variable passage through the stomach can explain why some doses fail despite preserved responses to others.\n\nTrap: End-of-dose wearing off is common with frequent dosing, but the distinction is whether benefit ever began.\n\nReference · Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3.",
-    "ref": "Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3",
+    "explanation": "**Some correctly taken doses give no benefit despite six daily doses, which is a dose failure from poor gastric emptying. Duodenal levodopa infusion is the route considered for such patients.**\n\n**A. Add entacapone to each levodopa dose.** Entacapone is given with each levodopa dose to treat wearing off, where every dose first works; it would be right if each dose gave benefit that simply faded early.\n**B. Change to continuous-release levodopa.** Continuous-release carbidopa-levodopa can help mild wearing off; it would be right if the patient took fewer doses and each one worked, not after six daily doses with dose failures.\n**C. Give levodopa doses closer together.** More frequent dosing is the simplest approach to wearing off, but this patient already takes six doses and has reached dose failures; it would be right with fewer daily doses and every dose working.\n**D. Move to duodenal levodopa infusion.** Six or more daily doses followed by dose failures from poor gastric emptying is the setting in which duodenal infusion of levodopa is considered, as it delivers the drug beyond the stomach.\n\nTrap: Give levodopa doses closer together is the usual answer to wearing off, but this patient already takes six doses and some of them produce no benefit.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945",
+    "ref": "Hazzard 8e, ch. 61, pp. 944–945",
     "images": [],
     "topic": 40,
     "law": false,
@@ -538889,34 +538897,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". End-of-dose wearing off.** Wearing off requires an initial benefit that fades, whereas the affected doses never produce one."
+          "body": ". Add entacapone to each levodopa dose.** Entacapone is given with each levodopa dose to treat wearing off, where every dose first works; it would be right if each dose gave benefit that simply faded early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sudden unpredictable offs.** These episodes interrupt mobility over minutes rather than presenting as failure to improve after a dose."
+          "body": ". Change to continuous-release levodopa.** Continuous-release carbidopa-levodopa can help mild wearing off; it would be right if the patient took fewer doses and each one worked, not after six daily doses with dose failures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diphasic dyskinesia.** This complication produces abnormal movements as a dose starts and ends, absent in this diary."
+          "body": ". Give levodopa doses closer together.** More frequent dosing is the simplest approach to wearing off, but this patient already takes six doses and has reached dose failures; it would be right with fewer daily doses and every dose working."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Erratic gastric emptying.** Variable passage through the stomach can explain why some doses fail despite preserved responses to others."
+          "body": ". Move to duodenal levodopa infusion.** Six or more daily doses followed by dose failures from poor gastric emptying is the setting in which duodenal infusion of levodopa is considered, as it delivers the drug beyond the stomach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An entire missed motor response despite correct dosing suggests dose failure. Poor gastric emptying can make levodopa delivery unreliable.**\n"
+        "text": "**Some correctly taken doses give no benefit despite six daily doses, which is a dose failure from poor gastric emptying. Duodenal levodopa infusion is the route considered for such patients.**\n"
       },
       {
         "options": [
@@ -538939,16 +538947,18 @@
         ]
       },
       {
-        "text": "\nTrap: End-of-dose wearing off is common with frequent dosing, but the distinction is whether benefit ever began.\n\nReference · Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3."
+        "text": "\nTrap: Give levodopa doses closer together is the usual answer to wearing off, but this patient already takes six doses and some of them produce no benefit.\n\nReference · Hazzard 8e, ch. 61, pp. 944–945"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 944–946 and Mittal et al., Frontiers in Neurology 2026, section 7.3.3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 61, pp. 944–945",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-7b4fd99d5224eee4641f4af6",
@@ -557012,20 +557022,20 @@
     "id": "mcq-ed3da41820b68acbe0dd7950",
     "sourceIndex": 12268,
     "kind": "practice",
-    "q": "A 77-year-old with stable heart failure and an ejection fraction of 32% reports little daytime sleepiness. His partner describes loud snoring but also long pauses alternating with gradually deeper then shallower breaths. Oximetry shows repeated nocturnal desaturation. What should precede choosing respiratory support?",
+    "q": "An 83-year-old woman reports 2 months of fatigue and reduced exercise tolerance. During the visit, Cheyne-Stokes respiration is noted. Which condition should the work-up target first?",
     "o": [
-      "Apply a sleepiness questionnaire",
-      "Start empirical airway pressure",
-      "Reassess if daytime fatigue increases",
-      "Arrange overnight polysomnography"
+      "Unrecognized heart failure",
+      "Undiagnosed hypothyroidism",
+      "Unrecognized anemia",
+      "Unrecognized lung disease"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Obstructive and central sleep apnea can coexist in heart failure. Polysomnography distinguishes the patterns that guide treatment.**\n\n**A. Apply a sleepiness questionnaire.** A questionnaire helps identify risk, but subjective sleepiness may poorly reflect severity in heart failure.\n**B. Start empirical airway pressure.** The observed pattern could include central pauses, so the predominant type should be established before selecting support.\n**C. Reassess if daytime fatigue increases.** Witnessed pauses merit evaluation despite limited daytime symptoms, which cannot reliably grade this disorder.\n**D. Arrange overnight polysomnography.** The combination of snoring and periodic breathing makes it important to identify which mechanism predominates.\n\nTrap: Empirical airway pressure based on snoring overlooks the periodic pattern and the need to distinguish central from obstructive events.\n\nReference · Hazzard 8e, pp. 1173, 1189, Heidenreich et al., Circulation 2022, PDF pp. 75, 77 and European Society of Cardiology heart failure guideline 2021, PDF p. 73.",
-    "ref": "Hazzard 8e, pp. 1173, 1189, Heidenreich et al., Circulation 2022, PDF pp. 75, 77 and European Society of Cardiology heart failure guideline 2021, PDF p. 73",
+    "explanation": "**Cheyne-Stokes respiration may be the only finding of heart failure in an older adult, so it directs the work-up to heart failure rather than to the other common causes of fatigue.**\n\n**A. Unrecognized heart failure.** Cheyne-Stokes respiration may be the only finding suggesting heart failure in an older adult, and atypical presentations such as fatigue are common after age 80, so heart failure is the condition to pursue.\n**B. Undiagnosed hypothyroidism.** Hypothyroidism can cause fatigue and reduced exercise tolerance, but it does not explain the periodic breathing noted here; it would be right if thyroid underactivity were the leading finding.\n**C. Unrecognized anemia.** Anemia can cause fatigue and reduced exercise tolerance, but periodic breathing is the finding that can be the sole sign of heart failure; anemia would be right if the visit disclosed features of anemia instead.\n**D. Unrecognized lung disease.** Chronic lung disease can account for breathlessness that is attributed to heart failure, but this patient's complaint is fatigue with periodic breathing; it would be right if rales or another lung finding led the examination.\n\nTrap: Unrecognized anemia is the usual first thought for fatigue and reduced exercise tolerance in an older woman, but Cheyne-Stokes respiration may be the only finding that reveals heart failure.\n\nReference · Hazzard 8e, p. 1173",
+    "ref": "Hazzard 8e, p. 1173",
     "images": [],
     "topic": 18,
     "law": false,
@@ -557037,34 +557047,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Apply a sleepiness questionnaire.** A questionnaire helps identify risk, but subjective sleepiness may poorly reflect severity in heart failure."
+          "body": ". Unrecognized heart failure.** Cheyne-Stokes respiration may be the only finding suggesting heart failure in an older adult, and atypical presentations such as fatigue are common after age 80, so heart failure is the condition to pursue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start empirical airway pressure.** The observed pattern could include central pauses, so the predominant type should be established before selecting support."
+          "body": ". Undiagnosed hypothyroidism.** Hypothyroidism can cause fatigue and reduced exercise tolerance, but it does not explain the periodic breathing noted here; it would be right if thyroid underactivity were the leading finding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reassess if daytime fatigue increases.** Witnessed pauses merit evaluation despite limited daytime symptoms, which cannot reliably grade this disorder."
+          "body": ". Unrecognized anemia.** Anemia can cause fatigue and reduced exercise tolerance, but periodic breathing is the finding that can be the sole sign of heart failure; anemia would be right if the visit disclosed features of anemia instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange overnight polysomnography.** The combination of snoring and periodic breathing makes it important to identify which mechanism predominates."
+          "body": ". Unrecognized lung disease.** Chronic lung disease can account for breathlessness that is attributed to heart failure, but this patient's complaint is fatigue with periodic breathing; it would be right if rales or another lung finding led the examination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Obstructive and central sleep apnea can coexist in heart failure. Polysomnography distinguishes the patterns that guide treatment.**\n"
+        "text": "**Cheyne-Stokes respiration may be the only finding of heart failure in an older adult, so it directs the work-up to heart failure rather than to the other common causes of fatigue.**\n"
       },
       {
         "options": [
@@ -557087,16 +557097,18 @@
         ]
       },
       {
-        "text": "\nTrap: Empirical airway pressure based on snoring overlooks the periodic pattern and the need to distinguish central from obstructive events.\n\nReference · Hazzard 8e, pp. 1173, 1189, Heidenreich et al., Circulation 2022, PDF pp. 75, 77 and European Society of Cardiology heart failure guideline 2021, PDF p. 73."
+        "text": "\nTrap: Unrecognized anemia is the usual first thought for fatigue and reduced exercise tolerance in an older woman, but Cheyne-Stokes respiration may be the only finding that reveals heart failure.\n\nReference · Hazzard 8e, p. 1173"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, pp. 1173, 1189, Heidenreich et al., Circulation 2022, PDF pp. 75, 77 and European Society of Cardiology heart failure guideline 2021, PDF p. 73",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, p. 1173",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2f3f9785db3b19cfac68e4ef",
@@ -557282,20 +557294,20 @@
     "id": "mcq-2e8af180d92f33f1fe3d58cf",
     "sourceIndex": 12271,
     "kind": "practice",
-    "q": "A 72-year-old with heart failure and ejection fraction 35% requests outpatient exercise training. His last infarction was 8 weeks ago. He is euvolemic on bisoprolol, pulse 64 beats/min. Aortic peak velocity is 4.4 m/s and orifice area 0.8 cm². Which finding should delay routine training?",
+    "q": "A 74-year-old man with heart failure and ejection fraction 35% asks to join outpatient exercise training. He is euvolemic on bisoprolol and becomes breathless climbing one flight of stairs. Echocardiography shows severe aortic stenosis. What is the best next step?",
     "o": [
-      "Infarct timing",
-      "Systolic impairment",
-      "Valve obstruction",
-      "Resting heart rate"
+      "Begin slow walking for 2 to 5 minutes daily",
+      "Defer training while the valve narrowing persists",
+      "Begin stationary cycling for 20 to 30 minutes daily",
+      "Defer training while breathlessness on stairs persists"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Velocity above 4 m/s and an area below 1.0 cm² indicate severe aortic stenosis. This contraindicates routine exercise training until the valve problem is addressed.**\n\n**A. Infarct timing.** An infarction within 2 weeks would preclude routine training, whereas 8 weeks have elapsed.\n**B. Systolic impairment.** Severe decompensated heart failure would preclude training, but a low ejection fraction in a stable patient does not.\n**C. Valve obstruction.** Both the 4.4 m/s jet and the 0.8 cm² area fall in the severe range. This contraindication persists even when congestion has resolved.\n**D. Resting heart rate.** A rate below 50 beats/min would prompt reassessment of beta blockade, but his resting pulse is 64.\n\nTrap: Systolic impairment is conspicuous at 35%, but clinical stability distinguishes him from someone with decompensated failure.\n\nReference · Hazzard 8e, ch. 76, pp. 1178–1179, Tables 76-9 and 76-10, and ch. 75, p. 1150, Table 75-1. McDonagh et al., European Heart Journal 2021, Exercise rehabilitation, PDF p. 38.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1178–1179, Tables 76-9 and 76-10, and ch. 75, p. 1150, Table 75-1. McDonagh et al., European Heart Journal 2021, Exercise rehabilitation, PDF p. 38",
+    "explanation": "**Severe aortic stenosis is a listed contraindication to exercise training in older patients, so training is deferred while it persists. Heart failure alone precludes training only when it is severe and decompensated.**\n\n**A. Begin slow walking for 2 to 5 minutes daily.** This is how a program starts for many older patients with heart failure, with weekly increases of 1 to 2 minutes, but severe aortic stenosis is a listed contraindication to exercise. It would be right if he had no listed contraindication.\n**B. Defer training while the valve narrowing persists.** Severe aortic stenosis appears among the contraindications to exercise in older patients, so his euvolemic state and the reduced ejection fraction do not make training appropriate while the stenosis remains.\n**C. Begin stationary cycling for 20 to 30 minutes daily.** Cycling is a suitable form, but sessions start well within the comfort range and reach 20 to 30 continuous minutes only after several weeks of gradual increases. It would be right if he already exercised continuously and comfortably for 20 to 30 minutes and had no listed contraindication.\n**D. Defer training while breathlessness on stairs persists.** Only severe, decompensated heart failure (New York Heart Association class IV) is listed as precluding exercise, and he is euvolemic with breathlessness on exertion. It would be right if he had decompensated class IV failure.\n\nTrap: Beginning slow walking for 2 to 5 minutes daily is the usual start for an older patient with symptomatic heart failure, but severe aortic stenosis precludes exercise training.\n\nReference · Hazzard 8e, ch. 76, pp. 1178–1179, Table 76-9 and Table 76-10.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1178–1179, Table 76-9 and Table 76-10",
     "images": [],
     "topic": 18,
     "law": false,
@@ -557307,34 +557319,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Infarct timing.** An infarction within 2 weeks would preclude routine training, whereas 8 weeks have elapsed."
+          "body": ". Begin slow walking for 2 to 5 minutes daily.** This is how a program starts for many older patients with heart failure, with weekly increases of 1 to 2 minutes, but severe aortic stenosis is a listed contraindication to exercise. It would be right if he had no listed contraindication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Systolic impairment.** Severe decompensated heart failure would preclude training, but a low ejection fraction in a stable patient does not."
+          "body": ". Defer training while the valve narrowing persists.** Severe aortic stenosis appears among the contraindications to exercise in older patients, so his euvolemic state and the reduced ejection fraction do not make training appropriate while the stenosis remains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Valve obstruction.** Both the 4.4 m/s jet and the 0.8 cm² area fall in the severe range. This contraindication persists even when congestion has resolved."
+          "body": ". Begin stationary cycling for 20 to 30 minutes daily.** Cycling is a suitable form, but sessions start well within the comfort range and reach 20 to 30 continuous minutes only after several weeks of gradual increases. It would be right if he already exercised continuously and comfortably for 20 to 30 minutes and had no listed contraindication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Resting heart rate.** A rate below 50 beats/min would prompt reassessment of beta blockade, but his resting pulse is 64."
+          "body": ". Defer training while breathlessness on stairs persists.** Only severe, decompensated heart failure (New York Heart Association class IV) is listed as precluding exercise, and he is euvolemic with breathlessness on exertion. It would be right if he had decompensated class IV failure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Velocity above 4 m/s and an area below 1.0 cm² indicate severe aortic stenosis. This contraindicates routine exercise training until the valve problem is addressed.**\n"
+        "text": "**Severe aortic stenosis is a listed contraindication to exercise training in older patients, so training is deferred while it persists. Heart failure alone precludes training only when it is severe and decompensated.**\n"
       },
       {
         "options": [
@@ -557357,16 +557369,18 @@
         ]
       },
       {
-        "text": "\nTrap: Systolic impairment is conspicuous at 35%, but clinical stability distinguishes him from someone with decompensated failure.\n\nReference · Hazzard 8e, ch. 76, pp. 1178–1179, Tables 76-9 and 76-10, and ch. 75, p. 1150, Table 75-1. McDonagh et al., European Heart Journal 2021, Exercise rehabilitation, PDF p. 38."
+        "text": "\nTrap: Beginning slow walking for 2 to 5 minutes daily is the usual start for an older patient with symptomatic heart failure, but severe aortic stenosis precludes exercise training.\n\nReference · Hazzard 8e, ch. 76, pp. 1178–1179, Table 76-9 and Table 76-10."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1178–1179, Tables 76-9 and 76-10, and ch. 75, p. 1150, Table 75-1. McDonagh et al., European Heart Journal 2021, Exercise rehabilitation, PDF p. 38",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, pp. 1178–1179, Table 76-9 and Table 76-10",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1487b5a055074c18b7ba2b22",
@@ -557552,20 +557566,20 @@
     "id": "mcq-4ab74ae195b78587347b46ba",
     "sourceIndex": 12274,
     "kind": "practice",
-    "q": "A 77-year-old admitted with congestive heart failure now walks comfortably, sleeps flat and has returned to his usual weight. Examination shows no congestion. Kidney function is stable. B-type natriuretic peptide fell from 1500 to 660 pg/mL. How should the remaining elevation influence discharge planning?",
+    "q": "A 79-year-old woman with body mass index 38 kg/m² reports 3 months of exertional breathlessness and ankle swelling. Chest radiograph is nondiagnostic. B-type natriuretic peptide is 85 pg/mL (normal below 100). What is the best next step?",
     "o": [
-      "Increase diuresis until the value normalizes",
-      "Arrange closer follow-up for ongoing risk",
-      "Delay discharge pending a larger decline",
-      "Infer persistent systolic pump dysfunction"
+      "Order radionuclide ventriculography",
+      "Seek a noncardiac explanation",
+      "Order Doppler echocardiography",
+      "Proceed to coronary angiography"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A high predischarge peptide level predicts greater readmission risk. Its prognostic value does not make normalization a treatment goal.**\n\n**A. Increase diuresis until the value normalizes.** Treatment directed solely at a peptide target lacks consistent benefit, and bedside findings show no congestion.\n**B. Arrange closer follow-up for ongoing risk.** The improvement is favorable, but persistent elevation still identifies a patient at higher risk after discharge.\n**C. Delay discharge pending a larger decline.** A specific further decrease has not been established as a necessary discharge endpoint once clinical congestion has resolved.\n**D. Infer persistent systolic pump dysfunction.** Peptide elevation alone cannot establish impaired systolic function, which requires direct ventricular assessment.\n\nTrap: Increasing diuresis seems attractive above 500 pg/mL, but a diagnostic clue in symptomatic patients is not a target for decongestion.\n\nReference · Hazzard 8e, pp. 1174–1175, Heidenreich et al., Circulation 2022, PDF pp. 17–18 and European Society of Cardiology heart failure guideline 2021, sections 9.5.2 and 11.3.11, PDF pp. 38, 59.",
-    "ref": "Hazzard 8e, pp. 1174–1175, Heidenreich et al., Circulation 2022, PDF pp. 17–18 and European Society of Cardiology heart failure guideline 2021, sections 9.5.2 and 11.3.11, PDF pp. 38, 59",
+    "explanation": "**Natriuretic peptide levels are generally lower with a higher body mass index, so a value below 100 pg/mL does not make heart failure unlikely in this obese patient. Ventricular function must be assessed directly by echocardiography.**\n\n**A. Order radionuclide ventriculography.** It gives an accurate assessment of ventricular function, but it is an alternative when echocardiography cannot adequately visualize the heart; echocardiography has not yet been attempted here.\n**B. Seek a noncardiac explanation.** A normal peptide value makes heart failure much less likely only in a nonobese older adult; at a body mass index of 38 kg/m² the value is lowered by obesity and does not exclude heart failure.\n**C. Order Doppler echocardiography.** Heart failure cannot be reliably classified or excluded on clinical grounds, and transthoracic echocardiography is noninvasive, widely available and assesses systolic and diastolic function, chamber size, wall thickness and valves.\n**D. Proceed to coronary angiography.** It is appropriate when angina or significant ischemia on noninvasive testing is present; this patient has neither, and the diagnosis is not yet established.\n\nTrap: Seeking a noncardiac explanation is tempting because the peptide value is below 100 pg/mL, but that cutoff applies to a nonobese older adult and obesity lowers the level.\n\nReference · Hazzard 8e, pp. 1174–1175.",
+    "ref": "Hazzard 8e, pp. 1174–1175",
     "images": [],
     "topic": 18,
     "law": false,
@@ -557577,34 +557591,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase diuresis until the value normalizes.** Treatment directed solely at a peptide target lacks consistent benefit, and bedside findings show no congestion."
+          "body": ". Order radionuclide ventriculography.** It gives an accurate assessment of ventricular function, but it is an alternative when echocardiography cannot adequately visualize the heart; echocardiography has not yet been attempted here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange closer follow-up for ongoing risk.** The improvement is favorable, but persistent elevation still identifies a patient at higher risk after discharge."
+          "body": ". Seek a noncardiac explanation.** A normal peptide value makes heart failure much less likely only in a nonobese older adult; at a body mass index of 38 kg/m² the value is lowered by obesity and does not exclude heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delay discharge pending a larger decline.** A specific further decrease has not been established as a necessary discharge endpoint once clinical congestion has resolved."
+          "body": ". Order Doppler echocardiography.** Heart failure cannot be reliably classified or excluded on clinical grounds, and transthoracic echocardiography is noninvasive, widely available and assesses systolic and diastolic function, chamber size, wall thickness and valves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Infer persistent systolic pump dysfunction.** Peptide elevation alone cannot establish impaired systolic function, which requires direct ventricular assessment."
+          "body": ". Proceed to coronary angiography.** It is appropriate when angina or significant ischemia on noninvasive testing is present; this patient has neither, and the diagnosis is not yet established."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A high predischarge peptide level predicts greater readmission risk. Its prognostic value does not make normalization a treatment goal.**\n"
+        "text": "**Natriuretic peptide levels are generally lower with a higher body mass index, so a value below 100 pg/mL does not make heart failure unlikely in this obese patient. Ventricular function must be assessed directly by echocardiography.**\n"
       },
       {
         "options": [
@@ -557627,16 +557641,18 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing diuresis seems attractive above 500 pg/mL, but a diagnostic clue in symptomatic patients is not a target for decongestion.\n\nReference · Hazzard 8e, pp. 1174–1175, Heidenreich et al., Circulation 2022, PDF pp. 17–18 and European Society of Cardiology heart failure guideline 2021, sections 9.5.2 and 11.3.11, PDF pp. 38, 59."
+        "text": "\nTrap: Seeking a noncardiac explanation is tempting because the peptide value is below 100 pg/mL, but that cutoff applies to a nonobese older adult and obesity lowers the level.\n\nReference · Hazzard 8e, pp. 1174–1175."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, pp. 1174–1175, Heidenreich et al., Circulation 2022, PDF pp. 17–18 and European Society of Cardiology heart failure guideline 2021, sections 9.5.2 and 11.3.11, PDF pp. 38, 59",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, pp. 1174–1175",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-19863623854a6a984e5a3ab9",
@@ -558364,20 +558380,20 @@
     "id": "mcq-a44d4e342eb67c330edb9b2f",
     "sourceIndex": 12286,
     "kind": "practice",
-    "q": "A 79-year-old with frailty and malnutrition returns home after pneumonia. He finishes a supplement with breakfast providing 450 kcal and 18 g of protein daily. There is no reduction in meal intake. Grip remains weak. Which change addresses the shortfall in prescribed support?",
+    "q": "A 79-year-old man with malnutrition returns home after pneumonia. He has lost 6 kg unintentionally over 4 months and his grip is weak. He walks to the market daily at his usual pace and wakes rested. Which classification best fits him?",
     "o": [
-      "Provide more carbohydrate",
-      "Raise the protein concentration",
-      "Move protein drinks to snacks",
-      "Choose a more acceptable flavor"
+      "Prefrail, two of five criteria met",
+      "Frail, three of five criteria met",
+      "Nonfrail, one of five criteria met",
+      "Frail, four of five criteria met"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Oral supplements for malnourished older adults should provide at least 400 kcal and 30 g of protein daily. The current prescription meets the energy target but misses the protein target.**\n\n**A. Provide more carbohydrate.** An energy supplement would address a calorie shortfall, whereas his drinks already provide 450 kcal.\n**B. Raise the protein concentration.** The full daily amount delivers 18 g of protein against a target of at least 30 g.\n**C. Move protein drinks to snacks.** Moving supplements away from meals can limit food displacement, but his ordinary meal intake is preserved.\n**D. Choose a more acceptable flavor.** A taste change addresses poor adherence from dislike of the product, whereas he finishes every serving.\n\nTrap: Providing more carbohydrate would increase energy delivery, but 450 kcal already exceeds the daily minimum.\n\nReference · Hazzard 8e, ch. 42, pp. 618–619 and ch. 30, p. 428 and Volkert et al., Clinical Nutrition 2022, PDF pp. 11–12, recommendations 28–31.",
-    "ref": "Hazzard 8e, ch. 42, pp. 618–619 and ch. 30, p. 428 and Volkert et al., Clinical Nutrition 2022, PDF pp. 11–12, recommendations 28–31",
+    "explanation": "**A patient is prefrail when two of the five phenotype criteria are met, and frail only at three or more. He meets unintentional weight loss and weakness; malnutrition is a feature, not a criterion.**\n\n**A. Prefrail, two of five criteria met.** Unintentional weight loss and weakness give two of the five criteria, which defines prefrail.\n**B. Frail, three of five criteria met.** He meets only two, because daily walking at his usual pace and waking rested exclude slowness, low activity and exhaustion, and malnutrition is a prominent feature but not one of the five criteria. This would be right if he also woke exhausted on most days.\n**C. Nonfrail, one of five criteria met.** One criterion alone is a risk factor and does not represent frailty. This would be right if the 6 kg loss were deliberate, leaving only the weak grip.\n**D. Frail, four of five criteria met.** Four would need two more criteria than he shows. This would be right if he had stopped going out and woke exhausted on most days.\n\nTrap: Frail, three of five criteria met tempts because malnutrition after pneumonia looks like a third criterion, but malnutrition is a feature of frailty, not one of the five criteria, so he stays at two.\n\nReference · Hazzard 8e, ch. 42, pp. 618–619.",
+    "ref": "Hazzard 8e, ch. 42, pp. 618–619",
     "images": [],
     "topic": 3,
     "law": false,
@@ -558389,34 +558405,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Provide more carbohydrate.** An energy supplement would address a calorie shortfall, whereas his drinks already provide 450 kcal."
+          "body": ". Prefrail, two of five criteria met.** Unintentional weight loss and weakness give two of the five criteria, which defines prefrail."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Raise the protein concentration.** The full daily amount delivers 18 g of protein against a target of at least 30 g."
+          "body": ". Frail, three of five criteria met.** He meets only two, because daily walking at his usual pace and waking rested exclude slowness, low activity and exhaustion, and malnutrition is a prominent feature but not one of the five criteria. This would be right if he also woke exhausted on most days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Move protein drinks to snacks.** Moving supplements away from meals can limit food displacement, but his ordinary meal intake is preserved."
+          "body": ". Nonfrail, one of five criteria met.** One criterion alone is a risk factor and does not represent frailty. This would be right if the 6 kg loss were deliberate, leaving only the weak grip."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Choose a more acceptable flavor.** A taste change addresses poor adherence from dislike of the product, whereas he finishes every serving."
+          "body": ". Frail, four of five criteria met.** Four would need two more criteria than he shows. This would be right if he had stopped going out and woke exhausted on most days."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oral supplements for malnourished older adults should provide at least 400 kcal and 30 g of protein daily. The current prescription meets the energy target but misses the protein target.**\n"
+        "text": "**A patient is prefrail when two of the five phenotype criteria are met, and frail only at three or more. He meets unintentional weight loss and weakness; malnutrition is a feature, not a criterion.**\n"
       },
       {
         "options": [
@@ -558439,16 +558455,18 @@
         ]
       },
       {
-        "text": "\nTrap: Providing more carbohydrate would increase energy delivery, but 450 kcal already exceeds the daily minimum.\n\nReference · Hazzard 8e, ch. 42, pp. 618–619 and ch. 30, p. 428 and Volkert et al., Clinical Nutrition 2022, PDF pp. 11–12, recommendations 28–31."
+        "text": "\nTrap: Frail, three of five criteria met tempts because malnutrition after pneumonia looks like a third criterion, but malnutrition is a feature of frailty, not one of the five criteria, so he stays at two.\n\nReference · Hazzard 8e, ch. 42, pp. 618–619."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 618–619 and ch. 30, p. 428 and Volkert et al., Clinical Nutrition 2022, PDF pp. 11–12, recommendations 28–31",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 42, pp. 618–619",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-c82c633578f91045f2419e9d",
@@ -559174,20 +559192,20 @@
     "id": "mcq-20aa9e61c557a58476dd4f69",
     "sourceIndex": 7512,
     "kind": "practice",
-    "q": "An 82-year-old with hand arthritis repeatedly spills soup as her fingers stiffen around the narrow utensil. She has steady wrists and lifts her cup easily. The bowl stays in place. Which adaptation best preserves self-feeding?",
+    "q": "A 78-year-old man has weak foot dorsiflexion and catches his toes when walking. His lightweight brace flexes under his weight, and he still stumbles. Which device best replaces it?",
     "o": [
-      "A cup with two large handles",
-      "A spoon with a broad grip",
-      "A nonslip mat under the bowl",
-      "A modified high-sided dish"
+      "Plastic ankle-foot orthosis",
+      "Metal ankle-foot orthosis",
+      "Knee-ankle-foot orthosis",
+      "Metatarsal pad in a shoe"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An enlarged utensil handle reduces the need to close painful fingers tightly. The wrist and dish are already stable.**\n\n**A. A cup with two large handles.** Extra handles help with lifting a drink, a task she already manages independently.\n**B. A spoon with a broad grip.** A wider handle reduces the finger flexion needed to keep hold of the utensil.\n**C. A nonslip mat under the bowl.** The mat prevents crockery from sliding, whereas the difficulty arises from maintaining her grasp.\n**D. A modified high-sided dish.** Changing the dish can assist feeding but leaves the painful utensil grip unchanged.\n\nTrap: A nonslip mat may help when soup spills, but it stabilizes the bowl while her difficulty is holding the spoon.\n\nReference · Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2.",
-    "ref": "Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
+    "explanation": "**Weak dorsiflexors call for an ankle-foot orthosis, and metal gives more support than plastic. A brace that flexes under his weight should be replaced by a metal one.**\n\n**A. Plastic ankle-foot orthosis.** Plastic can be moved between shoes but gives less support than metal, which is why his brace flexes. It would be right if he needed one brace for several pairs of shoes and no extra support.\n**B. Metal ankle-foot orthosis.** An ankle-foot orthosis prevents foot drop from weak dorsiflexors, and metal gives more support than plastic, which answers the flexing and stumbling.\n**C. Knee-ankle-foot orthosis.** It extends from the thigh to the foot and would be right if the knee also needed bracing. His problem lies at the foot, so it covers more than he needs.\n**D. Metatarsal pad in a shoe.** It transfers weight from the metatarsal heads to the metatarsal shafts and does not prevent foot drop. It would be right for forefoot pain under the metatarsal heads.\n\nTrap: Plastic ankle-foot orthosis is tempting because it prevents foot drop and moves between shoes, but it gives less support than metal and his lightweight brace already flexes.\n\nReference · Hazzard 8e, Ch. 55, p. 829.",
+    "ref": "Hazzard 8e, Ch. 55, p. 829",
     "images": [],
     "topic": 36,
     "law": false,
@@ -559196,42 +559214,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Royal Berkshire NHS",
-      "locator": "Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 829",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A cup with two large handles.** Extra handles help with lifting a drink, a task she already manages independently."
+          "body": ". Plastic ankle-foot orthosis.** Plastic can be moved between shoes but gives less support than metal, which is why his brace flexes. It would be right if he needed one brace for several pairs of shoes and no extra support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A spoon with a broad grip.** A wider handle reduces the finger flexion needed to keep hold of the utensil."
+          "body": ". Metal ankle-foot orthosis.** An ankle-foot orthosis prevents foot drop from weak dorsiflexors, and metal gives more support than plastic, which answers the flexing and stumbling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A nonslip mat under the bowl.** The mat prevents crockery from sliding, whereas the difficulty arises from maintaining her grasp."
+          "body": ". Knee-ankle-foot orthosis.** It extends from the thigh to the foot and would be right if the knee also needed bracing. His problem lies at the foot, so it covers more than he needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A modified high-sided dish.** Changing the dish can assist feeding but leaves the painful utensil grip unchanged."
+          "body": ". Metatarsal pad in a shoe.** It transfers weight from the metatarsal heads to the metatarsal shafts and does not prevent foot drop. It would be right for forefoot pain under the metatarsal heads."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An enlarged utensil handle reduces the need to close painful fingers tightly. The wrist and dish are already stable.**\n"
+        "text": "**Weak dorsiflexors call for an ankle-foot orthosis, and metal gives more support than plastic. A brace that flexes under his weight should be replaced by a metal one.**\n"
       },
       {
         "options": [
@@ -559254,11 +559275,10 @@
         ]
       },
       {
-        "text": "\nTrap: A nonslip mat may help when soup spills, but it stabilizes the bowl while her difficulty is holding the spoon.\n\nReference · Hazzard 8e, Ch. 55, p. 829 and Royal Berkshire NHS, Household gadgets and adaptations, September 2024, p. 2."
+        "text": "\nTrap: Plastic ankle-foot orthosis is tempting because it prevents foot drop and moves between shoes, but it gives less support than metal and his lightweight brace already flexes.\n\nReference · Hazzard 8e, Ch. 55, p. 829."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1fe592ff3546753d251deb09",
@@ -572562,20 +572582,20 @@
     "id": "mcq-3254a71314d6ba2bdffc5d95",
     "sourceIndex": 12279,
     "kind": "practice",
-    "q": "A frail 76-year-old preparing for elective colectomy has lost 4% of her weight over six months. Her Mini-Cog score is 4 and she has not fallen. She lives alone but now sleeps in a recliner because her daughter must lift her out of bed. Which evaluation should follow?",
+    "q": "An 80-year-old woman with slow gait, weak grip and exhaustion meets criteria for physical frailty. Her Clinical Dementia Rating is 0.5 and the memory clinic diagnoses Alzheimer disease. Which classification best fits her?",
     "o": [
-      "Functional status testing",
-      "Nutritional risk workup",
-      "Neuropsychological testing",
-      "Falls risk investigation"
+      "Mild cognitive impairment without frailty",
+      "Physical frailty with preserved cognition",
+      "Physical frailty with neurologic illness",
+      "Cognitive frailty with mild impairment"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**New dependence with bed transfers before surgery calls for a detailed assessment of basic and instrumental daily activities. Her weight loss, cognitive screen and falls history are below their thresholds.**\n\n**A. Functional status testing.** Needing her daughter to lift her from bed is new dependence in a basic activity, which shapes her care after colectomy.\n**B. Nutritional risk workup.** Unintentional loss above 10% over six months would trigger nutritional assessment before surgery, whereas hers is 4%.\n**C. Neuropsychological testing.** A Mini-Cog score below 3 would call for further cognitive evaluation, whereas her 4 is a negative screen.\n**D. Falls risk investigation.** A fall in the past year would prompt a falls assessment, whereas she has not fallen and her problem is rising from bed.\n\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient.",
-    "ref": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient",
+    "explanation": "**Cognitive frailty requires physical frailty, mild cognitive impairment at a Clinical Dementia Rating of 0.5, and exclusion of Alzheimer disease and other dementias. Her diagnosed Alzheimer disease fails the third criterion.**\n\n**A. Mild cognitive impairment without frailty.** This would fit only if she did not meet criteria for physical frailty, but her slow gait, weak grip and exhaustion satisfy them.\n**B. Physical frailty with preserved cognition.** A rating of 0.5 shows cognitive involvement; preserved cognition would fit only if the memory clinic found no cognitive impairment.\n**C. Physical frailty with neurologic illness.** Cognitive frailty is defined in the absence of dementia or underlying neurologic conditions, so her diagnosed Alzheimer disease places her outside it, as physical frailty alongside a separate neurologic problem.\n**D. Cognitive frailty with mild impairment.** Physical frailty and a rating of 0.5 meet the first two criteria, but the third requires that Alzheimer disease and other dementias be excluded; this label would be right if the memory clinic found no dementia.\n\nTrap: Cognitive frailty with mild impairment is tempting because physical frailty and a rating of 0.5 are both present, but the definition also requires that Alzheimer disease and other dementias be excluded.\n\nReference · Hazzard 8e, ch. 42, p. 627.",
+    "ref": "Hazzard 8e, ch. 42, p. 627",
     "images": [],
     "topic": 3,
     "law": false,
@@ -572587,34 +572607,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Functional status testing.** Needing her daughter to lift her from bed is new dependence in a basic activity, which shapes her care after colectomy."
+          "body": ". Mild cognitive impairment without frailty.** This would fit only if she did not meet criteria for physical frailty, but her slow gait, weak grip and exhaustion satisfy them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nutritional risk workup.** Unintentional loss above 10% over six months would trigger nutritional assessment before surgery, whereas hers is 4%."
+          "body": ". Physical frailty with preserved cognition.** A rating of 0.5 shows cognitive involvement; preserved cognition would fit only if the memory clinic found no cognitive impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neuropsychological testing.** A Mini-Cog score below 3 would call for further cognitive evaluation, whereas her 4 is a negative screen."
+          "body": ". Physical frailty with neurologic illness.** Cognitive frailty is defined in the absence of dementia or underlying neurologic conditions, so her diagnosed Alzheimer disease places her outside it, as physical frailty alongside a separate neurologic problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Falls risk investigation.** A fall in the past year would prompt a falls assessment, whereas she has not fallen and her problem is rising from bed."
+          "body": ". Cognitive frailty with mild impairment.** Physical frailty and a rating of 0.5 meet the first two criteria, but the third requires that Alzheimer disease and other dementias be excluded; this label would be right if the memory clinic found no dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New dependence with bed transfers before surgery calls for a detailed assessment of basic and instrumental daily activities. Her weight loss, cognitive screen and falls history are below their thresholds.**\n"
+        "text": "**Cognitive frailty requires physical frailty, mild cognitive impairment at a Clinical Dementia Rating of 0.5, and exclusion of Alzheimer disease and other dementias. Her diagnosed Alzheimer disease fails the third criterion.**\n"
       },
       {
         "options": [
@@ -572637,16 +572657,18 @@
         ]
       },
       {
-        "text": "\nTrap: A nutritional risk workup is tempting with weight loss, but 4% over six months does not meet the preoperative escalation threshold.\n\nReference · Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient."
+        "text": "\nTrap: Cognitive frailty with mild impairment is tempting because physical frailty and a rating of 0.5 are both present, but the definition also requires that Alzheimer disease and other dementias be excluded.\n\nReference · Hazzard 8e, ch. 42, p. 627."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
-      "locator": "Hazzard 8e, ch. 42, pp. 617 and 627 and ch. 27, pp. 373–374. Mohanty et al., Journal of the American College of Surgeons 2016, Optimal Perioperative Management of the Geriatric Patient",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 42, p. 627",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-59618771f3998af274de02d0",
@@ -580214,20 +580236,20 @@
     "id": "mcq-2c32261ed5835ce2063a472a",
     "sourceIndex": 12316,
     "kind": "practice",
-    "q": "A 79-year-old woman with palpitations has a smooth, solid, isoechoic 2.4 cm thyroid nodule without abnormal lymph nodes. Thyrotropin is 0.04 mIU/L on two occasions. Free thyroxine and triiodothyronine are normal. Which investigation should guide the decision about tissue sampling?",
+    "q": "An 81-year-old woman has an incidental nodule on carotid imaging. Dedicated ultrasound shows a solid isoechoic 2.4 cm nodule. Thyrotropin is 0.04 mIU/L on repeat testing. Which step should come next?",
     "o": [
-      "Radionuclide imaging",
-      "Fine-needle sampling",
-      "Computed tomography",
-      "Serum calcitonin"
+      "Ultrasound-guided needle aspiration",
+      "Molecular analysis of the aspirate",
+      "Surveillance ultrasonography",
+      "Radionuclide scan of the gland"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Suppressed thyrotropin calls for scintigraphy even for a 2.4 cm nodule that meets the usual size criterion for biopsy. A functioning nodule with this appearance usually needs no cytology.**\n\n**A. Radionuclide imaging.** The persistent suppression suggests autonomy, so first determine whether the nodule itself produces thyroid hormone.\n**B. Fine-needle sampling.** At 2.4 cm a solid isoechoic nodule exceeds the usual 1.5 cm size threshold, but this threshold applies once autonomous function has been excluded.\n**C. Computed tomography.** Suspected extension below the sternum would justify cross-sectional imaging, whereas the immediate issue is whether the nodule functions autonomously.\n**D. Serum calcitonin.** A family history of medullary thyroid cancer would increase the value of this test, but it cannot identify an autonomous nodule.\n\nTrap: Fine-needle sampling seems indicated by size, but a functioning nodule rarely harbors malignancy and can usually be spared biopsy.\n\nReference · Hazzard 8e, ch. 98, p. 1555, Table 98-8 and p. 1556. Durante et al., European Thyroid Journal 2023, Initial evaluation, Fine-needle aspiration and Thyroid scintigraphy.",
-    "ref": "Hazzard 8e, ch. 98, p. 1555, Table 98-8 and p. 1556. Durante et al., European Thyroid Journal 2023, Initial evaluation, Fine-needle aspiration and Thyroid scintigraphy",
+    "explanation": "**A low thyrotropin sends the nodule to a radionuclide scan before any aspiration. A functioning nodule rarely harbors malignancy and does not require cytologic evaluation, whatever its size.**\n\n**A. Ultrasound-guided needle aspiration.** A solid isoechoic nodule of 2.4 cm exceeds the 1.5 cm threshold and would be sampled if thyrotropin were normal, but a low value requires establishing function first.\n**B. Molecular analysis of the aspirate.** This applies to aspirates reporting atypia or follicular lesions of undetermined significance; here no cytology has been obtained yet.\n**C. Surveillance ultrasonography.** Follow-up without aspiration suits a nodule below 1 cm, but this nodule measures 2.4 cm and the low thyrotropin remains unexplained.\n**D. Radionuclide scan of the gland.** Thyrotropin of 0.04 mIU/L on repeat testing calls for a scan to learn whether the nodule is functioning; a functioning nodule needs no aspiration.\n\nTrap: Ultrasound-guided needle aspiration looks mandatory because 2.4 cm exceeds the 1.5 cm threshold for a solid isoechoic nodule, but the low thyrotropin requires a scan first, and a functioning nodule rarely needs cytology.\n\nReference · Hazzard 8e, ch. 98, p. 1555, Table 98-8.",
+    "ref": "Hazzard 8e, ch. 98, p. 1555, Table 98-8",
     "images": [],
     "topic": 23,
     "law": false,
@@ -580239,34 +580261,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Radionuclide imaging.** The persistent suppression suggests autonomy, so first determine whether the nodule itself produces thyroid hormone."
+          "body": ". Ultrasound-guided needle aspiration.** A solid isoechoic nodule of 2.4 cm exceeds the 1.5 cm threshold and would be sampled if thyrotropin were normal, but a low value requires establishing function first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fine-needle sampling.** At 2.4 cm a solid isoechoic nodule exceeds the usual 1.5 cm size threshold, but this threshold applies once autonomous function has been excluded."
+          "body": ". Molecular analysis of the aspirate.** This applies to aspirates reporting atypia or follicular lesions of undetermined significance; here no cytology has been obtained yet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Computed tomography.** Suspected extension below the sternum would justify cross-sectional imaging, whereas the immediate issue is whether the nodule functions autonomously."
+          "body": ". Surveillance ultrasonography.** Follow-up without aspiration suits a nodule below 1 cm, but this nodule measures 2.4 cm and the low thyrotropin remains unexplained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serum calcitonin.** A family history of medullary thyroid cancer would increase the value of this test, but it cannot identify an autonomous nodule."
+          "body": ". Radionuclide scan of the gland.** Thyrotropin of 0.04 mIU/L on repeat testing calls for a scan to learn whether the nodule is functioning; a functioning nodule needs no aspiration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Suppressed thyrotropin calls for scintigraphy even for a 2.4 cm nodule that meets the usual size criterion for biopsy. A functioning nodule with this appearance usually needs no cytology.**\n"
+        "text": "**A low thyrotropin sends the nodule to a radionuclide scan before any aspiration. A functioning nodule rarely harbors malignancy and does not require cytologic evaluation, whatever its size.**\n"
       },
       {
         "options": [
@@ -580289,16 +580311,18 @@
         ]
       },
       {
-        "text": "\nTrap: Fine-needle sampling seems indicated by size, but a functioning nodule rarely harbors malignancy and can usually be spared biopsy.\n\nReference · Hazzard 8e, ch. 98, p. 1555, Table 98-8 and p. 1556. Durante et al., European Thyroid Journal 2023, Initial evaluation, Fine-needle aspiration and Thyroid scintigraphy."
+        "text": "\nTrap: Ultrasound-guided needle aspiration looks mandatory because 2.4 cm exceeds the 1.5 cm threshold for a solid isoechoic nodule, but the low thyrotropin requires a scan first, and a functioning nodule rarely needs cytology.\n\nReference · Hazzard 8e, ch. 98, p. 1555, Table 98-8."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 98",
-      "locator": "Hazzard 8e, ch. 98, p. 1555, Table 98-8 and p. 1556. Durante et al., European Thyroid Journal 2023, Initial evaluation, Fine-needle aspiration and Thyroid scintigraphy",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 98, p. 1555, Table 98-8",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-48b235c250ea4fdd4d7d357e",
@@ -580394,20 +580418,20 @@
     "id": "mcq-29286c7a60c8b5b4c3ba9a4e",
     "sourceIndex": 12318,
     "kind": "practice",
-    "q": "A 74-year-old with a regular pulse of 112/min has a painless goiter, suppressed thyrotropin and elevated free thyroxine. Thyrotropin receptor antibodies are negative. Isotope uptake is nearly absent despite an unremarkable medication and contrast history. Hormone levels are already falling. Which explanation should guide treatment?",
+    "q": "A 76-year-old woman with Graves disease has isotope uptake that is diffuse and high. Thyrotoxicosis recurred after two courses of methimazole, and pulse is 104/min. Examination shows severe ophthalmopathy. Which treatment is most appropriate?",
     "o": [
-      "A nodule is secreting hormone",
-      "Receptor antibodies drive synthesis",
-      "Stored hormone is being released",
-      "An iodine load masked uptake"
+      "Operative removal of the gland",
+      "Radioactive iodine ablation therapy",
+      "A third course of methimazole",
+      "Anti-inflammatory drug therapy"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Low uptake with spontaneous biochemical improvement suggests leakage of stored hormone. Blocking new synthesis provides little benefit.**\n\n**A. A nodule is secreting hormone.** Autonomous production would produce a focal area of increased uptake and usually persist rather than resolve spontaneously.\n**B. Receptor antibodies drive synthesis.** Graves disease is more likely with detectable receptor antibodies. Uptake is typically diffuse and increased, unlike this nearly silent scan.\n**C. Stored hormone is being released.** The falling level with low uptake fits transient thyroiditis, for which a beta blocker can relieve tachycardia.\n**D. An iodine load masked uptake.** Recent iodinated contrast could make the scan misleading, but there is no such exposure to explain this result.\n\nTrap: An iodine load can suppress isotope uptake even during active hormone synthesis, making the exposure history essential here.\n\nReference · Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management. NICE guideline NG145, recommendations 1.6.1 and 1.6.5.",
-    "ref": "Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management. NICE guideline NG145, recommendations 1.6.1 and 1.6.5",
+    "explanation": "**Thyroidectomy is reserved for select older patients, and severe ophthalmopathy is one such case; radioactive iodine may exacerbate eye disease, so this relapsed Graves disease is steered to surgery.**\n\n**A. Operative removal of the gland.** Thyroidectomy is the fastest way to reach euthyroidism and is reserved for select cases, such as severe ophthalmopathy, which she has.\n**B. Radioactive iodine ablation therapy.** It is the preferred option for persistent thyrotoxicosis from hormone overproduction, but ophthalmopathy may be exacerbated; it would be the key if she had no severe eye disease.\n**C. A third course of methimazole.** Recurrence exceeds 60% even in good candidates with mild to moderate disease and a small gland, and she has already relapsed after two courses; it would fit a first presentation of such mild disease.\n**D. Anti-inflammatory drug therapy.** These drugs treat subacute or silent thyroiditis, where preformed hormone leaks out; her diffuse high uptake indicates overproduction instead, so they would be the key only in thyroiditis.\n\nTrap: Radioactive iodine ablation therapy is the usual choice for persistent thyrotoxicosis from overproduction, but ophthalmopathy may be exacerbated, so severe eye disease rules it out here.\n\nReference · Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management.",
+    "ref": "Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management",
     "images": [],
     "topic": 23,
     "law": false,
@@ -580419,34 +580443,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A nodule is secreting hormone.** Autonomous production would produce a focal area of increased uptake and usually persist rather than resolve spontaneously."
+          "body": ". Operative removal of the gland.** Thyroidectomy is the fastest way to reach euthyroidism and is reserved for select cases, such as severe ophthalmopathy, which she has."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Receptor antibodies drive synthesis.** Graves disease is more likely with detectable receptor antibodies. Uptake is typically diffuse and increased, unlike this nearly silent scan."
+          "body": ". Radioactive iodine ablation therapy.** It is the preferred option for persistent thyrotoxicosis from hormone overproduction, but ophthalmopathy may be exacerbated; it would be the key if she had no severe eye disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stored hormone is being released.** The falling level with low uptake fits transient thyroiditis, for which a beta blocker can relieve tachycardia."
+          "body": ". A third course of methimazole.** Recurrence exceeds 60% even in good candidates with mild to moderate disease and a small gland, and she has already relapsed after two courses; it would fit a first presentation of such mild disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An iodine load masked uptake.** Recent iodinated contrast could make the scan misleading, but there is no such exposure to explain this result."
+          "body": ". Anti-inflammatory drug therapy.** These drugs treat subacute or silent thyroiditis, where preformed hormone leaks out; her diffuse high uptake indicates overproduction instead, so they would be the key only in thyroiditis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Low uptake with spontaneous biochemical improvement suggests leakage of stored hormone. Blocking new synthesis provides little benefit.**\n"
+        "text": "**Thyroidectomy is reserved for select older patients, and severe ophthalmopathy is one such case; radioactive iodine may exacerbate eye disease, so this relapsed Graves disease is steered to surgery.**\n"
       },
       {
         "options": [
@@ -580469,16 +580493,18 @@
         ]
       },
       {
-        "text": "\nTrap: An iodine load can suppress isotope uptake even during active hormone synthesis, making the exposure history essential here.\n\nReference · Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management. NICE guideline NG145, recommendations 1.6.1 and 1.6.5."
+        "text": "\nTrap: Radioactive iodine ablation therapy is the usual choice for persistent thyrotoxicosis from overproduction, but ophthalmopathy may be exacerbated, so severe eye disease rules it out here.\n\nReference · Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 98",
-      "locator": "Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management. NICE guideline NG145, recommendations 1.6.1 and 1.6.5",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 98, pp. 1549–1550, Etiology and Management",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-472eb2e49d3e76b61a07f4f2",
@@ -582202,20 +582228,20 @@
     "id": "mcq-e3004debd67d670728d3713d",
     "sourceIndex": 12339,
     "kind": "practice",
-    "q": "A 77-year-old with dementia receives a long-acting injectable antipsychotic. He pockets tablets, and assaultive behavior during personal care has improved on treatment. A chart review finds repeated admissions for schizophrenia beginning at age 29. Which factor can justify retaining this formulation?",
+    "q": "A 79-year-old with Alzheimer dementia is seen by psychiatry for the first time because he injures carers each morning during personal care, despite individualized nonpharmacologic measures. The family consents to an antipsychotic. He cheeks pills and spits them out later. Which prescription fits best?",
     "o": [
-      "Difficulty taking oral doses",
-      "Previous risk of staff injury",
-      "Improvement in personal care",
-      "Chronic psychotic illness"
+      "Haloperidol oral solution",
+      "Risperidone long-acting depot",
+      "Risperidone dissolving tablet",
+      "Risperidone regular tablet"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A long-acting injection requires an independent indication such as maintenance treatment of a chronic psychotic disorder. Dementia-related aggression alone does not justify this formulation.**\n\n**A. Difficulty taking oral doses.** Poor adherence calls for a practical administration plan, but it cannot by itself justify a depot drug for dementia symptoms.\n**B. Previous risk of staff injury.** Serious aggression can justify antipsychotic treatment after assessment, but danger alone does not establish a depot indication.\n**C. Improvement in personal care.** A positive response matters when deciding whether to attempt withdrawal, but it cannot establish the need for a long-acting injection.\n**D. Chronic psychotic illness.** His schizophrenia preceded the dementia by decades and can provide a continuing indication for depot treatment.\n\nTrap: Difficulty taking tablets suggests a practical advantage to an injection, but the independent psychiatric indication is decisive.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928. Reus et al., American Journal of Psychiatry 2016, statements 5, 11 and 15 and American Psychiatric Association practice guideline 2016, p. 15.",
-    "ref": "Hazzard 8e, ch. 60, pp. 927–928. Reus et al., American Journal of Psychiatry 2016, statements 5, 11 and 15 and American Psychiatric Association practice guideline 2016, p. 15",
+    "explanation": "**A form that cannot be cheeked and spat out fits this patient: a dissolving oral antipsychotic. Long-acting injections are reserved for a co-occurring chronic psychotic disorder, which he does not have.**\n\n**A. Haloperidol oral solution.** A solution would defeat cheeking, but typical antipsychotics such as haloperidol should not be first-line in nonemergent situations because of the high risk of extrapyramidal side effects. It would fit only an emergency.\n**B. Risperidone long-acting depot.** Long-acting injectable antipsychotics should not be used unless given for a co-occurring chronic psychotic disorder. It would be right if he had such an illness, for example long-standing schizophrenia.\n**C. Risperidone dissolving tablet.** The choice of antipsychotic should be guided by formulation, and dissolving or solution forms are suggested. Risperidone is available as an oral disintegrating tablet, with a recommended daily dose of 0.25 to 1 mg in dementia.\n**D. Risperidone regular tablet.** The drug and the dose range suit dementia-related aggression, but a tablet that is cheeked and spat out delivers no dose. It would be right if he swallowed pills reliably.\n\nTrap: Risperidone long-acting depot looks like the sure way to guarantee delivery in a patient who rejects pills, but long-acting injections are reserved for a co-occurring chronic psychotic disorder, and he has none.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928.",
+    "ref": "Hazzard 8e, ch. 60, pp. 927–928",
     "images": [],
     "topic": 49,
     "law": false,
@@ -582227,34 +582253,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Difficulty taking oral doses.** Poor adherence calls for a practical administration plan, but it cannot by itself justify a depot drug for dementia symptoms."
+          "body": ". Haloperidol oral solution.** A solution would defeat cheeking, but typical antipsychotics such as haloperidol should not be first-line in nonemergent situations because of the high risk of extrapyramidal side effects. It would fit only an emergency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Previous risk of staff injury.** Serious aggression can justify antipsychotic treatment after assessment, but danger alone does not establish a depot indication."
+          "body": ". Risperidone long-acting depot.** Long-acting injectable antipsychotics should not be used unless given for a co-occurring chronic psychotic disorder. It would be right if he had such an illness, for example long-standing schizophrenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Improvement in personal care.** A positive response matters when deciding whether to attempt withdrawal, but it cannot establish the need for a long-acting injection."
+          "body": ". Risperidone dissolving tablet.** The choice of antipsychotic should be guided by formulation, and dissolving or solution forms are suggested. Risperidone is available as an oral disintegrating tablet, with a recommended daily dose of 0.25 to 1 mg in dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chronic psychotic illness.** His schizophrenia preceded the dementia by decades and can provide a continuing indication for depot treatment."
+          "body": ". Risperidone regular tablet.** The drug and the dose range suit dementia-related aggression, but a tablet that is cheeked and spat out delivers no dose. It would be right if he swallowed pills reliably."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A long-acting injection requires an independent indication such as maintenance treatment of a chronic psychotic disorder. Dementia-related aggression alone does not justify this formulation.**\n"
+        "text": "**A form that cannot be cheeked and spat out fits this patient: a dissolving oral antipsychotic. Long-acting injections are reserved for a co-occurring chronic psychotic disorder, which he does not have.**\n"
       },
       {
         "options": [
@@ -582277,35 +582303,37 @@
         ]
       },
       {
-        "text": "\nTrap: Difficulty taking tablets suggests a practical advantage to an injection, but the independent psychiatric indication is decisive.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928. Reus et al., American Journal of Psychiatry 2016, statements 5, 11 and 15 and American Psychiatric Association practice guideline 2016, p. 15."
+        "text": "\nTrap: Risperidone long-acting depot looks like the sure way to guarantee delivery in a patient who rejects pills, but long-acting injections are reserved for a co-occurring chronic psychotic disorder, and he has none.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 927–928. Reus et al., American Journal of Psychiatry 2016, statements 5, 11 and 15 and American Psychiatric Association practice guideline 2016, p. 15",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, pp. 927–928",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1b56b84af008e47a3ce54004",
     "sourceIndex": 12340,
     "kind": "practice",
-    "q": "An 81-year-old with moderate Alzheimer dementia hears a choir most afternoons. His daughter finds this alarming. He enjoys the music, remains attentive and continues his usual activities. Hearing is intact and the clinical review reveals no reversible cause. Which intervention best fits his current symptoms?",
+    "q": "An 81-year-old man with moderate Alzheimer dementia hears a choir in the garden most afternoons. He grips his daughter's hand, frightened, until the singing stops, then eats and walks with staff as usual. What is the best next step?",
     "o": [
-      "Arrange hearing rehabilitation",
-      "Coach a neutral response",
-      "Begin low-dose risperidone",
-      "Treat psychotic depression"
+      "Go along with his view and distract him",
+      "Start low-dose risperidone each evening",
+      "Advise the family to ignore these voices",
+      "Start low-dose sertraline each morning"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Auditory hallucinations that cause neither distress nor danger often need no drug treatment. Teach the caregiver to avoid confrontation.**\n\n**A. Arrange hearing rehabilitation.** An identified hearing deficit would warrant correction, but the hearing assessment has not identified a treatable barrier.\n**B. Coach a neutral response.** The music is pleasant for him, so his daughter can acknowledge the experience without arguing about its reality.\n**C. Begin low-dose risperidone.** Hallucinations causing severe distress or risk of harm could warrant medication, whereas the alarm here is his daughter's.\n**D. Treat psychotic depression.** Pervasive low mood and loss of enjoyment accompanying the voices would favor a depressive syndrome, unlike his preserved enjoyment and function.\n\nTrap: Risperidone may seem appropriate because voices recur frequently, but their impact on him matters more than frequency alone.\n\nReference · Hazzard 8e, ch. 60, pp. 923–927, Tables 60-5 and 60-6. Reus et al., American Journal of Psychiatry 2016, statements 5–6.",
-    "ref": "Hazzard 8e, ch. 60, pp. 923–927, Tables 60-5 and 60-6. Reus et al., American Journal of Psychiatry 2016, statements 5–6",
+    "explanation": "**Hallucinations that frighten a patient but cause no harm are managed without a drug: go along with his view of what is true, avoid arguing, and distract him as needed.**\n\n**A. Go along with his view and distract him.** For delusions and hallucinations the behavioral strategy is to go along with the patient's view of what is true, avoid arguing and distract him as necessary, which suits a frightened man who remains safe.\n**B. Start low-dose risperidone each evening.** Psychotropics come after other measures, except for psychosis causing harm or significant potential of harm to self or others, and his fear endangers no one. It would be right if the singing made him strike out at carers.\n**C. Advise the family to ignore these voices.** Ignoring is advised for symptoms that are not distressing the person, whereas he grips his daughter's hand in fear. It would be right if he enjoyed the choir and stayed relaxed.\n**D. Start low-dose sertraline each morning.** Drug treatment of depression is an exception only for clear-cut major depression, which brings anhedonia, sleep disturbance and guilt, whereas he eats and walks as usual. It would be right if weeks of low mood and lost interest accompanied the singing.\n\nTrap: \"Advise the family to ignore these voices\" tempts because auditory hallucinations often need no treatment, but ignoring is for symptoms that do not distress him, and his fear calls for going along with his view and distracting him.\n\nReference · Hazzard 8e, ch. 60, pp. 923, 925–926, Table 60-6.",
+    "ref": "Hazzard 8e, ch. 60, pp. 923, 925–926, Table 60-6",
     "images": [],
     "topic": 49,
     "law": false,
@@ -582317,34 +582345,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange hearing rehabilitation.** An identified hearing deficit would warrant correction, but the hearing assessment has not identified a treatable barrier."
+          "body": ". Go along with his view and distract him.** For delusions and hallucinations the behavioral strategy is to go along with the patient's view of what is true, avoid arguing and distract him as necessary, which suits a frightened man who remains safe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Coach a neutral response.** The music is pleasant for him, so his daughter can acknowledge the experience without arguing about its reality."
+          "body": ". Start low-dose risperidone each evening.** Psychotropics come after other measures, except for psychosis causing harm or significant potential of harm to self or others, and his fear endangers no one. It would be right if the singing made him strike out at carers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Begin low-dose risperidone.** Hallucinations causing severe distress or risk of harm could warrant medication, whereas the alarm here is his daughter's."
+          "body": ". Advise the family to ignore these voices.** Ignoring is advised for symptoms that are not distressing the person, whereas he grips his daughter's hand in fear. It would be right if he enjoyed the choir and stayed relaxed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat psychotic depression.** Pervasive low mood and loss of enjoyment accompanying the voices would favor a depressive syndrome, unlike his preserved enjoyment and function."
+          "body": ". Start low-dose sertraline each morning.** Drug treatment of depression is an exception only for clear-cut major depression, which brings anhedonia, sleep disturbance and guilt, whereas he eats and walks as usual. It would be right if weeks of low mood and lost interest accompanied the singing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Auditory hallucinations that cause neither distress nor danger often need no drug treatment. Teach the caregiver to avoid confrontation.**\n"
+        "text": "**Hallucinations that frighten a patient but cause no harm are managed without a drug: go along with his view of what is true, avoid arguing, and distract him as needed.**\n"
       },
       {
         "options": [
@@ -582367,16 +582395,18 @@
         ]
       },
       {
-        "text": "\nTrap: Risperidone may seem appropriate because voices recur frequently, but their impact on him matters more than frequency alone.\n\nReference · Hazzard 8e, ch. 60, pp. 923–927, Tables 60-5 and 60-6. Reus et al., American Journal of Psychiatry 2016, statements 5–6."
+        "text": "\nTrap: \"Advise the family to ignore these voices\" tempts because auditory hallucinations often need no treatment, but ignoring is for symptoms that do not distress him, and his fear calls for going along with his view and distracting him.\n\nReference · Hazzard 8e, ch. 60, pp. 923, 925–926, Table 60-6."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 923–927, Tables 60-5 and 60-6. Reus et al., American Journal of Psychiatry 2016, statements 5–6",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, pp. 923, 925–926, Table 60-6",
+      "outcome": "VERIFIED",
+      "release": "v843",
+      "route": "unpark",
+      "changedAt": "2026-12-17T18:12:40+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-a32b7a0537e12a6509369427",
