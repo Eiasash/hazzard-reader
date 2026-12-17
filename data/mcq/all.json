@@ -36090,7 +36090,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, p. 695",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -36276,7 +36276,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, p. 696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -90025,7 +90025,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 911, 916, American Geriatrics Society Beers Criteria 2023, Table 2, PDF p. 11, and Choosing Wisely 2014, PDF p. 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -108631,7 +108631,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Memantine is raised one step each week. Days 8 to 14 are the 5 mg twice daily step, so on day 13 he stays on 10 mg a day.**\n\n**A. 5 mg a day.** This is the first step, days 1 to 7, which he completed on day 7. It would be right if today were still within the first week, before day 8.\n**B. 10 mg a day.** Memantine suits him because a cholinesterase inhibitor caused bradycardia and syncope. Its second step, 5 mg twice daily, lasts 1 week from day 8 through day 14, so tomorrow (day 13) changes nothing.\n**C. 15 mg a day.** This is 10 mg in the morning plus 5 mg in the evening, the third step, which begins only after 14 days. It would be right if today were day 14.\n**D. 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had completed 21 days of titration.\n\nTrap: Moving to 15 mg a day is tempting because he is already 12 days into memantine, but he has taken twice-daily dosing for only 5 days, and the third step starts only after 14 days.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7.",
+    "explanation": "**Memantine is raised one step each week. Days 8 to 14 are the 5 mg twice daily step, so on day 13 he stays on 10 mg a day.**\n\n**A. 5 mg a day.** This is the first step, days 1 to 7, which he completed on day 7. It would be right if today were still within the first week, before day 8.\n**B. 10 mg a day.** Memantine suits him because a cholinesterase inhibitor caused bradycardia and syncope. Its second step, 5 mg twice daily, lasts 1 week from day 8 through day 14, so tomorrow (day 13) changes nothing.\n**C. 15 mg a day.** This is 10 mg in the morning plus 5 mg in the evening, the third step, which begins only after 14 days. It would be right if today were day 14.\n**D. 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had already finished the third step.\n\nTrap: Moving to 15 mg a day is tempting because he is already 12 days into memantine, but he has taken twice-daily dosing for only 5 days, and the third step starts only after 14 days.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7.",
     "ref": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7",
     "images": [],
     "topic": 8,
@@ -108645,7 +108645,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -108673,7 +108673,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had completed 21 days of titration."
+          "body": ". 20 mg each day.** This is the target of 10 mg twice daily, reached after a further week at the third step. It would be right if he had already finished the third step."
         }
       ]
     ],
@@ -126447,7 +126447,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 911–912, 914, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -182497,7 +182497,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
       "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -227860,7 +227860,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A patient who refuses in-home support cannot use a home-visit program; the nurse case manager telephone program was built for patients who refuse home visits or live too far for them.**\n\n**A. Nurse case manager telephone calls to coordinate her care.** The Coordinated-Transitional Care program is low-cost and telephone-based, with protocol-driven in-hospital visits, intensive posthospital phone calls and integration with clinical teams, and it targets patients who refuse home visits. Preliminary testing reduced 30-day rehospitalizations by one-third, though more rigorous testing is needed.\n**B. Nurse practitioner teaching at her home about warning signs.** Both home-visit programs reduce rehospitalizations by about one-third, but both are limited to patients who agree to in-home supports and live within geographic reach, and she refuses. It would be right for a patient who accepts visits.\n**C. Extra teaching by ward staff on medicines before leaving.** Project Re-Engineered Discharge decreased 30-day emergency room visits but had no significant effect on rehospitalizations, was tested at an average age of 50 years and offers limited posthospital support, so its role in older high-risk patients is unclear. It would fit a younger patient whose aim is fewer emergency visits.\n**D. Decision support tool to choose her postacute care setting.** Such tools help direct clinicians to the best postacute setting and may reduce rehospitalizations when used to build the discharge plan, but her destination is already home. It would be right for a patient whose next care setting is undecided.\n\nTrap: Nurse practitioner teaching at her home about warning signs tempts as the home-visit model tested in randomized trials, but such programs are limited to patients who agree to in-home supports, and she refuses.\n\nReference · Hazzard 8e, ch. 18, pp. 258–259",
+    "explanation": "**A patient who refuses in-home support cannot use a home-visit program; the nurse case manager telephone program was built for patients who refuse home visits or live too far for them.**\n\n**A. Nurse case manager telephone calls to coordinate her care.** The Coordinated-Transitional Care program is low-cost and telephone-based, with protocol-driven in-hospital visits, intensive posthospital phone calls and integration with clinical teams, and it targets patients who refuse home visits. Preliminary testing reduced 30-day rehospitalizations by one-third, though more rigorous testing is needed.\n**B. Nurse practitioner teaching at her home about warning signs.** Both home-visit programs reduce rehospitalizations by about one-third, but both are limited to patients who agree to in-home supports and live within geographic reach, and she refuses. It would be right for a patient who accepts visits.\n**C. Extra teaching by ward staff on medicines before leaving.** In a randomized trial, enhanced in-hospital discharge teaching decreased 30-day emergency room visits but had no significant effect on rehospitalizations, which is her problem. It would fit a younger patient whose aim is fewer emergency visits.\n**D. Decision support tool to choose her postacute care setting.** Such tools help direct clinicians to the best postacute setting and may reduce rehospitalizations when used to build the discharge plan, but her destination is already home. It would be right for a patient whose next care setting is undecided.\n\nTrap: Nurse practitioner teaching at her home about warning signs tempts as the home-visit model tested in randomized trials, but such programs are limited to patients who agree to in-home supports, and she refuses.\n\nReference · Hazzard 8e, ch. 18, pp. 258–259",
     "ref": "Hazzard 8e, ch. 18, pp. 258–259",
     "images": [],
     "topic": 45,
@@ -227874,7 +227874,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 18",
       "locator": "Hazzard 8e, ch. 18, pp. 258–259",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -227895,7 +227895,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extra teaching by ward staff on medicines before leaving.** Project Re-Engineered Discharge decreased 30-day emergency room visits but had no significant effect on rehospitalizations, was tested at an average age of 50 years and offers limited posthospital support, so its role in older high-risk patients is unclear. It would fit a younger patient whose aim is fewer emergency visits."
+          "body": ". Extra teaching by ward staff on medicines before leaving.** In a randomized trial, enhanced in-hospital discharge teaching decreased 30-day emergency room visits but had no significant effect on rehospitalizations, which is her problem. It would fit a younger patient whose aim is fewer emergency visits."
         }
       ],
       [
@@ -262108,7 +262108,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
       "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -536242,7 +536242,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "content_changed": true
   },
@@ -536424,7 +536424,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "content_changed": true
   },
@@ -536608,7 +536608,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "content_changed": true
   },
@@ -536700,7 +536700,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "content_changed": true
   },
@@ -536792,7 +536792,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "content_changed": true
   },
@@ -566334,7 +566334,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -566504,7 +566504,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The cough stress test is insensitive when bladder volume is low, so a dry result at 40 mL does not exclude stress incontinence. Repeat it when she holds about half capacity, 200 mL.**\n\n**A. Begin pelvic floor muscle exercises.** A test that stays dry at 40 mL has not corroborated stress incontinence. It would be right if she leaked at the moment of coughing with about 200 mL in the bladder.\n**B. Observe a spontaneous void in clinic.** Observed voiding is a simple test, but the cough test is insensitive from poor cooperation only, and she coughed vigorously. It would be right if she could not follow commands to cough.\n**C. Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, at about 200 mL, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction.\n**D. Repeat the test at half capacity.** Sensitivity needs a comfortably full bladder of about 200 mL, and she holds only 40 mL. She was already standing, which is the most sensitive position, and she coughed vigorously four times, so volume is the flaw.\n\nTrap: Managing it as bladder-driven leakage is tempting because four vigorous coughs produced no leak, but at 40 mL the test is insensitive, so a dry result does not exclude stress incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 705",
+    "explanation": "**The cough stress test is insensitive when bladder volume is low, so a dry result at 40 mL does not exclude stress incontinence. Repeat it when she holds about half capacity, 200 mL.**\n\n**A. Begin pelvic floor muscle exercises.** A test that stays dry at 40 mL has not corroborated stress incontinence. It would be right if she leaked at the moment of coughing with about 200 mL in the bladder.\n**B. Observe a spontaneous void in clinic.** Observed voiding is a simple test, but the cough test is insensitive from poor cooperation only, and she coughed vigorously. It would be right if she could not follow commands to cough.\n**C. Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, with a fuller bladder, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction.\n**D. Repeat the test at half capacity.** Sensitivity needs a comfortably full bladder of about 200 mL, and she holds only 40 mL. She was already standing, which is the most sensitive position, and she coughed vigorously four times, so volume is the flaw.\n\nTrap: Managing it as bladder-driven leakage is tempting because four vigorous coughs produced no leak, but at 40 mL the test is insensitive, so a dry result does not exclude stress incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 705",
     "ref": "Hazzard 8e, Ch. 47, p. 705",
     "images": [],
     "topic": 11,
@@ -566518,7 +566518,7 @@
       "outcome": "VERIFIED",
       "release": "v839",
       "route": "unpark",
-      "changedAt": "2026-12-17T13:19:36+00:00"
+      "changedAt": "2026-12-17T13:21:57+00:00"
     },
     "optionRationales": [
       [
@@ -566539,7 +566539,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, at about 200 mL, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction."
+          "body": ". Manage as bladder-driven leakage.** She did not leak at all, so there is no delayed leakage to interpret. It would be right if, with a fuller bladder, leakage began after 3 seconds or voiding started, which generally indicates cough-induced bladder contraction."
         }
       ],
       [
