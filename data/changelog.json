@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v847",
+      "date": "2026-12-17",
+      "changes": [
+        "Practice questions are now judged on whether they make sense, not on wording quotas, so good questions are no longer held back."
+      ]
+    },
+    {
       "version": "v846",
       "date": "2026-12-17",
       "changes": [
