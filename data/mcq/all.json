@@ -33537,20 +33537,20 @@
     "id": "mcq-65787d0b3cf396198fbda2f4",
     "sourceIndex": 506,
     "kind": "practice",
-    "q": "בת 88 כשירה צריכה לעבור קולונוסקופיה. בנה מבקש לחסוך ממנה את פירוט הסיכונים \"בגלל גילה\". מה נדרש לקבלת הסכמה מדעת?",
+    "q": "בת 88 עם מחלת אלצהיימר מועמדת לקולונוסקופיה. היא מתארת במילים שלה את מצבה ואת מטרת הבדיקה. בנה, מיופה כוחה לענייני בריאות, מבקש להחליט במקומה כדי לחסוך ממנה דאגה. כיצד ינהג הרופא?",
     "o": [
-      "חתימתה על הטופס, גם בלי הסבר על הסיכונים",
-      "הסבר מלא ומובן לה עצמה, כמו לכל מטופל",
-      "הסכמת הבן, שמכיר את אמו ואת רצונותיה",
-      "הסבר מקוצר לפי גילה, בלי לפרט סיכונים"
+      "יקבל את הסכמת בנה לאחר שיסביר לו את הסיכונים",
+      "יקבל את הסכמתה לאחר שיסביר לה את הסיכונים",
+      "יקבל את הסכמתה, ובאישור ועדת האתיקה ישמיט סיכון",
+      "יקבל הסכמה ממקבל החלטות זמני לאחר שיסביר לו"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**גיל אינו עילה לקצר את ההסבר: מטופלת כשירה מקבלת בעצמה את המידע הדרוש להחלטה, כולל הסיכונים והחלופות, באופן שמאפשר לה מידה מרבית של הבנה.** הבחנה מטעמי גיל מותרת רק כשהיא נדרשת משיקולים רפואיים, ובקשה של בן משפחה אינה שיקול כזה.\n\n**א. חתימתה על הטופס, גם בלי הסבר על הסיכונים.** הסכמה מדעת מחייבת מסירת הסיכונים הכרוכים בטיפול, לרבות תופעות לוואי, כאב ואי נוחות, ולכן חתימה בלי ההסבר הזה אינה הסכמה מדעת.\n**ב. הסבר מלא ומובן לה עצמה, כמו לכל מטופל.** מטופלת כשירה זכאית לאותו מידע כמו כל מטופל, והוא נמסר לה עצמה בשלב מוקדם ובאופן שמאפשר לה מידה מרבית של הבנה ובחירה מרצון.\n**ג. הסכמת הבן, שמכיר את אמו ואת רצונותיה.** טיפול ניתן רק בהסכמה מדעת של המטופלת עצמה, ולכן היכרות הבן עם רצונותיה אינה מסמיכה אותו להסכים במקומה.\n**ד. הסבר מקוצר לפי גילה, בלי לפרט סיכונים.** השמטת הסיכונים פוגעת בהסכמה, והבחנה מטעמי גיל מותרת רק כשהיא נדרשת משיקולים רפואיים, ובקשת הבן אינה שיקול כזה.\n\nמלכודת: הסבר מקוצר לפי גילה מפתה כרגישות לבקשת הבן, אך גיל אינו עילה להשמטת הסיכונים, והשמטה כזו הופכת את ההסכמה לבלתי מדעת.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 4 ו־13(א)–(ג), עמ׳ 4, 8.",
-    "ref": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 4 ו־13(א)–(ג), עמ׳ 4, 8",
+    "explanation": "**מטופלת המתארת את מצבה ואת מטרת הבדיקה מקבלת בעצמה את המידע, כולל הסיכונים, ומחליטה, גם כשיש לה מחלת אלצהיימר ובנה מיופה כוחה.**\n\n**א. יקבל את הסכמת בנה לאחר שיסביר לו את הסיכונים.** מטופל רשאי למנות בא כוח שיהיה מוסמך להסכים במקומו, אך כאן היא מבינה את מצבה והטיפול מחייב את הסכמתה מדעת. זו הייתה התשובה אילו לא הייתה מסוגלת להבין בענייניה הרפואיים.\n**ב. יקבל את הסכמתה לאחר שיסביר לה את הסיכונים.** החוק מחייב למסור למטופלת את המידע הדרוש להחלטה, לרבות תופעות לוואי, כאב ואי נוחות, באופן שיאפשר לה מידה מרבית של הבנה. הרצון לחסוך ממנה דאגה אינו מבטל חובה זו.\n**ג. יקבל את הסכמתה, ובאישור ועדת האתיקה ישמיט סיכון.** המטפל רשאי להימנע ממסירת מידע מסוים כשוועדת אתיקה אישרה שמסירתו עלולה לגרום נזק חמור לבריאות המטופל הגופנית או הנפשית. זו הייתה התשובה אילו היה חשש כזה והוועדה אישרה זאת, ואילו דאגה לבדה אינה נזק חמור.\n**ד. יקבל הסכמה ממקבל החלטות זמני לאחר שיסביר לו.** המטפל פונה למקבל החלטות זמני רק לאחר שווידא שהמטופלת אינה מסוגלת להבין בענייניה הרפואיים ולהסכים בעצמה. זו הייתה התשובה אילו לא הבינה את מצבה ולא היה לה מיופה כוח.\n\nמלכודת: לקבל את הסכמת בנה לאחר שיסביר לו את הסיכונים מפתה בגלל האבחנה וייפוי הכוח, אך היא מתארת את מצבה ואת מטרת הבדיקה, ולכן ההסבר וההסכמה הם שלה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ד) ו־16(א), וההוראות בדבר מקבל החלטות זמני (סעיף קטן (ו)), עמ׳ 8, 11, 16.",
+    "ref": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ד) ו־16(א), וההוראות בדבר מקבל החלטות זמני (סעיף קטן (ו)), עמ׳ 8, 11, 16",
     "images": [],
     "topic": 33,
     "law": true,
@@ -33558,46 +33558,46 @@
     "chapterTitle": "Israel Law & Brookdale Data",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v677",
-      "route": "fix70e-law-check",
+      "release": "v848",
+      "route": "unpark",
       "source": "חוק זכויות החולה, התשנ״ו–1996",
-      "locator": "סעיפים 4 ו־13(ב)–(ג), עמ׳ 4, 8",
+      "locator": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ד) ו־16(א), וההוראות בדבר מקבל החלטות זמני (סעיף קטן (ו)), עמ׳ 8, 11, 16",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:48:52+00:00"
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". חתימתה על הטופס, גם בלי הסבר על הסיכונים.** הסכמה מדעת מחייבת מסירת הסיכונים הכרוכים בטיפול, לרבות תופעות לוואי, כאב ואי נוחות, ולכן חתימה בלי ההסבר הזה אינה הסכמה מדעת."
+          "body": ". יקבל את הסכמת בנה לאחר שיסביר לו את הסיכונים.** מטופל רשאי למנות בא כוח שיהיה מוסמך להסכים במקומו, אך כאן היא מבינה את מצבה והטיפול מחייב את הסכמתה מדעת. זו הייתה התשובה אילו לא הייתה מסוגלת להבין בענייניה הרפואיים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". הסבר מלא ומובן לה עצמה, כמו לכל מטופל.** מטופלת כשירה זכאית לאותו מידע כמו כל מטופל, והוא נמסר לה עצמה בשלב מוקדם ובאופן שמאפשר לה מידה מרבית של הבנה ובחירה מרצון."
+          "body": ". יקבל את הסכמתה לאחר שיסביר לה את הסיכונים.** החוק מחייב למסור למטופלת את המידע הדרוש להחלטה, לרבות תופעות לוואי, כאב ואי נוחות, באופן שיאפשר לה מידה מרבית של הבנה. הרצון לחסוך ממנה דאגה אינו מבטל חובה זו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". הסכמת הבן, שמכיר את אמו ואת רצונותיה.** טיפול ניתן רק בהסכמה מדעת של המטופלת עצמה, ולכן היכרות הבן עם רצונותיה אינה מסמיכה אותו להסכים במקומה."
+          "body": ". יקבל את הסכמתה, ובאישור ועדת האתיקה ישמיט סיכון.** המטפל רשאי להימנע ממסירת מידע מסוים כשוועדת אתיקה אישרה שמסירתו עלולה לגרום נזק חמור לבריאות המטופל הגופנית או הנפשית. זו הייתה התשובה אילו היה חשש כזה והוועדה אישרה זאת, ואילו דאגה לבדה אינה נזק חמור."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". הסבר מקוצר לפי גילה, בלי לפרט סיכונים.** השמטת הסיכונים פוגעת בהסכמה, והבחנה מטעמי גיל מותרת רק כשהיא נדרשת משיקולים רפואיים, ובקשת הבן אינה שיקול כזה."
+          "body": ". יקבל הסכמה ממקבל החלטות זמני לאחר שיסביר לו.** המטפל פונה למקבל החלטות זמני רק לאחר שווידא שהמטופלת אינה מסוגלת להבין בענייניה הרפואיים ולהסכים בעצמה. זו הייתה התשובה אילו לא הבינה את מצבה ולא היה לה מיופה כוח."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**גיל אינו עילה לקצר את ההסבר: מטופלת כשירה מקבלת בעצמה את המידע הדרוש להחלטה, כולל הסיכונים והחלופות, באופן שמאפשר לה מידה מרבית של הבנה.** הבחנה מטעמי גיל מותרת רק כשהיא נדרשת משיקולים רפואיים, ובקשה של בן משפחה אינה שיקול כזה.\n"
+        "text": "**מטופלת המתארת את מצבה ואת מטרת הבדיקה מקבלת בעצמה את המידע, כולל הסיכונים, ומחליטה, גם כשיש לה מחלת אלצהיימר ובנה מיופה כוחה.**\n"
       },
       {
         "options": [
@@ -33620,12 +33620,10 @@
         ]
       },
       {
-        "text": "\nמלכודת: הסבר מקוצר לפי גילה מפתה כרגישות לבקשת הבן, אך גיל אינו עילה להשמטת הסיכונים, והשמטה כזו הופכת את ההסכמה לבלתי מדעת.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 4 ו־13(א)–(ג), עמ׳ 4, 8."
+        "text": "\nמלכודת: לקבל את הסכמת בנה לאחר שיסביר לו את הסיכונים מפתה בגלל האבחנה וייפוי הכוח, אך היא מתארת את מצבה ואת מטרת הבדיקה, ולכן ההסבר וההסכמה הם שלה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 13(א)–(ד) ו־16(א), וההוראות בדבר מקבל החלטות זמני (סעיף קטן (ו)), עמ׳ 8, 11, 16."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1fee4daec71777346e589718",
@@ -75316,20 +75314,20 @@
     "id": "mcq-d309c52a91731eafe64b8b66",
     "sourceIndex": 955,
     "kind": "practice",
-    "q": "בן 77 הולך לאיבוד בחצי השנה האחרונה גם כשהוא נוהג לבית בנו, ולפני שבוע נסע נגד כיוון התנועה. ציונו במבחן קוגניטיבי 19 מתוך 30, בדיקות הדם תקינות והוא אינו נוטל תרופות מרדימות. הוא מבקש מהרופא לא לפנות למכון הרפואי לבטיחות בדרכים: רישיונו יחודש בעוד 4 חודשים, והוא מבטיח להודיע בעצמו לרשות הרישוי. מה על הרופא לעשות?",
+    "q": "בן 77 אובחן לאחרונה עם דמנציה. בחצי השנה האחרונה הלך לאיבוד כשנהג לבית בנו, ולפני שבוע נסע נגד כיוון התנועה. אינו נוטל תרופות מרדימות. הוא מבטיח להודיע בעצמו לרשות הרישוי ומבקש שהרופא לא יפנה לאיש. מה על הרופא לעשות?",
     "o": [
-      "לדווח עליו עכשיו, ולהמליץ שלא ינהג עד הבדיקה",
-      "להשאיר לו את ההודעה, ולהמליץ שלא ינהג בינתיים",
-      "להמתין לחידוש הרישיון, ולהמליץ שינהג קרוב לביתו",
-      "לבדוק אותו שוב בעוד 3 חודשים, ולהמליץ שינהג עם מלווה"
+      "לדווח כעת למכון לבטיחות בדרכים ולתעד את החשש",
+      "להשאיר בידיו את ההודעה לרשות הרישוי ולתעד זאת",
+      "לעקוב אחר תפקודו ולדווח כאשר תופיע פגיעה",
+      "להזהירו מנהיגה ולהעריכו מחדש לאחר התייצבות"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**רופא שסבור שמחלת המטופל מסכנת אותו או אחרים בנהיגה מדווח בעצמו למכון הרפואי לבטיחות בדרכים, מזהיר את הנהג וממליץ לו להפסיק לנהוג עד הבדיקה.** הוא מתעד ברשומה את ההסבר ואת החשש. הדיווח מתחיל הליך הערכה, ואינו פוסל את הרישיון מיד.\n\n**א. לדווח עליו עכשיו, ולהמליץ שלא ינהג עד הבדיקה.** הוא תועה בדרך מוכרת כבר חצי שנה ונסע נגד כיוון התנועה, ולכן יש פגיעה ממשית בהתמצאות ובנהיגה ולא מצב חולף. זה מצריך דיווח עכשיו והפסקת נהיגה עד שייבדק.\n**ב. להשאיר לו את ההודעה, ולהמליץ שלא ינהג בינתיים.** על הנהג מוטלת חובה משלו להודיע לרשות הרישוי, אך היא קיימת במקביל לדיווח הרופא ואינה מחליפה אותו. הבטחה של מטופל עם ליקוי קוגניטיבי אינה מסירה מהרופא את החובה.\n**ג. להמתין לחידוש הרישיון, ולהמליץ שינהג קרוב לביתו.** החידוש יהיה בעוד 4 חודשים, והסכנה קיימת כבר היום. גם נסיעה קרוב לבית אינה בטוחה, כי הוא הולך לאיבוד דווקא בדרכים מוכרות.\n**ד. לבדוק אותו שוב בעוד 3 חודשים, ולהמליץ שינהג עם מלווה.** אין אצלו מחלה חריפה או תרופה שתחלוף השפעתה, ולכן מבחן חוזר בעוד 3 חודשים רק יעכב את הדיווח. מלווה לא יוכל לעצור טעות כמו נסיעה נגד כיוון התנועה.\n\nמלכודת: להשאיר לו את ההודעה לרשות מפתה כי גם הנהג חייב להודיע על מגבלתו, אך חובתו אינה מחליפה את חובת הרופא לדווח כשהוא סבור שהנהיגה מסוכנת.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4–5, 7.1, 7.3–7.4, 7.6, 8–9 ו־11, עמ׳ 1–4.",
-    "ref": "משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4–5, 7.1, 7.3–7.4, 7.6, 8–9 ו־11, עמ׳ 1–4",
+    "explanation": "**כאשר קיימת בפועל פגיעה בהתמצאות ובשיפוט שמסכנת בנהיגה, הרופא מדווח בעצמו למכון הרפואי לבטיחות בדרכים. הבטחת המטופל והסודיות הרפואית אינן מבטלות חובה זו.**\n\n**א. לדווח כעת למכון לבטיחות בדרכים ולתעד את החשש.** ההליכה לאיבוד בנהיגה והנסיעה נגד כיוון התנועה מראות פגיעה תפקודית ממשית, והחובה החוקית לדווח גוברת על הסודיות הרפואית. במקביל מזהירים אותו, ממליצים שיפסיק לנהוג עד הבדיקה ומתעדים זאת ברשומה.\n**ב. להשאיר בידיו את ההודעה לרשות הרישוי ולתעד זאת.** חובתו האישית להודיע לרשות הרישוי קיימת במקביל לדיווח הרופא ואינה מחליפה אותו. זו הייתה התשובה אילו אובחנה אצלו מחלת לב בתפקוד מלא וללא סיכון בנהיגה.\n**ג. לעקוב אחר תפקודו ולדווח כאשר תופיע פגיעה.** הפגיעה כבר הופיעה, ולכן אין סיבה להמתין. מעקב בלי דיווח מתאים כאשר המחלה בשלב התחלתי ואין הגבלה תפקודית או סיכון בנהיגה.\n**ד. להזהירו מנהיגה ולהעריכו מחדש לאחר התייצבות.** האירועים בנהיגה אינם מוסברים בתרופה מרדימה או במצב חריף חולף. כך נוהגים כאשר תרופה חדשה פוגעת זמנית בערנות, עד להסתגלות אליה.\n\nמלכודת: להשאיר בידיו את ההודעה לרשות הרישוי נראה סביר משום שגם הנהג חייב להודיע, אך חובתו אינה מחליפה את דיווח הרופא כאשר הנהיגה מסוכנת.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4, 7.1, 7.3, 7.6, 8–9 ו־11, עמ׳ 1–4.",
+    "ref": "משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4, 7.1, 7.3, 7.6, 8–9 ו־11, עמ׳ 1–4",
     "images": [],
     "topic": 31,
     "law": true,
@@ -75337,46 +75335,46 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v757",
-      "route": "fix78-harden",
+      "release": "v848",
+      "route": "unpark",
       "source": "משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם",
-      "locator": "סעיפים 1, 4–5, 7.1, 7.3–7.4, 7.6, 8–9 ו־11, עמ׳ 1–4",
+      "locator": "משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4, 7.1, 7.3, 7.6, 8–9 ו־11, עמ׳ 1–4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:31:59+00:00"
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לדווח עליו עכשיו, ולהמליץ שלא ינהג עד הבדיקה.** הוא תועה בדרך מוכרת כבר חצי שנה ונסע נגד כיוון התנועה, ולכן יש פגיעה ממשית בהתמצאות ובנהיגה ולא מצב חולף. זה מצריך דיווח עכשיו והפסקת נהיגה עד שייבדק."
+          "body": ". לדווח כעת למכון לבטיחות בדרכים ולתעד את החשש.** ההליכה לאיבוד בנהיגה והנסיעה נגד כיוון התנועה מראות פגיעה תפקודית ממשית, והחובה החוקית לדווח גוברת על הסודיות הרפואית. במקביל מזהירים אותו, ממליצים שיפסיק לנהוג עד הבדיקה ומתעדים זאת ברשומה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להשאיר לו את ההודעה, ולהמליץ שלא ינהג בינתיים.** על הנהג מוטלת חובה משלו להודיע לרשות הרישוי, אך היא קיימת במקביל לדיווח הרופא ואינה מחליפה אותו. הבטחה של מטופל עם ליקוי קוגניטיבי אינה מסירה מהרופא את החובה."
+          "body": ". להשאיר בידיו את ההודעה לרשות הרישוי ולתעד זאת.** חובתו האישית להודיע לרשות הרישוי קיימת במקביל לדיווח הרופא ואינה מחליפה אותו. זו הייתה התשובה אילו אובחנה אצלו מחלת לב בתפקוד מלא וללא סיכון בנהיגה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". להמתין לחידוש הרישיון, ולהמליץ שינהג קרוב לביתו.** החידוש יהיה בעוד 4 חודשים, והסכנה קיימת כבר היום. גם נסיעה קרוב לבית אינה בטוחה, כי הוא הולך לאיבוד דווקא בדרכים מוכרות."
+          "body": ". לעקוב אחר תפקודו ולדווח כאשר תופיע פגיעה.** הפגיעה כבר הופיעה, ולכן אין סיבה להמתין. מעקב בלי דיווח מתאים כאשר המחלה בשלב התחלתי ואין הגבלה תפקודית או סיכון בנהיגה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לבדוק אותו שוב בעוד 3 חודשים, ולהמליץ שינהג עם מלווה.** אין אצלו מחלה חריפה או תרופה שתחלוף השפעתה, ולכן מבחן חוזר בעוד 3 חודשים רק יעכב את הדיווח. מלווה לא יוכל לעצור טעות כמו נסיעה נגד כיוון התנועה."
+          "body": ". להזהירו מנהיגה ולהעריכו מחדש לאחר התייצבות.** האירועים בנהיגה אינם מוסברים בתרופה מרדימה או במצב חריף חולף. כך נוהגים כאשר תרופה חדשה פוגעת זמנית בערנות, עד להסתגלות אליה."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**רופא שסבור שמחלת המטופל מסכנת אותו או אחרים בנהיגה מדווח בעצמו למכון הרפואי לבטיחות בדרכים, מזהיר את הנהג וממליץ לו להפסיק לנהוג עד הבדיקה.** הוא מתעד ברשומה את ההסבר ואת החשש. הדיווח מתחיל הליך הערכה, ואינו פוסל את הרישיון מיד.\n"
+        "text": "**כאשר קיימת בפועל פגיעה בהתמצאות ובשיפוט שמסכנת בנהיגה, הרופא מדווח בעצמו למכון הרפואי לבטיחות בדרכים. הבטחת המטופל והסודיות הרפואית אינן מבטלות חובה זו.**\n"
       },
       {
         "options": [
@@ -75399,13 +75397,11 @@
         ]
       },
       {
-        "text": "\nמלכודת: להשאיר לו את ההודעה לרשות מפתה כי גם הנהג חייב להודיע על מגבלתו, אך חובתו אינה מחליפה את חובת הרופא לדווח כשהוא סבור שהנהיגה מסוכנת.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4–5, 7.1, 7.3–7.4, 7.6, 8–9 ו־11, עמ׳ 1–4."
+        "text": "\nמלכודת: להשאיר בידיו את ההודעה לרשות הרישוי נראה סביר משום שגם הנהג חייב להודיע, אך חובתו אינה מחליפה את דיווח הרופא כאשר הנהיגה מסוכנת.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 6/2023: הגדרה מחדש של חובת ההודעה על נהגים עם מצבי בריאות העלולים לסכן את עצמם וזולתם, סעיפים 1, 4, 7.1, 7.3, 7.6, 8–9 ו־11, עמ׳ 1–4."
       }
     ],
     "sourceOptionOrder": true,
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f510caebdca49bb0007aa350",
@@ -121337,19 +121333,19 @@
     "id": "mcq-254179300c957a87a5de164a",
     "sourceIndex": 1451,
     "kind": "practice",
-    "q": "An 80-year-old woman has end-stage osteoarthritis in all parts of her right knee and climbs stairs on her hands and knees. Medicines, physiotherapy and three injections have failed. She has chronic lung disease on home oxygen and a coronary stent. Her cardiologist and the anesthetist have cleared her for surgery, which she wants. What is the best next step?",
+    "q": "An 82-year-old woman with home oxygen use and a coronary stent has end-stage osteoarthritis in all compartments of her right knee. Exercise, analgesics and three steroid injections in 5 months gave only brief relief. Her cardiologist and anesthetist cleared her for surgery, which she wants. What is the best next step?",
     "o": [
-      "Offer knee replacement, expecting a smaller gain",
-      "Decline knee replacement because of her oxygen use",
-      "Offer partial replacement as the shorter operation",
-      "Repeat the steroid injection and avoid an operation"
+      "Give a fourth steroid injection",
+      "Refer for total knee replacement",
+      "Offer a partial knee replacement",
+      "Repeat the cardiopulmonary tests"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Advanced age and other illnesses can limit the gain from joint replacement and raise the risk of complications, but they should not stop a patient who is cleared for surgery from being offered it.**\n\n**A. Offer knee replacement, expecting a smaller gain.** She has lost function despite other treatment, and she is cleared for surgery. She should hear that age and illness may mean a smaller gain and more complications.\n**B. Decline knee replacement because of her oxygen use.** Lung disease raises the risk of complications, but she has been cleared for surgery. The risk should be discussed with her rather than used to refuse.\n**C. Offer partial replacement as the shorter operation.** Partial replacement suits disease limited to the inner side of the knee. Hers affects all parts, so much of the painful joint would be left.\n**D. Repeat the steroid injection and avoid an operation.** Injections have already failed her, and relief usually lasts no more than 2 months. They cannot restore function in an end-stage knee.\n\nTrap: Her oxygen use is tempting as a reason to decline surgery because complications are more likely, but she has been cleared and her disability is severe.\n\nReference · Hazzard 8e, ch. 52, p. 789.",
+    "explanation": "**Comorbidity can limit the gain and raise complications, but it should not stop a patient who is healthy enough for surgery from being offered joint replacement; with all compartments diseased, total replacement is the operation.**\n\n**A. Give a fourth steroid injection.** More than three injections within a 6-month period are not recommended, and relief typically lasts up to 2 months; she has had three in 5 months. It would be reasonable with only one injection in the past 6 months and no wish for surgery.\n**B. Refer for total knee replacement.** Surgery is considered when significant pain and disability persist despite maximal nonpharmacologic and pharmacologic therapy and the patient is healthy enough to withstand it; she has been cleared. Her oxygen use and stent should inform shared decision-making, not prevent the offer.\n**C. Offer a partial knee replacement.** Partial replacement may be considered with discrete knee pain and disease localized to the medial compartment. Hers affects all compartments, so painful joint would be left behind.\n**D. Repeat the cardiopulmonary tests.** Patients must be healthy enough to withstand surgery, which this would test, but her cardiologist and anesthetist have already cleared her. It would be right if no one had yet assessed her fitness.\n\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789.",
     "ref": "Hazzard 8e, ch. 52, p. 789",
     "images": [],
     "topic": 38,
@@ -121358,46 +121354,46 @@
     "chapterTitle": "Osteoarthritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v756",
-      "route": "fix78-harden",
+      "release": "v848",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 52",
-      "locator": "ch. 52, p. 789",
+      "locator": "Hazzard 8e, ch. 52, p. 789",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:32:35+00:00"
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Offer knee replacement, expecting a smaller gain.** She has lost function despite other treatment, and she is cleared for surgery. She should hear that age and illness may mean a smaller gain and more complications."
+          "body": ". Give a fourth steroid injection.** More than three injections within a 6-month period are not recommended, and relief typically lasts up to 2 months; she has had three in 5 months. It would be reasonable with only one injection in the past 6 months and no wish for surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decline knee replacement because of her oxygen use.** Lung disease raises the risk of complications, but she has been cleared for surgery. The risk should be discussed with her rather than used to refuse."
+          "body": ". Refer for total knee replacement.** Surgery is considered when significant pain and disability persist despite maximal nonpharmacologic and pharmacologic therapy and the patient is healthy enough to withstand it; she has been cleared. Her oxygen use and stent should inform shared decision-making, not prevent the offer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Offer partial replacement as the shorter operation.** Partial replacement suits disease limited to the inner side of the knee. Hers affects all parts, so much of the painful joint would be left."
+          "body": ". Offer a partial knee replacement.** Partial replacement may be considered with discrete knee pain and disease localized to the medial compartment. Hers affects all compartments, so painful joint would be left behind."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat the steroid injection and avoid an operation.** Injections have already failed her, and relief usually lasts no more than 2 months. They cannot restore function in an end-stage knee."
+          "body": ". Repeat the cardiopulmonary tests.** Patients must be healthy enough to withstand surgery, which this would test, but her cardiologist and anesthetist have already cleared her. It would be right if no one had yet assessed her fitness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Advanced age and other illnesses can limit the gain from joint replacement and raise the risk of complications, but they should not stop a patient who is cleared for surgery from being offered it.**\n"
+        "text": "**Comorbidity can limit the gain and raise complications, but it should not stop a patient who is healthy enough for surgery from being offered joint replacement; with all compartments diseased, total replacement is the operation.**\n"
       },
       {
         "options": [
@@ -121420,12 +121416,10 @@
         ]
       },
       {
-        "text": "\nTrap: Her oxygen use is tempting as a reason to decline surgery because complications are more likely, but she has been cleared and her disability is severe.\n\nReference · Hazzard 8e, ch. 52, p. 789."
+        "text": "\nTrap: Her home oxygen use and stent make repeating the cardiopulmonary tests look prudent, but she has already been cleared and comorbidity should not prevent the offer of surgery.\n\nReference · Hazzard 8e, ch. 52, p. 789."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-a1945be3f57cc331206d0138",
@@ -264103,20 +264097,20 @@
     "id": "mcq-22606525c0561b696fa074df",
     "sourceIndex": 4838,
     "kind": "practice",
-    "q": "An 82-year-old woman with metastatic colon cancer, independent and with treated hypertension, asks her oncologist how well a standard regimen will work for someone her age and how toxic it will be. He explains that precise estimates for her age are uncertain. What best accounts for that uncertainty?",
+    "q": "An independent 80-year-old man with untreated metastatic colon cancer will start fluorouracil-based chemotherapy. Tumor testing shows a codon 12 mutation in the Kras gene; mismatch repair is intact. Which targeted agent should be added?",
     "o": [
-      "Older adults are enrolled in proportion to their cancer rates",
-      "Treatment standards were derived mainly from trials of older adults",
-      "Older adults are underrepresented in the trials behind standards",
-      "Colon tumors in older adults differ in their mutation profile"
+      "Add cetuximab",
+      "Add regorafenib",
+      "Add bevacizumab",
+      "Add pembrolizumab"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults are markedly underrepresented in oncology registration and cooperative-group trials, forcing product labels and clinicians to extrapolate efficacy and toxicity estimates from younger cohorts.**\n\n**A. Older adults are enrolled in proportion to their cancer rates.** In registration trials, adults above age 65, 70, and 75 make up only 36%, 20%, and 9% of participants despite accounting for 60%, 46%, and 31% of cancer diagnoses. Even in colorectal cancer—where 70% to 75% occur past age 65—trial enrollment is only 40% to 48%.\n**B. Treatment standards were derived mainly from trials of older adults.** Systemic colorectal cancer regimens were developed primarily in younger adults with fewer comorbidities.\n**C. Older adults are underrepresented in the trials behind standards.** Because trial participants fail to match the 70% to 75% colorectal cancer burden above age 65, exact toxicity and survival estimates remain uncertain for an 82-year-old.\n**D. Colon tumors in older adults differ in their mutation profile.** Pooled biomarker analyses showed that age distribution and the prognostic effect of age did not differ by tumor mutation profile.\n\nTrap: Enrollment in proportion to cancer rates seems plausible, but older adults make up a smaller share of trial participants than of people diagnosed with cancer.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444.",
-    "ref": "Hazzard 8e, pp. 1435–1436, 1444",
+    "explanation": "**A codon 12 or 13 mutation in Kras (a tumor gene tested before anti-epidermal growth factor receptor therapy) bars antibodies against that receptor. Bevacizumab consistently enhances fluorouracil-based therapy at all ages, so it is the addition for this patient.**\n\n**A. Add cetuximab.** It is an antibody to the epidermal growth factor receptor, and a codon 12 or 13 Kras mutation means it should not be given. It would be the key if the tumor lacked the mutation, since targeted agents then gave comparable first-line benefit with fluorouracil-based chemotherapy.\n**B. Add regorafenib.** It was tested in adults whose metastatic disease had progressed on previous therapies, with median survival 6.4 months versus 5 months on best supportive care. It would be the key if this man had already progressed on earlier treatment; he is untreated.\n**C. Add bevacizumab.** Pivotal studies show it consistently enhances fluorouracil-based therapy with irinotecan or oxaliplatin for adults of all age groups. The Kras exclusion applies to anti-epidermal growth factor receptor antibodies, not to this agent, so it fits his mutated tumor.\n**D. Add pembrolizumab.** Checkpoint inhibitor therapy is approved as first-line treatment for tumors with high microsatellite instability or deficient mismatch repair. It would be the key if his mismatch repair were deficient; it is intact.\n\nTrap: Add cetuximab tempts because it is a well-known targeted antibody for metastatic colon cancer, but a codon 12 Kras mutation means anti-epidermal growth factor receptor antibodies should not be given.\n\nReference · Hazzard 8e, p. 1444.",
+    "ref": "Hazzard 8e, p. 1444",
     "images": [],
     "topic": 26,
     "law": false,
@@ -264130,34 +264124,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Older adults are enrolled in proportion to their cancer rates.** In registration trials, adults above age 65, 70, and 75 make up only 36%, 20%, and 9% of participants despite accounting for 60%, 46%, and 31% of cancer diagnoses. Even in colorectal cancer—where 70% to 75% occur past age 65—trial enrollment is only 40% to 48%."
+          "body": ". Add cetuximab.** It is an antibody to the epidermal growth factor receptor, and a codon 12 or 13 Kras mutation means it should not be given. It would be the key if the tumor lacked the mutation, since targeted agents then gave comparable first-line benefit with fluorouracil-based chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treatment standards were derived mainly from trials of older adults.** Systemic colorectal cancer regimens were developed primarily in younger adults with fewer comorbidities."
+          "body": ". Add regorafenib.** It was tested in adults whose metastatic disease had progressed on previous therapies, with median survival 6.4 months versus 5 months on best supportive care. It would be the key if this man had already progressed on earlier treatment; he is untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Older adults are underrepresented in the trials behind standards.** Because trial participants fail to match the 70% to 75% colorectal cancer burden above age 65, exact toxicity and survival estimates remain uncertain for an 82-year-old."
+          "body": ". Add bevacizumab.** Pivotal studies show it consistently enhances fluorouracil-based therapy with irinotecan or oxaliplatin for adults of all age groups. The Kras exclusion applies to anti-epidermal growth factor receptor antibodies, not to this agent, so it fits his mutated tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Colon tumors in older adults differ in their mutation profile.** Pooled biomarker analyses showed that age distribution and the prognostic effect of age did not differ by tumor mutation profile."
+          "body": ". Add pembrolizumab.** Checkpoint inhibitor therapy is approved as first-line treatment for tumors with high microsatellite instability or deficient mismatch repair. It would be the key if his mismatch repair were deficient; it is intact."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults are markedly underrepresented in oncology registration and cooperative-group trials, forcing product labels and clinicians to extrapolate efficacy and toxicity estimates from younger cohorts.**\n"
+        "text": "**A codon 12 or 13 mutation in Kras (a tumor gene tested before anti-epidermal growth factor receptor therapy) bars antibodies against that receptor. Bevacizumab consistently enhances fluorouracil-based therapy at all ages, so it is the addition for this patient.**\n"
       },
       {
         "options": [
@@ -264180,20 +264174,18 @@
         ]
       },
       {
-        "text": "\nTrap: Enrollment in proportion to cancer rates seems plausible, but older adults make up a smaller share of trial participants than of people diagnosed with cancer.\n\nReference · Hazzard 8e, pp. 1435–1436, 1444."
+        "text": "\nTrap: Add cetuximab tempts because it is a well-known targeted antibody for metastatic colon cancer, but a codon 12 Kras mutation means anti-epidermal growth factor receptor antibodies should not be given.\n\nReference · Hazzard 8e, p. 1444."
       }
     ],
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "v848",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "pp. 1435–1436, 1444",
+      "locator": "Hazzard 8e, p. 1444",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:25:00+02:00"
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-13a7d29971cb81a3796a0cfa",
@@ -569184,20 +569176,20 @@
     "id": "mcq-5e5f55bf19cc80f1c05a891f",
     "sourceIndex": 7636,
     "kind": "practice",
-    "q": "בן 80 לאחר קטיעה מתחת לברך מצליח לתרגל מעברים בלי להעמיס על פצע לחץ בדרגה 3 בעכוז. לפני הניתוח התהלך בביתו, וכעת הוא מתקדם בתרגול אך זקוק לעזרה רצופה. הוא גר לבדו ואין מטפל זמין. מהי ההפניה המתאימה?",
+    "q": "בן 80 לאחר קטיעה מתחת לברך, מצבו יציב והוא מתקדם בתרגול מעברים. בעכוזו פצע לחץ בדרגה 3. לפני הניתוח התהלך בביתו. הוא גר לבדו ואין מטפל עיקרי. לאן להפנותו?",
     "o": [
-      "להמשך טיפול במחלקה החריפה",
-      "לשיקום בביתו בעזרת הצוות",
-      "לשיקום גריאטרי באשפוז",
-      "למחלקה לסיעוד מורכב"
+      "לשיקום תפקודי בבית בידי צוות קהילתי",
+      "לשיקום תפקודי באשפוז יום בקהילה",
+      "לשיקום תפקודי במחלקה גריאטרית",
+      "להמשך טיפול במחלקה לסיעוד מורכב"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**פצע לחץ בדרגה 3 שאינו מגביל את התרגול אינו סיבה לדחות שיקום. היעדר תמיכה רצופה בבית מטה את הבחירה לשיקום באשפוז.**\n\n**א. להמשך טיפול במחלקה החריפה.** בעיה חריפה המונעת מאמץ שיקומי מצדיקה דחייה. הפצע מאפשר כאן עבודה בטוחה על המעברים.\n**ב. לשיקום בביתו בעזרת הצוות.** מסגרת ביתית מתאימה כשניתן לספק את העזרה הדרושה בין הביקורים. הוא נזקק כעת לסיוע רצוף שאינו זמין.\n**ג. לשיקום גריאטרי באשפוז.** ההתקדמות בתרגול מעידה על פוטנציאל לשיפור. כשהתמיכה בבית אינה מספקת יש להפנות למסגרת אשפוזית מתאימה.\n**ד. למחלקה לסיעוד מורכב.** פצע בדרגה 3 יכול להוות התוויה בסיעוד קבוע, אך כאן הפצע אינו מונע תרגול ויש פוטנציאל שיקומי.\n\nמלכודת: סיעוד מורכב נראה מתאים לפי דרגת הפצע, אך שיפור תפקודי אפשרי בלי להעמיס עליו.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3, וחוזר 4/2009, סעיפים 5.2–5.3 ו־7.1, עמ׳ 4 ו־6.",
-    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3, וחוזר 4/2009, סעיפים 5.2–5.3 ו־7.1, עמ׳ 4 ו־6",
+    "explanation": "**מטופל עם פוטנציאל שיקום ובלי מטפל עיקרי אינו מופנה לשיקום בבית או בקהילה, אלא לשיקום באשפוז. פצע לחץ בדרגה 3 אינו מצדיק כאן סיעוד מורכב.**\n\n**א. לשיקום תפקודי בבית בידי צוות קהילתי.** כשאין מטפל עיקרי, התנאים אינם מאפשרים טיפול בבית. אפשרות זו הייתה מתאימה אילו היה לו מטפל עיקרי ותנאי הבית אפשרו זאת.\n**ב. לשיקום תפקודי באשפוז יום בקהילה.** גם שיקום בקהילה אינו מתאים כשאין מטפל עיקרי. אפשרות זו הייתה מתאימה אילו היה לו מטפל עיקרי והקופה הפעילה אתר שיקום יום שמקבל אותו.\n**ג. לשיקום תפקודי במחלקה גריאטרית.** קטיעת גפה היא התוויה לשיקום אורתופדי, והתקדמותו בתרגול מעידה על פוטנציאל שיקום. היעדר מטפל עיקרי מחייב שהשיקום יינתן באשפוז.\n**ד. להמשך טיפול במחלקה לסיעוד מורכב.** פצע בדרגה 3 הוא התוויה למחלקה זו, אך מטופל עם פוטנציאל שיקום אינו מתאים לה. היא הייתה מתאימה אילו הוגדר סיעודי בקביעות ולא התקדם בתרגול.\n\nמלכודת: המחלקה לסיעוד מורכב מפתה בגלל הפצע בדרגה 3, אבל פוטנציאל השיקום שולל אותה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.1 ו־7.1, עמ׳ 3 ו־6, וחוזר 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3.",
+    "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.1 ו־7.1, עמ׳ 3 ו־6, וחוזר 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3",
     "images": [],
     "topic": 35,
     "law": true,
@@ -569206,42 +569198,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3, וחוזר 4/2009, סעיפים 5.2–5.3 ו־7.1, עמ׳ 4 ו־6",
-      "outcome": "VERIFIED"
+      "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.1 ו־7.1, עמ׳ 3 ו־6, וחוזר 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "release": "v848",
+      "route": "unpark",
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". להמשך טיפול במחלקה החריפה.** בעיה חריפה המונעת מאמץ שיקומי מצדיקה דחייה. הפצע מאפשר כאן עבודה בטוחה על המעברים."
+          "body": ". לשיקום תפקודי בבית בידי צוות קהילתי.** כשאין מטפל עיקרי, התנאים אינם מאפשרים טיפול בבית. אפשרות זו הייתה מתאימה אילו היה לו מטפל עיקרי ותנאי הבית אפשרו זאת."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". לשיקום בביתו בעזרת הצוות.** מסגרת ביתית מתאימה כשניתן לספק את העזרה הדרושה בין הביקורים. הוא נזקק כעת לסיוע רצוף שאינו זמין."
+          "body": ". לשיקום תפקודי באשפוז יום בקהילה.** גם שיקום בקהילה אינו מתאים כשאין מטפל עיקרי. אפשרות זו הייתה מתאימה אילו היה לו מטפל עיקרי והקופה הפעילה אתר שיקום יום שמקבל אותו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לשיקום גריאטרי באשפוז.** ההתקדמות בתרגול מעידה על פוטנציאל לשיפור. כשהתמיכה בבית אינה מספקת יש להפנות למסגרת אשפוזית מתאימה."
+          "body": ". לשיקום תפקודי במחלקה גריאטרית.** קטיעת גפה היא התוויה לשיקום אורתופדי, והתקדמותו בתרגול מעידה על פוטנציאל שיקום. היעדר מטפל עיקרי מחייב שהשיקום יינתן באשפוז."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". למחלקה לסיעוד מורכב.** פצע בדרגה 3 יכול להוות התוויה בסיעוד קבוע, אך כאן הפצע אינו מונע תרגול ויש פוטנציאל שיקומי."
+          "body": ". להמשך טיפול במחלקה לסיעוד מורכב.** פצע בדרגה 3 הוא התוויה למחלקה זו, אך מטופל עם פוטנציאל שיקום אינו מתאים לה. היא הייתה מתאימה אילו הוגדר סיעודי בקביעות ולא התקדם בתרגול."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**פצע לחץ בדרגה 3 שאינו מגביל את התרגול אינו סיבה לדחות שיקום. היעדר תמיכה רצופה בבית מטה את הבחירה לשיקום באשפוז.**\n"
+        "text": "**מטופל עם פוטנציאל שיקום ובלי מטפל עיקרי אינו מופנה לשיקום בבית או בקהילה, אלא לשיקום באשפוז. פצע לחץ בדרגה 3 אינו מצדיק כאן סיעוד מורכב.**\n"
       },
       {
         "options": [
@@ -569264,30 +569259,29 @@
         ]
       },
       {
-        "text": "\nמלכודת: סיעוד מורכב נראה מתאים לפי דרגת הפצע, אך שיפור תפקודי אפשרי בלי להעמיס עליו.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3, וחוזר 4/2009, סעיפים 5.2–5.3 ו־7.1, עמ׳ 4 ו־6."
+        "text": "\nמלכודת: המחלקה לסיעוד מורכב מפתה בגלל הפצע בדרגה 3, אבל פוטנציאל השיקום שולל אותה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.1 ו־7.1, עמ׳ 3 ו־6, וחוזר 4/2010, סעיפים 4.3.2 ו־5(ד), עמ׳ 2–3."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8dc6ad6e3dad26549ca6e5d3",
     "sourceIndex": 7637,
     "kind": "practice",
-    "q": "בן 82 סיעודי בקביעות לאחר שבץ זקוק לשאיבת הפרשות 3 פעמים ביום ולניטור ריווי החמצן בכל משמרת. הוא נושם עצמונית ללא פיום קנה ומצבו יציב. הטיפול בבית אינו אפשרי ואין צפי לשיפור תפקודי. איזו מסגרת מתאימה להמשך הטיפול?",
+    "q": "בן 82, עצמאי עד לפני שבועיים, עבר את השלב החריף של דלקת ריאות. כעת מרותק למיטה, נושם עצמונית, ומצבו הנשימתי טרם התאזן: נדרשים 3 שאיבות ביום וניטור חמצון בכל משמרת, לזמן קצר להערכת הצוות. לאיזו מסגרת יופנה?",
     "o": [
-      "מחלקה סיעודית רגילה",
-      "מחלקה להנשמה ממושכת",
-      "גריאטריה תת־אקוטית",
-      "מחלקת הסיעוד המורכב"
+      "מחלקה לגריאטריה שיקומית",
+      "מחלקה להנשמה מלאכותית ממושכת",
+      "מחלקה לגריאטריה תת־אקוטית",
+      "מחלקה לסיעוד מורכב"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**שאיבות 3 פעמים ביום וניטור חמצון בכל משמרת מעידים על עומס טיפולי נשימתי רב. אצל מטופל סיעודי בקביעות די בכך להצדקת סיעוד מורכב גם בהיעדר פיום קנה.**\n\n**א. מחלקה סיעודית רגילה.** יציבות רפואית אינה מבטלת את העומס הכרוך בשלוש שאיבות ביום ובניטור חמצון בכל משמרת.\n**ב. מחלקה להנשמה ממושכת.** הצורך בשאיבות תכופות מעיד על עומס טיפולי, אך המטופל נושם עצמונית ואינו זקוק להנשמה מלאה או חלקית.\n**ג. גריאטריה תת־אקוטית.** מסגרת זו נועדה לצורך רפואי זמני לאחר השלב החריף. כאן מתואר צורך קבוע בטיפול נשימתי מיומן.\n**ד. מחלקת הסיעוד המורכב.** שלוש שאיבות ביום עוברות את הסף של יותר מפעם ביום, והניטור בכל משמרת מחזק את הצורך בהשגחה מיומנת.\n\nמלכודת: מחלקה סיעודית רגילה מתאימה לתלות ממושכת כשלעצמה, אך לא לעומס הנשימתי הנוסף המתואר כאן.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרה 7, עמ׳ 3, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3.",
-    "ref": "משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרה 7, עמ׳ 3, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3",
+    "explanation": "**צורך זמני בטיפול ובניטור לאחר השלב החריף, אצל מי שאינו סיעודי באופן קבוע, מתאים לגריאטריה תת־אקוטית. עומס השאיבות והניטור לבדו אינו מספיק לסיעוד מורכב.**\n\n**א. מחלקה לגריאטריה שיקומית.** מצבו הנשימתי טרם התאזן ועדיין נדרשים טיפול וניטור. מסגרת זו הייתה מתאימה אילו הבעיה הנשימתית הייתה חולפת ונותר צורך בטיפול להחזרת התפקוד.\n**ב. מחלקה להנשמה מלאכותית ממושכת.** הוא נושם עצמונית. מסגרת זו מתאימה למונשם ממושך דרך פיום קנה, שהועבר מבית חולים כללי לאחר חודש לפחות ועם 3 ניסיונות גמילה לפחות שלא צלחו.\n**ג. מחלקה לגריאטריה תת־אקוטית.** הוא לאחר השלב החריף של המחלה, ועדיין דורש ניטור וטיפול רפואי וסיעודי לזמן קצר. מצבו הסיעודי נובע מבעיה פעילה ואינו קבוע.\n**ד. מחלקה לסיעוד מורכב.** שאיבות יותר מפעם ביום וניטור בכל משמרת נמנים עם הקריטריונים, אך נדרש גם מעמד קבוע של סיעודי או תשוש נפש. בחירה זו הייתה נכונה אילו היה סיעודי באופן קבוע.\n\nמלכודת: מחלקה לסיעוד מורכב מפתה בגלל השאיבות והניטור, אך החוזר מוציא ממנה מטופל תת־אקוטי שאינו סיעודי באופן קבוע.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרות 7–10, עמ׳ 11–12, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3.",
+    "ref": "משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרות 7–10, עמ׳ 11–12, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3",
     "images": [],
     "topic": 35,
     "law": true,
@@ -569296,42 +569290,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרה 7, עמ׳ 3, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3",
-      "outcome": "VERIFIED"
+      "locator": "משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרות 7–10, עמ׳ 11–12, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "release": "v848",
+      "route": "unpark",
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". מחלקה סיעודית רגילה.** יציבות רפואית אינה מבטלת את העומס הכרוך בשלוש שאיבות ביום ובניטור חמצון בכל משמרת."
+          "body": ". מחלקה לגריאטריה שיקומית.** מצבו הנשימתי טרם התאזן ועדיין נדרשים טיפול וניטור. מסגרת זו הייתה מתאימה אילו הבעיה הנשימתית הייתה חולפת ונותר צורך בטיפול להחזרת התפקוד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". מחלקה להנשמה ממושכת.** הצורך בשאיבות תכופות מעיד על עומס טיפולי, אך המטופל נושם עצמונית ואינו זקוק להנשמה מלאה או חלקית."
+          "body": ". מחלקה להנשמה מלאכותית ממושכת.** הוא נושם עצמונית. מסגרת זו מתאימה למונשם ממושך דרך פיום קנה, שהועבר מבית חולים כללי לאחר חודש לפחות ועם 3 ניסיונות גמילה לפחות שלא צלחו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". גריאטריה תת־אקוטית.** מסגרת זו נועדה לצורך רפואי זמני לאחר השלב החריף. כאן מתואר צורך קבוע בטיפול נשימתי מיומן."
+          "body": ". מחלקה לגריאטריה תת־אקוטית.** הוא לאחר השלב החריף של המחלה, ועדיין דורש ניטור וטיפול רפואי וסיעודי לזמן קצר. מצבו הסיעודי נובע מבעיה פעילה ואינו קבוע."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מחלקת הסיעוד המורכב.** שלוש שאיבות ביום עוברות את הסף של יותר מפעם ביום, והניטור בכל משמרת מחזק את הצורך בהשגחה מיומנת."
+          "body": ". מחלקה לסיעוד מורכב.** שאיבות יותר מפעם ביום וניטור בכל משמרת נמנים עם הקריטריונים, אך נדרש גם מעמד קבוע של סיעודי או תשוש נפש. בחירה זו הייתה נכונה אילו היה סיעודי באופן קבוע."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**שאיבות 3 פעמים ביום וניטור חמצון בכל משמרת מעידים על עומס טיפולי נשימתי רב. אצל מטופל סיעודי בקביעות די בכך להצדקת סיעוד מורכב גם בהיעדר פיום קנה.**\n"
+        "text": "**צורך זמני בטיפול ובניטור לאחר השלב החריף, אצל מי שאינו סיעודי באופן קבוע, מתאים לגריאטריה תת־אקוטית. עומס השאיבות והניטור לבדו אינו מספיק לסיעוד מורכב.**\n"
       },
       {
         "options": [
@@ -569354,11 +569351,10 @@
         ]
       },
       {
-        "text": "\nמלכודת: מחלקה סיעודית רגילה מתאימה לתלות ממושכת כשלעצמה, אך לא לעומס הנשימתי הנוסף המתואר כאן.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרה 7, עמ׳ 3, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3."
+        "text": "\nמלכודת: מחלקה לסיעוד מורכב מפתה בגלל השאיבות והניטור, אך החוזר מוציא ממנה מטופל תת־אקוטי שאינו סיעודי באופן קבוע.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.2.1, הגדרות 7–10, עמ׳ 11–12, וחוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3 ו־5, עמ׳ 2–3."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f4fb63f9570e3c340599fc59",
@@ -569724,20 +569720,20 @@
     "id": "mcq-ede243a9ac371de617feac44",
     "sourceIndex": 7643,
     "kind": "practice",
-    "q": "בן 88 המתגורר במחלקה סיעודית סובל מסרטן מתקדם. במהלך שהותו השתנה מעמדו לסיעודי מורכב. הצוות הרב־מקצועי מעריך שנותרו לו 3 שבועות לחיות. הוא רוצה להישאר ומצוקתו הנשימתית מוקלת היטב במקום. מה מומלץ כעת?",
+    "q": "בן 88 במוסד סיעודי, חולה בסרטן מתקדם, הוגדר לאחרונה כסיעודי מורכב. הצוות הרב־מקצועי מעריך שנותרו לו כשלושה שבועות לחיות. קוצר נשימתו מוקל היטב בחמצן ובאופיואידים, והוא, משפחתו והנהלת המוסד מבקשים שיישאר. מה מומלץ?",
     "o": [
-      "להעבירו לבית חולים כללי לאיזון",
-      "להתנות שהייה באישור גריאטר המחוז",
-      "להעבירו מיד למחלקת סיעוד מורכב",
-      "להמשיך בטיפול תומך במסגרת המוכרת"
+      "להעבירו לבית חולים כללי לשם הקלה בסבל",
+      "להעבירו למחלקה לסיעוד מורכב תומך",
+      "להשאירו במחלקה לאחר אישור גריאטר המחוז",
+      "להשאירו במחלקה ולטפל בסבל במקום"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**כשנותרו שבועות ספורים ואפשר להקל על הסבל במוסד, מומלץ להימנע מהעברה מיותרת. תחזית של 3 שבועות מצדיקה כאן המשך טיפול תומך במקום המוכר.**\n\n**א. להעבירו לבית חולים כללי לאיזון.** העברה עשויה להועיל כשאי אפשר להקל על הסבל במוסד ויש מענה טוב יותר מחוצה לו.\n**ב. להתנות שהייה באישור גריאטר המחוז.** דרישת האישור נוגעת לאופק אשפוז ארוך משבועות ספורים וקצר מחצי שנה, בשונה מהתחזית כאן.\n**ג. להעבירו מיד למחלקת סיעוד מורכב.** שינוי המעמד אינו מחייב מעבר אוטומטי כשנותרו שבועות ספורים והתסמינים נשלטים.\n**ד. להמשיך בטיפול תומך במסגרת המוכרת.** אפשר לשלוט בתסמינים במקום והמשך השהייה תואם את רצונו ואת אופק האשפוז הקצר.\n\nמלכודת: העברה למחלקת סיעוד מורכב נראית מתבקשת בעקבות שינוי המעמד, אך בשבועות האחרונים חשוב אם אפשר להקל על מצוקתו במקום.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיף 2.2, עמ׳ 7–8.",
-    "ref": "משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיף 2.2, עמ׳ 7–8",
+    "explanation": "**כשאופק האשפוז הוא שבועות ספורים והסבל מוקל במוסד, מומלץ להישאר בו ולטפל בתסמינים במקום, גם כשהמטופל מוגדר סיעודי מורכב.**\n\n**א. להעבירו לבית חולים כללי לשם הקלה בסבל.** קוצר הנשימה כבר מוקל היטב בחמצן ובאופיואידים. העברה הייתה מתאימה אילו לא ניתן היה להקל על הסבל באופן משמעותי במוסד, ובבית החולים היה מענה טוב יותר מאשר במחלקה לסיעוד מורכב.\n**ב. להעבירו למחלקה לסיעוד מורכב תומך.** העברה כזו מתאימה כשאופק האשפוז מעל חצי שנה והמטופל עונה על הגדרת סיעודי מורכב. כאן נותרו כשלושה שבועות בלבד.\n**ג. להשאירו במחלקה לאחר אישור גריאטר המחוז.** האישור נדרש באופק ביניים, מעל מספר שבועות ופחות מחצי שנה, כשהמוסד, המשפחה והמטופל מעוניינים שיישאר. הוא היה נדרש אילו האופק היה כשלושה חודשים.\n**ד. להשאירו במחלקה ולטפל בסבל במקום.** באופק של שבועות ספורים מומלץ להימנע מהעברה ולטפל בתסמינים במוסד הסיעודי, כאן בחמצן ובאופיואידים, תוך היוועצות בצוות פליאטיבי.\n\nמלכודת: להעבירו למחלקה לסיעוד מורכב תומך נראה מתבקש בגלל הסטטוס הסיעודי המורכב, אך כשנותרו שבועות ספורים והסבל מוקל במוסד, הסטטוס לבדו אינו מחייב מעבר.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיפים 2.1–2.3 והטבלה המסכמת, עמ׳ 7–8.",
+    "ref": "משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיפים 2.1–2.3 והטבלה המסכמת, עמ׳ 7–8",
     "images": [],
     "topic": 35,
     "law": true,
@@ -569746,42 +569742,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיף 2.2, עמ׳ 7–8",
-      "outcome": "VERIFIED"
+      "locator": "משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיפים 2.1–2.3 והטבלה המסכמת, עמ׳ 7–8",
+      "outcome": "VERIFIED",
+      "release": "v848",
+      "route": "unpark",
+      "changedAt": "2026-12-17T21:48:28+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". להעבירו לבית חולים כללי לאיזון.** העברה עשויה להועיל כשאי אפשר להקל על הסבל במוסד ויש מענה טוב יותר מחוצה לו."
+          "body": ". להעבירו לבית חולים כללי לשם הקלה בסבל.** קוצר הנשימה כבר מוקל היטב בחמצן ובאופיואידים. העברה הייתה מתאימה אילו לא ניתן היה להקל על הסבל באופן משמעותי במוסד, ובבית החולים היה מענה טוב יותר מאשר במחלקה לסיעוד מורכב."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להתנות שהייה באישור גריאטר המחוז.** דרישת האישור נוגעת לאופק אשפוז ארוך משבועות ספורים וקצר מחצי שנה, בשונה מהתחזית כאן."
+          "body": ". להעבירו למחלקה לסיעוד מורכב תומך.** העברה כזו מתאימה כשאופק האשפוז מעל חצי שנה והמטופל עונה על הגדרת סיעודי מורכב. כאן נותרו כשלושה שבועות בלבד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". להעבירו מיד למחלקת סיעוד מורכב.** שינוי המעמד אינו מחייב מעבר אוטומטי כשנותרו שבועות ספורים והתסמינים נשלטים."
+          "body": ". להשאירו במחלקה לאחר אישור גריאטר המחוז.** האישור נדרש באופק ביניים, מעל מספר שבועות ופחות מחצי שנה, כשהמוסד, המשפחה והמטופל מעוניינים שיישאר. הוא היה נדרש אילו האופק היה כשלושה חודשים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". להמשיך בטיפול תומך במסגרת המוכרת.** אפשר לשלוט בתסמינים במקום והמשך השהייה תואם את רצונו ואת אופק האשפוז הקצר."
+          "body": ". להשאירו במחלקה ולטפל בסבל במקום.** באופק של שבועות ספורים מומלץ להימנע מהעברה ולטפל בתסמינים במוסד הסיעודי, כאן בחמצן ובאופיואידים, תוך היוועצות בצוות פליאטיבי."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**כשנותרו שבועות ספורים ואפשר להקל על הסבל במוסד, מומלץ להימנע מהעברה מיותרת. תחזית של 3 שבועות מצדיקה כאן המשך טיפול תומך במקום המוכר.**\n"
+        "text": "**כשאופק האשפוז הוא שבועות ספורים והסבל מוקל במוסד, מומלץ להישאר בו ולטפל בתסמינים במקום, גם כשהמטופל מוגדר סיעודי מורכב.**\n"
       },
       {
         "options": [
@@ -569804,11 +569803,10 @@
         ]
       },
       {
-        "text": "\nמלכודת: העברה למחלקת סיעוד מורכב נראית מתבקשת בעקבות שינוי המעמד, אך בשבועות האחרונים חשוב אם אפשר להקל על מצוקתו במקום.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיף 2.2, עמ׳ 7–8."
+        "text": "\nמלכודת: להעבירו למחלקה לסיעוד מורכב תומך נראה מתבקש בגלל הסטטוס הסיעודי המורכב, אך כשנותרו שבועות ספורים והסבל מוקל במוסד, הסטטוס לבדו אינו מחייב מעבר.\n\nאסמכתא · משרד הבריאות, נוהל האגף לגריאטריה 0.1.2, זכויות המטופל, נספח ב׳, סעיפים 2.1–2.3 והטבלה המסכמת, עמ׳ 7–8."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-17ffdb5005ad7839e6702175",
