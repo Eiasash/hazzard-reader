@@ -133121,20 +133121,20 @@
     "id": "mcq-def61e8caade30d13b59cd2e",
     "sourceIndex": 1578,
     "kind": "practice",
-    "q": "A 66-year-old has 4 years of progressive tactlessness, ritualistic behavior and loss of empathy. Imaging shows anterior temporal and frontal atrophy. Compulsive sweet eating persists despite tailored activities and environmental changes. He is calm and has intact reality testing. Which drug best targets the remaining behavior?",
+    "q": "A 64-year-old man with behavioral variant frontotemporal dementia has counted aloud and craved sweets for 3 years. Relatives bring him now because over 2 months he insists he is a government envoy and threatens neighbours who disagree. Which drug is the best next step?",
     "o": [
-      "Sertraline",
-      "Olanzapine",
-      "Donepezil",
-      "Memantine"
+      "Start riluzole to extend survival",
+      "Add a serotonin uptake inhibitor",
+      "Start a cholinesterase inhibitor",
+      "Add an atypical neuroleptic agent"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The behavioral presentation suggests frontotemporal dementia. A serotonin reuptake inhibitor such as sertraline can help carbohydrate cravings and compulsions.**\n\n**A. Sertraline.** The combination of a dietary craving and compulsive behavior is a specific target for this antidepressant class.\n**B. Olanzapine.** An atypical antipsychotic can be considered for problematic delusions, whereas he retains reality testing.\n**C. Donepezil.** Cholinesterase inhibition can aggravate agitation in this syndrome and lacks a rationale for treating the cravings.\n**D. Memantine.** Its use in Alzheimer dementia does not extend to treatment of frontotemporal dementia.\n\nTrap: Olanzapine can seem appropriate for disruptive behavior, but fixed false beliefs are absent and the target is compulsive eating.\n\nReference · Hazzard 8e, ch. 63, pp. 987, 989, 991, and ch. 60, pp. 928–929, Tables 60-8 and 60-9. NICE NG97, recommendation 1.5.15, PDF p. 26.",
-    "ref": "Hazzard 8e, ch. 63, pp. 987, 989, 991, and ch. 60, pp. 928–929, Tables 60-8 and 60-9. NICE NG97, recommendation 1.5.15, PDF p. 26",
+    "explanation": "**A fixed grandiose belief that drives threats is a problematic delusion, the situation in which atypical neuroleptics can be considered in frontotemporal dementia. His long-standing craving and counting do not change that choice.**\n\n**A. Start riluzole to extend survival.** Riluzole is approved for amyotrophic lateral sclerosis, which about 15% of patients with frontotemporal lobar degeneration develop, but it would be right only with hand wasting, fasciculations and upper motor neuron signs, which are not described here.\n**B. Add a serotonin uptake inhibitor.** These drugs may help carbohydrate craving and compulsions, which he has had for 3 years, but they do not treat a delusion; they would be right if the craving or compulsions were what prompted the visit.\n**C. Start a cholinesterase inhibitor.** There is no theoretical basis for this class in frontotemporal dementia and it can aggravate agitation; it would be considered only if the diagnosis were a different dementia such as Alzheimer disease.\n**D. Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbours make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome.\n\nTrap: Adding a serotonin uptake inhibitor is tempting because he has had craving and counting for 3 years, but these drugs target craving and compulsions, whereas the threats come from a delusion.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991.",
+    "ref": "Hazzard 8e, ch. 63, pp. 989, 991",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133143,46 +133143,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "v841",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 987, 989, 991, and ch. 60, pp. 928–929, Tables 60-8 and 60-9. NICE NG97, recommendation 1.5.15, PDF p. 26",
+      "locator": "Hazzard 8e, ch. 63, pp. 989, 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline.** The combination of a dietary craving and compulsive behavior is a specific target for this antidepressant class."
+          "body": ". Start riluzole to extend survival.** Riluzole is approved for amyotrophic lateral sclerosis, which about 15% of patients with frontotemporal lobar degeneration develop, but it would be right only with hand wasting, fasciculations and upper motor neuron signs, which are not described here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Olanzapine.** An atypical antipsychotic can be considered for problematic delusions, whereas he retains reality testing."
+          "body": ". Add a serotonin uptake inhibitor.** These drugs may help carbohydrate craving and compulsions, which he has had for 3 years, but they do not treat a delusion; they would be right if the craving or compulsions were what prompted the visit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Donepezil.** Cholinesterase inhibition can aggravate agitation in this syndrome and lacks a rationale for treating the cravings."
+          "body": ". Start a cholinesterase inhibitor.** There is no theoretical basis for this class in frontotemporal dementia and it can aggravate agitation; it would be considered only if the diagnosis were a different dementia such as Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Memantine.** Its use in Alzheimer dementia does not extend to treatment of frontotemporal dementia."
+          "body": ". Add an atypical neuroleptic agent.** His belief that he is a government envoy and his threats to neighbours make delusions problematic, which is the stated indication for atypical neuroleptics in this syndrome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The behavioral presentation suggests frontotemporal dementia. A serotonin reuptake inhibitor such as sertraline can help carbohydrate cravings and compulsions.**\n"
+        "text": "**A fixed grandiose belief that drives threats is a problematic delusion, the situation in which atypical neuroleptics can be considered in frontotemporal dementia. His long-standing craving and counting do not change that choice.**\n"
       },
       {
         "options": [
@@ -133205,12 +133205,10 @@
         ]
       },
       {
-        "text": "\nTrap: Olanzapine can seem appropriate for disruptive behavior, but fixed false beliefs are absent and the target is compulsive eating.\n\nReference · Hazzard 8e, ch. 63, pp. 987, 989, 991, and ch. 60, pp. 928–929, Tables 60-8 and 60-9. NICE NG97, recommendation 1.5.15, PDF p. 26."
+        "text": "\nTrap: Adding a serotonin uptake inhibitor is tempting because he has had craving and counting for 3 years, but these drugs target craving and compulsions, whereas the threats come from a delusion.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-929be238bcf157c5e795b077",
@@ -133680,20 +133678,20 @@
     "id": "mcq-d231028640e60e85e399886e",
     "sourceIndex": 1584,
     "kind": "practice",
-    "q": "A 74-year-old woman has 2 years of isolated word-finding pauses. Sound substitutions are clearly articulated. She repeats short words but loses parts of longer sentences despite intact grammar and single-word comprehension. Which statement best anticipates her evaluation?",
+    "q": "A 71-year-old man has 3 years of slow, labored speech with inconsistent sound distortions and omitted articles. Which finding should his follow-up examinations specifically seek?",
     "o": [
-      "Left inferior frontal atrophy would be typical",
-      "Impaired word meaning explains the pauses",
-      "Alzheimer pathology is the leading possibility",
-      "Grammar should predict comprehension errors"
+      "Surface dyslexia with multimodal agnosia",
+      "Asymmetric parkinsonism with alien limb",
+      "Prominent episodic memory loss",
+      "Hyperorality with loss of empathy"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired word retrieval and sentence repetition suggest logopenic primary progressive aphasia. Alzheimer disease commonly underlies this presentation.**\n\n**A. Left inferior frontal atrophy would be typical.** This localization supports the nonfluent variant, in which agrammatism or effortful motor speech is central.\n**B. Impaired word meaning explains the pauses.** The semantic variant requires impaired single-word comprehension, whereas this ability remains intact.\n**C. Alzheimer pathology is the leading possibility.** The loss of phonological retention with fluent articulation fits the language presentation commonly associated with Alzheimer disease.\n**D. Grammar should predict comprehension errors.** The expected difficulty depends more on sentence length than on grammatical complexity because phonological retention is impaired.\n\nTrap: Left inferior frontal atrophy is tempting when output is slow, but the pauses reflect retrieval failure rather than motor speech difficulty.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants.",
-    "ref": "Hazzard 8e, ch. 63, pp. 987–988, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants",
+    "explanation": "**Labored speech with inconsistent sound distortions and omitted articles indicates nonfluent variant primary progressive aphasia, which tends to evolve into progressive supranuclear palsy, corticobasal degeneration or amyotrophic lateral sclerosis features, so motor signs are tracked.**\n\n**A. Surface dyslexia with multimodal agnosia.** This marks the semantic variant, with fluent speech and lost word meaning; the nonfluent variant keeps single-word comprehension and semantic knowledge. It would be right if his speech were fluent and he called objects \"things\".\n**B. Asymmetric parkinsonism with alien limb.** Most nonfluent variant patients show tau pathology, corticobasal degeneration being the most common, and this is the corticobasal motor syndrome. Attention to emerging motor symptoms helps predict the underlying pathology.\n**C. Prominent episodic memory loss.** This is the typical Alzheimer disease presentation, which also underlies the logopenic variant. It would be right if he lost parts of long sentences on repetition with grammar preserved.\n**D. Hyperorality with loss of empathy.** These behavioral features belong to behavioral variant frontotemporal dementia and, early, to the semantic variant. Other behavioral problems are uncommon in the early nonfluent variant; it would be right with early personality change and stereotyped behaviors.\n\nTrap: Hyperorality with loss of empathy is tempting because frontotemporal syndromes overlap and this is the usual behavioral expectation, but early behavioral problems are uncommon in the nonfluent variant, which instead progresses toward motor syndromes.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988 and Table 63-5, p. 993.",
+    "ref": "Hazzard 8e, ch. 63, pp. 987–988 and Table 63-5, p. 993",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133701,46 +133699,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "v841",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 987–988, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants",
+      "locator": "Hazzard 8e, ch. 63, pp. 987–988 and Table 63-5, p. 993",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Left inferior frontal atrophy would be typical.** This localization supports the nonfluent variant, in which agrammatism or effortful motor speech is central."
+          "body": ". Surface dyslexia with multimodal agnosia.** This marks the semantic variant, with fluent speech and lost word meaning; the nonfluent variant keeps single-word comprehension and semantic knowledge. It would be right if his speech were fluent and he called objects \"things\"."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Impaired word meaning explains the pauses.** The semantic variant requires impaired single-word comprehension, whereas this ability remains intact."
+          "body": ". Asymmetric parkinsonism with alien limb.** Most nonfluent variant patients show tau pathology, corticobasal degeneration being the most common, and this is the corticobasal motor syndrome. Attention to emerging motor symptoms helps predict the underlying pathology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Alzheimer pathology is the leading possibility.** The loss of phonological retention with fluent articulation fits the language presentation commonly associated with Alzheimer disease."
+          "body": ". Prominent episodic memory loss.** This is the typical Alzheimer disease presentation, which also underlies the logopenic variant. It would be right if he lost parts of long sentences on repetition with grammar preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Grammar should predict comprehension errors.** The expected difficulty depends more on sentence length than on grammatical complexity because phonological retention is impaired."
+          "body": ". Hyperorality with loss of empathy.** These behavioral features belong to behavioral variant frontotemporal dementia and, early, to the semantic variant. Other behavioral problems are uncommon in the early nonfluent variant; it would be right with early personality change and stereotyped behaviors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impaired word retrieval and sentence repetition suggest logopenic primary progressive aphasia. Alzheimer disease commonly underlies this presentation.**\n"
+        "text": "**Labored speech with inconsistent sound distortions and omitted articles indicates nonfluent variant primary progressive aphasia, which tends to evolve into progressive supranuclear palsy, corticobasal degeneration or amyotrophic lateral sclerosis features, so motor signs are tracked.**\n"
       },
       {
         "options": [
@@ -133763,12 +133761,10 @@
         ]
       },
       {
-        "text": "\nTrap: Left inferior frontal atrophy is tempting when output is slow, but the pauses reflect retrieval failure rather than motor speech difficulty.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants."
+        "text": "\nTrap: Hyperorality with loss of empathy is tempting because frontotemporal syndromes overlap and this is the usual behavioral expectation, but early behavioral problems are uncommon in the nonfluent variant, which instead progresses toward motor syndromes.\n\nReference · Hazzard 8e, ch. 63, pp. 987–988 and Table 63-5, p. 993."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-cd96f9e234e81cf6b90a0ca6",
@@ -183677,20 +183673,20 @@
     "id": "mcq-226cec57f8af00dfe499988d",
     "sourceIndex": 2440,
     "kind": "practice",
-    "q": "A 75-year-old man in long-term care has a stage 3 trochanteric injury and has lost weight from 74 to 68 kg. Examination shows muscle wasting without edema. Renal function is preserved. Fortified meals now provide his full energy requirement and 75 g of protein daily. The dietitian aims for the upper end of the usual weight-based protein range for wound healing. How much additional protein should she prescribe daily to reach that target?",
+    "q": "A 75-year-old man in long-term care has a stage 3 trochanteric pressure injury. His weight fell from 74 kg to 70 kg at admission and is 68 kg today. Using today's weight, the dietitian targets the upper end of the daily energy range that improves healing. Which intake should she prescribe?",
     "o": [
-      "An extra 10 g",
-      "An extra 36 g",
-      "An extra 27 g",
-      "An extra 102 g"
+      "2380 kcal daily",
+      "2590 kcal daily",
+      "2040 kcal daily",
+      "2450 kcal per day"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**The upper target of 1.5 g/kg gives 102 g daily at his current weight. His meals leave 27 g to supply.**\n\n**A. An extra 10 g.** At 68 kg this reaches 85 g, the lower estimate of 1.25 g/kg used for nutritional support.\n**B. An extra 36 g.** This supplies 111 g in total, the upper target calculated from his former weight of 74 kg.\n**C. An extra 27 g.** Adding 27 g to his dietary 75 g reaches the upper target of 102 g daily.\n**D. An extra 102 g.** The 102 g target covers his entire day, including the 75 g from fortified meals.\n\nTrap: An extra 36 g uses his earlier weight, but the current prescription is based on 68 kg.\n\nReference · Hazzard 8e, ch. 46, p. 692 and Wound Healing Society guidelines 2023, section 2.4, International Pressure Injury Guideline, 4th ed., Nutrition, Implementation considerations for promoting healing.",
-    "ref": "Hazzard 8e, ch. 46, p. 692 and Wound Healing Society guidelines 2023, section 2.4, International Pressure Injury Guideline, 4th ed., Nutrition, Implementation considerations for promoting healing",
+    "explanation": "**Energy of 30 to 35 kcal per kg daily improves pressure injury healing; the upper end at today's 68 kg is 2380 kcal.**\n\n**A. 2380 kcal daily.** Today's 68 kg times 35, the upper end of 30 to 35 kcal per kg, gives this intake.\n**B. 2590 kcal daily.** This is 74 kg times 35, using his weight before the loss; it would be right if she calculated from that weight.\n**C. 2040 kcal daily.** This is 68 kg times 30, the lower end of the range; it would be right if the dietitian aimed at the lower end.\n**D. 2450 kcal per day.** This is 70 kg times 35, using his admission weight; it would be right if she calculated from that weight.\n\nTrap: 2590 kcal daily applies the upper end to his former 74 kg, but the prescription here follows today's 68 kg.\n\nReference · Hazzard 8e, ch. 46, p. 692",
+    "ref": "Hazzard 8e, ch. 46, p. 692",
     "images": [],
     "topic": 10,
     "law": false,
@@ -183698,46 +183694,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v841",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 692 and Wound Healing Society guidelines 2023, section 2.4, International Pressure Injury Guideline, 4th ed., Nutrition, Implementation considerations for promoting healing",
+      "locator": "Hazzard 8e, ch. 46, p. 692",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An extra 10 g.** At 68 kg this reaches 85 g, the lower estimate of 1.25 g/kg used for nutritional support."
+          "body": ". 2380 kcal daily.** Today's 68 kg times 35, the upper end of 30 to 35 kcal per kg, gives this intake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An extra 36 g.** This supplies 111 g in total, the upper target calculated from his former weight of 74 kg."
+          "body": ". 2590 kcal daily.** This is 74 kg times 35, using his weight before the loss; it would be right if she calculated from that weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An extra 27 g.** Adding 27 g to his dietary 75 g reaches the upper target of 102 g daily."
+          "body": ". 2040 kcal daily.** This is 68 kg times 30, the lower end of the range; it would be right if the dietitian aimed at the lower end."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An extra 102 g.** The 102 g target covers his entire day, including the 75 g from fortified meals."
+          "body": ". 2450 kcal per day.** This is 70 kg times 35, using his admission weight; it would be right if she calculated from that weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The upper target of 1.5 g/kg gives 102 g daily at his current weight. His meals leave 27 g to supply.**\n"
+        "text": "**Energy of 30 to 35 kcal per kg daily improves pressure injury healing; the upper end at today's 68 kg is 2380 kcal.**\n"
       },
       {
         "options": [
@@ -183760,12 +183756,10 @@
         ]
       },
       {
-        "text": "\nTrap: An extra 36 g uses his earlier weight, but the current prescription is based on 68 kg.\n\nReference · Hazzard 8e, ch. 46, p. 692 and Wound Healing Society guidelines 2023, section 2.4, International Pressure Injury Guideline, 4th ed., Nutrition, Implementation considerations for promoting healing."
+        "text": "\nTrap: 2590 kcal daily applies the upper end to his former 74 kg, but the prescription here follows today's 68 kg.\n\nReference · Hazzard 8e, ch. 46, p. 692"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-323b7b202fe7ec1b76849314",
@@ -517944,20 +517938,20 @@
     "id": "mcq-1c69561009a2fcdb333a6516",
     "sourceIndex": 7303,
     "kind": "practice",
-    "q": "An 81-year-old widower with abnormal amyloid imaging is followed in a memory study. He remains independent and scores within the normal range across all domains. Anxiety began with his wife's death 14 months ago and is attributed to that loss. A transient drop in motivation 18 months ago lasted 4 months. He has noticed slower thinking continuously for 16 months. Objective scores have drifted downward for 5 months. Which observation independently meets the persistence and attribution requirements for transitional clinical decline?",
+    "q": "A 78-year-old retired accountant, forgetful for 2 years by his wife's account, has normal detailed neuropsychological testing in every domain. He twice left the stove on and stopped paying his bills. He enjoys his bridge club and takes only a statin and aspirin. Which step is best next?",
     "o": [
-      "The perceived mental slowing",
-      "The change in measured scores",
-      "The sustained anxiety symptoms",
-      "The period of low motivation"
+      "Repeat cognitive screening testing in 6 to 12 months",
+      "Reassessment of cognition after treating a mood disorder",
+      "Referral to a clinician with expertise in dementia",
+      "Review of his medicines for anticholinergic properties"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Transitional decline can rest on a subjective cognitive change persisting at least 6 months despite normal objective performance. The persistent slowing qualifies.**\n\n**A. The perceived mental slowing.** The change has lasted 16 months and began before the bereavement, with independence preserved.\n**B. The change in measured scores.** The downward trend remains within normal limits as permitted, but has lasted only 5 months.\n**C. The sustained anxiety symptoms.** The duration exceeds 6 months, but the mood change is explained by a major life event.\n**D. The period of low motivation.** The change arose in the relevant recent interval, but persisted for just 4 months.\n\nTrap: The change in measured scores seems stronger than a subjective complaint, but it falls one month short of the persistence criterion.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907 and Jack et al., Alzheimers Dement 2024, Revised criteria for diagnosis and staging of Alzheimer disease, Table 6.",
-    "ref": "Hazzard 8e, ch. 59, pp. 904, 907 and Jack et al., Alzheimers Dement 2024, Revised criteria for diagnosis and staging of Alzheimer disease, Table 6",
+    "explanation": "**Functional decline out of proportion to neuropsychological test results calls for referral to a clinician with expertise in dementia. His normal scores in every domain, set against a stove left on and unpaid bills, fit that pattern.**\n\n**A. Repeat cognitive screening testing in 6 to 12 months.** Repeat screening suits a person who does not yet meet criteria while suspicion remains; it would be right if his function were unchanged, but he already shows real functional loss.\n**B. Reassessment of cognition after treating a mood disorder.** Depression is a reversible contributor that is treated before cognition is reassessed; it would be right if he described low mood and lost interest, but he enjoys his bridge club.\n**C. Referral to a clinician with expertise in dementia.** Referral to a geriatrician, neurologist or psychiatrist with expertise in dementia is recommended when the level of functional decline is out of proportion to the testing results, as here.\n**D. Review of his medicines for anticholinergic properties.** Review of drugs with anticholinergic or sedating effects is an early step; it would be right if he took an antihistamine or a bladder antispasmodic, but his only medicines are a statin and aspirin.\n\nTrap: Repeat cognitive screening testing in 6 to 12 months looks reasonable after normal testing, but it applies when function is intact, and his stove incidents and unpaid bills are a functional decline out of proportion to the results.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907",
+    "ref": "Hazzard 8e, ch. 59, pp. 904, 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -517965,46 +517959,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "v841",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 904, 907 and Jack et al., Alzheimers Dement 2024, Revised criteria for diagnosis and staging of Alzheimer disease, Table 6",
+      "locator": "Hazzard 8e, ch. 59, pp. 904, 907",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The perceived mental slowing.** The change has lasted 16 months and began before the bereavement, with independence preserved."
+          "body": ". Repeat cognitive screening testing in 6 to 12 months.** Repeat screening suits a person who does not yet meet criteria while suspicion remains; it would be right if his function were unchanged, but he already shows real functional loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The change in measured scores.** The downward trend remains within normal limits as permitted, but has lasted only 5 months."
+          "body": ". Reassessment of cognition after treating a mood disorder.** Depression is a reversible contributor that is treated before cognition is reassessed; it would be right if he described low mood and lost interest, but he enjoys his bridge club."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The sustained anxiety symptoms.** The duration exceeds 6 months, but the mood change is explained by a major life event."
+          "body": ". Referral to a clinician with expertise in dementia.** Referral to a geriatrician, neurologist or psychiatrist with expertise in dementia is recommended when the level of functional decline is out of proportion to the testing results, as here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The period of low motivation.** The change arose in the relevant recent interval, but persisted for just 4 months."
+          "body": ". Review of his medicines for anticholinergic properties.** Review of drugs with anticholinergic or sedating effects is an early step; it would be right if he took an antihistamine or a bladder antispasmodic, but his only medicines are a statin and aspirin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Transitional decline can rest on a subjective cognitive change persisting at least 6 months despite normal objective performance. The persistent slowing qualifies.**\n"
+        "text": "**Functional decline out of proportion to neuropsychological test results calls for referral to a clinician with expertise in dementia. His normal scores in every domain, set against a stove left on and unpaid bills, fit that pattern.**\n"
       },
       {
         "options": [
@@ -518027,12 +518021,10 @@
         ]
       },
       {
-        "text": "\nTrap: The change in measured scores seems stronger than a subjective complaint, but it falls one month short of the persistence criterion.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907 and Jack et al., Alzheimers Dement 2024, Revised criteria for diagnosis and staging of Alzheimer disease, Table 6."
+        "text": "\nTrap: Repeat cognitive screening testing in 6 to 12 months looks reasonable after normal testing, but it applies when function is intact, and his stove incidents and unpaid bills are a functional decline out of proportion to the results.\n\nReference · Hazzard 8e, ch. 59, pp. 904, 907"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-231153cff5b5f6797587385c",
@@ -537332,20 +537324,20 @@
     "id": "mcq-77c4a82edbf85f5c796aa57f",
     "sourceIndex": 12043,
     "kind": "practice",
-    "q": "A 76-year-old with Parkinson disease now passes a soft stool daily on fiber. Bloating still occurs predictably with recurrent stiffness 40 minutes before each levodopa dose and resolves when movement improves. Examination shows no impaction. Which change best targets the residual symptoms?",
+    "q": "A 76-year-old man with Parkinson disease takes levodopa every 5 hours and passes a soft stool daily on fiber. Bloating and returning stiffness begin in the last hour before each dose and clear 30 minutes after it. What is the best next step?",
     "o": [
+      "Shorten the levodopa interval",
       "Add daily lubiprostone",
-      "Add a stimulant laxative",
-      "Reduce individual levodopa doses",
-      "Shorten levodopa intervals"
+      "Add daily polyethylene glycol",
+      "Lower each levodopa dose"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Reduced peristalsis during wearing-off can cause intermittent bloating. Shortening levodopa intervals can reduce those gaps.**\n\n**A. Add daily lubiprostone.** This can help persistent constipation, but regular soft stools suggest that the current bowel regimen is working.\n**B. Add a stimulant laxative.** A stimulant can treat persistent constipation but would not address the recurrent loss of drug effect.\n**C. Reduce individual levodopa doses.** This addresses peak-dose dyskinesia, whereas his stiffness and bloating develop as the previous dose wears off.\n**D. Shorten levodopa intervals.** His predictable return of stiffness suggests waning benefit. Sustaining the motor response can also relieve bloating linked to these periods.\n\nTrap: Adding daily lubiprostone would target constipation, but the timing of the remaining bloating points to loss of dopaminergic benefit.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations.",
-    "ref": "Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations",
+    "explanation": "**Bloating from suppressed peristalsis during “off” periods is treated by keeping the patient “on” with levodopa. More frequent dosing is the simplest way to close the gaps in his 5-hour schedule.**\n\n**A. Shorten the levodopa interval.** Bloating from suppressed peristalsis in “off” periods improves when he is kept “on”, and more frequent dosing is the simplest approach to wearing-off. His bloating and stiffness appear together in the last hour of a 5-hour schedule and clear after the next dose.\n**B. Add daily lubiprostone.** Lubiprostone is a step for constipation that persists despite fiber and a regular regimen, and his daily soft stool shows the bowel regimen is working. It would be right if stools stayed hard or infrequent and bloating did not follow the timing of doses.\n**C. Add daily polyethylene glycol.** Polyethylene glycol, 0.5 to 2 L daily, clears a colonic impaction when toilet access is easy. It would be right if examination showed impaction, which does not fit a soft daily stool and symptoms that follow dose timing.\n**D. Lower each levodopa dose.** Lowering the individual dose treats peak-dose dyskinesia, when synaptic dopamine is too high. It would be right if involuntary movements peaked after each dose, but his symptoms appear as the dose wears off and a lower dose would deepen that gap.\n\nTrap: Adding daily lubiprostone looks right because bloating suggests constipation in Parkinson disease, but his daily soft stool and the appearance of symptoms in the last hour before each dose point to an “off” period effect.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379.",
+    "ref": "Hazzard 8e, pp. 945–946, 948, 1379",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537357,34 +537349,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add daily lubiprostone.** This can help persistent constipation, but regular soft stools suggest that the current bowel regimen is working."
+          "body": ". Shorten the levodopa interval.** Bloating from suppressed peristalsis in “off” periods improves when he is kept “on”, and more frequent dosing is the simplest approach to wearing-off. His bloating and stiffness appear together in the last hour of a 5-hour schedule and clear after the next dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add a stimulant laxative.** A stimulant can treat persistent constipation but would not address the recurrent loss of drug effect."
+          "body": ". Add daily lubiprostone.** Lubiprostone is a step for constipation that persists despite fiber and a regular regimen, and his daily soft stool shows the bowel regimen is working. It would be right if stools stayed hard or infrequent and bloating did not follow the timing of doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce individual levodopa doses.** This addresses peak-dose dyskinesia, whereas his stiffness and bloating develop as the previous dose wears off."
+          "body": ". Add daily polyethylene glycol.** Polyethylene glycol, 0.5 to 2 L daily, clears a colonic impaction when toilet access is easy. It would be right if examination showed impaction, which does not fit a soft daily stool and symptoms that follow dose timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Shorten levodopa intervals.** His predictable return of stiffness suggests waning benefit. Sustaining the motor response can also relieve bloating linked to these periods."
+          "body": ". Lower each levodopa dose.** Lowering the individual dose treats peak-dose dyskinesia, when synaptic dopamine is too high. It would be right if involuntary movements peaked after each dose, but his symptoms appear as the dose wears off and a lower dose would deepen that gap."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reduced peristalsis during wearing-off can cause intermittent bloating. Shortening levodopa intervals can reduce those gaps.**\n"
+        "text": "**Bloating from suppressed peristalsis during “off” periods is treated by keeping the patient “on” with levodopa. More frequent dosing is the simplest way to close the gaps in his 5-hour schedule.**\n"
       },
       {
         "options": [
@@ -537407,16 +537399,18 @@
         ]
       },
       {
-        "text": "\nTrap: Adding daily lubiprostone would target constipation, but the timing of the remaining bloating points to loss of dopaminergic benefit.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations."
+        "text": "\nTrap: Adding daily lubiprostone looks right because bloating suggests constipation in Parkinson disease, but his daily soft stool and the appearance of symptoms in the last hour before each dose point to an “off” period effect.\n\nReference · Hazzard 8e, pp. 945–946, 948, 1379."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 945–946, 948, 1379 and Höglinger et al., Neurol Res Pract 2024, Therapy of fluctuations",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, pp. 945–946, 948, 1379",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ccd8c271c2683eb4622f40a5",
@@ -537512,20 +537506,20 @@
     "id": "mcq-2ae48a5cfa3e3bd8c750803a",
     "sourceIndex": 12045,
     "kind": "practice",
-    "q": "A 75-year-old with Parkinson disease and diabetic neuropathy reports an evening urge to move his calves while sitting. Walking brings prompt relief. His wife notices kicking in sleep. Symptoms persist despite removing triggers. Motor control is stable and hemoglobin normal. What should guide treatment first?",
+    "q": "A 76-year-old man with Parkinson disease has calf discomfort at rest, relieved by walking, on about two evenings a month. Ferritin is 110 mcg/L. Which treatment is best?",
     "o": [
-      "Order polysomnography to assess leg kicking",
-      "Measure ferritin and transferrin saturation",
-      "Reassess peripheral nerve conduction",
-      "Assess overnight levodopa wearing off"
+      "Ropinirole two hours before bed",
+      "Gabapentin at bedtime each night",
+      "Oral iron with the evening meal",
+      "Carbidopa-levodopa when needed"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Relief with movement and evening onset at rest favor restless legs syndrome. Check iron status even with normal hemoglobin.**\n\n**A. Order polysomnography to assess leg kicking.** Kicking supports the history, but measuring movements in sleep neither confirms nor excludes the syndrome causing his waking symptoms.\n**B. Measure ferritin and transferrin saturation.** Both tests guide replacement. Adults with ferritin at or below 75 ng/mL or transferrin saturation below 20% qualify for iron supplementation.\n**C. Reassess peripheral nerve conduction.** Neuropathy complicates interpretation, but prompt relief with walking and evening onset favor a second condition.\n**D. Assess overnight levodopa wearing off.** Loss of motor benefit can interrupt sleep, whereas his movement remains stable and discomfort starts while awake.\n\nTrap: Polysomnography is needed for periodic limb movement disorder, but his symptoms while awake already suggest a different cause.\n\nReference · Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement.",
-    "ref": "Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement",
+    "explanation": "**Carbidopa-levodopa is the as-needed choice when restless legs symptoms are infrequent, because augmentation is much more frequent with it. His discomfort on about two evenings a month fits this use.**\n\n**A. Ropinirole two hours before bed.** Long-acting dopamine agonists are used for persistent restless legs and are taken about 2 hours before bedtime. This would be right if his discomfort were persistent, but two evenings a month do not call for daily treatment.\n**B. Gabapentin at bedtime each night.** Gabapentin is useful when the response to dopaminergic drugs is poor or complicated, for example with augmentation. It would be right after such a response, which his history does not show.\n**C. Oral iron with the evening meal.** Iron supplementation is recommended when ferritin is below 75 mcg/L. His ferritin of 110 mcg/L is above that threshold, so iron would be right only if it were below 75 mcg/L.\n**D. Carbidopa-levodopa when needed.** Carbidopa-levodopa can be used for as-needed dosing when symptoms are infrequent, and low doses of levodopa are accepted for restless legs in Parkinson disease. Infrequent discomfort is the situation in which its higher augmentation risk is acceptable.\n\nTrap: Ropinirole two hours before bed tempts because long-acting dopamine agonists are the long-established treatment of choice, but they are meant for persistent restless legs, and his discomfort on two evenings a month is infrequent.\n\nReference · Hazzard 8e, pp. 651–652, 948.",
+    "ref": "Hazzard 8e, pp. 651–652, 948",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537537,34 +537531,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Order polysomnography to assess leg kicking.** Kicking supports the history, but measuring movements in sleep neither confirms nor excludes the syndrome causing his waking symptoms."
+          "body": ". Ropinirole two hours before bed.** Long-acting dopamine agonists are used for persistent restless legs and are taken about 2 hours before bedtime. This would be right if his discomfort were persistent, but two evenings a month do not call for daily treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Measure ferritin and transferrin saturation.** Both tests guide replacement. Adults with ferritin at or below 75 ng/mL or transferrin saturation below 20% qualify for iron supplementation."
+          "body": ". Gabapentin at bedtime each night.** Gabapentin is useful when the response to dopaminergic drugs is poor or complicated, for example with augmentation. It would be right after such a response, which his history does not show."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reassess peripheral nerve conduction.** Neuropathy complicates interpretation, but prompt relief with walking and evening onset favor a second condition."
+          "body": ". Oral iron with the evening meal.** Iron supplementation is recommended when ferritin is below 75 mcg/L. His ferritin of 110 mcg/L is above that threshold, so iron would be right only if it were below 75 mcg/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assess overnight levodopa wearing off.** Loss of motor benefit can interrupt sleep, whereas his movement remains stable and discomfort starts while awake."
+          "body": ". Carbidopa-levodopa when needed.** Carbidopa-levodopa can be used for as-needed dosing when symptoms are infrequent, and low doses of levodopa are accepted for restless legs in Parkinson disease. Infrequent discomfort is the situation in which its higher augmentation risk is acceptable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Relief with movement and evening onset at rest favor restless legs syndrome. Check iron status even with normal hemoglobin.**\n"
+        "text": "**Carbidopa-levodopa is the as-needed choice when restless legs symptoms are infrequent, because augmentation is much more frequent with it. His discomfort on about two evenings a month fits this use.**\n"
       },
       {
         "options": [
@@ -537587,16 +537581,18 @@
         ]
       },
       {
-        "text": "\nTrap: Polysomnography is needed for periodic limb movement disorder, but his symptoms while awake already suggest a different cause.\n\nReference · Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement."
+        "text": "\nTrap: Ropinirole two hours before bed tempts because long-acting dopamine agonists are the long-established treatment of choice, but they are meant for persistent restless legs, and his discomfort on two evenings a month is infrequent.\n\nReference · Hazzard 8e, pp. 651–652, 948."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, pp. 651–652, 948",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-70a4c4b4a4e7d1b66bce9d54",
@@ -537692,20 +537688,20 @@
     "id": "mcq-c5bd5f7899d9c0e6990030b8",
     "sourceIndex": 12047,
     "kind": "practice",
-    "q": "A 75-year-old man with Parkinson disease reports exhaustion after light tasks. He sleeps well, stays awake when inactive and remains eager to garden. Symptoms are similar throughout his levodopa cycle. He prefers a nonpharmacologic plan. Which statement best guides management?",
+    "q": "A 77-year-old man with Parkinson disease on unchanged levodopa reports months of exhaustion. He stays awake through a long clinic wait. Over the same months he has become persistently sad, tearful and uninterested in his grandchildren. What is the best next step?",
     "o": [
-      "Exercise is indicated for fatigue",
-      "Psychotherapy targets fatigue directly",
-      "Sleep attacks explain the exhaustion",
-      "The symptoms reflect wearing-off"
+      "Start modafinil for fatigue",
+      "Treat the depressive illness",
+      "Reduce the dopaminergic dose",
+      "Evaluate his night sleep quality"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Fatigue can occur independently of sleepiness and apathy. Offer a structured physical intervention after addressing contributing factors.**\n\n**A. Exercise is indicated for fatigue.** Disproportionate exhaustion despite adequate sleep fits fatigue, for which physical interventions are recommended.\n**B. Psychotherapy targets fatigue directly.** Cognitive behavioral therapy has a role in depression and anxiety. A specific recommendation for psychotherapy to treat fatigue is lacking.\n**C. Sleep attacks explain the exhaustion.** Fatigue involves reduced energy, whereas sleep attacks involve involuntary sleep that he has not experienced.\n**D. The symptoms reflect wearing-off.** A relationship to waning benefit would support this explanation, but exhaustion remains constant across doses.\n\nTrap: Sleep attacks require a different medication review, but he remains awake even when resting.\n\nReference · Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue.",
-    "ref": "Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue",
+    "explanation": "**Fatigue in Parkinson disease is distinct from daytime sleepiness and correlates with depression. Management is aimed at the underlying cause, so his depressive symptoms are the target.**\n\n**A. Start modafinil for fatigue.** Modafinil is an add-on if needed once underlying causes are addressed, and his depressive illness is still untreated. It would be right if depression had already been treated and the exhaustion persisted.\n**B. Treat the depressive illness.** Fatigue correlates with poor sleep and depression, and management is aimed at underlying causes such as depression. His persistent sadness, tearfulness and lost interest identify the cause here.\n**C. Reduce the dopaminergic dose.** Excess dopaminergic medication is a recognized cause of excessive daytime sleepiness, not of fatigue, and his levodopa is unchanged while he stays awake. It would be right if he began dozing by day after a dopaminergic increase.\n**D. Evaluate his night sleep quality.** Poor sleep at night is a common cause of excessive daytime sleepiness, which calls for a different work-up, and he stays awake by day. It would be right if he dozed repeatedly through the day.\n\nTrap: \"Start modafinil for fatigue\" tempts as the symptomatic drug, but management is directed at the underlying cause such as depression, with modafinil only if needed afterwards.\n\nReference · Hazzard 8e, p. 948.",
+    "ref": "Hazzard 8e, p. 948",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537717,34 +537713,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exercise is indicated for fatigue.** Disproportionate exhaustion despite adequate sleep fits fatigue, for which physical interventions are recommended."
+          "body": ". Start modafinil for fatigue.** Modafinil is an add-on if needed once underlying causes are addressed, and his depressive illness is still untreated. It would be right if depression had already been treated and the exhaustion persisted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Psychotherapy targets fatigue directly.** Cognitive behavioral therapy has a role in depression and anxiety. A specific recommendation for psychotherapy to treat fatigue is lacking."
+          "body": ". Treat the depressive illness.** Fatigue correlates with poor sleep and depression, and management is aimed at underlying causes such as depression. His persistent sadness, tearfulness and lost interest identify the cause here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sleep attacks explain the exhaustion.** Fatigue involves reduced energy, whereas sleep attacks involve involuntary sleep that he has not experienced."
+          "body": ". Reduce the dopaminergic dose.** Excess dopaminergic medication is a recognized cause of excessive daytime sleepiness, not of fatigue, and his levodopa is unchanged while he stays awake. It would be right if he began dozing by day after a dopaminergic increase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The symptoms reflect wearing-off.** A relationship to waning benefit would support this explanation, but exhaustion remains constant across doses."
+          "body": ". Evaluate his night sleep quality.** Poor sleep at night is a common cause of excessive daytime sleepiness, which calls for a different work-up, and he stays awake by day. It would be right if he dozed repeatedly through the day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fatigue can occur independently of sleepiness and apathy. Offer a structured physical intervention after addressing contributing factors.**\n"
+        "text": "**Fatigue in Parkinson disease is distinct from daytime sleepiness and correlates with depression. Management is aimed at the underlying cause, so his depressive symptoms are the target.**\n"
       },
       {
         "options": [
@@ -537767,16 +537763,18 @@
         ]
       },
       {
-        "text": "\nTrap: Sleep attacks require a different medication review, but he remains awake even when resting.\n\nReference · Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue."
+        "text": "\nTrap: \"Start modafinil for fatigue\" tempts as the symptomatic drug, but management is directed at the underlying cause such as depression, with modafinil only if needed afterwards.\n\nReference · Hazzard 8e, p. 948."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 946, 948, Höglinger et al., Neurol Res Pract 2024, Affective disorders, and Kalbe et al., J Neurol 2024, nonpharmacological treatment of fatigue",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, p. 948",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-13dc12aebec1ca1a2987f8f4",
@@ -555826,20 +555824,20 @@
     "id": "mcq-4857b85b76b5273792d9ff6b",
     "sourceIndex": 12255,
     "kind": "practice",
-    "q": "An independent 72-year-old is reviewed 23 days after a first myocardial infarction. Ejection fraction is 28%, and he becomes breathless on stairs despite initial therapy. He has a narrow ventricular complex and no history of sustained ventricular arrhythmia. Which statement should guide defibrillator counseling?",
+    "q": "A 79-year-old with ischemic heart failure remains breathless on minimal exertion despite maximally tolerated medical therapy. Admission imaging, at 6 kg above dry weight, showed ejection fraction 30% and moderate-to-severe secondary mitral regurgitation. Ventricular complex duration is 128 milliseconds. What should be done now?",
     "o": [
-      "Secondary prevention applies",
-      "Implantation is premature",
-      "Resynchronization takes priority",
-      "Age precludes a future device"
+      "Intensify diuresis toward euvolemia",
+      "Refer for transcatheter mitral repair",
+      "Add cardiac resynchronization with pacing",
+      "Start warfarin for the low ejection fraction"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Primary prevention defibrillator implantation requires at least 40 days after infarction. Reassess ventricular function after optimization of medical therapy.**\n\n**A. Secondary prevention applies.** A prior infarction increases risk, but he has not survived an arrest attributable to ventricular arrhythmia.\n**B. Implantation is premature.** He remains within the early postinfarction period. Allow at least 3 months of optimized treatment to assess recovery.\n**C. Resynchronization takes priority.** The narrow ventricular complex lacks the electrical delay supporting resynchronization despite the low ejection fraction.\n**D. Age precludes a future device.** Functional status, expected survival and preferences guide selection, and age alone does not exclude later treatment.\n\nTrap: Secondary prevention of coronary events after infarction differs from preventing recurrent arrest after a ventricular arrhythmia.\n\nReference · Hazzard 8e, ch. 76, p. 1184, McDonagh et al., European Heart Journal 2021, PDF p. 28, and Heidenreich et al., Circulation 2022, PDF p. 47.",
-    "ref": "Hazzard 8e, ch. 76, p. 1184, McDonagh et al., European Heart Journal 2021, PDF p. 28, and Heidenreich et al., Circulation 2022, PDF p. 47",
+    "explanation": "**Secondary mitral regurgitation is often load-dependent, so imaging taken at 6 kg above dry weight may overstate it. Reassess after diuretic and afterload optimization before considering any transcatheter repair.**\n\n**A. Intensify diuresis toward euvolemia.** Load-dependent regurgitation may no longer be significant once diuretics and afterload reduction are optimized, so decongest first and repeat the imaging before deciding on any intervention.\n**B. Refer for transcatheter mitral repair.** Repair lowered heart failure hospitalization and all-cause mortality in symptomatic patients with moderate-to-severe secondary regurgitation despite maximal medical therapy, but this imaging was obtained while he was volume overloaded. It would be right if regurgitation persisted after optimization and the heart team, including a geriatrician, agreed.\n**C. Add cardiac resynchronization with pacing.** It requires a ventricular complex duration of at least 150 milliseconds, and his is 128. It would be right with duration of 150 or more, ejection fraction up to 35% and persistent symptoms on optimized therapy.\n**D. Start warfarin for the low ejection fraction.** Warfarin is reserved for a systemic arterial embolus, a mobile left ventricular thrombus or a left atrial appendage thrombus, and routine use in other circumstances is not recommended. A mobile left ventricular thrombus on imaging would make it right.\n\nTrap: Refer for transcatheter mitral repair is tempting because he stays breathless with moderate-to-severe regurgitation on maximally tolerated therapy, but the imaging was taken while overloaded and the regurgitation may be load-dependent.\n\nReference · Hazzard 8e, ch. 76, p. 1184.",
+    "ref": "Hazzard 8e, ch. 76, p. 1184",
     "images": [],
     "topic": 18,
     "law": false,
@@ -555851,34 +555849,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Secondary prevention applies.** A prior infarction increases risk, but he has not survived an arrest attributable to ventricular arrhythmia."
+          "body": ". Intensify diuresis toward euvolemia.** Load-dependent regurgitation may no longer be significant once diuretics and afterload reduction are optimized, so decongest first and repeat the imaging before deciding on any intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Implantation is premature.** He remains within the early postinfarction period. Allow at least 3 months of optimized treatment to assess recovery."
+          "body": ". Refer for transcatheter mitral repair.** Repair lowered heart failure hospitalization and all-cause mortality in symptomatic patients with moderate-to-severe secondary regurgitation despite maximal medical therapy, but this imaging was obtained while he was volume overloaded. It would be right if regurgitation persisted after optimization and the heart team, including a geriatrician, agreed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Resynchronization takes priority.** The narrow ventricular complex lacks the electrical delay supporting resynchronization despite the low ejection fraction."
+          "body": ". Add cardiac resynchronization with pacing.** It requires a ventricular complex duration of at least 150 milliseconds, and his is 128. It would be right with duration of 150 or more, ejection fraction up to 35% and persistent symptoms on optimized therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age precludes a future device.** Functional status, expected survival and preferences guide selection, and age alone does not exclude later treatment."
+          "body": ". Start warfarin for the low ejection fraction.** Warfarin is reserved for a systemic arterial embolus, a mobile left ventricular thrombus or a left atrial appendage thrombus, and routine use in other circumstances is not recommended. A mobile left ventricular thrombus on imaging would make it right."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Primary prevention defibrillator implantation requires at least 40 days after infarction. Reassess ventricular function after optimization of medical therapy.**\n"
+        "text": "**Secondary mitral regurgitation is often load-dependent, so imaging taken at 6 kg above dry weight may overstate it. Reassess after diuretic and afterload optimization before considering any transcatheter repair.**\n"
       },
       {
         "options": [
@@ -555901,16 +555899,18 @@
         ]
       },
       {
-        "text": "\nTrap: Secondary prevention of coronary events after infarction differs from preventing recurrent arrest after a ventricular arrhythmia.\n\nReference · Hazzard 8e, ch. 76, p. 1184, McDonagh et al., European Heart Journal 2021, PDF p. 28, and Heidenreich et al., Circulation 2022, PDF p. 47."
+        "text": "\nTrap: Refer for transcatheter mitral repair is tempting because he stays breathless with moderate-to-severe regurgitation on maximally tolerated therapy, but the imaging was taken while overloaded and the regurgitation may be load-dependent.\n\nReference · Hazzard 8e, ch. 76, p. 1184."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, p. 1184, McDonagh et al., European Heart Journal 2021, PDF p. 28, and Heidenreich et al., Circulation 2022, PDF p. 47",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, p. 1184",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-61c6e05783f9e7768aaa0094",
@@ -556008,20 +556008,20 @@
     "id": "mcq-87f57599f7920ba9e683651a",
     "sourceIndex": 12257,
     "kind": "practice",
-    "q": "A 78-year-old with ejection fraction 31% has stable chronic obstructive pulmonary disease without active wheezing. After decongestion he is euvolemic, in sinus rhythm at 84 beats/min and normotensive. Which maintenance choice best addresses cardiac risk while limiting bronchospasm?",
+    "q": "An 81-year-old man with ejection fraction 30% has stable weight and clear lungs on furosemide. Resting sinus rate is 56 beats/min and systolic pressure 106 mm Hg. The electrocardiogram shows second-degree atrioventricular block. Bisoprolol 1.25 mg daily is proposed. Which statement best describes this plan?",
     "o": [
-      "Metoprolol tartrate",
-      "Daily atenolol",
-      "Daily bisoprolol",
-      "Oral ivabradine"
+      "Defer it because the resting rate is marked bradycardia.",
+      "Defer it because systolic pressure is too low.",
+      "Defer it because the conduction disturbance is advanced.",
+      "Defer it because his heart failure is decompensated."
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Stable obstructive lung disease permits cautious use of a cardioselective beta blocker. Start bisoprolol at 1.25 mg daily and monitor respiratory symptoms.**\n\n**A. Metoprolol tartrate.** The short-acting formulation can be used during titration, but the succinate formulation has the evidence for maintenance.\n**B. Daily atenolol.** Cardiac selectivity alone is insufficient because the heart failure survival advantage is not shared across beta blockers.\n**C. Daily bisoprolol.** Bisoprolol offers cardiac selectivity. It also has demonstrated survival benefit in systolic heart failure.\n**D. Oral ivabradine.** The resting rate is high enough for consideration, but a tolerated beta blocker should first be optimized.\n\nTrap: Metoprolol tartrate is a tempting short-acting choice, but its role during titration differs from the long-term use of metoprolol succinate.\n\nReference · Hazzard 8e, ch. 76, pp. 1179 and 1183, McDonagh et al., European Heart Journal 2021, PDF p. 73, and Heidenreich et al., Circulation 2022, PDF pp. 37 and 44–45.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1179 and 1183, McDonagh et al., European Heart Journal 2021, PDF p. 73, and Heidenreich et al., Circulation 2022, PDF pp. 37 and 44–45",
+    "explanation": "**Heart block beyond first degree is a listed contraindication to beta blockers, and second-degree atrioventricular block meets it. His rate of 56 beats/min and systolic pressure of 106 mm Hg are above the listed limits.**\n\n**A. Defer it because the resting rate is marked bradycardia.** The listed limit is a resting rate below 50 beats/min, and his is 56. It would be right if the rate were below 50 beats/min.\n**B. Defer it because systolic pressure is too low.** The listed limit is a systolic pressure below 90 to 100 mm Hg, and his is 106 mm Hg. It would be right if the pressure were below 90 mm Hg.\n**C. Defer it because the conduction disturbance is advanced.** Advanced heart block, meaning more than first degree, is a listed contraindication, and second-degree atrioventricular block exceeds first degree. This is the one listed limit he crosses.\n**D. Defer it because his heart failure is decompensated.** Severe decompensated heart failure is a contraindication, but stable weight and clear lungs show he is not decompensated. It would be right if he had pulmonary edema and rising weight.\n\nTrap: Deferring it for marked bradycardia is tempting because a resting rate of 56 beats/min feels slow, but the listed limit is a resting rate below 50 beats/min; the heart block is what rules out the drug.\n\nReference · Hazzard 8e, ch. 76, p. 1179",
+    "ref": "Hazzard 8e, ch. 76, p. 1179",
     "images": [],
     "topic": 18,
     "law": false,
@@ -556033,34 +556033,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Metoprolol tartrate.** The short-acting formulation can be used during titration, but the succinate formulation has the evidence for maintenance."
+          "body": ". Defer it because the resting rate is marked bradycardia.** The listed limit is a resting rate below 50 beats/min, and his is 56. It would be right if the rate were below 50 beats/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily atenolol.** Cardiac selectivity alone is insufficient because the heart failure survival advantage is not shared across beta blockers."
+          "body": ". Defer it because systolic pressure is too low.** The listed limit is a systolic pressure below 90 to 100 mm Hg, and his is 106 mm Hg. It would be right if the pressure were below 90 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily bisoprolol.** Bisoprolol offers cardiac selectivity. It also has demonstrated survival benefit in systolic heart failure."
+          "body": ". Defer it because the conduction disturbance is advanced.** Advanced heart block, meaning more than first degree, is a listed contraindication, and second-degree atrioventricular block exceeds first degree. This is the one listed limit he crosses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral ivabradine.** The resting rate is high enough for consideration, but a tolerated beta blocker should first be optimized."
+          "body": ". Defer it because his heart failure is decompensated.** Severe decompensated heart failure is a contraindication, but stable weight and clear lungs show he is not decompensated. It would be right if he had pulmonary edema and rising weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stable obstructive lung disease permits cautious use of a cardioselective beta blocker. Start bisoprolol at 1.25 mg daily and monitor respiratory symptoms.**\n"
+        "text": "**Heart block beyond first degree is a listed contraindication to beta blockers, and second-degree atrioventricular block meets it. His rate of 56 beats/min and systolic pressure of 106 mm Hg are above the listed limits.**\n"
       },
       {
         "options": [
@@ -556083,35 +556083,37 @@
         ]
       },
       {
-        "text": "\nTrap: Metoprolol tartrate is a tempting short-acting choice, but its role during titration differs from the long-term use of metoprolol succinate.\n\nReference · Hazzard 8e, ch. 76, pp. 1179 and 1183, McDonagh et al., European Heart Journal 2021, PDF p. 73, and Heidenreich et al., Circulation 2022, PDF pp. 37 and 44–45."
+        "text": "\nTrap: Deferring it for marked bradycardia is tempting because a resting rate of 56 beats/min feels slow, but the listed limit is a resting rate below 50 beats/min; the heart block is what rules out the drug.\n\nReference · Hazzard 8e, ch. 76, p. 1179"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1179 and 1183, McDonagh et al., European Heart Journal 2021, PDF p. 73, and Heidenreich et al., Circulation 2022, PDF pp. 37 and 44–45",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, p. 1179",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b56f19ef88408264db8b55ee",
     "sourceIndex": 12258,
     "kind": "practice",
-    "q": "A 76-year-old with type 2 diabetes takes metformin, empagliflozin and pioglitazone. She remains active without dyspnea, edema or hypoglycemia. Echocardiography shows a new ejection fraction of 46%. Estimated glomerular filtration rate is 58 mL/min/1.73 m². Which change best reduces her risk of symptomatic heart failure?",
+    "q": "A 79-year-old woman with ejection fraction 30% takes ramipril, carvedilol, spironolactone and furosemide, each titrated to target. She becomes dyspneic climbing one flight. Her pulse is 72 beats/min and her weight is at her established dry weight. Which change best relieves her symptoms?",
     "o": [
-      "Withdraw the biguanide",
-      "Hold the cotransport inhibitor",
-      "Add preventive loop diuresis",
-      "Replace the thiazolidinedione"
+      "Halve the carvedilol dose",
+      "Switch furosemide to torsemide",
+      "Add metolazone to furosemide",
+      "Add digoxin at a low dose"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid thiazolidinediones when ejection fraction falls below 50%. Pioglitazone can promote fluid retention before overt heart failure becomes apparent.**\n\n**A. Withdraw the biguanide.** Metformin can continue in stable patients with filtration above 30 mL/min/1.73 m², well below her current value.\n**B. Hold the cotransport inhibitor.** Empagliflozin helps prevent heart failure hospitalization in type 2 diabetes with asymptomatic cardiac dysfunction.\n**C. Add preventive loop diuresis.** Loop diuretics relieve established congestion and do not correct the avoidable drug exposure in this euvolemic patient.\n**D. Replace the thiazolidinedione.** Treatment can precipitate heart failure even in patients who initially have no symptoms of congestion.\n\nTrap: Withdrawing the biguanide confuses stable ventricular dysfunction with acute decompensation or severe renal impairment.\n\nReference · Hazzard 8e, ch. 76, pp. 1172–1173 and 1182, Heidenreich et al., Circulation 2022, PDF pp. 27 and 29, and American Diabetes Association, Diabetes Care 2026, recommendations 10.44c and 10.45, PDF p. 16.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1172–1173 and 1182, Heidenreich et al., Circulation 2022, PDF pp. 27 and 29, and American Diabetes Association, Diabetes Care 2026, recommendations 10.44c and 10.45, PDF p. 16",
+    "explanation": "**Low-dose digoxin is supported when symptoms persist despite appropriate doses of an angiotensin-converting enzyme inhibitor, β-blocker, mineralocorticoid receptor antagonist and diuretic; here weight is at dry weight, so volume is not the problem.**\n\n**A. Halve the carvedilol dose.** Excess β-blocker can worsen heart failure through negative inotropy, but her pulse of 72 beats/min gives no sign of excess. Reduction would be right if a slow pulse and worsening symptoms followed the β-blocker.\n**B. Switch furosemide to torsemide.** A bioavailable loop diuretic helps patients who respond poorly to furosemide, which has low bioavailability. Her weight is at dry weight, so no congestion remains to treat; it would be right with persisting edema on furosemide.\n**C. Add metolazone to furosemide.** Metolazone is added when congestion responds inadequately to a loop diuretic, and it can cause life-threatening hyponatremia and hypokalemia even after short-term use. With her weight at dry weight it adds risk without benefit.\n**D. Add digoxin at a low dose.** She remains symptomatic despite appropriate doses of an angiotensin-converting enzyme inhibitor, β-blocker, mineralocorticoid receptor antagonist and diuretic, the setting in which low-dose digoxin, aiming for serum concentrations of 0.5 to 0.9 ng/mL, is supported to control symptoms.\n\nTrap: Switching furosemide to torsemide looks like the next step for persistent dyspnea on a loop diuretic, but it corrects poor response in congestion, and her weight is at dry weight.\n\nReference · Hazzard 8e, ch. 76, pp. 1173 and 1182.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1173 and 1182",
     "images": [],
     "topic": 18,
     "law": false,
@@ -556123,34 +556125,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw the biguanide.** Metformin can continue in stable patients with filtration above 30 mL/min/1.73 m², well below her current value."
+          "body": ". Halve the carvedilol dose.** Excess β-blocker can worsen heart failure through negative inotropy, but her pulse of 72 beats/min gives no sign of excess. Reduction would be right if a slow pulse and worsening symptoms followed the β-blocker."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hold the cotransport inhibitor.** Empagliflozin helps prevent heart failure hospitalization in type 2 diabetes with asymptomatic cardiac dysfunction."
+          "body": ". Switch furosemide to torsemide.** A bioavailable loop diuretic helps patients who respond poorly to furosemide, which has low bioavailability. Her weight is at dry weight, so no congestion remains to treat; it would be right with persisting edema on furosemide."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add preventive loop diuresis.** Loop diuretics relieve established congestion and do not correct the avoidable drug exposure in this euvolemic patient."
+          "body": ". Add metolazone to furosemide.** Metolazone is added when congestion responds inadequately to a loop diuretic, and it can cause life-threatening hyponatremia and hypokalemia even after short-term use. With her weight at dry weight it adds risk without benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace the thiazolidinedione.** Treatment can precipitate heart failure even in patients who initially have no symptoms of congestion."
+          "body": ". Add digoxin at a low dose.** She remains symptomatic despite appropriate doses of an angiotensin-converting enzyme inhibitor, β-blocker, mineralocorticoid receptor antagonist and diuretic, the setting in which low-dose digoxin, aiming for serum concentrations of 0.5 to 0.9 ng/mL, is supported to control symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Avoid thiazolidinediones when ejection fraction falls below 50%. Pioglitazone can promote fluid retention before overt heart failure becomes apparent.**\n"
+        "text": "**Low-dose digoxin is supported when symptoms persist despite appropriate doses of an angiotensin-converting enzyme inhibitor, β-blocker, mineralocorticoid receptor antagonist and diuretic; here weight is at dry weight, so volume is not the problem.**\n"
       },
       {
         "options": [
@@ -556173,16 +556175,18 @@
         ]
       },
       {
-        "text": "\nTrap: Withdrawing the biguanide confuses stable ventricular dysfunction with acute decompensation or severe renal impairment.\n\nReference · Hazzard 8e, ch. 76, pp. 1172–1173 and 1182, Heidenreich et al., Circulation 2022, PDF pp. 27 and 29, and American Diabetes Association, Diabetes Care 2026, recommendations 10.44c and 10.45, PDF p. 16."
+        "text": "\nTrap: Switching furosemide to torsemide looks like the next step for persistent dyspnea on a loop diuretic, but it corrects poor response in congestion, and her weight is at dry weight.\n\nReference · Hazzard 8e, ch. 76, pp. 1173 and 1182."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1172–1173 and 1182, Heidenreich et al., Circulation 2022, PDF pp. 27 and 29, and American Diabetes Association, Diabetes Care 2026, recommendations 10.44c and 10.45, PDF p. 16",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 76, pp. 1173 and 1182",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6a61b97e223dc47df457ee2d",
@@ -565668,20 +565672,20 @@
     "id": "mcq-7a421c319a4935b3a99c6611",
     "sourceIndex": 7593,
     "kind": "practice",
-    "q": "A 72-year-old with type 2 diabetes takes maximally tolerated losartan. His urine albumin-to-creatinine ratio remains 380 mg/g and estimated filtration rate is 52 mL/min per 1.73 m². Potassium is normal. Empagliflozin and finerenone are available. Which strategy could provide additional kidney protection?",
+    "q": "A 76-year-old man with type 2 diabetes is independent in daily activities and takes losartan. Clinic pressure averages 152/86 mm Hg. Kidney function and albuminuria are unchanged from last year. He had a stroke 14 months ago. Which blood pressure target is best justified for him?",
     "o": [
-      "Add lisinopril to the present regimen",
-      "Concurrent initiation is a valid option",
-      "Withdraw losartan before adding either",
-      "Defer finerenone until filtration rises"
+      "Below 140/90 mm Hg, because most older adults share it",
+      "A higher systolic value, because of his poor health",
+      "130/80 mm Hg, because of prior cerebrovascular disease",
+      "130/80 mm Hg, because of progressing chronic kidney disease"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Starting empagliflozin and finerenone together is an option on established renin-angiotensin blockade. Check potassium one month after starting finerenone.**\n\n**A. Add lisinopril to the present regimen.** Combining two forms of renin-angiotensin blockade increases adverse events without additional kidney benefit.\n**B. Concurrent initiation is a valid option.** Concurrent initiation is an option with albuminuria of at least 100 mg/g and filtration of 30 to 90 mL/min per 1.73 m² on current blockade.\n**C. Withdraw losartan before adding either.** The combination recommendation applies to patients already taking a renin-angiotensin system inhibitor.\n**D. Defer finerenone until filtration rises.** Finerenone can be used for kidney protection in albuminuric disease with filtration of at least 25 mL/min per 1.73 m².\n\nTrap: Withdrawing losartan before adding either drug discards the background therapy on which the combination was evaluated.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2026, section 11, recommendations 11.8 and 11.9.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2026, section 11, recommendations 11.8 and 11.9",
+    "explanation": "**A previous stroke is a high-risk feature for which a lower blood pressure target such as 130/80 mm Hg can be considered. Most older adults with diabetes aim for below 140/90 mm Hg.**\n\n**A. Below 140/90 mm Hg, because most older adults share it.** This is the usual target, but a previous stroke is a named high-risk feature that supports a lower one. It would be the key if he had no stroke and no progressing kidney disease.\n**B. A higher systolic value, because of his poor health.** A higher systolic target may suit patients in poor health, but he is independent in daily activities. It would be the key if poor health, rather than a stroke, described him.\n**C. 130/80 mm Hg, because of prior cerebrovascular disease.** A stroke 14 months ago is a named high-risk feature, so a target of 130/80 mm Hg can be considered. Standing pressures must then be monitored to avoid orthostatic hypotension.\n**D. 130/80 mm Hg, because of progressing chronic kidney disease.** Progressing chronic kidney disease is also a named high-risk feature, but his kidney function and albuminuria are unchanged from last year. It would be the key if filtration were falling and albuminuria rising.\n\nTrap: Choosing below 140/90 mm Hg because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572",
+    "ref": "Hazzard 8e, Ch. 99, p. 1572",
     "images": [],
     "topic": 22,
     "law": false,
@@ -565690,42 +565694,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2026, section 11, recommendations 11.8 and 11.9",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 99, p. 1572",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add lisinopril to the present regimen.** Combining two forms of renin-angiotensin blockade increases adverse events without additional kidney benefit."
+          "body": ". Below 140/90 mm Hg, because most older adults share it.** This is the usual target, but a previous stroke is a named high-risk feature that supports a lower one. It would be the key if he had no stroke and no progressing kidney disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Concurrent initiation is a valid option.** Concurrent initiation is an option with albuminuria of at least 100 mg/g and filtration of 30 to 90 mL/min per 1.73 m² on current blockade."
+          "body": ". A higher systolic value, because of his poor health.** A higher systolic target may suit patients in poor health, but he is independent in daily activities. It would be the key if poor health, rather than a stroke, described him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdraw losartan before adding either.** The combination recommendation applies to patients already taking a renin-angiotensin system inhibitor."
+          "body": ". 130/80 mm Hg, because of prior cerebrovascular disease.** A stroke 14 months ago is a named high-risk feature, so a target of 130/80 mm Hg can be considered. Standing pressures must then be monitored to avoid orthostatic hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer finerenone until filtration rises.** Finerenone can be used for kidney protection in albuminuric disease with filtration of at least 25 mL/min per 1.73 m²."
+          "body": ". 130/80 mm Hg, because of progressing chronic kidney disease.** Progressing chronic kidney disease is also a named high-risk feature, but his kidney function and albuminuria are unchanged from last year. It would be the key if filtration were falling and albuminuria rising."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Starting empagliflozin and finerenone together is an option on established renin-angiotensin blockade. Check potassium one month after starting finerenone.**\n"
+        "text": "**A previous stroke is a high-risk feature for which a lower blood pressure target such as 130/80 mm Hg can be considered. Most older adults with diabetes aim for below 140/90 mm Hg.**\n"
       },
       {
         "options": [
@@ -565748,11 +565755,10 @@
         ]
       },
       {
-        "text": "\nTrap: Withdrawing losartan before adding either drug discards the background therapy on which the combination was evaluated.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2026, section 11, recommendations 11.8 and 11.9."
+        "text": "\nTrap: Choosing below 140/90 mm Hg because most older adults share it, but a previous stroke is a named high-risk feature that supports a lower target such as 130/80 mm Hg.\n\nReference · Hazzard 8e, Ch. 99, p. 1572"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6fc444838c5c456c352fdaac",
@@ -580918,20 +580924,20 @@
     "id": "mcq-7384cdeaba6d658feed5ec1e",
     "sourceIndex": 12324,
     "kind": "practice",
-    "q": "A 79-year-old with dementia names the 6 outfits in her wardrobe but repeatedly puts them back and becomes tearful. Once she settles on clothes, she dresses comfortably on her own. She wants to decide for herself. What should the aide change first?",
+    "q": "A 79-year-old with dementia is dressed by the same aide at 8 each morning. She cries as soon as the aide opens the wardrobe showing twelve items, before touching any clothes. What should the aide change first?",
     "o": [
-      "Prompt the names of items",
-      "Switch to softer fabrics",
-      "Demonstrate the next step",
-      "Limit the selection"
+      "Switch off the bedroom radio",
+      "Show two garments at a time",
+      "Give one-step spoken commands",
+      "Keep dressing at a fixed hour"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce the burden of choosing while retaining control over dressing. Present at most 2 choices at a time.**\n\n**A. Prompt the names of items.** Word cues help with naming difficulty, whereas she names the garments herself.\n**B. Switch to softer fabrics.** Sensory discomfort would appear when fabric touched her skin, whereas she wears the selected clothes comfortably.\n**C. Demonstrate the next step.** Breaking dressing into steps helps with sequencing, which she manages independently after choosing.\n**D. Limit the selection.** Her difficulty arises while comparing items, so a smaller selection lets her decide without having to sort through the entire wardrobe.\n\nTrap: Demonstrating the next step addresses sequencing, but her distress ends as soon as the selection is made.\n\nReference · Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Refusal to Change Clothing.",
-    "ref": "Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Refusal to Change Clothing",
+    "explanation": "**Distress that starts at the sight of twelve items is overload from too many decisions at once. Simple choices, no more than two at a time, fit this patient.**\n\n**A. Switch off the bedroom radio.** Removing noise helps when distractions interrupt an activity, whereas her tears start at the sight of the open wardrobe. It would be right if the crying began when a loud radio came on.\n**B. Show two garments at a time.** Offering simple choices, no more than two at a time, fits the twelve items that overwhelm her and still lets her decide for herself.\n**C. Give one-step spoken commands.** Simple commands of one or two steps help when she loses the sequence of dressing, whereas she cries before touching any clothes. It would be right if she stalled midway after the clothes were chosen.\n**D. Keep dressing at a fixed hour.** A structured, predictable routine is already in place because the same aide dresses her at 8 each morning. It would be right if the aide or the time changed from day to day.\n\nTrap: Giving one-step spoken commands is tempting because dressing is the activity involved, but she cries before touching any clothes, so the sequence of steps is not what overwhelms her.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6 (confusion or feeling overwhelmed with tasks and environment)",
+    "ref": "Hazzard 8e, ch. 60, p. 926, Table 60-6 (confusion or feeling overwhelmed with tasks and environment)",
     "images": [],
     "topic": 49,
     "law": false,
@@ -580943,34 +580949,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prompt the names of items.** Word cues help with naming difficulty, whereas she names the garments herself."
+          "body": ". Switch off the bedroom radio.** Removing noise helps when distractions interrupt an activity, whereas her tears start at the sight of the open wardrobe. It would be right if the crying began when a loud radio came on."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to softer fabrics.** Sensory discomfort would appear when fabric touched her skin, whereas she wears the selected clothes comfortably."
+          "body": ". Show two garments at a time.** Offering simple choices, no more than two at a time, fits the twelve items that overwhelm her and still lets her decide for herself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Demonstrate the next step.** Breaking dressing into steps helps with sequencing, which she manages independently after choosing."
+          "body": ". Give one-step spoken commands.** Simple commands of one or two steps help when she loses the sequence of dressing, whereas she cries before touching any clothes. It would be right if she stalled midway after the clothes were chosen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Limit the selection.** Her difficulty arises while comparing items, so a smaller selection lets her decide without having to sort through the entire wardrobe."
+          "body": ". Keep dressing at a fixed hour.** A structured, predictable routine is already in place because the same aide dresses her at 8 each morning. It would be right if the aide or the time changed from day to day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reduce the burden of choosing while retaining control over dressing. Present at most 2 choices at a time.**\n"
+        "text": "**Distress that starts at the sight of twelve items is overload from too many decisions at once. Simple choices, no more than two at a time, fit this patient.**\n"
       },
       {
         "options": [
@@ -580993,16 +580999,18 @@
         ]
       },
       {
-        "text": "\nTrap: Demonstrating the next step addresses sequencing, but her distress ends as soon as the selection is made.\n\nReference · Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Refusal to Change Clothing."
+        "text": "\nTrap: Giving one-step spoken commands is tempting because dressing is the activity involved, but she cries before touching any clothes, so the sequence of steps is not what overwhelms her.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6 (confusion or feeling overwhelmed with tasks and environment)"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 924–926, Tables 60-4 and 60-6. Israeli Ministry of Health, Behavioral Changes in People with Dementia 2023, Refusal to Change Clothing",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, p. 926, Table 60-6 (confusion or feeling overwhelmed with tasks and environment)",
+      "outcome": "VERIFIED",
+      "release": "v841",
+      "route": "unpark",
+      "changedAt": "2026-12-17T15:21:50+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ff3279cabf535a4a79141201",
