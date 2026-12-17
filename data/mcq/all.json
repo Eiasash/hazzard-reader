@@ -261067,7 +261067,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "Hazzard 8e, ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     }
   },
   {
@@ -262094,20 +262094,20 @@
     "id": "mcq-5d2cf4fa8dabff9111ae065d",
     "sourceIndex": 4816,
     "kind": "practice",
-    "q": "An 84-year-old woman has 2+ proteinuria on three urinalyses over six months, without blood or leukocytes. Her estimated filtration is 94 mL/min per 1.73 m², and she has no symptoms. Which classification best fits her?",
+    "q": "An 84-year-old woman in the clinic has 2+ proteinuria on 3 urinalyses over 6 months, without leukocytes, nitrites or blood. Her serum creatinine is normal and she has no symptoms. What is the best next step?",
     "o": [
-      "Stage 2 with kidney damage and a mild decrease",
-      "Stage 4 with kidney damage and severe decrease",
-      "Stage 1 with kidney damage and normal function",
-      "Stage 3A with kidney damage and moderate decrease"
+      "Record an aging change and recheck if her creatinine rises",
+      "Treat a presumed urinary infection and repeat the test",
+      "Look for an underlying cause with a full work-up now",
+      "Repeat the urinalysis and serum creatinine in one year"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n\n**A. Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89.\n**B. Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due.\n**C. Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94.\n**D. Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59.\n\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
-    "ref": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
+    "explanation": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n\n**A. Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis.\n**B. Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months.\n**C. Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now.\n**D. Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay.\n\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269.",
+    "ref": "Hazzard 8e, ch. 82, p. 1269",
     "images": [],
     "topic": 24,
     "law": false,
@@ -262117,46 +262117,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v838",
-      "route": "unpark",
+      "release": "v750",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
-      "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
+      "locator": "ch. 82, p. 1269",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-14T00:33:00+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89."
+          "body": ". Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due."
+          "body": ". Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94."
+          "body": ". Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59."
+          "body": ". Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n"
+        "text": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n"
       },
       {
         "options": [
@@ -262179,10 +262179,12 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)"
+        "text": "\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
   },
   {
     "id": "mcq-2332670d03255247e87aab6f",
@@ -264557,7 +264559,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -265093,7 +265095,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, ch. 92, pp. 1445–1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "content_changed": true
   },
@@ -265106,14 +265108,14 @@
       "Switch to olaparib alone",
       "Switch to nab-paclitaxel",
       "Switch to comfort care",
-      "Continue platinum cycles"
+      "Continue the platinum cycles"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n\n**A. Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks.\n**B. Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX.\n**C. Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival.\n**D. Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied.\n\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446.",
+    "explanation": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n\n**A. Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks.\n**B. Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX.\n**C. Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival.\n**D. Continue the platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied.\n\nTrap: Continue the platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446.",
     "ref": "Hazzard 8e, p. 1446",
     "images": [],
     "topic": 26,
@@ -265149,7 +265151,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied."
+          "body": ". Continue the platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied."
         }
       ]
     ],
@@ -265178,7 +265180,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446."
+        "text": "\nTrap: Continue the platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446."
       }
     ],
     "sourceChecked": {
@@ -265187,7 +265189,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "content_changed": true
   },
@@ -265790,7 +265792,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 95, Table 95-7",
       "locator": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "optionRationales": [
       [
@@ -571026,7 +571028,7 @@
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n\n**א. נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת.\n**ב. שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע.\n**ג. עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ־12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה.\n**ד. עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ־12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות.\n\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו־7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026.",
+    "explanation": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת למבוטחת עצמה (ציוות).**\n\n**א. נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת.\n**ב. שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע.\n**ג. עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ־12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה.\n**ד. עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ־12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות.\n\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו־7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026.",
     "ref": "המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026",
     "images": [],
     "topic": 35,
@@ -571040,7 +571042,7 @@
       "outcome": "VERIFIED",
       "release": "v838",
       "route": "unpark",
-      "changedAt": "2026-12-17T11:45:36+00:00"
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "optionRationales": [
       [
@@ -571074,7 +571076,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n"
+        "text": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת למבוטחת עצמה (ציוות).**\n"
       },
       {
         "options": [
@@ -578218,20 +578220,20 @@
     "id": "mcq-e7fdd928011c4c37fd43d628",
     "sourceIndex": 12371,
     "kind": "practice",
-    "q": "במרפאה בישראל נעזרים בנתוני מרשם האנשים עם מוגבלות לשנת 2025 לתכנון שירותי הנגשה. בני 65 ומעלה היו 42.2% מהרשומים. איזו מסקנה נכונה לגבי שיעורי הרישום לאחר חלוקה לפי גיל ומין?",
+    "q": "מטופלת בת 78 מגיעה למרפאה גריאטרית בישראל. לצורך תכנון שירותים הרופאה משווה, לפי נתוני 2025, בני 65 ומעלה בקבוצת המין של המטופלת לבני המין השני. איזה משפט מתאר בצורה הטובה ביותר את קבוצתה?",
     "o": [
-      "42.2% מבני 65 ומעלה כלולים במרשם",
-      "מגיל 80 השיעור גבוה יותר בנשים",
-      "בגיל 80 ומעלה רשומה כמחצית מהנשים",
-      "בגיל 65–79 שיעורי שני המינים זהים"
+      "שיעור המתגוררים עם בן או בת זוג בקבוצתה גבוה מזה שבקרב המין השני",
+      "שיעור המתגוררים בגפם בדירה בקבוצתה גבוה מזה שבקרב המין השני",
+      "שיעור העובדים במשרה מלאה, מבין המועסקים, בקבוצתה גבוה מזה שבקרב המין השני",
+      "שיעור המשתתפים בכוח העבודה בקבוצתה גבוה מזה שבקרב המין השני"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בקרב בני 80 ומעלה שיעור הנשים הרשומות היה 697.7 לאלף נשים לעומת 626.7 לאלף גברים. בגיל 65–79 כיוון הפער היה הפוך.**\n\n**א. 42.2% מבני 65 ומעלה כלולים במרשם.** השיעור 42.2% מתייחס לחלקם של בני 65 ומעלה בכלל הרשומים במרשם, והמכנה הוא כלל הרשומים בכל גיל.\n**ב. מגיל 80 השיעור גבוה יותר בנשים.** בקרב בנות 80 ומעלה נמנו 697.7 לאלף לעומת 626.7 לאלף בגברים בני אותו גיל.\n**ג. בגיל 80 ומעלה רשומה כמחצית מהנשים.** השיעור בנשים בנות 80 ומעלה היה 697.7 לאלף, כלומר קרוב לשבע עשיריות מהנשים בקבוצת גיל זו.\n**ד. בגיל 65–79 שיעורי שני המינים זהים.** בקבוצה זו שיעור הרשומים היה גבוה יותר בגברים, והיפוך כיוון הפער נצפה בגיל 80 ומעלה.\n\nמלכודת: המספר 42.2% מתייחס לגילם של הרשומים. שיעור הרישום בגיל מבוגר מחושב ביחס לאוכלוסייה באותו גיל.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק, תרשים 14 והערה 39, עמ׳ 22.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק, תרשים 14 והערה 39, עמ׳ 22",
+    "explanation": "**בשנת 2025 גרו בגפן כ־32% מהנשים בנות 65 ומעלה, לעומת כ־14% מהגברים, יותר מפי שניים. לכן שיעור המתגוררים בגפם גבוה בנשים, ושלושת המשפטים האחרים הפוכים בכיוונם.**\n\n**א. שיעור המתגוררים עם בן או בת זוג בקבוצתה גבוה מזה שבקרב המין השני.** עם בן זוג גרו כ־51% מהנשים לעומת כ־80% מהגברים, כלומר הכיוון הפוך. המשפט היה נכון אילו המטופל היה גבר.\n**ב. שיעור המתגוררים בגפם בדירה בקבוצתה גבוה מזה שבקרב המין השני.** כ־32% מהנשים בנות 65 ומעלה גרו בגפן לעומת כ־14% מהגברים, והפער גדול ומשפיע על תכנון תמיכה ביתית.\n**ג. שיעור העובדים במשרה מלאה, מבין המועסקים, בקבוצתה גבוה מזה שבקרב המין השני.** מבין המועסקים עבדו במשרה מלאה 34.8% מהנשים לעומת 65.5% מהגברים, ולכן המצב אצל נשים הפוך. המשפט היה נכון אילו המטופל היה גבר.\n**ד. שיעור המשתתפים בכוח העבודה בקבוצתה גבוה מזה שבקרב המין השני.** בכוח העבודה השתתפו 15.8% מהנשים לעומת 29.2% מהגברים, ולכן שיעור הנשים נמוך יותר. המשפט היה נכון אילו המטופל היה גבר.\n\nמלכודת: המשפט על המתגוררים עם בן או בת זוג מפתה כי הוא באותו נושא מגורים כמו התשובה הנכונה. אבל כ־51% מהנשים גרו עם בן זוג לעומת כ־80% מהגברים, ולכן דווקא אצל גברים השיעור גבוה יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק 2026, הסדרי מגורים (עמ׳ 9) ותכונות עבודה של בני 65 ומעלה (עמ׳ 16).",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק 2026, הסדרי מגורים (עמ׳ 9) ותכונות עבודה של בני 65 ומעלה (עמ׳ 16)",
     "images": [],
     "topic": 1,
     "law": false,
@@ -578240,42 +578242,45 @@
     "sourceType": "Yearbook",
     "sourceChecked": {
       "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק, תרשים 14 והערה 39, עמ׳ 22",
-      "outcome": "VERIFIED"
+      "locator": "הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק 2026, הסדרי מגורים (עמ׳ 9) ותכונות עבודה של בני 65 ומעלה (עמ׳ 16)",
+      "outcome": "VERIFIED",
+      "release": "v838",
+      "route": "unpark",
+      "changedAt": "2026-12-17T12:28:50+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". 42.2% מבני 65 ומעלה כלולים במרשם.** השיעור 42.2% מתייחס לחלקם של בני 65 ומעלה בכלל הרשומים במרשם, והמכנה הוא כלל הרשומים בכל גיל."
+          "body": ". שיעור המתגוררים עם בן או בת זוג בקבוצתה גבוה מזה שבקרב המין השני.** עם בן זוג גרו כ־51% מהנשים לעומת כ־80% מהגברים, כלומר הכיוון הפוך. המשפט היה נכון אילו המטופל היה גבר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". מגיל 80 השיעור גבוה יותר בנשים.** בקרב בנות 80 ומעלה נמנו 697.7 לאלף לעומת 626.7 לאלף בגברים בני אותו גיל."
+          "body": ". שיעור המתגוררים בגפם בדירה בקבוצתה גבוה מזה שבקרב המין השני.** כ־32% מהנשים בנות 65 ומעלה גרו בגפן לעומת כ־14% מהגברים, והפער גדול ומשפיע על תכנון תמיכה ביתית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". בגיל 80 ומעלה רשומה כמחצית מהנשים.** השיעור בנשים בנות 80 ומעלה היה 697.7 לאלף, כלומר קרוב לשבע עשיריות מהנשים בקבוצת גיל זו."
+          "body": ". שיעור העובדים במשרה מלאה, מבין המועסקים, בקבוצתה גבוה מזה שבקרב המין השני.** מבין המועסקים עבדו במשרה מלאה 34.8% מהנשים לעומת 65.5% מהגברים, ולכן המצב אצל נשים הפוך. המשפט היה נכון אילו המטופל היה גבר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". בגיל 65–79 שיעורי שני המינים זהים.** בקבוצה זו שיעור הרשומים היה גבוה יותר בגברים, והיפוך כיוון הפער נצפה בגיל 80 ומעלה."
+          "body": ". שיעור המשתתפים בכוח העבודה בקבוצתה גבוה מזה שבקרב המין השני.** בכוח העבודה השתתפו 15.8% מהנשים לעומת 29.2% מהגברים, ולכן שיעור הנשים נמוך יותר. המשפט היה נכון אילו המטופל היה גבר."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**בקרב בני 80 ומעלה שיעור הנשים הרשומות היה 697.7 לאלף נשים לעומת 626.7 לאלף גברים. בגיל 65–79 כיוון הפער היה הפוך.**\n"
+        "text": "**בשנת 2025 גרו בגפן כ־32% מהנשים בנות 65 ומעלה, לעומת כ־14% מהגברים, יותר מפי שניים. לכן שיעור המתגוררים בגפם גבוה בנשים, ושלושת המשפטים האחרים הפוכים בכיוונם.**\n"
       },
       {
         "options": [
@@ -578298,11 +578303,10 @@
         ]
       },
       {
-        "text": "\nמלכודת: המספר 42.2% מתייחס לגילם של הרשומים. שיעור הרישום בגיל מבוגר מחושב ביחס לאוכלוסייה באותו גיל.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק, תרשים 14 והערה 39, עמ׳ 22."
+        "text": "\nמלכודת: המשפט על המתגוררים עם בן או בת זוג מפתה כי הוא באותו נושא מגורים כמו התשובה הנכונה. אבל כ־51% מהנשים גרו עם בן זוג לעומת כ־80% מהגברים, ולכן דווקא אצל גברים השיעור גבוה יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, הודעה 344/2026, חודש האזרח הוותיק 2026, הסדרי מגורים (עמ׳ 9) ותכונות עבודה של בני 65 ומעלה (עמ׳ 16)."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ff08ca9a2b5011aab00e9759",
