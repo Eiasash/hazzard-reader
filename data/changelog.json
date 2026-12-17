@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v844",
+      "date": "2026-12-17",
+      "changes": [
+        "Housekeeping: 128 set-aside practice questions that repeat a question you already have are now marked as duplicates; nothing you study changes."
+      ]
+    },
+    {
       "version": "v843",
       "date": "2026-12-17",
       "changes": [
