@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v840",
+      "date": "2026-12-17",
+      "changes": [
+        "Fifteen parked questions return after rewriting and testing: dementia, pressure injuries, Parkinson disease, heart failure, diabetes, incontinence and behavior in dementia."
+      ]
+    },
+    {
       "version": "v839",
       "date": "2026-12-17",
       "changes": [
