@@ -132661,20 +132661,20 @@
     "id": "mcq-61805219d02938029927a162",
     "sourceIndex": 1573,
     "kind": "practice",
-    "q": "A 79-year-old man with mild Alzheimer dementia takes rivastigmine capsules 4.5 mg twice daily with meals and has tolerated that dose for 6 months. During a hospital transfer the prescription lapses for 4 full days. On the ward he is eating normally, weighs 58 kg and has a regular pulse of 72 per minute. The team will restart oral treatment today. If he tolerates every increase, how soon can he first return to his previous dose?",
+    "q": "A 76-year-old man with mild Alzheimer dementia starts rivastigmine capsules at 1.5 mg twice daily with meals. He tolerates every increase, and the team raises the dose at the earliest permitted time at each step. What is the highest dose he can have reached at the clinic visit 5 weeks after starting?",
     "o": [
-      "In 2 weeks",
-      "In 4 weeks",
-      "In 6 weeks",
-      "In 8 weeks"
+      "1.5 mg twice a day",
+      "3 mg twice daily",
+      "4.5 mg twice daily",
+      "6 mg twice daily"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**An interruption longer than 3 days requires restarting at 1.5 mg twice daily. Reaching 4.5 mg twice daily again takes at least 4 weeks.**\n\n**A. In 2 weeks.** Restarting one step below his former dose would be an option after a gap of at most 3 days. After this longer gap he can first reach 3 mg twice daily at that point.\n**B. In 4 weeks.** He needs at least 2 weeks at 1.5 mg twice daily and another 2 weeks at 3 mg twice daily.\n**C. In 6 weeks.** This allows time to reach 6 mg twice daily, one step above his previous regimen.\n**D. In 8 weeks.** In dementia associated with Parkinson disease the minimum interval between increases is 4 weeks, twice the interval for Alzheimer disease.\n\nTrap: Returning in 2 weeks assumes he can restart at 3 mg twice daily despite an interruption exceeding 3 days.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7, and rivastigmine tartrate capsules prescribing information, 2022, sections 2.1–2.3.",
-    "ref": "Hazzard 8e, ch. 59, p. 913, Table 59-7, and rivastigmine tartrate capsules prescribing information, 2022, sections 2.1–2.3",
+    "explanation": "**Each capsule step lasts at least 2 weeks, so 1.5 mg and 3 mg twice daily fill the first 4 weeks. At 5 weeks the highest dose he can have reached is 4.5 mg twice daily.**\n\n**A. 1.5 mg twice a day.** This is only the first step, lasting at least 2 weeks. It would be his highest dose only if the visit fell within the first 2 weeks.\n**B. 3 mg twice daily.** This is the step from 2 to 4 weeks. It would be the highest dose at a visit between 2 and 4 weeks after starting.\n**C. 4.5 mg twice daily.** At least 2 weeks at 1.5 mg and at least 2 weeks at 3 mg allow the step to 4.5 mg at 4 weeks. By 5 weeks he can be on it, and the next step needs a further 2 weeks.\n**D. 6 mg twice daily.** This needs at least 2 weeks at 4.5 mg, so the earliest is 6 weeks. It would be the highest dose at a visit 6 weeks or more after starting.\n\nTrap: 3 mg twice daily tempts a doctor who counts only the first 2-week step, but the 2 weeks at 3 mg end at 4 weeks, so 4.5 mg twice daily is already allowed at 5 weeks.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7 (rivastigmine capsules or oral solution, dose range and titration)",
+    "ref": "Hazzard 8e, ch. 59, p. 913, Table 59-7 (rivastigmine capsules or oral solution, dose range and titration)",
     "images": [],
     "topic": 40,
     "law": false,
@@ -132682,46 +132682,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7, and rivastigmine tartrate capsules prescribing information, 2022, sections 2.1–2.3",
+      "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7 (rivastigmine capsules or oral solution, dose range and titration)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". In 2 weeks.** Restarting one step below his former dose would be an option after a gap of at most 3 days. After this longer gap he can first reach 3 mg twice daily at that point."
+          "body": ". 1.5 mg twice a day.** This is only the first step, lasting at least 2 weeks. It would be his highest dose only if the visit fell within the first 2 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". In 4 weeks.** He needs at least 2 weeks at 1.5 mg twice daily and another 2 weeks at 3 mg twice daily."
+          "body": ". 3 mg twice daily.** This is the step from 2 to 4 weeks. It would be the highest dose at a visit between 2 and 4 weeks after starting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". In 6 weeks.** This allows time to reach 6 mg twice daily, one step above his previous regimen."
+          "body": ". 4.5 mg twice daily.** At least 2 weeks at 1.5 mg and at least 2 weeks at 3 mg allow the step to 4.5 mg at 4 weeks. By 5 weeks he can be on it, and the next step needs a further 2 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". In 8 weeks.** In dementia associated with Parkinson disease the minimum interval between increases is 4 weeks, twice the interval for Alzheimer disease."
+          "body": ". 6 mg twice daily.** This needs at least 2 weeks at 4.5 mg, so the earliest is 6 weeks. It would be the highest dose at a visit 6 weeks or more after starting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An interruption longer than 3 days requires restarting at 1.5 mg twice daily. Reaching 4.5 mg twice daily again takes at least 4 weeks.**\n"
+        "text": "**Each capsule step lasts at least 2 weeks, so 1.5 mg and 3 mg twice daily fill the first 4 weeks. At 5 weeks the highest dose he can have reached is 4.5 mg twice daily.**\n"
       },
       {
         "options": [
@@ -132744,12 +132744,10 @@
         ]
       },
       {
-        "text": "\nTrap: Returning in 2 weeks assumes he can restart at 3 mg twice daily despite an interruption exceeding 3 days.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7, and rivastigmine tartrate capsules prescribing information, 2022, sections 2.1–2.3."
+        "text": "\nTrap: 3 mg twice daily tempts a doctor who counts only the first 2-week step, but the 2 weeks at 3 mg end at 4 weeks, so 4.5 mg twice daily is already allowed at 5 weeks.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7 (rivastigmine capsules or oral solution, dose range and titration)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-51e7c34ecac76b0c5d7b65d4",
@@ -133963,20 +133961,20 @@
     "id": "mcq-0fa00a8f796ce4c97bf76804",
     "sourceIndex": 1587,
     "kind": "practice",
-    "q": "An 83-year-old man with Alzheimer dementia repeatedly empties drawers and replaces the contents. He also requests reassurance before appointments, rejects dressing assistance and makes impulsive purchases. His attention remains stable. Which behavior should the team track specifically as an aberrant motor symptom?",
+    "q": "An 84-year-old woman with Alzheimer dementia asks her daughter the same question about lunch every few minutes. She becomes upset each time her daughter leaves the room. Her attention is stable. Which neuropsychiatric domain best describes this behavior?",
     "o": [
-      "The clothing refusal",
-      "Emptying and refilling",
-      "The repeated purchases",
-      "The requests for support"
+      "Anxiety and worry",
+      "Motor disturbance",
+      "Agitation and aggression",
+      "Disinhibited behavior"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Rummaging and repeated handling of objects belong to motor disturbance. Repeatedly emptying and refilling drawers provides a specific target for an activity plan.**\n\n**A. The clothing refusal.** Rejecting assistance with dressing belongs to the agitation and aggression domain even without physical violence.\n**B. Emptying and refilling.** Repeated sorting and searching fit repetitive motor activity. Structured tasks involving repeated movements can draw on that ability.\n**C. The repeated purchases.** The key feature is impulsive spending, which belongs to disinhibition despite its repetition.\n**D. The requests for support.** Seeking reassurance ahead of a planned event points to anxiety rather than a repetitive movement pattern.\n\nTrap: The repeated purchases look like another repetitive habit, but impulsive spending identifies disinhibition.\n\nReference · Hazzard 8e, ch. 60, pp. 920–922, 926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2.",
-    "ref": "Hazzard 8e, ch. 60, pp. 920–922, 926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+    "explanation": "**Becoming upset when separated from the caregiver is a listed anxiety feature. It places her repeated questions in the anxiety domain rather than the agitation domain, where repetitive questions alone are listed.**\n\n**A. Anxiety and worry.** Easily becoming upset when separated from the caregiver is a listed anxiety feature, and it is the finding that places her behavior in this domain.\n**B. Motor disturbance.** This domain lists wandering, rummaging, pacing and doing things repeatedly, such as picking at things; it would be right if she picked at objects instead of asking questions.\n**C. Agitation and aggression.** Repetitive questions alone are listed under this domain, so it would be right if she asked the same question but also argued, shouted or rejected care, without distress at separation.\n**D. Disinhibited behavior.** This domain lists socially inappropriate comments, overfamiliarity with strangers and impulsive spending; it would be right if she spoke openly about private matters to strangers.\n\nTrap: Agitation and aggression is tempting because repetitive questions are listed under it, but her upset when the daughter leaves the room is an anxiety feature.\n\nReference · Hazzard 8e, ch. 60, p. 921, Table 60-1",
+    "ref": "Hazzard 8e, ch. 60, p. 921, Table 60-1",
     "images": [],
     "topic": 6,
     "law": false,
@@ -133987,46 +133985,46 @@
       49
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 920–922, 926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+      "locator": "Hazzard 8e, ch. 60, p. 921, Table 60-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The clothing refusal.** Rejecting assistance with dressing belongs to the agitation and aggression domain even without physical violence."
+          "body": ". Anxiety and worry.** Easily becoming upset when separated from the caregiver is a listed anxiety feature, and it is the finding that places her behavior in this domain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Emptying and refilling.** Repeated sorting and searching fit repetitive motor activity. Structured tasks involving repeated movements can draw on that ability."
+          "body": ". Motor disturbance.** This domain lists wandering, rummaging, pacing and doing things repeatedly, such as picking at things; it would be right if she picked at objects instead of asking questions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The repeated purchases.** The key feature is impulsive spending, which belongs to disinhibition despite its repetition."
+          "body": ". Agitation and aggression.** Repetitive questions alone are listed under this domain, so it would be right if she asked the same question but also argued, shouted or rejected care, without distress at separation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The requests for support.** Seeking reassurance ahead of a planned event points to anxiety rather than a repetitive movement pattern."
+          "body": ". Disinhibited behavior.** This domain lists socially inappropriate comments, overfamiliarity with strangers and impulsive spending; it would be right if she spoke openly about private matters to strangers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rummaging and repeated handling of objects belong to motor disturbance. Repeatedly emptying and refilling drawers provides a specific target for an activity plan.**\n"
+        "text": "**Becoming upset when separated from the caregiver is a listed anxiety feature. It places her repeated questions in the anxiety domain rather than the agitation domain, where repetitive questions alone are listed.**\n"
       },
       {
         "options": [
@@ -134049,12 +134047,10 @@
         ]
       },
       {
-        "text": "\nTrap: The repeated purchases look like another repetitive habit, but impulsive spending identifies disinhibition.\n\nReference · Hazzard 8e, ch. 60, pp. 920–922, 926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2."
+        "text": "\nTrap: Agitation and aggression is tempting because repetitive questions are listed under it, but her upset when the daughter leaves the room is an anxiety feature.\n\nReference · Hazzard 8e, ch. 60, p. 921, Table 60-1"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-c1177cc032062edbcaba35ad",
@@ -154208,20 +154204,20 @@
     "id": "mcq-67c458af53bc98c9fc6c684e",
     "sourceIndex": 1805,
     "kind": "practice",
-    "q": "A 79-year-old man with heart failure and an ejection fraction of 30% gets winded on one flight of stairs, needs two pillows to sleep, and has crackles at both lung bases and pitting swelling to the knees after gaining 4 kg in 2 weeks. He already takes sacubitril/valsartan, carvedilol and dapagliflozin. Furosemide 40 mg daily is started, and he asks what this new tablet will do for him. Which answer is most accurate?",
+    "q": "A 79-year-old man with heart failure and reduced ejection fraction starts furosemide 40 mg daily. After four days his weight is down 2 kg, crackles and pitting edema to the knees persist, and creatinine has risen from 1.1 to 1.4 mg/dL. Blood pressure is 124/72 seated and standing. What is the best next step?",
     "o": [
-      "It will lower his risk of sudden cardiac death",
-      "It will relieve his edema and breathlessness",
-      "It will reverse the enlargement of his heart",
-      "It will keep his potassium and magnesium steady"
+      "Increase the loop diuretic dose and recheck creatinine in three days",
+      "Switch to bumetanide and recheck creatinine in three days",
+      "Stop the loop diuretic and recheck creatinine in three days",
+      "Add metolazone to the loop diuretic and recheck creatinine in three days"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Diuretics are the most effective agents for relieving pulmonary congestion and edema and improve dyspnea, but no data suggest a mortality benefit.** Their main hazards are electrolyte disturbances, including hypokalemia, hyponatremia and hypomagnesemia.\n\n**A. It will lower his risk of sudden cardiac death.** No data suggest a mortality benefit from diuretics, whereas long-term beta-blockade with carvedilol is what reduces total mortality and sudden cardiac death.\n**B. It will relieve his edema and breathlessness.** Diuretics are the most effective agents for relieving pulmonary congestion and edema, which explain his crackles, swelling and orthopnea, even though no data show a mortality benefit.\n**C. It will reverse the enlargement of his heart.** Diuretics relieve volume overload without changing the course of the disease, whereas long-term beta-blockade is what improves left ventricular function.\n**D. It will keep his potassium and magnesium steady.** Loop diuretics lower potassium and magnesium, and older patients are at greater risk of serious diuretic-induced electrolyte disturbances, so levels are monitored as the dose is adjusted.\n\nTrap: A lower risk of sudden cardiac death tempts because most of his other heart failure drugs reduce mortality, but no data show a mortality benefit from diuretics, which relieve congestion.\n\nReference · Hazzard 8e, pp. 1179, 1182.",
-    "ref": "Hazzard 8e, pp. 1179, 1182",
+    "explanation": "**Persistent congestion with no sign of low volume means the creatinine rise may reflect resolved hemodilution, so diuretic titration continues rather than stops.**\n\n**A. Increase the loop diuretic dose and recheck creatinine in three days.** Persistent crackles and knee-level edema show he is not yet euvolemic, and furosemide 40 mg leaves room within the typical range of 20 to 160 mg daily. Seated and standing pressures are the same, with no dizziness to suggest overdiuresis, so titration continues with creatinine rechecked.\n**B. Switch to bumetanide and recheck creatinine in three days.** A better-absorbed loop diuretic is for a patient who fails to respond adequately to furosemide. He has lost 2 kg, so he is responding, and the switch would be right if weight and edema had not changed.\n**C. Stop the loop diuretic and recheck creatinine in three days.** Creatinine can rise during diuresis as hemodilution resolves, so the rise alone is not diuretic injury, and stopping leaves persistent congestion at the expense of symptoms, quality of life and hospitalization risk. Stopping would be right if he were dizzy and lightheaded from overdiuresis.\n**D. Add metolazone to the loop diuretic and recheck creatinine in three days.** Metolazone is added for an inadequate response to a loop diuretic, and it can cause a brisk diuresis with life-threatening hyponatremia and hypokalemia even after short use. He is still responding to the loop diuretic, so this step is premature.\n\nTrap: Stop the loop diuretic and recheck creatinine in three days tempts because creatinine rose from 1.1 to 1.4 mg/dL, but the rise can reflect resolved hemodilution, and with crackles and edema persisting, withholding the diuretic leaves him congested.\n\nReference · Hazzard 8e, p. 1182.",
+    "ref": "Hazzard 8e, p. 1182",
     "images": [],
     "topic": 19,
     "law": false,
@@ -154229,46 +154225,46 @@
     "chapterTitle": "Heart Failure",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v716",
-      "route": "fix78-harden",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "pp. 1179, 1182",
+      "locator": "Hazzard 8e, p. 1182",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T18:19:00+02:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It will lower his risk of sudden cardiac death.** No data suggest a mortality benefit from diuretics, whereas long-term beta-blockade with carvedilol is what reduces total mortality and sudden cardiac death."
+          "body": ". Increase the loop diuretic dose and recheck creatinine in three days.** Persistent crackles and knee-level edema show he is not yet euvolemic, and furosemide 40 mg leaves room within the typical range of 20 to 160 mg daily. Seated and standing pressures are the same, with no dizziness to suggest overdiuresis, so titration continues with creatinine rechecked."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It will relieve his edema and breathlessness.** Diuretics are the most effective agents for relieving pulmonary congestion and edema, which explain his crackles, swelling and orthopnea, even though no data show a mortality benefit."
+          "body": ". Switch to bumetanide and recheck creatinine in three days.** A better-absorbed loop diuretic is for a patient who fails to respond adequately to furosemide. He has lost 2 kg, so he is responding, and the switch would be right if weight and edema had not changed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It will reverse the enlargement of his heart.** Diuretics relieve volume overload without changing the course of the disease, whereas long-term beta-blockade is what improves left ventricular function."
+          "body": ". Stop the loop diuretic and recheck creatinine in three days.** Creatinine can rise during diuresis as hemodilution resolves, so the rise alone is not diuretic injury, and stopping leaves persistent congestion at the expense of symptoms, quality of life and hospitalization risk. Stopping would be right if he were dizzy and lightheaded from overdiuresis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It will keep his potassium and magnesium steady.** Loop diuretics lower potassium and magnesium, and older patients are at greater risk of serious diuretic-induced electrolyte disturbances, so levels are monitored as the dose is adjusted."
+          "body": ". Add metolazone to the loop diuretic and recheck creatinine in three days.** Metolazone is added for an inadequate response to a loop diuretic, and it can cause a brisk diuresis with life-threatening hyponatremia and hypokalemia even after short use. He is still responding to the loop diuretic, so this step is premature."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diuretics are the most effective agents for relieving pulmonary congestion and edema and improve dyspnea, but no data suggest a mortality benefit.** Their main hazards are electrolyte disturbances, including hypokalemia, hyponatremia and hypomagnesemia.\n"
+        "text": "**Persistent congestion with no sign of low volume means the creatinine rise may reflect resolved hemodilution, so diuretic titration continues rather than stops.**\n"
       },
       {
         "options": [
@@ -154291,12 +154287,10 @@
         ]
       },
       {
-        "text": "\nTrap: A lower risk of sudden cardiac death tempts because most of his other heart failure drugs reduce mortality, but no data show a mortality benefit from diuretics, which relieve congestion.\n\nReference · Hazzard 8e, pp. 1179, 1182."
+        "text": "\nTrap: Stop the loop diuretic and recheck creatinine in three days tempts because creatinine rose from 1.1 to 1.4 mg/dL, but the rise can reflect resolved hemodilution, and with crackles and edema persisting, withholding the diuretic leaves him congested.\n\nReference · Hazzard 8e, p. 1182."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-700a54841a0c7944134254e9",
@@ -182846,20 +182840,20 @@
     "id": "mcq-717f7c02f5ae5ffcf92f0b9e",
     "sourceIndex": 2431,
     "kind": "practice",
-    "q": "An 85-year-old man in a surgical ward has a stage 4 ischial pressure injury that remains open after 6 weeks of pressure relief. Rough bone is palpable. A drainage swab grew Proteus, while a quantitative wound-bed specimen yielded Staphylococcus aureus. Magnetic resonance imaging is equivocal for osteomyelitis. He is afebrile with stable vital signs and adjacent skin of normal color and temperature. Operative assessment is planned tomorrow. Which finding should determine whether he needs prolonged systemic treatment?",
+    "q": "An 84-year-old woman in a nursing home has a stage 4 sacral pressure injury, unchanged after 6 weeks of pressure relief. Drainage has increased and turned yellow. Soft red granulation tissue covers the whole base. What is the best next step?",
     "o": [
-      "Quantitative wound tissue culture",
-      "Repeat culture of wound drainage",
-      "Interval magnetic resonance imaging",
-      "Histology and culture of bone"
+      "Quantitative swab culture of the wound bed",
+      "Bone biopsy with histology and culture",
+      "Hyperbaric oxygen therapy in a chamber",
+      "Fecal diversion with a diverting colostomy"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Palpable rough bone raises suspicion of osteomyelitis. Bone histology and culture provide the decisive evidence before prolonged antibiotic therapy.**\n\n**A. Quantitative wound tissue culture.** A tissue sample assesses infection in the wound bed. It cannot establish that the same bacteria are invading the underlying bone.\n**B. Repeat culture of wound drainage.** Matching the previous Proteus isolate could reflect repeated sampling of surface contamination rather than bone infection.\n**C. Interval magnetic resonance imaging.** Noninvasive tests have lower diagnostic accuracy than direct bone sampling, especially important when the existing scan is equivocal.\n**D. Histology and culture of bone.** Suspected osteomyelitis requires histologic assessment and culture from bone itself. Its treatment should target the organisms identified there.\n\nTrap: Quantitative wound tissue culture is useful for local wound infection, but the treatment decision depends on whether infection extends into bone. That requires sampling the deeper site.\n\nReference · Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.3, 3.7 and 3.8.",
-    "ref": "Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.3, 3.7 and 3.8",
+    "explanation": "**A stage 4 injury that is not healing should be evaluated for infection, preferably by a quantitative swab or tissue biopsy of the wound bed. Palpable or visible bone, the strongest clinical indicator of osteomyelitis, is absent here.**\n\n**A. Quantitative swab culture of the wound bed.** Levine's technique uses light pressure on the wound bed to draw wound fluid and determine tissue bioburden, unlike a drainage culture, which shows only surface contamination. Increasing yellow drainage in a stalled stage 4 injury calls for this infection evaluation.\n**B. Bone biopsy with histology and culture.** Osteomyelitis has been reported in 32% of stage 4 injuries, and its strongest indicator is palpable soft or rough bone or visible bone, which a base covered by granulation tissue does not show. It would be the key if rough bone were palpable.\n**C. Hyperbaric oxygen therapy in a chamber.** It is an adjunct for chronic refractory osteomyelitis and for a failing or threatened flap after surgical reconstruction, and neither is present here. It would be the key if a flap placed after reconstruction were failing.\n**D. Fecal diversion with a diverting colostomy.** It is considered when exposure to fecal matter cannot be controlled and the injury is contaminated by it, and nothing here shows stool soiling the injury. It would be the key if stool exposure could not be controlled.\n\nTrap: Bone biopsy with histology and culture tempts because osteomyelitis occurs in 32% of stage 4 injuries, but without palpable or visible bone the next step is the quantitative swab of the wound bed.\n\nReference · Hazzard 8e, ch. 46, p. 695",
+    "ref": "Hazzard 8e, ch. 46, p. 695",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182868,46 +182862,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.3, 3.7 and 3.8",
+      "locator": "Hazzard 8e, ch. 46, p. 695",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Quantitative wound tissue culture.** A tissue sample assesses infection in the wound bed. It cannot establish that the same bacteria are invading the underlying bone."
+          "body": ". Quantitative swab culture of the wound bed.** Levine's technique uses light pressure on the wound bed to draw wound fluid and determine tissue bioburden, unlike a drainage culture, which shows only surface contamination. Increasing yellow drainage in a stalled stage 4 injury calls for this infection evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat culture of wound drainage.** Matching the previous Proteus isolate could reflect repeated sampling of surface contamination rather than bone infection."
+          "body": ". Bone biopsy with histology and culture.** Osteomyelitis has been reported in 32% of stage 4 injuries, and its strongest indicator is palpable soft or rough bone or visible bone, which a base covered by granulation tissue does not show. It would be the key if rough bone were palpable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interval magnetic resonance imaging.** Noninvasive tests have lower diagnostic accuracy than direct bone sampling, especially important when the existing scan is equivocal."
+          "body": ". Hyperbaric oxygen therapy in a chamber.** It is an adjunct for chronic refractory osteomyelitis and for a failing or threatened flap after surgical reconstruction, and neither is present here. It would be the key if a flap placed after reconstruction were failing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Histology and culture of bone.** Suspected osteomyelitis requires histologic assessment and culture from bone itself. Its treatment should target the organisms identified there."
+          "body": ". Fecal diversion with a diverting colostomy.** It is considered when exposure to fecal matter cannot be controlled and the injury is contaminated by it, and nothing here shows stool soiling the injury. It would be the key if stool exposure could not be controlled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palpable rough bone raises suspicion of osteomyelitis. Bone histology and culture provide the decisive evidence before prolonged antibiotic therapy.**\n"
+        "text": "**A stage 4 injury that is not healing should be evaluated for infection, preferably by a quantitative swab or tissue biopsy of the wound bed. Palpable or visible bone, the strongest clinical indicator of osteomyelitis, is absent here.**\n"
       },
       {
         "options": [
@@ -182930,31 +182924,29 @@
         ]
       },
       {
-        "text": "\nTrap: Quantitative wound tissue culture is useful for local wound infection, but the treatment decision depends on whether infection extends into bone. That requires sampling the deeper site.\n\nReference · Hazzard 8e, ch. 46, p. 695, and Wound Healing Society 2023 update, guidelines 3.3, 3.7 and 3.8."
+        "text": "\nTrap: Bone biopsy with histology and culture tempts because osteomyelitis occurs in 32% of stage 4 injuries, but without palpable or visible bone the next step is the quantitative swab of the wound bed.\n\nReference · Hazzard 8e, ch. 46, p. 695"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-be5c4a3f5dd7a38ef810e625",
     "sourceIndex": 2432,
     "kind": "practice",
-    "q": "An 80-year-old woman in rehabilitation has a 3 cm heel pressure wound. The dry, adherent black covering has been protected in a suspension boot for 2 weeks. Arterial assessment confirms adequate perfusion. Today the center remains dry, but the lateral edge lifts over a tender fluctuant pocket and releases a little pus. Temperature is 36.8 °C and leukocyte count is normal. Alongside infection management and continued pressure relief, which local approach is now most appropriate?",
+    "q": "A 76-year-old man, bedbound after a stroke, has a stage 4 sacral pressure injury. Yellow slough covers a third of the bed and drainage is light. A probe at the edge enters a tunnel whose end cannot be reached. Which local approach is most appropriate?",
     "o": [
-      "Observation with daily inspection",
-      "Sharp debridement and drainage",
-      "Autolysis under an occlusive cover",
-      "Enzymatic removal with collagenase"
+      "Collagenase ointment over the slough",
+      "Surgical excision of nonviable tissue",
+      "Occlusive dressing to promote autolysis",
+      "Monofilament pad wiping of the wound bed"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Infected heel eschar requires debridement even when the patient is afebrile. The pocket needs opening for drainage even when the center looks dry.**\n\n**A. Observation with daily inspection.** An intact dry covering can be monitored when local inflammation and drainage are absent, but this wound now drains pus.\n**B. Sharp debridement and drainage.** Purulence beneath the edge requires drainage. Sharp removal permits rapid access to the collection in this adequately perfused heel.\n**C. Autolysis under an occlusive cover.** Occlusion is unsuitable for an untreated pocket of infection that requires drainage.\n**D. Enzymatic removal with collagenase.** A conservative approach fits a stalled wound without acute infection. Enzymatic removal is slower than sharp access to trapped pus.\n\nTrap: Observation with daily inspection is attractive because the center remains dry, but purulent drainage at the edge invalidates the stable-eschar exception.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 690, 695–696. Wound Healing Society guidelines for treatment of pressure ulcers, 2023 update, guidelines 3.9 and 4.4.",
-    "ref": "Hazzard 8e, ch. 46, pp. 688, 690, 695–696. Wound Healing Society guidelines for treatment of pressure ulcers, 2023 update, guidelines 3.9 and 4.4",
+    "explanation": "**A pressure injury should be surgically debrided when the degree of undermining, sinus tract or tunneling cannot be determined. This patient's tunnel of unknown extent meets that criterion.**\n\n**A. Collagenase ointment over the slough.** Enzymatic ointments are more conservative than sharp removal and are recommended for stagnant wounds that are not acutely infected, but a tunnel whose extent cannot be determined is an indication for surgical removal. It would be the key if the bed had no undermining or tunneling.\n**B. Surgical excision of nonviable tissue.** Surgical debridement is indicated when the degree of undermining and sinus tract or tunneling cannot be determined, and it is the most rapid form of debridement. The tunnel found by the probe makes it the right choice here.\n**C. Occlusive dressing to promote autolysis.** Autolytic debridement is contraindicated in large pressure injuries with undermining and sinus tracts, and it is slower to clean a wound than other methods. It would be an option for a well-nourished patient with a wound that has no tunnel, untreated infection or extensive necrosis.\n**D. Monofilament pad wiping of the wound bed.** A monofilament or microfiber pad removes slough and devitalized tissue, but a tunnel of unknown extent calls for surgical debridement instead. It would suit slough over a flat bed without undermining or tunneling.\n\nTrap: Collagenase ointment over the slough is tempting because enzymatic removal is the conservative method for slough in a wound without acute infection, but a tunnel whose end cannot be reached calls for surgical removal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
+    "ref": "Hazzard 8e, ch. 46, pp. 695–696",
     "images": [],
     "topic": 10,
     "law": false,
@@ -182963,46 +182955,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 688, 690, 695–696. Wound Healing Society guidelines for treatment of pressure ulcers, 2023 update, guidelines 3.9 and 4.4",
+      "locator": "Hazzard 8e, ch. 46, pp. 695–696",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Observation with daily inspection.** An intact dry covering can be monitored when local inflammation and drainage are absent, but this wound now drains pus."
+          "body": ". Collagenase ointment over the slough.** Enzymatic ointments are more conservative than sharp removal and are recommended for stagnant wounds that are not acutely infected, but a tunnel whose extent cannot be determined is an indication for surgical removal. It would be the key if the bed had no undermining or tunneling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sharp debridement and drainage.** Purulence beneath the edge requires drainage. Sharp removal permits rapid access to the collection in this adequately perfused heel."
+          "body": ". Surgical excision of nonviable tissue.** Surgical debridement is indicated when the degree of undermining and sinus tract or tunneling cannot be determined, and it is the most rapid form of debridement. The tunnel found by the probe makes it the right choice here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Autolysis under an occlusive cover.** Occlusion is unsuitable for an untreated pocket of infection that requires drainage."
+          "body": ". Occlusive dressing to promote autolysis.** Autolytic debridement is contraindicated in large pressure injuries with undermining and sinus tracts, and it is slower to clean a wound than other methods. It would be an option for a well-nourished patient with a wound that has no tunnel, untreated infection or extensive necrosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Enzymatic removal with collagenase.** A conservative approach fits a stalled wound without acute infection. Enzymatic removal is slower than sharp access to trapped pus."
+          "body": ". Monofilament pad wiping of the wound bed.** A monofilament or microfiber pad removes slough and devitalized tissue, but a tunnel of unknown extent calls for surgical debridement instead. It would suit slough over a flat bed without undermining or tunneling."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Infected heel eschar requires debridement even when the patient is afebrile. The pocket needs opening for drainage even when the center looks dry.**\n"
+        "text": "**A pressure injury should be surgically debrided when the degree of undermining, sinus tract or tunneling cannot be determined. This patient's tunnel of unknown extent meets that criterion.**\n"
       },
       {
         "options": [
@@ -183025,12 +183017,10 @@
         ]
       },
       {
-        "text": "\nTrap: Observation with daily inspection is attractive because the center remains dry, but purulent drainage at the edge invalidates the stable-eschar exception.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 690, 695–696. Wound Healing Society guidelines for treatment of pressure ulcers, 2023 update, guidelines 3.9 and 4.4."
+        "text": "\nTrap: Collagenase ointment over the slough is tempting because enzymatic removal is the conservative method for slough in a wound without acute infection, but a tunnel whose end cannot be reached calls for surgical removal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-238976b0d84f94072a9bf892",
@@ -183128,20 +183118,20 @@
     "id": "mcq-6d53273815468ec2af3497d2",
     "sourceIndex": 2434,
     "kind": "practice",
-    "q": "An 88-year-old man in hospice has a large stage 4 sacral pressure injury. A highly absorbent dressing contains the drainage, but odor still limits family visits. He is afebrile and the surrounding skin is unchanged. His pain score rises from 2 to 9 during wound care despite premedication. He wants relief before his family arrives but asks that today's intact dressing remain undisturbed until tomorrow. Which intervention can meet both goals?",
+    "q": "An 88-year-old man has a stage 4 sacral pressure injury that remains open after debridement. The bed is clean and his nutrition is adequate. He is enrolled in hospice, with comfort as the goal of care. Which treatment is most appropriate for the injury?",
     "o": [
-      "Topical metronidazole",
-      "Activated charcoal",
-      "Hypochlorite solution",
-      "Iodine wound cleanser"
+      "Negative pressure wound therapy",
+      "Surgical referral for flap closure",
+      "Highly absorptive dressing",
+      "Exogenous growth factor therapy"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Activated charcoal can adsorb odor from outside an intact dressing, sparing him another painful dressing change.**\n\n**A. Topical metronidazole.** This treatment can control malodorous drainage but requires access to the wound bed for application.\n**B. Activated charcoal.** A charcoal layer over the existing cover addresses odor without exposing the wound bed.\n**C. Hypochlorite solution.** Antiseptic cleansing can neutralize odor, but it requires exposing the wound and can increase pain.\n**D. Iodine wound cleanser.** Iodine can help with odor during wound cleansing, whereas he wants to postpone direct wound care.\n\nTrap: Topical metronidazole treats odor at its source, but it must reach the wound beneath the cover he wants left intact.\n\nReference · Hazzard 8e, ch. 46, pp. 697–698, and Wound Healing Society 2023 update, guideline 8.10.",
-    "ref": "Hazzard 8e, ch. 46, pp. 697–698, and Wound Healing Society 2023 update, guideline 8.10",
+    "explanation": "**Hospice care of a pressure injury aims at comfort and limiting its impact without intent to heal, so highly absorptive dressings are used to reduce the frequency of dressing changes.**\n\n**A. Negative pressure wound therapy.** It applies vacuum to reduce wound volume in an injury free of necrotic tissue after debridement, which is a healing aim that does not fit comfort-only care. It would be right if he wanted healing and the debrided bed still had poor granulation tissue or excess exudate despite moist wound care.\n**B. Surgical referral for flap closure.** Flap surgery is considered for a full-thickness wound that has failed to heal, and comfort-only care has no intent to close the wound. It would be right if closure were the goal and healing had failed despite adequate nutrition, risk factor control and offloading.\n**C. Highly absorptive dressing.** Palliative care dresses the injury with highly absorptive dressings to reduce the frequency of dressing changes, which serves a man enrolled in hospice whose goal is comfort.\n**D. Exogenous growth factor therapy.** Growth factors improve healing when the bed is clean and free of infection and nutrition is adequate, and his bed meets this, but a healing therapy does not serve a comfort-only goal. It would be right if healing were the goal and comorbid conditions were controlled.\n\nTrap: Negative pressure wound therapy is tempting because the clean debrided bed meets its prerequisite, but the goal of care is comfort without intent to heal, so reducing the frequency of changes comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 697–698",
+    "ref": "Hazzard 8e, ch. 46, pp. 697–698",
     "images": [],
     "topic": 10,
     "law": false,
@@ -183149,46 +183139,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 697–698, and Wound Healing Society 2023 update, guideline 8.10",
+      "locator": "Hazzard 8e, ch. 46, pp. 697–698",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical metronidazole.** This treatment can control malodorous drainage but requires access to the wound bed for application."
+          "body": ". Negative pressure wound therapy.** It applies vacuum to reduce wound volume in an injury free of necrotic tissue after debridement, which is a healing aim that does not fit comfort-only care. It would be right if he wanted healing and the debrided bed still had poor granulation tissue or excess exudate despite moist wound care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Activated charcoal.** A charcoal layer over the existing cover addresses odor without exposing the wound bed."
+          "body": ". Surgical referral for flap closure.** Flap surgery is considered for a full-thickness wound that has failed to heal, and comfort-only care has no intent to close the wound. It would be right if closure were the goal and healing had failed despite adequate nutrition, risk factor control and offloading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypochlorite solution.** Antiseptic cleansing can neutralize odor, but it requires exposing the wound and can increase pain."
+          "body": ". Highly absorptive dressing.** Palliative care dresses the injury with highly absorptive dressings to reduce the frequency of dressing changes, which serves a man enrolled in hospice whose goal is comfort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Iodine wound cleanser.** Iodine can help with odor during wound cleansing, whereas he wants to postpone direct wound care."
+          "body": ". Exogenous growth factor therapy.** Growth factors improve healing when the bed is clean and free of infection and nutrition is adequate, and his bed meets this, but a healing therapy does not serve a comfort-only goal. It would be right if healing were the goal and comorbid conditions were controlled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Activated charcoal can adsorb odor from outside an intact dressing, sparing him another painful dressing change.**\n"
+        "text": "**Hospice care of a pressure injury aims at comfort and limiting its impact without intent to heal, so highly absorptive dressings are used to reduce the frequency of dressing changes.**\n"
       },
       {
         "options": [
@@ -183211,12 +183201,10 @@
         ]
       },
       {
-        "text": "\nTrap: Topical metronidazole treats odor at its source, but it must reach the wound beneath the cover he wants left intact.\n\nReference · Hazzard 8e, ch. 46, pp. 697–698, and Wound Healing Society 2023 update, guideline 8.10."
+        "text": "\nTrap: Negative pressure wound therapy is tempting because the clean debrided bed meets its prerequisite, but the goal of care is comfort without intent to heal, so reducing the frequency of changes comes first.\n\nReference · Hazzard 8e, ch. 46, pp. 697–698"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-4b596b9b45143301d1dbc87c",
@@ -183316,20 +183304,20 @@
     "id": "mcq-1904407ac923c5e35093bc75",
     "sourceIndex": 2436,
     "kind": "practice",
-    "q": "A 90-year-old woman requires a second assessment of a trochanteric pressure wound initially obscured by slough. After debridement the cavity measures 4 cm deep. Most of its floor consists of yellow fat with scattered granulation. A thin white sheet at one margin is confirmed to be the connective tissue investing the underlying muscle. A small remnant of slough lies on the opposite wall. Which anatomical finding determines the definitive stage?",
+    "q": "An 84-year-old woman's ischial pressure injury has widened over three weeks. It is now 5 cm deep with 3 cm of undermining and drains heavily. Probing reaches a base of yellow fat. How should the injury be staged now?",
     "o": [
-      "The exposed yellow fat",
-      "The pale peripheral band",
-      "The measured cavity depth",
-      "The residual wall slough"
+      "Stage 4 pressure injury",
+      "Unstageable pressure injury",
+      "Deep tissue pressure injury",
+      "Stage 3 pressure injury"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Exposed fascia establishes stage 4 even if fat covers most of the floor and the underlying muscle remains covered.**\n\n**A. The exposed yellow fat.** Exposed adipose tissue can establish stage 3. The deepest confirmed structure takes precedence over the largest visible area.\n**B. The pale peripheral band.** A sheet investing muscle is fascia. Its exposure meets the stage 4 criterion even over a small area.\n**C. The measured cavity depth.** Depth in centimeters varies with the amount of adipose tissue, so 4 cm cannot identify the deepest anatomical layer involved.\n**D. The residual wall slough.** Slough prevents staging when it obscures the extent of loss, whereas the opposite margin already demonstrates fascia.\n\nTrap: The exposed yellow fat dominates the bed, but a small area of deeper exposure sets the stage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1 and Edsberg et al., J Wound Ostomy Continence Nurs 2016, Glossary.",
-    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1 and Edsberg et al., J Wound Ostomy Continence Nurs 2016, Glossary",
+    "explanation": "**Stage follows the deepest tissue exposed, and a wound is restaged only when deeper layers become exposed; a wider, deeper, undermined wound with fat at its base remains stage 3.**\n\n**A. Stage 4 pressure injury.** Stage 4 requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage or bone; this base is fat, so the 5 cm depth and the undermining do not qualify. It would be right if bone were palpable at the base.\n**B. Unstageable pressure injury.** This applies when slough or eschar obscures the extent of tissue loss; here probing reaches the base, so the deepest layer is known. It would be right if slough covered the base.\n**C. Deep tissue pressure injury.** This describes intact or nonintact skin with persistent maroon or purple discoloration or a blood-filled blister, and visible subcutaneous tissue already indicates full-thickness loss. It would be right if the skin were intact and maroon.\n**D. Stage 3 pressure injury.** Full-thickness skin loss with visible fat is stage 3, and depth varies by location, with undermining possible and deep wounds expected where adiposity is significant. No deeper layer is exposed, so the stage does not change.\n\nTrap: Stage 4 pressure injury is tempting because the wound is wider, deeper and undermined, but the stage is set by the deepest tissue exposed, not by size or depth in centimeters.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
     "images": [],
     "topic": 10,
     "law": false,
@@ -183337,46 +183325,46 @@
     "chapterTitle": "Pressure Injuries",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-2",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1 and Edsberg et al., J Wound Ostomy Continence Nurs 2016, Glossary",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:30:03+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The exposed yellow fat.** Exposed adipose tissue can establish stage 3. The deepest confirmed structure takes precedence over the largest visible area."
+          "body": ". Stage 4 pressure injury.** Stage 4 requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage or bone; this base is fat, so the 5 cm depth and the undermining do not qualify. It would be right if bone were palpable at the base."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The pale peripheral band.** A sheet investing muscle is fascia. Its exposure meets the stage 4 criterion even over a small area."
+          "body": ". Unstageable pressure injury.** This applies when slough or eschar obscures the extent of tissue loss; here probing reaches the base, so the deepest layer is known. It would be right if slough covered the base."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The measured cavity depth.** Depth in centimeters varies with the amount of adipose tissue, so 4 cm cannot identify the deepest anatomical layer involved."
+          "body": ". Deep tissue pressure injury.** This describes intact or nonintact skin with persistent maroon or purple discoloration or a blood-filled blister, and visible subcutaneous tissue already indicates full-thickness loss. It would be right if the skin were intact and maroon."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The residual wall slough.** Slough prevents staging when it obscures the extent of loss, whereas the opposite margin already demonstrates fascia."
+          "body": ". Stage 3 pressure injury.** Full-thickness skin loss with visible fat is stage 3, and depth varies by location, with undermining possible and deep wounds expected where adiposity is significant. No deeper layer is exposed, so the stage does not change."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exposed fascia establishes stage 4 even if fat covers most of the floor and the underlying muscle remains covered.**\n"
+        "text": "**Stage follows the deepest tissue exposed, and a wound is restaged only when deeper layers become exposed; a wider, deeper, undermined wound with fat at its base remains stage 3.**\n"
       },
       {
         "options": [
@@ -183399,12 +183387,10 @@
         ]
       },
       {
-        "text": "\nTrap: The exposed yellow fat dominates the bed, but a small area of deeper exposure sets the stage.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1. National Pressure Injury Advisory Panel, Pressure Injury Stages 2016, p. 1 and Edsberg et al., J Wound Ostomy Continence Nurs 2016, Glossary."
+        "text": "\nTrap: Stage 4 pressure injury is tempting because the wound is wider, deeper and undermined, but the stage is set by the deepest tissue exposed, not by size or depth in centimeters.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-21255ba4f39019f88b3f3298",
@@ -517592,20 +517578,20 @@
     "id": "mcq-fdd2ddb703dcf9a50090f154",
     "sourceIndex": 7299,
     "kind": "practice",
-    "q": "A 79-year-old optician has stopped working after 18 months of errors. He repeats questions and forgets where he left his tools. He now needs help fastening his coat because he cannot align the sleeves with his arms. Despite normal visual acuity, he misses objects directly in front of him. His son reports new indifference to others and marked loss of initiative. Testing confirms poor acquisition and retention, with preserved language and planning. How many distinct domains are affected when applying the clinical criteria for all-cause dementia?",
+    "q": "A 76-year-old retired teacher has an insidious two-year decline in daily function, confirmed by her daughter. Delayed recall is mildly reduced. Her most striking difficulty is perceiving several objects at once and recognizing neighbors' faces. Which pattern best describes her probable Alzheimer dementia?",
     "o": [
-      "A total of 2",
-      "A total of 3",
-      "A total of 4",
-      "A total of 5"
+      "Language word-finding presentation",
+      "Visuospatial presentation",
+      "Amnestic recall presentation",
+      "Executive dysfunction presentation"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The clinical dementia criterion requires at least two domains. The history identifies three through impaired new learning, spatial processing and behavior.**\n\n**A. A total of 2.** Counting memory and spatial deficits alone omits personality and behavior, which count even with preserved planning.\n**B. A total of 3.** Repetition and misplacing tools reflect one memory deficit. Clothing orientation and visual search share a spatial domain, and behavioral change contributes another.\n**C. A total of 4.** Loss of empathy and loss of initiative belong to the same behavioral category rather than separate domains.\n**D. A total of 5.** Separating visual search from clothing orientation and empathy from motivation would split two domains twice.\n\nTrap: A total of 4 may seem plausible if loss of initiative is counted apart from empathy, but both are behavioral features.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 and McKhann et al., Alzheimers Dement 2011, section 2.",
-    "ref": "Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 and McKhann et al., Alzheimers Dement 2011, section 2",
+    "explanation": "**Probable Alzheimer dementia is classified by the most prominent deficit. Trouble seeing several objects at once and recognizing faces is spatial cognition, so this is the visuospatial presentation.**\n\n**A. Language word-finding presentation.** It would be right if word finding were the most prominent deficit; here the leading difficulties are perceiving several objects at once and recognizing faces.\n**B. Visuospatial presentation.** The most prominent deficits are in spatial cognition, including poor object and face recognition and inability to perceive multiple visual elements simultaneously, and the mildly reduced recall supplies the other domain that must be present.\n**C. Amnestic recall presentation.** It is the most common presentation, but it requires impaired learning and recall to be the most prominent deficit; here recall is only mildly reduced.\n**D. Executive dysfunction presentation.** It would be right if impaired reasoning, judgment and problem solving were the most prominent deficits; here they are not the leading problem.\n\nTrap: Amnestic recall presentation tempts because it is the most common presentation and recall is mildly reduced, but the most prominent deficit decides the type, and here it is spatial.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 (McKhann et al., Alzheimers Dement 2011)",
+    "ref": "Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 (McKhann et al., Alzheimers Dement 2011)",
     "images": [],
     "topic": 6,
     "law": false,
@@ -517613,46 +517599,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "v840",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 and McKhann et al., Alzheimers Dement 2011, section 2",
+      "locator": "Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 (McKhann et al., Alzheimers Dement 2011)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A total of 2.** Counting memory and spatial deficits alone omits personality and behavior, which count even with preserved planning."
+          "body": ". Language word-finding presentation.** It would be right if word finding were the most prominent deficit; here the leading difficulties are perceiving several objects at once and recognizing faces."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A total of 3.** Repetition and misplacing tools reflect one memory deficit. Clothing orientation and visual search share a spatial domain, and behavioral change contributes another."
+          "body": ". Visuospatial presentation.** The most prominent deficits are in spatial cognition, including poor object and face recognition and inability to perceive multiple visual elements simultaneously, and the mildly reduced recall supplies the other domain that must be present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A total of 4.** Loss of empathy and loss of initiative belong to the same behavioral category rather than separate domains."
+          "body": ". Amnestic recall presentation.** It is the most common presentation, but it requires impaired learning and recall to be the most prominent deficit; here recall is only mildly reduced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A total of 5.** Separating visual search from clothing orientation and empathy from motivation would split two domains twice."
+          "body": ". Executive dysfunction presentation.** It would be right if impaired reasoning, judgment and problem solving were the most prominent deficits; here they are not the leading problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The clinical dementia criterion requires at least two domains. The history identifies three through impaired new learning, spatial processing and behavior.**\n"
+        "text": "**Probable Alzheimer dementia is classified by the most prominent deficit. Trouble seeing several objects at once and recognizing faces is spatial cognition, so this is the visuospatial presentation.**\n"
       },
       {
         "options": [
@@ -517675,12 +517661,10 @@
         ]
       },
       {
-        "text": "\nTrap: A total of 4 may seem plausible if loss of initiative is counted apart from empathy, but both are behavioral features.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 and McKhann et al., Alzheimers Dement 2011, section 2."
+        "text": "\nTrap: Amnestic recall presentation tempts because it is the most common presentation and recall is mildly reduced, but the most prominent deficit decides the type, and here it is spatial.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 901, Table 59-1 (McKhann et al., Alzheimers Dement 2011)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-7f8621126e4a6083e90ac5fc",
@@ -524858,20 +524842,20 @@
     "id": "mcq-ecca9426b723e22c342da97e",
     "sourceIndex": 12013,
     "kind": "practice",
-    "q": "A 74-year-old with progressive dementia accurately describes his wife's face and voice but insists an identical substitute visits him. He holds this belief when she is present and when she is away. Attention is stable and testing confirms recognition of other familiar faces. Which phenomenon best explains his conviction?",
+    "q": "An 87-year-old man with moderate dementia is agitated several evenings a week for 3 months. His attention testing today matches a clinic visit 6 months ago. During episodes he crouches and shouts that shells are falling. Which assessment is most appropriate next?",
     "o": [
-      "Impaired facial recognition",
-      "Delusional misidentification",
-      "A formed visual hallucination",
-      "Fluctuating delirious confusion"
+      "Rate mood with the Cornell Scale for Depression in Dementia",
+      "Test for infection, metabolic imbalance, medication withdrawal",
+      "Ask caregivers how long he naps by day and wakes at night",
+      "Ask relatives about earlier traumatic events in his life"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Believing a familiar person has been replaced by an identical impostor is delusional misidentification. The person is present, but the belief about identity is false.**\n\n**A. Impaired facial recognition.** Agnosia can prevent recognition of familiar people but does not explain the persistent conviction that someone has replaced his wife.\n**B. Delusional misidentification.** He perceives the visitor and forms a fixed false belief about who she is.\n**C. A formed visual hallucination.** A hallucination would involve seeing someone absent from the room, whereas his wife actually visits.\n**D. Fluctuating delirious confusion.** A stable belief with maintained attention differs from an acute fluctuating disturbance of cognition.\n\nTrap: Impaired facial recognition may cause errors about familiar people, but the enduring belief in a substitute goes beyond failure to recognize.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 63, p. 983. Cummings et al., Am J Geriatr Psychiatry 2020, Table 3.",
-    "ref": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 63, p. 983. Cummings et al., Am J Geriatr Psychiatry 2020, Table 3",
+    "explanation": "**Agitation in which a patient with dementia acts out a remote frightening scene suggests reexperienced traumatic memories, so the clinician asks about past trauma before treating the behavior.**\n\n**A. Rate mood with the Cornell Scale for Depression in Dementia.** Depression in dementia often presents with agitation, irritability and anxiety, and validated scales such as the Cornell scale measure it. It would be right if he were tearful and called himself a failure who deserves punishment.\n**B. Test for infection, metabolic imbalance, medication withdrawal.** These causes are sought when delirium is suspected after a sudden drop or fluctuation of cognition. It would be right if the agitation had begun within days and his attention fluctuated, but his attention matches the visit 6 months ago.\n**C. Ask caregivers how long he naps by day and wakes at night.** Excessive daytime napping and excessive nighttime awakening are listed nighttime behaviors in dementia. It would be right if he slept for much of the day and woke repeatedly at night, but his episodes carry frightening content.\n**D. Ask relatives about earlier traumatic events in his life.** Patients with posttraumatic stress disorder may become agitated when reexperiencing painful memories, and in dementia these episodes are hard to tell from reality because remote memory is preserved. His crouching and shouting about falling shells fit this, and clinicians should routinely ask about trauma in agitated patients with dementia.\n\nTrap: Testing for infection, metabolic imbalance, medication withdrawal is the usual first response to agitation in dementia, but his attention matches the visit 6 months ago and his shouting about falling shells points to reexperienced memories.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923.",
+    "ref": "Hazzard 8e, ch. 60, pp. 921, 923",
     "images": [],
     "topic": 6,
     "law": false,
@@ -524883,34 +524867,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired facial recognition.** Agnosia can prevent recognition of familiar people but does not explain the persistent conviction that someone has replaced his wife."
+          "body": ". Rate mood with the Cornell Scale for Depression in Dementia.** Depression in dementia often presents with agitation, irritability and anxiety, and validated scales such as the Cornell scale measure it. It would be right if he were tearful and called himself a failure who deserves punishment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delusional misidentification.** He perceives the visitor and forms a fixed false belief about who she is."
+          "body": ". Test for infection, metabolic imbalance, medication withdrawal.** These causes are sought when delirium is suspected after a sudden drop or fluctuation of cognition. It would be right if the agitation had begun within days and his attention fluctuated, but his attention matches the visit 6 months ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A formed visual hallucination.** A hallucination would involve seeing someone absent from the room, whereas his wife actually visits."
+          "body": ". Ask caregivers how long he naps by day and wakes at night.** Excessive daytime napping and excessive nighttime awakening are listed nighttime behaviors in dementia. It would be right if he slept for much of the day and woke repeatedly at night, but his episodes carry frightening content."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fluctuating delirious confusion.** A stable belief with maintained attention differs from an acute fluctuating disturbance of cognition."
+          "body": ". Ask relatives about earlier traumatic events in his life.** Patients with posttraumatic stress disorder may become agitated when reexperiencing painful memories, and in dementia these episodes are hard to tell from reality because remote memory is preserved. His crouching and shouting about falling shells fit this, and clinicians should routinely ask about trauma in agitated patients with dementia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Believing a familiar person has been replaced by an identical impostor is delusional misidentification. The person is present, but the belief about identity is false.**\n"
+        "text": "**Agitation in which a patient with dementia acts out a remote frightening scene suggests reexperienced traumatic memories, so the clinician asks about past trauma before treating the behavior.**\n"
       },
       {
         "options": [
@@ -524933,19 +524917,21 @@
         ]
       },
       {
-        "text": "\nTrap: Impaired facial recognition may cause errors about familiar people, but the enduring belief in a substitute goes beyond failure to recognize.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923 and ch. 63, p. 983. Cummings et al., Am J Geriatr Psychiatry 2020, Table 3."
+        "text": "\nTrap: Testing for infection, metabolic imbalance, medication withdrawal is the usual first response to agitation in dementia, but his attention matches the visit 6 months ago and his shouting about falling shells points to reexperienced memories.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 923."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 921, 923 and ch. 63, p. 983. Cummings et al., Am J Geriatr Psychiatry 2020, Table 3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 60, pp. 921, 923",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "topics": [
       49
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d7d36bd3a390083f34a47649",
@@ -536980,20 +536966,20 @@
     "id": "mcq-728f5c6f61cfaecf6bb6fc38",
     "sourceIndex": 12039,
     "kind": "practice",
-    "q": "A 74-year-old man with Parkinson disease has persistent painful diabetic neuropathy and moderate depression. Burning in both feet persists throughout his levodopa cycle despite good motor control. Renal and hepatic function are normal. Which single drug best addresses both problems?",
+    "q": "A 77-year-old man with Parkinson disease wakes at 03:00 most nights, unable to turn over in bed, and stays awake until his first morning tablet restores movement. Which treatment best improves his sleep?",
     "o": [
-      "Gabapentin",
-      "Sertraline",
-      "Mirtazapine",
-      "Duloxetine"
+      "Low-dose mirtazapine at bedtime",
+      "Clonazepam at bedtime",
+      "Levodopa dose added at bedtime",
+      "Low-dose quetiapine at bedtime"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Duloxetine can treat neuropathic pain and is particularly useful when depression coexists in Parkinson disease.**\n\n**A. Gabapentin.** This is another preferred option for neuropathic pain, but it does not address the depressive episode.\n**B. Sertraline.** This antidepressant can help moderate depression with lethargy, but it lacks the preferred dual role for neuropathic pain.\n**C. Mirtazapine.** A depressive episode with prominent insomnia or agitation would favor this agent more than the present pain syndrome.\n**D. Duloxetine.** The continuous neuropathic pain and concurrent depression favor a drug that can treat both conditions.\n\nTrap: Gabapentin fits the pain syndrome, but coexisting depression favors an antidepressant with neuropathic efficacy.\n\nReference · Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders.",
-    "ref": "Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders",
+    "explanation": "**Waking at night unable to move means levodopa effect is lost overnight, so a bedtime levodopa dose is the matching treatment; insomnia in Parkinson disease must be treated by its specific cause.**\n\n**A. Low-dose mirtazapine at bedtime.** It is used for sleep-onset insomnia, but this man wakes because bradykinesia returns overnight. It would be right if his difficulty were falling asleep.\n**B. Clonazepam at bedtime.** It is the mainstay for dream enactment behavior with injury, which is not his problem, and it risks cognitive side effects and falls. It would be right if he acted out dreams.\n**C. Levodopa dose added at bedtime.** Levodopa has a short serum half-life, so its effect is often lost in the middle of the night, with worsening bradykinesia and nocturnal arousals. A bedtime dose is useful.\n**D. Low-dose quetiapine at bedtime.** It may help demented patients who have neurobehavioral disturbances at night. It would be right if he were demented and agitated at night rather than immobile.\n\nTrap: Low-dose mirtazapine at bedtime is the usual sedating choice for Parkinson insomnia, but it treats sleep-onset insomnia and leaves the overnight loss of levodopa effect untreated.\n\nReference · Hazzard 8e, p. 947.",
+    "ref": "Hazzard 8e, p. 947",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537005,34 +536991,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gabapentin.** This is another preferred option for neuropathic pain, but it does not address the depressive episode."
+          "body": ". Low-dose mirtazapine at bedtime.** It is used for sleep-onset insomnia, but this man wakes because bradykinesia returns overnight. It would be right if his difficulty were falling asleep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sertraline.** This antidepressant can help moderate depression with lethargy, but it lacks the preferred dual role for neuropathic pain."
+          "body": ". Clonazepam at bedtime.** It is the mainstay for dream enactment behavior with injury, which is not his problem, and it risks cognitive side effects and falls. It would be right if he acted out dreams."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mirtazapine.** A depressive episode with prominent insomnia or agitation would favor this agent more than the present pain syndrome."
+          "body": ". Levodopa dose added at bedtime.** Levodopa has a short serum half-life, so its effect is often lost in the middle of the night, with worsening bradykinesia and nocturnal arousals. A bedtime dose is useful."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Duloxetine.** The continuous neuropathic pain and concurrent depression favor a drug that can treat both conditions."
+          "body": ". Low-dose quetiapine at bedtime.** It may help demented patients who have neurobehavioral disturbances at night. It would be right if he were demented and agitated at night rather than immobile."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Duloxetine can treat neuropathic pain and is particularly useful when depression coexists in Parkinson disease.**\n"
+        "text": "**Waking at night unable to move means levodopa effect is lost overnight, so a bedtime levodopa dose is the matching treatment; insomnia in Parkinson disease must be treated by its specific cause.**\n"
       },
       {
         "options": [
@@ -537055,16 +537041,18 @@
         ]
       },
       {
-        "text": "\nTrap: Gabapentin fits the pain syndrome, but coexisting depression favors an antidepressant with neuropathic efficacy.\n\nReference · Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders."
+        "text": "\nTrap: Low-dose mirtazapine at bedtime is the usual sedating choice for Parkinson insomnia, but it treats sleep-onset insomnia and leaves the overnight loss of levodopa effect untreated.\n\nReference · Hazzard 8e, p. 947."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 945, 947, 1063 and Höglinger et al., Neurol Res Pract 2024, PMC11157782, Pain and Affective disorders",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, p. 947",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2e096d46583b1e6af688e007",
@@ -537160,110 +537148,20 @@
     "id": "mcq-bcad2ae9ed5d8f6005ec7700",
     "sourceIndex": 12041,
     "kind": "practice",
-    "q": "A 76-year-old man with Parkinson disease and documented detrusor overactivity has severe urge leakage despite behavioral and oral therapy. He lives alone, has difficulty fastening buttons and empties his bladder normally. What should the team verify before offering bladder botulinum toxin injections?",
+    "q": "A 77-year-old man with Parkinson disease has urgency incontinence and nocturia. He manages his own buttons and zippers. Post-void bladder ultrasound shows 450 mL of residual urine on three consecutive visits. What is the best next step?",
     "o": [
-      "Ability to complete a diary",
-      "Ability to self-catheterize",
-      "Capacity to monitor weight",
-      "Tolerance of mirabegron"
-    ],
-    "c": 1,
-    "accepted": [
-      1
-    ],
-    "t": "Hazzard",
-    "explanation": "**Even with normal baseline emptying, motor and cognitive abilities must permit intermittent self-catheterization if retention develops after bladder injection.**\n\n**A. Ability to complete a diary.** A diary helps guide behavioral treatment, but recording voids does not establish the dexterity needed if emptying worsens.\n**B. Ability to self-catheterize.** His hand difficulty could prevent the procedure he might need to perform after treatment.\n**C. Capacity to monitor weight.** Weight monitoring is relevant to desmopressin for nocturnal polyuria, a different treatment pathway.\n**D. Tolerance of mirabegron.** Severe hypertension can limit mirabegron use, but suitability for this oral alternative does not establish procedural safety.\n\nTrap: Completing a diary suggests organizational ability, but it does not demonstrate the manual skills needed for self-catheterization.\n\nReference · Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1.",
-    "ref": "Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1",
-    "images": [],
-    "topic": 40,
-    "law": false,
-    "chapter": "61",
-    "chapterTitle": "Parkinson Disease and Related Disorders",
-    "sourceType": "Hazzard practice",
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Ability to complete a diary.** A diary helps guide behavioral treatment, but recording voids does not establish the dexterity needed if emptying worsens."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Ability to self-catheterize.** His hand difficulty could prevent the procedure he might need to perform after treatment."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Capacity to monitor weight.** Weight monitoring is relevant to desmopressin for nocturnal polyuria, a different treatment pathway."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Tolerance of mirabegron.** Severe hypertension can limit mirabegron use, but suitability for this oral alternative does not establish procedural safety."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Even with normal baseline emptying, motor and cognitive abilities must permit intermittent self-catheterization if retention develops after bladder injection.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Completing a diary suggests organizational ability, but it does not demonstrate the manual skills needed for self-catheterization.\n\nReference · Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1."
-      }
-    ],
-    "sourceChecked": {
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 714–715, 947, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.2.4 and 5.5.1",
-      "outcome": "VERIFIED"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
-  },
-  {
-    "id": "mcq-1369d752a8d6eb710ba7456a",
-    "sourceIndex": 12042,
-    "kind": "practice",
-    "q": "A 73-year-old man with Parkinson disease awakens to pass large volumes despite limiting evening drinks. A 3-day diary shows normal daily output, 43% overnight. He voids comfortably by day and empties well. Venous insufficiency causes ankle swelling that disappears by morning. Which measure best targets the cause?",
-    "o": [
-      "Elevate his legs during the day",
-      "Start trospium in the evening",
-      "Extend overnight levodopa cover",
-      "Arrange timed assisted voiding"
+      "Intermittent catheterization",
+      "Trial of mirabegron therapy",
+      "Alpha-adrenergic blocker use",
+      "Chronic indwelling catheter"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Fluid accumulated in dependent legs can drive nocturnal polyuria. Elevating the legs during the day addresses this contributor.**\n\n**A. Elevate his legs during the day.** Leg elevation addresses the venous edema that resolves overnight. At age 73 his overnight fraction of 43% exceeds the 33% threshold for nocturnal polyuria.\n**B. Start trospium in the evening.** Trospium targets reduced bladder capacity, whereas he passes large volumes and stores urine comfortably by day.\n**C. Extend overnight levodopa cover.** Loss of levodopa effect causes awakenings with worsening bradykinesia, which would not explain the nighttime excess of urine.\n**D. Arrange timed assisted voiding.** Assistance addresses difficulty reaching a toilet, whereas the diary identifies a shift in urine production.\n\nTrap: Trospium targets a common bladder problem in Parkinson disease, but the large voids point away from reduced capacity.\n\nReference · Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction.",
-    "ref": "Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
+    "explanation": "**A residual of 450 mL on three visits exceeds the 200–300 mL range of high residual urine, where drugs usually fail; his intact hand function makes intermittent catheterization the next step.**\n\n**A. Intermittent catheterization.** It manages retention with overflow incontinence, done by the patient or a caregiver two to four or more times daily, aiming for a residual below about 300 to 400 mL. His 450 mL exceeds that, and his hand function makes it practical.\n**B. Trial of mirabegron therapy.** Drug treatment of incontinence with a high residual is usually not efficacious. A beta-3 agonist would suit urgency with a low residual and controlled blood pressure.\n**C. Alpha-adrenergic blocker use.** Alpha blockers can be first-line for urgency in older men, but with residuals consistently above 200–300 mL they may not avoid catheter drainage. They would be right with a low residual and prostatic symptoms.\n**D. Chronic indwelling catheter.** It is reserved for retention that cannot be managed practically with intermittent catheterization and carries higher risks. It would be right if he had no hand function or help to catheterize.\n\nTrap: Alpha-adrenergic blocker use is tempting because it is a preferred first-line drug for urgency in older men, but with a consistently high residual such drugs usually fail and catheter drainage is still needed.\n\nReference · Hazzard 8e, pp. 714–715, 947.",
+    "ref": "Hazzard 8e, pp. 714–715, 947",
     "images": [],
     "topic": 40,
     "law": false,
@@ -537275,34 +537173,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Elevate his legs during the day.** Leg elevation addresses the venous edema that resolves overnight. At age 73 his overnight fraction of 43% exceeds the 33% threshold for nocturnal polyuria."
+          "body": ". Intermittent catheterization.** It manages retention with overflow incontinence, done by the patient or a caregiver two to four or more times daily, aiming for a residual below about 300 to 400 mL. His 450 mL exceeds that, and his hand function makes it practical."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start trospium in the evening.** Trospium targets reduced bladder capacity, whereas he passes large volumes and stores urine comfortably by day."
+          "body": ". Trial of mirabegron therapy.** Drug treatment of incontinence with a high residual is usually not efficacious. A beta-3 agonist would suit urgency with a low residual and controlled blood pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extend overnight levodopa cover.** Loss of levodopa effect causes awakenings with worsening bradykinesia, which would not explain the nighttime excess of urine."
+          "body": ". Alpha-adrenergic blocker use.** Alpha blockers can be first-line for urgency in older men, but with residuals consistently above 200–300 mL they may not avoid catheter drainage. They would be right with a low residual and prostatic symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange timed assisted voiding.** Assistance addresses difficulty reaching a toilet, whereas the diary identifies a shift in urine production."
+          "body": ". Chronic indwelling catheter.** It is reserved for retention that cannot be managed practically with intermittent catheterization and carries higher risks. It would be right if he had no hand function or help to catheterize."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fluid accumulated in dependent legs can drive nocturnal polyuria. Elevating the legs during the day addresses this contributor.**\n"
+        "text": "**A residual of 450 mL on three visits exceeds the 200–300 mL range of high residual urine, where drugs usually fail; his intact hand function makes intermittent catheterization the next step.**\n"
       },
       {
         "options": [
@@ -537325,16 +537223,110 @@
         ]
       },
       {
-        "text": "\nTrap: Trospium targets a common bladder problem in Parkinson disease, but the large voids point away from reduced capacity.\n\nReference · Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction."
+        "text": "\nTrap: Alpha-adrenergic blocker use is tempting because it is a preferred first-line drug for urgency in older men, but with a consistently high residual such drugs usually fail and catheter drainage is still needed.\n\nReference · Hazzard 8e, pp. 714–715, 947."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, pp. 714–715, 947",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
+  },
+  {
+    "id": "mcq-1369d752a8d6eb710ba7456a",
+    "sourceIndex": 12042,
+    "kind": "practice",
+    "q": "A 73-year-old man with Parkinson disease wakes four times nightly to pass urine. Venous insufficiency swells his ankles by evening; they are normal on rising. He walks to the toilet unaided. Which step best addresses his nocturia?",
+    "o": [
+      "Add bedtime extended-release levodopa",
+      "Prescribe compression stockings",
+      "Start an evening antimuscarinic drug",
+      "Begin prompted voiding by caregivers"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Lower-extremity venous insufficiency can cause polyuria at night, and compression stockings are the listed treatment for venous insufficiency with edema. Treat that source of urine, not the bladder or the motor state.**\n\n**A. Add bedtime extended-release levodopa.** A bedtime levodopa dose helps awakenings from loss of levodopa effect with worsening bradykinesia, but this man wakes to pass urine and walks unaided. It would be right if he woke with difficulty moving in bed.\n**B. Prescribe compression stockings.** His ankles swell by evening and are normal on rising, so fluid returns to the circulation at night and raises urine production. Compression stockings are listed for venous insufficiency with edema, alongside leg elevation.\n**C. Start an evening antimuscarinic drug.** Antimuscarinics should be avoided in patients older than 70 years because they cause cognitive impairment and hallucinations, and he is 73. The age limit would not apply to a man younger than 70 with bladder urgency.\n**D. Begin prompted voiding by caregivers.** Prompted voiding is listed for impaired ability or willingness to reach a toilet, but he walks to the toilet unaided. It would be right if he needed help to get there.\n\nTrap: Bedtime extended-release levodopa is the familiar Parkinson measure for night waking, but it treats loss of levodopa effect with difficulty moving in bed, not urine made from fluid pooled in the ankles by evening.\n\nReference · Hazzard 8e, pp. 702 (text and Table 47-3), 947",
+    "ref": "Hazzard 8e, pp. 702 (text and Table 47-3), 947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add bedtime extended-release levodopa.** A bedtime levodopa dose helps awakenings from loss of levodopa effect with worsening bradykinesia, but this man wakes to pass urine and walks unaided. It would be right if he woke with difficulty moving in bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prescribe compression stockings.** His ankles swell by evening and are normal on rising, so fluid returns to the circulation at night and raises urine production. Compression stockings are listed for venous insufficiency with edema, alongside leg elevation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start an evening antimuscarinic drug.** Antimuscarinics should be avoided in patients older than 70 years because they cause cognitive impairment and hallucinations, and he is 73. The age limit would not apply to a man younger than 70 with bladder urgency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin prompted voiding by caregivers.** Prompted voiding is listed for impaired ability or willingness to reach a toilet, but he walks to the toilet unaided. It would be right if he needed help to get there."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lower-extremity venous insufficiency can cause polyuria at night, and compression stockings are the listed treatment for venous insufficiency with edema. Treat that source of urine, not the bladder or the motor state.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bedtime extended-release levodopa is the familiar Parkinson measure for night waking, but it treats loss of levodopa effect with difficulty moving in bed, not urine made from fluid pooled in the ankles by evening.\n\nReference · Hazzard 8e, pp. 702 (text and Table 47-3), 947"
+      }
+    ],
+    "sourceChecked": {
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
+      "locator": "Hazzard 8e, pp. 702 (text and Table 47-3), 947",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-77c4a82edbf85f5c796aa57f",
@@ -564408,20 +564400,20 @@
     "id": "mcq-beec1cf26ca3dcf1c523d6a0",
     "sourceIndex": 7578,
     "kind": "practice",
-    "q": "An 81-year-old with type 1 diabetes receives basal insulin and scheduled regular insulin during continuous tube feeding. The tube blocks just after a nutritional dose. Glucose falls from 152 to 96 mg/dL. Which action best protects her while feeding is interrupted for several hours?",
+    "q": "An 84-year-old nursing home resident with diabetes receives human regular insulin at noon, then refuses lunch and eats nothing. Glucose at 12:30 is 140 mg/dL, and no further insulin is planned. For how long should her glucose checks continue?",
     "o": [
-      "Give intravenous dextrose now",
-      "Continue the scheduled regular insulin",
-      "Rely on withholding the next feed dose",
-      "Withhold the next basal dose"
+      "Through 3 hours after the dose",
+      "Through 4 hours after the dose",
+      "Through 24 hours after dosing",
+      "Through 8 hours after the dose"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Intravenous dextrose can cover the remaining action of the nutritional insulin. Maintain basal coverage to prevent insulin deficiency in type 1 diabetes.**\n\n**A. Give intravenous dextrose now.** The nutritional dose is already active, so a temporary carbohydrate source addresses the impending mismatch.\n**B. Continue the scheduled regular insulin.** The regular insulin was prescribed to cover feeding that has now stopped, increasing the risk of hypoglycemia.\n**C. Rely on withholding the next feed dose.** Omitting further nutritional insulin during the interruption is appropriate but does not cover the dose just administered.\n**D. Withhold the next basal dose.** She still requires basal insulin, and withholding a later dose cannot compensate for insulin already given.\n\nTrap: Withholding the next nutritional dose overlooks the continuing glucose-lowering effect of the previous injection.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1585 and American Diabetes Association, Diabetes Care 2026, section 16, Enteral and Parenteral Feedings, PDF p. 7.",
-    "ref": "Hazzard 8e, Ch. 99, pp. 1579, 1585 and American Diabetes Association, Diabetes Care 2026, section 16, Enteral and Parenteral Feedings, PDF p. 7",
+    "explanation": "**Human regular insulin acts for 5 to 8 hours, so its glucose-lowering effect can last until the 8th hour even though she skipped lunch. Glucose checks should cover that whole period.**\n\n**A. Through 3 hours after the dose.** Three hours fits inhaled human insulin, which acts for 2 to 3 hours, but regular insulin acts for 5 to 8 hours.\n**B. Through 4 hours after the dose.** Four hours is the end of the duration of rapid-acting analogues (2 to 4 hours), so it would be right if she had received one of them; regular insulin acts for 5 to 8 hours.\n**C. Through 24 hours after dosing.** A 24-hour window fits insulin glargine, which acts for 20 to more than 24 hours; regular insulin has finished acting by 8 hours.\n**D. Through 8 hours after the dose.** Regular insulin acts for 5 to 8 hours, and hypoglycemia risk follows the dose and the course of action of the agent, so checks continue to the end of that range.\n\nTrap: Through 4 hours after the dose tempts because regular insulin peaks at 2 to 4 hours, but the peak is not the end of its action, which lasts 5 to 8 hours.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1585.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1579, 1585",
     "images": [],
     "topic": 22,
     "law": false,
@@ -564430,42 +564422,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, pp. 1579, 1585 and American Diabetes Association, Diabetes Care 2026, section 16, Enteral and Parenteral Feedings, PDF p. 7",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 99, pp. 1579, 1585",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give intravenous dextrose now.** The nutritional dose is already active, so a temporary carbohydrate source addresses the impending mismatch."
+          "body": ". Through 3 hours after the dose.** Three hours fits inhaled human insulin, which acts for 2 to 3 hours, but regular insulin acts for 5 to 8 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue the scheduled regular insulin.** The regular insulin was prescribed to cover feeding that has now stopped, increasing the risk of hypoglycemia."
+          "body": ". Through 4 hours after the dose.** Four hours is the end of the duration of rapid-acting analogues (2 to 4 hours), so it would be right if she had received one of them; regular insulin acts for 5 to 8 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rely on withholding the next feed dose.** Omitting further nutritional insulin during the interruption is appropriate but does not cover the dose just administered."
+          "body": ". Through 24 hours after dosing.** A 24-hour window fits insulin glargine, which acts for 20 to more than 24 hours; regular insulin has finished acting by 8 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withhold the next basal dose.** She still requires basal insulin, and withholding a later dose cannot compensate for insulin already given."
+          "body": ". Through 8 hours after the dose.** Regular insulin acts for 5 to 8 hours, and hypoglycemia risk follows the dose and the course of action of the agent, so checks continue to the end of that range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intravenous dextrose can cover the remaining action of the nutritional insulin. Maintain basal coverage to prevent insulin deficiency in type 1 diabetes.**\n"
+        "text": "**Human regular insulin acts for 5 to 8 hours, so its glucose-lowering effect can last until the 8th hour even though she skipped lunch. Glucose checks should cover that whole period.**\n"
       },
       {
         "options": [
@@ -564488,11 +564483,10 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding the next nutritional dose overlooks the continuing glucose-lowering effect of the previous injection.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1585 and American Diabetes Association, Diabetes Care 2026, section 16, Enteral and Parenteral Feedings, PDF p. 7."
+        "text": "\nTrap: Through 4 hours after the dose tempts because regular insulin peaks at 2 to 4 hours, but the peak is not the end of its action, which lasts 5 to 8 hours.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1585."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-721fe608d539e6039db69853",
@@ -565400,20 +565394,20 @@
     "id": "mcq-09cca39e41aefaed9c1a48ed",
     "sourceIndex": 7590,
     "kind": "practice",
-    "q": "A 78-year-old with diabetic neuropathy and previous gout has a swollen, warm foot. A heel ulcer healed last year. Radiographs are unremarkable. Magnetic resonance imaging shows marrow edema on both sides of several midfoot joints. Which working diagnosis should guide care?",
+    "q": "A 79-year-old woman has had type 2 diabetes for 22 years and numbness of both feet. A podiatrist examined her feet 6 weeks ago, and an ophthalmologist examined her retinas 8 months ago. She reports two falls this winter. Which step is best now?",
     "o": [
-      "Recurrent gouty arthritis",
-      "Bacterial cellulitis",
-      "Acute Charcot arthropathy",
-      "Contiguous osteomyelitis"
+      "Podiatrist referral for foot care",
+      "Ophthalmology review for retinopathy",
+      "Physical therapy for balance",
+      "Duloxetine for neuropathic pain"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Periarticular edema across multiple joints favors acute Charcot arthropathy despite normal early radiographs. Prevent weight bearing and refer to the multidisciplinary foot service within one working day.**\n\n**A. Recurrent gouty arthritis.** An abrupt, intensely painful attack confined to one joint would favor gout. The imaging pattern and neuropathy point toward another inflammatory process.\n**B. Bacterial cellulitis.** Inflammation confined to skin and soft tissue would favor cellulitis rather than the joint-centered marrow pattern seen here.\n**C. Acute Charcot arthropathy.** The distribution of marrow changes in a neuropathic foot supports active joint injury before deformity appears.\n**D. Contiguous osteomyelitis.** An open ulcer over a single bone with diffuse marrow involvement would point toward infection. The changes here span several joints away from the prior ulcer.\n\nTrap: Contiguous osteomyelitis is tempting after a heel ulcer, but the marrow changes involve several midfoot joints rather than the bone underlying that ulcer.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, recommendations 1.7.2 to 1.7.4, Vopat et al., 2018, PMC6276967, Physical examination and Imaging, and Neogi et al., 2015, PMC4602275, Table 1.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, recommendations 1.7.2 to 1.7.4, Vopat et al., 2018, PMC6276967, Physical examination and Imaging, and Neogi et al., 2015, PMC4602275, Table 1",
+    "explanation": "**Patients with neuropathy should be screened regularly for falls, and a positive screen leads to referral to physical therapy or a fall management program. Her two falls make balance training the step needed now.**\n\n**A. Podiatrist referral for foot care.** Patients with foot neuropathy should be referred to a podiatrist, and a podiatrist already examined her feet 6 weeks ago. It would be right if she had never had her feet examined by a podiatrist.\n**B. Ophthalmology review for retinopathy.** An annual comprehensive eye examination by an ophthalmologist is recommended, and her examination 8 months ago is within that year. It would be right if her last eye examination were more than a year ago.\n**C. Physical therapy for balance.** Neuropathy increases the risk of postural instability and balance problems, and her two falls make the fall screen positive, which calls for physical therapy or a fall management program.\n**D. Duloxetine for neuropathic pain.** Duloxetine, pregabalin and gabapentin are the initial drugs for painful neuropathy, but her complaint is numbness, not pain. It would be right if burning foot pain were her main problem.\n\nTrap: Podiatrist referral for foot care is the reflex step for a numb diabetic foot, but a podiatrist already examined her feet 6 weeks ago, whereas her two falls call for physical therapy.\n\nReference · Hazzard 8e, Ch. 99, p. 1573.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573",
     "images": [],
     "topic": 22,
     "law": false,
@@ -565422,42 +565416,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG19",
-      "locator": "Ch. 99, p. 1573 and NICE NG19, recommendations 1.7.2 to 1.7.4, Vopat et al., 2018, PMC6276967, Physical examination and Imaging, and Neogi et al., 2015, PMC4602275, Table 1",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 99, p. 1573",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recurrent gouty arthritis.** An abrupt, intensely painful attack confined to one joint would favor gout. The imaging pattern and neuropathy point toward another inflammatory process."
+          "body": ". Podiatrist referral for foot care.** Patients with foot neuropathy should be referred to a podiatrist, and a podiatrist already examined her feet 6 weeks ago. It would be right if she had never had her feet examined by a podiatrist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bacterial cellulitis.** Inflammation confined to skin and soft tissue would favor cellulitis rather than the joint-centered marrow pattern seen here."
+          "body": ". Ophthalmology review for retinopathy.** An annual comprehensive eye examination by an ophthalmologist is recommended, and her examination 8 months ago is within that year. It would be right if her last eye examination were more than a year ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Acute Charcot arthropathy.** The distribution of marrow changes in a neuropathic foot supports active joint injury before deformity appears."
+          "body": ". Physical therapy for balance.** Neuropathy increases the risk of postural instability and balance problems, and her two falls make the fall screen positive, which calls for physical therapy or a fall management program."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Contiguous osteomyelitis.** An open ulcer over a single bone with diffuse marrow involvement would point toward infection. The changes here span several joints away from the prior ulcer."
+          "body": ". Duloxetine for neuropathic pain.** Duloxetine, pregabalin and gabapentin are the initial drugs for painful neuropathy, but her complaint is numbness, not pain. It would be right if burning foot pain were her main problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Periarticular edema across multiple joints favors acute Charcot arthropathy despite normal early radiographs. Prevent weight bearing and refer to the multidisciplinary foot service within one working day.**\n"
+        "text": "**Patients with neuropathy should be screened regularly for falls, and a positive screen leads to referral to physical therapy or a fall management program. Her two falls make balance training the step needed now.**\n"
       },
       {
         "options": [
@@ -565480,11 +565477,10 @@
         ]
       },
       {
-        "text": "\nTrap: Contiguous osteomyelitis is tempting after a heel ulcer, but the marrow changes involve several midfoot joints rather than the bone underlying that ulcer.\n\nReference · Hazzard 8e, Ch. 99, p. 1573 and NICE NG19, recommendations 1.7.2 to 1.7.4, Vopat et al., 2018, PMC6276967, Physical examination and Imaging, and Neogi et al., 2015, PMC4602275, Table 1."
+        "text": "\nTrap: Podiatrist referral for foot care is the reflex step for a numb diabetic foot, but a podiatrist already examined her feet 6 weeks ago, whereas her two falls call for physical therapy.\n\nReference · Hazzard 8e, Ch. 99, p. 1573."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b2e273716f2c99e7f5f190c7",
@@ -566944,20 +566940,20 @@
     "id": "mcq-3e3afe020cec64ccd6185595",
     "sourceIndex": 7607,
     "kind": "practice",
-    "q": "A 69-year-old with stress incontinence has completed 3 months of supervised pelvic floor training. Leakage has fallen from daily to once a month. She demonstrates a strong isolated contraction and is satisfied. Which advice best maintains this improvement?",
+    "q": "A 71-year-old woman leaks when she coughs. Over two visits, verbal and examining-finger instruction has not helped; she feels nothing to tighten and no lift of the finger is detectable. What should be added?",
     "o": [
-      "Continue the learned exercises",
-      "Add electrical stimulation routinely",
-      "Switch to instrumented biofeedback",
-      "Stop after the initial course"
+      "Contract the muscles just before each cough",
+      "Squeeze quickly several times when the urge begins",
+      "Use pressure-sensor feedback to relax the abdomen",
+      "Use vaginal electrical stimulation of the muscles"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Continue after the minimum 3-month trial when exercises provide satisfactory control. Reliable voluntary contraction removes the main reason to consider electrical assistance.**\n\n**A. Continue the learned exercises.** A successful three-month trial supports ongoing practice rather than stopping at the minimum treatment duration.\n**B. Add electrical stimulation routinely.** Stimulation can help patients unable to contract voluntarily, whereas she already performs the movement effectively.\n**C. Switch to instrumented biofeedback.** Routine equipment-based feedback is unnecessary when she can isolate the muscles and has a satisfactory response.\n**D. Stop after the initial course.** Three months is the minimum supervised trial and does not define a stopping point after improvement.\n\nTrap: Stopping after the initial course mistakes the minimum treatment trial for the point at which effective exercises should end.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 710 and NICE NG123, recommendations 1.4.4 to 1.4.10.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 709, 710 and NICE NG123, recommendations 1.4.4 to 1.4.10",
+    "explanation": "**She cannot feel or produce any contraction, so the task is finding the muscles. Vaginal or rectal electrical stimulation is used to help identify and train pelvic floor muscles in stress incontinence.**\n\n**A. Contract the muscles just before each cough.** Timing a contraction before a cough assists stress incontinence only after the muscles are strengthened and controlled; she has no detectable contraction yet, and it would be right if she lifted the examiner's finger firmly.\n**B. Squeeze quickly several times when the urge begins.** Rapid serial contractions abort detrusor contractions linked to urgency; they would be right if her leakage followed sudden urgency and she could already contract the muscles.\n**C. Use pressure-sensor feedback to relax the abdomen.** Feedback is especially helpful for patients who bear down when trying to contract; she shows no contraction to refine, and it would be right if she tightened her abdomen and pushed down instead.\n**D. Use vaginal electrical stimulation of the muscles.** Stimulation introduced vaginally or rectally helps identify and train muscles in stress incontinence, which fits a patient who cannot find them; equipment needs limit its wider use.\n\nTrap: Pressure-sensor feedback to relax the abdomen is tempting because feedback is the usual aid when instruction fails, but it is aimed at patients who bear down while trying to contract, whereas she produces no contraction at all.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 710.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 709, 710",
     "images": [],
     "topic": 11,
     "law": false,
@@ -566966,42 +566962,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG123",
-      "locator": "Ch. 47, pp. 709, 710 and NICE NG123, recommendations 1.4.4 to 1.4.10",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 47, pp. 709, 710",
+      "outcome": "VERIFIED",
+      "release": "v840",
+      "route": "unpark",
+      "changedAt": "2026-12-17T14:15:17+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue the learned exercises.** A successful three-month trial supports ongoing practice rather than stopping at the minimum treatment duration."
+          "body": ". Contract the muscles just before each cough.** Timing a contraction before a cough assists stress incontinence only after the muscles are strengthened and controlled; she has no detectable contraction yet, and it would be right if she lifted the examiner's finger firmly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add electrical stimulation routinely.** Stimulation can help patients unable to contract voluntarily, whereas she already performs the movement effectively."
+          "body": ". Squeeze quickly several times when the urge begins.** Rapid serial contractions abort detrusor contractions linked to urgency; they would be right if her leakage followed sudden urgency and she could already contract the muscles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to instrumented biofeedback.** Routine equipment-based feedback is unnecessary when she can isolate the muscles and has a satisfactory response."
+          "body": ". Use pressure-sensor feedback to relax the abdomen.** Feedback is especially helpful for patients who bear down when trying to contract; she shows no contraction to refine, and it would be right if she tightened her abdomen and pushed down instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop after the initial course.** Three months is the minimum supervised trial and does not define a stopping point after improvement."
+          "body": ". Use vaginal electrical stimulation of the muscles.** Stimulation introduced vaginally or rectally helps identify and train muscles in stress incontinence, which fits a patient who cannot find them; equipment needs limit its wider use."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Continue after the minimum 3-month trial when exercises provide satisfactory control. Reliable voluntary contraction removes the main reason to consider electrical assistance.**\n"
+        "text": "**She cannot feel or produce any contraction, so the task is finding the muscles. Vaginal or rectal electrical stimulation is used to help identify and train pelvic floor muscles in stress incontinence.**\n"
       },
       {
         "options": [
@@ -567024,11 +567023,10 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping after the initial course mistakes the minimum treatment trial for the point at which effective exercises should end.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 710 and NICE NG123, recommendations 1.4.4 to 1.4.10."
+        "text": "\nTrap: Pressure-sensor feedback to relax the abdomen is tempting because feedback is the usual aid when instruction fails, but it is aimed at patients who bear down while trying to contract, whereas she produces no contraction at all.\n\nReference · Hazzard 8e, Ch. 47, pp. 709, 710."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-96c7c38c60ef4e9360dbd78d",
