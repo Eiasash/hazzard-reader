@@ -58720,7 +58720,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "Hazzard 8e, pp. 1414–1415",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -59748,7 +59748,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
       "locator": "Hazzard 8e, pp. 1404–1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -60399,7 +60399,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
       "locator": "Hazzard 8e, p. 1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -60958,7 +60958,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, pp. 1440–1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -97560,7 +97560,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "Hazzard 8e, p. 430",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -147249,7 +147249,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 74",
       "locator": "Hazzard 8e, pp. 1138, 1144, 1147",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -153642,7 +153642,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
       "locator": "Hazzard 8e, pp. 1215–1216, Table 78-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -153826,7 +153826,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
       "locator": "Hazzard 8e, pp. 1213–1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -164032,7 +164032,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**With a working gut, enteral feeding is preferred, and percutaneous gastrostomy is indicated when tube feeding is expected to last more than 4 weeks; her swallowing should return only after about 6 weeks.**\n\n**A. Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and she needs about 6 weeks. It would be right if safe swallowing were expected to return within 30 days.\n**B. Percutaneous gastrostomy for enteral feeding.** Her gut works and she needs tube feeding for about 6 weeks, beyond the 4 weeks above which percutaneous placement is indicated; it also avoids prolonged nasal intubation.\n**C. Central parenteral nutrition through a large vein.** Parenteral nutrition is for patients who cannot obtain adequate nutrients by oral or enteric routes, and her working gut makes enteral feeding preferred, with less risk of overfeeding and hyperglycemia in diabetes. It would be considered if bowel obstruction made enteral feeding impossible.\n**D. Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is preferred for delayed gastric emptying or high aspiration risk, and nasointestinal tubes serve short-term feeding under 30 days. It would be right if she had delayed gastric emptying and recovery were expected within 30 days.\n\nTrap: Nasogastric feeding through a soft fine-bore tube tempts as the usual route for a stroke patient with a working gut, but it suits feeding expected to last under 30 days, and she needs about 6 weeks.\n\nReference · Hazzard 8e, pp. 429–432.",
+    "explanation": "**With a working gut, enteral feeding is preferred, and percutaneous gastrostomy is indicated when tube feeding is expected to last more than 4 weeks; her swallowing should return only after about 6 weeks.**\n\n**A. Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and she needs about 6 weeks. It would be right if safe swallowing were expected to return within 30 days.\n**B. Percutaneous gastrostomy for enteral feeding.** Her gut works and she needs tube feeding for about 6 weeks, beyond the 4 weeks above which percutaneous placement is indicated; it also avoids prolonged nasal intubation.\n**C. Central parenteral nutrition through a large vein.** Parenteral nutrition is for patients who cannot obtain adequate nutrients by oral or enteric routes, and her working gut makes enteral feeding preferred, with less risk of overfeeding and hyperglycemia in diabetes. It would be considered if bowel obstruction made enteral feeding impossible.\n**D. Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is the preferred site for delayed gastric emptying, and nothing suggests it here. It would be right if she had delayed gastric emptying and recovery were expected within 30 days.\n\nTrap: Nasogastric feeding through a soft fine-bore tube tempts as the usual route for a stroke patient with a working gut, but it suits feeding expected to last under 30 days, and she needs about 6 weeks.\n\nReference · Hazzard 8e, pp. 429–432.",
     "ref": "Hazzard 8e, pp. 429–432",
     "images": [],
     "topic": 42,
@@ -164046,7 +164046,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "Hazzard 8e, pp. 429–432",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -164074,7 +164074,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is preferred for delayed gastric emptying or high aspiration risk, and nasointestinal tubes serve short-term feeding under 30 days. It would be right if she had delayed gastric emptying and recovery were expected within 30 days."
+          "body": ". Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is the preferred site for delayed gastric emptying, and nothing suggests it here. It would be right if she had delayed gastric emptying and recovery were expected within 30 days."
         }
       ]
     ],
@@ -174981,7 +174981,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "Hazzard 8e, pp. 583–584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -297938,7 +297938,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 147–148",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -298124,7 +298124,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 146–147",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -298216,7 +298216,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 139, 141",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -481074,7 +481074,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -481166,7 +481166,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -507838,7 +507838,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -519872,7 +519872,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -520332,7 +520332,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 912, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -520608,7 +520608,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -541550,7 +541550,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -543902,7 +543902,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -553834,7 +553834,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -553926,7 +553926,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -560942,7 +560942,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -574608,7 +574608,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -578904,7 +578904,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -585144,7 +585144,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -586410,7 +586410,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -588482,7 +588482,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -589656,7 +589656,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "content_changed": true
   },
@@ -593838,7 +593838,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -594110,7 +594110,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -594292,7 +594292,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
@@ -595104,7 +595104,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:50:59+00:00"
+      "changedAt": "2026-12-17T22:53:34+00:00"
     },
     "optionRationales": [
       [
