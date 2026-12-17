@@ -260980,19 +260980,19 @@
     "id": "mcq-80ebf76499cac92efe4e4ffc",
     "sourceIndex": 4804,
     "kind": "practice",
-    "q": "An echocardiogram in an 80-year-old man with a transient ischemic attack shows a thin, hypermobile atrial septum that swings with each breath. How should this finding be interpreted?",
+    "q": "An 80-year-old man has an echocardiogram for exertional dyspnea. The atrial septum is thin and swings widely with each breath. Which diagnosis should be suspected?",
     "o": [
-      "An expected change, since septal mobility rises with age",
-      "An abnormal finding pointing to an atrial septal aneurysm",
-      "An expected change, since fat infiltration thins the septum",
-      "An abnormal finding pointing to atrial lipomatous hypertrophy"
+      "Aneurysmal change of the atrial septum",
+      "Age-related fibrosis of the atrial septum",
+      "Lipomatous hypertrophy of the atrial septum",
+      "Primary tumor of the atrial septum"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**With age the atrial septum thickens and stiffens through fat and fibrosis and moves less with respiration, so a thin, hypermobile septum suggests an atrial septal aneurysm, often fenestrated.**\n\n**A. An expected change, since septal mobility rises with age.** With normal aging, the atrial septum becomes less mobile with phasic respiration rather than hypermobile. Marked respiratory excursion in an 80-year-old is therefore abnormal.\n**B. An abnormal finding pointing to an atrial septal aneurysm.** A thin, hypermobile septum points to an atrial septal aneurysm (often fenestrated), patent foramen ovale (present in 20% at age 80 with larger size and paradoxical embolism risk), or atrial septal defect. In a transient ischemic attack patient, this prompts color Doppler and agitated saline contrast.\n**C. An expected change, since fat infiltration thins the septum.** Aging causes fatty infiltration and fibrosis that thicken and stiffen the atrial septum rather than thinning it.\n**D. An abnormal finding pointing to atrial lipomatous hypertrophy.** Atrial lipomatous hypertrophy is an exaggerated, dumbbell-shaped thickening of the septum from fat infiltration seen almost exclusively in older adults. It thickens the septum and mimics a tumor rather than thinning it.\n\nTrap: Fat thinning the septum is tempting because fat infiltrates, but it thickens the septum.\n\nReference · Hazzard 8e, ch. 73, p. 1120.",
+    "explanation": "**With age the atrial septum thickens, stiffens and moves less with breathing, so a thin, hypermobile septum in an older person suggests an atrial septal aneurysm.**\n\n**A. Aneurysmal change of the atrial septum.** A thin, hypermobile septum in an older person should raise suspicion of an atrial septal aneurysm, often with fenestrations. Patent foramen ovale or atrial septal defect are also possible, so color Doppler with peripheral venous agitated saline contrast follows.\n**B. Age-related fibrosis of the atrial septum.** Fatty infiltration and fibrosis thicken and stiffen the septum and make it less mobile with breathing, the opposite of this thin, hypermobile septum. It would be right if the septum were thickened and moved little with respiration.\n**C. Lipomatous hypertrophy of the atrial septum.** This exaggerated fatty infiltration is found almost exclusively in older adults and is recognized by its dumbbell shape, so it thickens the septum rather than thinning it. It would be right if a thickened, dumbbell-shaped septum were seen.\n**D. Primary tumor of the atrial septum.** Lipomatous hypertrophy can mimic an intracardiac tumor, but this septum is thin and mobile rather than a mass. A tumor would fit a septal mass that lacks the dumbbell shape of lipomatous hypertrophy.\n\nTrap: Lipomatous hypertrophy is tempting because fat infiltration is typical of the ageing septum, but it thickens the septum into a dumbbell shape, whereas this septum is thin and hypermobile.\n\nReference · Hazzard 8e, ch. 73, p. 1120.",
     "ref": "Hazzard 8e, ch. 73, p. 1120",
     "images": [],
     "topic": 17,
@@ -261007,34 +261007,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An expected change, since septal mobility rises with age.** With normal aging, the atrial septum becomes less mobile with phasic respiration rather than hypermobile. Marked respiratory excursion in an 80-year-old is therefore abnormal."
+          "body": ". Aneurysmal change of the atrial septum.** A thin, hypermobile septum in an older person should raise suspicion of an atrial septal aneurysm, often with fenestrations. Patent foramen ovale or atrial septal defect are also possible, so color Doppler with peripheral venous agitated saline contrast follows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An abnormal finding pointing to an atrial septal aneurysm.** A thin, hypermobile septum points to an atrial septal aneurysm (often fenestrated), patent foramen ovale (present in 20% at age 80 with larger size and paradoxical embolism risk), or atrial septal defect. In a transient ischemic attack patient, this prompts color Doppler and agitated saline contrast."
+          "body": ". Age-related fibrosis of the atrial septum.** Fatty infiltration and fibrosis thicken and stiffen the septum and make it less mobile with breathing, the opposite of this thin, hypermobile septum. It would be right if the septum were thickened and moved little with respiration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An expected change, since fat infiltration thins the septum.** Aging causes fatty infiltration and fibrosis that thicken and stiffen the atrial septum rather than thinning it."
+          "body": ". Lipomatous hypertrophy of the atrial septum.** This exaggerated fatty infiltration is found almost exclusively in older adults and is recognized by its dumbbell shape, so it thickens the septum rather than thinning it. It would be right if a thickened, dumbbell-shaped septum were seen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An abnormal finding pointing to atrial lipomatous hypertrophy.** Atrial lipomatous hypertrophy is an exaggerated, dumbbell-shaped thickening of the septum from fat infiltration seen almost exclusively in older adults. It thickens the septum and mimics a tumor rather than thinning it."
+          "body": ". Primary tumor of the atrial septum.** Lipomatous hypertrophy can mimic an intracardiac tumor, but this septum is thin and mobile rather than a mass. A tumor would fit a septal mass that lacks the dumbbell shape of lipomatous hypertrophy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**With age the atrial septum thickens and stiffens through fat and fibrosis and moves less with respiration, so a thin, hypermobile septum suggests an atrial septal aneurysm, often fenestrated.**\n"
+        "text": "**With age the atrial septum thickens, stiffens and moves less with breathing, so a thin, hypermobile septum in an older person suggests an atrial septal aneurysm.**\n"
       },
       {
         "options": [
@@ -261057,20 +261057,18 @@
         ]
       },
       {
-        "text": "\nTrap: Fat thinning the septum is tempting because fat infiltrates, but it thickens the septum.\n\nReference · Hazzard 8e, ch. 73, p. 1120."
+        "text": "\nTrap: Lipomatous hypertrophy is tempting because fat infiltration is typical of the ageing septum, but it thickens the septum into a dumbbell shape, whereas this septum is thin and hypermobile.\n\nReference · Hazzard 8e, ch. 73, p. 1120."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v756",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
-      "locator": "ch. 73, p. 1120",
+      "locator": "Hazzard 8e, ch. 73, p. 1120",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:57:07+00:00"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "changedAt": "2026-12-17T11:44:01+00:00"
+    }
   },
   {
     "id": "mcq-9a219f5ebe95797d50aa6763",
@@ -262096,20 +262094,20 @@
     "id": "mcq-5d2cf4fa8dabff9111ae065d",
     "sourceIndex": 4816,
     "kind": "practice",
-    "q": "An 84-year-old woman in the clinic has 2+ proteinuria on 3 urinalyses over 6 months, without leukocytes, nitrites or blood. Her serum creatinine is normal and she has no symptoms. What is the best next step?",
+    "q": "An 84-year-old woman has 2+ proteinuria on three urinalyses over six months, without blood or leukocytes. Her estimated filtration is 94 mL/min per 1.73 m², and she has no symptoms. Which classification best fits her?",
     "o": [
-      "Record an aging change and recheck if her creatinine rises",
-      "Treat a presumed urinary infection and repeat the test",
-      "Look for an underlying cause with a full work-up now",
-      "Repeat the urinalysis and serum creatinine in one year"
+      "Stage 2 with kidney damage and a mild decrease",
+      "Stage 4 with kidney damage and severe decrease",
+      "Stage 1 with kidney damage and normal function",
+      "Stage 3A with kidney damage and moderate decrease"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n\n**A. Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis.\n**B. Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months.\n**C. Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now.\n**D. Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay.\n\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269.",
-    "ref": "Hazzard 8e, ch. 82, p. 1269",
+    "explanation": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n\n**A. Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89.\n**B. Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due.\n**C. Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94.\n**D. Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59.\n\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
+    "ref": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
     "images": [],
     "topic": 24,
     "law": false,
@@ -262119,46 +262117,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 82",
-      "locator": "ch. 82, p. 1269",
+      "locator": "Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:33:00+00:00"
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Record an aging change and recheck if her creatinine rises.** Proteinuria is not an aging change. Kidney damage can show as proteinuria while filtration is still preserved, so waiting for the creatinine to rise delays diagnosis."
+          "body": ". Stage 2 with kidney damage and a mild decrease.** Stage 2 needs filtration of 60 to 89, and her value of 94 is above that range. It would be right if her filtration were 60 to 89."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat a presumed urinary infection and repeat the test.** She has no symptoms, leukocytes or nitrites, so infection is an unlikely cause of protein on three samples over six months."
+          "body": ". Stage 4 with kidney damage and severe decrease.** Stage 4 means filtration of 15 to 29, far below her 94. It would be right at that level, and referral to a nephrologist would then be due."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Look for an underlying cause with a full work-up now.** Proteinuria is always a pathological finding, and hers has persisted for six months, so the cause should be sought now."
+          "body": ". Stage 1 with kidney damage and normal function.** Six months of proteinuria exceeds the three-month threshold, so this is chronic kidney disease. Stage 1 is kidney damage, mainly proteinuria, with filtration above 90, which fits her 94."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat the urinalysis and serum creatinine in one year.** Three positive samples over six months already show that it persists, and damage lasting three months or more is chronic kidney disease, so another year adds only delay."
+          "body": ". Stage 3A with kidney damage and moderate decrease.** Stage 3A needs filtration of 45 to 59, well below her 94. It would be right if her filtration were 45 to 59."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Filtration falls with age, but proteinuria is not part of normal aging. It is always pathological and needs a full work-up, even when the creatinine is normal.**\n"
+        "text": "**Proteinuria is not a normal feature of aging, and kidney damage lasting three months or more is chronic kidney disease. With estimated filtration of 94, above 90, she has stage 1.**\n"
       },
       {
         "options": [
@@ -262181,12 +262179,10 @@
         ]
       },
       {
-        "text": "\nTrap: Calling it an aging change is tempting because filtration falls with age, but healthy aging does not cause proteinuria.\n\nReference · Hazzard 8e, ch. 82, p. 1269."
+        "text": "\nTrap: Stage 2 with a mild decrease is tempting because filtration falls with age, but the stage follows the measured value, and 94 is above 89; proteinuria itself is not an aging change.\n\nReference · Hazzard 8e, ch. 82, p. 1269 (text and Table 82-1)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2332670d03255247e87aab6f",
@@ -264533,19 +264529,19 @@
     "id": "mcq-a507aad92ccdf6036f58238e",
     "sourceIndex": 4842,
     "kind": "practice",
-    "q": "An 83-year-old man has a right hemicolectomy for a colon adenocarcinoma invading through the muscle wall. The pathology report lists 7 lymph nodes examined, all of them benign, and his surgeon labels the cancer node-negative. How should the nodal staging be judged?",
+    "q": "A 77-year-old woman has complete resection of a colon cancer found at screening colonoscopy. Pathology: invasion through the muscle wall into the surrounding fat, with 3 of 14 lymph nodes involved. Which statement best describes adjuvant fluorouracil chemotherapy for her?",
     "o": [
-      "Adequate: at least 4 nodes are required",
-      "Adequate: at least 6 nodes are required",
-      "Inadequate: at least 12 nodes are required",
-      "Inadequate: at least 20 nodes are required"
+      "Fluorouracil chemotherapy is often offered, since the cancer has invaded adjacent organs",
+      "Fluorouracil chemotherapy is of unproven benefit, since muscle-invasive cancer with benign nodes is stage 2",
+      "Fluorouracil chemotherapy is standard, since the cancer has spread to regional nodes",
+      "Fluorouracil chemotherapy is often offered, since the cancer presented with obstruction or perforation"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adequate lymph node evaluation means examining at least 12 nodes, so 7 benign nodes leave his node-negative label unreliable.** Adults 71 or older are half as likely to receive adequate evaluation, and inadequate evaluation correlates with inferior survival.\n\n**A. Adequate: at least 4 nodes are required.** Four nodes is a third of the 12-node minimum for adequate evaluation, so a node-negative label on 7 nodes is unreliable.\n**B. Adequate: at least 6 nodes are required.** Six nodes is half the 12-node minimum, so his 7 nodes still fall short of adequate evaluation.\n**C. Inadequate: at least 12 nodes are required.** At least 12 nodes are needed; with 7 examined, the node-negative label rests on inadequate evaluation, which correlates with inferior survival.\n**D. Inadequate: at least 20 nodes are required.** The standard for adequate evaluation is at least 12 nodes rather than 20, although his 7 nodes fall short of either figure.\n\nTrap: At least 6 nodes tempts because his 7 nodes would then suffice, but adequate evaluation requires at least 12 nodes.\n\nReference · Hazzard 8e, p. 1440.",
+    "explanation": "**Cancer that has spread to regional lymph nodes is stage 3, and fluorouracil-based adjuvant chemotherapy is standard after complete resection; her 3 involved nodes decide it.**\n\n**A. Fluorouracil chemotherapy is often offered, since the cancer has invaded adjacent organs.** Adjacent-organ invasion is a high-risk feature of node-negative stage 2 disease, and she has none; it would be right if her nodes were free and the tumor had invaded neighboring organs.\n**B. Fluorouracil chemotherapy is of unproven benefit, since muscle-invasive cancer with benign nodes is stage 2.** Benefit has not been shown prospectively after complete resection of muscle-invasive, node-negative disease, but her 3 involved nodes place her in stage 3; it would be right if all 14 nodes were free of cancer.\n**C. Fluorouracil chemotherapy is standard, since the cancer has spread to regional nodes.** Involvement of 3 of 14 regional lymph nodes makes this stage 3 disease, for which fluorouracil-based adjuvant therapy has been the standard of care after complete resection.\n**D. Fluorouracil chemotherapy is often offered, since the cancer presented with obstruction or perforation.** Obstruction or perforation marks high-risk node-negative stage 2 disease, and hers was found at screening; it would be right for a node-negative cancer that presented with obstruction or perforation.\n\nTrap: Fluorouracil chemotherapy is of unproven benefit tempts because benefit has not been shown for muscle-invasive node-negative cancer, but her 3 involved nodes make it stage 3, where treatment is standard.\n\nReference · Hazzard 8e, p. 1440.",
     "ref": "Hazzard 8e, p. 1440",
     "images": [],
     "topic": 26,
@@ -264556,12 +264552,12 @@
     "source": "drill",
     "drillNumber": 6,
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "p. 1440",
+      "locator": "Hazzard 8e, p. 1440",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -264569,34 +264565,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adequate: at least 4 nodes are required.** Four nodes is a third of the 12-node minimum for adequate evaluation, so a node-negative label on 7 nodes is unreliable."
+          "body": ". Fluorouracil chemotherapy is often offered, since the cancer has invaded adjacent organs.** Adjacent-organ invasion is a high-risk feature of node-negative stage 2 disease, and she has none; it would be right if her nodes were free and the tumor had invaded neighboring organs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adequate: at least 6 nodes are required.** Six nodes is half the 12-node minimum, so his 7 nodes still fall short of adequate evaluation."
+          "body": ". Fluorouracil chemotherapy is of unproven benefit, since muscle-invasive cancer with benign nodes is stage 2.** Benefit has not been shown prospectively after complete resection of muscle-invasive, node-negative disease, but her 3 involved nodes place her in stage 3; it would be right if all 14 nodes were free of cancer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inadequate: at least 12 nodes are required.** At least 12 nodes are needed; with 7 examined, the node-negative label rests on inadequate evaluation, which correlates with inferior survival."
+          "body": ". Fluorouracil chemotherapy is standard, since the cancer has spread to regional nodes.** Involvement of 3 of 14 regional lymph nodes makes this stage 3 disease, for which fluorouracil-based adjuvant therapy has been the standard of care after complete resection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Inadequate: at least 20 nodes are required.** The standard for adequate evaluation is at least 12 nodes rather than 20, although his 7 nodes fall short of either figure."
+          "body": ". Fluorouracil chemotherapy is often offered, since the cancer presented with obstruction or perforation.** Obstruction or perforation marks high-risk node-negative stage 2 disease, and hers was found at screening; it would be right for a node-negative cancer that presented with obstruction or perforation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Adequate lymph node evaluation means examining at least 12 nodes, so 7 benign nodes leave his node-negative label unreliable.** Adults 71 or older are half as likely to receive adequate evaluation, and inadequate evaluation correlates with inferior survival.\n"
+        "text": "**Cancer that has spread to regional lymph nodes is stage 3, and fluorouracil-based adjuvant chemotherapy is standard after complete resection; her 3 involved nodes decide it.**\n"
       },
       {
         "options": [
@@ -264619,11 +264615,9 @@
         ]
       },
       {
-        "text": "\nTrap: At least 6 nodes tempts because his 7 nodes would then suffice, but adequate evaluation requires at least 12 nodes.\n\nReference · Hazzard 8e, p. 1440."
+        "text": "\nTrap: Fluorouracil chemotherapy is of unproven benefit tempts because benefit has not been shown for muscle-invasive node-negative cancer, but her 3 involved nodes make it stage 3, where treatment is standard.\n\nReference · Hazzard 8e, p. 1440."
       }
-    ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    ]
   },
   {
     "id": "mcq-279699f705a7b77a9d432713",
@@ -265013,20 +265007,20 @@
     "id": "mcq-4ab14df0d6eff3e415673014",
     "sourceIndex": 4847,
     "kind": "practice",
-    "q": "An 80-year-old woman with metastatic pancreatic cancer has received gemcitabine with nanoparticle albumin-bound paclitaxel for 5 months. She now has fatigue and new hypertension. Her hemoglobin has fallen to 8.1 g/dL with many schistocytes on the blood film, platelets are 58,000/µL, creatinine has risen from 0.9 to 2.7 mg/dL, and the prothrombin time and activated partial thromboplastin time are normal. Which complication is most likely?",
+    "q": "An 80-year-old woman with metastatic pancreatic cancer has received gemcitabine with nanoparticle albumin-bound paclitaxel for 5 months. She is fatigued. Hemoglobin is 8.1 g/dL, platelets 58,000/µL, and creatinine 2.7 mg/dL (baseline 0.9); the blood film shows many schistocytes. Which complication best explains these findings?",
     "o": [
-      "Gemcitabine-induced hepatic toxicity",
-      "Paclitaxel-related bone marrow suppression",
-      "Disseminated intravascular coagulation from tumor",
-      "Gemcitabine-induced hemolytic uremic syndrome"
+      "Gemcitabine-related hepatic enzyme elevations",
+      "Paclitaxel-related marrow suppression",
+      "Paclitaxel-related peripheral neuropathy",
+      "Gemcitabine-related hemolytic uremic syndrome"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Anemia with schistocytes, thrombocytopenia and kidney injury with normal clotting times during gemcitabine therapy indicate hemolytic uremic syndrome, a rare gemcitabine toxicity.**\n\n**A. Gemcitabine-induced hepatic toxicity.** Gemcitabine can elevate liver transaminases, yet hepatocellular injury does not cause red-cell fragmentation (schistocytes), thrombocytopenia (58,000/µL), and creatinine rising from 0.9 to 2.7 mg/dL.\n**B. Paclitaxel-related bone marrow suppression.** Nanoparticle albumin-bound paclitaxel causes peripheral neuropathy, nausea, and cytopenias, whereas cytopenias alone do not explain microangiopathic schistocytes or acute renal failure.\n**C. Disseminated intravascular coagulation from tumor.** Disseminated intravascular coagulation prolongs prothrombin time early and both prothrombin and activated partial thromboplastin times later, whereas her normal clotting times exclude consumptive coagulopathy.\n**D. Gemcitabine-induced hemolytic uremic syndrome.** Gemcitabine causes endothelial injury and microvascular fibrin deposition—manifesting here with hemoglobin 8.1 g/dL, schistocytes, platelets below 100,000/µL (58,000/µL), creatinine 2.7 mg/dL, new hypertension, and normal coagulation.\n\nTrap: Disseminated intravascular coagulation tempts because schistocytes and low platelets fit, but it prolongs clotting times; normal times with kidney injury point to hemolytic uremic syndrome.\n\nReference · Hazzard 8e, ch. 92, pp. 1445–1446, and ch. 96, p. 1513; Harrison 22e, p. 595.",
-    "ref": "Hazzard 8e, ch. 92, pp. 1445–1446, and ch. 96, p. 1513; Harrison 22e, p. 595",
+    "explanation": "**Anemia with schistocytes, thrombocytopenia and a threefold creatinine rise on gemcitabine point to hemolytic uremic syndrome, a rare gemcitabine toxicity; liver enzyme rises, cytopenias and neuropathy do not explain this triad.**\n\n**A. Gemcitabine-related hepatic enzyme elevations.** Gemcitabine can raise liver enzymes, but that effect does not produce schistocytes or a creatinine rise from 0.9 to 2.7 mg/dL; it would be the answer if the stem gave raised liver enzymes with a normal blood film and normal creatinine.\n**B. Paclitaxel-related marrow suppression.** The added nanoparticle albumin-bound paclitaxel causes cytopenias, but marrow suppression alone does not explain schistocytes or kidney injury; it would be right with low counts, no fragmented red cells and a creatinine near 0.9 mg/dL.\n**C. Paclitaxel-related peripheral neuropathy.** Peripheral neuropathy is a recognized toxicity of the added paclitaxel, but it is a nerve effect and cannot account for anemia, platelets of 58,000/µL or a creatinine of 2.7 mg/dL; it would be right if she presented with numb feet and normal blood tests.\n**D. Gemcitabine-related hemolytic uremic syndrome.** Gemcitabine rarely causes this syndrome, and hemoglobin of 8.1 g/dL with schistocytes, platelets of 58,000/µL and creatinine of 2.7 mg/dL after 5 months of gemcitabine fit it.\n\nTrap: Paclitaxel-related marrow suppression tempts because the added paclitaxel causes cytopenias and her platelets are low, but suppression does not fragment red cells or injure the kidneys; schistocytes with a rising creatinine point to gemcitabine-related hemolytic uremic syndrome.\n\nReference · Hazzard 8e, ch. 92, pp. 1445–1446.",
+    "ref": "Hazzard 8e, ch. 92, pp. 1445–1446",
     "images": [],
     "topic": 26,
     "law": false,
@@ -265040,34 +265034,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gemcitabine-induced hepatic toxicity.** Gemcitabine can elevate liver transaminases, yet hepatocellular injury does not cause red-cell fragmentation (schistocytes), thrombocytopenia (58,000/µL), and creatinine rising from 0.9 to 2.7 mg/dL."
+          "body": ". Gemcitabine-related hepatic enzyme elevations.** Gemcitabine can raise liver enzymes, but that effect does not produce schistocytes or a creatinine rise from 0.9 to 2.7 mg/dL; it would be the answer if the stem gave raised liver enzymes with a normal blood film and normal creatinine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Paclitaxel-related bone marrow suppression.** Nanoparticle albumin-bound paclitaxel causes peripheral neuropathy, nausea, and cytopenias, whereas cytopenias alone do not explain microangiopathic schistocytes or acute renal failure."
+          "body": ". Paclitaxel-related marrow suppression.** The added nanoparticle albumin-bound paclitaxel causes cytopenias, but marrow suppression alone does not explain schistocytes or kidney injury; it would be right with low counts, no fragmented red cells and a creatinine near 0.9 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Disseminated intravascular coagulation from tumor.** Disseminated intravascular coagulation prolongs prothrombin time early and both prothrombin and activated partial thromboplastin times later, whereas her normal clotting times exclude consumptive coagulopathy."
+          "body": ". Paclitaxel-related peripheral neuropathy.** Peripheral neuropathy is a recognized toxicity of the added paclitaxel, but it is a nerve effect and cannot account for anemia, platelets of 58,000/µL or a creatinine of 2.7 mg/dL; it would be right if she presented with numb feet and normal blood tests."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gemcitabine-induced hemolytic uremic syndrome.** Gemcitabine causes endothelial injury and microvascular fibrin deposition—manifesting here with hemoglobin 8.1 g/dL, schistocytes, platelets below 100,000/µL (58,000/µL), creatinine 2.7 mg/dL, new hypertension, and normal coagulation."
+          "body": ". Gemcitabine-related hemolytic uremic syndrome.** Gemcitabine rarely causes this syndrome, and hemoglobin of 8.1 g/dL with schistocytes, platelets of 58,000/µL and creatinine of 2.7 mg/dL after 5 months of gemcitabine fit it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anemia with schistocytes, thrombocytopenia and kidney injury with normal clotting times during gemcitabine therapy indicate hemolytic uremic syndrome, a rare gemcitabine toxicity.**\n"
+        "text": "**Anemia with schistocytes, thrombocytopenia and a threefold creatinine rise on gemcitabine point to hemolytic uremic syndrome, a rare gemcitabine toxicity; liver enzyme rises, cytopenias and neuropathy do not explain this triad.**\n"
       },
       {
         "options": [
@@ -265090,38 +265084,36 @@
         ]
       },
       {
-        "text": "\nTrap: Disseminated intravascular coagulation tempts because schistocytes and low platelets fit, but it prolongs clotting times; normal times with kidney injury point to hemolytic uremic syndrome.\n\nReference · Hazzard 8e, ch. 92, pp. 1445–1446, and ch. 96, p. 1513; Harrison 22e, p. 595."
+        "text": "\nTrap: Paclitaxel-related marrow suppression tempts because the added paclitaxel causes cytopenias and her platelets are low, but suppression does not fragment red cells or injure the kidneys; schistocytes with a rising creatinine point to gemcitabine-related hemolytic uremic syndrome.\n\nReference · Hazzard 8e, ch. 92, pp. 1445–1446."
       }
     ],
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "ch. 92, pp. 1445–1446, and ch. 96, p. 1513; Harrison 22e, p. 595",
+      "locator": "Hazzard 8e, ch. 92, pp. 1445–1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-3b20d76df450c9e9db11a8e2",
     "sourceIndex": 4848,
     "kind": "practice",
-    "q": "A 72-year-old man with metastatic pancreatic adenocarcinoma and a germline breast cancer gene (BRCA) mutation has stable disease after 18 weeks of first-line platinum-based chemotherapy. He is offered maintenance olaparib and asks whether it will help him live longer. How should he be counseled?",
+    "q": "A 72-year-old man has metastatic pancreatic adenocarcinoma and a germline breast cancer gene mutation. Scans show stable disease after he completes a planned 18-week course of continuous first-line platinum-based chemotherapy. What is the best next step?",
     "o": [
-      "Delays progression by about 3.6 months; no survival gain yet shown",
-      "Delays progression by about 3.6 months and adds about 9 months of life",
-      "Adds about 9 months of life without delaying progression",
-      "Neither delays progression nor adds life at interim analysis"
+      "Switch to olaparib alone",
+      "Switch to nab-paclitaxel",
+      "Switch to comfort care",
+      "Continue platinum cycles"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Maintenance olaparib after platinum chemotherapy for metastatic pancreatic cancer with a germline breast cancer gene (BRCA) mutation lengthened median progression-free survival from 3.8 to 7.4 months, but interim overall survival did not differ.** Median overall survival was 18.9 against 18.1 months at 46% data maturity.\n\n**A. Delays progression by about 3.6 months; no survival gain yet shown.** Median progression-free survival rose from 3.8 to 7.4 months, but interim overall survival showed no difference between olaparib and placebo.\n**B. Delays progression by about 3.6 months and adds about 9 months of life.** The progression-free gain did not translate into an overall survival difference at the interim analysis, 18.9 against 18.1 months.\n**C. Adds about 9 months of life without delaying progression.** This reverses the finding: progression was delayed, while overall survival did not differ.\n**D. Neither delays progression nor adds life at interim analysis.** Progression-free survival was significantly longer with olaparib, so it does delay progression.\n\nTrap: That it adds about 9 months of life tempts because progression was delayed, but at interim analysis overall survival did not differ between olaparib and placebo.\n\nReference · Hazzard 8e, p. 1446.",
+    "explanation": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n\n**A. Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks.\n**B. Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX.\n**C. Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone in a 2017 study. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival.\n**D. Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied.\n\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446.",
     "ref": "Hazzard 8e, p. 1446",
     "images": [],
     "topic": 26,
@@ -265136,34 +265128,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delays progression by about 3.6 months; no survival gain yet shown.** Median progression-free survival rose from 3.8 to 7.4 months, but interim overall survival showed no difference between olaparib and placebo."
+          "body": ". Switch to olaparib alone.** Adults with this mutation whose metastatic pancreatic adenocarcinoma had not progressed after at least 16 weeks of continuous first-line platinum-based chemotherapy received olaparib 300 mg twice daily. Median progression-free survival was 7.4 months against 3.8 months with placebo, and he has completed 18 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Delays progression by about 3.6 months and adds about 9 months of life.** The progression-free gain did not translate into an overall survival difference at the interim analysis, 18.9 against 18.1 months."
+          "body": ". Switch to nab-paclitaxel.** Given with gemcitabine, it is an alternative to FOLFIRINOX for metastatic disease, with median overall survival of 8.5 against 6.7 months with gemcitabine alone, and it adds neuropathy, nausea and cytopenias. It would be right for a man who had not yet had chemotherapy and could not receive FOLFIRINOX."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adds about 9 months of life without delaying progression.** This reverses the finding: progression was delayed, while overall survival did not differ."
+          "body": ". Switch to comfort care.** Early integrated palliative care improved quality of life and lowered depression at week 24 compared with usual care alone in a 2017 study. It would be the plan if he declined further anticancer drugs, but he is eligible for an oral drug that lengthened progression-free survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neither delays progression nor adds life at interim analysis.** Progression-free survival was significantly longer with olaparib, so it does delay progression."
+          "body": ". Continue platinum cycles.** The olaparib trial began maintenance after at least 16 weeks of continuous platinum chemotherapy without progression, and he has completed 18 weeks. More platinum would be right only if he had no germline mutation and so no maintenance drug applied."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Maintenance olaparib after platinum chemotherapy for metastatic pancreatic cancer with a germline breast cancer gene (BRCA) mutation lengthened median progression-free survival from 3.8 to 7.4 months, but interim overall survival did not differ.** Median overall survival was 18.9 against 18.1 months at 46% data maturity.\n"
+        "text": "**He carries a germline breast cancer gene mutation and his disease has not progressed after more than 16 weeks of platinum chemotherapy, so maintenance olaparib is the supported next step.**\n"
       },
       {
         "options": [
@@ -265186,20 +265178,18 @@
         ]
       },
       {
-        "text": "\nTrap: That it adds about 9 months of life tempts because progression was delayed, but at interim analysis overall survival did not differ between olaparib and placebo.\n\nReference · Hazzard 8e, p. 1446."
+        "text": "\nTrap: Continue platinum cycles tempts because his disease is stable on platinum, but he carries a germline breast cancer gene mutation and has passed 16 weeks, so olaparib is the supported step.\n\nReference · Hazzard 8e, p. 1446."
       }
     ],
     "sourceChecked": {
-      "release": "v736",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
-      "locator": "p. 1446",
+      "locator": "Hazzard 8e, p. 1446",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T23:56:58+02:00"
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d9faad7972d51279b155b755",
@@ -265772,19 +265762,19 @@
     "id": "mcq-32215785006098654c6df570",
     "sourceIndex": 4855,
     "kind": "practice",
-    "q": "An 84-year-old woman with chronic lymphocytic leukemia has a lymphocyte count of 32,000 per microliter that has risen slowly over 2 years, with normal hemoglobin and platelets and no enlarged nodes, spleen or liver. Which plan fits?",
+    "q": "An 84-year-old woman with chronic lymphocytic leukemia has persistent lymphocytosis, enlarged cervical nodes and a palpable spleen. Hemoglobin is 12.1 g/dL and platelets are 130,000 per microliter. Which stage best describes her disease?",
     "o": [
-      "Treat now to prevent leukostasis",
-      "Observe and follow her counts",
-      "Give steroids to lower the count",
-      "Base treatment on the count of 32,000"
+      "Stage 1, intermediate risk",
+      "Stage 2, intermediate risk",
+      "Stage 3, with high-risk disease",
+      "Stage 4, with high-risk disease"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Lymphocytosis alone (Rai stage 0) does not require treatment because prognosis is excellent, and the rate of lymphocyte rise guides activity better than the absolute count.**\n\n**A. Treat now to prevent leukostasis.** Leukostasis occurs with high circulating blast counts in acute leukemias and does not generally happen in chronic lymphocytic leukemia. Here the circulating cells are mature, small lymphocytes.\n**B. Observe and follow her counts.** With lymphocytosis only and no adenopathy, organomegaly, anemia, or thrombocytopenia, she has low-risk Rai stage 0 disease. Because therapy is not curative, leukocytosis alone does not require treatment until symptoms or cytopenias appear.\n**C. Give steroids to lower the count.** Systemic therapy for chronic lymphocytic leukemia is reserved for symptomatic stage 1 or 2 or cytopenic stage 3 or 4 disease rather than steroids for uncomplicated lymphocytosis.\n**D. Base treatment on the count of 32,000.** The rate of lymphocyte increase predicts disease activity far better than the absolute count of 32,000 per microliter. A slow 2-year rise without symptoms or cytopenias warrants surveillance rather than therapy.\n\nTrap: Treating to prevent leukostasis tempts with a leukocyte count of 32,000 per microliter, but mature small lymphocytes rarely cause leukostasis.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7.",
+    "explanation": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100,000 per microliter.**\n\n**A. Stage 1, intermediate risk.** Stage 1 is lymphocytosis with enlarged nodes alone, but her palpable spleen moves her to stage 2. It would be right if neither her spleen nor her liver were enlarged.\n**B. Stage 2, intermediate risk.** Lymphocytosis plus an enlarged spleen defines stage 2, with or without enlarged nodes. Her hemoglobin of 12.1 g/dL and platelets of 130,000 per microliter exclude the higher stages.\n**C. Stage 3, with high-risk disease.** Stage 3 requires hemoglobin below 11 g/dL, and hers is 12.1 g/dL. It would be right if her hemoglobin were below 11 g/dL, even with the enlarged spleen.\n**D. Stage 4, with high-risk disease.** Stage 4 requires platelets below 100,000 per microliter, and hers are 130,000. It would be right if her platelet count were below 100,000 per microliter.\n\nTrap: Stage 1, intermediate risk tempts because enlarged cervical nodes alone define stage 1, but her palpable spleen places her in stage 2.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7.",
     "ref": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
     "images": [],
     "topic": 53,
@@ -265795,46 +265785,46 @@
     "source": "drill",
     "drillNumber": 9,
     "sourceChecked": {
-      "release": "v751",
-      "route": "fix78-harden",
+      "release": "v838",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 95, Table 95-7",
-      "locator": "ch. 95, p. 1491, Table 95-7",
+      "locator": "Hazzard 8e, ch. 95, p. 1491, Table 95-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:06+00:00"
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat now to prevent leukostasis.** Leukostasis occurs with high circulating blast counts in acute leukemias and does not generally happen in chronic lymphocytic leukemia. Here the circulating cells are mature, small lymphocytes."
+          "body": ". Stage 1, intermediate risk.** Stage 1 is lymphocytosis with enlarged nodes alone, but her palpable spleen moves her to stage 2. It would be right if neither her spleen nor her liver were enlarged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Observe and follow her counts.** With lymphocytosis only and no adenopathy, organomegaly, anemia, or thrombocytopenia, she has low-risk Rai stage 0 disease. Because therapy is not curative, leukocytosis alone does not require treatment until symptoms or cytopenias appear."
+          "body": ". Stage 2, intermediate risk.** Lymphocytosis plus an enlarged spleen defines stage 2, with or without enlarged nodes. Her hemoglobin of 12.1 g/dL and platelets of 130,000 per microliter exclude the higher stages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give steroids to lower the count.** Systemic therapy for chronic lymphocytic leukemia is reserved for symptomatic stage 1 or 2 or cytopenic stage 3 or 4 disease rather than steroids for uncomplicated lymphocytosis."
+          "body": ". Stage 3, with high-risk disease.** Stage 3 requires hemoglobin below 11 g/dL, and hers is 12.1 g/dL. It would be right if her hemoglobin were below 11 g/dL, even with the enlarged spleen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Base treatment on the count of 32,000.** The rate of lymphocyte increase predicts disease activity far better than the absolute count of 32,000 per microliter. A slow 2-year rise without symptoms or cytopenias warrants surveillance rather than therapy."
+          "body": ". Stage 4, with high-risk disease.** Stage 4 requires platelets below 100,000 per microliter, and hers are 130,000. It would be right if her platelet count were below 100,000 per microliter."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lymphocytosis alone (Rai stage 0) does not require treatment because prognosis is excellent, and the rate of lymphocyte rise guides activity better than the absolute count.**\n"
+        "text": "**Lymphocytosis with an enlarged spleen defines Rai stage 2, an intermediate-risk stage, when hemoglobin is at least 11 g/dL and platelets are at least 100,000 per microliter.**\n"
       },
       {
         "options": [
@@ -265857,12 +265847,10 @@
         ]
       },
       {
-        "text": "\nTrap: Treating to prevent leukostasis tempts with a leukocyte count of 32,000 per microliter, but mature small lymphocytes rarely cause leukostasis.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7."
+        "text": "\nTrap: Stage 1, intermediate risk tempts because enlarged cervical nodes alone define stage 1, but her palpable spleen places her in stage 2.\n\nReference · Hazzard 8e, ch. 95, p. 1491, Table 95-7."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-81988966178bdb50332960b9",
@@ -571026,20 +571014,20 @@
     "id": "mcq-e287134451d352d667a7ec85",
     "sourceIndex": 12297,
     "kind": "practice",
-    "q": "ארבע נבדקות בנות 84 עוברות בביתן בדיקת תלות לגמלת סיעוד. כולן נשארות לבדן בבטחה בשעות הבוקר, ובנותיהן מתארות מה קורה אצלן בערבים. למי מהן ייקבע צורך בהשגחה חלקית?",
+    "q": "בת 84 זכאית לגמלת סיעוד ומבקשת לקבל אותה כולה בכסף. המטפלים מועסקים בשכר ובחוזה כתוב, ועובדת זרה שוהה כדין ובעלת היתר. איזה הסדר העסקה מזכה אותה בכך?",
     "o": [
-      "קיהיון; בערבים זקוקה לעזרה ברחצה",
-      "צלולה; בערבים חוששת להישאר לבדה",
-      "קיהיון; בערבים משאירה את הגז דולק",
-      "קיהיון; בערבים שוכחת את שמות נכדיה"
+      "נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע",
+      "שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע",
+      "עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע",
+      "עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**השגחה חלקית נקבעת לנבדקת עם פגיעה קוגניטיבית שיכולה להישאר לבדה בחלק משעות היממה בלי לסכן את עצמה או אחרים, אך בשאר השעות מסכנת את עצמה בלי השגחה.**\n\n**א. קיהיון; בערבים זקוקה לעזרה ברחצה.** העזרה ברחצה נספרת בתחום הרחצה שבפעולות היומיום ולא בהשגחה. היא הייתה זקוקה להשגחה חלקית אילו בערבים הייתה מסכנת את עצמה כשהיא לבדה.\n**ב. צלולה; בערבים חוששת להישאר לבדה.** הצורך בהשגחה נבחן בשל פגיעה קוגניטיבית, ופחד מבדידות אצל נבדקת צלולה אינו מזכה בו. אילו היה לה קיהיון שמסכן אותה בערבים, הייתה זו השגחה חלקית.\n**ג. קיהיון; בערבים משאירה את הגז דולק.** בבקרים היא בטוחה לבדה, ובערבים הקיהיון גורם לה להשאיר גז דולק, סכנה שמחייבת נוכחות אדם אחר. זה הדפוס של השגחה חלקית.\n**ד. קיהיון; בערבים שוכחת את שמות נכדיה.** שכחת שמות היא ביטוי לקיהיון אך אינה מסכנת אותה או אחרים, ולכן אינה מחייבת השגחה. אילו השכחה הייתה מובילה לסכנה בערבים, הייתה זו השגחה חלקית.\n\nמלכודת: הנבדקת הצלולה שחוששת להישאר לבדה מפתה כי בתה מבקשת נוכחות בערבים, אך בלי פגיעה קוגניטיבית הפחד אינו מזכה בהשגחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, תנאי זכאות, סעיף 3, השגחה ופיקוח צמוד, ובדיקת יכולת התפקוד; וכל זכות, מבחן תלות (ADL) לגמלת סיעוד לחולי אלצהיימר, השגחה חלקית, נבדק ב־16.12.2026.",
-    "ref": "המוסד לביטוח לאומי, סיעוד, תנאי זכאות, סעיף 3, השגחה ופיקוח צמוד, ובדיקת יכולת התפקוד; וכל זכות, מבחן תלות (ADL) לגמלת סיעוד לחולי אלצהיימר, השגחה חלקית, נבדק ב־16.12.2026",
+    "explanation": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n\n**א. נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת.\n**ב. שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע.\n**ג. עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ-12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה.\n**ד. עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ-12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות.\n\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו-7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026.",
+    "ref": "המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026",
     "images": [],
     "topic": 35,
     "law": true,
@@ -571048,42 +571036,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "המוסד לביטוח לאומי",
-      "locator": "המוסד לביטוח לאומי, סיעוד, תנאי זכאות, סעיף 3, השגחה ופיקוח צמוד, ובדיקת יכולת התפקוד; וכל זכות, מבחן תלות (ADL) לגמלת סיעוד לחולי אלצהיימר, השגחה חלקית, נבדק ב־16.12.2026",
-      "outcome": "VERIFIED"
+      "locator": "המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026",
+      "outcome": "VERIFIED",
+      "release": "v838",
+      "route": "unpark",
+      "changedAt": "2026-12-17T11:44:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". קיהיון; בערבים זקוקה לעזרה ברחצה.** העזרה ברחצה נספרת בתחום הרחצה שבפעולות היומיום ולא בהשגחה. היא הייתה זקוקה להשגחה חלקית אילו בערבים הייתה מסכנת את עצמה כשהיא לבדה."
+          "body": ". נכדתה הסטודנטית, 12 שעות ביממה, 7 ימים בשבוע.** היקף ההעסקה עומד בדרישה, אך נכדה היא בן משפחה, והמטפל חייב להיות מי שאינו בן משפחה. ההסדר היה מזכה אילו המטפלת לא הייתה קרובת משפחה של המבוטחת."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". צלולה; בערבים חוששת להישאר לבדה.** הצורך בהשגחה נבחן בשל פגיעה קוגניטיבית, ופחד מבדידות אצל נבדקת צלולה אינו מזכה בו. אילו היה לה קיהיון שמסכן אותה בערבים, הייתה זו השגחה חלקית."
+          "body": ". שכנה שאינה קרובת משפחה, 12 שעות ביממה, 4 ימים בשבוע.** השכנה אינה בת משפחה והשעות מספיקות, אך נדרשת העסקה 6 ימים בשבוע, וארבעה ימים אינם מספיקים. ההסדר היה מזכה אילו הועסקה 6 ימים בשבוע."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". קיהיון; בערבים משאירה את הגז דולק.** בבקרים היא בטוחה לבדה, ובערבים הקיהיון גורם לה להשאיר גז דולק, סכנה שמחייבת נוכחות אדם אחר. זה הדפוס של השגחה חלקית."
+          "body": ". עובדת זרה מצוותת אליה, 8 שעות ביממה, 6 ימים בשבוע.** ההיתר, השהייה כדין והציוות מתקיימים, אך 8 שעות ביממה הן פחות מ-12 הנדרשות. ההסדר היה מזכה אילו הועסקה לפחות 12 שעות ביממה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". קיהיון; בערבים שוכחת את שמות נכדיה.** שכחת שמות היא ביטוי לקיהיון אך אינה מסכנת אותה או אחרים, ולכן אינה מחייבת השגחה. אילו השכחה הייתה מובילה לסכנה בערבים, הייתה זו השגחה חלקית."
+          "body": ". עובדת זרה מצוותת אליה, 14 שעות ביממה, 6 ימים בשבוע.** 14 שעות הן יותר מ-12 הנדרשות, 6 ימים בשבוע מקיימים את התנאי, הציוות אליה יחד עם ההיתר, השהייה כדין, השכר והחוזה הכתוב שבשאלה משלימים את הדרישות."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**השגחה חלקית נקבעת לנבדקת עם פגיעה קוגניטיבית שיכולה להישאר לבדה בחלק משעות היממה בלי לסכן את עצמה או אחרים, אך בשאר השעות מסכנת את עצמה בלי השגחה.**\n"
+        "text": "**קצבת סיעוד מלאה בכסף מותנית במטפל צמוד שאינו בן משפחה, המועסק לפחות 12 שעות ביממה, 6 ימים בשבוע, בשכר ובחוזה כתוב. עובדת זרה זקוקה גם להיתר העסקה ולאישור שהיא מיועדת לנבדקת עצמה (ציוות).**\n"
       },
       {
         "options": [
@@ -571106,11 +571097,10 @@
         ]
       },
       {
-        "text": "\nמלכודת: הנבדקת הצלולה שחוששת להישאר לבדה מפתה כי בתה מבקשת נוכחות בערבים, אך בלי פגיעה קוגניטיבית הפחד אינו מזכה בהשגחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, תנאי זכאות, סעיף 3, השגחה ופיקוח צמוד, ובדיקת יכולת התפקוד; וכל זכות, מבחן תלות (ADL) לגמלת סיעוד לחולי אלצהיימר, השגחה חלקית, נבדק ב־16.12.2026."
+        "text": "\nמלכודת: ההסדר של נכדתה הסטודנטית מפתה כי 12 שעות ביממה ו-7 ימים בשבוע עולים על הסף, אך היא בת משפחה, והקצבה המלאה בכסף מותנית במטפל שאינו בן משפחה.\n\nאסמכתא · המוסד לביטוח לאומי, סיעוד, קצבה בכסף 2026, קבלת קצבה מלאה בכסף למי שמעסיק מטפל צמוד, עמ׳ 1, נבדק ב־17.12.2026."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-89d4577489a2ff9b3b35dc07",
