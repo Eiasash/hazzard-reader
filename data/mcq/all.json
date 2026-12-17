@@ -49142,7 +49142,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49 and Ch. 42",
       "locator": "Hazzard 8e, ch. 49, p. 736 and Table 49-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -153460,7 +153460,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When future walking is unlikely even if the infection is cured, curative exchange is not justified; the infection is controlled with aspiration and intravenous antibiotics, then long-term suppression.**\n\n**A. One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organizm highly susceptible to well-absorbed oral antibiotics.\n**B. Debridement with the implant retained, then antibiotics aimed at cure.** This suits symptoms under 3 weeks or early placement; here symptoms last 5 weeks and the implant is 3 years old. It would be right if symptoms began a few days ago.\n**C. Aspiration and intravenous antibiotics, then long-term suppression.** He is not expected to walk even if cured, and the prosthesis is well fixed, which is the stable device this approach requires. Function, not his age of 86, drives the choice.\n**D. Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organizm.\n\nTrap: Two-step implant exchange is tempting because removal and replacement give the highest cure rate, but he will not walk again, so the prolonged immobility buys nothing and suppression is chosen.\n\nReference · Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
+    "explanation": "**When future walking is unlikely even if the infection is cured, curative exchange is not justified; the infection is controlled with aspiration and intravenous antibiotics, then long-term suppression.**\n\n**A. One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organism highly susceptible to well-absorbed oral antibiotics.\n**B. Debridement with the implant retained, then antibiotics aimed at cure.** This suits symptoms under 3 weeks or early placement; here symptoms last 5 weeks and the implant is 3 years old. It would be right if symptoms began a few days ago.\n**C. Aspiration and intravenous antibiotics, then long-term suppression.** He is not expected to walk even if cured, and the prosthesis is well fixed, which is the stable device this approach requires. Function, not his age of 86, drives the choice.\n**D. Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organism.\n\nTrap: Two-step implant exchange is tempting because removal and replacement give the highest cure rate, but he will not walk again, so the prolonged immobility buys nothing and suppression is chosen.\n\nReference · Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
     "ref": "Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
     "images": [],
     "topic": 27,
@@ -153474,14 +153474,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 104, Table 104-1",
       "locator": "Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organizm highly susceptible to well-absorbed oral antibiotics."
+          "body": ". One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organism highly susceptible to well-absorbed oral antibiotics."
         }
       ],
       [
@@ -153502,7 +153502,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organizm."
+          "body": ". Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organism."
         }
       ]
     ],
@@ -519710,7 +519710,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -542566,7 +542566,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "content_changed": true
   },
@@ -559578,7 +559578,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -559670,7 +559670,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -573510,7 +573510,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -573692,7 +573692,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "optionRationales": [
       [
@@ -578704,7 +578704,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "content_changed": true
   },
@@ -583222,7 +583222,7 @@
       "outcome": "VERIFIED",
       "release": "v845",
       "route": "unpark",
-      "changedAt": "2026-12-17T20:18:01+00:00"
+      "changedAt": "2026-12-17T20:21:06+00:00"
     },
     "content_changed": true
   },
