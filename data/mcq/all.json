@@ -58720,7 +58720,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "Hazzard 8e, pp. 1414–1415",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -59748,7 +59748,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
       "locator": "Hazzard 8e, pp. 1404–1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -60399,7 +60399,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
       "locator": "Hazzard 8e, p. 1406",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -60958,7 +60958,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, pp. 1440–1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -97560,7 +97560,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "Hazzard 8e, p. 430",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -147235,7 +147235,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In stable ischemic heart disease with ejection fraction of 35% or more, medical therapy comes first, but when antianginal drugs cannot be tolerated because of side effects, revascularization by stenting may be preferable.**\n\n**A. Maximal-dose antianginal drug titration.** Optimized medical therapy matches an invasive start when ejection fraction is 35% or more, but he already had to stop three antianginal drugs for bradycardia and hypotension. It would be right if he tolerated his drugs and had not yet had a full trial.\n**B. Coronary artery bypass grafting.** Bypass is the optimal revascularization for reduced ejection fraction (below 35% with viable myocardium), left main disease or diabetes, and stroke complicates 3% to 6% of bypass operations at age 75 or older. He has one vessel and an ejection fraction of 52%; it would be right with left main disease.\n**C. Percutaneous coronary stent placement.** Revascularization may be preferable when antianginal therapy cannot be tolerated because of side effects, and stenting carries a stroke incidence below 1% at age 75 or older. He cannot take his drugs and wants to keep walking, so stenting offers symptom control.\n**D. Outpatient palliative care referral.** Palliative care suits a poor prognosis or goals that prioritize comfort and avoiding hospitalizations and invasive procedures, whereas he wants to keep his daily walks. It would be right if he put comfort first and declined procedures.\n\nTrap: Maximal-dose antianginal drug titration tempts because with an ejection fraction of 52% medical therapy matches an invasive start in stable disease, but he already stopped three antianginal drugs for side effects, so the drugs cannot be pushed further.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147.",
+    "explanation": "**In stable ischemic heart disease with ejection fraction of 35% or more, medical therapy comes first, but when antianginal drugs cannot be tolerated because of side effects, revascularization by stenting may be preferable.**\n\n**A. Maximal-dose antianginal drug titration.** Optimized medical therapy matches an invasive start when ejection fraction is 35% or more, but he already had to stop his antianginal drugs for bradycardia and hypotension. It would be right if he tolerated his drugs and had not yet had a full trial.\n**B. Coronary artery bypass grafting.** Bypass is the optimal revascularization for reduced ejection fraction (below 35% with viable myocardium), left main disease or diabetes. He has one vessel and an ejection fraction of 52%; it would be right with left main disease.\n**C. Percutaneous coronary stent placement.** Revascularization may be preferable when antianginal therapy cannot be tolerated because of side effects, and stenting carries a stroke incidence below 1% at age 75 or older. He cannot take his drugs and wants to keep walking, so stenting offers symptom control.\n**D. Outpatient palliative care referral.** Palliative care suits a poor prognosis or goals that prioritize comfort and avoiding hospitalizations and invasive procedures, whereas he wants to keep his daily walks. It would be right if he put comfort first and declined procedures.\n\nTrap: Maximal-dose antianginal drug titration tempts because with an ejection fraction of 52% medical therapy matches an invasive start in stable disease, but he already stopped his antianginal drugs for side effects, so the drugs cannot be pushed further.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147.",
     "ref": "Hazzard 8e, pp. 1138, 1144, 1147",
     "images": [],
     "topic": 17,
@@ -147249,21 +147249,21 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 74",
       "locator": "Hazzard 8e, pp. 1138, 1144, 1147",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maximal-dose antianginal drug titration.** Optimized medical therapy matches an invasive start when ejection fraction is 35% or more, but he already had to stop three antianginal drugs for bradycardia and hypotension. It would be right if he tolerated his drugs and had not yet had a full trial."
+          "body": ". Maximal-dose antianginal drug titration.** Optimized medical therapy matches an invasive start when ejection fraction is 35% or more, but he already had to stop his antianginal drugs for bradycardia and hypotension. It would be right if he tolerated his drugs and had not yet had a full trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Coronary artery bypass grafting.** Bypass is the optimal revascularization for reduced ejection fraction (below 35% with viable myocardium), left main disease or diabetes, and stroke complicates 3% to 6% of bypass operations at age 75 or older. He has one vessel and an ejection fraction of 52%; it would be right with left main disease."
+          "body": ". Coronary artery bypass grafting.** Bypass is the optimal revascularization for reduced ejection fraction (below 35% with viable myocardium), left main disease or diabetes. He has one vessel and an ejection fraction of 52%; it would be right with left main disease."
         }
       ],
       [
@@ -147306,7 +147306,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maximal-dose antianginal drug titration tempts because with an ejection fraction of 52% medical therapy matches an invasive start in stable disease, but he already stopped three antianginal drugs for side effects, so the drugs cannot be pushed further.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147."
+        "text": "\nTrap: Maximal-dose antianginal drug titration tempts because with an ejection fraction of 52% medical therapy matches an invasive start in stable disease, but he already stopped his antianginal drugs for side effects, so the drugs cannot be pushed further.\n\nReference · Hazzard 8e, pp. 1138, 1144, 1147."
       }
     ],
     "content_changed": true
@@ -153642,7 +153642,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
       "locator": "Hazzard 8e, pp. 1215–1216, Table 78-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -153826,7 +153826,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
       "locator": "Hazzard 8e, pp. 1213–1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -164032,7 +164032,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**With a working gut, enteral feeding is preferred, and percutaneous gastrostomy is indicated when tube feeding is expected to last more than 4 weeks; her swallowing should return only after about 6 weeks.**\n\n**A. Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and 6 weeks is about 42 days. It would be right if safe swallowing were expected to return within 30 days.\n**B. Percutaneous gastrostomy for enteral feeding.** Her gut works and she needs tube feeding for about 6 weeks, beyond the 4 weeks above which percutaneous placement is indicated; it also avoids prolonged nasal intubation.\n**C. Central parenteral nutrition through a large vein.** Parenteral nutrition is for patients who cannot obtain adequate nutrients by oral or enteric routes, and her working gut makes enteral feeding preferred, with less risk of overfeeding and hyperglycemia in diabetes. It would be considered if bowel obstruction made enteral feeding impossible.\n**D. Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is preferred for delayed gastric emptying or high aspiration risk, and nasointestinal tubes serve short-term feeding under 30 days. It would be right if she had delayed gastric emptying and recovery were expected within 30 days.\n\nTrap: Nasogastric feeding through a soft fine-bore tube tempts as the usual route for a stroke patient with a working gut, but it suits feeding expected to last under 30 days, and she needs about 6 weeks.\n\nReference · Hazzard 8e, pp. 429–432.",
+    "explanation": "**With a working gut, enteral feeding is preferred, and percutaneous gastrostomy is indicated when tube feeding is expected to last more than 4 weeks; her swallowing should return only after about 6 weeks.**\n\n**A. Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and she needs about 6 weeks. It would be right if safe swallowing were expected to return within 30 days.\n**B. Percutaneous gastrostomy for enteral feeding.** Her gut works and she needs tube feeding for about 6 weeks, beyond the 4 weeks above which percutaneous placement is indicated; it also avoids prolonged nasal intubation.\n**C. Central parenteral nutrition through a large vein.** Parenteral nutrition is for patients who cannot obtain adequate nutrients by oral or enteric routes, and her working gut makes enteral feeding preferred, with less risk of overfeeding and hyperglycemia in diabetes. It would be considered if bowel obstruction made enteral feeding impossible.\n**D. Nasojejunal feeding through a tube past the pylorus.** A tube beyond the pylorus is preferred for delayed gastric emptying or high aspiration risk, and nasointestinal tubes serve short-term feeding under 30 days. It would be right if she had delayed gastric emptying and recovery were expected within 30 days.\n\nTrap: Nasogastric feeding through a soft fine-bore tube tempts as the usual route for a stroke patient with a working gut, but it suits feeding expected to last under 30 days, and she needs about 6 weeks.\n\nReference · Hazzard 8e, pp. 429–432.",
     "ref": "Hazzard 8e, pp. 429–432",
     "images": [],
     "topic": 42,
@@ -164046,14 +164046,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 30",
       "locator": "Hazzard 8e, pp. 429–432",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and 6 weeks is about 42 days. It would be right if safe swallowing were expected to return within 30 days."
+          "body": ". Nasogastric feeding through a soft fine-bore tube.** A soft, small-diameter nasogastric tube is the simplest route for relatively short-term enteral feeding, under 30 days, and she needs about 6 weeks. It would be right if safe swallowing were expected to return within 30 days."
         }
       ],
       [
@@ -174981,7 +174981,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "Hazzard 8e, pp. 583–584",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -297938,7 +297938,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 147–148",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -298124,7 +298124,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 146–147",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -298216,7 +298216,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 9",
       "locator": "Hazzard 8e, pp. 139, 141",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -481074,7 +481074,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -481166,7 +481166,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -507838,7 +507838,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -519872,7 +519872,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -520332,7 +520332,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 912, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -520608,7 +520608,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -541550,7 +541550,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -543902,7 +543902,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -553834,7 +553834,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -553926,7 +553926,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -560942,7 +560942,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -574608,7 +574608,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -578904,7 +578904,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -585144,7 +585144,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -586410,7 +586410,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -588482,7 +588482,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -589656,7 +589656,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "content_changed": true
   },
@@ -593838,7 +593838,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -594110,7 +594110,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -594292,7 +594292,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
@@ -595104,7 +595104,7 @@
       "outcome": "VERIFIED",
       "release": "v849",
       "route": "unpark",
-      "changedAt": "2026-12-17T22:49:47+00:00"
+      "changedAt": "2026-12-17T22:50:59+00:00"
     },
     "optionRationales": [
       [
