@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v845",
+      "date": "2026-12-17",
+      "changes": [
+        "Ten parked questions return after rewriting and testing: memory loss, pressure injuries, rehabilitation, lung embolism, sleep apnea, an infected knee, muscle weakness and cachexia."
+      ]
+    },
+    {
       "version": "v844",
       "date": "2026-12-17",
       "changes": [
