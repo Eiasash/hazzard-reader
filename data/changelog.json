@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v849",
+      "date": "2026-12-18",
+      "changes": [
+        "Thirty-four parked practice questions return, from dementia drugs and nutrition to sodium, hypothermia, clots, heart disease and cancer."
+      ]
+    },
+    {
       "version": "v848",
       "date": "2026-12-17",
       "changes": [
