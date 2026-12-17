@@ -49113,20 +49113,20 @@
     "id": "mcq-a68de385a542f021e5f4093e",
     "sourceIndex": 674,
     "kind": "practice",
-    "q": "An 80-year-old woman comes to the clinic because opening jars has become hard. Grip strength is 15 kg, appendicular lean mass is low on absorptiometry and gait speed is 0.9 m/s. Her weight is steady, her energy is good and she walks to the shops every day. How should she be classified now?",
+    "q": "A 74-year-old woman with metastatic pancreatic carcinoma has lost 12 kg in four months. Grip strength is 13 kg and appendicular lean mass is low. Her daughter asks for resistance exercise and extra protein to treat sarcopenia. Which diagnosis best explains her muscle loss?",
     "o": [
-      "Frailty together with sarcopenia",
-      "Frailty without sarcopenia",
-      "Sarcopenia without frailty",
-      "Neither sarcopenia nor frailty"
+      "Sarcopenia from prolonged bed rest",
+      "Malnutrition from poor intake",
+      "Age-associated sarcopenia",
+      "Cachexia from malignant illness"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Sarcopenia and physical frailty overlap but are distinct, and mild sarcopenia may not lead to frailty. Her low grip and low muscle mass show sarcopenia, but she meets just one of the five frailty criteria.**\n\n**A. Frailty together with sarcopenia.** Frailty needs at least three of five criteria. She has weakness, but her weight, energy, activity and walking speed are preserved.\n**B. Frailty without sarcopenia.** Diseases outside muscle can cause frailty without sarcopenia, but she has low grip with low muscle mass and just one frailty criterion.\n**C. Sarcopenia without frailty.** A grip of 15 kg is below the 16-kg cutoff for women and her muscle mass is low. Weakness alone does not make her frail.\n**D. Neither sarcopenia nor frailty.** Her gait speed is above the 0.8 m/s cutoff, but low grip with low muscle mass is enough for sarcopenia.\n\nTrap: Frailty together with sarcopenia is tempting because weakness belongs to both, but one criterion of five does not make her frail.\n\nReference · Hazzard 8e, ch. 49, pp. 732, 735–736, Table 49-4, and ch. 42, p. 619.",
-    "ref": "Hazzard 8e, ch. 49, pp. 732, 735–736, Table 49-4, and ch. 42, p. 619",
+    "explanation": "**Severe weight loss with muscle wasting in a patient with cancer is cachexia, which includes low muscle mass and may coexist with sarcopenia. Cachexia would not respond to sarcopenia treatment, so naming it changes her plan.**\n\n**A. Sarcopenia from prolonged bed rest.** Immobility is a recognized cause of sarcopenia, but the stem describes no period of bed rest. It would be right after a long spell of immobility, such as an admission, with weight preserved.\n**B. Malnutrition from poor intake.** Low muscle mass can reflect malnutrition, but the stem gives no reduced food intake. It would be right if she had persistently eaten much less than before and had no cancer or other disease burden.\n**C. Age-associated sarcopenia.** Age-associated (primary) sarcopenia is diagnosed only when no evident cause of gradual-onset chronic sarcopenia is present, and her cancer is an evident cause. It would be right if the weakness had developed gradually with no underlying disease.\n**D. Cachexia from malignant illness.** Cachexia is severe weight loss and muscle wasting associated with cancer, and her 12 kg loss in four months with metastatic carcinoma fits. Its pathophysiology differs from sarcopenia, so sarcopenia treatment alone would not reverse it.\n\nTrap: Age-associated sarcopenia is tempting because her low grip strength and low lean mass fit sarcopenia, but metastatic cancer with severe weight loss is an evident cause, which points to cachexia that sarcopenia treatment would not reverse.\n\nReference · Hazzard 8e, ch. 49, p. 736 and Table 49-5.",
+    "ref": "Hazzard 8e, ch. 49, p. 736 and Table 49-5",
     "images": [],
     "topic": 3,
     "law": false,
@@ -49137,46 +49137,46 @@
       47
     ],
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "v845",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49 and Ch. 42",
-      "locator": "ch. 49, pp. 732, 735–736, Table 49-4; ch. 42, p. 619",
+      "locator": "Hazzard 8e, ch. 49, p. 736 and Table 49-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:33:00+00:00"
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Frailty together with sarcopenia.** Frailty needs at least three of five criteria. She has weakness, but her weight, energy, activity and walking speed are preserved."
+          "body": ". Sarcopenia from prolonged bed rest.** Immobility is a recognized cause of sarcopenia, but the stem describes no period of bed rest. It would be right after a long spell of immobility, such as an admission, with weight preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frailty without sarcopenia.** Diseases outside muscle can cause frailty without sarcopenia, but she has low grip with low muscle mass and just one frailty criterion."
+          "body": ". Malnutrition from poor intake.** Low muscle mass can reflect malnutrition, but the stem gives no reduced food intake. It would be right if she had persistently eaten much less than before and had no cancer or other disease burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sarcopenia without frailty.** A grip of 15 kg is below the 16-kg cutoff for women and her muscle mass is low. Weakness alone does not make her frail."
+          "body": ". Age-associated sarcopenia.** Age-associated (primary) sarcopenia is diagnosed only when no evident cause of gradual-onset chronic sarcopenia is present, and her cancer is an evident cause. It would be right if the weakness had developed gradually with no underlying disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neither sarcopenia nor frailty.** Her gait speed is above the 0.8 m/s cutoff, but low grip with low muscle mass is enough for sarcopenia."
+          "body": ". Cachexia from malignant illness.** Cachexia is severe weight loss and muscle wasting associated with cancer, and her 12 kg loss in four months with metastatic carcinoma fits. Its pathophysiology differs from sarcopenia, so sarcopenia treatment alone would not reverse it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sarcopenia and physical frailty overlap but are distinct, and mild sarcopenia may not lead to frailty. Her low grip and low muscle mass show sarcopenia, but she meets just one of the five frailty criteria.**\n"
+        "text": "**Severe weight loss with muscle wasting in a patient with cancer is cachexia, which includes low muscle mass and may coexist with sarcopenia. Cachexia would not respond to sarcopenia treatment, so naming it changes her plan.**\n"
       },
       {
         "options": [
@@ -49199,12 +49199,10 @@
         ]
       },
       {
-        "text": "\nTrap: Frailty together with sarcopenia is tempting because weakness belongs to both, but one criterion of five does not make her frail.\n\nReference · Hazzard 8e, ch. 49, pp. 732, 735–736, Table 49-4, and ch. 42, p. 619."
+        "text": "\nTrap: Age-associated sarcopenia is tempting because her low grip strength and low lean mass fit sarcopenia, but metastatic cancer with severe weight loss is an evident cause, which points to cachexia that sarcopenia treatment would not reverse.\n\nReference · Hazzard 8e, ch. 49, p. 736 and Table 49-5."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ee1892ca10ed7e9758967bfe",
@@ -153450,20 +153448,20 @@
     "id": "mcq-05cff8fb74ea0d99a8f60776",
     "sourceIndex": 1797,
     "kind": "practice",
-    "q": "An 83-year-old man has a painful, warm knee prosthesis placed 3 years ago, with a temperature of 37.9°C, normal blood pressure and a normal lactate. What is the initial antibiotic approach?",
+    "q": "An 86-year-old man has had a knee prosthesis for 3 years. He now has 5 weeks of knee pain and swelling; joint fluid culture confirms infection and the prosthesis is well fixed. He has been bedbound since a stroke and is not expected to walk again. Which management is best?",
     "o": [
-      "Obtain cultures off antibiotics and base therapy on the results",
-      "Obtain cultures and start empirical vancomycin plus a carbapenem",
-      "Start empirical antistaphylococcal therapy to cover skin flora",
-      "Begin oral suppressive antibiotics while planning joint removal"
+      "One-step implant exchange, then antibiotics aimed at cure",
+      "Debridement with the implant retained, then antibiotics aimed at cure",
+      "Aspiration and intravenous antibiotics, then long-term suppression",
+      "Two-step implant exchange, with a long interval lacking a joint"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Empirical therapy of prosthetic device infection is not recommended unless there is an overt justification such as sepsis, because a stable patient has time for cultures off antibiotics.**\n\n**A. Obtain cultures off antibiotics and base therapy on the results.** Because his blood pressure, lactate, and temperature indicate a clinically stable prosthetic joint infection without sepsis, cultures should be obtained off antibiotics first. Basing therapy on culture data avoids missing nonstaphylococcal pathogens such as gastrointestinal or genitourinary bacteremia.\n**B. Obtain cultures and start empirical vancomycin plus a carbapenem.** Empirical vancomycin plus a carbapenem or piperacillin-tazobactam is reserved for the rare prosthetic joint infection presenting with sepsis.\n**C. Start empirical antistaphylococcal therapy to cover skin flora.** Although skin staphylococci predominate in prosthetic joint infections, starting empirical antistaphylococcal therapy compromises culture sensitivity.\n**D. Begin oral suppressive antibiotics while planning joint removal.** Long-term oral antibiotic suppression after aspiration and intravenous therapy is used only when cure is unachievable due to limited ambulation, high surgical risk, or short life expectancy.\n\nTrap: Antistaphylococcal cover is tempting because staphylococci predominate, but cultures come first.\n\nReference · Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1.",
-    "ref": "Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1",
+    "explanation": "**When future walking is unlikely even if the infection is cured, curative exchange is not justified; the infection is controlled with aspiration and intravenous antibiotics, then long-term suppression.**\n\n**A. One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organizm highly susceptible to well-absorbed oral antibiotics.\n**B. Debridement with the implant retained, then antibiotics aimed at cure.** This suits symptoms under 3 weeks or early placement; here symptoms last 5 weeks and the implant is 3 years old. It would be right if symptoms began a few days ago.\n**C. Aspiration and intravenous antibiotics, then long-term suppression.** He is not expected to walk even if cured, and the prosthesis is well fixed, which is the stable device this approach requires. Function, not his age of 86, drives the choice.\n**D. Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organizm.\n\nTrap: Two-step implant exchange is tempting because removal and replacement give the highest cure rate, but he will not walk again, so the prolonged immobility buys nothing and suppression is chosen.\n\nReference · Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
+    "ref": "Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
     "images": [],
     "topic": 27,
     "law": true,
@@ -153471,46 +153469,46 @@
     "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v750",
-      "route": "fix78-harden",
+      "release": "v845",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 104, Table 104-1",
-      "locator": "ch. 104, pp. 1673–1674, Table 104-1",
+      "locator": "Hazzard 8e, ch. 104, p. 1674, Figure 104-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:00+00:00"
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Obtain cultures off antibiotics and base therapy on the results.** Because his blood pressure, lactate, and temperature indicate a clinically stable prosthetic joint infection without sepsis, cultures should be obtained off antibiotics first. Basing therapy on culture data avoids missing nonstaphylococcal pathogens such as gastrointestinal or genitourinary bacteremia."
+          "body": ". One-step implant exchange, then antibiotics aimed at cure.** Replacement needs an extended period of very limited mobility, which brings no functional gain for a man who will not walk again. It would be right for a man expected to walk, with an organizm highly susceptible to well-absorbed oral antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain cultures and start empirical vancomycin plus a carbapenem.** Empirical vancomycin plus a carbapenem or piperacillin-tazobactam is reserved for the rare prosthetic joint infection presenting with sepsis."
+          "body": ". Debridement with the implant retained, then antibiotics aimed at cure.** This suits symptoms under 3 weeks or early placement; here symptoms last 5 weeks and the implant is 3 years old. It would be right if symptoms began a few days ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start empirical antistaphylococcal therapy to cover skin flora.** Although skin staphylococci predominate in prosthetic joint infections, starting empirical antistaphylococcal therapy compromises culture sensitivity."
+          "body": ". Aspiration and intravenous antibiotics, then long-term suppression.** He is not expected to walk even if cured, and the prosthesis is well fixed, which is the stable device this approach requires. Function, not his age of 86, drives the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin oral suppressive antibiotics while planning joint removal.** Long-term oral antibiotic suppression after aspiration and intravenous therapy is used only when cure is unachievable due to limited ambulation, high surgical risk, or short life expectancy."
+          "body": ". Two-step implant exchange, with a long interval lacking a joint.** It gives the highest cure rate but needs a long period of very limited mobility and further functional decline. It would be right for a man expected to walk again, particularly with an unstable device or a poorly susceptible organizm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Empirical therapy of prosthetic device infection is not recommended unless there is an overt justification such as sepsis, because a stable patient has time for cultures off antibiotics.**\n"
+        "text": "**When future walking is unlikely even if the infection is cured, curative exchange is not justified; the infection is controlled with aspiration and intravenous antibiotics, then long-term suppression.**\n"
       },
       {
         "options": [
@@ -153533,12 +153531,10 @@
         ]
       },
       {
-        "text": "\nTrap: Antistaphylococcal cover is tempting because staphylococci predominate, but cultures come first.\n\nReference · Hazzard 8e, ch. 104, pp. 1673–1674, Table 104-1."
+        "text": "\nTrap: Two-step implant exchange is tempting because removal and replacement give the highest cure rate, but he will not walk again, so the prolonged immobility buys nothing and suppression is chosen.\n\nReference · Hazzard 8e, ch. 104, p. 1674, Figure 104-3"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-97a974f43e5ad78c18eb2cba",
@@ -519688,20 +519684,20 @@
     "id": "mcq-906dd2b6568804b1e8cc6b83",
     "sourceIndex": 7322,
     "kind": "practice",
-    "q": "An 86-year-old man had an eight-year amnestic dementia with loss of independence. At autopsy the combined amyloid, tangle and neuritic plaque findings indicate low Alzheimer change. A single microscopic infarct is present in standard sections, with diffuse white matter injury elsewhere. Neuronal inclusions staining for alpha-synuclein involve brainstem, limbic structures and frontal and parietal cortices. Which finding is sufficient to account for his dementia on clinicopathologic correlation?",
+    "q": "An 81-year-old man has 3 years of gradual forgetfulness, confirmed by his wife and by testing that shows impaired recall. Imaging shows a left temporal infarct that the radiologist judges a likely contributor. Which clinical label for Alzheimer disease fits best?",
     "o": [
-      "The Alzheimer lesion burden",
-      "The extent of Lewy body disease",
-      "The microscopic vascular lesion",
-      "The widespread white matter damage"
+      "Probable Alzheimer disease",
+      "Definite Alzheimer disease",
+      "Possible Alzheimer disease",
+      "Unlikely Alzheimer's disease"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Neocortical Lewy body disease can account for dementia even with a predominantly amnestic history. Low Alzheimer change falls below the threshold for attribution.**\n\n**A. The Alzheimer lesion burden.** Intermediate or high change can account for dementia, whereas his combined grade is low.\n**B. The extent of Lewy body disease.** The inclusions contain alpha-synuclein. Their extension into neocortex places the process in the category considered sufficient to explain dementia.\n**C. The microscopic vascular lesion.** The cognitive significance of one lesion in standard sections is uncertain, whereas multiple lesions increase the likelihood of impairment.\n**D. The widespread white matter damage.** Diffuse white matter injury lacks specificity for vascular injury and is difficult to grade objectively.\n\nTrap: The Alzheimer lesion burden seems compelling given his memory history, but the low tissue grade remains insufficient.\n\nReference · Hazzard 8e, ch. 59, pp. 894, 899, 908 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Lewy body disease, Table 4 and Vascular brain injury, Reporting.",
-    "ref": "Hazzard 8e, ch. 59, pp. 894, 899, 908 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Lewy body disease, Table 4 and Vascular brain injury, Reporting",
+    "explanation": "**Clinical confidence in Alzheimer disease runs from possible to probable, depending on typical symptoms and on the absence of alternative causes of decline. A likely contributing infarct is an alternative cause, so he stays at possible.**\n\n**A. Probable Alzheimer disease.** Probable needs typical symptoms with no alternative cause of cognitive decline, and his temporal infarct is judged a likely contributor. It would be right if imaging showed no competing lesion.\n**B. Definite Alzheimer disease.** The only definitive diagnosis is biological, resting on autopsy findings of amyloid plaques and tau neurofibrillary tangles, so clinical assessment cannot reach it. It would be right if autopsy showed both lesions.\n**C. Possible Alzheimer disease.** His gradual memory-led course is typical and corroborated by his wife, but an alternative cause is present. That keeps clinical confidence at the possible level.\n**D. Unlikely Alzheimer's disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies.\n\nTrap: Probable Alzheimer disease is tempting because gradual forgetfulness confirmed by his wife is typical, but a likely contributing infarct is an alternative cause and holds confidence at possible.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
+    "ref": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
     "images": [],
     "topic": 6,
     "law": false,
@@ -519709,46 +519705,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
+      "release": "v845",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 894, 899, 908 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Lewy body disease, Table 4 and Vascular brain injury, Reporting",
+      "locator": "Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:45:30+00:00"
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The Alzheimer lesion burden.** Intermediate or high change can account for dementia, whereas his combined grade is low."
+          "body": ". Probable Alzheimer disease.** Probable needs typical symptoms with no alternative cause of cognitive decline, and his temporal infarct is judged a likely contributor. It would be right if imaging showed no competing lesion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The extent of Lewy body disease.** The inclusions contain alpha-synuclein. Their extension into neocortex places the process in the category considered sufficient to explain dementia."
+          "body": ". Definite Alzheimer disease.** The only definitive diagnosis is biological, resting on autopsy findings of amyloid plaques and tau neurofibrillary tangles, so clinical assessment cannot reach it. It would be right if autopsy showed both lesions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The microscopic vascular lesion.** The cognitive significance of one lesion in standard sections is uncertain, whereas multiple lesions increase the likelihood of impairment."
+          "body": ". Possible Alzheimer disease.** His gradual memory-led course is typical and corroborated by his wife, but an alternative cause is present. That keeps clinical confidence at the possible level."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The widespread white matter damage.** Diffuse white matter injury lacks specificity for vascular injury and is difficult to grade objectively."
+          "body": ". Unlikely Alzheimer's disease.** Memory is the most commonly affected domain in Alzheimer disease, so his course keeps it on the table. It would be right if the picture were fluctuating cognition with recurrent well-formed visual hallucinations and parkinsonism, which point to dementia with Lewy bodies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neocortical Lewy body disease can account for dementia even with a predominantly amnestic history. Low Alzheimer change falls below the threshold for attribution.**\n"
+        "text": "**Clinical confidence in Alzheimer disease runs from possible to probable, depending on typical symptoms and on the absence of alternative causes of decline. A likely contributing infarct is an alternative cause, so he stays at possible.**\n"
       },
       {
         "options": [
@@ -519771,12 +519767,10 @@
         ]
       },
       {
-        "text": "\nTrap: The Alzheimer lesion burden seems compelling given his memory history, but the low tissue grade remains insufficient.\n\nReference · Hazzard 8e, ch. 59, pp. 894, 899, 908 and Montine et al., Acta Neuropathol 2012, PMC3268003, Alzheimer neuropathologic change, Lewy body disease, Table 4 and Vascular brain injury, Reporting."
+        "text": "\nTrap: Probable Alzheimer disease is tempting because gradual forgetfulness confirmed by his wife is typical, but a likely contributing infarct is an alternative cause and holds confidence at possible.\n\nReference · Hazzard 8e, ch. 59, p. 908 (clinical framework from possible to probable, biological diagnosis at autopsy, Table 59-5) and p. 899 (plaque and tangle criteria at autopsy)"
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ed967846fe968c3c7afb2e1b",
@@ -542488,20 +542482,20 @@
     "id": "mcq-cdbc8175fad9b101c52089e4",
     "sourceIndex": 12102,
     "kind": "practice",
-    "q": "An 84-year-old with dementia grimaces during changes of an atraumatic sacral dressing. The pressure injury has new pockets, pale granulation that bleeds with minimal contact and more drainage. Its edges remain dry. She is afebrile and adjacent skin looks normal. What should the nurse suspect first?",
+    "q": "A 79-year-old man with dementia has a stage 3 sacral pressure injury. Each time staff turn him onto his side, he rolls back to lie supine on the wound and resists further repositioning. Which measure should be started now?",
     "o": [
-      "Maceration of wound edges",
-      "An occult wound infection",
-      "Trauma from gauze removal",
-      "Normal granulation growth"
+      "A mattress upgrade or an extra overlay",
+      "Side-to-side turning with the sacrum kept free",
+      "A high-immersion cushion for the chair",
+      "A heel off-loading device for each leg"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Friability and new pocketing suggest a local wound infection. New pain behavior matters even without redness or heat.**\n\n**A. Maceration of wound edges.** Greater drainage raises this concern, but dry edges argue against maceration as the cause of deeper pockets.\n**B. An occult wound infection.** Recesses lacking healthy granulation can appear before classic inflammation becomes visible.\n**C. Trauma from gauze removal.** Adherent gauze can strip new tissue, whereas the dressing here is atraumatic and pocketing has developed.\n**D. Normal granulation growth.** Healthy granulation should look moist and pink or beefy red, unlike the pale tissue that now bleeds on contact.\n\nTrap: Maceration of wound edges could follow increased drainage, but these margins are dry. The new pockets and friability point to infection within the wound bed.\n\nReference · Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3.",
-    "ref": "Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3",
+    "explanation": "**When a patient will not stay off a sacral pressure injury, a mattress upgrade or an overlay adds immersion and lowers soft-tissue pressure. It supplements turning and does not replace it.**\n\n**A. A mattress upgrade or an extra overlay.** He will not stay off the wound, so deeper immersion into the bed lowers pressure on the sacral soft tissue; turning continues because these devices do not replace it.\n**B. Side-to-side turning with the sacrum kept free.** This is the ideal practice, but he rolls back onto the wound and cannot be relied on to stay off it; it would be the answer if he stayed on his side.\n**C. A high-immersion cushion for the chair.** A specialized cushion is needed for an ischial injury in a chairbound patient; his injury is sacral and he lies in bed, so a chair cushion does not offload it.\n**D. A heel off-loading device for each leg.** Such a device is the management for a heel pressure injury, where pillows are unreliable; his injury is sacral, so it would be right only for a heel wound.\n\nTrap: Side-to-side turning with the sacrum kept free is the ideal practice and tempts the half-prepared reader, but he keeps rolling back onto the wound, so deeper immersion must be added.\n\nReference · Hazzard 8e, ch. 46, p. 690.",
+    "ref": "Hazzard 8e, ch. 46, p. 690",
     "images": [],
     "topic": 10,
     "law": false,
@@ -542513,34 +542507,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maceration of wound edges.** Greater drainage raises this concern, but dry edges argue against maceration as the cause of deeper pockets."
+          "body": ". A mattress upgrade or an extra overlay.** He will not stay off the wound, so deeper immersion into the bed lowers pressure on the sacral soft tissue; turning continues because these devices do not replace it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An occult wound infection.** Recesses lacking healthy granulation can appear before classic inflammation becomes visible."
+          "body": ". Side-to-side turning with the sacrum kept free.** This is the ideal practice, but he rolls back onto the wound and cannot be relied on to stay off it; it would be the answer if he stayed on his side."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Trauma from gauze removal.** Adherent gauze can strip new tissue, whereas the dressing here is atraumatic and pocketing has developed."
+          "body": ". A high-immersion cushion for the chair.** A specialized cushion is needed for an ischial injury in a chairbound patient; his injury is sacral and he lies in bed, so a chair cushion does not offload it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normal granulation growth.** Healthy granulation should look moist and pink or beefy red, unlike the pale tissue that now bleeds on contact."
+          "body": ". A heel off-loading device for each leg.** Such a device is the management for a heel pressure injury, where pillows are unreliable; his injury is sacral, so it would be right only for a heel wound."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Friability and new pocketing suggest a local wound infection. New pain behavior matters even without redness or heat.**\n"
+        "text": "**When a patient will not stay off a sacral pressure injury, a mattress upgrade or an overlay adds immersion and lowers soft-tissue pressure. It supplements turning and does not replace it.**\n"
       },
       {
         "options": [
@@ -542563,16 +542557,18 @@
         ]
       },
       {
-        "text": "\nTrap: Maceration of wound edges could follow increased drainage, but these margins are dry. The new pockets and friability point to infection within the wound bed.\n\nReference · Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3."
+        "text": "\nTrap: Side-to-side turning with the sacrum kept free is the ideal practice and tempts the half-prepared reader, but he keeps rolling back onto the wound, so deeper immersion must be added.\n\nReference · Hazzard 8e, ch. 46, p. 690."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 690 and 696, and Wound Healing Society 2023 update, guidelines 3.4 and 5.3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 46, p. 690",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-583eccc3380a618fd123f632",
@@ -559556,20 +559552,20 @@
     "id": "mcq-c9e0f89ee746f1a565db0e31",
     "sourceIndex": 7518,
     "kind": "practice",
-    "q": "A 77-year-old reaches overhead and writes legibly but repeatedly drops small fasteners. He feeds himself once containers are opened. The examiner easily pulls paper from between his thumb and index finger. Which deficit should guide occupational therapy assessment first?",
+    "q": "A 77-year-old man needs more help with daily tasks. On a bedside maneuver, the examiner easily pulls a sheet of paper from between his thumb and index finger. Which deficit should occupational therapy assessment address first?",
     "o": [
-      "Impaired swallowing mechanics",
-      "Poor fine motor coordination",
-      "Weak precision pinch",
-      "Restricted shoulder motion"
+      "Poor motor control",
+      "Poor shoulder reach",
+      "Weak pinch strength",
+      "Poor proprioception"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An abnormal resisted paper grasp points to impaired pinch strength. This can limit opening containers despite adequate shoulder movement and preserved writing.**\n\n**A. Impaired swallowing mechanics.** He eats independently after setup, locating the observed difficulty before food reaches his mouth.\n**B. Poor fine motor coordination.** Legible writing is reassuring on the coordination screen, whereas the resisted grasp is distinctly abnormal.\n**C. Weak precision pinch.** The paper maneuver specifically screens pinch, a function relevant to handling small items for feeding and grooming.\n**D. Restricted shoulder motion.** Successful overhead reach argues against this being the leading explanation for failure at the fingertips.\n\nTrap: Poor fine motor coordination could explain difficulty with fasteners, but the failed resisted grasp identifies a more specific initial target.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 823 and Cournan, Rehabilitation Nursing 2011, p. 113, and Functional Independence Measure training manual 2012, Eating, PDF p. 49.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 820, 823 and Cournan, Rehabilitation Nursing 2011, p. 113, and Functional Independence Measure training manual 2012, Eating, PDF p. 49",
+    "explanation": "**Pulling paper from a thumb and index finger screens pinch strength, so easy removal shows a pinch deficit, which affects grooming and feeding oneself.**\n\n**A. Poor motor control.** This is screened by writing a sentence, not by the paper pull; an abnormal handwriting result would point to this deficit.\n**B. Poor shoulder reach.** Lifting a heavy book to an overhead shelf screens upper limb strength and range of motion; inability to do so would point to this deficit.\n**C. Weak pinch strength.** Easy removal of paper from the thumb and index finger is the screen for pinch strength, which bears on grooming and feeding oneself.\n**D. Poor proprioception.** This is screened by standing with eyes closed and watching for sway or loss of balance; swaying in that test would point to this deficit.\n\nTrap: Poor motor control tempts because trouble with daily tasks suggests coordination, but the coordination screen is writing a sentence, whereas the paper pull tests pinch.\n\nReference · Hazzard 8e, Ch. 55, p. 820, Table 55-1.",
+    "ref": "Hazzard 8e, Ch. 55, p. 820, Table 55-1",
     "images": [],
     "topic": 36,
     "law": false,
@@ -559578,42 +559574,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Cournan",
-      "locator": "Ch. 55, pp. 820, 823 and Cournan, Rehabilitation Nursing 2011, p. 113, and Functional Independence Measure training manual 2012, Eating, PDF p. 49",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 820, Table 55-1",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired swallowing mechanics.** He eats independently after setup, locating the observed difficulty before food reaches his mouth."
+          "body": ". Poor motor control.** This is screened by writing a sentence, not by the paper pull; an abnormal handwriting result would point to this deficit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Poor fine motor coordination.** Legible writing is reassuring on the coordination screen, whereas the resisted grasp is distinctly abnormal."
+          "body": ". Poor shoulder reach.** Lifting a heavy book to an overhead shelf screens upper limb strength and range of motion; inability to do so would point to this deficit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weak precision pinch.** The paper maneuver specifically screens pinch, a function relevant to handling small items for feeding and grooming."
+          "body": ". Weak pinch strength.** Easy removal of paper from the thumb and index finger is the screen for pinch strength, which bears on grooming and feeding oneself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restricted shoulder motion.** Successful overhead reach argues against this being the leading explanation for failure at the fingertips."
+          "body": ". Poor proprioception.** This is screened by standing with eyes closed and watching for sway or loss of balance; swaying in that test would point to this deficit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An abnormal resisted paper grasp points to impaired pinch strength. This can limit opening containers despite adequate shoulder movement and preserved writing.**\n"
+        "text": "**Pulling paper from a thumb and index finger screens pinch strength, so easy removal shows a pinch deficit, which affects grooming and feeding oneself.**\n"
       },
       {
         "options": [
@@ -559636,30 +559635,29 @@
         ]
       },
       {
-        "text": "\nTrap: Poor fine motor coordination could explain difficulty with fasteners, but the failed resisted grasp identifies a more specific initial target.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 823 and Cournan, Rehabilitation Nursing 2011, p. 113, and Functional Independence Measure training manual 2012, Eating, PDF p. 49."
+        "text": "\nTrap: Poor motor control tempts because trouble with daily tasks suggests coordination, but the coordination screen is writing a sentence, whereas the paper pull tests pinch.\n\nReference · Hazzard 8e, Ch. 55, p. 820, Table 55-1."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6a182a72cf438d06a14a002b",
     "sourceIndex": 7519,
     "kind": "practice",
-    "q": "An 81-year-old previously independent woman cannot follow therapy instructions during delirium complicating pneumonia. She is now afebrile and attentive after treatment and follows two-step commands. The first assessment recommended permanent assisted care. Which action best informs the next placement decision?",
+    "q": "An 81-year-old woman, independent before admission, could not learn to use a walker while delirious with pneumonia. The team advised permanent nursing home care. Six days into treatment, on examination her attention is intact and she follows two-step commands. What is the best next step?",
     "o": [
-      "Await full restoration of independent mobility",
-      "Select home discharge from previous function",
-      "Repeat a functional assessment now",
-      "Accept the initial assessment as definitive"
+      "Postpone the evaluation until her attention recovers",
+      "Proceed with nursing home placement as advised",
+      "Plan discharge home from her prior independence",
+      "Repeat the functional assessment before placement"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Reassess rehabilitation potential once the acute illness and delirium have resolved. The earlier inability to learn may have been transient.**\n\n**A. Await full restoration of independent mobility.** Rehabilitation potential can be reassessed once the acute barrier resolves, before independent mobility returns.\n**B. Select home discharge from previous function.** Prior independence informs expectations but cannot replace an assessment of current function and available support.\n**C. Repeat a functional assessment now.** Her renewed ability to follow instructions changes the basis for judging learning and rehabilitation potential.\n**D. Accept the initial assessment as definitive.** The initial examination occurred during delirium, when cooperation and new learning may be impaired.\n\nTrap: Accepting the initial assessment would mistake inability to participate during acute illness for a lasting inability to benefit.\n\nReference · Hazzard 8e, Ch. 55, pp. 817, 821 and NICE CG103, Delirium, recommendations 1.7.1 and 1.7.5.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 817, 821 and NICE CG103, Delirium, recommendations 1.7.1 and 1.7.5",
+    "explanation": "**Rehabilitation potential is judged once the acute illness has resolved. Her earlier failure to learn occurred during delirium, which has now cleared, so the assessment is repeated.**\n\n**A. Postpone the evaluation until her attention recovers.** Delirium delays assessment because the patient is unable to cooperate or learn; this would be right if she were still inattentive.\n**B. Proceed with nursing home placement as advised.** The first opinion was formed while she was delirious; it would stand only if the assessment had been made after the delirium cleared.\n**C. Plan discharge home from her prior independence.** Prior functional status is one determinant of benefit but does not replace an assessment of current function; this would be right if she already managed self-care unaided on the ward.\n**D. Repeat the functional assessment before placement.** Her attention is intact and she follows two-step commands, so the barrier to cooperating and learning has lifted and her potential can now be judged fairly.\n\nTrap: Choosing to postpone the evaluation until her attention recovers is tempting because delirium delays assessment, but her attention is already intact and she follows two-step commands.\n\nReference · Hazzard 8e, Ch. 55, p. 821 (Determining Rehabilitation Potential; Table 55-2)",
+    "ref": "Hazzard 8e, Ch. 55, p. 821 (Determining Rehabilitation Potential; Table 55-2)",
     "images": [],
     "topic": 36,
     "law": false,
@@ -559668,42 +559666,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 55, pp. 817, 821 and NICE CG103, Delirium, recommendations 1.7.1 and 1.7.5",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 821 (Determining Rehabilitation Potential; Table 55-2)",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Await full restoration of independent mobility.** Rehabilitation potential can be reassessed once the acute barrier resolves, before independent mobility returns."
+          "body": ". Postpone the evaluation until her attention recovers.** Delirium delays assessment because the patient is unable to cooperate or learn; this would be right if she were still inattentive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Select home discharge from previous function.** Prior independence informs expectations but cannot replace an assessment of current function and available support."
+          "body": ". Proceed with nursing home placement as advised.** The first opinion was formed while she was delirious; it would stand only if the assessment had been made after the delirium cleared."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat a functional assessment now.** Her renewed ability to follow instructions changes the basis for judging learning and rehabilitation potential."
+          "body": ". Plan discharge home from her prior independence.** Prior functional status is one determinant of benefit but does not replace an assessment of current function; this would be right if she already managed self-care unaided on the ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Accept the initial assessment as definitive.** The initial examination occurred during delirium, when cooperation and new learning may be impaired."
+          "body": ". Repeat the functional assessment before placement.** Her attention is intact and she follows two-step commands, so the barrier to cooperating and learning has lifted and her potential can now be judged fairly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Reassess rehabilitation potential once the acute illness and delirium have resolved. The earlier inability to learn may have been transient.**\n"
+        "text": "**Rehabilitation potential is judged once the acute illness has resolved. Her earlier failure to learn occurred during delirium, which has now cleared, so the assessment is repeated.**\n"
       },
       {
         "options": [
@@ -559726,11 +559727,10 @@
         ]
       },
       {
-        "text": "\nTrap: Accepting the initial assessment would mistake inability to participate during acute illness for a lasting inability to benefit.\n\nReference · Hazzard 8e, Ch. 55, pp. 817, 821 and NICE CG103, Delirium, recommendations 1.7.1 and 1.7.5."
+        "text": "\nTrap: Choosing to postpone the evaluation until her attention recovers is tempting because delirium delays assessment, but her attention is already intact and she follows two-step commands.\n\nReference · Hazzard 8e, Ch. 55, p. 821 (Determining Rehabilitation Potential; Table 55-2)"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-fc511bfe562f1d8c86b43e3a",
@@ -573484,20 +573484,20 @@
     "id": "mcq-ed093188788b9cde66b841a0",
     "sourceIndex": 12314,
     "kind": "practice",
-    "q": "An 81-year-old woman with chronic obstructive pulmonary disease develops abrupt pleuritic dyspnea during rehabilitation. The chest radiograph is unremarkable and the revised Geneva score is 12. Previous iodinated contrast caused anaphylaxis. Which investigation is most appropriate?",
+    "q": "An 81-year-old woman with chronic obstructive pulmonary disease develops sudden pleuritic dyspnea 3 weeks after hip surgery. Her Wells score for pulmonary embolism is 6. She had anaphylaxis to iodinated contrast. Which test should come next?",
     "o": [
+      "Plain chest radiography",
       "Computed tomographic angiography",
-      "Plasma D-dimer concentration",
-      "Leg-vein compression ultrasound",
-      "Ventilation-perfusion scan"
+      "Age-adjusted D-dimer testing",
+      "Ventilation-perfusion scanning"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A revised Geneva score of at least 11 indicates high clinical probability of pulmonary embolism. Severe contrast allergy favors ventilation-perfusion scanning over computed tomographic angiography.**\n\n**A. Computed tomographic angiography.** This is ordinarily the first imaging test at high probability, but the previous severe contrast reaction changes the choice.\n**B. Plasma D-dimer concentration.** A negative result can exclude embolism at low clinical probability. Her score exceeds the high-probability cutoff of 11.\n**C. Leg-vein compression ultrasound.** New unilateral leg swelling would increase the yield of compression imaging, particularly when chest angiography is contraindicated.\n**D. Ventilation-perfusion scan.** The score of 12 warrants imaging now. Scintigraphy avoids the contrast responsible for the previous anaphylaxis.\n\nTrap: Computed tomographic angiography usually follows a high probability estimate, but the history of contrast anaphylaxis favors scintigraphy.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260 and Hazzard 8e, Ch. 96, p. 1519, and Celli et al., Differential Diagnosis of Suspected COPD Exacerbations 2023, section PE.",
-    "ref": "Hazzard 8e, Ch. 81, pp. 1259, 1260 and Hazzard 8e, Ch. 96, p. 1519, and Celli et al., Differential Diagnosis of Suspected COPD Exacerbations 2023, section PE",
+    "explanation": "**A Wells score above 4 makes embolism likely, so imaging is required. Contrast allergy contraindicates computed tomographic pulmonary angiography, and ventilation-perfusion scanning remains useful in that situation.**\n\n**A. Plain chest radiography.** Most radiographs are normal in acute embolism, so it cannot establish the diagnosis; its role is to exclude other causes such as pneumothorax or pneumonia. It would come first if those alternatives had not yet been weighed.\n**B. Computed tomographic angiography.** It is the primary imaging test for suspected embolism except when contrast allergy is present. Without the anaphylaxis to iodinated contrast it would be the key.\n**C. Age-adjusted D-dimer testing.** A negative result excludes embolism only when clinical probability is low, meaning a score of 4 or less. At a score of 6 any patient needs imaging, so this test would be right only if her score were 4 or less.\n**D. Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and scanning avoids contrast. It remains clinically useful in older patients with contrast allergy.\n\nTrap: Computed tomographic angiography is the tempting choice because it is the usual first imaging test when embolism is likely, but her anaphylaxis to iodinated contrast contraindicates it, which leaves ventilation-perfusion scanning.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260.",
+    "ref": "Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260",
     "images": [],
     "topic": 21,
     "law": false,
@@ -573506,42 +573506,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 81, pp. 1259, 1260 and Hazzard 8e, Ch. 96, p. 1519, and Celli et al., Differential Diagnosis of Suspected COPD Exacerbations 2023, section PE",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Computed tomographic angiography.** This is ordinarily the first imaging test at high probability, but the previous severe contrast reaction changes the choice."
+          "body": ". Plain chest radiography.** Most radiographs are normal in acute embolism, so it cannot establish the diagnosis; its role is to exclude other causes such as pneumothorax or pneumonia. It would come first if those alternatives had not yet been weighed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Plasma D-dimer concentration.** A negative result can exclude embolism at low clinical probability. Her score exceeds the high-probability cutoff of 11."
+          "body": ". Computed tomographic angiography.** It is the primary imaging test for suspected embolism except when contrast allergy is present. Without the anaphylaxis to iodinated contrast it would be the key."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Leg-vein compression ultrasound.** New unilateral leg swelling would increase the yield of compression imaging, particularly when chest angiography is contraindicated."
+          "body": ". Age-adjusted D-dimer testing.** A negative result excludes embolism only when clinical probability is low, meaning a score of 4 or less. At a score of 6 any patient needs imaging, so this test would be right only if her score were 4 or less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ventilation-perfusion scan.** The score of 12 warrants imaging now. Scintigraphy avoids the contrast responsible for the previous anaphylaxis."
+          "body": ". Ventilation-perfusion scanning.** Her score of 6 exceeds 4, so imaging is needed, and scanning avoids contrast. It remains clinically useful in older patients with contrast allergy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A revised Geneva score of at least 11 indicates high clinical probability of pulmonary embolism. Severe contrast allergy favors ventilation-perfusion scanning over computed tomographic angiography.**\n"
+        "text": "**A Wells score above 4 makes embolism likely, so imaging is required. Contrast allergy contraindicates computed tomographic pulmonary angiography, and ventilation-perfusion scanning remains useful in that situation.**\n"
       },
       {
         "options": [
@@ -573564,11 +573567,10 @@
         ]
       },
       {
-        "text": "\nTrap: Computed tomographic angiography usually follows a high probability estimate, but the history of contrast anaphylaxis favors scintigraphy.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260 and Hazzard 8e, Ch. 96, p. 1519, and Celli et al., Differential Diagnosis of Suspected COPD Exacerbations 2023, section PE."
+        "text": "\nTrap: Computed tomographic angiography is the tempting choice because it is the usual first imaging test when embolism is likely, but her anaphylaxis to iodinated contrast contraindicates it, which leaves ventilation-perfusion scanning.\n\nReference · Hazzard 8e, Ch. 96, p. 1519 (Table 96-6) and Hazzard 8e, Ch. 81, p. 1260."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b384b9f2f6ad13f85a08537d",
@@ -573664,20 +573666,20 @@
     "id": "mcq-28e79ddab051fe22e8829584",
     "sourceIndex": 12316,
     "kind": "practice",
-    "q": "A 79-year-old with an exacerbation of chronic obstructive pulmonary disease rates breathlessness at 6/10. He has 21 breaths/min, heart rate 88/min and C-reactive protein 7 mg/L. Room-air saturation has fallen from 98% to 93%. Which additional observation besides breathlessness counts toward moderate severity?",
+    "q": "A 78-year-old with chronic obstructive pulmonary disease took oral prednisone for his second exacerbation this year. Ten days later breathlessness and sputum are back to baseline. Maintenance has been a single once-daily anticholinergic inhaler for two years. Which change to maintenance therapy is best now?",
     "o": [
-      "Resting pulse rate",
-      "Respiratory rate",
-      "Inflammatory marker",
-      "Oxygenation change"
+      "Add an inhaled corticosteroid",
+      "Add a long-acting beta-agonist",
+      "Add a nebulized bronchodilator",
+      "Continue the current inhaler"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A saturation fall greater than 3 percentage points counts even when the current value is at least 92%. Moderate severity requires at least three qualifying observations among the five assessed.**\n\n**A. Resting pulse rate.** A pulse of at least 95/min would count, whereas his measured rate is 88/min.\n**B. Respiratory rate.** The breathing rate needs to reach at least 24/min to count. He is breathing 21 times per minute.\n**C. Inflammatory marker.** C-reactive protein counts at 10 mg/L or above, so his value of 7 mg/L falls short.\n**D. Oxygenation change.** The fall from 98% to 93% is 5 percentage points, exceeding the threshold of 3 points.\n\nTrap: Respiratory rate can rise with dyspnea, but 21/min falls below the severity threshold. The change from his usual oxygenation is more informative.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260 and GOLD 2027, p. 104, classification of exacerbation severity.",
-    "ref": "Hazzard 8e, Ch. 81, pp. 1259, 1260 and GOLD 2027, p. 104, classification of exacerbation severity",
+    "explanation": "**After recovery, a patient on a single class of maintenance bronchodilator gets a second long-acting class added; an inhaled corticosteroid is considered only when exacerbations continue despite two classes.**\n\n**A. Add an inhaled corticosteroid.** It is considered for those who exacerbate despite dual class maintenance, and he takes only one class. It would be right if he already used two long-acting classes.\n**B. Add a long-acting beta-agonist.** His single anticholinergic inhaler is one class, and as recovery ensues a second class of long-acting bronchodilator is added for those on single class maintenance. This lowers the risk of another exacerbation after two in one year.\n**C. Add a nebulized bronchodilator.** Escalated bronchodilator therapy is required during an exacerbation, but his breathlessness and sputum are back to baseline and he is returning to maintenance. It would be right if symptoms were still above baseline.\n**D. Continue the current inhaler.** A step-up in inhaled therapy may be warranted after an exacerbation to reduce subsequent events, and two or more exacerbations in a year carry particular risk. Unchanged maintenance fits only a mild episode still in progress.\n\nTrap: Adding an inhaled corticosteroid is tempting after a second exacerbation this year, but it comes only after exacerbations persist on two long-acting classes, and he takes one.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260",
+    "ref": "Hazzard 8e, Ch. 81, pp. 1259, 1260",
     "images": [],
     "topic": 21,
     "law": false,
@@ -573686,42 +573688,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and GOLD 2027",
-      "locator": "Ch. 81, pp. 1259, 1260 and GOLD 2027, p. 104, classification of exacerbation severity",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 81, pp. 1259, 1260",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Resting pulse rate.** A pulse of at least 95/min would count, whereas his measured rate is 88/min."
+          "body": ". Add an inhaled corticosteroid.** It is considered for those who exacerbate despite dual class maintenance, and he takes only one class. It would be right if he already used two long-acting classes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Respiratory rate.** The breathing rate needs to reach at least 24/min to count. He is breathing 21 times per minute."
+          "body": ". Add a long-acting beta-agonist.** His single anticholinergic inhaler is one class, and as recovery ensues a second class of long-acting bronchodilator is added for those on single class maintenance. This lowers the risk of another exacerbation after two in one year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inflammatory marker.** C-reactive protein counts at 10 mg/L or above, so his value of 7 mg/L falls short."
+          "body": ". Add a nebulized bronchodilator.** Escalated bronchodilator therapy is required during an exacerbation, but his breathlessness and sputum are back to baseline and he is returning to maintenance. It would be right if symptoms were still above baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oxygenation change.** The fall from 98% to 93% is 5 percentage points, exceeding the threshold of 3 points."
+          "body": ". Continue the current inhaler.** A step-up in inhaled therapy may be warranted after an exacerbation to reduce subsequent events, and two or more exacerbations in a year carry particular risk. Unchanged maintenance fits only a mild episode still in progress."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A saturation fall greater than 3 percentage points counts even when the current value is at least 92%. Moderate severity requires at least three qualifying observations among the five assessed.**\n"
+        "text": "**After recovery, a patient on a single class of maintenance bronchodilator gets a second long-acting class added; an inhaled corticosteroid is considered only when exacerbations continue despite two classes.**\n"
       },
       {
         "options": [
@@ -573744,11 +573749,10 @@
         ]
       },
       {
-        "text": "\nTrap: Respiratory rate can rise with dyspnea, but 21/min falls below the severity threshold. The change from his usual oxygenation is more informative.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260 and GOLD 2027, p. 104, classification of exacerbation severity."
+        "text": "\nTrap: Adding an inhaled corticosteroid is tempting after a second exacerbation this year, but it comes only after exacerbations persist on two long-acting classes, and he takes one.\n\nReference · Hazzard 8e, Ch. 81, pp. 1259, 1260"
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-5d718d8a324398a506c7e600",
@@ -578616,20 +578620,20 @@
     "id": "mcq-8f325f60dbd2a6792080aaa0",
     "sourceIndex": 12356,
     "kind": "practice",
-    "q": "A 76-year-old with chronic obstructive pulmonary disease and sleep apnea uses positive airway pressure throughout sleep. Repeat monitoring on treatment shows 2 obstructive events per hour, awake carbon dioxide pressure of 5.7 kPa without overnight rise and persistent desaturation to 86%. Lung treatment is optimized. Which additional treatment fits?",
+    "q": "A 77-year-old with severe obstructive sleep apnea uses continuous positive airway pressure 7 hours nightly with a fitted full-face mask. His device report shows 2 events per hour, yet he still dozes in afternoon meetings. What is the best next step?",
     "o": [
-      "Noninvasive ventilation",
-      "Heated humidification",
-      "Positional therapy",
-      "Supplemental oxygen"
+      "Start modafinil on waking",
+      "Add a bedtime hypnotic drug",
+      "Increase the pressure setting",
+      "Change to a mandibular device"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent hypoxemia despite control of obstruction and nocturnal hypoventilation supports adding oxygen to the established treatment.**\n\n**A. Noninvasive ventilation.** Nocturnal hypoventilation with severe awake hypercapnia would favor this option, whereas the recording shows stable ventilation.\n**B. Heated humidification.** Nasal or oral dryness limiting adherence would favor humidification, but it would not correct hypoxemia during effective treatment.\n**C. Positional therapy.** A high residual event rate confined to sleeping supine would favor positioning, whereas obstructive events are already infrequent.\n**D. Supplemental oxygen.** Low oxygen saturation persists despite control of respiratory events and stable carbon dioxide, identifying a residual oxygenation problem.\n\nTrap: Noninvasive ventilation is tempting because of lung disease, but persistent desaturation here occurs despite control of ventilation.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650. NICE NG202, recommendations 3.5.1–3.5.5 and 3.7.6–3.7.7.",
-    "ref": "Hazzard 8e, ch. 44, pp. 649–650. NICE NG202, recommendations 3.5.1–3.5.5 and 3.7.6–3.7.7",
+    "explanation": "**Daytime sleepiness that persists after positive airway pressure has controlled obstructive events is residual excessive sleepiness in treated apnea, for which modafinil has Food and Drug Administration approval.**\n\n**A. Start modafinil on waking.** Modafinil has Food and Drug Administration approval for residual excessive daytime sleepiness in treated obstructive sleep apnea, which matches 7 hours nightly use, 2 events per hour and persisting sleepiness.\n**B. Add a bedtime hypnotic drug.** Early hypnotic use is listed among measures that may improve adherence to positive airway pressure, but he already uses the device 7 hours nightly. It would fit if he removed the mask soon after starting treatment because he could not fall asleep with it.\n**C. Increase the pressure setting.** Pressure is set to eliminate respiratory events, and his report shows only 2 events per hour. It would fit if the report showed frequent residual events.\n**D. Change to a mandibular device.** A mandibular device is an alternative to positive airway pressure and generally lowers the residual event rate less than positive airway pressure, so changing would give up control that is already achieved. It would fit if he could not tolerate the pressure device and had his own teeth to anchor it.\n\nTrap: Increase the pressure setting is tempting because he still dozes on treatment, but 2 events per hour shows the obstruction is already controlled, so the sleepiness is residual.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650.",
+    "ref": "Hazzard 8e, ch. 44, pp. 649–650",
     "images": [],
     "topic": 13,
     "law": false,
@@ -578641,34 +578645,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Noninvasive ventilation.** Nocturnal hypoventilation with severe awake hypercapnia would favor this option, whereas the recording shows stable ventilation."
+          "body": ". Start modafinil on waking.** Modafinil has Food and Drug Administration approval for residual excessive daytime sleepiness in treated obstructive sleep apnea, which matches 7 hours nightly use, 2 events per hour and persisting sleepiness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Heated humidification.** Nasal or oral dryness limiting adherence would favor humidification, but it would not correct hypoxemia during effective treatment."
+          "body": ". Add a bedtime hypnotic drug.** Early hypnotic use is listed among measures that may improve adherence to positive airway pressure, but he already uses the device 7 hours nightly. It would fit if he removed the mask soon after starting treatment because he could not fall asleep with it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Positional therapy.** A high residual event rate confined to sleeping supine would favor positioning, whereas obstructive events are already infrequent."
+          "body": ". Increase the pressure setting.** Pressure is set to eliminate respiratory events, and his report shows only 2 events per hour. It would fit if the report showed frequent residual events."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Supplemental oxygen.** Low oxygen saturation persists despite control of respiratory events and stable carbon dioxide, identifying a residual oxygenation problem."
+          "body": ". Change to a mandibular device.** A mandibular device is an alternative to positive airway pressure and generally lowers the residual event rate less than positive airway pressure, so changing would give up control that is already achieved. It would fit if he could not tolerate the pressure device and had his own teeth to anchor it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent hypoxemia despite control of obstruction and nocturnal hypoventilation supports adding oxygen to the established treatment.**\n"
+        "text": "**Daytime sleepiness that persists after positive airway pressure has controlled obstructive events is residual excessive sleepiness in treated apnea, for which modafinil has Food and Drug Administration approval.**\n"
       },
       {
         "options": [
@@ -578691,16 +578695,18 @@
         ]
       },
       {
-        "text": "\nTrap: Noninvasive ventilation is tempting because of lung disease, but persistent desaturation here occurs despite control of ventilation.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650. NICE NG202, recommendations 3.5.1–3.5.5 and 3.7.6–3.7.7."
+        "text": "\nTrap: Increase the pressure setting is tempting because he still dozes on treatment, but 2 events per hour shows the obstruction is already controlled, so the sleepiness is residual.\n\nReference · Hazzard 8e, ch. 44, pp. 649–650."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 44",
-      "locator": "Hazzard 8e, ch. 44, pp. 649–650. NICE NG202, recommendations 3.5.1–3.5.5 and 3.7.6–3.7.7",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 44, pp. 649–650",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-501886f7ccc4ffb7b874a38f",
@@ -583132,20 +583138,20 @@
     "id": "mcq-b7c3c720cd165e10e29dc5aa",
     "sourceIndex": 12349,
     "kind": "practice",
-    "q": "A 76-year-old woman taking prednisone for polymyalgia rheumatica develops symmetric thigh weakness despite relief of her shoulder pain. Creatine kinase is 860 U/L. Her grip remains strong but relaxes slowly after a handshake. A biopsy shows only sparse inflammation. Which disorder best accounts for the pattern?",
+    "q": "A 76-year-old woman taking prednisone for polymyalgia rheumatica has had symmetric thigh weakness for two months. Creatine kinase is 860 U/L. Her grip is strong, but she releases a handshake slowly. Muscle biopsy shows a few scattered inflammatory cells. Which diagnosis is most likely?",
     "o": [
-      "Glucocorticoid myopathy",
-      "Inflammatory myositis",
       "Inclusion body myositis",
-      "Hypothyroid myopathy"
+      "Hypothyroid myopathy",
+      "Glucocorticoid myopathy",
+      "Inflammatory myositis"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Delayed relaxation after gripping suggests hypothyroid myopathy. Sparse inflammatory cells in a muscle specimen can accompany thyroid hormone deficiency.**\n\n**A. Glucocorticoid myopathy.** Steroid exposure and hip weakness fit, but the creatine kinase is typically normal in this complication.\n**B. Inflammatory myositis.** Symmetric weakness and elevated enzymes support this possibility, but more convincing inflammatory pathology would be expected to explain her presentation.\n**C. Inclusion body myositis.** Asymmetric weakness involving finger flexors or ankle dorsiflexors would favor this disorder, whereas her grip is strong with delayed relaxation.\n**D. Hypothyroid myopathy.** Proximal weakness with a raised creatine kinase can mimic inflammatory muscle disease. The delay in releasing her grip points to an endocrine cause.\n\nTrap: Inflammatory myositis is tempting because of the elevated enzyme level, but mild infiltrates alone do not establish it in a woman with delayed muscle relaxation.\n\nReference · Hazzard 8e, ch. 100, pp. 1592 and 1595–1597. Larson and Wilbur, American Family Physician 2020, Table 1 and Laboratory Evaluation.",
-    "ref": "Hazzard 8e, ch. 100, pp. 1592 and 1595–1597. Larson and Wilbur, American Family Physician 2020, Table 1 and Laboratory Evaluation",
+    "explanation": "**Slow release of the grip after a handshake is pseudomyotonia, which occurs in hypothyroid myopathy. That disorder can raise creatine kinase, here 860 U/L, and show only mild inflammatory infiltrates on biopsy.**\n\n**A. Inclusion body myositis.** It typically causes often asymmetric weakness of finger and wrist flexors, knee extensors and ankle dorsiflexors, but her grip is strong and it does not explain slow relaxation. It would be right with asymmetric finger flexor and ankle dorsiflexor weakness.\n**B. Hypothyroid myopathy.** A delay in muscle relaxation after handgrip (pseudomyotonia) may be seen, creatine kinase can range from normal to markedly elevated, and biopsy may show focal necrosis with mild inflammatory infiltrates.\n**C. Glucocorticoid myopathy.** Prednisone and proximal weakness fit, but this myopathy typically has a normal creatine kinase and a biopsy without inflammatory changes. It would be right if her enzyme level were normal.\n**D. Inflammatory myositis.** Symmetric proximal weakness with a raised enzyme level fits, but the diagnosis rests on characteristic inflammatory changes on biopsy, which a few scattered cells do not provide. It would be right if the biopsy showed those changes.\n\nTrap: Inflammatory myositis is tempting because symmetric thigh weakness with creatine kinase 860 U/L mimics it, but the slow release of her grip and only a few inflammatory cells point to a hypothyroid cause.\n\nReference · Hazzard 8e, ch. 100, pp. 1592 and 1595–1597",
+    "ref": "Hazzard 8e, ch. 100, pp. 1592 and 1595–1597",
     "images": [],
     "topic": 56,
     "law": false,
@@ -583157,34 +583163,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Glucocorticoid myopathy.** Steroid exposure and hip weakness fit, but the creatine kinase is typically normal in this complication."
+          "body": ". Inclusion body myositis.** It typically causes often asymmetric weakness of finger and wrist flexors, knee extensors and ankle dorsiflexors, but her grip is strong and it does not explain slow relaxation. It would be right with asymmetric finger flexor and ankle dorsiflexor weakness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Inflammatory myositis.** Symmetric weakness and elevated enzymes support this possibility, but more convincing inflammatory pathology would be expected to explain her presentation."
+          "body": ". Hypothyroid myopathy.** A delay in muscle relaxation after handgrip (pseudomyotonia) may be seen, creatine kinase can range from normal to markedly elevated, and biopsy may show focal necrosis with mild inflammatory infiltrates."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inclusion body myositis.** Asymmetric weakness involving finger flexors or ankle dorsiflexors would favor this disorder, whereas her grip is strong with delayed relaxation."
+          "body": ". Glucocorticoid myopathy.** Prednisone and proximal weakness fit, but this myopathy typically has a normal creatine kinase and a biopsy without inflammatory changes. It would be right if her enzyme level were normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypothyroid myopathy.** Proximal weakness with a raised creatine kinase can mimic inflammatory muscle disease. The delay in releasing her grip points to an endocrine cause."
+          "body": ". Inflammatory myositis.** Symmetric proximal weakness with a raised enzyme level fits, but the diagnosis rests on characteristic inflammatory changes on biopsy, which a few scattered cells do not provide. It would be right if the biopsy showed those changes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delayed relaxation after gripping suggests hypothyroid myopathy. Sparse inflammatory cells in a muscle specimen can accompany thyroid hormone deficiency.**\n"
+        "text": "**Slow release of the grip after a handshake is pseudomyotonia, which occurs in hypothyroid myopathy. That disorder can raise creatine kinase, here 860 U/L, and show only mild inflammatory infiltrates on biopsy.**\n"
       },
       {
         "options": [
@@ -583207,16 +583213,18 @@
         ]
       },
       {
-        "text": "\nTrap: Inflammatory myositis is tempting because of the elevated enzyme level, but mild infiltrates alone do not establish it in a woman with delayed muscle relaxation.\n\nReference · Hazzard 8e, ch. 100, pp. 1592 and 1595–1597. Larson and Wilbur, American Family Physician 2020, Table 1 and Laboratory Evaluation."
+        "text": "\nTrap: Inflammatory myositis is tempting because symmetric thigh weakness with creatine kinase 860 U/L mimics it, but the slow release of her grip and only a few inflammatory cells point to a hypothyroid cause.\n\nReference · Hazzard 8e, ch. 100, pp. 1592 and 1595–1597"
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 100",
-      "locator": "Hazzard 8e, ch. 100, pp. 1592 and 1595–1597. Larson and Wilbur, American Family Physician 2020, Table 1 and Laboratory Evaluation",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 100, pp. 1592 and 1595–1597",
+      "outcome": "VERIFIED",
+      "release": "v845",
+      "route": "unpark",
+      "changedAt": "2026-12-17T20:18:01+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-ca5588554f0b988125fad20c",
