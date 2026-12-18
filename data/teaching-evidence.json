@@ -172776,6 +172776,66 @@
       "locator": "p. 1231",
       "firstSix": "Additionally the antifibrotics have significant gastrointestinal",
       "sha256": "7bf4c3fc1f2451b182b2918f758d98f5902a9150bf104eac47b428945b2dcbc4"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/opening@9812393c239833f91471f8d5303eb94cec448324b91ac23d2b97a384986b096c": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "אם הממנה קבע בייפוי הכוח כי",
+      "sha256": "864b539abc8a275261aa5e3485d406eaa8699eace4e9df9ebb4c907ce9518b7a"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/0@064c5ead544216aca55158406829343a889f3454995dbce0a3414c81be0a1438": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "אם הממנה קבע בייפוי הכוח כי",
+      "sha256": "864b539abc8a275261aa5e3485d406eaa8699eace4e9df9ebb4c907ce9518b7a"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/0@fbc4c0397728a6e6466f4f15eccbd2ad044dc26062692249d46498b5c72c24b0": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "עם זאת במקרים דחופים וחריגים בהם",
+      "sha256": "ec10a74c3b5f50bb2fd105cc8ddfccce29581e9ee68d837b2a332020660c5ef6"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/1@870a4826fb5b0295d1899c7bb697be04f88e2ad63207c59a98b2ad0f154da67d": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "במקרים אלה על מיופה הכוח להציג",
+      "sha256": "b2788cd008e874a21ebb2d3c7ca2d8e0cfe3d9feaf2dc12a84070bbdaa5d6284"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/1@bc119f06a3729180a20c6032c5835f7dcf9fec724b6d75cb6d392cfaea4aa9bb": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "לאחר 5 ימים יש לצרף אישור",
+      "sha256": "80700dfb72d744a4d56ebd9acee968213dd605735fa7f7a9be87f335e348ead4"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/2@607e785143413c97bbe7f7e96ad6115df56ae1b21f0063dadb4b9db278dcf278": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "ככלל דרך המלך היא הגשת בקשה",
+      "sha256": "740e218fe2e1b49dccf9bf362bd8941efd19b94610a002b7fca5af79025141a8"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/2@853e8fe6057e6b849484a90ab6d282ebe419afa3dad2720e83218046af91c2da": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "כאמור אין צורך להמתין לקבלת מסמך",
+      "sha256": "f876dadc88d99f639fadec1f4c79b52e0204994786d682eca519c12778c8c980"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/3@cfdd3a926531e2f7bc37566873421b53a216e868c8b1ceac7bdd81869d78f92e": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/3@daaf8f22bdc6ed0c7442592df4e3a6fe7bda6ea4cdc43e73e980ced4f6b45046": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/trap@fcb3a426963c2681907ac31a4dcb6a5debd9f3d8f3fbb3afe918650413385463": {
+      "source": "required-reading/6Activating.md",
+      "locator": "section: גוף המכתב",
+      "firstSix": "אם הממנה קבע בייפוי הכוח כי",
+      "sha256": "864b539abc8a275261aa5e3485d406eaa8699eace4e9df9ebb4c907ce9518b7a"
     }
   },
   "corrections": {
