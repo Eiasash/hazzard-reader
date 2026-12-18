@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v852",
+      "date": "2026-12-18",
+      "changes": [
+        "Sixty-two parked practice questions return, from dementia care and pressure injury to walking aids, vision, swallowing, skin and prostate cancer, and blood pressure."
+      ]
+    },
+    {
       "version": "v851",
       "date": "2026-12-18",
       "changes": [
