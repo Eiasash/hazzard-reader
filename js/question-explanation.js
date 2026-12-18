@@ -438,7 +438,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
             let first=Number(item[1]),last=item[2]?Number(item[2]):first;
             if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]); // 1232-3 is 1232 to 1233
             const hit=pages.find(l=>!shown.has(same(l.href))&&first<=l.page&&l.page<=last);
-            if(hit){shown.add(same(hit.href));spots.push([from+item.index,item[0].length,hit.href]);}
+            // The first page of a list carries its label ("p. 1608"), as the supporting-page links above do: the
+            // link then fills its 44 px tap box instead of leaving a gap, and "p." cannot wrap away from its number.
+            const label=item.index?0:from-list.index;
+            if(hit){shown.add(same(hit.href));spots.push([from+item.index-label,item[0].length+label,hit.href]);}
           }
         }
         for(const [at,length,href] of spots.reverse()){
@@ -536,7 +539,15 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
       let lead=concept;
       while(lead?.nodeType===Node.ELEMENT_NODE&&(lead===concept||lead.matches('bdi,span'))&&!lead.matches('strong,b'))
         lead=[...lead.childNodes].find(n=>n.nodeType!==Node.TEXT_NODE||n.data.replace(/[\s✅️]/gu,''));
-      if(lead?.nodeType===Node.ELEMENT_NODE&&lead.matches('strong,b'))lead.classList.add('answer-lead');
+      // Isolating a number or Latin run in a right-to-left line splits one bold opening into several pieces
+      // (bold, <bdi><strong>4</strong></bdi>, bold); every piece that continues it without plain text between stays bold.
+      if(lead?.nodeType===Node.ELEMENT_NODE&&lead.matches('strong,b'))for(let n=lead;n;n=n.nextSibling){
+        if(n.nodeType===Node.TEXT_NODE){if(n.data.trim())break;continue;}
+        if(n.nodeType!==Node.ELEMENT_NODE)break;
+        const pieces=n.matches('strong,b')?[n]:n.matches('bdi,span')?[...n.querySelectorAll('strong,b')]:[];
+        if(!pieces.length||pieces.map(p=>p.textContent).join('')!==n.textContent)break;
+        for(const p of pieces)p.classList.add('answer-lead');
+      }
       const sentences=[...new Intl.Segmenter(lang.lang,{granularity:'sentence'}).segment(concept.textContent)];
       // Review prose sometimes names a choice in a sentence instead of supplying separate option rows.
       // Keep the original sequence and highlight region. A comparison mentioning two choices has no single key.
