@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v859",
+      "date": "2026-12-18",
+      "changes": [
+        "Explanations now keep the whole bold opening bold in Hebrew, and page links in Sources read p. 1608 without a gap."
+      ]
+    },
+    {
       "version": "v858",
       "date": "2026-12-18",
       "changes": [
