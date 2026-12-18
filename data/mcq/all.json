@@ -45570,7 +45570,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, p. 471",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -45945,7 +45945,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, pp. 480–481, Table 33-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -52824,7 +52824,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 36; European guideline for the management of vulval conditions, 2022",
       "locator": "Hazzard 8e, p. 533",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -53380,7 +53380,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37",
       "locator": "Hazzard 8e, pp. 549–551, Tables 37-1 and 37-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -53660,7 +53660,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37 and Ch. 97",
       "locator": "Hazzard 8e, pp. 551, 553",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -53939,7 +53939,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37",
       "locator": "Hazzard 8e, pp. 550–551",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -59421,7 +59421,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "Hazzard 8e, pp. 1414–1415",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -62119,7 +62119,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93",
       "locator": "Hazzard 8e, pp. 1460–1462, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -62305,7 +62305,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93",
       "locator": "Hazzard 8e, p. 1470",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -67811,20 +67811,20 @@
     "id": "mcq-09ecca0e1748ff46c7421680",
     "sourceIndex": 875,
     "kind": "practice",
-    "q": "A 77-year-old woman with a body mass index of 24 kg/m² wants to try 25% calorie restriction, having read that it was safe in nonobese adults. Her weight has fallen unintentionally from 64 kg to 60 kg over 6 months. What is the most appropriate next step for this patient?",
+    "q": "A 77-year-old woman with a body mass index of 18 kg/m2 has lost 4 kg over 6 months and walks more slowly. She read that a 2-year randomized trial of 25% calorie restriction in nonobese adults slowed the advance of a calculated physiologic age, and she asks to start the same diet. What should the physician advise?",
     "o": [
-      "Agree now and check her weight every month",
-      "Decide after her biomarkers of aging are measured",
-      "Decide after a dietitian plans her protein intake",
-      "Decide after her change in weight is assessed"
+      "Cut her intake by 25% for 2 years, matching the trial",
+      "Hold off the full 25% and begin with a 10% cut instead",
+      "Hold off dieting and assess the cause of her weight loss",
+      "Cut her intake by 40%, the cut that extended rodent lifespan"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Unexplained weight loss needs assessment before any diet. Safety of calorie restriction in nonobese adults does not show that it is safe for a person who is already losing weight.**\n\n**A. Agree now and check her weight every month.** She is losing weight before any restriction starts, so adding a cut now could deepen the loss. This could suit a nonobese person with a steady weight and an adequately planned diet.\n**B. Decide after her biomarkers of aging are measured.** A baseline marker does not show why she is losing weight, and biomarkers of aging are still being validated. It would fit a study of whether the diet shifts biological age in someone with a steady weight.\n**C. Decide after a dietitian plans her protein intake.** A protein plan prepares the diet but leaves the cause of her loss unexamined. It could be the next step if her weight were steady and her meals looked short of protein.\n**D. Decide after her change in weight is assessed.** She dropped from 64 kg to 60 kg without trying, and a body mass index of 24 does not explain that loss. Older adults are typically at greater risk of harm from misused medications or procedures, so clinical judgment comes first.\n\nTrap: Having a dietitian plan her protein intake tempts as a way to restrict without malnutrition, but it prepares a calorie cut before anyone knows why she is already losing weight.\n\nReference · Hazzard 8e, pp. 594, 599, 602–603.",
-    "ref": "Hazzard 8e, pp. 594, 599, 602–603",
+    "explanation": "**A trial of 25% calorie restriction in nonobese adults was safe and can improve clinical measures and biomarkers of aging. Benefits were shown without malnutrition, so they do not carry over to an underweight woman losing weight.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n\n**A. Cut her intake by 25% for 2 years, matching the trial.** That regimen was tested in nonobese adults, and she is already underweight and losing weight. Restriction benefits came without malnutrition, which her weight loss already threatens.\n**B. Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition.\n**C. Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions.\n**D. Cut her intake by 40%, the cut that extended rodent lifespan.** Rodents fed about 30% or 40% less food lived up to 40% longer. That benefit came from restriction without malnutrition, unlike her, as she is already underweight and losing weight.\n\nTrap: Cutting her intake to match the trial tempts, but that trial enrolled nonobese adults, so its results do not carry over to an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 5, 593–594, 599, 602–603.",
+    "ref": "Hazzard 8e, pp. 5, 593–594, 599, 602–603",
     "images": [],
     "topic": 0,
     "law": false,
@@ -67832,46 +67832,46 @@
     "chapterTitle": "Applied Clinical Geroscience",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v852",
-      "route": "unpark",
+      "release": "v735",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
-      "locator": "Hazzard 8e, pp. 594, 599, 602–603",
+      "locator": "pp. 5, 593–594, 599, 602–603",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-13T21:53:35+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Agree now and check her weight every month.** She is losing weight before any restriction starts, so adding a cut now could deepen the loss. This could suit a nonobese person with a steady weight and an adequately planned diet."
+          "body": ". Cut her intake by 25% for 2 years, matching the trial.** That regimen was tested in nonobese adults, and she is already underweight and losing weight. Restriction benefits came without malnutrition, which her weight loss already threatens."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decide after her biomarkers of aging are measured.** A baseline marker does not show why she is losing weight, and biomarkers of aging are still being validated. It would fit a study of whether the diet shifts biological age in someone with a steady weight."
+          "body": ". Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Decide after a dietitian plans her protein intake.** A protein plan prepares the diet but leaves the cause of her loss unexamined. It could be the next step if her weight were steady and her meals looked short of protein."
+          "body": ". Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decide after her change in weight is assessed.** She dropped from 64 kg to 60 kg without trying, and a body mass index of 24 does not explain that loss. Older adults are typically at greater risk of harm from misused medications or procedures, so clinical judgment comes first."
+          "body": ". Cut her intake by 40%, the cut that extended rodent lifespan.** Rodents fed about 30% or 40% less food lived up to 40% longer. That benefit came from restriction without malnutrition, unlike her, as she is already underweight and losing weight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Unexplained weight loss needs assessment before any diet. Safety of calorie restriction in nonobese adults does not show that it is safe for a person who is already losing weight.**\n"
+        "text": "**A trial of 25% calorie restriction in nonobese adults was safe and can improve clinical measures and biomarkers of aging. Benefits were shown without malnutrition, so they do not carry over to an underweight woman losing weight.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n"
       },
       {
         "options": [
@@ -67894,10 +67894,12 @@
         ]
       },
       {
-        "text": "\nTrap: Having a dietitian plan her protein intake tempts as a way to restrict without malnutrition, but it prepares a calorie cut before anyone knows why she is already losing weight.\n\nReference · Hazzard 8e, pp. 594, 599, 602–603."
+        "text": "\nTrap: Cutting her intake to match the trial tempts, but that trial enrolled nonobese adults, so its results do not carry over to an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 5, 593–594, 599, 602–603."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
   },
   {
     "id": "mcq-5745d0b2997faaeeffccb6fc",
@@ -101506,7 +101508,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, pp. 480–481, Table 33-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -101878,7 +101880,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, pp. 482–483, Table 33-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -102340,7 +102342,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "Hazzard 8e, ch. 33, pp. 473–474, Table 33-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -104281,7 +104283,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 37 and Ch. 97",
       "locator": "Hazzard 8e, pp. 551–552, 1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -135644,7 +135646,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
       "locator": "Hazzard 8e, ch. 8, p. 123",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -154953,7 +154955,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79",
       "locator": "Hazzard 8e, pp. 1225–1226, Table 79-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -155231,7 +155233,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 79",
       "locator": "Hazzard 8e, pp. 1222, 1224–1225",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -166541,7 +166543,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "Hazzard 8e, pp. 1412–1415, Table 90-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -170279,7 +170281,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 92",
       "locator": "Hazzard 8e, p. 1442",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -170839,7 +170841,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93",
       "locator": "Hazzard 8e, pp. 1460–1461",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -171214,7 +171216,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93",
       "locator": "Hazzard 8e, pp. 1460–1461",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -171306,7 +171308,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
       "locator": "Hazzard 8e, pp. 1460–1461, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -171586,7 +171588,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 93",
       "locator": "Hazzard 8e, pp. 1460–1463, 1471, Table 93-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -226290,7 +226292,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 36",
       "locator": "Hazzard 8e, ch. 36, p. 537",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -476698,7 +476700,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 25",
       "locator": "Hazzard 8e, pp. 353–354",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -476884,7 +476886,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 25",
       "locator": "Hazzard 8e, pp. 356, 358",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -477254,7 +477256,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 29",
       "locator": "Hazzard 8e, p. 402",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -521298,7 +521300,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -524104,7 +524106,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -524196,7 +524198,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -525580,7 +525582,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -544420,7 +544422,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -544512,7 +544514,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -545148,7 +545150,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -545330,7 +545332,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -545514,7 +545516,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -545788,7 +545790,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -549668,7 +549670,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -549940,7 +549942,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -550392,7 +550394,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -553568,7 +553570,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -561770,7 +561772,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -561952,7 +561954,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562134,7 +562136,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562226,7 +562228,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562318,7 +562320,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562410,7 +562412,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562592,7 +562594,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -562684,7 +562686,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "optionRationales": [
       [
@@ -583736,7 +583738,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -587094,7 +587096,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -587546,7 +587548,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -587818,7 +587820,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -587910,7 +587912,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -588002,7 +588004,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -590264,7 +590266,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -596508,7 +596510,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -596690,7 +596692,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -596782,7 +596784,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -597238,7 +597240,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -597602,7 +597604,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -598504,7 +598506,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
@@ -599864,7 +599866,7 @@
       "outcome": "VERIFIED",
       "release": "v852",
       "route": "unpark",
-      "changedAt": "2026-12-18T03:07:14+00:00"
+      "changedAt": "2026-12-18T03:11:46+00:00"
     },
     "content_changed": true
   },
