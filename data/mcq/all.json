@@ -62369,20 +62369,20 @@
     "id": "mcq-715434ad78cb9ea84664947f",
     "sourceIndex": 817,
     "kind": "practice",
-    "q": "A 78-year-old man had a lobectomy for a 5.5-cm adenocarcinoma; all sampled hilar and mediastinal nodes were benign and the margins were clear. Six weeks later he has recovered well, walks daily, has an Eastern Cooperative Oncology Group (ECOG) performance status of 1, and has a creatinine clearance of 38 mL/min. Which plan for postoperative systemic therapy fits?",
+    "q": "A 77-year-old man with hypertension had a lobectomy 6 weeks ago for a 4.6-cm lung adenocarcinoma. Sampled nodes were benign; the nearest margin was 2 cm from tumor. He now walks 2 km daily. Which plan is most appropriate now?",
     "o": [
-      "Surveillance imaging alone, as node-negative disease gains little",
-      "Adjuvant platinum doublet with carboplatin in place of cisplatin",
-      "Adjuvant cisplatin doublet at full dose with intravenous hydration",
-      "Postoperative radiotherapy to the bronchial stump and the hilum"
+      "Surveillance with periodic chest imaging",
+      "Postoperative radiotherapy to the resection bed",
+      "Adjuvant platinum-based doublet chemotherapy",
+      "Consolidation immunotherapy with durvalumab"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A resected tumor larger than 4 cm is stage II even without nodal spread, and stage II disease gains most from adjuvant platinum chemotherapy; reduced kidney function limits cisplatin, so carboplatin is substituted.** Benefit remains for older adults who recovered well from surgery with good performance status, although the trials largely excluded people aged 75 or older and carboplatin trials remain sparse.\n\n**A. Surveillance imaging alone, as node-negative disease gains little.** His 5.5-cm tumor exceeds the 4-cm cutoff, placing him in stage II despite negative nodes, a group at higher recurrence risk that benefits from adjuvant chemotherapy.\n**B. Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate. Adjuvant cisplatin-based chemotherapy improved 5-year survival by 5.4% compared with surgery alone.\n**C. Adjuvant cisplatin doublet at full dose with intravenous hydration.** Cisplatin is harder for older adults to tolerate with age- or comorbidity-related renal dysfunction, and a clearance of 38 mL/min argues against it.\n**D. Postoperative radiotherapy to the bronchial stump and the hilum.** Postoperative radiotherapy is considered for a positive surgical margin, and his margins are clear.\n\nTrap: Surveillance imaging alone tempts because his nodes were benign, but a tumor larger than 4 cm is stage II, which carries a higher recurrence risk and benefits from adjuvant chemotherapy.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 624.",
-    "ref": "Hazzard 8e, p. 1426; Harrison 22e, p. 624",
+    "explanation": "**A tumor larger than 4 cm is stage II even with benign nodes, so this man who has recovered well from surgery should receive adjuvant platinum chemotherapy.**\n\n**A. Surveillance with periodic chest imaging.** His 4.6-cm tumor is above the 4-cm threshold, so benign nodes do not make this stage I disease. Follow-up without chemotherapy would fit a smaller, stage I tumor.\n**B. Postoperative radiotherapy to the resection bed.** Radiotherapy after surgery should be considered for a positive surgical margin. It would fit if tumor reached the cut edge, but his nearest margin is 2 cm away.\n**C. Adjuvant platinum-based doublet chemotherapy.** Stage II disease is most likely to benefit, and he has recovered with good function. Selected fit older adults still benefit, although many major trials excluded people aged 75 or older.\n**D. Consolidation immunotherapy with durvalumab.** Durvalumab consolidation is for unresectable stage three disease that is controlled after concurrent chemoradiation. It would fit that treatment course, not a resected stage II tumor.\n\nTrap: Surveillance with periodic chest imaging tempts because the nodes were benign, but a tumor larger than 4 cm is stage II, with a higher recurrence risk and a benefit from chemotherapy.\n\nReference · Hazzard 8e, p. 1426.",
+    "ref": "Hazzard 8e, p. 1426",
     "images": [],
     "topic": 26,
     "law": false,
@@ -62390,46 +62390,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "v854",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91; Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Hazzard p. 1426; Harrison p. 624",
+      "locator": "Hazzard 8e, p. 1426",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surveillance imaging alone, as node-negative disease gains little.** His 5.5-cm tumor exceeds the 4-cm cutoff, placing him in stage II despite negative nodes, a group at higher recurrence risk that benefits from adjuvant chemotherapy."
+          "body": ". Surveillance with periodic chest imaging.** His 4.6-cm tumor is above the 4-cm threshold, so benign nodes do not make this stage I disease. Follow-up without chemotherapy would fit a smaller, stage I tumor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate. Adjuvant cisplatin-based chemotherapy improved 5-year survival by 5.4% compared with surgery alone."
+          "body": ". Postoperative radiotherapy to the resection bed.** Radiotherapy after surgery should be considered for a positive surgical margin. It would fit if tumor reached the cut edge, but his nearest margin is 2 cm away."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adjuvant cisplatin doublet at full dose with intravenous hydration.** Cisplatin is harder for older adults to tolerate with age- or comorbidity-related renal dysfunction, and a clearance of 38 mL/min argues against it."
+          "body": ". Adjuvant platinum-based doublet chemotherapy.** Stage II disease is most likely to benefit, and he has recovered with good function. Selected fit older adults still benefit, although many major trials excluded people aged 75 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postoperative radiotherapy to the bronchial stump and the hilum.** Postoperative radiotherapy is considered for a positive surgical margin, and his margins are clear."
+          "body": ". Consolidation immunotherapy with durvalumab.** Durvalumab consolidation is for unresectable stage three disease that is controlled after concurrent chemoradiation. It would fit that treatment course, not a resected stage II tumor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A resected tumor larger than 4 cm is stage II even without nodal spread, and stage II disease gains most from adjuvant platinum chemotherapy; reduced kidney function limits cisplatin, so carboplatin is substituted.** Benefit remains for older adults who recovered well from surgery with good performance status, although the trials largely excluded people aged 75 or older and carboplatin trials remain sparse.\n"
+        "text": "**A tumor larger than 4 cm is stage II even with benign nodes, so this man who has recovered well from surgery should receive adjuvant platinum chemotherapy.**\n"
       },
       {
         "options": [
@@ -62452,12 +62452,10 @@
         ]
       },
       {
-        "text": "\nTrap: Surveillance imaging alone tempts because his nodes were benign, but a tumor larger than 4 cm is stage II, which carries a higher recurrence risk and benefits from adjuvant chemotherapy.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 624."
+        "text": "\nTrap: Surveillance with periodic chest imaging tempts because the nodes were benign, but a tumor larger than 4 cm is stage II, with a higher recurrence risk and a benefit from chemotherapy.\n\nReference · Hazzard 8e, p. 1426."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-a210412f8b9a326610f1d759",
@@ -62934,19 +62932,19 @@
     "id": "mcq-74b185472004547706f2ca4d",
     "sourceIndex": 823,
     "kind": "practice",
-    "q": "An 80-year-old man with unresectable stage IIIA (locally advanced) non-small-cell lung cancer, wild type for the common driver genes, completed concurrent cisplatin-based chemoradiation 4 weeks ago. Restaging CT shows a shrinking primary tumor and nothing new; his esophagitis has settled, and he has no autoimmune illness. Which next treatment fits?",
+    "q": "An independent 80-year-old man has non-small-cell lung cancer involving contralateral mediastinal nodes. He completed concurrent chemoradiation 4 weeks ago, and esophagitis has settled. Tumor programmed death-ligand 1 expression is 70%. Whole-body restaging shows a partial response. Which plan should come next?",
     "o": [
-      "Docetaxel every 3 weeks for 2 further cycles",
-      "Chest imaging every 3 months for 2 years",
-      "Pembrolizumab every 3 weeks for up to 2 years",
-      "Durvalumab every 2 weeks for 12 months"
+      "Start durvalumab alone",
+      "Start pembrolizumab alone",
+      "Start imaging surveillance alone",
+      "Start osimertinib alone"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**After concurrent chemoradiation controls unresectable stage III (locally advanced) non-small-cell lung cancer, consolidation durvalumab 10 mg/kg every 2 weeks for 12 months prolongs progression-free and overall survival with acceptable toxicity.** Grade 3 or 4 adverse events were 29.9% with durvalumab and 26.1% with placebo, and median overall survival at 3 years was not reached, against 29.1 months.\n\n**A. Docetaxel every 3 weeks for 2 further cycles.** Consolidation chemotherapy after chemoradiation is controversial, and data suggest older adults with stage III disease may not benefit from it.\n**B. Chest imaging every 3 months for 2 years.** Observation forgoes a consolidation drug that lengthened both progression-free and overall survival in controlled disease.\n**C. Pembrolizumab every 3 weeks for up to 2 years.** Pembrolizumab is first-line treatment for metastatic disease with high programmed death-ligand 1 expression, not the consolidation proven after chemoradiation.\n**D. Durvalumab every 2 weeks for 12 months.** Durvalumab, an immune checkpoint inhibitor, is given every 2 weeks for 12 months once concurrent chemoradiation has controlled unresectable disease.\n\nTrap: Pembrolizumab every 3 weeks for up to 2 years tempts as a familiar immunotherapy, but after chemoradiation the proven consolidation is durvalumab for a fixed 12 months.\n\nReference · Hazzard 8e, pp. 1426–1427.",
+    "explanation": "**Unresectable stage 3 non-small-cell lung cancer that is controlled after concurrent chemoradiation is followed by consolidation durvalumab for 12 months, which prolongs progression-free and overall survival.**\n\n**A. Start durvalumab alone.** Contralateral mediastinal nodes indicate stage 3B disease, and the partial response shows control after concurrent chemoradiation. In this setting, durvalumab 10 mg/kg every 2 weeks for 12 months improved survival with acceptable tolerability.\n**B. Start pembrolizumab alone.** This is first-line therapy for advanced disease with programmed death-ligand 1 expression of at least 50%, without epidermal growth factor receptor (EGFR) mutations or anaplastic lymphoma kinase (ALK) rearrangements. It would fit such a tumor if restaging had shown distant metastases.\n**C. Start imaging surveillance alone.** This forgoes a consolidation drug that lengthened survival in controlled disease. It would fit if he had become bed-bound and too unfit for further cancer therapy, since fitness guides selection for intensive treatment.\n**D. Start osimertinib alone.** Osimertinib improved disease-free survival after resection of stage 1B to 3 tumors carrying an EGFR mutation. It would fit if his tumor had been resected and carried that mutation.\n\nTrap: Starting pembrolizumab alone tempts because expression is 70%, above the 50% threshold, but that threshold guides first-line therapy of advanced disease, not consolidation after chemoradiation has controlled stage 3 cancer.\n\nReference · Hazzard 8e, pp. 1426–1427.",
     "ref": "Hazzard 8e, pp. 1426–1427",
     "images": [],
     "topic": 26,
@@ -62956,46 +62954,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "v854",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91",
-      "locator": "pp. 1426–1427",
+      "locator": "Hazzard 8e, pp. 1426–1427",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:46:13+00:00"
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Docetaxel every 3 weeks for 2 further cycles.** Consolidation chemotherapy after chemoradiation is controversial, and data suggest older adults with stage III disease may not benefit from it."
+          "body": ". Start durvalumab alone.** Contralateral mediastinal nodes indicate stage 3B disease, and the partial response shows control after concurrent chemoradiation. In this setting, durvalumab 10 mg/kg every 2 weeks for 12 months improved survival with acceptable tolerability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chest imaging every 3 months for 2 years.** Observation forgoes a consolidation drug that lengthened both progression-free and overall survival in controlled disease."
+          "body": ". Start pembrolizumab alone.** This is first-line therapy for advanced disease with programmed death-ligand 1 expression of at least 50%, without epidermal growth factor receptor (EGFR) mutations or anaplastic lymphoma kinase (ALK) rearrangements. It would fit such a tumor if restaging had shown distant metastases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pembrolizumab every 3 weeks for up to 2 years.** Pembrolizumab is first-line treatment for metastatic disease with high programmed death-ligand 1 expression, not the consolidation proven after chemoradiation."
+          "body": ". Start imaging surveillance alone.** This forgoes a consolidation drug that lengthened survival in controlled disease. It would fit if he had become bed-bound and too unfit for further cancer therapy, since fitness guides selection for intensive treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Durvalumab every 2 weeks for 12 months.** Durvalumab, an immune checkpoint inhibitor, is given every 2 weeks for 12 months once concurrent chemoradiation has controlled unresectable disease."
+          "body": ". Start osimertinib alone.** Osimertinib improved disease-free survival after resection of stage 1B to 3 tumors carrying an EGFR mutation. It would fit if his tumor had been resected and carried that mutation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After concurrent chemoradiation controls unresectable stage III (locally advanced) non-small-cell lung cancer, consolidation durvalumab 10 mg/kg every 2 weeks for 12 months prolongs progression-free and overall survival with acceptable toxicity.** Grade 3 or 4 adverse events were 29.9% with durvalumab and 26.1% with placebo, and median overall survival at 3 years was not reached, against 29.1 months.\n"
+        "text": "**Unresectable stage 3 non-small-cell lung cancer that is controlled after concurrent chemoradiation is followed by consolidation durvalumab for 12 months, which prolongs progression-free and overall survival.**\n"
       },
       {
         "options": [
@@ -63018,12 +63016,10 @@
         ]
       },
       {
-        "text": "\nTrap: Pembrolizumab every 3 weeks for up to 2 years tempts as a familiar immunotherapy, but after chemoradiation the proven consolidation is durvalumab for a fixed 12 months.\n\nReference · Hazzard 8e, pp. 1426–1427."
+        "text": "\nTrap: Starting pembrolizumab alone tempts because expression is 70%, above the 50% threshold, but that threshold guides first-line therapy of advanced disease, not consolidation after chemoradiation has controlled stage 3 cancer.\n\nReference · Hazzard 8e, pp. 1426–1427."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-c7fca02c3dbd9f3195959ca0",
@@ -168458,20 +168454,20 @@
     "id": "mcq-7378d95bc424f7b5533c52cd",
     "sourceIndex": 1962,
     "kind": "practice",
-    "q": "A 76-year-old man has small-cell lung cancer confined to the right hemithorax within one radiation port and a complete response to concurrent chemoradiation. Brain magnetic resonance imaging is clear. He lives independently, but his daughter reports that he now misses appointments, and his Montreal Cognitive Assessment score is 24 of 30. Which point should guide the discussion of prophylactic cranial irradiation?",
+    "q": "A 76-year-old man with a new cough is found to have stage 3B small-cell lung cancer. He walks 3 km daily and has well-controlled hypertension. What is the most appropriate initial treatment?",
     "o": [
-      "It may extend survival, but his cognitive decline raises its risk",
-      "It shortens survival in limited-stage disease and should be declined",
-      "Hippocampal sparing with memantine can remove the cognitive risk",
-      "At his age it can no longer give any survival benefit"
+      "Platinum-etoposide with atezolizumab, continued as maintenance",
+      "Platinum-etoposide chemotherapy as the sole treatment",
+      "Platinum-etoposide followed by thoracic radiotherapy",
+      "Platinum-etoposide with concurrent thoracic radiotherapy"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**In limited-stage small-cell lung cancer, prophylactic cranial irradiation (PCI) after a good response gives about a 5.4% 3-year survival gain, and adults aged 70 to 80 may still benefit but face more adverse effects.** Whole-brain radiation carries late neurocognitive effects, and subclinical mild cognitive impairment at baseline may raise that risk.\n\n**A. It may extend survival, but his cognitive decline raises its risk.** Limited-stage disease still gains survival from PCI at 70 to 80, but his baseline cognitive impairment may raise the risk of late neurocognitive harm.\n**B. It shortens survival in limited-stage disease and should be declined.** In extensive-stage disease followed with brain imaging, PCI was associated with a detrimental effect on survival, leaving its role there controversial, whereas in limited-stage disease PCI improves survival.\n**C. Hippocampal sparing with memantine can remove the cognitive risk.** Hippocampal sparing and memantine have shown only initial promise in whole-brain radiation for known metastases and do not remove the risk.\n**D. At his age it can no longer give any survival benefit.** Adults aged 70 to 80 with limited-stage disease may still derive a survival advantage from PCI, so age alone does not exclude benefit.\n\nTrap: That PCI shortens survival tempts because it was associated with worse survival in extensive-stage disease followed with brain imaging, where its role is controversial; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432.",
-    "ref": "Hazzard 8e, pp. 1431–1432",
+    "explanation": "**Small-cell lung cancer up to stage 3B is limited stage, meaning it can be confined to a radiation port. A fit older patient should be considered for chemotherapy with concurrent chest radiotherapy.**\n\n**A. Platinum-etoposide with atezolizumab, continued as maintenance.** This regimen improved survival in extensive-stage disease, which means stage 4, whereas his cancer is limited stage. It would be right if his cancer were stage 4 at diagnosis.\n**B. Platinum-etoposide chemotherapy as the sole treatment.** This omits the chest radiotherapy that belongs to standard treatment of limited-stage disease. It would be right if an earlier course of chest radiation ruled out further thoracic radiotherapy.\n**C. Platinum-etoposide followed by thoracic radiotherapy.** The sequential approach causes less esophagitis and toxicity but gives poorer disease control and survival. It would be reasonable if frailty or poor lung function made concurrent treatment unsafe.\n**D. Platinum-etoposide with concurrent thoracic radiotherapy.** Concurrent chemoradiation is standard for limited-stage disease, and early concurrent delivery gives better disease control and survival than a sequential approach. His daily walking and controlled hypertension favor accepting the higher risk of esophagitis and other toxicity.\n\nTrap: Platinum-etoposide with atezolizumab, continued as maintenance, tempts because stage 3B sounds advanced and immunotherapy improves survival in small-cell cancer, but that benefit was shown in extensive-stage disease.\n\nReference · Hazzard 8e, p. 1431.",
+    "ref": "Hazzard 8e, p. 1431",
     "images": [],
     "topic": 26,
     "law": false,
@@ -168479,46 +168475,46 @@
     "chapterTitle": "LUNG CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
+      "release": "v854",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 91",
-      "locator": "pp. 1431–1432",
+      "locator": "Hazzard 8e, p. 1431",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:19:53+00:00"
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It may extend survival, but his cognitive decline raises its risk.** Limited-stage disease still gains survival from PCI at 70 to 80, but his baseline cognitive impairment may raise the risk of late neurocognitive harm."
+          "body": ". Platinum-etoposide with atezolizumab, continued as maintenance.** This regimen improved survival in extensive-stage disease, which means stage 4, whereas his cancer is limited stage. It would be right if his cancer were stage 4 at diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It shortens survival in limited-stage disease and should be declined.** In extensive-stage disease followed with brain imaging, PCI was associated with a detrimental effect on survival, leaving its role there controversial, whereas in limited-stage disease PCI improves survival."
+          "body": ". Platinum-etoposide chemotherapy as the sole treatment.** This omits the chest radiotherapy that belongs to standard treatment of limited-stage disease. It would be right if an earlier course of chest radiation ruled out further thoracic radiotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hippocampal sparing with memantine can remove the cognitive risk.** Hippocampal sparing and memantine have shown only initial promise in whole-brain radiation for known metastases and do not remove the risk."
+          "body": ". Platinum-etoposide followed by thoracic radiotherapy.** The sequential approach causes less esophagitis and toxicity but gives poorer disease control and survival. It would be reasonable if frailty or poor lung function made concurrent treatment unsafe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At his age it can no longer give any survival benefit.** Adults aged 70 to 80 with limited-stage disease may still derive a survival advantage from PCI, so age alone does not exclude benefit."
+          "body": ". Platinum-etoposide with concurrent thoracic radiotherapy.** Concurrent chemoradiation is standard for limited-stage disease, and early concurrent delivery gives better disease control and survival than a sequential approach. His daily walking and controlled hypertension favor accepting the higher risk of esophagitis and other toxicity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In limited-stage small-cell lung cancer, prophylactic cranial irradiation (PCI) after a good response gives about a 5.4% 3-year survival gain, and adults aged 70 to 80 may still benefit but face more adverse effects.** Whole-brain radiation carries late neurocognitive effects, and subclinical mild cognitive impairment at baseline may raise that risk.\n"
+        "text": "**Small-cell lung cancer up to stage 3B is limited stage, meaning it can be confined to a radiation port. A fit older patient should be considered for chemotherapy with concurrent chest radiotherapy.**\n"
       },
       {
         "options": [
@@ -168541,12 +168537,10 @@
         ]
       },
       {
-        "text": "\nTrap: That PCI shortens survival tempts because it was associated with worse survival in extensive-stage disease followed with brain imaging, where its role is controversial; in limited-stage disease PCI improves survival at the cost of neurocognitive risk.\n\nReference · Hazzard 8e, pp. 1431–1432."
+        "text": "\nTrap: Platinum-etoposide with atezolizumab, continued as maintenance, tempts because stage 3B sounds advanced and immunotherapy improves survival in small-cell cancer, but that benefit was shown in extensive-stage disease.\n\nReference · Hazzard 8e, p. 1431."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0920a748e0a91ab6130abe84",
@@ -529510,20 +529504,20 @@
     "id": "mcq-c408c16cdd9f3aadc6a0ad05",
     "sourceIndex": 7412,
     "kind": "practice",
-    "q": "An 80-year-old man with Alzheimer dementia stopped managing purchases and finances last year. He now cannot recall his home address and would be unsafe living without assistance. His daughter chooses clothing appropriate to the weather. Once the clothes are set out, he dresses and bathes independently. Which stage best describes his current function on the Global Deterioration Scale?",
+    "q": "A 67-year-old conference organizer has carried the same workload for twenty years. Over the past two years, juggling several events has become persistently harder than before. The events still meet her usual standard, with added lists and phone alarms. Detailed neuropsychological testing is normal. Which category best fits her?",
     "o": [
-      "Stage 5",
-      "Stage 3",
-      "Stage 6",
-      "Stage 4"
+      "Mild cognitive impairment",
+      "Subjective cognitive decline",
+      "Age-related cognitive change",
+      "Dementia of mild severity"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of essential personal information and the need for help selecting clothes favor stage 5. Dressing himself remains possible after the choice is made.**\n\n**A. Stage 5.** He now needs help to live safely and to choose clothing, beyond the loss of financial skills alone.\n**B. Stage 3.** Deficits limited to demanding occupational or social roles would underestimate his dependence for everyday decisions.\n**C. Stage 6.** At this stage difficulty extends to dressing and bathing themselves, which he still accomplishes independently.\n**D. Stage 4.** Difficulty handling purchases and finances fit this earlier level, but he has since lost a major fact about his current life.\n\nTrap: Stage 6 is tempting because help with clothing has begun, but selecting clothes and physically dressing are distinct milestones.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3.",
-    "ref": "Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3",
+    "explanation": "**A self-noticed, persistent fall from one's own earlier ability, with normal performance on standardized testing, is subjective cognitive decline.**\n\n**A. Mild cognitive impairment.** This calls for a deficit in at least one cognitive domain, and her testing is normal. It would fit if testing found such a deficit while her events still met her usual standard.\n**B. Subjective cognitive decline.** She reports a lasting loss in work she has long managed under the same load, yet tests normally. She needs evaluation for medical, psychological and medication contributors, and cognitive screening every year.\n**C. Age-related cognitive change.** Healthy aging may slow processing and new learning, but it does not account here for a persistent loss from her own earlier level in long-familiar work. It would fit if the difficulty were in recalling an acquaintance's name or learning a new computer program.\n**D. Dementia of mild severity.** Dementia implies that she can no longer maintain her baseline function, but her events still meet her usual standard. It would fit if testing showed deficits and she could no longer complete an event or delivered poorer work.\n\nTrap: Mild cognitive impairment is tempting because growing use of lists and alarms is common in people with that impairment, but it requires a deficit on testing, and hers is normal.\n\nReference · Hazzard 8e, Ch. 59, p. 907.",
+    "ref": "Hazzard 8e, Ch. 59, p. 907",
     "images": [],
     "topic": 6,
     "law": false,
@@ -529532,42 +529526,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Schneider 2023",
-      "locator": "Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 59, p. 907",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stage 5.** He now needs help to live safely and to choose clothing, beyond the loss of financial skills alone."
+          "body": ". Mild cognitive impairment.** This calls for a deficit in at least one cognitive domain, and her testing is normal. It would fit if testing found such a deficit while her events still met her usual standard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 3.** Deficits limited to demanding occupational or social roles would underestimate his dependence for everyday decisions."
+          "body": ". Subjective cognitive decline.** She reports a lasting loss in work she has long managed under the same load, yet tests normally. She needs evaluation for medical, psychological and medication contributors, and cognitive screening every year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stage 6.** At this stage difficulty extends to dressing and bathing themselves, which he still accomplishes independently."
+          "body": ". Age-related cognitive change.** Healthy aging may slow processing and new learning, but it does not account here for a persistent loss from her own earlier level in long-familiar work. It would fit if the difficulty were in recalling an acquaintance's name or learning a new computer program."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stage 4.** Difficulty handling purchases and finances fit this earlier level, but he has since lost a major fact about his current life."
+          "body": ". Dementia of mild severity.** Dementia implies that she can no longer maintain her baseline function, but her events still meet her usual standard. It would fit if testing showed deficits and she could no longer complete an event or delivered poorer work."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Loss of essential personal information and the need for help selecting clothes favor stage 5. Dressing himself remains possible after the choice is made.**\n"
+        "text": "**A self-noticed, persistent fall from one's own earlier ability, with normal performance on standardized testing, is subjective cognitive decline.**\n"
       },
       {
         "options": [
@@ -529590,11 +529587,10 @@
         ]
       },
       {
-        "text": "\nTrap: Stage 6 is tempting because help with clothing has begun, but selecting clothes and physically dressing are distinct milestones.\n\nReference · Hazzard 8e, Ch. 59, pp. 902, 907 and Schneider 2023, PMC10363282, section 23, Global Deterioration Scale and Atri et al. 2025, PMC11772712, Table 3."
+        "text": "\nTrap: Mild cognitive impairment is tempting because growing use of lists and alarms is common in people with that impairment, but it requires a deficit on testing, and hers is normal.\n\nReference · Hazzard 8e, Ch. 59, p. 907."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-0936527a457777a6474e0b39",
@@ -531870,20 +531866,20 @@
     "id": "mcq-579b44ab6f771438b307c1cf",
     "sourceIndex": 7453,
     "kind": "practice",
-    "q": "A continent 78-year-old has cognitive slowing, shuffling and unstable turns. Imaging shows enlarged ventricles and Sylvian fissures with tight high-convexity sulci. Spinal fluid composition is normal, opening pressure 200 mm of water. Drainage produces no improvement. Other causes are excluded. Which idiopathic normal pressure hydrocephalus classification fits?",
+    "q": "A 79-year-old man with 3 years of schooling scores 21 of 30 on a cognitive screening test at a clinic visit. His daughter has read his bills and written his shopping lists for the past 30 years. Which classification best fits him?",
     "o": [
-      "Below the minimum symptom requirement",
-      "Possible pending a response to drainage",
-      "Probable by the anatomical pattern",
-      "Definite by the ventricular configuration"
+      "Mild cognitive impairment",
+      "Subjective cognitive decline",
+      "Early-stage dementia",
+      "Normal cognitive aging"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The gait and imaging combination qualifies for probable disease at an opening pressure of 200 mm of water. A positive drainage response is an alternative qualifying feature.**\n\n**A. Below the minimum symptom requirement.** Possible disease requires more than one component of the triad, so cognition and gait suffice despite continence.\n**B. Possible pending a response to drainage.** The characteristic high-convexity narrowing with this gait permits probable classification despite the drainage result.\n**C. Probable by the anatomical pattern.** He has two components of the triad. The pressure meets the inclusive ceiling of 200 mm of water and the composition is normal.\n**D. Definite by the ventricular configuration.** Definite disease requires objective improvement after shunt surgery, beyond the diagnostic imaging pattern.\n\nTrap: Possible pending a response to drainage overlooks the separate qualifying route through characteristic imaging and gait.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus.",
-    "ref": "Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus",
+    "explanation": "**A low screening score with very little schooling and long-standing help, without a change from his own baseline, fits normal cognitive aging. Age- and education-adjusted norms should guide its reading.**\n\n**A. Mild cognitive impairment.** A low screening score alone does not establish this, particularly with little schooling. It would fit if adjusted norms confirmed impairment and his daughter described a recent change, with daily abilities largely preserved.\n**B. Subjective cognitive decline.** The history gives no new concern about his memory. It would fit if he reported that his memory had worsened while testing was normal for his age and education.\n**C. Early-stage dementia.** This requires a decline in daily functional abilities, and his need for help is long-standing. It would fit if she had recently taken over his bills because of new errors, with impairment confirmed on testing.\n**D. Normal cognitive aging.** His daughter's help has lasted 30 years, so it reflects his baseline rather than a new loss. With 3 years of schooling, screening may suggest impairment that the functional history does not support.\n\nTrap: Early-stage dementia is tempting because his daughter handles his bills, but help that has lasted 30 years does not show a decline in his daily abilities.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "ref": "Hazzard 8e, Ch. 59, p. 906",
     "images": [],
     "topic": 6,
     "law": false,
@@ -531892,42 +531888,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Nakajima et al.",
-      "locator": "Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 59, p. 906",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Below the minimum symptom requirement.** Possible disease requires more than one component of the triad, so cognition and gait suffice despite continence."
+          "body": ". Mild cognitive impairment.** A low screening score alone does not establish this, particularly with little schooling. It would fit if adjusted norms confirmed impairment and his daughter described a recent change, with daily abilities largely preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Possible pending a response to drainage.** The characteristic high-convexity narrowing with this gait permits probable classification despite the drainage result."
+          "body": ". Subjective cognitive decline.** The history gives no new concern about his memory. It would fit if he reported that his memory had worsened while testing was normal for his age and education."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Probable by the anatomical pattern.** He has two components of the triad. The pressure meets the inclusive ceiling of 200 mm of water and the composition is normal."
+          "body": ". Early-stage dementia.** This requires a decline in daily functional abilities, and his need for help is long-standing. It would fit if she had recently taken over his bills because of new errors, with impairment confirmed on testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Definite by the ventricular configuration.** Definite disease requires objective improvement after shunt surgery, beyond the diagnostic imaging pattern."
+          "body": ". Normal cognitive aging.** His daughter's help has lasted 30 years, so it reflects his baseline rather than a new loss. With 3 years of schooling, screening may suggest impairment that the functional history does not support."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The gait and imaging combination qualifies for probable disease at an opening pressure of 200 mm of water. A positive drainage response is an alternative qualifying feature.**\n"
+        "text": "**A low screening score with very little schooling and long-standing help, without a change from his own baseline, fits normal cognitive aging. Age- and education-adjusted norms should guide its reading.**\n"
       },
       {
         "options": [
@@ -531950,11 +531949,10 @@
         ]
       },
       {
-        "text": "\nTrap: Possible pending a response to drainage overlooks the separate qualifying route through characteristic imaging and gait.\n\nReference · Hazzard 8e, Ch. 59, pp. 903, 906 and Nakajima et al., Neurol Med Chir 2021, PMC7905302, Diagnostic criteria for possible, probable and definite idiopathic normal pressure hydrocephalus."
+        "text": "\nTrap: Early-stage dementia is tempting because his daughter handles his bills, but help that has lasted 30 years does not show a decline in his daily abilities.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-086c767be96c97342c49f60a",
@@ -546246,20 +546244,20 @@
     "id": "mcq-297cd16d5eed4803566dd525",
     "sourceIndex": 12149,
     "kind": "practice",
-    "q": "An 82-year-old receiving enteral nutrition for residual poststroke dysphagia develops thirst as a large ischial wound begins soaking several dressings daily. He receives 33 kcal/kg and 1.4 g/kg of protein. He has no fluid restriction. Which change best addresses the new loss?",
+    "q": "An 84-year-old woman is admitted with a stage 3 sacral pressure injury. For months at home she ate little besides tea and white bread. Ward meals, which she finishes, supply 35 kcal/kg and 1.5 g/kg of protein each day. Which supplement should be added?",
     "o": [
-      "Raise the protein prescription",
-      "Increase calorie concentration",
-      "Add a trace mineral supplement",
-      "Increase the free water intake"
+      "A high-energy, high-protein drink",
+      "A tablet of supplemental vitamin C",
+      "A tablet of supplemental zinc",
+      "A multivitamin and mineral tablet"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Heavily exuding pressure injuries can increase fluid requirements even when energy and protein targets are met. Review and increase free water to account for these losses.**\n\n**A. Raise the protein prescription.** The current 1.4 g/kg already lies in the recommended healing range and extra protein does not replace the fluid lost.\n**B. Increase calorie concentration.** The current 33 kcal/kg is within the usual energy range, so concentrating the feed targets a different problem.\n**C. Add a trace mineral supplement.** Heavy drainage alone does not establish a specific mineral deficiency for which supplementation would aid repair.\n**D. Increase the free water intake.** Enteral feeding requires a separate water plan. Additional fluid may be needed when substantial drainage develops.\n\nTrap: Raising the protein prescription sounds attractive with a large wound, but the prescribed 1.4 g/kg already meets the usual goal.\n\nReference · Hazzard 8e, ch. 46, p. 692 and Wound Healing Society 2023 update, guidelines 2.4–2.5.",
-    "ref": "Hazzard 8e, ch. 46, p. 692 and Wound Healing Society 2023 update, guidelines 2.4–2.5",
+    "explanation": "**A suspected nutritional deficiency in a person with a pressure injury calls for a daily multivitamin and mineral supplement. Her long, very narrow diet raises that suspicion.**\n\n**A. A high-energy, high-protein drink.** Her meals already reach the top of the healing ranges of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein. This drink would be the choice if her meals left her short of these targets.\n**B. A tablet of supplemental vitamin C.** There is no evidence that it improves pressure injury healing without a coexisting vitamin C deficiency. It would be right if that deficiency were found.\n**C. A tablet of supplemental zinc.** There is no evidence that a supplemental mineral improves pressure injury healing without that specific deficiency. It would be right if a zinc deficiency were found.\n**D. A multivitamin and mineral tablet.** Months on little besides tea and white bread make a nutritional deficiency suspect. This supplement provides the recommended daily allowances of vitamins and minerals.\n\nTrap: A high-energy, high-protein drink is tempting for a stage 3 injury, but her meals already supply enough energy and protein, while her diet history points to a possible micronutrient gap.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
+    "ref": "Hazzard 8e, ch. 46, p. 692",
     "images": [],
     "topic": 10,
     "law": false,
@@ -546271,34 +546269,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raise the protein prescription.** The current 1.4 g/kg already lies in the recommended healing range and extra protein does not replace the fluid lost."
+          "body": ". A high-energy, high-protein drink.** Her meals already reach the top of the healing ranges of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein. This drink would be the choice if her meals left her short of these targets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase calorie concentration.** The current 33 kcal/kg is within the usual energy range, so concentrating the feed targets a different problem."
+          "body": ". A tablet of supplemental vitamin C.** There is no evidence that it improves pressure injury healing without a coexisting vitamin C deficiency. It would be right if that deficiency were found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add a trace mineral supplement.** Heavy drainage alone does not establish a specific mineral deficiency for which supplementation would aid repair."
+          "body": ". A tablet of supplemental zinc.** There is no evidence that a supplemental mineral improves pressure injury healing without that specific deficiency. It would be right if a zinc deficiency were found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increase the free water intake.** Enteral feeding requires a separate water plan. Additional fluid may be needed when substantial drainage develops."
+          "body": ". A multivitamin and mineral tablet.** Months on little besides tea and white bread make a nutritional deficiency suspect. This supplement provides the recommended daily allowances of vitamins and minerals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heavily exuding pressure injuries can increase fluid requirements even when energy and protein targets are met. Review and increase free water to account for these losses.**\n"
+        "text": "**A suspected nutritional deficiency in a person with a pressure injury calls for a daily multivitamin and mineral supplement. Her long, very narrow diet raises that suspicion.**\n"
       },
       {
         "options": [
@@ -546321,16 +546319,18 @@
         ]
       },
       {
-        "text": "\nTrap: Raising the protein prescription sounds attractive with a large wound, but the prescribed 1.4 g/kg already meets the usual goal.\n\nReference · Hazzard 8e, ch. 46, p. 692 and Wound Healing Society 2023 update, guidelines 2.4–2.5."
+        "text": "\nTrap: A high-energy, high-protein drink is tempting for a stage 3 injury, but her meals already supply enough energy and protein, while her diet history points to a possible micronutrient gap.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, p. 692 and Wound Healing Society 2023 update, guidelines 2.4–2.5",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 46, p. 692",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b26344f229381990700e0919",
@@ -546516,20 +546516,20 @@
     "id": "mcq-1b9831890d95d3849fa8e62e",
     "sourceIndex": 12152,
     "kind": "practice",
-    "q": "A 76-year-old with a healing stage 3 pressure injury has scant drainage. At dressing changes his pain peaks when dried gauze pulls away from healthy granulation tissue. He is comfortable during irrigation. Which immediate change best reduces trauma during today's removal?",
+    "q": "An 82-year-old woman on a medical ward has a sacral pressure injury. The area appeared yesterday, with intact, maroon, nonblanchable skin. She is repositioned regularly and eats adequately. Which healing adjunct should be started now?",
     "o": [
-      "Apply silicone foam after removal",
-      "Soak the gauze before lifting it",
-      "Provide analgesia after irrigation",
-      "Let the gauze dry for debridement"
+      "Noncontact ultrasound",
+      "Negative pressure wound therapy",
+      "Electrical stimulation",
+      "Platelet-derived growth factor"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Soaking the adherent dressing with lukewarm water before removal can limit trauma and procedural pain.**\n\n**A. Apply silicone foam after removal.** A nonadherent cover can reduce pain at subsequent changes but cannot loosen the gauze still attached today.\n**B. Soak the gauze before lifting it.** Moistening the adherent layer targets the painful step before the fragile surface is disturbed.\n**C. Provide analgesia after irrigation.** Postprocedure analgesia can relieve residual pain but misses the peak while the dressing is lifted.\n**D. Let the gauze dry for debridement.** Dry gauze can increase pain, especially when it strips healthy tissue from an already healing wound.\n\nTrap: Silicone foam is useful for subsequent changes, but today's problem is separating the existing adherent layer.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 697 and Wound Healing Society 2023 update, guideline 8.9.",
-    "ref": "Hazzard 8e, ch. 46, pp. 692, 697 and Wound Healing Society 2023 update, guideline 8.9",
+    "explanation": "**Intact, maroon, nonblanchable skin indicates a deep tissue pressure injury, and noncontact low-frequency ultrasound, an adjunct used for this injury, must begin while it is still evolving.**\n\n**A. Noncontact ultrasound.** Low-frequency noncontact ultrasound has been used to resolve deep tissue pressure injury, although the evidence is modest. This lesion appeared yesterday, so treatment can start while it is still evolving.\n**B. Negative pressure wound therapy.** Its greatest effect is reducing the volume of a wound free of necrotic tissue, and this intact skin offers no open cavity. It would fit a debrided open wound with excess exudate that had failed moist care.\n**C. Electrical stimulation.** Its randomized trial support is for stage 2 through 4 injuries rather than this intact deep tissue injury. It would be the choice if the skin had opened into a shallow stage 2 wound.\n**D. Platelet-derived growth factor.** It belongs on a clean, infection-free wound bed, and no bed is exposed here. It would be considered for a clean open wound once nutrition and delaying illnesses were controlled.\n\nTrap: Electrical stimulation tempts because it has strong randomized trial evidence, but that evidence covers stage 2 through 4 injuries, not intact maroon skin.\n\nReference · Hazzard 8e, ch. 46, p. 697.",
+    "ref": "Hazzard 8e, ch. 46, p. 697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -546541,34 +546541,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Apply silicone foam after removal.** A nonadherent cover can reduce pain at subsequent changes but cannot loosen the gauze still attached today."
+          "body": ". Noncontact ultrasound.** Low-frequency noncontact ultrasound has been used to resolve deep tissue pressure injury, although the evidence is modest. This lesion appeared yesterday, so treatment can start while it is still evolving."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Soak the gauze before lifting it.** Moistening the adherent layer targets the painful step before the fragile surface is disturbed."
+          "body": ". Negative pressure wound therapy.** Its greatest effect is reducing the volume of a wound free of necrotic tissue, and this intact skin offers no open cavity. It would fit a debrided open wound with excess exudate that had failed moist care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Provide analgesia after irrigation.** Postprocedure analgesia can relieve residual pain but misses the peak while the dressing is lifted."
+          "body": ". Electrical stimulation.** Its randomized trial support is for stage 2 through 4 injuries rather than this intact deep tissue injury. It would be the choice if the skin had opened into a shallow stage 2 wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Let the gauze dry for debridement.** Dry gauze can increase pain, especially when it strips healthy tissue from an already healing wound."
+          "body": ". Platelet-derived growth factor.** It belongs on a clean, infection-free wound bed, and no bed is exposed here. It would be considered for a clean open wound once nutrition and delaying illnesses were controlled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Soaking the adherent dressing with lukewarm water before removal can limit trauma and procedural pain.**\n"
+        "text": "**Intact, maroon, nonblanchable skin indicates a deep tissue pressure injury, and noncontact low-frequency ultrasound, an adjunct used for this injury, must begin while it is still evolving.**\n"
       },
       {
         "options": [
@@ -546591,16 +546591,18 @@
         ]
       },
       {
-        "text": "\nTrap: Silicone foam is useful for subsequent changes, but today's problem is separating the existing adherent layer.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 697 and Wound Healing Society 2023 update, guideline 8.9."
+        "text": "\nTrap: Electrical stimulation tempts because it has strong randomized trial evidence, but that evidence covers stage 2 through 4 injuries, not intact maroon skin.\n\nReference · Hazzard 8e, ch. 46, p. 697."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 692, 697 and Wound Healing Society 2023 update, guideline 8.9",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 46, p. 697",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-6a4a46a44e1f7379426bae03",
@@ -546698,20 +546700,20 @@
     "id": "mcq-b3f79b5c49979f15875c9a71",
     "sourceIndex": 12154,
     "kind": "practice",
-    "q": "An 83-year-old has a previously malodorous sacral injury. Dilute hypochlorite applied directly to the bed controlled odor. The wound is now clean, contracting and granulating, with scant drainage and increasing pain during treatment. Which change best protects the current goal of closure?",
+    "q": "An 83-year-old nursing home resident with a stage 3 sacral pressure injury reports severe pain at each daily wound care session. The removed gauze carries fragments of new pink tissue. What is the best next step?",
     "o": [
-      "Withdraw the topical antiseptic",
-      "Maintain treatment for odor control",
-      "Change to povidone iodine",
-      "Switch to local metronidazole"
+      "Give oral morphine before each session",
+      "Switch to a hydrogel sheet dressing",
+      "Space the dressing changes further apart",
+      "Apply lidocaine-prilocaine cream beforehand"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Stop topical hypochlorite once the pressure injury is clean and healing. The potential for tissue toxicity matters more now that odor is controlled.**\n\n**A. Withdraw the topical antiseptic.** Hypochlorite can damage fibroblasts in laboratory studies, raising concern during active repair.\n**B. Maintain treatment for odor control.** Odor can justify an antiseptic in palliative care, but here it has resolved and application increases pain.\n**C. Change to povidone iodine.** This substitution retains a topical agent discouraged on the surface of a clean healing injury.\n**D. Switch to local metronidazole.** This treatment addresses malodorous drainage, which is no longer the problem limiting care.\n\nTrap: Changing to povidone iodine substitutes another agent to avoid on healthy granulation tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 697–698 and Wound Healing Society 2023 update, guideline 8.10.",
-    "ref": "Hazzard 8e, ch. 46, pp. 692, 697–698 and Wound Healing Society 2023 update, guideline 8.10",
+    "explanation": "**Gauze that pulls away new tissue is causing both pain and damage to the healing wound. Replace it with a nonadherent dressing.**\n\n**A. Give oral morphine before each session.** An opioid given 30 minutes beforehand can ease severe wound pain, but the gauze would still tear away new tissue. It would be the choice if the dressing lifted off cleanly and severe pain persisted.\n**B. Switch to a hydrogel sheet dressing.** A hydrogel does not stick to the wound bed, so removal causes less trauma and pain. It also helps keep the bed moist and allows less frequent changes.\n**C. Space the dressing changes further apart.** Fewer changes mean fewer painful episodes, but each gauze removal would still strip tissue. This would suit a nonadherent dressing that stays in good condition yet is being renewed every day.\n**D. Apply lidocaine-prilocaine cream beforehand.** This anesthetic cream has reduced debridement pain in venous ulcers, but it does not stop gauze from adhering. It would fit pain arising from debridement in a resident who cannot tolerate opioids.\n\nTrap: Giving oral morphine before each session is a familiar response to severe procedural pain, but analgesia leaves the gauze removing new tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692 and 697.",
+    "ref": "Hazzard 8e, ch. 46, pp. 692 and 697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -546723,34 +546725,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw the topical antiseptic.** Hypochlorite can damage fibroblasts in laboratory studies, raising concern during active repair."
+          "body": ". Give oral morphine before each session.** An opioid given 30 minutes beforehand can ease severe wound pain, but the gauze would still tear away new tissue. It would be the choice if the dressing lifted off cleanly and severe pain persisted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Maintain treatment for odor control.** Odor can justify an antiseptic in palliative care, but here it has resolved and application increases pain."
+          "body": ". Switch to a hydrogel sheet dressing.** A hydrogel does not stick to the wound bed, so removal causes less trauma and pain. It also helps keep the bed moist and allows less frequent changes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change to povidone iodine.** This substitution retains a topical agent discouraged on the surface of a clean healing injury."
+          "body": ". Space the dressing changes further apart.** Fewer changes mean fewer painful episodes, but each gauze removal would still strip tissue. This would suit a nonadherent dressing that stays in good condition yet is being renewed every day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to local metronidazole.** This treatment addresses malodorous drainage, which is no longer the problem limiting care."
+          "body": ". Apply lidocaine-prilocaine cream beforehand.** This anesthetic cream has reduced debridement pain in venous ulcers, but it does not stop gauze from adhering. It would fit pain arising from debridement in a resident who cannot tolerate opioids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Stop topical hypochlorite once the pressure injury is clean and healing. The potential for tissue toxicity matters more now that odor is controlled.**\n"
+        "text": "**Gauze that pulls away new tissue is causing both pain and damage to the healing wound. Replace it with a nonadherent dressing.**\n"
       },
       {
         "options": [
@@ -546773,16 +546775,18 @@
         ]
       },
       {
-        "text": "\nTrap: Changing to povidone iodine substitutes another agent to avoid on healthy granulation tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692, 697–698 and Wound Healing Society 2023 update, guideline 8.10."
+        "text": "\nTrap: Giving oral morphine before each session is a familiar response to severe procedural pain, but analgesia leaves the gauze removing new tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692 and 697."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 692, 697–698 and Wound Healing Society 2023 update, guideline 8.10",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 46, pp. 692 and 697",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-88e4516a9e2f64e1b52015f6",
@@ -550858,20 +550862,20 @@
     "id": "mcq-6e8c44962a3d728c76ccf859",
     "sourceIndex": 12200,
     "kind": "practice",
-    "q": "A 70-year-old with recurrent severe depression has improved on a well-tolerated antidepressant. Her nine-item Patient Health Questionnaire score is now 7, but guilt and avoidance persist. She relapsed after medication alone twice and wants to work on residual symptoms. Which approach offers the strongest prospect of sustained recovery?",
+    "q": "A 77-year-old woman is well on sertraline after her only depressive episode. She once tapered it over 2 weeks, then grew tearful, gave up her walks, felt shock-like sensations and restarted it. She still wants to stop. What is the best plan?",
     "o": [
-      "Replace medication with counseling",
-      "Continue medication alone",
-      "Add cognitive behavioral therapy",
-      "Begin tapering after remission"
+      "Withdraw sertraline more gradually",
+      "Continue sertraline with no end date",
+      "Stop sertraline with one fluoxetine dose",
+      "Change to a different long-term antidepressant"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Psychotherapy can address residual symptoms after medication response. Adding it while continuing the effective antidepressant favors sustained recovery.**\n\n**A. Replace medication with counseling.** Psychotherapy alone can be effective, but withdrawing a helpful, tolerated drug sacrifices the advantage of combined care.\n**B. Continue medication alone.** Repeated relapse after monotherapy makes planned addition of psychotherapy especially valuable.\n**C. Add cognitive behavioral therapy.** Starting this therapy after an antidepressant has begun to help has strong support for addressing remaining symptoms.\n**D. Begin tapering after remission.** A score of 7 remains above the symptom remission threshold of 4 on this questionnaire.\n\nTrap: Continuing medication alone preserves an initial gain but repeats the approach followed by her previous relapses.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1016 and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.b and 5.b.",
-    "ref": "Hazzard 8e, ch. 65, pp. 1012 and 1016 and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.b and 5.b",
+    "explanation": "**Shock-like sensations point to withdrawal, which can be mistaken for returning depression. After a single episode, a longer, slower taper is therefore reasonable.**\n\n**A. Withdraw sertraline more gradually.** She has had one episode, wants to stop, and tried a taper at the short end of the usual 2 to 4 weeks. Keep assessing her symptoms during the slower withdrawal.\n**B. Continue sertraline with no end date.** Symptoms that arise simply from withdrawal do not show that depression returned on stopping. This would be right after multiple episodes, or if the depression itself had come back.\n**C. Stop sertraline with one fluoxetine dose.** A single 20 mg dose of fluoxetine is an option when withdrawal symptoms occur even with a long taper. It would be right if these sensations had followed such a taper.\n**D. Change to a different long-term antidepressant.** Nothing shows that sertraline failed to work for her. Another drug would fit if depression had returned while she was taking sertraline reliably.\n\nTrap: \"Continue sertraline with no end date\" is tempting because tearfulness and giving up activities look like relapse, but the shock-like sensations indicate withdrawal.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1016.",
+    "ref": "Hazzard 8e, ch. 65, pp. 1012 and 1016",
     "images": [],
     "topic": 7,
     "law": false,
@@ -550883,34 +550887,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace medication with counseling.** Psychotherapy alone can be effective, but withdrawing a helpful, tolerated drug sacrifices the advantage of combined care."
+          "body": ". Withdraw sertraline more gradually.** She has had one episode, wants to stop, and tried a taper at the short end of the usual 2 to 4 weeks. Keep assessing her symptoms during the slower withdrawal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue medication alone.** Repeated relapse after monotherapy makes planned addition of psychotherapy especially valuable."
+          "body": ". Continue sertraline with no end date.** Symptoms that arise simply from withdrawal do not show that depression returned on stopping. This would be right after multiple episodes, or if the depression itself had come back."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add cognitive behavioral therapy.** Starting this therapy after an antidepressant has begun to help has strong support for addressing remaining symptoms."
+          "body": ". Stop sertraline with one fluoxetine dose.** A single 20 mg dose of fluoxetine is an option when withdrawal symptoms occur even with a long taper. It would be right if these sensations had followed such a taper."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin tapering after remission.** A score of 7 remains above the symptom remission threshold of 4 on this questionnaire."
+          "body": ". Change to a different long-term antidepressant.** Nothing shows that sertraline failed to work for her. Another drug would fit if depression had returned while she was taking sertraline reliably."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Psychotherapy can address residual symptoms after medication response. Adding it while continuing the effective antidepressant favors sustained recovery.**\n"
+        "text": "**Shock-like sensations point to withdrawal, which can be mistaken for returning depression. After a single episode, a longer, slower taper is therefore reasonable.**\n"
       },
       {
         "options": [
@@ -550933,16 +550937,18 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing medication alone preserves an initial gain but repeats the approach followed by her previous relapses.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1016 and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.b and 5.b."
+        "text": "\nTrap: \"Continue sertraline with no end date\" is tempting because tearfulness and giving up activities look like relapse, but the shock-like sensations indicate withdrawal.\n\nReference · Hazzard 8e, ch. 65, pp. 1012 and 1016."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, pp. 1012 and 1016 and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.b and 5.b",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 65, pp. 1012 and 1016",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-8ea44267778b19b23b0a177c",
@@ -551130,20 +551136,20 @@
     "id": "mcq-3529bd37b042159da11d46e5",
     "sourceIndex": 12204,
     "kind": "practice",
-    "q": "An 81-year-old hospitalized with a first severe depressive episode believes her organs have disappeared. She has stopped drinking and needs intravenous hydration. Delirium and medical causes have been assessed. Alongside medical stabilization, which treatment should receive immediate specialist consideration?",
+    "q": "An 80-year-old woman with mild major depression chose cognitive behavioral therapy. After 3 weeks of weekly visits, her mood is unchanged. Her son says this approach has failed. What is the best next step?",
     "o": [
-      "Combined drug treatment",
-      "Repetitive magnetic stimulation",
-      "Electroconvulsive therapy",
-      "Structured cognitive therapy"
+      "Change to another form of psychotherapy",
+      "Add an antidepressant to her psychotherapy",
+      "Continue her present psychotherapy alone",
+      "Replace her psychotherapy with an antidepressant"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Life-threatening refusal of fluids can make electroconvulsive therapy an initial treatment. Psychotic features and older age further favor response.**\n\n**A. Combined drug treatment.** An antidepressant with an antipsychotic treats psychotic depression, but the immediate threat from refusing fluids changes the priority.\n**B. Repetitive magnetic stimulation.** This less invasive approach generally precedes convulsive treatment outside emergencies, whereas dehydration makes this presentation urgent.\n**C. Electroconvulsive therapy.** The need for rapid improvement takes priority over completing sequential medication trials during physical deterioration.\n**D. Structured cognitive therapy.** Work on depressive beliefs is better introduced after the acute psychotic symptoms have improved.\n\nTrap: Combined drug treatment fits the delusion, but ongoing refusal of fluids argues for the faster somatic intervention.\n\nReference · Hazzard 8e, ch. 65, p. 1014, NICE guideline NG222, recommendations 1.12.1–1.12.2 and 1.13.1, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a, 8.b and 8.d.",
-    "ref": "Hazzard 8e, ch. 65, p. 1014, NICE guideline NG222, recommendations 1.12.1–1.12.2 and 1.13.1, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a, 8.b and 8.d",
+    "explanation": "**A particular psychotherapy comes into doubt when about 1 or 2 months bring no improvement, so an unchanged mood after 3 weeks does not yet justify altering her treatment.**\n\n**A. Change to another form of psychotherapy.** Her present form has not yet had enough time to be judged. A change would be more fitting if about 2 months had passed without any improvement.\n**B. Add an antidepressant to her psychotherapy.** Her depression is mild, and the benefit of these drugs beyond placebo may be confined to more severe cases. Adding one would fit if her depression became severe.\n**C. Continue her present psychotherapy alone.** Structured short-term courses, studied over periods of up to roughly 3 months, can produce lasting improvement in mood. At 3 weeks her course is still at an early stage.\n**D. Replace her psychotherapy with an antidepressant.** This would end her chosen treatment before it can be assessed. It would fit if she no longer wanted these visits and asked for medication instead.\n\nTrap: \"Change to another form of psychotherapy\" is tempting because her mood is unchanged, but 3 weeks is short of the 1 or 2 months after which the present form would be doubted.\n\nReference · Hazzard 8e, ch. 65, p. 1014.",
+    "ref": "Hazzard 8e, ch. 65, p. 1014",
     "images": [],
     "topic": 7,
     "law": false,
@@ -551155,34 +551161,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Combined drug treatment.** An antidepressant with an antipsychotic treats psychotic depression, but the immediate threat from refusing fluids changes the priority."
+          "body": ". Change to another form of psychotherapy.** Her present form has not yet had enough time to be judged. A change would be more fitting if about 2 months had passed without any improvement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repetitive magnetic stimulation.** This less invasive approach generally precedes convulsive treatment outside emergencies, whereas dehydration makes this presentation urgent."
+          "body": ". Add an antidepressant to her psychotherapy.** Her depression is mild, and the benefit of these drugs beyond placebo may be confined to more severe cases. Adding one would fit if her depression became severe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electroconvulsive therapy.** The need for rapid improvement takes priority over completing sequential medication trials during physical deterioration."
+          "body": ". Continue her present psychotherapy alone.** Structured short-term courses, studied over periods of up to roughly 3 months, can produce lasting improvement in mood. At 3 weeks her course is still at an early stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Structured cognitive therapy.** Work on depressive beliefs is better introduced after the acute psychotic symptoms have improved."
+          "body": ". Replace her psychotherapy with an antidepressant.** This would end her chosen treatment before it can be assessed. It would fit if she no longer wanted these visits and asked for medication instead."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Life-threatening refusal of fluids can make electroconvulsive therapy an initial treatment. Psychotic features and older age further favor response.**\n"
+        "text": "**A particular psychotherapy comes into doubt when about 1 or 2 months bring no improvement, so an unchanged mood after 3 weeks does not yet justify altering her treatment.**\n"
       },
       {
         "options": [
@@ -551205,16 +551211,18 @@
         ]
       },
       {
-        "text": "\nTrap: Combined drug treatment fits the delusion, but ongoing refusal of fluids argues for the faster somatic intervention.\n\nReference · Hazzard 8e, ch. 65, p. 1014, NICE guideline NG222, recommendations 1.12.1–1.12.2 and 1.13.1, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a, 8.b and 8.d."
+        "text": "\nTrap: \"Change to another form of psychotherapy\" is tempting because her mood is unchanged, but 3 weeks is short of the 1 or 2 months after which the present form would be doubted.\n\nReference · Hazzard 8e, ch. 65, p. 1014."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
-      "locator": "Hazzard 8e, ch. 65, p. 1014, NICE guideline NG222, recommendations 1.12.1–1.12.2 and 1.13.1, and Lam et al., Canadian Journal of Psychiatry 2024, sections 3.a, 8.b and 8.d",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 65, p. 1014",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1d532762783fa5e69c92fb9e",
@@ -563124,20 +563132,20 @@
     "id": "mcq-26b316cf31246cfdd5bc251a",
     "sourceIndex": 7564,
     "kind": "practice",
-    "q": "An 81-year-old woman has calf claudication and advanced knee osteoarthritis. Weight-bearing pain stops treadmill sessions before exertional calf discomfort develops. Her arms are strong and cardiopulmonary assessment permits exercise. Which intervention has evidence for improving walking performance despite this limitation?",
+    "q": "A 76-year-old woman with claudication has attended supervised treadmill sessions for 4 months. Her calf pain appears after 5 minutes of walking, but each bout is fixed at 2 minutes, followed by rest. Pain-free distance is barely longer. What is the best next step?",
     "o": [
-      "Treadmill sessions below knee pain onset",
-      "Brief walks at self-selected intervals",
-      "Structured upper-limb cycling",
-      "Isolated quadriceps strengthening"
+      "Keep the current plan for two more months",
+      "Switch the sessions to seated arm cycling",
+      "Switch the sessions to leg strength work",
+      "Extend every spell until symptoms begin"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Structured arm ergometry can improve walking performance in symptomatic peripheral arterial disease even when joint pain prevents adequate walking sessions.**\n\n**A. Treadmill sessions below knee pain onset.** She stops before a useful claudication stimulus, and restricting the workload further compounds that problem.\n**B. Brief walks at self-selected intervals.** General unstructured walking advice has uncertain effectiveness and leaves the same joint limitation in place.\n**C. Structured upper-limb cycling.** Arm ergometry is a supported nonwalking option when weight-bearing joint disease limits treadmill use.\n**D. Isolated quadriceps strengthening.** Strength work can help the knee, but it has less support than structured aerobic alternatives for this vascular walking goal.\n\nTrap: Treadmill sessions below knee pain onset preserve the familiar modality but may never reach a useful training load.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease.",
-    "ref": "Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
+    "explanation": "**Her bouts end before the calf hurts, so each should continue to that point. Intermittent walking to the onset of pain is the optimal method for lengthening pain-free distance.**\n\n**A. Keep the current plan for two more months.** Improvement needs a program of at least 6 months, but more time with 2-minute bouts still stops her short of pain onset. This would be right if her bouts already lasted until the calf hurt.\n**B. Switch the sessions to seated arm cycling.** This drops the walking practice, although better walking economy is part of how pain-free distance increases. It would be worth considering if a foot wound stopped her from walking.\n**C. Switch the sessions to leg strength work.** Treadmill walking achieves more than strength training for this goal. Strength work would address a different aim, such as weak thighs, rather than her walking distance.\n**D. Extend every spell until symptoms begin.** Pain appears at 5 minutes, so her 2-minute bouts do not reach it. Walking intermittently to pain onset is the method that best increases the distance covered before claudication.\n\nTrap: Keep the current plan for two more months is tempting because she has not yet reached 6 months, but extra time does not correct bouts that end too early.\n\nReference · Hazzard 8e, Ch. 55, p. 830.",
+    "ref": "Hazzard 8e, Ch. 55, p. 830",
     "images": [],
     "topic": 36,
     "law": false,
@@ -563146,42 +563154,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Gornik et al.",
-      "locator": "Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 830",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treadmill sessions below knee pain onset.** She stops before a useful claudication stimulus, and restricting the workload further compounds that problem."
+          "body": ". Keep the current plan for two more months.** Improvement needs a program of at least 6 months, but more time with 2-minute bouts still stops her short of pain onset. This would be right if her bouts already lasted until the calf hurt."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Brief walks at self-selected intervals.** General unstructured walking advice has uncertain effectiveness and leaves the same joint limitation in place."
+          "body": ". Switch the sessions to seated arm cycling.** This drops the walking practice, although better walking economy is part of how pain-free distance increases. It would be worth considering if a foot wound stopped her from walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Structured upper-limb cycling.** Arm ergometry is a supported nonwalking option when weight-bearing joint disease limits treadmill use."
+          "body": ". Switch the sessions to leg strength work.** Treadmill walking achieves more than strength training for this goal. Strength work would address a different aim, such as weak thighs, rather than her walking distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Isolated quadriceps strengthening.** Strength work can help the knee, but it has less support than structured aerobic alternatives for this vascular walking goal."
+          "body": ". Extend every spell until symptoms begin.** Pain appears at 5 minutes, so her 2-minute bouts do not reach it. Walking intermittently to pain onset is the method that best increases the distance covered before claudication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Structured arm ergometry can improve walking performance in symptomatic peripheral arterial disease even when joint pain prevents adequate walking sessions.**\n"
+        "text": "**Her bouts end before the calf hurts, so each should continue to that point. Intermittent walking to the onset of pain is the optimal method for lengthening pain-free distance.**\n"
       },
       {
         "options": [
@@ -563204,11 +563215,10 @@
         ]
       },
       {
-        "text": "\nTrap: Treadmill sessions below knee pain onset preserve the familiar modality but may never reach a useful training load.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and Gornik et al., Circulation 2024, PMC12782132, section 6, Exercise Therapy for Peripheral Artery Disease."
+        "text": "\nTrap: Keep the current plan for two more months is tempting because she has not yet reached 6 months, but extra time does not correct bouts that end too early.\n\nReference · Hazzard 8e, Ch. 55, p. 830."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-e3aa38fced2626387035ae86",
@@ -571734,20 +571744,20 @@
     "id": "mcq-573c9d7f4fe4e2dc42084c00",
     "sourceIndex": 12305,
     "kind": "practice",
-    "q": "A 78-year-old using his usual cane completes the Timed Up and Go in 11 seconds. He shuffles, turns his body as one unit and steadies himself on the wall. He reports no lightheadedness on standing. What should the physician do next?",
+    "q": "A 79-year-old woman has nearly fallen several times at home, each time while washing her face at the sink or pulling a sweater over her head. Which ability should office screening probe first?",
     "o": [
-      "Record him as low falls risk",
-      "Examine for parkinsonian signs",
-      "Check for orthostatic hypotension",
-      "Test vision and refer to optometry"
+      "Dynamic balance during usual walking",
+      "Static balance on a narrowed base",
+      "Leg strength for rising from a chair",
+      "Static balance without visual input"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A normal Timed Up and Go time does not cancel what is seen during the test: shuffling and turning en bloc point to parkinsonism, which needs examination.**\n\n**A. Record him as low falls risk.** A time under 12 seconds with a steady gait and turn would support low risk. The instability seen during his test overrides the time.\n**B. Examine for parkinsonian signs.** Shuffling steps and turning the body as one unit are parkinsonian gait features, so rigidity, bradykinesia and tremor are sought despite the 11-second time.\n**C. Check for orthostatic hypotension.** Orthostatic testing comes first when rising brings lightheadedness. He reports none, and his problems appear while walking and turning.\n**D. Test vision and refer to optometry.** Vision testing fits misjudged steps or bumping into obstacles. His difficulty is shuffling and turning en bloc, not misjudging the course.\n\nTrap: Recording him as low risk tempts because 11 seconds is under the 12-second flag, but shuffling, en bloc turning and wall support are abnormal whatever the time.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Timed Up and Go assessment protocol 2017, p. 1 and World Guidelines for Falls Prevention 2022, Gait and balance assessment.",
-    "ref": "Hazzard 8e, Ch. 55, p. 820 and Timed Up and Go assessment protocol 2017, p. 1 and World Guidelines for Falls Prevention 2022, Gait and balance assessment",
+    "explanation": "**Her near-falls come when washing or dressing covers her eyes, so screen balance without visual input by watching for sway as she stands with eyes closed.**\n\n**A. Dynamic balance during usual walking.** Gait speed assesses this ability and predicts falls. This would come first if her near-falls happened while she was walking.\n**B. Static balance on a narrowed base.** Side-by-side, semitandem and tandem stances test balance on a progressively smaller base of support. This would come first if her near-falls occurred when one foot had to be placed directly ahead of the other.\n**C. Leg strength for rising from a chair.** Five timed chair rises screen the lower-limb strength needed for walking and climbing stairs. This would come first if she struggled when getting up from seats.\n**D. Static balance without visual input.** Both activities block her sight. The Romberg maneuver assesses proprioception and balance without vision, looking for sway or loss of balance with the eyes closed.\n\nTrap: Dynamic balance during usual walking tempts because gait speed predicts falls, but her near-falls arise when her eyes are covered, which a walking test does not reproduce.\n\nReference · Hazzard 8e, Ch. 55, p. 820, Table 55-1.",
+    "ref": "Hazzard 8e, Ch. 55, p. 820, Table 55-1",
     "images": [],
     "topic": 36,
     "law": false,
@@ -571756,42 +571766,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 55, p. 820 and Timed Up and Go assessment protocol 2017, p. 1 and World Guidelines for Falls Prevention 2022, Gait and balance assessment",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 820, Table 55-1",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Record him as low falls risk.** A time under 12 seconds with a steady gait and turn would support low risk. The instability seen during his test overrides the time."
+          "body": ". Dynamic balance during usual walking.** Gait speed assesses this ability and predicts falls. This would come first if her near-falls happened while she was walking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Examine for parkinsonian signs.** Shuffling steps and turning the body as one unit are parkinsonian gait features, so rigidity, bradykinesia and tremor are sought despite the 11-second time."
+          "body": ". Static balance on a narrowed base.** Side-by-side, semitandem and tandem stances test balance on a progressively smaller base of support. This would come first if her near-falls occurred when one foot had to be placed directly ahead of the other."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Check for orthostatic hypotension.** Orthostatic testing comes first when rising brings lightheadedness. He reports none, and his problems appear while walking and turning."
+          "body": ". Leg strength for rising from a chair.** Five timed chair rises screen the lower-limb strength needed for walking and climbing stairs. This would come first if she struggled when getting up from seats."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Test vision and refer to optometry.** Vision testing fits misjudged steps or bumping into obstacles. His difficulty is shuffling and turning en bloc, not misjudging the course."
+          "body": ". Static balance without visual input.** Both activities block her sight. The Romberg maneuver assesses proprioception and balance without vision, looking for sway or loss of balance with the eyes closed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A normal Timed Up and Go time does not cancel what is seen during the test: shuffling and turning en bloc point to parkinsonism, which needs examination.**\n"
+        "text": "**Her near-falls come when washing or dressing covers her eyes, so screen balance without visual input by watching for sway as she stands with eyes closed.**\n"
       },
       {
         "options": [
@@ -571814,11 +571827,10 @@
         ]
       },
       {
-        "text": "\nTrap: Recording him as low risk tempts because 11 seconds is under the 12-second flag, but shuffling, en bloc turning and wall support are abnormal whatever the time.\n\nReference · Hazzard 8e, Ch. 55, p. 820 and Timed Up and Go assessment protocol 2017, p. 1 and World Guidelines for Falls Prevention 2022, Gait and balance assessment."
+        "text": "\nTrap: Dynamic balance during usual walking tempts because gait speed predicts falls, but her near-falls arise when her eyes are covered, which a walking test does not reproduce.\n\nReference · Hazzard 8e, Ch. 55, p. 820, Table 55-1."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b45d810a74fe397ad422ce81",
@@ -572096,20 +572108,20 @@
     "id": "mcq-64db346929919698e69ae1c1",
     "sourceIndex": 12309,
     "kind": "practice",
-    "q": "A 76-year-old man after stroke manages a modified diet but coughs each time he swallows a tablet. He takes clopidogrel, atorvastatin and modified-release nifedipine; his blood pressure is 150/88 mm Hg. Swallowing is being reassessed. What should be done with his nifedipine?",
+    "q": "A 76-year-old man, home after a stroke, keeps missing doses of his seven medicines. In conversation he talks readily but uses wrong words and misunderstands simple questions. Whom should the physician involve next?",
     "o": [
-      "Crush the nifedipine into purée",
-      "Hold nifedipine until he swallows safely",
-      "Give it whole in thickened water",
-      "Change nifedipine to amlodipine solution"
+      "Speech therapist",
+      "Nurse",
+      "Pharmacist",
+      "Occupational therapist"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Modified-release tablets must not be crushed; when a needed drug cannot be swallowed whole, change to a formulation he can take safely.**\n\n**A. Crush the nifedipine into purée.** Crushing suits many plain tablets, but crushing modified-release nifedipine releases the whole dose at once and can cause sudden hypotension.\n**B. Hold nifedipine until he swallows safely.** Holding would fit a drug no longer needed or low blood pressure. At 150/88 mm Hg after stroke his hypertension still needs treatment.\n**C. Give it whole in thickened water.** Whole tablets would be acceptable if the swallowing assessment cleared tablets. He coughs each time he swallows one.\n**D. Change nifedipine to amlodipine solution.** Amlodipine is a once-daily calcium-channel blocker available as an oral solution, so blood pressure treatment continues without a tablet he cannot swallow safely.\n\nTrap: Crushing the nifedipine tempts as the simplest fix, but a modified-release tablet dumps its dose when crushed.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8.",
-    "ref": "Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8",
+    "explanation": "**When a stroke survivor missing doses also uses wrong words and misunderstands simple questions, the communication deficit needs assessment by a speech therapist.**\n\n**A. Speech therapist.** Wrong words and poor understanding suggest aphasia, and this therapist assesses all aspects of communication and treats the deficits. Communication disorders including aphasia occur in one-third of patients after stroke.\n**B. Nurse.** Nursing covers self-care training and patient and family education. This would be right if he understood explanations well but had not yet been taught how to take his medicines.\n**C. Pharmacist.** The pharmacist helps determine the most appropriate medication regimen and dosage and identifies drug interactions. This would be the choice if he understood instructions but his regimen itself were unsuitable.\n**D. Occupational therapist.** This therapist evaluates self-care skills and trains people to use assistive technology. It would fit if he understood his medicines but could not physically manage taking them.\n\nTrap: The pharmacist tempts because seven medicines suggest a regimen to simplify, but a new regimen does not address why he misunderstands what he is asked.\n\nReference · Hazzard 8e, Ch. 55, p. 823, Table 55-4, and p. 831.",
+    "ref": "Hazzard 8e, Ch. 55, p. 823, Table 55-4, and p. 831",
     "images": [],
     "topic": 36,
     "law": false,
@@ -572118,42 +572130,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 55, p. 823, Table 55-4, and p. 831",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Crush the nifedipine into purée.** Crushing suits many plain tablets, but crushing modified-release nifedipine releases the whole dose at once and can cause sudden hypotension."
+          "body": ". Speech therapist.** Wrong words and poor understanding suggest aphasia, and this therapist assesses all aspects of communication and treats the deficits. Communication disorders including aphasia occur in one-third of patients after stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hold nifedipine until he swallows safely.** Holding would fit a drug no longer needed or low blood pressure. At 150/88 mm Hg after stroke his hypertension still needs treatment."
+          "body": ". Nurse.** Nursing covers self-care training and patient and family education. This would be right if he understood explanations well but had not yet been taught how to take his medicines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give it whole in thickened water.** Whole tablets would be acceptable if the swallowing assessment cleared tablets. He coughs each time he swallows one."
+          "body": ". Pharmacist.** The pharmacist helps determine the most appropriate medication regimen and dosage and identifies drug interactions. This would be the choice if he understood instructions but his regimen itself were unsuitable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Change nifedipine to amlodipine solution.** Amlodipine is a once-daily calcium-channel blocker available as an oral solution, so blood pressure treatment continues without a tablet he cannot swallow safely."
+          "body": ". Occupational therapist.** This therapist evaluates self-care skills and trains people to use assistive technology. It would fit if he understood his medicines but could not physically manage taking them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Modified-release tablets must not be crushed; when a needed drug cannot be swallowed whole, change to a formulation he can take safely.**\n"
+        "text": "**When a stroke survivor missing doses also uses wrong words and misunderstands simple questions, the communication deficit needs assessment by a speech therapist.**\n"
       },
       {
         "options": [
@@ -572176,11 +572191,10 @@
         ]
       },
       {
-        "text": "\nTrap: Crushing the nifedipine tempts as the simplest fix, but a modified-release tablet dumps its dose when crushed.\n\nReference · Hazzard 8e, Ch. 55, pp. 823, 831 and NICE NG236, recommendations 1.11.3, 1.11.4 and 1.11.8."
+        "text": "\nTrap: The pharmacist tempts because seven medicines suggest a regimen to simplify, but a new regimen does not address why he misunderstands what he is asked.\n\nReference · Hazzard 8e, Ch. 55, p. 823, Table 55-4, and p. 831."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-3b23778db7877589c10a51b2",
@@ -590308,20 +590322,20 @@
     "id": "mcq-9688671233a178e51dff13a2",
     "sourceIndex": 30106,
     "kind": "practice",
-    "q": "An 82-year-old woman has several flat, gritty keratoses on the backs of both hands. One flat lesion has persisted unchanged after two correctly performed cryotherapy sessions, while the others cleared. What should be done next?",
+    "q": "An 82-year-old woman's gritty hand keratoses were correctly frozen twice. They cleared except for one flat, pink, scaly patch, which has a fine, thread-like translucent border. What is the most likely diagnosis?",
     "o": [
-      "A third cryotherapy session",
-      "Biopsy of the persistent lesion",
-      "Imiquimod to the persistent lesion",
-      "Fluorouracil to both hands"
+      "Residual actinic keratosis",
+      "Superficial basal cell carcinoma",
+      "Cutaneous squamous cell carcinoma",
+      "Seborrheic keratosis"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Actinic keratoses are diagnosed clinically and do not require biopsy. A lesion that has not responded to appropriate treatment should be biopsied to rule out keratinocyte carcinoma.**\n\n**A. A third cryotherapy session.** Repeating cryotherapy treats the lesion as a keratosis, whereas non-response requires biopsy to exclude carcinoma first.\n**B. Biopsy of the persistent lesion.** Failure of two correct cryotherapy sessions is non-response to appropriate treatment, which calls for biopsy to rule out carcinoma.\n**C. Imiquimod to the persistent lesion.** Imiquimod treats select biopsy-confirmed low-risk superficial basal cell carcinomas, so a diagnosis must come first.\n**D. Fluorouracil to both hands.** Topical fluorouracil treats large areas with multiple keratoses, whereas her other lesions have cleared.\n\nTrap: A third cryotherapy session seems a small step, but a lesion that has not responded needs a biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1461.",
-    "ref": "Hazzard 8e, ch. 93, pp. 1457 and 1461",
+    "explanation": "**A flat, scaly pink lesion with a fine, thread-like translucent border points to superficial basal cell carcinoma, even when it sits among actinic keratoses and has been treated as one.**\n\n**A. Residual actinic keratosis.** Actinic keratoses feel gritty and carry adherent white or yellow scale, whereas the thread-like border points elsewhere. This would be likelier if the patch only felt like sandpaper, although failed treatment would still warrant a biopsy.\n**B. Superficial basal cell carcinoma.** This cancer appears as an ill-defined pink to red, flat, scaly lesion, sometimes with a fine, thread-like translucent border. Her patch fits and outlasted freezing that cleared the other spots, so a biopsy should confirm it.\n**C. Cutaneous squamous cell carcinoma.** A small percentage of actinic keratoses progress to this cancer, usually over several years, and failed treatment keeps it in the differential. It would become the chief concern if the patch were thick or indurated and lacked the translucent border.\n**D. Seborrheic keratosis.** This mimic is recognized by well-defined borders and a \"stuck on\" appearance. It would be the answer if the patch looked that way.\n\nTrap: Residual actinic keratosis is tempting because the patch is what remains after treating keratoses, but its thread-like translucent border is a feature of superficial basal cell carcinoma.\n\nReference · Hazzard 8e, ch. 93, p. 1457.",
+    "ref": "Hazzard 8e, ch. 93, p. 1457",
     "images": [],
     "topic": 74,
     "law": false,
@@ -590333,34 +590347,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A third cryotherapy session.** Repeating cryotherapy treats the lesion as a keratosis, whereas non-response requires biopsy to exclude carcinoma first."
+          "body": ". Residual actinic keratosis.** Actinic keratoses feel gritty and carry adherent white or yellow scale, whereas the thread-like border points elsewhere. This would be likelier if the patch only felt like sandpaper, although failed treatment would still warrant a biopsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Biopsy of the persistent lesion.** Failure of two correct cryotherapy sessions is non-response to appropriate treatment, which calls for biopsy to rule out carcinoma."
+          "body": ". Superficial basal cell carcinoma.** This cancer appears as an ill-defined pink to red, flat, scaly lesion, sometimes with a fine, thread-like translucent border. Her patch fits and outlasted freezing that cleared the other spots, so a biopsy should confirm it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Imiquimod to the persistent lesion.** Imiquimod treats select biopsy-confirmed low-risk superficial basal cell carcinomas, so a diagnosis must come first."
+          "body": ". Cutaneous squamous cell carcinoma.** A small percentage of actinic keratoses progress to this cancer, usually over several years, and failed treatment keeps it in the differential. It would become the chief concern if the patch were thick or indurated and lacked the translucent border."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fluorouracil to both hands.** Topical fluorouracil treats large areas with multiple keratoses, whereas her other lesions have cleared."
+          "body": ". Seborrheic keratosis.** This mimic is recognized by well-defined borders and a \"stuck on\" appearance. It would be the answer if the patch looked that way."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Actinic keratoses are diagnosed clinically and do not require biopsy. A lesion that has not responded to appropriate treatment should be biopsied to rule out keratinocyte carcinoma.**\n"
+        "text": "**A flat, scaly pink lesion with a fine, thread-like translucent border points to superficial basal cell carcinoma, even when it sits among actinic keratoses and has been treated as one.**\n"
       },
       {
         "options": [
@@ -590383,16 +590397,18 @@
         ]
       },
       {
-        "text": "\nTrap: A third cryotherapy session seems a small step, but a lesion that has not responded needs a biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1461."
+        "text": "\nTrap: Residual actinic keratosis is tempting because the patch is what remains after treating keratoses, but its thread-like translucent border is a feature of superficial basal cell carcinoma.\n\nReference · Hazzard 8e, ch. 93, p. 1457."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "ch. 93, pp. 1457 and 1461",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 93, p. 1457",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-1e20f142e772ce8c1d16bad8",
@@ -590488,20 +590504,20 @@
     "id": "mcq-ba3a2df93a9016ee461f1166",
     "sourceIndex": 30109,
     "kind": "practice",
-    "q": "A 76-year-old man who is fit for surgery has a 14 mm flesh-colored nodule with a central keratin-filled crater on his forearm. It appeared 5 weeks ago and was still enlarging at last week's visit. A biopsy shows a well-differentiated squamous proliferation. What should be done?",
+    "q": "An 84-year-old man has a biopsy-proven 12-mm squamous cell carcinoma of the lower lip. His surgeon predicts that removing it with clear margins, by any technique, would leave him drooling and unable to drink from a cup. Which treatment is most appropriate?",
     "o": [
-      "Observation for involution",
-      "Fractionated radiation therapy",
-      "Excision of the lesion",
-      "Electrodessication and curettage"
+      "Mohs micrographic surgery",
+      "Electrodesiccation and curettage",
+      "Photodynamic therapy",
+      "Fractionated radiotherapy"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Keratoacanthoma grows rapidly over 4 to 6 weeks. Although some involute, excision is often recommended because its clinical course is difficult to predict.**\n\n**A. Observation for involution.** Spontaneous involution can occur, but his nodule is still enlarging and its course cannot be predicted.\n**B. Fractionated radiation therapy.** Radiation is for patients in whom surgery is contraindicated or would give a poor functional result, and he is fit for surgery.\n**C. Excision of the lesion.** A rapidly grown crateriform nodule fits keratoacanthoma, which is excised because its course is unpredictable.\n**D. Electrodessication and curettage.** Curettage is first choice for small superficial lesions or carcinoma in situ, not a 14 mm nodule.\n\nTrap: Observation for involution is tempting because some regress, but the course cannot be predicted, so excision is advised.\n\nReference · Hazzard 8e, ch. 93, pp. 1459–1461.",
-    "ref": "Hazzard 8e, ch. 93, pp. 1459–1461",
+    "explanation": "**A carcinoma of this size on the lip is high-risk and usually needs margin-controlled surgery, but when excision would leave a poor functional result, fractionated radiotherapy is used.**\n\n**A. Mohs micrographic surgery.** This is a usual treatment for a high-risk tumor, but clearing this one is expected to cost him oral function. It would be the answer if a good functional result were expected.\n**B. Electrodesiccation and curettage.** It suits low-risk cancers in low-risk areas, whereas the lip is a high-risk site where a size above 5 mm adds risk. A small superficial carcinoma in a low-risk area would make it the answer.\n**C. Photodynamic therapy.** Excision clears tumors more completely than this method, and control rates drop sharply when a tumor has high-risk features such as a lip site. Many actinic keratoses in a person unable to apply daily creams would make it the answer.\n**D. Fractionated radiotherapy.** Radiation is used when surgical excision would give a poor functional result, as predicted here. Its 5-year cure rates for squamous and basal cell carcinoma range from 90% to 96%.\n\nTrap: Mohs micrographic surgery is tempting because the lip is a high-risk site, but the predicted drooling and difficulty drinking move the choice to radiation.\n\nReference · Hazzard 8e, ch. 93, pp. 1460–1461.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1460–1461",
     "images": [],
     "topic": 74,
     "law": false,
@@ -590513,34 +590529,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Observation for involution.** Spontaneous involution can occur, but his nodule is still enlarging and its course cannot be predicted."
+          "body": ". Mohs micrographic surgery.** This is a usual treatment for a high-risk tumor, but clearing this one is expected to cost him oral function. It would be the answer if a good functional result were expected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fractionated radiation therapy.** Radiation is for patients in whom surgery is contraindicated or would give a poor functional result, and he is fit for surgery."
+          "body": ". Electrodesiccation and curettage.** It suits low-risk cancers in low-risk areas, whereas the lip is a high-risk site where a size above 5 mm adds risk. A small superficial carcinoma in a low-risk area would make it the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Excision of the lesion.** A rapidly grown crateriform nodule fits keratoacanthoma, which is excised because its course is unpredictable."
+          "body": ". Photodynamic therapy.** Excision clears tumors more completely than this method, and control rates drop sharply when a tumor has high-risk features such as a lip site. Many actinic keratoses in a person unable to apply daily creams would make it the answer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Electrodessication and curettage.** Curettage is first choice for small superficial lesions or carcinoma in situ, not a 14 mm nodule."
+          "body": ". Fractionated radiotherapy.** Radiation is used when surgical excision would give a poor functional result, as predicted here. Its 5-year cure rates for squamous and basal cell carcinoma range from 90% to 96%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Keratoacanthoma grows rapidly over 4 to 6 weeks. Although some involute, excision is often recommended because its clinical course is difficult to predict.**\n"
+        "text": "**A carcinoma of this size on the lip is high-risk and usually needs margin-controlled surgery, but when excision would leave a poor functional result, fractionated radiotherapy is used.**\n"
       },
       {
         "options": [
@@ -590563,16 +590579,18 @@
         ]
       },
       {
-        "text": "\nTrap: Observation for involution is tempting because some regress, but the course cannot be predicted, so excision is advised.\n\nReference · Hazzard 8e, ch. 93, pp. 1459–1461."
+        "text": "\nTrap: Mohs micrographic surgery is tempting because the lip is a high-risk site, but the predicted drooling and difficulty drinking move the choice to radiation.\n\nReference · Hazzard 8e, ch. 93, pp. 1460–1461."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "ch. 93, pp. 1459–1461",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, ch. 93, pp. 1460–1461",
+      "outcome": "VERIFIED",
+      "release": "v854",
+      "route": "unpark",
+      "changedAt": "2026-12-18T04:27:26+00:00"
     },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-2bed66a9f4bd0f30edcd5889",

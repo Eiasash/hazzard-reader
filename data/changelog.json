@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v854",
+      "date": "2026-12-18",
+      "changes": [
+        "Fifteen more parked practice questions return, completing the parked Hazzard pool: memory categories, wound care, falls screening, depression timing, skin and lung cancer."
+      ]
+    },
+    {
       "version": "v853",
       "date": "2026-12-18",
       "changes": [
