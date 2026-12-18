@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v856",
+      "date": "2026-12-18",
+      "changes": [
+        "The question-writing standard now takes its examples from questions that keep their wording."
+      ]
+    },
+    {
       "version": "v855",
       "date": "2026-12-18",
       "changes": [
