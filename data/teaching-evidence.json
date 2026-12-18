@@ -163789,42 +163789,6 @@
       "firstSix": "Normal individuals can name approximately 18",
       "sha256": "775ffcc03f9f900c7fe2218f55c751c94ff68b995f4c5dca0e35c86c614703dd"
     },
-    "question/mcq-7b70f07311595f68ed7aa9ea/opening@83fa92e05d6d6260783bbd1aa44da11f3557161a016d775b17ff1b8f0cf785c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 446",
-      "firstSix": "In general testing an inattentive adult",
-      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
-    },
-    "question/mcq-7b70f07311595f68ed7aa9ea/option/0@d5de85b33925dd6dd40ebf426afc52a04cf205bda3c3b4a797242f78d3b590de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 447",
-      "firstSix": "Speech language pathologists who are usually",
-      "sha256": "5d98bc2a48598487b3aa810fc6c19feb5109c4f5db62744c464c327770c4519e"
-    },
-    "question/mcq-7b70f07311595f68ed7aa9ea/option/1@e62a3d022cfb51b2f0559eb48325a02e7d1f659ca669c5b3685ec309e0b0c64e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 447",
-      "firstSix": "Speech language pathologists who are usually",
-      "sha256": "5d98bc2a48598487b3aa810fc6c19feb5109c4f5db62744c464c327770c4519e"
-    },
-    "question/mcq-7b70f07311595f68ed7aa9ea/option/2@049cb57c145c943a59af310455f65c14a9eb58f6d0a391cac673772e4c21532e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 447",
-      "firstSix": "The responsibilities of team members are",
-      "sha256": "2c34345eb88a1f88b2872af98b38c4d3aabd81e12ee6334c4cebf56eb03d1606"
-    },
-    "question/mcq-7b70f07311595f68ed7aa9ea/option/3@9c0ad41eefe83aaf5aea38f4f88c33d65dad0e8944b788c2edced7008dd96b75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 447",
-      "firstSix": "When such a team is not",
-      "sha256": "61951e8fecd27855e2cdaa24be56784d3944e449887218b55a8d088482f4a206"
-    },
-    "question/mcq-7b70f07311595f68ed7aa9ea/trap@5af9d278fd490454c669d3dc509ea45feda64ae0132c77e0f4a414ad7f088f2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 446",
-      "firstSix": "In general testing an inattentive adult",
-      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
-    },
     "question/mcq-7e509aa6c7021c87d9859fd6/opening@6dc3e550491836f49e96c2d3c28b5b3c20758b5af403046cfadd55b570f1699b": {
       "source": "Hazzard 8e",
       "locator": "p. 130",
