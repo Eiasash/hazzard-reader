@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v858",
+      "date": "2026-12-18",
+      "changes": [
+        "A practice question on using a lasting power of attorney for urgent hospital treatment returns, now checked against a readable copy of the 2023 letter."
+      ]
+    },
+    {
       "version": "v857",
       "date": "2026-12-18",
       "changes": [
