@@ -18600,7 +18600,7 @@
     ],
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): choosing an aphasia depression scale after stroke rests on Hazzard 8e Ch. 62 and a stroke rehabilitation handbook, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-7075f28f69d5395b2656a308",
@@ -25719,20 +25719,20 @@
     "id": "mcq-1bb58ede597bcaa0792a5057",
     "sourceIndex": 422,
     "kind": "practice",
-    "q": "An 84-year-old man with diabetes and a remote stroke develops abrupt right arm weakness and difficulty speaking during a family meal. At 4 hours 8 minutes the arm has recovered, but he can produce only fragments of speech and cannot communicate basic needs. His National Institutes of Health Stroke Scale score has fallen from 8 to 3. Blood pressure after labetalol is stable at 182/108 mm Hg. Glucose is 152 mg/dL. Noncontrast head computed tomography shows neither hemorrhage nor established infarction. Angiography shows patent proximal vessels. Which treatment should the stroke team prioritize?",
+    "q": "An 84-year-old with diabetes and a prior stroke had witnessed sudden right arm weakness and aphasia 4 hours 8 minutes ago. The arm has recovered and his stroke score fell from 8 to 3, but he speaks only fragments and cannot ask for water. Imaging shows no hemorrhage and patent proximal arteries. Which treatment?",
     "o": [
-      "Defer lysis until below 180/105 mm Hg",
-      "Obtain perfusion imaging before lysis",
-      "Give intravenous alteplase now",
-      "Start aspirin and clopidogrel instead"
+      "Aspirin on the stroke unit",
+      "Mechanical thrombectomy",
+      "Perfusion-guided thrombolysis",
+      "Intravenous alteplase"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent loss of useful speech is disabling despite a low score. Within 4.5 hours, blood pressure below 185/110 mm Hg permits intravenous thrombolysis in an otherwise eligible patient.**\n\n**A. Defer lysis until below 180/105 mm Hg.** The lower target applies for at least 24 hours following thrombolysis. His treated pressure of 182/108 already meets the pretreatment limit.\n**B. Obtain perfusion imaging before lysis.** Perfusion imaging can guide treatment between 4.5 and 9 hours. At a witnessed 4 hours 8 minutes he is still inside the conventional 4.5-hour window.\n**C. Give intravenous alteplase now.** Age over 80 and previous stroke with diabetes were exclusions from the trial extending treatment beyond 3 hours. They warrant individual assessment rather than automatic exclusion.\n**D. Start aspirin and clopidogrel instead.** His inability to express basic needs interferes with daily life, so he falls outside the group with nondisabling symptoms.\n\nTrap: Deferring lysis until below 180/105 mm Hg confuses the post-treatment target with the pressure needed to begin.\n\nReference · Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1.",
-    "ref": "Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1",
+    "explanation": "**Within 4.5 hours of witnessed onset, a disabling deficit without hemorrhage or established infarct warrants intravenous thrombolysis. Persisting loss of useful speech is disabling despite a stroke score of 3.**\n\n**A. Aspirin on the stroke unit.** Aspirin was the comparator in the trial of deficits that do not interfere with daily life, where alteplase showed no benefit; his inability to ask for water does interfere with daily life. It would be right if the residual deficit were nondisabling.\n**B. Mechanical thrombectomy.** The thrombectomy trials required occlusion of the intracranial internal carotid artery or the proximal middle cerebral artery, and his proximal arteries are patent. It would be right if angiography showed such an occlusion.\n**C. Perfusion-guided thrombolysis.** Perfusion or magnetic resonance selection serves patients who woke with symptoms or whose last known well time is beyond 4.5 hours; his witnessed onset lies within 4.5 hours, and earlier treatment gives better outcomes, so waiting for it only delays care. It would be right if he had woken with symptoms.\n**D. Intravenous alteplase.** At 4 hours 8 minutes he is inside the 4.5-hour limit with a disabling deficit and no hemorrhage or established infarct. Age over 80, or previous stroke with diabetes, excluded patients from the 3 to 4.5-hour trial, but guidelines ask for individual assessment of risk and benefit rather than automatic exclusion.\n\nTrap: Aspirin on the stroke unit looks safe for an 84-year-old whose stroke score fell from 8 to 3, but he cannot ask for water, so the deficit is still disabling and alteplase remains indicated.\n\nReference · Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3.",
+    "ref": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
     "images": [],
     "topic": 20,
     "law": false,
@@ -25744,34 +25744,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer lysis until below 180/105 mm Hg.** The lower target applies for at least 24 hours following thrombolysis. His treated pressure of 182/108 already meets the pretreatment limit."
+          "body": ". Aspirin on the stroke unit.** Aspirin was the comparator in the trial of deficits that do not interfere with daily life, where alteplase showed no benefit; his inability to ask for water does interfere with daily life. It would be right if the residual deficit were nondisabling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain perfusion imaging before lysis.** Perfusion imaging can guide treatment between 4.5 and 9 hours. At a witnessed 4 hours 8 minutes he is still inside the conventional 4.5-hour window."
+          "body": ". Mechanical thrombectomy.** The thrombectomy trials required occlusion of the intracranial internal carotid artery or the proximal middle cerebral artery, and his proximal arteries are patent. It would be right if angiography showed such an occlusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give intravenous alteplase now.** Age over 80 and previous stroke with diabetes were exclusions from the trial extending treatment beyond 3 hours. They warrant individual assessment rather than automatic exclusion."
+          "body": ". Perfusion-guided thrombolysis.** Perfusion or magnetic resonance selection serves patients who woke with symptoms or whose last known well time is beyond 4.5 hours; his witnessed onset lies within 4.5 hours, and earlier treatment gives better outcomes, so waiting for it only delays care. It would be right if he had woken with symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start aspirin and clopidogrel instead.** His inability to express basic needs interferes with daily life, so he falls outside the group with nondisabling symptoms."
+          "body": ". Intravenous alteplase.** At 4 hours 8 minutes he is inside the 4.5-hour limit with a disabling deficit and no hemorrhage or established infarct. Age over 80, or previous stroke with diabetes, excluded patients from the 3 to 4.5-hour trial, but guidelines ask for individual assessment of risk and benefit rather than automatic exclusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Persistent loss of useful speech is disabling despite a low score. Within 4.5 hours, blood pressure below 185/110 mm Hg permits intravenous thrombolysis in an otherwise eligible patient.**\n"
+        "text": "**Within 4.5 hours of witnessed onset, a disabling deficit without hemorrhage or established infarct warrants intravenous thrombolysis. Persisting loss of useful speech is disabling despite a stroke score of 3.**\n"
       },
       {
         "options": [
@@ -25794,20 +25794,18 @@
         ]
       },
       {
-        "text": "\nTrap: Deferring lysis until below 180/105 mm Hg confuses the post-treatment target with the pressure needed to begin.\n\nReference · Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1."
+        "text": "\nTrap: Aspirin on the stroke unit looks safe for an 84-year-old whose stroke score fell from 8 to 3, but he cannot ask for water, so the deficit is still disabling and alteplase remains indicated.\n\nReference · Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3."
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v855",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
-      "locator": "Hazzard 8e, ch. 62, pp. 966–969, Figure 62-3 and Harrison 22e, p. 3441, Table 438-1",
+      "locator": "Hazzard 8e, ch. 62, pp. 966–968, Figure 62-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-17T21:12:57+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-fb203b324e8a2bd294d852d4",
@@ -44893,7 +44891,9 @@
         "text": "\nTrap: Assistance with feeding is tempting after a wrist injury, but the ability to eat prepared portions distinguishes cooking difficulty from dependence at meals.\n\nReference · Hazzard 8e, Ch. 4, pp. 74, 75 and NICE NG21, recommendations 1.1.2 and 1.3.14."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Off the 2026 syllabus (P005): choosing a community nutrition service rests on Hazzard 8e Ch. 4 and NICE NG21, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-a70b0f47b2d732cef02426c9",
@@ -45724,7 +45724,7 @@
     },
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): reading a hazard ratio for hearing loss and dementia rests on Hazzard 8e Ch. 34 and outside cohort studies, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-5f7d0f91fb93252ece4cd37e",
@@ -64526,7 +64526,7 @@
     ],
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): mTOR inhibition and vaccine response rests on Hazzard 8e Ch. 3, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-38230992ebe320c760d01c79",
@@ -64713,7 +64713,7 @@
     ],
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): metformin's AMP kinase mechanism rests on Hazzard 8e Ch. 3, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-47b95e29816066a5b20b173d",
@@ -65833,7 +65833,9 @@
       "route": "practice-cover",
       "changedAt": "2026-12-16T04:18:43+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Off the 2026 syllabus (P005): years lived with disability as a population measure rests on Hazzard 8e Chs. 2 and 5, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-b06df8d06b254d4a88344a1c",
@@ -66019,7 +66021,9 @@
       "route": "practice-cover",
       "changedAt": "2026-12-16T04:18:43+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Off the 2026 syllabus (P005): crude versus age-standardized mortality rests on Hazzard 8e Chs. 2 and 5, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-1d7c2af18bedc9ae42315752",
@@ -66297,7 +66301,9 @@
       "release": "practice-cover-review-21",
       "changedAt": "2026-12-16T03:38:56+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Off the 2026 syllabus (P005): the performance criterion for dismobility rests on Hazzard 8e Ch. 2, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-a2cc06f4ec7abef33d3db8ff",
@@ -66389,7 +66395,9 @@
       "route": "practice-cover",
       "changedAt": "2026-12-16T01:58:14+00:00"
     },
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Off the 2026 syllabus (P005): a birth-cohort dip in disability counts rests on Hazzard 8e Chs. 2 and 5, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-5e86bb4c24a220acc42d4408",
@@ -66483,7 +66491,7 @@
     },
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): recovery from new disability after a hospital stay rests on the disability epidemiology of Hazzard 8e Ch. 2, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-8d6b7354a22999565f339f68",
@@ -68080,7 +68088,7 @@
       ]
     ],
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Off the 2026 syllabus (P005): the best single measure of aging as a whole rests on Hazzard 8e Ch. 2, with no P005 source. 18.12.2026"
   },
   {
     "id": "mcq-fe6cb39cec83def8fa43e4f0",
@@ -98854,20 +98862,20 @@
     "id": "mcq-7b70f07311595f68ed7aa9ea",
     "sourceIndex": 1210,
     "kind": "practice",
-    "q": "An 83-year-old man has had 8 months of dysphagia to solids and liquids and has lost 6 kg. Gastroscopy shows retained food without a tumor, and manometry shows absent peristalsis with a lower esophageal sphincter that does not relax. He has severe heart failure, his blood pressure on treatment is 96/54 mm Hg, and the anesthetist judges him unfit for general anesthesia or emergency surgery. Which treatment is most appropriate?",
+    "q": "An 85-year-old woman after hip fracture surgery coughed during breakfast at 08:00. At that hour she cannot follow simple commands; from 14:00 she converses and knows where she is. A speech language pathologist works on the ward all day. What is the best way to evaluate her swallowing?",
     "o": [
-      "Endoscopic botulinum toxin injection",
-      "Graded pneumatic balloon dilation",
-      "Sublingual nifedipine before meals",
-      "Laparoscopic myotomy with fundoplication"
+      "Bedside examination by the speech language pathologist at 16:00",
+      "Bedside examination by the speech language pathologist at 08:00",
+      "Instrumental swallowing study by the speech language pathologist at 08:00",
+      "Screening by a nurse with a validated tool at 16:00"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Absent peristalsis with a sphincter that fails to relax is achalasia; when he cannot withstand surgery or a further fall in blood pressure, endoscopic botulinum toxin injection is the safest way to relax the sphincter.** Pneumatic dilation and myotomy are the durable treatments, so they come first in fitter patients.\n\n**A. Endoscopic botulinum toxin injection.** Injected into the sphincter, the toxin blocks acetylcholine release and improves dysphagia in about two-thirds of patients for at least 6 months, without surgery or a blood pressure cost.\n**B. Graded pneumatic balloon dilation.** Dilation lasts longer, but its major complication is esophageal perforation, in up to 5% of patients, and he is unfit for the emergency repair it may need.\n**C. Sublingual nifedipine before meals.** Calcium channel blockers taken before meals are relatively ineffective in achalasia and lower blood pressure, which is already 96/54 mm Hg in this man with severe heart failure.\n**D. Laparoscopic myotomy with fundoplication.** Laparoscopic myotomy gives good to excellent results in 62% to 90% of patients, but it needs general anesthesia, for which he is unfit.\n\nTrap: Sublingual nifedipine tempts because it avoids any procedure, but it works poorly in achalasia and would lower a blood pressure of 96/54 mm Hg further.\n\nReference · Hazzard 8e, Ch. 31, pp. 446–447; Harrison 22e, Ch. 334, p. 2508.",
-    "ref": "Hazzard 8e, Ch. 31, pp. 446–447; Harrison 22e, Ch. 334, p. 2508",
+    "explanation": "**Testing an inattentive adult gives the poorest evaluation, and aspiration is likely if swallowing is assessed during such an episode, so the speech language pathologist should examine her once she is attentive, in the afternoon.**\n\n**A. Bedside examination by the speech language pathologist at 16:00.** The bedside examination covers history, oral motor assessment, voice evaluation and trial swallows, and from 14:00 she converses and knows where she is, so the result reflects her swallow rather than her inattention.\n**B. Bedside examination by the speech language pathologist at 08:00.** Speech language pathologists are well trained in bedside examinations with trial swallows, but at 08:00 she cannot follow commands and aspiration is likely if swallowing is assessed during such an episode; it would be right if she were attentive in the morning.\n**C. Instrumental swallowing study by the speech language pathologist at 08:00.** Instrumental studies can form part of the team's examination, but at 08:00 she cannot follow commands and testing an inattentive adult gives the poorest evaluation; it would be right if she were attentive at that hour and a bedside examination had shown the need for a more complete assessment.\n**D. Screening by a nurse with a validated tool at 16:00.** Screening falls to the primary provider or hospital staff when a swallowing team is not available, and bedside screening carries a risk of false negatives and gives no information about the underlying swallowing physiology; it would be right if no speech language pathologist worked on the ward.\n\nTrap: Bedside examination by the speech language pathologist at 08:00 tempts because the cough happened at that hour, but she cannot follow commands then and testing an inattentive adult gives the poorest evaluation.\n\nReference · Hazzard 8e, Ch. 31, pp. 446–447",
+    "ref": "Hazzard 8e, Ch. 31, pp. 446–447",
     "images": [],
     "topic": 42,
     "law": false,
@@ -98879,34 +98887,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endoscopic botulinum toxin injection.** Injected into the sphincter, the toxin blocks acetylcholine release and improves dysphagia in about two-thirds of patients for at least 6 months, without surgery or a blood pressure cost."
+          "body": ". Bedside examination by the speech language pathologist at 16:00.** The bedside examination covers history, oral motor assessment, voice evaluation and trial swallows, and from 14:00 she converses and knows where she is, so the result reflects her swallow rather than her inattention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Graded pneumatic balloon dilation.** Dilation lasts longer, but its major complication is esophageal perforation, in up to 5% of patients, and he is unfit for the emergency repair it may need."
+          "body": ". Bedside examination by the speech language pathologist at 08:00.** Speech language pathologists are well trained in bedside examinations with trial swallows, but at 08:00 she cannot follow commands and aspiration is likely if swallowing is assessed during such an episode; it would be right if she were attentive in the morning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sublingual nifedipine before meals.** Calcium channel blockers taken before meals are relatively ineffective in achalasia and lower blood pressure, which is already 96/54 mm Hg in this man with severe heart failure."
+          "body": ". Instrumental swallowing study by the speech language pathologist at 08:00.** Instrumental studies can form part of the team's examination, but at 08:00 she cannot follow commands and testing an inattentive adult gives the poorest evaluation; it would be right if she were attentive at that hour and a bedside examination had shown the need for a more complete assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Laparoscopic myotomy with fundoplication.** Laparoscopic myotomy gives good to excellent results in 62% to 90% of patients, but it needs general anesthesia, for which he is unfit."
+          "body": ". Screening by a nurse with a validated tool at 16:00.** Screening falls to the primary provider or hospital staff when a swallowing team is not available, and bedside screening carries a risk of false negatives and gives no information about the underlying swallowing physiology; it would be right if no speech language pathologist worked on the ward."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Absent peristalsis with a sphincter that fails to relax is achalasia; when he cannot withstand surgery or a further fall in blood pressure, endoscopic botulinum toxin injection is the safest way to relax the sphincter.** Pneumatic dilation and myotomy are the durable treatments, so they come first in fitter patients.\n"
+        "text": "**Testing an inattentive adult gives the poorest evaluation, and aspiration is likely if swallowing is assessed during such an episode, so the speech language pathologist should examine her once she is attentive, in the afternoon.**\n"
       },
       {
         "options": [
@@ -98929,20 +98937,18 @@
         ]
       },
       {
-        "text": "\nTrap: Sublingual nifedipine tempts because it avoids any procedure, but it works poorly in achalasia and would lower a blood pressure of 96/54 mm Hg further.\n\nReference · Hazzard 8e, Ch. 31, pp. 446–447; Harrison 22e, Ch. 334, p. 2508."
+        "text": "\nTrap: Bedside examination by the speech language pathologist at 08:00 tempts because the cough happened at that hour, but she cannot follow commands then and testing an inattentive adult gives the poorest evaluation.\n\nReference · Hazzard 8e, Ch. 31, pp. 446–447"
       }
     ],
     "sourceChecked": {
-      "release": "v759",
-      "route": "fix78-harden",
+      "release": "v855",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 31, and Harrison's Principles of Internal Medicine, 22nd ed., Ch. 334",
-      "locator": "Hazzard pp. 446–447; Harrison p. 2508",
+      "locator": "Hazzard 8e, Ch. 31, pp. 446–447",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T04:09:19+02:00"
+      "changedAt": "2026-12-18T01:56:07+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-5c335f2132c6af1f4c4e5521",

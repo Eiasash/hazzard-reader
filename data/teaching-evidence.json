@@ -61155,60 +61155,6 @@
       "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f",
       "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
     },
-    "question/mcq-0f26d680a9e547202e974f06/trap@06f96d2921b71f84cb36e1355de56152ea0d195ab56d64bd75b28d2a8eb850cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 75",
-      "firstSix": "For example home-delivered meals or Meals",
-      "sha256": "a2a6857a5781dc91c3b22b5608a4cc94f483ae6152447a3e4d95f66eea8c63f0"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/1@bda6b05e74e7588c77908ee4af888600fcb64b0fe4ea87dea8a8ee056e783114": {
-      "source": "Hazzard 8e",
-      "locator": "p. 74",
-      "firstSix": "Availability of a wide range of",
-      "sha256": "dd4e09b34f0a61039f2486fa0b6acf180cb53e876f4db94bb5ed5db599e68210"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/opening@ec3f38589e19432e27c4cf87dc7602226d0ccece70e16431ab8dbe3429f00f2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 75",
-      "firstSix": "For example home-delivered meals or Meals",
-      "sha256": "a2a6857a5781dc91c3b22b5608a4cc94f483ae6152447a3e4d95f66eea8c63f0"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/opening@9f66dd8635bfc80bac0cacb8212d253685f6a8db8383c4ff6e91463db161a134": {
-      "source": "Hazzard 8e",
-      "locator": "p. 75",
-      "firstSix": "Some provide a solution to a",
-      "sha256": "da2bb6eff21ba17a2485bd39f9b041875c8570fab96b72a5615c74d3dbe2e86d"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/3@bb75953ff6edb17d4bc06d56218a8b683abb2e7d4959a4deeab03ef27d83079e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 74",
-      "firstSix": "Other in-home services include home-delivered meals",
-      "sha256": "6c7143be605576265cd40a52d0040354219743b255e20e699abd822b5e875686"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/3@7f0634f7524337b8b073598bc071ce64bf66ac0d5290e6f462302018268eef4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 74",
-      "firstSix": "Other in-home services include home-delivered meals",
-      "sha256": "6c7143be605576265cd40a52d0040354219743b255e20e699abd822b5e875686"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/0@ce0a3f0c966a5f141bb8048d8b4cd0cfbef79b4ee98a17b0cb71be18cbc74032": {
-      "source": "Hazzard 8e",
-      "locator": "p. 74",
-      "firstSix": "Other in-home services include home-delivered meals",
-      "sha256": "6c7143be605576265cd40a52d0040354219743b255e20e699abd822b5e875686"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/2@b974456f319156428e6ad44be0e8c30806f04e6912ae7929ef796782b2d22a55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 75",
-      "firstSix": "Other services may provide a more",
-      "sha256": "cb5462f111ccbc112a5e9018b0b314440da83c84bbd7612deddd1853aaf4c6f0"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/2@d8e2194438fba2fad06e2682eeb593fde5450a78e9a0468ec2f63bc7ff68098a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 75",
-      "firstSix": "Other services may provide a more",
-      "sha256": "cb5462f111ccbc112a5e9018b0b314440da83c84bbd7612deddd1853aaf4c6f0"
-    },
     "question/mcq-297d8fa36e34babe9751635b/option/2@a2d6e0ac559eebc3566e9292ac214b73873d144b3e5864ad3cca09bfa1b6d1e0": {
       "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
       "locator": "section: 1.9.1",
@@ -73313,180 +73259,6 @@
       "locator": "p. 880",
       "firstSix": "The CAM algorithm relies on the",
       "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/0@0454f76e94fbf60af010136f57a9c06108e9d8d6f3f9c9971a29a19d52edf11b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The prevalence of disability is also",
-      "sha256": "53b3aec67b74005e8f109efff1f687a91a7d2d892e06eb52e9a6e48f98be115e"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/0@da4febe083c40281060c3c96b59ee55c5d9e9b35b2fcbde6ae4f9851937e4f37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The prevalence of disability is also",
-      "sha256": "53b3aec67b74005e8f109efff1f687a91a7d2d892e06eb52e9a6e48f98be115e"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/1@a88a6a1fc4417eeaf72a8bdebb71f8ca5534a5f7f8e11dbec8504be583f89ebe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 36",
-      "firstSix": "Women's and men's prevalence of mobility",
-      "sha256": "0f39e8a131f18d1828ae405426b6c6408d077cc967581e607e585a032a5c90b3"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/1@42f5be3ed2aea6f82c9f92d282ff98149027a56c895375b52634353d034f408c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 36",
-      "firstSix": "Prevalence is a function of incidence",
-      "sha256": "fc53240962eb9f7e030ca4946228f6349722c5a24e8affd19f50ac638b60ee30"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/opening@3a60c45c95e04317e09a5c1115cc35e57da52bbabd4808b2d7e85bac203cc6f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 92",
-      "firstSix": "One measure of ill health is",
-      "sha256": "9c8197cdc2a97abb849a35470d947f8dc2f9f19bd1dfd46234cd3091ba148089"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/trap@bb39d5930f20489a320c23599f6407f99aab31f41130ecb1e8837d6447b14d78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The prevalence of disability is also",
-      "sha256": "53b3aec67b74005e8f109efff1f687a91a7d2d892e06eb52e9a6e48f98be115e"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/3@98cdd752d64a6d39849a57cbbf8ebe46016f5f7cc6c2d545634fa2a4032d2942": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The prevalence of disability is also",
-      "sha256": "53b3aec67b74005e8f109efff1f687a91a7d2d892e06eb52e9a6e48f98be115e"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/3@a7b6704b0da1430bc1513d45663705e573f790b35478e6ded877e0d52257dc11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 37",
-      "firstSix": "Finally the dynamic process of disability",
-      "sha256": "9db8f1cc4156c97e6143220f72356985b60dd2ced8446404b159b16f56a7cb29"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/2@4ffb04da4e6141ce934f1e865309881a119b9271dca0709647ee5978a0e22eef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 92",
-      "firstSix": "One measure of ill health is",
-      "sha256": "9c8197cdc2a97abb849a35470d947f8dc2f9f19bd1dfd46234cd3091ba148089"
-    },
-    "question/mcq-4326a9fd491a4053b9910ae4/option/2@597e4fb135ec8ebeb9d4a4d96367b0e51f8c4a4896d02a1b075cc5421a991b3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 92",
-      "firstSix": "One measure of ill health is",
-      "sha256": "9c8197cdc2a97abb849a35470d947f8dc2f9f19bd1dfd46234cd3091ba148089"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/0@452292349eb86ce0fb69b770ee8ac2fa351f60700486db08f5e0f55b8af4de30": {
-      "source": "Hazzard 8e",
-      "locator": "p. 88",
-      "firstSix": "The occurrence of heart disease or",
-      "sha256": "1f5da95fccb5ecfbe63fa43751633710caa8c94e846f35af04cf12188a187ae1"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/0@88e977a1ad4dae2262942947284184b9173455ceb3bd11f9ed699bd4593bbc5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "The confounding impact of age in",
-      "sha256": "0c0399c8b4224fdc5db4a40dc06ffcd962f0444e54aa79fe7c911c35515e0a71"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/1@76676bb682dcf328495fe53e163ff9ac3c4aeb97e636638088018d14dfdc52b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "This metric gives the relative probability",
-      "sha256": "fd4520f1138e1ebd737f9bf9fc0634428dcc1c9252be6a97ceeb2bcca3274e6b"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/1@3bf8bda0df4c66d406c587279abc923be7ee6836bbc1ce60640bf63202a6369a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 30",
-      "firstSix": "0 1950 1960 1970 1980 1990",
-      "sha256": "89be99a8e163d204612f2ca00ad2a4e8453f76218b8b6eeee28ec0f47384b115"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/trap@21ad68156536c988312f946106ea5fa83f2443a4fc440125962e2d9fbba14117": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "The confounding impact of age in",
-      "sha256": "0c0399c8b4224fdc5db4a40dc06ffcd962f0444e54aa79fe7c911c35515e0a71"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/2@197017f07428e636c5b5062840f74d30f5b0adb3ab629961e0995cb2daf5202a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 25",
-      "firstSix": "Table 2-2 illustrates the life expectancy",
-      "sha256": "427f7c0d5d7e576d4abcf2899a21889784b5a6a376e053a06c4054e0d516f3fa"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/2@cb341856fe427ad01a3f2456acd3426624d9fac34c46337609ff3b89c75929e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 30",
-      "firstSix": "1 10 100 1000 10000 100000",
-      "sha256": "6bd73ddf8394052fc29aa9f7c0805cc0364d8797945366e1aad306b861943444"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/opening@992e1cd2c0638174d6d7657ab595f1e6386b63be058ca5e7372e049fb37a5001": {
-      "source": "Hazzard 8e",
-      "locator": "p. 30",
-      "firstSix": "0 1950 1960 1970 1980 1990",
-      "sha256": "89be99a8e163d204612f2ca00ad2a4e8453f76218b8b6eeee28ec0f47384b115"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/opening@091f33f2a2a7206160f602746f935dcd4a702301e52ce42a79c3b105799b6b6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "The confounding impact of age in",
-      "sha256": "0c0399c8b4224fdc5db4a40dc06ffcd962f0444e54aa79fe7c911c35515e0a71"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/3@f4b23b91f3e96eed80499131f80edb62bc099e8dcdb59bfa5ef595d37fa9d6c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "Age-adjustment in this case is useful",
-      "sha256": "47794302c42f2a9efb3bed3f38e65373ead2b3a25dd303bdc5ae02b018d6da2f"
-    },
-    "question/mcq-5c169d916a8bf5757e5e1b31/option/3@4a27d95d2df26e2cfe263745ee1615fd19d6276467947c740d774cacb002f19e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 89",
-      "firstSix": "The confounding impact of age in",
-      "sha256": "0c0399c8b4224fdc5db4a40dc06ffcd962f0444e54aa79fe7c911c35515e0a71"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/option/3@dd443e0b0d6ed57d646bf4e4f5b2d7d41c378e85990bd417c34bae2af7a1413b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/opening@c762f8e672f7b664ac1ea53cab7696d1f8f62c3a862b50346cc93a8943ee9b8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/opening@d6c65d33b1450a39efcd0eb2c7d553c6481703caff720cb6eb12ba633542e560": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/option/1@080c2c2b49612ca1265b78f91eda7efc2f4da3243c74c6be138d7aff77408564": {
-      "source": "Hazzard 8e",
-      "locator": "p. 36",
-      "firstSix": "Figure 2-13A shows similar patterning for",
-      "sha256": "2b4b096a522b709c3dac2d645de0b70bee22cdbecc91e8f20c2161801dbf5e2c"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/option/2@0a0046f11812dbd224d4f98cfa0e26686ecba0a45f0cdd5629172b8c15ac8cdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/trap@946d9d4ca42133e03c319270afa55bb310ea798ea37695f014705fcf61fd3364": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/option/0@122258a5aa5f3c0907bfe4d89ad17a32de27f1dded30a4428d3726d28e92ba65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 33",
-      "firstSix": "Instrumental activities of daily living IADLs",
-      "sha256": "4312a254015e2d2184402862ab5e605d0af5b5abacefba5987682e90db377195"
-    },
-    "question/mcq-bd3cafe99c31f9fec3a91125/option/0@d7fca220dc015e0a8405c9111b03d33b249206024063b6f29aa55ae90ce40139": {
-      "source": "Hazzard 8e",
-      "locator": "p. 34",
-      "firstSix": "some experts have defined dismobility as",
-      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
     },
     "question/mcq-21c2b726fcf9ec597652ab71/option/2@9bc8b5c2beb4f7ad9970a492dd17f76f4d806a1f2d96d3bbc2d0636cc35bdb07": {
       "source": "guidelines/CBS-Israel-2026-Senior-Citizen-Month-HE.pdf",
@@ -113650,48 +113422,6 @@
       "locator": "section: 1.5.5",
       "firstSix": "Offer vaginal oestrogen to people with",
       "sha256": "a932c8208cfde5a2b262213bbd876f6c974c53a7988ecc9ddc98470a74fa2d8c"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/option/1@87d3936ceb43be298d929fc5b99a66636c13a5b6070e4c25e0dca443e1ad87f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The dip in the number of",
-      "sha256": "a698bbb93dcbdef4b6c93fffca13a240d16c0977bd49c2f1ef8f9303f91137da"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/option/3@6cf4fa8766b75e1dccf2ccc46a22a9dc377a73d5d39c5c6e498a7c3964ab21b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 26",
-      "firstSix": "This is to be distinguished from",
-      "sha256": "9c6223125dd5f65013372e85c9ae18e1670e15a1856b4c5e9683c08d5dd414f1"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/option/0@683181361d5adac9314ddfb338322e1db322638ec8a559e2634abbc9c8e4c761": {
-      "source": "Hazzard 8e",
-      "locator": "p. 36",
-      "firstSix": "Prevalence is a function of incidence",
-      "sha256": "fc53240962eb9f7e030ca4946228f6349722c5a24e8affd19f50ac638b60ee30"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/opening@f001820335cb4e266add397b3dff2b23e8c6a40f1a647d23d6d7f99c537f35e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 39",
-      "firstSix": "The dip in the number of",
-      "sha256": "a698bbb93dcbdef4b6c93fffca13a240d16c0977bd49c2f1ef8f9303f91137da"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/opening@d10a81787ae5a589d19c44bbe48a2e8c4a24c2138bd7525c1797a0313a18c713": {
-      "source": "Hazzard 8e",
-      "locator": "p. 26",
-      "firstSix": "Age Period and Cohort Effects The",
-      "sha256": "dfac08c555ff4acf162ae13b550177dbdcfd0ffe24a4ff4f3b93a3d8ab2b6257"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/trap@8cd5b61441d5633ce4cd5cd2099d5409c8f0f0a2a9ca02d682c0048cf7e0a0cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 26",
-      "firstSix": "This is to be distinguished from",
-      "sha256": "9c6223125dd5f65013372e85c9ae18e1670e15a1856b4c5e9683c08d5dd414f1"
-    },
-    "question/mcq-a2cc06f4ec7abef33d3db8ff/option/2@f0966ca495f999977f9c95f48602bb4a78087885616c0db802be2373f2caa674": {
-      "source": "Hazzard 8e",
-      "locator": "p. 26",
-      "firstSix": "Another time effect is known as",
-      "sha256": "f5d140e17683ae3aa02786c935fe5c505809ba6c933776704c105b9d42cfbacf"
     },
     "question/mcq-84bc251181428aa940215436/option/2@1e917668bbc0e1cbd0a1bbf854941285a555b36709295d06c45864c4b8d2acc5": {
       "firstSix": "The legal definition of voluntarism is",
@@ -172266,6 +171996,108 @@
       "locator": "p. 907",
       "firstSix": "Individuals with MCI may present with",
       "sha256": "95043ae357ee03e21b91db9a28e6ed2120cc89a4a0d2f982c5a708ad3f968d9b"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/opening@acc135bf17286ffcb85aa1512303631ee582f36568daf1a7dc49502b618bcda3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "Of a planned 948 patients the",
+      "sha256": "dbcede8587bb6fe7c766d22474d939ea705f236d66766db24f6c751e3078d451"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/opening@e0264ddc73dc360ae3c1eb6b7d1f2975b4622aec1acce288e2f5badac289a28d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 966",
+      "firstSix": "However updated AHA/ASA guidelines for acute",
+      "sha256": "afd4a6a0d90824135d056af3b60e40060b3ca8721dae0940dd143fd0505b2f8b"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/0@142375e44e4850b7e5a75aa6204c54c0a4f757320ac6c8d223591349c290dbbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "Of a planned 948 patients the",
+      "sha256": "dbcede8587bb6fe7c766d22474d939ea705f236d66766db24f6c751e3078d451"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/0@82f4113fbed3a4ef0bff5d93cd3df1b7aef875e5a479172f1a16f44d17aa7c51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "Of a planned 948 patients the",
+      "sha256": "dbcede8587bb6fe7c766d22474d939ea705f236d66766db24f6c751e3078d451"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/1@947dcedb018b3ed7bc7857cd5bfb2bfed0251481702b815f0302dc169151ed4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "First all these trials required the",
+      "sha256": "3544a8314cc56f118c7416cad528720abc9a528ec9903a110975013e206572a0"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/1@9e940c6a4d83ccb390e4af589c18c329d07cb0b72703ecb22432771b8d2636fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "First all these trials required the",
+      "sha256": "3544a8314cc56f118c7416cad528720abc9a528ec9903a110975013e206572a0"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/2@9467e0d32af146e8b29fb7db499a404180db6ec70a58c1725559caf14de8dc31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 967",
+      "firstSix": "The publication of these trials among",
+      "sha256": "e11bf8ffb4912a5de5bc0d4ed80c6da5ff1fb9779a8e37aab022cd042af40dd3"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/2@f006bbe2601c30869aa5b35bf408db18694adc634a7343fa61fb37394b3d0a53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 967",
+      "firstSix": "The publication of these trials among",
+      "sha256": "e11bf8ffb4912a5de5bc0d4ed80c6da5ff1fb9779a8e37aab022cd042af40dd3"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/3@476a6c4325b7728f45eb750cc75d1fbc102f68eb51fd0196622136cae4c2d155": {
+      "source": "Hazzard 8e",
+      "locator": "p. 966",
+      "firstSix": "Subsequently a trial of IVT given",
+      "sha256": "f50991af87cbb928a476e0ff2fc4e4aaa7bd299be894b6cc36f1177677de44e6"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/option/3@b6484336157f0a78842c7fb15a27abaa16b0bdbf00f03132db4db78585fa9c13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 966",
+      "firstSix": "However updated AHA/ASA guidelines for acute",
+      "sha256": "afd4a6a0d90824135d056af3b60e40060b3ca8721dae0940dd143fd0505b2f8b"
+    },
+    "question/mcq-1bb58ede597bcaa0792a5057/trap@45c0e5140fdd8b9e3430837cb95ae02897664118aca04ef6511789b2a3f080a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 968",
+      "firstSix": "Of a planned 948 patients the",
+      "sha256": "dbcede8587bb6fe7c766d22474d939ea705f236d66766db24f6c751e3078d451"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/opening@83fa92e05d6d6260783bbd1aa44da11f3557161a016d775b17ff1b8f0cf785c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "In general testing an inattentive adult",
+      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/option/0@d5de85b33925dd6dd40ebf426afc52a04cf205bda3c3b4a797242f78d3b590de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 447",
+      "firstSix": "Speech language pathologists who are usually",
+      "sha256": "5d98bc2a48598487b3aa810fc6c19feb5109c4f5db62744c464c327770c4519e"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/option/1@e62a3d022cfb51b2f0559eb48325a02e7d1f659ca669c5b3685ec309e0b0c64e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "If swallowing is assessed during one",
+      "sha256": "e7539802aac688b890b8216977daeb61ede456475d19c4a78ddcdbd8d06abc1d"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/option/2@049cb57c145c943a59af310455f65c14a9eb58f6d0a391cac673772e4c21532e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "In general testing an inattentive adult",
+      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/option/3@9c0ad41eefe83aaf5aea38f4f88c33d65dad0e8944b788c2edced7008dd96b75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 447",
+      "firstSix": "When such a team is not",
+      "sha256": "61951e8fecd27855e2cdaa24be56784d3944e449887218b55a8d088482f4a206"
+    },
+    "question/mcq-7b70f07311595f68ed7aa9ea/trap@5af9d278fd490454c669d3dc509ea45feda64ae0132c77e0f4a414ad7f088f2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 446",
+      "firstSix": "In general testing an inattentive adult",
+      "sha256": "5c1e6799bcaaf81af194d7584dc13f70a81116fc3e812b1945fc4c86658d2d24"
     }
   },
   "corrections": {
@@ -172714,8 +172546,8 @@
       "change": "48c2e017c8b4a3c2518fe8485f0dc10405f2e98d17555c95d6aac35f364009e5"
     },
     "question/mcq-0f26d680a9e547202e974f06": {
-      "issue": "cover-18/clinical-decision-mcq-0f26d680a9e547202e974f06",
-      "change": "a7b1e95956fa2a64fd810d4536a07566a873376733f8600cda9ec649c46107a8"
+      "issue": "unpark3-p005#1",
+      "change": "3be49fa180b0d16bc80be2305415f8b280b793aa848ddb3e2e7f8161e154972d"
     },
     "question/mcq-10df7b76df38a9f088ca263b": {
       "issue": "parked-unchecked-16.12.2026",
@@ -172890,8 +172722,8 @@
       "change": "021b7c9d690b965c9fe6232ccc6242d53e56fec282c070aebbdc098e328def3a"
     },
     "question/mcq-4326a9fd491a4053b9910ae4": {
-      "issue": "B6-reviewed-mcq-4326a9fd491a4053b9910ae4",
-      "change": "9a2d461922368b9468e88f4eaf3c0e6c7c25b676b3c526e81cc65c4591354503"
+      "issue": "unpark3-p005#2",
+      "change": "19a0f6507604fb88a3c53565e664e5f71a19eb1fffa49c352c999236d277be2a"
     },
     "question/mcq-466122170df1c2890b1355b3": {
       "issue": "cover-15/clinical-decision-mcq-466122170df1c2890b1355b3",
@@ -184222,12 +184054,12 @@
       "change": "e5d8d7d085871886e6cf74b720cb1ade2f1448c6c071982e8d7c8d7e3e9ae1f6"
     },
     "question/mcq-5c169d916a8bf5757e5e1b31": {
-      "issue": "B6-reviewed-mcq-5c169d916a8bf5757e5e1b31",
-      "change": "741f8c0e333bf40ce70f3d84d583c15f704a1b23d32b2073061822982292d439"
+      "issue": "unpark3-p005#3",
+      "change": "2753e7a4b80ea4b7645202069c189bd0417157f3c7b2f42315c7f93de3fb1f22"
     },
     "question/mcq-bd3cafe99c31f9fec3a91125": {
-      "issue": "B6-reviewed-mcq-bd3cafe99c31f9fec3a91125",
-      "change": "dbaf50ff61067da594eb3a3e30fd8ebfae8ecb5155fd9fa57e65e0624d26e70f"
+      "issue": "unpark3-p005#5",
+      "change": "19259da0d61f45e7244e1f24d0804f1649a20cda349ede81757a51e21ce0f9fc"
     },
     "question/mcq-21c2b726fcf9ec597652ab71": {
       "issue": "B6-reviewed-mcq-21c2b726fcf9ec597652ab71",
@@ -188306,8 +188138,8 @@
       "change": "88e63c48f2b82988cd1d49a91a4b338b85316f8d905e819c3aa4350b080bc8e5"
     },
     "question/mcq-a2cc06f4ec7abef33d3db8ff": {
-      "issue": "B8-mcq-a2cc06f4ec7abef33d3db8ff",
-      "change": "9eea924e24707c1a375d809179a99aabea74d091847a0e162283380e625e19bf"
+      "issue": "unpark3-p005#4",
+      "change": "3b922751d9167bb95d739eaef49a9e72c47181c106f55ad2a17cb169756d66fc"
     },
     "question/mcq-f510caebdca49bb0007aa350": {
       "issue": "B8-mcq-f510caebdca49bb0007aa350",
