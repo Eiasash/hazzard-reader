@@ -28869,7 +28869,7 @@
     },
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Its one fresh draft under the current standard failed the key-blind test: the key stood out by form and one distractor was dead. 18.12.2026"
   },
   {
     "id": "mcq-27cadf3e39a9e3b7070f768a",
@@ -32787,20 +32787,20 @@
     "id": "mcq-128e49cd60a18dd603a134ce",
     "sourceIndex": 498,
     "kind": "practice",
-    "q": "A 78-year-old woman weighing 108 kg is brought to a district emergency department 2 hours 35 minutes after witnessed onset of dense left hemiparesis and neglect. Her blood pressure is 170/94 mm Hg. Computed tomography excludes hemorrhage and extensive infarction. Angiography shows occlusion of the first segment of the right middle cerebral artery. She is eligible for intravenous reperfusion, and transfer for thrombectomy has been arranged. Which tenecteplase order should accompany the transfer plan?",
+    "q": "A 78-year-old woman arrives 2 hours after sudden dense left hemiplegia and neglect. She was transfused for a bleeding duodenal ulcer 18 days ago. Blood pressure is 170/94 mm Hg. Computed tomography is unremarkable; angiography shows proximal right middle cerebral artery occlusion. What is the best acute management?",
     "o": [
-      "Give 27 mg as a bolus",
-      "Give 43.2 mg as a bolus",
-      "Give 25 mg as a bolus",
-      "Withhold it for thrombectomy"
+      "Intravenous tenecteplase, then thrombectomy",
+      "Thrombectomy without intravenous thrombolysis",
+      "Aspirin without either reperfusion therapy",
+      "Hemicraniectomy without either reperfusion therapy"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**An eligible patient with proximal arterial occlusion within 4.5 hours should receive thrombolysis before thrombectomy. Tenecteplase is given at 0.25 mg/kg up to 25 mg.**\n\n**A. Give 27 mg as a bolus.** Multiplication by 0.25 mg/kg gives this amount before the maximum is applied.\n**B. Give 43.2 mg as a bolus.** This applies the 0.40 mg/kg regimen, which is discouraged in acute ischemic stroke.\n**C. Give 25 mg as a bolus.** At 108 kg the calculated 27 mg exceeds the 25 mg maximum for stroke.\n**D. Withhold it for thrombectomy.** A planned intervention does not replace intravenous thrombolysis for an eligible patient within 4.5 hours.\n\nTrap: The 27 mg bolus uses the correct weight multiplier, but it overlooks the 25 mg ceiling.\n\nReference · Hazzard 8e, ch. 62, p. 968 and Harrison 22e, p. 3441, Table 438-1, Alamowitch et al., European Stroke Organisation tenecteplase recommendation, European Stroke Journal 2023, abstract.",
-    "ref": "Hazzard 8e, ch. 62, p. 968 and Harrison 22e, p. 3441, Table 438-1, Alamowitch et al., European Stroke Organisation tenecteplase recommendation, European Stroke Journal 2023, abstract",
+    "explanation": "**Gastrointestinal bleeding 18 days ago falls within the 21-day exclusion for intravenous thrombolysis, while her early proximal middle cerebral artery occlusion still calls for mechanical thrombectomy.**\n\n**A. Intravenous tenecteplase, then thrombectomy.** This would be right if the ulcer had bled more than 21 days ago. A bleed 18 days ago excludes tenecteplase.\n**B. Thrombectomy without intravenous thrombolysis.** Thrombectomy improves outcomes in middle cerebral artery occlusion within 6 hours of onset and can be used when thrombolytic drugs are contraindicated. She is 2 hours from onset.\n**C. Aspirin without either reperfusion therapy.** Aspirin is an option for a minor, nondisabling stroke. Dense hemiplegia with a proximal arterial occlusion is disabling and warrants reperfusion.\n**D. Hemicraniectomy without either reperfusion therapy.** Hemicraniectomy treats dangerous brain swelling after a large infarct and still benefits older patients. It would apply if swelling caused neurological deterioration, whereas her early imaging is unremarkable.\n\nTrap: Intravenous tenecteplase followed by thrombectomy is the usual plan for this occlusion, but gastrointestinal bleeding excludes the drug for 21 days, longer than the 14 days applied to major surgery.\n\nReference · Harrison 22e, Ch. 438, p. 3441, Table 438-1; Hazzard 8e, ch. 62, p. 968.",
+    "ref": "Harrison 22e, Ch. 438, p. 3441, Table 438-1; Hazzard 8e, ch. 62, p. 968",
     "images": [],
     "topic": 20,
     "law": false,
@@ -32812,34 +32812,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give 27 mg as a bolus.** Multiplication by 0.25 mg/kg gives this amount before the maximum is applied."
+          "body": ". Intravenous tenecteplase, then thrombectomy.** This would be right if the ulcer had bled more than 21 days ago. A bleed 18 days ago excludes tenecteplase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give 43.2 mg as a bolus.** This applies the 0.40 mg/kg regimen, which is discouraged in acute ischemic stroke."
+          "body": ". Thrombectomy without intravenous thrombolysis.** Thrombectomy improves outcomes in middle cerebral artery occlusion within 6 hours of onset and can be used when thrombolytic drugs are contraindicated. She is 2 hours from onset."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give 25 mg as a bolus.** At 108 kg the calculated 27 mg exceeds the 25 mg maximum for stroke."
+          "body": ". Aspirin without either reperfusion therapy.** Aspirin is an option for a minor, nondisabling stroke. Dense hemiplegia with a proximal arterial occlusion is disabling and warrants reperfusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withhold it for thrombectomy.** A planned intervention does not replace intravenous thrombolysis for an eligible patient within 4.5 hours."
+          "body": ". Hemicraniectomy without either reperfusion therapy.** Hemicraniectomy treats dangerous brain swelling after a large infarct and still benefits older patients. It would apply if swelling caused neurological deterioration, whereas her early imaging is unremarkable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An eligible patient with proximal arterial occlusion within 4.5 hours should receive thrombolysis before thrombectomy. Tenecteplase is given at 0.25 mg/kg up to 25 mg.**\n"
+        "text": "**Gastrointestinal bleeding 18 days ago falls within the 21-day exclusion for intravenous thrombolysis, while her early proximal middle cerebral artery occlusion still calls for mechanical thrombectomy.**\n"
       },
       {
         "options": [
@@ -32862,21 +32862,19 @@
         ]
       },
       {
-        "text": "\nTrap: The 27 mg bolus uses the correct weight multiplier, but it overlooks the 25 mg ceiling.\n\nReference · Hazzard 8e, ch. 62, p. 968 and Harrison 22e, p. 3441, Table 438-1, Alamowitch et al., European Stroke Organisation tenecteplase recommendation, European Stroke Journal 2023, abstract."
+        "text": "\nTrap: Intravenous tenecteplase followed by thrombectomy is the usual plan for this occlusion, but gastrointestinal bleeding excludes the drug for 21 days, longer than the 14 days applied to major surgery.\n\nReference · Harrison 22e, Ch. 438, p. 3441, Table 438-1; Hazzard 8e, ch. 62, p. 968."
       }
     ],
     "sourceOptionOrder": true,
     "content_changed": true,
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
-      "locator": "Hazzard 8e, ch. 62, p. 968 and Harrison 22e, p. 3441, Table 438-1, Alamowitch et al., European Stroke Organisation tenecteplase recommendation, European Stroke Journal 2023, abstract",
+      "locator": "Harrison 22e, Ch. 438, p. 3441, Table 438-1; Hazzard 8e, ch. 62, p. 968",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "changedAt": "2026-12-18T10:53:29+00:00"
+    }
   },
   {
     "id": "mcq-66840041ca1251fd06ed0353",
@@ -33159,59 +33157,59 @@
     "id": "mcq-25aee1b1318022a61b08a2b1",
     "sourceIndex": 502,
     "kind": "practice",
-    "q": "A 77-year-old man is reviewed on the stroke unit 19 hours after intravenous alteplase for disabling hemiparesis. Computed tomography performed for a headache at hour 8 showed no hemorrhage. The pain resolved and his National Institutes of Health Stroke Scale score has improved from 9 to 2. Blood pressure is steady at 178/104 mm Hg. He still needs assistance to walk and wears pneumatic compression sleeves. Which order should the team enter now?",
+    "q": "A 77-year-old man on the stroke unit received tenecteplase 3 hours ago for right-sided weakness, which began to improve. The weakness has now worsened again, and blood pressure has risen from 168/96 to 194/112 mm Hg. What is the best next step?",
     "o": [
-      "Begin subcutaneous heparin now",
-      "Arrange a 24-hour brain scan",
-      "Start intravenous nicardipine",
-      "Give dual antiplatelets for 21 days"
+      "Give intravenous nicardipine to lower the pressure",
+      "Obtain emergency computed tomography angiography",
+      "Obtain emergency noncontrast computed tomography",
+      "Give intravenous mannitol to reduce brain swelling"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
-    "t": "Hazzard",
-    "explanation": "**After thrombolysis, a negative early scan does not replace the 24-hour check for bleeding. Routine antithrombotic treatment waits for that result.**\n\n**A. Begin subcutaneous heparin now.** Limited mobility warrants thrombosis prevention, which his compression sleeves provide. Drug prophylaxis generally waits for the 24-hour scan.\n**B. Arrange a 24-hour brain scan.** The hour 8 scan addressed a headache, but scheduled surveillance is still due at 24 hours.\n**C. Start intravenous nicardipine.** His readings remain below both limits of 180/105 mm Hg. An infusion is useful if pressure rises above the target.\n**D. Give dual antiplatelets for 21 days.** The 21-day course of aspirin and clopidogrel for minor stroke applies to patients who did not receive thrombolysis. A score of 2 after reperfusion does not put him in that group.\n\nTrap: Subcutaneous heparin seems reasonable after a clear scan, but the scan at hour 8 preceded the required safety assessment at 24 hours.\n\nReference · Hazzard 8e, ch. 62, pp. 969–971 and Harrison 22e, pp. 3440–3441, 3443, Table 438-1.",
-    "ref": "Hazzard 8e, ch. 62, pp. 969–971 and Harrison 22e, pp. 3440–3441, 3443, Table 438-1",
+    "t": "Harrison",
+    "explanation": "**After thrombolysis, a new neurologic decline calls for emergency brain reimaging to look for hemorrhage. A rise in blood pressure does not account for the worsening well enough to postpone this.**\n\n**A. Give intravenous nicardipine to lower the pressure.** His pressure is above 185/110 mm Hg and needs control, but lowering it does not explain the returning weakness. This would be the next step if the pressure rose while his strength kept improving.\n**B. Obtain emergency computed tomography angiography.** Angiography looks for a large artery occlusion that thrombectomy could treat. It would be the next step if a new noncontrast scan had already shown no hemorrhage.\n**C. Obtain emergency noncontrast computed tomography.** Neurologic decline after a plasminogen activator requires emergent reimaging. A noncontrast scan looks for hemorrhage, which clinical findings cannot reliably separate from ischemia.\n**D. Give intravenous mannitol to reduce brain swelling.** Mannitol is used for cerebral edema, which peaks on the second or third day. It would fit a later decline with imaging that showed a large, swollen infarct.\n\nTrap: Giving intravenous nicardipine to lower the pressure looks urgent at 194/112 mm Hg, but the returning weakness is a neurologic decline that needs brain imaging at once.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1.",
+    "ref": "Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1",
     "images": [],
     "topic": 20,
     "law": false,
-    "chapter": "62",
-    "chapterTitle": "CEREBROVASCULAR DISEASE",
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
     "sourceType": "Hazzard practice",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin subcutaneous heparin now.** Limited mobility warrants thrombosis prevention, which his compression sleeves provide. Drug prophylaxis generally waits for the 24-hour scan."
+          "body": ". Give intravenous nicardipine to lower the pressure.** His pressure is above 185/110 mm Hg and needs control, but lowering it does not explain the returning weakness. This would be the next step if the pressure rose while his strength kept improving."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange a 24-hour brain scan.** The hour 8 scan addressed a headache, but scheduled surveillance is still due at 24 hours."
+          "body": ". Obtain emergency computed tomography angiography.** Angiography looks for a large artery occlusion that thrombectomy could treat. It would be the next step if a new noncontrast scan had already shown no hemorrhage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start intravenous nicardipine.** His readings remain below both limits of 180/105 mm Hg. An infusion is useful if pressure rises above the target."
+          "body": ". Obtain emergency noncontrast computed tomography.** Neurologic decline after a plasminogen activator requires emergent reimaging. A noncontrast scan looks for hemorrhage, which clinical findings cannot reliably separate from ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give dual antiplatelets for 21 days.** The 21-day course of aspirin and clopidogrel for minor stroke applies to patients who did not receive thrombolysis. A score of 2 after reperfusion does not put him in that group."
+          "body": ". Give intravenous mannitol to reduce brain swelling.** Mannitol is used for cerebral edema, which peaks on the second or third day. It would fit a later decline with imaging that showed a large, swollen infarct."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After thrombolysis, a negative early scan does not replace the 24-hour check for bleeding. Routine antithrombotic treatment waits for that result.**\n"
+        "text": "**After thrombolysis, a new neurologic decline calls for emergency brain reimaging to look for hemorrhage. A rise in blood pressure does not account for the worsening well enough to postpone this.**\n"
       },
       {
         "options": [
@@ -33234,20 +33232,18 @@
         ]
       },
       {
-        "text": "\nTrap: Subcutaneous heparin seems reasonable after a clear scan, but the scan at hour 8 preceded the required safety assessment at 24 hours.\n\nReference · Hazzard 8e, ch. 62, pp. 969–971 and Harrison 22e, pp. 3440–3441, 3443, Table 438-1."
+        "text": "\nTrap: Giving intravenous nicardipine to lower the pressure looks urgent at 194/112 mm Hg, but the returning weakness is a neurologic decline that needs brain imaging at once.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
-      "locator": "Hazzard 8e, ch. 62, pp. 969–971 and Harrison 22e, pp. 3440–3441, 3443, Table 438-1",
+      "locator": "Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "changedAt": "2026-12-18T10:53:29+00:00"
+    }
   },
   {
     "id": "mcq-9f8d7037088960a8ef814358",
@@ -45730,20 +45726,20 @@
     "id": "mcq-5f7d0f91fb93252ece4cd37e",
     "sourceIndex": 638,
     "kind": "practice",
-    "q": "A 71-year-old woman woke 2 days ago with a painless, near-complete loss of hearing in her right ear and ringing on that side. Otoscopy shows a normal canal and eardrum with no middle-ear fluid. Her left ear hears normally. What is the most appropriate next step?",
+    "q": "A 74-year-old woman woke yesterday hearing poorly in her right ear. Otoscopy shows soft wax filling about half of that canal; the eardrum seen beyond it looks normal. What is the most appropriate next step?",
     "o": [
-      "Hearing aid fitting for the right ear within 4 weeks",
-      "Decongestant trial for 7 days, then reassessment",
-      "Repeat audiometry in 6 weeks to confirm the loss",
-      "Otolaryngology assessment within 3 days of onset"
+      "Removal of the cerumen today",
+      "Referral to otolaryngology today",
+      "Referral to audiology today",
+      "Treatment for otitis media today"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
-    "t": "Hazzard",
-    "explanation": "**Sudden painless one-ear hearing loss without a conductive cause suggests sudden sensorineural hearing loss, which needs otolaryngology assessment within 3 days, because early glucocorticoids may improve recovery.** Age-related loss, by contrast, progresses gradually in both ears.\n\n**A. Hearing aid fitting for the right ear within 4 weeks.** A hearing aid manages established loss; fitting it now forgoes the early window in which glucocorticoids may improve hearing recovery.\n**B. Decongestant trial for 7 days, then reassessment.** Decongestants target eustachian-tube dysfunction with middle-ear effusion, but her otoscopy shows no effusion or other conductive cause.\n**C. Repeat audiometry in 6 weeks to confirm the loss.** Waiting that long for repeat testing delays the urgent specialist evaluation, ideally within 3 days after onset, and so delays earlier diagnosis and intervention with glucocorticoids, which may improve the chances of hearing recovery.\n**D. Otolaryngology assessment within 3 days of onset.** Sudden sensorineural loss is one of the few forms needing urgent otolaryngology review, ideally within 3 days of onset.\n\nTrap: Repeat audiometry in 6 weeks tempts as a way to confirm the loss, but sudden sensorineural loss needs otolaryngology review within 3 days for possible glucocorticoids.\n\nReference · Hazzard 8e, p. 490; Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1.",
-    "ref": "Hazzard 8e, p. 490; Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1",
+    "t": "Lin, Age-Related Hearing Loss, N Engl J Med 2024",
+    "explanation": "**Sudden hearing loss in one ear without an explaining conductive cause needs otolaryngology evaluation, ideally within 3 days of onset. Wax filling half the canal does not explain it.**\n\n**A. Removal of the cerumen today.** Cerumen affects sound conduction when it completely obstructs the canal, and hers fills about half. This would be right if the wax blocked the entire canal.\n**B. Referral to otolaryngology today.** Overnight loss without a conductive cause suggests sudden sensorineural hearing loss. Referral now allows evaluation within 3 days of onset, and earlier diagnosis and glucocorticoid treatment may improve recovery.\n**C. Referral to audiology today.** Audiology confirms hearing loss, but her sudden loss needs urgent medical specialist evaluation. This route would suit gradual hearing loss in both ears without other concerning findings.\n**D. Treatment for otitis media today.** Her eardrum looks normal, so a middle-ear cause is not shown. This would be right for acute ear pain and fullness with an upper respiratory infection and matching eardrum changes.\n\nTrap: Removal of the cerumen tempts because wax is visible, but wax filling about half the canal is not the complete obstruction that would explain her loss.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1",
+    "ref": "Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1",
     "images": [],
     "topic": 37,
     "law": false,
@@ -45755,34 +45751,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hearing aid fitting for the right ear within 4 weeks.** A hearing aid manages established loss; fitting it now forgoes the early window in which glucocorticoids may improve hearing recovery."
+          "body": ". Removal of the cerumen today.** Cerumen affects sound conduction when it completely obstructs the canal, and hers fills about half. This would be right if the wax blocked the entire canal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decongestant trial for 7 days, then reassessment.** Decongestants target eustachian-tube dysfunction with middle-ear effusion, but her otoscopy shows no effusion or other conductive cause."
+          "body": ". Referral to otolaryngology today.** Overnight loss without a conductive cause suggests sudden sensorineural hearing loss. Referral now allows evaluation within 3 days of onset, and earlier diagnosis and glucocorticoid treatment may improve recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat audiometry in 6 weeks to confirm the loss.** Waiting that long for repeat testing delays the urgent specialist evaluation, ideally within 3 days after onset, and so delays earlier diagnosis and intervention with glucocorticoids, which may improve the chances of hearing recovery."
+          "body": ". Referral to audiology today.** Audiology confirms hearing loss, but her sudden loss needs urgent medical specialist evaluation. This route would suit gradual hearing loss in both ears without other concerning findings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Otolaryngology assessment within 3 days of onset.** Sudden sensorineural loss is one of the few forms needing urgent otolaryngology review, ideally within 3 days of onset."
+          "body": ". Treatment for otitis media today.** Her eardrum looks normal, so a middle-ear cause is not shown. This would be right for acute ear pain and fullness with an upper respiratory infection and matching eardrum changes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Sudden painless one-ear hearing loss without a conductive cause suggests sudden sensorineural hearing loss, which needs otolaryngology assessment within 3 days, because early glucocorticoids may improve recovery.** Age-related loss, by contrast, progresses gradually in both ears.\n"
+        "text": "**Sudden hearing loss in one ear without an explaining conductive cause needs otolaryngology evaluation, ideally within 3 days of onset. Wax filling half the canal does not explain it.**\n"
       },
       {
         "options": [
@@ -45805,20 +45801,18 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat audiometry in 6 weeks tempts as a way to confirm the loss, but sudden sensorineural loss needs otolaryngology review within 3 days for possible glucocorticoids.\n\nReference · Hazzard 8e, p. 490; Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1."
+        "text": "\nTrap: Removal of the cerumen tempts because wax is visible, but wax filling about half the canal is not the complete obstruction that would explain her loss.\n\nReference · Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1"
       }
     ],
     "sourceChecked": {
-      "release": "v739",
-      "route": "fix78-harden",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 34; Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512",
-      "locator": "Hazzard p. 490; NEJM 2024 pp. 1506–1508, Table 1",
+      "locator": "Lin, Age-Related Hearing Loss, N Engl J Med 2024, pp. 1506–1508, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:54:47+00:00"
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-24929347c42da5c18dc20d1b",
@@ -59947,20 +59941,20 @@
     "id": "mcq-0d3ff64837468b8681ddccff",
     "sourceIndex": 791,
     "kind": "practice",
-    "q": "A 74-year-old woman with stage II breast cancer is offered 4 months of adjuvant anthracycline-based chemotherapy. She fell once in the past 6 months, says her health somewhat limits her walking, and has someone available for good advice most of the time. Hemoglobin and liver tests are normal. On the breast cancer-specific Cancer and Aging Research Group score, what is her risk of severe chemotherapy toxicity?",
+    "q": "An 84-year-old woman has a hormone receptor-positive tumor confined to one breast. Her comorbidities make anesthesia contraindicated. On an aromatase inhibitor, the tumor shrank from 4 cm to 2 cm and has since been unchanged for 4 months. Which treatment should be considered now?",
     "o": [
-      "Low risk, with a total of 5 points",
-      "Intermediate risk, with a total of 8 points",
-      "High risk, with a total of 15 points",
-      "Intermediate risk, with a total of 11 points"
+      "Surgical excision of the lesion",
+      "Radiation therapy to the lesion",
+      "Chemotherapy with a single drug",
+      "A cyclin-dependent kinase 4/6 inhibitor"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Her breast cancer-specific Cancer and Aging Research Group (CARG-BC) score is 15, and 12 points or more means high risk of severe chemotherapy toxicity.** Points: stage II disease 3, an anthracycline 1, planned treatment longer than 3 months 4, a fall in the past 6 months 4 and limited walking 3; low hemoglobin, abnormal liver tests and limited support each add 3.\n\n**A. Low risk, with a total of 5 points.** Five points would be low risk (0 to 5), but stage II disease, a planned course longer than 3 months and her fall already give 11 points.\n**B. Intermediate risk, with a total of 8 points.** Eight points leaves out her fall (4 points) and her limited walking (3 points), and her real total is 15.\n**C. High risk, with a total of 15 points.** Stage II disease (3), an anthracycline (1), treatment longer than 3 months (4), a fall (4) and limited walking (3) total 15, above the high-risk threshold of 12.\n**D. Intermediate risk, with a total of 11 points.** Eleven points is the top of the intermediate band (6 to 11) and leaves out her limited walking (3 points) and the anthracycline (1 point).\n\nTrap: Intermediate risk with 11 points tempts if the limited walking and the anthracycline point are missed, but her total of 15 crosses the high-risk threshold of 12.\n\nReference · Hazzard 8e, ch. 89, pp. 1402–1403.",
-    "ref": "Hazzard 8e, pp. 1402–1403",
+    "explanation": "**When comorbidity precludes surgery and shrinkage on endocrine therapy has reached its maximum, radiation therapy should be considered to prolong local tumor control.**\n\n**A. Surgical excision of the lesion.** Her comorbidities make anesthesia contraindicated. Surgery would be the choice for a resectable localized tumor in a woman who was not extremely frail, did not have dramatically reduced life expectancy and could be anesthetized.\n**B. Radiation therapy to the lesion.** Surgery is precluded and the tumor has stopped shrinking, which is the point to consider radiation. It aims to extend local control, which on endocrine therapy usually lasts 18 to 24 months.\n**C. Chemotherapy with a single drug.** Her tumor is confined to the breast and has responded to endocrine therapy. Chemotherapy would fit if the disease became refractory to endocrine therapy, or if life-threatening or rapidly progressive visceral disease appeared.\n**D. A cyclin-dependent kinase 4/6 inhibitor.** Its combination with an aromatase inhibitor is described for hormone receptor-positive metastatic disease, and her tumor is confined to the breast. It would fit if staging showed metastases that were not rapidly progressive or life-threatening.\n\nTrap: Surgical excision of the lesion tempts because a 2 cm mass remains and surgery is the usual treatment for a localized tumor, but her comorbidities make anesthesia contraindicated.\n\nReference · Hazzard 8e, ch. 89, pp. 1402–1403.",
+    "ref": "Hazzard 8e, ch. 89, pp. 1402–1403",
     "images": [],
     "topic": 26,
     "law": false,
@@ -59969,46 +59963,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v738",
-      "route": "fix78-harden",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 89",
-      "locator": "pp. 1402–1403, Table 89-3",
+      "locator": "Hazzard 8e, ch. 89, pp. 1402–1403",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low risk, with a total of 5 points.** Five points would be low risk (0 to 5), but stage II disease, a planned course longer than 3 months and her fall already give 11 points."
+          "body": ". Surgical excision of the lesion.** Her comorbidities make anesthesia contraindicated. Surgery would be the choice for a resectable localized tumor in a woman who was not extremely frail, did not have dramatically reduced life expectancy and could be anesthetized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intermediate risk, with a total of 8 points.** Eight points leaves out her fall (4 points) and her limited walking (3 points), and her real total is 15."
+          "body": ". Radiation therapy to the lesion.** Surgery is precluded and the tumor has stopped shrinking, which is the point to consider radiation. It aims to extend local control, which on endocrine therapy usually lasts 18 to 24 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High risk, with a total of 15 points.** Stage II disease (3), an anthracycline (1), treatment longer than 3 months (4), a fall (4) and limited walking (3) total 15, above the high-risk threshold of 12."
+          "body": ". Chemotherapy with a single drug.** Her tumor is confined to the breast and has responded to endocrine therapy. Chemotherapy would fit if the disease became refractory to endocrine therapy, or if life-threatening or rapidly progressive visceral disease appeared."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intermediate risk, with a total of 11 points.** Eleven points is the top of the intermediate band (6 to 11) and leaves out her limited walking (3 points) and the anthracycline (1 point)."
+          "body": ". A cyclin-dependent kinase 4/6 inhibitor.** Its combination with an aromatase inhibitor is described for hormone receptor-positive metastatic disease, and her tumor is confined to the breast. It would fit if staging showed metastases that were not rapidly progressive or life-threatening."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Her breast cancer-specific Cancer and Aging Research Group (CARG-BC) score is 15, and 12 points or more means high risk of severe chemotherapy toxicity.** Points: stage II disease 3, an anthracycline 1, planned treatment longer than 3 months 4, a fall in the past 6 months 4 and limited walking 3; low hemoglobin, abnormal liver tests and limited support each add 3.\n"
+        "text": "**When comorbidity precludes surgery and shrinkage on endocrine therapy has reached its maximum, radiation therapy should be considered to prolong local tumor control.**\n"
       },
       {
         "options": [
@@ -60031,12 +60025,10 @@
         ]
       },
       {
-        "text": "\nTrap: Intermediate risk with 11 points tempts if the limited walking and the anthracycline point are missed, but her total of 15 crosses the high-risk threshold of 12.\n\nReference · Hazzard 8e, ch. 89, pp. 1402–1403."
+        "text": "\nTrap: Surgical excision of the lesion tempts because a 2 cm mass remains and surgery is the usual treatment for a localized tumor, but her comorbidities make anesthesia contraindicated.\n\nReference · Hazzard 8e, ch. 89, pp. 1402–1403."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-b8cb18ee3b16ba3d45ce7e85",
@@ -65279,59 +65271,59 @@
     "id": "mcq-1c41bd6a784295d55f4c2596",
     "sourceIndex": 848,
     "kind": "practice",
-    "q": "An 80-year-old woman walks 4 km a day, runs her own household and takes one drug for hypertension. She asks whether a first screening test for colorectal cancer, whose benefit takes about 10 years to appear, is worthwhile. A resident points out that female life expectancy at birth in Israel is about 86 years and that her mother died at 87. Which estimate of her remaining years should guide the decision?",
+    "q": "An 80-year-old woman with treated hypertension asks about a first colorectal cancer screening test. She walks 4 km briskly every day. Which estimate of her remaining years should guide the decision?",
     "o": [
-      "About 6 years, as life expectancy at birth suggests",
-      "About 13 years, as for the fitter women of her age",
-      "About 9 years, as for the average woman of her age",
-      "About 7 years, as her mother's age at death suggests"
+      "About 13 years",
+      "About 9 years",
+      "About 5 years",
+      "About 18 years"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Judge a preventive test by the years a patient is likely to have left at her present age and health, not by life expectancy at birth, which averages in everyone who died younger.** Women keep their survival advantage at every age: of women aged 80, about half live at least 9 more years and a quarter more than 13.\n\n**A. About 6 years, as life expectancy at birth suggests.** Subtracting 80 from 86 gives 6 years, but life expectancy at birth averages in everyone who died younger and underestimates what an 80-year-old woman has left.\n**B. About 13 years, as for the fitter women of her age.** She walks 4 km a day, is independent and has one mild condition, so she is likely to outlive the average woman of 80, and an estimate near 13 years exceeds the 10 years the test needs.\n**C. About 9 years, as for the average woman of her age.** Half of women aged 80 live at least 9 more years, but that midpoint includes women with heart failure, dementia and dependence, and her function and few illnesses place her well above it.\n**D. About 7 years, as her mother's age at death suggests.** Subtracting 80 from 87 gives 7 years, yet genes explain only about 15% to 20% of lifespan variation and her mother's generation lived in a different health environment.\n\nTrap: About 9 years for the average woman of her age tempts because it is the right kind of estimate, counted from her present age, but it ignores her excellent function and would turn a worthwhile test into a close call.\n\nReference · Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026.",
-    "ref": "Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026",
+    "explanation": "**Estimate remaining years from age, sex and health compared with peers: an 80-year-old woman who is clearly fitter than average belongs near the upper quarter, about 13 years.**\n\n**A. About 13 years.** A quarter of women aged 80 live more than 13 years, and walking 4 km briskly every day suggests she is likely to be among them. This is above the 10-year life expectancy under which colorectal screening is advised against.\n**B. About 9 years.** Half of women aged 80 live at least 9 more years, so this suits average health for her age. Her brisk daily walking places her above that.\n**C. About 5 years.** A quarter of women aged 80 live 5 years or less, which describes those in the poorest health. It would fit if she were limited by severe heart or lung disease.\n**D. About 18 years.** This is the upper-quarter figure for women aged 75. It would fit an equally fit woman of that age.\n\nTrap: About 9 years tempts because it is the midpoint for women aged 80, but it ignores that her exercise capacity marks her as fitter than average.\n\nReference · Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2.",
+    "ref": "Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2",
     "images": [],
-    "topic": 1,
+    "topic": 44,
     "law": false,
-    "chapter": "5",
-    "chapterTitle": "Sex Differences in Health and Longevity",
+    "chapter": "11",
+    "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 6 years, as life expectancy at birth suggests.** Subtracting 80 from 86 gives 6 years, but life expectancy at birth averages in everyone who died younger and underestimates what an 80-year-old woman has left."
+          "body": ". About 13 years.** A quarter of women aged 80 live more than 13 years, and walking 4 km briskly every day suggests she is likely to be among them. This is above the 10-year life expectancy under which colorectal screening is advised against."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About 13 years, as for the fitter women of her age.** She walks 4 km a day, is independent and has one mild condition, so she is likely to outlive the average woman of 80, and an estimate near 13 years exceeds the 10 years the test needs."
+          "body": ". About 9 years.** Half of women aged 80 live at least 9 more years, so this suits average health for her age. Her brisk daily walking places her above that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About 9 years, as for the average woman of her age.** Half of women aged 80 live at least 9 more years, but that midpoint includes women with heart failure, dementia and dependence, and her function and few illnesses place her well above it."
+          "body": ". About 5 years.** A quarter of women aged 80 live 5 years or less, which describes those in the poorest health. It would fit if she were limited by severe heart or lung disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 7 years, as her mother's age at death suggests.** Subtracting 80 from 87 gives 7 years, yet genes explain only about 15% to 20% of lifespan variation and her mother's generation lived in a different health environment."
+          "body": ". About 18 years.** This is the upper-quarter figure for women aged 75. It would fit an equally fit woman of that age."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Judge a preventive test by the years a patient is likely to have left at her present age and health, not by life expectancy at birth, which averages in everyone who died younger.** Women keep their survival advantage at every age: of women aged 80, about half live at least 9 more years and a quarter more than 13.\n"
+        "text": "**Estimate remaining years from age, sex and health compared with peers: an 80-year-old woman who is clearly fitter than average belongs near the upper quarter, about 13 years.**\n"
       },
       {
         "options": [
@@ -65354,20 +65346,18 @@
         ]
       },
       {
-        "text": "\nTrap: About 9 years for the average woman of her age tempts because it is the right kind of estimate, counted from her present age, but it ignores her excellent function and would turn a worthwhile test into a close call.\n\nReference · Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026."
+        "text": "\nTrap: About 9 years tempts because it is the midpoint for women aged 80, but it ignores that her exercise capacity marks her as fitter than average.\n\nReference · Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2."
       }
     ],
     "sourceChecked": {
-      "release": "v759",
-      "route": "fix78-harden",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1, Ch. 5 and Ch. 11; Israel Central Bureau of Statistics",
-      "locator": "Ch. 1, p. 17; Ch. 5, pp. 83–84; Ch. 11, pp. 159, 163; press release 344/2026",
+      "locator": "Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T04:09:19+02:00"
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-f30028539307c40ad42d8153",
@@ -138293,20 +138283,20 @@
     "id": "mcq-bb6e805087c5876543ba01e2",
     "sourceIndex": 1635,
     "kind": "practice",
-    "q": "An 80-year-old with moderate dementia has early fluctuations, spontaneous rigidity and distressing daytime visions of children despite environmental measures. Donepezil caused reproducible gastrointestinal intolerance. He has never tried another cognitive drug. Which alternative should be offered next for cognition and the visions?",
+    "q": "A 79-year-old man has taken levodopa for slowness and rigidity for 9 years. For 6 months his attention has fluctuated, he has seen strangers indoors, and he can no longer manage his money. What is the most likely diagnosis?",
     "o": [
-      "Galantamine",
-      "Memantine",
-      "Rivastigmine",
-      "Pimavanserin"
+      "Dementia with Lewy bodies",
+      "Alzheimer disease dementia",
+      "Multiple system atrophy",
+      "Parkinson disease dementia"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The syndrome suggests dementia with Lewy bodies. Rivastigmine remains a preferred treatment when donepezil is poorly tolerated.**\n\n**A. Galantamine.** This alternative is reserved for intolerance to both preferred inhibitors, whereas he has tried just one.\n**B. Memantine.** This is considered when cholinesterase inhibitors cannot be tolerated or are contraindicated, and another preferred agent remains available.\n**C. Rivastigmine.** Cholinesterase inhibition can improve visual hallucinations as well as cognition in this syndrome.\n**D. Pimavanserin.** A serotonergic approach to psychosis does not replace first-line cognitive treatment for this syndrome.\n\nTrap: Galantamine is a plausible substitute after gastrointestinal symptoms, but intolerance of both preferred drugs is the relevant criterion.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984. McKeith et al., Neurology 2017, Neuropsychiatric symptoms and NICE NG97, recommendations 1.5.10–1.5.13, PDF p. 26.",
-    "ref": "Hazzard 8e, ch. 63, pp. 983–984. McKeith et al., Neurology 2017, Neuropsychiatric symptoms and NICE NG97, recommendations 1.5.10–1.5.13, PDF p. 26",
+    "explanation": "**Dementia that begins years after motor disease is well established points to Parkinson disease dementia, even when attention fluctuates and visual hallucinations occur.**\n\n**A. Dementia with Lewy bodies.** Its research criteria require cognitive symptoms to predate parkinsonism by 12 months, whereas his motor symptoms came years earlier. It would fit if cognitive decline had come first by that margin.\n**B. Alzheimer disease dementia.** Visual hallucinations in Alzheimer disease are seen with more advanced illness, whereas his accompany a recent decline. It would fit a memory-led decline without years of earlier motor symptoms.\n**C. Multiple system atrophy.** This should be considered when acted-out dreams accompany severe autonomic symptoms. His presentation is instead long-standing motor disease followed by dementia.\n**D. Parkinson disease dementia.** His slowness and rigidity were established for 9 years before attention and daily function declined. In this disorder, cognition typically deteriorates years to decades after the motor symptoms.\n\nTrap: Dementia with Lewy bodies is tempting because of the fluctuating attention and visual hallucinations, but 9 years of earlier motor symptoms reverse the required order.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984.",
+    "ref": "Hazzard 8e, ch. 63, pp. 983–984",
     "images": [],
     "topic": 6,
     "law": false,
@@ -138314,46 +138304,46 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 983–984. McKeith et al., Neurology 2017, Neuropsychiatric symptoms and NICE NG97, recommendations 1.5.10–1.5.13, PDF p. 26",
+      "locator": "Hazzard 8e, ch. 63, pp. 983–984",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Galantamine.** This alternative is reserved for intolerance to both preferred inhibitors, whereas he has tried just one."
+          "body": ". Dementia with Lewy bodies.** Its research criteria require cognitive symptoms to predate parkinsonism by 12 months, whereas his motor symptoms came years earlier. It would fit if cognitive decline had come first by that margin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Memantine.** This is considered when cholinesterase inhibitors cannot be tolerated or are contraindicated, and another preferred agent remains available."
+          "body": ". Alzheimer disease dementia.** Visual hallucinations in Alzheimer disease are seen with more advanced illness, whereas his accompany a recent decline. It would fit a memory-led decline without years of earlier motor symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivastigmine.** Cholinesterase inhibition can improve visual hallucinations as well as cognition in this syndrome."
+          "body": ". Multiple system atrophy.** This should be considered when acted-out dreams accompany severe autonomic symptoms. His presentation is instead long-standing motor disease followed by dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pimavanserin.** A serotonergic approach to psychosis does not replace first-line cognitive treatment for this syndrome."
+          "body": ". Parkinson disease dementia.** His slowness and rigidity were established for 9 years before attention and daily function declined. In this disorder, cognition typically deteriorates years to decades after the motor symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The syndrome suggests dementia with Lewy bodies. Rivastigmine remains a preferred treatment when donepezil is poorly tolerated.**\n"
+        "text": "**Dementia that begins years after motor disease is well established points to Parkinson disease dementia, even when attention fluctuates and visual hallucinations occur.**\n"
       },
       {
         "options": [
@@ -138376,12 +138366,10 @@
         ]
       },
       {
-        "text": "\nTrap: Galantamine is a plausible substitute after gastrointestinal symptoms, but intolerance of both preferred drugs is the relevant criterion.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984. McKeith et al., Neurology 2017, Neuropsychiatric symptoms and NICE NG97, recommendations 1.5.10–1.5.13, PDF p. 26."
+        "text": "\nTrap: Dementia with Lewy bodies is tempting because of the fluctuating attention and visual hallucinations, but 9 years of earlier motor symptoms reverse the required order.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-32daa20d2b8170e6c34a875f",
@@ -156306,7 +156294,7 @@
     ],
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Its one fresh draft under the current standard failed the key-blind test: the solver chose another answer as best. 18.12.2026"
   },
   {
     "id": "mcq-e2100ebcbca4dd2867150799",
@@ -246714,7 +246702,7 @@
     ],
     "content_changed": true,
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Its one fresh draft under the current standard failed the key-blind test: the solver chose another answer as best. 18.12.2026"
   },
   {
     "id": "mcq-dbd90022e93c4047eca6d61e",
@@ -248170,7 +248158,7 @@
       40
     ],
     "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "retiredReason": "Its one fresh draft under the current standard failed the key-blind test: its stem kept a scan pattern that points to Parkinson disease, a second defensible answer. 18.12.2026"
   },
   {
     "id": "mcq-bce087569d68f1d5a050d953",
@@ -260002,19 +259990,19 @@
     "id": "mcq-b70dfa909d9ece4884bc5e90",
     "sourceIndex": 4796,
     "kind": "practice",
-    "q": "A 76-year-old man with lumbar facet-mediated low-back pain achieves 80% pain reduction after a diagnostic medial branch nerve block. Which next interventional step is appropriate?",
+    "q": "A 76-year-old man has low back pain spreading to the thigh, worst on lumbar extension with rotation. Diagnostic anesthetic blocks of the nerves supplying the suspected joints reduced his pain by 85%. What is the most appropriate next interventional step?",
     "o": [
-      "Proceed to transforaminal lumbar epidural steroid injection instead",
-      "Proceed to targeted radiofrequency denervation for longer relief",
-      "Proceed to percutaneous kyphoplasty to stabilize the posterior facet",
-      "Proceed to S1–S3 lateral branch denervation for sacroiliac coverage"
+      "Transforaminal epidural injection of a corticosteroid",
+      "Radiofrequency denervation of the sacral lateral branches",
+      "Diagnostic blocks of the sacral lateral branch nerves",
+      "Radiofrequency denervation of the medial branch nerves"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**An 80% reduction in pain after facet medial branch blocks allows medial branch radiofrequency denervation for longer-lasting relief.**\n\n**A. Proceed to transforaminal lumbar epidural steroid injection instead.** Lumbar epidural steroid injections treat spinal stenosis, disc herniation, and radicular leg pain, offering short-term relief rather than facet denervation.\n**B. Proceed to targeted radiofrequency denervation for longer relief.** Lumbar facet joints are innervated by medial branch nerves of the dorsal primary ramus, and achieving 80% pain relief after a diagnostic block confirms facet origin. Targeted radiofrequency denervation of those medial branch nerves delivers prolonged relief.\n**C. Proceed to percutaneous kyphoplasty to stabilize the posterior facet.** Percutaneous kyphoplasty uses a balloon and bone cement to stabilize painful osteoporotic vertebral compression fractures rather than degenerative facet joints.\n**D. Proceed to S1–S3 lateral branch denervation for sacroiliac coverage.** Blocking and denervating the L5 dorsal primary ramus and S1 to S3 lateral branches treats sacroiliac joint pain rather than lumbar facets. His medial branch block response localizes pain to the lumbar facet joints.\n\nTrap: An epidural steroid injection is tempting as the familiar spinal injection, but it targets radicular pain, whereas a positive block leads to denervation.\n\nReference · Hazzard 8e, ch. 68, pp. 1065–1066.",
+    "explanation": "**Pain relief of 85% after diagnostic facet nerve blocks passes the 80% benchmark, so radiofrequency denervation of the medial branch nerves is the next step for longer relief.**\n\n**A. Transforaminal epidural injection of a corticosteroid.** This approach is preferred for lumbosacral radicular pain and gives short-term relief. It would fit if his pain ran below the knee in a radicular pattern.\n**B. Radiofrequency denervation of the sacral lateral branches.** This treats sacroiliac pain after 80% relief from blocks of the L5 dorsal primary ramus and the S1 to S3 lateral branches. It would be right if sacroiliac provocation tests, instead of extension with rotation, had reproduced his pain before the successful blocks.\n**C. Diagnostic blocks of the sacral lateral branch nerves.** Sacroiliac pain can be hard to distinguish from facet pain, but his facet blocks have already given substantial relief. Testing the sacroiliac joint would be reasonable if those blocks had left his pain unchanged.\n**D. Radiofrequency denervation of the medial branch nerves.** Pain on extension with rotation points to the lumbar facet joints, which are supplied by the medial branches of the dorsal primary rami. His 85% relief after blocking them supports proceeding to denervation.\n\nTrap: Radiofrequency denervation of the sacral lateral branches is tempting because it follows the same 80% threshold and sacroiliac pain also reaches the thigh, but it targets a different joint from the one his findings suggest.\n\nReference · Hazzard 8e, ch. 68, pp. 1065–1066.",
     "ref": "Hazzard 8e, ch. 68, pp. 1065–1066",
     "images": [],
     "topic": 14,
@@ -260025,46 +260013,46 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v675",
-      "route": "source-review",
+      "release": "v857",
+      "route": "unpark",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1066",
+      "locator": "Hazzard 8e, ch. 68, pp. 1065–1066",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:44:42+02:00"
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proceed to transforaminal lumbar epidural steroid injection instead.** Lumbar epidural steroid injections treat spinal stenosis, disc herniation, and radicular leg pain, offering short-term relief rather than facet denervation."
+          "body": ". Transforaminal epidural injection of a corticosteroid.** This approach is preferred for lumbosacral radicular pain and gives short-term relief. It would fit if his pain ran below the knee in a radicular pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Proceed to targeted radiofrequency denervation for longer relief.** Lumbar facet joints are innervated by medial branch nerves of the dorsal primary ramus, and achieving 80% pain relief after a diagnostic block confirms facet origin. Targeted radiofrequency denervation of those medial branch nerves delivers prolonged relief."
+          "body": ". Radiofrequency denervation of the sacral lateral branches.** This treats sacroiliac pain after 80% relief from blocks of the L5 dorsal primary ramus and the S1 to S3 lateral branches. It would be right if sacroiliac provocation tests, instead of extension with rotation, had reproduced his pain before the successful blocks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Proceed to percutaneous kyphoplasty to stabilize the posterior facet.** Percutaneous kyphoplasty uses a balloon and bone cement to stabilize painful osteoporotic vertebral compression fractures rather than degenerative facet joints."
+          "body": ". Diagnostic blocks of the sacral lateral branch nerves.** Sacroiliac pain can be hard to distinguish from facet pain, but his facet blocks have already given substantial relief. Testing the sacroiliac joint would be reasonable if those blocks had left his pain unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proceed to S1–S3 lateral branch denervation for sacroiliac coverage.** Blocking and denervating the L5 dorsal primary ramus and S1 to S3 lateral branches treats sacroiliac joint pain rather than lumbar facets. His medial branch block response localizes pain to the lumbar facet joints."
+          "body": ". Radiofrequency denervation of the medial branch nerves.** Pain on extension with rotation points to the lumbar facet joints, which are supplied by the medial branches of the dorsal primary rami. His 85% relief after blocking them supports proceeding to denervation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An 80% reduction in pain after facet medial branch blocks allows medial branch radiofrequency denervation for longer-lasting relief.**\n"
+        "text": "**Pain relief of 85% after diagnostic facet nerve blocks passes the 80% benchmark, so radiofrequency denervation of the medial branch nerves is the next step for longer relief.**\n"
       },
       {
         "options": [
@@ -260087,12 +260075,10 @@
         ]
       },
       {
-        "text": "\nTrap: An epidural steroid injection is tempting as the familiar spinal injection, but it targets radicular pain, whereas a positive block leads to denervation.\n\nReference · Hazzard 8e, ch. 68, pp. 1065–1066."
+        "text": "\nTrap: Radiofrequency denervation of the sacral lateral branches is tempting because it follows the same 80% threshold and sacroiliac pain also reaches the thigh, but it targets a different joint from the one his findings suggest.\n\nReference · Hazzard 8e, ch. 68, pp. 1065–1066."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-64697dbbe0116e769b7ec7db",
@@ -484994,19 +484980,19 @@
     "id": "mcq-cc9eb8794b914be5dafbb5ba",
     "sourceIndex": 6949,
     "kind": "practice",
-    "q": "A 76-year-old woman comes to the early arthritis clinic after 4 weeks of hand and knee pain. Examination confirms synovitis in eight metacarpophalangeal joints, both wrists and one knee. Rheumatoid factor is low positive and antibodies to cyclic citrullinated peptide are high positive. Both the erythrocyte sedimentation rate and C-reactive protein are elevated. No better explanation for the synovitis emerges. Which total should be entered on the 2010 classification score for rheumatoid arthritis?",
+    "q": "A 76-year-old woman has had painful, swollen joints for 4 weeks. Synovitis involves eight metacarpophalangeal joints, two proximal interphalangeal joints and one knee. Rheumatoid factor is low-positive, anti-citrullinated protein antibody high-positive, and C-reactive protein raised. No other cause emerges. What is her 2010 rheumatoid arthritis classification score?",
     "o": [
+      "7 points",
       "8 points",
       "9 points",
-      "7 points",
       "10 points"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**The knee brings the count above 10 joints, giving a total score of 9 when serology and inflammation are included.**\n\n**A. 8 points.** Using the weak rheumatoid factor would understate the serology score because the high-positive antibody result carries 3 points.\n**B. 9 points.** The joint distribution contributes 5 points, serology adds 3 and the acute-phase response adds 1.\n**C. 7 points.** Counting the small joints alone misses the knee that moves her into the 5-point category.\n**D. 10 points.** Two abnormal inflammatory markers still earn 1 point together, and symptoms have yet to reach 6 weeks.\n\nTrap: The 7 points obtained by counting just the hands and wrists overlook a large joint that changes the category.\n\nReference · Hazzard 8e, Ch. 101, p. 1608.",
+    "explanation": "**Her score is 9: more than 10 involved joints earn 5, a high-positive antibody 3 and raised C-reactive protein 1, while 4 weeks of symptoms earns nothing.**\n\n**A. 7 points.** Ten finger joints alone would earn 3 for joint involvement, but the knee takes the count above 10. This total would fit if the knee were uninvolved.\n**B. 8 points.** Serology scores 3 when either antibody test is high-positive, so the low-positive rheumatoid factor does not set it. This total would fit if both antibody results were low-positive.\n**C. 9 points.** Joint involvement gives 5, serology 3 and the acute-phase reactant 1. Symptoms lasting less than 6 weeks add 0.\n**D. 10 points.** The duration point requires symptoms for at least 6 weeks, and hers have lasted 4. This total would apply once they reached 6 weeks.\n\nTrap: 10 points is tempting because joints, serology and inflammation all score at their maximum, but the duration point is not earned at 4 weeks.\n\nReference · Hazzard 8e, Ch. 101, p. 1608.",
     "ref": "Hazzard 8e, Ch. 101, p. 1608",
     "images": [],
     "topic": 54,
@@ -485016,42 +485002,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 101, p. 1608",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 101, p. 1608",
+      "outcome": "VERIFIED",
+      "release": "v857",
+      "route": "unpark",
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 8 points.** Using the weak rheumatoid factor would understate the serology score because the high-positive antibody result carries 3 points."
+          "body": ". 7 points.** Ten finger joints alone would earn 3 for joint involvement, but the knee takes the count above 10. This total would fit if the knee were uninvolved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 9 points.** The joint distribution contributes 5 points, serology adds 3 and the acute-phase response adds 1."
+          "body": ". 8 points.** Serology scores 3 when either antibody test is high-positive, so the low-positive rheumatoid factor does not set it. This total would fit if both antibody results were low-positive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 7 points.** Counting the small joints alone misses the knee that moves her into the 5-point category."
+          "body": ". 9 points.** Joint involvement gives 5, serology 3 and the acute-phase reactant 1. Symptoms lasting less than 6 weeks add 0."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 10 points.** Two abnormal inflammatory markers still earn 1 point together, and symptoms have yet to reach 6 weeks."
+          "body": ". 10 points.** The duration point requires symptoms for at least 6 weeks, and hers have lasted 4. This total would apply once they reached 6 weeks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The knee brings the count above 10 joints, giving a total score of 9 when serology and inflammation are included.**\n"
+        "text": "**Her score is 9: more than 10 involved joints earn 5, a high-positive antibody 3 and raised C-reactive protein 1, while 4 weeks of symptoms earns nothing.**\n"
       },
       {
         "options": [
@@ -485074,11 +485063,10 @@
         ]
       },
       {
-        "text": "\nTrap: The 7 points obtained by counting just the hands and wrists overlook a large joint that changes the category.\n\nReference · Hazzard 8e, Ch. 101, p. 1608."
+        "text": "\nTrap: 10 points is tempting because joints, serology and inflammation all score at their maximum, but the duration point is not earned at 4 weeks.\n\nReference · Hazzard 8e, Ch. 101, p. 1608."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-69bbe942b963bd94c2d37ac0",
@@ -485540,19 +485528,19 @@
     "id": "mcq-3adc42b55ef9e3f0d29e014c",
     "sourceIndex": 6955,
     "kind": "practice",
-    "q": "A 74-year-old woman in clinic has recurrent pleuritic pain and a small pleural effusion. Her antinuclear antibody titer reached 1 in 160 last year and is now 1 in 40. Current findings include temperature 38.2 °C, protein excretion 0.62 g/day, a normal complement profile and one tender finger joint with full motion and no swelling. Which further feature beyond the effusion can be counted under the 2019 lupus classification criteria?",
+    "q": "A 74-year-old woman has a pleural effusion, an unexplained temperature of 38.2 °C, proteinuria of 0.62 g/day, one swollen finger joint and an antinuclear antibody titer of 1 in 160. Besides the antibody titer, how many features count under the 2019 lupus classification criteria?",
     "o": [
-      "The old antibody titer",
-      "The febrile episode",
-      "The urinary finding",
-      "The joint tenderness"
+      "Zero",
+      "One",
+      "Two",
+      "Three"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Protein excretion above 0.5 g/day qualifies as renal involvement for classification when attributable to lupus.**\n\n**A. The old antibody titer.** A qualifying antinuclear antibody test permits entry into the classification system rather than earning additional points.\n**B. The febrile episode.** The temperature must exceed 38.3 °C to qualify under the fever criterion.\n**C. The urinary finding.** Her 0.62 g/day exceeds the proteinuria threshold and can count independently of biopsy evidence.\n**D. The joint tenderness.** A single tender finger joint falls short of the small-joint polyarthritis pattern.\n\nTrap: The febrile episode is close to the cutoff, but 38.2 °C falls short of the required temperature.\n\nReference · Hazzard 8e, Ch. 101, p. 1620.",
+    "explanation": "**Her antibody titer meets the entry level of 1 in 80. The effusion and the proteinuria then count, while her temperature and single swollen joint fall short.**\n\n**A. Zero.** Her titer of 1 in 160 meets the entry level, so her other features can be assessed. This would be right if the titer were below 1 in 80.\n**B. One.** The effusion counts as serositis, and proteinuria of 0.62 g/day also exceeds the renal threshold of 0.5 g/day. This would be right if her protein loss were below that threshold.\n**C. Two.** The pleural effusion meets the serositis criterion and the proteinuria meets the renal criterion. Fever requires a temperature above 38.3 °C, and arthritis requires a nonerosive polyarthritis involving the small joints.\n**D. Three.** Her temperature of 38.2 °C does not meet the fever criterion, and one swollen joint is not a polyarthritis. This would be right if her unexplained, noninfectious temperature were above 38.3 °C.\n\nTrap: Three is tempting if her temperature of 38.2 °C is counted as a third feature, but the fever criterion requires a temperature above 38.3 °C.\n\nReference · Hazzard 8e, Ch. 101, p. 1620.",
     "ref": "Hazzard 8e, Ch. 101, p. 1620",
     "images": [],
     "topic": 54,
@@ -485562,42 +485550,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 101, p. 1620",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 101, p. 1620",
+      "outcome": "VERIFIED",
+      "release": "v857",
+      "route": "unpark",
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The old antibody titer.** A qualifying antinuclear antibody test permits entry into the classification system rather than earning additional points."
+          "body": ". Zero.** Her titer of 1 in 160 meets the entry level, so her other features can be assessed. This would be right if the titer were below 1 in 80."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The febrile episode.** The temperature must exceed 38.3 °C to qualify under the fever criterion."
+          "body": ". One.** The effusion counts as serositis, and proteinuria of 0.62 g/day also exceeds the renal threshold of 0.5 g/day. This would be right if her protein loss were below that threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The urinary finding.** Her 0.62 g/day exceeds the proteinuria threshold and can count independently of biopsy evidence."
+          "body": ". Two.** The pleural effusion meets the serositis criterion and the proteinuria meets the renal criterion. Fever requires a temperature above 38.3 °C, and arthritis requires a nonerosive polyarthritis involving the small joints."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The joint tenderness.** A single tender finger joint falls short of the small-joint polyarthritis pattern."
+          "body": ". Three.** Her temperature of 38.2 °C does not meet the fever criterion, and one swollen joint is not a polyarthritis. This would be right if her unexplained, noninfectious temperature were above 38.3 °C."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Protein excretion above 0.5 g/day qualifies as renal involvement for classification when attributable to lupus.**\n"
+        "text": "**Her antibody titer meets the entry level of 1 in 80. The effusion and the proteinuria then count, while her temperature and single swollen joint fall short.**\n"
       },
       {
         "options": [
@@ -485620,11 +485611,10 @@
         ]
       },
       {
-        "text": "\nTrap: The febrile episode is close to the cutoff, but 38.2 °C falls short of the required temperature.\n\nReference · Hazzard 8e, Ch. 101, p. 1620."
+        "text": "\nTrap: Three is tempting if her temperature of 38.2 °C is counted as a third feature, but the fever criterion requires a temperature above 38.3 °C.\n\nReference · Hazzard 8e, Ch. 101, p. 1620."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-fa0581d6f44912ccf4d1f0f5",
@@ -489026,20 +489016,20 @@
     "id": "mcq-d57ad6b90f7c4c088385983b",
     "sourceIndex": 6993,
     "kind": "practice",
-    "q": "A 71-year-old woman taking pirfenidone for idiopathic pulmonary fibrosis returns to clinic after 52 weeks. She has persistent basal crackles. Forced vital capacity has fallen from 70% to 62% of predicted, walking distance over 6 minutes has fallen by 45 m and breathlessness is unchanged. Which interpretation best fits a composite of major loss of lung function or death for this treatment?",
+    "q": "A 76-year-old woman with idiopathic pulmonary fibrosis has taken pirfenidone for 9 months. Nausea and diarrhea have troubled her for months. She says comfortable family meals now matter more to her than slowing the disease. What should you recommend?",
     "o": [
-      "She qualifies by reduced walking distance",
-      "A change in breathlessness is also required",
-      "She falls short of the event threshold",
-      "She qualifies by proportional volume loss"
+      "Continue pirfenidone at the current dose",
+      "Change from pirfenidone to nintedanib",
+      "Stop pirfenidone without a replacement",
+      "Pause pirfenidone and restart it later"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Her loss of 8 percentage points is below the absolute threshold of 10 points for the lung-function event.**\n\n**A. She qualifies by reduced walking distance.** Walking distance was a separate secondary outcome rather than a component of the major lung-function decline or death measure.\n**B. A change in breathlessness is also required.** Dyspnea was evaluated as a separate secondary outcome. Changes in symptoms need not parallel lung function during antifibrotic treatment.\n**C. She falls short of the event threshold.** She lost 8 percentage points, short of the absolute decline used in this composite outcome.\n**D. She qualifies by proportional volume loss.** Her relative loss exceeds 10%, but the criterion uses the absolute change in percentage points.\n\nTrap: Proportional volume loss exceeds a tenth of baseline, but the criterion requires a 10-point absolute fall.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and ASCEND, N Engl J Med 2014, PMID 24836312, abstract, Methods, Results.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and ASCEND, N Engl J Med 2014, PMID 24836312, abstract, Methods, Results",
+    "explanation": "**Maintaining an antifibrotic drug is an individual decision: when she ranks comfortable meals above slowing the disease, stopping pirfenidone without switching is appropriate.**\n\n**A. Continue pirfenidone at the current dose.** Months of nausea and diarrhea conflict with the priority she has stated. Continuing would fit if these effects were mild and she still wanted to slow the fibrosis.\n**B. Change from pirfenidone to nintedanib.** Nintedanib also slows progression, but it is an antifibrotic too, and these drugs carry significant nausea and diarrhea. It would fit if she could not tolerate pirfenidone but still wanted to slow the disease.\n**C. Stop pirfenidone without a replacement.** Antifibrotic drugs do not reverse scarring and may not improve current symptoms, and she now values comfort more. Explain that stopping gives up the slowing effect, and continue pulmonary follow-up.\n**D. Pause pirfenidone and restart it later.** A planned restart assumes she wants treatment back, which her stated priority does not support. It would fit if her symptoms were recent and she wished to resume once they settled.\n\nTrap: Change from pirfenidone to nintedanib tempts because intolerance is the complaint, but her priority is now comfort over slowing the disease, and nintedanib can also cause nausea and diarrhea.\n\nReference · Hazzard 8e, Ch. 80, p. 1231.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231",
     "images": [],
     "topic": 72,
     "law": false,
@@ -489048,42 +489038,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and ASCEND, N Engl J Med 2014",
-      "locator": "Ch. 80, p. 1231 and ASCEND, N Engl J Med 2014, PMID 24836312, abstract, Methods, Results",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 80, p. 1231",
+      "outcome": "VERIFIED",
+      "release": "v857",
+      "route": "unpark",
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". She qualifies by reduced walking distance.** Walking distance was a separate secondary outcome rather than a component of the major lung-function decline or death measure."
+          "body": ". Continue pirfenidone at the current dose.** Months of nausea and diarrhea conflict with the priority she has stated. Continuing would fit if these effects were mild and she still wanted to slow the fibrosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A change in breathlessness is also required.** Dyspnea was evaluated as a separate secondary outcome. Changes in symptoms need not parallel lung function during antifibrotic treatment."
+          "body": ". Change from pirfenidone to nintedanib.** Nintedanib also slows progression, but it is an antifibrotic too, and these drugs carry significant nausea and diarrhea. It would fit if she could not tolerate pirfenidone but still wanted to slow the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". She falls short of the event threshold.** She lost 8 percentage points, short of the absolute decline used in this composite outcome."
+          "body": ". Stop pirfenidone without a replacement.** Antifibrotic drugs do not reverse scarring and may not improve current symptoms, and she now values comfort more. Explain that stopping gives up the slowing effect, and continue pulmonary follow-up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". She qualifies by proportional volume loss.** Her relative loss exceeds 10%, but the criterion uses the absolute change in percentage points."
+          "body": ". Pause pirfenidone and restart it later.** A planned restart assumes she wants treatment back, which her stated priority does not support. It would fit if her symptoms were recent and she wished to resume once they settled."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Her loss of 8 percentage points is below the absolute threshold of 10 points for the lung-function event.**\n"
+        "text": "**Maintaining an antifibrotic drug is an individual decision: when she ranks comfortable meals above slowing the disease, stopping pirfenidone without switching is appropriate.**\n"
       },
       {
         "options": [
@@ -489106,11 +489099,10 @@
         ]
       },
       {
-        "text": "\nTrap: Proportional volume loss exceeds a tenth of baseline, but the criterion requires a 10-point absolute fall.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and ASCEND, N Engl J Med 2014, PMID 24836312, abstract, Methods, Results."
+        "text": "\nTrap: Change from pirfenidone to nintedanib tempts because intolerance is the complaint, but her priority is now comfort over slowing the disease, and nintedanib can also cause nausea and diarrhea.\n\nReference · Hazzard 8e, Ch. 80, p. 1231."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-d40cdd8a84f8905ba878ede8",
@@ -492778,19 +492770,19 @@
     "id": "mcq-1b52c8226ecfa5f2da415513",
     "sourceIndex": 7034,
     "kind": "practice",
-    "q": "A 77-year-old man receiving warfarin for atrial fibrillation attends a bleeding risk review. His history includes a functioning renal graft, treated hypertension and normal liver tests. Blood pressure averages 156/86 mm Hg, serum creatinine is 1.4 mg/dL, and the international normalized ratio has been therapeutic 62% of the time. He drinks 6 alcoholic beverages weekly. Which finding adds a point beyond age in the bleeding score that includes labile anticoagulation?",
+    "q": "A 77-year-old man taking warfarin and aspirin for atrial fibrillation has a history of kidney transplantation and treated hypertension. Creatinine is 1.4 mg/dL, systolic pressure averages 156 mm Hg, he drinks 6 alcoholic beverages weekly, and time in therapeutic range is 57%. What is his total on the bleeding score that includes labile anticoagulation?",
     "o": [
-      "History of kidney transplantation",
-      "Reported weekly alcohol intake",
-      "Variability of warfarin control",
-      "Current systolic pressure average"
+      "3 points",
+      "4 points",
+      "5 points",
+      "6 points"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Prior kidney transplantation qualifies as abnormal renal function for bleeding risk scoring even with a satisfactory current creatinine.**\n\n**A. History of kidney transplantation.** A transplant independently meets the kidney criterion even when creatinine is below 2.26 mg/dL.\n**B. Reported weekly alcohol intake.** His 6 drinks per week fall below the alcohol threshold of more than 8 weekly.\n**C. Variability of warfarin control.** Labile anticoagulation requires less than 60% of time in range, whereas he achieves 62%.\n**D. Current systolic pressure average.** The systolic threshold is above 160 mm Hg, so his average of 156 mm Hg falls short.\n\nTrap: Variability of warfarin control warrants review, but 62% of time in range does not earn a point.\n\nReference · Hazzard 8e, Ch. 96, p. 1521.",
+    "explanation": "**His total is 4: age, kidney transplant, aspirin and time in therapeutic range below 60% each score one point, while his blood pressure and alcohol intake fall short.**\n\n**A. 3 points.** This leaves out one qualifying factor, such as his 57% time in therapeutic range or his transplant. It would be right if his time in therapeutic range were at least 60%.\n**B. 4 points.** Age over 65, kidney transplantation, aspirin use and time in therapeutic range below 60% give one point each. The transplant counts even though creatinine is below 2.26 mg/dL.\n**C. 5 points.** His systolic average of 156 mm Hg is not above 160 mm Hg, and 6 drinks weekly are not more than 8. It would be right if his systolic average were above 160 mm Hg.\n**D. 6 points.** The history gives no stroke or major bleeding to add two further points. It would be right if he had also had a hemorrhagic stroke that needed transfusion, which scores for both stroke and bleeding.\n\nTrap: 5 points is tempting when treated hypertension is counted as a point, but the score requires a systolic pressure above 160 mm Hg.\n\nReference · Hazzard 8e, Ch. 96, p. 1521.",
     "ref": "Hazzard 8e, Ch. 96, p. 1521",
     "images": [],
     "topic": 80,
@@ -492800,42 +492792,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 96, p. 1521",
-      "outcome": "VERIFIED"
+      "locator": "Hazzard 8e, Ch. 96, p. 1521",
+      "outcome": "VERIFIED",
+      "release": "v857",
+      "route": "unpark",
+      "changedAt": "2026-12-18T10:53:29+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". History of kidney transplantation.** A transplant independently meets the kidney criterion even when creatinine is below 2.26 mg/dL."
+          "body": ". 3 points.** This leaves out one qualifying factor, such as his 57% time in therapeutic range or his transplant. It would be right if his time in therapeutic range were at least 60%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reported weekly alcohol intake.** His 6 drinks per week fall below the alcohol threshold of more than 8 weekly."
+          "body": ". 4 points.** Age over 65, kidney transplantation, aspirin use and time in therapeutic range below 60% give one point each. The transplant counts even though creatinine is below 2.26 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Variability of warfarin control.** Labile anticoagulation requires less than 60% of time in range, whereas he achieves 62%."
+          "body": ". 5 points.** His systolic average of 156 mm Hg is not above 160 mm Hg, and 6 drinks weekly are not more than 8. It would be right if his systolic average were above 160 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Current systolic pressure average.** The systolic threshold is above 160 mm Hg, so his average of 156 mm Hg falls short."
+          "body": ". 6 points.** The history gives no stroke or major bleeding to add two further points. It would be right if he had also had a hemorrhagic stroke that needed transfusion, which scores for both stroke and bleeding."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Prior kidney transplantation qualifies as abnormal renal function for bleeding risk scoring even with a satisfactory current creatinine.**\n"
+        "text": "**His total is 4: age, kidney transplant, aspirin and time in therapeutic range below 60% each score one point, while his blood pressure and alcohol intake fall short.**\n"
       },
       {
         "options": [
@@ -492858,11 +492853,10 @@
         ]
       },
       {
-        "text": "\nTrap: Variability of warfarin control warrants review, but 62% of time in range does not earn a point.\n\nReference · Hazzard 8e, Ch. 96, p. 1521."
+        "text": "\nTrap: 5 points is tempting when treated hypertension is counted as a point, but the score requires a systolic pressure above 160 mm Hg.\n\nReference · Hazzard 8e, Ch. 96, p. 1521."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true
   },
   {
     "id": "mcq-604adc4456ae05d5f323750d",
