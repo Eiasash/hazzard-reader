@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v857",
+      "date": "2026-12-18",
+      "changes": [
+        "Eleven more checked practice questions return, including stroke, hearing and screening questions that now rest on required reading."
+      ]
+    },
+    {
       "version": "v856",
       "date": "2026-12-18",
       "changes": [
