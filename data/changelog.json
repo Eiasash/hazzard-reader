@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v855",
+      "date": "2026-12-18",
+      "changes": [
+        "Stroke and hearing practice questions that rest on required reading are no longer hidden, and two more checked questions return; questions outside the syllabus with no required source are retired."
+      ]
+    },
+    {
       "version": "v854",
       "date": "2026-12-18",
       "changes": [
