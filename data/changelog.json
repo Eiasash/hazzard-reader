@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v853",
+      "date": "2026-12-18",
+      "changes": [
+        "Forty-five parked practice questions return, from dementia drugs and the neurological examination to swallowing, liver disease, lung and prostate cancer."
+      ]
+    },
+    {
       "version": "v852",
       "date": "2026-12-18",
       "changes": [
