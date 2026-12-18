@@ -24919,7 +24919,7 @@
       "past": 3,
       "resolved": 2,
       "fallback": 1,
-      "practice": 9,
+      "practice": 10,
       "chapterLinked": 0
     },
     "9": {
@@ -24934,7 +24934,7 @@
       "past": 5,
       "resolved": 4,
       "fallback": 0,
-      "practice": 11,
+      "practice": 14,
       "chapterLinked": 1
     },
     "10": {
@@ -24971,7 +24971,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 4,
+      "practice": 5,
       "chapterLinked": 0
     },
     "13": {
@@ -24980,7 +24980,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 4,
+      "practice": 5,
       "chapterLinked": 0
     },
     "14": {
@@ -24989,7 +24989,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 2,
+      "practice": 3,
       "chapterLinked": 0
     },
     "15": {
@@ -25017,7 +25017,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 7,
+      "practice": 8,
       "chapterLinked": 0
     },
     "17": {
@@ -25062,7 +25062,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 2,
+      "practice": 3,
       "chapterLinked": 0
     },
     "22": {
@@ -25111,7 +25111,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 0,
+      "practice": 1,
       "chapterLinked": 0
     },
     "26": {
@@ -25185,7 +25185,7 @@
       "past": 2,
       "resolved": 1,
       "fallback": 1,
-      "practice": 2,
+      "practice": 5,
       "chapterLinked": 0
     },
     "32": {
@@ -25207,7 +25207,7 @@
       "past": 1,
       "resolved": 0,
       "fallback": 0,
-      "practice": 6,
+      "practice": 11,
       "chapterLinked": 1
     },
     "34": {
@@ -25220,7 +25220,7 @@
       "past": 3,
       "resolved": 1,
       "fallback": 1,
-      "practice": 2,
+      "practice": 3,
       "chapterLinked": 1
     },
     "35": {
@@ -25260,7 +25260,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 8,
+      "practice": 10,
       "chapterLinked": 0
     },
     "39": {
@@ -25276,7 +25276,7 @@
       "past": 6,
       "resolved": 4,
       "fallback": 0,
-      "practice": 22,
+      "practice": 23,
       "chapterLinked": 2
     },
     "40": {
@@ -25294,7 +25294,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 1,
+      "practice": 2,
       "chapterLinked": 0
     },
     "42": {
@@ -25367,7 +25367,7 @@
       "past": 11,
       "resolved": 7,
       "fallback": 1,
-      "practice": 38,
+      "practice": 39,
       "chapterLinked": 3
     },
     "45": {
@@ -25423,7 +25423,7 @@
       "past": 28,
       "resolved": 18,
       "fallback": 1,
-      "practice": 35,
+      "practice": 37,
       "chapterLinked": 9
     },
     "47": {
@@ -25732,7 +25732,7 @@
       "past": 46,
       "resolved": 13,
       "fallback": 18,
-      "practice": 28,
+      "practice": 29,
       "chapterLinked": 15
     },
     "60": {
@@ -25804,7 +25804,7 @@
       "past": 27,
       "resolved": 20,
       "fallback": 0,
-      "practice": 60,
+      "practice": 61,
       "chapterLinked": 7
     },
     "62": {
@@ -25867,7 +25867,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 1,
+      "practice": 2,
       "chapterLinked": 0
     },
     "65": {
@@ -25893,7 +25893,7 @@
       "past": 16,
       "resolved": 10,
       "fallback": 0,
-      "practice": 33,
+      "practice": 34,
       "chapterLinked": 6
     },
     "66": {
@@ -26121,7 +26121,7 @@
       "past": 5,
       "resolved": 3,
       "fallback": 0,
-      "practice": 9,
+      "practice": 10,
       "chapterLinked": 2
     },
     "79": {
@@ -26138,7 +26138,7 @@
       "past": 7,
       "resolved": 3,
       "fallback": 2,
-      "practice": 5,
+      "practice": 6,
       "chapterLinked": 2
     },
     "80": {
@@ -26231,7 +26231,7 @@
       "past": 2,
       "resolved": 2,
       "fallback": 0,
-      "practice": 3,
+      "practice": 5,
       "chapterLinked": 0
     },
     "85": {
@@ -26259,7 +26259,7 @@
       "past": 2,
       "resolved": 0,
       "fallback": 0,
-      "practice": 2,
+      "practice": 4,
       "chapterLinked": 2
     },
     "87": {
@@ -26315,7 +26315,7 @@
       "past": 4,
       "resolved": 3,
       "fallback": 0,
-      "practice": 2,
+      "practice": 3,
       "chapterLinked": 1
     },
     "90": {
@@ -26329,7 +26329,7 @@
       "past": 4,
       "resolved": 2,
       "fallback": 0,
-      "practice": 3,
+      "practice": 4,
       "chapterLinked": 2
     },
     "91": {
@@ -26366,7 +26366,7 @@
       "past": 3,
       "resolved": 3,
       "fallback": 0,
-      "practice": 4,
+      "practice": 5,
       "chapterLinked": 0
     },
     "94": {
@@ -26379,7 +26379,7 @@
       "past": 3,
       "resolved": 1,
       "fallback": 1,
-      "practice": 7,
+      "practice": 9,
       "chapterLinked": 1
     },
     "95": {
@@ -26415,7 +26415,7 @@
       "past": 8,
       "resolved": 4,
       "fallback": 0,
-      "practice": 26,
+      "practice": 28,
       "chapterLinked": 4
     },
     "97": {
