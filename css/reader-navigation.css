@@ -229,7 +229,9 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
    display:inline-block!important;box-sizing:border-box;align-content:center;
    min-inline-size:var(--control-hit-width);max-inline-size:100%;margin:0;padding:0;
    font:inherit;vertical-align:middle;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.16em;
-   &:is(.mcq-ref-page,.mcq-ref-links a) {text-align:end}
+   /* A page link carries its label ("p. 823"); centred, any slack of its tap box splits evenly instead of opening a gap before it. */
+   &.mcq-ref-page {text-align:center}
+   &:is(.mcq-ref-links a) {text-align:end}
  }
  #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row {display:flex;align-items:center;min-block-size:44px}
  #mcqViewport .mcq-explanation .answer-sources .answer-source-link-row > a[href] {font:500 max(13px,var(--type-label))/1.4 var(--ui)}

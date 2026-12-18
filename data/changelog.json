@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v860",
+      "date": "2026-12-18",
+      "changes": [
+        "Page links in Sources sit evenly in their tap space, so no gap opens before them at Small text."
+      ]
+    },
+    {
       "version": "v859",
       "date": "2026-12-18",
       "changes": [
