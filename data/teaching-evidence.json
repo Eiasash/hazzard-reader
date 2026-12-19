@@ -188544,6 +188544,864 @@
       "locator": "p. 1631",
       "firstSix": "Infection Although a rare cause of",
       "sha256": "03cf0d7db8cf793ddb7f580ab20bc61ebb7f613580008033113186ebbafe1c92"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/opening@6e5085f19183d5a2870942d9397f51ae8b67706567bfa963f45393652a98b78f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/opening@e2b3d06754770eca92bad37aba3a37aff44a03e5c513a8573febe3578a72b694": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/0@139ef39d8e9fa771171dec61accb56ed489bb4980e91dfa034cb86f78a2e819b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/0@9e1be90faf88eb8900801c70583b3e6bd4144fede8518a457a3aa2eb14b6bf63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/1@6472504ea6fda3472dcad818f19e12c5ab9932fe29ece66e6e3129ec3ad50abd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/1@d96d297d53b17af6f0f44aac8067d7b59965903c2321c7545231ba1b85e64c58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Older patients with RA should have",
+      "sha256": "83055a8c32124d6387a1e2803f3d63d63f28be9c2244b9c817d7a304c27703c2"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/2@5f3632256f370e93de4dd3d6d93e1a81fff9285c68558469eb382f7750d1d04c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/2@6c4a5ad3193e25b9af0397d6c3c36da89136d5ec6f15b7ab9ead4364fd22d553": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/3@8772522a7a72abf5bb64ac21ba40a79baa2a95b5313463c5205beab1febdeeb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/option/3@b28d39a20187ed61cf5e8197cd91dd52ca766034bd537fa9506e6c7337091f7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0535bdf0f3f6144cd15f7098/trap@99b06ce88dfa41db4847459093c71ffd783a8ecfa0ea6dc133f8f9b755f3b6de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "The use of tetanus toxoid should",
+      "sha256": "504522d9d7c25539c6c1f814c19d65496a8d340f89baa4f8ceefeb1de2a44791"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/opening@2ff67df6f57e1e331fdba21a7544a315c61255af76b40c235fbc42daba85b04a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Anti-CCP antibody measurement may be useful",
+      "sha256": "455cda5dc46fb8e53bbd0bb79c9bfad01ea460efa3022cab2f1801a823ecba6a"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/opening@eba9b2fbab796e02cfc338f90696361cf8456281450f80828e3f6c320c52a0fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Symptoms in the proximal girdles have",
+      "sha256": "339c0ab92882b8d86420169ac72366fd034cda069072027bd46d48b25382ff78"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/0@9bb2dc3f11e01efd17026e0915ea98d17df84b2b46946bea4da850512a15d84c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Anti-CCP antibody measurement may be useful",
+      "sha256": "455cda5dc46fb8e53bbd0bb79c9bfad01ea460efa3022cab2f1801a823ecba6a"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/0@e17e941a2342843e2cfb5b8c238d7ca38afb698e34667aaeb680a34bd4e56752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "In one small study 65 of",
+      "sha256": "4137e9073c4777533cd27019e1a008cfd3afc1168c6a951075e9bbc213a5bcdc"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/1@96919debb6fcf4840aa17ec14fe39ac612618cf011b543b07761a53342494718": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Rheumatic diseases that can mimic LORA",
+      "sha256": "a5ea477d4a8ca4b2b588199af5cbaeb5827300e1087904668a34cc9021dc3dab"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/2@2d47722860e8b30431c4adceebd13beb8b3c604e0256915148a304d70d1a420c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The large joints including the shoulder",
+      "sha256": "ec8cee4380e2659a9f8b5d1124ea8916d9d65f04ab00378590efc4155334b031"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/3@93c26d12ec1d2362118145c8fdde70a40d37ac462b3cd9db7e5722179c4f91bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Rheumatic diseases that can mimic LORA",
+      "sha256": "a5ea477d4a8ca4b2b588199af5cbaeb5827300e1087904668a34cc9021dc3dab"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/option/3@ed4fe88e4567d8fa682d338bead5ff57f461a5e6fd309606da8c2680ea67adc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Anti-CCP antibody measurement may be useful",
+      "sha256": "455cda5dc46fb8e53bbd0bb79c9bfad01ea460efa3022cab2f1801a823ecba6a"
+    },
+    "question/mcq-0d4c83f971ce207b3fea21cc/trap@eb01dba7242f112344737992841b3beb09332ddfe03fedae10595da303cb2da7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "In one small study 65 of",
+      "sha256": "4137e9073c4777533cd27019e1a008cfd3afc1168c6a951075e9bbc213a5bcdc"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/opening@0e7e04d3a83bd1a845228529912d140840b20b8afb2595c8dec56d692bfc1356": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/opening@ec2633a3c3a3622c36f213b10e38c28a3a7ac6f15c3812f57ab0347ea2b29f0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/0@299e57515c8277e97736038606b661183009fdb7599bbcdf5b9745b5e76c84e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "a Are DIP CMC1 hip or",
+      "sha256": "c985f7c4c75f6f3d0ea1ab9929eff9c6ce2d2035a170025ef6d277b9a2cfa5ad"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/0@e4673338d74f61fafd7d925b3fb25b9501276ba92016b913cad67bce5b9e42a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "a Are DIP CMC1 hip or",
+      "sha256": "c985f7c4c75f6f3d0ea1ab9929eff9c6ce2d2035a170025ef6d277b9a2cfa5ad"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/1@8ebfbcdfde5a442569600f3c66676be907d105a75fa0571b00cbd75d58ae22b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/1@f388a332514ee6b13848b3a6dacba55a7ca49a309c6ded3b8a182fcad8806e93": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "The clinical history may also identify",
+      "sha256": "4a082573ea33e27b0c2734f626e0ceec24a858211a1b37250e197cc3144bd4a4"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/2@0fdc16482b102d1b9508da57256f73d8b6dbbcc5c1a96ac58bef08b2874d0bb6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/2@9185697d37ae7782e70ae3cd8857f9a6bb97326f166d4fa676d659187f79d55b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/3@c7d6f6cea8cbae521cd730746dd896814b8024febe34f9124f73b8cb750b2085": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "An abrupt onset is typical of",
+      "sha256": "9a63915d8ed6ae6fbb3e07ea8ac95a5ac28b27378c16632c2df6567122e4b806"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/option/3@fbc2b7ac2cfa4380be849ef6c81f9161fb69ea88f4ad8dccb2dd9baf9ce6922f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "By contrast spondyloarthritis reactive arthritis and",
+      "sha256": "a66c50b069af32cdf5a1df65d96271ac416a8b6524acfd55ff987685e7c1c3d9"
+    },
+    "question/mcq-12a52ab810aa34ac594283be/trap@720f75e585c8c5a96f4e81df6e4ce4f0cc54999553794e35c9aa9d369683df6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/opening@8e6f65e8bbf3597190e60f5c8f30269673c9159dee395122daec5c605b1ca1a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Presence of bone marrow edema has",
+      "sha256": "a0ab08a1e00b40d07b3502cb61bc746c1a8713a26832b4d700030c83f27f12b6"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/0@a132da5e812dde7dfeaa70e75a752356ffdb4529ba300200a0cbdf03031b50a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Presence of bone marrow edema has",
+      "sha256": "a0ab08a1e00b40d07b3502cb61bc746c1a8713a26832b4d700030c83f27f12b6"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/1@42abaff11cc990c91bff0c3899e8ec8ac04999595e96323a39a103202c91468e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "X-ray imaging of advanced RA may",
+      "sha256": "8673c16d6fd25f10132aa991c6ff781575b23a0d31032d1a302b6fef416faa62"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/1@e85444b3d441f6d2e4ac9eff41e33f79ef6ea22d0816aff2937138d3c1b999f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Presence of bone marrow edema has",
+      "sha256": "a0ab08a1e00b40d07b3502cb61bc746c1a8713a26832b4d700030c83f27f12b6"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/2@0e0cb54e4ab25b58dcf5e2a213565115ffbe7b6923e6a1e1506b79bdea73df14": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Early in the course of disease",
+      "sha256": "13039e0079c1404b17112f0a3b1dbd7ea90ac455548e87dab3d40c163481b7cb"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/2@28dccac312fc125459ec9716c851841a17ed325c39ef1310ab3a9cd376c33796": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Early in the course of disease",
+      "sha256": "13039e0079c1404b17112f0a3b1dbd7ea90ac455548e87dab3d40c163481b7cb"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/3@693188243b9cf712c25568f338839d4049decd5c4a8cd70860b2c1e3661bcd13": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Presence of bone marrow edema has",
+      "sha256": "a0ab08a1e00b40d07b3502cb61bc746c1a8713a26832b4d700030c83f27f12b6"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/option/3@82c975227d25eff275d5b1d2dd4c335dc8a9d3e7ea566d470dcb3237d1815e19": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Such conditions usually last only 2-3",
+      "sha256": "34f83979624e275deb35efd5666beb786c352b6ec35ae30de8d9cf206aa061d2"
+    },
+    "question/mcq-33ffc9a112902a1a859ea556/trap@34e8585d7bca27bc1533e7f3f027fb5eb8b8e50719edfcffc4d1488a16128e77": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Presence of bone marrow edema has",
+      "sha256": "a0ab08a1e00b40d07b3502cb61bc746c1a8713a26832b4d700030c83f27f12b6"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/opening@88b9bae430db51212690ea6af59c194d0d00ba583612ff1457a20d8f804aceab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Testing for serum RF and anti-cyclic",
+      "sha256": "d836eef3bd87dc5ff02e3647092fc0759594b69a97bc5e3bc9ae87bd23b1e922"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/opening@9b131ef48d5bf01eed2350832a393f262d32328ef4cc628ed4fa0c89fe07fd87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Synovial fluid white blood cell WBC",
+      "sha256": "22f8f88f882a8d732cf9657e6ee035070f20265dc1786e7247fe129963a7462d"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/0@5ebd563a8c4526b3b10374c8db0acac6182cdca84ad05c6c4547cb87db55f028": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Synovial fluid white blood cell WBC",
+      "sha256": "22f8f88f882a8d732cf9657e6ee035070f20265dc1786e7247fe129963a7462d"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/0@ca16b9e8d631ad5533c2ab72cdcc157fd3c50e4f629965ea8b7574924b512afa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "In contrast to the synovial tissue",
+      "sha256": "84dfe402392195d9534f0ace45ef06e2fc482b6af91beed3c778410fa1d8b90f"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/1@37bd112808c674e37f71c03a83c37b0cb8f3e28fc2efb3ec7914ac8d3abf1d9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Synovial fluid white blood cell WBC",
+      "sha256": "22f8f88f882a8d732cf9657e6ee035070f20265dc1786e7247fe129963a7462d"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/2@71d449ff3a9b70899c8bcbd39704ada978eb875aa1dadcb20624fa6dbc1c5a03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Clinically the analysis of synovial fluid",
+      "sha256": "9d494b6ed4352bd5e3f58ef06a68c6360a634838202a78bedaf6e929e204bb35"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/2@ef9377c845908a21c9bde6f67aeee40fca618f4f8e3d6cba9810c153bce25129": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Clinically the analysis of synovial fluid",
+      "sha256": "9d494b6ed4352bd5e3f58ef06a68c6360a634838202a78bedaf6e929e204bb35"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/3@9aa7660226235fd21db59aaa3b483f9b713e2e767ce4e48442ddde658499f111": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Clinically the analysis of synovial fluid",
+      "sha256": "9d494b6ed4352bd5e3f58ef06a68c6360a634838202a78bedaf6e929e204bb35"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/option/3@ca8258e131126967c5cd25f3122867070f1ea60d90242fad6b574f7bd71d7505": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "Clinically the analysis of synovial fluid",
+      "sha256": "9d494b6ed4352bd5e3f58ef06a68c6360a634838202a78bedaf6e929e204bb35"
+    },
+    "question/mcq-3d6902bee353e4f5255bdc9f/trap@7d64a8e51538b2ffbf5c545430dba1ed18d3a24dce626ad8cde2e5dbe156076e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2847",
+      "firstSix": "It is also found in other",
+      "sha256": "eba7a12f049f1e34f1640f43a33c6d7b296b3969b5454e889269ebcf9598ded3"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/opening@df7abe7372a6a90316fb85fd2cb3159a8d420bb27cfbc4dd08d41e2428b2a991": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Main tenance therapy with azathioprine methotrexate",
+      "sha256": "f6efc7f4fbb9b5ccb8e30465e74197b071ae72f9bf64042f25f6dd78ccc923ad"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/0@6d682cbb9e56cbf9f9434c5982c5bcbe0f750e141c52395e3522d4b7ca7c9eb5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Patients with significant organ damage or",
+      "sha256": "57dfbd4f1850b0e7a2056655ea340b294ec25798671cf15aa3649a6ada4acff6"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/0@cfcb7f2f3f1ab3016d481414d5fc12237bf13db78bbe7016ebb82a8efa36ad39": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Because there is evidence that the",
+      "sha256": "b4ba19cf5debca7ca2a0e539769f9a86cba3b5f0703ccba94b140ce331cd8f4a"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/1@9146f13b68e0adaa4678cd6953e2b2352669ab05a2a810d68acdfba55e1b6f11": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "In patients who are unable to",
+      "sha256": "6de6b870d79cdc3dab2daab36db683046be5f447ec33d83fdbef5c47090abcda"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/1@b09ca23ed84650873ceda8973a1ad463eece09af9026b05d15d0cbf08e53f94e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Because there is evidence that the",
+      "sha256": "b4ba19cf5debca7ca2a0e539769f9a86cba3b5f0703ccba94b140ce331cd8f4a"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/2@453cfed2629eb6d50f62ecbcd6fd6017d065dee2f77fcf983066b4898aa5e850": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Patients with significant organ damage or",
+      "sha256": "57dfbd4f1850b0e7a2056655ea340b294ec25798671cf15aa3649a6ada4acff6"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/3@025c1b9191817f6dd85180d240c8da9b8d47ebec4f26bd79c259454c6ff11d6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "In the trial that also enrolled",
+      "sha256": "fda631dc99fa32c92cf9045db117c3293ad95fdd96d4a405f4d08302ba81e954"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/option/3@d63585ea123df8aa5a1314ab2a34d05313339b03e4b300cb9c45e15d10dff822": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "ORGAN-SPECIFIC TREATMENT Not all manifestations of",
+      "sha256": "36f0346fd8e3af2ccc0e0bcf5cfe593e435baac5980da9ac22d025cff0d4d602"
+    },
+    "question/mcq-440ef8e8df5b515763c27a2d/trap@2857adef995a31574bc9202d9931ab11450017aa1abaa337288b0c7c0aa4e05c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Main tenance therapy with azathioprine methotrexate",
+      "sha256": "f6efc7f4fbb9b5ccb8e30465e74197b071ae72f9bf64042f25f6dd78ccc923ad"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/opening@0d4a3e9cc5ad17327b54f43b98e343bfbd322221ca161497943181cd2671d8cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Joint involvement in RA tends to",
+      "sha256": "8df6493eaacaa4ff9d1288898f6a826e1f17e50fd4d4030ff882d4d7c81381ab"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/opening@bb882a6dbf18711bb14bfbaca1028a45cb59fa1b1ccd32407f2e55b02dc86e4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Cautious palpation can dis tinguish synovial",
+      "sha256": "cb422fc2e9e5a700de4d996c332a1a9017b3fca6c9bf46c8d5ca39be3d7ab081"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/0@12b3a657a18b3567b23e716ca0380ff86e46af5d1839640dfbeb3c3b038c54a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "a Are DIP CMC1 hip or",
+      "sha256": "c985f7c4c75f6f3d0ea1ab9929eff9c6ce2d2035a170025ef6d277b9a2cfa5ad"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/0@a1611a032c9577c9c1acbc1711d980712498432ae040041dcd64e2945ad1973c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Cautious palpation can dis tinguish synovial",
+      "sha256": "cb422fc2e9e5a700de4d996c332a1a9017b3fca6c9bf46c8d5ca39be3d7ab081"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/1@55d53d40468ff65f588a1e9b0cd6424cb3f1b1841a57a01d5baf40cb15cd6cf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Joint involvement in RA tends to",
+      "sha256": "8df6493eaacaa4ff9d1288898f6a826e1f17e50fd4d4030ff882d4d7c81381ab"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/1@b2db6ddc6c8f2a8b127e77e5f4422d8e5123d1e1e35880379e5de8e1b8cb42ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Mus culoskeletal disorders are typically classified",
+      "sha256": "b5a659a7532d2069a26e84bf0dac4c7a4f5abf5f44fc792fc9b5844b05144510"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/2@4ffe0ad39b29c7cb64c2297a4f5d628a8ca62727a4f950d52c38b65e64ab4b94": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Nonarticular condition Consider e Trauma/fracture e",
+      "sha256": "5c100c1f7cf6959c7c496e31c779308e78792687fd141c1b24f95f75e6c6cf35"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/2@5beebe5887f3a58ebd65c190e8d3ed174da649b4e4f91633c15b2d0dda2466ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Patients over 60 years old are",
+      "sha256": "e11e591cb37329c3c224e48e3be7d04c2a4d86f1b8e532554ae3258862129141"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/3@05f277aa1824f648f21babc10e3b1c4b16e9a4acdf406c70147f6aa90f5734ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Acute monoarticular inflammatory arthritis is a",
+      "sha256": "42e531d9bf13ef4f8602c1ff073027935259570cf397e869c8137e3722aa8965"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/option/3@aa41878d9321abee2468a72783964dc876f9190c7fa202443d0a3cf1664937d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "While crystal and infectious arthritis are",
+      "sha256": "6b7b0674a97c923b0a9e8b84d0b223994f25f13860017edd2502132c762e8942"
+    },
+    "question/mcq-6307a8de70262f43011bbd1a/trap@6f3a1a6e895249705a2d191ea41c80135e7f9600e7a7460a9da21b6414e90e30": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "These difficulties are compounded by the",
+      "sha256": "0d418378935785023b905082ffbdc98710f92f91ab647aa25895706c9f81dd18"
+    },
+    "question/mcq-68b564437659656af963d6ca/opening@51ccf53e18904f26ad2c409b366b5499b01e32f96895bff727cef5792503996a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "New-onset inflammatory polyarthritis has a wide",
+      "sha256": "235abd2cf2008c9dd256200495036653392fc95ce59f708fae431bc6366636de"
+    },
+    "question/mcq-68b564437659656af963d6ca/opening@b12c4141330e3101d299175f438891dbf5d80451ef9e647043a2888f9983dd90": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Acute monoarticular inflammatory arthritis is a",
+      "sha256": "42e531d9bf13ef4f8602c1ff073027935259570cf397e869c8137e3722aa8965"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/0@609d82a245c9425fb542703fb41a5985ff43e56adbb86f90c7c7c3fff65860c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Acute monoarticular inflammatory arthritis is a",
+      "sha256": "42e531d9bf13ef4f8602c1ff073027935259570cf397e869c8137e3722aa8965"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/0@a4fb6abed353ada5e9b31c5ce2b85a8765f64fab9689eb9f9b62053bba54a7ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "New-onset inflammatory polyarthritis has a wide",
+      "sha256": "235abd2cf2008c9dd256200495036653392fc95ce59f708fae431bc6366636de"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/1@98512b46b17d554532bad1bb2031713b7238c2bab3eb1f5045f7008f4f9ae032": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "385 is a pain amplification disorder",
+      "sha256": "e9047faa7d514bf5cfb10032deef87c5e84c19a3aaace9e35c1468058ad1aa35"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/1@ac9b2fb5ab3e4008e7d0b172164ec253679a7877caaa1b0983ffefd525cf34c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "385 is a pain amplification disorder",
+      "sha256": "e9047faa7d514bf5cfb10032deef87c5e84c19a3aaace9e35c1468058ad1aa35"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/2@79570a81b6d3e733aa36bba96142b37d0da2c5e250c5833bb8c9660b05f9df84": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Because trauma fracture low back pain",
+      "sha256": "efe8f866e06bceb42b3093e2e12ee5a8233c412a5084e785014cb371743f562c"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/2@806f7b8d1b86b021c9e797328b862fa5e16f8da98a1ec1d06552dab0106b3678": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "Although most articulations of the appendicular",
+      "sha256": "64d1cafef36548dada51e431b53adf986866cd712c1b8e86654df982c90d447a"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/3@e20dd215c5f39bdb579468993b85f3e3141dd3bfb84c3ddcaa658c9dde39d578": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "New-onset inflammatory polyarthritis has a wide",
+      "sha256": "235abd2cf2008c9dd256200495036653392fc95ce59f708fae431bc6366636de"
+    },
+    "question/mcq-68b564437659656af963d6ca/option/3@e508b2f5698d10c4b019e2db2f58ff21dcda8bf76b5845af9f90bfa0b12a2664": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "New-onset inflammatory polyarthritis has a wide",
+      "sha256": "235abd2cf2008c9dd256200495036653392fc95ce59f708fae431bc6366636de"
+    },
+    "question/mcq-68b564437659656af963d6ca/trap@966873a6782745e4b1526a42e27a89ad7026d7dff667e1ccea54ec4c0f99b373": {
+      "source": "Harrison 22e",
+      "locator": "p. 2941",
+      "firstSix": "New-onset inflammatory polyarthritis has a wide",
+      "sha256": "235abd2cf2008c9dd256200495036653392fc95ce59f708fae431bc6366636de"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/opening@c097dc2ec05186c9ff8dca5228958a065fa689c0f9231141d66b977005537a08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/opening@d6207c90e968b2c251df0101a305806eb9deb3899bedf0178d7814b6be67c991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "These antibodies may also be detected",
+      "sha256": "447f65f3c722979567969cb7a3e1f35b92f77575a89a1194abb5e2315347a599"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/0@e4b8153d68e44db23ca223a2a7bac1273389a8ba4b4ac24648d52960b41f21fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/0@f5fc7c1cdb48c950286712b923495f129c98224a13469fc387522394eb9cde8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "A patient with a score of",
+      "sha256": "d1721f24e96afb65d64fd5ea8218bcb4b915ab250f7c766214187a1f5b5d2784"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/1@13c43a5b05db0d60d518164179569f738759c026ce68e2f6ba81ed60e606961f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "These antibodies may also be detected",
+      "sha256": "447f65f3c722979567969cb7a3e1f35b92f77575a89a1194abb5e2315347a599"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/1@fffe4b649a9bd9ec9a733469f43641cbd21af8c8e630c52c4bd5a82ade1e611b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "These antibodies may also be detected",
+      "sha256": "447f65f3c722979567969cb7a3e1f35b92f77575a89a1194abb5e2315347a599"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/2@dafd46fcd81f235a89691f26fbdedb1225cd349f9253fa451f49fd507b5761c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Unlike classical RF the incidence of",
+      "sha256": "5b5d220e8f88dbcc3c2d3a56af55388b521c53f494d919c20069173baac21364"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/2@f16830dd63bd8846c9d042647c0c035e654ca301c80faec7f7ee4120b4b16088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Unlike classical RF the incidence of",
+      "sha256": "5b5d220e8f88dbcc3c2d3a56af55388b521c53f494d919c20069173baac21364"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/3@067b4aa0d1055e10bac562b9f9ef75b5cce135b8b80a2014cf85e641aa19f8fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Furthermore the presence of these antibodies",
+      "sha256": "3bf0b07ffc4e1081aae2370f5ca1a44ffb281b5d6ffe9cca67b19d2fd903229b"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/option/3@2728d2c9503fc46711c707990ccc35c6e9df6723deb353d0a5552d52f0f86990": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "SCORE A Joint involvement 1 large",
+      "sha256": "070b482a5c3f5fae7d0a5dbf611696374406160c12b13320c450a4a47ac6760f"
+    },
+    "question/mcq-758b142de26b814867e8d5c6/trap@f5d38dd986a1087cfa0de6995c26abf410a921f12a8ebcf34914fe24a9ecc3d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/opening@efbf410ed11503daba4d0a5bef6942cae62b78c1cbdf138c311c2b5970d86daf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Neurologic manifestations are rarely a present",
+      "sha256": "a16ab1f46815a9a0b6f6ad9a739407342d6e6b515d2940c58f51edaae4569b8b"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/0@153ea4f56b255e9072878b078f1bf2f71df4c92033a22a2740311c85b6c88409": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Neurologic manifestations are rarely a present",
+      "sha256": "a16ab1f46815a9a0b6f6ad9a739407342d6e6b515d2940c58f51edaae4569b8b"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/0@3f9a765cd0289b778cfb4f7332e11cc02552d78de707114c0cada601add938a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Atlantoaxial involvement of the cervical spine",
+      "sha256": "6cf736ed5c4198ce02e9c2266f4b191a2ba9c51d6b19b06c7b05df2ed304a436"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/1@42c1721425dba68e065ce7212681d7b9cba28a770b2aa986c258a3412b0d153c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Flexor tendon involvement may also lead",
+      "sha256": "ad3cdbfee69a89c84ff1bd6b05792b6d83cb0420744a0e39229b99fef86383cc"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/1@8781978e4715e282cd4187835700a85e5a20228976d442cfaab117b78b4f2aed": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Flexor tendon involvement may also lead",
+      "sha256": "ad3cdbfee69a89c84ff1bd6b05792b6d83cb0420744a0e39229b99fef86383cc"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/2@a220f96374cf9e6ec901d1878fb7c30e39b1a9c1235fe161dbc396e217587aea": {
+      "source": "Harrison 22e",
+      "locator": "p. 2842",
+      "firstSix": "There is also an increased risk",
+      "sha256": "de76ecea2ba582093c1177c48d69ae94e00f597e4f555457c69ecf7bb219becf"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/2@eaf1d935171b32f801d73f08c931d4c4cf3b1ebee7f7b2ff8e30008001fe7d23": {
+      "source": "Harrison 22e",
+      "locator": "p. 2842",
+      "firstSix": "There is also an increased risk",
+      "sha256": "de76ecea2ba582093c1177c48d69ae94e00f597e4f555457c69ecf7bb219becf"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/3@992c8872291d77a5fda74603a246a27d5cccdaa7e69ab8bc1d141c023c2ffef4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "Sensorimotor polyneuropathies such as mononeuritis multiplex",
+      "sha256": "724e479c88c3e2277ecfe7ca98a557b20bfa4b81a27b6cc0848630601c118579"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/option/3@b6bb0d903f33dc7d36fb541e3ca65e8f9baed4112fd7becd5e90523f76320d9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "Sensorimotor polyneuropathies such as mononeuritis multiplex",
+      "sha256": "724e479c88c3e2277ecfe7ca98a557b20bfa4b81a27b6cc0848630601c118579"
+    },
+    "question/mcq-b86124180881c9b9fcca0f2c/trap@af296e3ec362e134c216bcdf5ae1c102b983fd72f4027e3901f36b069a86aa6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "Sensorimotor polyneuropathies such as mononeuritis multiplex",
+      "sha256": "724e479c88c3e2277ecfe7ca98a557b20bfa4b81a27b6cc0848630601c118579"
+    },
+    "question/mcq-bcc65825212a207367481a5d/opening@cc77e57c8ff3c4513f30cb640187493d505e40636a728c5850ea9b04d15df435": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "This typically affects older adult men",
+      "sha256": "4dabbd52bda56aeacae352306dbf4597646ac79e7f62edd016ed91c728e51d37"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/0@108b76e4b15ef753151ac023d437c21517a7c8935105b606d87973f3cdd9b0b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "This typically affects older adult men",
+      "sha256": "4dabbd52bda56aeacae352306dbf4597646ac79e7f62edd016ed91c728e51d37"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/0@3b5e119a850b3ecd0291894a3db977c03d243b5790e38453dc2bb4abab141116": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "They often have high ESR and",
+      "sha256": "43c1859153894b6de638fa759c646817c453498fde58c42ae9564ddc92f6ea38"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/1@58b21532b55b24c508c3cd93832d66661308da1bf7494bd963c835d6f879bcab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/1@9895ed898b4a3571176834b09e627c1cd8477e256eb0456433fc35c7683b5d88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/2@3c96b998909cb7b52943f0f211a1249ba38cf1532da256f8512e54c104c85bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "Symptoms in the proximal girdles have",
+      "sha256": "339c0ab92882b8d86420169ac72366fd034cda069072027bd46d48b25382ff78"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/2@a22401ec2425d1b2eac3502e099b40ead87cc76bd47ca29a28f95af5f253cf37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "RS3PE may occasionally be associated with",
+      "sha256": "65d3686df48d27ca36c7b2daae71dbca16bfeca7e271ae14e965e69b9de18832"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/3@58d2faca344c59e489f2115fe55f5a3ae073b8262176c9edadf8f0ae86316c5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Rheumatic diseases that can mimic LORA",
+      "sha256": "a5ea477d4a8ca4b2b588199af5cbaeb5827300e1087904668a34cc9021dc3dab"
+    },
+    "question/mcq-bcc65825212a207367481a5d/option/3@5b0db30f0e88f4389d16c42a7dd5b438778dba7f11947c3f30cc253464bff526": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Rheumatic diseases that can mimic LORA",
+      "sha256": "a5ea477d4a8ca4b2b588199af5cbaeb5827300e1087904668a34cc9021dc3dab"
+    },
+    "question/mcq-bcc65825212a207367481a5d/trap@e00e8e123b5ff082141d5d3e88a8e91a96f5a531f7ebc927614867e189026160": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/opening@68421d6fcc44cebf7d854eeb40dc8c78a296e997ca8798f467bfb8a2c16b5400": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Instead of DMARDs the use of",
+      "sha256": "eda2fd873cca92bcc74bbdbeecf535114bdd8cedff7b0e58e6a75f120d006ae9"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/0@7a21cde654107f43419024e9ecd09bbb9bbe107ac4942bb15a7ca10e21278334": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1618",
+      "firstSix": "Frail older patients with limited remaining",
+      "sha256": "975c904075692e6e4b779e8f23e9afd4dd37ee9894b108e35e05c99ea891fe80"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/0@7a2be382c45522e22da180b7ab36f812be376a3eef6ff830f65470e02b46af56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Biologic therapies achieve their therapeutic effect",
+      "sha256": "004f542e47a736ddac158754be3c3caa94be96858a5fcfda490c1c2c79e66d52"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/1@aaae955b75c57bb257b37ccd193f802ffddb4b64329fb1e9d8191d902ce83052": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "These drugs are contraindicated in older",
+      "sha256": "61a60280ae4b6e3a0ebe5af7a04251529bb5a24abf13a686a097abaeafacb1c8"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/1@fad7ecc17041cb1c530b35f3f4abd39885826dc0a6ea11513832b6ae9a641cc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Instead of DMARDs the use of",
+      "sha256": "eda2fd873cca92bcc74bbdbeecf535114bdd8cedff7b0e58e6a75f120d006ae9"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/2@60da4a4f981f378391914dfa46df4d5d6be346b7563c58f4bae0292eff03932c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Biologic therapies achieve their therapeutic effect",
+      "sha256": "004f542e47a736ddac158754be3c3caa94be96858a5fcfda490c1c2c79e66d52"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/2@d5bc5df659c03001eb126f45a94b6fcfc608ee180717cd54a1dbe4df20a28cb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/option/3@ec8d3fefc91df7ba9a06ab23cd94dc73b08ee7b831c2e69b390f8e9185657331": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "An example is a patient with",
+      "sha256": "38b442e5d1f49c6145db71f0c7adf4a3cdc979dfcb02cfb2609f2441cb9c1170"
+    },
+    "question/mcq-bf70d46e7c292c348cdc16c5/trap@1cbff11abdca71264562783ba56ab2329ce1944d491b6534fcba40b93aee3b7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1618",
+      "firstSix": "Frail older patients with limited remaining",
+      "sha256": "975c904075692e6e4b779e8f23e9afd4dd37ee9894b108e35e05c99ea891fe80"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/opening@c803932dc23c035123ec03510c61ec14769da03fb07acdeaf0c20fb1ed479647": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/opening@ed2fb7c7fbe56023868ddbaf67b62d1a74c71e02b44a914e222c8120c9dd0494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/0@8a435245df7990fbe25dfe18fed6f30006caac4ab805ab3d029ed555ece52a4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Continuation of rituximab for patients at",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/0@bae4af8282ec0f30992dda42f533ba7075ed811e855134aad5bdc0f46cd5d1db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/1@1b22ee8a46e797766a104c67b9c6020ecb3a50a7e889aeaca70b5d7c3aa75f0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Methotrexate monotherapy recommended over combination of",
+      "sha256": "d5e83eda1149798ec8323bff7663d76434799174146f5a5df0b69e8bb48b70b0"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/1@5713223297b48e521831f5c15a11a81db127394d3b5eb160a39143546100e414": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Switching to a different class of",
+      "sha256": "a46992918d973e4695c34a42f8217c26fd8ba0b3e3e87199e329c40aa91cb1c6"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/2@7ed246bb75fa3e9987c7a09548ac34200a9c9310c43bf4a39700bb8c2a011db1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "Patients on rituximab are at risk",
+      "sha256": "b07a84125110a3a3fcce31da7c3df3cb325a3f9edf6b454c5c5fdaaeaa833828"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/2@c2174113fd1ccfe7b935ed914d671392e78e469fc254bbc31dff1a733343fc07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/3@281e128ac7c45294ef55f2f0f03ab992194a3787e03e0f5042fc31574b3a74f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "One meta-analysis reported a fourfold higher",
+      "sha256": "0b2bae565d7d430aca6fbf3a49c262f4243a1f6dda997082ecda7283ba95dd99"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/option/3@cf81452b382fb34785b2786e83db165d2e11b9df01fe626724786b5f260e0c14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Addition of bDMARD or tsDMARD recommended",
+      "sha256": "29d6412318f83f1a568213b9cff084761363740f44cddb493c316868c643b346"
+    },
+    "question/mcq-e87d541acd7a16542fc53c22/trap@9739150dbb1786f3e33f4ff64d787947341b31319ce1579e45d04f97a9716e42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Rituximab recommended over other DMARDs Hepatitis",
+      "sha256": "01bdbf9a3ed36d768f9e10d07985df46de0b54c04889eea55ac62b2cb7943eb9"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/opening@68c4bd927a472703a93bf95c71fc7689d28e4089b666c54f68a6c75e4b502fde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/opening@e9f02776b428702f52d16b511485ea71d86e21fc3917220935a066148142a413": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/0@6d1d83b1f366947946d5d48adf869a7c7458acf6cc393e7ba80b4bb84c75db51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The disease is called benign because",
+      "sha256": "87fa28e4c081fc68c451a69eb3938a419f2a685b7e89c48e10bfce18929d74cf"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/0@f56222a8f9440819fb7295aa3762f7809e5da3e6ed07ca745a1af676cd1cb427": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/1@e54d2acbe3f2a717bfb1a57d3f22f0efde211689cb65366747579cd2073cf1b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/1@f466c83eff931a92091905c1e35b409a86bcfd1cf88731da5d14b4c0d548c710": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/2@9edaf09a66f25ed03559f0e23a134ac17fbfc131cf7f169100eae6fb0bef1681": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Patients with RA with the worst",
+      "sha256": "b9c775d347efc2367242de510719b65cd4802ef8295cff500e11eec71b7f3ed5"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/2@e919b489156bea18757ac83adddf03857c357cc1789d60ecc1bac840e632b43a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Patients with RA with the worst",
+      "sha256": "b9c775d347efc2367242de510719b65cd4802ef8295cff500e11eec71b7f3ed5"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/3@3eab4de06688b5adf02294c2246ba57467e3c62ad54d511afd37fd87b04f7cce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/option/3@b8ee601b5516cc8dc007bcdf3218bfc4ddc6a526e77b58e426dc8c4107bb2723": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "As in younger patients patients with",
+      "sha256": "b242bc8295d246c6afd2ba8e658d1718fc6ff01dc6c5fb0bc6016052e9415a6f"
+    },
+    "question/mcq-ea0d0a4b90150b8dc14d7584/trap@c4074d81a1469215ce3dbab1e416aaa3d27291d4a807d3838cc8db9d4dff756a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The disease is called benign because",
+      "sha256": "87fa28e4c081fc68c451a69eb3938a419f2a685b7e89c48e10bfce18929d74cf"
     }
   },
   "corrections": {
