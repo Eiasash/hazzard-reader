@@ -189811,60 +189811,6 @@
       "firstSix": "קוד 1 כאשר המשקל נמצא בתוך",
       "sha256": "829f191fe0b017ff51d0e56957c943a97448b1cbd7c09dafd16c5b72b1a1f7ee"
     },
-    "question/mcq-60773da54bbb1bef2de82fe7/opening@935f6f4aa3b063e665c995d745ccea266eacd372eccc6e502ffdffa62878d131": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/0@cbce5d6afcd63e512e9f0b9e9f54becfa7178e439b16dbf93aab5b7d5394dfb7": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "As appropriate treatment should aim to",
-      "sha256": "11af17953bd8a85e80b68acd793475067069c33919d5e9e388d1dd381a84b61c"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/0@e785c8c46f5a2ebe76708d1b37ecaf1461fffdad09eb2fcf7b20c047877245ea": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/1@821d2b9ab185f6fe9e4075089f362a69e2c538f4f10518a69b6a5733cf453297": {
-      "source": "Harrison 22e",
-      "locator": "p. 2282",
-      "firstSix": "The second trial tested an ASV",
-      "sha256": "be5808740ee19ce1d2c91029fd10a055de7c8cf0026628d8a9a1e7d6a220c6c1"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/1@bd82f13a562428d3042a63afae068a067984b6ea25958ca8b8470044526bdbfe": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/2@0c1d320fd46b25f4ad6172572ff1b9fa32694453a7681c9c02d6a61cbb8daa39": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/3@0082b43e155364e7399c5974f93bb19abb2531b48da462dcca09b65da6d040b5": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "However there is not a strong",
-      "sha256": "869ccc31259f657553a8c088cdc6e634aa144af20574b719ee507bf1cc1bd7ee"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/option/3@855c21f927f0f35543151a14af408e2a0dacdf5dc4b1a0433a4f43d5dd0bb387": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "Oral appliances are most often used",
-      "sha256": "fd26e2bf7816d9ff5d6786fa1e1d7d65d15ad8163cff4fc882d1439ed181ba4d"
-    },
-    "question/mcq-60773da54bbb1bef2de82fe7/trap@08bd9c7ccc3d2a525a78dc3809ae7e10759cf3468000a2b69aaddf6be81df5d6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
     "question/mcq-60a89df9431ed336c8208b8e/opening@12864fbd209a800daad47631da3ce173c64b840cc23579638296c37c1f24a022": {
       "source": "Hazzard 8e",
       "locator": "p. 433",
@@ -191070,66 +191016,6 @@
       "locator": "p. 3307",
       "firstSix": "The hip BMD effect is particularly",
       "sha256": "b6aa6aff3ef311a44e5a5620ffb85ec4f85f9e93f3931fea6480513ffb578af8"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/opening@4ab15d34559892ef58d81be180519d4ca5f583cc4d0a85d88abc4bb00b09945a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/0@3591bfafddc84dc5d9b09da48d1226ceae9741895731500a59028ae3907c566e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/0@9684bbdf2ea376e24a04c750af1c1c3b60261aae4ed3aec8251b9046fe811fe8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/1@22df4b351036640fb42e3a7ee4b39af20b5c49b97f905158117e6b8d634ba860": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/1@2a8c9f704360a1f2055f82259d4e9472172cab97bf7621b725c22903b3e57241": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/2@1fc5f9cd90ca88b33a5382b41456bfb563e8a66967669a669c9b40a767ea836e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/2@45e4207d3b8a9d8729bbdea5bac2c65c061aac6c79c2c6c242187368409f05fe": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "Rates of adherence to CPAP treatment",
-      "sha256": "b99ba601fc50ce73a5b0f289b3e5286d0dce816c92c84ca80d02c89cc87fa0fa"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/3@909fb9dd6934743f4262c77f27d95f77d4393cbd6db6996aae1f35450be67a8a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/option/3@c0f5d9f3981a3ebff8042ecda618eb3d52030d000bda44377b2cb87331f2cbaa": {
-      "source": "Harrison 22e",
-      "locator": "p. 2280",
-      "firstSix": "Treatment of OSA with nocturnal continuous",
-      "sha256": "20e9bd4086e7848145072e0661d7af184a1a1137a8c4157b34923dff6205d0d1"
-    },
-    "question/mcq-15db4c4bd32decece1cfeb51/trap@719ad460fe32ce5600880635f078eccd43ca2619452bca70308f609b2d1b43f4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2281",
-      "firstSix": "TABLE 308-3 Side Effects of Continuous",
-      "sha256": "183682264b0bde7c407eac399842a4344c3faabddd52f7b28900cf23ed602559"
     },
     "question/mcq-510c4224c8a78930ad2a007f/opening@6561414676268a881988a529dee156acd5563c958c70b7ce1575cd8c4ca49fee": {
       "source": "law/ng-0-2-1.pdf",
