@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v867",
+      "date": "2026-12-19",
+      "changes": [
+        "31 new practice questions on lung disease and critical care, from Harrison"
+      ]
+    },
+    {
       "version": "v866",
       "date": "2026-12-19",
       "changes": [

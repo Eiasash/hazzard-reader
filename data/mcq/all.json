@@ -616735,6 +616735,2858 @@
     ]
   },
   {
+    "id": "mcq-aebf4d4773771675dbb56f5c",
+    "sourceIndex": 41001,
+    "kind": "practice",
+    "q": "A 72-year-old man treated with amlodipine for hypertension has had a dry cough for 10 weeks, starting after a respiratory infection. Chest and nasal examination are normal. He presents for first evaluation. What is the best next step?",
+    "o": [
+      "Observe without testing",
+      "Chest radiograph",
+      "Chest computed tomography",
+      "Methacholine challenge test"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**This cough has lasted 10 weeks, longer than 8 weeks, so it is chronic. Evaluation of chronic cough merits a chest radiograph.**\n\n**A. Observe without testing.** Subacute cough, lasting 3 to 8 weeks, is a common residuum of tracheobronchitis such as postviral tussive syndrome. At 10 weeks this cough is past that range, so observation alone is not enough; it would fit a cough of 6 weeks.\n**B. Chest radiograph.** Cough longer than 8 weeks is chronic, and in virtually all instances its evaluation merits a chest radiograph. This man's 10 weeks place him in that category at first evaluation.\n**C. Chest computed tomography.** Chest computed tomography is advised when treatment aimed at the common causes fails or those causes have been excluded by testing. It would be right if the radiograph were normal and the cough persisted despite such treatment.\n**D. Methacholine challenge test.** A negative response to bronchoprovocation excludes asthma with certainty, but it tests for one cause only. It would fit once the radiograph is normal and cough-variant asthma is suspected.\n\nTrap: Observe without testing ... but at 10 weeks the cough exceeds 8 weeks and is chronic, not subacute.\n\nReference · Harrison 22e, Ch. 40, pp. 272–274.",
+    "ref": "Harrison 22e, Ch. 40, pp. 272–274",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch40",
+    "chapterTitle": "Harrison 22e ch. 40 – Cough",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 40, pp. 272–274",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observe without testing.** Subacute cough, lasting 3 to 8 weeks, is a common residuum of tracheobronchitis such as postviral tussive syndrome. At 10 weeks this cough is past that range, so observation alone is not enough; it would fit a cough of 6 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chest radiograph.** Cough longer than 8 weeks is chronic, and in virtually all instances its evaluation merits a chest radiograph. This man's 10 weeks place him in that category at first evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chest computed tomography.** Chest computed tomography is advised when treatment aimed at the common causes fails or those causes have been excluded by testing. It would be right if the radiograph were normal and the cough persisted despite such treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Methacholine challenge test.** A negative response to bronchoprovocation excludes asthma with certainty, but it tests for one cause only. It would fit once the radiograph is normal and cough-variant asthma is suspected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**This cough has lasted 10 weeks, longer than 8 weeks, so it is chronic. Evaluation of chronic cough merits a chest radiograph.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Observe without testing ... but at 10 weeks the cough exceeds 8 weeks and is chronic, not subacute.\n\nReference · Harrison 22e, Ch. 40, pp. 272–274."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6a7cdee7cdc1c77665b63703",
+    "sourceIndex": 41002,
+    "kind": "practice",
+    "q": "On examination, an 82-year-old woman with dyspnea has a bluish hue of the fingertips. Her tongue and sublingual mucosa are pink. Which statement best describes her condition?",
+    "o": [
+      "Arterial oxygen saturation is expected to be reduced.",
+      "Digital clubbing is likely to be present.",
+      "Warming her hands would abolish the discoloration.",
+      "Spectroscopy would show an abnormal hemoglobin."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Peripheral cyanosis can spare the sublingual mucosa, and warming the extremity abolishes it. Her pink tongue and sublingual mucosa place her cyanosis in the peripheral type.**\n\n**A. Arterial oxygen saturation is expected to be reduced.** Peripheral cyanosis arises from abnormally great extraction of oxygen from normally saturated arterial blood. A reduced saturation defines central cyanosis, which affects mucous membranes and skin both; it would fit if her tongue were also blue.\n**B. Digital clubbing is likely to be present.** Peripheral cyanosis is not associated with clubbed digits. Clubbing may occur with chronic central cyanosis from chronic pulmonary disease such as emphysema.\n**C. Warming her hands would abolish the discoloration.** Massage or gentle warming of a cyanotic extremity increases peripheral blood flow and abolishes peripheral, but not central, cyanosis. Her pink sublingual mucosa places her in the peripheral group.\n**D. Spectroscopy would show an abnormal hemoglobin.** Abnormal hemoglobin species such as methemoglobin cause central cyanosis, and spectroscopy is used when cyanosis is not readily explained by malfunction of the circulatory or respiratory systems. It would be right if her tongue were blue and her heart and lungs were normal.\n\nTrap: Arterial oxygen saturation is expected to be reduced ... but her pink tongue and sublingual mucosa mark the cyanosis as peripheral, with normally saturated arterial blood.\n\nReference · Harrison 22e, Ch. 42, pp. 278–279.",
+    "ref": "Harrison 22e, Ch. 42, pp. 278–279",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch42",
+    "chapterTitle": "Harrison 22e ch. 42 – Hypoxia and Cyanosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 42, pp. 278–279",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arterial oxygen saturation is expected to be reduced.** Peripheral cyanosis arises from abnormally great extraction of oxygen from normally saturated arterial blood. A reduced saturation defines central cyanosis, which affects mucous membranes and skin both; it would fit if her tongue were also blue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Digital clubbing is likely to be present.** Peripheral cyanosis is not associated with clubbed digits. Clubbing may occur with chronic central cyanosis from chronic pulmonary disease such as emphysema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Warming her hands would abolish the discoloration.** Massage or gentle warming of a cyanotic extremity increases peripheral blood flow and abolishes peripheral, but not central, cyanosis. Her pink sublingual mucosa places her in the peripheral group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Spectroscopy would show an abnormal hemoglobin.** Abnormal hemoglobin species such as methemoglobin cause central cyanosis, and spectroscopy is used when cyanosis is not readily explained by malfunction of the circulatory or respiratory systems. It would be right if her tongue were blue and her heart and lungs were normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Peripheral cyanosis can spare the sublingual mucosa, and warming the extremity abolishes it. Her pink tongue and sublingual mucosa place her cyanosis in the peripheral type.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arterial oxygen saturation is expected to be reduced ... but her pink tongue and sublingual mucosa mark the cyanosis as peripheral, with normally saturated arterial blood.\n\nReference · Harrison 22e, Ch. 42, pp. 278–279."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1d8966037feba8a6988f41ef",
+    "sourceIndex": 41003,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had breathlessness for 4 months. Examination of the lungs shows dry end-inspiratory crackles. Which diagnostic test is most useful as the next step in her evaluation?",
+    "o": [
+      "Chest computed tomography",
+      "Brain natriuretic peptide level",
+      "Peak expiratory flow rate",
+      "Maximal inspiratory and expiratory pressures"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Dry end-inspiratory crackles point to interstitial lung disease, whose listed imaging is chest radiograph and chest computed tomography. Her crackles are dry, so the cardiac, airway and chest wall tests do not fit.**\n\n**A. Chest computed tomography.** Dry end-inspiratory crackles are an examination finding of interstitial lung disease, and chest computed tomography is among its listed tests. This fits her chronic breathlessness with dry crackles.\n**B. Brain natriuretic peptide level.** Brain natriuretic peptide testing belongs to left heart failure, which shows wet crackles on lung examination. It would be right if her crackles were wet.\n**C. Peak expiratory flow rate.** Peak flow, which is reduced, belongs to airways disease, which shows wheezing and accessory muscle use. It would be right if she wheezed.\n**D. Maximal inspiratory and expiratory pressures.** These pressures are reduced in neuromuscular weakness, which shows decreased diaphragm excursion. It would be right if her diaphragm excursion were decreased.\n\nTrap: Brain natriuretic peptide level for crackles in an older adult ... but her crackles are dry and end-inspiratory, not the wet crackles of left heart failure.\n\nReference · Harrison 22e, Ch. 39, p. 269.",
+    "ref": "Harrison 22e, Ch. 39, p. 269",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch39",
+    "chapterTitle": "Harrison 22e ch. 39 – Dyspnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 39, p. 269",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest computed tomography.** Dry end-inspiratory crackles are an examination finding of interstitial lung disease, and chest computed tomography is among its listed tests. This fits her chronic breathlessness with dry crackles."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Brain natriuretic peptide level.** Brain natriuretic peptide testing belongs to left heart failure, which shows wet crackles on lung examination. It would be right if her crackles were wet."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peak expiratory flow rate.** Peak flow, which is reduced, belongs to airways disease, which shows wheezing and accessory muscle use. It would be right if she wheezed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Maximal inspiratory and expiratory pressures.** These pressures are reduced in neuromuscular weakness, which shows decreased diaphragm excursion. It would be right if her diaphragm excursion were decreased."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dry end-inspiratory crackles point to interstitial lung disease, whose listed imaging is chest radiograph and chest computed tomography. Her crackles are dry, so the cardiac, airway and chest wall tests do not fit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Brain natriuretic peptide level for crackles in an older adult ... but her crackles are dry and end-inspiratory, not the wet crackles of left heart failure.\n\nReference · Harrison 22e, Ch. 39, p. 269."
+      }
+    ]
+  },
+  {
+    "id": "mcq-89fd00845ab6bb2bf4850dca",
+    "sourceIndex": 41004,
+    "kind": "practice",
+    "q": "A 78-year-old with obstructive lung disease and heart failure has dyspnea despite treatment of both. On exercise testing, oxygen pulse falls at peak exercise. Which system limits her exercise?",
+    "o": [
+      "Respiratory system",
+      "Cardiovascular system",
+      "Peripheral extraction deficit",
+      "Neuromuscular disease"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**If oxygen pulse, an indicator of stroke volume, falls during exercise testing, an abnormality of the cardiovascular system is likely the explanation for the breathing discomfort.** Here the falling oxygen pulse places the limit in the heart and circulation.\n\n**A. Respiratory system.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise.\n**B. Cardiovascular system.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort.\n**C. Peripheral extraction deficit.** Exercise testing may also point toward a peripheral extraction deficit, but this patient's falling oxygen pulse indicates a stroke volume problem instead. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n**D. Neuromuscular disease.** Exercise testing may also help point toward neuromuscular disease, but a falling oxygen pulse points to the cardiovascular system. It would be considered if the cardiovascular and respiratory findings did not explain the limitation.\n\nTrap: Respiratory system, but known obstructive lung disease alone does not make the lungs the limit; the falling oxygen pulse at peak exercise indicates a stroke volume problem, so the cardiovascular system is the limit.\n\nReference · Harrison 22e, Ch. 39, p. 271.",
+    "ref": "Harrison 22e, Ch. 39, p. 271",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch39",
+    "chapterTitle": "Harrison 22e ch. 39 – Dyspnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 39, p. 271",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Respiratory system.** Her known obstructive lung disease does not decide the question, because the respiratory system is the likely cause only if she reaches predicted maximal ventilation, shows increased dead space or hypoxemia, or develops bronchospasm at peak exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cardiovascular system.** Oxygen pulse is oxygen consumption divided by heart rate and indicates stroke volume, so its fall at peak exercise makes a cardiovascular abnormality the likely explanation for her breathing discomfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peripheral extraction deficit.** Exercise testing may also point toward a peripheral extraction deficit, but this patient's falling oxygen pulse indicates a stroke volume problem instead. It would be considered if the cardiovascular and respiratory findings did not explain the limitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neuromuscular disease.** Exercise testing may also help point toward neuromuscular disease, but a falling oxygen pulse points to the cardiovascular system. It would be considered if the cardiovascular and respiratory findings did not explain the limitation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**If oxygen pulse, an indicator of stroke volume, falls during exercise testing, an abnormality of the cardiovascular system is likely the explanation for the breathing discomfort.** Here the falling oxygen pulse places the limit in the heart and circulation.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Respiratory system, but known obstructive lung disease alone does not make the lungs the limit; the falling oxygen pulse at peak exercise indicates a stroke volume problem, so the cardiovascular system is the limit.\n\nReference · Harrison 22e, Ch. 39, p. 271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f9d81219f83e293da4062d4a",
+    "sourceIndex": 41005,
+    "kind": "practice",
+    "q": "A 70-year-old woman has had a dry cough for 3 months. Chest examination and chest radiograph are normal. Cough-variant asthma is suspected, and it needs to be excluded with certainty. Which test is best next?",
+    "o": [
+      "Home expiratory peak flow monitoring",
+      "Spirometry before and after bronchodilator",
+      "Exhaled nitric oxide measurement",
+      "Methacholine bronchoprovocation challenge"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Only a negative response to a bronchoprovocation challenge, such as with methacholine, excludes asthma with certainty. That is the test for this woman, who needs cough-variant asthma excluded.**\n\n**A. Home expiratory peak flow monitoring.** In a patient who can take reliable measurements, it is a cost-effective way to support or discount asthma, but it is not the test that excludes asthma with certainty. It would be right if she only needed a low-cost way to support or discount the diagnosis.\n**B. Spirometry before and after bronchodilator.** Airflow obstruction that varies over time or reverses with a bronchodilator establishes asthma, which does not answer the need to exclude it. It would be right if the aim were to establish the diagnosis in a patient with airflow obstruction.\n**C. Exhaled nitric oxide measurement.** An elevated concentration can detect eosinophilic airway inflammation and predict a favorable response to inhaled steroids, which is a different question from excluding asthma. It would be right if the aim were to predict response to inhaled steroids.\n**D. Methacholine bronchoprovocation challenge.** A negative response to a bronchoprovocation challenge, for example with methacholine, excludes asthma with certainty. This fits her need to exclude cough-variant asthma.\n\nTrap: Spirometry before and after bronchodilator can show reversal of airflow obstruction, which establishes asthma, but it does not exclude asthma, whereas only a negative bronchoprovocation challenge excludes it with certainty.\n\nReference · Harrison 22e, Ch. 40, p. 273.",
+    "ref": "Harrison 22e, Ch. 40, p. 273",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch40",
+    "chapterTitle": "Harrison 22e ch. 40 – Cough",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 40, p. 273",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Home expiratory peak flow monitoring.** In a patient who can take reliable measurements, it is a cost-effective way to support or discount asthma, but it is not the test that excludes asthma with certainty. It would be right if she only needed a low-cost way to support or discount the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spirometry before and after bronchodilator.** Airflow obstruction that varies over time or reverses with a bronchodilator establishes asthma, which does not answer the need to exclude it. It would be right if the aim were to establish the diagnosis in a patient with airflow obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exhaled nitric oxide measurement.** An elevated concentration can detect eosinophilic airway inflammation and predict a favorable response to inhaled steroids, which is a different question from excluding asthma. It would be right if the aim were to predict response to inhaled steroids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Methacholine bronchoprovocation challenge.** A negative response to a bronchoprovocation challenge, for example with methacholine, excludes asthma with certainty. This fits her need to exclude cough-variant asthma."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Only a negative response to a bronchoprovocation challenge, such as with methacholine, excludes asthma with certainty. That is the test for this woman, who needs cough-variant asthma excluded.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Spirometry before and after bronchodilator can show reversal of airflow obstruction, which establishes asthma, but it does not exclude asthma, whereas only a negative bronchoprovocation challenge excludes it with certainty.\n\nReference · Harrison 22e, Ch. 40, p. 273."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5758d555a7c81015a0f4ab53",
+    "sourceIndex": 41006,
+    "kind": "practice",
+    "q": "A 70-year-old man has had chronic cough for 7 months. Chest radiograph and spirometry are normal. Sputum cytology shows 8 percent eosinophils. What is the best treatment?",
+    "o": [
+      "Inhaled glucocorticoid",
+      "Proton pump inhibitor",
+      "Oral antibiotic course",
+      "Intranasal glucocorticoid spray"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic cough with a normal chest radiograph and sputum eosinophilia above 3 percent indicates eosinophilic bronchitis, which is successfully treated with inhaled glucocorticoids.**\n\n**A. Inhaled glucocorticoid.** Eosinophilic bronchitis is characterized by sputum eosinophilia in excess of 3 percent without airflow obstruction, and his 8 percent with normal spirometry fits. It is successfully treated with inhaled glucocorticoids.\n**B. Proton pump inhibitor.** Acid suppression treats gastroesophageal reflux, which is suggested by retrosternal burning after meals or on recumbency, frequent eructation, hoarseness or throat pain. None of these is described here; it would be right if such reflux symptoms were present.\n**C. Oral antibiotic course.** Antibiotics are used for postnasal drainage when infection is the presumed cause. Nothing here suggests infected drainage; it would be right if the nasal examination showed purulent secretions with presumed infection.\n**D. Intranasal glucocorticoid spray.** Nasal pump sprays with glucocorticoids treat postnasal drainage, which is suggested by throat clearing, sneezing, rhinorrhea and inflamed, edematous nasal mucosa. None of these is described here; it would be right if those findings were present.\n\nTrap: Intranasal glucocorticoid spray ... but sputum eosinophilia above 3 percent without airflow obstruction points to eosinophilic bronchitis, which inhaled glucocorticoids treat.\n\nReference · Harrison 22e, Ch. 40, p. 273.",
+    "ref": "Harrison 22e, Ch. 40, p. 273",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch40",
+    "chapterTitle": "Harrison 22e ch. 40 – Cough",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 40, p. 273",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inhaled glucocorticoid.** Eosinophilic bronchitis is characterized by sputum eosinophilia in excess of 3 percent without airflow obstruction, and his 8 percent with normal spirometry fits. It is successfully treated with inhaled glucocorticoids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Proton pump inhibitor.** Acid suppression treats gastroesophageal reflux, which is suggested by retrosternal burning after meals or on recumbency, frequent eructation, hoarseness or throat pain. None of these is described here; it would be right if such reflux symptoms were present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral antibiotic course.** Antibiotics are used for postnasal drainage when infection is the presumed cause. Nothing here suggests infected drainage; it would be right if the nasal examination showed purulent secretions with presumed infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intranasal glucocorticoid spray.** Nasal pump sprays with glucocorticoids treat postnasal drainage, which is suggested by throat clearing, sneezing, rhinorrhea and inflamed, edematous nasal mucosa. None of these is described here; it would be right if those findings were present."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chronic cough with a normal chest radiograph and sputum eosinophilia above 3 percent indicates eosinophilic bronchitis, which is successfully treated with inhaled glucocorticoids.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intranasal glucocorticoid spray ... but sputum eosinophilia above 3 percent without airflow obstruction points to eosinophilic bronchitis, which inhaled glucocorticoids treat.\n\nReference · Harrison 22e, Ch. 40, p. 273."
+      }
+    ]
+  },
+  {
+    "id": "mcq-787f52371077df54ff5b1922",
+    "sourceIndex": 41007,
+    "kind": "practice",
+    "q": "A 72-year-old man who smokes has had a dry cough for 4 months. Examination and chest radiograph are normal. Separate treatment trials for postnasal drainage, reflux and cough-variant asthma each brought no improvement. What is the best next step?",
+    "o": [
+      "Sputum bacterial culture",
+      "Inhaled glucocorticoid trial",
+      "Thoracic computed tomography",
+      "Reassurance without further testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A patient with chronic cough, a normal chest radiograph and no response to treatment of the common causes should undergo chest computed tomography (CT).**\n\n**A. Sputum bacterial culture.** Purulent-appearing sputum should be sent for routine bacterial culture, but his cough is dry. It would be right if he coughed up purulent-appearing sputum.\n**B. Inhaled glucocorticoid trial.** Cough-variant asthma typically responds well to inhaled glucocorticoids, but his treatment for it has already failed. It would be right if sputum showed eosinophilia in excess of 3 percent without airflow obstruction, which indicates eosinophilic bronchitis.\n**C. Thoracic computed tomography.** He has failed treatment aimed at the common causes of chronic cough, and such patients should undergo chest CT. It can show tumors, early interstitial lung disease, bronchiectasis and atypical mycobacterial infection that a chest radiograph may miss.\n**D. Reassurance without further testing.** Patients with normal findings on chest examination, lung function testing, oxygenation assessment and chest CT can be reassured. His lung function testing and chest CT have not been done, so reassurance would be right only after they are normal.\n\nTrap: Inhaled glucocorticoid trial ... but his treatment for cough-variant asthma has already failed, which calls for chest CT.\n\nReference · Harrison 22e, Ch. 40, pp. 273–274.",
+    "ref": "Harrison 22e, Ch. 40, pp. 273–274",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch40",
+    "chapterTitle": "Harrison 22e ch. 40 – Cough",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 40, pp. 273–274",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sputum bacterial culture.** Purulent-appearing sputum should be sent for routine bacterial culture, but his cough is dry. It would be right if he coughed up purulent-appearing sputum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Inhaled glucocorticoid trial.** Cough-variant asthma typically responds well to inhaled glucocorticoids, but his treatment for it has already failed. It would be right if sputum showed eosinophilia in excess of 3 percent without airflow obstruction, which indicates eosinophilic bronchitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thoracic computed tomography.** He has failed treatment aimed at the common causes of chronic cough, and such patients should undergo chest CT. It can show tumors, early interstitial lung disease, bronchiectasis and atypical mycobacterial infection that a chest radiograph may miss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reassurance without further testing.** Patients with normal findings on chest examination, lung function testing, oxygenation assessment and chest CT can be reassured. His lung function testing and chest CT have not been done, so reassurance would be right only after they are normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A patient with chronic cough, a normal chest radiograph and no response to treatment of the common causes should undergo chest computed tomography (CT).**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inhaled glucocorticoid trial ... but his treatment for cough-variant asthma has already failed, which calls for chest CT.\n\nReference · Harrison 22e, Ch. 40, pp. 273–274."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0a7f297722fc602685f486b5",
+    "sourceIndex": 41008,
+    "kind": "practice",
+    "q": "A 79-year-old man coughs up about 300 mL of blood at once. Auscultation localizes the bleeding to the left lung. He is now drowsy and cannot clear clot by coughing. What is the best first action?",
+    "o": [
+      "Intubate the patient now",
+      "Position with left side down",
+      "Perform flexible bronchoscopy",
+      "Proceed to surgical resection"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Protecting the airway is paramount in life-threatening hemoptysis, and intubation is needed when the patient cannot protect the airway. This man is drowsy and cannot clear clot by coughing.**\n\n**A. Intubate the patient now.** Intubation is sometimes necessary if the patient cannot protect their airway, and he is drowsy and cannot clear clot. A large endotracheal tube is preferred to allow suctioning and interventions.\n**B. Position with left side down.** Positioning with the bleeding side down uses gravity to keep blood out of the nonbleeding lung. It would be right if a strong cough were clearing clot, but he cannot clear clot himself.\n**C. Perform flexible bronchoscopy.** Flexible bronchoscopy can help identify a side and lobe, but the side is already localized and protecting the airway is paramount. It would be right once the airway is protected and the side of bleeding is uncertain.\n**D. Proceed to surgical resection.** Surgical resection has a high mortality rate, up to 15 to 40 percent, and should not be pursued unless initial measures have failed and bleeding is ongoing. It would be right if initial measures had failed and bleeding continued.\n\nTrap: Position with left side down ... but he cannot clear clot by coughing, so he cannot protect his own airway.\n\nReference · Harrison 22e, Ch. 41, p. 276.",
+    "ref": "Harrison 22e, Ch. 41, p. 276",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch41",
+    "chapterTitle": "Harrison 22e ch. 41 – Hemoptysis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 41, p. 276",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intubate the patient now.** Intubation is sometimes necessary if the patient cannot protect their airway, and he is drowsy and cannot clear clot. A large endotracheal tube is preferred to allow suctioning and interventions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Position with left side down.** Positioning with the bleeding side down uses gravity to keep blood out of the nonbleeding lung. It would be right if a strong cough were clearing clot, but he cannot clear clot himself."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform flexible bronchoscopy.** Flexible bronchoscopy can help identify a side and lobe, but the side is already localized and protecting the airway is paramount. It would be right once the airway is protected and the side of bleeding is uncertain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Proceed to surgical resection.** Surgical resection has a high mortality rate, up to 15 to 40 percent, and should not be pursued unless initial measures have failed and bleeding is ongoing. It would be right if initial measures had failed and bleeding continued."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Protecting the airway is paramount in life-threatening hemoptysis, and intubation is needed when the patient cannot protect the airway. This man is drowsy and cannot clear clot by coughing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Position with left side down ... but he cannot clear clot by coughing, so he cannot protect his own airway.\n\nReference · Harrison 22e, Ch. 41, p. 276."
+      }
+    ]
+  },
+  {
+    "id": "mcq-10afb1d9af694c0222c81127",
+    "sourceIndex": 41009,
+    "kind": "practice",
+    "q": "An 80-year-old woman is evaluated on the ward. Arterial oxygen saturation is 84 percent on room air and 98 percent after several minutes of 100 percent oxygen. Arterial carbon dioxide tension is elevated. Which mechanism most likely explains her hypoxemia?",
+    "o": [
+      "Ventilation-perfusion mismatch",
+      "Intrapulmonary right-to-left shunting",
+      "Hypoventilation",
+      "Extrapulmonary right-to-left shunting"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypoxemia from hypoventilation is associated with an elevation of arterial carbon dioxide tension and is usually correctable by 100 percent oxygen. Her elevated carbon dioxide tension, with full correction on oxygen, identifies it.**\n\n**A. Ventilation-perfusion mismatch.** It is the most common cause of respiratory hypoxia and is also usually correctable by 100 percent oxygen. It would be the answer if her arterial carbon dioxide tension were normal.\n**B. Intrapulmonary right-to-left shunting.** The low arterial oxygen tension of intrapulmonary shunting is only partially corrected by 100 percent oxygen, whereas her saturation rose to 98 percent. It would be the answer if her saturation stayed low on oxygen, as in pulmonary atelectasis.\n**C. Hypoventilation.** Respiratory hypoxemia may be caused by hypoventilation, in which case it is associated with an elevation of arterial carbon dioxide tension. Her saturation rising to 98 percent fits, because this form is usually correctable by inspiring 100 percent oxygen.\n**D. Extrapulmonary right-to-left shunting.** With congenital cardiac malformations, arterial oxygen tension cannot be restored to normal with 100 percent oxygen, whereas her saturation reached 98 percent. It would be the answer if she had a septal defect and her saturation stayed low on oxygen.\n\nTrap: Ventilation-perfusion mismatch, the most common cause and also correctable with oxygen ... but her elevated arterial carbon dioxide tension points to hypoventilation.\n\nReference · Harrison 22e, Ch. 42, p. 277.",
+    "ref": "Harrison 22e, Ch. 42, p. 277",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch42",
+    "chapterTitle": "Harrison 22e ch. 42 – Hypoxia and Cyanosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 42, p. 277",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ventilation-perfusion mismatch.** It is the most common cause of respiratory hypoxia and is also usually correctable by 100 percent oxygen. It would be the answer if her arterial carbon dioxide tension were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intrapulmonary right-to-left shunting.** The low arterial oxygen tension of intrapulmonary shunting is only partially corrected by 100 percent oxygen, whereas her saturation rose to 98 percent. It would be the answer if her saturation stayed low on oxygen, as in pulmonary atelectasis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypoventilation.** Respiratory hypoxemia may be caused by hypoventilation, in which case it is associated with an elevation of arterial carbon dioxide tension. Her saturation rising to 98 percent fits, because this form is usually correctable by inspiring 100 percent oxygen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extrapulmonary right-to-left shunting.** With congenital cardiac malformations, arterial oxygen tension cannot be restored to normal with 100 percent oxygen, whereas her saturation reached 98 percent. It would be the answer if she had a septal defect and her saturation stayed low on oxygen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypoxemia from hypoventilation is associated with an elevation of arterial carbon dioxide tension and is usually correctable by 100 percent oxygen. Her elevated carbon dioxide tension, with full correction on oxygen, identifies it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ventilation-perfusion mismatch, the most common cause and also correctable with oxygen ... but her elevated arterial carbon dioxide tension points to hypoventilation.\n\nReference · Harrison 22e, Ch. 42, p. 277."
+      }
+    ]
+  },
+  {
+    "id": "mcq-18867bf993ea02b59408115a",
+    "sourceIndex": 41010,
+    "kind": "practice",
+    "q": "An 83-year-old woman admitted with dyspnea has central cyanosis. Her oxygen saturation is 86 percent on room air and 89 percent after 15 minutes of inspiring 100 percent oxygen. Arterial carbon dioxide tension is normal. Which mechanism best explains her hypoxemia?",
+    "o": [
+      "Hypoventilation",
+      "Circulatory hypoxia",
+      "Ventilation-perfusion mismatch",
+      "Right-to-left shunting"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypoxemia that is only partially corrected by 100 percent oxygen indicates right-to-left shunting. Her saturation rose only from 86 to 89 percent after 15 minutes of oxygen.**\n\n**A. Hypoventilation.** Hypoventilation is associated with an elevation of arterial carbon dioxide tension, and hers is normal. It would be the key with a raised carbon dioxide tension and a saturation that corrects with oxygen.\n**B. Circulatory hypoxia.** In circulatory hypoxia the arterial oxygen tension is usually normal, whereas her saturation of 86 percent is low. It would be the key with a normal arterial oxygen tension in heart failure or shock.\n**C. Ventilation-perfusion mismatch.** This mechanism is usually correctable by inspiring 100 percent oxygen for several minutes, which did not happen here. It would be the key if her saturation had corrected on oxygen.\n**D. Right-to-left shunting.** With shunting, the low arterial oxygen tension is only partially corrected by an inspired oxygen fraction of 100 percent. Her rise from 86 to 89 percent after 15 minutes fits this.\n\nTrap: Ventilation-perfusion mismatch, the most common cause of respiratory hypoxia ... but it is usually correctable by inspiring 100 percent oxygen for several minutes, and her saturation reached only 89 percent.\n\nReference · Harrison 22e, Ch. 42, p. 277.",
+    "ref": "Harrison 22e, Ch. 42, p. 277",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch42",
+    "chapterTitle": "Harrison 22e ch. 42 – Hypoxia and Cyanosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 42, p. 277",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hypoventilation.** Hypoventilation is associated with an elevation of arterial carbon dioxide tension, and hers is normal. It would be the key with a raised carbon dioxide tension and a saturation that corrects with oxygen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Circulatory hypoxia.** In circulatory hypoxia the arterial oxygen tension is usually normal, whereas her saturation of 86 percent is low. It would be the key with a normal arterial oxygen tension in heart failure or shock."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilation-perfusion mismatch.** This mechanism is usually correctable by inspiring 100 percent oxygen for several minutes, which did not happen here. It would be the key if her saturation had corrected on oxygen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Right-to-left shunting.** With shunting, the low arterial oxygen tension is only partially corrected by an inspired oxygen fraction of 100 percent. Her rise from 86 to 89 percent after 15 minutes fits this."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypoxemia that is only partially corrected by 100 percent oxygen indicates right-to-left shunting. Her saturation rose only from 86 to 89 percent after 15 minutes of oxygen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ventilation-perfusion mismatch, the most common cause of respiratory hypoxia ... but it is usually correctable by inspiring 100 percent oxygen for several minutes, and her saturation reached only 89 percent.\n\nReference · Harrison 22e, Ch. 42, p. 277."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9397f494e81edef59d01df26",
+    "sourceIndex": 41011,
+    "kind": "practice",
+    "q": "A 77-year-old woman has progressive exertional dyspnea. Echocardiography suggests pulmonary hypertension. Pulmonary function tests and high-resolution chest computed tomography are normal. Right heart catheterization shows mean pulmonary artery pressure 19 mmHg and wedge pressure 10 mmHg. What is the best next test?",
+    "o": [
+      "Cardiopulmonary exercise testing",
+      "Nocturnal oximetry screening",
+      "Ventilation-perfusion scanning",
+      "Six-minute walk distance assessment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Pulmonary hypertension requires a mean pulmonary artery pressure above 20 mmHg on right heart catheterization. Her 19 mmHg does not meet it, so the cause of her dyspnea remains open.**\n\n**A. Cardiopulmonary exercise testing.** It may differentiate cardiac from pulmonary limitations to exercise, giving insight into the cause of dyspnea. With pulmonary hypertension not confirmed at 19 mmHg, the cause of her dyspnea is still to be found.\n**B. Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were above 20 mmHg, confirming pulmonary hypertension.\n**C. Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right above 20 mmHg.\n**D. Six-minute walk distance assessment.** It quantifies disease burden and aids prognosis, but it does not identify the cause of dyspnea. It would be right if pulmonary hypertension were confirmed and the question were her disease burden.\n\nTrap: Ventilation-perfusion scanning to look for chronic thromboembolic disease ... but a mean pulmonary artery pressure of 19 mmHg, not above 20 mmHg, means pulmonary hypertension is not confirmed.\n\nReference · Harrison 22e, Ch. 294, pp. 2189–2190.",
+    "ref": "Harrison 22e, Ch. 294, pp. 2189–2190",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch294",
+    "chapterTitle": "Harrison 22e ch. 294 – Pulmonary Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 294, pp. 2189–2190",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cardiopulmonary exercise testing.** It may differentiate cardiac from pulmonary limitations to exercise, giving insight into the cause of dyspnea. With pulmonary hypertension not confirmed at 19 mmHg, the cause of her dyspnea is still to be found."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were above 20 mmHg, confirming pulmonary hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right above 20 mmHg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Six-minute walk distance assessment.** It quantifies disease burden and aids prognosis, but it does not identify the cause of dyspnea. It would be right if pulmonary hypertension were confirmed and the question were her disease burden."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary hypertension requires a mean pulmonary artery pressure above 20 mmHg on right heart catheterization. Her 19 mmHg does not meet it, so the cause of her dyspnea remains open.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ventilation-perfusion scanning to look for chronic thromboembolic disease ... but a mean pulmonary artery pressure of 19 mmHg, not above 20 mmHg, means pulmonary hypertension is not confirmed.\n\nReference · Harrison 22e, Ch. 294, pp. 2189–2190."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fe149fc5ec253958c3f1c6f3",
+    "sourceIndex": 41012,
+    "kind": "practice",
+    "q": "A 77-year-old woman has exertional dyspnea, and echocardiography shows pulmonary hypertension. Right heart catheterization shows raised wedge pressure, and her ejection fraction is preserved. Which statement applies to her?",
+    "o": [
+      "Initial ambrisentan plus tadalafil is her treatment.",
+      "Diuretics and mineralocorticoid antagonists are the focus.",
+      "Intravenous treprostinil with two oral agents is indicated.",
+      "Inhaled iloprost is her routine treatment."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Pulmonary hypertension from heart failure with preserved ejection fraction has no disease-specific treatment; care focuses on optimizing contemporary treatment of heart failure with preserved ejection fraction.**\n\n**A. Initial ambrisentan plus tadalafil is her treatment.** Initial combination therapy with tadalafil and ambrisentan is considered for pulmonary arterial hypertension without vasoreactivity or high-risk findings. It would be right if catheterization showed pulmonary arterial hypertension of that kind rather than raised wedge pressure with preserved ejection fraction.\n**B. Diuretics and mineralocorticoid antagonists are the focus.** Disease-specific treatments for pulmonary hypertension from heart failure with preserved ejection fraction are lacking, and the focus of care is to optimize treatment of the heart failure, including sodium-glucose cotransporter 2 therapy, mineralocorticoid therapy and diuretics.\n**C. Intravenous treprostinil with two oral agents is indicated.** Intravenous or subcutaneous prostacyclin with ambrisentan and tadalafil is for non-vasoreactive pulmonary arterial hypertension with chest pain, syncope, World Health Organization functional class IV or other high-risk findings. She has none of these as pulmonary arterial hypertension, so it would be right only for high-risk pulmonary arterial hypertension.\n**D. Inhaled iloprost is her routine treatment.** Inhaled iloprost improved six-minute walk distance by an average of 33 m in patients with interstitial lung disease, pulmonary hypertension and moderate-to-severe exercise limitation. It would be considered if her pulmonary hypertension were due to interstitial lung disease, and even then additional data are needed.\n\nTrap: Initial ambrisentan plus tadalafil is her treatment ... but her raised wedge pressure with preserved ejection fraction points to left heart disease, where disease-specific treatments are lacking, not pulmonary arterial hypertension.\n\nReference · Harrison 22e, Ch. 294, pp. 2195–2196.",
+    "ref": "Harrison 22e, Ch. 294, pp. 2195–2196",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch294",
+    "chapterTitle": "Harrison 22e ch. 294 – Pulmonary Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 294, pp. 2195–2196",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initial ambrisentan plus tadalafil is her treatment.** Initial combination therapy with tadalafil and ambrisentan is considered for pulmonary arterial hypertension without vasoreactivity or high-risk findings. It would be right if catheterization showed pulmonary arterial hypertension of that kind rather than raised wedge pressure with preserved ejection fraction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diuretics and mineralocorticoid antagonists are the focus.** Disease-specific treatments for pulmonary hypertension from heart failure with preserved ejection fraction are lacking, and the focus of care is to optimize treatment of the heart failure, including sodium-glucose cotransporter 2 therapy, mineralocorticoid therapy and diuretics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous treprostinil with two oral agents is indicated.** Intravenous or subcutaneous prostacyclin with ambrisentan and tadalafil is for non-vasoreactive pulmonary arterial hypertension with chest pain, syncope, World Health Organization functional class IV or other high-risk findings. She has none of these as pulmonary arterial hypertension, so it would be right only for high-risk pulmonary arterial hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inhaled iloprost is her routine treatment.** Inhaled iloprost improved six-minute walk distance by an average of 33 m in patients with interstitial lung disease, pulmonary hypertension and moderate-to-severe exercise limitation. It would be considered if her pulmonary hypertension were due to interstitial lung disease, and even then additional data are needed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary hypertension from heart failure with preserved ejection fraction has no disease-specific treatment; care focuses on optimizing contemporary treatment of heart failure with preserved ejection fraction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Initial ambrisentan plus tadalafil is her treatment ... but her raised wedge pressure with preserved ejection fraction points to left heart disease, where disease-specific treatments are lacking, not pulmonary arterial hypertension.\n\nReference · Harrison 22e, Ch. 294, pp. 2195–2196."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b2d78be382c1344eb2d58df2",
+    "sourceIndex": 41013,
+    "kind": "practice",
+    "q": "A 77-year-old woman has progressive exertional dyspnea. Total lung capacity is 75 percent of predicted, forced vital capacity 60 percent, and forced expiratory volume in 1 second 60 percent. Diffusing capacity for carbon monoxide is normal. Which statement best describes her?",
+    "o": [
+      "Weak respiratory muscles restrict her lung expansion",
+      "Severe emphysema has reduced her lung elastic recoil",
+      "Moderate obesity has blunted her chest wall recoil",
+      "Pulmonary fibrosis has destroyed her alveolar capillaries"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Restriction with a normal diffusing capacity for carbon monoxide (DLCO) fits respiratory muscle weakness, because airway size and lung vasculature are unaffected. Fibrosis would markedly lower DLCO.**\n\n**A. Weak respiratory muscles restrict her lung expansion.** With muscle weakness total lung capacity (TLC) is low, and forced vital capacity (FVC) and forced expiratory volume in 1 second (FEV1) are reduced as innocent bystanders. Airway size and lung vasculature are unaffected, so her DLCO is normal.\n**B. Severe emphysema has reduced her lung elastic recoil.** Elevated TLC is the hallmark of severe emphysema, and hers is low. It would be right if TLC were elevated, FEV1 were markedly decreased and DLCO were reduced.\n**C. Moderate obesity has blunted her chest wall recoil.** In moderate obesity TLC is typically unchanged, so her TLC of 75 percent argues against it. It would be right if TLC were normal and functional residual capacity were reduced.\n**D. Pulmonary fibrosis has destroyed her alveolar capillaries.** Destruction of the pulmonary capillaries by fibrosis results in a marked reduction in diffusing capacity. It would be right only if her DLCO were low.\n\nTrap: Pulmonary fibrosis has destroyed her alveolar capillaries ... but fibrosis markedly reduces DLCO, and hers is normal.\n\nReference · Harrison 22e, Ch. 296, pp. 2205–2206.",
+    "ref": "Harrison 22e, Ch. 296, pp. 2205–2206",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch296",
+    "chapterTitle": "Harrison 22e ch. 296 – Disturbances of Respiratory Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 296, pp. 2205–2206",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weak respiratory muscles restrict her lung expansion.** With muscle weakness total lung capacity (TLC) is low, and forced vital capacity (FVC) and forced expiratory volume in 1 second (FEV1) are reduced as innocent bystanders. Airway size and lung vasculature are unaffected, so her DLCO is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Severe emphysema has reduced her lung elastic recoil.** Elevated TLC is the hallmark of severe emphysema, and hers is low. It would be right if TLC were elevated, FEV1 were markedly decreased and DLCO were reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Moderate obesity has blunted her chest wall recoil.** In moderate obesity TLC is typically unchanged, so her TLC of 75 percent argues against it. It would be right if TLC were normal and functional residual capacity were reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pulmonary fibrosis has destroyed her alveolar capillaries.** Destruction of the pulmonary capillaries by fibrosis results in a marked reduction in diffusing capacity. It would be right only if her DLCO were low."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Restriction with a normal diffusing capacity for carbon monoxide (DLCO) fits respiratory muscle weakness, because airway size and lung vasculature are unaffected. Fibrosis would markedly lower DLCO.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pulmonary fibrosis has destroyed her alveolar capillaries ... but fibrosis markedly reduces DLCO, and hers is normal.\n\nReference · Harrison 22e, Ch. 296, pp. 2205–2206."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0943384ab421b928d7fb2b1d",
+    "sourceIndex": 41014,
+    "kind": "practice",
+    "q": "A 73-year-old man has had 5 months of nocturnal cough and wheeze and is treatment-naive. Forced expiratory volume in 1 second is 72 percent of predicted, and 77 percent of predicted 20 minutes after salbutamol; its ratio to forced vital capacity is reduced. What is the best next step?",
+    "o": [
+      "Airway hyperresponsiveness testing",
+      "Home peak flow diary",
+      "Taper therapy, then repeat spirometry",
+      "Diagnose asthma and start inhaled corticosteroid"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Reversibility is defined as a rise of at least 10 percentage points in forced expiratory volume in 1 second (FEV1) percent of predicted. Here the rise is 5 points, so the diagnosis still needs confirmation by demonstrating airway hyperresponsiveness.**\n\n**A. Airway hyperresponsiveness testing.** The rise from 72 to 77 percent of predicted is 5 points, below the 10 required, so reversibility is not shown. The diagnosis should be confirmed with pulmonary function testing or demonstration of airway hyperresponsiveness.\n**B. Home peak flow diary.** Diurnal peak flow variability above 20 percent has been proposed as an indicator of reversible airways disease, but it is less reliable because of quality control problems and variable home assessments. It is a weaker route than formal testing, which this patient can still have.\n**C. Taper therapy, then repeat spirometry.** Tapering medication is needed when therapy has mitigated airway obstruction and hyperresponsiveness and so hides the diagnosis. This man is treatment-naive, so no treatment is masking the findings; it would be right if he had been treated for a year and spirometry had become normal.\n**D. Diagnose asthma and start inhaled corticosteroid.** A therapeutic trial of low-dose inhaled corticosteroid may be considered for a presumptive diagnosis, but in all but the mildest cases the diagnosis should be confirmed. The 5-point rise falls short of the 10 points needed; it would be right if the rise had been at least 10 points, for example from 72 to 82 percent of predicted.\n\nTrap: Diagnose asthma and start inhaled corticosteroid ... but a rise of only 5 points is below the 10 points that define reversibility, so the diagnosis is not yet confirmed.\n\nReference · Harrison 22e, Ch. 298, p. 2222.",
+    "ref": "Harrison 22e, Ch. 298, p. 2222",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch298",
+    "chapterTitle": "Harrison 22e ch. 298 – Asthma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 298, p. 2222",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Airway hyperresponsiveness testing.** The rise from 72 to 77 percent of predicted is 5 points, below the 10 required, so reversibility is not shown. The diagnosis should be confirmed with pulmonary function testing or demonstration of airway hyperresponsiveness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Home peak flow diary.** Diurnal peak flow variability above 20 percent has been proposed as an indicator of reversible airways disease, but it is less reliable because of quality control problems and variable home assessments. It is a weaker route than formal testing, which this patient can still have."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Taper therapy, then repeat spirometry.** Tapering medication is needed when therapy has mitigated airway obstruction and hyperresponsiveness and so hides the diagnosis. This man is treatment-naive, so no treatment is masking the findings; it would be right if he had been treated for a year and spirometry had become normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diagnose asthma and start inhaled corticosteroid.** A therapeutic trial of low-dose inhaled corticosteroid may be considered for a presumptive diagnosis, but in all but the mildest cases the diagnosis should be confirmed. The 5-point rise falls short of the 10 points needed; it would be right if the rise had been at least 10 points, for example from 72 to 82 percent of predicted."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reversibility is defined as a rise of at least 10 percentage points in forced expiratory volume in 1 second (FEV1) percent of predicted. Here the rise is 5 points, so the diagnosis still needs confirmation by demonstrating airway hyperresponsiveness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnose asthma and start inhaled corticosteroid ... but a rise of only 5 points is below the 10 points that define reversibility, so the diagnosis is not yet confirmed.\n\nReference · Harrison 22e, Ch. 298, p. 2222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e4ef933e5364b7f99f1800bc",
+    "sourceIndex": 41015,
+    "kind": "practice",
+    "q": "A 74-year-old man has had a daily productive cough for years. Chest computed tomography confirms bronchiectasis, with predominant involvement of the midlung fields. Which test is the best next step to find the cause?",
+    "o": [
+      "Skin test for Aspergillus reactivity",
+      "Sweat chloride level measurement",
+      "Serum immunoglobulin level measurement",
+      "Sputum culture for acid-fast bacilli"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Bronchiectasis that preferentially affects the midlung fields suggests infection with nontuberculous mycobacteria, most commonly Mycobacterium avium-intracellulare complex. Stains and cultures of sputum for acid-fast bacilli are therefore the next test.**\n\n**A. Skin test for Aspergillus reactivity.** Predominant involvement of the central airways is reported with allergic bronchopulmonary aspergillosis, which is evaluated by Aspergillus skin testing. It would be the better choice if the dilated airways were central rather than in the midlung fields.\n**B. Sweat chloride level measurement.** More pronounced involvement of the upper lung fields is most common in cystic fibrosis, which sweat chloride levels evaluate. This patient's disease lies in the midlung fields, so the pattern would have to be upper for this test to be the best choice.\n**C. Serum immunoglobulin level measurement.** Predominant involvement of the lower lung fields usually has its source in recurrent immunodeficiency-associated infections such as hypogammaglobulinemia, where immunoglobulins are measured. It would be the better choice if the dilated airways lay in the lower fields.\n**D. Sputum culture for acid-fast bacilli.** Bronchiectasis from infection with nontuberculous mycobacteria, most commonly Mycobacterium avium-intracellulare complex, often preferentially affects the midlung fields. The workup for infectious causes includes stains and cultures for acid-fast bacilli.\n\nTrap: Sweat chloride level measurement ... but cystic fibrosis causes predominantly upper lung field involvement, and this patient's bronchiectasis lies in the midlung fields.\n\nReference · Harrison 22e, Ch. 301, p. 2242.",
+    "ref": "Harrison 22e, Ch. 301, p. 2242",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch301",
+    "chapterTitle": "Harrison 22e ch. 301 – Bronchiectasis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 301, p. 2242",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Skin test for Aspergillus reactivity.** Predominant involvement of the central airways is reported with allergic bronchopulmonary aspergillosis, which is evaluated by Aspergillus skin testing. It would be the better choice if the dilated airways were central rather than in the midlung fields."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sweat chloride level measurement.** More pronounced involvement of the upper lung fields is most common in cystic fibrosis, which sweat chloride levels evaluate. This patient's disease lies in the midlung fields, so the pattern would have to be upper for this test to be the best choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum immunoglobulin level measurement.** Predominant involvement of the lower lung fields usually has its source in recurrent immunodeficiency-associated infections such as hypogammaglobulinemia, where immunoglobulins are measured. It would be the better choice if the dilated airways lay in the lower fields."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sputum culture for acid-fast bacilli.** Bronchiectasis from infection with nontuberculous mycobacteria, most commonly Mycobacterium avium-intracellulare complex, often preferentially affects the midlung fields. The workup for infectious causes includes stains and cultures for acid-fast bacilli."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bronchiectasis that preferentially affects the midlung fields suggests infection with nontuberculous mycobacteria, most commonly Mycobacterium avium-intracellulare complex. Stains and cultures of sputum for acid-fast bacilli are therefore the next test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sweat chloride level measurement ... but cystic fibrosis causes predominantly upper lung field involvement, and this patient's bronchiectasis lies in the midlung fields.\n\nReference · Harrison 22e, Ch. 301, p. 2242."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d9f676ee865dcebe84f1c0f3",
+    "sourceIndex": 41016,
+    "kind": "practice",
+    "q": "A 77-year-old man has dyspnea and a pleural effusion of unclear cause. Pleural fluid protein is 3.0 g/dL and lactate dehydrogenase 220 units per liter. Serum protein is 6.5 g/dL and lactate dehydrogenase 400 units per liter (upper normal limit 300). What is the best next step?",
+    "o": [
+      "Exudate; request cytology and culture",
+      "Exudate; measure albumin gradient",
+      "Transudate; treat the systemic cause",
+      "Exudate; start antituberculous treatment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Pleural fluid lactate dehydrogenase of 220 units per liter is above two-thirds of the serum upper normal limit of 300 (200), so the effusion is an exudate although both ratios fall below their cutoffs.**\n\n**A. Exudate; request cytology and culture.** Exudative effusions need further diagnostic procedures to define the cause, including cytology, differential cell count, and culture with stain. Here the third criterion makes this an exudate.\n**B. Exudate; measure albumin gradient.** Alternative gradient criteria are used when exudate criteria are met and a condition producing a transudate is clinically suspected. This man has no stated transudative condition, but it would be right in a patient with heart failure on diuretics.\n**C. Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the pleural fluid lactate dehydrogenase were not above two-thirds of the serum upper normal limit.\n**D. Exudate; start antituberculous treatment.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis, and none is given here. It would be right if that marker were positive.\n\nTrap: Transudate; treat the systemic cause ... but pleural fluid lactate dehydrogenase of 220 is above two-thirds of the serum upper normal limit of 300, which alone makes the effusion an exudate.\n\nReference · Harrison 22e, Ch. 305, p. 2267.",
+    "ref": "Harrison 22e, Ch. 305, p. 2267",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2267",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Exudate; request cytology and culture.** Exudative effusions need further diagnostic procedures to define the cause, including cytology, differential cell count, and culture with stain. Here the third criterion makes this an exudate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exudate; measure albumin gradient.** Alternative gradient criteria are used when exudate criteria are met and a condition producing a transudate is clinically suspected. This man has no stated transudative condition, but it would be right in a patient with heart failure on diuretics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the pleural fluid lactate dehydrogenase were not above two-thirds of the serum upper normal limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Exudate; start antituberculous treatment.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis, and none is given here. It would be right if that marker were positive."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pleural fluid lactate dehydrogenase of 220 units per liter is above two-thirds of the serum upper normal limit of 300 (200), so the effusion is an exudate although both ratios fall below their cutoffs.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transudate; treat the systemic cause ... but pleural fluid lactate dehydrogenase of 220 is above two-thirds of the serum upper normal limit of 300, which alone makes the effusion an exudate.\n\nReference · Harrison 22e, Ch. 305, p. 2267."
+      }
+    ]
+  },
+  {
+    "id": "mcq-22d40531496157bf89367a14",
+    "sourceIndex": 41017,
+    "kind": "practice",
+    "q": "A 74-year-old man has had pleuritic chest pain and dyspnea for 3 weeks. Thoracentesis shows an exudate with predominantly lymphocytes. Which pleural fluid measurement is most useful next?",
+    "o": [
+      "Adenosine deaminase level",
+      "Hematocrit compared with blood",
+      "Triglyceride concentration",
+      "Amylase concentration"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A predominantly lymphocytic exudate points to tuberculous pleuritis, which is suggested by high pleural fluid adenosine deaminase (above 40 IU/L) or interferon gamma (above 140 pg/mL).**\n\n**A. Adenosine deaminase level.** The pleural fluid is exudative and predominantly lymphocytic, as in tuberculous pleuritis. The diagnosis is suggested by demonstrating high levels of tuberculosis markers such as adenosine deaminase.\n**B. Hematocrit compared with blood.** A pleural fluid hematocrit above one-half of the peripheral blood hematocrit defines hemothorax. It is obtained when thoracentesis reveals bloody fluid, which this patient does not have.\n**C. Triglyceride concentration.** A triglyceride level above 1.2 mmol/L (110 mg/dL) identifies chylothorax, in which thoracentesis usually reveals milky fluid. It would be right if the fluid were milky after thoracic surgery.\n**D. Amylase concentration.** If the pleural fluid amylase level is elevated, esophageal rupture or pancreatic disease is likely. It would be right if the patient had pancreatic disease.\n\nTrap: Amylase concentration is elevated in esophageal rupture or pancreatic disease, but a lymphocytic exudate with pleuritic pain and dyspnea fits tuberculous pleuritis, for which adenosine deaminase is the marker.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
+    "ref": "Harrison 22e, Ch. 305, p. 2270",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2270",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adenosine deaminase level.** The pleural fluid is exudative and predominantly lymphocytic, as in tuberculous pleuritis. The diagnosis is suggested by demonstrating high levels of tuberculosis markers such as adenosine deaminase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hematocrit compared with blood.** A pleural fluid hematocrit above one-half of the peripheral blood hematocrit defines hemothorax. It is obtained when thoracentesis reveals bloody fluid, which this patient does not have."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Triglyceride concentration.** A triglyceride level above 1.2 mmol/L (110 mg/dL) identifies chylothorax, in which thoracentesis usually reveals milky fluid. It would be right if the fluid were milky after thoracic surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Amylase concentration.** If the pleural fluid amylase level is elevated, esophageal rupture or pancreatic disease is likely. It would be right if the patient had pancreatic disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A predominantly lymphocytic exudate points to tuberculous pleuritis, which is suggested by high pleural fluid adenosine deaminase (above 40 IU/L) or interferon gamma (above 140 pg/mL).**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amylase concentration is elevated in esophageal rupture or pancreatic disease, but a lymphocytic exudate with pleuritic pain and dyspnea fits tuberculous pleuritis, for which adenosine deaminase is the marker.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ecce3235a0cb81495d2d3e45",
+    "sourceIndex": 41018,
+    "kind": "practice",
+    "q": "A 77-year-old man has a new left pleural effusion. Diagnostic thoracentesis returns bloody fluid with a hematocrit of 24 percent. His blood hematocrit is 40 percent. What is the best next step?",
+    "o": [
+      "Send fluid for cytology",
+      "Repeat therapeutic thoracentesis",
+      "Angiographic coil embolization",
+      "Place a chest tube"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Her fluid hematocrit of 24 percent is more than one-half of her blood hematocrit of 40 percent.**\n\n**A. Send fluid for cytology.** The hematocrit already establishes a hemothorax, which is treated with tube thoracostomy. This choice would fit only if the fluid hematocrit were not above one-half of the blood value.\n**B. Repeat therapeutic thoracentesis.** One or two therapeutic thoracenteses are described for bloody left-sided effusions in the first weeks after coronary artery bypass graft surgery. This patient has a hemothorax by hematocrit, which calls for tube thoracostomy.\n**C. Angiographic coil embolization.** Coil embolization is considered when pleural hemorrhage exceeds 200 mL/h. No such bleeding rate is given, and the first step is tube thoracostomy, which also quantifies the bleeding.\n**D. Place a chest tube.** Most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding. The fluid hematocrit of 24 percent exceeds half of the blood value of 40 percent.\n\nTrap: Angiographic coil embolization ... but most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
+    "ref": "Harrison 22e, Ch. 305, p. 2270",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2270",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Send fluid for cytology.** The hematocrit already establishes a hemothorax, which is treated with tube thoracostomy. This choice would fit only if the fluid hematocrit were not above one-half of the blood value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat therapeutic thoracentesis.** One or two therapeutic thoracenteses are described for bloody left-sided effusions in the first weeks after coronary artery bypass graft surgery. This patient has a hemothorax by hematocrit, which calls for tube thoracostomy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Angiographic coil embolization.** Coil embolization is considered when pleural hemorrhage exceeds 200 mL/h. No such bleeding rate is given, and the first step is tube thoracostomy, which also quantifies the bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Place a chest tube.** Most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding. The fluid hematocrit of 24 percent exceeds half of the blood value of 40 percent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Her fluid hematocrit of 24 percent is more than one-half of her blood hematocrit of 40 percent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Angiographic coil embolization ... but most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
+      }
+    ]
+  },
+  {
+    "id": "mcq-81e07138776f0585dff58baf",
+    "sourceIndex": 41019,
+    "kind": "practice",
+    "q": "A 77-year-old woman has progressive dyspnea and a large right pleural effusion. Thoracentesis returns cloudy fluid with triglyceride 130 mg/dL. She has had no surgery or injury. What is the best next test?",
+    "o": [
+      "Chest computed tomography and lymphangiogram",
+      "Pleural fluid amylase level",
+      "Pleural fluid adenosine deaminase and culture",
+      "Pleural fluid hematocrit"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A pleural fluid triglyceride level above 110 mg/dL establishes chylothorax. Her level of 130 mg/dL, with no obvious trauma, calls for assessing the mediastinum.**\n\n**A. Chest computed tomography and lymphangiogram.** A triglyceride level above 110 mg/dL establishes chylothorax, and a patient with chylothorax and no obvious trauma should have a lymphangiogram and a chest computed tomography scan. These assess the mediastinum for lymphadenopathy.\n**B. Pleural fluid amylase level.** An elevated amylase makes esophageal rupture or pancreatic disease likely. It would be the next test if one of those conditions were suspected, but her triglyceride level of 130 mg/dL points elsewhere.\n**C. Pleural fluid adenosine deaminase and culture.** These tests address tuberculous pleuritis, which presents with fever, weight loss and a predominantly lymphocytic exudate. They would be the next step if her triglyceride level were low and those features were present.\n**D. Pleural fluid hematocrit.** A hematocrit is obtained when thoracentesis reveals bloody fluid, and hemothorax is diagnosed if it exceeds one-half of the peripheral blood value. Her fluid is cloudy, so this would be the test only if the fluid were bloody.\n\nTrap: Pleural fluid adenosine deaminase and culture ... but a triglyceride level above 110 mg/dL establishes chylothorax, so the next step is assessing the mediastinum.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
+    "ref": "Harrison 22e, Ch. 305, p. 2270",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2270",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest computed tomography and lymphangiogram.** A triglyceride level above 110 mg/dL establishes chylothorax, and a patient with chylothorax and no obvious trauma should have a lymphangiogram and a chest computed tomography scan. These assess the mediastinum for lymphadenopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pleural fluid amylase level.** An elevated amylase makes esophageal rupture or pancreatic disease likely. It would be the next test if one of those conditions were suspected, but her triglyceride level of 130 mg/dL points elsewhere."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pleural fluid adenosine deaminase and culture.** These tests address tuberculous pleuritis, which presents with fever, weight loss and a predominantly lymphocytic exudate. They would be the next step if her triglyceride level were low and those features were present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pleural fluid hematocrit.** A hematocrit is obtained when thoracentesis reveals bloody fluid, and hemothorax is diagnosed if it exceeds one-half of the peripheral blood value. Her fluid is cloudy, so this would be the test only if the fluid were bloody."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A pleural fluid triglyceride level above 110 mg/dL establishes chylothorax. Her level of 130 mg/dL, with no obvious trauma, calls for assessing the mediastinum.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pleural fluid adenosine deaminase and culture ... but a triglyceride level above 110 mg/dL establishes chylothorax, so the next step is assessing the mediastinum.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
+      }
+    ]
+  },
+  {
+    "id": "mcq-74d5abdbdc2870e7b90b008e",
+    "sourceIndex": 41020,
+    "kind": "practice",
+    "q": "A 74-year-old man with chronic obstructive pulmonary disease has sudden right-sided chest pain and dyspnea. Radiograph shows a right pneumothorax. Blood pressure is 130/80 millimetres of mercury and the trachea is central. What is the best initial management?",
+    "o": [
+      "Observation with outpatient follow-up",
+      "Tube drainage",
+      "Needle aspiration",
+      "Chemical pleurodesis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Most secondary pneumothoraces are due to chronic obstructive pulmonary disease, and nearly all patients with a secondary pneumothorax should be treated with tube drainage. This man has such underlying lung disease.**\n\n**A. Observation with outpatient follow-up.** Careful observation can be considered in adults with a primary pneumothorax who are asymptomatic or minimally symptomatic. This man has underlying lung disease, so his pneumothorax is secondary, and it can be more life-threatening than in normal individuals because of the lack of pulmonary reserve.\n**B. Tube drainage.** Nearly all patients with a secondary pneumothorax should be treated with tube drainage, and chronic obstructive pulmonary disease is the most common underlying cause. This man has chronic obstructive pulmonary disease, so tube drainage is the initial treatment.\n**C. Needle aspiration.** Needle aspiration or tube drainage is the initial treatment for a primary pneumothorax, and aspiration is an option for an iatrogenic one. It would be right here only if the pneumothorax followed thoracentesis or occurred without underlying lung disease.\n**D. Chemical pleurodesis.** Chemical pleurodesis should be considered if the patient is not a good operative candidate or refuses surgery. The stem gives neither, so it is not the initial step.\n\nTrap: Needle aspiration, but needle aspiration is an initial option for a primary or iatrogenic pneumothorax, whereas this man has underlying chronic obstructive pulmonary disease, which makes the pneumothorax secondary, and nearly all patients with a secondary pneumothorax need tube drainage.\n\nReference · Harrison 22e, Ch. 305, pp. 2270–2271.",
+    "ref": "Harrison 22e, Ch. 305, pp. 2270–2271",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, pp. 2270–2271",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observation with outpatient follow-up.** Careful observation can be considered in adults with a primary pneumothorax who are asymptomatic or minimally symptomatic. This man has underlying lung disease, so his pneumothorax is secondary, and it can be more life-threatening than in normal individuals because of the lack of pulmonary reserve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tube drainage.** Nearly all patients with a secondary pneumothorax should be treated with tube drainage, and chronic obstructive pulmonary disease is the most common underlying cause. This man has chronic obstructive pulmonary disease, so tube drainage is the initial treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Needle aspiration.** Needle aspiration or tube drainage is the initial treatment for a primary pneumothorax, and aspiration is an option for an iatrogenic one. It would be right here only if the pneumothorax followed thoracentesis or occurred without underlying lung disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chemical pleurodesis.** Chemical pleurodesis should be considered if the patient is not a good operative candidate or refuses surgery. The stem gives neither, so it is not the initial step."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Most secondary pneumothoraces are due to chronic obstructive pulmonary disease, and nearly all patients with a secondary pneumothorax should be treated with tube drainage. This man has such underlying lung disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Needle aspiration, but needle aspiration is an initial option for a primary or iatrogenic pneumothorax, whereas this man has underlying chronic obstructive pulmonary disease, which makes the pneumothorax secondary, and nearly all patients with a secondary pneumothorax need tube drainage.\n\nReference · Harrison 22e, Ch. 305, pp. 2270–2271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c6aa60ffa2ac1cc115f2f66a",
+    "sourceIndex": 41021,
+    "kind": "practice",
+    "q": "A 73-year-old man has progressive exertional dyspnea. Right heart catheterization shows mean pulmonary artery pressure 36 mmHg, wedge pressure 9 mmHg and pulmonary vascular resistance 5 Wood units. Ventilation-perfusion scanning shows multiple segmental perfusion defects with normal ventilation. Which clinical group best fits his condition?",
+    "o": [
+      "Pulmonary hypertension from left heart disease",
+      "Chronic thromboembolic pulmonary hypertension",
+      "Pulmonary hypertension from chronic lung disease",
+      "Pulmonary arterial hypertension"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A wedge pressure below 15 mmHg with pulmonary vascular resistance above 2.0 Wood units defines precapillary disease. Ventilation-perfusion scanning is the primary test for chronic thromboembolic disease, and his scan shows perfusion defects.**\n\n**A. Pulmonary hypertension from left heart disease.** Postcapillary disease requires a wedge pressure above 15 mmHg, and his is 9 mmHg. It would be the answer if the wedge pressure were above 15 mmHg with pulmonary vascular resistance below 2.0 Wood units.\n**B. Chronic thromboembolic pulmonary hypertension.** Ventilation-perfusion scanning is still the primary test used to screen and diagnose this condition, and his scan shows segmental perfusion defects. His precapillary hemodynamics are also compatible with it.\n**C. Pulmonary hypertension from chronic lung disease.** Isolated precapillary disease is most often due to primary lung disease, but this group is defined by chronic lung disease and hypoxia, which his findings do not show. It would be the answer if he had obstructive lung disease with hypoxia in place of the perfusion defects.\n**D. Pulmonary arterial hypertension.** Its hemodynamic criteria are wedge pressure below 15 mmHg and pulmonary vascular resistance above 2.0 Wood units, which he also meets. It would be the answer if the ventilation-perfusion scan were normal and no other cause were found.\n\nTrap: Pulmonary arterial hypertension fits his precapillary pressures, but the ventilation-perfusion scan, the primary test for chronic thromboembolic disease, shows perfusion defects.\n\nReference · Harrison 22e, Ch. 294, pp. 2190–2191.",
+    "ref": "Harrison 22e, Ch. 294, pp. 2190–2191",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch294",
+    "chapterTitle": "Harrison 22e ch. 294 – Pulmonary Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 294, pp. 2190–2191",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pulmonary hypertension from left heart disease.** Postcapillary disease requires a wedge pressure above 15 mmHg, and his is 9 mmHg. It would be the answer if the wedge pressure were above 15 mmHg with pulmonary vascular resistance below 2.0 Wood units."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chronic thromboembolic pulmonary hypertension.** Ventilation-perfusion scanning is still the primary test used to screen and diagnose this condition, and his scan shows segmental perfusion defects. His precapillary hemodynamics are also compatible with it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pulmonary hypertension from chronic lung disease.** Isolated precapillary disease is most often due to primary lung disease, but this group is defined by chronic lung disease and hypoxia, which his findings do not show. It would be the answer if he had obstructive lung disease with hypoxia in place of the perfusion defects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pulmonary arterial hypertension.** Its hemodynamic criteria are wedge pressure below 15 mmHg and pulmonary vascular resistance above 2.0 Wood units, which he also meets. It would be the answer if the ventilation-perfusion scan were normal and no other cause were found."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A wedge pressure below 15 mmHg with pulmonary vascular resistance above 2.0 Wood units defines precapillary disease. Ventilation-perfusion scanning is the primary test for chronic thromboembolic disease, and his scan shows perfusion defects.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pulmonary arterial hypertension fits his precapillary pressures, but the ventilation-perfusion scan, the primary test for chronic thromboembolic disease, shows perfusion defects.\n\nReference · Harrison 22e, Ch. 294, pp. 2190–2191."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b147616849c0ce528eec5013",
+    "sourceIndex": 41022,
+    "kind": "practice",
+    "q": "A 74-year-old woman with body mass index 36 has exertional dyspnea. Functional residual capacity is reduced, and echocardiography shows normal right-sided pressures. Diffusing capacity for carbon monoxide is 35 percent of predicted. What best explains her findings?",
+    "o": [
+      "Pulmonary fibrosis with capillary destruction",
+      "Obesity with blunted chest wall recoil",
+      "Emphysema with loss of lung recoil",
+      "Airflow obstruction with dynamic hyperinflation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A markedly reduced diffusing capacity with a low functional residual capacity (FRC) indicates pulmonary fibrosis, where fibrosis destroys the pulmonary capillaries; chest wall restriction from obesity leaves diffusing capacity normal.**\n\n**A. Pulmonary fibrosis with capillary destruction.** Pulmonary fibrosis raises lung recoil at all lung volumes, thereby lowering FRC. Destruction of the pulmonary capillaries by the fibrotic process results in a marked reduction in diffusing capacity, as in this patient.\n**B. Obesity with blunted chest wall recoil.** Chest wall restriction in obesity lowers FRC while diffusing capacity remains normal unless sleep apnea has induced pulmonary arterial hypertension. It would be the key if her diffusing capacity were normal.\n**C. Emphysema with loss of lung recoil.** In emphysema lung recoil is reduced, and this reduction is a principal mechanism by which maximal expiratory flows fall. It would be the key if her maximal expiratory flows were falling rather than her FRC being reduced.\n**D. Airflow obstruction with dynamic hyperinflation.** With repeated incomplete exhalations the operating FRC becomes dynamically elevated above the static FRC. It would be the key if her FRC were raised in severe airflow obstruction.\n\nTrap: Obesity with blunted chest wall recoil ... but chest wall restriction leaves diffusing capacity normal, and hers is 35 percent of predicted.\n\nReference · Harrison 22e, Ch. 296, pp. 2203–2205.",
+    "ref": "Harrison 22e, Ch. 296, pp. 2203–2205",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch296",
+    "chapterTitle": "Harrison 22e ch. 296 – Disturbances of Respiratory Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 296, pp. 2203–2205",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pulmonary fibrosis with capillary destruction.** Pulmonary fibrosis raises lung recoil at all lung volumes, thereby lowering FRC. Destruction of the pulmonary capillaries by the fibrotic process results in a marked reduction in diffusing capacity, as in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obesity with blunted chest wall recoil.** Chest wall restriction in obesity lowers FRC while diffusing capacity remains normal unless sleep apnea has induced pulmonary arterial hypertension. It would be the key if her diffusing capacity were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Emphysema with loss of lung recoil.** In emphysema lung recoil is reduced, and this reduction is a principal mechanism by which maximal expiratory flows fall. It would be the key if her maximal expiratory flows were falling rather than her FRC being reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Airflow obstruction with dynamic hyperinflation.** With repeated incomplete exhalations the operating FRC becomes dynamically elevated above the static FRC. It would be the key if her FRC were raised in severe airflow obstruction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A markedly reduced diffusing capacity with a low functional residual capacity (FRC) indicates pulmonary fibrosis, where fibrosis destroys the pulmonary capillaries; chest wall restriction from obesity leaves diffusing capacity normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Obesity with blunted chest wall recoil ... but chest wall restriction leaves diffusing capacity normal, and hers is 35 percent of predicted.\n\nReference · Harrison 22e, Ch. 296, pp. 2203–2205."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d856c38fc6d07c15b77f2270",
+    "sourceIndex": 41023,
+    "kind": "practice",
+    "q": "An 84-year-old woman with cirrhosis is admitted with pneumonia. Compared with baseline, bilirubin rose from 1.5 to 2.4 mg/dL and Glasgow Coma Scale fell from 15 to 14; other organ scores are unchanged. What is the diagnosis?",
+    "o": [
+      "Pneumonia with limited organ dysfunction",
+      "Shock from hypoperfusion",
+      "Organ dysfunction without infection",
+      "Sepsis from the pneumonia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Sepsis is diagnosed with infection when the Sequential Organ Failure Assessment (SOFA) score rises at least two points from baseline; her bilirubin and Glasgow Coma Scale changes add one point each.**\n\n**A. Pneumonia with limited organ dysfunction.** A rise of only one point would stay below the sepsis threshold, but her bilirubin and Glasgow Coma Scale changes each add a point, so the rise is two. It would be right if her Glasgow Coma Scale had stayed at 15.\n**B. Shock from hypoperfusion.** Shock is defined by multisystem end-organ hypoperfusion, with indicators such as reduced mean arterial pressure, cool skin and extremities, and oliguria. It would be right if she had these findings; her stem gives none of them.\n**C. Organ dysfunction without infection.** The two-point SOFA rise is diagnostic of sepsis in the setting of suspected or documented infection, and her pneumonia is documented. It would be right if she had no infection, for example after a fall.\n**D. Sepsis from the pneumonia.** Bilirubin moving from 1.5 to 2.4 mg/dL goes from the 1.2 to 1.9 band (1 point) to the 2.0 to 5.9 band (2 points), and a Glasgow Coma Scale of 14 scores 1 point against 0 for 15. The two-point rise with documented infection is diagnostic of sepsis.\n\nTrap: Pneumonia with limited organ dysfunction ... but the bilirubin rise and the Glasgow Coma Scale fall of one point each add up to a two-point rise, which meets the sepsis threshold.\n\nReference · Harrison 22e, Ch. 311, pp. 2291–2292.",
+    "ref": "Harrison 22e, Ch. 311, pp. 2291–2292",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch311",
+    "chapterTitle": "Harrison 22e ch. 311 – Approach to the Patient with Critical Illness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 311, pp. 2291–2292",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pneumonia with limited organ dysfunction.** A rise of only one point would stay below the sepsis threshold, but her bilirubin and Glasgow Coma Scale changes each add a point, so the rise is two. It would be right if her Glasgow Coma Scale had stayed at 15."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shock from hypoperfusion.** Shock is defined by multisystem end-organ hypoperfusion, with indicators such as reduced mean arterial pressure, cool skin and extremities, and oliguria. It would be right if she had these findings; her stem gives none of them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Organ dysfunction without infection.** The two-point SOFA rise is diagnostic of sepsis in the setting of suspected or documented infection, and her pneumonia is documented. It would be right if she had no infection, for example after a fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sepsis from the pneumonia.** Bilirubin moving from 1.5 to 2.4 mg/dL goes from the 1.2 to 1.9 band (1 point) to the 2.0 to 5.9 band (2 points), and a Glasgow Coma Scale of 14 scores 1 point against 0 for 15. The two-point rise with documented infection is diagnostic of sepsis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sepsis is diagnosed with infection when the Sequential Organ Failure Assessment (SOFA) score rises at least two points from baseline; her bilirubin and Glasgow Coma Scale changes add one point each.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pneumonia with limited organ dysfunction ... but the bilirubin rise and the Glasgow Coma Scale fall of one point each add up to a two-point rise, which meets the sepsis threshold.\n\nReference · Harrison 22e, Ch. 311, pp. 2291–2292."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d552c458c5828348bb2bd330",
+    "sourceIndex": 41024,
+    "kind": "practice",
+    "q": "A 78-year-old man with chronic obstructive pulmonary disease has an acute exacerbation. Breathing rate is 42 per minute, arterial pH 7.26 and carbon dioxide tension 75 millimetres of mercury. He is too drowsy to cough up copious secretions. What is the most appropriate next step in this patient's respiratory management?",
+    "o": [
+      "Endotracheal intubation and mechanical ventilation",
+      "High-flow nasal oxygen therapy",
+      "Noninvasive ventilation with tight-fitting mask",
+      "Helmet-based noninvasive respiratory support"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Noninvasive ventilation may stabilize hypercapnic respiratory failure, but inability to protect the airway and significant airway secretions rule it out. This drowsy man with copious secretions needs intubation.**\n\n**A. Endotracheal intubation and mechanical ventilation.** An early assessment of the ability to protect the airway is mandatory in a patient with respiratory failure. Inability to protect the airway and significant airway secretions are contraindications to noninvasive ventilation, so this drowsy man who cannot clear copious secretions needs intubation.\n**B. High-flow nasal oxygen therapy.** High-flow oxygen systems are described for avoiding intubation in acute respiratory distress syndrome (ARDS), a hypoxemic failure, whereas this man has hypercapnic failure with carbon dioxide tension 75 millimetres of mercury. It would fit if his failure were hypoxemic from ARDS and he protected his airway.\n**C. Noninvasive ventilation with tight-fitting mask.** This approach has been shown to be beneficial in exacerbations of chronic obstructive pulmonary disease, and it would be right if he were alert and could clear his secretions. In this patient, inability to protect the airway and significant airway secretions exclude it.\n**D. Helmet-based noninvasive respiratory support.** Helmets are listed among devices used to avoid intubation in ARDS, not for a drowsy patient with hypercapnic failure and copious secretions. It would fit a hypoxemic patient with ARDS who protects the airway.\n\nTrap: Noninvasive ventilation with a tight-fitting mask for a chronic obstructive pulmonary disease exacerbation ... but his drowsiness with copious secretions he cannot clear contraindicates it.\n\nReference · Harrison 22e, Ch. 311, pp. 2294–2295.",
+    "ref": "Harrison 22e, Ch. 311, pp. 2294–2295",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch311",
+    "chapterTitle": "Harrison 22e ch. 311 – Approach to the Patient with Critical Illness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 311, pp. 2294–2295",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Endotracheal intubation and mechanical ventilation.** An early assessment of the ability to protect the airway is mandatory in a patient with respiratory failure. Inability to protect the airway and significant airway secretions are contraindications to noninvasive ventilation, so this drowsy man who cannot clear copious secretions needs intubation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". High-flow nasal oxygen therapy.** High-flow oxygen systems are described for avoiding intubation in acute respiratory distress syndrome (ARDS), a hypoxemic failure, whereas this man has hypercapnic failure with carbon dioxide tension 75 millimetres of mercury. It would fit if his failure were hypoxemic from ARDS and he protected his airway."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Noninvasive ventilation with tight-fitting mask.** This approach has been shown to be beneficial in exacerbations of chronic obstructive pulmonary disease, and it would be right if he were alert and could clear his secretions. In this patient, inability to protect the airway and significant airway secretions exclude it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Helmet-based noninvasive respiratory support.** Helmets are listed among devices used to avoid intubation in ARDS, not for a drowsy patient with hypercapnic failure and copious secretions. It would fit a hypoxemic patient with ARDS who protects the airway."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Noninvasive ventilation may stabilize hypercapnic respiratory failure, but inability to protect the airway and significant airway secretions rule it out. This drowsy man with copious secretions needs intubation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Noninvasive ventilation with a tight-fitting mask for a chronic obstructive pulmonary disease exacerbation ... but his drowsiness with copious secretions he cannot clear contraindicates it.\n\nReference · Harrison 22e, Ch. 311, pp. 2294–2295."
+      }
+    ]
+  },
+  {
+    "id": "mcq-81b883a0402de08b40180cef",
+    "sourceIndex": 41025,
+    "kind": "practice",
+    "q": "An 81-year-old man with pneumonia has had worsening dyspnea for 2 days. Chest radiograph shows bilateral opacities. On mechanical ventilation with positive end-expiratory pressure 8 cmH2O and inspired oxygen fraction 0.5, his arterial oxygen tension is 130 mmHg. What is the best diagnosis?",
+    "o": [
+      "No acute respiratory distress syndrome",
+      "Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg)",
+      "Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg)",
+      "Severe acute respiratory distress syndrome (ratio 100 mmHg or below)"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A ratio of arterial oxygen tension to inspired oxygen fraction between 200 and 300 mmHg is mild acute respiratory distress syndrome. Her 130 mmHg on a fraction of 0.5 gives a ratio of 260 mmHg.**\n\n**A. No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg.\n**B. Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria.\n**C. Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg.\n**D. Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below.\n\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300.",
+    "ref": "Harrison 22e, Ch. 312, p. 2300",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch312",
+    "chapterTitle": "Harrison 22e ch. 312 – Acute Respiratory Distress Syndrome",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 312, p. 2300",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A ratio of arterial oxygen tension to inspired oxygen fraction between 200 and 300 mmHg is mild acute respiratory distress syndrome. Her 130 mmHg on a fraction of 0.5 gives a ratio of 260 mmHg.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1c23d27f4b8e2bff3f7c1cfd",
+    "sourceIndex": 41026,
+    "kind": "practice",
+    "q": "A 75-year-old woman with asthma has worsening wheeze despite regular controller therapy. Two months ago she started beta-blocker eye drops, an angiotensin-converting enzyme inhibitor and low-dose aspirin. Wheeze begins hours after each aspirin dose and settles on days she omits it. What is the best next step?",
+    "o": [
+      "Stop the beta-blocker eye drops",
+      "Stop the angiotensin-converting enzyme inhibitor",
+      "Stop the antiplatelet agent",
+      "Increase the inhaled corticosteroid dose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Aspirin may precipitate bronchospasm in those with aspirin-exacerbated respiratory disease. Her wheeze follows each aspirin dose and settles when she omits it, so aspirin is the trigger to stop.**\n\n**A. Stop the beta-blocker eye drops.** Beta blockers may trigger bronchospasm even when used solely in ophthalmic preparations, but her wheeze settles on days she omits aspirin while the drops continue. It would be right if her wheeze were daily and unrelated to aspirin doses.\n**B. Stop the angiotensin-converting enzyme inhibitor.** These drugs may cause cough that may be attributed to poorly controlled asthma, but her complaint is wheeze that follows aspirin doses. It would be right if she had a dry cough that began after the drug was started.\n**C. Stop the antiplatelet agent.** Aspirin may precipitate bronchospasm in those with aspirin-exacerbated respiratory disease, and her wheeze tracks each aspirin dose. Elimination of triggers may dramatically reduce the impairment caused by asthma.\n**D. Increase the inhaled corticosteroid dose.** This leaves the trigger in place, and elimination of triggers may dramatically reduce the impairment caused by asthma. It would be right if no drug trigger explained her wheeze.\n\nTrap: Stop the beta-blocker eye drops ... but her wheeze settles on days she omits aspirin although the drops continue every day.\n\nReference · Harrison 22e, Ch. 298, p. 2221.",
+    "ref": "Harrison 22e, Ch. 298, p. 2221",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch298",
+    "chapterTitle": "Harrison 22e ch. 298 – Asthma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 298, p. 2221",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop the beta-blocker eye drops.** Beta blockers may trigger bronchospasm even when used solely in ophthalmic preparations, but her wheeze settles on days she omits aspirin while the drops continue. It would be right if her wheeze were daily and unrelated to aspirin doses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the angiotensin-converting enzyme inhibitor.** These drugs may cause cough that may be attributed to poorly controlled asthma, but her complaint is wheeze that follows aspirin doses. It would be right if she had a dry cough that began after the drug was started."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop the antiplatelet agent.** Aspirin may precipitate bronchospasm in those with aspirin-exacerbated respiratory disease, and her wheeze tracks each aspirin dose. Elimination of triggers may dramatically reduce the impairment caused by asthma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase the inhaled corticosteroid dose.** This leaves the trigger in place, and elimination of triggers may dramatically reduce the impairment caused by asthma. It would be right if no drug trigger explained her wheeze."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aspirin may precipitate bronchospasm in those with aspirin-exacerbated respiratory disease. Her wheeze follows each aspirin dose and settles when she omits it, so aspirin is the trigger to stop.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the beta-blocker eye drops ... but her wheeze settles on days she omits aspirin although the drops continue every day.\n\nReference · Harrison 22e, Ch. 298, p. 2221."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e4d0f13202db14808f23c2ab",
+    "sourceIndex": 41027,
+    "kind": "practice",
+    "q": "An 80-year-old woman with left ventricular dysfunction has a pleural effusion. Pleural fluid to serum protein ratio is 0.55. Serum minus pleural fluid gradients are 3.6 g/dL for protein and 1.5 g/dL for albumin. What is the best next step?",
+    "o": [
+      "Send pleural fluid cytology",
+      "Treat for tuberculosis",
+      "Treat heart failure",
+      "Image-guided pleural biopsy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A protein ratio above 0.5 meets an exudate criterion, but serum-to-pleural gradients above 3.1 g/dL for protein and 1.2 g/dL for albumin together identify a pseudoexudate, so heart failure is treated.**\n\n**A. Send pleural fluid cytology.** Cytology is one of the further procedures for a true exudate. Her protein gradient of 3.6 g/dL and albumin gradient of 1.5 g/dL both exceed the thresholds, so the effusion is a pseudoexudate; cytology would be right if the gradients fell below them.\n**B. Treat for tuberculosis.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis in a true exudate. Her gradients identify a pseudoexudate, so no search for tuberculosis arises; it would be right if the gradients were below the thresholds and the marker were positive.\n**C. Treat heart failure.** The criteria misidentify about 25% of transudates as exudates. Both of her gradients exceed their thresholds, so this is a transudate from left ventricular dysfunction, and a transudate is managed by treating heart failure.\n**D. Image-guided pleural biopsy.** Thoracoscopy or image-guided biopsy is considered when an exudate stays undiagnosed after the further tests. Her gradients identify a pseudoexudate, so biopsy is not needed; it would be right for a true exudate that remains unexplained.\n\nTrap: Pleural fluid cytology as work-up of an exudate ... but the protein and albumin gradients above 3.1 and 1.2 g/dL show a pseudoexudate in a patient with left ventricular dysfunction.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2268.",
+    "ref": "Harrison 22e, Ch. 305, pp. 2267–2268",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, pp. 2267–2268",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Send pleural fluid cytology.** Cytology is one of the further procedures for a true exudate. Her protein gradient of 3.6 g/dL and albumin gradient of 1.5 g/dL both exceed the thresholds, so the effusion is a pseudoexudate; cytology would be right if the gradients fell below them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat for tuberculosis.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis in a true exudate. Her gradients identify a pseudoexudate, so no search for tuberculosis arises; it would be right if the gradients were below the thresholds and the marker were positive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Treat heart failure.** The criteria misidentify about 25% of transudates as exudates. Both of her gradients exceed their thresholds, so this is a transudate from left ventricular dysfunction, and a transudate is managed by treating heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Image-guided pleural biopsy.** Thoracoscopy or image-guided biopsy is considered when an exudate stays undiagnosed after the further tests. Her gradients identify a pseudoexudate, so biopsy is not needed; it would be right for a true exudate that remains unexplained."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A protein ratio above 0.5 meets an exudate criterion, but serum-to-pleural gradients above 3.1 g/dL for protein and 1.2 g/dL for albumin together identify a pseudoexudate, so heart failure is treated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pleural fluid cytology as work-up of an exudate ... but the protein and albumin gradients above 3.1 and 1.2 g/dL show a pseudoexudate in a patient with left ventricular dysfunction.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2268."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9a41599b7a161d886eab3ba0",
+    "sourceIndex": 41028,
+    "kind": "practice",
+    "q": "A 77-year-old woman has dyspnea and a right pleural effusion. Thoracentesis shows a clear yellow exudate, and no cause has been identified. What is the best next test?",
+    "o": [
+      "Pleural fluid adenosine deaminase level",
+      "Lymphangiogram and chest computed tomography",
+      "Computed tomography angiography",
+      "Image-guided pleural needle biopsy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Pulmonary embolism is the diagnosis most commonly overlooked in a patient with an undiagnosed pleural effusion, and computed tomography angiography most often establishes it, so it is the next test for her.**\n\n**A. Pleural fluid adenosine deaminase level.** A high level suggests tuberculous pleuritis, which presents with fever, weight loss and a predominantly lymphocytic exudate. It would be right if her fluid were lymphocytic and she had fever and weight loss.\n**B. Lymphangiogram and chest computed tomography.** These are advised for chylothorax with no obvious trauma, where thoracentesis reveals milky fluid with triglyceride above 1.2 mmol/L (110 mg/dL). Her fluid is clear yellow, so it would be right only if it were milky with that triglyceride level.\n**C. Computed tomography angiography.** The diagnosis of pulmonary embolism is established most often by computed tomography angiography, and dyspnea is its most common symptom. Her exudate has no identified cause, so embolism must be pursued.\n**D. Image-guided pleural needle biopsy.** This usually establishes mesothelioma, which shows pleural thickening and a shrunken hemithorax on the chest radiograph. It would be right if she had asbestos exposure and those radiograph findings.\n\nTrap: Pleural fluid adenosine deaminase level ... but nothing in her case suggests tuberculous pleuritis, and the diagnosis most often overlooked in an undiagnosed effusion is pulmonary embolism.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
+    "ref": "Harrison 22e, Ch. 305, p. 2270",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2270",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pleural fluid adenosine deaminase level.** A high level suggests tuberculous pleuritis, which presents with fever, weight loss and a predominantly lymphocytic exudate. It would be right if her fluid were lymphocytic and she had fever and weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lymphangiogram and chest computed tomography.** These are advised for chylothorax with no obvious trauma, where thoracentesis reveals milky fluid with triglyceride above 1.2 mmol/L (110 mg/dL). Her fluid is clear yellow, so it would be right only if it were milky with that triglyceride level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Computed tomography angiography.** The diagnosis of pulmonary embolism is established most often by computed tomography angiography, and dyspnea is its most common symptom. Her exudate has no identified cause, so embolism must be pursued."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Image-guided pleural needle biopsy.** This usually establishes mesothelioma, which shows pleural thickening and a shrunken hemithorax on the chest radiograph. It would be right if she had asbestos exposure and those radiograph findings."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary embolism is the diagnosis most commonly overlooked in a patient with an undiagnosed pleural effusion, and computed tomography angiography most often establishes it, so it is the next test for her.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pleural fluid adenosine deaminase level ... but nothing in her case suggests tuberculous pleuritis, and the diagnosis most often overlooked in an undiagnosed effusion is pulmonary embolism.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1a9694a90f1b366cce38638b",
+    "sourceIndex": 41029,
+    "kind": "practice",
+    "q": "A 78-year-old woman with known left ventricular failure has increasing dyspnea. Chest radiograph shows bilateral pleural effusions of comparable size. She also reports sharp chest pain that worsens on inspiration. What is the best next step?",
+    "o": [
+      "Treat the heart failure",
+      "Thoracoscopic pleural biopsy",
+      "Chest tube drainage",
+      "Diagnostic thoracentesis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In heart failure, diagnostic thoracentesis is indicated when the patient has pleuritic chest pain, to verify a transudative effusion. This patient's pain on inspiration calls for sampling even though the bilateral effusions are comparable in size.**\n\n**A. Treat the heart failure.** Heart failure is treated without sampling only when none of the listed triggers is present, and this patient has pleuritic chest pain. It would be right if the comparable bilateral effusions came with no fever and no pleuritic chest pain.\n**B. Thoracoscopic pleural biopsy.** Thoracoscopy or image-guided pleural biopsy is considered for an exudate left without a diagnosis, and no fluid has been sampled yet. It would be right after thoracentesis showed an exudate with no diagnosis.\n**C. Chest tube drainage.** A chest tube is considered when fibrinopurulent fluid cannot be completely drained by thoracentesis, and no fluid has been drained here. It would be right if thoracentesis returned fibrinopurulent fluid that could not be completely drained.\n**D. Diagnostic thoracentesis.** In heart failure, pleuritic chest pain is an indication to sample the fluid and verify that the effusion is transudative. The pain on inspiration is the deciding fact.\n\nTrap: Treat the heart failure is tempting because the effusions are bilateral and comparable in size, but pleuritic chest pain makes a diagnostic thoracentesis necessary to verify a transudate.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2269.",
+    "ref": "Harrison 22e, Ch. 305, pp. 2267–2269",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, pp. 2267–2269",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treat the heart failure.** Heart failure is treated without sampling only when none of the listed triggers is present, and this patient has pleuritic chest pain. It would be right if the comparable bilateral effusions came with no fever and no pleuritic chest pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Thoracoscopic pleural biopsy.** Thoracoscopy or image-guided pleural biopsy is considered for an exudate left without a diagnosis, and no fluid has been sampled yet. It would be right after thoracentesis showed an exudate with no diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chest tube drainage.** A chest tube is considered when fibrinopurulent fluid cannot be completely drained by thoracentesis, and no fluid has been drained here. It would be right if thoracentesis returned fibrinopurulent fluid that could not be completely drained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diagnostic thoracentesis.** In heart failure, pleuritic chest pain is an indication to sample the fluid and verify that the effusion is transudative. The pain on inspiration is the deciding fact."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In heart failure, diagnostic thoracentesis is indicated when the patient has pleuritic chest pain, to verify a transudative effusion. This patient's pain on inspiration calls for sampling even though the bilateral effusions are comparable in size.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treat the heart failure is tempting because the effusions are bilateral and comparable in size, but pleuritic chest pain makes a diagnostic thoracentesis necessary to verify a transudate.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2269."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c2c7d741a89146b5c869e7f3",
+    "sourceIndex": 41030,
+    "kind": "practice",
+    "q": "A 79-year-old man with chronic obstructive pulmonary disease has a second pneumothorax in 4 months, each treated with chest tube drainage. Severe heart failure makes him a poor operative candidate. What is the best next step?",
+    "o": [
+      "Thoracoscopy with bleb stapling",
+      "Repeat tube drainage",
+      "Thoracotomy with surgical pleurodesis",
+      "Chemical pleurodesis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**His pneumothorax is secondary, and many such patients need surgery. When the patient is not a good operative candidate, chemical pleurodesis should be considered.**\n\n**A. Thoracoscopy with bleb stapling.** Many patients with secondary pneumothorax need thoracoscopy or thoracotomy with stapling of blebs and surgical pleurodesis. It would be right for this man only if he were a good operative candidate.\n**B. Repeat tube drainage.** Nearly all patients with secondary pneumothorax should be treated with tube drainage. That is the initial treatment and he has already had it twice, so it would be right only for a first episode.\n**C. Thoracotomy with surgical pleurodesis.** Many patients with secondary pneumothorax need thoracoscopy or thoracotomy with stapling of blebs and surgical pleurodesis. It would fit only if he had no operative risk, and his heart failure rules it out.\n**D. Chemical pleurodesis.** If the patient is not a good operative candidate or refuses surgery, chemical pleurodesis should be considered. His severe heart failure makes him a poor operative candidate, and this is his second pneumothorax.\n\nTrap: Thoracoscopy with bleb stapling ... but severe heart failure makes him a poor operative candidate, so chemical pleurodesis is considered instead.\n\nReference · Harrison 22e, Ch. 305, pp. 2270–2271.",
+    "ref": "Harrison 22e, Ch. 305, pp. 2270–2271",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, pp. 2270–2271",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thoracoscopy with bleb stapling.** Many patients with secondary pneumothorax need thoracoscopy or thoracotomy with stapling of blebs and surgical pleurodesis. It would be right for this man only if he were a good operative candidate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat tube drainage.** Nearly all patients with secondary pneumothorax should be treated with tube drainage. That is the initial treatment and he has already had it twice, so it would be right only for a first episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thoracotomy with surgical pleurodesis.** Many patients with secondary pneumothorax need thoracoscopy or thoracotomy with stapling of blebs and surgical pleurodesis. It would fit only if he had no operative risk, and his heart failure rules it out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chemical pleurodesis.** If the patient is not a good operative candidate or refuses surgery, chemical pleurodesis should be considered. His severe heart failure makes him a poor operative candidate, and this is his second pneumothorax."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His pneumothorax is secondary, and many such patients need surgery. When the patient is not a good operative candidate, chemical pleurodesis should be considered.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Thoracoscopy with bleb stapling ... but severe heart failure makes him a poor operative candidate, so chemical pleurodesis is considered instead.\n\nReference · Harrison 22e, Ch. 305, pp. 2270–2271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e991b37669a93c87102e6fcd",
+    "sourceIndex": 41031,
+    "kind": "practice",
+    "q": "A 72-year-old man with cirrhosis and ascites has severe dyspnea from a large right-sided effusion with low-protein fluid. The effusion has recurred despite treatment of the ascites. What is the best next step?",
+    "o": [
+      "Perform pleurodesis",
+      "Treat the pulmonary emboli",
+      "Insert a chest tube",
+      "Treat the ascites"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, pleurodesis, a transjugular intrahepatic portosystemic shunt or liver transplant might be required. This effusion has recurred despite ascites treatment.**\n\n**A. Perform pleurodesis.** In a recurrent or persistent hepatic hydrothorax, pleurodesis is one of the procedures that might be required. This patient's effusion recurred despite treatment of the ascites.\n**B. Treat the pulmonary emboli.** The fluid of an effusion from pulmonary embolism is almost always an exudate, whereas this fluid is low in protein. It would be right if the fluid were an exudate and computed tomography angiography showed emboli.\n**C. Insert a chest tube.** Most patients with hemothorax are treated with tube thoracostomy, and hemothorax is diagnosed when pleural fluid hematocrit is more than one-half of the blood hematocrit. This fluid is low in protein, so it would be right only if bloody fluid met that hematocrit criterion.\n**D. Treat the ascites.** Treatment of hepatic hydrothorax is that of ascites, but this effusion has already recurred despite that treatment. It would be right for a first effusion before the ascites had been treated.\n\nTrap: Treat the ascites ... but the effusion has already recurred despite that treatment, which is when pleurodesis might be required.\n\nReference · Harrison 22e, Ch. 305, p. 2270",
+    "ref": "Harrison 22e, Ch. 305, p. 2270",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2270",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-1",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:18:07+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform pleurodesis.** In a recurrent or persistent hepatic hydrothorax, pleurodesis is one of the procedures that might be required. This patient's effusion recurred despite treatment of the ascites."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat the pulmonary emboli.** The fluid of an effusion from pulmonary embolism is almost always an exudate, whereas this fluid is low in protein. It would be right if the fluid were an exudate and computed tomography angiography showed emboli."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Insert a chest tube.** Most patients with hemothorax are treated with tube thoracostomy, and hemothorax is diagnosed when pleural fluid hematocrit is more than one-half of the blood hematocrit. This fluid is low in protein, so it would be right only if bloody fluid met that hematocrit criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treat the ascites.** Treatment of hepatic hydrothorax is that of ascites, but this effusion has already recurred despite that treatment. It would be right for a first effusion before the ascites had been treated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, pleurodesis, a transjugular intrahepatic portosystemic shunt or liver transplant might be required. This effusion has recurred despite ascites treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treat the ascites ... but the effusion has already recurred despite that treatment, which is when pleurodesis might be required.\n\nReference · Harrison 22e, Ch. 305, p. 2270"
+      }
+    ]
+  },
+  {
     "id": "mcq-0c29a0e665539c923eaa726d",
     "sourceIndex": 30179,
     "kind": "practice",
