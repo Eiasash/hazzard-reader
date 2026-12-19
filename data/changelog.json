@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v875",
+      "date": "2026-12-20",
+      "changes": [
+        "Add thirty-eight audited clinical practice questions covering COPD stroke and lumbar spine care"
+      ]
+    },
+    {
       "version": "v874",
       "date": "2026-12-20",
       "changes": [
