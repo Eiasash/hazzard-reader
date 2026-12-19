@@ -645661,5 +645661,3133 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-9fa25df44286f494eef4b26d",
+    "sourceIndex": 41671,
+    "kind": "practice",
+    "q": "A 74-year-old man has had edema and nephrotic-range proteinuria for 3 weeks, with normal creatinine and serum albumin 1.9 g/dL. Anti-phospholipase A2 receptor antibodies are positive. Cancer screening, hepatitis serology and drug review are unrevealing. Alongside supportive care, which measure should be considered?",
+    "o": [
+      "Perform kidney biopsy",
+      "Search for a secondary cause",
+      "Start prophylactic anticoagulation",
+      "Start immunosuppressive therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Membranous nephropathy has the highest reported rates of renal vein thrombosis, pulmonary embolism and deep-vein thrombosis, and prophylactic anticoagulation has been recommended in select patients with hypoalbuminemia, as with his albumin of 1.9 g/dL.**\n\n**A. Perform kidney biopsy.** The diagnosis may no longer require a biopsy when anti-phospholipase A2 receptor antibodies are positive, creatinine is normal and no other cause is identified, as here. It would be right if his creatinine were raised.\n**B. Search for a secondary cause.** Membranous nephropathy is secondary in 20-30% of cases, but his cancer screening, hepatitis serology and drug review are unrevealing. It would be right if that screening were incomplete.\n**C. Start prophylactic anticoagulation.** Prophylactic anticoagulation is controversial but has been recommended in select patients with hypoalbuminemia, and his albumin is 1.9 g/dL. It is a measure to consider, not a routine one.\n**D. Start immunosuppressive therapy.** It is recommended for primary membranous nephropathy with persistent proteinuria, but his proteinuria has lasted only 3 weeks. It would be right if the proteinuria persisted despite supportive care.\n\nTrap: Start immunosuppressive therapy ... but it is recommended for persistent proteinuria, and his has lasted only 3 weeks.\n\nReference · Harrison 22e, Ch. 326, p. 2423.",
+    "ref": "Harrison 22e, Ch. 326, p. 2423",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2423",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform kidney biopsy.** The diagnosis may no longer require a biopsy when anti-phospholipase A2 receptor antibodies are positive, creatinine is normal and no other cause is identified, as here. It would be right if his creatinine were raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Search for a secondary cause.** Membranous nephropathy is secondary in 20-30% of cases, but his cancer screening, hepatitis serology and drug review are unrevealing. It would be right if that screening were incomplete."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start prophylactic anticoagulation.** Prophylactic anticoagulation is controversial but has been recommended in select patients with hypoalbuminemia, and his albumin is 1.9 g/dL. It is a measure to consider, not a routine one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start immunosuppressive therapy.** It is recommended for primary membranous nephropathy with persistent proteinuria, but his proteinuria has lasted only 3 weeks. It would be right if the proteinuria persisted despite supportive care."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Membranous nephropathy has the highest reported rates of renal vein thrombosis, pulmonary embolism and deep-vein thrombosis, and prophylactic anticoagulation has been recommended in select patients with hypoalbuminemia, as with his albumin of 1.9 g/dL.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start immunosuppressive therapy ... but it is recommended for persistent proteinuria, and his has lasted only 3 weeks.\n\nReference · Harrison 22e, Ch. 326, p. 2423."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ada9449f92d80c48ca2c08fa",
+    "sourceIndex": 41672,
+    "kind": "practice",
+    "q": "A 71-year-old man has nephrotic syndrome and macroglossia. Kidney biopsy shows fibrillar deposits that stain with Congo red. Serum free light chain analysis shows a clonal plasma cell dyscrasia. He is ineligible for autologous hematopoietic cell transplantation. What is the best treatment?",
+    "o": [
+      "Melphalan then autologous cell transplantation",
+      "Rituximab-based regimen",
+      "Control of chronic inflammation",
+      "Bortezomib-based regimen"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Primary light chain amyloidosis is treated with melphalan then autologous cell transplantation, and patients who are not candidates for transplantation often receive bortezomib-based regimens.**\n\n**A. Melphalan then autologous cell transplantation.** Melphalan followed by autologous hematopoietic cell transplantation is the recommended treatment for primary amyloidosis and can achieve remission. It is not suited to this patient because he is not a transplantation candidate, but it would be the key if he were a candidate.\n**B. Rituximab-based regimen.** Rituximab has been reported to remit proteinuria in fibrillary glomerulopathy, whose fibrils are Congo red negative. This patient's deposits stain with Congo red, so it would be right only if the fibrils were Congo red negative.\n**C. Control of chronic inflammation.** Secondary amyloidosis is relentless unless the primary disease can be controlled, but that applies to serum amyloid A deposits associated with inflammatory disease. This patient has a clonal plasma cell dyscrasia, and it would be right if he had chronic inflammation with serum amyloid A amyloid.\n**D. Bortezomib-based regimen.** Patients who are not candidates for hematopoietic cell transplantation often receive bortezomib-based regimens. This fits a man with fibrillar, Congo red positive deposits from a clonal plasma cell dyscrasia who cannot have transplantation.\n\nTrap: Melphalan then autologous cell transplantation is the recommended treatment for primary amyloidosis, but this patient is not a candidate for transplantation.\n\nReference · Harrison 22e, Ch. 326, pp. 2424–2425.",
+    "ref": "Harrison 22e, Ch. 326, pp. 2424–2425",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, pp. 2424–2425",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Melphalan then autologous cell transplantation.** Melphalan followed by autologous hematopoietic cell transplantation is the recommended treatment for primary amyloidosis and can achieve remission. It is not suited to this patient because he is not a transplantation candidate, but it would be the key if he were a candidate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rituximab-based regimen.** Rituximab has been reported to remit proteinuria in fibrillary glomerulopathy, whose fibrils are Congo red negative. This patient's deposits stain with Congo red, so it would be right only if the fibrils were Congo red negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Control of chronic inflammation.** Secondary amyloidosis is relentless unless the primary disease can be controlled, but that applies to serum amyloid A deposits associated with inflammatory disease. This patient has a clonal plasma cell dyscrasia, and it would be right if he had chronic inflammation with serum amyloid A amyloid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bortezomib-based regimen.** Patients who are not candidates for hematopoietic cell transplantation often receive bortezomib-based regimens. This fits a man with fibrillar, Congo red positive deposits from a clonal plasma cell dyscrasia who cannot have transplantation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Primary light chain amyloidosis is treated with melphalan then autologous cell transplantation, and patients who are not candidates for transplantation often receive bortezomib-based regimens.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Melphalan then autologous cell transplantation is the recommended treatment for primary amyloidosis, but this patient is not a candidate for transplantation.\n\nReference · Harrison 22e, Ch. 326, pp. 2424–2425."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3517853cb472baee29f5bd58",
+    "sourceIndex": 41673,
+    "kind": "practice",
+    "q": "A 74-year-old man has had type 1 diabetes for 25 years. He has proteinuria of 3 g per 24 hours and a normal retinal examination. What is the best next step in diagnosis?",
+    "o": [
+      "Clinical diagnosis of nephropathy",
+      "Kidney biopsy",
+      "Kidney ultrasound",
+      "Serum free light chains"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**More than 90% of patients with type 1 diabetes and nephropathy have retinopathy, so proteinuria with a normal retinal examination should prompt consideration of another diagnosis, and kidney biopsy follows.**\n\n**A. Clinical diagnosis of nephropathy.** Diabetic nephropathy is usually diagnosed without a kidney biopsy when no other clinical or serologic data suggest another disease. Here the normal retinal examination in type 1 diabetes does suggest another disease, and this choice would be right if retinopathy were present.\n**B. Kidney biopsy.** The absence of retinopathy in type 1 patients with proteinuria should prompt consideration of a diagnosis other than diabetic nephropathy. Biopsy is the step that looks for that other glomerular disease.\n**C. Kidney ultrasound.** Patients with diabetic nephropathy have enlarged kidneys even with advanced chronic kidney disease. Size would support a diagnosis already made clinically, but it does not address the missing retinopathy here.\n**D. Serum free light chains.** The monoclonal protein of light chain deposition disease may be found with serum free light chain analysis. It would be right if the patient had features of a plasma cell disorder, which the stem does not give.\n\nTrap: Clinical diagnosis of nephropathy, but a normal retinal examination in type 1 diabetes with proteinuria points away from diabetic nephropathy and toward another disease.\n\nReference · Harrison 22e, Ch. 326, p. 2424.",
+    "ref": "Harrison 22e, Ch. 326, p. 2424",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2424",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clinical diagnosis of nephropathy.** Diabetic nephropathy is usually diagnosed without a kidney biopsy when no other clinical or serologic data suggest another disease. Here the normal retinal examination in type 1 diabetes does suggest another disease, and this choice would be right if retinopathy were present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney biopsy.** The absence of retinopathy in type 1 patients with proteinuria should prompt consideration of a diagnosis other than diabetic nephropathy. Biopsy is the step that looks for that other glomerular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Kidney ultrasound.** Patients with diabetic nephropathy have enlarged kidneys even with advanced chronic kidney disease. Size would support a diagnosis already made clinically, but it does not address the missing retinopathy here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum free light chains.** The monoclonal protein of light chain deposition disease may be found with serum free light chain analysis. It would be right if the patient had features of a plasma cell disorder, which the stem does not give."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**More than 90% of patients with type 1 diabetes and nephropathy have retinopathy, so proteinuria with a normal retinal examination should prompt consideration of another diagnosis, and kidney biopsy follows.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Clinical diagnosis of nephropathy, but a normal retinal examination in type 1 diabetes with proteinuria points away from diabetic nephropathy and toward another disease.\n\nReference · Harrison 22e, Ch. 326, p. 2424."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e9186d5a2ee3912fceb4ef02",
+    "sourceIndex": 41674,
+    "kind": "practice",
+    "q": "A 66-year-old man taking antiretroviral therapy has kidney failure from human immunodeficiency virus nephropathy and receives dialysis. His only complication of the infection is the nephropathy, and his viral load is undetectable. Which statement applies to him?",
+    "o": [
+      "Renin-angiotensin inhibition should be added",
+      "Dialysis should remain the long-term plan",
+      "Antiretroviral therapy should start now",
+      "Transplantation referral should follow"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Kidney transplantation gives human immunodeficiency virus (HIV)-infected patients without a detectable viral load or a history of opportunistic infections better survival than dialysis. His undetectable viral load and lack of other complications of the infection make him a candidate.**\n\n**A. Renin-angiotensin inhibition should be added.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, which is a problem of earlier disease than his kidney failure on dialysis. It would be the choice if he had proteinuria with kidney function not yet failed.\n**B. Dialysis should remain the long-term plan.** Survival on dialysis has improved dramatically since antiretroviral therapy, but transplantation still gives better survival when the viral load is undetectable and there is no history of opportunistic infections. It would be right if his viral load were detectable or he had a history of opportunistic infections.\n**C. Antiretroviral therapy should start now.** The presence of HIV nephropathy is an indication to start therapy in patients not yet on it, and he already takes it. It would be right if he were not yet on antiretroviral therapy.\n**D. Transplantation referral should follow.** Transplantation in HIV-infected patients without detectable viral loads or histories of opportunistic infections gives a better survival benefit than dialysis, and his viral load is undetectable. His only complication of the infection is the nephropathy.\n\nTrap: Dialysis should remain the long-term plan ... but his undetectable viral load and lack of opportunistic infections make transplantation the option with better survival than dialysis.\n\nReference · Harrison 22e, Ch. 326, p. 2428.",
+    "ref": "Harrison 22e, Ch. 326, p. 2428",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2428",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Renin-angiotensin inhibition should be added.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, which is a problem of earlier disease than his kidney failure on dialysis. It would be the choice if he had proteinuria with kidney function not yet failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dialysis should remain the long-term plan.** Survival on dialysis has improved dramatically since antiretroviral therapy, but transplantation still gives better survival when the viral load is undetectable and there is no history of opportunistic infections. It would be right if his viral load were detectable or he had a history of opportunistic infections."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antiretroviral therapy should start now.** The presence of HIV nephropathy is an indication to start therapy in patients not yet on it, and he already takes it. It would be right if he were not yet on antiretroviral therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transplantation referral should follow.** Transplantation in HIV-infected patients without detectable viral loads or histories of opportunistic infections gives a better survival benefit than dialysis, and his viral load is undetectable. His only complication of the infection is the nephropathy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Kidney transplantation gives human immunodeficiency virus (HIV)-infected patients without a detectable viral load or a history of opportunistic infections better survival than dialysis. His undetectable viral load and lack of other complications of the infection make him a candidate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dialysis should remain the long-term plan ... but his undetectable viral load and lack of opportunistic infections make transplantation the option with better survival than dialysis.\n\nReference · Harrison 22e, Ch. 326, p. 2428."
+      }
+    ]
+  },
+  {
+    "id": "mcq-48918fb37e825a936587166e",
+    "sourceIndex": 41675,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had only generalized tonic-clonic seizures, controlled on levetiracetam for 2 years. Neurologic examination and electroencephalogram are normal, and no relative has epilepsy. She understands the risks and asks to stop it. What is the best next step?",
+    "o": [
+      "Taper over a few months",
+      "Taper over a few weeks",
+      "Continue it long term",
+      "Continue it for 1 more year"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Withdrawal is reasonable after 2 years in a patient who meets all five favorable criteria, is motivated to stop and understands the risks. She does, so the dose is reduced gradually over 2-3 months.**\n\n**A. Taper over a few months.** She has a single generalized seizure type, a normal examination and electroencephalogram, no family history and 2 years of control, and she asks to stop knowing the risks. In most cases it is preferable to reduce the dose gradually over 2-3 months.\n**B. Taper over a few weeks.** Withdrawal over weeks is described for a first drug that is replaced once a second drug has been optimized, whereas here the drug is simply being stopped, so a reduction over 2-3 months is preferable. It would be right if she were being switched to a second drug already optimized.\n**C. Continue it long term.** Continuing is the choice for a patient who does not meet all the favorable criteria, and she meets them all. It would be right if her electroencephalogram were abnormal, because a normal electroencephalogram is one of the five features.\n**D. Continue it for 1 more year.** She has already completed 2 years of control, the point after which withdrawal is reasonable. It would be right if she had been seizure free for only 1 year.\n\nTrap: Continue it for 1 more year ... but she has already been seizure free for 2 years and meets every criterion, so withdrawal can be attempted now.\n\nReference · Harrison 22e, Ch. 436, p. 3424.",
+    "ref": "Harrison 22e, Ch. 436, p. 3424",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3424",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Taper over a few months.** She has a single generalized seizure type, a normal examination and electroencephalogram, no family history and 2 years of control, and she asks to stop knowing the risks. In most cases it is preferable to reduce the dose gradually over 2-3 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Taper over a few weeks.** Withdrawal over weeks is described for a first drug that is replaced once a second drug has been optimized, whereas here the drug is simply being stopped, so a reduction over 2-3 months is preferable. It would be right if she were being switched to a second drug already optimized."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue it long term.** Continuing is the choice for a patient who does not meet all the favorable criteria, and she meets them all. It would be right if her electroencephalogram were abnormal, because a normal electroencephalogram is one of the five features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue it for 1 more year.** She has already completed 2 years of control, the point after which withdrawal is reasonable. It would be right if she had been seizure free for only 1 year."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Withdrawal is reasonable after 2 years in a patient who meets all five favorable criteria, is motivated to stop and understands the risks. She does, so the dose is reduced gradually over 2-3 months.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue it for 1 more year ... but she has already been seizure free for 2 years and meets every criterion, so withdrawal can be attempted now.\n\nReference · Harrison 22e, Ch. 436, p. 3424."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f17c05d38f7853724068f77c",
+    "sourceIndex": 41676,
+    "kind": "practice",
+    "q": "An 84-year-old woman living alone in a hot apartment during a heat wave has headache, dizziness, nausea and impaired judgment. Core temperature is 41.2°C and heart rate is 112 per minute. What is the most likely diagnosis?",
+    "o": [
+      "Heat exhaustion",
+      "Classic heatstroke",
+      "Heat syncope",
+      "Neuroleptic malignant syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Heat exposure, central nervous system dysfunction and a core temperature above 40.5°C make up the triad of heatstroke, whereas heat exhaustion has a core temperature generally below 40.5°C.**\n\n**A. Heat exhaustion.** Its core temperature is generally below 40.5°C, and this patient's 41.2°C is above that limit. It would be right if her core temperature were below 40.5°C with thermoregulatory control maintained.\n**B. Classic heatstroke.** Heat exposure, impaired judgment and a core temperature of 41.2°C fit the triad of heat stress, central nervous system dysfunction and core temperature above 40.5°C. Classic heatstroke usually occurs during summer heat waves.\n**C. Heat syncope.** It causes postural hypotension from reduced venous return, especially in nonacclimated elderly people. It would be right if she had collapsed on standing after prolonged heat exposure, with a core temperature below 40.5°C.\n**D. Neuroleptic malignant syndrome.** It can be triggered by certain antipsychotic medications and can mimic heatstroke. It would be right if she had recently started an antipsychotic drug.\n\nTrap: Heat exhaustion in an older woman with headache, dizziness, nausea and impaired judgment ... but a core temperature of 41.2°C is above the 40.5°C limit that separates heatstroke from heat exhaustion.\n\nReference · Harrison 22e, Ch. 478, pp. 3773–3774.",
+    "ref": "Harrison 22e, Ch. 478, pp. 3773–3774",
+    "images": [],
+    "topic": 60,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch478",
+    "chapterTitle": "Harrison 22e ch. 478 – Heat-Related Illnesses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 478, pp. 3773–3774",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Heat exhaustion.** Its core temperature is generally below 40.5°C, and this patient's 41.2°C is above that limit. It would be right if her core temperature were below 40.5°C with thermoregulatory control maintained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Classic heatstroke.** Heat exposure, impaired judgment and a core temperature of 41.2°C fit the triad of heat stress, central nervous system dysfunction and core temperature above 40.5°C. Classic heatstroke usually occurs during summer heat waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heat syncope.** It causes postural hypotension from reduced venous return, especially in nonacclimated elderly people. It would be right if she had collapsed on standing after prolonged heat exposure, with a core temperature below 40.5°C."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neuroleptic malignant syndrome.** It can be triggered by certain antipsychotic medications and can mimic heatstroke. It would be right if she had recently started an antipsychotic drug."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Heat exposure, central nervous system dysfunction and a core temperature above 40.5°C make up the triad of heatstroke, whereas heat exhaustion has a core temperature generally below 40.5°C.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Heat exhaustion in an older woman with headache, dizziness, nausea and impaired judgment ... but a core temperature of 41.2°C is above the 40.5°C limit that separates heatstroke from heat exhaustion.\n\nReference · Harrison 22e, Ch. 478, pp. 3773–3774."
+      }
+    ]
+  },
+  {
+    "id": "mcq-41dcee9ff90c0a6aa3f4e4a4",
+    "sourceIndex": 41677,
+    "kind": "practice",
+    "q": "A 78-year-old woman reads that mice with reduced growth signaling lived longer and asks whether blocking growth signals could extend her life. Which statement best describes the mouse evidence that applies to her?",
+    "o": [
+      "Milk restriction during the first 3 weeks extended lifespan in normal mice",
+      "Antibody against insulin-like growth factor 1 extended lifespan in older female mice",
+      "Growth hormone injected at 2 weeks prevented lifespan extension in dwarf mice",
+      "Deleting the growth hormone receptor extended lifespan in male and female mice"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Suppressing insulin-like growth factor 1 signaling with an antibody extended lifespan in older female mice, which fits a 78-year-old woman starting late. The other findings come from early-life or lifelong manipulations.**\n\n**A. Milk restriction during the first 3 weeks extended lifespan in normal mice.** Restricting milk in the first 3 weeks of life led to a 10% to 20% increase of lifespan, but that is a nursing-period exposure, not an intervention at 78. It would be right if the question concerned nutrition in early life.\n**B. Antibody against insulin-like growth factor 1 extended lifespan in older female mice.** Suppressing insulin-like growth factor 1 signaling in female mice with a neutralizing antibody can extend lifespan in older animals, which matches a woman of 78.\n**C. Growth hormone injected at 2 weeks prevented lifespan extension in dwarf mice.** Daily injections starting at 2 weeks removed the longevity of Ames dwarf mice, while injections started at 4 weeks did not produce such an effect. It would be right if the question concerned a dwarf mouse given hormone at two weeks.\n**D. Deleting the growth hormone receptor extended lifespan in male and female mice.** Mice lacking the receptor show the lifespan benefit in both sexes, but this is a genetic change in the animals, not a late intervention. It would be right if the question concerned lifelong loss of the receptor.\n\nTrap: Deleting the growth hormone receptor extended lifespan ... but it describes mice engineered without the receptor, not suppression started in older animals.\n\nReference · Hazzard 8e, Ch. 1, pp. 7–8.",
+    "ref": "Hazzard 8e, Ch. 1, pp. 7–8",
+    "images": [],
+    "topic": 0,
+    "law": false,
+    "chapter": "1",
+    "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 1, pp. 7–8",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Milk restriction during the first 3 weeks extended lifespan in normal mice.** Restricting milk in the first 3 weeks of life led to a 10% to 20% increase of lifespan, but that is a nursing-period exposure, not an intervention at 78. It would be right if the question concerned nutrition in early life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antibody against insulin-like growth factor 1 extended lifespan in older female mice.** Suppressing insulin-like growth factor 1 signaling in female mice with a neutralizing antibody can extend lifespan in older animals, which matches a woman of 78."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Growth hormone injected at 2 weeks prevented lifespan extension in dwarf mice.** Daily injections starting at 2 weeks removed the longevity of Ames dwarf mice, while injections started at 4 weeks did not produce such an effect. It would be right if the question concerned a dwarf mouse given hormone at two weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Deleting the growth hormone receptor extended lifespan in male and female mice.** Mice lacking the receptor show the lifespan benefit in both sexes, but this is a genetic change in the animals, not a late intervention. It would be right if the question concerned lifelong loss of the receptor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Suppressing insulin-like growth factor 1 signaling with an antibody extended lifespan in older female mice, which fits a 78-year-old woman starting late. The other findings come from early-life or lifelong manipulations.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deleting the growth hormone receptor extended lifespan ... but it describes mice engineered without the receptor, not suppression started in older animals.\n\nReference · Hazzard 8e, Ch. 1, pp. 7–8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-db8472f21982e969db713aac",
+    "sourceIndex": 41678,
+    "kind": "practice",
+    "q": "A 76-year-old woman has had pain in both hands and both knees for 3 months. Morning stiffness lasts 3 hours. What is the most likely diagnosis?",
+    "o": [
+      "Rheumatoid arthritis",
+      "Primary osteoarthritis",
+      "Fibromyalgia syndrome",
+      "Bacterial septic arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Stiffness lasting hours marks an inflammatory disorder such as rheumatoid arthritis. This patient's 3 hours is far longer than the brief stiffness of a noninflammatory condition.**\n\n**A. Rheumatoid arthritis.** Prolonged stiffness lasting hours is characteristic of inflammatory disorders such as rheumatoid arthritis. The 3 hours of morning stiffness therefore places this chronic bilateral joint pain in the inflammatory group.\n**B. Primary osteoarthritis.** Stiffness in osteoarthritis is brief, under 45 minutes, and is worse with activity. It would be the answer if this patient's stiffness lasted under 45 minutes.\n**C. Fibromyalgia syndrome.** Fibromyalgia is a noninflammatory disorder, so it does not explain stiffness lasting hours. It would fit if the stiffness were short-lived or intermittent with pain amplification.\n**D. Bacterial septic arthritis.** Septic arthritis is suspected by an acute onset of monoarticular or focal pain. It would be the answer if this patient had one acutely painful joint rather than 3 months of bilateral hand and knee pain.\n\nTrap: Primary osteoarthritis fits her age and the hand and knee sites, but stiffness of 3 hours is far beyond the brief stiffness under 45 minutes seen in osteoarthritis.\n\nReference · Harrison 22e, Ch. 382, p. 2938.",
+    "ref": "Harrison 22e, Ch. 382, p. 2938",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, p. 2938",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rheumatoid arthritis.** Prolonged stiffness lasting hours is characteristic of inflammatory disorders such as rheumatoid arthritis. The 3 hours of morning stiffness therefore places this chronic bilateral joint pain in the inflammatory group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Primary osteoarthritis.** Stiffness in osteoarthritis is brief, under 45 minutes, and is worse with activity. It would be the answer if this patient's stiffness lasted under 45 minutes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fibromyalgia syndrome.** Fibromyalgia is a noninflammatory disorder, so it does not explain stiffness lasting hours. It would fit if the stiffness were short-lived or intermittent with pain amplification."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bacterial septic arthritis.** Septic arthritis is suspected by an acute onset of monoarticular or focal pain. It would be the answer if this patient had one acutely painful joint rather than 3 months of bilateral hand and knee pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stiffness lasting hours marks an inflammatory disorder such as rheumatoid arthritis. This patient's 3 hours is far longer than the brief stiffness of a noninflammatory condition.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary osteoarthritis fits her age and the hand and knee sites, but stiffness of 3 hours is far beyond the brief stiffness under 45 minutes seen in osteoarthritis.\n\nReference · Harrison 22e, Ch. 382, p. 2938."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f7ab4742fc208824c824a581",
+    "sourceIndex": 41679,
+    "kind": "practice",
+    "q": "A 73-year-old woman has had right thumb-side hand pain for 2 months. Pain is reproduced when the thumb is folded inside a clenched fist and the hand is deviated toward the little finger. Which statement best describes the cause?",
+    "o": [
+      "Osteoarthritis of the thumb base joint",
+      "Symmetric polyarthritis of wrist and finger joints",
+      "Median nerve compression at the wrist",
+      "Tendon sheath inflammation at the wrist"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Pain provoked by placing the flexed thumb inside a clenched fist and deviating the hand toward the little finger is a positive Finkelstein's test, which diagnoses de Quervain's tenosynovitis in this woman.**\n\n**A. Osteoarthritis of the thumb base joint.** Pain at the base of the thumb, with or without bony swelling, is highly suggestive of osteoarthritis of the first carpometacarpal joint. It would be right if the pain were localized to that joint and not provoked by the fist maneuver.\n**B. Symmetric polyarthritis of wrist and finger joints.** Rheumatoid arthritis manifests as an additive, symmetric, polyarticular arthritis with pain and palpable synovial tissue hypertrophy. It would be right if both hands showed such swollen joints instead of one-sided pain reproduced by a maneuver.\n**C. Median nerve compression at the wrist.** Carpal tunnel syndrome causes wrist pain that may radiate with paresthesia to the thumb, second and third fingers. It would be right if compression over the carpal tunnel or thumping the wrist induced paresthesia in that median nerve distribution.\n**D. Tendon sheath inflammation at the wrist.** De Quervain's tenosynovitis results from inflammation of the sheaths of the abductor pollicis longus and extensor pollicis brevis tendons. It can be diagnosed with Finkelstein's test, which is the maneuver that reproduces her pain.\n\nTrap: Osteoarthritis of the thumb base joint ... but the pain is reproduced by folding the thumb inside a clenched fist with deviation toward the little finger, the Finkelstein's maneuver of a tendon sheath problem rather than a finding at the first carpometacarpal joint.\n\nReference · Harrison 22e, Ch. 382, pp. 2942–2943.",
+    "ref": "Harrison 22e, Ch. 382, pp. 2942–2943",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, pp. 2942–2943",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Osteoarthritis of the thumb base joint.** Pain at the base of the thumb, with or without bony swelling, is highly suggestive of osteoarthritis of the first carpometacarpal joint. It would be right if the pain were localized to that joint and not provoked by the fist maneuver."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Symmetric polyarthritis of wrist and finger joints.** Rheumatoid arthritis manifests as an additive, symmetric, polyarticular arthritis with pain and palpable synovial tissue hypertrophy. It would be right if both hands showed such swollen joints instead of one-sided pain reproduced by a maneuver."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Median nerve compression at the wrist.** Carpal tunnel syndrome causes wrist pain that may radiate with paresthesia to the thumb, second and third fingers. It would be right if compression over the carpal tunnel or thumping the wrist induced paresthesia in that median nerve distribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tendon sheath inflammation at the wrist.** De Quervain's tenosynovitis results from inflammation of the sheaths of the abductor pollicis longus and extensor pollicis brevis tendons. It can be diagnosed with Finkelstein's test, which is the maneuver that reproduces her pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pain provoked by placing the flexed thumb inside a clenched fist and deviating the hand toward the little finger is a positive Finkelstein's test, which diagnoses de Quervain's tenosynovitis in this woman.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Osteoarthritis of the thumb base joint ... but the pain is reproduced by folding the thumb inside a clenched fist with deviation toward the little finger, the Finkelstein's maneuver of a tendon sheath problem rather than a finding at the first carpometacarpal joint.\n\nReference · Harrison 22e, Ch. 382, pp. 2942–2943."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6a1ca8af3c883eeb6adee2aa",
+    "sourceIndex": 41680,
+    "kind": "practice",
+    "q": "A 79-year-old man has a gout flare with urate crystals in aspirated synovial fluid. The hot, swollen left knee is the only inflamed joint. Nonsteroidal anti-inflammatory drugs and colchicine are contraindicated. Which treatment is preferred?",
+    "o": [
+      "Injected anakinra",
+      "Intramuscular glucocorticoid",
+      "Oral prednisone",
+      "Intraarticular glucocorticoid"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When nonsteroidal anti-inflammatory drugs and colchicine cannot be used, a flare in a single joint is treated with an intraarticular glucocorticoid injection. This patient has one inflamed knee, so local injection fits.**\n\n**A. Injected anakinra.** Anakinra is a useful option when other treatments are contraindicated or have failed. Glucocorticoids remain available to this man, so anakinra would be the key only if they were also contraindicated or had failed.\n**B. Intramuscular glucocorticoid.** Glucocorticoids given as an intramuscular injection can be effective even in polyarticular gout. It would fit a patient with many inflamed joints, whereas this patient has one knee that can be injected directly.\n**C. Oral prednisone.** Oral prednisone, 30-50 mg per day and gradually tapered as the attack resolves, can be effective even in polyarticular gout. It would fit if many joints were inflamed, but here a single knee is involved and local injection is the better fit.\n**D. Intraarticular glucocorticoid.** For a single joint or a few involved joints, intraarticular glucocorticoid injection is effective and well tolerated. This man has one inflamed knee and cannot take the other mainstay drugs.\n\nTrap: Oral prednisone is tempting because it can be effective in a gout flare, but only one joint is inflamed, so a local intraarticular injection fits better than a systemic glucocorticoid.\n\nReference · Harrison 22e, Ch. 384, p. 2959.",
+    "ref": "Harrison 22e, Ch. 384, p. 2959",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, p. 2959",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Injected anakinra.** Anakinra is a useful option when other treatments are contraindicated or have failed. Glucocorticoids remain available to this man, so anakinra would be the key only if they were also contraindicated or had failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intramuscular glucocorticoid.** Glucocorticoids given as an intramuscular injection can be effective even in polyarticular gout. It would fit a patient with many inflamed joints, whereas this patient has one knee that can be injected directly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral prednisone.** Oral prednisone, 30-50 mg per day and gradually tapered as the attack resolves, can be effective even in polyarticular gout. It would fit if many joints were inflamed, but here a single knee is involved and local injection is the better fit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intraarticular glucocorticoid.** For a single joint or a few involved joints, intraarticular glucocorticoid injection is effective and well tolerated. This man has one inflamed knee and cannot take the other mainstay drugs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When nonsteroidal anti-inflammatory drugs and colchicine cannot be used, a flare in a single joint is treated with an intraarticular glucocorticoid injection. This patient has one inflamed knee, so local injection fits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral prednisone is tempting because it can be effective in a gout flare, but only one joint is inflamed, so a local intraarticular injection fits better than a systemic glucocorticoid.\n\nReference · Harrison 22e, Ch. 384, p. 2959."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ef4fd540f4e965b37edbce29",
+    "sourceIndex": 41681,
+    "kind": "practice",
+    "q": "A 78-year-old man with gout started allopurinol at 100 mg daily and has reached 300 mg daily over 3 months, tolerating it well. He has had one mild flare. Serum urate today is 6.5 mg/dL. What is the best next step?",
+    "o": [
+      "Increase the allopurinol dose",
+      "Start pegloticase",
+      "Switch to febuxostat",
+      "Continue the current allopurinol dose"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Serum urate of 6.5 mg/dL is above the target of below 5 to 6 mg/dL, so allopurinol is titrated upward until the target is reached.**\n\n**A. Increase the allopurinol dose.** Allopurinol is titrated up to achieve a target serum urate level below 5 to 6 mg/dL, and his 6.5 mg/dL is above that target. He tolerates the current dose, so titration continues.\n**B. Start pegloticase.** Pegloticase is available for patients who do not tolerate or fail full doses of other treatments. He tolerates allopurinol and is still being titrated, so it would be right only if urate stayed above target despite full doses of other drugs.\n**C. Switch to febuxostat.** He tolerates allopurinol, so no alternative drug is needed. Febuxostat is another xanthine oxidase inhibitor that has also been used in patients who carry the human leukocyte antigen (HLA)-B*5801 allele, which would be the case for a change.\n**D. Continue the current allopurinol dose.** The aim is to bring serum urate below the 5 to 6 mg/dL target, and 6.5 mg/dL is not there yet. Continuing the dose would be right if his urate were already within the target.\n\nTrap: Continue the current allopurinol dose because he tolerates it and has had only one mild flare ... but a serum urate of 6.5 mg/dL is still above the target of below 5 to 6 mg/dL.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960.",
+    "ref": "Harrison 22e, Ch. 384, pp. 2959–2960",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, pp. 2959–2960",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase the allopurinol dose.** Allopurinol is titrated up to achieve a target serum urate level below 5 to 6 mg/dL, and his 6.5 mg/dL is above that target. He tolerates the current dose, so titration continues."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start pegloticase.** Pegloticase is available for patients who do not tolerate or fail full doses of other treatments. He tolerates allopurinol and is still being titrated, so it would be right only if urate stayed above target despite full doses of other drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to febuxostat.** He tolerates allopurinol, so no alternative drug is needed. Febuxostat is another xanthine oxidase inhibitor that has also been used in patients who carry the human leukocyte antigen (HLA)-B*5801 allele, which would be the case for a change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue the current allopurinol dose.** The aim is to bring serum urate below the 5 to 6 mg/dL target, and 6.5 mg/dL is not there yet. Continuing the dose would be right if his urate were already within the target."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Serum urate of 6.5 mg/dL is above the target of below 5 to 6 mg/dL, so allopurinol is titrated upward until the target is reached.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue the current allopurinol dose because he tolerates it and has had only one mild flare ... but a serum urate of 6.5 mg/dL is still above the target of below 5 to 6 mg/dL.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2960."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e2b37964579670e14f796ff5",
+    "sourceIndex": 41682,
+    "kind": "practice",
+    "q": "A 44-year-old woman has acute knee arthritis, her first attack. Aspirated fluid shows weakly positively birefringent rhomboid crystals. Radiographs show chondrocalcinosis and preserved joint space. What is the best next step?",
+    "o": [
+      "Start daily colchicine to prevent attacks",
+      "Refer for joint replacement surgery",
+      "Treat flares as they occur and follow clinically",
+      "Check calcium, magnesium, iron and transferrin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Calcium pyrophosphate deposition arthritis in a person below 50 years of age should prompt a search for metabolic disorders, including serum calcium, magnesium, iron and transferrin.**\n\n**A. Start daily colchicine to prevent attacks.** Daily colchicine prophylaxis can help patients with frequent recurrent attacks, and this is her first attack. It would be right if she had frequent recurrences.\n**B. Refer for joint replacement surgery.** Joint replacement may be needed for progressive destructive large-joint arthropathy, and her radiographs show preserved joint space. It would be right if the joint were destroyed.\n**C. Treat flares as they occur and follow clinically.** The disease predominately affects the elderly, and only a minority of patients have metabolic abnormalities. At 44 she is below the age of 50 years that should prompt a metabolic and familial evaluation.\n**D. Check calcium, magnesium, iron and transferrin.** Calcium pyrophosphate deposition arthritis in a person aged below 50 years should lead to consideration of metabolic disorders and inherited forms. Evaluation of younger patients includes serum calcium, phosphorus, alkaline phosphatase, magnesium, iron and transferrin.\n\nTrap: Treat flares as they occur and follow clinically ... but at 44 she is below 50 years, the age at which metabolic disorders and inherited disease must be considered.\n\nReference · Harrison 22e, Ch. 384, pp. 2960–2961.",
+    "ref": "Harrison 22e, Ch. 384, pp. 2960–2961",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, pp. 2960–2961",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start daily colchicine to prevent attacks.** Daily colchicine prophylaxis can help patients with frequent recurrent attacks, and this is her first attack. It would be right if she had frequent recurrences."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for joint replacement surgery.** Joint replacement may be needed for progressive destructive large-joint arthropathy, and her radiographs show preserved joint space. It would be right if the joint were destroyed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Treat flares as they occur and follow clinically.** The disease predominately affects the elderly, and only a minority of patients have metabolic abnormalities. At 44 she is below the age of 50 years that should prompt a metabolic and familial evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Check calcium, magnesium, iron and transferrin.** Calcium pyrophosphate deposition arthritis in a person aged below 50 years should lead to consideration of metabolic disorders and inherited forms. Evaluation of younger patients includes serum calcium, phosphorus, alkaline phosphatase, magnesium, iron and transferrin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Calcium pyrophosphate deposition arthritis in a person below 50 years of age should prompt a search for metabolic disorders, including serum calcium, magnesium, iron and transferrin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treat flares as they occur and follow clinically ... but at 44 she is below 50 years, the age at which metabolic disorders and inherited disease must be considered.\n\nReference · Harrison 22e, Ch. 384, pp. 2960–2961."
+      }
+    ]
+  },
+  {
+    "id": "mcq-97def700fbfbdafecf3fdd59",
+    "sourceIndex": 41683,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had four acute attacks of the right knee in a year, each resolving fully with no symptoms between. Aspirated fluid shows rhomboid, weakly positively birefringent crystals. Which long-term drug is preferred?",
+    "o": [
+      "Colchicine",
+      "Allopurinol",
+      "Hydroxychloroquine",
+      "Anakinra"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Frequent recurrent attacks of calcium pyrophosphate arthritis are prevented with daily colchicine. This woman has four attacks in a year and rhomboid, weakly positively birefringent crystals typical of calcium pyrophosphate.**\n\n**A. Colchicine.** For patients with frequent recurrent attacks, prophylactic treatment with daily colchicine can be helpful. Four attacks in a year are frequent recurrent attacks.\n**B. Allopurinol.** For chronic calcium pyrophosphate arthritis there is no effective way to remove crystal deposits from cartilage and synovium, unlike urate-lowering agents in gout. It would be right only if the fluid showed urate crystals from gout.\n**C. Hydroxychloroquine.** It may be helpful for chronic synovitis, but she has no symptoms between attacks. It would be considered if synovitis persisted between attacks.\n**D. Anakinra.** It is used for severe polyarticular attacks, and her attacks affect only the right knee. It would be right if an attack involved several joints severely.\n\nTrap: Allopurinol for recurrent attacks ... but calcium pyrophosphate deposits cannot be removed by urate-lowering therapy, and the crystals here are rhomboid and weakly positively birefringent.\n\nReference · Harrison 22e, Ch. 384, p. 2961.",
+    "ref": "Harrison 22e, Ch. 384, p. 2961",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, p. 2961",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Colchicine.** For patients with frequent recurrent attacks, prophylactic treatment with daily colchicine can be helpful. Four attacks in a year are frequent recurrent attacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allopurinol.** For chronic calcium pyrophosphate arthritis there is no effective way to remove crystal deposits from cartilage and synovium, unlike urate-lowering agents in gout. It would be right only if the fluid showed urate crystals from gout."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hydroxychloroquine.** It may be helpful for chronic synovitis, but she has no symptoms between attacks. It would be considered if synovitis persisted between attacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anakinra.** It is used for severe polyarticular attacks, and her attacks affect only the right knee. It would be right if an attack involved several joints severely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Frequent recurrent attacks of calcium pyrophosphate arthritis are prevented with daily colchicine. This woman has four attacks in a year and rhomboid, weakly positively birefringent crystals typical of calcium pyrophosphate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Allopurinol for recurrent attacks ... but calcium pyrophosphate deposits cannot be removed by urate-lowering therapy, and the crystals here are rhomboid and weakly positively birefringent.\n\nReference · Harrison 22e, Ch. 384, p. 2961."
+      }
+    ]
+  },
+  {
+    "id": "mcq-68dd82ec5bba0d2e55dcb9e5",
+    "sourceIndex": 41684,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had a hot, swollen wrist since yesterday. Synovial fluid shows 20,000 leukocytes per microliter. Every rod-shaped crystal is weakly positively birefringent under compensated polarized light. Which statement best describes her fluid?",
+    "o": [
+      "Monosodium urate deposits",
+      "Calcium apatite deposits",
+      "Calcium pyrophosphate deposits",
+      "Mixed urate and pyrophosphate deposits"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Rod-shaped crystals that are weakly positively birefringent under compensated polarized light are calcium pyrophosphate crystals, whereas monosodium urate crystals are strongly negatively birefringent.**\n\n**A. Monosodium urate deposits.** Urate crystals are needle- and rod-shaped but strongly negatively birefringent under compensated polarized light. They would be right if her rods showed strong negative birefringence.\n**B. Calcium apatite deposits.** Apatite appears as shiny nonbirefringent globules or aggregates that stain bright red with alizarin red S, not as birefringent rods. The leukocyte count in apatite arthritis is usually below 2000 per microliter, whereas hers is 20,000.\n**C. Calcium pyrophosphate deposits.** Calcium pyrophosphate crystals are rectangular, rod-shaped or rhomboid and weakly positively birefringent or nonbirefringent, which matches her rods. The leukocyte count in acute disease ranges from several thousand to 100,000 per microliter, so 20,000 fits.\n**D. Mixed urate and pyrophosphate deposits.** Pyrophosphate crystals can coexist with urate crystals in some cases. A mixture would show some strongly negatively birefringent needles beside the weakly positive rods, and all of her crystals are weakly positive.\n\nTrap: Monosodium urate deposits ... but her crystals are weakly positively birefringent, whereas urate crystals are strongly negatively birefringent.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2961.",
+    "ref": "Harrison 22e, Ch. 384, pp. 2959–2961",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, pp. 2959–2961",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Monosodium urate deposits.** Urate crystals are needle- and rod-shaped but strongly negatively birefringent under compensated polarized light. They would be right if her rods showed strong negative birefringence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calcium apatite deposits.** Apatite appears as shiny nonbirefringent globules or aggregates that stain bright red with alizarin red S, not as birefringent rods. The leukocyte count in apatite arthritis is usually below 2000 per microliter, whereas hers is 20,000."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Calcium pyrophosphate deposits.** Calcium pyrophosphate crystals are rectangular, rod-shaped or rhomboid and weakly positively birefringent or nonbirefringent, which matches her rods. The leukocyte count in acute disease ranges from several thousand to 100,000 per microliter, so 20,000 fits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mixed urate and pyrophosphate deposits.** Pyrophosphate crystals can coexist with urate crystals in some cases. A mixture would show some strongly negatively birefringent needles beside the weakly positive rods, and all of her crystals are weakly positive."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rod-shaped crystals that are weakly positively birefringent under compensated polarized light are calcium pyrophosphate crystals, whereas monosodium urate crystals are strongly negatively birefringent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Monosodium urate deposits ... but her crystals are weakly positively birefringent, whereas urate crystals are strongly negatively birefringent.\n\nReference · Harrison 22e, Ch. 384, pp. 2959–2961."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c8dc930798804242f62f28ae",
+    "sourceIndex": 41685,
+    "kind": "practice",
+    "q": "A 73-year-old woman has clubbed fingers and joint pain for 4 months. Radiographs show periostitis confined to the metacarpal and phalangeal bones; the long bones of the forearms and legs are normal. Which underlying condition should be sought first?",
+    "o": [
+      "Bacterial endocarditis",
+      "Graves hyperthyroidism",
+      "Inflammatory bowel disease",
+      "Bronchogenic carcinoma"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Clubbing with periostitis confined to the metacarpal and phalangeal bones, with the long bones spared, is thyroid acropachy, so Graves hyperthyroidism is the condition to search for.**\n\n**A. Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing. Nothing here points to it, because hand-bone periostitis with normal long bones is the pattern of thyroid acropachy.\n**B. Graves hyperthyroidism.** Hyperthyroidism (Graves' disease), treated or untreated, is occasionally associated with clubbing and periostitis of the bones of the hands and feet. This is called thyroid acropachy, and the long bones of the extremities are seldom affected.\n**C. Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing. It is not the cause to sort first here, because hand-bone periostitis with spared long bones is the thyroid pattern.\n**D. Bronchogenic carcinoma.** Bronchogenic carcinoma is the most common intrathoracic malignancy causing hypertrophic osteoarthropathy (HOA). It would be right if periostitis involved the tibia, fibula, radius and ulna, which is where periosteal new-bone formation begins in HOA.\n\nTrap: Bronchogenic carcinoma ... but periostitis confined to the hand bones with normal long bones is the thyroid pattern, whereas HOA begins in the long bones.\n\nReference · Harrison 22e, Ch. 386, pp. 2970–2971.",
+    "ref": "Harrison 22e, Ch. 386, pp. 2970–2971",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch386",
+    "chapterTitle": "Harrison 22e ch. 386 – Arthritis Associated with Systemic Disease, and Other Arthritides",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 386, pp. 2970–2971",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing. Nothing here points to it, because hand-bone periostitis with normal long bones is the pattern of thyroid acropachy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Graves hyperthyroidism.** Hyperthyroidism (Graves' disease), treated or untreated, is occasionally associated with clubbing and periostitis of the bones of the hands and feet. This is called thyroid acropachy, and the long bones of the extremities are seldom affected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing. It is not the cause to sort first here, because hand-bone periostitis with spared long bones is the thyroid pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bronchogenic carcinoma.** Bronchogenic carcinoma is the most common intrathoracic malignancy causing hypertrophic osteoarthropathy (HOA). It would be right if periostitis involved the tibia, fibula, radius and ulna, which is where periosteal new-bone formation begins in HOA."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Clubbing with periostitis confined to the metacarpal and phalangeal bones, with the long bones spared, is thyroid acropachy, so Graves hyperthyroidism is the condition to search for.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bronchogenic carcinoma ... but periostitis confined to the hand bones with normal long bones is the thyroid pattern, whereas HOA begins in the long bones.\n\nReference · Harrison 22e, Ch. 386, pp. 2970–2971."
+      }
+    ]
+  },
+  {
+    "id": "mcq-365eea2341f196ed667fd5a3",
+    "sourceIndex": 41686,
+    "kind": "practice",
+    "q": "A 68-year-old man with hemophilia A has had groin pain for 2 days and holds his left hip flexed. Hip rotation is preserved. Which statement best describes the cause?",
+    "o": [
+      "Chronic fibrotic hip arthropathy",
+      "Acute hemarthrosis of the hip",
+      "Iliopsoas muscle hematoma",
+      "Pseudotumor of the pelvis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Bleeding into the iliopsoas muscle holds the hip in flexion because of pain, while hip rotation is generally preserved. Preserved rotation distinguishes it from hemarthrosis or hip synovitis.**\n\n**A. Chronic fibrotic hip arthropathy.** Recurrent hemarthrosis may result in a chronic fibrotic arthropathy in which joints remain swollen and motion may be restricted. It would fit if this man had long-standing swelling and restricted hip motion rather than 2 days of pain with preserved rotation.\n**B. Acute hemarthrosis of the hip.** Preserved hip rotation distinguishes iliopsoas bleeding from hemarthrosis, so it does not fit this man. It would become the answer if hip rotation were limited.\n**C. Iliopsoas muscle hematoma.** When bleeding into the iliopsoas muscle occurs, the hip is held in flexion because of the pain. Rotation of the hip is generally preserved, as in this man.\n**D. Pseudotumor of the pelvis.** When bleeding involves periosteum or bone, a painful pseudotumor forms, and in adults these develop in the femur and pelvis. It would be the answer if an enlarging mass involving bone were found rather than a flexed hip with preserved rotation.\n\nTrap: acute hemarthrosis of the hip ... but preserved hip rotation distinguishes iliopsoas bleeding from hemarthrosis.\n\nReference · Harrison 22e, Ch. 386, p. 2967.",
+    "ref": "Harrison 22e, Ch. 386, p. 2967",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch386",
+    "chapterTitle": "Harrison 22e ch. 386 – Arthritis Associated with Systemic Disease, and Other Arthritides",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 386, p. 2967",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chronic fibrotic hip arthropathy.** Recurrent hemarthrosis may result in a chronic fibrotic arthropathy in which joints remain swollen and motion may be restricted. It would fit if this man had long-standing swelling and restricted hip motion rather than 2 days of pain with preserved rotation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute hemarthrosis of the hip.** Preserved hip rotation distinguishes iliopsoas bleeding from hemarthrosis, so it does not fit this man. It would become the answer if hip rotation were limited."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Iliopsoas muscle hematoma.** When bleeding into the iliopsoas muscle occurs, the hip is held in flexion because of the pain. Rotation of the hip is generally preserved, as in this man."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pseudotumor of the pelvis.** When bleeding involves periosteum or bone, a painful pseudotumor forms, and in adults these develop in the femur and pelvis. It would be the answer if an enlarging mass involving bone were found rather than a flexed hip with preserved rotation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bleeding into the iliopsoas muscle holds the hip in flexion because of pain, while hip rotation is generally preserved. Preserved rotation distinguishes it from hemarthrosis or hip synovitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: acute hemarthrosis of the hip ... but preserved hip rotation distinguishes iliopsoas bleeding from hemarthrosis.\n\nReference · Harrison 22e, Ch. 386, p. 2967."
+      }
+    ]
+  },
+  {
+    "id": "mcq-268db762737dbed138b67cb6",
+    "sourceIndex": 41687,
+    "kind": "practice",
+    "q": "A 78-year-old man has had swelling over the posterior elbow for 2 weeks. Today the swollen area is red and warm. What is the best next step?",
+    "o": [
+      "Apply a topical nonsteroidal drug",
+      "Rest the arm and avoid pressure",
+      "Inject glucocorticoid into the swollen bursa",
+      "Aspirate the bursa for Gram stain and culture"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute redness or warmth over an olecranon bursa means infection or gout must be excluded. The bursa is aspirated for Gram stain, culture and urate crystal examination.**\n\n**A. Apply a topical nonsteroidal drug.** A topical or systemic nonsteroidal anti-inflammatory drug is a treatment for bursitis, but it does not exclude infection in a bursa that is now red and warm. It would be right for bursal swelling without acute redness or warmth.\n**B. Rest the arm and avoid pressure.** Prevention of aggravating factors and rest of the involved part are treatments for bursitis, but they do not test a red, warm bursa for infection or gout. They would be right for swelling alone from overuse.\n**C. Inject glucocorticoid into the swollen bursa.** Local glucocorticoid injection is a treatment for bursitis, but this bursa is red and warm and has not been tested for infection or gout. It would be right if aspiration had excluded both and bursitis persisted.\n**D. Aspirate the bursa for Gram stain and culture.** When the olecranon area becomes acutely inflamed with redness or warmth, infection or gout should be excluded by aspirating the bursa. The fluid receives a Gram stain and culture and is examined for urate crystals.\n\nTrap: Inject glucocorticoid into the swollen bursa ... but redness and warmth call for aspiration of the bursa first to exclude infection or gout.\n\nReference · Harrison 22e, Ch. 387, p. 2973.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2973",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply a topical nonsteroidal drug.** A topical or systemic nonsteroidal anti-inflammatory drug is a treatment for bursitis, but it does not exclude infection in a bursa that is now red and warm. It would be right for bursal swelling without acute redness or warmth."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rest the arm and avoid pressure.** Prevention of aggravating factors and rest of the involved part are treatments for bursitis, but they do not test a red, warm bursa for infection or gout. They would be right for swelling alone from overuse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inject glucocorticoid into the swollen bursa.** Local glucocorticoid injection is a treatment for bursitis, but this bursa is red and warm and has not been tested for infection or gout. It would be right if aspiration had excluded both and bursitis persisted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Aspirate the bursa for Gram stain and culture.** When the olecranon area becomes acutely inflamed with redness or warmth, infection or gout should be excluded by aspirating the bursa. The fluid receives a Gram stain and culture and is examined for urate crystals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute redness or warmth over an olecranon bursa means infection or gout must be excluded. The bursa is aspirated for Gram stain, culture and urate crystal examination.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inject glucocorticoid into the swollen bursa ... but redness and warmth call for aspiration of the bursa first to exclude infection or gout.\n\nReference · Harrison 22e, Ch. 387, p. 2973."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ba383efba3389cfabca842a1",
+    "sourceIndex": 41688,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had dull shoulder aching for 3 months, with severe pain on active abduction between 60 and 120 degrees and tenderness just below the acromion. When her abducted arm is released, she cannot control its lowering. What is the best next step?",
+    "o": [
+      "Order ultrasound imaging",
+      "Start an oral nonsteroidal drug",
+      "Inject glucocorticoid locally",
+      "Refer for surgical repair"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Failure to control lowering of the arm (drop arm test) suggests a rotator cuff tear. A tear is diagnosed by ultrasound or magnetic resonance imaging, so imaging comes before treatment.**\n\n**A. Order ultrasound imaging.** The diagnosis of a rotator cuff tear is established by ultrasound or magnetic resonance imaging. Her failure to control lowering of the arm suggests a tear, so imaging should confirm it and show whether it is partial or full thickness.\n**B. Start an oral nonsteroidal drug.** Nonsteroidal anti-inflammatory drugs may relieve the symptoms of rotator cuff tendinitis. They would be the reasonable first step if she had the painful arc without failure to control lowering of the arm, and they do not establish whether a tear is present.\n**C. Inject glucocorticoid locally.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. It would be the better step if she had only the painful arc and no failure to control lowering of the arm, or if nonsteroidal drugs could not be used.\n**D. Refer for surgical repair.** Surgical referral is for acute or acute-on-chronic tears that are moderate to severe with functional loss. Here no imaging has shown a tear or its degree, so referral would be right only after imaging confirms such a tear.\n\nTrap: Start an oral nonsteroidal drug ... but failure to control lowering of the arm suggests a tear, and a tear is established by imaging rather than treated as tendinitis.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2974",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order ultrasound imaging.** The diagnosis of a rotator cuff tear is established by ultrasound or magnetic resonance imaging. Her failure to control lowering of the arm suggests a tear, so imaging should confirm it and show whether it is partial or full thickness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an oral nonsteroidal drug.** Nonsteroidal anti-inflammatory drugs may relieve the symptoms of rotator cuff tendinitis. They would be the reasonable first step if she had the painful arc without failure to control lowering of the arm, and they do not establish whether a tear is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inject glucocorticoid locally.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. It would be the better step if she had only the painful arc and no failure to control lowering of the arm, or if nonsteroidal drugs could not be used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for surgical repair.** Surgical referral is for acute or acute-on-chronic tears that are moderate to severe with functional loss. Here no imaging has shown a tear or its degree, so referral would be right only after imaging confirms such a tear."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Failure to control lowering of the arm (drop arm test) suggests a rotator cuff tear. A tear is diagnosed by ultrasound or magnetic resonance imaging, so imaging comes before treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start an oral nonsteroidal drug ... but failure to control lowering of the arm suggests a tear, and a tear is established by imaging rather than treated as tendinitis.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ]
+  },
+  {
+    "id": "mcq-232ab22fbf805e83a520dc44",
+    "sourceIndex": 41689,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had medial knee pain for 6 weeks. Radiographs show mild joint space narrowing. Direct pressure about 5 cm below the medial joint line reproduces the pain. Which statement best describes her pain?",
+    "o": [
+      "Anserine bursitis",
+      "Gout of the knee bursa",
+      "Prepatellar bursitis",
+      "Medial knee osteoarthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Anserine bursitis is reproduced by direct pressure about 5 cm below the medial knee joint line. Her tenderness lies over that bursa, not at the joint or the front of the knee.**\n\n**A. Anserine bursitis.** The anserine bursa lies over the medial side of the tibia just below the knee joint, under the conjoint tendon of the sartorius, gracilis and semitendinosus muscles. Pain can be elicited by direct pressure about 5 cm below the medial knee joint line, as in her case.\n**B. Gout of the knee bursa.** Gout or infection may also occur at the prepatellar site. Nothing in her case places an inflamed bursa there, and this would be right if urate crystals were found in fluid from a bursa over the patella.\n**C. Prepatellar bursitis.** The prepatellar bursa lies between the patella and the overlying skin and is caused by kneeling on hard surfaces. Her tenderness is below the medial joint line, and this would be right with swelling over the patella after kneeling.\n**D. Medial knee osteoarthritis.** Her pain is reproduced over the bursa below the joint rather than at the joint itself, so the narrowing on radiographs does not explain it. This would be favored if pressure at the joint line, not 5 cm below it, reproduced the pain.\n\nTrap: Medial knee osteoarthritis, tempting because of the radiographic narrowing ... but pressure about 5 cm below the medial joint line reproduces the pain, which places it in the anserine bursa.\n\nReference · Harrison 22e, Ch. 387, p. 2973.",
+    "ref": "Harrison 22e, Ch. 387, p. 2973",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2973",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Anserine bursitis.** The anserine bursa lies over the medial side of the tibia just below the knee joint, under the conjoint tendon of the sartorius, gracilis and semitendinosus muscles. Pain can be elicited by direct pressure about 5 cm below the medial knee joint line, as in her case."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Gout of the knee bursa.** Gout or infection may also occur at the prepatellar site. Nothing in her case places an inflamed bursa there, and this would be right if urate crystals were found in fluid from a bursa over the patella."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prepatellar bursitis.** The prepatellar bursa lies between the patella and the overlying skin and is caused by kneeling on hard surfaces. Her tenderness is below the medial joint line, and this would be right with swelling over the patella after kneeling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Medial knee osteoarthritis.** Her pain is reproduced over the bursa below the joint rather than at the joint itself, so the narrowing on radiographs does not explain it. This would be favored if pressure at the joint line, not 5 cm below it, reproduced the pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anserine bursitis is reproduced by direct pressure about 5 cm below the medial knee joint line. Her tenderness lies over that bursa, not at the joint or the front of the knee.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Medial knee osteoarthritis, tempting because of the radiographic narrowing ... but pressure about 5 cm below the medial joint line reproduces the pain, which places it in the anserine bursa.\n\nReference · Harrison 22e, Ch. 387, p. 2973."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f9e892b5075dd7e34fcffd08",
+    "sourceIndex": 41690,
+    "kind": "practice",
+    "q": "An 84-year-old woman has severe right knee osteoarthritis pain and disability despite exercise, topical diclofenac, acetaminophen, duloxetine and tramadol. Estimated glomerular filtration rate is 24 mL/min. Severe lung disease makes surgery unsafe. Which treatment should be started?",
+    "o": [
+      "Naproxen at lowest dose",
+      "Oxycodone at lowest dose",
+      "Tramadol at lowest dose",
+      "Total knee replacement"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Opioids stronger than tramadol are reserved for severe osteoarthritis pain and disability after other treatments fail, including patients unable to undergo joint replacement because of comorbid disease.**\n\n**A. Naproxen at lowest dose.** Patients with chronic kidney disease stage IV or V (estimated glomerular filtration rate below 30 mL/min) should avoid nonsteroidal anti-inflammatory drugs, and hers is 24. It would be right if her kidney function allowed it, because oral nonsteroidal anti-inflammatory drugs are the first-line oral therapy.\n**B. Oxycodone at lowest dose.** She has severe pain and disability despite other pharmacologic and nonpharmacologic treatments, and significant pulmonary disease makes her unable to undergo joint replacement, so she is a reasonable candidate. In older people the lowest dose is prescribed for the shortest possible length of time.\n**C. Tramadol at lowest dose.** Tramadol is trialed before any nontramadol opioid, but she has already taken it without adequate relief. It would be right if she had not yet tried it.\n**D. Total knee replacement.** Her severe lung disease leaves her unable to undergo joint replacement, which is why a stronger opioid is considered. Replacement would be the route if she were a good surgical candidate.\n\nTrap: Tramadol at lowest dose ... but she has already taken tramadol without adequate relief, so a stronger opioid may now be considered.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788.",
+    "ref": "Hazzard 8e, Ch. 52, pp. 787–788",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 787–788",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Naproxen at lowest dose.** Patients with chronic kidney disease stage IV or V (estimated glomerular filtration rate below 30 mL/min) should avoid nonsteroidal anti-inflammatory drugs, and hers is 24. It would be right if her kidney function allowed it, because oral nonsteroidal anti-inflammatory drugs are the first-line oral therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oxycodone at lowest dose.** She has severe pain and disability despite other pharmacologic and nonpharmacologic treatments, and significant pulmonary disease makes her unable to undergo joint replacement, so she is a reasonable candidate. In older people the lowest dose is prescribed for the shortest possible length of time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tramadol at lowest dose.** Tramadol is trialed before any nontramadol opioid, but she has already taken it without adequate relief. It would be right if she had not yet tried it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Total knee replacement.** Her severe lung disease leaves her unable to undergo joint replacement, which is why a stronger opioid is considered. Replacement would be the route if she were a good surgical candidate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Opioids stronger than tramadol are reserved for severe osteoarthritis pain and disability after other treatments fail, including patients unable to undergo joint replacement because of comorbid disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tramadol at lowest dose ... but she has already taken tramadol without adequate relief, so a stronger opioid may now be considered.\n\nReference · Hazzard 8e, Ch. 52, pp. 787–788."
+      }
+    ]
+  },
+  {
+    "id": "mcq-05c7aa437d98b3f95dab4db0",
+    "sourceIndex": 41691,
+    "kind": "practice",
+    "q": "A 76-year-old man has had recurrent fever, dry cough and dyspnea for 2 months, easing within days at his daughter's house. At home he runs a humidifier nightly. High-resolution computed tomography shows ground-glass opacities and centrilobular nodules. What is the best next step?",
+    "o": [
+      "Remove the mist-producing device",
+      "Order a serum precipitin panel",
+      "Start oral corticosteroid therapy",
+      "Arrange a clinician home visit"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypersensitivity pneumonitis that has not become chronic is likely to resolve if antigen avoidance is achieved, so once the humidifier is identified as the antigen it should be removed.**\n\n**A. Remove the mist-producing device.** Humidifiers with contaminated water can harbor the antigen. Disease that has not progressed to chronic lung disease is likely to resolve if antigen avoidance can be achieved.\n**B. Order a serum precipitin panel.** Specific immunoglobulin G antibodies are only a useful adjunct, because many asymptomatic exposed people have them. With the antigen already identified from the history, the panel would not change the step; it would be an adjunct if no antigen had been identified.\n**C. Start oral corticosteroid therapy.** Response to corticosteroid therapy is gauged with pulmonary function testing, while avoidance is what leads to resolution. It would come into question if the antigen could not be removed.\n**D. Arrange a clinician home visit.** A clinician visit to the home may supplement the exposure history if necessary. Here the history already identifies the likely antigen, but a visit would be the step if the history had found no antigen.\n\nTrap: Order a serum precipitin panel ... but specific antibodies are only an adjunct and cannot establish the diagnosis alone, and the antigen is already identified in the history.\n\nReference · Harrison 22e, Ch. 299, pp. 2228–2229.",
+    "ref": "Harrison 22e, Ch. 299, pp. 2228–2229",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch299",
+    "chapterTitle": "Harrison 22e ch. 299 – Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 299, pp. 2228–2229",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Remove the mist-producing device.** Humidifiers with contaminated water can harbor the antigen. Disease that has not progressed to chronic lung disease is likely to resolve if antigen avoidance can be achieved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order a serum precipitin panel.** Specific immunoglobulin G antibodies are only a useful adjunct, because many asymptomatic exposed people have them. With the antigen already identified from the history, the panel would not change the step; it would be an adjunct if no antigen had been identified."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral corticosteroid therapy.** Response to corticosteroid therapy is gauged with pulmonary function testing, while avoidance is what leads to resolution. It would come into question if the antigen could not be removed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a clinician home visit.** A clinician visit to the home may supplement the exposure history if necessary. Here the history already identifies the likely antigen, but a visit would be the step if the history had found no antigen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypersensitivity pneumonitis that has not become chronic is likely to resolve if antigen avoidance is achieved, so once the humidifier is identified as the antigen it should be removed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Order a serum precipitin panel ... but specific antibodies are only an adjunct and cannot establish the diagnosis alone, and the antigen is already identified in the history.\n\nReference · Harrison 22e, Ch. 299, pp. 2228–2229."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e1b62a0c26d6707eb1a0453d",
+    "sourceIndex": 41692,
+    "kind": "practice",
+    "q": "A 74-year-old retired man is asymptomatic. Interferon-gamma release assay is positive. Chest radiograph after 20 years of silica dust exposure shows small rounded upper-lobe nodules and eggshell calcification of hilar nodes. What is the best next step?",
+    "o": [
+      "Standard-duration latent tuberculosis treatment",
+      "Repeat the blood test in 6 months",
+      "Annual chest radiograph surveillance",
+      "Longer-duration latent tuberculosis treatment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Small rounded upper-lobe nodules with eggshell hilar calcification after long silica exposure indicate silicosis, and because of the increased risk of active tuberculosis, latent tuberculosis in silicosis is treated for longer than usual.**\n\n**A. Standard-duration latent tuberculosis treatment.** Standard duration would suit a patient without silicosis, but in this patient the recommended treatment of latent tuberculosis is longer.\n**B. Repeat the blood test in 6 months.** His assay is already positive, so repeating it does not lower the increased tuberculosis risk of silicosis; repeat testing would fit an indeterminate result.\n**C. Annual chest radiograph surveillance.** Surveillance alone leaves a positive test untreated in a patient whose silicosis increases the risk of active tuberculosis; it would only be reasonable if the test showed no infection and he had no silica exposure.\n**D. Longer-duration latent tuberculosis treatment.** Silica causes alveolar macrophage dysfunction, so silicosis carries an increased risk of active tuberculosis, and the recommended latent tuberculosis treatment is therefore longer.\n\nTrap: Standard-duration latent tuberculosis treatment is tempting for a positive assay in an asymptomatic patient, but it fails here because silicosis increases the risk of active tuberculosis, so the recommended treatment of latent tuberculosis is longer.\n\nReference · Harrison 22e, Ch. 300, pp. 2237–2238.",
+    "ref": "Harrison 22e, Ch. 300, pp. 2237–2238",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch300",
+    "chapterTitle": "Harrison 22e ch. 300 – Occupational and Environmental Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 300, pp. 2237–2238",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Standard-duration latent tuberculosis treatment.** Standard duration would suit a patient without silicosis, but in this patient the recommended treatment of latent tuberculosis is longer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat the blood test in 6 months.** His assay is already positive, so repeating it does not lower the increased tuberculosis risk of silicosis; repeat testing would fit an indeterminate result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Annual chest radiograph surveillance.** Surveillance alone leaves a positive test untreated in a patient whose silicosis increases the risk of active tuberculosis; it would only be reasonable if the test showed no infection and he had no silica exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Longer-duration latent tuberculosis treatment.** Silica causes alveolar macrophage dysfunction, so silicosis carries an increased risk of active tuberculosis, and the recommended latent tuberculosis treatment is therefore longer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Small rounded upper-lobe nodules with eggshell hilar calcification after long silica exposure indicate silicosis, and because of the increased risk of active tuberculosis, latent tuberculosis in silicosis is treated for longer than usual.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Standard-duration latent tuberculosis treatment is tempting for a positive assay in an asymptomatic patient, but it fails here because silicosis increases the risk of active tuberculosis, so the recommended treatment of latent tuberculosis is longer.\n\nReference · Harrison 22e, Ch. 300, pp. 2237–2238."
+      }
+    ]
+  },
+  {
+    "id": "mcq-97479f9bf5102677a9afd054",
+    "sourceIndex": 41693,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had dry cough and exertional dyspnea for 8 weeks. Examination shows bibasilar crackles. Cardiac and infectious evaluations are normal. She takes nitrofurantoin nightly. What is the most likely diagnosis?",
+    "o": [
+      "Drug-induced lung disease",
+      "Idiopathic pulmonary fibrosis",
+      "Hypersensitivity pneumonitis",
+      "Cryptogenic organizing pneumonia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Nitrofurantoin is a medication known to cause interstitial lung disease, and a subacute course of weeks to months fits drug-induced disease. In this woman the medication is the known cause.**\n\n**A. Drug-induced lung disease.** Nitrofurantoin is named as an antibiotic that causes interstitial lung disease. Subacute presentations over weeks to months can suggest drug-induced interstitial lung disease, which fits her 8-week course.\n**B. Idiopathic pulmonary fibrosis.** Interstitial lung disease most commonly has a chronic indolent presentation over months to years, typified by idiopathic pulmonary fibrosis. Her course of 8 weeks is subacute, and it would be right if symptoms had lasted years with no causative medication.\n**C. Hypersensitivity pneumonitis.** Hypersensitivity pneumonitis is a known-cause disease tied to an exposure such as chronic bird exposure. No such exposure is given for her, and it would be right with a history of keeping pigeons.\n**D. Cryptogenic organizing pneumonia.** Cryptogenic organizing pneumonia is described in the setting of an underlying systemic disease such as polymyositis. She has no such disease, and it would be right if she had polymyositis.\n\nTrap: Idiopathic pulmonary fibrosis fits her age and basal crackles, but nitrofurantoin gives a known cause and her course is subacute.\n\nReference · Harrison 22e, Ch. 304, pp. 2260–2261",
+    "ref": "Harrison 22e, Ch. 304, pp. 2260–2261",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2260–2261",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Drug-induced lung disease.** Nitrofurantoin is named as an antibiotic that causes interstitial lung disease. Subacute presentations over weeks to months can suggest drug-induced interstitial lung disease, which fits her 8-week course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Idiopathic pulmonary fibrosis.** Interstitial lung disease most commonly has a chronic indolent presentation over months to years, typified by idiopathic pulmonary fibrosis. Her course of 8 weeks is subacute, and it would be right if symptoms had lasted years with no causative medication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypersensitivity pneumonitis.** Hypersensitivity pneumonitis is a known-cause disease tied to an exposure such as chronic bird exposure. No such exposure is given for her, and it would be right with a history of keeping pigeons."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cryptogenic organizing pneumonia.** Cryptogenic organizing pneumonia is described in the setting of an underlying systemic disease such as polymyositis. She has no such disease, and it would be right if she had polymyositis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nitrofurantoin is a medication known to cause interstitial lung disease, and a subacute course of weeks to months fits drug-induced disease. In this woman the medication is the known cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Idiopathic pulmonary fibrosis fits her age and basal crackles, but nitrofurantoin gives a known cause and her course is subacute.\n\nReference · Harrison 22e, Ch. 304, pp. 2260–2261"
+      }
+    ]
+  },
+  {
+    "id": "mcq-e793f409e0578ba91d39278f",
+    "sourceIndex": 41694,
+    "kind": "practice",
+    "q": "An 82-year-old man with peripheral vascular disease has new confusion and blood pressure 80/45 mmHg on the ward. Heart rate is 112 per minute. His feet are cool and his thighs are warm. Which type of shock best fits his findings?",
+    "o": [
+      "Hypovolemic shock from volume loss",
+      "Combined hypovolemic and septic shock",
+      "Cardiogenic shock from pump failure",
+      "High-output shock with low resistance"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Warm proximal extremities signal high cardiac output, so his hypotension comes from reduced systemic vascular resistance. His cool feet are expected with peripheral vascular disease and do not indicate low cardiac output.**\n\n**A. Hypovolemic shock from volume loss.** This would fit cool thighs together with a history of vomiting, diarrhea or other volume losses, but his thighs are warm. Warm proximal extremities point to high cardiac output rather than an empty heart.\n**B. Combined hypovolemic and septic shock.** More than one category can coexist, and this would fit if a history of vomiting, diarrhea or other volume loss accompanied the warm extremities. No such history is given, and the warm thighs establish only a high-output state.\n**C. Cardiogenic shock from pump failure.** This would fit cool thighs with delayed capillary refill, raised jugular venous pressure, crackles or gallops, but his thighs are warm. Patients with peripheral vascular disease may always have cool distal extremities, so cool feet do not show low output.\n**D. High-output shock with low resistance.** Hypotension, tachycardia and acute altered mental status are clinical indicators of shock here. Thigh warmth shows high cardiac output, and in a hypotensive patient with such signs the low blood pressure is inferred to come from decreased systemic vascular resistance.\n\nTrap: Cardiogenic shock from pump failure, chosen because the feet are cool ... but cool distal extremities occur in peripheral vascular disease, and his warm thighs show high cardiac output.\n\nReference · Harrison 22e, Ch. 311, pp. 2292–2293",
+    "ref": "Harrison 22e, Ch. 311, pp. 2292–2293",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch311",
+    "chapterTitle": "Harrison 22e ch. 311 – Approach to the Patient with Critical Illness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 311, pp. 2292–2293",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hypovolemic shock from volume loss.** This would fit cool thighs together with a history of vomiting, diarrhea or other volume losses, but his thighs are warm. Warm proximal extremities point to high cardiac output rather than an empty heart."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Combined hypovolemic and septic shock.** More than one category can coexist, and this would fit if a history of vomiting, diarrhea or other volume loss accompanied the warm extremities. No such history is given, and the warm thighs establish only a high-output state."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cardiogenic shock from pump failure.** This would fit cool thighs with delayed capillary refill, raised jugular venous pressure, crackles or gallops, but his thighs are warm. Patients with peripheral vascular disease may always have cool distal extremities, so cool feet do not show low output."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High-output shock with low resistance.** Hypotension, tachycardia and acute altered mental status are clinical indicators of shock here. Thigh warmth shows high cardiac output, and in a hypotensive patient with such signs the low blood pressure is inferred to come from decreased systemic vascular resistance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warm proximal extremities signal high cardiac output, so his hypotension comes from reduced systemic vascular resistance. His cool feet are expected with peripheral vascular disease and do not indicate low cardiac output.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cardiogenic shock from pump failure, chosen because the feet are cool ... but cool distal extremities occur in peripheral vascular disease, and his warm thighs show high cardiac output.\n\nReference · Harrison 22e, Ch. 311, pp. 2292–2293"
+      }
+    ]
+  },
+  {
+    "id": "mcq-188170ad8b722502e4093da4",
+    "sourceIndex": 41695,
+    "kind": "practice",
+    "q": "An 80-year-old man collapses on the ward with ventricular fibrillation. Intravenous access is established and compressions continue. He has had three shocks, and epinephrine 1 mg was given after the second. Fibrillation persists. What is the best next drug?",
+    "o": [
+      "Intravenous amiodarone",
+      "Intravenous lidocaine",
+      "Intravenous epinephrine",
+      "Intravenous magnesium"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In ventricular fibrillation that persists after shocks and epinephrine, amiodarone 300 mg is the next drug. This patient has already received epinephrine after his second shock.**\n\n**A. Intravenous amiodarone.** Fibrillation persists after repeated shocks and epinephrine, so amiodarone 300 mg is given as a bolus, followed by 150 mg if the arrhythmia recurs.\n**B. Intravenous lidocaine.** Lidocaine is given if amiodarone fails. It would be the next drug if amiodarone had already been given without effect.\n**C. Intravenous epinephrine.** Epinephrine 1 mg is given once intravenous access is established, and this patient has already received it after the second shock. It would be the next drug if no drug had yet been given.\n**D. Intravenous magnesium.** Magnesium may help polymorphic ventricular tachycardia from QT prolongation (torsades des pointes). It would be the next drug if the rhythm were that arrhythmia rather than persistent fibrillation.\n\nTrap: Intravenous epinephrine is the drug given once access is established, but epinephrine was already given after the second shock, and amiodarone is the next drug in the sequence.\n\nReference · Harrison 22e, Ch. 317, pp. 2336–2337.",
+    "ref": "Harrison 22e, Ch. 317, pp. 2336–2337",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch317",
+    "chapterTitle": "Harrison 22e ch. 317 – Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 317, pp. 2336–2337",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous amiodarone.** Fibrillation persists after repeated shocks and epinephrine, so amiodarone 300 mg is given as a bolus, followed by 150 mg if the arrhythmia recurs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous lidocaine.** Lidocaine is given if amiodarone fails. It would be the next drug if amiodarone had already been given without effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous epinephrine.** Epinephrine 1 mg is given once intravenous access is established, and this patient has already received it after the second shock. It would be the next drug if no drug had yet been given."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous magnesium.** Magnesium may help polymorphic ventricular tachycardia from QT prolongation (torsades des pointes). It would be the next drug if the rhythm were that arrhythmia rather than persistent fibrillation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In ventricular fibrillation that persists after shocks and epinephrine, amiodarone 300 mg is the next drug. This patient has already received epinephrine after his second shock.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous epinephrine is the drug given once access is established, but epinephrine was already given after the second shock, and amiodarone is the next drug in the sequence.\n\nReference · Harrison 22e, Ch. 317, pp. 2336–2337."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d1810bfe69e6f2f3ed87be4d",
+    "sourceIndex": 41696,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had groin pain for 3 months. The pain worsens when her hip is hyperextended. What is the most likely source of her pain?",
+    "o": [
+      "True hip joint disease",
+      "Trochanteric bursitis",
+      "Iliopsoas bursitis",
+      "Lumbosacral nerve root impingement"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Groin pain that worsens with hyperextension of the hip fits iliopsoas bursitis rather than true hip joint disease, whose pain is worsened by adduction or rotation.**\n\n**A. True hip joint disease.** Pain from the true hip joint is worsened by adduction or rotation of the hip, not by hyperextension as in this patient. It would be right if adduction or rotation provoked the groin pain.\n**B. Trochanteric bursitis.** Trochanteric bursitis is felt laterally over the trochanteric bursa and is confirmed by point tenderness there, whereas this patient's pain is in the groin. It would be right if the pain were lateral with point tenderness over the bursa.\n**C. Iliopsoas bursitis.** Pain from iliopsoas bursitis is localized to the groin or anterior thigh and tends to worsen with hyperextension of the hip, which is this patient's finding. It uncommonly mimics true hip joint pain.\n**D. Lumbosacral nerve root impingement.** Sciatica is unilateral neuropathic pain extending from the gluteal region down the posterolateral leg to the foot, not groin pain. It would be right if the pain ran from the buttock down the leg to the foot.\n\nTrap: True hip joint disease ... but pain from the true joint is worsened by adduction or rotation, whereas her groin pain worsens with hyperextension.\n\nReference · Harrison 22e, Ch. 382, p. 2945.",
+    "ref": "Harrison 22e, Ch. 382, p. 2945",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, p. 2945",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". True hip joint disease.** Pain from the true hip joint is worsened by adduction or rotation of the hip, not by hyperextension as in this patient. It would be right if adduction or rotation provoked the groin pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Trochanteric bursitis.** Trochanteric bursitis is felt laterally over the trochanteric bursa and is confirmed by point tenderness there, whereas this patient's pain is in the groin. It would be right if the pain were lateral with point tenderness over the bursa."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Iliopsoas bursitis.** Pain from iliopsoas bursitis is localized to the groin or anterior thigh and tends to worsen with hyperextension of the hip, which is this patient's finding. It uncommonly mimics true hip joint pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lumbosacral nerve root impingement.** Sciatica is unilateral neuropathic pain extending from the gluteal region down the posterolateral leg to the foot, not groin pain. It would be right if the pain ran from the buttock down the leg to the foot."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Groin pain that worsens with hyperextension of the hip fits iliopsoas bursitis rather than true hip joint disease, whose pain is worsened by adduction or rotation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: True hip joint disease ... but pain from the true joint is worsened by adduction or rotation, whereas her groin pain worsens with hyperextension.\n\nReference · Harrison 22e, Ch. 382, p. 2945."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2046876a624dd09c94d2f4b9",
+    "sourceIndex": 41697,
+    "kind": "practice",
+    "q": "An 82-year-old woman takes a thiazide for hypertension and has mild renal insufficiency. She has had recurrent gout flares in her fingers and wrists and is examined between flares. Several finger joints have firm nodules under the skin. Which statement best describes her disease stage?",
+    "o": [
+      "Chronic gouty arthritis with tophi",
+      "Acute flare from shed tophus crystals",
+      "Early gout with single-joint flares",
+      "Intercritical gout between flares"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Subcutaneous tophi are a feature of chronic gouty arthritis, which develops after years of flares. Intercritical gout is the interval between flares with no residual symptoms.**\n\n**A. Chronic gouty arthritis with tophi.** Chronic gouty arthritis is associated with ongoing synovitis, subcutaneous tophi, deformity and bony destruction. The firm nodules under the skin of her finger joints are subcutaneous tophi.\n**B. Acute flare from shed tophus crystals.** In a flare the affected joints rapidly become warm, red, tender and substantially swollen. She is examined between flares; this choice would be right if one nodular joint had turned hot and red overnight.\n**C. Early gout with single-joint flares.** Usually only one joint is affected initially, but her flares involve fingers and wrists. It would be right if a single joint had flared and no nodules were present.\n**D. Intercritical gout between flares.** Intercritical gout means intervals of varying length with no residual symptoms until the next episode. It would be right if her finger joints were normal on examination between flares.\n\nTrap: Intercritical gout between flares ... but she has firm subcutaneous nodules in her finger joints, which mark chronic gouty arthritis rather than a symptom-free interval.\n\nReference · Harrison 22e, Ch. 384, p. 2958.",
+    "ref": "Harrison 22e, Ch. 384, p. 2958",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, p. 2958",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chronic gouty arthritis with tophi.** Chronic gouty arthritis is associated with ongoing synovitis, subcutaneous tophi, deformity and bony destruction. The firm nodules under the skin of her finger joints are subcutaneous tophi."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute flare from shed tophus crystals.** In a flare the affected joints rapidly become warm, red, tender and substantially swollen. She is examined between flares; this choice would be right if one nodular joint had turned hot and red overnight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Early gout with single-joint flares.** Usually only one joint is affected initially, but her flares involve fingers and wrists. It would be right if a single joint had flared and no nodules were present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intercritical gout between flares.** Intercritical gout means intervals of varying length with no residual symptoms until the next episode. It would be right if her finger joints were normal on examination between flares."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Subcutaneous tophi are a feature of chronic gouty arthritis, which develops after years of flares. Intercritical gout is the interval between flares with no residual symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intercritical gout between flares ... but she has firm subcutaneous nodules in her finger joints, which mark chronic gouty arthritis rather than a symptom-free interval.\n\nReference · Harrison 22e, Ch. 384, p. 2958."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a56890221e24a265894c37bd",
+    "sourceIndex": 41698,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had a painful, unstable left knee for 2 years. Radiographs show joint destruction. Aspirated fluid contains shiny 10-micrometer globules that show no birefringence and stain bright red with alizarin red S. Which deposit is most likely?",
+    "o": [
+      "Calcium apatite",
+      "Calcium pyrophosphate",
+      "Monosodium urate",
+      "Calcium oxalate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Shiny nonbirefringent globules that stain bright red with alizarin red S are clumps of apatite crystals. They fit a chronic destructive knee arthropathy of an older woman.**\n\n**A. Calcium apatite.** Clumps of crystals may appear as 1- to 20-micrometer shiny nonbirefringent globules that stain bright red with alizarin red S. This woman's 10-micrometer globules fit, and apatite aggregates are often present in an extremely destructive chronic arthropathy of the elderly.\n**B. Calcium pyrophosphate.** Definitive diagnosis of calcium pyrophosphate disease requires rhomboid or rodlike crystals, not shiny globules. It would be right if the fluid showed such crystals.\n**C. Monosodium urate.** Urate is the deposit of gout, where urate-lowering agents act on the deposits. It would be right if the fluid showed urate crystals instead of nonbirefringent globules.\n**D. Calcium oxalate.** The most easily recognized calcium oxalate crystals are bipyramidal, strongly birefringent and stain with alizarin red S. It would be right in a patient on long-term dialysis whose fluid showed such crystals.\n\nTrap: Calcium oxalate, because it also stains with alizarin red S ... but its recognizable crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962.",
+    "ref": "Harrison 22e, Ch. 384, pp. 2961–2962",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, pp. 2961–2962",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Calcium apatite.** Clumps of crystals may appear as 1- to 20-micrometer shiny nonbirefringent globules that stain bright red with alizarin red S. This woman's 10-micrometer globules fit, and apatite aggregates are often present in an extremely destructive chronic arthropathy of the elderly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calcium pyrophosphate.** Definitive diagnosis of calcium pyrophosphate disease requires rhomboid or rodlike crystals, not shiny globules. It would be right if the fluid showed such crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Monosodium urate.** Urate is the deposit of gout, where urate-lowering agents act on the deposits. It would be right if the fluid showed urate crystals instead of nonbirefringent globules."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Calcium oxalate.** The most easily recognized calcium oxalate crystals are bipyramidal, strongly birefringent and stain with alizarin red S. It would be right in a patient on long-term dialysis whose fluid showed such crystals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Shiny nonbirefringent globules that stain bright red with alizarin red S are clumps of apatite crystals. They fit a chronic destructive knee arthropathy of an older woman.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Calcium oxalate, because it also stains with alizarin red S ... but its recognizable crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962."
+      }
+    ]
+  },
+  {
+    "id": "mcq-28622235db55b8748e16f165",
+    "sourceIndex": 41699,
+    "kind": "practice",
+    "q": "A 79-year-old retired shipyard boilermaker has had exertional dyspnea for 6 months. Chest radiograph shows calcified pleural plaques along the diaphragm. Lung function testing shows reduced lung volumes and reduced diffusing capacity. What is the most likely diagnosis?",
+    "o": [
+      "Asbestos-related pulmonary fibrosis",
+      "Asbestos-related lung cancer",
+      "Asbestos exposure without impairment",
+      "Asbestos-related pleural mesothelioma"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Pleural plaques alone imply only past exposure, but reduced lung volumes with reduced diffusing capacity show the restrictive pattern of asbestosis, a diffuse interstitial fibrosis.**\n\n**A. Asbestos-related pulmonary fibrosis.** Pulmonary function testing in asbestosis shows a restrictive pattern with decreased lung volumes and diffusing capacity. This patient has that pattern, so the plaques accompany fibrosis and not exposure alone.\n**B. Asbestos-related lung cancer.** Lung cancer is the most common cancer associated with asbestos exposure, but this patient has plaques with a restrictive pattern rather than a documented tumor. It would be right if a lung cancer were demonstrated.\n**C. Asbestos exposure without impairment.** Without additional manifestations, pleural plaques imply only exposure, not pulmonary impairment. It would be right if his lung volumes and diffusing capacity were normal.\n**D. Asbestos-related pleural mesothelioma.** Mesothelioma is associated with asbestos exposure, even after exposures of less than 1-2 years up to 40 years earlier. It would be right if a pleural tumor were documented.\n\nTrap: Asbestos exposure without impairment ... but the reduced lung volumes and diffusing capacity show impairment beyond the plaques.\n\nReference · Harrison 22e, Ch. 300, p. 2236.",
+    "ref": "Harrison 22e, Ch. 300, p. 2236",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch300",
+    "chapterTitle": "Harrison 22e ch. 300 – Occupational and Environmental Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 300, p. 2236",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Asbestos-related pulmonary fibrosis.** Pulmonary function testing in asbestosis shows a restrictive pattern with decreased lung volumes and diffusing capacity. This patient has that pattern, so the plaques accompany fibrosis and not exposure alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Asbestos-related lung cancer.** Lung cancer is the most common cancer associated with asbestos exposure, but this patient has plaques with a restrictive pattern rather than a documented tumor. It would be right if a lung cancer were demonstrated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Asbestos exposure without impairment.** Without additional manifestations, pleural plaques imply only exposure, not pulmonary impairment. It would be right if his lung volumes and diffusing capacity were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Asbestos-related pleural mesothelioma.** Mesothelioma is associated with asbestos exposure, even after exposures of less than 1-2 years up to 40 years earlier. It would be right if a pleural tumor were documented."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pleural plaques alone imply only past exposure, but reduced lung volumes with reduced diffusing capacity show the restrictive pattern of asbestosis, a diffuse interstitial fibrosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Asbestos exposure without impairment ... but the reduced lung volumes and diffusing capacity show impairment beyond the plaques.\n\nReference · Harrison 22e, Ch. 300, p. 2236."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9e4f992900816470803ca647",
+    "sourceIndex": 41700,
+    "kind": "practice",
+    "q": "A 66-year-old woman has 3 months of exertional dyspnea and cough with inspiratory crackles. Pulmonary function testing shows restriction and hypoxemia. Autoimmune serology is normal. Surgical lung biopsy shows patchy organizing pneumonia with granulation tissue. What is the best treatment?",
+    "o": [
+      "Prednisone",
+      "Nintedanib",
+      "Tocilizumab",
+      "Rituximab"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Biopsy showing patchy organizing pneumonia with granulation tissue means cryptogenic organizing pneumonia, where corticosteroids bring substantial clinical improvement in many patients.**\n\n**A. Prednisone.** Corticosteroids can result in substantial clinical improvement in many patients with cryptogenic organizing pneumonia. Her biopsy shows patchy organizing pneumonia with granulation tissue, which is this disease.\n**B. Nintedanib.** There is some evidence that nintedanib may reduce the rate of acute exacerbations in idiopathic pulmonary fibrosis. Her biopsy shows organizing pneumonia, so it would be right if the biopsy instead showed honeycomb change alternating with preserved lung and fibroblast foci.\n**C. Tocilizumab.** Patients with systemic sclerosis and interstitial lung disease may benefit from anti-interleukin 6 therapy such as tocilizumab. It would be right if her lung disease were due to systemic sclerosis, but her autoimmune serology is normal.\n**D. Rituximab.** Evidence is growing that biologic therapy such as rituximab can help treat the disease and reduce the need for steroids, but it is an alternate to corticosteroids. It would be right if her disease had relapsed as steroids were reduced.\n\nTrap: Nintedanib for a fibrosing lung disease ... but her biopsy shows organizing pneumonia, not honeycomb change with fibroblast foci, so corticosteroids are the treatment.\n\nReference · Harrison 22e, Ch. 304, pp. 2264–2265.",
+    "ref": "Harrison 22e, Ch. 304, pp. 2264–2265",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2264–2265",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prednisone.** Corticosteroids can result in substantial clinical improvement in many patients with cryptogenic organizing pneumonia. Her biopsy shows patchy organizing pneumonia with granulation tissue, which is this disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nintedanib.** There is some evidence that nintedanib may reduce the rate of acute exacerbations in idiopathic pulmonary fibrosis. Her biopsy shows organizing pneumonia, so it would be right if the biopsy instead showed honeycomb change alternating with preserved lung and fibroblast foci."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tocilizumab.** Patients with systemic sclerosis and interstitial lung disease may benefit from anti-interleukin 6 therapy such as tocilizumab. It would be right if her lung disease were due to systemic sclerosis, but her autoimmune serology is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rituximab.** Evidence is growing that biologic therapy such as rituximab can help treat the disease and reduce the need for steroids, but it is an alternate to corticosteroids. It would be right if her disease had relapsed as steroids were reduced."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Biopsy showing patchy organizing pneumonia with granulation tissue means cryptogenic organizing pneumonia, where corticosteroids bring substantial clinical improvement in many patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nintedanib for a fibrosing lung disease ... but her biopsy shows organizing pneumonia, not honeycomb change with fibroblast foci, so corticosteroids are the treatment.\n\nReference · Harrison 22e, Ch. 304, pp. 2264–2265."
+      }
+    ]
+  },
+  {
+    "id": "mcq-440271f8e62b315b6121a0ba",
+    "sourceIndex": 41701,
+    "kind": "practice",
+    "q": "A 76-year-old woman with idiopathic pulmonary fibrosis has had 2 weeks of worsening dyspnea and hypoxemia. Computed tomography shows new bilateral ground-glass opacities with dependent consolidation. Echocardiography, blood cultures and a respiratory viral panel are normal. What is the most likely diagnosis?",
+    "o": [
+      "Acute interstitial pneumonia",
+      "Acute exacerbation of interstitial disease",
+      "Cryptogenic organizing pneumonia",
+      "Acute respiratory distress from pneumonia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute hypoxemia within 30 days in a patient with underlying pulmonary fibrosis, unexplained by an alternate cause, is an acute exacerbation. Reported mortality exceeds 85 percent.**\n\n**A. Acute interstitial pneumonia.** This illness can be difficult to distinguish from an acute exacerbation of an unsuspected underlying pulmonary fibrotic process. Her fibrosis is already known, so it would be right only if she had no known lung disease.\n**B. Acute exacerbation of interstitial disease.** Acute exacerbations are most common and most severe in known idiopathic pulmonary fibrosis, and she has 2 weeks of hypoxemia, within the 30-day limit, with normal echocardiography, cultures and viral panel. Reported mortality is above 85 percent, with survival ranging from days to months.\n**C. Cryptogenic organizing pneumonia.** Its imaging pattern is patchy, sometimes migratory, subpleural consolidation, often with ground-glass opacities. Her opacities are bilateral with dependent consolidation over known fibrosis, and it would be right if CT showed migratory subpleural consolidation with a reversed halo sign.\n**D. Acute respiratory distress from pneumonia.** An acute exacerbation is defined as not explained by an alternate cause such as pneumonia, and her blood cultures and viral panel are normal. It would be right if cultures or the viral panel identified an infection.\n\nTrap: Acute interstitial pneumonia is tempting for new bilateral ground-glass opacities with acute hypoxemia, but her pulmonary fibrosis is already known, so the process is an exacerbation of a recognized underlying disease rather than a new illness on an unsuspected one.\n\nReference · Harrison 22e, Ch. 304, p. 2265.",
+    "ref": "Harrison 22e, Ch. 304, p. 2265",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, p. 2265",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute interstitial pneumonia.** This illness can be difficult to distinguish from an acute exacerbation of an unsuspected underlying pulmonary fibrotic process. Her fibrosis is already known, so it would be right only if she had no known lung disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute exacerbation of interstitial disease.** Acute exacerbations are most common and most severe in known idiopathic pulmonary fibrosis, and she has 2 weeks of hypoxemia, within the 30-day limit, with normal echocardiography, cultures and viral panel. Reported mortality is above 85 percent, with survival ranging from days to months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cryptogenic organizing pneumonia.** Its imaging pattern is patchy, sometimes migratory, subpleural consolidation, often with ground-glass opacities. Her opacities are bilateral with dependent consolidation over known fibrosis, and it would be right if CT showed migratory subpleural consolidation with a reversed halo sign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute respiratory distress from pneumonia.** An acute exacerbation is defined as not explained by an alternate cause such as pneumonia, and her blood cultures and viral panel are normal. It would be right if cultures or the viral panel identified an infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute hypoxemia within 30 days in a patient with underlying pulmonary fibrosis, unexplained by an alternate cause, is an acute exacerbation. Reported mortality exceeds 85 percent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute interstitial pneumonia is tempting for new bilateral ground-glass opacities with acute hypoxemia, but her pulmonary fibrosis is already known, so the process is an exacerbation of a recognized underlying disease rather than a new illness on an unsuspected one.\n\nReference · Harrison 22e, Ch. 304, p. 2265."
+      }
+    ]
+  },
+  {
+    "id": "mcq-aa78f8b0124b998371306e0d",
+    "sourceIndex": 41702,
+    "kind": "practice",
+    "q": "A 75-year-old man has pulmonary sarcoidosis with a mild dry cough and has received no treatment. Over 6 months his forced vital capacity fell from 82 to 64 percent of predicted. What is the best next step?",
+    "o": [
+      "Observe with serial testing",
+      "Start inhaled corticosteroid",
+      "Start methotrexate",
+      "Start oral prednisone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Oral immunosuppressive therapy is reserved for significant symptoms, disfigurement or dangerous impending organ damage, including a progressive decline in pulmonary function. His falling forced vital capacity meets that indication, and corticosteroids are first-line.**\n\n**A. Observe with serial testing.** Mild symptoms may be closely monitored, but he has a progressive decline in pulmonary function. Observation would be right if his function were stable with only mild symptoms.\n**B. Start inhaled corticosteroid.** Inhaled corticosteroids may be considered for very mild pulmonary symptoms such as cough, but they have not been shown to benefit the larger sarcoidosis population. It would be right for a mild cough with stable pulmonary function, not for his measured decline.\n**C. Start methotrexate.** Methotrexate is the most recommended second-line therapy, used when corticosteroids are not tolerated or cannot be tapered, or when disease is refractory. He has had no corticosteroid, so it would be right only after intolerance, toxicity or failure of prednisone.\n**D. Start oral prednisone.** Oral immunosuppressive therapy is for a progressive decline in pulmonary function, and corticosteroids remain the mainstay of first-line treatment. His fall in forced vital capacity from 82 to 64 percent of predicted over 6 months applies this indication.\n\nTrap: Observe with serial testing ... but a fall in forced vital capacity from 82 to 64 percent of predicted over 6 months is a progressive decline in pulmonary function that calls for oral therapy.\n\nReference · Harrison 22e, Ch. 379, p. 2929.",
+    "ref": "Harrison 22e, Ch. 379, p. 2929",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch379",
+    "chapterTitle": "Harrison 22e ch. 379 – Sarcoidosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 379, p. 2929",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observe with serial testing.** Mild symptoms may be closely monitored, but he has a progressive decline in pulmonary function. Observation would be right if his function were stable with only mild symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start inhaled corticosteroid.** Inhaled corticosteroids may be considered for very mild pulmonary symptoms such as cough, but they have not been shown to benefit the larger sarcoidosis population. It would be right for a mild cough with stable pulmonary function, not for his measured decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start methotrexate.** Methotrexate is the most recommended second-line therapy, used when corticosteroids are not tolerated or cannot be tapered, or when disease is refractory. He has had no corticosteroid, so it would be right only after intolerance, toxicity or failure of prednisone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start oral prednisone.** Oral immunosuppressive therapy is for a progressive decline in pulmonary function, and corticosteroids remain the mainstay of first-line treatment. His fall in forced vital capacity from 82 to 64 percent of predicted over 6 months applies this indication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Oral immunosuppressive therapy is reserved for significant symptoms, disfigurement or dangerous impending organ damage, including a progressive decline in pulmonary function. His falling forced vital capacity meets that indication, and corticosteroids are first-line.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Observe with serial testing ... but a fall in forced vital capacity from 82 to 64 percent of predicted over 6 months is a progressive decline in pulmonary function that calls for oral therapy.\n\nReference · Harrison 22e, Ch. 379, p. 2929."
+      }
+    ]
+  },
+  {
+    "id": "mcq-678e52de5c7807e4af904ba0",
+    "sourceIndex": 41703,
+    "kind": "practice",
+    "q": "A 72-year-old man has an anterior mediastinal mass on chest computed tomography. The mass is multilobulated and cystic, with fat and calcium. What is the most likely diagnosis?",
+    "o": [
+      "Thymoma",
+      "Teratoma",
+      "Lymphoma",
+      "Intrathoracic goiter"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A multilobulated cystic anterior mediastinal mass containing fat and calcium is a teratoma, the most common germ cell tumor. Thymoma, lymphoma and goiter each show a different finding.**\n\n**A. Thymoma.** Thymomas are the most common neoplasm in the anterior mediastinum and are closely tied to myasthenia gravis. It would be the answer if this man had drooping eyelids and weakness that worsens through the day instead of a fat-containing cystic mass.\n**B. Teratoma.** Teratomas, the most common type of germ cell tumor, are multilobulated cystic lesions that contain fat, soft tissue, and calcium. This patient's scan shows exactly that appearance.\n**C. Lymphoma.** Lymphomas appear as homogeneous soft tissue structures. It would be the answer if the scan showed a homogeneous soft tissue mass with anterior and middle mediastinal lymphadenopathy.\n**D. Intrathoracic goiter.** Scintigraphy with radioactive iodine can establish the diagnosis of an intrathoracic goiter that can also lie in the anterior mediastinum. It would be the answer if a radioactive iodine scan showed uptake in the mass.\n\nTrap: Thymoma is the most common anterior mediastinal neoplasm, but it does not explain a multilobulated cystic mass with fat and calcium, which is the appearance of a teratoma.\n\nReference · Harrison 22e, Ch. 306, p. 2271.",
+    "ref": "Harrison 22e, Ch. 306, p. 2271",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch306",
+    "chapterTitle": "Harrison 22e ch. 306 – Disorders of the Mediastinum",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 306, p. 2271",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thymoma.** Thymomas are the most common neoplasm in the anterior mediastinum and are closely tied to myasthenia gravis. It would be the answer if this man had drooping eyelids and weakness that worsens through the day instead of a fat-containing cystic mass."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Teratoma.** Teratomas, the most common type of germ cell tumor, are multilobulated cystic lesions that contain fat, soft tissue, and calcium. This patient's scan shows exactly that appearance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lymphoma.** Lymphomas appear as homogeneous soft tissue structures. It would be the answer if the scan showed a homogeneous soft tissue mass with anterior and middle mediastinal lymphadenopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intrathoracic goiter.** Scintigraphy with radioactive iodine can establish the diagnosis of an intrathoracic goiter that can also lie in the anterior mediastinum. It would be the answer if a radioactive iodine scan showed uptake in the mass."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A multilobulated cystic anterior mediastinal mass containing fat and calcium is a teratoma, the most common germ cell tumor. Thymoma, lymphoma and goiter each show a different finding.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Thymoma is the most common anterior mediastinal neoplasm, but it does not explain a multilobulated cystic mass with fat and calcium, which is the appearance of a teratoma.\n\nReference · Harrison 22e, Ch. 306, p. 2271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a547338e49eb28d74f3d8716",
+    "sourceIndex": 41704,
+    "kind": "practice",
+    "q": "An 81-year-old woman has knee x-rays showing medial joint space narrowing and osteophytes. She walks long distances and climbs stairs pain-free. Which statement best describes her knees?",
+    "o": [
+      "Incidental radiographic knee osteoarthritis",
+      "Symptomatic clinical knee osteoarthritis",
+      "Crystal-induced knee arthritis",
+      "Inflammatory knee arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Radiographic findings suggestive of osteoarthritis are very common in older adults, and many have minimal to no symptoms. Her pain-free walking and stairs make these x-ray changes incidental.**\n\n**A. Incidental radiographic knee osteoarthritis.** Joint space narrowing and osteophytes are radiographic features of osteoarthritis. Radiographic findings suggestive of osteoarthritis are very common in older adults, yet many of these patients have minimal to no symptoms, as she does.\n**B. Symptomatic clinical knee osteoarthritis.** Patients with symptomatic osteoarthritis most commonly present with pain in the joint, and she has none. It would be right if she had difficulty climbing stairs because of knee pain.\n**C. Crystal-induced knee arthritis.** The presence of gout or pseudogout crystals suggests crystalline arthritis as the underlying cause of joint pain, and no crystals have been shown here. It would be right if polarized microscopy of aspirated knee fluid showed crystals.\n**D. Inflammatory knee arthritis.** Joint stiffness lasting more than an hour and persistent joint swelling suggest an inflammatory type of arthritis. It would be right if she had such prolonged stiffness with persistent swelling.\n\nTrap: Symptomatic clinical knee osteoarthritis ... but she walks and climbs stairs without knee pain, so the x-ray changes alone give no symptom to treat.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–783",
+    "ref": "Hazzard 8e, Ch. 52, pp. 781–783",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 781–783",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-4",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T22:36:49+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Incidental radiographic knee osteoarthritis.** Joint space narrowing and osteophytes are radiographic features of osteoarthritis. Radiographic findings suggestive of osteoarthritis are very common in older adults, yet many of these patients have minimal to no symptoms, as she does."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Symptomatic clinical knee osteoarthritis.** Patients with symptomatic osteoarthritis most commonly present with pain in the joint, and she has none. It would be right if she had difficulty climbing stairs because of knee pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Crystal-induced knee arthritis.** The presence of gout or pseudogout crystals suggests crystalline arthritis as the underlying cause of joint pain, and no crystals have been shown here. It would be right if polarized microscopy of aspirated knee fluid showed crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inflammatory knee arthritis.** Joint stiffness lasting more than an hour and persistent joint swelling suggest an inflammatory type of arthritis. It would be right if she had such prolonged stiffness with persistent swelling."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Radiographic findings suggestive of osteoarthritis are very common in older adults, and many have minimal to no symptoms. Her pain-free walking and stairs make these x-ray changes incidental.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Symptomatic clinical knee osteoarthritis ... but she walks and climbs stairs without knee pain, so the x-ray changes alone give no symptom to treat.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–783"
+      }
+    ]
   }
 ]
