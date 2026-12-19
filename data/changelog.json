@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v870",
+      "date": "2026-12-19",
+      "changes": [
+        "Add 25 pressure injury, depression, dementia behavior, and hip fracture practice questions."
+      ]
+    },
+    {
       "version": "v869",
       "date": "2026-12-19",
       "changes": [
