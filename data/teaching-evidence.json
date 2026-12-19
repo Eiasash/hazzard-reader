@@ -180931,54 +180931,6 @@
       "firstSix": "קוד 1 כאשר המשקל נמצא בתוך",
       "sha256": "829f191fe0b017ff51d0e56957c943a97448b1cbd7c09dafd16c5b72b1a1f7ee"
     },
-    "question/mcq-53e28dd148ccc4c988b0216b/opening@af6f24ca7ebca6ec73e2c88109d42eb0d3fab592fcccb32d177fce843c92fdff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Waist circumference is used as an",
-      "sha256": "42ba57c604b3fb5306c98a7895396972249c7761da653923ab371df2c6c1b3bd"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/0@32680b1b3ca733ac9a23d8977e8c998133e4b19b5df405ea6e7002aaa3046bd9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "The definition of body weight categories",
-      "sha256": "1fd35874a27de5ba70de94bc51a744085b0cb25a2b603270d4c1bd9e20e4a7a6"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/0@9e50ffccb475d91d8705f8070d8d06aa5126512388e48a3fbb27936ccff631fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "In general obesity is associated with",
-      "sha256": "a46f78e4487a69aeffaa22f4a7cc897c4219f8f3f250c79708f08080f7d0e970"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/1@a1d30918c567b46a29cd4c79b5937d59e4163bcaa1864d022b22902de3dbd934": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "The definition of body weight categories",
-      "sha256": "1fd35874a27de5ba70de94bc51a744085b0cb25a2b603270d4c1bd9e20e4a7a6"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/1@a4a256c7ca6c566a8b5a28b8c9602f5ed373aca7519954a82bedf0c901a80b31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Traditionally abdominal obesity is defined as",
-      "sha256": "b91fde0107d85ed5d227b7ac45b0a80526a3ad56625bf502e49c9f04ad4dd99d"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/2@d621aa83bbcc7965fee4d3f4ce6ac6087e319f74f65c6d920d2c06460e73c249": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Traditionally abdominal obesity is defined as",
-      "sha256": "b91fde0107d85ed5d227b7ac45b0a80526a3ad56625bf502e49c9f04ad4dd99d"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/option/3@751b591fac790466e93fdc5e7a76818292e22b17633eb0a0432640efb2e8bfc5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Waist circumference is used as an",
-      "sha256": "42ba57c604b3fb5306c98a7895396972249c7761da653923ab371df2c6c1b3bd"
-    },
-    "question/mcq-53e28dd148ccc4c988b0216b/trap@73ebf5a3609cbc431311e2af19adf1458e98b0cfba2625e4e2daa6ce3297febd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Waist circumference is used as an",
-      "sha256": "42ba57c604b3fb5306c98a7895396972249c7761da653923ab371df2c6c1b3bd"
-    },
     "question/mcq-60773da54bbb1bef2de82fe7/opening@935f6f4aa3b063e665c995d745ccea266eacd372eccc6e502ffdffa62878d131": {
       "source": "Harrison 22e",
       "locator": "p. 2281",
@@ -181453,60 +181405,6 @@
       "firstSix": "בהתאםJלממצאיJהערכה J יינתןJה טיפולJבמהלךJהאשפוזJבראייהJשיקומית J מוקדםJככלJהאפשרJרצויJבהנחייתJרופאJגריאטר",
       "sha256": "3f49fa969321ddfad68d8fe5c671090b11a0c1a95046a6e4a94c34711d07b256"
     },
-    "question/mcq-8881bb3724822a916e4021cd/opening@96617400cc5fa1587048beb28717440798aa6172122d5665183f7ab42feeea0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "For the EWGSOP2 low physical performance",
-      "sha256": "760d1b2f1473cc0dcf528f08dcb61cd159333f92189b752852d7754b257e7c51"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/0@ca7d7650fdfa7818c5a9f3714131a3809ef9342e1155dbab3fab5b5ddde818db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "In fact the EWGSOP2 proposes the",
-      "sha256": "076a5a968452165ed5b8343941f4921f55943cd388a2136438bc6bc9ec7a6739"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/0@e20aecd97d3fa1d1a4102c0b74a066db6ea6745db9b707549dcba03ce9fb5f74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "They confirmed by new analyses of",
-      "sha256": "3b06c645a6c754ba98587a36853b2e8b68784337b0887af011017d3117e054d2"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/1@816ccad3d37e68e778ea4f37274f557087f8bc4e9ec2974806486dbf8d82891c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 733",
-      "firstSix": "However this condition is still ill",
-      "sha256": "68419de26400fdf035a88f0dc57beef2d045afde54ec33848830556cee86afba"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/1@90fb64dc92ba7c5433efaa04b792de1e71f9a601caa29a682977f8545fd13f3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 733",
-      "firstSix": "Patients with sarcopenic obesity have high",
-      "sha256": "1350b22c8ec46c9e92d472e09e77226849a22ce297dd90a6584b48aea1e985de"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/2@a358e12495ded709f920b95840bb8f4ce1c18f6cdaa0a7d90dec6f942130b118": {
-      "source": "Hazzard 8e",
-      "locator": "p. 733",
-      "firstSix": "When inflammation is severe sarcopenia blends",
-      "sha256": "ec41dc0a7805747b2b282844d0cc499e9f7be1f8c3340bdfc958587dfaec885c"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/2@edd4af06999d58acb3e79db106c46a0e146652d59d6501e05839e3559bbf8c41": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "However this definition still requires impairments",
-      "sha256": "09f2d65c398375431b5607b02813fdba105e379f11b983db517fc6770c16d65f"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/option/3@d7fd27b4ec3943629b8a1d1e3129f07b8825ae0f4e046103d71cc6cc61d7ceee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "For the EWGSOP2 low physical performance",
-      "sha256": "760d1b2f1473cc0dcf528f08dcb61cd159333f92189b752852d7754b257e7c51"
-    },
-    "question/mcq-8881bb3724822a916e4021cd/trap@ebc4893478fa926bbbc6aa1e7ae6bf65979d03cd599b5084bbc771a03d724514": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "They confirmed by new analyses of",
-      "sha256": "3b06c645a6c754ba98587a36853b2e8b68784337b0887af011017d3117e054d2"
-    },
     "question/mcq-8d1a7850573270b81b628a40/opening@88d8f04af145920e273489a18e28f2870246ef390d504b75880beb85a5e7b6d1": {
       "source": "required-reading/2MedicalDirectorCircular.pdf",
       "locator": "PDF p. 2",
@@ -181866,42 +181764,6 @@
       "locator": "p. 832",
       "firstSix": "Recovery from total knee replacement requires",
       "sha256": "1d9e37a700a7c50fcc5f6b6095f8b44d81712bdebb48027c2359bf49e76eb2d6"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/opening@98986cbfec339e32d8c958855edef6cc40362eec1eec63ee9aebfb2928eca2a4": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מתוכן חייב המנהל הרפואי להיות לפחות",
-      "sha256": "7771c7d336bbce8b9cedc1d8d705b48c27a41d00936994ef1316672069d9cf84"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/option/0@885bfd2d929095740e8cc0442587ac1ef95d257e790e000147bff66ac1b7aafb": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מתוכן חייב המנהל הרפואי להיות לפחות",
-      "sha256": "7771c7d336bbce8b9cedc1d8d705b48c27a41d00936994ef1316672069d9cf84"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/option/1@c8b593e39115137189f244cf7bad745735ba8f70178e6473b709543ceaf166e9": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "שעות התורנות אינן ניכללים בתקינה רופאים",
-      "sha256": "34688e0909912b637df903f85211e7f364290c4ed9dc5cc661c9c5dc31e39cff"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/option/2@ae4a2dd27d242aa808e456fa21a507801e8e3d07c87dfb6c56a3c588d6e43f49": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "JJ 7.5 JשירותיםJנילוויםJזמיניםJושרותJזמיןJשלJבנקJדם JJ שירותיJהמעבדהJוהרנטגןJיכוליםJלהינתןJבמוסדJעצמוJאוJבמסגרתJחוץ-מוסדית J",
-      "sha256": "762661facaeb17f0915207371ee1d6349aa8ca33c1e8e723f275f88e382cd7a2"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/option/3@c794ae7a684d189225de6911dd2d06642f2cbf61154d1e3af0faa35e57f059d2": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מתוכן חייב המנהל הרפואי להיות לפחות",
-      "sha256": "7771c7d336bbce8b9cedc1d8d705b48c27a41d00936994ef1316672069d9cf84"
-    },
-    "question/mcq-ad03861a22d36847677fc12d/trap@5d59fc8bf4360303545d983125744b1f0fa685761c78b4a20b23987fd87fdb8a": {
-      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מתוכן חייב המנהל הרפואי להיות לפחות",
-      "sha256": "7771c7d336bbce8b9cedc1d8d705b48c27a41d00936994ef1316672069d9cf84"
     },
     "question/mcq-c6b66277789f106cb32568b4/opening@57bbcd89bfd054176e51fe6a98b62f5a0ff34e4097ab746cdc321da65a62172c": {
       "source": "Hazzard 8e",
