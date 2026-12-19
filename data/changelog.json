@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v865",
+      "date": "2026-12-19",
+      "changes": [
+        "Reopening a question from a list keeps your place. Today and Saved continue at the first unanswered question. New tests no longer inherit an old search."
+      ]
+    },
+    {
       "version": "v864",
       "date": "2026-12-19",
       "changes": [
