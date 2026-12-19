@@ -615398,5 +615398,1340 @@
         "text": "\nTrap: About 90 kg would fit moderate ascites without leg edema. The additional 5% allowance matters because the swelling reaches both knees.\n\nReference · Harrison 22e, Ch. 355, p. 2717 and Lai et al., Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis, Hepatology 2021, Energy Intake and Protein Intake."
       }
     ]
+  },
+  {
+    "id": "mcq-11f04fa50a2f740b0a0ca0ba",
+    "sourceIndex": 30164,
+    "kind": "practice",
+    "q": "An 84-year-old woman in a nursing home has eaten poorly and moved less for 4 days. Two days of extra fluids and observation changed nothing, and assessment finds no other cause. She is attentive, temperature 36.8 °C, and voids when toileted. Her urine smells strong. What is the best next step?",
+    "o": [
+      "Continue observation with extra fluids for 2 days",
+      "Start nitrofurantoin after sending a urine culture",
+      "Test a clean-catch specimen with a urine dipstick",
+      "Send a urine culture from an in-and-out catheter"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her nonspecific decline has persisted through a period of monitoring and hydration without another cause. Further evaluation is now due, beginning with a urine dipstick.**\n\n**A. Continue observation with extra fluids for 2 days.** Two days of this have already brought no change, so more waiting delays the evaluation now required. It would be the right first step for a nonspecific change that had not yet been monitored.\n**B. Start nitrofurantoin after sending a urine culture.** Poor intake, reduced activity and strong-smelling urine do not establish a urinary tract infection, and odor is not a diagnostic criterion. New acute dysuria would meet the minimum criteria for starting an antibiotic.\n**C. Test a clean-catch specimen with a urine dipstick.** Her symptoms persist, no alternative cause has been found and she can void, so the sample can be tested for leukocyte esterase and nitrite. If both are negative, other causes should be pursued and the evaluation for urinary tract infection suspended.\n**D. Send a urine culture from an in-and-out catheter.** She can provide a voided sample, and no dipstick result yet supports a culture. This collection method suits a patient with severe dementia or incontinence who cannot give a voided sample when urinary tract infection is highly probable.\n\nTrap: Continue observation with extra fluids for 2 days is tempting because nonspecific symptoms call for monitoring first, but that period has already passed without improvement or another explanation.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1701, 1706, 1707.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1700, 1701, 1706, 1707",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1700, 1701, 1706, 1707",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue observation with extra fluids for 2 days.** Two days of this have already brought no change, so more waiting delays the evaluation now required. It would be the right first step for a nonspecific change that had not yet been monitored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start nitrofurantoin after sending a urine culture.** Poor intake, reduced activity and strong-smelling urine do not establish a urinary tract infection, and odor is not a diagnostic criterion. New acute dysuria would meet the minimum criteria for starting an antibiotic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test a clean-catch specimen with a urine dipstick.** Her symptoms persist, no alternative cause has been found and she can void, so the sample can be tested for leukocyte esterase and nitrite. If both are negative, other causes should be pursued and the evaluation for urinary tract infection suspended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Send a urine culture from an in-and-out catheter.** She can provide a voided sample, and no dipstick result yet supports a culture. This collection method suits a patient with severe dementia or incontinence who cannot give a voided sample when urinary tract infection is highly probable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her nonspecific decline has persisted through a period of monitoring and hydration without another cause. Further evaluation is now due, beginning with a urine dipstick.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue observation with extra fluids for 2 days is tempting because nonspecific symptoms call for monitoring first, but that period has already passed without improvement or another explanation.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1701, 1706, 1707."
+      }
+    ]
+  },
+  {
+    "id": "mcq-32ab49aa67ce5e017a2bcffc",
+    "sourceIndex": 30165,
+    "kind": "practice",
+    "q": "An 83-year-old woman living at home has had dysuria and frequency for 2 days. Temperature is 36.7 °C, with mild suprapubic tenderness. She takes warfarin for atrial fibrillation. Creatinine clearance is 24 mL/min. A urine culture is sent. Which empirical antibiotic is most appropriate?",
+    "o": [
+      "Nitrofurantoin",
+      "Trimethoprim–sulfamethoxazole",
+      "Ciprofloxacin",
+      "Fosfomycin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In this acute simple cystitis, fosfomycin fits because her kidney function rules out nitrofurantoin and warfarin argues against trimethoprim–sulfamethoxazole.**\n\n**A. Nitrofurantoin.** Her creatinine clearance of 24 mL/min is below 30 mL/min, where this drug should be avoided. With clearance of at least 30 mL/min, it would be a good choice for her.\n**B. Trimethoprim–sulfamethoxazole.** It interacts significantly with warfarin and raises the international normalized ratio. Without that interaction, and with acceptable local resistance, it would be a first-line choice.\n**C. Ciprofloxacin.** It is second-line for acute simple cystitis because of resistance and serious adverse effects. Fever with flank pain would indicate complicated infection, where it becomes an oral option for empirical treatment, with attention to local resistance.\n**D. Fosfomycin.** Her findings are confined to the bladder, and the other first-line agents are poorly suited to her. A single 3 g dose is the appropriate alternative in this situation.\n\nTrap: Nitrofurantoin is a familiar first-line agent with low Escherichia coli resistance, but her creatinine clearance is below 30 mL/min.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1701, 1708–1709",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1701, 1708–1709",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Nitrofurantoin.** Her creatinine clearance of 24 mL/min is below 30 mL/min, where this drug should be avoided. With clearance of at least 30 mL/min, it would be a good choice for her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Trimethoprim–sulfamethoxazole.** It interacts significantly with warfarin and raises the international normalized ratio. Without that interaction, and with acceptable local resistance, it would be a first-line choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ciprofloxacin.** It is second-line for acute simple cystitis because of resistance and serious adverse effects. Fever with flank pain would indicate complicated infection, where it becomes an oral option for empirical treatment, with attention to local resistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fosfomycin.** Her findings are confined to the bladder, and the other first-line agents are poorly suited to her. A single 3 g dose is the appropriate alternative in this situation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In this acute simple cystitis, fosfomycin fits because her kidney function rules out nitrofurantoin and warfarin argues against trimethoprim–sulfamethoxazole.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nitrofurantoin is a familiar first-line agent with low Escherichia coli resistance, but her creatinine clearance is below 30 mL/min.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1708–1709."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b466d15d06399555d432bffb",
+    "sourceIndex": 30166,
+    "kind": "practice",
+    "q": "An 81-year-old man with severe chronic obstructive pulmonary disease receives ceftriaxone and azithromycin for pneumonia. At 60 hours his fever has resolved, but oxygen saturation has fallen from 93% to 84% on unchanged oxygen flow. Which statement best describes his response to therapy?",
+    "o": [
+      "His loss of fever shows an adequate response to antibiotics",
+      "His gas exchange shows that initial management is failing",
+      "His lung disorder explains an expected delay in stabilization",
+      "His course shows that a resistant organism is responsible"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Clinical deterioration within the first 72 hours counts as treatment failure. His falling oxygen saturation meets this definition, even though his fever has resolved and severe lung disease can slow recovery.**\n\n**A. His loss of fever shows an adequate response to antibiotics.** Resolution of fever does not offset a fall in saturation from 93% to 84% on the same oxygen flow. This reading would fit if his saturation had instead improved along with his temperature.\n**B. His gas exchange shows that initial management is failing.** His saturation has fallen at 60 hours, which is deterioration within the 72-hour window. This should prompt review of culture data, optimization of comorbidity treatment and consideration of new imaging.\n**C. His lung disorder explains an expected delay in stabilization.** Severe chronic obstructive pulmonary disease can lengthen the time to stability without implying failure. That allowance would fit gradual improvement that was still short of stability, whereas his oxygenation is getting worse.\n**D. His course shows that a resistant organism is responsible.** Resistance is one possible cause, alongside unusual pathogens, inadequately treated comorbidity and another process such as pulmonary embolism or neoplasm. Culture results showing resistance to his antibiotics would support this explanation.\n\nTrap: His lung disorder explains an expected delay in stabilization is tempting because he has severe chronic obstructive pulmonary disease, but a fall in oxygen saturation is deterioration rather than delayed improvement.\n\nReference · Hazzard 8e, Ch. 105, p. 1690.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1690",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, p. 1690",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His loss of fever shows an adequate response to antibiotics.** Resolution of fever does not offset a fall in saturation from 93% to 84% on the same oxygen flow. This reading would fit if his saturation had instead improved along with his temperature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His gas exchange shows that initial management is failing.** His saturation has fallen at 60 hours, which is deterioration within the 72-hour window. This should prompt review of culture data, optimization of comorbidity treatment and consideration of new imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His lung disorder explains an expected delay in stabilization.** Severe chronic obstructive pulmonary disease can lengthen the time to stability without implying failure. That allowance would fit gradual improvement that was still short of stability, whereas his oxygenation is getting worse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His course shows that a resistant organism is responsible.** Resistance is one possible cause, alongside unusual pathogens, inadequately treated comorbidity and another process such as pulmonary embolism or neoplasm. Culture results showing resistance to his antibiotics would support this explanation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Clinical deterioration within the first 72 hours counts as treatment failure. His falling oxygen saturation meets this definition, even though his fever has resolved and severe lung disease can slow recovery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His lung disorder explains an expected delay in stabilization is tempting because he has severe chronic obstructive pulmonary disease, but a fall in oxygen saturation is deterioration rather than delayed improvement.\n\nReference · Hazzard 8e, Ch. 105, p. 1690."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7c772cf687bd9546bc0448a3",
+    "sourceIndex": 30167,
+    "kind": "practice",
+    "q": "An independent 81-year-old woman who wants full treatment arrives from home with pneumonia involving two lobes. She is alert. Temperature is 35.5°C, blood pressure 112/68 mm Hg, respiratory rate 26/min, room-air saturation 92%, blood urea nitrogen 18 mg/dL and platelets 84,000 per microliter. Where should she be treated?",
+    "o": [
+      "In a medical intensive care unit",
+      "In a short stay observation unit",
+      "At home with oral antibiotic treatment",
+      "On a general internal medicine ward"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Three minor severity criteria warrant intensive care. Pneumonia in two lobes, temperature below 36°C and platelets below 100,000 per microliter meet this threshold despite reassuring blood pressure and mental state.**\n\n**A. In a medical intensive care unit.** She has multilobar disease, hypothermia and thrombocytopenia, which together meet the threshold of three minor criteria. She also wants full treatment.\n**B. In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a confusion, urea, respiratory rate, blood pressure and age score (CURB-65) of 2. Her three minor criteria call for a higher level of care.\n**C. At home with oral antibiotic treatment.** Her CURB-65 score is only 1, but this score is not very useful for judging the need for intensive care. Home treatment could suit that score if she lacked these severity findings.\n**D. On a general internal medicine ward.** Ward care would be reasonable with only two minor criteria, for example if her platelet count were normal. Her count of 84,000 supplies the third.\n\nTrap: On a general internal medicine ward is tempting because her breathing, blood pressure and alertness look acceptable, but her platelet count completes three minor criteria for intensive care.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". In a medical intensive care unit.** She has multilobar disease, hypothermia and thrombocytopenia, which together meet the threshold of three minor criteria. She also wants full treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a confusion, urea, respiratory rate, blood pressure and age score (CURB-65) of 2. Her three minor criteria call for a higher level of care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". At home with oral antibiotic treatment.** Her CURB-65 score is only 1, but this score is not very useful for judging the need for intensive care. Home treatment could suit that score if she lacked these severity findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". On a general internal medicine ward.** Ward care would be reasonable with only two minor criteria, for example if her platelet count were normal. Her count of 84,000 supplies the third."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Three minor severity criteria warrant intensive care. Pneumonia in two lobes, temperature below 36°C and platelets below 100,000 per microliter meet this threshold despite reassuring blood pressure and mental state.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: On a general internal medicine ward is tempting because her breathing, blood pressure and alertness look acceptable, but her platelet count completes three minor criteria for intensive care.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e42105d5a44fca1231cb0b1e",
+    "sourceIndex": 30168,
+    "kind": "practice",
+    "q": "An 86-year-old nursing home resident with heart failure develops pneumonia. She is alert and swallows well; staff can monitor her. Temperature is 38.1°C, respiratory rate 24/min, blood pressure 128/74 mm Hg and saturation 93%. Since yesterday she has new orthopnea and increasing leg edema. What is the best plan?",
+    "o": [
+      "Oral antibiotics within the nursing home",
+      "Transfer to a hospital intensive care unit",
+      "Oral antibiotics and added diuretic on site",
+      "Transfer to a general medical ward"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A nursing home resident with pneumonia is preferably treated in place when appropriate care is available there. Worsening of an underlying disease is a reason for hospital transfer.**\n\n**A. Oral antibiotics within the nursing home.** Her new orthopnea and increasing edema indicate that her heart failure is worsening, which calls for transfer. With stable heart failure, treatment where she lives would suit a resident who swallows well and can be monitored.\n**B. Transfer to a hospital intensive care unit.** Her mental state, blood pressure and respiratory rate do not point to critical illness. Intensive care would fit features such as septic shock or a need for mechanical ventilation.\n**C. Oral antibiotics and added diuretic on site.** This addresses the congestion but keeps her in the facility while an underlying disease is worsening. It could suit a resident whose advance directive declined hospital transfer.\n**D. Transfer to a general medical ward.** Pneumonia has been joined by worsening heart failure, so hospital care is indicated. She remains alert with a blood pressure of 128/74 mm Hg, which supports ward care.\n\nTrap: Oral antibiotics and added diuretic on site appears to treat both problems without moving her, but worsening of an underlying disease is itself a reason for transfer.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686, 1687",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1686, 1687",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1686, 1687",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral antibiotics within the nursing home.** Her new orthopnea and increasing edema indicate that her heart failure is worsening, which calls for transfer. With stable heart failure, treatment where she lives would suit a resident who swallows well and can be monitored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transfer to a hospital intensive care unit.** Her mental state, blood pressure and respiratory rate do not point to critical illness. Intensive care would fit features such as septic shock or a need for mechanical ventilation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral antibiotics and added diuretic on site.** This addresses the congestion but keeps her in the facility while an underlying disease is worsening. It could suit a resident whose advance directive declined hospital transfer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transfer to a general medical ward.** Pneumonia has been joined by worsening heart failure, so hospital care is indicated. She remains alert with a blood pressure of 128/74 mm Hg, which supports ward care."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A nursing home resident with pneumonia is preferably treated in place when appropriate care is available there. Worsening of an underlying disease is a reason for hospital transfer.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral antibiotics and added diuretic on site appears to treat both problems without moving her, but worsening of an underlying disease is itself a reason for transfer.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686, 1687"
+      }
+    ]
+  },
+  {
+    "id": "mcq-0107ec2e60a7235cc9216189",
+    "sourceIndex": 30169,
+    "kind": "practice",
+    "q": "An 81-year-old man with diabetic neuropathy has a plantar ulcer. Examination shows a shallow base and a thin rim of warm, red skin at its edge. He is a known carrier of methicillin-resistant Staphylococcus aureus. What is the most appropriate management?",
+    "o": [
+      "Oral trimethoprim-sulfamethoxazole alone",
+      "Local wound care without antibiotics",
+      "Oral cephalexin alone",
+      "Oral levofloxacin combined with linezolid"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A neuropathic ulcer with superficial inflammation can be treated with a single oral agent. Suspected methicillin-resistant Staphylococcus aureus makes trimethoprim-sulfamethoxazole a suitable choice.**\n\n**A. Oral trimethoprim-sulfamethoxazole alone.** His shallow ulcer with inflammation at the skin edge fits single-agent treatment. This drug also addresses the methicillin-resistant organism that he carries.\n**B. Local wound care without antibiotics.** Withholding antibiotics fits a neuropathic ulcer without inflammation. The warm, red rim shows that his ulcer is inflamed.\n**C. Oral cephalexin alone.** Cephalexin is an oral option for cellulitis, but suspected methicillin-resistant Staphylococcus aureus calls for an agent such as trimethoprim-sulfamethoxazole or minocycline. His carrier status makes that organism a concern.\n**D. Oral levofloxacin combined with linezolid.** A fluoroquinolone with linezolid is an option when a neuropathic ulcer has deep tissue inflammation. His findings point to superficial involvement.\n\nTrap: Local wound care without antibiotics is tempting when the ulcer is shallow and the red rim is thin, but warmth and redness indicate inflammation that changes the decision.\n\nReference · Hazzard 8e, Ch. 104, p. 1672, Table 104-1",
+    "ref": "Hazzard 8e, Ch. 104, p. 1672, Table 104-1",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1672, Table 104-1",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral trimethoprim-sulfamethoxazole alone.** His shallow ulcer with inflammation at the skin edge fits single-agent treatment. This drug also addresses the methicillin-resistant organism that he carries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Local wound care without antibiotics.** Withholding antibiotics fits a neuropathic ulcer without inflammation. The warm, red rim shows that his ulcer is inflamed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral cephalexin alone.** Cephalexin is an oral option for cellulitis, but suspected methicillin-resistant Staphylococcus aureus calls for an agent such as trimethoprim-sulfamethoxazole or minocycline. His carrier status makes that organism a concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral levofloxacin combined with linezolid.** A fluoroquinolone with linezolid is an option when a neuropathic ulcer has deep tissue inflammation. His findings point to superficial involvement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A neuropathic ulcer with superficial inflammation can be treated with a single oral agent. Suspected methicillin-resistant Staphylococcus aureus makes trimethoprim-sulfamethoxazole a suitable choice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Local wound care without antibiotics is tempting when the ulcer is shallow and the red rim is thin, but warmth and redness indicate inflammation that changes the decision.\n\nReference · Hazzard 8e, Ch. 104, p. 1672, Table 104-1"
+      }
+    ]
+  },
+  {
+    "id": "mcq-4e35f0883cc9baf170f18f71",
+    "sourceIndex": 30170,
+    "kind": "practice",
+    "q": "An 84-year-old nursing-home resident recovered from a first Clostridioides difficile infection after 10 days of oral vancomycin. Three weeks later, she again has six watery stools daily and a positive stool toxin test. What is the most appropriate treatment?",
+    "o": [
+      "A 10-day course of oral vancomycin",
+      "A prolonged, tapering course of oral vancomycin",
+      "Fecal microbiota transplantation with donor stool",
+      "Fluid and electrolyte replacement without antibiotics"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A first relapse of Clostridioides difficile infection after a short vancomycin course calls for a prolonged vancomycin taper. Fecal microbiota transplantation is for refractory relapse.**\n\n**A. A 10-day course of oral vancomycin.** This repeats the schedule after which she has just relapsed. A short course would be a reasonable choice if this were her first episode.\n**B. A prolonged, tapering course of oral vancomycin.** Her symptoms and positive toxin test show a relapse after a 10-day course. A prolonged taper is commonly used in this setting and has high rates of success.\n**C. Fecal microbiota transplantation with donor stool.** Transplantation may be required for refractory relapse, such as disease that keeps returning despite tapered treatment. This is her first relapse, and a taper has not yet been tried.\n**D. Fluid and electrolyte replacement without antibiotics.** Fluids matter, but her recurrent toxin-positive diarrhea also needs directed treatment. Supportive care alone would fit a viral gastroenteritis such as norovirus, with a negative toxin test.\n\nTrap: Fecal microbiota transplantation with donor stool is tempting because relapse risk is much greater in older adults, but her disease has not yet proved refractory.\n\nReference · Hazzard 8e, Ch. 104, p. 1675.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1675",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1675",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A 10-day course of oral vancomycin.** This repeats the schedule after which she has just relapsed. A short course would be a reasonable choice if this were her first episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A prolonged, tapering course of oral vancomycin.** Her symptoms and positive toxin test show a relapse after a 10-day course. A prolonged taper is commonly used in this setting and has high rates of success."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fecal microbiota transplantation with donor stool.** Transplantation may be required for refractory relapse, such as disease that keeps returning despite tapered treatment. This is her first relapse, and a taper has not yet been tried."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fluid and electrolyte replacement without antibiotics.** Fluids matter, but her recurrent toxin-positive diarrhea also needs directed treatment. Supportive care alone would fit a viral gastroenteritis such as norovirus, with a negative toxin test."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A first relapse of Clostridioides difficile infection after a short vancomycin course calls for a prolonged vancomycin taper. Fecal microbiota transplantation is for refractory relapse.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fecal microbiota transplantation with donor stool is tempting because relapse risk is much greater in older adults, but her disease has not yet proved refractory.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
+      }
+    ]
+  },
+  {
+    "id": "mcq-33a89fc3d7ee51bdd62389c7",
+    "sourceIndex": 30171,
+    "kind": "practice",
+    "q": "An 85-year-old woman with a long-term urethral catheter is admitted from home with new confusion, temperature 38.9 °C, blood pressure 92/54 mm Hg and right flank tenderness. Cultures are taken. Which empirical intravenous therapy is most appropriate?",
+    "o": [
+      "Ceftriaxone with ampicillin",
+      "Vancomycin as a single agent",
+      "Ceftriaxone as a single agent",
+      "Ceftriaxone with azithromycin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sepsis from a urinary source in a catheterized patient needs empirical cover for enterococci as well as gram-negative bacilli, so a third-generation cephalosporin is paired with ampicillin or vancomycin.**\n\n**A. Ceftriaxone with ampicillin.** Her urethral catheter, flank tenderness and low blood pressure point to catheter-related sepsis of urinary origin, which is often polymicrobial. This pair addresses gram-negative bacilli and enterococci, and early catheter exchange also improves outcome.\n**B. Vancomycin as a single agent.** For this source, vancomycin is paired with a third-generation cephalosporin because gram-negative bacilli also need cover. Vancomycin by itself would be the suggested start for a hospital-acquired infection arising from an intravenous catheter.\n**C. Ceftriaxone as a single agent.** A third-generation cephalosporin by itself suits pyelonephritis in a patient without a catheter. Her long-term catheter means that enterococci also have to be considered, which calls for a second drug.\n**D. Ceftriaxone with azithromycin.** This is a regimen for community-acquired pneumonia treated in hospital. It would fit if her findings pointed to the lungs, such as a new infiltrate, instead of the urinary tract.\n\nTrap: Ceftriaxone as a single agent is tempting for a feverish patient with flank tenderness, but her long-term catheter adds the need to cover enterococci.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672–1673",
+    "ref": "Hazzard 8e, Ch. 104, pp. 1672–1673",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, pp. 1672–1673",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ceftriaxone with ampicillin.** Her urethral catheter, flank tenderness and low blood pressure point to catheter-related sepsis of urinary origin, which is often polymicrobial. This pair addresses gram-negative bacilli and enterococci, and early catheter exchange also improves outcome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Vancomycin as a single agent.** For this source, vancomycin is paired with a third-generation cephalosporin because gram-negative bacilli also need cover. Vancomycin by itself would be the suggested start for a hospital-acquired infection arising from an intravenous catheter."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ceftriaxone as a single agent.** A third-generation cephalosporin by itself suits pyelonephritis in a patient without a catheter. Her long-term catheter means that enterococci also have to be considered, which calls for a second drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ceftriaxone with azithromycin.** This is a regimen for community-acquired pneumonia treated in hospital. It would fit if her findings pointed to the lungs, such as a new infiltrate, instead of the urinary tract."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sepsis from a urinary source in a catheterized patient needs empirical cover for enterococci as well as gram-negative bacilli, so a third-generation cephalosporin is paired with ampicillin or vancomycin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ceftriaxone as a single agent is tempting for a feverish patient with flank tenderness, but her long-term catheter adds the need to cover enterococci.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672–1673"
+      }
+    ]
+  },
+  {
+    "id": "mcq-6c87fd27d359b9bdf3630c3b",
+    "sourceIndex": 30172,
+    "kind": "practice",
+    "q": "A 79-year-old nursing home resident is receiving chemotherapy for lymphoma. Two days ago she began sharing a room with a resident now diagnosed with disseminated zoster. Her skin is clear. A varicella antibody test is negative. What is the best next step?",
+    "o": [
+      "Varicella vaccine, two doses a month apart",
+      "Observation, with treatment if rash appears",
+      "Intravenous acyclovir for seven days",
+      "Varicella-zoster immune globulin without delay"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A susceptible, high-risk person with significant exposure to zoster should receive varicella-zoster immune globulin, preferably within 72 hours and no later than 96 hours.**\n\n**A. Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure.\n**B. Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin.\n**C. Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared.\n**D. Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window.\n\nTrap: Intravenous acyclovir for seven days tempts because she is severely immunocompromised, but she has no rash to treat and is still in time for passive protection.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507.",
+    "ref": "Harrison 22e, Ch. 198, pp. 1506–1507",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch198",
+    "chapterTitle": "Harrison 22e ch. 198 – Varicella-Zoster Virus Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 198, pp. 1506–1507",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A susceptible, high-risk person with significant exposure to zoster should receive varicella-zoster immune globulin, preferably within 72 hours and no later than 96 hours.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous acyclovir for seven days tempts because she is severely immunocompromised, but she has no rash to treat and is still in time for passive protection.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507."
+      }
+    ]
+  },
+  {
+    "id": "mcq-36eb6057e220d4da47d6a11e",
+    "sourceIndex": 30173,
+    "kind": "practice",
+    "q": "A 76-year-old woman living independently has had a painful blistering band across her right chest for two days. Pain is 8 out of 10 despite acetaminophen. Her history includes osteoporosis with two vertebral fractures. Which treatment is best?",
+    "o": [
+      "Valacyclovir with pregabalin for the pain",
+      "Lidocaine patches with stronger pain medicines",
+      "Valacyclovir with a tapering course of prednisone",
+      "Intravenous acyclovir with stronger analgesics"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Early glucocorticoids for localized zoster suit relatively healthy older people with significant pain. Her osteoporosis argues against them, so combine an oral antiviral with other pain treatment.**\n\n**A. Valacyclovir with pregabalin for the pain.** Valacyclovir speeds healing and resolution of zoster pain, and pregabalin is reported to help acute neuritis. This treats her early, painful rash without a glucocorticoid despite her vertebral fractures.\n**B. Lidocaine patches with stronger pain medicines.** Lidocaine patches are reported to relieve this kind of pain, but the plan omits the oral antiviral that speeds healing and pain resolution. It would fit pain persisting after the rash had healed.\n**C. Valacyclovir with a tapering course of prednisone.** Early prednisone can hasten return to usual activity in localized zoster with moderate or severe pain. People with osteoporosis may not be appropriate candidates, although this plan could fit her without that history.\n**D. Intravenous acyclovir with stronger analgesics.** The intravenous route is used at the outset in severely immunocompromised hosts, and her history does not place her in that group. It would be right if she had a lymphoproliferative malignancy.\n\nTrap: Valacyclovir with a tapering course of prednisone tempts because her pain is severe and the rash is recent, but her osteoporosis weighs against the glucocorticoid.\n\nReference · Harrison 22e, Ch. 198, p. 1507.",
+    "ref": "Harrison 22e, Ch. 198, p. 1507",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch198",
+    "chapterTitle": "Harrison 22e ch. 198 – Varicella-Zoster Virus Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 198, p. 1507",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Valacyclovir with pregabalin for the pain.** Valacyclovir speeds healing and resolution of zoster pain, and pregabalin is reported to help acute neuritis. This treats her early, painful rash without a glucocorticoid despite her vertebral fractures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lidocaine patches with stronger pain medicines.** Lidocaine patches are reported to relieve this kind of pain, but the plan omits the oral antiviral that speeds healing and pain resolution. It would fit pain persisting after the rash had healed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Valacyclovir with a tapering course of prednisone.** Early prednisone can hasten return to usual activity in localized zoster with moderate or severe pain. People with osteoporosis may not be appropriate candidates, although this plan could fit her without that history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous acyclovir with stronger analgesics.** The intravenous route is used at the outset in severely immunocompromised hosts, and her history does not place her in that group. It would be right if she had a lymphoproliferative malignancy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Early glucocorticoids for localized zoster suit relatively healthy older people with significant pain. Her osteoporosis argues against them, so combine an oral antiviral with other pain treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Valacyclovir with a tapering course of prednisone tempts because her pain is severe and the rash is recent, but her osteoporosis weighs against the glucocorticoid.\n\nReference · Harrison 22e, Ch. 198, p. 1507."
+      }
+    ]
+  },
+  {
+    "id": "mcq-69282a365b55628d47fc7d9d",
+    "sourceIndex": 30174,
+    "kind": "practice",
+    "q": "An 84-year-old woman living in a care home develops pneumonia. She is alert with stable vital signs. She left hospital four months ago and finished an antibiotic course eight months ago. Which statement best describes her empirical treatment needs?",
+    "o": [
+      "Her place of residence counts as one resistance factor, so usual cover fits",
+      "Her place of residence adds no resistance factor, so usual cover fits",
+      "Her hospital stay counts as a second resistance factor, so broader cover fits",
+      "Her antibiotic course counts as a second resistance factor, so broader cover fits"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Empirical cover for multidrug-resistant organisms is warranted with at least two resistance factors. Her care home residence is the one factor that counts.**\n\n**A. Her place of residence counts as one resistance factor, so usual cover fits.** Her care home residence counts, but her hospital stay is older than 90 days and her antibiotic course is older than 6 months. She is alert and stable, so severe pneumonia does not supply the second factor.\n**B. Her place of residence adds no resistance factor, so usual cover fits.** Living in a nursing home is itself a recognized factor for resistant organisms. This statement would be right if she lived in her own home with the same history.\n**C. Her hospital stay counts as a second resistance factor, so broader cover fits.** Hospitalization counts when it falls within the previous 90 days, and she left hospital four months ago. A stay inside that window would give her a second factor.\n**D. Her antibiotic course counts as a second resistance factor, so broader cover fits.** Antibiotic use counts when it falls within the previous 6 months, and her course ended eight months ago. A course inside that window would justify broader cover.\n\nTrap: Her hospital stay counts as a second resistance factor, so broader cover fits is tempting because the admission seems recent, but leaving hospital four months ago places it outside the 90-day window.\n\nReference · Hazzard 8e, Ch. 105, p. 1682.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1682",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, p. 1682",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her place of residence counts as one resistance factor, so usual cover fits.** Her care home residence counts, but her hospital stay is older than 90 days and her antibiotic course is older than 6 months. She is alert and stable, so severe pneumonia does not supply the second factor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her place of residence adds no resistance factor, so usual cover fits.** Living in a nursing home is itself a recognized factor for resistant organisms. This statement would be right if she lived in her own home with the same history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her hospital stay counts as a second resistance factor, so broader cover fits.** Hospitalization counts when it falls within the previous 90 days, and she left hospital four months ago. A stay inside that window would give her a second factor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her antibiotic course counts as a second resistance factor, so broader cover fits.** Antibiotic use counts when it falls within the previous 6 months, and her course ended eight months ago. A course inside that window would justify broader cover."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Empirical cover for multidrug-resistant organisms is warranted with at least two resistance factors. Her care home residence is the one factor that counts.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her hospital stay counts as a second resistance factor, so broader cover fits is tempting because the admission seems recent, but leaving hospital four months ago places it outside the 90-day window.\n\nReference · Hazzard 8e, Ch. 105, p. 1682."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8cbe1a726835bcd14067cdf9",
+    "sourceIndex": 30175,
+    "kind": "practice",
+    "q": "An 83-year-old woman had two Clostridioides difficile infections this year. Both resolved with treatment, and her stools are now formed. She is admitted with pyelonephritis and needs intravenous ceftriaxone. Which bowel plan is most appropriate?",
+    "o": [
+      "A tapering course of oral vancomycin",
+      "Observation with prompt stool testing",
+      "Fecal microbiota transplantation",
+      "Prophylactic oral vancomycin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Earlier Clostridioides difficile infection (CDI) puts this older woman at high risk during another antibiotic course. Oral vancomycin prophylaxis is effective for preventing a further episode.**\n\n**A. A tapering course of oral vancomycin.** A prolonged taper is used to treat relapse, whereas her stools are now formed. It would fit if diarrhea from CDI had returned after treatment.\n**B. Observation with prompt stool testing.** Waiting offers no protection during the new antibiotic exposure despite her two earlier episodes. It would be reasonable if she had never had CDI.\n**C. Fecal microbiota transplantation.** Transplantation is used for refractory relapse, and she has no active relapse now. It would become relevant if the infection kept returning despite a prolonged vancomycin taper.\n**D. Prophylactic oral vancomycin.** She is older, has had CDI twice and now needs ceftriaxone, so prevention should start with this new course.\n\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nReference · Hazzard 8e, Ch. 104, p. 1675.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1675",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1675",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A tapering course of oral vancomycin.** A prolonged taper is used to treat relapse, whereas her stools are now formed. It would fit if diarrhea from CDI had returned after treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Observation with prompt stool testing.** Waiting offers no protection during the new antibiotic exposure despite her two earlier episodes. It would be reasonable if she had never had CDI."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fecal microbiota transplantation.** Transplantation is used for refractory relapse, and she has no active relapse now. It would become relevant if the infection kept returning despite a prolonged vancomycin taper."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prophylactic oral vancomycin.** She is older, has had CDI twice and now needs ceftriaxone, so prevention should start with this new course."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Earlier Clostridioides difficile infection (CDI) puts this older woman at high risk during another antibiotic course. Oral vancomycin prophylaxis is effective for preventing a further episode.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cf4f4a5fd4cd68b11b05d122",
+    "sourceIndex": 30176,
+    "kind": "practice",
+    "q": "An 81-year-old man has 4 weeks of lumbar pain. Magnetic resonance imaging shows L3–L4 vertebral osteomyelitis. He is alert, with temperature 37.9°C and blood pressure 134/78 mm Hg. One of two blood culture sets grew coagulase-negative staphylococci. What is the best next step?",
+    "o": [
+      "Start antibiotics directed at the blood culture isolate",
+      "Obtain positron emission tomography to confirm infection",
+      "Start broad-spectrum empirical antibiotics intravenously",
+      "Obtain a guided bone biopsy before starting antibiotics"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Without an implant, coagulase-negative staphylococci are generally considered contaminants. A stable patient with no credible organism in blood needs a bone biopsy before antibiotics.**\n\n**A. Start antibiotics directed at the blood culture isolate.** This isolate does not reliably identify the cause of his spinal infection. Directed treatment would fit growth of Staphylococcus aureus.\n**B. Obtain positron emission tomography to confirm infection.** Magnetic resonance imaging already shows the infection, and the missing information is the organism. This scan would help if magnetic resonance imaging were contraindicated or several foci were suspected.\n**C. Start broad-spectrum empirical antibiotics intravenously.** Treatment before the organism is identified is appropriate for sepsis syndrome. He is alert with a preserved blood pressure.\n**D. Obtain a guided bone biopsy before starting antibiotics.** His blood result leaves the pathogen unidentified and his presentation does not suggest sepsis syndrome. Computed tomography can guide sampling before antibiotics reduce the chance of microbial growth.\n\nTrap: Start antibiotics directed at the blood culture isolate is tempting because an organism has grown, but coagulase-negative staphylococci in a spine without an implant are generally contaminants.\n\nReference · Harrison 22e, Ch. 136, p. 1062.",
+    "ref": "Harrison 22e, Ch. 136, p. 1062",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, p. 1062",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start antibiotics directed at the blood culture isolate.** This isolate does not reliably identify the cause of his spinal infection. Directed treatment would fit growth of Staphylococcus aureus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain positron emission tomography to confirm infection.** Magnetic resonance imaging already shows the infection, and the missing information is the organism. This scan would help if magnetic resonance imaging were contraindicated or several foci were suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start broad-spectrum empirical antibiotics intravenously.** Treatment before the organism is identified is appropriate for sepsis syndrome. He is alert with a preserved blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain a guided bone biopsy before starting antibiotics.** His blood result leaves the pathogen unidentified and his presentation does not suggest sepsis syndrome. Computed tomography can guide sampling before antibiotics reduce the chance of microbial growth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Without an implant, coagulase-negative staphylococci are generally considered contaminants. A stable patient with no credible organism in blood needs a bone biopsy before antibiotics.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start antibiotics directed at the blood culture isolate is tempting because an organism has grown, but coagulase-negative staphylococci in a spine without an implant are generally contaminants.\n\nReference · Harrison 22e, Ch. 136, p. 1062."
+      }
+    ]
+  },
+  {
+    "id": "mcq-673e9f60afb481f47af2c42e",
+    "sourceIndex": 30177,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had 6 weeks of targeted antibiotics for native lumbar vertebral osteomyelitis. She is afebrile, pain has eased and C-reactive protein is normal. Repeat magnetic resonance imaging shows persisting endplate changes and a smaller, undrained psoas abscess. What is the best plan?",
+    "o": [
+      "Stop antibiotics, with clinical and laboratory follow-up",
+      "Switch to open-ended oral antibiotics with laboratory checks",
+      "Extend antibiotics, with orthopaedic assessment of stability",
+      "Extend antibiotics, with clinical and radiological follow-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**An undrained abscess is a reason to prolong antibiotics beyond the usual 6 weeks. Her remaining psoas collection decides this, despite clinical improvement and a normal C-reactive protein.**\n\n**A. Stop antibiotics, with clinical and laboratory follow-up.** A 6-week course suits pyogenic infection without an undrained abscess or spinal implant. Her psoas abscess has not been drained, so stopping now is premature.\n**B. Switch to open-ended oral antibiotics with laboratory checks.** Long-term oral suppression follows initial intravenous treatment when a spinal implant cannot be removed. Her infection involves a native spine.\n**C. Extend antibiotics, with orthopaedic assessment of stability.** Orthopaedic assessment is indicated when pain persists despite a normal C-reactive protein, which points to severe bone necrosis or instability. Her pain has eased.\n**D. Extend antibiotics, with clinical and radiological follow-up.** Her undrained abscess calls for longer therapy. It is also a pyogenic complication, which makes follow-up magnetic resonance imaging appropriate alongside review of symptoms and C-reactive protein.\n\nTrap: Stop antibiotics, with clinical and laboratory follow-up is tempting because she is afebrile, has less pain and has a normal C-reactive protein, but her psoas abscess remains undrained.\n\nReference · Harrison 22e, Ch. 136, p. 1063",
+    "ref": "Harrison 22e, Ch. 136, p. 1063",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, p. 1063",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop antibiotics, with clinical and laboratory follow-up.** A 6-week course suits pyogenic infection without an undrained abscess or spinal implant. Her psoas abscess has not been drained, so stopping now is premature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to open-ended oral antibiotics with laboratory checks.** Long-term oral suppression follows initial intravenous treatment when a spinal implant cannot be removed. Her infection involves a native spine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extend antibiotics, with orthopaedic assessment of stability.** Orthopaedic assessment is indicated when pain persists despite a normal C-reactive protein, which points to severe bone necrosis or instability. Her pain has eased."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extend antibiotics, with clinical and radiological follow-up.** Her undrained abscess calls for longer therapy. It is also a pyogenic complication, which makes follow-up magnetic resonance imaging appropriate alongside review of symptoms and C-reactive protein."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An undrained abscess is a reason to prolong antibiotics beyond the usual 6 weeks. Her remaining psoas collection decides this, despite clinical improvement and a normal C-reactive protein.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop antibiotics, with clinical and laboratory follow-up is tempting because she is afebrile, has less pain and has a normal C-reactive protein, but her psoas abscess remains undrained.\n\nReference · Harrison 22e, Ch. 136, p. 1063"
+      }
+    ]
+  },
+  {
+    "id": "mcq-97a4feeff94838ec00af52ad",
+    "sourceIndex": 30178,
+    "kind": "practice",
+    "q": "A previously independent 74-year-old woman has wound redness two weeks after plate fixation of an open ankle fracture. She is afebrile. After debridement, the plate is stable and the fracture unhealed. Tissue grows Escherichia coli resistant to ciprofloxacin but susceptible to trimethoprim-sulfamethoxazole. Which management plan is best?",
+    "o": [
+      "Remove the plate now and give antibiotics for 6 weeks",
+      "Give antibiotics until union, then remove the plate",
+      "Give antibiotics for 3 months, then stop and keep the plate",
+      "Keep the plate and continue suppressive antibiotics indefinitely"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**When the Gram-negative organism in a fracture-related infection resists quinolones, give antibiotics while the fracture heals, then remove the plate before stopping them.**\n\n**A. Remove the plate now and give antibiotics for 6 weeks.** Her stable plate can be kept while the unhealed fracture consolidates. Removal at this stage would be considered for uncontrolled sepsis.\n**B. Give antibiotics until union, then remove the plate.** Her ciprofloxacin-resistant Escherichia coli calls for removing the hardware after the fracture consolidates and before antibiotics are discontinued. Until then, an active oral antibiotic serves as suppressive therapy.\n**C. Give antibiotics for 3 months, then stop and keep the plate.** This suits an early infection with a quinolone-susceptible Gram-negative bacillus, because these drugs act against its biofilm. Her isolate is resistant to ciprofloxacin, so the plate should not remain once antibiotics end.\n**D. Keep the plate and continue suppressive antibiotics indefinitely.** Suppression covers the time that hardware stays in place, and hers should come out once the fracture has healed. Open-ended suppression would fit if the implant could not be removed.\n\nTrap: Give antibiotics for 3 months, then stop and keep the plate looks right for an early infection around a stable plate, but resistance to ciprofloxacin rules it out.\n\nReference · Harrison 22e, Ch. 136, p. 1065",
+    "ref": "Harrison 22e, Ch. 136, p. 1065",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, p. 1065",
+      "outcome": "VERIFIED",
+      "release": "v866"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Remove the plate now and give antibiotics for 6 weeks.** Her stable plate can be kept while the unhealed fracture consolidates. Removal at this stage would be considered for uncontrolled sepsis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give antibiotics until union, then remove the plate.** Her ciprofloxacin-resistant Escherichia coli calls for removing the hardware after the fracture consolidates and before antibiotics are discontinued. Until then, an active oral antibiotic serves as suppressive therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give antibiotics for 3 months, then stop and keep the plate.** This suits an early infection with a quinolone-susceptible Gram-negative bacillus, because these drugs act against its biofilm. Her isolate is resistant to ciprofloxacin, so the plate should not remain once antibiotics end."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Keep the plate and continue suppressive antibiotics indefinitely.** Suppression covers the time that hardware stays in place, and hers should come out once the fracture has healed. Open-ended suppression would fit if the implant could not be removed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When the Gram-negative organism in a fracture-related infection resists quinolones, give antibiotics while the fracture heals, then remove the plate before stopping them.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give antibiotics for 3 months, then stop and keep the plate looks right for an early infection around a stable plate, but resistance to ciprofloxacin rules it out.\n\nReference · Harrison 22e, Ch. 136, p. 1065"
+      }
+    ]
   }
 ]
