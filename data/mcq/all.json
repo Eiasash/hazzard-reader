@@ -638717,5 +638717,1251 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-0d4c83f971ce207b3fea21cc",
+    "sourceIndex": 41158,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had 6 weeks of aching and morning stiffness around both shoulders and hips. Shoulder movement is painful, and the sedimentation rate is markedly raised. Antibodies to cyclic citrullinated peptide are strongly positive. What is the most likely diagnosis?",
+    "o": [
+      "Polymyalgia rheumatica",
+      "Late-onset spondyloarthropathy",
+      "Late-onset rheumatoid arthritis",
+      "Crystal-induced arthritis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Late-onset rheumatoid arthritis can begin with proximal girdle symptoms that resemble polymyalgia rheumatica. A positive antibody to cyclic citrullinated peptide favors arthritis.**\n\n**A. Polymyalgia rheumatica.** Her girdle symptoms and raised sedimentation rate fit, but the antibody result argues against it. It would be the leading diagnosis if that test were negative.\n**B. Late-onset spondyloarthropathy.** This can mimic rheumatoid disease in older adults, but nothing in her presentation favors it over an arthritis supported by her antibody result.\n**C. Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica.\n**D. Crystal-induced arthritis.** This is a common mimic at older ages and would be favored by evidence of crystals in an affected joint. Her findings instead include a strongly positive antibody.\n\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised sedimentation rate, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1610–1611",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Polymyalgia rheumatica.** Her girdle symptoms and raised sedimentation rate fit, but the antibody result argues against it. It would be the leading diagnosis if that test were negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Late-onset spondyloarthropathy.** This can mimic rheumatoid disease in older adults, but nothing in her presentation favors it over an arthritis supported by her antibody result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Late-onset rheumatoid arthritis.** Older patients often present with shoulder and other large-joint involvement, and her strongly positive antibody separates this picture from polymyalgia rheumatica."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Crystal-induced arthritis.** This is a common mimic at older ages and would be favored by evidence of crystals in an affected joint. Her findings instead include a strongly positive antibody."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Late-onset rheumatoid arthritis can begin with proximal girdle symptoms that resemble polymyalgia rheumatica. A positive antibody to cyclic citrullinated peptide favors arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised sedimentation rate, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611"
+      }
+    ]
+  },
+  {
+    "id": "mcq-bf70d46e7c292c348cdc16c5",
+    "sourceIndex": 41159,
+    "kind": "practice",
+    "q": "An 87-year-old man with rheumatoid arthritis and metastatic lung cancer receives home hospice care, with expected survival of weeks. Despite weekly methotrexate, his wrists, knuckles and knees have become swollen and painful. Which treatment change is most appropriate?",
+    "o": [
+      "A tumor necrosis factor inhibitor",
+      "Hydroxychloroquine as a second drug",
+      "A higher methotrexate dose by injection",
+      "Oral prednisone titrated to his symptoms"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**For active rheumatoid arthritis at the end of life, corticosteroids are a suitable option because comfort outweighs long-term disease outcomes.**\n\n**A. A tumor necrosis factor inhibitor.** Frail patients with a limited lifespan are at high risk of side effects from biologic therapy. A biologic may be reasonable near the end of life if he had received no disease-modifying drug and corticosteroids had failed.\n**B. Hydroxychloroquine as a second drug.** Adding another disease-modifying drug does not fit a goal of comfort over a few weeks. It could be considered with a longer outlook and eyes that can be monitored for retinal toxicity.\n**C. A higher methotrexate dose by injection.** Escalation pursues slower disease control when his remaining time is short. The injected route is useful for dyspepsia or difficulty swallowing in a patient for whom continued methotrexate suits the goals.\n**D. Oral prednisone titrated to his symptoms.** His hospice care and expected survival of weeks make symptom relief the aim, and judicious corticosteroid use serves it.\n\nTrap: A tumor necrosis factor inhibitor is tempting because biologics act sooner than methotrexate, but his limited remaining lifespan makes their side effects a major concern.\n\nReference · Hazzard 8e, Ch. 101, pp. 1618–1619.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1618–1619",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1618–1619",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A tumor necrosis factor inhibitor.** Frail patients with a limited lifespan are at high risk of side effects from biologic therapy. A biologic may be reasonable near the end of life if he had received no disease-modifying drug and corticosteroids had failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hydroxychloroquine as a second drug.** Adding another disease-modifying drug does not fit a goal of comfort over a few weeks. It could be considered with a longer outlook and eyes that can be monitored for retinal toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A higher methotrexate dose by injection.** Escalation pursues slower disease control when his remaining time is short. The injected route is useful for dyspepsia or difficulty swallowing in a patient for whom continued methotrexate suits the goals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral prednisone titrated to his symptoms.** His hospice care and expected survival of weeks make symptom relief the aim, and judicious corticosteroid use serves it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For active rheumatoid arthritis at the end of life, corticosteroids are a suitable option because comfort outweighs long-term disease outcomes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A tumor necrosis factor inhibitor is tempting because biologics act sooner than methotrexate, but his limited remaining lifespan makes their side effects a major concern.\n\nReference · Hazzard 8e, Ch. 101, pp. 1618–1619."
+      }
+    ]
+  },
+  {
+    "id": "mcq-68b564437659656af963d6ca",
+    "sourceIndex": 41160,
+    "kind": "practice",
+    "q": "A 77-year-old woman has 10 days of warm, tender swelling of both wrists, several knuckles and both ankles, with 2 hours of morning stiffness. Her temperature is 36.9 °C and C-reactive protein is raised. What is the most appropriate next step?",
+    "o": [
+      "Synovial fluid analysis from one joint",
+      "Fibromyalgia care without further testing",
+      "Radiographs of the swollen joints",
+      "Blood tests targeted at likely causes"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**New inflammatory arthritis in many joints may call for targeted laboratory investigation more than synovial fluid analysis. A single acutely inflamed joint is the setting for aspiration.**\n\n**A. Synovial fluid analysis from one joint.** Her new arthritis involves many joints, where fluid analysis is usually less informative than targeted laboratory work. Acute inflammation confined to one joint would make aspiration the priority.\n**B. Fibromyalgia care without further testing.** Fibromyalgia causes widespread pain with few abnormalities on examination or testing, whereas she has warm swelling and a raised C-reactive protein. Diffuse aching with disturbed sleep and a normal examination would favor it.\n**C. Radiographs of the swollen joints.** Her joints can be inspected and palpated directly, and the open question is the cause of new inflammation. Swelling that followed a fall would instead raise trauma or fracture.\n**D. Blood tests targeted at likely causes.** She has new inflammatory polyarthritis with a wide differential that includes rheumatoid arthritis, hepatitis-related arthritis, lupus and drug-induced lupus. Laboratory tests aimed at these possibilities come next.\n\nTrap: Synovial fluid analysis from one joint is tempting because her joints are warm, but with many joints newly inflamed, targeted laboratory investigation is the more useful step.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2941.",
+    "ref": "Harrison 22e, Ch. 382, pp. 2939, 2941",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 382, pp. 2939, 2941",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Synovial fluid analysis from one joint.** Her new arthritis involves many joints, where fluid analysis is usually less informative than targeted laboratory work. Acute inflammation confined to one joint would make aspiration the priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fibromyalgia care without further testing.** Fibromyalgia causes widespread pain with few abnormalities on examination or testing, whereas she has warm swelling and a raised C-reactive protein. Diffuse aching with disturbed sleep and a normal examination would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Radiographs of the swollen joints.** Her joints can be inspected and palpated directly, and the open question is the cause of new inflammation. Swelling that followed a fall would instead raise trauma or fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Blood tests targeted at likely causes.** She has new inflammatory polyarthritis with a wide differential that includes rheumatoid arthritis, hepatitis-related arthritis, lupus and drug-induced lupus. Laboratory tests aimed at these possibilities come next."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New inflammatory arthritis in many joints may call for targeted laboratory investigation more than synovial fluid analysis. A single acutely inflamed joint is the setting for aspiration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Synovial fluid analysis from one joint is tempting because her joints are warm, but with many joints newly inflamed, targeted laboratory investigation is the more useful step.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2941."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3d6902bee353e4f5255bdc9f",
+    "sourceIndex": 41161,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had a swollen knee and aching finger joints for 4 months. Rheumatoid factor is weakly positive. Aspirated knee fluid contains 1,200 white cells per microliter. Which condition best explains the effusion?",
+    "o": [
+      "Rheumatoid arthritis",
+      "Osteoarthritis",
+      "Septic arthritis",
+      "Pseudogout"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A synovial white cell count below 2,000 per microliter indicates a noninflammatory effusion. Her weakly positive rheumatoid factor does not make this knee rheumatoid.**\n\n**A. Rheumatoid arthritis.** Synovial fluid in this disease generally contains 5,000 to 50,000 white cells per microliter, well above her 1,200. It would fit if her knee fluid fell in that range with neutrophils predominating.\n**B. Osteoarthritis.** Her count of 1,200 is below 2,000, the noninflammatory range expected in this condition, despite the positive blood test.\n**C. Septic arthritis.** Infection is an inflammatory arthritis, which her low fluid count does not support. It would be the concern if the fluid were inflammatory and contained an organism.\n**D. Pseudogout.** This crystal-induced arthritis is inflammatory, unlike her effusion. It would lead if an inflammatory fluid contained the relevant crystals.\n\nTrap: Rheumatoid arthritis is suggested by the positive factor and aching fingers, but her knee fluid is noninflammatory, and low levels of rheumatoid factor also occur in 1 to 5% of healthy people.\n\nReference · Harrison 22e, Ch. 370, p. 2847.",
+    "ref": "Harrison 22e, Ch. 370, p. 2847",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, p. 2847",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rheumatoid arthritis.** Synovial fluid in this disease generally contains 5,000 to 50,000 white cells per microliter, well above her 1,200. It would fit if her knee fluid fell in that range with neutrophils predominating."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Osteoarthritis.** Her count of 1,200 is below 2,000, the noninflammatory range expected in this condition, despite the positive blood test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Septic arthritis.** Infection is an inflammatory arthritis, which her low fluid count does not support. It would be the concern if the fluid were inflammatory and contained an organism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pseudogout.** This crystal-induced arthritis is inflammatory, unlike her effusion. It would lead if an inflammatory fluid contained the relevant crystals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A synovial white cell count below 2,000 per microliter indicates a noninflammatory effusion. Her weakly positive rheumatoid factor does not make this knee rheumatoid.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rheumatoid arthritis is suggested by the positive factor and aching fingers, but her knee fluid is noninflammatory, and low levels of rheumatoid factor also occur in 1 to 5% of healthy people.\n\nReference · Harrison 22e, Ch. 370, p. 2847."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b86124180881c9b9fcca0f2c",
+    "sourceIndex": 41162,
+    "kind": "practice",
+    "q": "An 80-year-old woman with seropositive rheumatoid arthritis for 24 years has numbness and weakness of her hands and legs, worsening gradually over 10 months. What is the most likely cause?",
+    "o": [
+      "Atlantoaxial subluxation compressing the spinal cord",
+      "Tendon ruptures complicating flexor tenosynovitis",
+      "Osteoporotic fractures compressing the thoracic cord",
+      "Mononeuritis multiplex from rheumatoid vasculitis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Slowly progressive neurologic symptoms in the hands and legs in long-standing rheumatoid arthritis suggest cervical myelopathy from increasing instability of the first cervical vertebra on the second.**\n\n**A. Atlantoaxial subluxation compressing the spinal cord.** Neurologic effects of this instability may evolve slowly, matching her 10-month progression. Her symptoms in both hands and legs are consistent with compression in the neck.\n**B. Tendon ruptures complicating flexor tenosynovitis.** Rupture, most often of the long flexor of the thumb, can impair hand movement but does not explain numbness or leg weakness. It would fit a new inability to bend the thumb.\n**C. Osteoporotic fractures compressing the thoracic cord.** Fragility fractures are more common in rheumatoid arthritis, but a thoracic cord lesion would not account for her hand symptoms. It would be considered for leg symptoms with spared hands after a vertebral fracture.\n**D. Mononeuritis multiplex from rheumatoid vasculitis.** This neuropathy usually presents with new numbness, tingling or focal weakness, rather than a gradual decline of hands and legs over 10 months. It would fit recent patchy deficits appearing in separate nerve territories.\n\nTrap: Mononeuritis multiplex from rheumatoid vasculitis is tempting in long-standing seropositive disease, but the gradual course over 10 months favors slowly progressive cord compression.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2842",
+    "ref": "Harrison 22e, Ch. 370, pp. 2840–2842",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2840–2842",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atlantoaxial subluxation compressing the spinal cord.** Neurologic effects of this instability may evolve slowly, matching her 10-month progression. Her symptoms in both hands and legs are consistent with compression in the neck."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tendon ruptures complicating flexor tenosynovitis.** Rupture, most often of the long flexor of the thumb, can impair hand movement but does not explain numbness or leg weakness. It would fit a new inability to bend the thumb."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Osteoporotic fractures compressing the thoracic cord.** Fragility fractures are more common in rheumatoid arthritis, but a thoracic cord lesion would not account for her hand symptoms. It would be considered for leg symptoms with spared hands after a vertebral fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mononeuritis multiplex from rheumatoid vasculitis.** This neuropathy usually presents with new numbness, tingling or focal weakness, rather than a gradual decline of hands and legs over 10 months. It would fit recent patchy deficits appearing in separate nerve territories."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Slowly progressive neurologic symptoms in the hands and legs in long-standing rheumatoid arthritis suggest cervical myelopathy from increasing instability of the first cervical vertebra on the second.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mononeuritis multiplex from rheumatoid vasculitis is tempting in long-standing seropositive disease, but the gradual course over 10 months favors slowly progressive cord compression.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2842"
+      }
+    ]
+  },
+  {
+    "id": "mcq-e87d541acd7a16542fc53c22",
+    "sourceIndex": 41163,
+    "kind": "practice",
+    "q": "A 77-year-old woman has rheumatoid arthritis that remains moderately active despite a maximally tolerated dose of methotrexate. Three years ago she was treated for follicular lymphoma, which remains in remission. Which statement best describes her next disease-modifying treatment?",
+    "o": [
+      "Adding a conventional drug suits her better than adding a biologic",
+      "Keeping methotrexate alone suits her better than adding another drug",
+      "Adding rituximab suits her better than adding a different agent",
+      "Adding a tumor necrosis factor inhibitor suits her better than adding two conventional drugs"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**With a lymphoproliferative disorder, rituximab is recommended over other disease-modifying antirheumatic drugs. Her previous lymphoma therefore decides which drug to add to methotrexate.**\n\n**A. Adding a conventional drug suits her better than adding a biologic.** This preference applies after a serious infection within the previous 12 months or with nontuberculous mycobacterial lung disease. Her history is lymphoma, for which rituximab, a biologic, is preferred.\n**B. Keeping methotrexate alone suits her better than adding another drug.** Her arthritis is still moderately active, so treatment is not at target and needs to be changed. Continuing her drugs at the current dose would be right if the disease had been at target for at least 6 months.\n**C. Adding rituximab suits her better than adding a different agent.** Her treated follicular lymphoma is a lymphoproliferative disorder, which gives rituximab precedence. She should be screened for hepatitis B before starting, because the drug can reactivate it.\n**D. Adding a tumor necrosis factor inhibitor suits her better than adding two conventional drugs.** Without the lymphoma this would be right, since adding a biologic is preferred over adding hydroxychloroquine and sulfasalazine. Her lymphoma history moves the choice to rituximab, and one meta-analysis reported more malignancies with these inhibitors.\n\nTrap: Adding a tumor necrosis factor inhibitor suits her better than adding two conventional drugs reflects a familiar step after methotrexate, but her previous lymphoma gives rituximab precedence.\n\nReference · Hazzard 8e, Ch. 101, pp. 1616, 1617",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1616, 1617",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1616, 1617",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adding a conventional drug suits her better than adding a biologic.** This preference applies after a serious infection within the previous 12 months or with nontuberculous mycobacterial lung disease. Her history is lymphoma, for which rituximab, a biologic, is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keeping methotrexate alone suits her better than adding another drug.** Her arthritis is still moderately active, so treatment is not at target and needs to be changed. Continuing her drugs at the current dose would be right if the disease had been at target for at least 6 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adding rituximab suits her better than adding a different agent.** Her treated follicular lymphoma is a lymphoproliferative disorder, which gives rituximab precedence. She should be screened for hepatitis B before starting, because the drug can reactivate it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adding a tumor necrosis factor inhibitor suits her better than adding two conventional drugs.** Without the lymphoma this would be right, since adding a biologic is preferred over adding hydroxychloroquine and sulfasalazine. Her lymphoma history moves the choice to rituximab, and one meta-analysis reported more malignancies with these inhibitors."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With a lymphoproliferative disorder, rituximab is recommended over other disease-modifying antirheumatic drugs. Her previous lymphoma therefore decides which drug to add to methotrexate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adding a tumor necrosis factor inhibitor suits her better than adding two conventional drugs reflects a familiar step after methotrexate, but her previous lymphoma gives rituximab precedence.\n\nReference · Hazzard 8e, Ch. 101, pp. 1616, 1617"
+      }
+    ]
+  },
+  {
+    "id": "mcq-758b142de26b814867e8d5c6",
+    "sourceIndex": 41164,
+    "kind": "practice",
+    "q": "A 71-year-old woman has had painful swelling of five finger joints for 2 months. Palpation shows that the swelling is bony. Antibodies to cyclic citrullinated peptide are strongly positive. Which statement best describes her situation?",
+    "o": [
+      "Her current findings meet the classification for rheumatoid arthritis",
+      "Her antibody may be preceding the onset of rheumatoid arthritis",
+      "Her antibody may be a product of the immune changes of normal ageing",
+      "Her antibody may predict that her synovitis will become rheumatoid arthritis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Antibodies to cyclic citrullinated peptide can appear years before clinical rheumatoid arthritis. Classification requires definite synovitis, and her bony finger swelling does not show it.**\n\n**A. Her current findings meet the classification for rheumatoid arthritis.** Classification applies when at least 1 joint has definite clinical synovitis, and bony swelling does not show this. Soft synovial swelling of these five joints, with her strong antibody result and 2 months of symptoms, would reach the classification threshold.\n**B. Her antibody may be preceding the onset of rheumatoid arthritis.** These antibodies can be detected in healthy people years before clinical disease. Her strongly positive result without demonstrated synovitis is compatible with that earlier phase, although it does not make later disease certain.\n**C. Her antibody may be a product of the immune changes of normal ageing.** Antibodies to cyclic citrullinated peptide do not appear to become more frequent with normal ageing. This explanation would suit a positive classical rheumatoid factor.\n**D. Her antibody may predict that her synovitis will become rheumatoid arthritis.** This prediction applies to patients who present with undifferentiated arthritis, but her bony swelling does not show synovitis. It would be the better answer for synovitis confined to one large joint, which falls short of classification even with this antibody result.\n\nTrap: Her current findings meet the classification for rheumatoid arthritis is tempting with a strongly positive antibody and 2 months of symptoms, but the swelling is bony and definite synovitis has not been shown.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607, 1608",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1607, 1608",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1607, 1608",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her current findings meet the classification for rheumatoid arthritis.** Classification applies when at least 1 joint has definite clinical synovitis, and bony swelling does not show this. Soft synovial swelling of these five joints, with her strong antibody result and 2 months of symptoms, would reach the classification threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her antibody may be preceding the onset of rheumatoid arthritis.** These antibodies can be detected in healthy people years before clinical disease. Her strongly positive result without demonstrated synovitis is compatible with that earlier phase, although it does not make later disease certain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her antibody may be a product of the immune changes of normal ageing.** Antibodies to cyclic citrullinated peptide do not appear to become more frequent with normal ageing. This explanation would suit a positive classical rheumatoid factor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her antibody may predict that her synovitis will become rheumatoid arthritis.** This prediction applies to patients who present with undifferentiated arthritis, but her bony swelling does not show synovitis. It would be the better answer for synovitis confined to one large joint, which falls short of classification even with this antibody result."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Antibodies to cyclic citrullinated peptide can appear years before clinical rheumatoid arthritis. Classification requires definite synovitis, and her bony finger swelling does not show it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her current findings meet the classification for rheumatoid arthritis is tempting with a strongly positive antibody and 2 months of symptoms, but the swelling is bony and definite synovitis has not been shown.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607, 1608"
+      }
+    ]
+  },
+  {
+    "id": "mcq-ea0d0a4b90150b8dc14d7584",
+    "sourceIndex": 41165,
+    "kind": "practice",
+    "q": "Eight weeks ago, a 79-year-old woman abruptly developed fever, night sweats and swollen wrists, knuckles and shoulders. She still washes and dresses without help. Sedimentation rate is high, and rheumatoid factor is high-positive. Which statement best describes this patient?",
+    "o": [
+      "Her arthritis is likely to remit within a year, even if untreated",
+      "Her abnormal blood results likely reflect age, with little joint risk",
+      "Her survival is likely as poor as with multivessel coronary disease",
+      "Her arthritis is likely to erode bone and reduce her daily function"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In late-onset rheumatoid arthritis, a positive rheumatoid factor marks more erosions and worse function. Her high-positive result outweighs the reassurance suggested by an abrupt, febrile onset.**\n\n**A. Her arthritis is likely to remit within a year, even if untreated.** Explosive onset with fever and night sweats recalls the benign polyarthritis of older adults, in which most people remit within 1 year. Her high-positive rheumatoid factor points to a more severe course, whereas a negative result would make this the better statement.\n**B. Her abnormal blood results likely reflect age, with little joint risk.** Rheumatoid factor becomes more prevalent after age 60, and sedimentation rate also rises with age. Her high-positive result accompanies swelling of several joints, while an incidental weak result without arthritis would fit an age effect.\n**C. Her survival is likely as poor as with multivessel coronary disease.** Such survival was reported for the worst functional class, in which self-care, work and leisure activities are limited. She still washes and dresses without help, so she is not in that class.\n**D. Her arthritis is likely to erode bone and reduce her daily function.** Older patients who are positive for rheumatoid factor have more severe disease, more bony erosions on radiographs and worse functional outcome. Her high-positive result places her in this group despite her present independence in washing and dressing.\n\nTrap: Her arthritis is likely to remit within a year, even if untreated, sounds right after an explosive febrile onset, but her high-positive rheumatoid factor predicts a more severe course.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1610–1611",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her arthritis is likely to remit within a year, even if untreated.** Explosive onset with fever and night sweats recalls the benign polyarthritis of older adults, in which most people remit within 1 year. Her high-positive rheumatoid factor points to a more severe course, whereas a negative result would make this the better statement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her abnormal blood results likely reflect age, with little joint risk.** Rheumatoid factor becomes more prevalent after age 60, and sedimentation rate also rises with age. Her high-positive result accompanies swelling of several joints, while an incidental weak result without arthritis would fit an age effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her survival is likely as poor as with multivessel coronary disease.** Such survival was reported for the worst functional class, in which self-care, work and leisure activities are limited. She still washes and dresses without help, so she is not in that class."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her arthritis is likely to erode bone and reduce her daily function.** Older patients who are positive for rheumatoid factor have more severe disease, more bony erosions on radiographs and worse functional outcome. Her high-positive result places her in this group despite her present independence in washing and dressing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In late-onset rheumatoid arthritis, a positive rheumatoid factor marks more erosions and worse function. Her high-positive result outweighs the reassurance suggested by an abrupt, febrile onset.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her arthritis is likely to remit within a year, even if untreated, sounds right after an explosive febrile onset, but her high-positive rheumatoid factor predicts a more severe course.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0535bdf0f3f6144cd15f7098",
+    "sourceIndex": 41166,
+    "kind": "practice",
+    "q": "A 76-year-old woman with rheumatoid arthritis gashes her hand on a rusty garden rake. She completed primary tetanus immunization, with her last booster 12 years ago. She takes weekly methotrexate, and her latest rituximab infusion was 28 weeks ago. Which is the most appropriate step against tetanus?",
+    "o": [
+      "Tetanus immunoglobulin today",
+      "Toxoid booster before her next infusion",
+      "Tetanus toxoid booster today",
+      "Reliance on her earlier toxoid doses"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Tetanus toxoid is used as usual unless rituximab was received within the previous 24 weeks. Her infusion was 28 weeks ago, so a booster suits this wound.**\n\n**A. Tetanus immunoglobulin today.** Passive immunization is recommended when rituximab was received within the previous 24 weeks. Her latest infusion falls outside that period, although this choice would be right if it fell inside it.\n**B. Toxoid booster before her next infusion.** Completing vaccines ahead of rituximab suits planned immunization. She has a fresh wound, so her tetanus protection should be addressed today.\n**C. Tetanus toxoid booster today.** Her infusion was 28 weeks ago, so the 24-week exception no longer applies and toxoid is used as usual. A booster fits her fresh wound and the 12 years since her last dose.\n**D. Reliance on her earlier toxoid doses.** A last booster 12 years ago is too remote to rely on for this wound under usual practice. Relying on earlier doses would suit a patient whose booster was recent.\n\nTrap: Tetanus immunoglobulin today is tempting because she has been treated with rituximab, but her latest infusion was 28 weeks ago, outside the 24-week period.\n\nReference · Hazzard 8e, Ch. 101, p. 1619.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1619",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1619",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tetanus immunoglobulin today.** Passive immunization is recommended when rituximab was received within the previous 24 weeks. Her latest infusion falls outside that period, although this choice would be right if it fell inside it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Toxoid booster before her next infusion.** Completing vaccines ahead of rituximab suits planned immunization. She has a fresh wound, so her tetanus protection should be addressed today."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tetanus toxoid booster today.** Her infusion was 28 weeks ago, so the 24-week exception no longer applies and toxoid is used as usual. A booster fits her fresh wound and the 12 years since her last dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reliance on her earlier toxoid doses.** A last booster 12 years ago is too remote to rely on for this wound under usual practice. Relying on earlier doses would suit a patient whose booster was recent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Tetanus toxoid is used as usual unless rituximab was received within the previous 24 weeks. Her infusion was 28 weeks ago, so a booster suits this wound.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tetanus immunoglobulin today is tempting because she has been treated with rituximab, but her latest infusion was 28 weeks ago, outside the 24-week period.\n\nReference · Hazzard 8e, Ch. 101, p. 1619."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bcc65825212a207367481a5d",
+    "sourceIndex": 41167,
+    "kind": "practice",
+    "q": "A 78-year-old woman abruptly developed painful swelling of both wrists, knuckles and ankles three weeks ago. The backs of her hands and feet pit on pressure. Rheumatoid factor is negative and sedimentation rate is high. What is the most likely diagnosis?",
+    "o": [
+      "Remitting seronegative synovitis syndrome",
+      "Seronegative late-onset rheumatoid arthritis",
+      "Polymyalgia rheumatica with distal arthritis",
+      "Crystal-induced inflammatory arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute symmetric synovitis with pitting edema of hands and feet and a negative rheumatoid factor in an older adult points to remitting seronegative symmetric synovitis with pitting edema.**\n\n**A. Remitting seronegative synovitis syndrome.** Her abrupt symmetric swelling of upper and lower limbs, pitting edema and negative rheumatoid factor fit this syndrome, which often responds to low-dose prednisone. It affects men more often than women, but her sex does not exclude it.\n**B. Seronegative late-onset rheumatoid arthritis.** Acute onset and a negative rheumatoid factor can occur in this disease, but the pitting edema of her hands and feet points to a distinct syndrome. Without that edema, this would be the leading diagnosis.\n**C. Polymyalgia rheumatica with distal arthritis.** Polymyalgia rheumatica is occasionally associated with this syndrome, but her presentation centres on the hands and feet with pitting edema. Symptoms centred on the shoulder and hip girdles would make polymyalgia rheumatica a stronger choice.\n**D. Crystal-induced inflammatory arthritis.** Crystal-induced arthritis is prevalent in older patients and can mimic late-onset rheumatoid arthritis, but symmetric swelling with pitting edema of hands and feet fits the syndrome. Finding crystals in an affected joint would favor this diagnosis.\n\nTrap: Seronegative late-onset rheumatoid arthritis is tempting with a negative rheumatoid factor and a high sedimentation rate, but pitting edema of the hands and feet identifies the pitting-edema syndrome.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1610–1611",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Remitting seronegative synovitis syndrome.** Her abrupt symmetric swelling of upper and lower limbs, pitting edema and negative rheumatoid factor fit this syndrome, which often responds to low-dose prednisone. It affects men more often than women, but her sex does not exclude it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Seronegative late-onset rheumatoid arthritis.** Acute onset and a negative rheumatoid factor can occur in this disease, but the pitting edema of her hands and feet points to a distinct syndrome. Without that edema, this would be the leading diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Polymyalgia rheumatica with distal arthritis.** Polymyalgia rheumatica is occasionally associated with this syndrome, but her presentation centres on the hands and feet with pitting edema. Symptoms centred on the shoulder and hip girdles would make polymyalgia rheumatica a stronger choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Crystal-induced inflammatory arthritis.** Crystal-induced arthritis is prevalent in older patients and can mimic late-onset rheumatoid arthritis, but symmetric swelling with pitting edema of hands and feet fits the syndrome. Finding crystals in an affected joint would favor this diagnosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute symmetric synovitis with pitting edema of hands and feet and a negative rheumatoid factor in an older adult points to remitting seronegative symmetric synovitis with pitting edema.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Seronegative late-onset rheumatoid arthritis is tempting with a negative rheumatoid factor and a high sedimentation rate, but pitting edema of the hands and feet identifies the pitting-edema syndrome.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611"
+      }
+    ]
+  },
+  {
+    "id": "mcq-6307a8de70262f43011bbd1a",
+    "sourceIndex": 41168,
+    "kind": "practice",
+    "q": "An 82-year-old woman has 4 months of aching, enlarged finger joints and knees on both sides. Her sedimentation rate is mildly raised, and antinuclear antibodies are positive at low titer. On palpation, the enlargements compress like clusters of grapes. What is the most likely diagnosis?",
+    "o": [
+      "Osteoarthritis",
+      "Rheumatoid arthritis",
+      "Polymyalgia rheumatica",
+      "Pseudogout"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Grape-like compressibility means synovial hypertrophy rather than bony enlargement. In chronic disease of many joints on both sides, this points to an inflammatory arthritis such as rheumatoid arthritis.**\n\n**A. Osteoarthritis.** Her enlargements are compressible synovial tissue, whereas bony hypertrophy feels firm as a nut. Osteoarthritis would be the answer with hard bony enlargement of the thumb bases and knees, even with these mild laboratory abnormalities.\n**B. Rheumatoid arthritis.** Her 4 months of symptoms make this chronic, and palpation shows synovial hypertrophy in joints on both sides. Rheumatoid arthritis typically causes symmetric disease of many joints, so it fits her examination.\n**C. Polymyalgia rheumatica.** This is grouped with nonarticular conditions, but her findings are in the joints themselves. It would merit consideration in an older person with aching outside the joints and a raised sedimentation rate.\n**D. Pseudogout.** This crystal arthritis belongs with acute conditions that often involve one joint or a few, unlike her months of disease in many joints. It would be considered for an acute hot knee.\n\nTrap: Osteoarthritis may seem the natural answer at her age, especially since the laboratory results can be nonpathologic in old age, but compressible synovial swelling is not bony enlargement.\n\nReference · Harrison 22e, Ch. 382, pp. 2939–2941.",
+    "ref": "Harrison 22e, Ch. 382, pp. 2939–2941",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 382, pp. 2939–2941",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Osteoarthritis.** Her enlargements are compressible synovial tissue, whereas bony hypertrophy feels firm as a nut. Osteoarthritis would be the answer with hard bony enlargement of the thumb bases and knees, even with these mild laboratory abnormalities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rheumatoid arthritis.** Her 4 months of symptoms make this chronic, and palpation shows synovial hypertrophy in joints on both sides. Rheumatoid arthritis typically causes symmetric disease of many joints, so it fits her examination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Polymyalgia rheumatica.** This is grouped with nonarticular conditions, but her findings are in the joints themselves. It would merit consideration in an older person with aching outside the joints and a raised sedimentation rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pseudogout.** This crystal arthritis belongs with acute conditions that often involve one joint or a few, unlike her months of disease in many joints. It would be considered for an acute hot knee."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Grape-like compressibility means synovial hypertrophy rather than bony enlargement. In chronic disease of many joints on both sides, this points to an inflammatory arthritis such as rheumatoid arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Osteoarthritis may seem the natural answer at her age, especially since the laboratory results can be nonpathologic in old age, but compressible synovial swelling is not bony enlargement.\n\nReference · Harrison 22e, Ch. 382, pp. 2939–2941."
+      }
+    ]
+  },
+  {
+    "id": "mcq-12a52ab810aa34ac594283be",
+    "sourceIndex": 41169,
+    "kind": "practice",
+    "q": "A 72-year-old man has had a year of gradually increasing aching in the second and third metacarpophalangeal joints of both hands. Morning stiffness lasts 10 minutes, the joint enlargement feels bony hard, and C-reactive protein is normal. What is the most likely diagnosis?",
+    "o": [
+      "Osteoarthritis",
+      "Osteonecrosis",
+      "Hemochromatosis",
+      "Gout"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic noninflammatory arthritis that spares the distal finger joints, thumb bases, hips and knees is unlikely to be osteoarthritis. With knuckle involvement like his, consider hemochromatosis.**\n\n**A. Osteoarthritis.** His arthritis is noninflammatory, but the metacarpophalangeal joints fall outside the distal interphalangeal, first carpometacarpal, hip and knee pattern. Aching in the distal finger joints and thumb bases would make this the answer.\n**B. Osteonecrosis.** This is also a cause to consider outside the osteoarthritis pattern, but his history gives no trigger for it, and matching knuckles of both hands are involved. A painful joint after long-term glucocorticoid treatment or trauma would raise this possibility.\n**C. Hemochromatosis.** His chronic noninflammatory arthritis involves the second and third metacarpophalangeal joints, where osteoarthritis is unlikely. Hemochromatosis is a cause to consider in exactly this setting.\n**D. Gout.** Gout typically begins abruptly and is often asymmetric, affecting few joints. His gradual, year-long aching in matching joints of both hands fits poorly.\n\nTrap: Osteoarthritis is tempting with bony hard joints in an older man, but it is unlikely when a noninflammatory arthritis involves the metacarpophalangeal joints rather than its usual sites.\n\nReference · Harrison 22e, Ch. 382, pp. 2939–2940.",
+    "ref": "Harrison 22e, Ch. 382, pp. 2939–2940",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 382, pp. 2939–2940",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Osteoarthritis.** His arthritis is noninflammatory, but the metacarpophalangeal joints fall outside the distal interphalangeal, first carpometacarpal, hip and knee pattern. Aching in the distal finger joints and thumb bases would make this the answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Osteonecrosis.** This is also a cause to consider outside the osteoarthritis pattern, but his history gives no trigger for it, and matching knuckles of both hands are involved. A painful joint after long-term glucocorticoid treatment or trauma would raise this possibility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hemochromatosis.** His chronic noninflammatory arthritis involves the second and third metacarpophalangeal joints, where osteoarthritis is unlikely. Hemochromatosis is a cause to consider in exactly this setting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Gout.** Gout typically begins abruptly and is often asymmetric, affecting few joints. His gradual, year-long aching in matching joints of both hands fits poorly."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chronic noninflammatory arthritis that spares the distal finger joints, thumb bases, hips and knees is unlikely to be osteoarthritis. With knuckle involvement like his, consider hemochromatosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Osteoarthritis is tempting with bony hard joints in an older man, but it is unlikely when a noninflammatory arthritis involves the metacarpophalangeal joints rather than its usual sites.\n\nReference · Harrison 22e, Ch. 382, pp. 2939–2940."
+      }
+    ]
+  },
+  {
+    "id": "mcq-440ef8e8df5b515763c27a2d",
+    "sourceIndex": 41170,
+    "kind": "practice",
+    "q": "A 74-year-old woman with granulomatosis with polyangiitis has completed 26 months of azathioprine in remission. Years earlier, glomerulonephritis returned after her first treatment was stopped. Kidney tests are now normal, and longstanding nasal crusting is unchanged. She asks about her tablets. Which plan is best?",
+    "o": [
+      "Gradual withdrawal of azathioprine until it is stopped",
+      "Longer maintenance with mycophenolate mofetil instead",
+      "Longer maintenance with azathioprine",
+      "Fresh induction with rituximab and glucocorticoids"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Her previous relapse favors continuing azathioprine beyond the usual 2-year minimum, because patients who have relapsed may benefit from longer maintenance.**\n\n**A. Gradual withdrawal of azathioprine until it is stopped.** Tapering over 6 to 12 months is an individual option once the usual minimum has passed, but her earlier relapse weighs against it. It would suit a patient without previous relapse or significant organ damage who wishes to stop.\n**B. Longer maintenance with mycophenolate mofetil instead.** This drug may sustain remission when azathioprine cannot be given or relapse occurred during it, but relapse is more frequent than with azathioprine. Her relapse followed stopping treatment, and she is now in remission on azathioprine.\n**C. Longer maintenance with azathioprine.** She has remained in remission on this drug for 26 months, and her history of relapse favors keeping it beyond the usual minimum.\n**D. Fresh induction with rituximab and glucocorticoids.** Active disease must be separated from damage, and unchanged crusting with normal kidney tests does not show a new flare. This regimen would fit a return of active glomerulonephritis.\n\nTrap: Gradual withdrawal of azathioprine until it is stopped may seem due after more than 2 years, but her previous relapse favors longer maintenance.\n\nReference · Harrison 22e, Ch. 375, p. 2899.",
+    "ref": "Harrison 22e, Ch. 375, p. 2899",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch375",
+    "chapterTitle": "Harrison 22e ch. 375 – The Vasculitis Syndromes",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 375, p. 2899",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gradual withdrawal of azathioprine until it is stopped.** Tapering over 6 to 12 months is an individual option once the usual minimum has passed, but her earlier relapse weighs against it. It would suit a patient without previous relapse or significant organ damage who wishes to stop."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Longer maintenance with mycophenolate mofetil instead.** This drug may sustain remission when azathioprine cannot be given or relapse occurred during it, but relapse is more frequent than with azathioprine. Her relapse followed stopping treatment, and she is now in remission on azathioprine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Longer maintenance with azathioprine.** She has remained in remission on this drug for 26 months, and her history of relapse favors keeping it beyond the usual minimum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fresh induction with rituximab and glucocorticoids.** Active disease must be separated from damage, and unchanged crusting with normal kidney tests does not show a new flare. This regimen would fit a return of active glomerulonephritis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her previous relapse favors continuing azathioprine beyond the usual 2-year minimum, because patients who have relapsed may benefit from longer maintenance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Gradual withdrawal of azathioprine until it is stopped may seem due after more than 2 years, but her previous relapse favors longer maintenance.\n\nReference · Harrison 22e, Ch. 375, p. 2899."
+      }
+    ]
+  },
+  {
+    "id": "mcq-33ffc9a112902a1a859ea556",
+    "sourceIndex": 41171,
+    "kind": "practice",
+    "q": "A 73-year-old woman has had tender, swollen finger joints for 5 weeks. Hand radiographs are normal. Magnetic resonance imaging shows edema within the bone marrow of two metacarpal heads. Which statement best describes her situation?",
+    "o": [
+      "Her later hand films are likely to show erosions",
+      "Her bones are likely to be unaffected at present",
+      "Her disability is likely due mainly to joint damage",
+      "Her arthritis is likely to settle fully within months"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Bone marrow edema on magnetic resonance imaging is an early sign of inflammatory joint disease that predicts later erosions, even when radiographs are still normal.**\n\n**A. Her later hand films are likely to show erosions.** The edema in her metacarpal heads predicts subsequent erosions on plain radiographs, although her present films are normal.\n**B. Her bones are likely to be unaffected at present.** Magnetic resonance imaging detects early marrow changes before plain films do, and hers already shows one. This reading would be more reasonable if the scan showed normal marrow and bone.\n**C. Her disability is likely due mainly to joint damage.** At 5 weeks, the extent of joint inflammation is the primary determinant of disability. Damage would be the likelier cause in late disease with joint subluxation or collapse.\n**D. Her arthritis is likely to settle fully within months.** Her marrow edema points toward later erosive damage rather than a brief illness. A short course would fit better with swelling of recent onset during a viral illness, since such polyarthritis usually lasts only 2 to 3 weeks.\n\nTrap: Her bones are likely to be unaffected at present is a tempting reading of normal radiographs, but magnetic resonance imaging has already shown a change within the bone marrow.\n\nReference · Harrison 22e, Ch. 370, pp. 2847, 2848.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2847, 2848",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2847, 2848",
+      "outcome": "VERIFIED",
+      "release": "v878"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her later hand films are likely to show erosions.** The edema in her metacarpal heads predicts subsequent erosions on plain radiographs, although her present films are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her bones are likely to be unaffected at present.** Magnetic resonance imaging detects early marrow changes before plain films do, and hers already shows one. This reading would be more reasonable if the scan showed normal marrow and bone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her disability is likely due mainly to joint damage.** At 5 weeks, the extent of joint inflammation is the primary determinant of disability. Damage would be the likelier cause in late disease with joint subluxation or collapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her arthritis is likely to settle fully within months.** Her marrow edema points toward later erosive damage rather than a brief illness. A short course would fit better with swelling of recent onset during a viral illness, since such polyarthritis usually lasts only 2 to 3 weeks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bone marrow edema on magnetic resonance imaging is an early sign of inflammatory joint disease that predicts later erosions, even when radiographs are still normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her bones are likely to be unaffected at present is a tempting reading of normal radiographs, but magnetic resonance imaging has already shown a change within the bone marrow.\n\nReference · Harrison 22e, Ch. 370, pp. 2847, 2848."
+      }
+    ]
   }
 ]
