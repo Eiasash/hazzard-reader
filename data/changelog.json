@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v872",
+      "date": "2026-12-19",
+      "changes": [
+        "Add geriatric pressure injury, depression, and hip fracture practice questions"
+      ]
+    },
+    {
       "version": "v871",
       "date": "2026-12-19",
       "changes": [
