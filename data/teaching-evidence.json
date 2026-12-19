@@ -173796,6 +173796,2124 @@
       "locator": "p. 1687",
       "firstSix": "Transfer to hospital should be under",
       "sha256": "cf83fa74722bd4eb56b9de79055379aa55ab47422d55d2cde0cf7145f30bbde0"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/opening@4dc27a72ccf79e0d4489b5c16382f3c8bfa38ea75802f956d59715727c53d69e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Reversibility has been newly defined as",
+      "sha256": "a89fc7d654bf831e1a63788399e03b16b9ba032b7bc8608ea7d65d8882bf248d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/opening@a1f04791cdef99d335cc7f340846736c97c076750ccd43158dfb505529cb4dc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Reversibility has been newly defined as",
+      "sha256": "a89fc7d654bf831e1a63788399e03b16b9ba032b7bc8608ea7d65d8882bf248d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/0@21acb4e480ceaeaeb6799b28431b204993a4c13a369625b43f778d9c1e175b8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "In all but the mildest cases",
+      "sha256": "f035bef828ee5db39b722a0a6ed7ac5274df6fa394b54584410c288e52c0236d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/0@249887adeab548c15eb2484bc91849ba454aabd54346b4aceb886f7fc94f80bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Reversibility has been newly defined as",
+      "sha256": "a89fc7d654bf831e1a63788399e03b16b9ba032b7bc8608ea7d65d8882bf248d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/1@9e4a7d75eae4b1ebe2137b530084278589f68ca7b5693f1e1281a5a3af9fd10e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Diurnal peak flow variability of 20",
+      "sha256": "1a11b4cf737cc19b3a32b8e3e27d949236b23d419e1b2c0a9a75ebdf2936f0f3"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/1@e9e9daa74947640d832c02fd6e17a8b4853ecd16fcbb81acac7980dbe8bd0d7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Diurnal peak flow variability of 20",
+      "sha256": "1a11b4cf737cc19b3a32b8e3e27d949236b23d419e1b2c0a9a75ebdf2936f0f3"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/2@6500378db92ca0d167b9ed46dc6ea0f12883931d4c0775521315f315471aa220": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Unfortunately the diagnosis may be difficult",
+      "sha256": "0107e674bc24f7d60cadfa605ed20afaf83084c21ce093bddaf9b277a9dfa20f"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/2@eb5cda0944cc98f326610f7952f479023e6941d21e6b5972068bba6470d2579b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Unfortunately the diagnosis may be difficult",
+      "sha256": "0107e674bc24f7d60cadfa605ed20afaf83084c21ce093bddaf9b277a9dfa20f"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/3@58577bb5491ed3c236de7d87e9e601b5c7d847f9bd8f76629c55b3cdbc48ce34": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Reversibility has been newly defined as",
+      "sha256": "a89fc7d654bf831e1a63788399e03b16b9ba032b7bc8608ea7d65d8882bf248d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/option/3@c4eea8cd721477345009efe36a1143e7294013c3bcd71b6d53ff0db4cd72e268": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "In some cases a therapeutic trial",
+      "sha256": "c3f17a80800303af66f50fb9ebc2d54dc1a0b37b3ed754002b671e47e2f1ef70"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/trap@5b3cc27005cdafecd2d6c6f1682453036f2c7921a441432c198faa0f39a80414": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Reversibility has been newly defined as",
+      "sha256": "a89fc7d654bf831e1a63788399e03b16b9ba032b7bc8608ea7d65d8882bf248d"
+    },
+    "question/mcq-0943384ab421b928d7fb2b1d/trap@6ce6718279ef6f478c4a1139689569f0648e00ff674dbc1d8d25bfe5042edbd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "In some cases a therapeutic trial",
+      "sha256": "c3f17a80800303af66f50fb9ebc2d54dc1a0b37b3ed754002b671e47e2f1ef70"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/opening@19622e9fad4ee5f4c2d81f899bbe6ab02f864243afff75aa5e22225944538e43": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Protecting the airway and nonbleeding lung",
+      "sha256": "b9049e5871eaf38ad1f8b76931611db6961c29ab2e617fae35179c2fe939ecdb"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/opening@a3afbb85e480bb23c3340f21378c6a07a699916bb54cf6b555e7d5e1b2bf31ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 275",
+      "firstSix": "E PHYSICAL EXAMINATION Patients should initially",
+      "sha256": "0c3e19a04c3a30af703c5cdebabb9399c6450f4d4c2b74baf905e8f8de435193"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/0@155125b2ab68d42a68c9216a87504c8faece2cd588a79eba2b6ee4200da111a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Intubation with a large endotracheal tube",
+      "sha256": "cf280fe7112b443debeaf0845a1e0c99bd3a461ab92d58a6dec84027e03b2aa4"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/0@42aab7e50a5c45b632f8159622ce4dd13d5c188b1ea95cb32224b7e75c759cdd": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "A strong cough reflex can often",
+      "sha256": "f955e6003dde2ff9e738f741b5de0c6b0cbdc7562484cc562b283147f833c908"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/1@072e16ccb83e1b6cba211639ccf04648c7040915a22c211a4d6af837c373dc41": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "A strong cough reflex can often",
+      "sha256": "f955e6003dde2ff9e738f741b5de0c6b0cbdc7562484cc562b283147f833c908"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/1@416612a064e43dac5f1f4b4a37d70303f6ca5ea5b8ac376b9f17157cfc7505d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "If the side of bleeding is",
+      "sha256": "fc44aaf49291858e9af6ba28d346276010813a2f297404a32c6a59c9bf9f0c4d"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/2@c70ab7c72efe085018e3fdcc0780e86168683049348fbde42880d1d4e72984cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Even if a bleeding lesion is",
+      "sha256": "52d8d4b7d58091ee11bb55928266da49acbfbb77aa1fcfbdff2c0dd4a9e561da"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/2@ce5e43cc52d552748fbd2b9565cdccbe93e35b9d17f37e3499a09b077c1870d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Even if a bleeding lesion is",
+      "sha256": "52d8d4b7d58091ee11bb55928266da49acbfbb77aa1fcfbdff2c0dd4a9e561da"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/3@d36c230813eda95dfe4c77702c04b41a0234d3fb72567c74c5b4f52720f1d862": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Surgical resection has a high mortality",
+      "sha256": "4f0745fa7cfa86cdb06fd5375590f8cc423d0deefebe1b0b3952b7fb32c03388"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/option/3@e260379a54b9134c4914feb278796cb5790f78395e74c96b255f8b887d63a39e": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Surgical resection has a high mortality",
+      "sha256": "4f0745fa7cfa86cdb06fd5375590f8cc423d0deefebe1b0b3952b7fb32c03388"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/trap@4bed17679f252acfa610463d06e55be0063009298be2fb3100ec92115f7eadb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "A strong cough reflex can often",
+      "sha256": "f955e6003dde2ff9e738f741b5de0c6b0cbdc7562484cc562b283147f833c908"
+    },
+    "question/mcq-0a7f297722fc602685f486b5/trap@89eeba77d05722796dfa3c4eb071581ebf27889e38f1e05b406de407c1f46526": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "If the side of bleeding is",
+      "sha256": "fc44aaf49291858e9af6ba28d346276010813a2f297404a32c6a59c9bf9f0c4d"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/opening@6d1cd536acb2b9f25546ef0233738dd04ca3e26716977ae9858a11f432c4a26d": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Respi ratory hypoxemia may also be",
+      "sha256": "ba33180fc4551ff5370030216d398662e3ddcdb3138714345cc72b1cf9900747"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/opening@fbcee65e2ee125b20d2b4721126194decace45e33558c1d626ca2ddc694a4ff9": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "These two forms of respiratory hypoxia",
+      "sha256": "055b1a2da49d800adf24ea257dc0e8f8a4a24b80bae67ac88c26c49c81c6886e"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/0@03909da06bbd23c72f79fab077a3397cd192797f48be3ccd20590e04d54fb70f": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "g The most common cause of",
+      "sha256": "3fb372d1e8eed76307bdb3d69e4ee5d31ef10ad689e3257a4eba3a6673b49d52"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/0@e08a434681736be21ca036e79fccbf0ba309d24791eeeeb8dc632d7af15b56cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "g The most common cause of",
+      "sha256": "3fb372d1e8eed76307bdb3d69e4ee5d31ef10ad689e3257a4eba3a6673b49d52"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/1@46cac9a3ff725f64ff1c83954326774e95794e9c5628c3b8c214fee2030e93a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "The low Pao in this situation",
+      "sha256": "76854e4e3f8dfb8059779d85de581ce0aa0fee69bc42049b13d6817873f4f147"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/1@a008ccd0df3e460696d637e6ff11232789c43a14eedc13e3461b1345920c4ecd": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "A third cause of respiratory hypoxia",
+      "sha256": "cc41d23b3a22a08a892ac64f961e3eebe7d696eafe41110244ef07f092f9e957"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/2@473f962fb685aba5b2ccbc78e912b953e7fd16c3ba0c669b9a5c04853504ba53": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Respi ratory hypoxemia may also be",
+      "sha256": "ba33180fc4551ff5370030216d398662e3ddcdb3138714345cc72b1cf9900747"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/2@b154a65860fc43a40c7fbc90e6c9cb002e77e5862311ce803c1dd26235205893": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "These two forms of respiratory hypoxia",
+      "sha256": "055b1a2da49d800adf24ea257dc0e8f8a4a24b80bae67ac88c26c49c81c6886e"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/3@5bb043b9ae11bc14f26c420d0b57748af6e2dfd95dc9fb7e29791a2eee049740": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Hypoxia Secondary to Right-to-Left Extrapulmonary Shunting",
+      "sha256": "9cbc682fbdf89cb1f8aa5d36eb014efe7821a2e1cbc5c839ce4c15ae1fea03da"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/option/3@caac00a6f80cb16450d8769e2194e3466dc4400f40100c2854631bbdbd16353d": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "As in pulmo nary right-to-left shunting",
+      "sha256": "5da8a09339aeb474943ba3009788293d8fdbf4c3fcae29d295d29b0d341d663c"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/trap@6fd62725681187bb4388043dee38e81010bd368ebdda2243b95edac35f69b306": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "g The most common cause of",
+      "sha256": "3fb372d1e8eed76307bdb3d69e4ee5d31ef10ad689e3257a4eba3a6673b49d52"
+    },
+    "question/mcq-10afb1d9af694c0222c81127/trap@ba0af7e9c9047aee51dfb725bfbab5cdf63d665da749094f7e3c7aaae264c459": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Respi ratory hypoxemia may also be",
+      "sha256": "ba33180fc4551ff5370030216d398662e3ddcdb3138714345cc72b1cf9900747"
+    },
+    "question/mcq-18867bf993ea02b59408115a/opening@41c3f6bb9d381f8a281b4af616e66cc6af7bdd1488097786b1f41c8de39a723b": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "The low Pao in this situation",
+      "sha256": "76854e4e3f8dfb8059779d85de581ce0aa0fee69bc42049b13d6817873f4f147"
+    },
+    "question/mcq-18867bf993ea02b59408115a/opening@bc58f04f65cfa8abe91a1aa366aad37d6277381f4d33e8fd3b0ddc3dc314bf57": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "The low Pao in this situation",
+      "sha256": "76854e4e3f8dfb8059779d85de581ce0aa0fee69bc42049b13d6817873f4f147"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/0@79811fdc852aaea727e5f1681523892f1adbdbe8a2b5ac3c97ce4252dcd5c657": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Respi ratory hypoxemia may also be",
+      "sha256": "ba33180fc4551ff5370030216d398662e3ddcdb3138714345cc72b1cf9900747"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/0@e23799fe20519e5294d54b710526cd1b5f7a32859451aa9ac1b62ccac1d54b4f": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Respi ratory hypoxemia may also be",
+      "sha256": "ba33180fc4551ff5370030216d398662e3ddcdb3138714345cc72b1cf9900747"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/1@bf6490a85c8c80e21e0d7ed509a65089b94314c2e49277da8f1ebda6c7684cd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Circulatory Hypoxia As in anemic hypoxia",
+      "sha256": "c025ceb6bc1457cf768f6124626b712fcc1383fb1eb0d60f46e2227f7036e908"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/1@d9ce60d2199c844bf233da6c6fcf69fdc7488cd919b88733a53a46546d9f5cbf": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "Circulatory Hypoxia As in anemic hypoxia",
+      "sha256": "c025ceb6bc1457cf768f6124626b712fcc1383fb1eb0d60f46e2227f7036e908"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/2@f5ace9de3f52fd06eab10784f47abfe1cac0b8095d84208bea97fc84291a1f33": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "These two forms of respiratory hypoxia",
+      "sha256": "055b1a2da49d800adf24ea257dc0e8f8a4a24b80bae67ac88c26c49c81c6886e"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/2@fa9ffe6e472e384b5b2c29efe69dc1b634511504a6ded6d1860fc535abc59adf": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "These two forms of respiratory hypoxia",
+      "sha256": "055b1a2da49d800adf24ea257dc0e8f8a4a24b80bae67ac88c26c49c81c6886e"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/3@1c041e3cb6f6c7950727801e8f3f9e71e71a63a57d5b806ac2cac432d921e768": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "The low Pao in this situation",
+      "sha256": "76854e4e3f8dfb8059779d85de581ce0aa0fee69bc42049b13d6817873f4f147"
+    },
+    "question/mcq-18867bf993ea02b59408115a/option/3@4ee11f766d53ce910cbd1d04ffec7eca6b65bb11166cccaedf100d7b2c2cbe98": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "The low Pao in this situation",
+      "sha256": "76854e4e3f8dfb8059779d85de581ce0aa0fee69bc42049b13d6817873f4f147"
+    },
+    "question/mcq-18867bf993ea02b59408115a/trap@21d20aa89418551706668cce4b2d22ad331489dbd83edc5bfe39eacb3cecf580": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "g The most common cause of",
+      "sha256": "3fb372d1e8eed76307bdb3d69e4ee5d31ef10ad689e3257a4eba3a6673b49d52"
+    },
+    "question/mcq-18867bf993ea02b59408115a/trap@f93ecabe57e63271fd791cf3d671d60ec1c108b719d7870d433b1a97461ab656": {
+      "source": "Harrison 22e",
+      "locator": "p. 277",
+      "firstSix": "These two forms of respiratory hypoxia",
+      "sha256": "055b1a2da49d800adf24ea257dc0e8f8a4a24b80bae67ac88c26c49c81c6886e"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/opening@1d2f8ba101a768cbff141afd9aad9c149aeb525cb8375c0bc4d7879dca2630e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/opening@52ef689c0f31a7ca66f94b5cce0bcdb39ed5b9812ca19ec3a9c9ebdb287c1bc5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/0@012e569bf9db22f9c3b0a825971e5eac03d937f997860d2c5afa4534bef3de30": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Other wise the patient's heart failure",
+      "sha256": "90c6f203635ebb604252a1bd9a535ac6608ca50a2f580f4ef3e9bed58cd56005"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/0@b776a3bfdaf74fa03581fed13c03ef2c68af970092c29b40073087c45589020a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/1@86ff036db144030f60f4d420d692fb12c00669ec502c6aea135d4ff13fe48d7d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "The primary reason for making this",
+      "sha256": "e2bbe7ea1313367587b85f7c67fa23fb53e765509d5ddfe81c7e159b39d3d276"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/1@a6ff9b14d77ba0ca10939fec147fd299ff953ef08816cd14d582f8323096ae7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "The primary reason for making this",
+      "sha256": "e2bbe7ea1313367587b85f7c67fa23fb53e765509d5ddfe81c7e159b39d3d276"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/2@0e96c7302ce92cb6571024594dc542ebe0221cbcd32a716f13e0b7723d65383f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2269",
+      "firstSix": "If the fluid is fibrino purulent",
+      "sha256": "9beb37a6398db0b8bce8f29e78984b6c8a51b17848b29395a086e3faa2161262"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/2@c05bae00c723d99f98caf0c71035a5b71ee7d6f4908376055c793c128ddb7852": {
+      "source": "Harrison 22e",
+      "locator": "p. 2269",
+      "firstSix": "If the fluid is fibrino purulent",
+      "sha256": "9beb37a6398db0b8bce8f29e78984b6c8a51b17848b29395a086e3faa2161262"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/3@7b7f35140e41b7c08a238c61556502180275c43d0827aea627dbf1938c172c3b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/option/3@7d39c7b192efc859b7fadbc963e9fb06ce6594d20ff80e2716ff3729a56d5a59": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1a9694a90f1b366cce38638b/trap@b8fb661e4a8cb67dd4d513ab8ab592cb3b3c36897233caf98eb408d714d38d75": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/opening@0d069d8042f36287223c3b35d73eb79a51c6bc7fd89b76c10910429887380606": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Aspirin may precipitate bronchospasm in those",
+      "sha256": "4527fc8bcdcc33fb7e58ecdf7f712738c267a0bc1e80d4bb50b5a1dd7eb6a2d9"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/opening@cb694e7cb3afe51016b81543fda1187ac8cdfc3dc8ae726853ecd2f976871906": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Aspirin may precipitate bronchospasm in those",
+      "sha256": "4527fc8bcdcc33fb7e58ecdf7f712738c267a0bc1e80d4bb50b5a1dd7eb6a2d9"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/0@64823aa4e1763fb24b26ad48616d399d1c35d945ef29033932cac389efc2233f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Cases that require more than a",
+      "sha256": "0e41d14aa2dda553332cea9e3b994676b18210cf1f04d038d51ddb9611f86555"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/0@a67aebe68878e7bd1bbd5acc351db71cd42c12681e6e5e74081656960df7101e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Drugs Beta blockers may trigger bronchospasm",
+      "sha256": "a201e40c896c84e27f07aada039277a9d5a9a746fd3d7a0e9c1a05ee5021c595"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/1@64b889364ee77d143cb91e2330adddd0c49ff8839ff30b697fd0394d022b782c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Angiotensin-converting enzyme ACE inhibitors and to",
+      "sha256": "8be4f9f7bb8a7d3a69dc77b1f27b68865ed5ac4636a2318d8d4a60cc4e548b20"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/1@f5c645864a9c82aeb6a438a3b4e80c14e1ec9f4856d317b124459b9129c6a87b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Angiotensin-converting enzyme ACE inhibitors and to",
+      "sha256": "8be4f9f7bb8a7d3a69dc77b1f27b68865ed5ac4636a2318d8d4a60cc4e548b20"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/2@2f44f8113df2e28049c9e8c2a7624147e14aa2c1f303c768d593dc121301784d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "In some cases elimination of these",
+      "sha256": "ce625e202daffa9210c7ac0586a48cca92c409391ba7ba38f9c9c027a523c954"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/2@3b34bf79cbbd5a22424929e4041febfa5bb322fbc5e42bacb9429b02b200f4e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Aspirin may precipitate bronchospasm in those",
+      "sha256": "4527fc8bcdcc33fb7e58ecdf7f712738c267a0bc1e80d4bb50b5a1dd7eb6a2d9"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/3@36629dd54524841b81aa1002e96384c1b196061fe335298ee2d254d917480d5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2222",
+      "firstSix": "Cases that require more than a",
+      "sha256": "0e41d14aa2dda553332cea9e3b994676b18210cf1f04d038d51ddb9611f86555"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/option/3@97d21bbe8aaf4e42c071e2312bc9c397de4f92b65a9ed11305193bbf029aa3bd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "In some cases elimination of these",
+      "sha256": "ce625e202daffa9210c7ac0586a48cca92c409391ba7ba38f9c9c027a523c954"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/trap@0c26d7c3d60c8eedec8f890c8601f26556f16b8c098c1d6912b7c6c4ce4fae70": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Drugs Beta blockers may trigger bronchospasm",
+      "sha256": "a201e40c896c84e27f07aada039277a9d5a9a746fd3d7a0e9c1a05ee5021c595"
+    },
+    "question/mcq-1c23d27f4b8e2bff3f7c1cfd/trap@6fcad2cf43c2677b7d54222e2cf196518b94b6c885e3a00ab5244910e82a13af": {
+      "source": "Harrison 22e",
+      "locator": "p. 2221",
+      "firstSix": "Drugs Beta blockers may trigger bronchospasm",
+      "sha256": "a201e40c896c84e27f07aada039277a9d5a9a746fd3d7a0e9c1a05ee5021c595"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/opening@1ad5657ba3b50e16d01be3a340248b8eb46806dddf6285c3e5cd089fb9e46a1b": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/opening@570ed17806b273057618e397cc6d5efd2292d17610b09b07f7c0fcff1b4d670c": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/0@4afe4682bfb0b393a252562d1c5198445e5ced72271ce20ee8ca768655d98419": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/0@d3cd9d6e00161fc1ff9691bfddce5aa3802825ffa8c0a04cf17a672daf0ffda5": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/1@4b71ed9fcda50e7697edd76538480fdd98678ce975c2a1359b80989ea05fe78c": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "vascular receptors Cardiac Left heart failure",
+      "sha256": "0c199b8a426a8a27e8d2344644e90b26ec5cae56269d3cda1453e1da28a8b6ef"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/1@d0a1581ed6c3c70084d65b30e78d861639b1645fcd814e04aa0f5bee424f3c87": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "vascular receptors Cardiac Left heart failure",
+      "sha256": "0c199b8a426a8a27e8d2344644e90b26ec5cae56269d3cda1453e1da28a8b6ef"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/2@196e8ff06bd9c7eb85ebcaeb2961f5bb2221ef2a663bda7d75ea09311d837d38": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "TABLE 39-2 Differential Diagnosis of Disease",
+      "sha256": "dfbd1d7a8a92c7edce90feb9554574ca4645fa178c631a0d89c5935daefa9076"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/2@6471488d80fc1bc6441f4de1902b9ae76d06792eaf570b99c6cc967fd83a32e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "TABLE 39-2 Differential Diagnosis of Disease",
+      "sha256": "dfbd1d7a8a92c7edce90feb9554574ca4645fa178c631a0d89c5935daefa9076"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/3@372e758da7bfa156494011a7357b24e9f56f85ee7142c7cc62d97e4043a99cf7": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/option/3@b9150f548316a69a3aafa4d3397a1fe522d95e54af64eaf60e116285b928bf7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "to get a deep crackles clubbing",
+      "sha256": "e7e64b253e5b2e167cd1c61623a364d55d8a4ed13513f0a890c517c600aea001"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/trap@051bb4ed31dff84513b415626c0fdea1a71431080b7937337bd52f32bdd62d5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "vascular receptors Cardiac Left heart failure",
+      "sha256": "0c199b8a426a8a27e8d2344644e90b26ec5cae56269d3cda1453e1da28a8b6ef"
+    },
+    "question/mcq-1d8966037feba8a6988f41ef/trap@5a4ef149c1fc3f95137adafedc3d6e80d486b1d26672c37f546eb788c1110c85": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "vascular receptors Cardiac Left heart failure",
+      "sha256": "0c199b8a426a8a27e8d2344644e90b26ec5cae56269d3cda1453e1da28a8b6ef"
+    },
+    "question/mcq-22d40531496157bf89367a14/opening@bd203acb4303d6a60aade6f5c414c4bfc58865d4edf65e2d114723fdd499e7f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is suggested by dem",
+      "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/0@715c28f3ded6679e9aedbb5dd92594a4b262d2fe10648f35a1974076f63f2196": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is suggested by dem",
+      "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/0@be2842e56ab66ae99cf964cff6d5b45edd60e63d317a76c7f6b2635521870ba8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The pleural fluid is exudative and",
+      "sha256": "893807ca0f899636302b076bfe9bd00443ac7593b9f47fc035bf332d9f46414f"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/1@3f543c9ad4ffb7ae0902cb665bd1fba9ab3385a41ae81d93aea747ef098891a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/1@727c1b490ffddba1fcea6f4f4aed4cf99ed4de0e3e18d9cfbd5acac4aa12780a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Hemothorax When a diagnostic thoracentesis reveals",
+      "sha256": "1e25c2c90b88afae1f0eb2fbb291eb006e33a616b854f4f2430433bd4f9e39d9"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/2@31aed72c01f11590b53c87d05df6937cd318fe06188219f5997c59c1a1e77504": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/2@f50f248d3d403f0344b7bcf41e36d1eac33f15c080752acdce6653f72d7aa20b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/3@2db221860f7c523b55c0dcb6f04a227a5eada5cbf67b9d5e781dc75aca28d9d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Key features of some of these",
+      "sha256": "7181bd453c5fabcf5a754d1ad5b8e472acdc11a47ef29545ed3ac14ea9ea05bc"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/3@37ba1faff4cfa1681d64333eb42fd5b831a1345586cf314ad35eb4712f470180": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Key features of some of these",
+      "sha256": "7181bd453c5fabcf5a754d1ad5b8e472acdc11a47ef29545ed3ac14ea9ea05bc"
+    },
+    "question/mcq-22d40531496157bf89367a14/trap@ce43e81854f872f3de8b6702f8000b3b5e274d339234b8fc6ce9fe19100a6a8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Key features of some of these",
+      "sha256": "7181bd453c5fabcf5a754d1ad5b8e472acdc11a47ef29545ed3ac14ea9ea05bc"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/opening@398b906e3a7e07db3c3dee938b2ccc5e538546249a8ff5a62a64b49277160482": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "This uncommon condition is characterized by",
+      "sha256": "dd51e4aa2ffcb816ae3ce9f99dc652db09175ca9f1af445ecba69539ee4d6107"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/0@8d3f231d15b0b528284c81c93724a6491c21d0fe5cbdc663808fc0f65ac318b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "This uncommon condition is characterized by",
+      "sha256": "dd51e4aa2ffcb816ae3ce9f99dc652db09175ca9f1af445ecba69539ee4d6107"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/0@a71ba4a0ea1827b9d05ad19192cf31efa0709aeef61c8344a5c5d2d1dcad6428": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "This uncommon condition is characterized by",
+      "sha256": "dd51e4aa2ffcb816ae3ce9f99dc652db09175ca9f1af445ecba69539ee4d6107"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/1@3e7e14f371ecc9df50c21025d6ceccb8d3c14e250d7c2cc9fb1b64c8684db77a": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Retrosternal burning after meals or on",
+      "sha256": "1a9d1cd6de3cd4bf8c04b7a845e6ea281500528041fb8203db82c5dc4d4d19f9"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/1@66ce8dc48dc2363c44ef6dde748eebf4f2ab2905fb31d82f91f6ef9a87afa648": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Retrosternal burning after meals or on",
+      "sha256": "1a9d1cd6de3cd4bf8c04b7a845e6ea281500528041fb8203db82c5dc4d4d19f9"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/2@d38489b82a0d1d1e1689aacfe41aafe71501322b66f3fe83732f89176b74912e": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Therapy for postnasal drainage depends on",
+      "sha256": "1cd4a171261afa4f01ac069165c3c35118d470147910968665d82b915023bcfb"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/2@e65b4483191b4680b5ac8152fee4f07396f4a6fe5fb776cfa810f458df99cc05": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Therapy for postnasal drainage depends on",
+      "sha256": "1cd4a171261afa4f01ac069165c3c35118d470147910968665d82b915023bcfb"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/3@b273609a265d9cfdd1a83aba63eb0cfbd0f026510e5f8e0c288ab2168cb04d90": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Therapy for postnasal drainage depends on",
+      "sha256": "1cd4a171261afa4f01ac069165c3c35118d470147910968665d82b915023bcfb"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/option/3@c0ae216a17a27fbdea6193cc4bd91f7471e576aaaae6bce4ca508b32f2f14e4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Historical clues suggesting this etiology include",
+      "sha256": "77849083d8ebb98651bb8a36fda63753acb8aae16b23b1da03132ed81a4686c4"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/trap@aeb8b68504a8313c46e9f85acdf683d47fa4bf768251f21100448e762547f3cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "This uncommon condition is characterized by",
+      "sha256": "dd51e4aa2ffcb816ae3ce9f99dc652db09175ca9f1af445ecba69539ee4d6107"
+    },
+    "question/mcq-5758d555a7c81015a0f4ab53/trap@bc5ecd1ea4d31dba2d8144b237a7d5cf79ef56af4c8bc1644c5961d14f9f62b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Therapy for postnasal drainage depends on",
+      "sha256": "1cd4a171261afa4f01ac069165c3c35118d470147910968665d82b915023bcfb"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/opening@10c4f48e1b8d408e9a55f62fd7b0d2b80910dacc510e134edbd72c8fe156b50f": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "Often in these conditions the mucous",
+      "sha256": "c3b5e6f6e33dc20a627a90dd3bcf842f18f770eb325d210cd9f249138fbada59"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/opening@188e4ff53465d296ae649f88d6e0aa8b07161fd6fc51a210adf35848c3fdc140": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "Often in these conditions the mucous",
+      "sha256": "c3b5e6f6e33dc20a627a90dd3bcf842f18f770eb325d210cd9f249138fbada59"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/0@6cc11747ed180ab419ee943fb12259493ca60d4aea40bd0ec50d16405c9fac5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In central cyanosis the Sao is",
+      "sha256": "784c234da7606e9afe2c46051c9c905ff6500716c39b7a0a0d637da455c3d32a"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/0@b66122799db6bcca7c6c85d3d530826d2133e4a094a3dc5657bcca407de23e48": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "Peripheral cyanosis is due to a",
+      "sha256": "3de89f1e061f8b8a5f862c6f09884489cbcbb68da7c4b156a757f6fdece06939"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/1@19a69909a619832e9db3885fa444571aa9e502ad79f7911bb56af7bb4c2cc668": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In the latter situation secondary polycythemia",
+      "sha256": "f82cec4e737371f456bbfab27bfc067aeebf78145ffc1ac57b1d84fedf359716"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/1@d1cda10718c38e06cba85876fabca8f1b7a591cfb6798ec55dc7f450e76669f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 279",
+      "firstSix": "In contrast peripheral cyanosis or acutely",
+      "sha256": "d8399dcd6b477becdbbd484dd2e1597760a16752de8319f80b1b41a60a91023b"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/2@386845b3c9e4d1b78ed15e440412ab0cd37ff4171985fbf3a3cd0613ee1c2182": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "Often in these conditions the mucous",
+      "sha256": "c3b5e6f6e33dc20a627a90dd3bcf842f18f770eb325d210cd9f249138fbada59"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/2@8cb5fa31176b05799f8521480407656adffcae04c55cb6ea17108896a3539d68": {
+      "source": "Harrison 22e",
+      "locator": "p. 279",
+      "firstSix": "Massage or gentle warming of a",
+      "sha256": "d9b61a2e1a4fa78bb6a680f6e17cee57e753bf7270dd4aba5a2b3ba99d6dcaff"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/3@8161016ee0285875f84e35f0a3971c76e01758413a09df37fdbd4d1751738535": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In central cyanosis the Sao is",
+      "sha256": "784c234da7606e9afe2c46051c9c905ff6500716c39b7a0a0d637da455c3d32a"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/option/3@89e89e369ae1631355a1c331c1971db7a527f5f2d1de14f8bf9b3cbca0a8a576": {
+      "source": "Harrison 22e",
+      "locator": "p. 279",
+      "firstSix": "Although they are uncommon causes of",
+      "sha256": "0d01dc52875c756451744b6cdc61c3f6f0c1597f985f05b4f5883e0bdb6261a5"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/trap@02b389313d5e4c1e3fd3c008cadd9579522c94652257ba0a8e3ac2ad44d36d94": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In central cyanosis the Sao is",
+      "sha256": "784c234da7606e9afe2c46051c9c905ff6500716c39b7a0a0d637da455c3d32a"
+    },
+    "question/mcq-6a7cdee7cdc1c77665b63703/trap@4d46d96df0c686e12074a0a1a8f2b1ef58aa7e71d03ae02e15cb3ecf0a31c1ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "Peripheral cyanosis is due to a",
+      "sha256": "3de89f1e061f8b8a5f862c6f09884489cbcbb68da7c4b156a757f6fdece06939"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/opening@90310b018b9d45d07a81ca3c882aac6dfe3e123592f69a502f671fe420c8f09b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "A primary spontaneous pneumothorax occurs in",
+      "sha256": "3c558a6365f4ac961fded9644ff059af5408a3fc2556e938754ba32e6c1e97a2"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/opening@ea71d8f7e7c2aa64cc7f74977515bbd2af8634f40e12c1509edd8d7fbcf2072a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Secondary Pneumothorax Most secondary pneumothoraces are",
+      "sha256": "02ed9ba94c97ded79cf1716293ff5ba1303d96d1b5b41cef07b8c0be1664266b"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/0@6010567ca086e3516d91816e565b28ee04d879f76f71b04d4594c0102ab05640": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Pneumothorax in patients with lung disease",
+      "sha256": "d9d019c339b48d64f2f53a0052ea9ce4a2fbe53c05eedebb7adb1664c27f0eea"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/0@95a7956e1027d28130b74399d97e0d36039ec3bb208a5bd7bf4731a4186a0a70": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Conservative management with careful observation can",
+      "sha256": "bf9b0014be688c08b9b7847a0dd771e7eab40b85ef761df1abc52c69b11f5674"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/1@e164eb2a6dfb1ece55dd6391d8f80ede4e3c384830e41fa13dfb1c94a1f0749c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/1@ef5d8ee28186de77ed396fe0fbcec531f1d55b20f19993cfc88f8892d13b9a5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/2@0a2d012f2bfd861de124d0a099714ee719b748697f3e3d49ab7decc1c07e5213": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Most can be managed with supplemental",
+      "sha256": "a69c6d950ffe2aba6fee66745b3ec1ee08bd8b632a44eb8f2350a494a4cb1c9a"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/2@331c10aa64ec82fc6690eeacff382071f264bfbecddad2f47930ae3053550b99": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Otherwise the initial recommended treatment is",
+      "sha256": "b2bcb57e8835c87bf5529ee23db7e77b87384d8e6940c86c482369e2b30b3a87"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/3@1f4b0d0da0f3446655f029c8e36a14bcbdc032c927422ef19dc1e8f2bf2177a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Most can be managed with supplemental",
+      "sha256": "a69c6d950ffe2aba6fee66745b3ec1ee08bd8b632a44eb8f2350a494a4cb1c9a"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/option/3@4e99d0d762a2f488a2480ea78c26be8a189c1838c547dee40a4855ea001a1938": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-74d5abdbdc2870e7b90b008e/trap@73535c6176cdb4f13aeae4fc0ac9d2aeee43f6a0b392ce2778aeee00c6ecd480": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-787f52371077df54ff5b1922/opening@f22bed640b0921753dfe181649a45deb3cedeb69e4262c6d032095ae5c51c3ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Patients who fail to respond to",
+      "sha256": "7f6864ae50fbe21f88e473ceac71cf19afc19c8b9d936918b4e34f7974cc2fe9"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/0@c6791eb00bc0a2ab1368ad593bcc3666a56ba684ec66990018ee03e9f80ac653": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Purulent-appearing sputum should be sent for",
+      "sha256": "53968554d9a167e1d0a6fedc97efdf4198f04dc726cd89b1de920fb97fe0030e"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/0@d8e74aaaf072ebec78ec0b69a510f89b390b1b62c7a6fb4b244c567b181affec": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Purulent-appearing sputum should be sent for",
+      "sha256": "53968554d9a167e1d0a6fedc97efdf4198f04dc726cd89b1de920fb97fe0030e"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/1@2a7cbc494b31bf26ada2366f857df85173f9d299ea267167ce89c0da547c6255": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Cough variant asthma typically responds well",
+      "sha256": "35e946d5d1f640a6f0abcd5347fa1b95ab0b260f7e30ada5c6617a94af9395e2"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/1@6e04b9b50f8042f52569b0f456c456372100cfab2259860db116e7a1202343d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "This uncommon condition is characterized by",
+      "sha256": "dd51e4aa2ffcb816ae3ce9f99dc652db09175ca9f1af445ecba69539ee4d6107"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/2@4f0ecb5967e0c505142185457609b35c478ed059de78746c1e7f8acb90ac07e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Patients who fail to respond to",
+      "sha256": "7f6864ae50fbe21f88e473ceac71cf19afc19c8b9d936918b4e34f7974cc2fe9"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/2@947bb4883008b07a7565d819e64ad24cd1947f983d03b11114f757c7c55b5563": {
+      "source": "Harrison 22e",
+      "locator": "p. 274",
+      "firstSix": "Diseases causing cough that may be",
+      "sha256": "4eb1c78f743397f872c5805362825b74ce51cc3fa6fad3c959a35c586e2a2c14"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/3@d081795bed245b809c61ed04356019d110e2cb96ae673bfb51fc5435f581dbb7": {
+      "source": "Harrison 22e",
+      "locator": "p. 274",
+      "firstSix": "On the other hand patients with",
+      "sha256": "770eea12374250eec9c9c481e5971f03c439d3b5b2df58e34392d4ce24dce399"
+    },
+    "question/mcq-787f52371077df54ff5b1922/option/3@f0857525f735737e85ea377fead08d456908f43781a306cf839a2d1e6cafd515": {
+      "source": "Harrison 22e",
+      "locator": "p. 274",
+      "firstSix": "On the other hand patients with",
+      "sha256": "770eea12374250eec9c9c481e5971f03c439d3b5b2df58e34392d4ce24dce399"
+    },
+    "question/mcq-787f52371077df54ff5b1922/trap@2ff2d7f59decb737612e7cd1d08271c2d2d7d4ec3e9f2386067c175603390052": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Patients who fail to respond to",
+      "sha256": "7f6864ae50fbe21f88e473ceac71cf19afc19c8b9d936918b4e34f7974cc2fe9"
+    },
+    "question/mcq-787f52371077df54ff5b1922/trap@6aa9cfc330efc78c65fc141cb6a7dc353188b63c46b7a0bd9b647d0dbe6d9ff6": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Cough variant asthma typically responds well",
+      "sha256": "35e946d5d1f640a6f0abcd5347fa1b95ab0b260f7e30ada5c6617a94af9395e2"
+    },
+    "question/mcq-81b883a0402de08b40180cef/opening@d000c7e4458aa615fafb3453fc6634a0fa537deea9647f2f67475e5633fb786f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/opening@e0366d81489a8a363a7d28529d6de469464abeca726e75242c5cb63f8a395580": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/0@577796daaebd683498118f0d58224c55415be8ff71449fa4a1448906f6ee0979": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/0@f98e7d4274d81e7a25ca9a133534d37f61f181988b206ef47462ae36bba0489f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/1@1b47af852e4019f5b0356c468a011beca3896f533bc2b68732dcc6e31eb55feb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/1@f4142a6cc6e2f6f7e2b7de71822abea282cdafa3ed27cfcb61062ab47493dae3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "If no ARDS risk factor is",
+      "sha256": "11afbe8f8bb35ac8e8bb16ae0f891dfaeaef32dc5e60f51c6daa0bba4465c860"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/2@731b7aafc5d0e05a6ba13829bad937992cfb5893fb766da3e59bd75bd3334fc5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/2@b1e70785ce008daf535efcaf96c439458dc78a3d84f5fcede2f25a46ac5be712": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/3@326c5e61bb8093cbf68bf7ea806d75e3f301a06353c0f1fa33cd64354dccd530": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "If no ARDS risk factor is",
+      "sha256": "11afbe8f8bb35ac8e8bb16ae0f891dfaeaef32dc5e60f51c6daa0bba4465c860"
+    },
+    "question/mcq-81b883a0402de08b40180cef/option/3@91c2e8b601cbfbaafcbd93633a1f8e49b68af8594e1c5c86c11802bea3ef279a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "If no ARDS risk factor is",
+      "sha256": "11afbe8f8bb35ac8e8bb16ae0f891dfaeaef32dc5e60f51c6daa0bba4465c860"
+    },
+    "question/mcq-81b883a0402de08b40180cef/trap@0ce9640770ffa7691da8f5061560ff035dbfa2f6869869e4afaeed153e91666f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2300",
+      "firstSix": "TABLE 312-2 Diagnostic Criteria for ARDS",
+      "sha256": "6b0877acefa27a458a20f534b625574999431189f34120c6271ec36d0b1895d1"
+    },
+    "question/mcq-81e07138776f0585dff58baf/opening@111b27207ce4dbb723fe4b65e8bf90d6a442fc92c01064212f211a0a2f8779e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-81e07138776f0585dff58baf/opening@212ef78ef0db0e43d44bbb3f6a9a7131036e1ed4045cd701d9aa14f7f1cdfbc3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Patients with chylothorax and no obvious",
+      "sha256": "e14468f7bc8a50e05eb7523e9ac4de3400a224510b7261fd23c734a095f9eff3"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/0@22755b3b3fa848f35000fe586a0504b1cc6bdd8fd10e16557140ca9ae9678a89": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Patients with chylothorax and no obvious",
+      "sha256": "e14468f7bc8a50e05eb7523e9ac4de3400a224510b7261fd23c734a095f9eff3"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/0@40b967c73e01ffef6ae9943528a2b4d82d0c62fc9230f29f5efc70b655fa679e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/1@8649c1f8f0af803837ba6c4ba8d8153ecca8986085d378a852f33da962f5b9d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The most common cause of chylothorax",
+      "sha256": "64d5d9962e897a055ecb063967eb683766ce739a755f4beec35151b049b06fc9"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/1@c8ea2ec2c63504cb78a50e48f9844845bc77465edef2f0289fd378b44b47d0ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Key features of some of these",
+      "sha256": "7181bd453c5fabcf5a754d1ad5b8e472acdc11a47ef29545ed3ac14ea9ea05bc"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/2@799af53e5f2bdbd874e3551d8711925b6b8e57d4903965a9efee39fea67a28c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Patients with tuberculous pleuritis present with",
+      "sha256": "e2805451dbec958aaf6bc34e7971d2f4774321a74e550036d594d057e099c15d"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/2@f445c8debe70039c28a22ec294b62f2e569a5a0262b5ff1f65243c71725eba99": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The pleural fluid is exudative and",
+      "sha256": "893807ca0f899636302b076bfe9bd00443ac7593b9f47fc035bf332d9f46414f"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/3@40c14d4e416d43b141a69a5d530573dfb90e3561cd33e839f66f5a53fe0a9e97": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-81e07138776f0585dff58baf/option/3@9e32eaf0d992f2293dc7cc9de2c1bb38ff5cf7a6b5fbd7bfa82fdaebb85c710a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Hemothorax When a diagnostic thoracentesis reveals",
+      "sha256": "1e25c2c90b88afae1f0eb2fbb291eb006e33a616b854f4f2430433bd4f9e39d9"
+    },
+    "question/mcq-81e07138776f0585dff58baf/trap@45ff049475e874b52ead7dfd047b66582ed421ea42f8ab15038ad5a819b37aad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is suggested by dem",
+      "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
+    },
+    "question/mcq-81e07138776f0585dff58baf/trap@b042227403116c5580dcb1f22838825319714869748d2fed2b83ba236bca7a02": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/opening@89755a110b4fda145a9f03caabf4dcd29905bfb11d759e540033c6aed9a0b707": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Alternatively if the heart rate is",
+      "sha256": "c144efd8c0aea2b92fea6b13d9bc30e449b87c372d466f3b4af2f27b91c6e5e3"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/opening@9c5901e057445e61b56f74f304672e777f7bcf4533bb23bb82c9c8ccfd6bb8dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Alternatively if the heart rate is",
+      "sha256": "c144efd8c0aea2b92fea6b13d9bc30e449b87c372d466f3b4af2f27b91c6e5e3"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/0@e0c26589f1af18fc12dd49bf75322929dc373c4232c42b7000a1bc535c022733": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "If at peak exercise the patient",
+      "sha256": "9a02acae639352f5d55082592e44db687859204eb6bce860c31e638e9fe10b4b"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/1@bcc9b224b99ebcd0e5f27d8abff1d5ad3c57f1f6afdb4aaba325c712abfe6516": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Alternatively if the heart rate is",
+      "sha256": "c144efd8c0aea2b92fea6b13d9bc30e449b87c372d466f3b4af2f27b91c6e5e3"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/2@17894261efb5781e2e07255fd8dfdf9d0ca7bdd771c6c1d68225207303a429a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additionally a CPET may also help",
+      "sha256": "b6d47f654413dec8ffdd6591a5202578cc0f389a7d7231f3692b84ae16d119c2"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/2@7950ba50b3bebea92a381b40aec89e55c18e303a88553abf68256871bd2ac53f": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additionally a CPET may also help",
+      "sha256": "b6d47f654413dec8ffdd6591a5202578cc0f389a7d7231f3692b84ae16d119c2"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/3@58d71ddc7816fda181c18f7599812b9850a1cb2374576cb7277ce3738db54804": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additionally a CPET may also help",
+      "sha256": "b6d47f654413dec8ffdd6591a5202578cc0f389a7d7231f3692b84ae16d119c2"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/option/3@7950ba50b3bebea92a381b40aec89e55c18e303a88553abf68256871bd2ac53f": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additionally a CPET may also help",
+      "sha256": "b6d47f654413dec8ffdd6591a5202578cc0f389a7d7231f3692b84ae16d119c2"
+    },
+    "question/mcq-89fd00845ab6bb2bf4850dca/trap@2a22252062f84a5d455384e6bcdcc959c617c262580f8efdae2f709ff01c4f8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Alternatively if the heart rate is",
+      "sha256": "c144efd8c0aea2b92fea6b13d9bc30e449b87c372d466f3b4af2f27b91c6e5e3"
+    },
+    "question/mcq-9397f494e81edef59d01df26/opening@34687b8f9d5c430c2d77152a61606f6c4fc0e7562ae3e7ef155b278dc91aefa2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/opening@b5e889323efccc758d84a4d959da774545ad66a5658b445f2275aa335c5bc82c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/0@55595a67d86991ac794b4fffee35a3bfbecfb90fa113f281b83981763222ae93": {
+      "source": "Harrison 22e",
+      "locator": "p. 2189",
+      "firstSix": "Cardiopulmonary exercise testing CPET may differentiate",
+      "sha256": "5c8649e92ef9d10b4055ccd582ee644917ea35098e512b94ca62d8dc181552b0"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/0@fa94cf9154d23cfa918a43db101b85ae6b68f4172f6d9e99ef2802b98303a2f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/1@bfd37aa68c22da08ff98029cf42f95cd851027627a6653ab633aa2512d634741": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/1@d73228bc1942cf3d999531d0d5fec9b972a8fe460f309346ca44f9eafaeb90c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "SLEEP STUDIES Nocturnal desaturation is a",
+      "sha256": "4b948bf299d47d53a9f5dcc52bce1354e83b1b03ca8b79171c23c80c94faa97f"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/2@6520fde63d8ceca74bcf4d21f34953180b6a63379b72944b325505c61f9cb154": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Ventilation-perfusion V/Q scanning is still the",
+      "sha256": "77eeea3c0d0931cdaeb1a6e7e4580e11936710985213d9f918e3f77c2ea5aad8"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/2@dd20d223cfb604c4f121fcc9a42e010ccac3483a8bfb9e74b89488646f7beb69": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/3@c43cece633b87d68ae93ec3fcc875a496e1609c73e404c44043ff61040d7fa0a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2189",
+      "firstSix": "Additional tests focusing on functional capacity",
+      "sha256": "44901207549126391118110b70d27a8b165543b0cc110c98738e03eac93c1fb4"
+    },
+    "question/mcq-9397f494e81edef59d01df26/option/3@d063750b9df13920f16e6431c861d02303dbe7b79280c2d69f9c779cabebe0f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2189",
+      "firstSix": "Additional tests focusing on functional capacity",
+      "sha256": "44901207549126391118110b70d27a8b165543b0cc110c98738e03eac93c1fb4"
+    },
+    "question/mcq-9397f494e81edef59d01df26/trap@472dfb5eb70aaf4975e10eaa8f4d27136e54f43cc9d733563992f09b101f178a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Diagnosing PH is achieved by right",
+      "sha256": "90d6bb6a46c51137d174903dc932df4ad92b6b8e92cd138bb7db1bf9462ca04d"
+    },
+    "question/mcq-9397f494e81edef59d01df26/trap@6b311ce1675809c2ee86836c8930f85e4d35922454c75740ab93097b062484e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Ventilation-perfusion V/Q scanning is still the",
+      "sha256": "77eeea3c0d0931cdaeb1a6e7e4580e11936710985213d9f918e3f77c2ea5aad8"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/opening@018d7e8e477cf267d4133d0c8c2182c0e34405e0d4ff3a5238da0233bcaafbbb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Effusion Secondary to Pulmonary Embolism The",
+      "sha256": "7646ffef25e8ad714813ce961d20164aa6fa2bb71a21f0abd4db0f3ed1855d20"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/0@308fdcd13151208a67693ab5e52061c69070b22d18d97b9523b11668eaf3715b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Patients with tuberculous pleuritis present with",
+      "sha256": "e2805451dbec958aaf6bc34e7971d2f4774321a74e550036d594d057e099c15d"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/0@c6346cd13b4f7b051ff1479988b9c6d0122520d4f78422afd68bcda45e451111": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is suggested by dem",
+      "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/1@544131d0fdc0d87ab640e5101ebbd073581fd2afe9f0bb4d9e4479adeda8972b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/1@d3ea1610cb4d8608ed409edc98e396af2bd6adba1a64cae3c92fbe266456f2c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/2@648f04395910927dfe62539b1de3bdb20d1ecbf628416b7096ee7f727c4f0b84": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Effusion Secondary to Pulmonary Embolism The",
+      "sha256": "7646ffef25e8ad714813ce961d20164aa6fa2bb71a21f0abd4db0f3ed1855d20"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/2@83b3c0cbee1ef87add88234c73c85cadd4cdeb64679d6ed60ce397a0d86b8de2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is established most often",
+      "sha256": "d93530d53eb3c0830a41ec20c3fcede9240e0441ce037f19aff8fa59d1216e76"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/3@01485eb92d6253d2065946bccead022b2045e566cbed9cfcb0cc00a91126424c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The chest radiograph reveals a pleural",
+      "sha256": "b1940c2665ad66e20d790dbca5141840977bcb5c36450697c5dfeeda5a45a96f"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/3@291098964040f341ae2743ba26ad9bde0f480121f12a27882df1de23dfb12fd0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is usually established with",
+      "sha256": "e8788b7e7ba053417ed4cb0e8d2dd9feb968dc030b9999f1aadd1f8487e735d8"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/trap@5cd892feb9bd5706aa2eef01566b9c0908fa6f70d83f26afc187b0ed58853ed4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is suggested by dem",
+      "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/trap@b3983f30670d57706856ba5f0d7d93888c9b6de70c30c74724305b26abb427b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Effusion Secondary to Pulmonary Embolism The",
+      "sha256": "7646ffef25e8ad714813ce961d20164aa6fa2bb71a21f0abd4db0f3ed1855d20"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/opening@119ce7e741c3a9905d59801e76bac17a468fd9448ae23491a9c32fa19cf5833a": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "In virtually all instances evaluation of",
+      "sha256": "4d0bed172f68d25a854ac00eceb843eca58dabc96b4d22da798e81ba67a80fdd"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/opening@e64808fdf4fea7386b21aaff28a48e55c4d652ec75d5ed53845e897815ef1a81": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Chronic cough 8 weeks may be",
+      "sha256": "784a308df014bbb49f478c10647ae33811648fc0ce3c14406024b48ab2c08ec0"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/0@8777b7a878730b96b8e7555255de00bf561e58c33191c2731a5d73e006428719": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Subacute cough 3-8 weeks in duration",
+      "sha256": "eb5eee5ef2aded02d27b37d65faa9f8d61ece50c66698dff60ffaa31806c9fab"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/0@989b54b27e38e63f52b4d85b4f939ae3c57a2fb6026c260c314ee3ea080083c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Subacute cough 3-8 weeks in duration",
+      "sha256": "eb5eee5ef2aded02d27b37d65faa9f8d61ece50c66698dff60ffaa31806c9fab"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/1@907bf10a3b3fda7b7a271529ec2f4f3d155b71efd16cc846a595771cba3b54c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Subacute cough 3-8 weeks in duration",
+      "sha256": "eb5eee5ef2aded02d27b37d65faa9f8d61ece50c66698dff60ffaa31806c9fab"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/1@91f98e36a0ea7f748c297918c1337bfe08739e37ae55a02b2f02f2dd89c50c6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Chronic cough 8 weeks may be",
+      "sha256": "784a308df014bbb49f478c10647ae33811648fc0ce3c14406024b48ab2c08ec0"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/2@6ce83a0d9b873bb50e902f21515315440543cec623ffb13c905a96ee19b0c660": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Patients who fail to respond to",
+      "sha256": "7f6864ae50fbe21f88e473ceac71cf19afc19c8b9d936918b4e34f7974cc2fe9"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/2@a3de4155127dfb4ae4f57ef57b3b21ce4403697fb7f5a67ff28d0861aee13d80": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Patients who fail to respond to",
+      "sha256": "7f6864ae50fbe21f88e473ceac71cf19afc19c8b9d936918b4e34f7974cc2fe9"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/3@360e7907d60ad8f28b9cd56afb5ce629c7fc7abb00085a9a2e44438c6a4405f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Cough due to asthma in the",
+      "sha256": "872b59567b1ac42393e92f4fb7005c1233efc10223afca962cb38e6ba941771a"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/option/3@ce3b35cb71d43b496d98d05fbb5b35a6cc5e52b3e7f522f1d0f9686303bcd53e": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/trap@1be45ca027af8cc65dd6d5c73f288b118d98c36aa74d9a266128b9f43fc91bd7": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Subacute cough 3-8 weeks in duration",
+      "sha256": "eb5eee5ef2aded02d27b37d65faa9f8d61ece50c66698dff60ffaa31806c9fab"
+    },
+    "question/mcq-aebf4d4773771675dbb56f5c/trap@ef21b3c69b658cbf7d75656ffbc51365276626cd6046d899388a1dd707fd5d5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 272",
+      "firstSix": "Chronic cough 8 weeks may be",
+      "sha256": "784a308df014bbb49f478c10647ae33811648fc0ce3c14406024b48ab2c08ec0"
+    },
+    "question/mcq-b147616849c0ce528eec5013/opening@26e0af6fdf5b9be03b10536492921b0c064c8af1df22820e3d50bfda2781697e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/0@6576e40fe551abf1dc58a5dc4db9d8932cce8a677841698a67f636bbd23f0604": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/0@b0f2f21324c0550d5508691abff83061b072fa77b84d8aba6282bf1d35b1cac2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/1@4c132fa7ca6ea2db54e77edfbe38ad476bd84e9a2b0d4edd9b29316e089e77c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Flows remain normal as does the",
+      "sha256": "23960dab43e72d4363ef0d5fbcdde34773d51f54b5e2447bfd75f2133508a016"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/1@957e947104133cc363a483838bb6ce010d575ef7c7e9020fb44c556b90891eb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "unless obstructive sleep apnea which often",
+      "sha256": "924e6079c4651300fb633e2a513a59b2b29a2b62b014d91db8fe01c771a0e917"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/2@49f8c785018e56db2700340fb20939f9a8916063dea3ff3c219e816bebd8379c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2203",
+      "firstSix": "Conversely in emphysema lung recoil pressure",
+      "sha256": "416ef22fb49ebdb88b40d599f76e1abcebdc941e62fb2f1a40f61fd3bc82cd07"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/2@6acc93e47c64ec3d1f32c6b4796bba283743b1a0bb36edaa7694de27958dbe54": {
+      "source": "Harrison 22e",
+      "locator": "p. 2203",
+      "firstSix": "Conversely in emphysema lung recoil pressure",
+      "sha256": "416ef22fb49ebdb88b40d599f76e1abcebdc941e62fb2f1a40f61fd3bc82cd07"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/3@073b47c25a216d327a799376c496c524d867987a6b53824f65375f795cab9327": {
+      "source": "Harrison 22e",
+      "locator": "p. 2204",
+      "firstSix": "With repetition of incomplete exhalations of",
+      "sha256": "dc202c1c94fc0e08b68bfc0f5e1328e899500ad5ea9b45db504dae736d9e2368"
+    },
+    "question/mcq-b147616849c0ce528eec5013/option/3@298dee884d8a0988c1d52e6fef64e31b679d8c444c4ad921b7b4a149954fadaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2204",
+      "firstSix": "With repetition of incomplete exhalations of",
+      "sha256": "dc202c1c94fc0e08b68bfc0f5e1328e899500ad5ea9b45db504dae736d9e2368"
+    },
+    "question/mcq-b147616849c0ce528eec5013/trap@23855ccbfab3c3a06e1daac5af6063fe5d9cf96c03bf34cd53ce34b2ffe76824": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "In moderate obesity the outward recoil",
+      "sha256": "8af25c6e145995e23526b338854522503206520550e977745e31b3fddaf3d7b0"
+    },
+    "question/mcq-b147616849c0ce528eec5013/trap@58b1b57d5623d3df4c7fec9f862f0adab35e4c6e266ee5709154301b2d55d789": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Flows remain normal as does the",
+      "sha256": "23960dab43e72d4363ef0d5fbcdde34773d51f54b5e2447bfd75f2133508a016"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/opening@8605a69a81537a1738b00c765c68735a0975b06b860dc5a8c4823a5ec3c63a6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "As airway size and lung vasculature",
+      "sha256": "7bdb6b46757ff4f958448d9e5347a3ee51298d63ad9d8d5cc08419834c35d0d5"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/opening@e626df6d9cba9df7a4a22effde1db299c7d5f8f21d39e19bbd5331268a13d028": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/0@01be5e8da3a285c1cd02ed92500ee4e06374df6b06ad022eececdfca106384a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "As airway size and lung vasculature",
+      "sha256": "7bdb6b46757ff4f958448d9e5347a3ee51298d63ad9d8d5cc08419834c35d0d5"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/0@4bc6cfba98b2d2b68f4c5740861a6b0b6e124dc083cb338665d4debfb1c4e112": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "Caught between the low TLC and",
+      "sha256": "1371bc1a2d0a9a694af58d04319d030c1ee596e43467a6fdf1391264846b2b71"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/1@3d9f80db6d769ffe88f117ac32fb441719fe575cd7999ee4199581a6dbc59c8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "Airflow Obstruction due to Decreased Elastic",
+      "sha256": "33161ef2080bd9957c9adc007c2ae5f4e38ab9496ae442a75c8646a90d65e23f"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/1@78b021cc9c30d8a95840d847a35f735878dadda4a03eca71d92f3be1ab51cbbc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "Airflow Obstruction due to Decreased Elastic",
+      "sha256": "33161ef2080bd9957c9adc007c2ae5f4e38ab9496ae442a75c8646a90d65e23f"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/2@7ca9b1c4cbba2d4b6aa9ac326b5d355bc632aa874da4d7db245d07e371326903": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Because respiratory muscle strength and lung",
+      "sha256": "6c02fc8da081e0e5a19dc44f3c7487cddc3a43ff3d9726821f40865b1c9efeb0"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/2@8247bef21bb1bb02a0246101d11deea7cbff589481f87908461cf89451eb4589": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "In this situation preserved inward recoil",
+      "sha256": "a8d230a979e20621108348b80e06fcaf02604c5c2d6facd895395875dcb05c21"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/3@20f0dd75233edf3ea292d67443515138210e04a4f21eeb47a4554f2ceec85af6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/option/3@e9e37e2db84391b80d0b484b8ad2424d66f2cba3ea9bd54613b2c4e9284a0941": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/trap@1a7a8c38bfbe0b7d96067464af7ad907b78b38eb49fe8aca88a2859ba1144778": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-b2d78be382c1344eb2d58df2/trap@57a702a8de6677583c3beca997d7354cc62e4905a3448bbb26b08ec5ded8c37d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Destruction of the pulmonary capillaries by",
+      "sha256": "5815b23100a4c87c8ccda2e5cb654963d4c112b51b77b7510e967d7ece29fda9"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/opening@ab8e9903c73f36abd8cfd09547bdbf1a20875cbfc5c6a91b5d5333be9bdab582": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/opening@beeb7dca785c625e06f45ad3aea8dca8dd899035aff6a87aef9e62c396cda8af": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Many will need thoracoscopy or thora",
+      "sha256": "713d5e41e4e105a7e3684761a2d9d666c6fc36b183d64930c5d2315b01e61df5"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/0@ce0d4856d4a2e7633dbf8badc1aa69e1dd499e510af98303af4f1b1134a84dab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/0@d0c752bf8fd2805bd71c2138f6b2178aac72ee6d25e047f53fb6adcda587b6f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Many will need thoracoscopy or thora",
+      "sha256": "713d5e41e4e105a7e3684761a2d9d666c6fc36b183d64930c5d2315b01e61df5"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/1@42a99ffcae0da600ba8f917fca6ba76e23bd2fd6c627e3f186e30ae4deac1495": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Otherwise the initial recommended treatment is",
+      "sha256": "b2bcb57e8835c87bf5529ee23db7e77b87384d8e6940c86c482369e2b30b3a87"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/1@b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/2@5e759364c8608b67ec2d789370d70ae692144076517aba9d130c946e300c6beb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/2@d0c752bf8fd2805bd71c2138f6b2178aac72ee6d25e047f53fb6adcda587b6f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Many will need thoracoscopy or thora",
+      "sha256": "713d5e41e4e105a7e3684761a2d9d666c6fc36b183d64930c5d2315b01e61df5"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/3@17cad9611fa140262629ade894517445f1f17cfcbf5f96f8cdf63edded845cf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/option/3@41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/trap@b8af62733723d452e7a6511c7f80448eaae9d2eb381a2c49f23eed62e9f2976d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Many will need thoracoscopy or thora",
+      "sha256": "713d5e41e4e105a7e3684761a2d9d666c6fc36b183d64930c5d2315b01e61df5"
+    },
+    "question/mcq-c2c7d741a89146b5c869e7f3/trap@f40e656c4dd398cbcd519ae001d4b7d00b404ef8673a20df35a6942bb8857ed3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "If the patient is not a",
+      "sha256": "41d5dbf581befdea6fdefa54fc56c56b3fa7aa655cc4c312afa2306071c0ca0f"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/opening@1c84d7bee5f12fa9304275cf05bf46fb7d821e03ab31b71fe95e45337856402f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Ventilation-perfusion V/Q scanning is still the",
+      "sha256": "77eeea3c0d0931cdaeb1a6e7e4580e11936710985213d9f918e3f77c2ea5aad8"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/opening@fd5caf35dcaa20f5bf94d75266b2bae6983fa2e1528cf35151c1ee1f9b081be7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Nonetheless CT angiography is increasingly used",
+      "sha256": "c724b2353135b3d0ec4096052952b3bdcdbb45c45530cfae2b00a99ad14c3b39"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/0@408e3e8e1c9e3a78455f3284e216e7ab42ebb2ad42479ada002593dd277a0a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Nonetheless CT angiography is increasingly used",
+      "sha256": "c724b2353135b3d0ec4096052952b3bdcdbb45c45530cfae2b00a99ad14c3b39"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/0@ee243fabc405373db2038a46ec60eeae46c4face736e6b2ad3d66d7fb181f378": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "Precapillary and postcapillary PH are then",
+      "sha256": "0c50bdf0d9ece02090d102c84b36fcdd6d3054709ae4c912981cb81fc09fc6d8"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/1@458922ec9c95a88cf585af9e2f50b6537df57cf97f94d4c32dde03050a86aa11": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "For example isolated precapillary PH is",
+      "sha256": "5c529a82c9c044c68b6d169249d3198dbf6d85ee8efeb55d3176e12f3bbe11ca"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/1@99c35762211b155db8dfb62737f724eefc46e1f7694bdc4f33ad179fa32cda53": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Ventilation-perfusion V/Q scanning is still the",
+      "sha256": "77eeea3c0d0931cdaeb1a6e7e4580e11936710985213d9f918e3f77c2ea5aad8"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/2@13d0a5d17770d07989d583a682eb239e4997c6889bb8b8e63b034aa24faa65d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "For example isolated precapillary PH is",
+      "sha256": "5c529a82c9c044c68b6d169249d3198dbf6d85ee8efeb55d3176e12f3bbe11ca"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/2@247472636d1072c933dff4d20ab4d4f0c1570ce8d825412cc3296e865ccf8ba7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "2.2 Valvular heart disease 2.3 Congenital/acquired",
+      "sha256": "b0f5c1b20a7cc6a42cd69278079331c5888f0fd80796be454796aa54b2e94e5f"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/3@066bf6adb706d8eefc2fac0a514b56a7eb94f25af3600fe6a718ef9bc3abf32c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "The hemodynamic criteria for PAH are",
+      "sha256": "2e7b2678be1920254fb34c1f7091b56d083aadd7f82b455d48f5ce8f45f981b7"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/option/3@9bfaa1ac205da1ec47982c29a806b91b21918b5b8b23e2eef8f80c36ed134692": {
+      "source": "Harrison 22e",
+      "locator": "p. 2191",
+      "firstSix": "The hemodynamic criteria for PAH are",
+      "sha256": "2e7b2678be1920254fb34c1f7091b56d083aadd7f82b455d48f5ce8f45f981b7"
+    },
+    "question/mcq-c6aa60ffa2ac1cc115f2f66a/trap@1659f28c16b1ec9a0eba3436870c64785e69c03a14c74c28bae3eba58a04b96d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2190",
+      "firstSix": "Ventilation-perfusion V/Q scanning is still the",
+      "sha256": "77eeea3c0d0931cdaeb1a6e7e4580e11936710985213d9f918e3f77c2ea5aad8"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/opening@2b698d549e18294da9d4920baf19f3e85b68c7c15650b40c7d3d4016e5060cfc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/opening@3f0e5a8ecc090b0faf6f62e51814d43183d7d0ad95768fa377b4b49a544a7b5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/0@5b92996c325895f8241b42e970d6c7a8b1e5a30433bd60e76bd327c3cd1f9c67": {
+      "source": "Harrison 22e",
+      "locator": "p. 2294",
+      "firstSix": "An early assess ment of the",
+      "sha256": "a3bf793af5ce1d8426b1dbde8a2327863e1366289000187db9ae31d020ed7a9c"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/0@fa451de8fb833b1e98be75e46938fa621b189809b9356988b56d70bbe99c2256": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/1@466043b9cb64be57c681745a72ebbd274be2a67f70f9285388c684610fbc2bcb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "There is growing interest in avoiding",
+      "sha256": "6e4b11d0398b9e77419cd3ecc2d6f7d4930d58dcbb8a51d37f1868293170b386"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/1@dd9019943cfcc6eb1d60ea9ffa64aa307be15976c1c3ac0d603bfaeeef9f0933": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "There is growing interest in avoiding",
+      "sha256": "6e4b11d0398b9e77419cd3ecc2d6f7d4930d58dcbb8a51d37f1868293170b386"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/2@a86068ca5e621472e34142ae2a441e06e157478226e97acd8c2f1576157b3e62": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/2@e3471312dcc9e447cb1ad28b9755ec49528ca5d428f0870ba15bbf49e7fd9b56": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/3@4e26cfc78c6d8f12938f75c4e59f1ccbed989a1e7a3375fe49ed6982313962bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "There is growing interest in avoiding",
+      "sha256": "6e4b11d0398b9e77419cd3ecc2d6f7d4930d58dcbb8a51d37f1868293170b386"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/option/3@9d593bb6033bb741e6b9e5495a8a86b2b873daca4ff9a1958fa05f6e3aa95635": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "There is growing interest in avoiding",
+      "sha256": "6e4b11d0398b9e77419cd3ecc2d6f7d4930d58dcbb8a51d37f1868293170b386"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/trap@b24da819a7f740af433f2e2d231be261a14eba7c4233785ab0443a52aec19ed6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d552c458c5828348bb2bd330/trap@e791fce9429c5890824a875145415f66e6a4abf8163970ba41959f6ba4c4db87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2295",
+      "firstSix": "This approach has been shown to",
+      "sha256": "aeb3823032a73754ddc4b41cc5470822d58ea6dc2a62b885738c0cf8dd4f1f80"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/opening@2b561a20ddebf8fe5374da15741763d2fbf1e593c20d4bb6324ab33ebca2929a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/0@08069f5b1bbf2e9c404baffd2207cc93b1a4649330dae218c700b8b9cd890450": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "epinephrine 0.1 or epinephrine 0.1 or",
+      "sha256": "939633e47894e0c8f72b8472f272361bb29d5f651911e3f352628eb9786bc672"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/0@7d367e97c938ab19dd7d9c869aa61f6f091d884f2c25b5fb882020cab0943a3a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/1@267f7069e88858e0f57bb80a9f2a6c8a8129128aacd2eea49171189c21fdffd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2292",
+      "firstSix": "Clinical indicators include reduced mean arterial",
+      "sha256": "93be87db6b645338f7d0e3e7b35b041c5d467495faf37378d5c50704db7a5ea8"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/1@37f5a96cabd7bb8c8b30690ec90566ece0e50949830d1f51e9df032d834228f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2292",
+      "firstSix": "314 E INITIAL EVALUATION Shock a",
+      "sha256": "d4c311e1734e6079e17ebd75f9034644f3f001f311114d47527c4a6c6f30af0d"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/2@152501384070f7fc46857d02a9c3eb40f760622c7248371a92714f81776c1e0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/2@9db67c881fc1493c560e05ffad2ec0c22fb27dcbe58d4f782d6c9a67409c48dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/3@17ba602b72139a432d06e858ce84239cfac113afe1fee7bb3c05b1b63d94f9d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "qSOFA is intended to screen patients",
+      "sha256": "df3652f5591099d28b9554e8e51b1ead84fdd0093d371b0ee0b2ad297450f325"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/option/3@2c53b6902404d982763fdf349715c9e4ecabc0744559638b4c471190e9dce54a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/trap@11dec7f74b5d548dc2a90b644da2ad6eb767838f214132730e932b490cc35e0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d856c38fc6d07c15b77f2270/trap@516b45b9e49472863589689813f5e38b78857b3f8eaef92d68094129370ddefd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "The most recent sepsis consensus conference",
+      "sha256": "fbadec403f6ad7c583b011af8574eb74a3d86f3af50752cce960cf96e0ac2592"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/opening@b48dea4198b94ac42622a26f73f6188b3fa9ce075a4611271552d531274a6b91": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "Pleural fluid LDH more than two-thirds",
+      "sha256": "553ccea1b86c2d6c1d004be7a7e1733e85e2cceffa7dbeba758753d022734b97"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/0@31f8d37ea49b2f3dac5de93a3b08478695e4d929850af58d55717bf980a083be": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "Pleural fluid LDH more than two-thirds",
+      "sha256": "553ccea1b86c2d6c1d004be7a7e1733e85e2cceffa7dbeba758753d022734b97"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/0@98a49067685067db7c21f9d1d773fa4f7a177e10527327d67fa54c9a5b8ff20b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/1@712432d89b5f434efdc467af158c782c3ed9b5a4d97ac42efd8f44c5ea90edde": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "If one or more of the",
+      "sha256": "5382c7f9350b91eb35a383f719ca46e87cb01abcf4cca3ab08fec57ff0a0431a"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/1@a0e436b9323714fe49aaf13f89f7033599fa5b288ed7bf5e4138793401cd7274": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "If one or more of the",
+      "sha256": "5382c7f9350b91eb35a383f719ca46e87cb01abcf4cca3ab08fec57ff0a0431a"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/2@45a04f0068462e5b9b75bdeed7175d33d2798e82fb3519bf88e29ccde4600475": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/2@76625c633c8e2c5b6ccdba3ee68a613f367d2037336753677377ebc9c60578d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "Pleural fluid LDH more than two-thirds",
+      "sha256": "553ccea1b86c2d6c1d004be7a7e1733e85e2cceffa7dbeba758753d022734b97"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/3@0c4a5e075e075dac37123b9a4351417d4f46cd8e1c358452a5ca8d3d6d61a29a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/option/3@b2017955cc2efa5522a9910d46e1f912dd92c7d3a160809caaabc41703cff6eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/trap@18016aa2599e13f0865cd058de2214d9f577753bc2c09f7ed1641636adf1f546": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "Pleural fluid LDH more than two-thirds",
+      "sha256": "553ccea1b86c2d6c1d004be7a7e1733e85e2cceffa7dbeba758753d022734b97"
+    },
+    "question/mcq-d9f676ee865dcebe84f1c0f3/trap@c493f49adaf5dc090aa05b5a5f633e518eecf15ff5fef83ed3901191f207f7f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/opening@03fae9dfd5af5d0d0e17a6a21c13013e83ea0f9bc3ec070d087bcaf17ec3dba9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Chylothorax 1 Sa 1.2 g/dL respectively",
+      "sha256": "c27ac12d1c089c9b3ec698f1f7f16e5c8d627f76e04b975c916cadfece3bbee1"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/0@5c5f1ee400405d61872ca4cad77ce6e90dc170de91e6d2cfb4d729988498877f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/0@65f732492644fc2aece9db144233d64faeb0f3b5c556bc23fc8d8872a0a2be95": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Chylothorax 1 Sa 1.2 g/dL respectively",
+      "sha256": "c27ac12d1c089c9b3ec698f1f7f16e5c8d627f76e04b975c916cadfece3bbee1"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/1@663aaeeece89b683924f4d0eeded096f169f846e62be3a3a3f7725a1a38d8613": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/1@c7c64afc500ae365ad653db58c0f21fcb4f55f4b2eaa08f7812d28077a0155fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/2@7f5f68727bdbd1374724b5fdd04c4d13566797e6974506cd6dbf2469dc7d4a12": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "Pleural fluid LDH more than two-thirds",
+      "sha256": "553ccea1b86c2d6c1d004be7a7e1733e85e2cceffa7dbeba758753d022734b97"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/2@811b5302707fa16e2e8277527331af569d631f69a370cfb86a62c13950775901": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Chylothorax 1 Sa 1.2 g/dL respectively",
+      "sha256": "c27ac12d1c089c9b3ec698f1f7f16e5c8d627f76e04b975c916cadfece3bbee1"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/3@086b1d38622408c09a597b7fcc6f63ac797fdbed973e25f0f6b4383a4e782d2e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/option/3@d063d74c624ed677653af20fd0f9cccab3a8e1a7f6d87a316f5596f66328e69e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/trap@1768600e7de95bbf09ace1505572361d9716eee66690560a84f5111bf6d1b9d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045"
+    },
+    "question/mcq-e4d0f13202db14808f23c2ab/trap@95ff20933a2158042039e1c0f5a16d4de1f8eb7273fd32b06bf215cfb65ede43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Chylothorax 1 Sa 1.2 g/dL respectively",
+      "sha256": "c27ac12d1c089c9b3ec698f1f7f16e5c8d627f76e04b975c916cadfece3bbee1"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/opening@b2cbc6f22f4a9fc3cbd39582c54bf9543aca8484b3b7ca4c3b1d7a391985c580": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "TABLE 301-1 Major Etiologies of Bronchiectasis",
+      "sha256": "c276a43590d2f42ebc2eb86b2103e9e19b0dbe41b9c64c10361aa0f8ac04d074"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/opening@d4b1b7d42f81f46ed46c40be25d08ca8c4e46a5d5a8f08d0e4ff2a835c79bafe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Bronchiectasis resulting from infection by nontuberculous",
+      "sha256": "cae90d124a0c5a9a95c5a7700ee340bb6a7b7aed6113173afc0ca50fef9e2ec2"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/0@58826c0be403cf3e16a2b6595c8b9cb11cb3c919cac901c2064e959f755e871f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Finally predominant involvement of the central",
+      "sha256": "ba7ededbaf0317837c085282191a62df3080ea29c25bf64fb3ad9fbe8eb551d9"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/0@e2df8b0409aeb1f3a3ad77d258b32542f5d7128c9a55fc1c3450bd578e276e48": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Finally predominant involvement of the central",
+      "sha256": "ba7ededbaf0317837c085282191a62df3080ea29c25bf64fb3ad9fbe8eb551d9"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/1@23056919d84cb3e3e00e7a8d90f1bd5647ebfd4d5f801e21f21b641888e0acbf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "More pronounced involvement of the upper",
+      "sha256": "3d2e189a3c3a98e99c12366c938b3545b5987326c772fb8696376ec81b07b77f"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/1@ee8b0fce6e44a67eb1fa7085d50a6a55a5518042d1f2512f823bbf6421f6b150": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "More pronounced involvement of the upper",
+      "sha256": "3d2e189a3c3a98e99c12366c938b3545b5987326c772fb8696376ec81b07b77f"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/2@7b568d2b3942466c22a9112552d7049b0aea78ab31c460bc7aa11551d6f5d0e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Bronchiectasis with predominant involvement of the",
+      "sha256": "f57d52721a033fd2ffbb0a2b2092115d1a0031d55afb106c688f102c7c2335cc"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/2@ac7e6e718486eccc5089f79a5d58ab0cd73db68eae1e2b1d8c1536c7b8c72fb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Bronchiectasis with predominant involvement of the",
+      "sha256": "f57d52721a033fd2ffbb0a2b2092115d1a0031d55afb106c688f102c7c2335cc"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/3@2b966ffd29a81040d8fb27e22680f5694a45fa8953549c998c77f34b91e27ec2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Bronchiectasis resulting from infection by nontuberculous",
+      "sha256": "cae90d124a0c5a9a95c5a7700ee340bb6a7b7aed6113173afc0ca50fef9e2ec2"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/option/3@417a5acd69578732888aeffbf858eeccac5cea1bec9e10dca327947220ab0134": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "TABLE 301-1 Major Etiologies of Bronchiectasis",
+      "sha256": "c276a43590d2f42ebc2eb86b2103e9e19b0dbe41b9c64c10361aa0f8ac04d074"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/trap@0ba926e4eed0f774dc7fbf118ba164586c477b45ab9a3f19f5f5df01e158f3f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "Immunodeficiency e.g hypogammaglobulinemia HIV infection bronchiolitis",
+      "sha256": "435b3d1a227fd60cb2f3c1d01701984cdf6c72813e89485adde7059f7faf7d9b"
+    },
+    "question/mcq-e4ef933e5364b7f99f1800bc/trap@3a376eb6c8d41633182260f1179c345ce7bcf25fc184d1bcc8f569ececd5ea67": {
+      "source": "Harrison 22e",
+      "locator": "p. 2242",
+      "firstSix": "More pronounced involvement of the upper",
+      "sha256": "3d2e189a3c3a98e99c12366c938b3545b5987326c772fb8696376ec81b07b77f"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/opening@4234af7109e41631c40ddb70cd265ac88b54cb4fd62a4868b3a0f865248d6838": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/opening@6bcac826d5ced9fb957df188541cd23713b8f3062fa7a2ca37f63d0036762960": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/0@e4fb5a0fe87e69eac6c2506065030e307bd185900313fd16e2e730508a4a0d04": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/0@f35dc5d16de3a6c0f93db23f3a3372a37ef8144d2302f64ce09ec6e2fccb1d72": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/1@10c93ec497481cb4451ddfd007857a30637288e62330267e8455baa5b18c4244": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The pleural fluid is almost always",
+      "sha256": "0ae31677a0c18da9ad1e73c4cd6e154fc666f73b3860641af5c38110b429191b"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/1@7f787d3b04c5666522b0419261d04de47ce82f7f360695aa5d76c64e46990496": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "The diagnosis is established most often",
+      "sha256": "d93530d53eb3c0830a41ec20c3fcede9240e0441ce037f19aff8fa59d1216e76"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/2@04cd0f6a01795518e722f24f309f5907d7ac4135a38b4321af749ac655067c80": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/2@15a3b26e4216bdc33e4f64ba97d76e836030b487e48ec376b361ab5387c633c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/3@88ab599353c3da64cc7326d3056ea791132e441352e5b7a281d757cccda8a06e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/option/3@961929ab656fb13aa772eb5de08557ca410e291120d2869f1fe2b5941a6abe4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/trap@ab4e9909404d935f6202dbc91175afa3804d168dddff5d83cc356f0e3cc87f3d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-e991b37669a93c87102e6fcd/trap@f95a3a6484af6b0d016f078d963cfb91a1cb59a5f8d2aea2c142755fe40d0d3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Treatment is that of ascites but",
+      "sha256": "3f660a18fc1f28701313573eda24d3cfa00926e1d193967d699042f886ca4d6d"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/opening@7c7bad86fe316e8a5ed43b417c6a5cfccc24a3b36c8a1025435915bfcd0c179b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/opening@fbefbba23bb125bde6cb464bef8492754bd0d7aef7d643804ecca7f844cfbb54": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/0@5aa1d772c5d44b759e750c44a533248cd06105fac913b8fbc17cbd848fc4e0e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/0@679ebb1dc9399e7c9c8bbe4feda6aedb9a6f10095386dea826e1efde81a2a195": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/1@29c1da19d5815d84aedda7d819a7fddf15e05f6fb1eba5a5de065a73425ca26f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Effusions occurring within the first weeks",
+      "sha256": "d785ed57d8e9d31baeb8afa92440cd282ef91a41b4deb455d5ad81dcef1241a4"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/1@2fbf301416ab1e3f4b38f91f992438d0f159285580374b7ec09558c620598741": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/2@103c9da869cb603048b1e2f3a5c29a0e55582a359fc8a5bfeab6a7d67428be41": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/2@16ebe81cc56342661a09b6b159e743c5c83c9a0fa3855d5257307048722f8139": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the pleural hemorrhage exceeds 200",
+      "sha256": "380f69f0038b51ae5c4833925b1fcc751079008ea06746717c6a5d44a5ae239d"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/3@40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/option/3@ade7c10f08bcd6e14268f9fd82791146c5ad68a172588820f1db05a1362ad58b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the hematocrit is more than",
+      "sha256": "4edb307d63790029c94d6b8c6faf586b00a3d3b9a9b2a3b06593f4ea20286182"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/trap@b9a0789f7dc3d535eb5c78abecd90599c89594fc8744c0e01329442237c02ad5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "Most patients with hemothorax should be",
+      "sha256": "40783198e5fcd6e7318afb4bd7eb5c21cd205c4bed674c338d200d2abf47ad6a"
+    },
+    "question/mcq-ecce3235a0cb81495d2d3e45/trap@d58566947c114df08b76ffe1729d2a9b19c9c4704420606a86ccbc8df23f866a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2270",
+      "firstSix": "If the pleural hemorrhage exceeds 200",
+      "sha256": "380f69f0038b51ae5c4833925b1fcc751079008ea06746717c6a5d44a5ae239d"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/opening@00a30f470b62bca2167d1c288652acff7a23e90bb9c2f7a7e91d1e369d15d0be": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/opening@4cb77fb097f6f30fa838f023941cdcd8890c52047bb4cf8bf07cb66a2b198025": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/0@134689c45ee9e014cf4efee4a595f10aba014b2b998a255c977e04f45d37a961": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "In a patient capable of taking",
+      "sha256": "03dbccd7f1c8f41764d770d01621142a9498d4014be64e866f27cb70c0e6aee2"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/0@8601e9230b6958b1adab5462c50e04fa38c1d5c547cf1e44b94c03c2f43be8d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "In a patient capable of taking",
+      "sha256": "03dbccd7f1c8f41764d770d01621142a9498d4014be64e866f27cb70c0e6aee2"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/1@0610202d7e1233db3980c292177417716a3fdcbe91ad34a1de72db1e253d0a4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/1@5f1b5808f9501335b5439ded542221056f3c663c8e6ed2b4bd3f9922f42c5494": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/2@62bf789fe1e50d42fbac8b808c7d5d0099b5b009ba198fcd4f45b72c35077c45": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Measurement of an elevated concentration of",
+      "sha256": "26eff9476d4c9c9c38f7b74d9ed810e3b3be75c945323d33aade1fe6ca1a4866"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/2@745b54fb08082da6c0c7815cd7fc317523294db9c89a9dab3ba3dd871981f53d": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Measurement of an elevated concentration of",
+      "sha256": "26eff9476d4c9c9c38f7b74d9ed810e3b3be75c945323d33aade1fe6ca1a4866"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/3@2ec6fc216568ea16c50f3ee8d2e3cfe0ce302c22defaa1a326e0e5704ecaf2fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/option/3@5766a526ba21658849e1ce3a1e50f4071e4f1f441312ddef6d0a2063541c0ffc": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-f9d81219f83e293da4062d4a/trap@520182a67311966a34238b30e532fed718b58048ba5b763c496b9bc01a65ea87": {
+      "source": "Harrison 22e",
+      "locator": "p. 273",
+      "firstSix": "Objective testing can establish the diagnosis",
+      "sha256": "d661d3593594ab1cf114a3177203a2036355c8c8f888f636a466f69c7b49732b"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/opening@9b0f60f33018646d324c94e208e7ee2c0704dabea29746c9bd2ea13934363ea9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2195",
+      "firstSix": "Treatment of HFpEF Disease-specific treatments for",
+      "sha256": "6cf1cdd1ab2fe36ce085162f5202c720a961fcf65d431eb187608e2be6065bb8"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/0@43c720af7ed549f26a159e29a3907526aaacd525287b33e1f643c76fac3e39f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "For patients with PAH without vasoreactivity",
+      "sha256": "240a9aac8e90c7cf3ab0e7c6eecb2d2efd0a81647ad4e80dbede461aab4af2e0"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/0@be44a3ba023afa00725ec898cbaca09a1eba36d4d9062a1ca5baab10f8f55a1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "For patients with PAH without vasoreactivity",
+      "sha256": "240a9aac8e90c7cf3ab0e7c6eecb2d2efd0a81647ad4e80dbede461aab4af2e0"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/1@8c74ef3fe2d11ec79d9364f2cb561ea6cd60a73c8d293b5e132ffaade44c2999": {
+      "source": "Harrison 22e",
+      "locator": "p. 2195",
+      "firstSix": "The focus of care should be",
+      "sha256": "9e65e8fdc2314e79f6c68d242384fa722b855ee7c9653cbab0ae29595c9af7e5"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/2@4f55ae45b23249882e37fc5e7c3cc1347d00240c470c334f924ae19ccff80501": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "For patients with PAH without evidence",
+      "sha256": "5e91a645121865656b43d3116661b2285c9a3c967c6ad7f3a7b24dfa5be33a8d"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/2@ef4d7a2d341753af417cadc25a49bf3c1cbe3ac61379c8a5515a244db192cffb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "For patients with PAH without evidence",
+      "sha256": "5e91a645121865656b43d3116661b2285c9a3c967c6ad7f3a7b24dfa5be33a8d"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/3@06e5340e3fc6b05ea7087da948cf0957c5abe043f664fbfadc2c740648ddd002": {
+      "source": "Harrison 22e",
+      "locator": "p. 2195",
+      "firstSix": "Treatment of PH due to Lung",
+      "sha256": "19625b4b920eaa1f5fb8435047b83c0b3de2dd6d852941cb1cf46af3fdb08353"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/3@2eecb5d1c0c4a6b8c6a5c2e7cd46b5ad2a3bbf6d4d297d218eb96a1b2b39746f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2195",
+      "firstSix": "Treatment of PH due to Lung",
+      "sha256": "19625b4b920eaa1f5fb8435047b83c0b3de2dd6d852941cb1cf46af3fdb08353"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/trap@46e13439f8f5892c029cd1d66e76817c56e6d9369efa53d886b2c400b87fbb69": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "For patients with PAH without vasoreactivity",
+      "sha256": "240a9aac8e90c7cf3ab0e7c6eecb2d2efd0a81647ad4e80dbede461aab4af2e0"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/trap@8bdf9b511659f804a79503c380f7ae5bd63c0fe0c94847c1fcb59c43f3d817da": {
+      "source": "Harrison 22e",
+      "locator": "p. 2195",
+      "firstSix": "Treatment of HFpEF Disease-specific treatments for",
+      "sha256": "6cf1cdd1ab2fe36ce085162f5202c720a961fcf65d431eb187608e2be6065bb8"
     }
   },
   "corrections": {
