@@ -175914,6 +175914,1200 @@
       "locator": "p. 2195",
       "firstSix": "Treatment of HFpEF Disease-specific treatments for",
       "sha256": "6cf1cdd1ab2fe36ce085162f5202c720a961fcf65d431eb187608e2be6065bb8"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/opening@39fff516924822bd3342b69c725d401c8bad0d7046a63a5913205f23be7d31c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Active neurologic disease or a medical",
+      "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/option/0@95710b30abb26cf58d55d717447ea0da4041ad2c80537a535f7e438825ba2e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "TABLE 59-1 NIA-AA CORE CLINICAL DIAGNOSTIC",
+      "sha256": "d37c8c45b2f6366fa83f0a78a34ed56b8997ddb8f72ce7cb8f93cf8f7957a138"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/option/1@bb2d256f97ba1909175d0658b7d44d7d771e48b26461ab6a0ff2f016213bb974": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "TABLE 59-1 NIA-AA CORE CLINICAL DIAGNOSTIC",
+      "sha256": "d37c8c45b2f6366fa83f0a78a34ed56b8997ddb8f72ce7cb8f93cf8f7957a138"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/option/2@7a3fb94a8cfd600a99e9a43180c51daa2167377e23158d7dcc75a1e508be7424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Prominent features of behavioral variant frontotemporal",
+      "sha256": "ed405653d6dd25cd66ff960314d07b295340d00f69e2db2f5cb1f5d760306407"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/option/3@2753197f75ca3e7e1da5ca99a00c50b4b0a170c7aac14029b048dab818a637a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Prominent features of primary progressive aphasia",
+      "sha256": "6892fedeb33c776592519194da220b41956a7ef8b1080f2a522646bd89414a0b"
+    },
+    "question/mcq-29feaf8000418737ebfc18a4/trap@8cd3507f22ac59c47c0052086b17a4538e0f4ab23736bed5f9f9c08c7168af1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 894",
+      "firstSix": "Within this edition the term dementia",
+      "sha256": "a4c596815fcf8f9dbbe34e5fbb5d3ef8e8fe998065c6fd2762f0f55ed8d04773"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/opening@c4ef368665cac554132e0136b92019cc9f3e04c0dae2272a04f7e1e8559aae50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "aDSM-5 mild neurocognitive disorder criteria also",
+      "sha256": "fc92983ff3fa274797654fdab120390fc215c6e5507656e18e0fc643eaae51f1"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/option/0@c610028ca581b25b192326c381a5f7b47ac924e1766cceba10379be8abdf4496": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "aDSM-5 mild neurocognitive disorder criteria also",
+      "sha256": "fc92983ff3fa274797654fdab120390fc215c6e5507656e18e0fc643eaae51f1"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/option/1@cb3de42e5c6d286bd4e534090247b7a46608a41794be05849453d1f475d801c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/option/2@058913dfe556ce8d52d3cf4132f3a5296cedaad083875f842138c3b7c750b706": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/option/3@be0edb7653a24da86e6a3bb8e3b26df2c1ed6d37d9da1fa8756efa61bed18375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "While depression has long been recognized",
+      "sha256": "ca09814c96a73529f099d79ee9197b5f04ae591fd2776b9122e43eba717af1a6"
+    },
+    "question/mcq-2fdd67bf31eee513e7470b87/trap@aa03da2047ad14aeba6b60e5f2eedb7e7edecd3fe885586bc5eec1e4c55f5987": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "aDSM-5 mild neurocognitive disorder criteria also",
+      "sha256": "fc92983ff3fa274797654fdab120390fc215c6e5507656e18e0fc643eaae51f1"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/opening@acd58b8128766e65f7ef2ee596d4074d774e8098e79ddf168fda8cafc5b33b8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
+      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/option/0@1d053fe6b89b2ff71e36ce765650e5e9705b93104f8aae05f87f594654ea2dd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
+      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/option/1@efc9802c765d35446f18ceb1684b1fbb58ae745e72d2a16644a331a50cccda4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "For this reason antimuscarinics should be",
+      "sha256": "0f070b447cf85d8d86ad5809ff2f1a4dba01752090ae9f115ccdbf419b75e13d"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/option/2@3e868c83d2b2f9a036cff1c3ef089969cdcdfe13c822f9e3f20549b23a40a8e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Assessment and management of RLS in",
+      "sha256": "fa4611b1d268d4cffb2501b8a1b58ae62ebb1b9b9b0880540bdce3f53d20418e"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/option/3@02013c118c869ccefc71a79a1767758f789cfc7e737449c620f62e277da756a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "In patients with poor or complicated",
+      "sha256": "c7fafb748b61f1d02af19683271d62ec8c41cfeff2d93aef7a5dd24d45f566b0"
+    },
+    "question/mcq-3b8977d20d271e273a46a67e/trap@bef2c6a201793aa0b877f686653c0029a6e59465b24162dead2d3bdffd2f19ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
+      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/opening@f145f5058deb097d6d9b75d22844f7679afcc69a991b9d1d84917319702607d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/option/0@e923741ea597991ec35b09b3d87091e6dfbe236b4bf31202f262d9a40d1932a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/option/1@e4a32d30f453e0a32f72fed856156933538998197cb8a828c4ec579cee1a20a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/option/2@1e5cc43354c1af1b5bdfecfbf8f500074e50799022fdf410b6c72be254a9df4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/option/3@4519a2a6b608a0a7cb0a4639cb4b7c01229a63fbf7aa31239a9cca70db431879": {
+      "source": "Hazzard 8e",
+      "locator": "p. 917",
+      "firstSix": "Hospice care can help with symptom",
+      "sha256": "44d7a91963a627f4e098695cf4e702c33dbe2a9d4cd62ccf61cae36831178875"
+    },
+    "question/mcq-6f2ae5b1f805aadec165d4af/trap@03c312bf0fac96e0b62eaa45a61fdef4fd940787d143475e1e744d1990462426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "question/mcq-73c55467703222dc4429f61a/opening@7b9b41fc98f766ee8370a7183acb43d1551a1734f8f319e48bd87ed0cb0a393f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "AMYOTROPHIC LATERAL SCLEROSIS LOU GEHRIG DISEASE",
+      "sha256": "a42a3ef48e272048aec47855e31be285a695ebc76e4367f598d1151d2cd4d670"
+    },
+    "question/mcq-73c55467703222dc4429f61a/option/0@6422d11086bba2bb29039c88880e9a42412062e9d569989b2cb5bb6f74eac046": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Selective serotonin reuptake inhibitor SSRI medications",
+      "sha256": "16e0b36878406dff2e7b485b9a4bfd6f2d1d689c0c60746146f3df68d62d12bc"
+    },
+    "question/mcq-73c55467703222dc4429f61a/option/1@571c64565e074d3e8bd5911475fd24565a8e36983853d1e282c4c7c8bac7c9d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
+    },
+    "question/mcq-73c55467703222dc4429f61a/option/2@c2bec4dcf33310964dfd4b4de813aa21723258bf116929354363d28203db6e59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "AMYOTROPHIC LATERAL SCLEROSIS LOU GEHRIG DISEASE",
+      "sha256": "a42a3ef48e272048aec47855e31be285a695ebc76e4367f598d1151d2cd4d670"
+    },
+    "question/mcq-73c55467703222dc4429f61a/option/2@cd5dd98ac9316d1eb9470f4eaefca0e20d04ff29a2823911a8aaf4f24b6118ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "The FDA has approved riluzole for",
+      "sha256": "419ae05ea3ea2c5c61cfcdfba5ef477578c73c37647b0346a0a59511b2ceabb8"
+    },
+    "question/mcq-73c55467703222dc4429f61a/option/3@454d2610df42ee81179d548efc283b32cd70f1f679e2464f0c25d9a242ad8b65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "AMYOTROPHIC LATERAL SCLEROSIS LOU GEHRIG DISEASE",
+      "sha256": "a42a3ef48e272048aec47855e31be285a695ebc76e4367f598d1151d2cd4d670"
+    },
+    "question/mcq-73c55467703222dc4429f61a/trap@1a7897a90c4f3a1e77ad8d07a98d97693d5a4097afea6b9262dd4ff0241d694e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Upper motor neuron findings include spasticity",
+      "sha256": "b72da51e0482d3b1b8c504ce3e4f33c2bdb080f133a1202d6736e8093195501d"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/opening@7a3aec0c004631527e513af07652cc658ace66e022be4734eab436da43cc3151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/0@510e8ebded38423197377f322a4d52d0ade0320cca57ff448b4c769f6c20c371": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Hummingbird sign on sagittal brain MRI",
+      "sha256": "d82bb20040d8bf303e4d98bc96fc97e80b3caabfac65dbf8bc90afc8452eaab7"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/0@88a4d5adc34f22cd901340f0f3e68b1569d6cedefa5848cda93c8b668993566a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/1@6a8ecf0b11ed644f8b0554b380fb3af3d0a4cf7cb349083a6de70579ed96da06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Early cognitive features including apathy decreased",
+      "sha256": "346545c8ae430c5fd9ee4f4d78095cd1d3b2138ee18ba2a908df025195218d6f"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/1@73e9f0b14093bc0c6dbca10615235f6d3395edd0cd0bb191cf41f4ff29c8a111": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/2@71d16ce0909a63843869a1c6d4aa2fbb25a0cdb41e16e693c20046005f7a63e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/2@7bf3fb207b9504f6ae256c398c6408be5cb2d1b6b902ce2f893bdb6d52b07722": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "A history of a positive response",
+      "sha256": "d0d95888335f819e111c68668e42f75144cd6a35fc8559f23e7680b372e34e42"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/option/3@52d27bf3d8a8fa519be0902c2f47b02d26339bf0e5ae42289b49dd60a9b5a24a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-93893bbb4959cabc41f8b729/trap@35e9d7bf15ffe72a92e7f8eaaf1f8a76d647738bdaf5a8fa9f10756f74d34f4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/opening@3806883b8ba37d68bd00b7c3f0b5f7c604f32998df012fc16edac23e40ba54dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Careful history-taking is essential and exclusion",
+      "sha256": "ff93feda3f94bcf67a1d57b522fa327c336ee8306cf6fceb87dabc6b47eee79a"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/0@6465aafa3be695c184a4bcbca1af0edc9c980c847a2b13fe242a2ff5765f4e5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Nonpharmacologic interventions should be the first-line",
+      "sha256": "b122150b46d5fcaf1598a8b9813e9268b8efc5b715a7e9b35e1596723a951dfe"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/0@bd59183854378135ce8f7c452740bed3d054162920fd3d50ac41d847690b3a84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "60 Chapter Behavioral Symptoms of Dementia",
+      "sha256": "cd62b1b69084c2d3e442c3190c7a18e681d79090cf9e7e759a40d9a9e9df24ac"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/1@a03acbb49e01411380cfd8af53ad3fe8c90ca034835e1429f3c75f5a6a984bbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Careful history-taking is essential and exclusion",
+      "sha256": "ff93feda3f94bcf67a1d57b522fa327c336ee8306cf6fceb87dabc6b47eee79a"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/1@d48f8afb1b2fe4fd8c45c8c313ebcb5744aa83445ed354215b0195a20002ee4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Careful history-taking is essential and exclusion",
+      "sha256": "ff93feda3f94bcf67a1d57b522fa327c336ee8306cf6fceb87dabc6b47eee79a"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/2@09e3f9b96f1b09ddf7ac1dd7f45cf3c4a85ab31634c42b2c35094e3a78cb4067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Nonpharmacologic interventions should be the first-line",
+      "sha256": "b122150b46d5fcaf1598a8b9813e9268b8efc5b715a7e9b35e1596723a951dfe"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/2@9bc3b76aa31f23532d69b7f7d563c24960b3c957124945c03ca245ba7b914f78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Nonpharmacologic interventions should be the first-line",
+      "sha256": "b122150b46d5fcaf1598a8b9813e9268b8efc5b715a7e9b35e1596723a951dfe"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/3@4342ae2266a3435f7f3a4e3d603d0031c7902df96c176c36f8732708ff5e97ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Onset of new NPS in patients",
+      "sha256": "1b2b54ec6cd9e8426139bb7b28f5242be72b34ce238becbfdf1385f2772e79a9"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/option/3@76708fa66bce9074fc56bb9f97c061b43a841eb97cf5932250fdf21755a59c9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Onset of new NPS in patients",
+      "sha256": "1b2b54ec6cd9e8426139bb7b28f5242be72b34ce238becbfdf1385f2772e79a9"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf/trap@c7de25169d8ae1683646cc7eb1df1b052ac919b5c8b50eedc4197746bb55a733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Nonpharmacologic interventions should be the first-line",
+      "sha256": "b122150b46d5fcaf1598a8b9813e9268b8efc5b715a7e9b35e1596723a951dfe"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/opening@4137249d8e0833b82fccf3c242b70a16e833fe2352e0ad39247475c08735868f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "It is useful for those with",
+      "sha256": "46102350d1afed301de194b79e43e95bf382ec0e448ef40315b28778094b79d6"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/0@057b1bfddbc55e59d60b07577f74cff8e633e2b12c326062c35ab8c9c0fac709": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Slow-release preparations of ropinirole and pramipexole",
+      "sha256": "869009e9a0e7843203e5a48340805edf031b1bbaffb73105f2d1ed6da82c349e"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/0@6d124412b0c30e843f5d84eac60a2e7ffca2a5761e88f10131a02ae769a169c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "While emergency tracheostomies have been performed",
+      "sha256": "069705e18dfc9cbf40d9418c771a0e8b6773c217158393336dab4c9f72ffd8f8"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/1@5e0cd1d396a93de04906505324ecfd5718f353da05ac7cd2af923f6e7717645c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "It is useful for those with",
+      "sha256": "46102350d1afed301de194b79e43e95bf382ec0e448ef40315b28778094b79d6"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/1@7a7cb37d7036dfefcddef9992136b014fde58404f515e967cd1035e3dbbfea38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "The newest dopamine agonist is rotigotine",
+      "sha256": "2a52df03f9d2b031336fb438bb56dadb81dcde8c07a45512fb845110bd6ea6a7"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/2@53ccaddd09881b0f086a9e553319217b645d734e8d0301bcac24e0ac119c51f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Slow-release preparations of ropinirole and pramipexole",
+      "sha256": "869009e9a0e7843203e5a48340805edf031b1bbaffb73105f2d1ed6da82c349e"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/2@594695381fda38568078050b4b0132e42d3256869d685cdb9eb0c3142658cd5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "It is useful for those with",
+      "sha256": "46102350d1afed301de194b79e43e95bf382ec0e448ef40315b28778094b79d6"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/3@2cc7548852e5479b457ecc31c4ade4307a2334c7854fa23ad687c3e3352e5029": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "A newly developed formulation of Apomorphine",
+      "sha256": "a01f6ecf2b49f756f2f66cf4c54592ff5320adb433e119d97781a213d5bbe92b"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/option/3@3d5ee66788686119faedaa4d5427713e40431df4e4fb21c1f62f9fdffe8270b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "It is useful for those with",
+      "sha256": "46102350d1afed301de194b79e43e95bf382ec0e448ef40315b28778094b79d6"
+    },
+    "question/mcq-c3577c0b36136ef01d256232/trap@2d9b59c9f739778cf767bbb2ff2966db8797019da535a34985c5aa846a6065ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "A newly developed formulation of Apomorphine",
+      "sha256": "a01f6ecf2b49f756f2f66cf4c54592ff5320adb433e119d97781a213d5bbe92b"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/opening@99054406aec4ccd8a742bc24e61a31a042f354a7f2fe99c964a2b3766013321f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/option/0@16afae9e8b945c60b00da35deef4726f17001b4b5c1de76ab58b24c5f279a516": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/option/1@73dd49b4352dd7e3c40d015efbca9c39c86053c13793f2ab3a81e1766bcbaff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In general the most common adverse",
+      "sha256": "2c26ffa6612692469bc7c0f84d37aa6b9a439b19be659906457065eeecb6ee58"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/option/2@7d2ac15e1221f1a5d8425db6f1dd2e09063fb2cb658e46cdd6e09796852fde30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/option/3@b54f6678a4b0e7e71cc4848c137727f2d403c5c7afef09b8255e0049ab29d2ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "question/mcq-1e32c92dceceb1b07220f0cc/trap@9c6d9becbbb3e94def31deaf803e84d0afdf295509294dea97388fd9061e8a9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In general the most common adverse",
+      "sha256": "2c26ffa6612692469bc7c0f84d37aa6b9a439b19be659906457065eeecb6ee58"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/opening@b39b1793682f42b79cb12509bfff75b5237914cee88db3a7da944a36e8e2fe4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/0@29843fe84d34df9a20f4d47511e37f1622de6d3e1d9bb2693c4c7a274eca2a9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In general the most common adverse",
+      "sha256": "2c26ffa6612692469bc7c0f84d37aa6b9a439b19be659906457065eeecb6ee58"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/0@cfc03eb5a23ab28c9a24db827bf5981a443f1cbce71aa9a5f10d2766183a547c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/1@7ad9c1ad1b42b875255eb765b17a5715ff6e2c3bba711f2d52476e5274d07849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/1@d73a424641af8bf0662492533abd4af93906032f8ae618739176d098ee4203b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/2@0777d432b153e02ce669d65dbf47e71abcb6dc26cbff8163f6c581cf9c6497d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients who do not tolerate",
+      "sha256": "7e4d76957726f332b05b5f642de02897fab4f239b3fcb64825e8ba6cb2a1716a"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/2@0eb68be4768df0865558c2c27bde042d3d815e091101d708379763ebe42f3d85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/3@57e0775ea34ec3550532a2fae50c9ace12dc54194984bd721f89769da7ffc57d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/option/3@9f326dd96c0e97ab6db7097ecce11946f389b23a003a39d87daea5a5b163deda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+    },
+    "question/mcq-44f98a58fea9fafe083f537b/trap@b28a38646d0dbd656743ec9b44085eeac3643a262b8c1ee4fd354c9ef060d1c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Gastrointestinal side effects may be alleviated",
+      "sha256": "a058f06bf68be6a7d347c50823c592cb3e77ee06e3414a64e815754791404d9b"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/opening@7582c5f370f4b3a45b35304e724362d507088213c83248f8f8bb5006c5fe3215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "SCD is currently defined as a",
+      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/0@5f1d09ea8c21461847dcf114bc04af0d1d50cde4ca2ef3c47bfe61684af9d2c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "SCD is currently defined as a",
+      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/0@d3336a46fd7b71cfb2b2c3dca44b88bf2988ac08696e1f4b5a0557572437d115": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Identification of patients with SCD allows",
+      "sha256": "de6bbc5029a3f289e1c386f8931430049a16d31e617e45dc86d22b097ddbc24f"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/1@a03a1239d37f2a0401cf7a8802b2e14cd79069698cf4335f1d9058a17e3b148c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once a person with SCD develops",
+      "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/1@cdd8c20663badfbeba6fede231f1b4eec6a2297cf94b5e7a807de9a12524f4c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "An example would be a business",
+      "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/2@11fd09797efe6bd995f974d24711f3bb8335fa2bc0a4cc04871dc102e9d40273": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "aging individuals may experience a decline",
+      "sha256": "269c07d1821ac2fe80e7b337f82247f23f568fd7d0606d39bed8191227142f79"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/2@1f07b94fc6665630a92ec5195f01f5edd79f98647cbd89f1f345ba7712ada81a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "An example would be a business",
+      "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/3@7fa3b24242c09afdbf8f284af8cf7d21c0e826d648daa6c26ddefa8cbe10703a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once an individual's cognitive impairment progresses",
+      "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/option/3@e81ddb434869d76b80d38cecae70d96030d3e7bef9ce4a6c0947428697c46958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "An example would be a business",
+      "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
+    },
+    "question/mcq-19ca0c9d4699b8c6fcd7c385/trap@6b206c1bb2f1a2f9ede05b5070801ab669abdf69dd34831a0b6ef31c7b855518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/opening@d822f920e98db49f042f47b796dba2a6d5b278e930fecf0e9998b4277eefa956": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Frequently an inciting event that disrupts",
+      "sha256": "58ce0046a6a24613dd06d3c838c6c78c29f3f30a6f9f92678a4494ae3cb7282e"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/0@7650ce9bf4de12df4521836ae7b100dc5658e0a68a8d713d3f431a40fd7bab43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "A careful delineation of the time",
+      "sha256": "2612c7be4fddeed97a38df8e0c5fecc62d475d69902534fa69f35ffbf975d123"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/0@eb1cda9cb72f20693014ced74fafbda84c4ad5b0b6853bf4bde0dca5445a0f42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Delirium is associated with an acute",
+      "sha256": "a6943383ab891ccdd236f321b4deef42989c73d4962d74f572571f08eb29db88"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/1@390f18e39b025f790713c9c3152584a881637f4069c56f00fc3bb65d2a449bc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "A key component to the interview",
+      "sha256": "97ba47fedc4de95f9d7d7106cd0e3c6c3eb3f49fcafedabd9276c2db934ae015"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/1@4dfb5478aaaf8636e382b5005257ca8fbd8602bc6619667b96ece809ace6b2c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "In addition to stroke causing acute",
+      "sha256": "f2de1e29c30c129b30484077f3c6c4f87ae5c5efba4e476bb9a2a14ad0991a1a"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/2@023e6746524caae090ca2825320eb54553529b44de9e2f00cc5b3c62a9512143": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "The family may give a history",
+      "sha256": "e9c0b99d4b4050893c57683219e7395d9899f5517bb2abf4ad700cbf9c62e8c3"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/2@fcc0918edaa6e854c44a6218ff76d6c2687350f4fa70c3d4eb48720169d41269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Important historical elements include establishing when",
+      "sha256": "ef034a5b8d5d373ef261f443d15f6c20df8d119df6831a5c714bb39b72d1e7fd"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/3@30006409a7b2dec9ea0ffab3e358537807bbd61c24d27058b973e426aaf5e752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "The family may give a history",
+      "sha256": "e9c0b99d4b4050893c57683219e7395d9899f5517bb2abf4ad700cbf9c62e8c3"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/option/3@88dc5f65772fb54db759e150031cdc5c4295220ffa008914b70cc56892ab3d81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Did the patient have gradually progressive",
+      "sha256": "36a8971649402748abc519aed84fb5e1c74b9ccd49d2a02251ad71add9e83402"
+    },
+    "question/mcq-9fe1eae2f385683edef34c22/trap@c8d9f33e66957d741266848d518ca98e353c3435f8653645e5dfe82b7cd94d2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "The family may give a history",
+      "sha256": "e9c0b99d4b4050893c57683219e7395d9899f5517bb2abf4ad700cbf9c62e8c3"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/opening@e9f51ba07acab70e30006fa58b154a5bc2dad43898f934cf32c1d1a23fea57d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with documented cognitive impairment",
+      "sha256": "5c321f7591c727d527b987a8c208cbd41c8905e74534b49e3adee56780a8c915"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/0@b837bd1bbd5a66cfd9bc719f60f84211c939887e5d79242e3534324c754241ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "CSF collection may be used in",
+      "sha256": "72f8200c2248065da6ba40a23ad293d42e4057ce5a73250b93388fd8057aaafa"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/0@f594bcdda9635e832e7d0b480ce0c99fcf1c2f7c5f470cb0010cff0bc758d298": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Rarely do these factors alone account",
+      "sha256": "f3bfae69ed2bb529bfebb759ca23aaee290cf6e2569326e10da3978a4a88ee8d"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/1@4447a0150eb75740616e1e8d51c8b40e9fb1ef1edec52c7e5165ca952dceacd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "An example would be a business",
+      "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/1@848559c5fa0ea0ee27abb29bff692b600b07950fed132509718bc4004e55610e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In persons with suspected seizure disorder",
+      "sha256": "31b928338bc7357a73b64a7c69ef056a833dd03b8b8b6b63ed0f232b0ac8a7d1"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/2@5da3dfe66d92e7d29b3643921cf61483d023f33c13d1f9d88477e07e9e2fac10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Neuroimaging modalities have shown great promise",
+      "sha256": "cd993abb24bbd1894ef3bbe553e5733e5d635828303d0392e40888340f721f76"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/2@bcc145c94f1f1574e3c64561dd612ea56122fac47eb38338a4d90d0b5e2956d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Use of fluorodeoxyglucose FDG positron emission",
+      "sha256": "f92fd581e80f4fa6da38f9f85b100ebe963db23ef7b3f8e4a74958f452a11526"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/3@00acf486bab607ab912fb0e93069d04391dd546046a318d3a07c739899e039ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "A CT of the head without",
+      "sha256": "c416f5f697e9beacb2bd6412d9edff20a98469dc3c9562211a45c8f825eb20fd"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/option/3@2313f2fa76cf042753ea61929b6de1e3332842ccd1de2cf5183ff98374fed7f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "If neuroimaging was obtained for another",
+      "sha256": "b81bc187ee2a99810db01e124c78599dc1699a20be43f077e499d88cadd5e439"
+    },
+    "question/mcq-658ecf4e3d568a461eefedf2/trap@706f1f3964f6b6f715f5d3e996f42b58aeea351b20d6b7ac59fbc0bf6e083c18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with documented cognitive impairment",
+      "sha256": "5c321f7591c727d527b987a8c208cbd41c8905e74534b49e3adee56780a8c915"
+    },
+    "question/mcq-5979d685bba983cb32e90749/opening@33debfaeaad5bdf2481ff3f8f9f7cd5c8e07a7b2e6ab1943dc9311b798e294b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with assumed heavy alcohol",
+      "sha256": "c0eea63435e7c9cb0b5cb6269b31cf07ece50e322b2651d0679eb7850fb17fb2"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/0@658a8462f8115424106ddc622932c8c76ca6c9e4b79a0c5cea59fc3fb6fd80f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "An accurate assessment of prior or",
+      "sha256": "3b23723dc522e9763baed3d256655b3ea35aa31a91bbbed6724a210c4acdcec8"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/0@a08ea7908e2508eef76f15be55bd43da2e5bd25ee5d54d874983a824a3105314": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "An accurate assessment of prior or",
+      "sha256": "3b23723dc522e9763baed3d256655b3ea35aa31a91bbbed6724a210c4acdcec8"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/1@116f2432b87b173474ba853a0d1f2143d8e26c3a619fb9335a7dcf572548687e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with assumed heavy alcohol",
+      "sha256": "c0eea63435e7c9cb0b5cb6269b31cf07ece50e322b2651d0679eb7850fb17fb2"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/1@2a4263d71610ae771dff34659d5e272d0a887fe6e20bd38649a29ec2ce0a4e6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "In patients with delirium a careful",
+      "sha256": "f11a422f3bd7da8607c26b7b0179a60107a5686aabddfa510f06f39361cec4ae"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/2@41ab91e00b07dc4aa9e8e3bd6437361284706f7802c2bdb01ec832b66d0ba8b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "In addition to stroke causing acute",
+      "sha256": "f2de1e29c30c129b30484077f3c6c4f87ae5c5efba4e476bb9a2a14ad0991a1a"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/2@e155eaf8dfd4e604f0ee57a1d426cb73e1909271276b31d599e5f581054b908d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Carotid bruits or a history of",
+      "sha256": "278524d449d0870b1148a1eae7132af746d9ed4fec9bff10aa7baa818bed8fe9"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/3@4ed4ed852aefdc4bd15bc114fcd5c6d38180f886a79b79a1a5560866c5db7a8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Testing for PSEN1 PSEN2 or APP",
+      "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b"
+    },
+    "question/mcq-5979d685bba983cb32e90749/option/3@78b3d025c0ef4c21013e59db0ef76e1544ef2426eccb19c42fbf2b20c0d89d5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "An assessment of family history of",
+      "sha256": "660ff9a9a4b5f882f8f6c09c8e6d174ed297fe5a5230013a725a432a10ff58f0"
+    },
+    "question/mcq-5979d685bba983cb32e90749/trap@1cb731853d77aca5831a67a4b5277918160e6c46b8e5897c8ceaff198ee274a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "An accurate assessment of prior or",
+      "sha256": "3b23723dc522e9763baed3d256655b3ea35aa31a91bbbed6724a210c4acdcec8"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/opening@2149234d0becbfe15c1c0904748c9a021fb1f02d57db61d8c3c99a2e0ea344d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Symptomatic treatment with levodopa can be",
+      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/option/0@23c8d88da3fe3e7b2515bdc467b0c314e415fdcffa70d678974b293ad3fd65f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The core features of DLB are",
+      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/option/1@735bef25e49131395fc6f0faf2b3709e05b6e883768842faa689681f6ace2a9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Atypical neuroleptic medications should be cautiously",
+      "sha256": "54d922e0119a9dbbef441187a4a029ed06321688e0528dc58917ce7752ccf246"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/option/2@f4e6374add9749311d29e252879cd30af1c008f81aea426129be91cdd5e31ec3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "When REM behavior occurs in association",
+      "sha256": "9cf6e0808cb9ada74a27b62e7eaa53c4d591395c2be08424e2241d04ff679ef4"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/option/3@9bf4c88974baa27ca27cc2ba0e198622765f9967ad9545c625c094575211a02b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Symptomatic treatment with levodopa can be",
+      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+    },
+    "question/mcq-590fc5d637ef6cc2e17761fb/trap@d8e66114df77a1337d3aba8a1b6dd39afbfc120322dba847e129f6400ac7a553": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Symptomatic treatment with levodopa can be",
+      "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/opening@ed6527b2f1cb2b40d52f464adde5f2040ce4df8cf519184718a17eb38eff72d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/option/0@213228fe3b9152dae963dda6a6de0a609af05d385b19f875dfbb380809c37799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/option/0@e45377baca627091e848384dc0c7d672eef64de613adcf35c3f2262d7dc7f1a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "In pure PDD the prominent findings",
+      "sha256": "b2079b894b012a44159fa5de4e1fba1df4291896e7ce3558b87d4a056a151ba5"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/option/1@b0ff356aeed683a9b984b9be712ad7ec04b6edade1b635277f89d6eb7ae7d1b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In contrast research criteria for DLB",
+      "sha256": "47c1b2dbf0e2c6acbe693eecb0a6356a3914cc10859386405b17ff2dd4b37283"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/option/2@fa3d7ed7cf259d1a0e6c05ec8e83cdb823d5c85bf7de6da35abaaa92164e482e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "The presenting symptoms of MSA are",
+      "sha256": "1949ad7644fbd5411f2c4f8461b780fff4a2eefef472df0beb65c0ed5edd1e9b"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/option/3@c9280bbe435f159799d4189efc6ff5080420e1b2b968d007815256b59458a95c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Structural magnetic resonance imaging MRI often",
+      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61"
+    },
+    "question/mcq-d4d7c22c8cd65717c253ae1f/trap@8853ced3256d6de854cf6547a7d681f1952795206ebbe7bf112ccf64678b351c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/opening@2bcbf114541d91981116b11a73dcb39ee924ca3f301307319a6b3b19f427ddf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/option/0@f7d8836c88a26efd77c6251cb81e863da494a7212f82326dc5593937680a8424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/option/1@c6f8e22610c9945fe7f5a0ecd3eab531658e7bfe2b5e3019ad17975ecb702272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Although these events were classically considered",
+      "sha256": "b471bcff4deea96b5f6b9eb794c1c4c0cda371f2fbbb66e6f15f6308a2fd970e"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/option/2@4125bc9924aa40367f6aa06aadec8f6116da4dfa068e43d848d767bdf8efb69f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "CAA predisposes to small microbleeds and",
+      "sha256": "f49586a7ef79c6c71916244ccd22381a648bef5b0f0234c7512fd27e9943c175"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/option/3@85db6eb0fbf7badabae686e230a3c425f56dc8275e4550540436cada68201dfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Although primary brain tumors can cause",
+      "sha256": "6f72de2dce60055ff900ff4005cbf7b6a4d470c6d51922498653f1fde72c3b4a"
+    },
+    "question/mcq-914fdbdcf49eb960a914692e/trap@89112315547edb22eb18d2b66c750be8cd43a2439bc6ad2d043d3c498c957a27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/opening@05bd002e98b5c142d4de51264e0b8f701e2def6ddb4413fbe512d0f0d267b4cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Prion Diseases The prion diseases are",
+      "sha256": "edcde6d2044224c0c9ebe65f42b043e5f6ede190c0ef87a299156c243d4c3289"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/option/0@fe07ea4d39c088101183b68b6a9e9fc7e75c3e44fe5141964aaac6fd375037f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Patients may present with a triad",
+      "sha256": "f0f168c1084e5230e98c03170e4378107e57e08bbb34d5f06eedc143ffe13533"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/option/1@064f4ff39e72705d774a0a29c6ba1169f3d87c59fb69d5a4d69af19e1b71d101": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Neurosyphilis can occur any time during",
+      "sha256": "5d9c64605f0db9ba22321a6b1a03ec4ed85ff99b955c0ca7ce5bffe2757087b9"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/option/2@e02538a85a4d474d5685b33a29a2d42d5b892fdfe24d189169943b26d38c6068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Sporadic cases are the most common",
+      "sha256": "0b70aab9ecdbc576928103aa5bdc1c143306927f6169dff8e22d1301c34e4c19"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/option/2@f1799f91466e73ca753c8727be2aa95361017a84f74d50426b9dfcaf6b4fe16c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+      "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/option/3@08ec3186eace5c25a2cf81a5f446de4668b75829e71689d85fd61893bf07a293": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Commonly affected areas of cognition are",
+      "sha256": "fa36599d917d1267b43f1e0d66edfb666a37ac4d94125b569daa2c174b69fa9a"
+    },
+    "question/mcq-0af45a441551460c82eb40e5/trap@8a6f42d42b9aaf619a0c5c94efa5b5e512e206477667a96b33a29bdee93e218a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Neurosyphilis can occur any time during",
+      "sha256": "5d9c64605f0db9ba22321a6b1a03ec4ed85ff99b955c0ca7ce5bffe2757087b9"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/opening@93f2dbd93e2c91b73ef28277319f742294de449277500baf87c59484b4924f49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "Palliative care concerns specific to AD",
+      "sha256": "455fc331e827f009ae38cfaf50b702aab0f0ce3bedc976bf9d404235b26822b4"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/0@4f468f558fb81a628df5e68119c3bd7a126405e7187660e3d142b6fc9c88d3ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "In contrast a comprehensive neuropsychological evaluation",
+      "sha256": "ee3dfb90558b1c9c2619cae27160ba42d820db027f7a8fd49e12dfc58a361557"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/0@bad2d5af983687abda16d9986ed3303e8542abeb6118a7a843fe07ab078ba01a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "While cognitive screeners can detect certain",
+      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/1@5e751e024e833a30af03efa98087db5167f5158e8d4bc44e21fcede11bfdb31b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "While cognitive screeners can detect certain",
+      "sha256": "f95959ba836c8e4a9ee5e26cf6c01e1b7a5706b13db4d9a7b70fb0eeec33731d"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/2@d178b8e2f7291a17d97013b01a2cd07b9e7ede7973fa4d4f928bdcf96cf1f637": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "There are several pharmacological interventions that",
+      "sha256": "89368d2bf1184cc386082255476424b2f7d1b207f6e9a02a4373031686631a88"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/option/3@0681cf1f081bb4c82f64935d517339eb1868d840c70aafd425864cf651b9ab43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "question/mcq-68f64b53bf7c49169f118707/trap@2d3746de7c79660c2fbed658c3cd416764deba1d660c072cfb58851e1a47cd2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "There are several pharmacological interventions that",
+      "sha256": "89368d2bf1184cc386082255476424b2f7d1b207f6e9a02a4373031686631a88"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/opening@68e38a190e487ea94367f6578e27f78d4395e61274aea86a04f5c6c19b3e3014": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "In patients with significant cognitive impairment",
+      "sha256": "1318e9d93e47530129978913e3fd5b03a7a7b75bce4592bdb4de9e2b348ceae3"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/0@2136565e7a79ed879cb9d3ebebfa5fd5af1df34acdf77b87400fa935b76da639": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "In patients with significant cognitive impairment",
+      "sha256": "1318e9d93e47530129978913e3fd5b03a7a7b75bce4592bdb4de9e2b348ceae3"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/0@b5e5f12cd131145a81748fbf8553b573c7599199c37b9a049d6e3dda1bcae49f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "In a survey of 9000 adults",
+      "sha256": "0c27393100f2fa09e04be1721c65e9ebb5f770e84fead9cdab36bcef9a8411bd"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/1@35df9771334999bf5766b34b525443677542181fec98240828f3a606323f05c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "Periodic Limb Movements in Sleep and",
+      "sha256": "259572d6c95341cd7855a46d09dfc084a42cea9a406e3803568afbe0df583eea"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/1@cd5846e0fffc9e5d232666a7d37d565aa023304562c16cf1648a1d65e3fdf810": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "Patients can be asked about unpleasant",
+      "sha256": "847652b1a9ef98d1f3c2d4dc4f79b6ec069af23a21ca37b63cc724e00a5a57b2"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/2@3bfbc4f279621935dcebc9d55914e3a7d04c236851a91fddaabf14d194aaaf24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "In patients with significant cognitive impairment",
+      "sha256": "1318e9d93e47530129978913e3fd5b03a7a7b75bce4592bdb4de9e2b348ceae3"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/2@7323559d7de34f787f6ffb58abb21f9c8f1a6d0c9ee9834057b85ed8ac8db3e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "Older adults are exposed to less",
+      "sha256": "8a309c35cb19db9a853f0f4a369c9b66affc19794fe6d4291579e9aab2d6dbe8"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/3@09c9a732d78b0e1f2159a6125a982b9c2d6fc07067a3723c0c811b068266d02c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "The proportion of time spent in",
+      "sha256": "dcac794e43ac97113d58654af0bf7818bba8811dd1955766d687170279472891"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/option/3@31e4e727ea97cd9e09901dc6047504fbb724e705de582d0506acb09c468372fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "Older adults with SDB may present",
+      "sha256": "53da2d5db00e6af74cd57a1c8205b065da28ef9fd4ff40dc229176fa6338c7c7"
+    },
+    "question/mcq-0faba75407a91c15c059b55c/trap@57a7bf1d53e08a797abb077e60e040a8a432f11f41327307cbd97cceb49ae7db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1035",
+      "firstSix": "Patients can be asked about unpleasant",
+      "sha256": "847652b1a9ef98d1f3c2d4dc4f79b6ec069af23a21ca37b63cc724e00a5a57b2"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/opening@23624fb06e532c59777085e0bf113d5111485b16c998a5b93ec4a09346ef7776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Focal cortical parietofrontal atrophy on brain",
+      "sha256": "f842f9d38fb794f5e6c7313b7c53d241d44ad84e164162fc4028b5d4a47501d3"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/0@5fadd325c83522e576d127c02b9f3e5027d2a3f22a71fb4a1de9d4a543d51b8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Alien-limb phenomenon",
+      "sha256": "6f5b01df4ad31db328bd2c10c92b2c38c853c5c5cb1c5e43d248dee421cbce83"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/0@a701be62ac73885643c3ee6fda5fc5046e851a360afe4b6a486a436581db60ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "TABLE 61-4 COMPARISON OF DIAGNOSTIC FEATURES",
+      "sha256": "40472a183cdae0e00f460dc070b5c2de5580e58ce08beb6578975f621697a407"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/1@62beace1d724bbdb3cf840abe0dfd2f1703e9841378e06ae4fc6bc643fc98b32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Alien-limb phenomenon",
+      "sha256": "6f5b01df4ad31db328bd2c10c92b2c38c853c5c5cb1c5e43d248dee421cbce83"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/1@f8aac0398cedbe4e5331b4e69caa059004fcf315e2fcf8b56dd2d33b73318d84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "TABLE 61-4 COMPARISON OF DIAGNOSTIC FEATURES",
+      "sha256": "40472a183cdae0e00f460dc070b5c2de5580e58ce08beb6578975f621697a407"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/2@8b9ec3bdc3c650bbed47838e7057b56bde5bd2db0389a5d7d3323ad134a616fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "TABLE 61-4 COMPARISON OF DIAGNOSTIC FEATURES",
+      "sha256": "40472a183cdae0e00f460dc070b5c2de5580e58ce08beb6578975f621697a407"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/2@be42dc294a9b9e97d5d5a44dc03b0be1740eb6d239f1e20a403a1c0698c6ec74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "TABLE 61-4 COMPARISON OF DIAGNOSTIC FEATURES",
+      "sha256": "40472a183cdae0e00f460dc070b5c2de5580e58ce08beb6578975f621697a407"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/3@b42d98c88a62bb29dc214fdd9cdf566b4216c40806325697251f930e731c8ba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Focal cortical parietofrontal atrophy on brain",
+      "sha256": "f842f9d38fb794f5e6c7313b7c53d241d44ad84e164162fc4028b5d4a47501d3"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/option/3@c5d2cbe7bde36c4a30917f4a2c10a935c322c874dbea6e3aa4d01bbd04c55a67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 942",
+      "firstSix": "Individuals meet the threshold for probable",
+      "sha256": "b5539160a1ce3f73f4300080f24a0c8f5e1676cae94df5e9190e5b5ad28e7eb4"
+    },
+    "question/mcq-fd53d94732aefdc0fed7ba28/trap@f24c560cc7dd68dc7ddd089fd6e6a7dfb71f50fd5f03bdba285f232b14cb87b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "CBS corticobasal syndrome DLB dementia with",
+      "sha256": "d86a523f300b5724bea34678a5cdc60cf66d10c2c734f5a3bab4a3135758214f"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/opening@92b9331335d1f33d2b931e48f1b253ee08e6355c97b8cf307db506739bac5693": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/0@2fffe4e09cd04f0cfcfee71cde9d2155367a23e2a0dfa5317dee916e557e4ead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/0@5667da84ddd84d18bc0b8321e88b9896cc28126f5edd5390629c6638e07e2e7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "The off episodes tend to be",
+      "sha256": "6bd41e61cd5aa25736a4541b0a6f8240d651b15241b788cdca8ce48f3867576e"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/1@386106c96a60c4c1172d2d12554ee71bceba91686315536cbebe95d4d6446e73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/1@c471ff152c830d4144e6814d6d8c1be9155cb459e014b4d43cbf455e7d53fe5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "It may start working within 10",
+      "sha256": "418c271cca74a3430a3effb1a02541aca09983acdf5ac853983b6806769068a5"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/2@4adba41f688f82198bd8f8046f5606720f059a5285abe96fcfaee953ad435dc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/2@7676cbfd902b1ecf267b3741503c3661df3608d2dc870963717e7d6e0c6717c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/3@852431b321dead96e9a479578c2a5900d3c29c6f06156895b874ae2b0c1d5e64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/option/3@b5a796bf6af33f350c491184917e5d26d8d19a3facb3764620024ccb2dbb09e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Because of the short half-life of",
+      "sha256": "33d3f7cc2708ef408b124ae05e93cb249c18215dba102065e7ca8c5e7c8c89b3"
+    },
+    "question/mcq-8f5a390af6db7275098137ce/trap@513601661d9bc4e2e607acdcfdebdc7b33fb888cb23a4f0eaec7d7ea09d33216": {
+      "source": "Hazzard 8e",
+      "locator": "p. 945",
+      "firstSix": "Many patients can require six or",
+      "sha256": "3b92c41bd111dc091030087a1f4d1c2d0fd40534fb515ad583d677041da71b14"
+    },
+    "question/mcq-505b569c334f00291571555e/opening@4e7029e5425d4e29a58b9eb9d392d4f78d8b0b67ac3d4dfee7540974e9ac38fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Stridor is associated with decreased survival",
+      "sha256": "9ade68b010455d608f011cf99b277e0cdc873c1d3b9e892b3d0ab8ed265d4b13"
+    },
+    "question/mcq-505b569c334f00291571555e/option/0@3cf189aa01acda85b5a984ab0d953128d3bb82e376d8c454d0143be13a3efc69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Treatment is generally symptomatic with about",
+      "sha256": "51f059589478d4dbe2ee7c2cbe967b5b8a73421189606649dfc5d248caaba166"
+    },
+    "question/mcq-505b569c334f00291571555e/option/0@71471b33bd5a5c52e16f7a902c8894657327690b660308d4295518df08920bb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Patients should be encouraged to sleep",
+      "sha256": "4f2facf7827b259781300ff709631e33593a8d758727c5492b2da6fdbc3c873e"
+    },
+    "question/mcq-505b569c334f00291571555e/option/1@3978a403abaf47560b7708ef26d98225fa2d9a5b3f3683fefeb86750124069d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Nocturnal stridor and obstructive sleep apnea",
+      "sha256": "37b9d7a4e8219b6d0f72124bd7cdcfdeff7b47b0026d82add1d66b586da494f3"
+    },
+    "question/mcq-505b569c334f00291571555e/option/1@ccbbc74bfdc74b880d34d9cc7233c725987c46aa69b8debbbafc83ba16c85778": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "RBD may respond to melatonin or",
+      "sha256": "7271fb67185bff22a87006b6e1d0294d3471d25569a8447ec8b1cb02be54ebbf"
+    },
+    "question/mcq-505b569c334f00291571555e/option/2@05b8ef7b16f9b98dcae17605c1bedbd8cca86027a2c630e7f0e6f12d1dbc64e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Patients should be encouraged to sleep",
+      "sha256": "4f2facf7827b259781300ff709631e33593a8d758727c5492b2da6fdbc3c873e"
+    },
+    "question/mcq-505b569c334f00291571555e/option/2@3dcae4be576f14879f9eaf46b2f98df4acd1aeff0ff0114e60e503bd50e42248": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Nocturnal stridor and obstructive sleep apnea",
+      "sha256": "37b9d7a4e8219b6d0f72124bd7cdcfdeff7b47b0026d82add1d66b586da494f3"
+    },
+    "question/mcq-505b569c334f00291571555e/option/3@98c3b23dfd2e42e1a13dd9761b6d627ea1bfacf8c0a2b3fe9b2e4575ac82e1a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "MSA is about three times more",
+      "sha256": "bbc8cc8b01f9955225461e4f4d361524103020c62b3cb86f67cc10b1baef3866"
+    },
+    "question/mcq-505b569c334f00291571555e/option/3@d1d210f36f963a6429b121bac1cb8fc881461c3962b32a8f48ebb54551e2c9c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Labile blood pressures may develop and",
+      "sha256": "44035caf01bc1f7cac4d3e12d61338a87a44e2c3c75f7f483935fb30f5c30437"
+    },
+    "question/mcq-505b569c334f00291571555e/trap@6fb8415c4588e833d7c35a417ae924ed84fe70d73a618fdaf5d63d00cece04d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "Stridor is associated with decreased survival",
+      "sha256": "9ade68b010455d608f011cf99b277e0cdc873c1d3b9e892b3d0ab8ed265d4b13"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/opening@5138625b9b40ab83efc0d323afd15c1dc1976ecd5c3d4120d6568845a3310943": {
+      "source": "Harrison 22e",
+      "locator": "p. 3496",
+      "firstSix": "A genetic form of PD should",
+      "sha256": "99254e9ee66e4b07fa7523bedaa29499ba7cd04c04a460a5475549960fcd2bbb"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/0@571bb44f8c3094381bac7b347b8b4d12f5851d862b2bb13c346bff2854713dfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 3495",
+      "firstSix": "TABLE 446-2 Differential Diagnosis of Parkinsonism",
+      "sha256": "dc51f4e0aa93ccb2832ac396f3c07663b6b026304c5862a3f1396f38efdc252c"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/0@b6443924680c288cf50d1f457d461574ccb98f0e189d5734cf039de3f1333a59": {
+      "source": "Harrison 22e",
+      "locator": "p. 3496",
+      "firstSix": "Genetic testing can be helpful for",
+      "sha256": "c05322082d208d8c9b9e77cd380254c890bd64e10fdad9cdb6e86cccdb4af0ba"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/1@62f503ca2ff085a9b489da97e73e22e6e233aedb47f50fc450f70f08a752f212": {
+      "source": "Harrison 22e",
+      "locator": "p. 3496",
+      "firstSix": "Imaging is useful in patients where",
+      "sha256": "0150f0d1a1872e6f53e6b0decaac3fe35c874bc35e5f424cbd860417e59842ee"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/1@c8a6c455c8bd041d1b7bf53a01f0af649614a38c778a3b346b1ccef98a0145da": {
+      "source": "Harrison 22e",
+      "locator": "p. 3495",
+      "firstSix": "The International Parkinson's Disease and Movement",
+      "sha256": "4a9b8109f4b76f3b9ed9c425e9afb07d406f5a3f1f849fadc3ee0638d2105891"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/2@38bfbeba8cdc2621871871a7b50121545998e344797789ee9b1e4ed5432dc98d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3496",
+      "firstSix": "Clinical fea tures that typically differ",
+      "sha256": "d39d66e0a1df6c91a304ef0db05ccada167db28a3fc687aaabe1dd0700e13b59"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/2@55a2b78b398b3e942dcf7aba98932cbe2af4f0921051280330ccd4857faca64a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3496",
+      "firstSix": "By contrast metabolic imaging of the",
+      "sha256": "618e1181c60656d324570b9886a23e97115c8e2604d4eca4c0d830ae53d8da36"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/3@a9aa6acc4a901987e2771feb1c5d72d56a59525c041950f286e97eb7a25f4f05": {
+      "source": "Harrison 22e",
+      "locator": "p. 3495",
+      "firstSix": "TABLE 446-2 Differential Diagnosis of Parkinsonism",
+      "sha256": "dc51f4e0aa93ccb2832ac396f3c07663b6b026304c5862a3f1396f38efdc252c"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/option/3@f682b1eff1b86acebc92b82b28815ce5fd4a6dba5353f7cec40b5dc979197967": {
+      "source": "Harrison 22e",
+      "locator": "p. 3495",
+      "firstSix": "TABLE 446-2 Differential Diagnosis of Parkinsonism",
+      "sha256": "dc51f4e0aa93ccb2832ac396f3c07663b6b026304c5862a3f1396f38efdc252c"
+    },
+    "question/mcq-a8d812455a3b0023b85d4869/trap@6e8a4ffa697f25bda34683a6821b9d88301e962d302a43929fccc8c1ddb0046d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3495",
+      "firstSix": "The International Parkinson's Disease and Movement",
+      "sha256": "4a9b8109f4b76f3b9ed9c425e9afb07d406f5a3f1f849fadc3ee0638d2105891"
     }
   },
   "corrections": {
