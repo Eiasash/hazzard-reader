@@ -706,17 +706,31 @@ def item_rules(q, reference=None, *, revision=True):
             if converges(q["o"], q["c"]):
                 rules.add("choices.convergence")
         else:
-            stem = stem_rules(q["q"])
-            # The word-list screens flag. The blind test decides: an item it shows to be a
-            # two-step decision passes them, and its stem is not reworded for a word list.
-            if (q.get("sourceChecked") or {}).get("blindTest") == "two-step decision":
-                stem -= WORD_LIST_SCREENS
-            rules.update(stem)
-            rules.update(choice_rules(q))
+            screens = stem_rules(q["q"]) | choice_rules(q)
+            if blind_test_passed(q):
+                screens -= BLIND_TEST_SCREENS
+            rules.update(screens)
     return rules
 
 
-WORD_LIST_SCREENS = frozenset({"stem.case", "stem.decision", "stem.recall"})
+BLIND_TEST_SCREENS = frozenset({
+    "stem.case", "stem.decision", "stem.recall", "stem.echo", "choices.hedge",
+})
+
+
+def blind_test_passed(q):
+    return (q.get("sourceChecked") or {}).get("blindTest") == "two-step decision"
+
+
+def form_cues(q):
+    """Screen new wording for a lone stop/wait or a lone mixed plan."""
+    for cue, pattern in (
+        ("choices.odd-one-out", r"^(?:stop|hold|defer|wait|watch|withdraw|pause|discontinue|observe|להפסיק|להמתין|לדחות)\b"),
+        ("choices.middle-ground", r"\b(?:both|combine|plus|individuali[sz]e|לשלב|שניהם)\b|\s\+\s"),
+    ):
+        hits = [i for i, option in enumerate(q["o"]) if re.search(pattern, option.strip(), re.I)]
+        if hits == [q["c"]]:
+            yield cue
 
 
 def published(q):
@@ -958,6 +972,10 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
         for qid in set(edited).intersection(ids):
             if rule in edited[qid] or rule.split(".", 1)[0] in edited[qid]:
                 issues.append(f"{qid}: revised field still fails {rule}")
+    # Previously reader-only cues apply to revised wording, never the pending backlog.
+    for q in revised:
+        if not blind_test_passed(q):
+            issues.extend(f"{q['id']}: needs blind test for {cue}" for cue in form_cues(q))
     for rule in sorted(key_spread(revised)):
         issues.append(f"release: changed practice batch fails {rule} ({len(revised)} questions)")
     return issues
