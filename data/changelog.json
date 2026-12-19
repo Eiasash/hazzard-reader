@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v862",
+      "date": "2026-12-19",
+      "changes": [
+        "Flashcards open again on a new profile or when nothing is due: the deck offers Learn 10 new cards instead of an error.",
+        "A question’s Sources no longer shows a Harrison Study link its own references do not cite."
+      ]
+    },
+    {
       "version": "v861",
       "date": "2026-12-19",
       "changes": [
