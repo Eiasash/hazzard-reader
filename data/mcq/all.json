@@ -617424,100 +617424,8 @@
     ]
   },
   {
-    "id": "mcq-5d22548fbb07b7b8f573610e",
-    "sourceIndex": 41023,
-    "kind": "practice",
-    "q": "A 76-year-old man has daytime sleepiness and morning headaches. Daytime arterial carbon dioxide tension is 52 millimetres of mercury. Spirometry, chest radiograph, maximal respiratory pressures and thyroid function are normal, and he takes no sedatives. Body mass index is 32 kilograms per square metre. What is the next step?",
-    "o": [
-      "Polysomnography",
-      "Brain magnetic resonance imaging",
-      "Seated and supine vital capacity",
-      "Repeat thyroid function testing"
-    ],
-    "c": 0,
-    "accepted": [
-      0
-    ],
-    "t": "Harrison",
-    "explanation": "**Obesity hypoventilation syndrome requires body mass index of at least 30 and daytime arterial carbon dioxide tension of at least 45 millimetres of mercury, with no other cause. This man has 32 and 52, so sleep apnea is sought next.**\n\n**A. Polysomnography.** His body mass index of 32 and carbon dioxide tension of 52 meet both criteria, and obstructive sleep apnea is present in almost 90 percent of cases. Polysomnography is needed to diagnose obstructive sleep apnea and to screen for nocturnal hypoventilation.\n**B. Brain magnetic resonance imaging.** In the diagnostic algorithm, brain imaging comes after the body mass index step. It would be right if his body mass index were below 30 and the hypercapnia were still unexplained.\n**C. Seated and supine vital capacity.** His maximal respiratory pressures are normal, so there is no sign of respiratory muscle weakness. A 15 to 25 percent drop in forced vital capacity from seated to supine would be the screen if progressive muscle weakness were suspected.\n**D. Repeat thyroid function testing.** Significant hypothyroidism is a metabolic cause of secondary hypoventilation, but his thyroid function is already normal. It would be right if the thyroid result were abnormal.\n\nTrap: Brain magnetic resonance imaging for unexplained hypercapnia ... but a body mass index of 32 is at least 30, so obesity hypoventilation syndrome already accounts for the hypercapnia.\n\nReference · Harrison 22e, Ch. 307, p. 2275.",
-    "ref": "Harrison 22e, Ch. 307, p. 2275",
-    "images": [],
-    "topic": 63,
-    "law": false,
-    "chapter": "ima-harrison-22e-ch307",
-    "chapterTitle": "Harrison 22e ch. 307 – Disorders of Ventilation",
-    "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 307, p. 2275",
-      "outcome": "VERIFIED",
-      "release": "gaps1912-1",
-      "route": "gaps1912",
-      "changedAt": "2026-12-19T20:18:07+00:00",
-      "blindTest": "two-step decision"
-    },
-    "optionRationales": [
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "A",
-          "body": ". Polysomnography.** His body mass index of 32 and carbon dioxide tension of 52 meet both criteria, and obstructive sleep apnea is present in almost 90 percent of cases. Polysomnography is needed to diagnose obstructive sleep apnea and to screen for nocturnal hypoventilation."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
-          "body": ". Brain magnetic resonance imaging.** In the diagnostic algorithm, brain imaging comes after the body mass index step. It would be right if his body mass index were below 30 and the hypercapnia were still unexplained."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
-          "body": ". Seated and supine vital capacity.** His maximal respiratory pressures are normal, so there is no sign of respiratory muscle weakness. A 15 to 25 percent drop in forced vital capacity from seated to supine would be the screen if progressive muscle weakness were suspected."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "D",
-          "body": ". Repeat thyroid function testing.** Significant hypothyroidism is a metabolic cause of secondary hypoventilation, but his thyroid function is already normal. It would be right if the thyroid result were abnormal."
-        }
-      ]
-    ],
-    "explanationParts": [
-      {
-        "text": "**Obesity hypoventilation syndrome requires body mass index of at least 30 and daytime arterial carbon dioxide tension of at least 45 millimetres of mercury, with no other cause. This man has 32 and 52, so sleep apnea is sought next.**\n"
-      },
-      {
-        "options": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ]
-        ]
-      },
-      {
-        "text": "\nTrap: Brain magnetic resonance imaging for unexplained hypercapnia ... but a body mass index of 32 is at least 30, so obesity hypoventilation syndrome already accounts for the hypercapnia.\n\nReference · Harrison 22e, Ch. 307, p. 2275."
-      }
-    ]
-  },
-  {
     "id": "mcq-d856c38fc6d07c15b77f2270",
-    "sourceIndex": 41024,
+    "sourceIndex": 41023,
     "kind": "practice",
     "q": "An 84-year-old woman with cirrhosis is admitted with pneumonia. Compared with baseline, bilirubin rose from 1.5 to 2.4 mg/dL and Glasgow Coma Scale fell from 15 to 14; other organ scores are unchanged. What is the diagnosis?",
     "o": [
@@ -617609,7 +617517,7 @@
   },
   {
     "id": "mcq-d552c458c5828348bb2bd330",
-    "sourceIndex": 41025,
+    "sourceIndex": 41024,
     "kind": "practice",
     "q": "A 78-year-old man with chronic obstructive pulmonary disease has an acute exacerbation. Breathing rate is 42 per minute, arterial pH 7.26 and carbon dioxide tension 75 millimetres of mercury. He is too drowsy to cough up copious secretions. What is the most appropriate next step in this patient's respiratory management?",
     "o": [
@@ -617701,7 +617609,7 @@
   },
   {
     "id": "mcq-81b883a0402de08b40180cef",
-    "sourceIndex": 41026,
+    "sourceIndex": 41025,
     "kind": "practice",
     "q": "An 81-year-old man with pneumonia has had worsening dyspnea for 2 days. Chest radiograph shows bilateral opacities. On mechanical ventilation with positive end-expiratory pressure 8 cmH2O and inspired oxygen fraction 0.5, his arterial oxygen tension is 130 mmHg. What is the best diagnosis?",
     "o": [
@@ -617715,7 +617623,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Arterial oxygen tension 130 mmHg on inspired oxygen fraction 0.5 gives a ratio of 260 mmHg, within the mild band of 200 to 300 mmHg on at least 5 cmH2O of positive end-expiratory pressure.**\n\n**A. No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg, for example with an arterial oxygen tension of 160 mmHg at the same inspired fraction.\n**B. Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria.\n**C. Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right with an arterial oxygen tension of 70 mmHg at the same inspired fraction, giving a ratio of 140 mmHg.\n**D. Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right with an arterial oxygen tension of 45 mmHg at the same inspired fraction, giving a ratio of 90 mmHg.\n\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300.",
+    "explanation": "**Arterial oxygen tension 130 mmHg on inspired oxygen fraction 0.5 gives a ratio of 260 mmHg, within the mild band of 200 to 300 mmHg on at least 5 cmH2O of positive end-expiratory pressure.**\n\n**A. No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg.\n**B. Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria.\n**C. Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg.\n**D. Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below.\n\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300.",
     "ref": "Harrison 22e, Ch. 312, p. 2300",
     "images": [],
     "topic": 63,
@@ -617737,7 +617645,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg, for example with an arterial oxygen tension of 160 mmHg at the same inspired fraction."
+          "body": ". No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg."
         }
       ],
       [
@@ -617751,14 +617659,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right with an arterial oxygen tension of 70 mmHg at the same inspired fraction, giving a ratio of 140 mmHg."
+          "body": ". Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right with an arterial oxygen tension of 45 mmHg at the same inspired fraction, giving a ratio of 90 mmHg."
+          "body": ". Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below."
         }
       ]
     ],
@@ -617793,7 +617701,7 @@
   },
   {
     "id": "mcq-1c23d27f4b8e2bff3f7c1cfd",
-    "sourceIndex": 41027,
+    "sourceIndex": 41026,
     "kind": "practice",
     "q": "A 75-year-old woman with asthma has worsening wheeze despite regular controller therapy. Two months ago she started beta-blocker eye drops, an angiotensin-converting enzyme inhibitor and low-dose aspirin. Wheeze begins hours after each aspirin dose and settles on days she omits it. What is the best next step?",
     "o": [
@@ -617885,7 +617793,7 @@
   },
   {
     "id": "mcq-e4d0f13202db14808f23c2ab",
-    "sourceIndex": 41028,
+    "sourceIndex": 41027,
     "kind": "practice",
     "q": "An 80-year-old woman with left ventricular dysfunction has a pleural effusion. Pleural fluid to serum protein ratio is 0.55. Serum minus pleural fluid gradients are 3.6 g/dL for protein and 1.5 g/dL for albumin. What is the best next step?",
     "o": [
@@ -617977,7 +617885,7 @@
   },
   {
     "id": "mcq-9a41599b7a161d886eab3ba0",
-    "sourceIndex": 41029,
+    "sourceIndex": 41028,
     "kind": "practice",
     "q": "A 77-year-old woman has dyspnea and a right pleural effusion. Thoracentesis shows a clear yellow exudate, and no cause has been identified. What is the best next test?",
     "o": [
@@ -618069,7 +617977,7 @@
   },
   {
     "id": "mcq-1a9694a90f1b366cce38638b",
-    "sourceIndex": 41030,
+    "sourceIndex": 41029,
     "kind": "practice",
     "q": "A 78-year-old woman with known left ventricular failure has increasing dyspnea. Chest radiograph shows bilateral pleural effusions of comparable size. She also reports sharp chest pain that worsens on inspiration. What is the best next step?",
     "o": [
@@ -618161,7 +618069,7 @@
   },
   {
     "id": "mcq-c2c7d741a89146b5c869e7f3",
-    "sourceIndex": 41031,
+    "sourceIndex": 41030,
     "kind": "practice",
     "q": "A 79-year-old man with chronic obstructive pulmonary disease has a second pneumothorax in 4 months, each treated with chest tube drainage. Severe heart failure makes him a poor operative candidate. What is the best next step?",
     "o": [
@@ -618253,7 +618161,7 @@
   },
   {
     "id": "mcq-e991b37669a93c87102e6fcd",
-    "sourceIndex": 41032,
+    "sourceIndex": 41031,
     "kind": "practice",
     "q": "A 72-year-old man with cirrhosis and ascites has severe dyspnea from a large right-sided effusion with low-protein fluid. The effusion has recurred despite treatment of the ascites. What is the best next step?",
     "o": [
