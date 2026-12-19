@@ -628169,5 +628169,1385 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-6da89591739e05a385a485fe",
+    "sourceIndex": 41087,
+    "kind": "practice",
+    "q": "A 76-year-old woman has anemia with fragmented red cells, platelets 30,000 per microliter and rising creatinine. Von Willebrand factor protease activity is 85 percent. Genetic testing finds a pathogenic variant in a complement regulatory gene. What is the best treatment?",
+    "o": [
+      "Give supportive care with dialysis",
+      "Start plasma exchange pending complement testing",
+      "Start anticomplement therapy",
+      "Give plasma infusion alone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Normal protease activity with a pathogenic variant in a complement regulatory gene means atypical hemolytic-uremic syndrome, which is treated with anticomplement therapy rather than plasma exchange.**\n\n**A. Give supportive care with dialysis.** Treatment of hemolytic-uremic syndrome is primarily supportive, but in the atypical form anticomplement therapy has efficacy in improving or preserving renal function. Supportive care would be the main approach if no complement defect were identified.\n**B. Start plasma exchange pending complement testing.** Plasma exchange may be used initially in atypical hemolytic-uremic syndrome only until the ADAMTS13 (von Willebrand factor protease) level returns, and hers has returned at 85 percent. It would be right if the ADAMTS13 result were still pending.\n**C. Start anticomplement therapy.** Atypical hemolytic-uremic syndrome is usually due to genetic defects in complement genes, and her variant fits this. Anticomplement therapy has efficacy in resolution of the syndrome and in improving or preserving renal function.\n**D. Give plasma infusion alone.** Plasma infusion or plasma exchange has not been shown to alter the overall course of hemolytic-uremic syndrome or atypical hemolytic-uremic syndrome. It would be right if she had antibodies to factor H.\n\nTrap: Plasma exchange for fragmented red cells with low platelets ... but protease activity of 85 percent is far above the level below 10 percent that is diagnostic of thrombotic thrombocytopenic purpura.\n\nReference · Harrison 22e, Ch. 120, p. 925.",
+    "ref": "Harrison 22e, Ch. 120, p. 925",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch120",
+    "chapterTitle": "Harrison 22e ch. 120 – Disorders of Platelets and Vessel Wall",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 120, p. 925",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give supportive care with dialysis.** Treatment of hemolytic-uremic syndrome is primarily supportive, but in the atypical form anticomplement therapy has efficacy in improving or preserving renal function. Supportive care would be the main approach if no complement defect were identified."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start plasma exchange pending complement testing.** Plasma exchange may be used initially in atypical hemolytic-uremic syndrome only until the ADAMTS13 (von Willebrand factor protease) level returns, and hers has returned at 85 percent. It would be right if the ADAMTS13 result were still pending."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start anticomplement therapy.** Atypical hemolytic-uremic syndrome is usually due to genetic defects in complement genes, and her variant fits this. Anticomplement therapy has efficacy in resolution of the syndrome and in improving or preserving renal function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give plasma infusion alone.** Plasma infusion or plasma exchange has not been shown to alter the overall course of hemolytic-uremic syndrome or atypical hemolytic-uremic syndrome. It would be right if she had antibodies to factor H."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Normal protease activity with a pathogenic variant in a complement regulatory gene means atypical hemolytic-uremic syndrome, which is treated with anticomplement therapy rather than plasma exchange.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Plasma exchange for fragmented red cells with low platelets ... but protease activity of 85 percent is far above the level below 10 percent that is diagnostic of thrombotic thrombocytopenic purpura.\n\nReference · Harrison 22e, Ch. 120, p. 925."
+      }
+    ]
+  },
+  {
+    "id": "mcq-73c3389ec809e45cda7918b8",
+    "sourceIndex": 41088,
+    "kind": "practice",
+    "q": "An 80-year-old man with type 1 von Willebrand disease needs a procedure with moderate bleeding risk. Last year a desmopressin test raised von Willebrand factor and factor eight more than twofold, with levels above 50 percent for 5 hours. What is the best next step in preparing this patient for the procedure?",
+    "o": [
+      "Desmopressin dose beforehand",
+      "Tranexamic acid alone",
+      "Von Willebrand factor concentrate",
+      "Desmopressin test dose first"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Desmopressin is the mainstay for type 1 von Willebrand disease. A documented response, more than twofold with levels above 50 percent for at least 4 hours, allows its use for procedures with minor to moderate bleeding risk.**\n\n**A. Desmopressin dose beforehand.** His last test showed a response above twofold with levels above 50 percent for 5 hours, which meets the criterion of at least 4 hours. Fluid restriction should be advised for 24 hours after each dose because hyponatremia is most common in the very old.\n**B. Tranexamic acid alone.** Antifibrinolytic therapy is an important therapy, alone or adjunctive, particularly for mucosal bleeding and as prophylaxis for dental procedures. It would be right if the need were mucosal bleeding or dental prophylaxis rather than a moderate-risk procedure.\n**C. Von Willebrand factor concentrate.** Replacement is given for type 3 disease, for other subtypes, and for major procedures needing longer periods of normal hemostasis. It would be right if his procedure were major or his response poor.\n**D. Desmopressin test dose first.** Patients are tested for response before desmopressin is used. It would be right if he had never been tested.\n\nTrap: Desmopressin test dose first ... but his earlier test already showed a response meeting the criterion for use.\n\nReference · Harrison 22e, Ch. 120, p. 927.",
+    "ref": "Harrison 22e, Ch. 120, p. 927",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch120",
+    "chapterTitle": "Harrison 22e ch. 120 – Disorders of Platelets and Vessel Wall",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 120, p. 927",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Desmopressin dose beforehand.** His last test showed a response above twofold with levels above 50 percent for 5 hours, which meets the criterion of at least 4 hours. Fluid restriction should be advised for 24 hours after each dose because hyponatremia is most common in the very old."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tranexamic acid alone.** Antifibrinolytic therapy is an important therapy, alone or adjunctive, particularly for mucosal bleeding and as prophylaxis for dental procedures. It would be right if the need were mucosal bleeding or dental prophylaxis rather than a moderate-risk procedure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Von Willebrand factor concentrate.** Replacement is given for type 3 disease, for other subtypes, and for major procedures needing longer periods of normal hemostasis. It would be right if his procedure were major or his response poor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Desmopressin test dose first.** Patients are tested for response before desmopressin is used. It would be right if he had never been tested."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Desmopressin is the mainstay for type 1 von Willebrand disease. A documented response, more than twofold with levels above 50 percent for at least 4 hours, allows its use for procedures with minor to moderate bleeding risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Desmopressin test dose first ... but his earlier test already showed a response meeting the criterion for use.\n\nReference · Harrison 22e, Ch. 120, p. 927."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3c4f40f007e8cafe10c4ff00",
+    "sourceIndex": 41089,
+    "kind": "practice",
+    "q": "An 82-year-old woman with extensive proximal deep vein thrombosis and creatinine clearance 35 mL/min is on intravenous heparin. After 48 hours her activated partial thromboplastin time is below the therapeutic range, but her anti-factor Xa level is 0.5 units/mL. What is the best next step?",
+    "o": [
+      "Continue the rate, monitor by anti-factor Xa",
+      "Increase the rate, monitor by activated partial thromboplastin time",
+      "Increase the rate, monitor by anti-factor Xa",
+      "Reduce the rate, monitor by anti-factor Xa"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Her anti-factor Xa level of 0.5 units/mL is within the therapeutic range, so the low activated partial thromboplastin time misleads. The rate stays and anti-factor Xa guides therapy.**\n\n**A. Continue the rate, monitor by anti-factor Xa.** Therapeutic heparin levels range from 0.3 to 0.7 units/mL, so her level of 0.5 is therapeutic. Patients with this dissociation are best monitored using anti-factor Xa levels instead of the activated partial thromboplastin time.\n**B. Increase the rate, monitor by activated partial thromboplastin time.** Raised acute-phase proteins such as fibrinogen shorten this test but have no effect on anti-factor Xa levels, so it misleads here. It would be right if the two tests correlated well, since either can then monitor heparin therapy.\n**C. Increase the rate, monitor by anti-factor Xa.** Her anti-factor Xa level is already within the range of 0.3 to 0.7 units/mL, so more heparin is not needed. It would be right if her level were below 0.3 units/mL.\n**D. Reduce the rate, monitor by anti-factor Xa.** Heparin clearance is mainly extrarenal, so her creatinine clearance of 35 mL/min does not call for a lower rate. It would be right if her level were above 0.7 units/mL, because excessive anticoagulation increases the risk of bleeding.\n\nTrap: Increase the rate, monitor by activated partial thromboplastin time ... but her anti-factor Xa level is already therapeutic, and acute-phase proteins such as fibrinogen shorten that test without changing anti-factor Xa.\n\nReference · Harrison 22e, Ch. 123, p. 947.",
+    "ref": "Harrison 22e, Ch. 123, p. 947",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, p. 947",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue the rate, monitor by anti-factor Xa.** Therapeutic heparin levels range from 0.3 to 0.7 units/mL, so her level of 0.5 is therapeutic. Patients with this dissociation are best monitored using anti-factor Xa levels instead of the activated partial thromboplastin time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase the rate, monitor by activated partial thromboplastin time.** Raised acute-phase proteins such as fibrinogen shorten this test but have no effect on anti-factor Xa levels, so it misleads here. It would be right if the two tests correlated well, since either can then monitor heparin therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase the rate, monitor by anti-factor Xa.** Her anti-factor Xa level is already within the range of 0.3 to 0.7 units/mL, so more heparin is not needed. It would be right if her level were below 0.3 units/mL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reduce the rate, monitor by anti-factor Xa.** Heparin clearance is mainly extrarenal, so her creatinine clearance of 35 mL/min does not call for a lower rate. It would be right if her level were above 0.7 units/mL, because excessive anticoagulation increases the risk of bleeding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her anti-factor Xa level of 0.5 units/mL is within the therapeutic range, so the low activated partial thromboplastin time misleads. The rate stays and anti-factor Xa guides therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increase the rate, monitor by activated partial thromboplastin time ... but her anti-factor Xa level is already therapeutic, and acute-phase proteins such as fibrinogen shorten that test without changing anti-factor Xa.\n\nReference · Harrison 22e, Ch. 123, p. 947."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fe426e27621b4a8d41f58ea5",
+    "sourceIndex": 41090,
+    "kind": "practice",
+    "q": "A 79-year-old woman has heparin-induced thrombocytopenia with leg deep vein thrombosis, confirmed by serotonin release assay. After 4 days of argatroban, her platelets have risen from 60,000 to 90,000 per microliter; her count before heparin was 250,000. What is the best plan now?",
+    "o": [
+      "Start warfarin now and continue argatroban",
+      "Continue argatroban without warfarin",
+      "Stop argatroban and start apixaban",
+      "Stop argatroban and start warfarin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In heparin-induced thrombocytopenia (HIT), warfarin is not given until the platelet count returns to its baseline level. Her count of 90,000 is below her baseline of 250,000, so the thrombin inhibitor continues.**\n\n**A. Start warfarin now and continue argatroban.** Warfarin is withheld until the platelet count returns to baseline, and hers is 90,000 against 250,000 per microliter. It would be right once her count reached baseline, when low-dose warfarin can be introduced.\n**B. Continue argatroban without warfarin.** Patients with HIT are treated with a direct thrombin inhibitor until the platelet count returns to normal levels, and hers has not. Warfarin and the oral alternatives wait for that point.\n**C. Stop argatroban and start apixaban.** A direct oral anticoagulant such as apixaban is an alternative once the platelet count has returned to normal levels, and hers is still 90,000. It would be right if her count were back at 250,000.\n**D. Stop argatroban and start warfarin.** Warfarin given without a concomitant thrombin-inhibiting anticoagulant can trigger skin necrosis by further lowering protein C. Argatroban is stopped only after warfarin has produced a therapeutic international normalized ratio (INR) for at least 2 days, and her platelets are also still below baseline.\n\nTrap: Start warfarin now and continue argatroban ... but warfarin waits until the platelet count returns to baseline, and hers is 90,000 against 250,000 per microliter.\n\nReference · Harrison 22e, Ch. 123, p. 948.",
+    "ref": "Harrison 22e, Ch. 123, p. 948",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, p. 948",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start warfarin now and continue argatroban.** Warfarin is withheld until the platelet count returns to baseline, and hers is 90,000 against 250,000 per microliter. It would be right once her count reached baseline, when low-dose warfarin can be introduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue argatroban without warfarin.** Patients with HIT are treated with a direct thrombin inhibitor until the platelet count returns to normal levels, and hers has not. Warfarin and the oral alternatives wait for that point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop argatroban and start apixaban.** A direct oral anticoagulant such as apixaban is an alternative once the platelet count has returned to normal levels, and hers is still 90,000. It would be right if her count were back at 250,000."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop argatroban and start warfarin.** Warfarin given without a concomitant thrombin-inhibiting anticoagulant can trigger skin necrosis by further lowering protein C. Argatroban is stopped only after warfarin has produced a therapeutic international normalized ratio (INR) for at least 2 days, and her platelets are also still below baseline."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In heparin-induced thrombocytopenia (HIT), warfarin is not given until the platelet count returns to its baseline level. Her count of 90,000 is below her baseline of 250,000, so the thrombin inhibitor continues.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start warfarin now and continue argatroban ... but warfarin waits until the platelet count returns to baseline, and hers is 90,000 against 250,000 per microliter.\n\nReference · Harrison 22e, Ch. 123, p. 948."
+      }
+    ]
+  },
+  {
+    "id": "mcq-11e7d7acd71b4b6db5dddde0",
+    "sourceIndex": 41091,
+    "kind": "practice",
+    "q": "A 79-year-old woman takes warfarin for atrial fibrillation. Routine monitoring shows an international normalized ratio of 6.0. She feels well and her examination is normal. What is the best management?",
+    "o": [
+      "Continue warfarin at the same dose",
+      "Hold warfarin and give oral vitamin K",
+      "Hold warfarin until range is regained",
+      "Give intravenous vitamin K with prothrombin complex concentrate"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In an asymptomatic patient whose international normalized ratio is between 3.5 and 10, warfarin is withheld until the ratio returns to the therapeutic range. Her ratio of 6.0 lies in that band.**\n\n**A. Continue warfarin at the same dose.** The ratio should be maintained in the therapeutic range, which is 2.0-3.0 for most indications, to minimize the risk of bleeding. At 6.0 she is well above that range; continuing would be right if her ratio were within it.\n**B. Hold warfarin and give oral vitamin K.** Oral vitamin K at 2.5-5 mg can be administered when the ratio is over 10, and there is no evidence that it reduces the bleeding risk. It would be right if her ratio were 12, but hers is 6.0.\n**C. Hold warfarin until range is regained.** In asymptomatic patients whose ratio is between 3.5 and 10, warfarin should be withheld until the ratio returns to the therapeutic range. Her ratio of 6.0 lies in that band, and she has no bleeding.\n**D. Give intravenous vitamin K with prothrombin complex concentrate.** Slow intravenous vitamin K at 5-10 mg, supplemented with four-factor prothrombin complex concentrate, is for an increased ratio with serious bleeding. It would be right if she had serious bleeding such as gastrointestinal or retroperitoneal bleeding, but she feels well.\n\nTrap: Hold warfarin and give oral vitamin K ... but oral vitamin K is considered only when the ratio is over 10, and hers is 6.0.\n\nReference · Harrison 22e, Ch. 123, pp. 951–952.",
+    "ref": "Harrison 22e, Ch. 123, pp. 951–952",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, pp. 951–952",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue warfarin at the same dose.** The ratio should be maintained in the therapeutic range, which is 2.0-3.0 for most indications, to minimize the risk of bleeding. At 6.0 she is well above that range; continuing would be right if her ratio were within it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hold warfarin and give oral vitamin K.** Oral vitamin K at 2.5-5 mg can be administered when the ratio is over 10, and there is no evidence that it reduces the bleeding risk. It would be right if her ratio were 12, but hers is 6.0."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hold warfarin until range is regained.** In asymptomatic patients whose ratio is between 3.5 and 10, warfarin should be withheld until the ratio returns to the therapeutic range. Her ratio of 6.0 lies in that band, and she has no bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give intravenous vitamin K with prothrombin complex concentrate.** Slow intravenous vitamin K at 5-10 mg, supplemented with four-factor prothrombin complex concentrate, is for an increased ratio with serious bleeding. It would be right if she had serious bleeding such as gastrointestinal or retroperitoneal bleeding, but she feels well."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an asymptomatic patient whose international normalized ratio is between 3.5 and 10, warfarin is withheld until the ratio returns to the therapeutic range. Her ratio of 6.0 lies in that band.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hold warfarin and give oral vitamin K ... but oral vitamin K is considered only when the ratio is over 10, and hers is 6.0.\n\nReference · Harrison 22e, Ch. 123, pp. 951–952."
+      }
+    ]
+  },
+  {
+    "id": "mcq-381c1119cf6b0ea23a5de85f",
+    "sourceIndex": 41092,
+    "kind": "practice",
+    "q": "An 80-year-old man receiving chemotherapy for metastatic colon cancer has a first pulmonary embolism. Which statement best describes the drug and the duration of his anticoagulation?",
+    "o": [
+      "Apixaban for a fixed 6 months",
+      "Low-molecular-weight heparin for a fixed 6 months",
+      "Apixaban until declared cancer-free",
+      "Low-molecular-weight heparin until declared cancer-free"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In cancer with venous thromboembolism, prescribe low-molecular-weight heparin as monotherapy, or a direct oral anticoagulant in the absence of a gastrointestinal cancer, and continue until declared cancer-free. His colon cancer is gastrointestinal.**\n\n**A. Apixaban for a fixed 6 months.** Apixaban is a direct oral anticoagulant, which is offered in the absence of a gastrointestinal cancer, and colon cancer is gastrointestinal. A fixed 6 months also ends too early, because anticoagulation continues until the patient is declared cancer-free.\n**B. Low-molecular-weight heparin for a fixed 6 months.** The drug is right, but extended-duration anticoagulation continues until the patient is declared cancer-free, so a fixed 6 months stops too early. It would be right if he were declared cancer-free at 6 months.\n**C. Apixaban until declared cancer-free.** The duration is right, but a direct oral anticoagulant is prescribed in the absence of a gastrointestinal cancer, and his colon cancer is gastrointestinal. It would be right if his cancer were not gastrointestinal.\n**D. Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his metastatic colon cancer.\n\nTrap: Apixaban until declared cancer-free ... but his colon cancer is gastrointestinal, so a direct oral anticoagulant is not the choice.\n\nReference · Harrison 22e, Ch. 290, p. 2163.",
+    "ref": "Harrison 22e, Ch. 290, p. 2163",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch290",
+    "chapterTitle": "Harrison 22e ch. 290 – Deep-Venous Thrombosis and Pulmonary Thromboembolism",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 290, p. 2163",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apixaban for a fixed 6 months.** Apixaban is a direct oral anticoagulant, which is offered in the absence of a gastrointestinal cancer, and colon cancer is gastrointestinal. A fixed 6 months also ends too early, because anticoagulation continues until the patient is declared cancer-free."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low-molecular-weight heparin for a fixed 6 months.** The drug is right, but extended-duration anticoagulation continues until the patient is declared cancer-free, so a fixed 6 months stops too early. It would be right if he were declared cancer-free at 6 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Apixaban until declared cancer-free.** The duration is right, but a direct oral anticoagulant is prescribed in the absence of a gastrointestinal cancer, and his colon cancer is gastrointestinal. It would be right if his cancer were not gastrointestinal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his metastatic colon cancer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In cancer with venous thromboembolism, prescribe low-molecular-weight heparin as monotherapy, or a direct oral anticoagulant in the absence of a gastrointestinal cancer, and continue until declared cancer-free. His colon cancer is gastrointestinal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Apixaban until declared cancer-free ... but his colon cancer is gastrointestinal, so a direct oral anticoagulant is not the choice.\n\nReference · Harrison 22e, Ch. 290, p. 2163."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1915d224b1400984a2625d7a",
+    "sourceIndex": 41093,
+    "kind": "practice",
+    "q": "A 68-year-old man has hemoptysis, hematuria and serum creatinine rising over two weeks. Kidney biopsy shows crescents and linear immunoglobulin G staining along the capillary walls. What is the most likely diagnosis?",
+    "o": [
+      "Granulomatosis with polyangiitis",
+      "Immunoglobulin A nephropathy",
+      "Class IV lupus nephritis",
+      "Goodpasture's syndrome"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Linear immunoglobulin G staining on kidney biopsy identifies anti-glomerular basement membrane antibodies. With lung hemorrhage and glomerulonephritis, this patient has Goodpasture's syndrome.**\n\n**A. Granulomatosis with polyangiitis.** Its kidney biopsy shows segmental necrotizing glomerulonephritis without immune deposits. It would be right if the biopsy lacked immune deposits and the patient also had features such as nasal ulcers or sinus pain.\n**B. Immunoglobulin A nephropathy.** Its pathognomonic biopsy finding is dominant or codominant mesangial immunoglobulin A deposits. It would be right if the biopsy showed those mesangial deposits instead of linear immunoglobulin G staining.\n**C. Class IV lupus nephritis.** Class IV shows diffuse subendothelial immune deposits, not linear staining along the capillary walls. It would be right with diffuse subendothelial deposits, high anti-deoxyribonucleic acid antibody titers and low serum complement.\n**D. Goodpasture's syndrome.** Linear immunofluorescent staining for immunoglobulin G recognizes anti-glomerular basement membrane antibodies and complement on biopsy. Presenting with lung hemorrhage and glomerulonephritis gives the pulmonary-renal syndrome called Goodpasture's syndrome.\n\nTrap: Granulomatosis with polyangiitis ... but it causes glomerulonephritis without immune deposits, whereas this biopsy shows linear immunoglobulin G staining.\n\nReference · Harrison 22e, Ch. 326, pp. 2418–2420.",
+    "ref": "Harrison 22e, Ch. 326, pp. 2418–2420",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, pp. 2418–2420",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Granulomatosis with polyangiitis.** Its kidney biopsy shows segmental necrotizing glomerulonephritis without immune deposits. It would be right if the biopsy lacked immune deposits and the patient also had features such as nasal ulcers or sinus pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Immunoglobulin A nephropathy.** Its pathognomonic biopsy finding is dominant or codominant mesangial immunoglobulin A deposits. It would be right if the biopsy showed those mesangial deposits instead of linear immunoglobulin G staining."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Class IV lupus nephritis.** Class IV shows diffuse subendothelial immune deposits, not linear staining along the capillary walls. It would be right with diffuse subendothelial deposits, high anti-deoxyribonucleic acid antibody titers and low serum complement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Goodpasture's syndrome.** Linear immunofluorescent staining for immunoglobulin G recognizes anti-glomerular basement membrane antibodies and complement on biopsy. Presenting with lung hemorrhage and glomerulonephritis gives the pulmonary-renal syndrome called Goodpasture's syndrome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Linear immunoglobulin G staining on kidney biopsy identifies anti-glomerular basement membrane antibodies. With lung hemorrhage and glomerulonephritis, this patient has Goodpasture's syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Granulomatosis with polyangiitis ... but it causes glomerulonephritis without immune deposits, whereas this biopsy shows linear immunoglobulin G staining.\n\nReference · Harrison 22e, Ch. 326, pp. 2418–2420."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d3bc5dc96b2e87115f31347d",
+    "sourceIndex": 41094,
+    "kind": "practice",
+    "q": "A 72-year-old man has new nephrotic syndrome with edema and normal serum creatinine. Serum anti-phospholipase A2 receptor antibodies are positive. Hepatitis serology, antinuclear antibody and drug review are unrevealing. What is the best next step?",
+    "o": [
+      "Supportive care without biopsy",
+      "Kidney biopsy before any treatment",
+      "Cancer search before any treatment",
+      "Steroids and cyclophosphamide first"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Positive anti-phospholipase A2 receptor antibodies with normal creatinine and no other identifiable cause allow membranous nephropathy to be diagnosed without a kidney biopsy, so this man needs supportive care.**\n\n**A. Supportive care without biopsy.** The diagnosis may no longer require biopsy with antibody positivity, normal creatinine and no other cause. Treatment of edema, dyslipidemia and hypertension and inhibition of the renin-angiotensin system is recommended.\n**B. Kidney biopsy before any treatment.** Biopsy is no longer required when antibody positivity, normal creatinine and no other cause coincide, as in this man. Without a positive antibody that condition would not be met.\n**C. Cancer search before any treatment.** Solid tumors are one cause of the 20-30% of membranous nephropathy that is secondary. In most secondary cases these autoantibodies are absent, so a positive antibody here points to primary disease; with a negative antibody this search would gain weight.\n**D. Steroids and cyclophosphamide first.** Immunosuppression is recommended for primary membranous nephropathy with persistent proteinuria. This man has new disease, and spontaneous remission occurs in 20-33% of patients, so it would be right only after proteinuria persists.\n\nTrap: Kidney biopsy before any treatment ... but a positive antibody with normal creatinine and no other cause removes the need for biopsy.\n\nReference · Harrison 22e, Ch. 326, p. 2423.",
+    "ref": "Harrison 22e, Ch. 326, p. 2423",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2423",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Supportive care without biopsy.** The diagnosis may no longer require biopsy with antibody positivity, normal creatinine and no other cause. Treatment of edema, dyslipidemia and hypertension and inhibition of the renin-angiotensin system is recommended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney biopsy before any treatment.** Biopsy is no longer required when antibody positivity, normal creatinine and no other cause coincide, as in this man. Without a positive antibody that condition would not be met."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cancer search before any treatment.** Solid tumors are one cause of the 20-30% of membranous nephropathy that is secondary. In most secondary cases these autoantibodies are absent, so a positive antibody here points to primary disease; with a negative antibody this search would gain weight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Steroids and cyclophosphamide first.** Immunosuppression is recommended for primary membranous nephropathy with persistent proteinuria. This man has new disease, and spontaneous remission occurs in 20-33% of patients, so it would be right only after proteinuria persists."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Positive anti-phospholipase A2 receptor antibodies with normal creatinine and no other identifiable cause allow membranous nephropathy to be diagnosed without a kidney biopsy, so this man needs supportive care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Kidney biopsy before any treatment ... but a positive antibody with normal creatinine and no other cause removes the need for biopsy.\n\nReference · Harrison 22e, Ch. 326, p. 2423."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1fc227f992c13b01bc4d8405",
+    "sourceIndex": 41095,
+    "kind": "practice",
+    "q": "A 70-year-old man has biopsy-proven immunoglobulin A nephropathy with recurrent macroscopic hematuria and proteinuria of 1 gram per 24 hours. Over 3 weeks, serum creatinine rises from 100 to 260 micromol/L. What is the best treatment?",
+    "o": [
+      "Steroids, cytotoxic agent and plasmapheresis",
+      "Angiotensin-converting enzyme inhibitor",
+      "Oral targeted-release budesonide",
+      "Dapagliflozin and sparsentan"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Immunoglobulin A nephropathy that presents as rapidly progressive glomerulonephritis is treated with steroids, cytotoxic agents and plasmapheresis. A creatinine rise from 100 to 260 micromol/L in 3 weeks is a rapidly progressive course.**\n\n**A. Steroids, cytotoxic agent and plasmapheresis.** When immunoglobulin A nephropathy presents as rapidly progressive glomerulonephritis, patients typically receive steroids, cytotoxic agents and plasmapheresis. The creatinine more than doubling in 3 weeks fits this presentation.\n**B. Angiotensin-converting enzyme inhibitor.** These inhibitors are supported in patients with proteinuria or declining kidney function. Here the rapid creatinine rise is a rapidly progressive picture, so the inhibitor alone is insufficient; it would be the key if proteinuria were present without this course.\n**C. Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression. It is not the treatment for a patient already presenting with a rapidly progressive course.\n**D. Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes only in preliminary studies. They would be considered for persistent proteinuria with stable function, not for a rapidly progressive course.\n\nTrap: Angiotensin-converting enzyme inhibitor is tempting because the patient has proteinuria, but the creatinine rise from 100 to 260 micromol/L over 3 weeks is a rapidly progressive course, so the inhibitor alone is insufficient and steroids, cytotoxic agents and plasmapheresis are needed.\n\nReference · Harrison 22e, Ch. 326, p. 2419.",
+    "ref": "Harrison 22e, Ch. 326, p. 2419",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2419",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Steroids, cytotoxic agent and plasmapheresis.** When immunoglobulin A nephropathy presents as rapidly progressive glomerulonephritis, patients typically receive steroids, cytotoxic agents and plasmapheresis. The creatinine more than doubling in 3 weeks fits this presentation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Angiotensin-converting enzyme inhibitor.** These inhibitors are supported in patients with proteinuria or declining kidney function. Here the rapid creatinine rise is a rapidly progressive picture, so the inhibitor alone is insufficient; it would be the key if proteinuria were present without this course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression. It is not the treatment for a patient already presenting with a rapidly progressive course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes only in preliminary studies. They would be considered for persistent proteinuria with stable function, not for a rapidly progressive course."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Immunoglobulin A nephropathy that presents as rapidly progressive glomerulonephritis is treated with steroids, cytotoxic agents and plasmapheresis. A creatinine rise from 100 to 260 micromol/L in 3 weeks is a rapidly progressive course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Angiotensin-converting enzyme inhibitor is tempting because the patient has proteinuria, but the creatinine rise from 100 to 260 micromol/L over 3 weeks is a rapidly progressive course, so the inhibitor alone is insufficient and steroids, cytotoxic agents and plasmapheresis are needed.\n\nReference · Harrison 22e, Ch. 326, p. 2419."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ec1d106d81841ef0d50a11f5",
+    "sourceIndex": 41096,
+    "kind": "practice",
+    "q": "A 74-year-old man, whose type 2 diabetes was discovered 3 years ago, has edema, serum albumin 2.4 g/dL and proteinuria of 5 g per day. Creatinine is stable at 1.2 mg/dL. What is the best next step?",
+    "o": [
+      "Give empiric corticosteroids",
+      "Start an angiotensin receptor blocker",
+      "Arrange kidney biopsy",
+      "Order serologic tests"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nephrotic syndrome in a diabetic patient warrants biopsy when it began fewer than 5 years after diabetes was discovered. This patient's 3 years is such an atypical feature.**\n\n**A. Give empiric corticosteroids.** Empiric immunosuppressive therapy may be justified by a diagnosis of rapidly progressive glomerulonephritis. It would be right if creatinine were rising fast with hematuria, but this patient's creatinine is stable.\n**B. Start an angiotensin receptor blocker.** Biopsy may not be necessary in many patients with suspected diabetic nephropathy, but it has to be considered when there is concern for another etiology. It would be right if the picture were typical, with onset at least 5 years after diabetes was discovered.\n**C. Arrange kidney biopsy.** Patients with diabetes and nephrotic syndrome seldom undergo biopsy unless atypical features are present, such as onset fewer than 5 years from discovery of diabetes. This patient's 3 years qualifies, so biopsy can define the cause and guide treatment.\n**D. Order serologic tests.** Serologic evaluation comes first when kidney function is stable and glomerular disease is suspected because of hematuria and proteinuria. It would be right if this patient presented with those findings rather than nephrotic syndrome with edema.\n\nTrap: Start an angiotensin receptor blocker ... but nephrotic syndrome beginning 3 years after diabetes was discovered is an atypical feature that calls for biopsy.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1284–1286",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1284–1286",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give empiric corticosteroids.** Empiric immunosuppressive therapy may be justified by a diagnosis of rapidly progressive glomerulonephritis. It would be right if creatinine were rising fast with hematuria, but this patient's creatinine is stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an angiotensin receptor blocker.** Biopsy may not be necessary in many patients with suspected diabetic nephropathy, but it has to be considered when there is concern for another etiology. It would be right if the picture were typical, with onset at least 5 years after diabetes was discovered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange kidney biopsy.** Patients with diabetes and nephrotic syndrome seldom undergo biopsy unless atypical features are present, such as onset fewer than 5 years from discovery of diabetes. This patient's 3 years qualifies, so biopsy can define the cause and guide treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order serologic tests.** Serologic evaluation comes first when kidney function is stable and glomerular disease is suspected because of hematuria and proteinuria. It would be right if this patient presented with those findings rather than nephrotic syndrome with edema."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nephrotic syndrome in a diabetic patient warrants biopsy when it began fewer than 5 years after diabetes was discovered. This patient's 3 years is such an atypical feature.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start an angiotensin receptor blocker ... but nephrotic syndrome beginning 3 years after diabetes was discovered is an atypical feature that calls for biopsy.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1286."
+      }
+    ]
+  },
+  {
+    "id": "mcq-89283c73da876fe019e9f5b6",
+    "sourceIndex": 41097,
+    "kind": "practice",
+    "q": "A 78-year-old man with type 2 diabetes and severe albuminuria starts lisinopril. Ten days later, creatinine rises from 1.4 to 2.1 mg/dL. Urine sediment is bland. Which diagnosis best explains the rise?",
+    "o": [
+      "Atheroembolic renal disease",
+      "Unmasked renal artery stenosis",
+      "Diabetic nephropathy progression",
+      "Acute interstitial nephritis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A rise in creatinine within days to weeks of starting an angiotensin-converting enzyme inhibitor points to renal artery stenosis, because blocking angiotensin II-dependent autoregulation lets kidney perfusion fall.**\n\n**A. Atheroembolic renal disease.** It is usually described after an invasive intra-aortic diagnostic or therapeutic procedure, whereas this rise followed a new drug. It would be favored if creatinine had risen after aortic catheterization.\n**B. Unmasked renal artery stenosis.** Creatinine rose ten days after starting the inhibitor, within the days-to-weeks window in which loss of angiotensin II-dependent autoregulation lowers kidney perfusion. Azotemia with bland urinary sediment in an older patient should prompt evaluation for renovascular disease.\n**C. Diabetic nephropathy progression.** It is a progressive microvascular complication of long-standing diabetes, so it does not explain a jump within ten days of a new drug. It would be favored if creatinine had drifted up slowly alongside retinopathy or neuropathy.\n**D. Acute interstitial nephritis.** Its urine sediment typically shows white cells, red cells and white cell casts, and the usual culprits are antibiotics, proton pump inhibitors, NSAIDs and diuretics. It would be favored if the sediment contained white cell casts after one of those drugs.\n\nTrap: Diabetic nephropathy progression ... but creatinine rose within ten days of starting the drug, the days-to-weeks window described for a fall in filtration after an angiotensin-converting enzyme inhibitor.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1288.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1286–1288",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1286–1288",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atheroembolic renal disease.** It is usually described after an invasive intra-aortic diagnostic or therapeutic procedure, whereas this rise followed a new drug. It would be favored if creatinine had risen after aortic catheterization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Unmasked renal artery stenosis.** Creatinine rose ten days after starting the inhibitor, within the days-to-weeks window in which loss of angiotensin II-dependent autoregulation lowers kidney perfusion. Azotemia with bland urinary sediment in an older patient should prompt evaluation for renovascular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diabetic nephropathy progression.** It is a progressive microvascular complication of long-standing diabetes, so it does not explain a jump within ten days of a new drug. It would be favored if creatinine had drifted up slowly alongside retinopathy or neuropathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute interstitial nephritis.** Its urine sediment typically shows white cells, red cells and white cell casts, and the usual culprits are antibiotics, proton pump inhibitors, NSAIDs and diuretics. It would be favored if the sediment contained white cell casts after one of those drugs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A rise in creatinine within days to weeks of starting an angiotensin-converting enzyme inhibitor points to renal artery stenosis, because blocking angiotensin II-dependent autoregulation lets kidney perfusion fall.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diabetic nephropathy progression ... but creatinine rose within ten days of starting the drug, the days-to-weeks window described for a fall in filtration after an angiotensin-converting enzyme inhibitor.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1288."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2c429fd083dca575b93067f9",
+    "sourceIndex": 41098,
+    "kind": "practice",
+    "q": "An 82-year-old woman, hospitalized 3 days ago for pneumonia, has a first generalized tonic-clonic seizure. She took baclofen daily for years until it was omitted on admission. Serum sodium is 139 mmol/L and glucose is 6 mmol/L. What is the most likely cause of the seizure?",
+    "o": [
+      "Drug withdrawal",
+      "Subdural hematoma",
+      "Cerebrovascular disease",
+      "Electrolyte imbalance"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Baclofen is listed among the drugs whose withdrawal can precipitate seizures, so omitting her long-term daily dose on admission best explains this first seizure.**\n\n**A. Drug withdrawal.** Baclofen is listed among the substances whose withdrawal can cause seizures, and her daily baclofen was omitted on admission. This accounts for a first seizure with normal sodium and glucose.\n**B. Subdural hematoma.** Trauma, including subdural hematoma, is a cause of seizures in older adults, but the stem gives no head injury. A fall with head strike on admission would make it the answer.\n**C. Cerebrovascular disease.** It may account for about 50% of new epilepsy in patients over 65 years, but the stem gives no stroke event for this woman. A recent stroke with a new deficit would make it the answer.\n**D. Electrolyte imbalance.** Electrolyte imbalance can cause seizures at any age, but her sodium is 139 mmol/L and her glucose is 6 mmol/L. An abnormal sodium value would make it the answer.\n\nTrap: Cerebrovascular disease, but the stem gives no stroke event for this woman, while her daily baclofen was omitted on admission and baclofen is a listed withdrawal cause of seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414.",
+    "ref": "Harrison 22e, Ch. 436, p. 3414",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3414",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Drug withdrawal.** Baclofen is listed among the substances whose withdrawal can cause seizures, and her daily baclofen was omitted on admission. This accounts for a first seizure with normal sodium and glucose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Subdural hematoma.** Trauma, including subdural hematoma, is a cause of seizures in older adults, but the stem gives no head injury. A fall with head strike on admission would make it the answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cerebrovascular disease.** It may account for about 50% of new epilepsy in patients over 65 years, but the stem gives no stroke event for this woman. A recent stroke with a new deficit would make it the answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Electrolyte imbalance.** Electrolyte imbalance can cause seizures at any age, but her sodium is 139 mmol/L and her glucose is 6 mmol/L. An abnormal sodium value would make it the answer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Baclofen is listed among the drugs whose withdrawal can precipitate seizures, so omitting her long-term daily dose on admission best explains this first seizure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cerebrovascular disease, but the stem gives no stroke event for this woman, while her daily baclofen was omitted on admission and baclofen is a listed withdrawal cause of seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414."
+      }
+    ]
+  },
+  {
+    "id": "mcq-619dab16d27d374747f173cd",
+    "sourceIndex": 41099,
+    "kind": "practice",
+    "q": "An 80-year-old woman with controlled hypertension has pitting swelling of the left leg up to the knee, noticed 4 days ago. The right leg is of normal size. What is the most likely mechanism of the edema?",
+    "o": [
+      "Lymphatic or venous obstruction",
+      "Low oncotic pressure from hypoalbuminemia",
+      "Venous congestion from heart failure",
+      "Primary renal sodium and water retention"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Heart failure, hypoalbuminemia and renal retention cause edema that is generalized or more extensive in both legs.**\n\n**A. Lymphatic or venous obstruction.** Edema limited to one leg is usually the result of venous and/or lymphatic obstruction, which fits swelling of the left leg alone.\n**B. Low oncotic pressure from hypoalbuminemia.** Edema from hypoproteinemia is characteristically generalized and especially evident in the eyelids and face in the morning. It would be right with generalized swelling and a serum albumin below 3.0 g/dL.\n**C. Venous congestion from heart failure.** Heart failure edema tends to be more extensive in the legs and accentuated in the evening, so it would be right if both legs were swollen with an evening pattern.\n**D. Primary renal sodium and water retention.** Renal edema results from primary retention of sodium and water by the kidney owing to renal dysfunction. It would be right with swelling in both legs and evidence of renal dysfunction such as an elevated serum creatinine.\n\nTrap: Venous congestion from heart failure ... but the swelling is confined to the left leg while the right leg is of normal size, and heart failure edema is more extensive in the legs.\n\nReference · Harrison 22e, Ch. 43, pp. 281–282",
+    "ref": "Harrison 22e, Ch. 43, pp. 281–282",
+    "images": [],
+    "topic": 60,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch43",
+    "chapterTitle": "Harrison 22e ch. 43 – Edema",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 43, pp. 281–282",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lymphatic or venous obstruction.** Edema limited to one leg is usually the result of venous and/or lymphatic obstruction, which fits swelling of the left leg alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low oncotic pressure from hypoalbuminemia.** Edema from hypoproteinemia is characteristically generalized and especially evident in the eyelids and face in the morning. It would be right with generalized swelling and a serum albumin below 3.0 g/dL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Venous congestion from heart failure.** Heart failure edema tends to be more extensive in the legs and accentuated in the evening, so it would be right if both legs were swollen with an evening pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Primary renal sodium and water retention.** Renal edema results from primary retention of sodium and water by the kidney owing to renal dysfunction. It would be right with swelling in both legs and evidence of renal dysfunction such as an elevated serum creatinine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Heart failure, hypoalbuminemia and renal retention cause edema that is generalized or more extensive in both legs.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Venous congestion from heart failure ... but the swelling is confined to the left leg while the right leg is of normal size, and heart failure edema is more extensive in the legs.\n\nReference · Harrison 22e, Ch. 43, pp. 281–282"
+      }
+    ]
+  },
+  {
+    "id": "mcq-9193f825b16346613d312256",
+    "sourceIndex": 41100,
+    "kind": "practice",
+    "q": "A 78-year-old woman has bilateral pitting leg edema and gained 4 kg in 3 weeks. Jugular venous pressure is elevated, serum albumin is 3.6 g/dL and creatinine is 0.8 mg/dL. Which statement best describes the mechanism of her edema?",
+    "o": [
+      "Blood is pooling in splanchnic vessels",
+      "Urinary protein loss is lowering oncotic pressure",
+      "Blood is accumulating behind a failing ventricle",
+      "The kidneys are primarily retaining sodium and water"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In heart failure, blood accumulates in the venous circulation behind the ventricle, so jugular venous pressure is elevated; in cirrhosis it is normal or low.**\n\n**A. Blood is pooling in splanchnic vessels.** Pooling of blood in the splanchnic veins underfills the arterial tree in cirrhosis. It would fit her only if her jugular venous pressure were normal or low.\n**B. Urinary protein loss is lowering oncotic pressure.** The nephrotic syndrome is defined by hypoalbuminemia below 3.0 g/dL, and her albumin of 3.6 g/dL is above that. It would fit if her albumin were below 3.0 g/dL.\n**C. Blood is accumulating behind a failing ventricle.** Impaired ventricular emptying or relaxation promotes an accumulation of blood in the venous circulation at the expense of effective arterial volume. Elevated jugular venous pressure is the examination finding listed for cardiac edema, and she has it.\n**D. The kidneys are primarily retaining sodium and water.** Chronic renal failure causes primary renal retention of sodium and water, with elevation of serum creatinine. Her creatinine of 0.8 mg/dL shows no elevation; it would fit if creatinine were raised.\n\nTrap: Blood is pooling in splanchnic vessels ... but cirrhosis has a normal or low jugular venous pressure, and hers is elevated.\n\nReference · Harrison 22e, Ch. 43, pp. 279, 281.",
+    "ref": "Harrison 22e, Ch. 43, pp. 279, 281",
+    "images": [],
+    "topic": 60,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch43",
+    "chapterTitle": "Harrison 22e ch. 43 – Edema",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 43, pp. 279, 281",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Blood is pooling in splanchnic vessels.** Pooling of blood in the splanchnic veins underfills the arterial tree in cirrhosis. It would fit her only if her jugular venous pressure were normal or low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urinary protein loss is lowering oncotic pressure.** The nephrotic syndrome is defined by hypoalbuminemia below 3.0 g/dL, and her albumin of 3.6 g/dL is above that. It would fit if her albumin were below 3.0 g/dL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Blood is accumulating behind a failing ventricle.** Impaired ventricular emptying or relaxation promotes an accumulation of blood in the venous circulation at the expense of effective arterial volume. Elevated jugular venous pressure is the examination finding listed for cardiac edema, and she has it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The kidneys are primarily retaining sodium and water.** Chronic renal failure causes primary renal retention of sodium and water, with elevation of serum creatinine. Her creatinine of 0.8 mg/dL shows no elevation; it would fit if creatinine were raised."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In heart failure, blood accumulates in the venous circulation behind the ventricle, so jugular venous pressure is elevated; in cirrhosis it is normal or low.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Blood is pooling in splanchnic vessels ... but cirrhosis has a normal or low jugular venous pressure, and hers is elevated.\n\nReference · Harrison 22e, Ch. 43, pp. 279, 281."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bb7f050ae8f40fc1feb0d2ce",
+    "sourceIndex": 41101,
+    "kind": "practice",
+    "q": "An 82-year-old sedentary woman is found confused in her overheated apartment. Her skin is hot and dry, and her core temperature is 41.8°C. What is the best initial treatment?",
+    "o": [
+      "Intravenous acetaminophen",
+      "Ice-water immersion",
+      "Dantrolene infusion",
+      "Cool-water spray with fans"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In an older sedentary patient with classic heatstroke, rapid cooling with cool water sprayed on the skin and continuous fan airflow is used. Immersion safety is established for young exertional cases, and antipyretics have no role.**\n\n**A. Intravenous acetaminophen.** There is no therapeutic role for antipyretics in environmentally induced hyperthermia, because these drugs block the actions of pyrogens at hypothalamic receptor sites. Acetaminophen may also further stress hepatic function.\n**B. Ice-water immersion.** The safety of immersion cooling is best established for young, previously healthy patients with exertional heatstroke, but not for those with classic heatstroke. It would be a preferable option for a young exerciser if appropriate medical staff and materials were available.\n**C. Dantrolene infusion.** Dantrolene is ineffective when the temperature elevation is not caused by malignant hyperthermia. It would apply only if malignant hyperthermia were the cause.\n**D. Cool-water spray with fans.** Cool water (15°C) is sprayed on the exposed skin while fans direct continuous airflow over the moistened skin. Rapid cooling is essential in both classic and exertional heatstroke.\n\nTrap: Ice-water immersion ... but its safety is established for young, previously healthy patients with exertional heatstroke, not for an older sedentary patient with classic heatstroke.\n\nReference · Harrison 22e, Ch. 478, pp. 3774–3776.",
+    "ref": "Harrison 22e, Ch. 478, pp. 3774–3776",
+    "images": [],
+    "topic": 60,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch478",
+    "chapterTitle": "Harrison 22e ch. 478 – Heat-Related Illnesses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 478, pp. 3774–3776",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-3",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T21:41:15+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous acetaminophen.** There is no therapeutic role for antipyretics in environmentally induced hyperthermia, because these drugs block the actions of pyrogens at hypothalamic receptor sites. Acetaminophen may also further stress hepatic function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ice-water immersion.** The safety of immersion cooling is best established for young, previously healthy patients with exertional heatstroke, but not for those with classic heatstroke. It would be a preferable option for a young exerciser if appropriate medical staff and materials were available."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dantrolene infusion.** Dantrolene is ineffective when the temperature elevation is not caused by malignant hyperthermia. It would apply only if malignant hyperthermia were the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cool-water spray with fans.** Cool water (15°C) is sprayed on the exposed skin while fans direct continuous airflow over the moistened skin. Rapid cooling is essential in both classic and exertional heatstroke."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older sedentary patient with classic heatstroke, rapid cooling with cool water sprayed on the skin and continuous fan airflow is used. Immersion safety is established for young exertional cases, and antipyretics have no role.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ice-water immersion ... but its safety is established for young, previously healthy patients with exertional heatstroke, not for an older sedentary patient with classic heatstroke.\n\nReference · Harrison 22e, Ch. 478, pp. 3774–3776."
+      }
+    ]
   }
 ]
