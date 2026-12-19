@@ -60909,12 +60909,6 @@
       "firstSix": "מתן הסכמה לבדיקה פסיכיאטרית לטיפול א2",
       "sha256": "81ef60d41aa8be8837ffeed552a90af5da1c0c9d2402b7cb1e72268ad19eae60"
     },
-    "question/mcq-8e359891e561228752d78922/option/0@52881bd0fadf7dd8024dd2719cb4b1dd5f453ac998a28a50300ccd47c319e169": {
-      "firstSix": "ולהסביר לו את כל אלה בשפה",
-      "locator": "PDF p. 62",
-      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
     "question/mcq-8e359891e561228752d78922/opening@0d32c1d49822ea00694aa3799446001c66b1fd1f9f078a46358603f0d30d4f06": {
       "firstSix": "ולהסביר לו את כל אלה בשפה",
       "locator": "PDF p. 62",
@@ -172836,6 +172830,12 @@
       "locator": "section: גוף המכתב",
       "firstSix": "אם הממנה קבע בייפוי הכוח כי",
       "sha256": "864b539abc8a275261aa5e3485d406eaa8699eace4e9df9ebb4c907ce9518b7a"
+    },
+    "question/mcq-8e359891e561228752d78922/option/0@14f1ce33c2d1ab4407e8bff74b9c70fe121cfe3fb729881188387c1ea42126b7": {
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "locator": "PDF p. 62",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     }
   },
   "corrections": {
@@ -174468,8 +174468,8 @@
       "change": "08581a13c3c850b981be03683ed1ed210ecef9d2c50ddaf870a60c2a267fa54b"
     },
     "question/mcq-aab446babb95527aeafccf25": {
-      "issue": "rewrite-7/withdrawal-crisis-management",
-      "change": "38b6300bb100ba37f0831a5bdf86bcb96b9d76f1b2548485e779ac7adec36be1"
+      "issue": "agyaudit-v862-part1-13",
+      "change": "2b88c8c779882cd052a316c3256311c5d0db4631f9f4334d62983b7171cd2106"
     },
     "question/mcq-aaf72918324cc9c0d0edb406": {
       "issue": "agy-live-delirium-rehab-mcq-aaf72918324cc9c0d0edb406",
@@ -174552,8 +174552,8 @@
       "change": "c71790d61cf1fb1eac7449bfd46389d9a271a926e432f2912ddd1916998f20be"
     },
     "question/mcq-bee7c1523d9a4643959ac4bc": {
-      "issue": "cover-5/clinical-decision-mcq-bee7c1523d9a4643959ac4bc",
-      "change": "b0c1f1d146d63487cb732486db71ab2eabe1d741000364b22ec7b81003dd1f2b"
+      "issue": "agyaudit-v862-part1-6",
+      "change": "d449dd514f2e200ac51d7e9a32c23841545d3a238f76eceb02df1915144db727"
     },
     "question/mcq-bf0452e320c4e68ee22b4ff9": {
       "issue": "review-B7-mcq-bf0452e320c4e68ee22b4ff9",
@@ -174600,8 +174600,8 @@
       "change": "b8362bb17604998d65be59762cff4632cdc286e40c3546d89f7931f184b14d94"
     },
     "question/mcq-c95ffa5fdb0f69d4c7360e55": {
-      "issue": "cover-4/clinical-decision-mcq-c95ffa5fdb0f69d4c7360e55",
-      "change": "9387447e06140f4d5c12b60603f6f8de4e0f13dcea3887b8cb1dabd6f4342e6b"
+      "issue": "agyaudit-v862-part1-7",
+      "change": "61eb6cd868dd6ea110f0bf0f9cda11374442df3e475fd6c93096eb6f28a13b04"
     },
     "question/mcq-cb17c35c722f778617411a6e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -180880,8 +180880,8 @@
       "change": "81fae6ccdd81255185b143fd3e994ebc7bf8ba0184a96863ed1ffe2ca76bafa8"
     },
     "question/mcq-9ffc14a126e730d4cbf47c96": {
-      "issue": "rewrite-7/pathology-overreach",
-      "change": "51c617adfa2c55fb7b3b7eb483f6ac9ffac8b461d84a42915fcd27aa4c927ab3"
+      "issue": "agyaudit-v862-part1-5",
+      "change": "220235efee3dc0db583cc9ff01d4fdc5d2e42e922d4b5a00a833c46595eecfd0"
     },
     "question/mcq-aaf51ceb70488796bdcb790d": {
       "change": "1a1c05fbf240eedcc92a2603d1af467e623544ef28989d9b8dfbc65e8ba13ffc",
@@ -182880,8 +182880,8 @@
       "change": "52bf923756c20286658e2d6ebcdff1787a62caf184d8fb68b1a61bc67fe98a3a"
     },
     "question/mcq-d99f7cd7a21e8b1578796752": {
-      "issue": "rewrite-12/variable-airway-obstruction",
-      "change": "724240d127064ded5c0acfa005e844882404e6ceeb98f946a61518fb60de92ce"
+      "issue": "agyaudit-v862-part1-15",
+      "change": "c0f74ccd394f43c9e387a89ebab21d9d7102458bab9615e60507bdc716396015"
     },
     "question/mcq-dacd641e2a783e116bab0679": {
       "issue": "parked-unchecked-16.12.2026",
@@ -183024,8 +183024,8 @@
       "change": "0262cfe8a59dc5ca41f98f86de1494b86fdc3eaf3e11dcb417ef4d45d0fd075d"
     },
     "question/mcq-475cdaaafaae6c0e05a8a5c0": {
-      "issue": "rewrite-6/hallucinatory-distress",
-      "change": "3e33ba8e4418f1bb8f7eb65c8bc123e8ae34897aba9725add8c4721ea6a2a069"
+      "issue": "agyaudit-v862-part1-3",
+      "change": "f24818447eacb37c766d1b464a8cac2770d5f0b9216fd10bdaf36c358d63c0ea"
     },
     "question/mcq-47cb073e7ec63afa3fecf5b9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -183160,8 +183160,8 @@
       "change": "541d72e171850acef120239abeb224f145d307faf430c61dc6b74587953dd6af"
     },
     "question/mcq-9ca5cbaa265a3805e0e05017": {
-      "issue": "rewrite-5/exam-case-focus",
-      "change": "d1fe5bda8cb1b3ca7aa1a7a932d184f9f60299c445df41ae20f092d89ed9629c"
+      "issue": "agyaudit-v862-part1-4",
+      "change": "79575195cc8ae4463310b248b08ef1e0d54c641d7eed44fd31395a31cc44d502"
     },
     "question/mcq-a070b3da0b69e66b2db89e22": {
       "issue": "parked-unchecked-16.12.2026",
@@ -183284,8 +183284,8 @@
       "change": "bb38ddffafacc236249948ad4dad8c5ad9a8a33f5113d8dc2f0feaaf81e759ca"
     },
     "question/mcq-eec1bed6f3ff84098e32d95e": {
-      "issue": "rewrite-6/resuming-after-hemorrhagic-changes",
-      "change": "369c1b543e74eb8e9e0a3ebf15ee02f313ebe0129751204c5c6c9b270ab308aa"
+      "issue": "agyaudit-v862-part1-8",
+      "change": "701de4ea5998cf423aaeede710d9064eebdc91289d329612a69eea1c8e8d4ed2"
     },
     "question/mcq-f1cc13450fbfa60b3cef2c3c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -183380,8 +183380,8 @@
       "change": "ce89218061791db1304eebbb7f83fefc315bae79943363e4cf2463c30ae868a5"
     },
     "question/mcq-14048e7f3bac621d08d5fd03": {
-      "issue": "cover-5/clinical-decision-mcq-14048e7f3bac621d08d5fd03",
-      "change": "8219348d265031de17a1bdeaab4f2474861eea6397732a8224e3565cb4f2f1ab"
+      "issue": "agyaudit-v862-part1-2",
+      "change": "62cc58112a8f8ed9825ac8b182198909fb9e59c20f8aa92b31c6b8b89eba4adb"
     },
     "question/mcq-9ea2f8a0c96c9f3eb7f2b802": {
       "issue": "agy-live-delirium-rehab-mcq-9ea2f8a0c96c9f3eb7f2b802",
@@ -183480,8 +183480,8 @@
       "change": "0726002f9aa077f49a618d458a457228c2765dfb3dadc025f3d041070534c2eb"
     },
     "question/mcq-0555bb344e1fffd2ce927fff": {
-      "issue": "cover-7/clinical-decision-mcq-0555bb344e1fffd2ce927fff",
-      "change": "2878f0bd0a06c731dda58ecacd016496acf470cf1734da9345c3b376eebc01d5"
+      "issue": "agyaudit-v862-part1-1",
+      "change": "ab777b420958cb605bb9dc5e0a3ed04a27098d7ed8f8545ea40bee559096334d"
     },
     "question/mcq-e140bf94198227e8f440d713": {
       "issue": "agy-v806-section-1-row-33",
@@ -183896,8 +183896,8 @@
       "change": "ba6f2f0c316ff8b00a8ecd65f9bb13b4c3eaadee6ae5a38a57416d2592d47eb4"
     },
     "question/mcq-a482a6deb806b31649ea7745": {
-      "issue": "rewrite-15/loss-of-atrial-contribution",
-      "change": "546b0dd4976bb70c6a0f0c2fc178f35a6e50871fd83fbd3e546c24dbd41bb1a1"
+      "issue": "agyaudit-v862-part1-12",
+      "change": "16b9e76b4fd4d1c8782e9cbc77fad1306728c30373e8e51e91e30cbf2260c1b5"
     },
     "question/mcq-a7174befb3bbc104a0f6fe64": {
       "issue": "rewrite-17/fitness-despite-comorbidity",
@@ -184348,8 +184348,8 @@
       "change": "adb5281ce80baa535f0be9f44dd0808621551bd67183a78f3300f4f633a8f502"
     },
     "question/mcq-6bb7a472ee4fa80389615d51": {
-      "issue": "cover-16/clinical-decision-mcq-6bb7a472ee4fa80389615d51",
-      "change": "66a593bb396f391359f033f80ca90df42676fab7c81e1142991411632894fe56"
+      "issue": "agyaudit-v862-part1-9",
+      "change": "5bfa44c003761e53412f1160c94da4538e9d72844f18d6c2a8c5c3a490330a07"
     },
     "question/mcq-837f9818968d2dc7da0bc96e": {
       "issue": "cover-16/clinical-decision-mcq-837f9818968d2dc7da0bc96e",
@@ -184368,8 +184368,8 @@
       "change": "95d659ecf54cc70404dbf630e48e5870cf1d43ba4eedeba6b5cd0a26882f153d"
     },
     "question/mcq-63697cf4ef138500d3ffdea8": {
-      "issue": "cover-16/clinical-decision-mcq-63697cf4ef138500d3ffdea8",
-      "change": "04deacb75d5c865cc9a0161f2a10f44c9f0cbf21f3c0cadc1b5996e9e045ae39"
+      "issue": "agyaudit-v862-part1-10",
+      "change": "c71d87c3f16c02e2c6300df8ea0dc87d37ae1fcdae78d0b4d17f5e7e6c5cd0b3"
     },
     "question/mcq-a4ba25826c14557932e374a7": {
       "issue": "cover-16/clinical-decision-mcq-a4ba25826c14557932e374a7",
@@ -184456,8 +184456,8 @@
       "change": "fd3f008d0210dc2185ee8715e1e44e9dac974ab606ea14d430d9b84f4d3f97c6"
     },
     "question/mcq-8e359891e561228752d78922": {
-      "issue": "cover-17/clinical-decision-mcq-8e359891e561228752d78922",
-      "change": "b7c656e0d020819a5beddf7134f7ca46ef00ee0c09152e10e795b2cc4ab47322"
+      "issue": "agyaudit-v862-part1-11",
+      "change": "47ed822b37bd2230cab84fb921ff326a8664b66b51f289b05642cbf1b6a05f0a"
     },
     "question/mcq-5acee2d958c3195d8016f799": {
       "issue": "cover-18/clinical-decision-mcq-5acee2d958c3195d8016f799",
@@ -188864,8 +188864,8 @@
       "change": "709268c11a8c7072e61ca418034712d438d512743b14b7ae6d26eb7ed1c2393d"
     },
     "question/mcq-5dc3628b27aba20802051836": {
-      "issue": "B8-mcq-5dc3628b27aba20802051836",
-      "change": "8e3dd6a5cfe5695d40bbad9d5a0098c9d5def2c64461b8885163a9e2cab55df0"
+      "issue": "agyaudit-v862-part1-14",
+      "change": "6aaf2309644f0ee54a8aa94d178994e2512aef9b6af0d2783b8e82541c505327"
     },
     "question/mcq-ff75dc6e0cc2a4679c9377ac": {
       "issue": "B8-mcq-ff75dc6e0cc2a4679c9377ac",

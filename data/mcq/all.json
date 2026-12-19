@@ -38901,19 +38901,19 @@
     "id": "mcq-6bb7a472ee4fa80389615d51",
     "sourceIndex": 564,
     "kind": "practice",
-    "q": "בן 81 עם סרטן לבלב חשוך מרפא נקבע כחולה הנוטה למות. להערכת המומחים תוחלת חייו גם בטיפול היא 10 ימים. יש כשל כבדי, אך מערכות חיוניות אחרות מתפקדות. המשפחה מבקשת להכיר בו כחולה בשלב סופי. מהי הקביעה המתאימה?",
+    "q": "בן 81 עם סרטן לבלב חשוך מרפא נקבע כחולה הנוטה למות. להערכת המומחים תוחלת חייו גם בטיפול היא 10 ימים. יש כשל כבדי, אך מערכות חיוניות אחרות מתפקדות. המשפחה מבקשת להכיר בו כחולה בשלב סופי. האם מתקיימים התנאים לכך?",
     "o": [
-      "הוא בשלב סופי בשל המחלה הממארת",
-      "הוא בשלב סופי בשל התחזית הקצרה",
-      "קביעת מעמדו תלויה בהפסקת הטיפול",
-      "הוא נוטה למות אך אינו בשלב סופי"
+      "כן, בשל ממאירות חשוכת מרפא",
+      "כן, בשל התחזית הקצרה של עשרה ימים",
+      "לא, כל עוד ניתן טיפול רפואי",
+      "לא, בשל כשל במערכת אחת בלבד"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**קביעת שלב סופי דורשת כשל של כמה מערכות חיוניות ותוחלת חיים שאינה עולה על שבועיים גם בטיפול. תחזית של 10 ימים מקיימת רק את תנאי הזמן.**\n\n**א. הוא בשלב סופי בשל המחלה הממארת.** ממאירות חשוכת מרפא אינה מחליפה את הדרישה לכשל של כמה מערכות חיוניות.\n**ב. הוא בשלב סופי בשל התחזית הקצרה.** תוחלת חיים של 10 ימים אינה מספיקה כשלא כשלו כמה מערכות חיוניות.\n**ג. קביעת מעמדו תלויה בהפסקת הטיפול.** תוחלת החיים נבחנת גם בהינתן טיפול רפואי ולכן אין צורך להמתין להפסקתו.\n**ד. הוא נוטה למות אך אינו בשלב סופי.** הכשל מוגבל למערכת אחת ולכן חסר תנאי לקביעת השלב הסופי גם כשתוחלת החיים קצרה משבועיים.\n\nמלכודת: התחזית הקצרה מתאימה לשלב סופי מבחינת הזמן, אך בלי כשל של כמה מערכות אין די בה לקביעתו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 8(א)–(ג), עמ׳ 6–7.",
+    "explanation": "**קביעת שלב סופי דורשת כשל של כמה מערכות חיוניות ותוחלת חיים שאינה עולה על שבועיים גם בטיפול. תחזית של 10 ימים מקיימת רק את תנאי הזמן.**\n\n**א. כן, בשל ממאירות חשוכת מרפא.** ממאירות חשוכת מרפא אינה מחליפה את הדרישה לכשל של כמה מערכות חיוניות.\n**ב. כן, בשל התחזית הקצרה של עשרה ימים.** תוחלת חיים של 10 ימים אינה מספיקה כשלא כשלו כמה מערכות חיוניות.\n**ג. לא, כל עוד ניתן טיפול רפואי.** תוחלת החיים נבחנת גם בהינתן טיפול רפואי ולכן אין צורך להמתין להפסקתו.\n**ד. לא, בשל כשל במערכת אחת בלבד.** הכשל מוגבל למערכת אחת ולכן חסר תנאי לקביעת השלב הסופי גם כשתוחלת החיים קצרה משבועיים.\n\nמלכודת: התחזית הקצרה מתאימה לשלב סופי מבחינת הזמן, אך בלי כשל של כמה מערכות אין די בה לקביעתו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיף 8(א)–(ג), עמ׳ 6–7.",
     "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיף 8(א)–(ג), עמ׳ 6–7",
     "images": [],
     "topic": 34,
@@ -38925,37 +38925,38 @@
       "source": "חוק החולה הנוטה למות",
       "locator": "חוק החולה הנוטה למות, התשס״ו–2005, סעיף 8(א)–(ג), עמ׳ 6–7",
       "outcome": "VERIFIED",
-      "release": "practice-cover-16",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". הוא בשלב סופי בשל המחלה הממארת.** ממאירות חשוכת מרפא אינה מחליפה את הדרישה לכשל של כמה מערכות חיוניות."
+          "body": ". כן, בשל ממאירות חשוכת מרפא.** ממאירות חשוכת מרפא אינה מחליפה את הדרישה לכשל של כמה מערכות חיוניות."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". הוא בשלב סופי בשל התחזית הקצרה.** תוחלת חיים של 10 ימים אינה מספיקה כשלא כשלו כמה מערכות חיוניות."
+          "body": ". כן, בשל התחזית הקצרה של עשרה ימים.** תוחלת חיים של 10 ימים אינה מספיקה כשלא כשלו כמה מערכות חיוניות."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". קביעת מעמדו תלויה בהפסקת הטיפול.** תוחלת החיים נבחנת גם בהינתן טיפול רפואי ולכן אין צורך להמתין להפסקתו."
+          "body": ". לא, כל עוד ניתן טיפול רפואי.** תוחלת החיים נבחנת גם בהינתן טיפול רפואי ולכן אין צורך להמתין להפסקתו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". הוא נוטה למות אך אינו בשלב סופי.** הכשל מוגבל למערכת אחת ולכן חסר תנאי לקביעת השלב הסופי גם כשתוחלת החיים קצרה משבועיים."
+          "body": ". לא, בשל כשל במערכת אחת בלבד.** הכשל מוגבל למערכת אחת ולכן חסר תנאי לקביעת השלב הסופי גם כשתוחלת החיים קצרה משבועיים."
         }
       ]
     ],
@@ -42696,8 +42697,8 @@
     "q": "אלמן בן 86 עם קיהיון זקוק לצנתור דחוף ומצבו יציב. גם לאחר הסבר מותאם אינו מסוגל להסכים. בנו היחיד אושר כמקבל החלטות זמני לפני 7 חודשים. מאז לא מונה נציג אחר. כיצד תוסדר ההסכמה כעת?",
     "o": [
       "לבקש אישור זמני חדש לבנו",
-      "להסתמך על האישור הקודם",
-      "לפנות למיופה כוח רפואי",
+      "לסמוך על האישור הזמני של בנו",
+      "לבקש הסכמה ממיופה כוח רפואי",
       "לבקש הכרעה מוועדת האתיקה"
     ],
     "c": 0,
@@ -42705,7 +42706,7 @@
       0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**אישור מקבל החלטות זמני תקף לשישה חודשים מיום נתינתו. כעבור 7 חודשים נדרש הליך חדש אם המטופל עודנו זקוק לייצוג בטיפול דחוף.**\n\n**א. לבקש אישור זמני חדש לבנו.** האישור הראשון פקע. הצורך הדחוף בצנתור מאפשר להתחיל הליך אישור חדש על סמך הערכת מומחה עדכנית.\n**ב. להסתמך על האישור הקודם.** בתוך תקופת התוקף רשאי הנציג להסכים גם לטיפול אחר. כאן חלפו יותר משישה חודשים מיום האישור.\n**ג. לפנות למיופה כוח רפואי.** ייפוי כוח רפואי תקף שהופעל היה מקנה סמכות למיופה הכוח. הבן הוסמך בהחלטה זמנית ולא בייפוי כוח.\n**ד. לבקש הכרעה מוועדת האתיקה.** הוועדה דנה בטיפול חרף התנגדות כשנשקפת סכנה חמורה. במקרה הזה הבעיה היא היעדר יכולת להסכים.\n\nמלכודת: האישור הקודם עשוי לכסות גם הליך רפואי אחר, אך הסמכות הזו מסתיימת בתום ששת חודשי התוקף.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ד), 14ב(א)–(ב), 14ב(ו) ו־15(2), עמ׳ 9–12, 14–15, ומשרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, 15.2.2024, סעיף 4(י), עמ׳ 2.",
+    "explanation": "**אישור מקבל החלטות זמני תקף לשישה חודשים מיום נתינתו. כעבור 7 חודשים נדרש הליך חדש אם המטופל עודנו זקוק לייצוג בטיפול דחוף.**\n\n**א. לבקש אישור זמני חדש לבנו.** האישור הראשון פקע. הצורך הדחוף בצנתור מאפשר להתחיל הליך אישור חדש על סמך הערכת מומחה עדכנית.\n**ב. לסמוך על האישור הזמני של בנו.** בתוך תקופת התוקף רשאי הנציג להסכים גם לטיפול אחר. כאן חלפו יותר משישה חודשים מיום האישור.\n**ג. לבקש הסכמה ממיופה כוח רפואי.** ייפוי כוח רפואי תקף שהופעל היה מקנה סמכות למיופה הכוח. הבן הוסמך בהחלטה זמנית ולא בייפוי כוח.\n**ד. לבקש הכרעה מוועדת האתיקה.** הוועדה דנה בטיפול חרף התנגדות כשנשקפת סכנה חמורה. במקרה הזה הבעיה היא היעדר יכולת להסכים.\n\nמלכודת: האישור הקודם עשוי לכסות גם הליך רפואי אחר, אך הסמכות הזו מסתיימת בתום ששת חודשי התוקף.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ד), 14ב(א)–(ב), 14ב(ו) ו־15(2), עמ׳ 9–12, 14–15, ומשרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, 15.2.2024, סעיף 4(י), עמ׳ 2.",
     "ref": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ד), 14ב(א)–(ב), 14ב(ו) ו־15(2), עמ׳ 9–12, 14–15, ומשרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, 15.2.2024, סעיף 4(י), עמ׳ 2",
     "images": [],
     "topic": 32,
@@ -42717,9 +42718,10 @@
       "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א(א)–(ד), 14ב(א)–(ב), 14ב(ו) ו־15(2), עמ׳ 9–12, 14–15, ומשרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, 15.2.2024, סעיף 4(י), עמ׳ 2",
       "outcome": "VERIFIED",
-      "release": "practice-cover-30",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T06:06:23+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -42733,14 +42735,14 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להסתמך על האישור הקודם.** בתוך תקופת התוקף רשאי הנציג להסכים גם לטיפול אחר. כאן חלפו יותר משישה חודשים מיום האישור."
+          "body": ". לסמוך על האישור הזמני של בנו.** בתוך תקופת התוקף רשאי הנציג להסכים גם לטיפול אחר. כאן חלפו יותר משישה חודשים מיום האישור."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לפנות למיופה כוח רפואי.** ייפוי כוח רפואי תקף שהופעל היה מקנה סמכות למיופה הכוח. הבן הוסמך בהחלטה זמנית ולא בייפוי כוח."
+          "body": ". לבקש הסכמה ממיופה כוח רפואי.** ייפוי כוח רפואי תקף שהופעל היה מקנה סמכות למיופה הכוח. הבן הוסמך בהחלטה זמנית ולא בייפוי כוח."
         }
       ],
       [
@@ -71340,19 +71342,19 @@
     "id": "mcq-63697cf4ef138500d3ffdea8",
     "sourceIndex": 913,
     "kind": "practice",
-    "q": "בת 89 שנקבעה כחולה הנוטה למות ואינה בעלת כשרות לא הותירה הנחיות או ייפוי כוח. בתה מעידה שסירבה להנשמה ובנה זוכר שביקשה כל טיפול. הרופא האחראי סבור שגרסת הבת סבירה יותר, אך נותר ספק ממשי. האם הושג סף ההוכחה הנדרש להוצאתה מחזקת הרצון לחיות?",
+    "q": "בת 89 שנקבעה כחולה הנוטה למות ואינה בעלת כשרות לא הותירה הנחיות או ייפוי כוח. בתה מעידה שסירבה להנשמה ובנה זוכר שביקשה כל טיפול. הרופא האחראי סבור שגרסת הבת סבירה יותר, אך גם גרסת הבן אמינה בעיניו. האם הושג סף ההוכחה הנדרש להוצאתה מחזקת הרצון לחיות?",
     "o": [
-      "לא, נותר ספק סביר באשר לרצונה",
+      "לא, העדויות אינן מסירות ספק סביר",
       "כן, די בהצהרה של אדם קרוב",
-      "לא, נדרשת הסכמה של כל ילדיה",
-      "כן, די בכך שעדות הבת מסתברת יותר"
+      "לא, חסרה הסכמה בין כל ילדיה",
+      "כן, די בעדיפות עדות הבת"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**כדי לסתור את חזקת הרצון לחיות דרושה הוכחה מעבר לכל ספק סביר. גם אם עדות הבת משכנעת יותר, הספק שנותר מחייב להעדיף את המשך החיים.**\n\n**א. לא, נותר ספק סביר באשר לרצונה.** כל עוד קיים ספק סביר, עדיפות יחסית של עדות אחת אינה מספיקה לסתירת החזקה.\n**ב. כן, די בהצהרה של אדם קרוב.** הרופא האחראי מתחשב בהצהרה אך עליו לבחון אם בנסיבות המקרה היא מסירה ספק סביר.\n**ג. לא, נדרשת הסכמה של כל ילדיה.** אין דרישה להסכמה פה אחד בין הילדים, אלא להוכחת רצון החולה מעבר לכל ספק סביר.\n**ד. כן, די בכך שעדות הבת מסתברת יותר.** מאזן הסתברויות בין העדויות נמוך מרמת ההוכחה הנדרשת כדי לסתור את חזקת הרצון לחיות.\n\nמלכודת: עדות הבת מסתברת יותר לפי הערכת הרופא, אך סבירות עודפת אינה מספיקה כשנותר ספק ממשי בדבר רצון החולה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 4, 5(ג) ו־47(א), עמ׳ 5–6 ו־24.",
+    "explanation": "**כדי לסתור את חזקת הרצון לחיות דרושה הוכחה מעבר לכל ספק סביר. גם אם עדות הבת משכנעת יותר, הספק שנותר מחייב להעדיף את המשך החיים.**\n\n**א. לא, העדויות אינן מסירות ספק סביר.** כל עוד קיים ספק סביר, עדיפות יחסית של עדות אחת אינה מספיקה לסתירת החזקה.\n**ב. כן, די בהצהרה של אדם קרוב.** הרופא האחראי מתחשב בהצהרה אך עליו לבחון אם בנסיבות המקרה היא מסירה ספק סביר.\n**ג. לא, חסרה הסכמה בין כל ילדיה.** אין דרישה להסכמה פה אחד בין הילדים, אלא להוכחת רצון החולה מעבר לכל ספק סביר.\n**ד. כן, די בעדיפות עדות הבת.** מאזן הסתברויות בין העדויות נמוך מרמת ההוכחה הנדרשת כדי לסתור את חזקת הרצון לחיות.\n\nמלכודת: עדות הבת מסתברת יותר לפי הערכת הרופא, אך סבירות עודפת אינה מספיקה כשנותר ספק ממשי בדבר רצון החולה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 4, 5(ג) ו־47(א), עמ׳ 5–6 ו־24.",
     "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 4, 5(ג) ו־47(א), עמ׳ 5–6 ו־24",
     "images": [],
     "topic": 34,
@@ -71364,16 +71366,17 @@
       "source": "חוק החולה הנוטה למות",
       "locator": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 4, 5(ג) ו־47(א), עמ׳ 5–6 ו־24",
       "outcome": "VERIFIED",
-      "release": "practice-cover-16",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:17:14+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לא, נותר ספק סביר באשר לרצונה.** כל עוד קיים ספק סביר, עדיפות יחסית של עדות אחת אינה מספיקה לסתירת החזקה."
+          "body": ". לא, העדויות אינן מסירות ספק סביר.** כל עוד קיים ספק סביר, עדיפות יחסית של עדות אחת אינה מספיקה לסתירת החזקה."
         }
       ],
       [
@@ -71387,14 +71390,14 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לא, נדרשת הסכמה של כל ילדיה.** אין דרישה להסכמה פה אחד בין הילדים, אלא להוכחת רצון החולה מעבר לכל ספק סביר."
+          "body": ". לא, חסרה הסכמה בין כל ילדיה.** אין דרישה להסכמה פה אחד בין הילדים, אלא להוכחת רצון החולה מעבר לכל ספק סביר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". כן, די בכך שעדות הבת מסתברת יותר.** מאזן הסתברויות בין העדויות נמוך מרמת ההוכחה הנדרשת כדי לסתור את חזקת הרצון לחיות."
+          "body": ". כן, די בעדיפות עדות הבת.** מאזן הסתברויות בין העדויות נמוך מרמת ההוכחה הנדרשת כדי לסתור את חזקת הרצון לחיות."
         }
       ]
     ],
@@ -85762,16 +85765,16 @@
     "q": "An 89-year-old with Parkinson disease and pneumonia missed 36 hours of levodopa because swallowing became unsafe. He develops generalized rigidity, confusion and fever of 39.4 °C. A nasogastric tube is in place. While infection treatment continues, which order directly addresses the suspected motor emergency?",
     "o": [
       "Soluble levodopa by gastric tube",
-      "An orally dissolving levodopa dose",
-      "Inhaled levodopa for rescue",
-      "Intravenous amantadine alone"
+      "Orally disintegrating levodopa by mouth",
+      "Inhaled levodopa as rescue therapy",
+      "Intravenous amantadine instead of tube dosing"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Abrupt interruption of levodopa can precipitate a parkinsonism–hyperpyrexia crisis. Restore dopaminergic treatment through the available tube.**\n\n**A. Soluble levodopa by gastric tube.** This restores dopamine replacement despite unsafe oral swallowing and can accompany treatment of the precipitating illness.\n**B. An orally dissolving levodopa dose.** A dissolving tablet still reaches the stomach by swallowing saliva, which is unsafe here.\n**C. Inhaled levodopa for rescue.** Inhaled treatment targets sudden off episodes rather than continuous replacement during a prolonged interruption.\n**D. Intravenous amantadine alone.** Amantadine can be considered in a crisis. It does not replace the need to ensure dopaminergic delivery.\n\nTrap: Orally dissolving levodopa avoids swallowing an intact tablet but still depends on swallowing saliva.\n\nReference · Hazzard 8e, ch. 61, pp. 943, 945–946, Höglinger et al., Neurological Research and Practice 2024, Akinetic crisis and withdrawal syndromes, and Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Medication Timing.",
+    "explanation": "**Abrupt interruption of levodopa can precipitate a parkinsonism–hyperpyrexia crisis. Restore dopaminergic treatment through the available tube.**\n\n**A. Soluble levodopa by gastric tube.** This restores dopamine replacement despite unsafe oral swallowing and can accompany treatment of the precipitating illness.\n**B. Orally disintegrating levodopa by mouth.** A dissolving tablet still reaches the stomach by swallowing saliva, which is unsafe here.\n**C. Inhaled levodopa as rescue therapy.** Inhaled treatment targets sudden off episodes rather than continuous replacement during a prolonged interruption.\n**D. Intravenous amantadine instead of tube dosing.** Amantadine can be considered in a crisis. It does not replace the need to ensure dopaminergic delivery.\n\nTrap: Orally dissolving levodopa avoids swallowing an intact tablet but still depends on swallowing saliva.\n\nReference · Hazzard 8e, ch. 61, pp. 943, 945–946, Höglinger et al., Neurological Research and Practice 2024, Akinetic crisis and withdrawal syndromes, and Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Medication Timing.",
     "ref": "Hazzard 8e, ch. 61, pp. 943, 945–946, Höglinger et al., Neurological Research and Practice 2024, Akinetic crisis and withdrawal syndromes, and Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Medication Timing",
     "images": [],
     "topic": 40,
@@ -85780,12 +85783,13 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-7",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, ch. 61, pp. 943, 945–946, Höglinger et al., Neurological Research and Practice 2024, Akinetic crisis and withdrawal syndromes, and Veilleux Carpentier et al., Movement Disorders Clinical Practice 2026, Medication Timing",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -85799,21 +85803,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An orally dissolving levodopa dose.** A dissolving tablet still reaches the stomach by swallowing saliva, which is unsafe here."
+          "body": ". Orally disintegrating levodopa by mouth.** A dissolving tablet still reaches the stomach by swallowing saliva, which is unsafe here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inhaled levodopa for rescue.** Inhaled treatment targets sudden off episodes rather than continuous replacement during a prolonged interruption."
+          "body": ". Inhaled levodopa as rescue therapy.** Inhaled treatment targets sudden off episodes rather than continuous replacement during a prolonged interruption."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous amantadine alone.** Amantadine can be considered in a crisis. It does not replace the need to ensure dopaminergic delivery."
+          "body": ". Intravenous amantadine instead of tube dosing.** Amantadine can be considered in a crisis. It does not replace the need to ensure dopaminergic delivery."
         }
       ]
     ],
@@ -126856,19 +126860,19 @@
     "id": "mcq-c95ffa5fdb0f69d4c7360e55",
     "sourceIndex": 1512,
     "kind": "practice",
-    "q": "An 81-year-old woman with moderate Alzheimer dementia was started on zolpidem five nights ago. She now misidentifies her daughter, sees cats at night and loses the thread of conversation during the day. She is calm and afebrile. Which explanation should guide treatment today?",
+    "q": "An 81-year-old woman with moderate Alzheimer dementia was started on zolpidem five nights ago. She now misidentifies her daughter, sees cats at night and loses the thread of conversation during the day. She is calm and afebrile. Which initial plan is most appropriate?",
     "o": [
-      "The new sedative merits withdrawal and medical review",
-      "The hallucinations justify adding an antipsychotic",
-      "The visual experiences establish dementia progression",
-      "The absence of fever supports observation alone"
+      "Hold the hypnotic and investigate illness",
+      "Start an antipsychotic and monitor distress",
+      "Assess for progression of dementia",
+      "Observe in the absence of fever"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The abrupt attentional change suggests delirium superimposed on dementia. Stop the new hypnotic and assess for additional medical triggers even without fever.**\n\n**A. The new sedative merits withdrawal and medical review.** Zolpidem can worsen delirium. Baseline dementia increases susceptibility even to modest medication exposure.\n**B. The hallucinations justify adding an antipsychotic.** She is calm and has no reported danger or severe distress to justify adding an antipsychotic before addressing triggers.\n**C. The visual experiences establish dementia progression.** A rapid change over days with fluctuating attention favors delirium over gradual progression of dementia.\n**D. The absence of fever supports observation alone.** Delirium may be the only sign of serious illness in older adults despite an initially reassuring examination.\n\nTrap: The absence of fever is reassuring but cannot exclude an acute illness contributing to the abrupt change.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 883, 885 and American Geriatrics Society Beers Criteria 2023, Table 3 and NICE CG103, recommendations 1.6.3 and 1.7.1.",
+    "explanation": "**The abrupt attentional change suggests delirium superimposed on dementia. Stop the new hypnotic and assess for additional medical triggers even without fever.**\n\n**A. Hold the hypnotic and investigate illness.** Zolpidem can worsen delirium. Baseline dementia increases susceptibility even to modest medication exposure.\n**B. Start an antipsychotic and monitor distress.** She is calm and has no reported danger or severe distress to justify adding an antipsychotic before addressing triggers.\n**C. Assess for progression of dementia.** A rapid change over days with fluctuating attention favors delirium over gradual progression of dementia.\n**D. Observe in the absence of fever.** Delirium may be the only sign of serious illness in older adults despite an initially reassuring examination.\n\nTrap: The absence of fever is reassuring but cannot exclude an acute illness contributing to the abrupt change.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 883, 885 and American Geriatrics Society Beers Criteria 2023, Table 3 and NICE CG103, recommendations 1.6.3 and 1.7.1.",
     "ref": "Hazzard 8e, Ch. 58, pp. 881, 883, 885 and American Geriatrics Society Beers Criteria 2023, Table 3 and NICE CG103, recommendations 1.6.3 and 1.7.1",
     "images": [],
     "topic": 5,
@@ -126880,37 +126884,38 @@
       "source": "Hazzard 8e and American Geriatrics Society Beers Criteria 2023",
       "locator": "Ch. 58, pp. 881, 883, 885 and American Geriatrics Society Beers Criteria 2023, Table 3 and NICE CG103, recommendations 1.6.3 and 1.7.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-4",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:00:19+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The new sedative merits withdrawal and medical review.** Zolpidem can worsen delirium. Baseline dementia increases susceptibility even to modest medication exposure."
+          "body": ". Hold the hypnotic and investigate illness.** Zolpidem can worsen delirium. Baseline dementia increases susceptibility even to modest medication exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The hallucinations justify adding an antipsychotic.** She is calm and has no reported danger or severe distress to justify adding an antipsychotic before addressing triggers."
+          "body": ". Start an antipsychotic and monitor distress.** She is calm and has no reported danger or severe distress to justify adding an antipsychotic before addressing triggers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The visual experiences establish dementia progression.** A rapid change over days with fluctuating attention favors delirium over gradual progression of dementia."
+          "body": ". Assess for progression of dementia.** A rapid change over days with fluctuating attention favors delirium over gradual progression of dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The absence of fever supports observation alone.** Delirium may be the only sign of serious illness in older adults despite an initially reassuring examination."
+          "body": ". Observe in the absence of fever.** Delirium may be the only sign of serious illness in older adults despite an initially reassuring examination."
         }
       ]
     ],
@@ -133743,17 +133748,17 @@
     "kind": "practice",
     "q": "A 77-year-old woman has progressive right arm rigidity, hand jerks and difficulty demonstrating tool use. She cannot identify figures traced on that palm despite intact primary sensation. Imaging shows left parietofrontal atrophy. Which statement should guide diagnostic counseling?",
     "o": [
-      "Alzheimer pathology remains possible",
-      "Asymmetry favors idiopathic Parkinson disease",
-      "The atrophy establishes the tissue diagnosis",
-      "An alien limb is essential for diagnosis"
+      "Alzheimer pathology could explain the syndrome",
+      "Asymmetry could favor Parkinson disease here",
+      "Regional atrophy could settle the tissue diagnosis",
+      "An alien limb would be needed for diagnosis"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Asymmetric parkinsonism with apraxia and cortical sensory loss suggests corticobasal syndrome. Several pathologies can produce this clinical presentation.**\n\n**A. Alzheimer pathology remains possible.** The syndrome can reflect Alzheimer disease as well as corticobasal degeneration or progressive supranuclear palsy.\n**B. Asymmetry favors idiopathic Parkinson disease.** This syndrome is an important exception to that rule because markedly unilateral motor involvement is typical.\n**C. The atrophy establishes the tissue diagnosis.** Regional atrophy supports the clinical syndrome but cannot identify the underlying pathology with certainty.\n**D. An alien limb is essential for diagnosis.** Involuntary purposeful-looking movements can accompany this presentation, but apraxia and sensory loss provide cortical evidence without them.\n\nTrap: The atrophy is anatomically convincing, but a regional pattern does not establish the tissue diagnosis.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943, Table 61-4 and ch. 63, pp. 991–992. Alzheimer’s Association specialty evaluation guideline, 2024, Table 1.",
+    "explanation": "**Asymmetric parkinsonism with apraxia and cortical sensory loss suggests corticobasal syndrome. Several pathologies can produce this clinical presentation.**\n\n**A. Alzheimer pathology could explain the syndrome.** The syndrome can reflect Alzheimer disease as well as corticobasal degeneration or progressive supranuclear palsy.\n**B. Asymmetry could favor Parkinson disease here.** This syndrome is an important exception to that rule because markedly unilateral motor involvement is typical.\n**C. Regional atrophy could settle the tissue diagnosis.** Regional atrophy supports the clinical syndrome but cannot identify the underlying pathology with certainty.\n**D. An alien limb would be needed for diagnosis.** Involuntary purposeful-looking movements can accompany this presentation, but apraxia and sensory loss provide cortical evidence without them.\n\nTrap: The atrophy is anatomically convincing, but a regional pattern does not establish the tissue diagnosis.\n\nReference · Hazzard 8e, ch. 61, pp. 941, 943, Table 61-4 and ch. 63, pp. 991–992. Alzheimer’s Association specialty evaluation guideline, 2024, Table 1.",
     "ref": "Hazzard 8e, ch. 61, pp. 941, 943, Table 61-4 and ch. 63, pp. 991–992. Alzheimer’s Association specialty evaluation guideline, 2024, Table 1",
     "images": [],
     "topic": 40,
@@ -133762,40 +133767,41 @@
     "chapterTitle": "Parkinson Disease and Related Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-7",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, ch. 61, pp. 941, 943, Table 61-4 and ch. 63, pp. 991–992. Alzheimer’s Association specialty evaluation guideline, 2024, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alzheimer pathology remains possible.** The syndrome can reflect Alzheimer disease as well as corticobasal degeneration or progressive supranuclear palsy."
+          "body": ". Alzheimer pathology could explain the syndrome.** The syndrome can reflect Alzheimer disease as well as corticobasal degeneration or progressive supranuclear palsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Asymmetry favors idiopathic Parkinson disease.** This syndrome is an important exception to that rule because markedly unilateral motor involvement is typical."
+          "body": ". Asymmetry could favor Parkinson disease here.** This syndrome is an important exception to that rule because markedly unilateral motor involvement is typical."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The atrophy establishes the tissue diagnosis.** Regional atrophy supports the clinical syndrome but cannot identify the underlying pathology with certainty."
+          "body": ". Regional atrophy could settle the tissue diagnosis.** Regional atrophy supports the clinical syndrome but cannot identify the underlying pathology with certainty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An alien limb is essential for diagnosis.** Involuntary purposeful-looking movements can accompany this presentation, but apraxia and sensory loss provide cortical evidence without them."
+          "body": ". An alien limb would be needed for diagnosis.** Involuntary purposeful-looking movements can accompany this presentation, but apraxia and sensory loss provide cortical evidence without them."
         }
       ]
     ],
@@ -144592,17 +144598,17 @@
     "kind": "practice",
     "q": "A 79-year-old woman with dementia develops dry mouth, constipation and fluctuating inattention after starting oxybutynin for chronic urgency. Urinalysis shows nitrites and pyuria. Urgency is unchanged, temperature and pressure are normal and she is comfortable. Which medication change best addresses this presentation?",
     "o": [
-      "Stop the bladder drug and reassess",
-      "Replace it directly with tolterodine",
-      "Add low-dose quetiapine at bedtime",
-      "Add antibiotics for the urgency"
+      "Stop the bladder drug and reassess attention",
+      "Stop it and reassess on tolterodine",
+      "Start quetiapine and monitor behavior",
+      "Start antibiotics and reassess urgency"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The timing favors antimuscarinic toxicity. Withdraw oxybutynin and reassess before attributing delirium to a urinary infection.**\n\n**A. Stop the bladder drug and reassess.** Oxybutynin has particularly strong evidence for adverse cognitive effects among bladder antimuscarinics.\n**B. Replace it directly with tolterodine.** Tolterodine also has anticholinergic activity and does not remove the suspected drug burden.\n**C. Add low-dose quetiapine at bedtime.** She is comfortable and offers no safety indication for an additional antipsychotic.\n**D. Add antibiotics for the urgency.** Chronic unchanged urgency does not establish an acute urinary syndrome despite the dipstick findings.\n\nTrap: Antibiotics for urgency would treat a longstanding symptom as if it had appeared with the mental change.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and Hazzard 8e, Ch. 106, p. 1703, and American Geriatrics Society 2023, Table 7, PMC12478568.",
+    "explanation": "**The timing favors antimuscarinic toxicity. Withdraw oxybutynin and reassess before attributing delirium to a urinary infection.**\n\n**A. Stop the bladder drug and reassess attention.** Oxybutynin has particularly strong evidence for adverse cognitive effects among bladder antimuscarinics.\n**B. Stop it and reassess on tolterodine.** Tolterodine also has anticholinergic activity and does not remove the suspected drug burden.\n**C. Start quetiapine and monitor behavior.** She is comfortable and offers no safety indication for an additional antipsychotic.\n**D. Start antibiotics and reassess urgency.** Chronic unchanged urgency does not establish an acute urinary syndrome despite the dipstick findings.\n\nTrap: Antibiotics for urgency would treat a longstanding symptom as if it had appeared with the mental change.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and Hazzard 8e, Ch. 106, p. 1703, and American Geriatrics Society 2023, Table 7, PMC12478568.",
     "ref": "Hazzard 8e, Ch. 58, pp. 883, 885 and Hazzard 8e, Ch. 106, p. 1703, and American Geriatrics Society 2023, Table 7, PMC12478568",
     "images": [],
     "topic": 5,
@@ -144614,37 +144620,38 @@
       "source": "Hazzard 8e and Hazzard 8e",
       "locator": "Ch. 58, pp. 883, 885 and Hazzard 8e, Ch. 106, p. 1703, and American Geriatrics Society 2023, Table 7, PMC12478568",
       "outcome": "VERIFIED",
-      "release": "practice-cover-5",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:02:22+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop the bladder drug and reassess.** Oxybutynin has particularly strong evidence for adverse cognitive effects among bladder antimuscarinics."
+          "body": ". Stop the bladder drug and reassess attention.** Oxybutynin has particularly strong evidence for adverse cognitive effects among bladder antimuscarinics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace it directly with tolterodine.** Tolterodine also has anticholinergic activity and does not remove the suspected drug burden."
+          "body": ". Stop it and reassess on tolterodine.** Tolterodine also has anticholinergic activity and does not remove the suspected drug burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add low-dose quetiapine at bedtime.** She is comfortable and offers no safety indication for an additional antipsychotic."
+          "body": ". Start quetiapine and monitor behavior.** She is comfortable and offers no safety indication for an additional antipsychotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add antibiotics for the urgency.** Chronic unchanged urgency does not establish an acute urinary syndrome despite the dipstick findings."
+          "body": ". Start antibiotics and reassess urgency.** Chronic unchanged urgency does not establish an acute urinary syndrome despite the dipstick findings."
         }
       ]
     ],
@@ -145239,19 +145246,19 @@
     "id": "mcq-8e359891e561228752d78922",
     "sourceIndex": 1710,
     "kind": "practice",
-    "q": "בת 78 עם ירידה קוגניטיבית קלה בחרה לעבור לדיור מוגן. בית המשפט מינה לה תומך לענייני מגורים והסמיך אותו לקבל מידע בשמה ולהסבירו. היא מבקשת שיברר את תנאי הקבלה. בתה מבקשת שיבחר גם כיצד לממן את המעבר. מה בסמכותו?",
+    "q": "בת 78 עם ירידה קוגניטיבית קלה בחרה לעבור לדיור מוגן. בית המשפט מינה לה תומך לענייני מגורים בלבד והסמיך אותו לקבל מידע בשמה ולהסבירו. היא מבקשת לברר אם תוכל להתקבל. בתה מבקשת שיבחר גם כיצד לממן את המעבר. מה בסמכותו?",
     "o": [
-      "להחליט על מכירת דירתה",
-      "להרחיב את תפקידו בהסכמת הבת",
-      "לפנות בשמה להנהלת המקום",
-      "לבחור את מסלול התשלום"
+      "לברר בשמה את יתרת החשבון בבנק",
+      "לבקש מהבת להרחיב את סמכויותיו",
+      "לברר בשמה את תנאי הקבלה למעון",
+      "לבחור עבורה את מסלול התשלום"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**צו המינוי קובע באילו עניינים רשאי התומך לסייע ומה סמכויותיו. הרשאה לקבל מידע בענייני מגורים אינה מקנה סמכות להחליט כיצד לממן את המעבר.**\n\n**א. להחליט על מכירת דירתה.** ההחלטה הכספית נשארת בידיה, והתומך אינו מוסמך להחליט בשמה גם בתחום שלגביו מונה.\n**ב. להרחיב את תפקידו בהסכמת הבת.** בית המשפט מגדיר את תחומי המינוי והסמכויות, ולכן הסכמת הבת אינה מרחיבה את הצו.\n**ג. לפנות בשמה להנהלת המקום.** הצו מסמיך אותו לפנות בשמה לקבלת מידע על פתרונות המגורים השונים, בהתאם לבקשתה.\n**ד. לבחור את מסלול התשלום.** הסבר על חלופות אינו מקנה לתומך סמכות לבחור ביניהן במקום מקבלת ההחלטה.\n\nמלכודת: בחירת מסלול התשלום קשורה למעבר, אך קבלת מידע על מגורים אינה סמכות להכריע בענייני כספים.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב(א)–(ה), עמ׳ 61–62.",
+    "explanation": "**צו המינוי קובע באילו עניינים רשאי התומך לסייע ומה סמכויותיו. הרשאה לקבל מידע בענייני מגורים אינה מקנה סמכות להחליט כיצד לממן את המעבר.**\n\n**א. לברר בשמה את יתרת החשבון בבנק.** בירור יתרת החשבון נוגע לענייניה הכספיים, ואילו הצו מסמיך אותו לקבל מידע בענייני מגורים בלבד.\n**ב. לבקש מהבת להרחיב את סמכויותיו.** בית המשפט מגדיר את תחומי המינוי והסמכויות, ולכן הסכמת הבת אינה מרחיבה את הצו.\n**ג. לברר בשמה את תנאי הקבלה למעון.** הצו מסמיך אותו לפנות בשמה לקבלת מידע על פתרונות המגורים השונים, בהתאם לבקשתה.\n**ד. לבחור עבורה את מסלול התשלום.** הסבר על חלופות אינו מקנה לתומך סמכות לבחור ביניהן במקום מקבלת ההחלטה.\n\nמלכודת: בחירת מסלול התשלום קשורה למעבר, אך קבלת מידע על מגורים אינה סמכות להכריע בענייני כספים.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב(א)–(ה), עמ׳ 61–62.",
     "ref": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב(א)–(ה), עמ׳ 61–62",
     "images": [],
     "topic": 35,
@@ -145263,37 +145270,38 @@
       "source": "חוק הכשרות המשפטית והאפוטרופסות",
       "locator": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ב(א)–(ה), עמ׳ 61–62",
       "outcome": "VERIFIED",
-      "release": "practice-cover-17",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:30:19+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". להחליט על מכירת דירתה.** ההחלטה הכספית נשארת בידיה, והתומך אינו מוסמך להחליט בשמה גם בתחום שלגביו מונה."
+          "body": ". לברר בשמה את יתרת החשבון בבנק.** בירור יתרת החשבון נוגע לענייניה הכספיים, ואילו הצו מסמיך אותו לקבל מידע בענייני מגורים בלבד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להרחיב את תפקידו בהסכמת הבת.** בית המשפט מגדיר את תחומי המינוי והסמכויות, ולכן הסכמת הבת אינה מרחיבה את הצו."
+          "body": ". לבקש מהבת להרחיב את סמכויותיו.** בית המשפט מגדיר את תחומי המינוי והסמכויות, ולכן הסכמת הבת אינה מרחיבה את הצו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לפנות בשמה להנהלת המקום.** הצו מסמיך אותו לפנות בשמה לקבלת מידע על פתרונות המגורים השונים, בהתאם לבקשתה."
+          "body": ". לברר בשמה את תנאי הקבלה למעון.** הצו מסמיך אותו לפנות בשמה לקבלת מידע על פתרונות המגורים השונים, בהתאם לבקשתה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לבחור את מסלול התשלום.** הסבר על חלופות אינו מקנה לתומך סמכות לבחור ביניהן במקום מקבלת ההחלטה."
+          "body": ". לבחור עבורה את מסלול התשלום.** הסבר על חלופות אינו מקנה לתומך סמכות לבחור ביניהן במקום מקבלת ההחלטה."
         }
       ]
     ],
@@ -245952,19 +245960,19 @@
     "id": "mcq-14048e7f3bac621d08d5fd03",
     "sourceIndex": 4647,
     "kind": "practice",
-    "q": "An 84-year-old recovering from pneumonia seems unusually withdrawn and cannot follow conversation at breakfast. He sounds normal by telephone at noon. His daughter completes a family delirium questionnaire with a negative result. Which advice best reflects the limits of these observations?",
+    "q": "An 84-year-old recovering from pneumonia seems unusually withdrawn and cannot follow conversation at breakfast. He sounds normal by telephone at noon. His daughter completes a family delirium questionnaire with a negative result. What is the next step?",
     "o": [
-      "The questionnaire establishes stable cognition",
-      "He still needs prompt bedside evaluation",
-      "Diagnosis requires electrical brain testing",
-      "His normal telephone manner excludes delirium"
+      "Repeat the family screen at follow-up",
+      "Test attention at the bedside today",
+      "Obtain an electroencephalogram today",
+      "Observe given his normal telephone manner"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A negative family screen and a lucid interval cannot exclude fluctuating delirium. The observed change warrants direct assessment against baseline.**\n\n**A. The questionnaire establishes stable cognition.** A negative result cannot replace direct cognitive evaluation and a history of recent change.\n**B. He still needs prompt bedside evaluation.** Family tools have imperfect sensitivity and the observed lapse in attention merits assessment.\n**C. Diagnosis requires electrical brain testing.** Electroencephalography has a selective role in suspected seizures and is not required for bedside diagnosis.\n**D. His normal telephone manner excludes delirium.** A lucid period during the day can conceal an earlier episode of inattention.\n\nTrap: A normal telephone manner during a lucid interval is compatible with the earlier change in attention.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, recommendations 1.3.1 to 1.3.2 and 1.6.1.",
+    "explanation": "**A negative family screen and a lucid interval cannot exclude fluctuating delirium. The observed change warrants direct assessment against baseline.**\n\n**A. Repeat the family screen at follow-up.** A negative result cannot replace direct cognitive evaluation and a history of recent change.\n**B. Test attention at the bedside today.** Family tools have imperfect sensitivity and the observed lapse in attention merits assessment.\n**C. Obtain an electroencephalogram today.** Electroencephalography has a selective role in suspected seizures and is not required for bedside diagnosis.\n**D. Observe given his normal telephone manner.** A lucid period during the day can conceal an earlier episode of inattention.\n\nTrap: A normal telephone manner during a lucid interval is compatible with the earlier change in attention.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, recommendations 1.3.1 to 1.3.2 and 1.6.1.",
     "ref": "Hazzard 8e, Ch. 58, pp. 883, 884, 885 and NICE CG103, recommendations 1.3.1 to 1.3.2 and 1.6.1",
     "images": [],
     "topic": 5,
@@ -245978,37 +245986,38 @@
       "source": "Hazzard 8e and NICE CG103",
       "locator": "Ch. 58, pp. 883, 884, 885 and NICE CG103, recommendations 1.3.1 to 1.3.2 and 1.6.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-5",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:02:22+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The questionnaire establishes stable cognition.** A negative result cannot replace direct cognitive evaluation and a history of recent change."
+          "body": ". Repeat the family screen at follow-up.** A negative result cannot replace direct cognitive evaluation and a history of recent change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". He still needs prompt bedside evaluation.** Family tools have imperfect sensitivity and the observed lapse in attention merits assessment."
+          "body": ". Test attention at the bedside today.** Family tools have imperfect sensitivity and the observed lapse in attention merits assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diagnosis requires electrical brain testing.** Electroencephalography has a selective role in suspected seizures and is not required for bedside diagnosis."
+          "body": ". Obtain an electroencephalogram today.** Electroencephalography has a selective role in suspected seizures and is not required for bedside diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His normal telephone manner excludes delirium.** A lucid period during the day can conceal an earlier episode of inattention."
+          "body": ". Observe given his normal telephone manner.** A lucid period during the day can conceal an earlier episode of inattention."
         }
       ]
     ],
@@ -256796,17 +256805,17 @@
     "kind": "practice",
     "q": "An 80-year-old arrives for her first outpatient cardiac training session 4 weeks after admission for heart failure. Resting blood pressure and pulse are normal. Her weight has risen 2 kg in 3 days and ankle edema has returned. What should the team do?",
     "o": [
-      "Start light seated resistance exercise",
-      "Defer training and reassess congestion",
-      "Start with brief supervised walks",
-      "Proceed with monitored interval training"
+      "Start seated exercise and monitor weight",
+      "Postpone training and reassess congestion",
+      "Defer training and reassess resting vital signs",
+      "Begin intervals and monitor pulse"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent edema and weight gain suggest loss of fluid control. Reassess her heart failure before starting exercise training.**\n\n**A. Start light seated resistance exercise.** Reducing effort changes the workload but leaves the suspected recurrent congestion unexplained.\n**B. Defer training and reassess congestion.** Clinical stability includes control of fluid status, which her recent weight gain and recurrent edema call into question.\n**C. Start with brief supervised walks.** A normal resting pulse and blood pressure do not establish stability when signs of fluid retention are recurring.\n**D. Proceed with monitored interval training.** Monitoring does not establish fluid control in someone gaining weight with recurrent edema.\n\nTrap: Light seated resistance still counts as exercise training, and the 4 weeks since admission have not been clinically stable.\n\nKey note: Hazzard advises 3 to 4 weeks of clinical stability with controlled fluid status. The heart failure guideline emphasizes medical stability, optimized treatment and ability to participate, without a fixed waiting interval.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and AHA/ACC/HFSA Heart Failure Guideline 2022, section 7.1.3.",
+    "explanation": "**Recurrent edema and weight gain suggest loss of fluid control. Reassess her heart failure before starting exercise training.**\n\n**A. Start seated exercise and monitor weight.** Reducing effort changes the workload but leaves the suspected recurrent congestion unexplained.\n**B. Postpone training and reassess congestion.** Clinical stability includes control of fluid status, which her recent weight gain and recurrent edema call into question.\n**C. Defer training and reassess resting vital signs.** A normal resting pulse and blood pressure do not establish stability when signs of fluid retention are recurring.\n**D. Begin intervals and monitor pulse.** Monitoring does not establish fluid control in someone gaining weight with recurrent edema.\n\nTrap: Light seated resistance still counts as exercise training, and the 4 weeks since admission have not been clinically stable.\n\nKey note: Hazzard advises 3 to 4 weeks of clinical stability with controlled fluid status. The heart failure guideline emphasizes medical stability, optimized treatment and ability to participate, without a fixed waiting interval.\n\nReference · Hazzard 8e, Ch. 55, p. 830 and AHA/ACC/HFSA Heart Failure Guideline 2022, section 7.1.3.",
     "ref": "Hazzard 8e, Ch. 55, p. 830 and AHA/ACC/HFSA Heart Failure Guideline 2022, section 7.1.3",
     "images": [],
     "topic": 36,
@@ -256820,37 +256829,38 @@
       "source": "Hazzard 8e and AHA/ACC/HFSA Heart Failure Guideline 2022",
       "locator": "Ch. 55, p. 830 and AHA/ACC/HFSA Heart Failure Guideline 2022, section 7.1.3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-7",
+      "release": "v864",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:12:50+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start light seated resistance exercise.** Reducing effort changes the workload but leaves the suspected recurrent congestion unexplained."
+          "body": ". Start seated exercise and monitor weight.** Reducing effort changes the workload but leaves the suspected recurrent congestion unexplained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer training and reassess congestion.** Clinical stability includes control of fluid status, which her recent weight gain and recurrent edema call into question."
+          "body": ". Postpone training and reassess congestion.** Clinical stability includes control of fluid status, which her recent weight gain and recurrent edema call into question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start with brief supervised walks.** A normal resting pulse and blood pressure do not establish stability when signs of fluid retention are recurring."
+          "body": ". Defer training and reassess resting vital signs.** A normal resting pulse and blood pressure do not establish stability when signs of fluid retention are recurring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proceed with monitored interval training.** Monitoring does not establish fluid control in someone gaining weight with recurrent edema."
+          "body": ". Begin intervals and monitor pulse.** Monitoring does not establish fluid control in someone gaining weight with recurrent edema."
         }
       ]
     ],
@@ -261021,17 +261031,17 @@
     "kind": "practice",
     "q": "An 81-year-old with hypertensive heart failure develops abrupt dyspnea with new atrial fibrillation. Ventricular rate remains 76 beats/min and ejection fraction 63%. Earlier mitral inflow showed delayed early filling and a prominent late wave. Which change best explains deterioration despite rate control?",
     "o": [
-      "Tachycardia shortens diastolic filling",
-      "Restrictive filling was already dominant",
-      "Arrhythmia removes active late filling",
-      "An inadequate exercise pulse response"
+      "Tachycardia shortening filling time",
+      "Restrictive filling with a small atrial wave",
+      "Loss of filling from coordinated atrial systole",
+      "Inadequate pulse response to exertion"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired early relaxation increases dependence on atrial systole. Atrial fibrillation removes this contribution even when the ventricular rate is controlled.**\n\n**A. Tachycardia shortens diastolic filling.** Rapid ventricular rates can worsen symptoms, but the recorded rate of 76 does not explain this episode.\n**B. Restrictive filling was already dominant.** A restrictive pattern has brisk early inflow and little late filling, unlike her earlier recording.\n**C. Arrhythmia removes active late filling.** The prominent late wave reflected organized atrial contraction compensating for impaired early filling.\n**D. An inadequate exercise pulse response.** Chronotropic limitation causes exertional intolerance but does not explain the abrupt deterioration with rhythm change.\n\nTrap: Tachycardia often shortens filling during atrial fibrillation, but the loss of coordinated contraction matters independently here.\n\nReference · Hazzard 8e, ch. 76, pp. 1168–1170, Figure 76-5, and p. 1186. Heidenreich et al., Circulation 2022, pp. e950–e951.",
+    "explanation": "**Impaired early relaxation increases dependence on atrial systole. Atrial fibrillation removes this contribution even when the ventricular rate is controlled.**\n\n**A. Tachycardia shortening filling time.** Rapid ventricular rates can worsen symptoms, but the recorded rate of 76 does not explain this episode.\n**B. Restrictive filling with a small atrial wave.** A restrictive pattern has brisk early inflow and little late filling, unlike her earlier recording.\n**C. Loss of filling from coordinated atrial systole.** The prominent late wave reflected organized atrial contraction compensating for impaired early filling.\n**D. Inadequate pulse response to exertion.** Chronotropic limitation causes exertional intolerance but does not explain the abrupt deterioration with rhythm change.\n\nTrap: Tachycardia often shortens filling during atrial fibrillation, but the loss of coordinated contraction matters independently here.\n\nReference · Hazzard 8e, ch. 76, pp. 1168–1170, Figure 76-5, and p. 1186. Heidenreich et al., Circulation 2022, pp. e950–e951.",
     "ref": "Hazzard 8e, ch. 76, pp. 1168–1170, Figure 76-5, and p. 1186. Heidenreich et al., Circulation 2022, pp. e950–e951",
     "images": [],
     "topic": 18,
@@ -261042,40 +261052,41 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "practice-rewrite-15",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
       "locator": "Hazzard 8e, ch. 76, pp. 1168–1170, Figure 76-5, and p. 1186. Heidenreich et al., Circulation 2022, pp. e950–e951",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:27:59+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tachycardia shortens diastolic filling.** Rapid ventricular rates can worsen symptoms, but the recorded rate of 76 does not explain this episode."
+          "body": ". Tachycardia shortening filling time.** Rapid ventricular rates can worsen symptoms, but the recorded rate of 76 does not explain this episode."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restrictive filling was already dominant.** A restrictive pattern has brisk early inflow and little late filling, unlike her earlier recording."
+          "body": ". Restrictive filling with a small atrial wave.** A restrictive pattern has brisk early inflow and little late filling, unlike her earlier recording."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrhythmia removes active late filling.** The prominent late wave reflected organized atrial contraction compensating for impaired early filling."
+          "body": ". Loss of filling from coordinated atrial systole.** The prominent late wave reflected organized atrial contraction compensating for impaired early filling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An inadequate exercise pulse response.** Chronotropic limitation causes exertional intolerance but does not explain the abrupt deterioration with rhythm change."
+          "body": ". Inadequate pulse response to exertion.** Chronotropic limitation causes exertional intolerance but does not explain the abrupt deterioration with rhythm change."
         }
       ]
     ],
@@ -494350,17 +494361,17 @@
     "kind": "practice",
     "q": "An 81-year-old woman with little schooling shops independently but more slowly after stroke. Her daughter confirms decline. Validated bedside testing places her at the 2nd percentile against university graduates and the 12th against peers of similar age and education. Formal neuropsychological testing is unavailable. Which statement best guides classification?",
     "o": [
-      "The matched score supports mild impairment",
-      "Independence implies preserved cognition",
-      "Classification requires specialist testing",
-      "The 2nd percentile establishes dementia"
+      "Peer norms support mild impairment",
+      "Independent shopping favors normal cognition",
+      "Limited testing favors deferring classification",
+      "Graduate norms support a dementia diagnosis"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "VasCog-2-WSO criteria, JAMA Neurology 2025",
-    "explanation": "**Use the result from the appropriately matched reference group. The 12th percentile supports modest objective impairment.**\n\n**A. The matched score supports mild impairment.** Her matched result lies in the usual 3rd to 16th percentile range, consistent with the reported decline.\n**B. Independence implies preserved cognition.** Completing instrumental tasks with additional effort is compatible with mild impairment despite continued independence.\n**C. Classification requires specialist testing.** Validated clinical evaluation can substitute for formal neuropsychological testing in routine care when the latter is unavailable.\n**D. The 2nd percentile establishes dementia.** A low score cannot establish dementia without loss of independence due to cognitive impairment.\n\nTrap: A dementia diagnosis at the 2nd percentile overlooks the educational mismatch between her and the reference sample.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1, PDF p. 4.",
+    "explanation": "**Use the result from the appropriately matched reference group. The 12th percentile supports modest objective impairment.**\n\n**A. Peer norms support mild impairment.** Her matched result lies in the usual 3rd to 16th percentile range, consistent with the reported decline.\n**B. Independent shopping favors normal cognition.** Completing instrumental tasks with additional effort is compatible with mild impairment despite continued independence.\n**C. Limited testing favors deferring classification.** Validated clinical evaluation can substitute for formal neuropsychological testing in routine care when the latter is unavailable.\n**D. Graduate norms support a dementia diagnosis.** A low score cannot establish dementia without loss of independence due to cognitive impairment.\n\nTrap: A dementia diagnosis at the 2nd percentile overlooks the educational mismatch between her and the reference sample.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1, PDF p. 4.",
     "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1, PDF p. 4",
     "images": [],
     "topic": 6,
@@ -494371,40 +494382,41 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-5",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "VasCog-2-WSO criteria",
       "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1, PDF p. 4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The matched score supports mild impairment.** Her matched result lies in the usual 3rd to 16th percentile range, consistent with the reported decline."
+          "body": ". Peer norms support mild impairment.** Her matched result lies in the usual 3rd to 16th percentile range, consistent with the reported decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Independence implies preserved cognition.** Completing instrumental tasks with additional effort is compatible with mild impairment despite continued independence."
+          "body": ". Independent shopping favors normal cognition.** Completing instrumental tasks with additional effort is compatible with mild impairment despite continued independence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Classification requires specialist testing.** Validated clinical evaluation can substitute for formal neuropsychological testing in routine care when the latter is unavailable."
+          "body": ". Limited testing favors deferring classification.** Validated clinical evaluation can substitute for formal neuropsychological testing in routine care when the latter is unavailable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The 2nd percentile establishes dementia.** A low score cannot establish dementia without loss of independence due to cognitive impairment."
+          "body": ". Graduate norms support a dementia diagnosis.** A low score cannot establish dementia without loss of independence due to cognitive impairment."
         }
       ]
     ],
@@ -498744,17 +498756,17 @@
     "kind": "practice",
     "q": "A 76-year-old with fluctuating dementia and spontaneous rigidity converses better on rivastigmine. He still sees unfamiliar children daily but enjoys their company and continues normal routines. Staff observe increasing difficulty following conversation despite his hearing aid. Which change should take priority?",
     "o": [
-      "Add a low dose of quetiapine",
-      "Introduce levodopa for rigidity",
-      "Taper the cholinesterase inhibitor",
-      "Review adequacy of amplification"
+      "Trial quetiapine for persistent visions",
+      "Start levodopa for motor symptoms",
+      "Review rivastigmine for dose reduction",
+      "Check amplification during speech"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
-    "explanation": "**Longstanding hallucinations without distress or functional disruption may need no drug treatment. Optimize hearing before escalating treatment for psychosis.**\n\n**A. Add a low dose of quetiapine.** Even a relatively well tolerated antipsychotic carries sensitivity risks in Lewy body disease without a compelling target here.\n**B. Introduce levodopa for rigidity.** Levodopa can address disabling motor symptoms after stabilization, but rigidity has not disrupted his activities.\n**C. Taper the cholinesterase inhibitor.** His improved engagement suggests symptomatic benefit, and persistent benign images do not establish treatment failure.\n**D. Review adequacy of amplification.** His communication problem identifies a modifiable sensory deficit while the visions themselves remain benign.\n\nTrap: Quetiapine is tempting because the images recur daily, but distress and interference matter more than frequency alone.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, Lancet 2024, Management, PDF pp. 52, 57. Hazzard 8e, pp. 983–984 and McKeith et al., Neurology 2017, Neuropsychiatric symptoms.",
+    "explanation": "**Longstanding hallucinations without distress or functional disruption may need no drug treatment. Optimize hearing before escalating treatment for psychosis.**\n\n**A. Trial quetiapine for persistent visions.** Even a relatively well tolerated antipsychotic carries sensitivity risks in Lewy body disease without a compelling target here.\n**B. Start levodopa for motor symptoms.** Levodopa can address disabling motor symptoms after stabilization, but rigidity has not disrupted his activities.\n**C. Review rivastigmine for dose reduction.** His improved engagement suggests symptomatic benefit, and persistent benign images do not establish treatment failure.\n**D. Check amplification during speech.** His communication problem identifies a modifiable sensory deficit while the visions themselves remain benign.\n\nTrap: Quetiapine is tempting because the images recur daily, but distress and interference matter more than frequency alone.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, Lancet 2024, Management, PDF pp. 52, 57. Hazzard 8e, pp. 983–984 and McKeith et al., Neurology 2017, Neuropsychiatric symptoms.",
     "ref": "Livingston et al., Dementia prevention, intervention, and care, Lancet 2024, Management, PDF pp. 52, 57. Hazzard 8e, pp. 983–984 and McKeith et al., Neurology 2017, Neuropsychiatric symptoms",
     "images": [],
     "topic": 6,
@@ -498765,40 +498777,41 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Livingston et al.",
       "locator": "Livingston et al., Dementia prevention, intervention, and care, Lancet 2024, Management, PDF pp. 52, 57. Hazzard 8e, pp. 983–984 and McKeith et al., Neurology 2017, Neuropsychiatric symptoms",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add a low dose of quetiapine.** Even a relatively well tolerated antipsychotic carries sensitivity risks in Lewy body disease without a compelling target here."
+          "body": ". Trial quetiapine for persistent visions.** Even a relatively well tolerated antipsychotic carries sensitivity risks in Lewy body disease without a compelling target here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Introduce levodopa for rigidity.** Levodopa can address disabling motor symptoms after stabilization, but rigidity has not disrupted his activities."
+          "body": ". Start levodopa for motor symptoms.** Levodopa can address disabling motor symptoms after stabilization, but rigidity has not disrupted his activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taper the cholinesterase inhibitor.** His improved engagement suggests symptomatic benefit, and persistent benign images do not establish treatment failure."
+          "body": ". Review rivastigmine for dose reduction.** His improved engagement suggests symptomatic benefit, and persistent benign images do not establish treatment failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review adequacy of amplification.** His communication problem identifies a modifiable sensory deficit while the visions themselves remain benign."
+          "body": ". Check amplification during speech.** His communication problem identifies a modifiable sensory deficit while the visions themselves remain benign."
         }
       ]
     ],
@@ -504562,17 +504575,17 @@
     "kind": "practice",
     "q": "A 74-year-old receiving lecanemab in Europe had treatment suspended after six new microhemorrhages and mild dizziness. Three months later her symptoms have resolved. Magnetic resonance imaging shows the same six spots as the sole abnormality. Which plan best fits her recovery?",
     "o": [
-      "Wait until every spot disappears",
-      "Reassess for possible resumption",
-      "End treatment for severe bleeding",
-      "Apply the four-lesion entry limit"
+      "Reconsider dosing once the spots clear",
+      "Consider resuming treatment at this visit",
+      "Consider stopping for severe bleeding",
+      "Reassess eligibility by the entry limit"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n\n**A. Wait until every spot disappears.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize.\n**B. Reassess for possible resumption.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting.\n**C. End treatment for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six.\n**D. Apply the four-lesion entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy.\n\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1.",
+    "explanation": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n\n**A. Reconsider dosing once the spots clear.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize.\n**B. Consider resuming treatment at this visit.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting.\n**C. Consider stopping for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six.\n**D. Reassess eligibility by the entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy.\n\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1.",
     "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
     "images": [],
     "topic": 6,
@@ -504583,40 +504596,41 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-6",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Van Dyck et al.",
       "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:18:09+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wait until every spot disappears.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize."
+          "body": ". Reconsider dosing once the spots clear.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reassess for possible resumption.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting."
+          "body": ". Consider resuming treatment at this visit.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". End treatment for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six."
+          "body": ". Consider stopping for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apply the four-lesion entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy."
+          "body": ". Reassess eligibility by the entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy."
         }
       ]
     ],
@@ -521336,8 +521350,8 @@
     "kind": "practice",
     "q": "A 77-year-old with mild cognitive impairment has obstructive sleep apnea. A fixed pressure comfortable on her side leaves obstructive events when supine. She must change position because of arthritis. Higher fixed pressure controls events but disrupts sleep when lateral. Mask fit is good. Which adjustment best addresses the pattern?",
     "o": [
-      "Maintain the lower setting",
-      "Add heated humidification",
+      "Maintain the lower fixed pressure",
+      "Try heated humidification",
       "Switch to mandibular advancement",
       "Trial auto-titrating pressure"
     ],
@@ -521346,7 +521360,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Pressure requirements vary with posture. An auto-titrating device can control obstruction while reducing unnecessary pressure during lateral sleep.**\n\n**A. Maintain the lower setting.** The lower pressure is comfortable but fails to keep the upper airway open when she turns onto her back.\n**B. Add heated humidification.** Humidification can improve adherence but cannot adjust the delivered pressure to posture.\n**C. Switch to mandibular advancement.** An oral appliance is an alternative for pressure intolerance, but it generally leaves more residual events than effective pressure therapy.\n**D. Trial auto-titrating pressure.** The device responds to airflow and respiratory events as pressure needs change through the night.\n\nTrap: Maintaining the lower setting favors comfort on her side but sacrifices control whenever she rolls onto her back.\n\nReference · Hazzard 8e, ch. 59, p. 905 and ch. 44, pp. 645, 649–650. Gan et al., Front Neurol 2026, section 6.2.",
+    "explanation": "**Pressure requirements vary with posture. An auto-titrating device can control obstruction while reducing unnecessary pressure during lateral sleep.**\n\n**A. Maintain the lower fixed pressure.** The lower pressure is comfortable but fails to keep the upper airway open when she turns onto her back.\n**B. Try heated humidification.** Humidification can improve adherence but cannot adjust the delivered pressure to posture.\n**C. Switch to mandibular advancement.** An oral appliance is an alternative for pressure intolerance, but it generally leaves more residual events than effective pressure therapy.\n**D. Trial auto-titrating pressure.** The device responds to airflow and respiratory events as pressure needs change through the night.\n\nTrap: Maintaining the lower setting favors comfort on her side but sacrifices control whenever she rolls onto her back.\n\nReference · Hazzard 8e, ch. 59, p. 905 and ch. 44, pp. 645, 649–650. Gan et al., Front Neurol 2026, section 6.2.",
     "ref": "Hazzard 8e, ch. 59, p. 905 and ch. 44, pp. 645, 649–650. Gan et al., Front Neurol 2026, section 6.2",
     "images": [],
     "topic": 6,
@@ -521355,26 +521369,27 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-12",
+      "release": "v864",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, p. 905 and ch. 44, pp. 645, 649–650. Gan et al., Front Neurol 2026, section 6.2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-19T18:20:15+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maintain the lower setting.** The lower pressure is comfortable but fails to keep the upper airway open when she turns onto her back."
+          "body": ". Maintain the lower fixed pressure.** The lower pressure is comfortable but fails to keep the upper airway open when she turns onto her back."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add heated humidification.** Humidification can improve adherence but cannot adjust the delivered pressure to posture."
+          "body": ". Try heated humidification.** Humidification can improve adherence but cannot adjust the delivered pressure to posture."
         }
       ],
       [
