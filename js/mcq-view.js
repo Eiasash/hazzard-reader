@@ -15,7 +15,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
     // may move the scroller before the restored question is ready.
-    let keepReloadPosition=dependencies.initialReloadURL===location.href&&!!readPracticePlace();
+    const reloading=dependencies.initialReloadURL===location.href;
+    let keepReloadPosition=reloading&&!!readPracticePlace();
     dependencies.initialReloadURL=null;
     const lifetime=new AbortController();
     const listen=(element,type,handler,options={})=>element.addEventListener(type,handler,{...options,signal:lifetime.signal});
@@ -282,8 +283,15 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!loaded||!controller.active||viewport.hidden||restoringView)return;
         if(sessionIds!==null||directoryRun||directoryPick||sitting){
          const cur=visible()[position];
-         const sessionKey=directoryRun||directoryPick||sitting?location.search:params.get('session');
-          try{HazzardScreenResume.keep({sessionView:{sessionKey,id:cur?.id||null,finished:fixedPractice&&position>=visible().length,scroll:Math.max(0,host.scrollTop),retryAnswers:freshSitting()||retakes.size?[...retryAnswers]:null}});}catch{}
+         // A directory row is one history entry. Keep the address, trail and sitting on the same question.
+         const url=new URL(location.href);
+         if(directoryPick&&cur&&url.searchParams.get('q')!==cur.id)url.searchParams.set('q',cur.id);
+         const sessionKey=directoryRun||directoryPick||sitting?url.search:params.get('session');
+         const sessionView={sessionKey,id:cur?.id||null,finished:fixedPractice&&position>=visible().length,scroll:Math.max(0,host.scrollTop),retryAnswers:freshSitting()||retakes.size?[...retryAnswers]:null};
+         try{
+           if(url.href!==location.href)HazzardRouter.commitUI(url,{...history.state,sessionView},true);
+           else HazzardScreenResume.keep({sessionView});
+         }catch{notice='Your position could not be saved. Keep this page open.';}
         return;
       }
       if(savedOnly){
@@ -300,7 +308,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        }
       const view=viewState();if(!view)return;
       try{
-        const url=new URL(location.href);if((bankMode||directoryPick)&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
+        const url=new URL(location.href);if(bankMode&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
         HazzardScreenResume.keep({mcqView:{...view,retryAnswers:[...retryAnswers]}},url);
         // Restoring a legacy view must not migrate or overwrite its saved bytes.
         if(bankMode&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
@@ -939,7 +947,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const previousDraft=mockMode?HazzardScreenResume.get('test-builder')||{}:{};
     const chosenFilters=mockMode?HazzardScreenResume.get('questions:bank')||previousDraft:null;
     const draft={
-       ...(mockMode?HazzardPracticeDirectory.filterState(params,chosenFilters):{}),
+      ...(mockMode?HazzardPracticeDirectory.filterState(params,chosenFilters):{}),
+      term:params.get('term')||'',
       length:previousDraft.length||20,
       scroll:previousDraft.scroll||0
     };
@@ -948,7 +957,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      let poolTerm='',searchTurn=0,weakPool=null;
     function rememberBuilder(){
       draft.scroll=host.scrollTop;
-      const {mode,...defaults}=draft;
+      const {mode,term,...defaults}=draft;
       HazzardScreenResume.set('test-builder',defaults);
     }
     const isScoredMockQuestion=q=>testEligible(q,paper?.track)&&!isAnnulledOfficial(q);
@@ -1365,11 +1374,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
     }
      function renderBuilder(){
-       const edit=HazzardPracticeDirectory.writeFilters(new URL('?stats=1#questions',location.href),draft);
+      const edit=HazzardPracticeDirectory.writeFilters(new URL('?stats=1#questions',location.href),draft);
+      const clear=new URL(location.href);
+      clear.searchParams.delete('term');
       // An untouched test is not offered again: resume needs at least one answer.
       const resume=paper&&(paper.finished||testAnswerCount(paper)>0)?'<section class="previous-test"><h2>'+(paper.finished?'Previous test result':'Previous test')+'</h2><p>'+paper.ids.length+' questions · '+testAnswerCount(paper)+' answered</p><button type="button" class="test-outline" data-mcq="resume">'+(paper.finished?'View result':'Resume test')+'</button></section>':'';
        host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page mock-builder">'+
           '<section class="practice-card test-config"><a class="test-config-link" href="'+escape(edit.href)+'">'+HazzardIcon('filter')+'<span>Choose questions</span><span aria-hidden="true">›</span></a>'+
+          (draft.term.trim()?'<p>Search · <bdi>'+escape(draft.term)+'</bdi> <a class="test-config-link" href="'+escape(clear.href)+'">Clear search</a></p>':'')+
           '<p role="status" data-pool-status></p>'+
           '<label class="test-length">Number of questions <input id="testQuestionCount" type="number" inputmode="numeric" min="1" max="100" required value="'+draft.length+'"></label>'+
           storageAlertHTML()+'<div class="mock-builder-actions"><button data-mcq="start" class="primary" disabled>Start timed test</button></div></section>'+resume+
@@ -1625,6 +1637,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(!weakTopic&&!todayMode&&!askedSet&&!directoryRun&&!directoryPick&&(!explicitBuilder||tabVisit?.building)&&!(mockMode&&params.get('run')==='1'&&tabVisit?.building))restoreTabView(tabVisit);
          // A completed mistakes run keeps its result on history and tab restores.
          reconcilePractice();
+         // Returning to a batch continues the work. Reload/Update keeps an open explanation.
+         const resumeBatch=!reloading&&((todayMode&&!bonusMode)||savedOnly||(directoryRun&&params.get('onlySaved')==='1'));
+         const resumedFrom=position;
+         if(resumeBatch&&position<visible().length){
+           const list=visible(),next=list.findIndex(q=>!doneInSet(q));
+           position=next<0?list.length:next;
+         }
+         const changedSlot=position!==resumedFrom;
          if(retrySession&&!weakTopic&&visible().every(doneInSet)&&!sessionViewState?.id)position=visible().length;
          if(mockMode&&!building&&paper&&params.get('run')==='1'&&!reviewingPaper)position=paper.position;
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
@@ -1654,6 +1674,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const rv=reviewMode?history.state?.reviewView:null;
           const hasSnapScroll=snapMcq&&!snapMcq.browsing&&snapMatchesTarget&&Number.isFinite(snapMcq.scrollTop);
           if(rv?.finished&&rv.run===todayRun?.run&&visible().every(doneInSet))position=visible().length;
+          if(changedSlot){
+            render();host.scrollTop=0;return;
+          }
           if(rv&&rv.run===todayRun?.run&&visible()[position]?.id===rv.id)restoringView=true;
           if(sessionViewState&&Number.isFinite(sessionViewState.scroll))restoringView=true;
           if(savedDrillState&&Number.isFinite(savedDrillState.scroll))restoringView=true;
