@@ -311,7 +311,7 @@ window.HazzardFlashcards = (() => {
       const today=HazzardReview.day(),graded=inScope.map(item=>records[item.id]).filter(r=>r&&!r.removed);
       const noneDue=!daily&&session.order==='due'&&!graded.some(r=>dueDay(r,today)<=today);
       const unseen=noneDue?inScope.filter(item=>!records[item.id]).slice(0,10).map(item=>item.id):[];
-      const nextDue=noneDue?graded.map(r=>dueDay(r,today)).filter(day=>day>today).sort()[0]:'';
+      const nextDue=noneDue?graded.map(r=>dueDay(r,today)).filter(day=>day>today).sort()[0]||'':'';
       const again=session.ids.filter(id=>records[id]?.grade==='again'),know=session.ids.filter(id=>records[id]?.grade==='know').length;
       element('flashcardCount').textContent = modeLabel + chapterName(session.scope);
       const choose=(label,order,ids)=>({label,attrs:'data-flash-next="'+order+'"',order,ids});

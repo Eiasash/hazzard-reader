@@ -4867,14 +4867,7 @@
           "locator": "Ch. 50, pp. 314, 315"
         }
       ],
-      "questions": [
-        {
-          "id": "mcq-7b70f07311595f68ed7aa9ea",
-          "sitting": "Hazzard",
-          "number": null,
-          "reference": "Hazzard Ch 31 — DISORDERS OF SWALLOWING · Harrison Ch 50 — Unintentional Weight Loss"
-        }
-      ]
+      "questions": []
     },
     {
       "id": "ima-harrison-22e-ch51",
@@ -5744,14 +5737,7 @@
           "locator": "Not read: no exact cited page identified."
         }
       ],
-      "questions": [
-        {
-          "id": "mcq-06a15a9053f355094b929a71",
-          "sitting": "Hazzard",
-          "number": null,
-          "reference": "Hazzard Ch 93 — SKIN CANCER · Harrison Ch 81 — Cancer of the Skin"
-        }
-      ],
+      "questions": [],
       "provenanceOnly": true
     },
     {
