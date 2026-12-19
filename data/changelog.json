@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v863",
+      "date": "2026-12-19",
+      "changes": [
+        "Behind the scenes: when GitHub Pages is busy right after an update, the release check now waits and retries instead of reporting a good release as failed. Nothing changes on your screens."
+      ]
+    },
+    {
       "version": "v862",
       "date": "2026-12-19",
       "changes": [
