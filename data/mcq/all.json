@@ -626656,5 +626656,2230 @@
         "text": "\nTrap: Arrange radiotherapy to the spine is tempting because radiotherapy with glucocorticoids suits most patients with cord compression, but the retropulsed bone fragment makes surgery the preferred treatment.\n\nReference · Harrison 22e, Ch. 80, pp. 589–590."
       }
     ]
+  },
+  {
+    "id": "mcq-02fdc28066410ddf81702f65",
+    "sourceIndex": 41087,
+    "kind": "practice",
+    "q": "An 84-year-old woman feels well at clinic follow-up with a serum thyrotropin of 7.4 mIU/L and free thyroxine within the reference range. Two weeks ago she was discharged after hospitalization for acute pneumonia. Which clinical step is most appropriate?",
+    "o": [
+      "Start low-dose thyroid replacement",
+      "Consult an endocrinologist promptly",
+      "Observe clinically with routine care",
+      "Repeat the hormone test at follow-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild thyrotropin elevation during recovery from acute illness in an octogenarian may be transient and falls near the higher age-adjusted upper limit, so testing should be repeated at baseline.**\n\n**A. Start low-dose thyroid replacement.** Starting lower than full replacement dosages is appropriate for confirmed clinical endocrine deficiency because metabolic clearance declines with age and excessive thyroid hormone worsens osteoporosis. Initiating therapy during recovery from acute illness risks unnecessary overtreatment.\n**B. Consult an endocrinologist promptly.** Multidisciplinary endocrinology consultation is useful for complex or severe endocrine disorders. A mild, asymptomatic thyrotropin elevation shortly after pneumonia can be rechecked first in geriatric primary care.\n**C. Observe clinically with routine care.** Although the upper limit of serum thyrotropin is higher at 7 to 8 mIU/L in adults 80 years and older, skipping repeat confirmation risks overlooking persistent endocrine dysfunction once acute illness resolves.\n**D. Repeat the hormone test at follow-up.** Hormone concentrations can be transiently altered by acute illness, including slight thyrotropin elevation during recovery. Repeating hormone testing once baseline health status is fully restored is crucial before initiating treatment.\n\nTrap: Starting low-dose thyroid replacement treats overt hypothyroidism in older adults, but a thyrotropin of 7.4 mIU/L two weeks after acute pneumonia may be transient and requires retesting.\n\nReference · Hazzard 8e, Ch. 97, p. 1526.",
+    "explanationParts": [
+      {
+        "text": "**Mild thyrotropin elevation during recovery from acute illness in an octogenarian may be transient and falls near the higher age-adjusted upper limit, so testing should be repeated at baseline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting low-dose thyroid replacement treats overt hypothyroidism in older adults, but a thyrotropin of 7.4 mIU/L two weeks after acute pneumonia may be transient and requires retesting.\n\nReference · Hazzard 8e, Ch. 97, p. 1526."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start low-dose thyroid replacement.** Starting lower than full replacement dosages is appropriate for confirmed clinical endocrine deficiency because metabolic clearance declines with age and excessive thyroid hormone worsens osteoporosis. Initiating therapy during recovery from acute illness risks unnecessary overtreatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consult an endocrinologist promptly.** Multidisciplinary endocrinology consultation is useful for complex or severe endocrine disorders. A mild, asymptomatic thyrotropin elevation shortly after pneumonia can be rechecked first in geriatric primary care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observe clinically with routine care.** Although the upper limit of serum thyrotropin is higher at 7 to 8 mIU/L in adults 80 years and older, skipping repeat confirmation risks overlooking persistent endocrine dysfunction once acute illness resolves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the hormone test at follow-up.** Hormone concentrations can be transiently altered by acute illness, including slight thyrotropin elevation during recovery. Repeating hormone testing once baseline health status is fully restored is crucial before initiating treatment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 97, p. 1526",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 97, p. 1526",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-13a9a4a26f6cd545117b8e4f",
+    "sourceIndex": 41088,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with ten months of progressive bradykinesia, limb rigidity, and slowed gait that showed minimal improvement on dopaminergic therapy. Medication reconciliation identifies daily reserpine prescribed abroad for blood pressure control. Which diagnosis best explains his presentation?",
+    "o": [
+      "Idiopathic Parkinson disease",
+      "Drug-induced parkinsonism",
+      "Normal pressure hydrocephalus",
+      "Atypical parkinsonian syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reserpine is a dopamine storage depleter that causes secondary drug-induced parkinsonism, which typically shows poor improvement with dopaminergic therapy.**\n\n**A. Idiopathic Parkinson disease.** Patients with idiopathic Parkinson disease almost always respond favorably to dopaminergic medications, particularly with improvement in bradykinesia and rigidity. Minimal dopaminergic response during daily reserpine exposure points away from primary idiopathic disease.\n**B. Drug-induced parkinsonism.** Medications causing secondary parkinsonism include dopamine receptor blockers such as antipsychotics and dopamine storage depleters such as reserpine. Secondary parkinsonism generally fails to respond to dopaminergic medications, making recognition of reserpine essential.\n**C. Normal pressure hydrocephalus.** Normal pressure hydrocephalus is a structural cause of secondary parkinsonism. Here, an explicit offending dopamine-depleting medication explains the levodopa-refractory parkinsonism.\n**D. Atypical parkinsonian syndrome.** Atypical parkinsonian disorders such as progressive supranuclear palsy, multiple system atrophy, or corticobasal syndrome also respond poorly to dopaminergic therapy. However, daily reserpine exposure must first be recognized as a reversible drug-induced cause.\n\nTrap: Atypical parkinsonian syndrome causes progressive bradykinesia and rigidity with minimal dopaminergic response, but daily reserpine exposure points to reversible drug-induced parkinsonism from dopamine storage depletion.\n\nReference · Hazzard 8e, Ch. 61, pp. 935–936.",
+    "explanationParts": [
+      {
+        "text": "**Reserpine is a dopamine storage depleter that causes secondary drug-induced parkinsonism, which typically shows poor improvement with dopaminergic therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atypical parkinsonian syndrome causes progressive bradykinesia and rigidity with minimal dopaminergic response, but daily reserpine exposure points to reversible drug-induced parkinsonism from dopamine storage depletion.\n\nReference · Hazzard 8e, Ch. 61, pp. 935–936."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic Parkinson disease.** Patients with idiopathic Parkinson disease almost always respond favorably to dopaminergic medications, particularly with improvement in bradykinesia and rigidity. Minimal dopaminergic response during daily reserpine exposure points away from primary idiopathic disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Drug-induced parkinsonism.** Medications causing secondary parkinsonism include dopamine receptor blockers such as antipsychotics and dopamine storage depleters such as reserpine. Secondary parkinsonism generally fails to respond to dopaminergic medications, making recognition of reserpine essential."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal pressure hydrocephalus.** Normal pressure hydrocephalus is a structural cause of secondary parkinsonism. Here, an explicit offending dopamine-depleting medication explains the levodopa-refractory parkinsonism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Atypical parkinsonian syndrome.** Atypical parkinsonian disorders such as progressive supranuclear palsy, multiple system atrophy, or corticobasal syndrome also respond poorly to dopaminergic therapy. However, daily reserpine exposure must first be recognized as a reversible drug-induced cause."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 935–936",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 935–936",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-177ece0dba3f992d3c9c841f",
+    "sourceIndex": 41089,
+    "kind": "practice",
+    "q": "A 71-year-old woman with chronic inflammatory demyelinating polyneuropathy began monthly intravenous immunoglobulin for progressive gait weakness. Her strength and walking have improved substantially. However, each infusion triggers severe headaches and requires repeated attempts due to poor venous access. Which next step is most appropriate?",
+    "o": [
+      "Extend intravenous immunoglobulin dosing intervals",
+      "Transition to subcutaneous immunoglobulin therapy",
+      "Switch to high-dose oral prednisone therapy",
+      "Add an oral immunosuppressive medication"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients with chronic inflammatory demyelinating polyneuropathy who respond to intravenous immunoglobulin but develop infusion headaches or poor venous access should transition to subcutaneous immunoglobulin.**\n\n**A. Extend intravenous immunoglobulin dosing intervals.** Gradually lengthening intervals or reducing doses suits responsive patients who tolerate intravenous infusions well, without resolving poor venous access or post-infusion headaches.\n**B. Transition to subcutaneous immunoglobulin therapy.** Subcutaneous immunoglobulin given 2 to 3 times weekly at an equivalent or slightly higher monthly total dose is used for patients with intravenous side effects such as headaches, poor venous access, frequent dosing needs, or preference for convenience.\n**C. Switch to high-dose oral prednisone therapy.** Glucocorticoids are an alternative therapy when initial immunoglobulin fails, but long-term bone demineralization, gastrointestinal bleeding, and cushingoid changes are problematic in an immunoglobulin responder.\n**D. Add an oral immunosuppressive medication.** Agents such as azathioprine, methotrexate, cyclosporine, or cyclophosphamide are reserved for patients who fail immunoglobulin, plasma exchange, and glucocorticoids.\n\nTrap: Extending intravenous immunoglobulin dosing intervals fits a typical good responder, but severe infusion-triggered headaches and poor venous access make switching routes the appropriate next step.\n\nReference · Harrison 22e, Ch. 458, p. 3622.",
+    "explanationParts": [
+      {
+        "text": "**Patients with chronic inflammatory demyelinating polyneuropathy who respond to intravenous immunoglobulin but develop infusion headaches or poor venous access should transition to subcutaneous immunoglobulin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extending intravenous immunoglobulin dosing intervals fits a typical good responder, but severe infusion-triggered headaches and poor venous access make switching routes the appropriate next step.\n\nReference · Harrison 22e, Ch. 458, p. 3622."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Extend intravenous immunoglobulin dosing intervals.** Gradually lengthening intervals or reducing doses suits responsive patients who tolerate intravenous infusions well, without resolving poor venous access or post-infusion headaches."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transition to subcutaneous immunoglobulin therapy.** Subcutaneous immunoglobulin given 2 to 3 times weekly at an equivalent or slightly higher monthly total dose is used for patients with intravenous side effects such as headaches, poor venous access, frequent dosing needs, or preference for convenience."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to high-dose oral prednisone therapy.** Glucocorticoids are an alternative therapy when initial immunoglobulin fails, but long-term bone demineralization, gastrointestinal bleeding, and cushingoid changes are problematic in an immunoglobulin responder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add an oral immunosuppressive medication.** Agents such as azathioprine, methotrexate, cyclosporine, or cyclophosphamide are reserved for patients who fail immunoglobulin, plasma exchange, and glucocorticoids."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 458, p. 3622",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch458",
+    "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 458, p. 3622",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2b1c5d975fe4b5b68808179c",
+    "sourceIndex": 41090,
+    "kind": "practice",
+    "q": "A 78-year-old retired teacher visits clinic worrying about declining mental sharpness over the past year. He manages his household independently. His main difficulty is misunderstanding spoken conversations, whereas he understands written text accurately. What is the most appropriate next step?",
+    "o": [
+      "Arrange formal hearing testing",
+      "Screen for mood and medication causes",
+      "Test real-world daily functioning",
+      "Offer reassurance and routine follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hearing loss impairs perception of spoken language and mimics language comprehension decline, so auditory evaluation is required first in older adults with spoken comprehension complaints.**\n\n**A. Arrange formal hearing testing.** Language comprehension remains relatively intact across the lifespan, whereas common age-related hearing loss reduces perception of spoken language and should be assessed and ruled out in patients reporting comprehension trouble.\n**B. Screen for mood and medication causes.** Evaluating depression, anxiety, and medication effects is prioritized when an older adult exhibits pronounced impairment of attention rather than isolated difficulty understanding spoken speech.\n**C. Test real-world daily functioning.** Assessing actual functional abilities alongside neuropsychological testing clarifies whether mild laboratory executive slowing affects daily planning, whereas this patient already manages his household independently.\n**D. Offer reassurance and routine follow-up.** Reassurance alone fits ubiquitous normal-aging memory lapses such as briefly forgetting why one entered a room, rather than an untreated sensory deficit mimicking language impairment.\n\nTrap: Offering reassurance and routine follow-up may appeal when daily independence is intact, but misunderstanding spoken conversations while accurately understanding written text signals an auditory deficit that requires evaluation.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855.",
+    "explanationParts": [
+      {
+        "text": "**Hearing loss impairs perception of spoken language and mimics language comprehension decline, so auditory evaluation is required first in older adults with spoken comprehension complaints.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Offering reassurance and routine follow-up may appeal when daily independence is intact, but misunderstanding spoken conversations while accurately understanding written text signals an auditory deficit that requires evaluation.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange formal hearing testing.** Language comprehension remains relatively intact across the lifespan, whereas common age-related hearing loss reduces perception of spoken language and should be assessed and ruled out in patients reporting comprehension trouble."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Screen for mood and medication causes.** Evaluating depression, anxiety, and medication effects is prioritized when an older adult exhibits pronounced impairment of attention rather than isolated difficulty understanding spoken speech."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test real-world daily functioning.** Assessing actual functional abilities alongside neuropsychological testing clarifies whether mild laboratory executive slowing affects daily planning, whereas this patient already manages his household independently."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Offer reassurance and routine follow-up.** Reassurance alone fits ubiquitous normal-aging memory lapses such as briefly forgetting why one entered a room, rather than an untreated sensory deficit mimicking language impairment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 854–855",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 854–855",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-44c94bb5a8cdb17823c6cec5",
+    "sourceIndex": 41091,
+    "kind": "practice",
+    "q": "A 78-year-old lifelong nonsmoker with up-to-date respiratory vaccinations asks how to preserve her long-term lung function during a routine preventive visit. A recent thoracic spine radiograph shows vertebral compression fractures with loss of height. Which intervention is most specifically indicated to protect her future breathing capacity?",
+    "o": [
+      "Abdominal weight reduction program",
+      "Pharmacologic osteoporosis treatment",
+      "Heart failure medical optimization",
+      "Cardiopulmonary rehabilitation program"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treating osteoporosis to prevent vertebral fractures preserves chest wall height and size and promotes long-term lung health in older adults.**\n\n**A. Abdominal weight reduction program.** Minimizing abdominal fat eases diaphragmatic work in patients with truncal obesity, whereas this patient's documented threat to chest wall mechanics is vertebral fracture.\n**B. Pharmacologic osteoporosis treatment.** Osteoporosis leads to vertebral fractures that reduce chest wall height and size and impair breathing, so treating osteoporosis and preventing further fractures helps promote future lung health.\n**C. Heart failure medical optimization.** Managing cardiovascular conditions such as heart failure supports respiratory health when cardiac disease is present, rather than addressing thoracic vertebral collapse.\n**D. Cardiopulmonary rehabilitation program.** Cardiac and pulmonary rehabilitation is vital to reverse functional decline in older adults with chronic heart or lung disease recovering from an acute illness, rather than preventing vertebral fractures.\n\nTrap: Cardiopulmonary rehabilitation program is tempting as a general measure to preserve lung capacity, but vertebral compression fractures with height loss specifically call for osteoporosis treatment to protect chest wall size.\n\nReference · Hazzard 8e, Ch. 80, pp. 1232–1233.",
+    "explanationParts": [
+      {
+        "text": "**Treating osteoporosis to prevent vertebral fractures preserves chest wall height and size and promotes long-term lung health in older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cardiopulmonary rehabilitation program is tempting as a general measure to preserve lung capacity, but vertebral compression fractures with height loss specifically call for osteoporosis treatment to protect chest wall size.\n\nReference · Hazzard 8e, Ch. 80, pp. 1232–1233."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Abdominal weight reduction program.** Minimizing abdominal fat eases diaphragmatic work in patients with truncal obesity, whereas this patient's documented threat to chest wall mechanics is vertebral fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pharmacologic osteoporosis treatment.** Osteoporosis leads to vertebral fractures that reduce chest wall height and size and impair breathing, so treating osteoporosis and preventing further fractures helps promote future lung health."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heart failure medical optimization.** Managing cardiovascular conditions such as heart failure supports respiratory health when cardiac disease is present, rather than addressing thoracic vertebral collapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiopulmonary rehabilitation program.** Cardiac and pulmonary rehabilitation is vital to reverse functional decline in older adults with chronic heart or lung disease recovering from an acute illness, rather than preventing vertebral fractures."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, pp. 1232–1233",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1232–1233",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-53f0bdd6facd6499fe3610a2",
+    "sourceIndex": 41092,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with two years of worsening right-hand shaking disrupting pouring drinks and signing checks. On examination, the hand stays quiet in his lap, oscillates when outstretched, and worsens during finger-to-nose reaching, with normal finger tapping and tone. Which diagnosis is most likely?",
+    "o": [
+      "Early idiopathic Parkinson disease",
+      "Mixed Parkinson disease and essential tremor",
+      "Isolated unilateral essential tremor",
+      "Secondary drug-induced parkinsonism"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n\n**A. Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it.\n**B. Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here.\n**C. Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing.\n**D. Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone.\n\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940.",
+    "explanationParts": [
+      {
+        "text": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 939–940",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 939–940",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-54bef51ca27227c31d8566ad",
+    "sourceIndex": 41093,
+    "kind": "practice",
+    "q": "A 68-year-old man has recurrent severe fevers, skin rashes, pleuritic chest pain, and joint swelling. Routine cultures are sterile and synovial fluid shows normal polarized microscopy. Repeated autoantibody panels are normal, and his brother has identical episodes. Which diagnosis is most likely?",
+    "o": [
+      "Systemic autoimmune disease",
+      "Autoinflammatory immune disorder",
+      "Crystal-deposition arthropathy",
+      "Intracellular mycobacterial infection"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Recurrent familial fevers with rash, serosal and joint inflammation, and normal autoantibodies distinguish an autoinflammatory disorder from adaptive autoimmune disease.**\n\n**A. Systemic autoimmune disease.** Autoimmune diseases such as systemic lupus erythematosus and rheumatoid arthritis arise from overreactive adaptive T and B cells producing pathogenic autoantibodies, which are absent here.\n**B. Autoinflammatory immune disorder.** Hereditary periodic fevers cause recurrent episodes of severe inflammation, fever, rashes, and serosal and joint inflammation from innate inflammasome dysregulation without evidence of autoreactive B-cell activation.\n**C. Crystal-deposition arthropathy.** Crystallopathies involve deposits of crystals or misfolded proteins that trigger inflammasome-mediated inflammation, whereas normal polarized synovial microscopy and familial periodic systemic flares point away from crystal disease.\n**D. Intracellular mycobacterial infection.** Intracellular pathogens such as mycobacteria are controlled through innate autophagy and adaptive antigen presentation, yet stereotyped familial episodes with rash and serositis favor a hereditary periodic fever.\n\nTrap: Systemic autoimmune disease is tempting when recurrent fevers accompany rash, pleuritic pain, and joint swelling, but normal autoantibody panels and identical familial episodes indicate innate autoinflammation.\n\nReference · Harrison 22e, Ch. 360, p. 2755.",
+    "explanationParts": [
+      {
+        "text": "**Recurrent familial fevers with rash, serosal and joint inflammation, and normal autoantibodies distinguish an autoinflammatory disorder from adaptive autoimmune disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Systemic autoimmune disease is tempting when recurrent fevers accompany rash, pleuritic pain, and joint swelling, but normal autoantibody panels and identical familial episodes indicate innate autoinflammation.\n\nReference · Harrison 22e, Ch. 360, p. 2755."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Systemic autoimmune disease.** Autoimmune diseases such as systemic lupus erythematosus and rheumatoid arthritis arise from overreactive adaptive T and B cells producing pathogenic autoantibodies, which are absent here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Autoinflammatory immune disorder.** Hereditary periodic fevers cause recurrent episodes of severe inflammation, fever, rashes, and serosal and joint inflammation from innate inflammasome dysregulation without evidence of autoreactive B-cell activation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Crystal-deposition arthropathy.** Crystallopathies involve deposits of crystals or misfolded proteins that trigger inflammasome-mediated inflammation, whereas normal polarized synovial microscopy and familial periodic systemic flares point away from crystal disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intracellular mycobacterial infection.** Intracellular pathogens such as mycobacteria are controlled through innate autophagy and adaptive antigen presentation, yet stereotyped familial episodes with rash and serositis favor a hereditary periodic fever."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 360, p. 2755",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch360",
+    "chapterTitle": "Harrison 22e ch. 360 – Introduction to the Immune System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 360, p. 2755",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-65da8fcc9f935913f2e8080d",
+    "sourceIndex": 41094,
+    "kind": "practice",
+    "q": "A 71-year-old man with spontaneous low cerebrospinal fluid volume headache remains symptomatic despite bed rest and parenteral caffeine 500 mg over 2 hours after a normal electrocardiogram. The leak site remains unidentified. He has received one dose so far. Which next step is most appropriate?",
+    "o": [
+      "Apply an abdominal binder",
+      "Start oral theophylline therapy",
+      "Pursue leak localization studies",
+      "Repeat the intravenous infusion"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**At least two intravenous caffeine infusions are reasonable for persistent low cerebrospinal fluid volume headache before pursuing leak-localization testing.**\n\n**A. Apply an abdominal binder.** An abdominal binder can be helpful when intravenous caffeine therapy fails, which should be judged after trying at least two infusions.\n**B. Start oral theophylline therapy.** Oral theophylline serves as an alternative for intractable headache and can take months to become effective, rather than replacing a second caffeine infusion.\n**C. Pursue leak localization studies.** Additional testing to locate the cerebrospinal fluid leak should wait until at least two caffeine infusions have been administered, because intravenous caffeine is safe and can be curative.\n**D. Repeat the intravenous infusion.** Because only one 500 mg caffeine infusion has been given and the screening electrocardiogram is normal, repeating intravenous caffeine is the preferred step before further investigation.\n\nTrap: Pursue leak localization studies is tempting when low-volume headache persists after caffeine, but receiving one dose falls short of the two-infusion threshold before additional testing.\n\nReference · Harrison 22e, Ch. 17, p. 117.",
+    "explanationParts": [
+      {
+        "text": "**At least two intravenous caffeine infusions are reasonable for persistent low cerebrospinal fluid volume headache before pursuing leak-localization testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pursue leak localization studies is tempting when low-volume headache persists after caffeine, but receiving one dose falls short of the two-infusion threshold before additional testing.\n\nReference · Harrison 22e, Ch. 17, p. 117."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply an abdominal binder.** An abdominal binder can be helpful when intravenous caffeine therapy fails, which should be judged after trying at least two infusions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start oral theophylline therapy.** Oral theophylline serves as an alternative for intractable headache and can take months to become effective, rather than replacing a second caffeine infusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pursue leak localization studies.** Additional testing to locate the cerebrospinal fluid leak should wait until at least two caffeine infusions have been administered, because intravenous caffeine is safe and can be curative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the intravenous infusion.** Because only one 500 mg caffeine infusion has been given and the screening electrocardiogram is normal, repeating intravenous caffeine is the preferred step before further investigation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 17, p. 117",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch17",
+    "chapterTitle": "Harrison 22e ch. 17 – Headache",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 17, p. 117",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-71e0d9e3f1bad84a49a75393",
+    "sourceIndex": 41095,
+    "kind": "practice",
+    "q": "A 75-year-old man with Parkinson disease adds entacapone to each carbidopa-levodopa dose for wearing-off stiffness. Three weeks later, motor fluctuations have improved, and he calls clinic reporting a new finding: darkened reddish-orange urine with clear sclerae and normal urinalysis. Which management step is most appropriate?",
+    "o": [
+      "Continue current therapy and reassure the patient",
+      "Continue current therapy with periodic liver testing",
+      "Discontinue the adjunct for severe intolerance",
+      "Continue the adjunct and reduce levodopa dosing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Urine discoloration during catechol-O-methyltransferase inhibitor therapy results from benign metabolite accumulation and requires only reassurance while continuing effective treatment.**\n\n**A. Continue current therapy and reassure the patient.** Catechol-O-methyltransferase inhibitors commonly cause urine discoloration because of harmless metabolite accumulation, which is of no clinical concern. Because motor fluctuations have improved, continuing entacapone with reassurance is appropriate.\n**B. Continue current therapy with periodic liver testing.** Periodic liver function monitoring is required with tolcapone because of rare cases of fatal hepatic toxicity. Liver problems have not been encountered with entacapone or opicapone.\n**C. Discontinue the adjunct for severe intolerance.** Severe diarrhea has been described with tolcapone and to a lesser degree with entacapone, necessitating stopping therapy in 5% to 10% of patients. Benign urine discoloration does not warrant drug discontinuation.\n**D. Continue the adjunct and reduce levodopa dosing.** Dopaminergic adverse effects of catechol-O-methyltransferase inhibitors, such as nausea, vomiting, or increased dyskinesia, are usually controlled by down-titrating levodopa by 20% to 30%. This patient has benign metabolite discoloration rather than excess dopaminergic symptoms.\n\nTrap: Periodic liver testing is required during tolcapone therapy because of rare fatal hepatotoxicity, but entacapone does not cause liver injury and harmless metabolite-related urine discoloration warrants continuing current therapy with reassurance.\n\nReference · Harrison 22e, Ch. 446, p. 3503.",
+    "explanationParts": [
+      {
+        "text": "**Urine discoloration during catechol-O-methyltransferase inhibitor therapy results from benign metabolite accumulation and requires only reassurance while continuing effective treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Periodic liver testing is required during tolcapone therapy because of rare fatal hepatotoxicity, but entacapone does not cause liver injury and harmless metabolite-related urine discoloration warrants continuing current therapy with reassurance.\n\nReference · Harrison 22e, Ch. 446, p. 3503."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue current therapy and reassure the patient.** Catechol-O-methyltransferase inhibitors commonly cause urine discoloration because of harmless metabolite accumulation, which is of no clinical concern. Because motor fluctuations have improved, continuing entacapone with reassurance is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue current therapy with periodic liver testing.** Periodic liver function monitoring is required with tolcapone because of rare cases of fatal hepatic toxicity. Liver problems have not been encountered with entacapone or opicapone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue the adjunct for severe intolerance.** Severe diarrhea has been described with tolcapone and to a lesser degree with entacapone, necessitating stopping therapy in 5% to 10% of patients. Benign urine discoloration does not warrant drug discontinuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue the adjunct and reduce levodopa dosing.** Dopaminergic adverse effects of catechol-O-methyltransferase inhibitors, such as nausea, vomiting, or increased dyskinesia, are usually controlled by down-titrating levodopa by 20% to 30%. This patient has benign metabolite discoloration rather than excess dopaminergic symptoms."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 446, p. 3503",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch446",
+    "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 446, p. 3503",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-798afff1d36857910e15f260",
+    "sourceIndex": 41096,
+    "kind": "practice",
+    "q": "A 74-year-old woman is newly diagnosed with idiopathic inflammatory myopathy after developing progressive symmetric proximal weakness and elevated creatine kinase. She has severe cutaneous disease and positive anti-p155/140 serology. Which targeted workup carries the highest priority?",
+    "o": [
+      "Comprehensive malignancy workup",
+      "Interstitial pulmonary workup",
+      "Dedicated cardiac workup",
+      "Oropharyngeal swallowing workup"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Positive anti-p155/140 serology with severe cutaneous dermatomyositis strongly signals cancer-associated myositis and prioritizes malignancy evaluation.**\n\n**A. Comprehensive malignancy workup.** Anti-p155/140 autoantibodies occur in 40% to 75% of cancer-associated dermatomyositis cases and are linked to severe cutaneous disease in adults, making malignancy evaluation the top priority.\n**B. Interstitial pulmonary workup.** A high frequency of interstitial pneumonitis characterizes antisynthetase syndrome with anti-Jo-1 antibodies rather than anti-p155/140 positivity.\n**C. Dedicated cardiac workup.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy associated with anti-signal recognition particle (SRP) antibodies rather than anti-p155/140 disease.\n**D. Oropharyngeal swallowing workup.** Dysphagia is an important extramuscular manifestation of inflammatory myopathies, yet this presentation highlights severe cutaneous disease and a cancer-associated antibody profile rather than swallowing symptoms.\n\nTrap: Interstitial pulmonary workup is tempting because cardiopulmonary complications occur across inflammatory myopathies, but severe cutaneous disease with anti-p155/140 positivity specifically flags cancer-associated myositis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592.",
+    "explanationParts": [
+      {
+        "text": "**Positive anti-p155/140 serology with severe cutaneous dermatomyositis strongly signals cancer-associated myositis and prioritizes malignancy evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Interstitial pulmonary workup is tempting because cardiopulmonary complications occur across inflammatory myopathies, but severe cutaneous disease with anti-p155/140 positivity specifically flags cancer-associated myositis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Comprehensive malignancy workup.** Anti-p155/140 autoantibodies occur in 40% to 75% of cancer-associated dermatomyositis cases and are linked to severe cutaneous disease in adults, making malignancy evaluation the top priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Interstitial pulmonary workup.** A high frequency of interstitial pneumonitis characterizes antisynthetase syndrome with anti-Jo-1 antibodies rather than anti-p155/140 positivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dedicated cardiac workup.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy associated with anti-signal recognition particle (SRP) antibodies rather than anti-p155/140 disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oropharyngeal swallowing workup.** Dysphagia is an important extramuscular manifestation of inflammatory myopathies, yet this presentation highlights severe cutaneous disease and a cancer-associated antibody profile rather than swallowing symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, p. 1592",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, p. 1592",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8016d5f1d693346fc4a7fc97",
+    "sourceIndex": 41097,
+    "kind": "practice",
+    "q": "A 79-year-old woman taking atorvastatin reports bilateral shoulder and hip aching with trouble rising from a low chair. Examination shows symmetric proximal tenderness and intact reflexes. On individual muscle testing, she sustains contraction against full resistance for 4 seconds. Which diagnosis is most likely?",
+    "o": [
+      "Idiopathic inflammatory myopathy",
+      "Inclusion body myositis",
+      "Drug-induced myopathy",
+      "Polymyalgia rheumatica"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sustaining full-resistance contraction for 2 to 4 seconds indicates intact individual muscle strength, pointing to polymyalgia rheumatica rather than primary myopathy.**\n\n**A. Idiopathic inflammatory myopathy.** Primary inflammatory myopathies typically present with objective symmetric proximal muscle weakness on examination, whereas muscle pain and tenderness are uncommon findings.\n**B. Inclusion body myositis.** Inclusion body myositis produces a gradual, insidious objective loss of muscle mass and strength, characteristically in an asymmetric or combined proximal and distal pattern.\n**C. Drug-induced myopathy.** Lipid-lowering agents can cause myopathy in older adults, yet true myopathy manifests with objective proximal weakness rather than preserved strength on manual testing.\n**D. Polymyalgia rheumatica.** Difficulty rising from a chair without arms can occur even in healthy older adults, and symmetric proximal aching with tenderness alongside intact 2 to 4 second full-resistance contraction fits polymyalgia rheumatica.\n\nTrap: Drug-induced myopathy is tempting because she takes a lipid-lowering agent and struggles to rise from a chair, but sustaining full resistance for 4 seconds rules out objective myopathic weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590.",
+    "explanationParts": [
+      {
+        "text": "**Sustaining full-resistance contraction for 2 to 4 seconds indicates intact individual muscle strength, pointing to polymyalgia rheumatica rather than primary myopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Drug-induced myopathy is tempting because she takes a lipid-lowering agent and struggles to rise from a chair, but sustaining full resistance for 4 seconds rules out objective myopathic weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic inflammatory myopathy.** Primary inflammatory myopathies typically present with objective symmetric proximal muscle weakness on examination, whereas muscle pain and tenderness are uncommon findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Inclusion body myositis.** Inclusion body myositis produces a gradual, insidious objective loss of muscle mass and strength, characteristically in an asymmetric or combined proximal and distal pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Drug-induced myopathy.** Lipid-lowering agents can cause myopathy in older adults, yet true myopathy manifests with objective proximal weakness rather than preserved strength on manual testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Polymyalgia rheumatica.** Difficulty rising from a chair without arms can occur even in healthy older adults, and symmetric proximal aching with tenderness alongside intact 2 to 4 second full-resistance contraction fits polymyalgia rheumatica."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8234a5aebe0c2d4e6cf0bbf9",
+    "sourceIndex": 41098,
+    "kind": "practice",
+    "q": "A 71-year-old woman has fluctuating ptosis, diplopia, and arm fatigue with preserved reflexes. Acetylcholine receptor and muscle-specific kinase antibodies are negative. She undergoes repetitive nerve stimulation. Evoked muscle response amplitude decreases by 6 percent at three pulses per second. What is the best next step?",
+    "o": [
+      "Start oral pyridostigmine therapy",
+      "Order orbital magnetic resonance imaging",
+      "Test presynaptic calcium channel antibodies",
+      "Refer for single-fiber electromyography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**An amplitude decrement not exceeding 10 percent on repetitive nerve stimulation is normal, so more sensitive single-fiber electromyography is needed to confirm double-seronegative myasthenia gravis.**\n\n**A. Start oral pyridostigmine therapy.** Initiating symptomatic therapy follows electrodiagnostic confirmation when repetitive nerve stimulation demonstrates a rapid reduction exceeding 10 percent, rather than a normal study in a seronegative patient.\n**B. Order orbital magnetic resonance imaging.** Head and orbital imaging evaluates compressive intracranial mass lesions when nonfluctuating diplopia suggests cranial nerve compression.\n**C. Test presynaptic calcium channel antibodies.** Testing for presynaptic calcium channel autoantibodies is indicated when proximal leg weakness, depressed reflexes, autonomic symptoms, or an incremental high-rate response suggests Lambert–Eaton myasthenic syndrome.\n**D. Refer for single-fiber electromyography.** Because normal individuals show amplitude changes not exceeding 10 percent at two to three pulses per second, a 6 percent drop is normal and warrants specialized single-fiber electromyography.\n\nTrap: Starting oral pyridostigmine therapy is appealing for classic fluctuating weakness, but a 6 percent decrement falls below the diagnostic 10 percent threshold and requires higher-sensitivity electrodiagnostic confirmation.\n\nReference · Harrison 22e, Ch. 459, pp. 3627–3628.",
+    "explanationParts": [
+      {
+        "text": "**An amplitude decrement not exceeding 10 percent on repetitive nerve stimulation is normal, so more sensitive single-fiber electromyography is needed to confirm double-seronegative myasthenia gravis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting oral pyridostigmine therapy is appealing for classic fluctuating weakness, but a 6 percent decrement falls below the diagnostic 10 percent threshold and requires higher-sensitivity electrodiagnostic confirmation.\n\nReference · Harrison 22e, Ch. 459, pp. 3627–3628."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral pyridostigmine therapy.** Initiating symptomatic therapy follows electrodiagnostic confirmation when repetitive nerve stimulation demonstrates a rapid reduction exceeding 10 percent, rather than a normal study in a seronegative patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order orbital magnetic resonance imaging.** Head and orbital imaging evaluates compressive intracranial mass lesions when nonfluctuating diplopia suggests cranial nerve compression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test presynaptic calcium channel antibodies.** Testing for presynaptic calcium channel autoantibodies is indicated when proximal leg weakness, depressed reflexes, autonomic symptoms, or an incremental high-rate response suggests Lambert–Eaton myasthenic syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for single-fiber electromyography.** Because normal individuals show amplitude changes not exceeding 10 percent at two to three pulses per second, a 6 percent drop is normal and warrants specialized single-fiber electromyography."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 459, pp. 3627–3628",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch459",
+    "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 459, pp. 3627–3628",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-87337972e3986e96274f9def",
+    "sourceIndex": 41099,
+    "kind": "practice",
+    "q": "An 82-year-old man with chronic heart failure and mild chronic bronchitis attends a clinic visit. Vital signs and volume status are stable on unchanged medications, and resting oxygen saturation is 95%. He is recovering 2 weeks after pneumonia hospitalization well below his baseline walking tolerance. Which outpatient step is most appropriate?",
+    "o": [
+      "Cardiopulmonary rehabilitation referral",
+      "Osteoporosis fracture-prevention therapy",
+      "Home supplemental oxygen initiation",
+      "Routine outpatient clinic follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults with chronic heart or lung disease recovering from an acute illness should be referred for cardiac and pulmonary rehabilitation to reverse functional decline.**\n\n**A. Cardiopulmonary rehabilitation referral.** Aging slows and limits recovery from acute illnesses in patients with chronic cardiac or pulmonary conditions, and referral to cardiac and pulmonary rehabilitation is vital to mitigate and reverse resulting functional declines.\n**B. Osteoporosis fracture-prevention therapy.** Treating osteoporosis and preventing fractures helps protect future chest wall size and long-term lung health, yet it does not reverse acute post-hospitalization functional decline.\n**C. Home supplemental oxygen initiation.** Resting oxygen saturation of 95% shows preserved oxygenation, whereas his primary need is structured functional recovery after an acute illness.\n**D. Routine outpatient clinic follow-up.** Expectant follow-up alone risks incomplete functional recovery because older adults with chronic cardiopulmonary disease often experience significant lasting decline after acute illnesses.\n\nTrap: Routine outpatient clinic follow-up is tempting because vital signs and volume status have stabilized, but incomplete functional recovery after acute pneumonia with chronic cardiopulmonary disease warrants dedicated rehabilitation.\n\nReference · Hazzard 8e, Ch. 80, p. 1233.",
+    "explanationParts": [
+      {
+        "text": "**Older adults with chronic heart or lung disease recovering from an acute illness should be referred for cardiac and pulmonary rehabilitation to reverse functional decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Routine outpatient clinic follow-up is tempting because vital signs and volume status have stabilized, but incomplete functional recovery after acute pneumonia with chronic cardiopulmonary disease warrants dedicated rehabilitation.\n\nReference · Hazzard 8e, Ch. 80, p. 1233."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cardiopulmonary rehabilitation referral.** Aging slows and limits recovery from acute illnesses in patients with chronic cardiac or pulmonary conditions, and referral to cardiac and pulmonary rehabilitation is vital to mitigate and reverse resulting functional declines."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Osteoporosis fracture-prevention therapy.** Treating osteoporosis and preventing fractures helps protect future chest wall size and long-term lung health, yet it does not reverse acute post-hospitalization functional decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Home supplemental oxygen initiation.** Resting oxygen saturation of 95% shows preserved oxygenation, whereas his primary need is structured functional recovery after an acute illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Routine outpatient clinic follow-up.** Expectant follow-up alone risks incomplete functional recovery because older adults with chronic cardiopulmonary disease often experience significant lasting decline after acute illnesses."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, p. 1233",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, p. 1233",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-94d61aa07d3be97b7fe1ea63",
+    "sourceIndex": 41100,
+    "kind": "practice",
+    "q": "A 76-year-old man has progressive dementia with unremarkable brain imaging, brisk gait, calm sleep, and intact vision. Pronounced daily fluctuations in alertness supply a single core feature, and confirming probable dementia with Lewy bodies will guide safe prescribing. Which diagnostic test is most appropriate next?",
+    "o": [
+      "Order myocardial sympathetic scintigraphy",
+      "Order amyloid positron emission tomography",
+      "Order tau positron emission tomography",
+      "Perform clinic odor identification testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sympathetic denervation on myocardial scintigraphy is an indicative biomarker that can substitute for one of the four core clinical features to meet the threshold for probable dementia with Lewy bodies.**\n\n**A. Order myocardial sympathetic scintigraphy.** Probable dementia with Lewy bodies requires progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder, and recurrent visual hallucinations. Myocardial scintigraphy showing sympathetic denervation can substitute for one core criterion to reach the probable threshold.\n**B. Order amyloid positron emission tomography.** Amyloid positron emission tomography detects cerebral amyloid plaques when diagnostic uncertainty remains. Because manifest dementia with Lewy bodies often carries cortical amyloid plaques, amyloid imaging cannot substitute for a core diagnostic criterion.\n**C. Order tau positron emission tomography.** Tau positron emission tomography detects neurofibrillary tangles in uncertain neurodegenerative dementias. It is not among the biomarker tests that substitute for a core clinical feature of probable dementia with Lewy bodies.\n**D. Perform clinic odor identification testing.** Impaired odor identification correlates with postmortem Parkinson disease pathology, but also occurs in Alzheimer disease and dementia with Lewy bodies. It does not substitute for a core feature to establish probable dementia with Lewy bodies.\n\nTrap: Amyloid positron emission tomography detects cerebral amyloid plaques in uncertain dementia, but establishing probable dementia with Lewy bodies from a single core clinical feature requires an indicative biomarker such as myocardial sympathetic scintigraphy.\n\nReference · Hazzard 8e, Ch. 61, pp. 941–942.",
+    "explanationParts": [
+      {
+        "text": "**Sympathetic denervation on myocardial scintigraphy is an indicative biomarker that can substitute for one of the four core clinical features to meet the threshold for probable dementia with Lewy bodies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amyloid positron emission tomography detects cerebral amyloid plaques in uncertain dementia, but establishing probable dementia with Lewy bodies from a single core clinical feature requires an indicative biomarker such as myocardial sympathetic scintigraphy.\n\nReference · Hazzard 8e, Ch. 61, pp. 941–942."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order myocardial sympathetic scintigraphy.** Probable dementia with Lewy bodies requires progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder, and recurrent visual hallucinations. Myocardial scintigraphy showing sympathetic denervation can substitute for one core criterion to reach the probable threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order amyloid positron emission tomography.** Amyloid positron emission tomography detects cerebral amyloid plaques when diagnostic uncertainty remains. Because manifest dementia with Lewy bodies often carries cortical amyloid plaques, amyloid imaging cannot substitute for a core diagnostic criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order tau positron emission tomography.** Tau positron emission tomography detects neurofibrillary tangles in uncertain neurodegenerative dementias. It is not among the biomarker tests that substitute for a core clinical feature of probable dementia with Lewy bodies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform clinic odor identification testing.** Impaired odor identification correlates with postmortem Parkinson disease pathology, but also occurs in Alzheimer disease and dementia with Lewy bodies. It does not substitute for a core feature to establish probable dementia with Lewy bodies."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 941–942",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 941–942",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a4be310e304f55d52250d62b",
+    "sourceIndex": 41101,
+    "kind": "practice",
+    "q": "A 79-year-old woman visits the emergency department after a fall. She wakes mildly sleepy for five seconds, then stays alert. She misses the year and recites five months backward. Her son reports fluctuating confusion starting four days ago, recurring overnight. Which clinical interpretation and action fit best?",
+    "o": [
+      "Possible delirium; search for acute precipitants",
+      "Possible cognitive impairment; arrange dementia follow-up",
+      "Unlikely cognitive disorder; proceed with routine discharge",
+      "Indeterminate screen; await collateral history before clearing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An acute fluctuating mental change adds four points on the 4 Assessment Test, raising her total score to six and indicating possible delirium requiring precipitant evaluation.**\n\n**A. Possible delirium; search for acute precipitants.** Mild sleepiness lasting less than 10 seconds scores 0, one orientation error scores 1, reciting below 7 months backward scores 1, and acute fluctuation within 2 weeks evident in the past 24 hours scores 4, totaling 6 (4 or above indicates possible delirium requiring precipitant treatment and inpatient collaboration).\n**B. Possible cognitive impairment; arrange dementia follow-up.** A score between 1 and 3 indicates possible cognitive impairment without delirium, which would apply if her deficits reflected a stable baseline without acute fluctuation.\n**C. Unlikely cognitive disorder; proceed with routine discharge.** A total score of 0 makes delirium or cognitive impairment unlikely, requiring intact alertness, zero orientation mistakes, at least 7 months backward, and no acute change.\n**D. Indeterminate screen; await collateral history before clearing.** Collateral history must be sought when acute-change information is incomplete despite a score of 0, whereas her son already confirmed acute fluctuating confusion.\n\nTrap: Classifying this as possible cognitive impairment for dementia follow-up overlooks the acute-change domain, but her son's report of fluctuating confusion over four days crosses the threshold into possible delirium.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212.",
+    "explanationParts": [
+      {
+        "text": "**An acute fluctuating mental change adds four points on the 4 Assessment Test, raising her total score to six and indicating possible delirium requiring precipitant evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Classifying this as possible cognitive impairment for dementia follow-up overlooks the acute-change domain, but her son's report of fluctuating confusion over four days crosses the threshold into possible delirium.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Possible delirium; search for acute precipitants.** Mild sleepiness lasting less than 10 seconds scores 0, one orientation error scores 1, reciting below 7 months backward scores 1, and acute fluctuation within 2 weeks evident in the past 24 hours scores 4, totaling 6 (4 or above indicates possible delirium requiring precipitant treatment and inpatient collaboration)."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Possible cognitive impairment; arrange dementia follow-up.** A score between 1 and 3 indicates possible cognitive impairment without delirium, which would apply if her deficits reflected a stable baseline without acute fluctuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Unlikely cognitive disorder; proceed with routine discharge.** A total score of 0 makes delirium or cognitive impairment unlikely, requiring intact alertness, zero orientation mistakes, at least 7 months backward, and no acute change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Indeterminate screen; await collateral history before clearing.** Collateral history must be sought when acute-change information is incomplete despite a score of 0, whereas her son already confirmed acute fluctuating confusion."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 15, pp. 211–212",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 15, pp. 211–212",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a5b5ae007163272b7919d999",
+    "sourceIndex": 41102,
+    "kind": "practice",
+    "q": "A 73-year-old woman reports chronic hand pain, difficulty gripping jars, and 20 minutes of morning stiffness. Examination shows tender hand joints with normal skin temperature. Hand radiographs show joint space narrowing across three metacarpophalangeal joints with intact distal interphalangeal contours. Which next step is most appropriate?",
+    "o": [
+      "Treat as primary osteoarthritis",
+      "Obtain cervical spine tomography",
+      "Observe as incidental radiographic wear",
+      "Investigate an alternative arthritis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Radiographic involvement of more than two metacarpophalangeal joints crosses the threshold suggesting a type of arthritis other than osteoarthritis and requires further investigation.**\n\n**A. Treat as primary osteoarthritis.** Primary hand osteoarthritis typically affects the first carpometacarpal, distal interphalangeal, and proximal interphalangeal joints, and other arthritides should be excluded when the joint distribution is atypical.\n**B. Obtain cervical spine tomography.** Cervical spine osteoarthritis can impair hand dexterity alongside neck or radicular pain, yet it does not explain joint space narrowing across multiple metacarpophalangeal joints.\n**C. Observe as incidental radiographic wear.** Although radiographic degenerative changes often occur in older adults with minimal symptoms, this woman has symptomatic hand pain and an atypical metacarpophalangeal distribution.\n**D. Investigate an alternative arthritis.** Involvement of more than two metacarpophalangeal joints points away from osteoarthritis toward a different type of arthritis, warranting targeted diagnostic evaluation.\n\nTrap: Treat as primary osteoarthritis is tempting because morning stiffness lasts 20 minutes and gripping is difficult, but narrowing across three metacarpophalangeal joints exceeds the two-joint threshold for osteoarthritis.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–782.",
+    "explanationParts": [
+      {
+        "text": "**Radiographic involvement of more than two metacarpophalangeal joints crosses the threshold suggesting a type of arthritis other than osteoarthritis and requires further investigation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treat as primary osteoarthritis is tempting because morning stiffness lasts 20 minutes and gripping is difficult, but narrowing across three metacarpophalangeal joints exceeds the two-joint threshold for osteoarthritis.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–782."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treat as primary osteoarthritis.** Primary hand osteoarthritis typically affects the first carpometacarpal, distal interphalangeal, and proximal interphalangeal joints, and other arthritides should be excluded when the joint distribution is atypical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain cervical spine tomography.** Cervical spine osteoarthritis can impair hand dexterity alongside neck or radicular pain, yet it does not explain joint space narrowing across multiple metacarpophalangeal joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observe as incidental radiographic wear.** Although radiographic degenerative changes often occur in older adults with minimal symptoms, this woman has symptomatic hand pain and an atypical metacarpophalangeal distribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Investigate an alternative arthritis.** Involvement of more than two metacarpophalangeal joints points away from osteoarthritis toward a different type of arthritis, warranting targeted diagnostic evaluation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, pp. 781–782",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 781–782",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bbdbb8badbf9bf8582bbc88e",
+    "sourceIndex": 41103,
+    "kind": "practice",
+    "q": "A 69-year-old man has progressive distal weakness, sensory ataxia, and demyelinating electrophysiology resembling chronic inflammatory demyelinating polyneuropathy. Three monthly intravenous immunoglobulin courses produced minimal improvement. Further evaluation reveals postural tremor, nephrotic syndrome, and IgG4 antibodies against contactin-1. Which next treatment is most appropriate?",
+    "o": [
+      "Start high-dose oral prednisone",
+      "Start therapeutic plasma exchange",
+      "Start targeted rituximab therapy",
+      "Continue supportive symptom care"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Nodal and paranodal neuropathies mediated by IgG4 autoantibodies such as anti-contactin-1 respond poorly to intravenous immunoglobulin but can respond to rituximab.**\n\n**A. Start high-dose oral prednisone.** Oral glucocorticoids are an alternative after initial treatment failure in typical chronic inflammatory demyelinating polyneuropathy, rather than an IgG4 paranodopathy.\n**B. Start therapeutic plasma exchange.** Plasma exchange is comparable to intravenous immunoglobulin in typical chronic inflammatory demyelinating polyneuropathy, whereas IgG4 paranodal autoantibody neuropathies call for B-cell-directed therapy.\n**C. Start targeted rituximab therapy.** Contactin-1 paranodopathy presents with distal weakness, sensory ataxia, postural tremor, and membranous nephrotic syndrome, is poorly responsive to intravenous immunoglobulin because of IgG4 mediation, and can respond to rituximab.\n**D. Continue supportive symptom care.** Supportive management without escalating immunotherapy fits indolent IgM-kappa anti-myelin-associated glycoprotein neuropathy, which is typically refractory to immunotherapy.\n\nTrap: Starting high-dose oral prednisone is a standard fallback after failed immunoglobulin in typical chronic demyelinating neuropathy, but postural tremor, nephrotic syndrome, and IgG4 anti-contactin-1 antibodies point to a rituximab-responsive paranodopathy.\n\nReference · Harrison 22e, Ch. 458, pp. 3622–3623.",
+    "explanationParts": [
+      {
+        "text": "**Nodal and paranodal neuropathies mediated by IgG4 autoantibodies such as anti-contactin-1 respond poorly to intravenous immunoglobulin but can respond to rituximab.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting high-dose oral prednisone is a standard fallback after failed immunoglobulin in typical chronic demyelinating neuropathy, but postural tremor, nephrotic syndrome, and IgG4 anti-contactin-1 antibodies point to a rituximab-responsive paranodopathy.\n\nReference · Harrison 22e, Ch. 458, pp. 3622–3623."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start high-dose oral prednisone.** Oral glucocorticoids are an alternative after initial treatment failure in typical chronic inflammatory demyelinating polyneuropathy, rather than an IgG4 paranodopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start therapeutic plasma exchange.** Plasma exchange is comparable to intravenous immunoglobulin in typical chronic inflammatory demyelinating polyneuropathy, whereas IgG4 paranodal autoantibody neuropathies call for B-cell-directed therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start targeted rituximab therapy.** Contactin-1 paranodopathy presents with distal weakness, sensory ataxia, postural tremor, and membranous nephrotic syndrome, is poorly responsive to intravenous immunoglobulin because of IgG4 mediation, and can respond to rituximab."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue supportive symptom care.** Supportive management without escalating immunotherapy fits indolent IgM-kappa anti-myelin-associated glycoprotein neuropathy, which is typically refractory to immunotherapy."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 458, pp. 3622–3623",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch458",
+    "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 458, pp. 3622–3623",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c81b73c17e1b4afa00ca23fb",
+    "sourceIndex": 41104,
+    "kind": "practice",
+    "q": "A 73-year-old man presents with eighteen months of bradykinesia and limb rigidity, plus an atypical clinical red flag. Eye movements, cerebellar testing, and medication review are unremarkable. Subsequent evaluation documents asymmetric rest tremor and a marked response to levodopa. Which clinical diagnostic conclusion is most appropriate?",
+    "o": [
+      "Confirm an atypical parkinsonian diagnosis",
+      "Pursue a secondary parkinsonian etiology",
+      "Retain a Parkinson disease diagnosis",
+      "Reclassify as premotor Parkinson disease"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Modern clinical diagnostic criteria allow red flags to be counterbalanced by supportive features such as asymmetric rest tremor and marked levodopa responsiveness to retain a Parkinson disease diagnosis.**\n\n**A. Confirm an atypical parkinsonian diagnosis.** Atypical parkinsonisms such as multiple-system atrophy or progressive supranuclear palsy are suggested when absolute exclusions or uncounterbalanced atypical features dominate. A single red flag does not establish atypical parkinsonism when strong supportive features counterbalance it.\n**B. Pursue a secondary parkinsonian etiology.** Secondary parkinsonism arises from drugs, vascular disease, trauma, tumor, infection, toxins, or liver failure. Medication review is unremarkable, and asymmetric rest tremor with brisk levodopa benefit strongly predicts idiopathic Parkinson disease.\n**C. Retain a Parkinson disease diagnosis.** Bradykinesia and rigidity paired with rest tremor, motor asymmetry, and a good levodopa response predict pathologic Parkinson disease in above 90% of patients. Under revised clinical criteria, red flags can be counterbalanced by supportive criteria to permit a diagnosis of Parkinson disease.\n**D. Reclassify as premotor Parkinson disease.** Premotor Parkinson disease refers to nondopaminergic manifestations such as constipation, anosmia, and rapid eye movement sleep behavior disorder occurring before classic motor parkinsonism develops. This patient already displays established motor parkinsonism.\n\nTrap: An atypical parkinsonian diagnosis is tempting when a red flag accompanies bradykinesia and rigidity, but counterbalancing supportive features including asymmetric rest tremor and a marked levodopa response permit retaining a Parkinson disease diagnosis.\n\nReference · Harrison 22e, Ch. 446, p. 3495.",
+    "explanationParts": [
+      {
+        "text": "**Modern clinical diagnostic criteria allow red flags to be counterbalanced by supportive features such as asymmetric rest tremor and marked levodopa responsiveness to retain a Parkinson disease diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An atypical parkinsonian diagnosis is tempting when a red flag accompanies bradykinesia and rigidity, but counterbalancing supportive features including asymmetric rest tremor and a marked levodopa response permit retaining a Parkinson disease diagnosis.\n\nReference · Harrison 22e, Ch. 446, p. 3495."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Confirm an atypical parkinsonian diagnosis.** Atypical parkinsonisms such as multiple-system atrophy or progressive supranuclear palsy are suggested when absolute exclusions or uncounterbalanced atypical features dominate. A single red flag does not establish atypical parkinsonism when strong supportive features counterbalance it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pursue a secondary parkinsonian etiology.** Secondary parkinsonism arises from drugs, vascular disease, trauma, tumor, infection, toxins, or liver failure. Medication review is unremarkable, and asymmetric rest tremor with brisk levodopa benefit strongly predicts idiopathic Parkinson disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retain a Parkinson disease diagnosis.** Bradykinesia and rigidity paired with rest tremor, motor asymmetry, and a good levodopa response predict pathologic Parkinson disease in above 90% of patients. Under revised clinical criteria, red flags can be counterbalanced by supportive criteria to permit a diagnosis of Parkinson disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reclassify as premotor Parkinson disease.** Premotor Parkinson disease refers to nondopaminergic manifestations such as constipation, anosmia, and rapid eye movement sleep behavior disorder occurring before classic motor parkinsonism develops. This patient already displays established motor parkinsonism."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 446, p. 3495",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch446",
+    "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 446, p. 3495",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c872a9469bcbda95553925f2",
+    "sourceIndex": 41105,
+    "kind": "practice",
+    "q": "A 78-year-old man with sarcopenia and a baseline serum testosterone of 240 ng/dL returns after 6 months of treatment. His primary goal is improved walking mobility, and the clinic needs a straightforward office measure with an established threshold for clinically relevant gain. Which assessment is most appropriate?",
+    "o": [
+      "Repeat body-composition mass scanning",
+      "Serial handgrip dynamometer testing",
+      "Standardized physical performance testing",
+      "Long-term quality-of-life tracking"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Physical performance measures are the preferred practical office tools to evaluate sarcopenia treatment response because they have accepted thresholds for clinically relevant improvement.**\n\n**A. Repeat body-composition mass scanning.** Although testosterone can increase muscle mass when levels fall below 200 to 300 ng/dL, mass gains are difficult to measure reliably, do not reflect improved physical function, and are rarely relevant to older patients.\n**B. Serial handgrip dynamometer testing.** Strength gains are harder to obtain with available therapies, and a minimum clinically significant difference for muscle strength has not yet been defined in older patients with sarcopenia.\n**C. Standardized physical performance testing.** Physical performance measures align with improved mobility, which patients rate as their most desired outcome, and gains over 0.1 m/s in gait speed or over 1 point on the Short Physical Performance Battery (SPPB) are accepted as clinically relevant.\n**D. Long-term quality-of-life tracking.** Final outcomes such as quality of life, fall frequency, and daily living activities are highly relevant to patients, yet they are less straightforward to determine during routine office follow-up.\n\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738.",
+    "explanationParts": [
+      {
+        "text": "**Physical performance measures are the preferred practical office tools to evaluate sarcopenia treatment response because they have accepted thresholds for clinically relevant improvement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat body-composition mass scanning.** Although testosterone can increase muscle mass when levels fall below 200 to 300 ng/dL, mass gains are difficult to measure reliably, do not reflect improved physical function, and are rarely relevant to older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serial handgrip dynamometer testing.** Strength gains are harder to obtain with available therapies, and a minimum clinically significant difference for muscle strength has not yet been defined in older patients with sarcopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Standardized physical performance testing.** Physical performance measures align with improved mobility, which patients rate as their most desired outcome, and gains over 0.1 m/s in gait speed or over 1 point on the Short Physical Performance Battery (SPPB) are accepted as clinically relevant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long-term quality-of-life tracking.** Final outcomes such as quality of life, fall frequency, and daily living activities are highly relevant to patients, yet they are less straightforward to determine during routine office follow-up."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, p. 738",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, p. 738",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e8d6e1413fe1fe7c3a39c5c2",
+    "sourceIndex": 41106,
+    "kind": "practice",
+    "q": "A 72-year-old woman with hypertension and hypercholesterolemia has progressive forgetfulness. Brain imaging shows evident structural atrophy, and testing confirms marked delayed recall deficits. She remains independent and functions normally within society. Which classification best guides her management?",
+    "o": [
+      "Clinical dementia; plan daily functional care",
+      "Normal aging; reassure about expected atrophy",
+      "Reversible imbalance; correct metabolic factors",
+      "Mild cognitive impairment; modify vascular risks"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**More severe cognitive deficits and evident brain structural changes accompanied by retained daily independence define mild cognitive impairment, warranting lifestyle changes and risk-factor correction.**\n\n**A. Clinical dementia; plan daily functional care.** Dementia is a cognitive disorder that impairs daily function, whereas this patient retains independence and functions normally within society.\n**B. Normal aging; reassure about expected atrophy.** Healthy aging causes gray-matter atrophy without disease and milder cognitive changes, rather than the more severe deficits and evident structural changes seen here.\n**C. Reversible imbalance; correct metabolic factors.** Treating metabolic or hormonal imbalances mitigates associated cognitive decline, whereas evident brain structural atrophy with marked recall loss fits a transitional neurodegenerative stage.\n**D. Mild cognitive impairment; modify vascular risks.** Mild cognitive impairment features more severe cognitive deficits and evident structural brain changes while preserving independence, carrying a 10 percent to 15 percent annual dementia conversion rate that lifestyle and medical risk correction may help delay.\n\nTrap: Diagnosing clinical dementia for daily functional care is tempting given marked recall deficits and structural atrophy, but her retained independence and normal societal functioning place her in the transitional mild impairment stage.\n\nReference · Hazzard 8e, Ch. 56, pp. 835–836.",
+    "explanationParts": [
+      {
+        "text": "**More severe cognitive deficits and evident brain structural changes accompanied by retained daily independence define mild cognitive impairment, warranting lifestyle changes and risk-factor correction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnosing clinical dementia for daily functional care is tempting given marked recall deficits and structural atrophy, but her retained independence and normal societal functioning place her in the transitional mild impairment stage.\n\nReference · Hazzard 8e, Ch. 56, pp. 835–836."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clinical dementia; plan daily functional care.** Dementia is a cognitive disorder that impairs daily function, whereas this patient retains independence and functions normally within society."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal aging; reassure about expected atrophy.** Healthy aging causes gray-matter atrophy without disease and milder cognitive changes, rather than the more severe deficits and evident structural changes seen here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reversible imbalance; correct metabolic factors.** Treating metabolic or hormonal imbalances mitigates associated cognitive decline, whereas evident brain structural atrophy with marked recall loss fits a transitional neurodegenerative stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mild cognitive impairment; modify vascular risks.** Mild cognitive impairment features more severe cognitive deficits and evident structural brain changes while preserving independence, carrying a 10 percent to 15 percent annual dementia conversion rate that lifestyle and medical risk correction may help delay."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 56, pp. 835–836",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "56",
+    "chapterTitle": "The Aging Brain",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 56, pp. 835–836",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f7a4f3cebe02f085a370ffdd",
+    "sourceIndex": 41107,
+    "kind": "practice",
+    "q": "A 74-year-old woman with Parkinson disease on carbidopa-levodopa develops painful, sustained twisting contractions that impair walking. Reducing levodopa causes disabling bradykinesia. The contractions remain strictly localized to her left foot muscles throughout the dosing cycle while hand dexterity stays intact. Which additional treatment is most appropriate?",
+    "o": [
+      "Administer local botulinum toxin",
+      "Start oral amantadine therapy",
+      "Add bedtime extended-release levodopa",
+      "Refer for deep brain stimulation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Disabling focal dystonic contractions outside the hands can be targeted directly with local botulinum toxin injections to improve function and quality of life.**\n\n**A. Administer local botulinum toxin.** Depending on anatomic distribution and disability, dystonic dyskinesias can be treated with local chemodenervation injections such as botulinum toxin, significantly improving quality of life. Because local weakening can impair hand function, focal foot dystonia with intact hands is a favorable target.\n**B. Start oral amantadine therapy.** Amantadine suppresses generalized peak-dose dyskinesias when lowering levodopa is insufficient or poorly tolerated. It is less targeted than focal chemodenervation for isolated painful foot dystonia persisting across the dosing cycle.\n**C. Add bedtime extended-release levodopa.** Bedtime extended-release levodopa addresses early-morning off dystonia and nocturnal bradykinesia causing sleep-maintenance insomnia. It does not selectively resolve focal foot dystonia present throughout the dosing cycle.\n**D. Refer for deep brain stimulation.** Surgical stimulation is encouraged for patients with generalized off dyskinesias outside early-morning off dystonia or refractory motor fluctuations. Local chemodenervation is less invasive and directly addresses strictly focal limb dystonia.\n\nTrap: Oral amantadine therapy suppresses generalized peak-dose dyskinesias when lowering levodopa worsens bradykinesia, but strictly focal dystonic contractions isolated to the foot with intact hand dexterity are best targeted with local botulinum toxin.\n\nReference · Hazzard 8e, Ch. 61, pp. 946–947.",
+    "explanationParts": [
+      {
+        "text": "**Disabling focal dystonic contractions outside the hands can be targeted directly with local botulinum toxin injections to improve function and quality of life.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral amantadine therapy suppresses generalized peak-dose dyskinesias when lowering levodopa worsens bradykinesia, but strictly focal dystonic contractions isolated to the foot with intact hand dexterity are best targeted with local botulinum toxin.\n\nReference · Hazzard 8e, Ch. 61, pp. 946–947."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer local botulinum toxin.** Depending on anatomic distribution and disability, dystonic dyskinesias can be treated with local chemodenervation injections such as botulinum toxin, significantly improving quality of life. Because local weakening can impair hand function, focal foot dystonia with intact hands is a favorable target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start oral amantadine therapy.** Amantadine suppresses generalized peak-dose dyskinesias when lowering levodopa is insufficient or poorly tolerated. It is less targeted than focal chemodenervation for isolated painful foot dystonia persisting across the dosing cycle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add bedtime extended-release levodopa.** Bedtime extended-release levodopa addresses early-morning off dystonia and nocturnal bradykinesia causing sleep-maintenance insomnia. It does not selectively resolve focal foot dystonia present throughout the dosing cycle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for deep brain stimulation.** Surgical stimulation is encouraged for patients with generalized off dyskinesias outside early-morning off dystonia or refractory motor fluctuations. Local chemodenervation is less invasive and directly addresses strictly focal limb dystonia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 946–947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 946–947",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-62c5b9db3f40ecdee6de5c27",
+    "sourceIndex": 41108,
+    "kind": "practice",
+    "q": "An 80-year-old woman with Parkinson disease dementia on stable carbidopa-levodopa has disrupted sleep most nights for two months, with calm daytime attention. After midnight, she repeatedly paces, becomes agitated, and calls out confusedly while walking easily. Which bedtime medication is most appropriate?",
+    "o": [
+      "Start bedtime extended-release levodopa",
+      "Start low-dose bedtime quetiapine",
+      "Start low-dose bedtime trazodone",
+      "Start low-dose bedtime clonazepam"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n\n**A. Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause.\n**B. Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents.\n**C. Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia.\n**D. Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment.\n\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947.",
+    "explanationParts": [
+      {
+        "text": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 947",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-925ab73abc0a22707ef4193c",
+    "sourceIndex": 41109,
+    "kind": "practice",
+    "q": "A 74-year-old man presents eighteen days after onset of Guillain–Barré syndrome. His weakness stabilized three days ago, and cerebrospinal fluid has normal cell count with elevated protein. He cannot lift his legs off the bed or sit unaided. Which management step is most appropriate?",
+    "o": [
+      "Start intravenous immunoglobulin therapy",
+      "Manage conservatively without immunotherapy",
+      "Order human immunodeficiency virus serology",
+      "Arrange early surgical tracheotomy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Even after reaching the plateau stage in Guillain–Barré syndrome, immunotherapy remains indicated when severe motor weakness makes ongoing immunologic attack impossible to exclude.**\n\n**A. Start intravenous immunoglobulin therapy.** Although immunotherapy is generally omitted after plateau, treatment remains indicated for severe motor weakness when ongoing immune attack cannot be excluded, with intravenous immunoglobulin often chosen initially for ease and safety.\n**B. Manage conservatively without immunotherapy.** Conservative care without intravenous immunoglobulin or plasma exchange is reserved for occasional patients with very mild forms who have already reached a plateau.\n**C. Order human immunodeficiency virus serology.** Serologic testing for human immunodeficiency virus is indicated in Guillain–Barré syndrome patients with risk factors or cerebrospinal fluid pleocytosis, whereas his fluid cell count is normal.\n**D. Arrange early surgical tracheotomy.** Tracheotomy is considered early after 2 weeks of intubation for prolonged ventilatory failure, rather than in a non-intubated patient.\n\nTrap: Managing conservatively without immunotherapy is tempting once weakness has stabilized after two weeks, but his inability to lift his legs or sit unaided represents severe weakness that still warrants immunotherapy.\n\nReference · Harrison 22e, Ch. 458, pp. 3620–3621.",
+    "explanationParts": [
+      {
+        "text": "**Even after reaching the plateau stage in Guillain–Barré syndrome, immunotherapy remains indicated when severe motor weakness makes ongoing immunologic attack impossible to exclude.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Managing conservatively without immunotherapy is tempting once weakness has stabilized after two weeks, but his inability to lift his legs or sit unaided represents severe weakness that still warrants immunotherapy.\n\nReference · Harrison 22e, Ch. 458, pp. 3620–3621."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start intravenous immunoglobulin therapy.** Although immunotherapy is generally omitted after plateau, treatment remains indicated for severe motor weakness when ongoing immune attack cannot be excluded, with intravenous immunoglobulin often chosen initially for ease and safety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Manage conservatively without immunotherapy.** Conservative care without intravenous immunoglobulin or plasma exchange is reserved for occasional patients with very mild forms who have already reached a plateau."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order human immunodeficiency virus serology.** Serologic testing for human immunodeficiency virus is indicated in Guillain–Barré syndrome patients with risk factors or cerebrospinal fluid pleocytosis, whereas his fluid cell count is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange early surgical tracheotomy.** Tracheotomy is considered early after 2 weeks of intubation for prolonged ventilatory failure, rather than in a non-intubated patient."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 458, pp. 3620–3621",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch458",
+    "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 458, pp. 3620–3621",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b2df2334a0b1e4a0c9bda0d1",
+    "sourceIndex": 41110,
+    "kind": "practice",
+    "q": "A 77-year-old woman with chronic knee osteoarthritis has a body mass index of 23 and attends supervised aquatic exercise. She asks for an additional nonpharmacologic measure to improve ambulation and lower fall risk. Examination shows medial joint-line tenderness and varus instability on standing. Which intervention is most effective?",
+    "o": [
+      "Tibiofemoral stabilizing knee brace",
+      "Neoprene compression knee sleeve",
+      "Structured weight loss program",
+      "Supervised tai chi classes"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A tibiofemoral knee brace is strongly recommended and more effective than a neoprene sleeve for knee osteoarthritis with varus instability.**\n\n**A. Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability.\n**B. Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present.\n**C. Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy body mass index of 23.\n**D. Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance.\n\nTrap: Neoprene compression knee sleeve is tempting because sleeves add benefit over medical treatment alone, but a tibiofemoral knee brace is more effective for varus instability.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
+    "explanationParts": [
+      {
+        "text": "**A tibiofemoral knee brace is strongly recommended and more effective than a neoprene sleeve for knee osteoarthritis with varus instability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Neoprene compression knee sleeve is tempting because sleeves add benefit over medical treatment alone, but a tibiofemoral knee brace is more effective for varus instability.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy body mass index of 23."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, pp. 785–786",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 785–786",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-be56fc9b9d7e01d096299431",
+    "sourceIndex": 41111,
+    "kind": "practice",
+    "q": "A 78-year-old man is brought in comatose after being found unresponsive in bed. Vital signs are stable, and cervical alignment is intact. Passive head rotation elicits fixed horizontal gaze. Both pupils are round, 4 mm, and react briskly to light. Which etiology is most likely?",
+    "o": [
+      "Toxic drug overdose",
+      "Structural brainstem lesion",
+      "Supratentorial mass herniation",
+      "Deep thalamic hemorrhage"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Absent reflex eye movements alongside normal midsize reactive pupils distinguish drug-induced coma from structural brainstem damage.**\n\n**A. Toxic drug overdose.** Certain drug overdoses abolish reflex eye movements while sparing pupillary size and light reaction, separating toxic coma from structural brainstem injury.\n**B. Structural brainstem lesion.** Absent reflex eye movements typically signify structural brainstem damage, yet round midsize 2.5 to 5 mm reactive pupils essentially exclude upper midbrain injury and favor toxic coma.\n**C. Supratentorial mass herniation.** Third nerve compression from a cerebral mass enlarges a pupil above 6 mm with poor reactivity or causes bilaterally dilated unreactive pupils, whereas midsize reactive pupils argue against herniation.\n**D. Deep thalamic hemorrhage.** Thalamic hemorrhage typically produces bilaterally small 1 to 2.5 mm reactive pupils and downward inward eye deviation rather than 4 mm briskly reactive pupils.\n\nTrap: Structural brainstem lesion is tempting because fixed gaze on head rotation usually indicates brainstem injury, but preserved 4 mm briskly reactive pupils point to a toxic cause.\n\nReference · Harrison 22e, Ch. 30, p. 190.",
+    "explanationParts": [
+      {
+        "text": "**Absent reflex eye movements alongside normal midsize reactive pupils distinguish drug-induced coma from structural brainstem damage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Structural brainstem lesion is tempting because fixed gaze on head rotation usually indicates brainstem injury, but preserved 4 mm briskly reactive pupils point to a toxic cause.\n\nReference · Harrison 22e, Ch. 30, p. 190."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Toxic drug overdose.** Certain drug overdoses abolish reflex eye movements while sparing pupillary size and light reaction, separating toxic coma from structural brainstem injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Structural brainstem lesion.** Absent reflex eye movements typically signify structural brainstem damage, yet round midsize 2.5 to 5 mm reactive pupils essentially exclude upper midbrain injury and favor toxic coma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supratentorial mass herniation.** Third nerve compression from a cerebral mass enlarges a pupil above 6 mm with poor reactivity or causes bilaterally dilated unreactive pupils, whereas midsize reactive pupils argue against herniation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Deep thalamic hemorrhage.** Thalamic hemorrhage typically produces bilaterally small 1 to 2.5 mm reactive pupils and downward inward eye deviation rather than 4 mm briskly reactive pupils."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 30, p. 190",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch30",
+    "chapterTitle": "Harrison 22e ch. 30 – Coma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 30, p. 190",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
