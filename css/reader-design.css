@@ -179,8 +179,9 @@ body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date
 #panel [data-pane=practice] .practice-today {margin-block:0 8px;border:1px solid var(--primary-blue);border-radius:8px;background:var(--primary-blue);color:var(--primary-text)}
 #panel [data-pane=practice] .practice-today>.practice-due {margin:0;border:0}
 body #panel [data-pane=practice] .practice-today>.today-overdue {margin:0;padding:0 12px;color:inherit;font:400 var(--type-label)/1.35 var(--ui)}
-body .today-overdue a {display:inline-flex;align-items:center;min-block-size:44px;min-inline-size:44px;padding-inline:4px;text-decoration:underline;text-underline-offset:.16em}
-body #panel [data-pane=practice] .practice-today>.today-overdue a {color:inherit;font-weight:600}
+body .today-overdue :is(a,button) {display:inline-flex;align-items:center;min-block-size:44px;min-inline-size:44px;padding-inline:4px;text-decoration:underline;text-underline-offset:.16em}
+body .today-overdue button {margin:0;padding-block:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;cursor:pointer}
+body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {color:inherit;font-weight:600}
 #panel [data-pane=practice] .practice-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:0 8px}
 #panel [data-pane=practice] .practice-grid>.practice-due {grid-template-columns:minmax(0,1fr);margin:0}
 #panel [data-pane=practice] .practice-grid>.practice-due[hidden] {display:none!important}

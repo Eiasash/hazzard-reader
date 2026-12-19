@@ -239,12 +239,28 @@ window.HazzardMCQ = (() => {
       document.querySelectorAll('.mcq-revision-status').forEach(node=>node.remove());
     });
   }
+  // A review question offers Remove from reviews (HazzardReview.remove); Undo is the notice above.
+  let reviewCatalog=null;
+  function reviewRemoveLine(q,all){
+    try{
+      if(!HazzardReview.inReviews(q.id,all))return '';
+      reviewCatalog=all;
+      return '<p class="meta mcq-review-remove"><button type="button" data-revision="review" data-revision-ids="'+currentId(q.id)+'">Remove from reviews</button></p>';
+    }catch{return '';}
+  }
   function revisionStatus(){return (revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
   document.addEventListener('click',event=>{
     const button=event.target.closest('[data-revision]');if(!button||button.disabled)return;
     try{
       const kind=button.dataset.revision;
-      if(kind==='undo'){
+      if(kind==='undo'&&revisionUndo?.review){
+        if(!HazzardReview.restore(revisionUndo.review))throw Error('Reviews changed in another tab.');
+        revisionUndo=null;revisionMessage('Change undone.');
+      }else if(kind==='review'){
+        // Remove from reviews: the question leaves the reviews; its answers and marks stay.
+        const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
+        revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
+      }else if(kind==='undo'){
         if(!revisionUndo)return;
         const value=readSaved(),{kind,previous,at}=revisionUndo;
         if(previous.some(([id])=>value[kind][id]?.at!==at))throw Error('Saved items changed in another tab.');
@@ -1406,10 +1422,40 @@ window.HazzardMCQ = (() => {
     dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
     return todayProgressValue;
   }
-  // Today's "Overdue reviews · N" line with its Clear them action; nothing when none is overdue.
+  // Today's "Overdue reviews · N" line: the count opens them to work through, Clear them takes them all
+  // out of the reviews (HazzardReview.clearOverdue) after one confirm, with a short Undo; nothing when none is overdue.
   function overdueLine(n){
-    return n>0?'<p class="meta today-overdue" data-today-overdue="'+n+'">Overdue reviews · '+n+' <a href="?chapter=bank&amp;review=1&amp;today=1&amp;bonus=1&amp;overdue=1">Clear them</a></p>':'';
+    return n>0?'<p class="meta today-overdue" data-today-overdue="'+n+'"><a href="?chapter=bank&amp;review=1&amp;today=1&amp;bonus=1&amp;overdue=1">Overdue reviews · '+n+'</a> <button type="button" data-overdue-clear>Clear them</button></p>':'';
   }
+  let overdueUndo=null;
+  function overdueUndone(){overdueUndo=null;document.querySelectorAll('[data-overdue-cleared]').forEach(node=>node.remove());}
+  document.addEventListener('click',event=>{
+    const clear=event.target.closest('[data-overdue-clear]'),undo=event.target.closest('[data-overdue-undo]');
+    if(!clear&&!undo)return;
+    event.preventDefault();
+    const line=(clear||undo).closest('p');
+    let message;
+    try{
+      if(clear){
+        const n=Number(line.dataset.todayOverdue)||0;
+        if(!todayCatalog||!confirm('Clear all '+n+' overdue reviews? Your answers and scores are kept.'))return;
+        overdueUndo=HazzardReview.clearOverdue(todayCatalog);
+        if(!overdueUndo)return;
+        message='Cleared '+overdueUndo.ids.length+' overdue '+(overdueUndo.ids.length===1?'review':'reviews')+'.';
+      }else{
+        const restored=HazzardReview.restore(overdueUndo);overdueUndo=null;
+        message=restored?'Overdue reviews restored.':'Reviews changed in another tab.';
+      }
+    }catch(error){overdueUndo=null;message='Could not change your reviews. '+error.message;}
+    const status=document.createElement('p');
+    status.className='meta today-overdue';status.setAttribute('role','status');status.dataset.overdueCleared='';
+    status.innerHTML=escape(message)+(overdueUndo?' <button type="button" data-overdue-undo>Undo</button>':'');
+    line.after(status);
+    document.querySelectorAll('[data-overdue-cleared]').forEach(node=>{if(node!==status)node.remove();});
+    if(clear)line.remove();
+    HazzardTransient.arm('[data-overdue-cleared]',overdueUndone);
+    publishTodayProgress();
+  });
   function questionNotes(host,listen){
     let dirty=null,timer,editing=null;
     function html(q,requested=false){
@@ -1541,7 +1587,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter
