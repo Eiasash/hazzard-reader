@@ -174487,66 +174487,6 @@
       "firstSix": "In one study approximately 50 of",
       "sha256": "58f484f7efb6b0fbbfb92e048a3bab0539091abfb5ac41a5d15c61a042c4a841"
     },
-    "question/mcq-7d7059c225d1171e5bf8616c/opening@7ce540ed7c75a3ea047c1afec3d6c1cf65bb566bb2e06b0e17bf62a08262e225": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Devices to measure these charges are",
-      "sha256": "6258a45ec019137055484d75b70235f9c460f71e9924f1a25dc6836bb4d9e415"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/0@2afc94bc6868290f7f02650e05f84173af9e141468540c9d75ed0d7189b8cbe0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Devices to measure these charges are",
-      "sha256": "6258a45ec019137055484d75b70235f9c460f71e9924f1a25dc6836bb4d9e415"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/0@415a54dea713d1881deeced62e7e8c6d9eac98ffc6195466254740ebf7cfc3bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "In nursing home residents critical care",
-      "sha256": "3622af9632c114163fea02e0d97d22ac11e796ab18eef22dba91fdbfeb5a9ffc"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/1@3a0ace7e59dbd707e620e681c7f38171d64ddb4c55a1d0f623b33bd381a705ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "High-resolution ultrasound is one of the",
-      "sha256": "91fc7b4d197a72be7686a9055553ba610dd6f4d05eaab41858cd6333c5cfa036"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/1@b280228547d561e27d34b82423864d0550ab1d7d54576e8a8fd2793b76a4f73a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Despite the advantages to ultrasound the",
-      "sha256": "8d5eaf9f990383e0886f87f5cf481e21650e98b9e85a2248e9dd88e00ab1dce6"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/2@1837df121df8eafbb1753e0aee4c91c84558e2e3f1a4165c4567774a022d57d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Thermography the measurement of skin surface",
-      "sha256": "c35ada98df54c823c47a3437162a8f9dec546af181b93fd42bf745294184e2bb"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/2@37b1e754dbb1ab8487bafba1b15e64f16dd27e1ba87ca084cdaf838ec2186fe3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "A study of nursing home residents",
-      "sha256": "60689a1b0a549de1871a22f8b462a057c1f22b0c42e87cb3326eb5c79efe3a74"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/3@4ecd3929a4bcfaa422929368838d49f991d67d9828085e5dde104fab59862cd3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Blanchable erythema presents as discoloration of",
-      "sha256": "f5c02c62ae68fc2933a741721114e34bec741aa2c7638809d66c928f6bb1db8d"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/option/3@5a02acffd9d4e973f12a4a8557b524ad35c18723786440d198e5f6c9dfdb1101": {
-      "source": "Hazzard 8e",
-      "locator": "p. 687",
-      "firstSix": "PRESSURE INJURY STAGE DEFINITION AND CLINICAL",
-      "sha256": "c00693731be3a9f20951a46afc7321aee8b409d6613e13fbfac7e011791404d6"
-    },
-    "question/mcq-7d7059c225d1171e5bf8616c/trap@ba35fa8c0f18441a83097f855227108696f4ec7ef627c55c562a0b34ca475bf4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Despite the advantages to ultrasound the",
-      "sha256": "8d5eaf9f990383e0886f87f5cf481e21650e98b9e85a2248e9dd88e00ab1dce6"
-    },
     "question/mcq-316a203bd720b477fe34a231/opening@6ef382e13bf60371740b9c62a0ab5b53640440621380e62f73a8ae6ce3386cea": {
       "source": "Hazzard 8e",
       "locator": "p. 687",
