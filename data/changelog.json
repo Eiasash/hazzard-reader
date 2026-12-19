@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v869",
+      "date": "2026-12-19",
+      "changes": [
+        "13 new practice questions on lung disease, critical care and blood clotting, from Harrison, and one corrected answer choice"
+      ]
+    },
+    {
       "version": "v868",
       "date": "2026-12-19",
       "changes": [
