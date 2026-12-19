@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v881",
+      "date": "2026-12-20",
+      "changes": [
+        "41 new practice questions across five topics"
+      ]
+    },
+    {
+      "version": "v880",
+      "date": "2026-12-20",
+      "changes": [
+        "23 new practice questions on sodium, potassium, calcium and acid-base disorders and acute kidney injury in older adults."
+      ]
+    },
+    {
       "version": "v878",
       "date": "2026-12-20",
       "changes": [
