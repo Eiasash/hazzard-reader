@@ -616335,7 +616335,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Pulmonary hypertension requires a mean pulmonary artery pressure above 20 mmHg on right heart catheterization. Her 19 mmHg does not meet it, so the cause of her dyspnea remains open.**\n\n**A. Cardiopulmonary exercise testing.** It may differentiate cardiac from pulmonary limitations to exercise, giving insight into the cause of dyspnea. With pulmonary hypertension not confirmed at 19 mmHg, the cause of her dyspnea is still to be found.\n**B. Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were 28 mmHg, confirming pulmonary hypertension, rather than 19 mmHg.\n**C. Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right at 24 mmHg.\n**D. Six-minute walk distance assessment.** It quantifies disease burden and aids prognosis, but it does not identify the cause of dyspnea. It would be right if pulmonary hypertension were confirmed and the question were her disease burden.\n\nTrap: Ventilation-perfusion scanning to look for chronic thromboembolic disease ... but a mean pulmonary artery pressure of 19 mmHg, not above 20 mmHg, means pulmonary hypertension is not confirmed.\n\nReference · Harrison 22e, Ch. 294, pp. 2189–2190.",
+    "explanation": "**Pulmonary hypertension requires a mean pulmonary artery pressure above 20 mmHg on right heart catheterization. Her 19 mmHg does not meet it, so the cause of her dyspnea remains open.**\n\n**A. Cardiopulmonary exercise testing.** It may differentiate cardiac from pulmonary limitations to exercise, giving insight into the cause of dyspnea. With pulmonary hypertension not confirmed at 19 mmHg, the cause of her dyspnea is still to be found.\n**B. Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were above 20 mmHg, confirming pulmonary hypertension.\n**C. Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right above 20 mmHg.\n**D. Six-minute walk distance assessment.** It quantifies disease burden and aids prognosis, but it does not identify the cause of dyspnea. It would be right if pulmonary hypertension were confirmed and the question were her disease burden.\n\nTrap: Ventilation-perfusion scanning to look for chronic thromboembolic disease ... but a mean pulmonary artery pressure of 19 mmHg, not above 20 mmHg, means pulmonary hypertension is not confirmed.\n\nReference · Harrison 22e, Ch. 294, pp. 2189–2190.",
     "ref": "Harrison 22e, Ch. 294, pp. 2189–2190",
     "images": [],
     "topic": 63,
@@ -616364,14 +616364,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were 28 mmHg, confirming pulmonary hypertension, rather than 19 mmHg."
+          "body": ". Nocturnal oximetry screening.** Nocturnal desaturation is common in pulmonary hypertension, and patients with it should be screened. It would be right if her mean pressure were above 20 mmHg, confirming pulmonary hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right at 24 mmHg."
+          "body": ". Ventilation-perfusion scanning.** It is the primary test to screen for and diagnose chronic thromboembolic pulmonary hypertension in a patient with pulmonary hypertension of unclear cause. Her mean pressure of 19 mmHg does not establish pulmonary hypertension; it would be right above 20 mmHg."
         }
       ],
       [
@@ -616795,7 +616795,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Pleural fluid lactate dehydrogenase of 220 units per liter is above two-thirds of the serum upper normal limit of 300 (200), so the effusion is an exudate although both ratios fall below their cutoffs.**\n\n**A. Exudate; request cytology and culture.** Exudative effusions need further diagnostic procedures to define the cause, including cytology, differential cell count, and culture with stain. Here the third criterion makes this an exudate.\n**B. Exudate; measure albumin gradient.** Alternative gradient criteria are used when exudate criteria are met and a condition producing a transudate is clinically suspected. This man has no stated transudative condition, but it would be right in a patient with heart failure on diuretics.\n**C. Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the serum upper normal limit were 360, making the cutoff 240.\n**D. Exudate; start antituberculous treatment.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis, and none is given here. It would be right if that marker were positive.\n\nTrap: Transudate; treat the systemic cause ... but pleural fluid lactate dehydrogenase of 220 is above two-thirds of the serum upper normal limit of 300, which alone makes the effusion an exudate.\n\nReference · Harrison 22e, Ch. 305, p. 2267.",
+    "explanation": "**Pleural fluid lactate dehydrogenase of 220 units per liter is above two-thirds of the serum upper normal limit of 300 (200), so the effusion is an exudate although both ratios fall below their cutoffs.**\n\n**A. Exudate; request cytology and culture.** Exudative effusions need further diagnostic procedures to define the cause, including cytology, differential cell count, and culture with stain. Here the third criterion makes this an exudate.\n**B. Exudate; measure albumin gradient.** Alternative gradient criteria are used when exudate criteria are met and a condition producing a transudate is clinically suspected. This man has no stated transudative condition, but it would be right in a patient with heart failure on diuretics.\n**C. Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the pleural fluid lactate dehydrogenase were not above two-thirds of the serum upper normal limit.\n**D. Exudate; start antituberculous treatment.** Treatment for tuberculosis follows a positive pleural fluid marker for tuberculosis, and none is given here. It would be right if that marker were positive.\n\nTrap: Transudate; treat the systemic cause ... but pleural fluid lactate dehydrogenase of 220 is above two-thirds of the serum upper normal limit of 300, which alone makes the effusion an exudate.\n\nReference · Harrison 22e, Ch. 305, p. 2267.",
     "ref": "Harrison 22e, Ch. 305, p. 2267",
     "images": [],
     "topic": 63,
@@ -616831,7 +616831,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the serum upper normal limit were 360, making the cutoff 240."
+          "body": ". Transudate; treat the systemic cause.** Transudative effusions meet none of the criteria, and here the third is met because 220 is above 200. It would be right if the pleural fluid lactate dehydrogenase were not above two-thirds of the serum upper normal limit."
         }
       ],
       [
@@ -616979,7 +616979,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Here 24 percent exceeds 20 percent, which is half of 40 percent, so tube thoracostomy is the treatment.**\n\n**A. Send fluid for cytology.** The hematocrit already establishes a hemothorax, which is treated with tube thoracostomy. This choice would fit only if the fluid hematocrit were not above one-half of the blood value.\n**B. Repeat therapeutic thoracentesis.** One or two therapeutic thoracenteses are described for bloody left-sided effusions in the first weeks after coronary artery bypass graft surgery. This patient has a hemothorax by hematocrit, which calls for tube thoracostomy.\n**C. Angiographic coil embolization.** Coil embolization is considered when pleural hemorrhage exceeds 200 mL/h. No such bleeding rate is given, and the first step is tube thoracostomy, which also quantifies the bleeding.\n**D. Place a chest tube.** Most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding. The fluid hematocrit of 24 percent exceeds half of the blood value of 40 percent.\n\nTrap: Angiographic coil embolization ... but no pleural bleeding rate above 200 mL per hour is given, and tube thoracostomy comes first.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
+    "explanation": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Her fluid hematocrit of 24 percent is more than one-half of her blood hematocrit of 40 percent.**\n\n**A. Send fluid for cytology.** The hematocrit already establishes a hemothorax, which is treated with tube thoracostomy. This choice would fit only if the fluid hematocrit were not above one-half of the blood value.\n**B. Repeat therapeutic thoracentesis.** One or two therapeutic thoracenteses are described for bloody left-sided effusions in the first weeks after coronary artery bypass graft surgery. This patient has a hemothorax by hematocrit, which calls for tube thoracostomy.\n**C. Angiographic coil embolization.** Coil embolization is considered when pleural hemorrhage exceeds 200 mL/h. No such bleeding rate is given, and the first step is tube thoracostomy, which also quantifies the bleeding.\n**D. Place a chest tube.** Most patients with hemothorax should be treated with tube thoracostomy, which allows continuous quantification of bleeding. The fluid hematocrit of 24 percent exceeds half of the blood value of 40 percent.\n\nTrap: Angiographic coil embolization ... but no pleural hemorrhage above 200 mL/h is described, and most patients with hemothorax are treated with tube thoracostomy.\n\nReference · Harrison 22e, Ch. 305, p. 2270.",
     "ref": "Harrison 22e, Ch. 305, p. 2270",
     "images": [],
     "topic": 63,
@@ -617028,7 +617028,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Here 24 percent exceeds 20 percent, which is half of 40 percent, so tube thoracostomy is the treatment.**\n"
+        "text": "**Bloody pleural fluid with a hematocrit above one-half of the blood hematocrit is a hemothorax. Her fluid hematocrit of 24 percent is more than one-half of her blood hematocrit of 40 percent.**\n"
       },
       {
         "options": [
@@ -617051,7 +617051,7 @@
         ]
       },
       {
-        "text": "\nTrap: Angiographic coil embolization ... but no pleural bleeding rate above 200 mL per hour is given, and tube thoracostomy comes first.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
+        "text": "\nTrap: Angiographic coil embolization ... but no pleural hemorrhage above 200 mL/h is described, and most patients with hemothorax are treated with tube thoracostomy.\n\nReference · Harrison 22e, Ch. 305, p. 2270."
       }
     ]
   },
@@ -617623,7 +617623,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Arterial oxygen tension 130 mmHg on inspired oxygen fraction 0.5 gives a ratio of 260 mmHg, within the mild band of 200 to 300 mmHg on at least 5 cmH2O of positive end-expiratory pressure.**\n\n**A. No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg.\n**B. Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria.\n**C. Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg.\n**D. Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below.\n\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300.",
+    "explanation": "**A ratio of arterial oxygen tension to inspired oxygen fraction between 200 and 300 mmHg is mild acute respiratory distress syndrome. Her 130 mmHg on a fraction of 0.5 gives a ratio of 260 mmHg.**\n\n**A. No acute respiratory distress syndrome.** The mild band extends up to 300 mmHg, so a ratio of 260 mmHg already qualifies. This would be right only if the ratio were above 300 mmHg.\n**B. Mild acute respiratory distress syndrome (ratio 200 to 300 mmHg).** The ratio of 260 mmHg lies between 200 and 300 mmHg, measured on 8 cmH2O of positive end-expiratory pressure, which meets the minimum of 5 cmH2O. Bilateral opacities within a week of pneumonia complete the criteria.\n**C. Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg).** The moderate band lies between 100 and 200 mmHg, and 260 mmHg is above it. This would be right if the ratio lay between 100 and 200 mmHg.\n**D. Severe acute respiratory distress syndrome (ratio 100 mmHg or below).** The severe band lies at 100 mmHg and below, and 260 mmHg is far above it. This would be right if the ratio were 100 mmHg or below.\n\nTrap: Moderate acute respiratory distress syndrome (ratio 100 to 200 mmHg) because a ventilated patient on an inspired fraction of 0.5 looks seriously ill, but the ratio of 260 mmHg is above the moderate ceiling of 200 mmHg.\n\nReference · Harrison 22e, Ch. 312, p. 2300.",
     "ref": "Harrison 22e, Ch. 312, p. 2300",
     "images": [],
     "topic": 63,
@@ -617672,7 +617672,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Arterial oxygen tension 130 mmHg on inspired oxygen fraction 0.5 gives a ratio of 260 mmHg, within the mild band of 200 to 300 mmHg on at least 5 cmH2O of positive end-expiratory pressure.**\n"
+        "text": "**A ratio of arterial oxygen tension to inspired oxygen fraction between 200 and 300 mmHg is mild acute respiratory distress syndrome. Her 130 mmHg on a fraction of 0.5 gives a ratio of 260 mmHg.**\n"
       },
       {
         "options": [
