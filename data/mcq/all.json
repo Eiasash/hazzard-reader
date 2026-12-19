@@ -642012,5 +642012,3654 @@
         "text": "\nTrap: Reduce isotonic saline to half the current rate is tempting because saline can correct this kind of hyponatremia rapidly, but her sodium has risen only 2 mmol/L in 8 hours.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351."
       }
     ]
+  },
+  {
+    "id": "mcq-04417c208d04f29d98f77b77",
+    "sourceIndex": 41087,
+    "kind": "practice",
+    "q": "An 82-year-old nursing home resident with a stage 3 sacral pressure injury meets 32 kcal/kg and 1.4 g/kg of protein daily using an unrestricted diet plus supplemental drinks. The wound is heavily exuding with intermittent fever. Which additional nutritional measure is most appropriate?",
+    "o": [
+      "Add arginine- and zinc-enriched supplements",
+      "Increase free-water fluid intake",
+      "Add a daily multivitamin-mineral tablet",
+      "Consult a nutritionist for anorexia care"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with pressure injuries receiving supplemental feeding need added free water, and additional fluids are required for fever or heavily exuding wounds.**\n\n**A. Add arginine- and zinc-enriched supplements.** High-energy, high-protein oral supplements containing arginine, zinc, antioxidants, and micronutrients for more than 4 weeks aid healing when intake is inadequate. This resident already achieves the 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein targets.\n**B. Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, with extra fluids needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses.\n**C. Add a daily multivitamin-mineral tablet.** A daily multivitamin and mineral supplement providing recommended daily allowances is advised when general nutritional deficiencies are suspected, but there is no evidence for extra vitamins or minerals without deficiency.\n**D. Consult a nutritionist for anorexia care.** Nutritionist consultation helps investigate elders who refuse to eat or report lack of hunger. This resident is already meeting daily energy and protein goals.\n\nTrap: Adding arginine- and zinc-enriched supplements is tempting for a stage 3 pressure injury, but this resident already meets 32 kcal/kg and 1.4 g/kg protein daily while losing extra fluid from heavy exudate and fever.\n\nReference · Hazzard 8e, Ch. 46, p. 692.",
+    "explanationParts": [
+      {
+        "text": "**Patients with pressure injuries receiving supplemental feeding need added free water, and additional fluids are required for fever or heavily exuding wounds.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adding arginine- and zinc-enriched supplements is tempting for a stage 3 pressure injury, but this resident already meets 32 kcal/kg and 1.4 g/kg protein daily while losing extra fluid from heavy exudate and fever.\n\nReference · Hazzard 8e, Ch. 46, p. 692."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add arginine- and zinc-enriched supplements.** High-energy, high-protein oral supplements containing arginine, zinc, antioxidants, and micronutrients for more than 4 weeks aid healing when intake is inadequate. This resident already achieves the 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein targets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, with extra fluids needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add a daily multivitamin-mineral tablet.** A daily multivitamin and mineral supplement providing recommended daily allowances is advised when general nutritional deficiencies are suspected, but there is no evidence for extra vitamins or minerals without deficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Consult a nutritionist for anorexia care.** Nutritionist consultation helps investigate elders who refuse to eat or report lack of hunger. This resident is already meeting daily energy and protein goals."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 692",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 692",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-061da3244caf57dfd08da354",
+    "sourceIndex": 41088,
+    "kind": "practice",
+    "q": "בן 79 מוערך לקראת שחרור ממחלקה פנימית כשהוא צלול, אוכל בעצמו ומתקשה כעת בקימה מהמיטה וברחצה עקב חולשה ניכרת. עד לפני חודשיים תפקד עצמאית, והירידה התפתחה לאחר מחלה זיהומית קשה וממושכת. איזו מסגרת מתאימה להמשך הטיפול בו?",
+    "o": [
+      "מסגרת למטופל סיעודי",
+      "מסגרת למטופל שיקומי",
+      "מסגרת למטופל תשוש",
+      "מסגרת לסיעוד מורכב"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל שפיתח ירידה תפקודית בעקבות מחלה קשה וממושכת וזקוק להשבת תפקודו מוגדר מטופל שיקומי.**\n\n**א. מסגרת למטופל סיעודי.** מעמד סיעודי נקבע כאשר הירידה בבריאות ובתפקוד נובעת ממחלה כרונית או מליקוי קבוע עם צורך במעקב רפואי מיומן לתקופה ממושכת.\n**ב. מסגרת למטופל שיקומי.** מטופל שיקומי הוא מי שזקוק לטיפול שיקומי לחזרה מלאה או חלקית לתפקוד כתוצאה ממחלות המלוות בירידה תפקודית, לרבות חולה לאחר מחלה קשה וממושכת.\n**ג. מסגרת למטופל תשוש.** מטופל תשוש הוא אדם אשר מפאת תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום, ולא מי שמיועד להשבת תפקוד לאחר מחלה חריפה ממושכת.\n**ד. מסגרת לסיעוד מורכב.** מסגרת זו מיועדת למטופל סיעודי או תשוש נפש בקביעות עם צרכים רפואיים וסיעודיים מורכבים כגון פצעי לחץ בדרגה 3 או 4, עירוי תוך־ורידי ממושך או דיאליזה.\n\nמלכודת: מסגרת למטופל תשוש מפתה מאחר שהוא צלול ואוכל בעצמו וזקוק לעזרה חלקית בלבד כעת, אך תפקודו העצמאי עד לפני חודשיים והירידה לאחר מחלה קשה וממושכת מצדיקים הפניה לשיקום.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12.",
+    "explanationParts": [
+      {
+        "text": "**מטופל שפיתח ירידה תפקודית בעקבות מחלה קשה וממושכת וזקוק להשבת תפקודו מוגדר מטופל שיקומי.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מסגרת למטופל תשוש מפתה מאחר שהוא צלול ואוכל בעצמו וזקוק לעזרה חלקית בלבד כעת, אך תפקודו העצמאי עד לפני חודשיים והירידה לאחר מחלה קשה וממושכת מצדיקים הפניה לשיקום.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". מסגרת למטופל סיעודי.** מעמד סיעודי נקבע כאשר הירידה בבריאות ובתפקוד נובעת ממחלה כרונית או מליקוי קבוע עם צורך במעקב רפואי מיומן לתקופה ממושכת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מסגרת למטופל שיקומי.** מטופל שיקומי הוא מי שזקוק לטיפול שיקומי לחזרה מלאה או חלקית לתפקוד כתוצאה ממחלות המלוות בירידה תפקודית, לרבות חולה לאחר מחלה קשה וממושכת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מסגרת למטופל תשוש.** מטופל תשוש הוא אדם אשר מפאת תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום, ולא מי שמיועד להשבת תפקוד לאחר מחלה חריפה ממושכת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מסגרת לסיעוד מורכב.** מסגרת זו מיועדת למטופל סיעודי או תשוש נפש בקביעות עם צרכים רפואיים וסיעודיים מורכבים כגון פצעי לחץ בדרגה 3 או 4, עירוי תוך־ורידי ממושך או דיאליזה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0f0bd1d26b12ae7d6474f644",
+    "sourceIndex": 41089,
+    "kind": "practice",
+    "q": "A 78-year-old woman with osteoporosis and severe gastroesophageal reflux returns reporting symptoms from intravenous zoledronic acid therapy. Her renal function and serum calcium are normal. She developed self-limited fever, arthralgias, myalgias, and headache two days after her first yearly dose. Which next step is most appropriate?",
+    "o": [
+      "Switch to weekly oral risedronate therapy",
+      "Proceed with the next annual infusion",
+      "Switch to regular subcutaneous denosumab therapy",
+      "Obtain bilateral femoral shaft x-ray imaging"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Self-limited postinfusion influenza-like symptoms after initial intravenous zoledronic acid are expected and decrease with subsequent infusions, so proceeding with the next annual dose is appropriate.**\n\n**A. Switch to weekly oral risedronate therapy.** Although risedronate reduces vertebral and hip fractures in older women with osteoporosis, oral bisphosphonates commonly cause gastrointestinal side effects. Switching to an oral agent is undesirable given her severe gastroesophageal reflux.\n**B. Proceed with the next annual infusion.** Postinfusion influenza-like symptoms—including fever, arthralgia, myalgia, and headache—are the most common adverse effects of intravenous zoledronic acid at the 5 mg yearly dose, and they decrease with subsequent infusions. Continuing yearly infusions also preserves adherence and avoids gastrointestinal intolerance.\n**C. Switch to regular subcutaneous denosumab therapy.** Denosumab given every 6 months is well tolerated and effective in older adults, though it lacks bone incorporation and loses antifracture protection rapidly after cessation. Because first-dose influenza-like reactions diminish with subsequent infusions, changing classes is unnecessary.\n**D. Obtain bilateral femoral shaft x-ray imaging.** Radiographic evaluation for atypical femoral fracture is warranted when patients on prolonged bisphosphonate therapy complain of groin or thigh pain. Her acute, self-limited influenza-like symptoms after an initial dose do not suggest atypical femoral fracture.\n\nTrap: Switching to regular subcutaneous denosumab is tempting when an older patient reports an adverse reaction to zoledronic acid, but self-limited fever, arthralgias, myalgias, and headache after the first dose decrease with subsequent infusions.\n\nReference · Hazzard 8e, Ch. 51, pp. 775–776.",
+    "explanationParts": [
+      {
+        "text": "**Self-limited postinfusion influenza-like symptoms after initial intravenous zoledronic acid are expected and decrease with subsequent infusions, so proceeding with the next annual dose is appropriate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switching to regular subcutaneous denosumab is tempting when an older patient reports an adverse reaction to zoledronic acid, but self-limited fever, arthralgias, myalgias, and headache after the first dose decrease with subsequent infusions.\n\nReference · Hazzard 8e, Ch. 51, pp. 775–776."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to weekly oral risedronate therapy.** Although risedronate reduces vertebral and hip fractures in older women with osteoporosis, oral bisphosphonates commonly cause gastrointestinal side effects. Switching to an oral agent is undesirable given her severe gastroesophageal reflux."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Proceed with the next annual infusion.** Postinfusion influenza-like symptoms—including fever, arthralgia, myalgia, and headache—are the most common adverse effects of intravenous zoledronic acid at the 5 mg yearly dose, and they decrease with subsequent infusions. Continuing yearly infusions also preserves adherence and avoids gastrointestinal intolerance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to regular subcutaneous denosumab therapy.** Denosumab given every 6 months is well tolerated and effective in older adults, though it lacks bone incorporation and loses antifracture protection rapidly after cessation. Because first-dose influenza-like reactions diminish with subsequent infusions, changing classes is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain bilateral femoral shaft x-ray imaging.** Radiographic evaluation for atypical femoral fracture is warranted when patients on prolonged bisphosphonate therapy complain of groin or thigh pain. Her acute, self-limited influenza-like symptoms after an initial dose do not suggest atypical femoral fracture."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 775–776",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 775–776",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-293e57bc334efbf29512f510",
+    "sourceIndex": 41090,
+    "kind": "practice",
+    "q": "A 76-year-old man with confirmed sarcopenia began supervised upper- and lower-extremity strength exercises twice weekly five weeks ago and eats 1.2 g/kg/day of dietary protein. Repeat handgrip testing shows unchanged grip force. Which next step is most appropriate?",
+    "o": [
+      "Add high-protein oral nutritional supplements",
+      "Continue the current training schedule",
+      "Evaluate for underlying catabolic cachexia",
+      "Transition to unsupervised home sessions"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Resistance exercise of upper and lower extremities at least twice weekly is the cornerstone of sarcopenia therapy, and the minimum expected time to achieve objective improvement is close to 3 months.**\n\n**A. Add high-protein oral nutritional supplements.** High-protein oral nutritional supplements are considered when recommended daily protein targets of 1 to 1.2 g/kg/day cannot be achieved with usual food. He already consumes 1.2 g/kg/day.\n**B. Continue the current training schedule.** Objective improvement from twice-weekly upper- and lower-extremity resistance exercise requires a minimum expected duration close to 3 months, so five weeks is too early to judge failure.\n**C. Evaluate for underlying catabolic cachexia.** Cachexia from cancer, end-stage organ failure, or severe inflammation fails to respond to sarcopenia therapy. Treatment nonresponse cannot be concluded after only five weeks.\n**D. Transition to unsupervised home sessions.** Patients gradually progress to unsupervised exercise after learning proper technique under expert supervision to prevent injury, rather than switching abruptly at five weeks when strength has not yet improved.\n\nTrap: Evaluating for underlying catabolic cachexia is tempting when grip force remains unchanged despite exercise and adequate protein, but he started training only five weeks ago.\n\nReference · Hazzard 8e, Ch. 49, pp. 736–737.",
+    "explanationParts": [
+      {
+        "text": "**Resistance exercise of upper and lower extremities at least twice weekly is the cornerstone of sarcopenia therapy, and the minimum expected time to achieve objective improvement is close to 3 months.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Evaluating for underlying catabolic cachexia is tempting when grip force remains unchanged despite exercise and adequate protein, but he started training only five weeks ago.\n\nReference · Hazzard 8e, Ch. 49, pp. 736–737."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add high-protein oral nutritional supplements.** High-protein oral nutritional supplements are considered when recommended daily protein targets of 1 to 1.2 g/kg/day cannot be achieved with usual food. He already consumes 1.2 g/kg/day."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue the current training schedule.** Objective improvement from twice-weekly upper- and lower-extremity resistance exercise requires a minimum expected duration close to 3 months, so five weeks is too early to judge failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Evaluate for underlying catabolic cachexia.** Cachexia from cancer, end-stage organ failure, or severe inflammation fails to respond to sarcopenia therapy. Treatment nonresponse cannot be concluded after only five weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transition to unsupervised home sessions.** Patients gradually progress to unsupervised exercise after learning proper technique under expert supervision to prevent injury, rather than switching abruptly at five weeks when strength has not yet improved."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, pp. 736–737",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, pp. 736–737",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-349720c7eb9ae5ec75966c6c",
+    "sourceIndex": 41091,
+    "kind": "practice",
+    "q": "An 80-year-old woman has completed five years of weekly oral bisphosphonate treatment with good adherence, stable bone density, and normal renal function. She has avoided new fractures during treatment. Her femoral neck T-score remains minus 2.7 after a pre-treatment hip fracture. Which management plan is most appropriate?",
+    "o": [
+      "Start a temporary bisphosphonate holiday",
+      "Switch to daily subcutaneous teriparatide",
+      "Continue current oral bisphosphonate regimen",
+      "Switch to monthly subcutaneous romosozumab"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**High-risk patients with persistent osteoporotic bone density and prior hip fracture may benefit from continuing bisphosphonate treatment beyond 5 years rather than starting a drug holiday.**\n\n**A. Start a temporary bisphosphonate holiday.** A drug holiday may be considered after 3 to 5 years of antiresorptive therapy in patients with moderate or low fracture risk. Her persistent femoral neck T-score of minus 2.7 and prior hip fracture place her at high fracture risk.\n**B. Switch to daily subcutaneous teriparatide.** Anabolic agents such as teriparatide should be reserved for severe osteoporosis with repeated fractures occurring during antiresorptive treatment. Because she has avoided new fractures with stable bone density on therapy, switching to teriparatide is unnecessary.\n**C. Continue current oral bisphosphonate regimen.** In high-risk patients, drug holiday timing requires careful consideration because continued bisphosphonate therapy beyond 5 years may provide ongoing benefit. With stable bone density, persistent osteoporosis, and a prior hip fracture, continuing her oral bisphosphonate is appropriate.\n**D. Switch to monthly subcutaneous romosozumab.** Like teriparatide, romosozumab is an anabolic agent reserved for severe osteoporosis with repeated fractures despite antiresorptive treatment and is restricted to 12 months because of cardiovascular event concerns. She has avoided new fractures on bisphosphonate therapy.\n\nTrap: Starting a temporary drug holiday is reasonable after 3 to 5 years in moderate- or low-risk patients, but her prior hip fracture and persistent femoral neck T-score of minus 2.7 signify high fracture risk.\n\nReference · Hazzard 8e, Ch. 51, pp. 777–778.",
+    "explanationParts": [
+      {
+        "text": "**High-risk patients with persistent osteoporotic bone density and prior hip fracture may benefit from continuing bisphosphonate treatment beyond 5 years rather than starting a drug holiday.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting a temporary drug holiday is reasonable after 3 to 5 years in moderate- or low-risk patients, but her prior hip fracture and persistent femoral neck T-score of minus 2.7 signify high fracture risk.\n\nReference · Hazzard 8e, Ch. 51, pp. 777–778."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a temporary bisphosphonate holiday.** A drug holiday may be considered after 3 to 5 years of antiresorptive therapy in patients with moderate or low fracture risk. Her persistent femoral neck T-score of minus 2.7 and prior hip fracture place her at high fracture risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to daily subcutaneous teriparatide.** Anabolic agents such as teriparatide should be reserved for severe osteoporosis with repeated fractures occurring during antiresorptive treatment. Because she has avoided new fractures with stable bone density on therapy, switching to teriparatide is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue current oral bisphosphonate regimen.** In high-risk patients, drug holiday timing requires careful consideration because continued bisphosphonate therapy beyond 5 years may provide ongoing benefit. With stable bone density, persistent osteoporosis, and a prior hip fracture, continuing her oral bisphosphonate is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to monthly subcutaneous romosozumab.** Like teriparatide, romosozumab is an anabolic agent reserved for severe osteoporosis with repeated fractures despite antiresorptive treatment and is restricted to 12 months because of cardiovascular event concerns. She has avoided new fractures on bisphosphonate therapy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 777–778",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 777–778",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3d57669b82efb4586b2c6cf8",
+    "sourceIndex": 41092,
+    "kind": "practice",
+    "q": "A 72-year-old man with a femoral neck T-score of minus 1.3 attends clinic for routine follow-up. He feels well, walks comfortably, and maintains adequate calcium and vitamin D intake. His standing height is 5 cm shorter than his peak adult height. Which next step is most appropriate?",
+    "o": [
+      "Obtain lateral spinal radiographs",
+      "Start pharmacologic osteoporosis treatment",
+      "Repeat routine bone densitometry",
+      "Order secondary osteoporosis testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Height loss exceeding 4 cm suggests clinically silent vertebral fractures that signify major skeletal fragility and require confirmation with lateral spinal radiography.**\n\n**A. Obtain lateral spinal radiographs.** Most vertebral fractures are clinically silent and may be suggested by significant height loss above 4 cm. Identifying even asymptomatic vertebral fractures is essential because they signify major skeletal fragility and greatly increase subsequent fracture risk, especially in the first year.\n**B. Start pharmacologic osteoporosis treatment.** Osteoporosis treatment thresholds rely on a T-score of minus 2.5 or lower, a fragility fracture, or high 10-year absolute fracture risk. Confirming whether his 5 cm height loss reflects a vertebral fracture should precede initiating pharmacologic therapy.\n**C. Repeat routine bone densitometry.** Deferring evaluation to routine densitometry is suitable for stable mild osteopenia without signs of fragility. Relying solely on bone mineral density misses microarchitectural deterioration and silent vertebral fractures signaled by 5 cm of height loss.\n**D. Order secondary osteoporosis testing.** Evaluation for secondary causes such as male hypogonadism or celiac disease is important once osteoporosis or a fragility fracture is established. With mild osteopenia at minus 1.3, confirming an underlying vertebral fracture comes first.\n\nTrap: Repeating routine bone densitometry is reasonable for uncomplicated mild osteopenia, but his 5 cm height loss exceeds 4 cm and warrants imaging for silent vertebral fractures.\n\nReference · Harrison 22e, Ch. 423, pp. 3291–3292.",
+    "explanationParts": [
+      {
+        "text": "**Height loss exceeding 4 cm suggests clinically silent vertebral fractures that signify major skeletal fragility and require confirmation with lateral spinal radiography.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeating routine bone densitometry is reasonable for uncomplicated mild osteopenia, but his 5 cm height loss exceeds 4 cm and warrants imaging for silent vertebral fractures.\n\nReference · Harrison 22e, Ch. 423, pp. 3291–3292."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obtain lateral spinal radiographs.** Most vertebral fractures are clinically silent and may be suggested by significant height loss above 4 cm. Identifying even asymptomatic vertebral fractures is essential because they signify major skeletal fragility and greatly increase subsequent fracture risk, especially in the first year."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start pharmacologic osteoporosis treatment.** Osteoporosis treatment thresholds rely on a T-score of minus 2.5 or lower, a fragility fracture, or high 10-year absolute fracture risk. Confirming whether his 5 cm height loss reflects a vertebral fracture should precede initiating pharmacologic therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat routine bone densitometry.** Deferring evaluation to routine densitometry is suitable for stable mild osteopenia without signs of fragility. Relying solely on bone mineral density misses microarchitectural deterioration and silent vertebral fractures signaled by 5 cm of height loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order secondary osteoporosis testing.** Evaluation for secondary causes such as male hypogonadism or celiac disease is important once osteoporosis or a fragility fracture is established. With mild osteopenia at minus 1.3, confirming an underlying vertebral fracture comes first."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 423, pp. 3291–3292",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch423",
+    "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 423, pp. 3291–3292",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3fbd3968c28b207216b59736",
+    "sourceIndex": 41093,
+    "kind": "practice",
+    "q": "A 71-year-old man with femoral neck osteopenia (T-score minus 2.0) completes a secondary bone evaluation after pausing calcium supplements for two weeks. Serum calcium, parathyroid hormone, vitamin D, alkaline phosphatase, and testosterone are normal. His 24-hour urine calcium is 360 mg. Which intervention is most appropriate?",
+    "o": [
+      "Continue nutrition and resistance exercise",
+      "Start a gluten-free dietary trial",
+      "Start an oral thiazide diuretic",
+      "Start an oral bisphosphonate regimen"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A 24-hour urine calcium excretion above 300 mg off calcium supplements indicates hypercalciuria, and renal calcium leak in men with low bone mass is treated with a thiazide diuretic.**\n\n**A. Continue nutrition and resistance exercise.** Nutrition and resistance training exercise are the main focus when fracture risk is low and secondary abnormalities are absent. His elevated 24-hour urine calcium of 360 mg identifies a treatable renal calcium leak requiring targeted medication.\n**B. Start a gluten-free dietary trial.** A gluten-free dietary trial helps confirm celiac disease when malabsorption is suspected, typically accompanied by low urine calcium below 50 mg per 24 hours or anemia. His urine calcium excretion is elevated rather than depleted.\n**C. Start an oral thiazide diuretic.** Urine calcium above 300 mg per 24 hours off supplements for at least a week indicates hypercalciuria, most commonly a renal calcium leak in men with low bone mass. Thiazide diuretics lower urine calcium, improve calcium economy and bone mass, and may reduce fracture and kidney stone risk.\n**D. Start an oral bisphosphonate regimen.** Antiresorptive drugs such as bisphosphonates are indicated for osteoporosis, hip or spine fractures, or elevated fracture risk. In osteopenia driven by renal hypercalciuria, thiazide therapy alone can improve bone mass and address the underlying calcium leak.\n\nTrap: Continuing nutrition and resistance exercise is appropriate for uncomplicated osteopenia at low fracture risk, but his 24-hour urine calcium of 360 mg off supplements establishes hypercalciuria.\n\nReference · Harrison 22e, Ch. 423, pp. 3298–3299.",
+    "explanationParts": [
+      {
+        "text": "**A 24-hour urine calcium excretion above 300 mg off calcium supplements indicates hypercalciuria, and renal calcium leak in men with low bone mass is treated with a thiazide diuretic.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing nutrition and resistance exercise is appropriate for uncomplicated osteopenia at low fracture risk, but his 24-hour urine calcium of 360 mg off supplements establishes hypercalciuria.\n\nReference · Harrison 22e, Ch. 423, pp. 3298–3299."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue nutrition and resistance exercise.** Nutrition and resistance training exercise are the main focus when fracture risk is low and secondary abnormalities are absent. His elevated 24-hour urine calcium of 360 mg identifies a treatable renal calcium leak requiring targeted medication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a gluten-free dietary trial.** A gluten-free dietary trial helps confirm celiac disease when malabsorption is suspected, typically accompanied by low urine calcium below 50 mg per 24 hours or anemia. His urine calcium excretion is elevated rather than depleted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start an oral thiazide diuretic.** Urine calcium above 300 mg per 24 hours off supplements for at least a week indicates hypercalciuria, most commonly a renal calcium leak in men with low bone mass. Thiazide diuretics lower urine calcium, improve calcium economy and bone mass, and may reduce fracture and kidney stone risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start an oral bisphosphonate regimen.** Antiresorptive drugs such as bisphosphonates are indicated for osteoporosis, hip or spine fractures, or elevated fracture risk. In osteopenia driven by renal hypercalciuria, thiazide therapy alone can improve bone mass and address the underlying calcium leak."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 423, pp. 3298–3299",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch423",
+    "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 423, pp. 3298–3299",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-51c9a81e9cc84dd3a41d4b2b",
+    "sourceIndex": 41094,
+    "kind": "practice",
+    "q": "בת 85 השוהה במחלקה סיעודית אוכלת בעצמה חלק מארוחותיה הרגילות דרך הפה, ובדיאטה האישית שלה הוחלט לשלב מזון ייעודי כתוספת לארוחות. במדידה העדכנית נמצא מדד מסת גוף של 21.8 קילוגרם למטר רבוע. מהו הסיווג התזונתי המתאים לה?",
+    "o": [
+      "קוד תזונה 1 ומזון ייעודי יחידי",
+      "קוד תזונה 1 ומזון ייעודי להשלמה",
+      "קוד תזונה 2 ומזון ייעודי יחידי",
+      "קוד תזונה 2 ומזון ייעודי להשלמה"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**במחלקה הגריאטרית מדד מסת גוף מתחת ל־23 משויך לקוד תזונה 2, ושילוב מזון ייעודי לצד ארוחות רגילות מוגדר מזון ייעודי להשלמת התזונה.**\n\n**א. קוד תזונה 1 ומזון ייעודי יחידי.** קוד תזונה 1 מיועד למשקל בטווח התקין או מדד מסת גוף בין 23 ל־29.9, ומזון ייעודי יחידי מיועד להזנה מלאה בזונדה, בגסטרוסטום או דרך הפה.\n**ב. קוד תזונה 1 ומזון ייעודי להשלמה.** קוד תזונה 1 נקבע רק כאשר המשקל בטווח התקין או מדד מסת הגוף בין 23 ל־29.9, ואינו תואם מדד של 21.8.\n**ג. קוד תזונה 2 ומזון ייעודי יחידי.** אף שמדד מסת הגוף מתאים לקוד 2, מזון ייעודי יחידי מיועד להזנה מלאה ולא כתוספת לארוחות רגילות.\n**ד. קוד תזונה 2 ומזון ייעודי להשלמה.** קוד תזונה 2 נקבע כאשר המשקל מתחת לערך הנמוך של הטווח או מדד מסת הגוף מתחת ל־23, ומזון ייעודי הניתן כתוספת לארוחות מיועד להשלמת התזונה.\n\nמלכודת: קוד תזונה 1 ומזון ייעודי להשלמה מפתה משום שמדד מסת גוף של 21.8 נראה תקין בקרב צעירים, אך במפתח התזונה הגריאטרי ערך מתחת ל־23 משויך לקוד תזונה 2.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 8.",
+    "explanationParts": [
+      {
+        "text": "**במחלקה הגריאטרית מדד מסת גוף מתחת ל־23 משויך לקוד תזונה 2, ושילוב מזון ייעודי לצד ארוחות רגילות מוגדר מזון ייעודי להשלמת התזונה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: קוד תזונה 1 ומזון ייעודי להשלמה מפתה משום שמדד מסת גוף של 21.8 נראה תקין בקרב צעירים, אך במפתח התזונה הגריאטרי ערך מתחת ל־23 משויך לקוד תזונה 2.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 8."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". קוד תזונה 1 ומזון ייעודי יחידי.** קוד תזונה 1 מיועד למשקל בטווח התקין או מדד מסת גוף בין 23 ל־29.9, ומזון ייעודי יחידי מיועד להזנה מלאה בזונדה, בגסטרוסטום או דרך הפה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". קוד תזונה 1 ומזון ייעודי להשלמה.** קוד תזונה 1 נקבע רק כאשר המשקל בטווח התקין או מדד מסת הגוף בין 23 ל־29.9, ואינו תואם מדד של 21.8."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". קוד תזונה 2 ומזון ייעודי יחידי.** אף שמדד מסת הגוף מתאים לקוד 2, מזון ייעודי יחידי מיועד להזנה מלאה ולא כתוספת לארוחות רגילות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". קוד תזונה 2 ומזון ייעודי להשלמה.** קוד תזונה 2 נקבע כאשר המשקל מתחת לערך הנמוך של הטווח או מדד מסת הגוף מתחת ל־23, ומזון ייעודי הניתן כתוספת לארוחות מיועד להשלמת התזונה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 8",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 8",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-60a89df9431ed336c8208b8e",
+    "sourceIndex": 41097,
+    "kind": "practice",
+    "q": "A 74-year-old man with severe malabsorption after extensive small-bowel resection cannot meet his energy and protein needs enterally. He is clinically stable and preparing for long-term total parenteral nutrition at home. Which intravenous access route is preferred?",
+    "o": [
+      "Peripheral intravenous catheter",
+      "Peripherally inserted central catheter",
+      "Tunneled central venous catheter",
+      "Internal jugular venous catheter"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Tunneled central venous catheters are preferred over peripherally inserted central catheters for long-term home total parenteral nutrition because they carry lower infection rates.**\n\n**A. Peripheral intravenous catheter.** Peripheral veins tolerate only solutions containing below 10% dextrose and lower amino acid concentrations, so peripheral parenteral nutrition usually cannot meet full nutritional requirements.\n**B. Peripherally inserted central catheter.** A peripherally inserted central catheter is preferred for hospital total parenteral nutrition because it lowers placement complications compared with subclavian or internal jugular lines. For long-term home therapy, a tunneled catheter has lower infection rates.\n**C. Tunneled central venous catheter.** Tunneled central venous catheters are generally preferred over peripherally inserted central catheters for long-term total parenteral nutrition, such as home therapy, owing to lower infection rates.\n**D. Internal jugular venous catheter.** Nontunneled internal jugular catheters carry higher central placement complication risks, including pneumothorax, arterial puncture, and hemorrhage, as well as higher infection risk for long-term use.\n\nTrap: Choosing a peripherally inserted central catheter is tempting because it is preferred for hospital total parenteral nutrition, but this patient is transitioning to long-term home therapy.\n\nReference · Hazzard 8e, Ch. 30, pp. 432–433.",
+    "explanationParts": [
+      {
+        "text": "**Tunneled central venous catheters are preferred over peripherally inserted central catheters for long-term home total parenteral nutrition because they carry lower infection rates.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Choosing a peripherally inserted central catheter is tempting because it is preferred for hospital total parenteral nutrition, but this patient is transitioning to long-term home therapy.\n\nReference · Hazzard 8e, Ch. 30, pp. 432–433."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Peripheral intravenous catheter.** Peripheral veins tolerate only solutions containing below 10% dextrose and lower amino acid concentrations, so peripheral parenteral nutrition usually cannot meet full nutritional requirements."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Peripherally inserted central catheter.** A peripherally inserted central catheter is preferred for hospital total parenteral nutrition because it lowers placement complications compared with subclavian or internal jugular lines. For long-term home therapy, a tunneled catheter has lower infection rates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tunneled central venous catheter.** Tunneled central venous catheters are generally preferred over peripherally inserted central catheters for long-term total parenteral nutrition, such as home therapy, owing to lower infection rates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Internal jugular venous catheter.** Nontunneled internal jugular catheters carry higher central placement complication risks, including pneumothorax, arterial puncture, and hemorrhage, as well as higher infection risk for long-term use."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 432–433",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 432–433",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-61fafcc6f9248e2ea5117703",
+    "sourceIndex": 41098,
+    "kind": "practice",
+    "q": "בת 78 סיימה טיפול חריף בדלקת במוח, ומצבה הרפואי יציב. הליכתה וכוח שריריה שבו לבסיסם, והיא מסכימה לכל טיפול שיומלץ. בבדיקה לקראת שחרור נמצאה פגיעה קוגניטיבית חדשה המקשה על תפקודה. מהי ההחלטה המתאימה לגבי המשך הטיפול?",
+    "o": [
+      "הפניה לשיקום נוירולוגי באחריות הקופה",
+      "שחרור למעקב מרפאתי אצל רופא המשפחה",
+      "הפניה לשיקום אורתופדי במסגרת הקהילה",
+      "המתנה לקבלת הסכמה מדעת לפני שיקום"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מחלה מוחית כגון דלקת במוח הגורמת לפגיעה תפקודית או קוגניטיבית היא התוויה לשיקום נוירולוגי, והאחריות למתן השיקום חלה על קופת החולים.**\n\n**א. הפניה לשיקום נוירולוגי באחריות הקופה.** שיקום נוירולוגי מותווה לאחר פגיעות ומחלות במוח לרבות דלקת במוח הגורמות לפגיעה תפקודית או קוגניטיבית. האחריות למתן השיקום חלה על הגורם המבטח שהוא קופת החולים.\n**ב. שחרור למעקב מרפאתי אצל רופא המשפחה.** מעקב שגרתי מתאים כאשר התפקוד הגופני והקוגניטיבי שב במלואו לבסיסו. פגיעה קוגניטיבית חדשה לאחר דלקת במוח מצדיקה טיפול שיקומי ולא הסתפקות במעקב.\n**ג. הפניה לשיקום אורתופדי במסגרת הקהילה.** שיקום אורתופדי מיועד לירידה בניידות ובעצמאות לאחר שברים, הפרעות מפרקים או ניתוחים אלקטיביים בגפיים התחתונות. למטופלת פגיעה קוגניטיבית לאחר מחלה מוחית ולא ליקוי אורתופדי.\n**ד. המתנה לקבלת הסכמה מדעת לפני שיקום.** הטיפול השיקומי יינתן בפועל לאחר קבלת הסכמה מדעת של המטופלת או נציגיה. המטופלת כבר הביעה את הסכמתה לטיפול המומלץ, ולכן ניתן לקדם את ההפניה.\n\nמלכודת: שחרור למעקב מרפאתי אצל רופא המשפחה מפתה משום שהליכתה וכוח שריריה שבו לבסיסם, אך דלקת במוח הגורמת לפגיעה קוגניטיבית מהווה התוויה לשיקום נוירולוגי באחריות קופת החולים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**מחלה מוחית כגון דלקת במוח הגורמת לפגיעה תפקודית או קוגניטיבית היא התוויה לשיקום נוירולוגי, והאחריות למתן השיקום חלה על קופת החולים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: שחרור למעקב מרפאתי אצל רופא המשפחה מפתה משום שהליכתה וכוח שריריה שבו לבסיסם, אך דלקת במוח הגורמת לפגיעה קוגניטיבית מהווה התוויה לשיקום נוירולוגי באחריות קופת החולים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפניה לשיקום נוירולוגי באחריות הקופה.** שיקום נוירולוגי מותווה לאחר פגיעות ומחלות במוח לרבות דלקת במוח הגורמות לפגיעה תפקודית או קוגניטיבית. האחריות למתן השיקום חלה על הגורם המבטח שהוא קופת החולים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". שחרור למעקב מרפאתי אצל רופא המשפחה.** מעקב שגרתי מתאים כאשר התפקוד הגופני והקוגניטיבי שב במלואו לבסיסו. פגיעה קוגניטיבית חדשה לאחר דלקת במוח מצדיקה טיפול שיקומי ולא הסתפקות במעקב."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הפניה לשיקום אורתופדי במסגרת הקהילה.** שיקום אורתופדי מיועד לירידה בניידות ובעצמאות לאחר שברים, הפרעות מפרקים או ניתוחים אלקטיביים בגפיים התחתונות. למטופלת פגיעה קוגניטיבית לאחר מחלה מוחית ולא ליקוי אורתופדי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". המתנה לקבלת הסכמה מדעת לפני שיקום.** הטיפול השיקומי יינתן בפועל לאחר קבלת הסכמה מדעת של המטופלת או נציגיה. המטופלת כבר הביעה את הסכמתה לטיפול המומלץ, ולכן ניתן לקדם את ההפניה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 2–3",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-66404ee9a5d016b3e2732bf6",
+    "sourceIndex": 41099,
+    "kind": "practice",
+    "q": "A 78-year-old woman reports increasing effort when climbing stairs and rising from chairs. A recent body-composition scan showed low skeletal muscle mass. To confirm functional impairment and best predict her risk of physical disability, which next step is most appropriate?",
+    "o": [
+      "Repeat skeletal muscle mass testing",
+      "Provide nutritional support therapy",
+      "Measure usual walking gait speed",
+      "Begin resistance exercise training"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Functional measures—muscle strength and physical performance, especially gait speed—strongly predict physical disability and relevant clinical outcomes, whereas skeletal muscle mass estimations alone are poor predictors.**\n\n**A. Repeat skeletal muscle mass testing.** Muscle mass measures or estimations with available methods are poor predictors of clinical outcomes including physical disability, and low muscle mass is already documented.\n**B. Provide nutritional support therapy.** Nutrition may play a supportive role in managing sarcopenia, but it does not quantify her functional impairment or disability risk.\n**C. Measure usual walking gait speed.** Functional measures, specifically muscle strength and physical performance such as gait speed, are confirmed good predictors of physical disability and adverse outcomes in sarcopenia.\n**D. Begin resistance exercise training.** Resistance exercise is required to treat confirmed sarcopenia, but evaluating functional performance first establishes her disability risk and completes the diagnostic assessment.\n\nTrap: Repeating skeletal muscle mass testing is tempting after a low body-composition scan, but muscle mass estimates poorly predict physical disability compared with functional measures.\n\nReference · Hazzard 8e, Ch. 49, pp. 729–730.",
+    "explanationParts": [
+      {
+        "text": "**Functional measures—muscle strength and physical performance, especially gait speed—strongly predict physical disability and relevant clinical outcomes, whereas skeletal muscle mass estimations alone are poor predictors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeating skeletal muscle mass testing is tempting after a low body-composition scan, but muscle mass estimates poorly predict physical disability compared with functional measures.\n\nReference · Hazzard 8e, Ch. 49, pp. 729–730."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat skeletal muscle mass testing.** Muscle mass measures or estimations with available methods are poor predictors of clinical outcomes including physical disability, and low muscle mass is already documented."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Provide nutritional support therapy.** Nutrition may play a supportive role in managing sarcopenia, but it does not quantify her functional impairment or disability risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure usual walking gait speed.** Functional measures, specifically muscle strength and physical performance such as gait speed, are confirmed good predictors of physical disability and adverse outcomes in sarcopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin resistance exercise training.** Resistance exercise is required to treat confirmed sarcopenia, but evaluating functional performance first establishes her disability risk and completes the diagnostic assessment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, pp. 729–730",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, pp. 729–730",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6acde459adab129140fef2e9",
+    "sourceIndex": 41100,
+    "kind": "practice",
+    "q": "רופאת מחלקה בבית חולים גריאטרי מתבקשת לסווג ממצא שעלה לגבי מטופל בן 86 במחלקה הסיעודית. המטופל צלול חלקית ובדיקתו הגופנית תקינה. בבירור עלה כי עובד משך כספים מחשבונו והשתמש ברכושו בלא קבלת רשות. באיזו קטגוריה מקצועית יש לסווג את המקרה?",
+    "o": [
+      "התעמרות והתעללות במטופל",
+      "אירוע חריג של תאונה או נפילה",
+      "הגבלה פיסית כחלק מטיפול רפואי",
+      "ליקוי עבודה לדיון בבקרה מצומצמת"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**שימוש בכספו או ברכושו של מטופל בלא רשות מוגדר כהתעמרות כלכלית ונכלל במסגרת התעמרות והתעללות במטופל גם בהיעדר פגיעה גופנית.**\n\n**א. התעמרות והתעללות במטופל.** קטגוריה זו כוללת פגיעה בשלומו הגופני או הנפשי של המטופל בשימוש בכוח, גרימת סבל נפשי או הזנחה, וכן התעמרות כלכלית בשימוש בכספו או ברכושו של המטופל בלא רשות.\n**ב. אירוע חריג של תאונה או נפילה.** קטגוריה זו מתייחסת לאירוע, תקלה או תקרית שגרמו או שעלולים לגרום לפציעה או לנזק למטופל.\n**ג. הגבלה פיסית כחלק מטיפול רפואי.** מהלך זה נועד להגן על המטופל מפני גרימת נזק לעצמו ומתקבל לאחר שמוצו אפשרויות אחרות.\n**ד. ליקוי עבודה לדיון בבקרה מצומצמת.** פיקוח במסגרת בקרה מצומצמת נערך בידי לשכות הבריאות והאגף לגריאטריה, לרבות דיון עם הנהלת המוסד, בעקבות ממצאי בקרה שאותרו בהם תחומים או ליקויים לשיפור.\n\nמלכודת: ליקוי עבודה לדיון בבקרה מצומצמת מפתה מאחר שהבדיקה הגופנית של המטופל תקינה, אך משיכת כספים ושימוש ברכושו בלא רשות מהווים התעמרות כלכלית המסווגת כהתעמרות והתעללות.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 7.",
+    "explanationParts": [
+      {
+        "text": "**שימוש בכספו או ברכושו של מטופל בלא רשות מוגדר כהתעמרות כלכלית ונכלל במסגרת התעמרות והתעללות במטופל גם בהיעדר פגיעה גופנית.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: ליקוי עבודה לדיון בבקרה מצומצמת מפתה מאחר שהבדיקה הגופנית של המטופל תקינה, אך משיכת כספים ושימוש ברכושו בלא רשות מהווים התעמרות כלכלית המסווגת כהתעמרות והתעללות.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 7."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". התעמרות והתעללות במטופל.** קטגוריה זו כוללת פגיעה בשלומו הגופני או הנפשי של המטופל בשימוש בכוח, גרימת סבל נפשי או הזנחה, וכן התעמרות כלכלית בשימוש בכספו או ברכושו של המטופל בלא רשות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". אירוע חריג של תאונה או נפילה.** קטגוריה זו מתייחסת לאירוע, תקלה או תקרית שגרמו או שעלולים לגרום לפציעה או לנזק למטופל."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הגבלה פיסית כחלק מטיפול רפואי.** מהלך זה נועד להגן על המטופל מפני גרימת נזק לעצמו ומתקבל לאחר שמוצו אפשרויות אחרות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". ליקוי עבודה לדיון בבקרה מצומצמת.** פיקוח במסגרת בקרה מצומצמת נערך בידי לשכות הבריאות והאגף לגריאטריה, לרבות דיון עם הנהלת המוסד, בעקבות ממצאי בקרה שאותרו בהם תחומים או ליקויים לשיפור."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 7",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 7",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6bea1c707c30ab0082c1d807",
+    "sourceIndex": 41101,
+    "kind": "practice",
+    "q": "בן 82, אלמן, אושר בלשכת הבריאות לאשפוז סיעודי בסיוע משרד הבריאות. לקראת קביעת גובה ההשתתפות העצמית מדווחת משפחתו על דירה בבעלותו העומדת ריקה מאז אושפז. כיצד יסווג רכיב זה במבחן הזכאות?",
+    "o": [
+      "נכלל בנכסים הכספיים הניתנים למימוש",
+      "מוחרג מחישוב ההכנסות השוטפות",
+      "נכלל בהכנסות השוטפות כשווי שכירות",
+      "מושאר למטופל במסגרת דמי כיס"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**הכנסה מנכס מקרקעין של המטופל נכללת בהכנסותיו השוטפות לפי דמי שכירות או שווי דמי שכירות העשויים להתקבל, גם כאשר הנכס אינו מושכר.**\n\n**א. נכלל בנכסים הכספיים הניתנים למימוש.** נכסים כספיים כוללים כספים השייכים לאדם הניתנים למימוש כגון חסכונות, קופות גמל, פיקדונות ותגמולי ביטוח חד־פעמיים. דירה בבעלות המטופל היא נכס מקרקעין ולא נכס כספי.\n**ב. מוחרג מחישוב ההכנסות השוטפות.** תגמולי ביטוח סיעודי ומרכיבים המפורטים במפורש מוחרגים מן ההכנסות השוטפות. נכס מקרקעין בבעלות המטופל אינו מוחרג גם כשהוא עומד ריק.\n**ג. נכלל בהכנסות השוטפות כשווי שכירות.** הכנסה מנכס מקרקעין נכללת בהגדרת ההכנסות השוטפות. היא כוללת דמי שכירות או שווי דמי שכירות העשויים להתקבל, בין שהנכס מושכר ובין שאינו מושכר.\n**ד. מושאר למטופל במסגרת דמי כיס.** דמי כיס הם הסכום הנותר למטופל מתוך קצבה המשולמת לו לפי חוק הביטוח הלאומי או לפי קביעת ועדת ערר. דירת מגורים בבעלות המטופל אינה מוגדרת כדמי כיס.\n\nמלכודת: מוחרג מחישוב ההכנסות השוטפות מפתה משום שהדירה עומדת ריקה ואינה מניבה תשלום בפועל, אך הכנסה מנכס מקרקעין כוללת גם שווי דמי שכירות העשויים להתקבל ממנו אף שאינו מושכר.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 4.",
+    "explanationParts": [
+      {
+        "text": "**הכנסה מנכס מקרקעין של המטופל נכללת בהכנסותיו השוטפות לפי דמי שכירות או שווי דמי שכירות העשויים להתקבל, גם כאשר הנכס אינו מושכר.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מוחרג מחישוב ההכנסות השוטפות מפתה משום שהדירה עומדת ריקה ואינה מניבה תשלום בפועל, אך הכנסה מנכס מקרקעין כוללת גם שווי דמי שכירות העשויים להתקבל ממנו אף שאינו מושכר.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". נכלל בנכסים הכספיים הניתנים למימוש.** נכסים כספיים כוללים כספים השייכים לאדם הניתנים למימוש כגון חסכונות, קופות גמל, פיקדונות ותגמולי ביטוח חד־פעמיים. דירה בבעלות המטופל היא נכס מקרקעין ולא נכס כספי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מוחרג מחישוב ההכנסות השוטפות.** תגמולי ביטוח סיעודי ומרכיבים המפורטים במפורש מוחרגים מן ההכנסות השוטפות. נכס מקרקעין בבעלות המטופל אינו מוחרג גם כשהוא עומד ריק."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". נכלל בהכנסות השוטפות כשווי שכירות.** הכנסה מנכס מקרקעין נכללת בהגדרת ההכנסות השוטפות. היא כוללת דמי שכירות או שווי דמי שכירות העשויים להתקבל, בין שהנכס מושכר ובין שאינו מושכר."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מושאר למטופל במסגרת דמי כיס.** דמי כיס הם הסכום הנותר למטופל מתוך קצבה המשולמת לו לפי חוק הביטוח הלאומי או לפי קביעת ועדת ערר. דירת מגורים בבעלות המטופל אינה מוגדרת כדמי כיס."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6e7c3a2df20fa0241706cd18",
+    "sourceIndex": 41102,
+    "kind": "practice",
+    "q": "בן 78 מאושפז במחלקה פנימית לאחר שבץ. הגריאטר היועץ מטעם בית החולים קבע את מעמדו ותיעד את המלצתו, אך נציג הקופה חולק על הקביעה. המעמד שקבע בית החולים הוא מטופל שיקומי. מהו הצעד המתאים ליישוב אי־ההסכמה?",
+    "o": [
+      "העברת נתוני המטופל להכרעת הגריאטר המחוזי",
+      "העברת הבקשה ללשכת הבריאות להנפקת קוד",
+      "פנייה לחוות דעת נוספת של מומחה מוסכם",
+      "שחרור המטופל לביתו עם תיעוד במכתב השחרור"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**בחילוקי דעות על מעמד שיקומי בין בית החולים לבין נציג הקופה פונים להערכה שיקומית אשפוזית או לחוות דעת נוספת של מומחה מוסכם, ולא לגריאטר המחוזי.**\n\n**א. העברת נתוני המטופל להכרעת הגריאטר המחוזי.** מסלול זה מיועד לחילוקי דעות בין נציג הגורם המבטח לבין קביעת בית החולים על מצבו התפקודי של המטופל, למעט חולה שיקומי.\n**ב. העברת הבקשה ללשכת הבריאות להנפקת קוד.** פנייה ללשכת הבריאות המחוזית או הנפתית מתבצעת כאשר הגריאטר קבע כי המטופל סיעודי או תשוש נפש והשירות הסוציאלי קבע שאינו יכול לחזור לקהילה.\n**ג. פנייה לחוות דעת נוספת של מומחה מוסכם.** בחילוקי דעות לגבי חולה שיקומי ניתן להפנות להערכה שיקומית אשפוזית או לפנות לחוות דעת נוספת של רופא מומחה בגריאטריה או בשיקום המקובל ומוסכם על דעת הגורם המבטח, תוך תיעוד אי־ההסכמה ברשומה.\n**ד. שחרור המטופל לביתו עם תיעוד במכתב השחרור.** אף שחוות דעת היועץ נרשמת במכתב השחרור, מטופל הנזקק למסגרת אשפוז המשכית מצריך הפניה לגורם המבטח ויישוב המחלוקת על מסגרת ההמשך.\n\nמלכודת: העברת נתוני המטופל להכרעת הגריאטר המחוזי מפתה כמסלול ההכרעה המקובל במחלוקות עם הקופה, אך קביעת מעמד שיקומי מוחרגת במפורש ממסלול זה ומטופלת בהערכה שיקומית אשפוזית או בחוות דעת מומחה מוסכם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3.",
+    "explanationParts": [
+      {
+        "text": "**בחילוקי דעות על מעמד שיקומי בין בית החולים לבין נציג הקופה פונים להערכה שיקומית אשפוזית או לחוות דעת נוספת של מומחה מוסכם, ולא לגריאטר המחוזי.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: העברת נתוני המטופל להכרעת הגריאטר המחוזי מפתה כמסלול ההכרעה המקובל במחלוקות עם הקופה, אך קביעת מעמד שיקומי מוחרגת במפורש ממסלול זה ומטופלת בהערכה שיקומית אשפוזית או בחוות דעת מומחה מוסכם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". העברת נתוני המטופל להכרעת הגריאטר המחוזי.** מסלול זה מיועד לחילוקי דעות בין נציג הגורם המבטח לבין קביעת בית החולים על מצבו התפקודי של המטופל, למעט חולה שיקומי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". העברת הבקשה ללשכת הבריאות להנפקת קוד.** פנייה ללשכת הבריאות המחוזית או הנפתית מתבצעת כאשר הגריאטר קבע כי המטופל סיעודי או תשוש נפש והשירות הסוציאלי קבע שאינו יכול לחזור לקהילה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". פנייה לחוות דעת נוספת של מומחה מוסכם.** בחילוקי דעות לגבי חולה שיקומי ניתן להפנות להערכה שיקומית אשפוזית או לפנות לחוות דעת נוספת של רופא מומחה בגריאטריה או בשיקום המקובל ומוסכם על דעת הגורם המבטח, תוך תיעוד אי־ההסכמה ברשומה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". שחרור המטופל לביתו עם תיעוד במכתב השחרור.** אף שחוות דעת היועץ נרשמת במכתב השחרור, מטופל הנזקק למסגרת אשפוז המשכית מצריך הפניה לגורם המבטח ויישוב המחלוקת על מסגרת ההמשך."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-79385fbd8a270db9ae5c88ef",
+    "sourceIndex": 41103,
+    "kind": "practice",
+    "q": "A 76-year-old woman with two prior vertebral compression fractures and a femoral neck T-score of minus 3.2 has chronic gastroesophageal reflux. Her renal function and serum calcium are normal. She received pelvic radiation therapy ten years ago. Which pharmacologic agent is most appropriate to initiate?",
+    "o": [
+      "Yearly intravenous zoledronic acid",
+      "Daily subcutaneous teriparatide injections",
+      "Monthly oral ibandronate tablets",
+      "Daily oral bazedoxifene tablets"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prior radiation therapy precludes teriparatide because of osteosarcoma risk, making yearly intravenous zoledronic acid the best option for broad fracture protection while bypassing esophageal reflux.**\n\n**A. Yearly intravenous zoledronic acid.** Given yearly for 3 years in women with osteoporosis or vertebral fractures, intravenous zoledronic acid reduces vertebral fractures by 70%, hip fractures by 41%, and nonvertebral fractures by 25%. It also avoids oral bisphosphonate gastrointestinal irritation and remains safe after pelvic radiation.\n**B. Daily subcutaneous teriparatide injections.** Although teriparatide reduces vertebral fractures by 65% and nonvertebral fractures by 53% after 18 months, it should be avoided in patients with previous radiation therapy because of osteosarcoma concerns. Her history of pelvic radiation makes this agent inappropriate.\n**C. Monthly oral ibandronate tablets.** Oral ibandronate reduces vertebral fractures by approximately 50% over 3 years without demonstrated hip or nonvertebral fracture reduction. Oral bisphosphonates also commonly cause gastrointestinal adverse effects that are undesirable in chronic reflux.\n**D. Daily oral bazedoxifene tablets.** Bazedoxifene reduces vertebral fracture incidence by approximately 30% at 3 years and carries risks of deep vein thrombosis and gastrointestinal complaints. It offers weaker antifracture efficacy than parenteral antiresorptive therapy in severe osteoporosis.\n\nTrap: Daily subcutaneous teriparatide injections are an attractive anabolic choice for severe osteoporosis with multiple vertebral fractures, but her history of pelvic radiation therapy precludes this agent.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–775.",
+    "explanationParts": [
+      {
+        "text": "**Prior radiation therapy precludes teriparatide because of osteosarcoma risk, making yearly intravenous zoledronic acid the best option for broad fracture protection while bypassing esophageal reflux.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily subcutaneous teriparatide injections are an attractive anabolic choice for severe osteoporosis with multiple vertebral fractures, but her history of pelvic radiation therapy precludes this agent.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–775."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Yearly intravenous zoledronic acid.** Given yearly for 3 years in women with osteoporosis or vertebral fractures, intravenous zoledronic acid reduces vertebral fractures by 70%, hip fractures by 41%, and nonvertebral fractures by 25%. It also avoids oral bisphosphonate gastrointestinal irritation and remains safe after pelvic radiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Daily subcutaneous teriparatide injections.** Although teriparatide reduces vertebral fractures by 65% and nonvertebral fractures by 53% after 18 months, it should be avoided in patients with previous radiation therapy because of osteosarcoma concerns. Her history of pelvic radiation makes this agent inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Monthly oral ibandronate tablets.** Oral ibandronate reduces vertebral fractures by approximately 50% over 3 years without demonstrated hip or nonvertebral fracture reduction. Oral bisphosphonates also commonly cause gastrointestinal adverse effects that are undesirable in chronic reflux."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily oral bazedoxifene tablets.** Bazedoxifene reduces vertebral fracture incidence by approximately 30% at 3 years and carries risks of deep vein thrombosis and gastrointestinal complaints. It offers weaker antifracture efficacy than parenteral antiresorptive therapy in severe osteoporosis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 774–775",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 774–775",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-87253b9dc39f1eded533bd93",
+    "sourceIndex": 41104,
+    "kind": "practice",
+    "q": "בן 81 מוערך לקראת שחרור מבית חולים כללי לקביעת מעמד תפקודי. הוא צלול, יציב ומתנייד בכיסא גלגלים עם עזרה במעברים וברחצה. עד לפני שבועיים תפקד עצמאית, וכעת הוא לאחר ניתוח שבר בירך עם איסור דריכה זמני. איזו הגדרה תפקודית מתאימה לו?",
+    "o": [
+      "מטופל שיקומי",
+      "מטופל סיעודי",
+      "מטופל סיעודי מורכב",
+      "מטופל תשוש"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל לאחר שבר אורתופדי הזקוק לטיפול לחזרה מלאה או חלקית לתפקוד מוגדר שיקומי גם בעת איסור דריכה.**\n\n**א. מטופל שיקומי.** הגדרה זו כוללת מטופלים הזקוקים לטיפול שיקומי לחזרה מלאה או חלקית לתפקוד בעקבות שברים ובעיות אורתופדיות אחרות, לרבות חולים עם איסור דריכה.\n**ב. מטופל סיעודי.** מעמד זה מיועד למי שמצב בריאותו ותפקודו ירודים כתוצאה ממחלה כרונית או מליקוי קבוע עם צורך במעקב רפואי מיומן לתקופה ממושכת לצד ריתוק, אי־שליטה בסוגרים או קושי בהליכה.\n**ג. מטופל סיעודי מורכב.** הגדרה זו חלה על חולה סיעודי או תשוש נפש באופן קבוע הנזקק בנוסף לטיפול ולהשגחה בידי צוות בעל מיומנויות מקצועיות גבוהות כגון פצעי לחץ בדרגה 3 או 4, עירוי ממושך או דיאליזה.\n**ד. מטופל תשוש.** הגדרה זו מתייחסת לאדם אשר מפאת תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום.\n\nמלכודת: מטופל סיעודי מפתה בשל ההתניידות הנוכחית בכיסא גלגלים ואיסור הדריכה, אך מדובר בירידה חדה לאחר שבר בירך במי שתפקד עצמאית עד לפני שבועיים ולכן איסור הדריכה אינו שולל הגדרה שיקומית.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**מטופל לאחר שבר אורתופדי הזקוק לטיפול לחזרה מלאה או חלקית לתפקוד מוגדר שיקומי גם בעת איסור דריכה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מטופל סיעודי מפתה בשל ההתניידות הנוכחית בכיסא גלגלים ואיסור הדריכה, אך מדובר בירידה חדה לאחר שבר בירך במי שתפקד עצמאית עד לפני שבועיים ולכן איסור הדריכה אינו שולל הגדרה שיקומית.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". מטופל שיקומי.** הגדרה זו כוללת מטופלים הזקוקים לטיפול שיקומי לחזרה מלאה או חלקית לתפקוד בעקבות שברים ובעיות אורתופדיות אחרות, לרבות חולים עם איסור דריכה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מטופל סיעודי.** מעמד זה מיועד למי שמצב בריאותו ותפקודו ירודים כתוצאה ממחלה כרונית או מליקוי קבוע עם צורך במעקב רפואי מיומן לתקופה ממושכת לצד ריתוק, אי־שליטה בסוגרים או קושי בהליכה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מטופל סיעודי מורכב.** הגדרה זו חלה על חולה סיעודי או תשוש נפש באופן קבוע הנזקק בנוסף לטיפול ולהשגחה בידי צוות בעל מיומנויות מקצועיות גבוהות כגון פצעי לחץ בדרגה 3 או 4, עירוי ממושך או דיאליזה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מטופל תשוש.** הגדרה זו מתייחסת לאדם אשר מפאת תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8730c73c10a2ffac70674725",
+    "sourceIndex": 41105,
+    "kind": "practice",
+    "q": "בת 84 לאחר ניתוח לשבר בצוואר הירך מועמדת לשחרור מבית חולים כללי, ומצבה הרפואי יציב. גריאטר בית החולים המליץ על שיקום באשפוז שלושה ימי עבודה לפני השחרור. גריאטר הקופה סבור שהמסגרת האשפוזית אינה מתאימה למרות זכאותה לשיקום. מהי הפעולה הנדרשת מצד נציג הקופה?",
+    "o": [
+      "לבחון את ההמלצה ולאשרה תוך שני ימי עבודה",
+      "לתעד נימוק מפורט ולפרט תכנית שיקום חלופית",
+      "לעדכן על פנייה לנציבת הקבילות ולבית הדין",
+      "לדחות את השיקום ולהעריך מחדש לאחר התייצבות"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**כל סטייה של נציג הגורם המבטח מהמלצת בית החולים לשיקום מחייבת נימוק מפורט ומתועד בצד פירוט תכנית שיקום אלטרנטיבית.**\n\n**א. לבחון את ההמלצה ולאשרה תוך שני ימי עבודה.** נציג הקופה המומחה בגריאטריה או בשיקום אכן נדרש לתת מענה מיידי ולא יאוחר משני ימי עבודה. כאן הנציג אינו מאשר את המתווה שהומלץ אלא סוטה ממנו.\n**ב. לתעד נימוק מפורט ולפרט תכנית שיקום חלופית.** כאשר נציג הגורם המבטח סוטה מהמלצת בית החולים, עליו לתעד נימוק מפורט ולהציג תכנית אלטרנטיבית מפורטת.\n**ג. לעדכן על פנייה לנציבת הקבילות ולבית הדין.** חובת עדכון המשפחה על גופי מיצוי זכויות, נציבת קבילות הציבור ובית הדין לעבודה חלה כאשר הקופה אינה נותנת המלצה או הפניה לשיקום כלל. במקרה זה הנציג מכיר בזכאותה לשיקום אך מבקש מסגרת שונה.\n**ד. לדחות את השיקום ולהעריך מחדש לאחר התייצבות.** דחיית שיקום והערכה מחודשת נדרשות כאשר קיימות בעיות חריפות חמורות המונעות מאמצים שיקומיים כגון זיהום אקוטי, דליריום או קריש ורידי עמוק. מצבה הרפואי של המטופלת יציב.\n\nמלכודת: לעדכן על פנייה לנציבת הקבילות ולבית הדין מפתה בשל המחלוקת מול המלצת בית החולים, אך חובה זו חלה כאשר הקופה אינה נותנת הפניה לשיקום ואילו בעת סטייה מההמלצה נדרש נימוק מתועד ותכנית שיקום חלופית.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 4–5.",
+    "explanationParts": [
+      {
+        "text": "**כל סטייה של נציג הגורם המבטח מהמלצת בית החולים לשיקום מחייבת נימוק מפורט ומתועד בצד פירוט תכנית שיקום אלטרנטיבית.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: לעדכן על פנייה לנציבת הקבילות ולבית הדין מפתה בשל המחלוקת מול המלצת בית החולים, אך חובה זו חלה כאשר הקופה אינה נותנת הפניה לשיקום ואילו בעת סטייה מההמלצה נדרש נימוק מתועד ותכנית שיקום חלופית.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 4–5."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". לבחון את ההמלצה ולאשרה תוך שני ימי עבודה.** נציג הקופה המומחה בגריאטריה או בשיקום אכן נדרש לתת מענה מיידי ולא יאוחר משני ימי עבודה. כאן הנציג אינו מאשר את המתווה שהומלץ אלא סוטה ממנו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". לתעד נימוק מפורט ולפרט תכנית שיקום חלופית.** כאשר נציג הגורם המבטח סוטה מהמלצת בית החולים, עליו לתעד נימוק מפורט ולהציג תכנית אלטרנטיבית מפורטת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". לעדכן על פנייה לנציבת הקבילות ולבית הדין.** חובת עדכון המשפחה על גופי מיצוי זכויות, נציבת קבילות הציבור ובית הדין לעבודה חלה כאשר הקופה אינה נותנת המלצה או הפניה לשיקום כלל. במקרה זה הנציג מכיר בזכאותה לשיקום אך מבקש מסגרת שונה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לדחות את השיקום ולהעריך מחדש לאחר התייצבות.** דחיית שיקום והערכה מחודשת נדרשות כאשר קיימות בעיות חריפות חמורות המונעות מאמצים שיקומיים כגון זיהום אקוטי, דליריום או קריש ורידי עמוק. מצבה הרפואי של המטופלת יציב."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 4–5",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 4–5",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8d1a7850573270b81b628a40",
+    "sourceIndex": 41107,
+    "kind": "practice",
+    "q": "בן 85 מאושפז במחלקה פנימית לאחר הידרדרות תפקודית קבועה, ונקבע בשירות הסוציאלי כי יופנה למחלקה סיעודית. המשפחה בוחרת להסדיר את האשפוז באמצעות חלופה מימונית פרטית מלאה. מי הגורם המוסמך לקבוע את מעמדו התפקודי?",
+    "o": [
+      "גריאטר מחוזי מטעם משרד הבריאות",
+      "נציג מוסמך מטעם הקופה המבטחת",
+      "מומחה בשיקום מטעם בית החולים",
+      "מומחה בגריאטריה מטעם בית החולים"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**קביעת מעמד סיעודי או תשוש נפש שאינה לצורך זכאות רפואית לקבלת קוד ממשרד הבריאות מצויה בסמכות מומחה בגריאטריה בבית החולים.**\n\n**א. גריאטר מחוזי מטעם משרד הבריאות.** סמכותו של הגריאטר המחוזי נדרשת לקביעת מעמד סיעודי או תשוש נפש לצורך קביעת זכאות רפואית לקוד של משרד הבריאות.\n**ב. נציג מוסמך מטעם הקופה המבטחת.** הגורם המבטח מפנה את המטופל למסגרת אשפוז שרישיונה מתאים להגדרה לאחר קביעת המצב בידי הרופא המומחה, ואינו הגורם המגדיר את המעמד בבית החולים.\n**ג. מומחה בשיקום מטעם בית החולים.** מומחה בשיקום מוסמך להגדיר מצב תפקודי שיקומי, לצד מומחה בגריאטריה, ולא מצב סיעודי.\n**ד. מומחה בגריאטריה מטעם בית החולים.** כאשר המשפחה בוחרת בחלופה מימונית אחרת ואין מדובר בקביעת זכאות רפואית לקוד, הסמכות להגדרת מטופל סיעודי או תשוש נפש בבית החולים נתונה למומחה בגריאטריה.\n\nמלכודת: גריאטר מחוזי מטעם משרד הבריאות מפתה משום שסמכותו נדרשת לאישור זכאות רפואית לקוד, אך בחירת המשפחה בחלופה מימונית פרטית מלאה מותירה את סמכות הקביעה בידי מומחה בגריאטריה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**קביעת מעמד סיעודי או תשוש נפש שאינה לצורך זכאות רפואית לקבלת קוד ממשרד הבריאות מצויה בסמכות מומחה בגריאטריה בבית החולים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: גריאטר מחוזי מטעם משרד הבריאות מפתה משום שסמכותו נדרשת לאישור זכאות רפואית לקוד, אך בחירת המשפחה בחלופה מימונית פרטית מלאה מותירה את סמכות הקביעה בידי מומחה בגריאטריה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". גריאטר מחוזי מטעם משרד הבריאות.** סמכותו של הגריאטר המחוזי נדרשת לקביעת מעמד סיעודי או תשוש נפש לצורך קביעת זכאות רפואית לקוד של משרד הבריאות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". נציג מוסמך מטעם הקופה המבטחת.** הגורם המבטח מפנה את המטופל למסגרת אשפוז שרישיונה מתאים להגדרה לאחר קביעת המצב בידי הרופא המומחה, ואינו הגורם המגדיר את המעמד בבית החולים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מומחה בשיקום מטעם בית החולים.** מומחה בשיקום מוסמך להגדיר מצב תפקודי שיקומי, לצד מומחה בגריאטריה, ולא מצב סיעודי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מומחה בגריאטריה מטעם בית החולים.** כאשר המשפחה בוחרת בחלופה מימונית אחרת ואין מדובר בקביעת זכאות רפואית לקוד, הסמכות להגדרת מטופל סיעודי או תשוש נפש בבית החולים נתונה למומחה בגריאטריה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8daf3cd2dd4012fec67804e0",
+    "sourceIndex": 41108,
+    "kind": "practice",
+    "q": "A 79-year-old man with intact cognition and stable cardiopulmonary status has a healed vascular below-knee amputation and asks about a prosthesis. He requires daily caregiver assistance to transfer from bed and to dress. Which rehabilitation plan is most appropriate?",
+    "o": [
+      "Preprosthetic strength and endurance training",
+      "Prosthetic fitting and alignment check",
+      "Primary mobility using a wheelchair",
+      "Part-time wheelchair use for outings"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults who are not independent in basic daily living skills such as transferring and dressing are typically not good candidates for prosthetic use, favoring primary wheelchair mobility.**\n\n**A. Preprosthetic strength and endurance training.** A preprosthetic training program optimizes strength and endurance in patients who are suitable candidates for a prosthesis. Dependence in transferring and dressing indicates he is not a good prosthetic candidate.\n**B. Prosthetic fitting and alignment check.** Working with a physical therapist and prosthetist to evaluate fit and train on prosthesis use applies after candidacy is established and preprosthetic training is underway. Basic daily activity dependence makes prosthetic use impractical here.\n**C. Primary mobility using a wheelchair.** Persons who are not independent in basic activities such as transferring and dressing typically are not good candidates for prosthetic use, even when cognition and cardiopulmonary status are stable. Prescribing a wheelchair supports mobility and protects quality of life.\n**D. Part-time wheelchair use for outings.** Counseling on selective wheelchair use applies to patients who remain able to walk, to avoid discouraging ambulation and causing deconditioning. This patient is not a prosthetic candidate and relies on a wheelchair for primary mobility.\n\nTrap: Preprosthetic strength and endurance training is tempting because his cognition is intact and his cardiopulmonary status is stable, but older adults who are not independent in basic skills such as transferring and dressing are typically not good candidates for prosthetic use.\n\nReference · Hazzard 8e, Ch. 55, pp. 828–829.",
+    "explanationParts": [
+      {
+        "text": "**Older adults who are not independent in basic daily living skills such as transferring and dressing are typically not good candidates for prosthetic use, favoring primary wheelchair mobility.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Preprosthetic strength and endurance training is tempting because his cognition is intact and his cardiopulmonary status is stable, but older adults who are not independent in basic skills such as transferring and dressing are typically not good candidates for prosthetic use.\n\nReference · Hazzard 8e, Ch. 55, pp. 828–829."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Preprosthetic strength and endurance training.** A preprosthetic training program optimizes strength and endurance in patients who are suitable candidates for a prosthesis. Dependence in transferring and dressing indicates he is not a good prosthetic candidate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prosthetic fitting and alignment check.** Working with a physical therapist and prosthetist to evaluate fit and train on prosthesis use applies after candidacy is established and preprosthetic training is underway. Basic daily activity dependence makes prosthetic use impractical here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Primary mobility using a wheelchair.** Persons who are not independent in basic activities such as transferring and dressing typically are not good candidates for prosthetic use, even when cognition and cardiopulmonary status are stable. Prescribing a wheelchair supports mobility and protects quality of life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Part-time wheelchair use for outings.** Counseling on selective wheelchair use applies to patients who remain able to walk, to avoid discouraging ambulation and causing deconditioning. This patient is not a prosthetic candidate and relies on a wheelchair for primary mobility."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 828–829",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 828–829",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8ef0b07fdbb38b4543f69299",
+    "sourceIndex": 41109,
+    "kind": "practice",
+    "q": "בן 87 השוהה במחלקה לתשושי נפש פוגע בעצמו בשל אי־שקט קשה; בשל קיהיון מתקדם מונה לו אפוטרופוס לגוף. הצוות הרב־מקצועי דן בשימוש בהגבלה פיסית להגנתו. הצוות כבר השלים ניסיון של כלל ההתערבויות הסביבתיות וההתנהגותיות האפשריות, והסכנה העצמית נמשכת. מהו הצעד המתאים כעת?",
+    "o": [
+      "הפעלת הגבלה פיסית לאחר הסכמת המטופל",
+      "מיצוי חלופות תחילה ולאחר מכן הסכמת המטופל",
+      "הפעלת הגבלה פיסית לאחר הסכמת האפוטרופוס",
+      "מיצוי חלופות תחילה ולאחר מכן הסכמת האפוטרופוס"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**החלטה על הגבלה פיסית להגנה מפני נזק עצמי תתקבל לאחר שמוצו כל האפשרויות האחרות של הצוות הרב־מקצועי וניתנה הסכמה מודעת של המטופל או של אפוטרופסו.**\n\n**א. הפעלת הגבלה פיסית לאחר הסכמת המטופל.** הסכמה מודעת של המטופל עצמו מתאימה כאשר המטופל מסוגל לתת הסכמה, ולא כאשר מונה לו אפוטרופוס לגוף עקב קיהיון מתקדם.\n**ב. מיצוי חלופות תחילה ולאחר מכן הסכמת המטופל.** דרך זו מתאימה כאשר טרם מוצו האפשרויות האחרות וכאשר המטופל עצמו כשיר למתן הסכמה מודעת.\n**ג. הפעלת הגבלה פיסית לאחר הסכמת האפוטרופוס.** מאחר שכבר מוצו כל האפשרויות האחרות העומדות בפני הצוות הרב־מקצועי ולמטופל מונה אפוטרופוס, נדרשת כעת הסכמה מודעת של האפוטרופוס להפעלת ההגבלה.\n**ד. מיצוי חלופות תחילה ולאחר מכן הסכמת האפוטרופוס.** שלב מיצוי החלופות נדרש טרם ההחלטה על הגבלה, אך במקרה זה הצוות הרב־מקצועי כבר השלים ניסיון של כלל ההתערבויות האפשריות.\n\nמלכודת: מיצוי חלופות תחילה ולאחר מכן הסכמת האפוטרופוס מפתה כשלב מקדים חיוני להגבלה פיסית, אך במקרה זה כלל ההתערבויות האפשריות של הצוות כבר הושלמו והסכנה העצמית נמשכת.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 10.",
+    "explanationParts": [
+      {
+        "text": "**החלטה על הגבלה פיסית להגנה מפני נזק עצמי תתקבל לאחר שמוצו כל האפשרויות האחרות של הצוות הרב־מקצועי וניתנה הסכמה מודעת של המטופל או של אפוטרופסו.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מיצוי חלופות תחילה ולאחר מכן הסכמת האפוטרופוס מפתה כשלב מקדים חיוני להגבלה פיסית, אך במקרה זה כלל ההתערבויות האפשריות של הצוות כבר הושלמו והסכנה העצמית נמשכת.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 10."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפעלת הגבלה פיסית לאחר הסכמת המטופל.** הסכמה מודעת של המטופל עצמו מתאימה כאשר המטופל מסוגל לתת הסכמה, ולא כאשר מונה לו אפוטרופוס לגוף עקב קיהיון מתקדם."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מיצוי חלופות תחילה ולאחר מכן הסכמת המטופל.** דרך זו מתאימה כאשר טרם מוצו האפשרויות האחרות וכאשר המטופל עצמו כשיר למתן הסכמה מודעת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הפעלת הגבלה פיסית לאחר הסכמת האפוטרופוס.** מאחר שכבר מוצו כל האפשרויות האחרות העומדות בפני הצוות הרב־מקצועי ולמטופל מונה אפוטרופוס, נדרשת כעת הסכמה מודעת של האפוטרופוס להפעלת ההגבלה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מיצוי חלופות תחילה ולאחר מכן הסכמת האפוטרופוס.** שלב מיצוי החלופות נדרש טרם ההחלטה על הגבלה, אך במקרה זה הצוות הרב־מקצועי כבר השלים ניסיון של כלל ההתערבויות האפשריות."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 10",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 10",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9afeac760816cd9ed670d163",
+    "sourceIndex": 41110,
+    "kind": "practice",
+    "q": "בן 86 המתגורר במחלקה סיעודית נבדק במחלקה לרפואה דחופה עקב זיהום בדרכי השתן. מצבו יציב, ונדרשת אנטיביוטיקה בעירוי תוך־ורידי למשך ימים אחדים. בבדיקה נמצא כי למחלקתו קיימת הרשאה לטיפול תוך־ורידי במחלות חריפות. מהי החלטת השחרור המתאימה?",
+    "o": [
+      "העברה למחלקה לסיעוד מורכב דרך הקופה",
+      "החזרה להמשך הטיפול במסגרת שממנה הגיע",
+      "אשפוז בבית החולים להמתנה לסידור דחוף",
+      "העברה למחלקה תת־אקוטית במרכז גריאטרי"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל סיעודי הזקוק להמשך טיפול תוך־ורידי במחלה חריפה יכול לשוב למוסד הסיעודי שממנו הופנה כאשר למחלקתו קיימת הרשאה מתאימה.**\n\n**א. העברה למחלקה לסיעוד מורכב דרך הקופה.** הפניה למחלקה לסיעוד מורכב נדרשת כאשר המטופל הוגדר כסיעודי מורכב ואין במוסד שממנו הגיע מחלקה מתאימה לטיפול במצבו.\n**ב. החזרה להמשך הטיפול במסגרת שממנה הגיע.** מטופל סיעודי שהופנה ממוסד סיעודי ומצבו מצריך המשך טיפול תוך־ורידי יוכל לחזור למוסד שממנו הופנה כאשר המחלקה היא בעלת הרשאה לטיפול במחלות חריפות ולטיפול תוך־ורידי.\n**ג. אשפוז בבית החולים להמתנה לסידור דחוף.** אשפוז להמתנה לסידור דחוף נדרש כאשר קיים חשד להתעללות במסגרת שממנה בא המטופל.\n**ד. העברה למחלקה תת־אקוטית במרכז גריאטרי.** העברה למחלקה תת־אקוטית מיועדת למטופל שהוגדר כתת־אקוטי ואין במוסד שממנו בא מחלקה ברישיון לטיפול במצב זה.\n\nמלכודת: העברה למחלקה לסיעוד מורכב דרך הקופה מפתה בשל הצורך במתן אנטיביוטיקה בעירוי תוך־ורידי, אך למחלקה הסיעודית שבה הוא מתגורר קיימת הרשאה לטיפול תוך־ורידי במחלות חריפות והוא יכול לשוב אליה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 4.",
+    "explanationParts": [
+      {
+        "text": "**מטופל סיעודי הזקוק להמשך טיפול תוך־ורידי במחלה חריפה יכול לשוב למוסד הסיעודי שממנו הופנה כאשר למחלקתו קיימת הרשאה מתאימה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: העברה למחלקה לסיעוד מורכב דרך הקופה מפתה בשל הצורך במתן אנטיביוטיקה בעירוי תוך־ורידי, אך למחלקה הסיעודית שבה הוא מתגורר קיימת הרשאה לטיפול תוך־ורידי במחלות חריפות והוא יכול לשוב אליה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". העברה למחלקה לסיעוד מורכב דרך הקופה.** הפניה למחלקה לסיעוד מורכב נדרשת כאשר המטופל הוגדר כסיעודי מורכב ואין במוסד שממנו הגיע מחלקה מתאימה לטיפול במצבו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". החזרה להמשך הטיפול במסגרת שממנה הגיע.** מטופל סיעודי שהופנה ממוסד סיעודי ומצבו מצריך המשך טיפול תוך־ורידי יוכל לחזור למוסד שממנו הופנה כאשר המחלקה היא בעלת הרשאה לטיפול במחלות חריפות ולטיפול תוך־ורידי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". אשפוז בבית החולים להמתנה לסידור דחוף.** אשפוז להמתנה לסידור דחוף נדרש כאשר קיים חשד להתעללות במסגרת שממנה בא המטופל."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברה למחלקה תת־אקוטית במרכז גריאטרי.** העברה למחלקה תת־אקוטית מיועדת למטופל שהוגדר כתת־אקוטי ואין במוסד שממנו בא מחלקה ברישיון לטיפול במצב זה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a03d91f462ce47812c5581f2",
+    "sourceIndex": 41111,
+    "kind": "practice",
+    "q": "A 74-year-old man with severe obstructive sleep apnea started continuous positive airway pressure three weeks ago, reducing respiratory events from 34 to 3 per hour. He removes the mask nightly because he struggles to breathe out against the airflow. Which adjustment is most appropriate?",
+    "o": [
+      "Add heated humidification and nasal spray",
+      "Switch to bilevel airway pressure",
+      "Use nasal prongs with airway pressure",
+      "Administer an antacid before nightly use"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Difficulty exhaling against continuous positive airway pressure is managed by temporarily reducing pressure or switching to bilevel positive airway pressure to preserve adherence.**\n\n**A. Add heated humidification and nasal spray.** Heated humidification and saline or steroid nasal sprays treat nasal congestion caused by continuous positive airway pressure. They do not relieve resistance felt during exhalation.\n**B. Switch to bilevel airway pressure.** Support from the care team to address specific side effects improves adherence to continuous positive airway pressure. Difficulty exhaling is specifically treated by temporarily lowering pressure or providing bilevel positive airway pressure.\n**C. Use nasal prongs with airway pressure.** Changing the mask interface to nasal prongs and practicing awake habituation treat claustrophobia during mask therapy. This patient's intolerance comes from expiratory pressure resistance rather than claustrophobia.\n**D. Administer an antacid before nightly use.** Antacids are used when positive airway pressure causes aerophagia. They do not address difficulty breathing out against airway pressure.\n\nTrap: Use nasal prongs with airway pressure is tempting when a patient removes the mask nightly, but changing the interface to nasal prongs addresses claustrophobia rather than difficulty exhaling, which calls for lowering pressure or switching to bilevel positive airway pressure.\n\nReference · Harrison 22e, Ch. 308, p. 2281.",
+    "explanationParts": [
+      {
+        "text": "**Difficulty exhaling against continuous positive airway pressure is managed by temporarily reducing pressure or switching to bilevel positive airway pressure to preserve adherence.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Use nasal prongs with airway pressure is tempting when a patient removes the mask nightly, but changing the interface to nasal prongs addresses claustrophobia rather than difficulty exhaling, which calls for lowering pressure or switching to bilevel positive airway pressure.\n\nReference · Harrison 22e, Ch. 308, p. 2281."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add heated humidification and nasal spray.** Heated humidification and saline or steroid nasal sprays treat nasal congestion caused by continuous positive airway pressure. They do not relieve resistance felt during exhalation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to bilevel airway pressure.** Support from the care team to address specific side effects improves adherence to continuous positive airway pressure. Difficulty exhaling is specifically treated by temporarily lowering pressure or providing bilevel positive airway pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Use nasal prongs with airway pressure.** Changing the mask interface to nasal prongs and practicing awake habituation treat claustrophobia during mask therapy. This patient's intolerance comes from expiratory pressure resistance rather than claustrophobia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer an antacid before nightly use.** Antacids are used when positive airway pressure causes aerophagia. They do not address difficulty breathing out against airway pressure."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 308, p. 2281",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch308",
+    "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 308, p. 2281",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a0f7f7618fd752661f8e48af",
+    "sourceIndex": 41112,
+    "kind": "practice",
+    "q": "A 78-year-old community-dwelling woman with well-controlled hypertension attends a geriatric outpatient clinic for routine annual evaluation. She reports new difficulty rising from chairs and scores 5 on a self-administered sarcopenia screening questionnaire. Which assessment step is most appropriate next?",
+    "o": [
+      "Measure handgrip strength by dynamometer",
+      "Schedule dual-energy X-ray absorptiometry",
+      "Complete a symptom screening scale",
+      "Measure usual four-meter gait speed"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When sarcopenia is suspected clinically or by a positive screening questionnaire, the recommended first diagnostic parameter to measure is muscle strength using a standardized handgrip dynamometer.**\n\n**A. Measure handgrip strength by dynamometer.** After clinical suspicion or a positive screening questionnaire score above 4, measuring muscle strength with a standardized handgrip dynamometer is the recommended first diagnostic step.\n**B. Schedule dual-energy X-ray absorptiometry.** Dual-energy X-ray absorptiometry (DXA) is the most widely used second-step test to estimate appendicular lean mass once low muscle strength has been established.\n**C. Complete a symptom screening scale.** The five-item self-administered screening questionnaire identifies patients in high-prevalence settings for further testing, and she has already screened positive with a score of 5.\n**D. Measure usual four-meter gait speed.** Gait speed over a 4- to 6-m track evaluates physical performance and grades severity rather than serving as the initial diagnostic parameter in the stepwise algorithm.\n\nTrap: Scheduling dual-energy X-ray absorptiometry immediately is tempting after a positive screening score of 5, but muscle mass confirmation follows documentation of low muscle strength.\n\nReference · Hazzard 8e, Ch. 49, pp. 734–735.",
+    "explanationParts": [
+      {
+        "text": "**When sarcopenia is suspected clinically or by a positive screening questionnaire, the recommended first diagnostic parameter to measure is muscle strength using a standardized handgrip dynamometer.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Scheduling dual-energy X-ray absorptiometry immediately is tempting after a positive screening score of 5, but muscle mass confirmation follows documentation of low muscle strength.\n\nReference · Hazzard 8e, Ch. 49, pp. 734–735."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure handgrip strength by dynamometer.** After clinical suspicion or a positive screening questionnaire score above 4, measuring muscle strength with a standardized handgrip dynamometer is the recommended first diagnostic step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Schedule dual-energy X-ray absorptiometry.** Dual-energy X-ray absorptiometry (DXA) is the most widely used second-step test to estimate appendicular lean mass once low muscle strength has been established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Complete a symptom screening scale.** The five-item self-administered screening questionnaire identifies patients in high-prevalence settings for further testing, and she has already screened positive with a score of 5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure usual four-meter gait speed.** Gait speed over a 4- to 6-m track evaluates physical performance and grades severity rather than serving as the initial diagnostic parameter in the stepwise algorithm."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, pp. 734–735",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, pp. 734–735",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a3cfe9f3981e5479008c5521",
+    "sourceIndex": 41113,
+    "kind": "practice",
+    "q": "בת 84 המוגדרת סיעודית הובאה למחלקה לרפואה דחופה עקב נפילה קלה. הבדיקה וההדמיה תקינות ומצבה הרפואי מאפשר שחרור. בבדיקת פרטי המוסד שממנו הובאה מתברר כי הוא חסר רישוי להחזקת חולים במצבה. מהו הצעד המתאים כעת?",
+    "o": [
+      "להודיע ללשכת הבריאות ולהימנע מהחזרתה למוסד",
+      "לשחררה בחזרה למוסד שממנו הגיעה למיון",
+      "לאשפזה בבית החולים ולדווח כחוק על התעללות",
+      "להפנותה דרך הקופה למחלקה לסיעוד מורכב"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופלת שהגיעה למיון ממוסד הפועל בלא רישוי להחזקת חולים במצבה מוחרגת מכלל ההחזרה, ויש ליידע את המשפחה, להודיע ללשכת הבריאות ולהימנע מהחזרתה למוסד.**\n\n**א. להודיע ללשכת הבריאות ולהימנע מהחזרתה למוסד.** כאשר מטופל מגיע ממוסד הפועל בלא רישוי ממשרד הבריאות להחזקת חולים במצבו, יש ליידע את המשפחה או האפוטרופוס, להודיע ללשכת הבריאות ולהימנע מהחזרתו למוסד.\n**ב. לשחררה בחזרה למוסד שממנו הגיעה למיון.** זהו הכלל הרגיל בשחרור מהמחלקה לרפואה דחופה למסגרת מורשית, אך הוא אינו חל כאשר המוסד חסר רישוי להחזקת חולים במצב המטופלת.\n**ג. לאשפזה בבית החולים ולדווח כחוק על התעללות.** מהלך זה נדרש כאשר קיים חשד להתעללות במסגרת שממנה בא המטופל, ואז הוא מאושפז להמתנה לסידור מתאים בהליך דחוף.\n**ד. להפנותה דרך הקופה למחלקה לסיעוד מורכב.** הפניה למחלקה ברישיון לסיעוד מורכב נדרשת כאשר המטופלת הוגדרה כסיעודית מורכבת, ולא כאשר היא סיעודית רגילה.\n\nמלכודת: לשחררה בחזרה למוסד שממנו הגיעה למיון מפתה משום שזהו הכלל בשחרור מהמיון במצב רפואי תקין, אך היעדר הרישוי של המוסד להחזקת חולים במצבה מחייב הודעה ללשכת הבריאות והימנעות מהחזרתה לשם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4.",
+    "explanationParts": [
+      {
+        "text": "**מטופלת שהגיעה למיון ממוסד הפועל בלא רישוי להחזקת חולים במצבה מוחרגת מכלל ההחזרה, ויש ליידע את המשפחה, להודיע ללשכת הבריאות ולהימנע מהחזרתה למוסד.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: לשחררה בחזרה למוסד שממנו הגיעה למיון מפתה משום שזהו הכלל בשחרור מהמיון במצב רפואי תקין, אך היעדר הרישוי של המוסד להחזקת חולים במצבה מחייב הודעה ללשכת הבריאות והימנעות מהחזרתה לשם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להודיע ללשכת הבריאות ולהימנע מהחזרתה למוסד.** כאשר מטופל מגיע ממוסד הפועל בלא רישוי ממשרד הבריאות להחזקת חולים במצבו, יש ליידע את המשפחה או האפוטרופוס, להודיע ללשכת הבריאות ולהימנע מהחזרתו למוסד."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". לשחררה בחזרה למוסד שממנו הגיעה למיון.** זהו הכלל הרגיל בשחרור מהמחלקה לרפואה דחופה למסגרת מורשית, אך הוא אינו חל כאשר המוסד חסר רישוי להחזקת חולים במצב המטופלת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". לאשפזה בבית החולים ולדווח כחוק על התעללות.** מהלך זה נדרש כאשר קיים חשד להתעללות במסגרת שממנה בא המטופל, ואז הוא מאושפז להמתנה לסידור מתאים בהליך דחוף."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". להפנותה דרך הקופה למחלקה לסיעוד מורכב.** הפניה למחלקה ברישיון לסיעוד מורכב נדרשת כאשר המטופלת הוגדרה כסיעודית מורכבת, ולא כאשר היא סיעודית רגילה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a684764628d00b0995a0117b",
+    "sourceIndex": 41114,
+    "kind": "practice",
+    "q": "A 78-year-old woman begins rehabilitation two weeks after an elective lower-limb joint replacement for osteoarthritis. Her surgery was a total knee replacement, and she walks indoors with a walker. Which rehabilitation focus is distinctively prioritized during the first few months?",
+    "o": [
+      "Dedicated effort to restore full motion",
+      "Precautions against deep flexion and leg crossing",
+      "Structured weight loss with limb strengthening",
+      "High-velocity resistance training for leg power"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recovery after total knee replacement distinctively requires hard work to attain and maintain joint range of motion during the first few months, alongside pain control, swelling reduction, and muscle strengthening.**\n\n**A. Dedicated effort to restore full motion.** Rehabilitation after total knee replacement focuses on pain control, swelling reduction, improving range of motion, and strengthening around the knee. Working hard to attain and maintain range of motion during the first few months distinguishes knee replacement recovery from hip replacement.\n**B. Precautions against deep flexion and leg crossing.** Avoiding leg crossing, hip flexion above 90 degrees, and rolling legs inward or outward reduces dislocation risk after a posterolateral total hip replacement. These dislocation precautions do not apply to total knee replacement.\n**C. Structured weight loss with limb strengthening.** Combining weight loss with strengthening exercises improves function and lessens pain more than weight loss alone in nonoperative osteoarthritis. Postoperative total knee recovery prioritizes swelling control and restoring motion.\n**D. High-velocity resistance training for leg power.** Low-intensity, high-velocity resistance training at least weekly addresses loss of muscle power in sarcopenia. It is not the distinctive early priority after total knee replacement.\n\nTrap: Precautions against deep flexion and leg crossing are tempting after lower-limb joint replacement, but those dislocation precautions apply to a posterolateral hip replacement rather than total knee replacement, where restoring and maintaining range of motion is distinctively prioritized.\n\nReference · Hazzard 8e, Ch. 55, p. 832.",
+    "explanationParts": [
+      {
+        "text": "**Recovery after total knee replacement distinctively requires hard work to attain and maintain joint range of motion during the first few months, alongside pain control, swelling reduction, and muscle strengthening.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Precautions against deep flexion and leg crossing are tempting after lower-limb joint replacement, but those dislocation precautions apply to a posterolateral hip replacement rather than total knee replacement, where restoring and maintaining range of motion is distinctively prioritized.\n\nReference · Hazzard 8e, Ch. 55, p. 832."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dedicated effort to restore full motion.** Rehabilitation after total knee replacement focuses on pain control, swelling reduction, improving range of motion, and strengthening around the knee. Working hard to attain and maintain range of motion during the first few months distinguishes knee replacement recovery from hip replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Precautions against deep flexion and leg crossing.** Avoiding leg crossing, hip flexion above 90 degrees, and rolling legs inward or outward reduces dislocation risk after a posterolateral total hip replacement. These dislocation precautions do not apply to total knee replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Structured weight loss with limb strengthening.** Combining weight loss with strengthening exercises improves function and lessens pain more than weight loss alone in nonoperative osteoarthritis. Postoperative total knee recovery prioritizes swelling control and restoring motion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High-velocity resistance training for leg power.** Low-intensity, high-velocity resistance training at least weekly addresses loss of muscle power in sarcopenia. It is not the distinctive early priority after total knee replacement."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 832",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 832",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c6b66277789f106cb32568b4",
+    "sourceIndex": 41116,
+    "kind": "practice",
+    "q": "An 81-year-old woman with severe heart failure can no longer walk safely beyond a few steps and has stopped going shopping or visiting relatives. She needs a device that maneuvers easily inside her home and fits inside her daughter's car. Which mobility aid is most appropriate?",
+    "o": [
+      "A power wheelchair",
+      "A manual wheelchair",
+      "A four-wheeled rollator",
+      "A two-wheeled walker"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When a patient can no longer walk safely or has very low walking endurance, a manual wheelchair preserves community participation while remaining light enough to maneuver indoors and fold for car transport.**\n\n**A. A power wheelchair.** Power chairs enhance outdoor and community mobility for persons with severe walking limitations. However, most power chairs are difficult to maneuver inside homes and require a car carrier for travel.\n**B. A manual wheelchair.** Wheelchairs are prescribed when a patient can no longer walk safely or has low walking endurance, preserving quality of life and preventing social isolation. Manual wheelchairs are lighter than power chairs and are fairly easy to fold and load for travel.\n**C. A four-wheeled rollator.** A rollator offers hand brakes, a resting seat, and larger wheels suited for outdoor walking in patients with cardiopulmonary disease who can still ambulate safely. This patient cannot walk safely beyond a few steps.\n**D. A two-wheeled walker.** A two-wheeled rolling walker provides bilateral support and greater stability than a four-wheeled walker for patients who remain able to walk. It cannot substitute for a wheelchair during extended outings when walking is no longer safe.\n\nTrap: A power wheelchair is tempting for a patient with severe heart failure who wants to resume shopping and outings, but most power chairs are difficult to maneuver inside homes and require a car carrier for travel, unlike a foldable manual wheelchair.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828.",
+    "explanationParts": [
+      {
+        "text": "**When a patient can no longer walk safely or has very low walking endurance, a manual wheelchair preserves community participation while remaining light enough to maneuver indoors and fold for car transport.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A power wheelchair is tempting for a patient with severe heart failure who wants to resume shopping and outings, but most power chairs are difficult to maneuver inside homes and require a car carrier for travel, unlike a foldable manual wheelchair.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A power wheelchair.** Power chairs enhance outdoor and community mobility for persons with severe walking limitations. However, most power chairs are difficult to maneuver inside homes and require a car carrier for travel."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A manual wheelchair.** Wheelchairs are prescribed when a patient can no longer walk safely or has low walking endurance, preserving quality of life and preventing social isolation. Manual wheelchairs are lighter than power chairs and are fairly easy to fold and load for travel."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A four-wheeled rollator.** A rollator offers hand brakes, a resting seat, and larger wheels suited for outdoor walking in patients with cardiopulmonary disease who can still ambulate safely. This patient cannot walk safely beyond a few steps."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A two-wheeled walker.** A two-wheeled rolling walker provides bilateral support and greater stability than a four-wheeled walker for patients who remain able to walk. It cannot substitute for a wheelchair during extended outings when walking is no longer safe."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 827–828",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 827–828",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-dc22687ecf27383d6f663e60",
+    "sourceIndex": 41117,
+    "kind": "practice",
+    "q": "A 76-year-old woman stopped denosumab after meeting bone density goals and received one zoledronic acid dose when her next injection was due. Her renal function and serum calcium are normal. Three months later, her bone turnover markers remain markedly elevated. Which next step is most appropriate?",
+    "o": [
+      "Monitor bone density off zoledronic acid",
+      "Start active vitamin D analogue therapy",
+      "Resume subcutaneous denosumab injection therapy regularly",
+      "Repeat intravenous zoledronic acid infusion therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Although a single zoledronic acid infusion after denosumab withdrawal often maintains bone density for 1 to 2 years, persistently elevated bone turnover markers at 3 months warrant repeating the infusion.**\n\n**A. Monitor bone density off zoledronic acid.** While bone density should continue to be monitored after stopping denosumab, relying on a single infusion without retreatment is inadequate when rebound remodeling persists. Markedly elevated turnover markers at 3 months indicate ongoing accelerated bone loss.\n**B. Start active vitamin D analogue therapy.** Active vitamin D analogues and calcium may be required to treat severe hypocalcemia during denosumab therapy in patients with chronic kidney disease and estimated glomerular filtration rate below 30 mL/min. Her renal function and serum calcium are normal.\n**C. Resume subcutaneous denosumab injection therapy regularly.** Denosumab is indicated for ongoing management in high-risk patients rather than those who have already met bone density and fracture reduction goals. Temporary bisphosphonate consolidation prevents rebound bone loss without restarting long-term denosumab.\n**D. Repeat intravenous zoledronic acid infusion therapy.** A single zoledronic acid infusion at the missed denosumab dose can maintain bone density for 1 to 2 years, but may require repetition after 3 months if bone turnover markers remain elevated. Repeating the infusion curbs rebound remodeling and multiple vertebral fracture risk.\n\nTrap: Monitoring bone density without retreatment is reasonable when rebound remodeling is suppressed, but her bone turnover markers remain markedly elevated three months after the initial dose.\n\nReference · Harrison 22e, Ch. 423, p. 3307.",
+    "explanationParts": [
+      {
+        "text": "**Although a single zoledronic acid infusion after denosumab withdrawal often maintains bone density for 1 to 2 years, persistently elevated bone turnover markers at 3 months warrant repeating the infusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Monitoring bone density without retreatment is reasonable when rebound remodeling is suppressed, but her bone turnover markers remain markedly elevated three months after the initial dose.\n\nReference · Harrison 22e, Ch. 423, p. 3307."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Monitor bone density off zoledronic acid.** While bone density should continue to be monitored after stopping denosumab, relying on a single infusion without retreatment is inadequate when rebound remodeling persists. Markedly elevated turnover markers at 3 months indicate ongoing accelerated bone loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start active vitamin D analogue therapy.** Active vitamin D analogues and calcium may be required to treat severe hypocalcemia during denosumab therapy in patients with chronic kidney disease and estimated glomerular filtration rate below 30 mL/min. Her renal function and serum calcium are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Resume subcutaneous denosumab injection therapy regularly.** Denosumab is indicated for ongoing management in high-risk patients rather than those who have already met bone density and fracture reduction goals. Temporary bisphosphonate consolidation prevents rebound bone loss without restarting long-term denosumab."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat intravenous zoledronic acid infusion therapy.** A single zoledronic acid infusion at the missed denosumab dose can maintain bone density for 1 to 2 years, but may require repetition after 3 months if bone turnover markers remain elevated. Repeating the infusion curbs rebound remodeling and multiple vertebral fracture risk."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 423, p. 3307",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch423",
+    "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 423, p. 3307",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e38a159784baf82abc35df47",
+    "sourceIndex": 41118,
+    "kind": "practice",
+    "q": "A 72-year-old man presents to geriatric clinic for preventive care. His clinical bone risk evaluation is complete with low overall risk, and his bone mineral density scan shows a lowest T-score of −1.7. Which bone health management step is most appropriate?",
+    "o": [
+      "Start an antiresorptive drug with calcium",
+      "Start an anabolic agent with vitamin D",
+      "Track bone loss with lifestyle measures",
+      "Screen clinical fracture risk factors"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults with osteopenia (T-score of −1 or below and above −2.5) without osteoporosis remain at fracture risk and should be followed carefully for further bone loss while promoting nonpharmacologic bone-health measures.**\n\n**A. Start an antiresorptive drug with calcium.** Antiresorptives such as bisphosphonates or denosumab, paired with calcium and vitamin D, are indicated for osteoporosis defined by a T-score of −2.5 or below or a fragility fracture. A T-score of −1.7 represents osteopenia.\n**B. Start an anabolic agent with vitamin D.** Anabolic treatments such as teriparatide or romosozumab are used for osteoporosis rather than low-risk osteopenia.\n**C. Track bone loss with lifestyle measures.** Individuals with osteopenia remain at risk of fractures and should be followed carefully for further bone loss while promoting nonpharmacologic interventions that maintain bone health.\n**D. Screen clinical fracture risk factors.** Fracture risk assessment including clinical factors should be performed in every person older than 65. This patient has already completed clinical bone risk evaluation.\n\nTrap: Starting an antiresorptive drug with calcium is tempting for low bone mineral density, but a T-score of −1.7 with low clinical fracture risk represents osteopenia rather than osteoporosis.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760.",
+    "explanationParts": [
+      {
+        "text": "**Older adults with osteopenia (T-score of −1 or below and above −2.5) without osteoporosis remain at fracture risk and should be followed carefully for further bone loss while promoting nonpharmacologic bone-health measures.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting an antiresorptive drug with calcium is tempting for low bone mineral density, but a T-score of −1.7 with low clinical fracture risk represents osteopenia rather than osteoporosis.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start an antiresorptive drug with calcium.** Antiresorptives such as bisphosphonates or denosumab, paired with calcium and vitamin D, are indicated for osteoporosis defined by a T-score of −2.5 or below or a fragility fracture. A T-score of −1.7 represents osteopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an anabolic agent with vitamin D.** Anabolic treatments such as teriparatide or romosozumab are used for osteoporosis rather than low-risk osteopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Track bone loss with lifestyle measures.** Individuals with osteopenia remain at risk of fractures and should be followed carefully for further bone loss while promoting nonpharmacologic interventions that maintain bone health."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen clinical fracture risk factors.** Fracture risk assessment including clinical factors should be performed in every person older than 65. This patient has already completed clinical bone risk evaluation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 759–760",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 759–760",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-eb6256c7cbc66343a5442844",
+    "sourceIndex": 41119,
+    "kind": "practice",
+    "q": "A 77-year-old man with loud snoring, witnessed apneas, and daytime sleepiness has normal cardiopulmonary status and sinus rhythm. Severe hand arthritis prevents him from applying nasal sensors or chest belts. He takes a daily alpha-adrenergic blocker for urinary symptoms. Which diagnostic step is most appropriate?",
+    "o": [
+      "Attended in-laboratory polysomnography",
+      "Home peripheral arterial tone testing",
+      "Home airflow and effort testing",
+      "Evaluation for heart failure dyspnea"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Peripheral arterial tone home devices should not be used in patients taking alpha-adrenergic blocking medications, so attended in-laboratory polysomnography is required when hand arthritis prevents self-applying standard home apnea sensors.**\n\n**A. Attended in-laboratory polysomnography.** Attended polysomnography is the gold standard test for sleep-disordered breathing, directly measuring sleep stages, airflow, and respiratory effort with higher data reliability. It overcomes both his dexterity barrier and the contraindication to peripheral arterial tone testing.\n**B. Home peripheral arterial tone testing.** Peripheral arterial tone devices are easier to self-administer for patients with dexterity or cognitive issues. However, they should not be used in patients taking alpha-adrenergic blocking medications or those with atrial fibrillation.\n**C. Home airflow and effort testing.** Standard home sleep apnea testing measures airflow, effort, and pulse oximetry and is suitable for uncomplicated high-risk obstructive sleep apnea. Because the patient must put the equipment on before bed, severe hand arthritis makes self-application impractical here.\n**D. Evaluation for heart failure dyspnea.** Orthopnea and paroxysmal nocturnal dyspnea in congestive heart failure can be difficult to separate from sleep-disordered breathing. This patient has normal cardiopulmonary status and classic obstructive apnea symptoms.\n\nTrap: Home peripheral arterial tone testing is tempting because it is easier to self-administer when hand arthritis impairs dexterity, but these devices should not be used in patients taking alpha-adrenergic blocking medications.\n\nReference · Hazzard 8e, Ch. 44, pp. 647–648.",
+    "explanationParts": [
+      {
+        "text": "**Peripheral arterial tone home devices should not be used in patients taking alpha-adrenergic blocking medications, so attended in-laboratory polysomnography is required when hand arthritis prevents self-applying standard home apnea sensors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Home peripheral arterial tone testing is tempting because it is easier to self-administer when hand arthritis impairs dexterity, but these devices should not be used in patients taking alpha-adrenergic blocking medications.\n\nReference · Hazzard 8e, Ch. 44, pp. 647–648."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Attended in-laboratory polysomnography.** Attended polysomnography is the gold standard test for sleep-disordered breathing, directly measuring sleep stages, airflow, and respiratory effort with higher data reliability. It overcomes both his dexterity barrier and the contraindication to peripheral arterial tone testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Home peripheral arterial tone testing.** Peripheral arterial tone devices are easier to self-administer for patients with dexterity or cognitive issues. However, they should not be used in patients taking alpha-adrenergic blocking medications or those with atrial fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Home airflow and effort testing.** Standard home sleep apnea testing measures airflow, effort, and pulse oximetry and is suitable for uncomplicated high-risk obstructive sleep apnea. Because the patient must put the equipment on before bed, severe hand arthritis makes self-application impractical here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluation for heart failure dyspnea.** Orthopnea and paroxysmal nocturnal dyspnea in congestive heart failure can be difficult to separate from sleep-disordered breathing. This patient has normal cardiopulmonary status and classic obstructive apnea symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 647–648",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 647–648",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ef936370cfaff291fc708907",
+    "sourceIndex": 41120,
+    "kind": "practice",
+    "q": "בת 82 השוהה בקביעות במחלקה סיעודית עקב ריתוק למיטה חלתה בממאירות ריאה מתקדמת. מצבה יציב דיו להמשך טיפול במסגרת גריאטרית. לאחרונה היא נזקקת לניקוזים פלאורליים חוזרים ולאיזון כאב בתרופות תוך־ורידיות. מהו היעד המתאים להמשך הטיפול?",
+    "o": [
+      "העברה למחלקה לסיעוד מורכב",
+      "המשך מעקב שוטף במחלקה הסיעודית",
+      "העברה לאשפוז בבית חולים כללי",
+      "העברה למחלקה לשיקום גריאטרי"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופלת סיעודית בקביעות עם מחלה ממאירה הדורשת טיפול אקטיבי כגון ניקוזים פלאורליים, איזון כאב ותרופות תוך־ורידיות מתאימה למחלקה לסיעוד מורכב.**\n\n**א. העברה למחלקה לסיעוד מורכב.** מחלות ממאירות הדורשות טיפול אקטיבי לרבות עירויי דם, ניקוזים פלאורליים, איזון כאב, מתן תרופות דרך הווריד, כימותרפיה או רדיותרפיה במטופל סיעודי מהוות עילה לסיעוד מורכב.\n**ב. המשך מעקב שוטף במחלקה הסיעודית.** מעקב שוטף מיועד לשמירה על רצף הטיפול השוטף תוך התייחסות לבעיות חדשות ואקוטיות במחלקה סיעודית רגילה, ואינו עונה על עומס טיפול אקטיבי בממאירות.\n**ג. העברה לאשפוז בבית חולים כללי.** אשפוז בבית חולים כללי מיועד למצבים רפואיים הדורשים מסגרת בית חולים כללי, ואילו מצבה של המטופלת יציב להמשך טיפול במסגרת גריאטרית.\n**ד. העברה למחלקה לשיקום גריאטרי.** טיפול שיקומי מיועד לחזרה מלאה או חלקית לתפקוד בעקבות מחלות המלוות בירידה תפקודית כגון אירוע מוחי, שברים או דלקות פרקים.\n\nמלכודת: המשך מעקב שוטף במחלקה הסיעודית מפתה מאחר שמצבה יציב למסגרת גריאטרית והיא כבר שוהה במחלקה סיעודית, אך הצורך בניקוזים פלאורליים חוזרים ובתרופות תוך־ורידיות לאיזון כאב מחייב סיעוד מורכב.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12.",
+    "explanationParts": [
+      {
+        "text": "**מטופלת סיעודית בקביעות עם מחלה ממאירה הדורשת טיפול אקטיבי כגון ניקוזים פלאורליים, איזון כאב ותרופות תוך־ורידיות מתאימה למחלקה לסיעוד מורכב.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: המשך מעקב שוטף במחלקה הסיעודית מפתה מאחר שמצבה יציב למסגרת גריאטרית והיא כבר שוהה במחלקה סיעודית, אך הצורך בניקוזים פלאורליים חוזרים ובתרופות תוך־ורידיות לאיזון כאב מחייב סיעוד מורכב.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". העברה למחלקה לסיעוד מורכב.** מחלות ממאירות הדורשות טיפול אקטיבי לרבות עירויי דם, ניקוזים פלאורליים, איזון כאב, מתן תרופות דרך הווריד, כימותרפיה או רדיותרפיה במטופל סיעודי מהוות עילה לסיעוד מורכב."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". המשך מעקב שוטף במחלקה הסיעודית.** מעקב שוטף מיועד לשמירה על רצף הטיפול השוטף תוך התייחסות לבעיות חדשות ואקוטיות במחלקה סיעודית רגילה, ואינו עונה על עומס טיפול אקטיבי בממאירות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". העברה לאשפוז בבית חולים כללי.** אשפוז בבית חולים כללי מיועד למצבים רפואיים הדורשים מסגרת בית חולים כללי, ואילו מצבה של המטופלת יציב להמשך טיפול במסגרת גריאטרית."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברה למחלקה לשיקום גריאטרי.** טיפול שיקומי מיועד לחזרה מלאה או חלקית לתפקוד בעקבות מחלות המלוות בירידה תפקודית כגון אירוע מוחי, שברים או דלקות פרקים."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-4bf652f3703ae8ec9b417df2",
+    "sourceIndex": 41121,
+    "kind": "practice",
+    "q": "A 79-year-old hospitalized man with normal renal function recovered from uncomplicated pneumonia ten days ago and has received supervised nutritional support for one week. His initially low serum prealbumin increased by 12 mg/L over the week. What does this result most likely indicate?",
+    "o": [
+      "Adequate nutrition with positive nitrogen balance",
+      "Expected early nadir after acute physiologic stress",
+      "False elevation from renal failure or steroids",
+      "Inadequate intake or ongoing systemic inflammation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Failure of serum prealbumin to rise by at least 20 mg/L in 1 week indicates inadequate nutrient intake, ongoing inflammation, or both, prompting careful reassessment of the patient and feeding regimen.**\n\n**A. Adequate nutrition with positive nitrogen balance.** Although a rising serum prealbumin correlates with positive nitrogen balance once inflammation resolves, an increase of 12 mg/L in 1 week falls short of the 20 mg/L benchmark for adequate nutritional support.\n**B. Expected early nadir after acute physiologic stress.** After a major physiologic insult, serum prealbumin typically reaches its nadir within 3 to 5 days rather than failing to rebound ten days after recovery.\n**C. False elevation from renal failure or steroids.** Renal failure and high-dose corticosteroid therapy elevate serum prealbumin concentrations. This patient has normal renal function and a persistently subdued rise.\n**D. Inadequate intake or ongoing systemic inflammation.** Failure of serum prealbumin to increase by at least 20 mg/L over 1 week signals inadequate nutrient intake and/or persistent inflammation and warrants careful reassessment of both patient and regimen.\n\nTrap: Concluding adequate nutrition with positive nitrogen balance is tempting because serum prealbumin rose over the week, but an increase of 12 mg/L falls below the 20 mg/L weekly threshold.\n\nReference · Hazzard 8e, Ch. 30, p. 423.",
+    "explanationParts": [
+      {
+        "text": "**Failure of serum prealbumin to rise by at least 20 mg/L in 1 week indicates inadequate nutrient intake, ongoing inflammation, or both, prompting careful reassessment of the patient and feeding regimen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Concluding adequate nutrition with positive nitrogen balance is tempting because serum prealbumin rose over the week, but an increase of 12 mg/L falls below the 20 mg/L weekly threshold.\n\nReference · Hazzard 8e, Ch. 30, p. 423."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adequate nutrition with positive nitrogen balance.** Although a rising serum prealbumin correlates with positive nitrogen balance once inflammation resolves, an increase of 12 mg/L in 1 week falls short of the 20 mg/L benchmark for adequate nutritional support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Expected early nadir after acute physiologic stress.** After a major physiologic insult, serum prealbumin typically reaches its nadir within 3 to 5 days rather than failing to rebound ten days after recovery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". False elevation from renal failure or steroids.** Renal failure and high-dose corticosteroid therapy elevate serum prealbumin concentrations. This patient has normal renal function and a persistently subdued rise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inadequate intake or ongoing systemic inflammation.** Failure of serum prealbumin to increase by at least 20 mg/L over 1 week signals inadequate nutrient intake and/or persistent inflammation and warrants careful reassessment of both patient and regimen."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, p. 423",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 423",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-54d0d6948c269320e9fe7720",
+    "sourceIndex": 41122,
+    "kind": "practice",
+    "q": "בן 79 התייצב לאחר אירוע מוחי ומיועד לשחרור מבית חולים כללי. הוא מתגורר בדירה נגישה עם אשתו המסוגלת לסייע לו, ובקרבת ביתו פועל אשפוז יום שיקומי של קופתו. בהערכה התפקודית לקראת שחרור נמצא ציון 12 במדד בארתל. מהי ההמלצה המתאימה?",
+    "o": [
+      "הפנייה לשיקום רב־מקצועי באשפוז יום",
+      "הפנייה לשיקום רב־מקצועי בבית המטופל",
+      "הפנייה לשיקום באשפוז במחלקה גריאטרית",
+      "פנייה לחוות דעת ממומחה מוסכם"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל לאחר אירוע מוחי שציונו התפקודי נמוך מ־16 במדד בארתל מחייב הפניה לשיקום באשפוז גם כאשר התנאים הביתיים ושירותי הקהילה זמינים.**\n\n**א. הפנייה לשיקום רב־מקצועי באשפוז יום.** אשפוז יום שיקומי הוא מסגרת קהילתית מחוץ לבית המתאימה כאשר לא מתקיימת התוויה מחייבת לאשפוז. ציון 12 במדד בארתל לאחר אירוע מוחי נמוך מהסף של 16 ומחייב שיקום באשפוז.\n**ב. הפנייה לשיקום רב־מקצועי בבית המטופל.** שיקום רב־מקצועי בבית הוא חלופה קהילתית המתאימה כאשר חומרת הפגיעה אינה מחייבת אשפוז שיקומי. חומרת הפגיעה התפקודית של המטופל מונעת הפניה לקהילה.\n**ג. הפנייה לשיקום באשפוז במחלקה גריאטרית.** לאחר אירוע מוחי או בעיות נוירולוגיות אחרות, ציון מתחת ל־16 במדד בארתל מהווה התוויה מחייבת להפניה לשיקום באשפוז ולא בקהילה. השיקום באשפוז ניתן במחלקות לשיקום כללי או גריאטריה שיקומית.\n**ד. פנייה לחוות דעת ממומחה מוסכם.** פנייה לחוות דעת נוספת ממומחה בגריאטריה או בשיקום המוסכם על הקופה נדרשת כאשר הגורם המבטח סירב לקבל את החלטת בית החולים על הצורך בשיקום. כאן טרם נמסר סירוב כזה.\n\nמלכודת: הפנייה לשיקום רב־מקצועי באשפוז יום מפתה בשל אשתו התומכת, הדירה הנגישה וקרבת המסגרת בקהילה, אך לאחר אירוע מוחי ציון מתחת ל־16 במדד בארתל מחייב הפניה לשיקום באשפוז.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 6–7.",
+    "explanationParts": [
+      {
+        "text": "**מטופל לאחר אירוע מוחי שציונו התפקודי נמוך מ־16 במדד בארתל מחייב הפניה לשיקום באשפוז גם כאשר התנאים הביתיים ושירותי הקהילה זמינים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הפנייה לשיקום רב־מקצועי באשפוז יום מפתה בשל אשתו התומכת, הדירה הנגישה וקרבת המסגרת בקהילה, אך לאחר אירוע מוחי ציון מתחת ל־16 במדד בארתל מחייב הפניה לשיקום באשפוז.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 6–7."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפנייה לשיקום רב־מקצועי באשפוז יום.** אשפוז יום שיקומי הוא מסגרת קהילתית מחוץ לבית המתאימה כאשר לא מתקיימת התוויה מחייבת לאשפוז. ציון 12 במדד בארתל לאחר אירוע מוחי נמוך מהסף של 16 ומחייב שיקום באשפוז."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הפנייה לשיקום רב־מקצועי בבית המטופל.** שיקום רב־מקצועי בבית הוא חלופה קהילתית המתאימה כאשר חומרת הפגיעה אינה מחייבת אשפוז שיקומי. חומרת הפגיעה התפקודית של המטופל מונעת הפניה לקהילה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הפנייה לשיקום באשפוז במחלקה גריאטרית.** לאחר אירוע מוחי או בעיות נוירולוגיות אחרות, ציון מתחת ל־16 במדד בארתל מהווה התוויה מחייבת להפניה לשיקום באשפוז ולא בקהילה. השיקום באשפוז ניתן במחלקות לשיקום כללי או גריאטריה שיקומית."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". פנייה לחוות דעת ממומחה מוסכם.** פנייה לחוות דעת נוספת ממומחה בגריאטריה או בשיקום המוסכם על הקופה נדרשת כאשר הגורם המבטח סירב לקבל את החלטת בית החולים על הצורך בשיקום. כאן טרם נמסר סירוב כזה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 6–7",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 4/2009 אמות מידה למתן טיפול שיקומי לקשישים, עמ׳ 6–7",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-08ae205cabedb8c5a2e36854",
+    "sourceIndex": 41123,
+    "kind": "practice",
+    "q": "A 78-year-old woman with severe osteoporosis sustains a painful acute vertebral compression fracture despite three years of adherent subcutaneous denosumab therapy. Her femoral neck T-score is minus 2.9, and her serum calcium, vitamin D, and renal function are normal. What is the most appropriate pharmacologic plan?",
+    "o": [
+      "Combined denosumab and teriparatide",
+      "Teriparatide followed by denosumab",
+      "Single zoledronic acid infusion",
+      "Oral bisphosphonate maintenance course"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients taking denosumab who require teriparatide for a painful acute vertebral fracture warrant combination therapy because switching directly from denosumab to teriparatide impairs hip bone mineral density and risks transient bone loss.**\n\n**A. Combined denosumab and teriparatide.** In women with painful acute osteoporotic vertebral fractures, teriparatide reduces subsequent vertebral fractures by about 50% compared with risedronate. When a patient already receiving denosumab requires teriparatide, combination therapy has a role because switching directly from denosumab to teriparatide can cause transient hip bone loss.\n**B. Teriparatide followed by denosumab.** Teriparatide monotherapy followed by a potent antiresorptive agent such as denosumab is standard in previously untreated women, in whom combination therapy is generally avoided because of cost and potential inhibition of anabolic activity. In a patient currently taking denosumab, switching directly to teriparatide impairs hip bone density and risks rebound bone loss.\n**C. Single zoledronic acid infusion.** A single infusion of zoledronic acid at the time of a missed denosumab dose maintains bone density for 1 to 2 years when stopping denosumab after bone density and fracture goals have been met. This woman sustained a new painful acute vertebral fracture and therefore needs anabolic therapy with teriparatide rather than bisphosphonate transition alone.\n**D. Oral bisphosphonate maintenance course.** Oral bisphosphonates can be used for 12 to 24 months to maintain bone density when denosumab is discontinued after fracture risk reduction goals are met. This approach does not provide the anabolic vertebral fracture reduction needed after an acute osteoporotic vertebral fracture on denosumab.\n\nTrap: Teriparatide followed by denosumab is tempting as the usual anabolic sequence for severe osteoporosis with a painful acute vertebral fracture, but her ongoing subcutaneous denosumab therapy puts her at risk of transient hip bone loss if switched directly to teriparatide monotherapy.\n\nReference · Harrison 22e, Ch. 423, pp. 3307–3308.",
+    "explanationParts": [
+      {
+        "text": "**Patients taking denosumab who require teriparatide for a painful acute vertebral fracture warrant combination therapy because switching directly from denosumab to teriparatide impairs hip bone mineral density and risks transient bone loss.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Teriparatide followed by denosumab is tempting as the usual anabolic sequence for severe osteoporosis with a painful acute vertebral fracture, but her ongoing subcutaneous denosumab therapy puts her at risk of transient hip bone loss if switched directly to teriparatide monotherapy.\n\nReference · Harrison 22e, Ch. 423, pp. 3307–3308."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Combined denosumab and teriparatide.** In women with painful acute osteoporotic vertebral fractures, teriparatide reduces subsequent vertebral fractures by about 50% compared with risedronate. When a patient already receiving denosumab requires teriparatide, combination therapy has a role because switching directly from denosumab to teriparatide can cause transient hip bone loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Teriparatide followed by denosumab.** Teriparatide monotherapy followed by a potent antiresorptive agent such as denosumab is standard in previously untreated women, in whom combination therapy is generally avoided because of cost and potential inhibition of anabolic activity. In a patient currently taking denosumab, switching directly to teriparatide impairs hip bone density and risks rebound bone loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Single zoledronic acid infusion.** A single infusion of zoledronic acid at the time of a missed denosumab dose maintains bone density for 1 to 2 years when stopping denosumab after bone density and fracture goals have been met. This woman sustained a new painful acute vertebral fracture and therefore needs anabolic therapy with teriparatide rather than bisphosphonate transition alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral bisphosphonate maintenance course.** Oral bisphosphonates can be used for 12 to 24 months to maintain bone density when denosumab is discontinued after fracture risk reduction goals are met. This approach does not provide the anabolic vertebral fracture reduction needed after an acute osteoporotic vertebral fracture on denosumab."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 423, pp. 3307–3308",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch423",
+    "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 423, pp. 3307–3308",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-510c4224c8a78930ad2a007f",
+    "sourceIndex": 41125,
+    "kind": "practice",
+    "q": "בת 83 עם ירידה קוגניטיבית קשה בזיכרון ובהתמצאות מתהלכת וזקוקה להכוונה בניידות, לעזרה מלאה ברחצה, בהלבשה, באכילה ובשירותים ולהשגחה מתמדת. מצבה התפקודי קבוע, ובשל זיהום עקשן היא זקוקה כעת לטיפול תרופתי תוך־ורידי לתקופה ממושכת. לאיזו מסגרת אשפוזית מתאים להפנותה?",
+    "o": [
+      "מחלקה לסיעוד מורכב",
+      "מחלקה לתשושי נפש",
+      "מחלקה סיעודית",
+      "מחלקת עצמאיים ותשושים"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופלת המוגדרת תשושת נפש באופן קבוע ונזקקת לטיפול תרופתי תוך־ורידי לזמן ממושך מסווגת כסיעודית מורכבת ומתאימה למחלקה ייעודית.**\n\n**א. מחלקה לסיעוד מורכב.** מטופלת המוגדרת סיעודית או תשושת נפש באופן קבוע ונזקקת בנוסף לטיפול תרופתי תוך־ורידי לזמן ממושך בידי צוות בעל מיומנויות גבוהות מתאימה למסגרת זו.\n**ב. מחלקה לתשושי נפש.** מסגרת זו מיועדת למטופלת מתהלכת עם ירידה קוגניטיבית משמעותית הזקוקה לעזרה מלאה בפעולות היומיום ולהשגחה מתמדת, ואינה נותנת מענה לטיפול תוך־ורידי ממושך.\n**ג. מחלקה סיעודית.** מסגרת זו מיועדת למטופלת שמצב בריאותה ותפקודה ירודים ממחלה כרונית או מליקוי קבוע והיא מרותקת למיטה או לעגלת נכים, ללא שליטה בסוגרים או מתהלכת בקושי, בלי עומס טיפולי מורכב.\n**ד. מחלקת עצמאיים ותשושים.** מסגרת זו מתאימה לאדם הזקוק לעזרה חלקית בפעולות היומיום מפאת תפקודו הירוד, ואינה מתאימה לתלות מלאה ולהשגחה בכל שעות היממה.\n\nמלכודת: מחלקה לתשושי נפש מפתה בשל הניידות השמורה, הירידה הקוגניטיבית הקשה והצורך בהשגחה מתמדת, אך הצורך הנוסף בטיפול תרופתי תוך־ורידי ממושך מחייב הפניה למחלקה לסיעוד מורכב.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**מטופלת המוגדרת תשושת נפש באופן קבוע ונזקקת לטיפול תרופתי תוך־ורידי לזמן ממושך מסווגת כסיעודית מורכבת ומתאימה למחלקה ייעודית.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מחלקה לתשושי נפש מפתה בשל הניידות השמורה, הירידה הקוגניטיבית הקשה והצורך בהשגחה מתמדת, אך הצורך הנוסף בטיפול תרופתי תוך־ורידי ממושך מחייב הפניה למחלקה לסיעוד מורכב.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". מחלקה לסיעוד מורכב.** מטופלת המוגדרת סיעודית או תשושת נפש באופן קבוע ונזקקת בנוסף לטיפול תרופתי תוך־ורידי לזמן ממושך בידי צוות בעל מיומנויות גבוהות מתאימה למסגרת זו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מחלקה לתשושי נפש.** מסגרת זו מיועדת למטופלת מתהלכת עם ירידה קוגניטיבית משמעותית הזקוקה לעזרה מלאה בפעולות היומיום ולהשגחה מתמדת, ואינה נותנת מענה לטיפול תוך־ורידי ממושך."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מחלקה סיעודית.** מסגרת זו מיועדת למטופלת שמצב בריאותה ותפקודה ירודים ממחלה כרונית או מליקוי קבוע והיא מרותקת למיטה או לעגלת נכים, ללא שליטה בסוגרים או מתהלכת בקושי, בלי עומס טיפולי מורכב."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מחלקת עצמאיים ותשושים.** מסגרת זו מתאימה לאדם הזקוק לעזרה חלקית בפעולות היומיום מפאת תפקודו הירוד, ואינה מתאימה לתלות מלאה ולהשגחה בכל שעות היממה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-695623120756ffcb2878d90f",
+    "sourceIndex": 41126,
+    "kind": "practice",
+    "q": "A 74-year-old man with obesity (body mass index 32.5 kg/m²), symptomatic knee osteoarthritis, and hypertension attends clinic regarding an available hospital weight-loss program. He is relatively healthy, motivated, and ready to commit to long-term diet and exercise changes. Which initial clinical step is most appropriate?",
+    "o": [
+      "Complete baseline medical clearance",
+      "Begin motivational readiness interviewing",
+      "Assemble a multidisciplinary team",
+      "Defer structured weight reduction"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once a relatively healthy obese older adult with a treatable weight-related condition commits to a program, baseline medical clearance precedes starting diet and exercise.**\n\n**A. Complete baseline medical clearance.** Upon committing to a weight-loss program, an older adult requires a careful medical history, physical examination, and risk-benefit review of diet and exercise. This evaluation assesses exercise safety and the need for diagnostic testing such as cardiac stress tests.\n**B. Begin motivational readiness interviewing.** Motivational interviewing helps illuminate personal goals and assess insight and readiness when commitment to lifestyle change is uncertain. This patient is already motivated and ready to commit to long-term dietary and physical activity changes.\n**C. Assemble a multidisciplinary team.** Coordinating input from a dietitian, physical therapist, nurse, and social worker is crucial when an established weight-loss program is unavailable. Here, an established hospital weight-loss program is already available for referral.\n**D. Defer structured weight reduction.** Avoiding structured weight reduction is appropriate when an older adult is medically frail or lacks a weight-related condition amenable to improvement, since dieting risks muscle and bone loss. This patient is relatively healthy with symptomatic knee osteoarthritis and hypertension.\n\nTrap: Beginning motivational readiness interviewing clarifies personal goals when commitment is uncertain, but this patient is already motivated and ready to commit to long-term lifestyle changes.\n\nReference · Hazzard 8e, Ch. 30, pp. 413–414.",
+    "explanationParts": [
+      {
+        "text": "**Once a relatively healthy obese older adult with a treatable weight-related condition commits to a program, baseline medical clearance precedes starting diet and exercise.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Beginning motivational readiness interviewing clarifies personal goals when commitment is uncertain, but this patient is already motivated and ready to commit to long-term lifestyle changes.\n\nReference · Hazzard 8e, Ch. 30, pp. 413–414."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Complete baseline medical clearance.** Upon committing to a weight-loss program, an older adult requires a careful medical history, physical examination, and risk-benefit review of diet and exercise. This evaluation assesses exercise safety and the need for diagnostic testing such as cardiac stress tests."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin motivational readiness interviewing.** Motivational interviewing helps illuminate personal goals and assess insight and readiness when commitment to lifestyle change is uncertain. This patient is already motivated and ready to commit to long-term dietary and physical activity changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Assemble a multidisciplinary team.** Coordinating input from a dietitian, physical therapist, nurse, and social worker is crucial when an established weight-loss program is unavailable. Here, an established hospital weight-loss program is already available for referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer structured weight reduction.** Avoiding structured weight reduction is appropriate when an older adult is medically frail or lacks a weight-related condition amenable to improvement, since dieting risks muscle and bone loss. This patient is relatively healthy with symptomatic knee osteoarthritis and hypertension."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 413–414",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 413–414",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a2b668341e7cef72d8042d99",
+    "sourceIndex": 41127,
+    "kind": "practice",
+    "q": "A 78-year-old man weighing 70 kg receives continuous total parenteral nutrition after bowel surgery and develops new liver enzyme elevation. His current formula provides 6 mg/kg/min of glucose with persistent hyperglycemia and rising arterial carbon dioxide, plus 1.0 g/kg/day of fat. Which modification is most appropriate?",
+    "o": [
+      "Reduce the lipid emulsion dose",
+      "Lower the dextrose infusion rate",
+      "Give lipid emulsions twice weekly",
+      "Slow the overall infusion rate"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Glucose infusion above 5 mg/kg/min during parenteral nutrition causes hyperglycemia, excess carbon dioxide production, and fatty liver, requiring a lower dextrose rate.**\n\n**A. Reduce the lipid emulsion dose.** Lipid delivery should stay at or below 2.5 g/kg/day to prevent fat overload syndrome with hyperlipidemia and organ dysfunction. This patient receives 1.0 g/kg/day of fat, and raising the fat proportion of energy can help reduce hyperglycemia and carbon dioxide production.\n**B. Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit causes hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes.\n**C. Give lipid emulsions twice weekly.** Infusing fat emulsions two to three times weekly is generally sufficient when the sole goal is preventing essential fatty acid deficiency. Here, daily fat intake is safe and the complications stem from glucose overfeeding rather than lipid excess.\n**D. Slow the overall infusion rate.** Gradual upward titration from 25 to 50 mL/hour every 8 to 12 hours guides initial parenteral nutrition delivery as metabolic status permits. Because his excess delivery is specifically glucose at 6 mg/kg/min rather than overall formula excess, reducing dextrose selectively is preferable.\n\nTrap: Reducing the lipid emulsion dose prevents fat overload syndrome above 2.5 g/kg/day, but this patient receives 1.0 g/kg/day of fat while his glucose rate exceeds 5 mg/kg/min.\n\nReference · Hazzard 8e, Ch. 30, p. 433.",
+    "explanationParts": [
+      {
+        "text": "**Glucose infusion above 5 mg/kg/min during parenteral nutrition causes hyperglycemia, excess carbon dioxide production, and fatty liver, requiring a lower dextrose rate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reducing the lipid emulsion dose prevents fat overload syndrome above 2.5 g/kg/day, but this patient receives 1.0 g/kg/day of fat while his glucose rate exceeds 5 mg/kg/min.\n\nReference · Hazzard 8e, Ch. 30, p. 433."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduce the lipid emulsion dose.** Lipid delivery should stay at or below 2.5 g/kg/day to prevent fat overload syndrome with hyperlipidemia and organ dysfunction. This patient receives 1.0 g/kg/day of fat, and raising the fat proportion of energy can help reduce hyperglycemia and carbon dioxide production."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit causes hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give lipid emulsions twice weekly.** Infusing fat emulsions two to three times weekly is generally sufficient when the sole goal is preventing essential fatty acid deficiency. Here, daily fat intake is safe and the complications stem from glucose overfeeding rather than lipid excess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Slow the overall infusion rate.** Gradual upward titration from 25 to 50 mL/hour every 8 to 12 hours guides initial parenteral nutrition delivery as metabolic status permits. Because his excess delivery is specifically glucose at 6 mg/kg/min rather than overall formula excess, reducing dextrose selectively is preferable."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, p. 433",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 433",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b29c3142cead5906deb2b5f1",
+    "sourceIndex": 41128,
+    "kind": "practice",
+    "q": "A 75-year-old man with loud snoring, witnessed breathing pauses, and daytime sleepiness prefers a home study because the laboratory is distant. He has hypertension, sinus rhythm, and intact dexterity. Cardiopulmonary examination is normal, and he takes an alpha-adrenergic blocker daily. Which diagnostic plan is best?",
+    "o": [
+      "Order peripheral arterial tone home testing",
+      "Order airflow-and-effort home apnea testing",
+      "Order attended in-laboratory polysomnography",
+      "Evaluate for heart failure before sleep testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Airflow-and-effort home sleep apnea testing is recommended for high-probability obstructive sleep apnea without cardiopulmonary comorbidity when an alpha-adrenergic blocker precludes peripheral arterial tone testing.**\n\n**A. Order peripheral arterial tone home testing.** Peripheral arterial tone devices infer respiratory events from sympathetic vascular changes and aid patients with cognitive or dexterity limitations. They should not be used in patients taking alpha-adrenergic blocking medications or those with atrial fibrillation.\n**B. Order airflow-and-effort home apnea testing.** Standard home testing measuring airflow, respiratory effort, and pulse oximetry is recommended for patients with high pretest probability of obstructive sleep apnea without significant cardiopulmonary comorbidities. It achieves similar patient outcomes to laboratory testing while providing convenient home access.\n**C. Order attended in-laboratory polysomnography.** Attended polysomnography measures sleep directly and is needed when significant cardiopulmonary comorbidity, central apnea risk, or alternative sleep diagnoses are suspected. Those indications are absent in this high-risk patient who prefers testing at home.\n**D. Evaluate for heart failure before sleep testing.** Teasing apart orthopnea and paroxysmal nocturnal dyspnea from sleep-disordered breathing is necessary when disturbed sleep accompanies heart failure. Here, cardiopulmonary examination is normal and classic obstructive symptoms warrant direct home apnea testing.\n\nTrap: Order peripheral arterial tone home testing is tempting because it also provides convenient home evaluation, but his daily alpha-adrenergic blocker precludes peripheral arterial tone measurement.\n\nReference · Hazzard 8e, Ch. 44, pp. 647–648.",
+    "explanationParts": [
+      {
+        "text": "**Airflow-and-effort home sleep apnea testing is recommended for high-probability obstructive sleep apnea without cardiopulmonary comorbidity when an alpha-adrenergic blocker precludes peripheral arterial tone testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Order peripheral arterial tone home testing is tempting because it also provides convenient home evaluation, but his daily alpha-adrenergic blocker precludes peripheral arterial tone measurement.\n\nReference · Hazzard 8e, Ch. 44, pp. 647–648."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order peripheral arterial tone home testing.** Peripheral arterial tone devices infer respiratory events from sympathetic vascular changes and aid patients with cognitive or dexterity limitations. They should not be used in patients taking alpha-adrenergic blocking medications or those with atrial fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order airflow-and-effort home apnea testing.** Standard home testing measuring airflow, respiratory effort, and pulse oximetry is recommended for patients with high pretest probability of obstructive sleep apnea without significant cardiopulmonary comorbidities. It achieves similar patient outcomes to laboratory testing while providing convenient home access."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order attended in-laboratory polysomnography.** Attended polysomnography measures sleep directly and is needed when significant cardiopulmonary comorbidity, central apnea risk, or alternative sleep diagnoses are suspected. Those indications are absent in this high-risk patient who prefers testing at home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluate for heart failure before sleep testing.** Teasing apart orthopnea and paroxysmal nocturnal dyspnea from sleep-disordered breathing is necessary when disturbed sleep accompanies heart failure. Here, cardiopulmonary examination is normal and classic obstructive symptoms warrant direct home apnea testing."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 647–648",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 647–648",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b95ae2c4ffdf3e880dc99ede",
+    "sourceIndex": 41129,
+    "kind": "practice",
+    "q": "בת 85 המוגדרת סיעודית הגיעה לחדר המיון ממוסד סיעודי מורשה עקב חבלה קלה ביד. בדיקתה וצילומה מאפשרים שחרור רפואי, ומעמדה התפקודי נותר סיעודי. בבדיקה עולה חשד להתעללות במוסד שממנו הובאה. מהי ההחלטה הנדרשת לגבי המשך דרכה?",
+    "o": [
+      "שחרור חזרה למסגרת המפנה",
+      "הפניה למחלקה ברישיון לסיעוד מורכב",
+      "אשפוז בבית החולים עד לסידור דחוף",
+      "העברה למסגרת חוץ־ביתית מתאימה"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופלת שיש לגביה חשד להתעללות במסגרת שממנה הובאה מאושפזת בבית החולים עד לסידור מתאים בהליך דחוף, בנוסף לדיווח כחוק.**\n\n**א. שחרור חזרה למסגרת המפנה.** זהו הכלל הרגיל בשחרור ממחלקה לרפואה דחופה, אך חשד להתעללות במוסד המפנה הוא חריג מפורש המונע החזרה לשם.\n**ב. הפניה למחלקה ברישיון לסיעוד מורכב.** מסלול זה מיועד למטופלת שהוגדרה כסיעודית מורכבת, שיקומית, תת־אקוטית או זקוקה להנשמה ממושכת כאשר במוסד המפנה חסרה מחלקה מתאימה.\n**ג. אשפוז בבית החולים עד לסידור דחוף.** כאשר קיים חשד להתעללות במסגרת שממנה באה המטופלת יש לאשפזה בבית החולים להמתנה לסידור מתאים בהליך דחוף ולהקפיד להעביר דיווח כחוק.\n**ד. העברה למסגרת חוץ־ביתית מתאימה.** חריג זה חל על מטופל ערירי שהגיע מביתו ושלא ניתן להמשיך לטפל בו בבית, ולא על חשד להתעללות במסגרת מוסדית.\n\nמלכודת: שחרור חזרה למסגרת המפנה מפתה משום שמצבה הרפואי יציב והמוסד מורשה, אך חשד להתעללות במוסד שממנו הובאה מחייב אשפוז בבית החולים עד לסידור דחוף.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4.",
+    "explanationParts": [
+      {
+        "text": "**מטופלת שיש לגביה חשד להתעללות במסגרת שממנה הובאה מאושפזת בבית החולים עד לסידור מתאים בהליך דחוף, בנוסף לדיווח כחוק.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: שחרור חזרה למסגרת המפנה מפתה משום שמצבה הרפואי יציב והמוסד מורשה, אך חשד להתעללות במוסד שממנו הובאה מחייב אשפוז בבית החולים עד לסידור דחוף.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". שחרור חזרה למסגרת המפנה.** זהו הכלל הרגיל בשחרור ממחלקה לרפואה דחופה, אך חשד להתעללות במוסד המפנה הוא חריג מפורש המונע החזרה לשם."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הפניה למחלקה ברישיון לסיעוד מורכב.** מסלול זה מיועד למטופלת שהוגדרה כסיעודית מורכבת, שיקומית, תת־אקוטית או זקוקה להנשמה ממושכת כאשר במוסד המפנה חסרה מחלקה מתאימה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". אשפוז בבית החולים עד לסידור דחוף.** כאשר קיים חשד להתעללות במסגרת שממנה באה המטופלת יש לאשפזה בבית החולים להמתנה לסידור מתאים בהליך דחוף ולהקפיד להעביר דיווח כחוק."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברה למסגרת חוץ־ביתית מתאימה.** חריג זה חל על מטופל ערירי שהגיע מביתו ושלא ניתן להמשיך לטפל בו בבית, ולא על חשד להתעללות במסגרת מוסדית."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-caea3a7154929671e7ab31e9",
+    "sourceIndex": 41130,
+    "kind": "practice",
+    "q": "A 73-year-old man with obesity, hypertension, and knee osteoarthritis began a combined high-protein diet and exercise program weighing 100 kg. Over nine months he lost 10 kg with improved blood pressure and mobility. His body mass index remains 30.4 kg/m². Which management step is most appropriate?",
+    "o": [
+      "Continue active caloric restriction toward goal",
+      "Measure skeletal muscle mass for sarcopenia",
+      "Halt weight loss to investigate illness",
+      "Shift from weight loss to maintenance"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Moderate weight reduction around 10% achieves meaningful metabolic and functional benefits in obese older adults, making improvement in weight-related conditions the treatment target.**\n\n**A. Continue active caloric restriction toward goal.** Dietary restriction reduces fat alongside skeletal muscle and bone mineral density, carrying greater risks of functional decline and fracture in older adults. Because he has already achieved 10% weight reduction with clinical improvement, further active restriction is unnecessary.\n**B. Measure skeletal muscle mass for sarcopenia.** Heavier older adults with disproportionately low muscle mass have sarcopenic obesity and face high disability risk from even small muscle losses. This patient improved his mobility on a combined high-protein diet and exercise regimen.\n**C. Halt weight loss to investigate illness.** Higher mortality in older adults with low body mass index likely reflects recent disease-related weight loss and depleted protein reserves. Here, weight decline was intentional from 100 kg to a body mass index of 30.4 kg/m² with clinical improvement.\n**D. Shift from weight loss to maintenance.** In obese older adults, moderate weight loss in the range of 10% suffices to produce clinically meaningful metabolic, physical performance, and quality-of-life gains. The target of weight loss is improvement in weight-related health conditions rather than reaching a normal body mass index.\n\nTrap: Continuing active caloric restriction toward goal can look appealing because his body mass index remains 30.4 kg/m², but he has already achieved 10% weight loss with improved blood pressure and mobility.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413.",
+    "explanationParts": [
+      {
+        "text": "**Moderate weight reduction around 10% achieves meaningful metabolic and functional benefits in obese older adults, making improvement in weight-related conditions the treatment target.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing active caloric restriction toward goal can look appealing because his body mass index remains 30.4 kg/m², but he has already achieved 10% weight loss with improved blood pressure and mobility.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue active caloric restriction toward goal.** Dietary restriction reduces fat alongside skeletal muscle and bone mineral density, carrying greater risks of functional decline and fracture in older adults. Because he has already achieved 10% weight reduction with clinical improvement, further active restriction is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure skeletal muscle mass for sarcopenia.** Heavier older adults with disproportionately low muscle mass have sarcopenic obesity and face high disability risk from even small muscle losses. This patient improved his mobility on a combined high-protein diet and exercise regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Halt weight loss to investigate illness.** Higher mortality in older adults with low body mass index likely reflects recent disease-related weight loss and depleted protein reserves. Here, weight decline was intentional from 100 kg to a body mass index of 30.4 kg/m² with clinical improvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shift from weight loss to maintenance.** In obese older adults, moderate weight loss in the range of 10% suffices to produce clinically meaningful metabolic, physical performance, and quality-of-life gains. The target of weight loss is improvement in weight-related health conditions rather than reaching a normal body mass index."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 412–413",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 412–413",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e929079533b6f4be38b9895c",
+    "sourceIndex": 41131,
+    "kind": "practice",
+    "q": "An 80-year-old man with chronic heart failure wakes abruptly at night feeling short of breath, with frequent awakenings and daytime fatigue. He takes guideline-directed therapy consistently. Examination shows stable dry weight, normal jugular venous pressure, clear lungs, and slim ankles. What is the best next step?",
+    "o": [
+      "Refer for overnight sleep testing",
+      "Increase daily loop diuretic dosing",
+      "Begin cognitive behavioral therapy",
+      "Start evening acid-suppression therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Disturbed sleep in stable euvolemic heart failure warrants overnight sleep testing because upwards of 50% of these patients have sleep-disordered breathing.**\n\n**A. Refer for overnight sleep testing.** Upwards of 50% of patients with stable heart failure have obstructive sleep apnea, central sleep apnea with Cheyne-Stokes respiration, or both, and their nocturnal symptoms closely mimic orthopnea and paroxysmal nocturnal dyspnea. With euvolemia confirmed on examination, referral for sleep testing is indicated.\n**B. Increase daily loop diuretic dosing.** Escalating diuretics is appropriate when nocturnal dyspnea reflects volume overload with orthopnea and paroxysmal nocturnal dyspnea. Stable dry weight, normal jugular venous pressure, clear lungs, and slim ankles argue against fluid congestion.\n**C. Begin cognitive behavioral therapy.** Behavioral therapy addresses primary chronic insomnia driven by maladaptive sleep habits. Here, abrupt nocturnal shortness of breath in heart failure warrants evaluating for sleep-disordered breathing first.\n**D. Start evening acid-suppression therapy.** Treating esophageal reflux is appropriate when nighttime awakenings are driven by sour regurgitation, though respiratory effort in sleep apnea can itself promote reflux. Evaluating for sleep-disordered breathing takes priority in euvolemic heart failure.\n\nTrap: Increase daily loop diuretic dosing is tempting because waking short of breath resembles paroxysmal nocturnal dyspnea, but his stable dry weight, normal jugular venous pressure, and clear lungs favor sleep-disordered breathing.\n\nReference · Hazzard 8e, Ch. 44, pp. 646–647.",
+    "explanationParts": [
+      {
+        "text": "**Disturbed sleep in stable euvolemic heart failure warrants overnight sleep testing because upwards of 50% of these patients have sleep-disordered breathing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increase daily loop diuretic dosing is tempting because waking short of breath resembles paroxysmal nocturnal dyspnea, but his stable dry weight, normal jugular venous pressure, and clear lungs favor sleep-disordered breathing.\n\nReference · Hazzard 8e, Ch. 44, pp. 646–647."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer for overnight sleep testing.** Upwards of 50% of patients with stable heart failure have obstructive sleep apnea, central sleep apnea with Cheyne-Stokes respiration, or both, and their nocturnal symptoms closely mimic orthopnea and paroxysmal nocturnal dyspnea. With euvolemia confirmed on examination, referral for sleep testing is indicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase daily loop diuretic dosing.** Escalating diuretics is appropriate when nocturnal dyspnea reflects volume overload with orthopnea and paroxysmal nocturnal dyspnea. Stable dry weight, normal jugular venous pressure, clear lungs, and slim ankles argue against fluid congestion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin cognitive behavioral therapy.** Behavioral therapy addresses primary chronic insomnia driven by maladaptive sleep habits. Here, abrupt nocturnal shortness of breath in heart failure warrants evaluating for sleep-disordered breathing first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start evening acid-suppression therapy.** Treating esophageal reflux is appropriate when nighttime awakenings are driven by sour regurgitation, though respiratory effort in sleep apnea can itself promote reflux. Evaluating for sleep-disordered breathing takes priority in euvolemic heart failure."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 646–647",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 646–647",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-476829026c423ba8077e589d",
+    "sourceIndex": 41132,
+    "kind": "practice",
+    "q": "A 74-year-old man with depression and insomnia persisting after behavioral therapy requests bedtime medication. His body mass index is normal and standing blood pressure is stable. He prioritizes steady weight, daytime alertness, and taking pills after an evening snack. Which starting regimen is best?",
+    "o": [
+      "Mirtazapine 7.5 mg nightly",
+      "Doxepin 3 mg nightly",
+      "Trazodone 25 mg nightly",
+      "Ramelteon 8 mg nightly"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Trazodone 25 mg nightly treats insomnia with comorbid depression without promoting weight gain, and administration after food minimizes sedation and postural hypotension.**\n\n**A. Mirtazapine 7.5 mg nightly.** Mirtazapine is used for insomnia with depression, but its 31 to 39 hour half-life in older adults is associated with increased appetite, weight gain, and daytime carryover. Those adverse effects conflict directly with this patient's stated priorities.\n**B. Doxepin 3 mg nightly.** Low-dose doxepin acts as a central histamine blocker for insomnia and should not be taken within 3 hours of a meal. It neither matches his evening snack routine nor treats comorbid depression.\n**C. Trazodone 25 mg nightly.** Trazodone starts at 25 to 50 mg for insomnia with depression, and administration after food minimizes sedation and postural hypotension. His normal weight and stable standing blood pressure further support safe initiation.\n**D. Ramelteon 8 mg nightly.** Ramelteon is a melatonin receptor agonist with minimal withdrawal or rebound insomnia. It does not address his coexisting depression.\n\nTrap: Mirtazapine 7.5 mg nightly is tempting because it also treats insomnia with depression, but its 31 to 39 hour half-life in older adults carries risks of weight gain and daytime carryover.\n\nReference · Hazzard 8e, Ch. 44, p. 660.",
+    "explanationParts": [
+      {
+        "text": "**Trazodone 25 mg nightly treats insomnia with comorbid depression without promoting weight gain, and administration after food minimizes sedation and postural hypotension.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mirtazapine 7.5 mg nightly is tempting because it also treats insomnia with depression, but its 31 to 39 hour half-life in older adults carries risks of weight gain and daytime carryover.\n\nReference · Hazzard 8e, Ch. 44, p. 660."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mirtazapine 7.5 mg nightly.** Mirtazapine is used for insomnia with depression, but its 31 to 39 hour half-life in older adults is associated with increased appetite, weight gain, and daytime carryover. Those adverse effects conflict directly with this patient's stated priorities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Doxepin 3 mg nightly.** Low-dose doxepin acts as a central histamine blocker for insomnia and should not be taken within 3 hours of a meal. It neither matches his evening snack routine nor treats comorbid depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Trazodone 25 mg nightly.** Trazodone starts at 25 to 50 mg for insomnia with depression, and administration after food minimizes sedation and postural hypotension. His normal weight and stable standing blood pressure further support safe initiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ramelteon 8 mg nightly.** Ramelteon is a melatonin receptor agonist with minimal withdrawal or rebound insomnia. It does not address his coexisting depression."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, p. 660",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, p. 660",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
