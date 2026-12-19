@@ -619524,7 +619524,7 @@
       "outcome": "VERIFIED",
       "release": "gaps1912-2",
       "route": "gaps1912",
-      "changedAt": "2026-12-19T21:00:08+00:00",
+      "changedAt": "2026-12-19T21:01:29+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -619695,7 +619695,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**Neurologic prognosis is deferred for at least 72 hours after return to normothermia. At 80 hours, her absent pupillary light reflex and absent electroencephalography reactivity both predict a poor outcome.**\n\n**A. Plan implantable defibrillator insertion.** Further treatment guided by the cause of the arrest applies to survivors who have neurologic recovery, and she remains comatose with findings that predict poor outcome. It would be right if she had awakened with neurologic recovery.\n**B. Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if normothermia had returned only about 30 hours earlier, because hypothermia and sedation preclude reliable prognostication.\n**C. Start antiseizure treatment.** Treatment of clinically apparent seizures is indicated, but this patient has no seizure finding described, only absent reflexes. It would be right if she had clinically apparent seizures.\n**D. Conclude poor neurologic prognosis.** Functional neurologic assessment is generally deferred for at least 72 hours after return to normothermia, and 80 hours have passed. Absence of pupillary reflex to light and absence of electroencephalography reactivity to external stimuli predict poor outcome.\n\nTrap: Defer neurologic prognostication for several more days ... but 80 hours already exceeds the 72 hours after return to normothermia that assessment requires.\n\nReference · Harrison 22e, Ch. 317, p. 2338.",
+    "explanation": "**Neurologic prognosis is deferred for at least 72 hours after return to normothermia. At 80 hours, her absent pupillary light reflex and absent electroencephalography reactivity both predict a poor outcome.**\n\n**A. Plan implantable defibrillator insertion.** Further treatment guided by the cause of the arrest applies to survivors who have neurologic recovery, and she remains comatose with findings that predict poor outcome. It would be right if she had awakened with neurologic recovery.\n**B. Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if fewer than 72 hours had passed since normothermia returned, because assessment is deferred for at least that long.\n**C. Start antiseizure treatment.** Treatment of clinically apparent seizures is indicated, but this patient has no seizure finding described, only absent reflexes. It would be right if she had clinically apparent seizures.\n**D. Conclude poor neurologic prognosis.** Functional neurologic assessment is generally deferred for at least 72 hours after return to normothermia, and 80 hours have passed. Absence of pupillary reflex to light and absence of electroencephalography reactivity to external stimuli predict poor outcome.\n\nTrap: Defer neurologic prognostication for several more days ... but 80 hours already exceeds the 72 hours after return to normothermia that assessment requires.\n\nReference · Harrison 22e, Ch. 317, p. 2338.",
     "ref": "Harrison 22e, Ch. 317, p. 2338",
     "images": [],
     "topic": 63,
@@ -619724,7 +619724,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if normothermia had returned only about 30 hours earlier, because hypothermia and sedation preclude reliable prognostication."
+          "body": ". Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if fewer than 72 hours had passed since normothermia returned, because assessment is deferred for at least that long."
         }
       ],
       [
@@ -620431,7 +620431,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n\n**A. Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event.\n**B. Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies.\n**C. Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug.\n**D. Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, so this class is the wrong choice; without the antibodies this rule would not apply.\n\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839.",
+    "explanation": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n\n**A. Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event.\n**B. Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies.\n**C. Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug.\n**D. Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, the profile in which direct oral anticoagulants increase arterial events.\n\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839.",
     "ref": "Harrison 22e, Ch. 369, p. 2839",
     "images": [],
     "topic": 58,
@@ -620474,7 +620474,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, so this class is the wrong choice; without the antibodies this rule would not apply."
+          "body": ". Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, the profile in which direct oral anticoagulants increase arterial events."
         }
       ]
     ],
