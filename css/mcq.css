@@ -80,6 +80,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 .mcq-confidence{flex-wrap:wrap;gap:6px}
 .mcq-confidence button{min-width:0;padding:6px 10px;font-size:var(--type-label)}.mcq-revision-status button{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px}
+.mcq-review-remove{margin:4px 0}.mcq-review-remove button{display:inline-flex;align-items:center;min-height:44px;min-width:44px;margin:0;padding:0 4px;border:0;background:none;color:var(--muted);font:inherit;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}
 .mcq-mixed bdi.mcq-citation-run{display:inline-block;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
 
 .mcq-mixed bdi.mcq-citation-hebrew{direction:rtl;text-align:right}

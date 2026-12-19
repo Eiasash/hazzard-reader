@@ -1245,7 +1245,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        content.innerHTML=navigator+'<p class="meta mcq-topic-label"><span class="mcq-topic-text" dir="auto" title="'+escape(chapterLabel(q,chapterTitles)||topicLabel)+'">'+escape(topicLabel)+'</span></p><div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
         questionImagesHTML(q)+
-          answerOptions()+answerActions(nextDisabled,paperReview)+answerFeedback+(!timedRun()?notes.html(q,atErrorNote(q)):'');
+          answerOptions()+answerActions(nextDisabled,paperReview)+answerFeedback+(reviewMode?HazzardMCQ.reviewRemoveLine(q,items):'')+(!timedRun()?notes.html(q,atErrorNote(q)):'');
       }
       content.dataset.bankId=q.id;
       if(controller.active&&!host.hidden){
