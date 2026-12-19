@@ -478,7 +478,7 @@ window.HazzardPracticeDirectory = (() => {
     const visit=history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory;
     // A link to Saved questions or Weak spots opens the whole list with that one filter on.
     const listLink=lists&&!visit&&{'#saved':'onlySaved','#weak-spots':'onlyWeak'}[url.hash];
-    const prior=listLink?{}:visit||HazzardScreenResume.get(routeKey)||{};
+    const prior=listLink?{}:visit||{...HazzardScreenResume.get(routeKey),term:''};
     const selection=restoreFilters(chapter,visit?new URLSearchParams():listLink?new URLSearchParams(listLink+'=1'):params,prior);
     if(visit)selection.mode=viewMode(visit);
     if(!lists&&['saved','weak'].includes(selection.mode))selection.mode='all';
@@ -508,7 +508,8 @@ window.HazzardPracticeDirectory = (() => {
       if(!interacted)return;
       const place={scroll:scroller.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
       // Restore the mode only on Back, never as the default for a new visit.
-      const {mode,...defaults}=selection;
+      // Search belongs to this visit (Back and reload), never to a new test or directory.
+      const {mode,term,...defaults}=selection;
       HazzardScreenResume.set(routeKey,mode==='all'?{...defaults,...place}:defaults);
       if(history.state?.hazzardTrail?.id===entry)HazzardScreenResume.keep({hazzardDirectory:{...selection,...place}});
     }

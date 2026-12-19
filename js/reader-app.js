@@ -18,7 +18,7 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
 // screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
 // so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
-const SCREEN_STATE=['practiceSet','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
+const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
@@ -63,7 +63,9 @@ addEventListener('hazzard-answers-saved',rememberAfterRender);
 // A question screen gets its scroll back once it has rendered (chapters restore their own reading place).
 if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
   Promise.resolve(window.HazzardRouter?.settled?.()).then(()=>setTimeout(()=>{
-    const host=questionScroller();if(host)host.scrollTop=launchScreen.scroll;
+    const host=questionScroller(),state=launchScreen.state;
+    const id=state?.sessionView?.id||state?.savedDrill?.id||state?.reviewView?.id;
+    if(host&&(!id||host.querySelector('[data-bank-id]')?.dataset.bankId===id))host.scrollTop=launchScreen.scroll;
   },400));
 },{once:true});
 try{
@@ -4628,7 +4630,8 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(!isCurrent())return;
   activeURL=url.href;syncQuestionReturn();syncTabs();syncMarkingUI();viewport();
   if(state?.hazzardTabReturn){
-    restoreTabViewport(state.hazzardTabReturn);
+    const question=activeSnap?.mcq?.question;
+    if(!question||question===$('#mcqViewport [data-bank-id]')?.dataset.bankId)restoreTabViewport(state.hazzardTabReturn);
     const current={...history.state};delete current.hazzardTabReturn;history.replaceState(current,'');
   }
   delete readerScroll.dataset.pendingLayout;
