@@ -101,7 +101,8 @@ jobs:
         id: verify
         if: steps.deployment.outcome == 'success'
         continue-on-error: true
-        timeout-minutes: 10
+        # The checker retries throttled files (HTTP 429/503) for up to 10 minutes and ends UNFINISHED, not red.
+        timeout-minutes: 12
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: python3 tools/verify_live_assets.py "$PAGE_URL" --root _site
@@ -118,7 +119,7 @@ jobs:
 
       - name: Verify every response after the retry
         if: steps.redeploy.outcome == 'success'
-        timeout-minutes: 10
+        timeout-minutes: 12
         env:
           PAGE_URL: ${{ steps.redeploy.outputs.page_url }}
         run: python3 tools/verify_live_assets.py "$PAGE_URL" --root _site
