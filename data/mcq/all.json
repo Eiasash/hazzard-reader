@@ -619585,5 +619585,2141 @@
         "text": "\nTrap: Treat the ascites ... but the effusion has already recurred despite that treatment, which is when pleurodesis might be required.\n\nReference · Harrison 22e, Ch. 305, p. 2270"
       }
     ]
+  },
+  {
+    "id": "mcq-29feaf8000418737ebfc18a4",
+    "sourceIndex": 30181,
+    "kind": "practice",
+    "q": "A 73-year-old retired architect has 2 years of gradually worsening difficulty judging distances and copying figures, alongside impaired executive problem solving. These deficits now prevent her from handling household errands and usual daily activities. Brain imaging shows mild atrophy. Which diagnosis is most appropriate?",
+    "o": [
+      "Probable Alzheimer disease dementia",
+      "Nonamnestic mild cognitive impairment",
+      "Behavioral variant frontotemporal dementia",
+      "Primary progressive aphasia syndrome"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Insidious worsening of visuospatial cognition and executive function that interferes with usual daily activities meets criteria for a nonamnestic presentation of probable Alzheimer disease dementia.**\n\n**A. Probable Alzheimer disease dementia.** Probable dementia due to Alzheimer disease includes nonamnestic visuospatial presentations where spatial cognition is the most prominent deficit alongside dysfunction in another cognitive domain and interference with usual activities.\n**B. Nonamnestic mild cognitive impairment.** Cognitive symptoms that interfere with usual daily activities and represent a decline from previous functioning fulfill core clinical criteria for dementia rather than mild cognitive impairment.\n**C. Behavioral variant frontotemporal dementia.** Prominent features of behavioral variant frontotemporal dementia exclude probable Alzheimer disease dementia, whereas this presentation involves primary visuospatial and executive deficits.\n**D. Primary progressive aphasia syndrome.** Prominent features of primary progressive aphasia exclude probable Alzheimer disease dementia, whereas this patient presents with spatial cognition impairment rather than primary language decline.\n\nTrap: Nonamnestic mild cognitive impairment is tempting when memory is not the leading deficit, but inability to handle household errands and usual daily activities establishes dementia.\n\nReference · Hazzard 8e, Ch. 59, p. 895.",
+    "explanationParts": [
+      {
+        "text": "**Insidious worsening of visuospatial cognition and executive function that interferes with usual daily activities meets criteria for a nonamnestic presentation of probable Alzheimer disease dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nonamnestic mild cognitive impairment is tempting when memory is not the leading deficit, but inability to handle household errands and usual daily activities establishes dementia.\n\nReference · Hazzard 8e, Ch. 59, p. 895."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Probable Alzheimer disease dementia.** Probable dementia due to Alzheimer disease includes nonamnestic visuospatial presentations where spatial cognition is the most prominent deficit alongside dysfunction in another cognitive domain and interference with usual activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nonamnestic mild cognitive impairment.** Cognitive symptoms that interfere with usual daily activities and represent a decline from previous functioning fulfill core clinical criteria for dementia rather than mild cognitive impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Behavioral variant frontotemporal dementia.** Prominent features of behavioral variant frontotemporal dementia exclude probable Alzheimer disease dementia, whereas this presentation involves primary visuospatial and executive deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Primary progressive aphasia syndrome.** Prominent features of primary progressive aphasia exclude probable Alzheimer disease dementia, whereas this patient presents with spatial cognition impairment rather than primary language decline."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 895",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 895",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2fdd67bf31eee513e7470b87",
+    "sourceIndex": 30182,
+    "kind": "practice",
+    "q": "A 73-year-old retired engineer has 5 months of slower problem solving and minor errors with household bills, yet remains independent. Executive scores fall below expectations for age and education. These deficits occur exclusively during a severe episode of pervasive sadness and guilt. Which diagnosis is most appropriate?",
+    "o": [
+      "Mild cognitive impairment",
+      "Early vascular dementia",
+      "Alzheimer disease dementia",
+      "Major depressive disorder"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cognitive deficits occurring exclusively during a major depressive episode are attributed to depression rather than mild cognitive impairment or dementia.**\n\n**A. Mild cognitive impairment.** Criteria for mild cognitive impairment and mild neurocognitive disorder exclude cognitive deficits occurring exclusively in the context of another mental disorder such as major depressive disorder.\n**B. Early vascular dementia.** Preserved functional independence rules out dementia, and psychiatric disorders accounting for cognitive symptoms must be excluded.\n**C. Alzheimer disease dementia.** Depression commonly mimics dementia in older adults, and preserved independence in daily functional abilities rules out dementia.\n**D. Major depressive disorder.** Depression is a common psychiatric condition in older adults that can mimic cognitive decline, and deficits occurring exclusively during major depressive disorder do not meet criteria for mild cognitive impairment.\n\nTrap: Mild cognitive impairment fits lower executive scores with preserved independence, but deficits occurring exclusively during pervasive sadness and guilt indicate major depressive disorder.\n\nReference · Hazzard 8e, Ch. 59, p. 896.",
+    "explanationParts": [
+      {
+        "text": "**Cognitive deficits occurring exclusively during a major depressive episode are attributed to depression rather than mild cognitive impairment or dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mild cognitive impairment fits lower executive scores with preserved independence, but deficits occurring exclusively during pervasive sadness and guilt indicate major depressive disorder.\n\nReference · Hazzard 8e, Ch. 59, p. 896."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mild cognitive impairment.** Criteria for mild cognitive impairment and mild neurocognitive disorder exclude cognitive deficits occurring exclusively in the context of another mental disorder such as major depressive disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early vascular dementia.** Preserved functional independence rules out dementia, and psychiatric disorders accounting for cognitive symptoms must be excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Alzheimer disease dementia.** Depression commonly mimics dementia in older adults, and preserved independence in daily functional abilities rules out dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Major depressive disorder.** Depression is a common psychiatric condition in older adults that can mimic cognitive decline, and deficits occurring exclusively during major depressive disorder do not meet criteria for mild cognitive impairment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 896",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 896",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3b8977d20d271e273a46a67e",
+    "sourceIndex": 30184,
+    "kind": "practice",
+    "q": "A 75-year-old man with Parkinson disease has nightly leg discomfort at rest that eases with walking and disrupts sleep. Iron studies are normal. Extra evening levodopa provoked hallucinations and gave poor leg relief. Which agent is most appropriate now?",
+    "o": [
+      "Start a long-acting dopamine agonist",
+      "Start an antimuscarinic medication",
+      "Start oral iron supplementation",
+      "Start oral gabapentin therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In Parkinson disease with restless legs syndrome and a poor or complicated response to dopaminergic therapy, gabapentin is an appropriate alternative when iron studies are normal.**\n\n**A. Start a long-acting dopamine agonist.** Low doses of long-acting dopamine agonists can treat restless legs syndrome in Parkinson disease, but this patient already experienced hallucinations and poor relief with dopaminergic escalation.\n**B. Start an antimuscarinic medication.** Antimuscarinic drugs frequently cause cognitive impairment and hallucinations in older adults and should be avoided in patients older than 70 years.\n**C. Start oral iron supplementation.** Iron supplementation is indicated when evaluation identifies iron deficiency, whereas this patient has normal iron studies.\n**D. Start oral gabapentin therapy.** In patients with restless legs syndrome in Parkinson disease who have poor or complicated responses to dopaminergic agents, gabapentin, clonazepam, or low-dose opiates can be useful.\n\nTrap: Start a long-acting dopamine agonist is standard initial therapy for restless legs syndrome in Parkinson disease, but hallucinations and poor relief with extra levodopa reflect a complicated dopaminergic response favoring gabapentin.\n\nReference · Hazzard 8e, Ch. 61, pp. 947–948.",
+    "explanationParts": [
+      {
+        "text": "**In Parkinson disease with restless legs syndrome and a poor or complicated response to dopaminergic therapy, gabapentin is an appropriate alternative when iron studies are normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start a long-acting dopamine agonist is standard initial therapy for restless legs syndrome in Parkinson disease, but hallucinations and poor relief with extra levodopa reflect a complicated dopaminergic response favoring gabapentin.\n\nReference · Hazzard 8e, Ch. 61, pp. 947–948."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a long-acting dopamine agonist.** Low doses of long-acting dopamine agonists can treat restless legs syndrome in Parkinson disease, but this patient already experienced hallucinations and poor relief with dopaminergic escalation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an antimuscarinic medication.** Antimuscarinic drugs frequently cause cognitive impairment and hallucinations in older adults and should be avoided in patients older than 70 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral iron supplementation.** Iron supplementation is indicated when evaluation identifies iron deficiency, whereas this patient has normal iron studies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start oral gabapentin therapy.** In patients with restless legs syndrome in Parkinson disease who have poor or complicated responses to dopaminergic agents, gabapentin, clonazepam, or low-dose opiates can be useful."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 947–948",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 947–948",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6f2ae5b1f805aadec165d4af",
+    "sourceIndex": 30187,
+    "kind": "practice",
+    "q": "An 86-year-old woman with Alzheimer disease takes memantine daily in a nursing facility. Over recent months she has lost the ability to engage meaningfully in social interactions or participate in self-care. Her daughter asks about continuing the regimen. Which step is most appropriate?",
+    "o": [
+      "Continue memantine at current dose",
+      "Switch memantine to oral donepezil",
+      "Discontinue memantine therapy",
+      "Pause memantine for a brief trial"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Discontinuing memantine is appropriate when advanced Alzheimer disease progresses to loss of meaningful social interaction and participation in self-care.**\n\n**A. Continue memantine at current dose.** Continuing memantine is not favored once the patient can no longer engage meaningfully in social interactions or participate in self-care, when regimens should be simplified for comfort.\n**B. Switch memantine to oral donepezil.** Both cholinesterase inhibitors and memantine should be considered for discontinuation at this stage rather than substituting another antidementia medication.\n**C. Discontinue memantine therapy.** When patients can no longer engage meaningfully in social interactions or participate in self-care, discontinuing cholinesterase inhibitors or memantine allows the regimen to focus on optimizing comfort.\n**D. Pause memantine for a brief trial.** At this late stage, simplifying the medication regimen to focus on patient comfort—alongside hospice care for symptom management—is preferred over a brief pause.\n\nTrap: Continue memantine at current dose fits moderate-to-severe disease with preserved engagement, but loss of meaningful social interaction and self-care signals the stage to discontinue therapy.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917.",
+    "explanationParts": [
+      {
+        "text": "**Discontinuing memantine is appropriate when advanced Alzheimer disease progresses to loss of meaningful social interaction and participation in self-care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue memantine at current dose fits moderate-to-severe disease with preserved engagement, but loss of meaningful social interaction and self-care signals the stage to discontinue therapy.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue memantine at current dose.** Continuing memantine is not favored once the patient can no longer engage meaningfully in social interactions or participate in self-care, when regimens should be simplified for comfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch memantine to oral donepezil.** Both cholinesterase inhibitors and memantine should be considered for discontinuation at this stage rather than substituting another antidementia medication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue memantine therapy.** When patients can no longer engage meaningfully in social interactions or participate in self-care, discontinuing cholinesterase inhibitors or memantine allows the regimen to focus on optimizing comfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pause memantine for a brief trial.** At this late stage, simplifying the medication regimen to focus on patient comfort—alongside hospice care for symptom management—is preferred over a brief pause."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 916–917",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 916–917",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-73c55467703222dc4429f61a",
+    "sourceIndex": 30188,
+    "kind": "practice",
+    "q": "A 67-year-old man with progressive apathy, loss of empathy, and slurred speech has worsening difficulty buttoning his shirt. Examination reveals thenar muscle atrophy, fasciculations, spasticity, and abnormal plantar responses. After alternative causes are excluded, which medication is most appropriate?",
+    "o": [
+      "Start a serotonin reuptake inhibitor",
+      "Start a cholinesterase inhibitor",
+      "Start riluzole therapy",
+      "Start levodopa therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mixed upper and lower motor neuron findings alongside behavioral and bulbar symptoms identify amyotrophic lateral sclerosis, for which riluzole extends survival and delays ventilatory support.**\n\n**A. Start a serotonin reuptake inhibitor.** Selective serotonin reuptake inhibitors can benefit behavioral symptoms such as carbohydrate craving and compulsions in frontotemporal dementia, rather than treating progressive motor neuron degeneration.\n**B. Start a cholinesterase inhibitor.** There is no theoretical basis for using cholinesterase inhibitors in frontotemporal lobar degeneration, where they can aggravate agitation.\n**C. Start riluzole therapy.** Combined lower motor neuron signs of thenar atrophy and fasciculations with upper motor neuron signs of spasticity and abnormal plantar responses identify amyotrophic lateral sclerosis. Riluzole is approved for amyotrophic lateral sclerosis and extends survival while delaying the need for ventilation support.\n**D. Start levodopa therapy.** Levodopa is beneficial in a minority of patients with corticobasal degeneration, whereas this patient has mixed upper and lower motor neuron disease rather than extrapyramidal parkinsonism.\n\nTrap: Start a serotonin reuptake inhibitor is tempting because apathy, loss of empathy, and slurred speech resemble frontotemporal dementia, but thenar atrophy, fasciculations, spasticity, and abnormal plantar responses establish amyotrophic lateral sclerosis.\n\nReference · Hazzard 8e, Ch. 63, pp. 991–992.",
+    "explanationParts": [
+      {
+        "text": "**Mixed upper and lower motor neuron findings alongside behavioral and bulbar symptoms identify amyotrophic lateral sclerosis, for which riluzole extends survival and delays ventilatory support.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start a serotonin reuptake inhibitor is tempting because apathy, loss of empathy, and slurred speech resemble frontotemporal dementia, but thenar atrophy, fasciculations, spasticity, and abnormal plantar responses establish amyotrophic lateral sclerosis.\n\nReference · Hazzard 8e, Ch. 63, pp. 991–992."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a serotonin reuptake inhibitor.** Selective serotonin reuptake inhibitors can benefit behavioral symptoms such as carbohydrate craving and compulsions in frontotemporal dementia, rather than treating progressive motor neuron degeneration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a cholinesterase inhibitor.** There is no theoretical basis for using cholinesterase inhibitors in frontotemporal lobar degeneration, where they can aggravate agitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start riluzole therapy.** Combined lower motor neuron signs of thenar atrophy and fasciculations with upper motor neuron signs of spasticity and abnormal plantar responses identify amyotrophic lateral sclerosis. Riluzole is approved for amyotrophic lateral sclerosis and extends survival while delaying the need for ventilation support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start levodopa therapy.** Levodopa is beneficial in a minority of patients with corticobasal degeneration, whereas this patient has mixed upper and lower motor neuron disease rather than extrapyramidal parkinsonism."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 991–992",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 991–992",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-93893bbb4959cabc41f8b729",
+    "sourceIndex": 30190,
+    "kind": "practice",
+    "q": "A 73-year-old man has ten months of gradually worsening bradykinesia, limb rigidity, and early cognitive decline with mild response to levodopa. Sagittal brain magnetic resonance imaging shows a hummingbird sign. Which diagnosis is most likely?",
+    "o": [
+      "Dementia with Lewy bodies",
+      "Progressive supranuclear palsy",
+      "Idiopathic Parkinson disease",
+      "Corticobasal syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Parkinsonism with early cognitive decline, limited dopaminergic response, and a hummingbird sign on sagittal brain magnetic resonance imaging points to progressive supranuclear palsy.**\n\n**A. Dementia with Lewy bodies.** Dementia with Lewy bodies presents with cognitive decline within 1 year of motor parkinsonism and fluctuating alertness. It does not typically produce a sagittal midbrain hummingbird sign.\n**B. Progressive supranuclear palsy.** A hummingbird sign on sagittal brain magnetic resonance imaging strongly supports progressive supranuclear palsy. Early cognitive features such as apathy and reduced verbal fluency also fit this disorder.\n**C. Idiopathic Parkinson disease.** Idiopathic Parkinson disease shows a good response to dopaminergic therapies in almost all patients. It is not characterized by a midbrain hummingbird sign.\n**D. Corticobasal syndrome.** Corticobasal syndrome can present with parkinsonism and frontal cognitive symptoms, but brain magnetic resonance imaging characteristically shows focal cortical parietofrontal atrophy rather than a sagittal hummingbird sign.\n\nTrap: Selecting dementia with Lewy bodies fits early cognitive decline and mild levodopa benefit, but the sagittal magnetic resonance imaging hummingbird sign specifically points to progressive supranuclear palsy.\n\nReference · Hazzard 8e, Ch. 61, pp. 940–941.",
+    "explanationParts": [
+      {
+        "text": "**Parkinsonism with early cognitive decline, limited dopaminergic response, and a hummingbird sign on sagittal brain magnetic resonance imaging points to progressive supranuclear palsy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Selecting dementia with Lewy bodies fits early cognitive decline and mild levodopa benefit, but the sagittal magnetic resonance imaging hummingbird sign specifically points to progressive supranuclear palsy.\n\nReference · Hazzard 8e, Ch. 61, pp. 940–941."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dementia with Lewy bodies.** Dementia with Lewy bodies presents with cognitive decline within 1 year of motor parkinsonism and fluctuating alertness. It does not typically produce a sagittal midbrain hummingbird sign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Progressive supranuclear palsy.** A hummingbird sign on sagittal brain magnetic resonance imaging strongly supports progressive supranuclear palsy. Early cognitive features such as apathy and reduced verbal fluency also fit this disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Idiopathic Parkinson disease.** Idiopathic Parkinson disease shows a good response to dopaminergic therapies in almost all patients. It is not characterized by a midbrain hummingbird sign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Corticobasal syndrome.** Corticobasal syndrome can present with parkinsonism and frontal cognitive symptoms, but brain magnetic resonance imaging characteristically shows focal cortical parietofrontal atrophy rather than a sagittal hummingbird sign."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 940–941",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 940–941",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b4289e92839b573eb8efa2cf",
+    "sourceIndex": 30192,
+    "kind": "practice",
+    "q": "An 80-year-old woman with moderate Alzheimer dementia is brought by her son for new systematized delusions accusing neighbors of theft. Detailed history-taking and physical assessment confirm a stable baseline level of alertness and attention. Which management step should come first?",
+    "o": [
+      "Begin nonpharmacologic interventions",
+      "Screen carefully to exclude delirium",
+      "Prescribe an antipsychotic medication",
+      "Initiate treatment for schizophrenia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once careful history-taking and examination exclude delirium, nonpharmacologic interventions serve as first-line management for neuropsychiatric symptoms in dementia.**\n\n**A. Begin nonpharmacologic interventions.** Nonpharmacologic interventions should be the first-line treatment for neuropsychiatric symptoms in dementia. With stable baseline alertness and attention confirmed by detailed history and assessment, behavioral strategies take priority.\n**B. Screen carefully to exclude delirium.** Careful history-taking is essential and exclusion of delirium is paramount for proper diagnosis and management of neuropsychiatric symptoms in dementia. Here, detailed history-taking and physical assessment have already confirmed stable baseline alertness and attention.\n**C. Prescribe an antipsychotic medication.** Antipsychotics should be avoided as much as possible given their lack of efficacy in randomized trials. They also carry a higher incidence of adverse treatment effects.\n**D. Initiate treatment for schizophrenia.** Onset of new neuropsychiatric symptoms in dementia, especially systematized delusions, can be mistaken for schizophrenia or major depressive disorder with psychotic features. Her established Alzheimer dementia explains these delusions without a separate primary psychotic disorder.\n\nTrap: Prescribing an antipsychotic medication is tempting for distressing systematized delusions, but antipsychotics lack randomized trial efficacy and carry high adverse effects, making nonpharmacologic interventions first-line.\n\nReference · Hazzard 8e, Ch. 59, p. 919.",
+    "explanationParts": [
+      {
+        "text": "**Once careful history-taking and examination exclude delirium, nonpharmacologic interventions serve as first-line management for neuropsychiatric symptoms in dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prescribing an antipsychotic medication is tempting for distressing systematized delusions, but antipsychotics lack randomized trial efficacy and carry high adverse effects, making nonpharmacologic interventions first-line.\n\nReference · Hazzard 8e, Ch. 59, p. 919."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin nonpharmacologic interventions.** Nonpharmacologic interventions should be the first-line treatment for neuropsychiatric symptoms in dementia. With stable baseline alertness and attention confirmed by detailed history and assessment, behavioral strategies take priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Screen carefully to exclude delirium.** Careful history-taking is essential and exclusion of delirium is paramount for proper diagnosis and management of neuropsychiatric symptoms in dementia. Here, detailed history-taking and physical assessment have already confirmed stable baseline alertness and attention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prescribe an antipsychotic medication.** Antipsychotics should be avoided as much as possible given their lack of efficacy in randomized trials. They also carry a higher incidence of adverse treatment effects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate treatment for schizophrenia.** Onset of new neuropsychiatric symptoms in dementia, especially systematized delusions, can be mistaken for schizophrenia or major depressive disorder with psychotic features. Her established Alzheimer dementia explains these delusions without a separate primary psychotic disorder."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 919",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 919",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c3577c0b36136ef01d256232",
+    "sourceIndex": 30193,
+    "kind": "practice",
+    "q": "A 66-year-old man with Parkinson disease taking carbidopa-levodopa has daytime motor fluctuations and nocturnal akinesia when his prebedtime dose does not last through the night. Cognition is intact, and he has marked swallowing difficulty. Which dopamine agonist is most appropriate?",
+    "o": [
+      "Extended-release pramipexole",
+      "Transdermal rotigotine",
+      "Extended-release ropinirole",
+      "Sublingual apomorphine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Transdermal rotigotine bypasses swallowing difficulties while delivering steady stimulation to smooth daytime motor fluctuations and nocturnal akinesia.**\n\n**A. Extended-release pramipexole.** Slow-release pramipexole matches ropinirole in therapeutic efficacy as an oral dopamine agonist. However, oral tablets are poorly suited for patients with marked swallowing difficulty.\n**B. Transdermal rotigotine.** Applied via a dermal patch to the upper torso or arms, rotigotine facilitates steady drug delivery throughout the day. It is useful for swallowing difficulties and helps smooth motor fluctuations and nocturnal akinesia when prebedtime levodopa wears off overnight.\n**C. Extended-release ropinirole.** Slow-release ropinirole is an effective oral dopamine agonist alongside pramipexole. Because it requires oral ingestion rather than transdermal delivery, it does not overcome marked swallowing difficulty.\n**D. Sublingual apomorphine.** Sublingual apomorphine film provides rapid rescue relief for precipitous disabling off states. It targets acute off episodes rather than providing continuous overnight coverage for nocturnal akinesia.\n\nTrap: Choosing sublingual apomorphine also avoids swallowing oral tablets, but it serves as a rapid rescue agent for precipitous off states rather than steady continuous therapy for nocturnal akinesia.\n\nReference · Hazzard 8e, Ch. 61, p. 944.",
+    "explanationParts": [
+      {
+        "text": "**Transdermal rotigotine bypasses swallowing difficulties while delivering steady stimulation to smooth daytime motor fluctuations and nocturnal akinesia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Choosing sublingual apomorphine also avoids swallowing oral tablets, but it serves as a rapid rescue agent for precipitous off states rather than steady continuous therapy for nocturnal akinesia.\n\nReference · Hazzard 8e, Ch. 61, p. 944."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Extended-release pramipexole.** Slow-release pramipexole matches ropinirole in therapeutic efficacy as an oral dopamine agonist. However, oral tablets are poorly suited for patients with marked swallowing difficulty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transdermal rotigotine.** Applied via a dermal patch to the upper torso or arms, rotigotine facilitates steady drug delivery throughout the day. It is useful for swallowing difficulties and helps smooth motor fluctuations and nocturnal akinesia when prebedtime levodopa wears off overnight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extended-release ropinirole.** Slow-release ropinirole is an effective oral dopamine agonist alongside pramipexole. Because it requires oral ingestion rather than transdermal delivery, it does not overcome marked swallowing difficulty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sublingual apomorphine.** Sublingual apomorphine film provides rapid rescue relief for precipitous disabling off states. It targets acute off episodes rather than providing continuous overnight coverage for nocturnal akinesia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 944",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 944",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1e32c92dceceb1b07220f0cc",
+    "sourceIndex": 30196,
+    "kind": "practice",
+    "q": "A 78-year-old woman with mild Alzheimer disease started oral rivastigmine 3 months ago and takes each dose on an empty stomach. She has had mild nausea and anorexia since initiation. Over 2 months she has lost 5 kg unintentionally. What is the most appropriate next step?",
+    "o": [
+      "Deprescribe the medication",
+      "Take each dose with food",
+      "Alter the dosing schedule",
+      "Hold therapy until nausea resolves"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Unintentional weight loss during cholinesterase inhibitor therapy is a potentially serious adverse effect that triggers deprescribing.**\n\n**A. Deprescribe the medication.** Unintentional weight loss during acetylcholinesterase inhibitor treatment is a potentially serious adverse effect alongside bradycardia, atrioventricular nodal block, and syncope, and it triggers deprescribing.\n**B. Take each dose with food.** Taking the medication with food alleviates common gastrointestinal side effects such as nausea, anorexia, and diarrhea, rather than addressing unintentional weight loss.\n**C. Alter the dosing schedule.** Altering the dosing schedule is used to improve sleep disturbances, which are common adverse effects of acetylcholinesterase inhibitors.\n**D. Hold therapy until nausea resolves.** Unintentional weight loss is a potentially serious adverse effect that triggers deprescribing rather than temporarily holding treatment for mild gastrointestinal symptoms.\n\nTrap: Take each dose with food alleviates nausea and anorexia, but losing 5 kg unintentionally triggers deprescribing.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
+    "explanationParts": [
+      {
+        "text": "**Unintentional weight loss during cholinesterase inhibitor therapy is a potentially serious adverse effect that triggers deprescribing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Take each dose with food alleviates nausea and anorexia, but losing 5 kg unintentionally triggers deprescribing.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Deprescribe the medication.** Unintentional weight loss during acetylcholinesterase inhibitor treatment is a potentially serious adverse effect alongside bradycardia, atrioventricular nodal block, and syncope, and it triggers deprescribing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Take each dose with food.** Taking the medication with food alleviates common gastrointestinal side effects such as nausea, anorexia, and diarrhea, rather than addressing unintentional weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Alter the dosing schedule.** Altering the dosing schedule is used to improve sleep disturbances, which are common adverse effects of acetylcholinesterase inhibitors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hold therapy until nausea resolves.** Unintentional weight loss is a potentially serious adverse effect that triggers deprescribing rather than temporarily holding treatment for mild gastrointestinal symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 911",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 911",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-44f98a58fea9fafe083f537b",
+    "sourceIndex": 30197,
+    "kind": "practice",
+    "q": "A 76-year-old woman with moderate Alzheimer disease has taken donepezil 5 mg at bedtime on an empty stomach for 6 weeks. She reports a new adverse effect manifesting as frequent sleep disturbances, with stable pulse and weight. What is the most appropriate next step?",
+    "o": [
+      "Take the medication with food",
+      "Alter the daily dosing schedule",
+      "Switch to oral memantine therapy",
+      "Deprescribe the cholinesterase inhibitor"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sleep disturbances from acetylcholinesterase inhibitors are common and often improve by altering the daily dosing schedule rather than stopping therapy.**\n\n**A. Take the medication with food.** Taking acetylcholinesterase inhibitors with food helps alleviate gastrointestinal adverse effects such as nausea, anorexia, and diarrhea. This patient has sleep disturbances rather than gastrointestinal symptoms.\n**B. Alter the daily dosing schedule.** Sleep disturbances are common during acetylcholinesterase inhibitor therapy and may improve by adjusting when the dose is taken. Because her pulse and weight remain stable, modifying the schedule preserves treatment.\n**C. Switch to oral memantine therapy.** Memantine may serve as first-line therapy in moderate-to-severe Alzheimer disease when patients cannot tolerate cholinesterase inhibitors due to gastrointestinal side effects or bradycardia. Her symptoms are limited to sleep disturbances rather than those intolerances.\n**D. Deprescribe the cholinesterase inhibitor.** Deprescribing is triggered by potentially serious adverse effects including bradycardia, atrioventricular nodal block, syncope, or unintentional weight loss. Her stable pulse and weight do not warrant stopping therapy.\n\nTrap: Choosing to take the medication with food is tempting because she takes donepezil on an empty stomach, but her adverse effect is frequent sleep disturbances rather than gastrointestinal symptoms.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
+    "explanationParts": [
+      {
+        "text": "**Sleep disturbances from acetylcholinesterase inhibitors are common and often improve by altering the daily dosing schedule rather than stopping therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Choosing to take the medication with food is tempting because she takes donepezil on an empty stomach, but her adverse effect is frequent sleep disturbances rather than gastrointestinal symptoms.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Take the medication with food.** Taking acetylcholinesterase inhibitors with food helps alleviate gastrointestinal adverse effects such as nausea, anorexia, and diarrhea. This patient has sleep disturbances rather than gastrointestinal symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Alter the daily dosing schedule.** Sleep disturbances are common during acetylcholinesterase inhibitor therapy and may improve by adjusting when the dose is taken. Because her pulse and weight remain stable, modifying the schedule preserves treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to oral memantine therapy.** Memantine may serve as first-line therapy in moderate-to-severe Alzheimer disease when patients cannot tolerate cholinesterase inhibitors due to gastrointestinal side effects or bradycardia. Her symptoms are limited to sleep disturbances rather than those intolerances."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Deprescribe the cholinesterase inhibitor.** Deprescribing is triggered by potentially serious adverse effects including bradycardia, atrioventricular nodal block, syncope, or unintentional weight loss. Her stable pulse and weight do not warrant stopping therapy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 911",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 911",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-19ca0c9d4699b8c6fcd7c385",
+    "sourceIndex": 30198,
+    "kind": "practice",
+    "q": "A 68-year-old manager reports persistent worsening of her efficiency managing multiple familiar projects compared with prior years, while maintaining her usual workload and daily independence. Standardized cognitive testing falls within the normal range. Medical and mood evaluations are unremarkable. Which classification best fits her presentation?",
+    "o": [
+      "Subjective cognitive decline",
+      "Mild cognitive impairment",
+      "Normal cognitive aging",
+      "Early Alzheimer dementia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A self-identified persistent decline in cognitive capacity with normal performance on standardized cognitive testing and intact daily function defines subjective cognitive decline.**\n\n**A. Subjective cognitive decline.** Subjective cognitive decline describes a self-identified persistent drop in cognitive capacity relative to prior status while standardized cognitive tests remain within the normal range. Affected adults merit thorough review for reversible factors and annual cognitive screening.\n**B. Mild cognitive impairment.** Mild cognitive impairment requires objective deficits in at least one cognitive domain on testing alongside preserved daily independence. Her standardized cognitive testing remains normal, excluding objective domain impairment.\n**C. Normal cognitive aging.** Healthy older adults may notice slower mental processing speed or occasional difficulty recalling names or learning new programs without persistent loss of efficiency on familiar tasks. Her sustained reduction managing longstanding work projects points beyond normal aging.\n**D. Early Alzheimer dementia.** Dementia requires cognitive impairment severe enough that a person can no longer maintain baseline daily functioning. She continues to handle her full workload and household responsibilities independently with normal cognitive test scores.\n\nTrap: Selecting mild cognitive impairment is tempting because she feels less efficient while remaining independent, but her standardized cognitive testing falls within the normal range rather than showing objective domain deficits.\n\nReference · Hazzard 8e, Ch. 59, p. 907.",
+    "explanationParts": [
+      {
+        "text": "**A self-identified persistent decline in cognitive capacity with normal performance on standardized cognitive testing and intact daily function defines subjective cognitive decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Selecting mild cognitive impairment is tempting because she feels less efficient while remaining independent, but her standardized cognitive testing falls within the normal range rather than showing objective domain deficits.\n\nReference · Hazzard 8e, Ch. 59, p. 907."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Subjective cognitive decline.** Subjective cognitive decline describes a self-identified persistent drop in cognitive capacity relative to prior status while standardized cognitive tests remain within the normal range. Affected adults merit thorough review for reversible factors and annual cognitive screening."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mild cognitive impairment.** Mild cognitive impairment requires objective deficits in at least one cognitive domain on testing alongside preserved daily independence. Her standardized cognitive testing remains normal, excluding objective domain impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal cognitive aging.** Healthy older adults may notice slower mental processing speed or occasional difficulty recalling names or learning new programs without persistent loss of efficiency on familiar tasks. Her sustained reduction managing longstanding work projects points beyond normal aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Early Alzheimer dementia.** Dementia requires cognitive impairment severe enough that a person can no longer maintain baseline daily functioning. She continues to handle her full workload and household responsibilities independently with normal cognitive test scores."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 907",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 907",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9fe1eae2f385683edef34c22",
+    "sourceIndex": 30201,
+    "kind": "practice",
+    "q": "An 81-year-old man attends clinic 6 weeks after hospitalization for severe pneumonia because his daughter noticed worsening forgetfulness since discharge. Careful questioning uncovers 2 years of unpaid bills and repeated questions beforehand, with steady attention today. Which diagnosis is most likely?",
+    "o": [
+      "Prolonged resolving delirium",
+      "Acute vascular dementia",
+      "Underlying Alzheimer disease",
+      "Mixed Alzheimer and vascular dementia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**An inciting hospitalization frequently draws family attention to apparent abrupt memory loss, whereas careful history revealing prior progressive functional decline with steady current attention points to underlying Alzheimer disease.**\n\n**A. Prolonged resolving delirium.** Delirium following a major medical illness can persist for weeks to months and presents with fluctuating cognitive dysfunction. His steady attention today and 2 years of prehospital deficits indicate a chronic progressive process rather than resolving delirium alone.\n**B. Acute vascular dementia.** Vascular dementia is considered when cognitive impairment starts abruptly or worsens in temporal relation to a stroke without preceding gradual decline. This patient had 2 years of slowly worsening memory and bill-paying difficulty prior to pneumonia.\n**C. Underlying Alzheimer disease.** Hospitalization often disrupts coping skills and makes cognitive impairment appear acute, but careful questioning uncovers preceding deficits that establish a gradually progressive course over more than a year. Impairment across memory and executive function interfering with daily activities supports Alzheimer disease.\n**D. Mixed Alzheimer and vascular dementia.** Mixed dementia is suspected when gradually progressive cognitive symptoms occur prior to or following a stroke temporally related to cognitive worsening. His history describes severe pneumonia rather than a stroke event.\n\nTrap: Selecting prolonged resolving delirium is tempting after a recent severe pneumonia hospitalization, but steady attention today and 2 years of prehospital unpaid bills and repeated questions point to underlying Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 904–905.",
+    "explanationParts": [
+      {
+        "text": "**An inciting hospitalization frequently draws family attention to apparent abrupt memory loss, whereas careful history revealing prior progressive functional decline with steady current attention points to underlying Alzheimer disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Selecting prolonged resolving delirium is tempting after a recent severe pneumonia hospitalization, but steady attention today and 2 years of prehospital unpaid bills and repeated questions point to underlying Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 904–905."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prolonged resolving delirium.** Delirium following a major medical illness can persist for weeks to months and presents with fluctuating cognitive dysfunction. His steady attention today and 2 years of prehospital deficits indicate a chronic progressive process rather than resolving delirium alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute vascular dementia.** Vascular dementia is considered when cognitive impairment starts abruptly or worsens in temporal relation to a stroke without preceding gradual decline. This patient had 2 years of slowly worsening memory and bill-paying difficulty prior to pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Underlying Alzheimer disease.** Hospitalization often disrupts coping skills and makes cognitive impairment appear acute, but careful questioning uncovers preceding deficits that establish a gradually progressive course over more than a year. Impairment across memory and executive function interfering with daily activities supports Alzheimer disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mixed Alzheimer and vascular dementia.** Mixed dementia is suspected when gradually progressive cognitive symptoms occur prior to or following a stroke temporally related to cognitive worsening. His history describes severe pneumonia rather than a stroke event."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 904–905",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 904–905",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-658ecf4e3d568a461eefedf2",
+    "sourceIndex": 30202,
+    "kind": "practice",
+    "q": "A 76-year-old woman has 14 months of progressive memory loss impairing bill payment, with confirmed multidomain cognitive deficits and normal laboratory studies. She brings a normal brain magnetic resonance scan obtained for headaches 2 years ago, prior to symptom onset. Which diagnostic test is most appropriate now?",
+    "o": [
+      "Cerebrospinal fluid analysis",
+      "Scalp electroencephalography",
+      "Brain positron emission tomography",
+      "Noncontrast head computed tomography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with documented cognitive impairment require brain imaging after symptom onset, and a noncontrast head computed tomography scan is usually sufficient to screen for structural causes.**\n\n**A. Cerebrospinal fluid analysis.** Cerebrospinal fluid biomarker testing is generally not recommended in routine clinical workups because it rarely alters management, being reserved for specialty clinics evaluating less common conditions such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus. Her typical progressive presentation requires updated structural imaging first.\n**B. Scalp electroencephalography.** Electroencephalography may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Her 14-month insidious cognitive decline lacks features suggesting seizures or rapid prion disease.\n**C. Brain positron emission tomography.** Fluorodeoxyglucose and amyloid positron emission tomography are reserved for specialty clinics to differentiate frontotemporal dementia from Alzheimer disease. Standard structural brain imaging is indicated before advanced molecular neuroimaging.\n**D. Noncontrast head computed tomography.** When prior brain imaging was performed for another indication before cognitive symptoms began, reimaging is recommended in most cases. Noncontrast head computed tomography is usually sufficient to screen for cerebrovascular disease, brain tumors, subdural hematoma, or normal pressure hydrocephalus.\n\nTrap: Ordering cerebrospinal fluid analysis may seem appropriate when a normal brain scan is already on file, but that scan was obtained 2 years ago prior to symptom onset and requires repeat structural imaging.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "explanationParts": [
+      {
+        "text": "**Patients with documented cognitive impairment require brain imaging after symptom onset, and a noncontrast head computed tomography scan is usually sufficient to screen for structural causes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering cerebrospinal fluid analysis may seem appropriate when a normal brain scan is already on file, but that scan was obtained 2 years ago prior to symptom onset and requires repeat structural imaging.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cerebrospinal fluid analysis.** Cerebrospinal fluid biomarker testing is generally not recommended in routine clinical workups because it rarely alters management, being reserved for specialty clinics evaluating less common conditions such as Creutzfeldt-Jakob disease or normal pressure hydrocephalus. Her typical progressive presentation requires updated structural imaging first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Scalp electroencephalography.** Electroencephalography may be considered when a seizure disorder or Creutzfeldt-Jakob disease is suspected. Her 14-month insidious cognitive decline lacks features suggesting seizures or rapid prion disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Brain positron emission tomography.** Fluorodeoxyglucose and amyloid positron emission tomography are reserved for specialty clinics to differentiate frontotemporal dementia from Alzheimer disease. Standard structural brain imaging is indicated before advanced molecular neuroimaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Noncontrast head computed tomography.** When prior brain imaging was performed for another indication before cognitive symptoms began, reimaging is recommended in most cases. Noncontrast head computed tomography is usually sufficient to screen for cerebrovascular disease, brain tumors, subdural hematoma, or normal pressure hydrocephalus."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 906",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 906",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5979d685bba983cb32e90749",
+    "sourceIndex": 30203,
+    "kind": "practice",
+    "q": "A 72-year-old retired mechanic reports a year of worsening memory and impaired concentration. Routine tests including blood counts, electrolytes, liver enzymes, thyroid-stimulating hormone, folate, vitamin B12, and vitamin D are ordered. Social history reveals heavy daily alcohol intake. Which additional test is most appropriate?",
+    "o": [
+      "Serologic testing for syphilis",
+      "Measurement of thiamine levels",
+      "Carotid artery ultrasonography",
+      "Presenilin genetic mutation testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Beyond routine cognitive laboratory screening, thiamine levels should be measured when social history reveals heavy alcohol use.**\n\n**A. Serologic testing for syphilis.** Syphilis serology is reserved for patients with atypical cognitive presentations or specific sexually transmitted infection risk factors. His presentation highlights heavy alcohol intake rather than sexually transmitted disease exposure.\n**B. Measurement of thiamine levels.** In patients with assumed heavy alcohol use, checking thiamine levels is specifically recommended alongside routine cognitive laboratory testing. Identifying reversible nutritional deficiencies can improve cognitive symptoms in patients with medical comorbidities.\n**C. Carotid artery ultrasonography.** Carotid ultrasound is prompted by carotid bruits on examination or a history of sudden cognitive changes suggesting cerebrovascular stenosis. His gradual year-long cognitive decline does not describe acute vascular change or carotid bruits.\n**D. Presenilin genetic mutation testing.** Testing for presenilin or amyloid precursor protein mutations is reserved for specialists evaluating suspected familial Alzheimer disease. His age of 72 years and heavy alcohol history point away from familial early-onset dementia.\n\nTrap: Ordering serologic testing for syphilis is appropriate only when atypical features or sexually transmitted infection risk factors exist, but his targeted risk factor is heavy daily alcohol intake.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906.",
+    "explanationParts": [
+      {
+        "text": "**Beyond routine cognitive laboratory screening, thiamine levels should be measured when social history reveals heavy alcohol use.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering serologic testing for syphilis is appropriate only when atypical features or sexually transmitted infection risk factors exist, but his targeted risk factor is heavy daily alcohol intake.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serologic testing for syphilis.** Syphilis serology is reserved for patients with atypical cognitive presentations or specific sexually transmitted infection risk factors. His presentation highlights heavy alcohol intake rather than sexually transmitted disease exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measurement of thiamine levels.** In patients with assumed heavy alcohol use, checking thiamine levels is specifically recommended alongside routine cognitive laboratory testing. Identifying reversible nutritional deficiencies can improve cognitive symptoms in patients with medical comorbidities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Carotid artery ultrasonography.** Carotid ultrasound is prompted by carotid bruits on examination or a history of sudden cognitive changes suggesting cerebrovascular stenosis. His gradual year-long cognitive decline does not describe acute vascular change or carotid bruits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Presenilin genetic mutation testing.** Testing for presenilin or amyloid precursor protein mutations is reserved for specialists evaluating suspected familial Alzheimer disease. His age of 72 years and heavy alcohol history point away from familial early-onset dementia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 905–906",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 905–906",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-590fc5d637ef6cc2e17761fb",
+    "sourceIndex": 30205,
+    "kind": "practice",
+    "q": "A 76-year-old man with dementia with Lewy bodies has bilateral rigidity, bradykinesia, cognitive fluctuations, and visual hallucinations. After acetylcholine-boosting therapy stabilizes his fluctuations and hallucinations, disabling parkinsonism persists. Which medication is most appropriate to initiate now?",
+    "o": [
+      "Oral cholinesterase inhibitor",
+      "Oral atypical neuroleptic",
+      "Nightly oral melatonin",
+      "Symptomatic oral levodopa"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symptomatic levodopa can be started for disabling parkinsonism in dementia with Lewy bodies once cognitive fluctuations and visual hallucinations are stabilized.**\n\n**A. Oral cholinesterase inhibitor.** Cholinesterase inhibitors are first-line therapy to stabilize cognitive fluctuations and reduce or eliminate visual hallucinations, which have already responded in this patient.\n**B. Oral atypical neuroleptic.** Atypical neuroleptic medications should be cautiously considered only if intolerable behavioral disturbances emerge rather than for persistent motor rigidity.\n**C. Nightly oral melatonin.** Melatonin or clonazepam is used when severe rapid eye movement sleep behavior disorder occurs rather than for disabling parkinsonism.\n**D. Symptomatic oral levodopa.** Symptomatic treatment with levodopa can be used for parkinsonian symptoms once fluctuations and visual hallucinations are stabilized with a cholinesterase inhibitor.\n\nTrap: Oral cholinesterase inhibitor therapy is first-line for fluctuations and visual hallucinations, but those symptoms are already stabilized while disabling parkinsonism persists.\n\nReference · Hazzard 8e, Ch. 63, pp. 983–984.",
+    "explanationParts": [
+      {
+        "text": "**Symptomatic levodopa can be started for disabling parkinsonism in dementia with Lewy bodies once cognitive fluctuations and visual hallucinations are stabilized.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral cholinesterase inhibitor therapy is first-line for fluctuations and visual hallucinations, but those symptoms are already stabilized while disabling parkinsonism persists.\n\nReference · Hazzard 8e, Ch. 63, pp. 983–984."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral cholinesterase inhibitor.** Cholinesterase inhibitors are first-line therapy to stabilize cognitive fluctuations and reduce or eliminate visual hallucinations, which have already responded in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral atypical neuroleptic.** Atypical neuroleptic medications should be cautiously considered only if intolerable behavioral disturbances emerge rather than for persistent motor rigidity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nightly oral melatonin.** Melatonin or clonazepam is used when severe rapid eye movement sleep behavior disorder occurs rather than for disabling parkinsonism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Symptomatic oral levodopa.** Symptomatic treatment with levodopa can be used for parkinsonian symptoms once fluctuations and visual hallucinations are stabilized with a cholinesterase inhibitor."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 983–984",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 983–984",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d4d7c22c8cd65717c253ae1f",
+    "sourceIndex": 30206,
+    "kind": "practice",
+    "q": "A 74-year-old man has progressive cognitive decline, impaired attention, psychomotor slowing, visual hallucinations, rigidity, and bradykinesia interfering with daily function. Collateral history establishes that his motor signs began eight years before cognitive decline. Which diagnosis best fits his presentation?",
+    "o": [
+      "Parkinson disease dementia",
+      "Dementia with Lewy bodies",
+      "Multiple system atrophy",
+      "Alzheimer disease dementia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cognitive deterioration developing years after established parkinsonian motor signs distinguishes Parkinson disease dementia from dementia with Lewy bodies.**\n\n**A. Parkinson disease dementia.** Cognitive deterioration occurs in well-established Parkinson disease, typically years to decades after motor symptoms are identified. Prominent findings include psychomotor slowing, decreased response times, and altered concentration and attention.\n**B. Dementia with Lewy bodies.** Research criteria require cognitive symptoms to predate parkinsonism by 12 months, whereas this patient's motor signs preceded cognitive decline by eight years.\n**C. Multiple system atrophy.** Presenting features include variable cerebellar findings, autonomic failure, pyramidal signs, and parkinsonism rather than visual hallucinations arising years after parkinsonian motor onset.\n**D. Alzheimer disease dementia.** Structural imaging typically shows greater medial temporal lobe atrophy, and early years-long parkinsonism is not a characteristic antecedent.\n\nTrap: Dementia with Lewy bodies shares visual hallucinations and parkinsonism, but motor signs preceding cognitive decline by eight years establish Parkinson disease dementia.\n\nReference · Hazzard 8e, Ch. 63, pp. 984–985.",
+    "explanationParts": [
+      {
+        "text": "**Cognitive deterioration developing years after established parkinsonian motor signs distinguishes Parkinson disease dementia from dementia with Lewy bodies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dementia with Lewy bodies shares visual hallucinations and parkinsonism, but motor signs preceding cognitive decline by eight years establish Parkinson disease dementia.\n\nReference · Hazzard 8e, Ch. 63, pp. 984–985."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Parkinson disease dementia.** Cognitive deterioration occurs in well-established Parkinson disease, typically years to decades after motor symptoms are identified. Prominent findings include psychomotor slowing, decreased response times, and altered concentration and attention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dementia with Lewy bodies.** Research criteria require cognitive symptoms to predate parkinsonism by 12 months, whereas this patient's motor signs preceded cognitive decline by eight years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Multiple system atrophy.** Presenting features include variable cerebellar findings, autonomic failure, pyramidal signs, and parkinsonism rather than visual hallucinations arising years after parkinsonian motor onset."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alzheimer disease dementia.** Structural imaging typically shows greater medial temporal lobe atrophy, and early years-long parkinsonism is not a characteristic antecedent."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 984–985",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 984–985",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-914fdbdcf49eb960a914692e",
+    "sourceIndex": 30207,
+    "kind": "practice",
+    "q": "A 74-year-old woman with cognitive decline and behavioral changes develops new focal seizures with brief speech arrest. Routine structural brain imaging is unremarkable. Her cognitive and behavioral decline evolved subacutely over four weeks. Which underlying etiology is most likely?",
+    "o": [
+      "Autoimmune encephalitis",
+      "Early Alzheimer disease",
+      "Cerebral amyloid angiopathy",
+      "Metastatic brain tumor"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Subacute cognitive and behavioral decline accompanied by new seizures with unremarkable structural imaging points to autoimmune encephalitis, requiring direct antibody testing.**\n\n**A. Autoimmune encephalitis.** Encephalitis due to underlying autoimmune or paraneoplastic diseases commonly presents with subacute cognitive or behavioral changes and seizures and requires direct antibody testing for diagnosis.\n**B. Early Alzheimer disease.** Complex partial seizures with speech arrest can develop when cognitive symptoms are mild, but Alzheimer disease does not present with a four-week subacute cognitive-behavioral decline.\n**C. Cerebral amyloid angiopathy.** This small-vessel disorder predisposes to microbleeds and intracerebral or subarachnoid hemorrhages rather than presenting with unremarkable structural brain imaging.\n**D. Metastatic brain tumor.** Metastatic lesions are the most common intracranial tumors presenting with epilepsy in older adults, but unremarkable structural imaging excludes a mass lesion.\n\nTrap: Early Alzheimer disease can cause complex partial seizures with awake speech arrest, but the four-week subacute evolution of cognitive and behavioral changes points to autoimmune encephalitis.\n\nReference · Hazzard 8e, Ch. 63, p. 994.",
+    "explanationParts": [
+      {
+        "text": "**Subacute cognitive and behavioral decline accompanied by new seizures with unremarkable structural imaging points to autoimmune encephalitis, requiring direct antibody testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early Alzheimer disease can cause complex partial seizures with awake speech arrest, but the four-week subacute evolution of cognitive and behavioral changes points to autoimmune encephalitis.\n\nReference · Hazzard 8e, Ch. 63, p. 994."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Autoimmune encephalitis.** Encephalitis due to underlying autoimmune or paraneoplastic diseases commonly presents with subacute cognitive or behavioral changes and seizures and requires direct antibody testing for diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early Alzheimer disease.** Complex partial seizures with speech arrest can develop when cognitive symptoms are mild, but Alzheimer disease does not present with a four-week subacute cognitive-behavioral decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cerebral amyloid angiopathy.** This small-vessel disorder predisposes to microbleeds and intracerebral or subarachnoid hemorrhages rather than presenting with unremarkable structural brain imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Metastatic brain tumor.** Metastatic lesions are the most common intracranial tumors presenting with epilepsy in older adults, but unremarkable structural imaging excludes a mass lesion."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, p. 994",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 994",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0af45a441551460c82eb40e5",
+    "sourceIndex": 30208,
+    "kind": "practice",
+    "q": "A 68-year-old man is evaluated for cognitive decline, apathy, emotional lability, and impaired coordination. Standard metabolic and thyroid studies are normal. His decline progressed rapidly to severe impairment within four months, with abnormal electroencephalography and cerebrospinal fluid 14-3-3 protein. Which diagnosis is most likely?",
+    "o": [
+      "Normal pressure hydrocephalus",
+      "Late neurosyphilis dementia",
+      "Sporadic prion disease",
+      "Human immunodeficiency virus dementia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rapid progression over months accompanied by abnormal electroencephalography and cerebrospinal fluid 14-3-3 protein confirms sporadic prion disease.**\n\n**A. Normal pressure hydrocephalus.** This condition produces a triad of gait disturbance, urinary incontinence, and cognitive deficits that typically appear later in the course rather than rapid four-month deterioration.\n**B. Late neurosyphilis dementia.** Syphilitic dementia can cause mood disturbance, ataxia, and cognitive decline, generally emerging 5 to 25 years after initial infection rather than producing 14-3-3 protein.\n**C. Sporadic prion disease.** Sporadic cases are generally diagnosed in the 60s and progress rapidly to moderate-to-advanced stages within months with psychiatric symptoms and impaired coordination. Diagnosis typically involves electroencephalographic changes, magnetic resonance imaging hyperintensities, and abnormal cerebrospinal fluid 14-3-3 protein.\n**D. Human immunodeficiency virus dementia.** Affected patients typically show deficits in processing speed, attention, and motor speed rather than rapid decline with cerebrospinal fluid 14-3-3 protein.\n\nTrap: Late neurosyphilis dementia can also cause mood disturbance, ataxia, and cognitive decline, but rapid four-month progression with electroencephalographic changes and cerebrospinal fluid 14-3-3 protein identifies sporadic prion disease.\n\nReference · Hazzard 8e, Ch. 57, pp. 876–877.",
+    "explanationParts": [
+      {
+        "text": "**Rapid progression over months accompanied by abnormal electroencephalography and cerebrospinal fluid 14-3-3 protein confirms sporadic prion disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Late neurosyphilis dementia can also cause mood disturbance, ataxia, and cognitive decline, but rapid four-month progression with electroencephalographic changes and cerebrospinal fluid 14-3-3 protein identifies sporadic prion disease.\n\nReference · Hazzard 8e, Ch. 57, pp. 876–877."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal pressure hydrocephalus.** This condition produces a triad of gait disturbance, urinary incontinence, and cognitive deficits that typically appear later in the course rather than rapid four-month deterioration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Late neurosyphilis dementia.** Syphilitic dementia can cause mood disturbance, ataxia, and cognitive decline, generally emerging 5 to 25 years after initial infection rather than producing 14-3-3 protein."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sporadic prion disease.** Sporadic cases are generally diagnosed in the 60s and progress rapidly to moderate-to-advanced stages within months with psychiatric symptoms and impaired coordination. Diagnosis typically involves electroencephalographic changes, magnetic resonance imaging hyperintensities, and abnormal cerebrospinal fluid 14-3-3 protein."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Human immunodeficiency virus dementia.** Affected patients typically show deficits in processing speed, attention, and motor speed rather than rapid decline with cerebrospinal fluid 14-3-3 protein."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 876–877",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 876–877",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-68f64b53bf7c49169f118707",
+    "sourceIndex": 30210,
+    "kind": "practice",
+    "q": "A 74-year-old man visits clinic reporting mild forgetfulness over the past year while remaining fully independent in daily activities. Routine laboratory studies and neurologic examination are unremarkable. He holds a doctoral degree, and bedside screening scored within normal limits. Which next step is most appropriate?",
+    "o": [
+      "Arrange formal neuropsychological testing",
+      "Perform a brief office cognitive screen",
+      "Initiate oral donepezil for memory loss",
+      "Order amyloid and tau biomarker studies"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Brief cognitive screeners have reduced sensitivity for mild cognitive impairment in highly educated older adults, making formal neuropsychological evaluation the appropriate next step.**\n\n**A. Arrange formal neuropsychological testing.** Cognitive screeners are not equally sensitive to mild cognitive impairment, especially in persons with higher educational attainment. Comprehensive neuropsychological evaluation distinguishes normal aging from mild cognitive impairment by detecting subtle decrements below estimated baseline functioning.\n**B. Perform a brief office cognitive screen.** Brief screeners can detect certain levels of cognitive impairment initially, but repeating a screener after a normal bedside score in a highly educated patient risks missing mild cognitive impairment.\n**C. Initiate oral donepezil for memory loss.** Donepezil is approved for early-to-moderate Alzheimer disease dementia rather than unconfirmed mild forgetfulness with preserved daily independence.\n**D. Order amyloid and tau biomarker studies.** Research criteria incorporating amyloid, tau, and neurodegeneration biomarkers are not yet widely used for routine clinical diagnosis prior to formal cognitive characterization.\n\nTrap: Performing a brief office cognitive screen is an appropriate first step for new memory complaints, but this highly educated patient already scored normally on bedside screening and requires formal neuropsychological testing.\n\nReference · Hazzard 8e, Ch. 57, pp. 869–870.",
+    "explanationParts": [
+      {
+        "text": "**Brief cognitive screeners have reduced sensitivity for mild cognitive impairment in highly educated older adults, making formal neuropsychological evaluation the appropriate next step.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Performing a brief office cognitive screen is an appropriate first step for new memory complaints, but this highly educated patient already scored normally on bedside screening and requires formal neuropsychological testing.\n\nReference · Hazzard 8e, Ch. 57, pp. 869–870."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange formal neuropsychological testing.** Cognitive screeners are not equally sensitive to mild cognitive impairment, especially in persons with higher educational attainment. Comprehensive neuropsychological evaluation distinguishes normal aging from mild cognitive impairment by detecting subtle decrements below estimated baseline functioning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform a brief office cognitive screen.** Brief screeners can detect certain levels of cognitive impairment initially, but repeating a screener after a normal bedside score in a highly educated patient risks missing mild cognitive impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate oral donepezil for memory loss.** Donepezil is approved for early-to-moderate Alzheimer disease dementia rather than unconfirmed mild forgetfulness with preserved daily independence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order amyloid and tau biomarker studies.** Research criteria incorporating amyloid, tau, and neurodegeneration biomarkers are not yet widely used for routine clinical diagnosis prior to formal cognitive characterization."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 869–870",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 869–870",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0faba75407a91c15c059b55c",
+    "sourceIndex": 30211,
+    "kind": "practice",
+    "q": "An 82-year-old nursing home resident with moderate dementia struggles to fall asleep at her usual bedtime and has frequent nighttime awakenings. Staff repeatedly see her rubbing and kneading her legs while seated in the evening, with relief during walking. Which sleep disorder is most likely?",
+    "o": [
+      "Restless legs syndrome",
+      "Periodic limb movements in sleep",
+      "Advanced sleep phase disorder",
+      "Sleep-disordered breathing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In patients with significant cognitive impairment, restless legs syndrome is recognized by observed leg discomfort such as rubbing or kneading during inactivity that improves with walking.**\n\n**A. Restless legs syndrome.** Patients with cognitive impairment who cannot describe dysesthesias display observable signs of leg discomfort such as rubbing or kneading the legs that worsen during evening inactivity and lessen with walking. Diagnosis rests on this clinical history and observation rather than sleep laboratory testing.\n**B. Periodic limb movements in sleep.** Repetitive nocturnal limb movements can disrupt sleep onset or maintenance, and patients are often unaware of them. Confirming this condition requires overnight polysomnography rather than awake evening leg rubbing relieved by walking.\n**C. Advanced sleep phase disorder.** Nursing home residents with neurocognitive disorders receive less bright light and may nap in the early evening, which impairs sleep initiation at the usual bedtime. However, circadian phase advancement does not cause seated leg rubbing that resolves with walking.\n**D. Sleep-disordered breathing.** Older adults with nocturnal airflow abnormalities can present with insomnia, nocturnal confusion, or daytime symptoms alongside snoring or witnessed apneas. Diagnosis requires polysomnography and does not explain awake evening leg discomfort eased by movement.\n\nTrap: Advanced sleep phase disorder commonly affects nursing home residents with dementia who struggle at their usual bedtime, but observed evening leg rubbing and kneading relieved by walking point specifically to restless legs syndrome.\n\nReference · Hazzard 8e, Ch. 66, p. 1035.",
+    "explanationParts": [
+      {
+        "text": "**In patients with significant cognitive impairment, restless legs syndrome is recognized by observed leg discomfort such as rubbing or kneading during inactivity that improves with walking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Advanced sleep phase disorder commonly affects nursing home residents with dementia who struggle at their usual bedtime, but observed evening leg rubbing and kneading relieved by walking point specifically to restless legs syndrome.\n\nReference · Hazzard 8e, Ch. 66, p. 1035."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Restless legs syndrome.** Patients with cognitive impairment who cannot describe dysesthesias display observable signs of leg discomfort such as rubbing or kneading the legs that worsen during evening inactivity and lessen with walking. Diagnosis rests on this clinical history and observation rather than sleep laboratory testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Periodic limb movements in sleep.** Repetitive nocturnal limb movements can disrupt sleep onset or maintenance, and patients are often unaware of them. Confirming this condition requires overnight polysomnography rather than awake evening leg rubbing relieved by walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Advanced sleep phase disorder.** Nursing home residents with neurocognitive disorders receive less bright light and may nap in the early evening, which impairs sleep initiation at the usual bedtime. However, circadian phase advancement does not cause seated leg rubbing that resolves with walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sleep-disordered breathing.** Older adults with nocturnal airflow abnormalities can present with insomnia, nocturnal confusion, or daytime symptoms alongside snoring or witnessed apneas. Diagnosis requires polysomnography and does not explain awake evening leg discomfort eased by movement."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 66, p. 1035",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "66",
+    "chapterTitle": "General Topics in Geriatric Psychiatry",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 66, p. 1035",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-fd53d94732aefdc0fed7ba28",
+    "sourceIndex": 30213,
+    "kind": "practice",
+    "q": "A 71-year-old woman has two years of progressive limb rigidity, bradykinesia, and executive dysfunction with limited levodopa benefit. She now needs help dressing. Examination reveals asymmetric limb dystonia and alien-limb phenomenon, with focal parietofrontal atrophy on brain magnetic resonance imaging. Which diagnosis is most likely?",
+    "o": [
+      "Idiopathic Parkinson disease",
+      "Progressive supranuclear palsy",
+      "Corticobasal syndrome",
+      "Multiple system atrophy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Asymmetric limb dystonia, alien-limb phenomenon, frontal executive dysfunction, and focal parietofrontal atrophy on brain magnetic resonance imaging distinguish corticobasal syndrome.**\n\n**A. Idiopathic Parkinson disease.** Idiopathic disease shows asymmetric motor onset and a good response to dopaminergic therapies with later motor fluctuations. Poor levodopa responsiveness combined with alien-limb phenomenon and focal parietofrontal atrophy argues against it.\n**B. Progressive supranuclear palsy.** This atypical parkinsonism features vertical gaze slowing or supranuclear gaze palsy, axial rigidity, falls during the first year, and a midbrain hummingbird sign on sagittal imaging. It does not typically present with alien-limb phenomenon or focal parietofrontal atrophy.\n**C. Corticobasal syndrome.** Relative inclusion and supportive criteria include asymmetric motor findings, presenting limb dystonia, alien-limb phenomenon, frontal lobe executive dysfunction, and focal parietofrontal cortical atrophy on brain magnetic resonance imaging. Good responsiveness to dopaminergic therapy is a relative exclusion criterion.\n**D. Multiple system atrophy.** This disorder is defined by prominent dysautonomia, cerebellar signs, pyramidal tract findings, respiratory stridor, and relatively few cognitive features. It lacks alien-limb phenomenon and focal parietofrontal cortical atrophy.\n\nTrap: Progressive supranuclear palsy also causes levodopa-refractory parkinsonism with early frontal cognitive impairment, but asymmetric limb dystonia, alien-limb phenomenon, and focal parietofrontal atrophy specifically indicate corticobasal syndrome.\n\nReference · Hazzard 8e, Ch. 61, p. 941.",
+    "explanationParts": [
+      {
+        "text": "**Asymmetric limb dystonia, alien-limb phenomenon, frontal executive dysfunction, and focal parietofrontal atrophy on brain magnetic resonance imaging distinguish corticobasal syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Progressive supranuclear palsy also causes levodopa-refractory parkinsonism with early frontal cognitive impairment, but asymmetric limb dystonia, alien-limb phenomenon, and focal parietofrontal atrophy specifically indicate corticobasal syndrome.\n\nReference · Hazzard 8e, Ch. 61, p. 941."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic Parkinson disease.** Idiopathic disease shows asymmetric motor onset and a good response to dopaminergic therapies with later motor fluctuations. Poor levodopa responsiveness combined with alien-limb phenomenon and focal parietofrontal atrophy argues against it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Progressive supranuclear palsy.** This atypical parkinsonism features vertical gaze slowing or supranuclear gaze palsy, axial rigidity, falls during the first year, and a midbrain hummingbird sign on sagittal imaging. It does not typically present with alien-limb phenomenon or focal parietofrontal atrophy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Corticobasal syndrome.** Relative inclusion and supportive criteria include asymmetric motor findings, presenting limb dystonia, alien-limb phenomenon, frontal lobe executive dysfunction, and focal parietofrontal cortical atrophy on brain magnetic resonance imaging. Good responsiveness to dopaminergic therapy is a relative exclusion criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Multiple system atrophy.** This disorder is defined by prominent dysautonomia, cerebellar signs, pyramidal tract findings, respiratory stridor, and relatively few cognitive features. It lacks alien-limb phenomenon and focal parietofrontal cortical atrophy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 941",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 941",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8f5a390af6db7275098137ce",
+    "sourceIndex": 30214,
+    "kind": "practice",
+    "q": "A 71-year-old man with advanced Parkinson disease and intact cognition takes immediate-release carbidopa-levodopa for disabling daytime motor fluctuations with faithful adherence. Already taking seven daily doses, he now has repeated dose failures owing to poor gastric emptying. Which management strategy is most appropriate?",
+    "o": [
+      "Increase oral levodopa dosing frequency",
+      "Add inhaled short-acting levodopa rescue",
+      "Transition to duodenal levodopa infusion",
+      "Add oral entacapone with levodopa"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients requiring six or more daily levodopa doses who develop oral dose failures from poor gastric emptying are candidates for duodenal levodopa infusion.**\n\n**A. Increase oral levodopa dosing frequency.** Giving more frequent doses is often the simplest initial adjustment for early wearing-off. Once a patient takes seven daily doses and experiences gastric-emptying dose failures, further oral tablets remain unreliably absorbed.\n**B. Add inhaled short-acting levodopa rescue.** Inhaled levodopa starts working within 10 to 30 minutes and helps treat sudden, precipitous motor off episodes. It serves as intermittent rescue rather than resolving repeated baseline oral dose failures from poor gastric emptying.\n**C. Transition to duodenal levodopa infusion.** Patients who require six or more daily levodopa doses can develop dose failures due to poor gastric emptying. Delivering levodopa directly by duodenal infusion bypasses delayed gastric emptying and is specifically considered in this setting.\n**D. Add oral entacapone with levodopa.** Giving entacapone with carbidopa-levodopa prolongs each oral dose and reduces daily off time in predictable wearing-off. Because it depends on oral tablet delivery, it does not overcome dose failures caused by poor gastric emptying.\n\nTrap: Add oral entacapone with levodopa effectively reduces off time in predictable wearing-off, but repeated oral dose failures from poor gastric emptying on seven daily doses require bypassing the stomach with duodenal levodopa infusion.\n\nReference · Hazzard 8e, Ch. 61, p. 945.",
+    "explanationParts": [
+      {
+        "text": "**Patients requiring six or more daily levodopa doses who develop oral dose failures from poor gastric emptying are candidates for duodenal levodopa infusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add oral entacapone with levodopa effectively reduces off time in predictable wearing-off, but repeated oral dose failures from poor gastric emptying on seven daily doses require bypassing the stomach with duodenal levodopa infusion.\n\nReference · Hazzard 8e, Ch. 61, p. 945."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase oral levodopa dosing frequency.** Giving more frequent doses is often the simplest initial adjustment for early wearing-off. Once a patient takes seven daily doses and experiences gastric-emptying dose failures, further oral tablets remain unreliably absorbed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add inhaled short-acting levodopa rescue.** Inhaled levodopa starts working within 10 to 30 minutes and helps treat sudden, precipitous motor off episodes. It serves as intermittent rescue rather than resolving repeated baseline oral dose failures from poor gastric emptying."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to duodenal levodopa infusion.** Patients who require six or more daily levodopa doses can develop dose failures due to poor gastric emptying. Delivering levodopa directly by duodenal infusion bypasses delayed gastric emptying and is specifically considered in this setting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add oral entacapone with levodopa.** Giving entacapone with carbidopa-levodopa prolongs each oral dose and reduces daily off time in predictable wearing-off. Because it depends on oral tablet delivery, it does not overcome dose failures caused by poor gastric emptying."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 945",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 945",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-505b569c334f00291571555e",
+    "sourceIndex": 30215,
+    "kind": "practice",
+    "q": "A 61-year-old man with early multiple system atrophy has mild akinesia, postural tremor, mild asymptomatic orthostasis, and occasional dream enactment. His spouse now reports nightly inspiratory stridor and recurrent breathing pauses while he sleeps. Which intervention is most appropriate now?",
+    "o": [
+      "Start oral levodopa therapy",
+      "Start bedtime melatonin therapy",
+      "Initiate positive airway pressure",
+      "Apply elastic compression stockings"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nocturnal stridor and obstructive sleep apnea in multiple system atrophy carry decreased survival and risk of sudden death, making positive airway pressure the priority intervention.**\n\n**A. Start oral levodopa therapy.** About one-third of patients with multiple system atrophy experience early symptomatic motor benefit from levodopa. Because his akinesia is mild, addressing life-threatening nocturnal airway obstruction takes precedence.\n**B. Start bedtime melatonin therapy.** Melatonin or low-dose clonazepam at night can reduce rapid eye movement sleep behavior disorder in multiple system atrophy. However, occasional dream enactment is secondary to nightly stridor and apneic pauses.\n**C. Initiate positive airway pressure.** Nocturnal stridor and obstructive sleep apnea occur frequently in multiple system atrophy, and stridor is linked to decreased survival and sudden death. Positive airway pressure devices and lateral decubitus sleeping are recommended to minimize airway obstruction.\n**D. Apply elastic compression stockings.** Elastic stockings, head-of-bed elevation, midodrine, or fludrocortisone are used when labile blood pressures cause symptomatic orthostasis. His orthostasis is currently asymptomatic and less urgent than nocturnal stridor.\n\nTrap: Start oral levodopa therapy is reasonable for early parkinsonian symptoms in multiple system atrophy, but nightly inspiratory stridor and breathing pauses carry a risk of sudden death requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 63, p. 986.",
+    "explanationParts": [
+      {
+        "text": "**Nocturnal stridor and obstructive sleep apnea in multiple system atrophy carry decreased survival and risk of sudden death, making positive airway pressure the priority intervention.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start oral levodopa therapy is reasonable for early parkinsonian symptoms in multiple system atrophy, but nightly inspiratory stridor and breathing pauses carry a risk of sudden death requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 63, p. 986."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral levodopa therapy.** About one-third of patients with multiple system atrophy experience early symptomatic motor benefit from levodopa. Because his akinesia is mild, addressing life-threatening nocturnal airway obstruction takes precedence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start bedtime melatonin therapy.** Melatonin or low-dose clonazepam at night can reduce rapid eye movement sleep behavior disorder in multiple system atrophy. However, occasional dream enactment is secondary to nightly stridor and apneic pauses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate positive airway pressure.** Nocturnal stridor and obstructive sleep apnea occur frequently in multiple system atrophy, and stridor is linked to decreased survival and sudden death. Positive airway pressure devices and lateral decubitus sleeping are recommended to minimize airway obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Apply elastic compression stockings.** Elastic stockings, head-of-bed elevation, midodrine, or fludrocortisone are used when labile blood pressures cause symptomatic orthostasis. His orthostasis is currently asymptomatic and less urgent than nocturnal stridor."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, p. 986",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 986",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a8d812455a3b0023b85d4869",
+    "sourceIndex": 30216,
+    "kind": "practice",
+    "q": "A 66-year-old man has asymmetric bradykinesia, rigidity, and classic rest tremor responding briskly to levodopa, with preserved gait and autonomic function. He is of Ashkenazi Jewish descent and reports Parkinson disease in his mother and two siblings. Which next step is most appropriate?",
+    "o": [
+      "Targeted genetic panel testing",
+      "Dopamine system nuclear imaging",
+      "Basal ganglia metabolic imaging",
+      "Clinical monitoring on levodopa"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Genetic testing for Parkinson disease is considered in patients with a strong positive family history, onset below 40 years, or a high-risk ethnic background such as Ashkenazi Jewish ancestry.**\n\n**A. Targeted genetic panel testing.** Although monogenic forms account for 5 percent of cases overall and 15 percent when glucocerebrosidase variants are included, testing is warranted with a strong family history or specific ethnic background. Both glucocerebrosidase and leucine-rich repeat kinase 2 variants each occur in about 25 percent of Ashkenazi Jewish patients with Parkinson disease.\n**B. Dopamine system nuclear imaging.** Nuclear imaging of striatal dopamine terminals helps when diagnostic uncertainty exists, such as distinguishing early disease from essential, dystonic, or psychogenic tremor. It is not routinely needed when classic asymmetric, levodopa-responsive Parkinson disease is clinically clear.\n**C. Basal ganglia metabolic imaging.** Fluorodeoxyglucose metabolic imaging of the basal ganglia and thalamus helps distinguish atypical parkinsonism from idiopathic Parkinson disease. This patient has classic asymmetric rest tremor, brisk levodopa benefit, and preserved gait and autonomic function.\n**D. Clinical monitoring on levodopa.** Routine clinical follow-up without genetic or imaging testing suffices for typical sporadic late-onset Parkinson disease. Here, Ashkenazi Jewish ancestry combined with affected first-degree relatives warrants genetic evaluation.\n\nTrap: Clinical monitoring on levodopa is sufficient for typical sporadic Parkinson disease, but Ashkenazi Jewish ancestry together with Parkinson disease in his mother and two siblings warrants targeted genetic panel testing.\n\nReference · Harrison 22e, Ch. 446, pp. 3495–3496.",
+    "explanationParts": [
+      {
+        "text": "**Genetic testing for Parkinson disease is considered in patients with a strong positive family history, onset below 40 years, or a high-risk ethnic background such as Ashkenazi Jewish ancestry.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Clinical monitoring on levodopa is sufficient for typical sporadic Parkinson disease, but Ashkenazi Jewish ancestry together with Parkinson disease in his mother and two siblings warrants targeted genetic panel testing.\n\nReference · Harrison 22e, Ch. 446, pp. 3495–3496."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Targeted genetic panel testing.** Although monogenic forms account for 5 percent of cases overall and 15 percent when glucocerebrosidase variants are included, testing is warranted with a strong family history or specific ethnic background. Both glucocerebrosidase and leucine-rich repeat kinase 2 variants each occur in about 25 percent of Ashkenazi Jewish patients with Parkinson disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dopamine system nuclear imaging.** Nuclear imaging of striatal dopamine terminals helps when diagnostic uncertainty exists, such as distinguishing early disease from essential, dystonic, or psychogenic tremor. It is not routinely needed when classic asymmetric, levodopa-responsive Parkinson disease is clinically clear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Basal ganglia metabolic imaging.** Fluorodeoxyglucose metabolic imaging of the basal ganglia and thalamus helps distinguish atypical parkinsonism from idiopathic Parkinson disease. This patient has classic asymmetric rest tremor, brisk levodopa benefit, and preserved gait and autonomic function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Clinical monitoring on levodopa.** Routine clinical follow-up without genetic or imaging testing suffices for typical sporadic late-onset Parkinson disease. Here, Ashkenazi Jewish ancestry combined with affected first-degree relatives warrants genetic evaluation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 446, pp. 3495–3496",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch446",
+    "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 446, pp. 3495–3496",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
