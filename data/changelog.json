@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v870",
+      "version": "v871",
       "date": "2026-12-19",
       "changes": [
-        "Add 25 pressure injury, depression, dementia behavior, and hip fracture practice questions."
+        "42 new practice questions on infections and cancer in older adults: endocarditis, sepsis, meningitis, spleen, fever of unknown origin, leukemia and gastrointestinal cancer."
       ]
     },
     {
