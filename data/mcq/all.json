@@ -633377,5 +633377,2497 @@
         "text": "\nTrap: Ice-water immersion ... but its safety is established for young, previously healthy patients with exertional heatstroke, not for an older sedentary patient with classic heatstroke.\n\nReference · Harrison 22e, Ch. 478, pp. 3774–3776."
       }
     ]
+  },
+  {
+    "id": "mcq-04ad02980b8c88a1e8a21e0f",
+    "sourceIndex": 41130,
+    "kind": "practice",
+    "q": "A 76-year-old woman has compensated cirrhosis, inactive since her hepatitis C was cured. Transient elastography measures 16 kilopascals and platelets are 230 billion per liter. Any endoscopy would be her first. Which statement best describes her variceal screening?",
+    "o": [
+      "Her cirrhosis diagnosis calls for endoscopy now",
+      "Her inactive disease puts endoscopy three years away",
+      "Her current results allow endoscopy to be omitted",
+      "Her cirrhosis supports carvedilol instead of endoscopy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**With no thrombocytopenia and liver stiffness below 20 kilopascals, high-risk varices are rare. She therefore does not need screening endoscopy.**\n\n**A. Her cirrhosis diagnosis calls for endoscopy now.** Endoscopy is usually advised when compensated cirrhosis is diagnosed, and it would be right with thrombocytopenia or stiffness of at least 20 kilopascals. Her results place her in the exception.\n**B. Her inactive disease puts endoscopy three years away.** A three-year interval applies to repeat surveillance when liver disease is inactive. It would fit if an endoscopy at diagnosis had already been done and had shown no varices.\n**C. Her current results allow endoscopy to be omitted.** She has no thrombocytopenia, and her stiffness of 16 kilopascals is below 20.\n**D. Her cirrhosis supports carvedilol instead of endoscopy.** Carvedilol is used for primary prevention once varices at increased risk of bleeding are identified, such as medium or large ones. No such varices have been shown, and her results make them unlikely.\n\nTrap: Her cirrhosis diagnosis calls for endoscopy now applies the usual rule at diagnosis, but stiffness below 20 kilopascals without thrombocytopenia removes the need for screening.\n\nReference · Harrison 22e, Ch. 355, p. 2714.",
+    "ref": "Harrison 22e, Ch. 355, p. 2714",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2714",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her cirrhosis diagnosis calls for endoscopy now.** Endoscopy is usually advised when compensated cirrhosis is diagnosed, and it would be right with thrombocytopenia or stiffness of at least 20 kilopascals. Her results place her in the exception."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her inactive disease puts endoscopy three years away.** A three-year interval applies to repeat surveillance when liver disease is inactive. It would fit if an endoscopy at diagnosis had already been done and had shown no varices."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her current results allow endoscopy to be omitted.** She has no thrombocytopenia, and her stiffness of 16 kilopascals is below 20."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her cirrhosis supports carvedilol instead of endoscopy.** Carvedilol is used for primary prevention once varices at increased risk of bleeding are identified, such as medium or large ones. No such varices have been shown, and her results make them unlikely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With no thrombocytopenia and liver stiffness below 20 kilopascals, high-risk varices are rare. She therefore does not need screening endoscopy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her cirrhosis diagnosis calls for endoscopy now applies the usual rule at diagnosis, but stiffness below 20 kilopascals without thrombocytopenia removes the need for screening.\n\nReference · Harrison 22e, Ch. 355, p. 2714."
+      }
+    ]
+  },
+  {
+    "id": "mcq-522c9aba9f849448e3257ae4",
+    "sourceIndex": 41131,
+    "kind": "practice",
+    "q": "A 79-year-old woman began low-dose propranolol two weeks ago for primary prevention of bleeding from medium esophageal varices. She feels well. Blood pressure is 104/62 mm Hg and resting heart rate 68 beats per minute. What is the best next step?",
+    "o": [
+      "Replace propranolol with band ligation",
+      "Keep the propranolol dose unchanged",
+      "Reduce the propranolol dose",
+      "Raise the propranolol dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Propranolol for primary prevention is titrated to a heart rate of 55 to 60 beats per minute, keeping systolic pressure above 90 mm Hg. She has room for a higher dose.**\n\n**A. Replace propranolol with band ligation.** Ligation prevents bleeding about as well and is an option when a beta blocker is not tolerated. She feels well and her dose has not yet reached its target.\n**B. Keep the propranolol dose unchanged.** Holding the dose would suit a heart rate already between 55 and 60 beats per minute. At 68 she has not reached that goal.\n**C. Reduce the propranolol dose.** A reduction would fit if her systolic pressure had fallen to 90 mm Hg or lower. Her reading of 104 mm Hg remains above that limit.\n**D. Raise the propranolol dose.** Her heart rate of 68 is above the target range and her systolic pressure of 104 mm Hg is above 90, so titration should continue.\n\nTrap: Keep the propranolol dose unchanged looks cautious in a 79-year-old who feels well, but her heart rate of 68 has not reached the target of 55 to 60.\n\nReference · Harrison 22e, Ch. 355, p. 2714.",
+    "ref": "Harrison 22e, Ch. 355, p. 2714",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2714",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace propranolol with band ligation.** Ligation prevents bleeding about as well and is an option when a beta blocker is not tolerated. She feels well and her dose has not yet reached its target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep the propranolol dose unchanged.** Holding the dose would suit a heart rate already between 55 and 60 beats per minute. At 68 she has not reached that goal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduce the propranolol dose.** A reduction would fit if her systolic pressure had fallen to 90 mm Hg or lower. Her reading of 104 mm Hg remains above that limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the propranolol dose.** Her heart rate of 68 is above the target range and her systolic pressure of 104 mm Hg is above 90, so titration should continue."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Propranolol for primary prevention is titrated to a heart rate of 55 to 60 beats per minute, keeping systolic pressure above 90 mm Hg. She has room for a higher dose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Keep the propranolol dose unchanged looks cautious in a 79-year-old who feels well, but her heart rate of 68 has not reached the target of 55 to 60.\n\nReference · Harrison 22e, Ch. 355, p. 2714."
+      }
+    ]
+  },
+  {
+    "id": "mcq-aa3737ac087fe61fe7368a2c",
+    "sourceIndex": 41132,
+    "kind": "practice",
+    "q": "A 66-year-old man with cirrhosis still has gross ascites despite spironolactone 400 mg and furosemide 160 mg daily. A dietitian confirms adherence to a 2-gram sodium diet. He was admitted twice this year with hepatic encephalopathy. What is the most appropriate management of his ascites?",
+    "o": [
+      "Transjugular intrahepatic portosystemic shunt placement",
+      "Serial large-volume paracentesis with albumin replacement",
+      "Higher doses of both diuretics with laboratory monitoring",
+      "Stricter dietary sodium limits with renewed counseling"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In refractory ascites, previous hepatic encephalopathy favors repeated large-volume paracentesis over a portosystemic shunt, which can provoke further episodes.**\n\n**A. Transjugular intrahepatic portosystemic shunt placement.** The shunt can control ascites but often increases encephalopathy, which is particularly problematic when it existed beforehand, and it does not improve survival. It remains an option for refractory ascites in a carefully selected patient without this history.\n**B. Serial large-volume paracentesis with albumin replacement.** His ascites is refractory, since a large amount persists on maximal diuretic doses despite confirmed dietary adherence. Repeated drainage avoids creating a shunt, and intravenous albumin at 6 to 8 g per liter removed protects the circulation after large-volume taps.\n**C. Higher doses of both diuretics with laboratory monitoring.** Spironolactone 400 mg and furosemide 160 mg are already the maximum daily doses. Stepwise increases would fit persistent ascites on lower doses once adherence was confirmed.\n**D. Stricter dietary sodium limits with renewed counseling.** A dietitian has confirmed that he keeps to the recommended 2 g of sodium daily. Renewed counseling would come first if he were still eating canned or processed foods.\n\nTrap: Transjugular intrahepatic portosystemic shunt placement is a recognized treatment for refractory ascites, but his two admissions with hepatic encephalopathy make further episodes a serious risk.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715.",
+    "ref": "Harrison 22e, Ch. 355, pp. 2714, 2715",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, pp. 2714, 2715",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Transjugular intrahepatic portosystemic shunt placement.** The shunt can control ascites but often increases encephalopathy, which is particularly problematic when it existed beforehand, and it does not improve survival. It remains an option for refractory ascites in a carefully selected patient without this history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serial large-volume paracentesis with albumin replacement.** His ascites is refractory, since a large amount persists on maximal diuretic doses despite confirmed dietary adherence. Repeated drainage avoids creating a shunt, and intravenous albumin at 6 to 8 g per liter removed protects the circulation after large-volume taps."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Higher doses of both diuretics with laboratory monitoring.** Spironolactone 400 mg and furosemide 160 mg are already the maximum daily doses. Stepwise increases would fit persistent ascites on lower doses once adherence was confirmed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stricter dietary sodium limits with renewed counseling.** A dietitian has confirmed that he keeps to the recommended 2 g of sodium daily. Renewed counseling would come first if he were still eating canned or processed foods."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In refractory ascites, previous hepatic encephalopathy favors repeated large-volume paracentesis over a portosystemic shunt, which can provoke further episodes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transjugular intrahepatic portosystemic shunt placement is a recognized treatment for refractory ascites, but his two admissions with hepatic encephalopathy make further episodes a serious risk.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e5e826ea1dcb9689ef307dd7",
+    "sourceIndex": 41133,
+    "kind": "practice",
+    "q": "A 78-year-old man has had watery diarrhea for 3 months, since resection of 60 cm of terminal ileum. The stools worsen after meals. Which statement best describes his diarrhea?",
+    "o": [
+      "Bile acids escaping into his colon are provoking secretion.",
+      "An unabsorbed solute is drawing water in after his meals.",
+      "Excess gastric acid is inactivating his pancreatic enzymes.",
+      "A persisting bacterial infection is driving his watery output."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Resection of less than 100 cm of terminal ileum can let bile acids reach the colon and stimulate secretion. This secretory diarrhea can still worsen with eating.**\n\n**A. Bile acids escaping into his colon are provoking secretion.** His 60 cm resection is below 100 cm, so dihydroxy bile acids can escape absorption and stimulate the colon to secrete fluid.\n**B. An unabsorbed solute is drawing water in after his meals.** Worsening with food does not make this osmotic, because secretory diarrhea after bowel resection also tends to worsen with eating. This would fit intake of a poorly absorbed solute such as sorbitol, with stools that cease on fasting.\n**C. Excess gastric acid is inactivating his pancreatic enzymes.** This is the usual way a gastrinoma causes diarrhea. It would fit a patient with refractory peptic ulcers, whereas his symptoms followed an ileal resection.\n**D. A persisting bacterial infection is driving his watery output.** Most causes of chronic diarrhea are noninfectious, and his began with the resection. This would fit secretory diarrhea that persisted after a bacterial infection.\n\nTrap: An unabsorbed solute is drawing water in after his meals is tempting because food aggravates the stools, but diarrhea from this short ileal resection is secretory despite worsening with eating.\n\nReference · Harrison 22e, Ch. 49, pp. 307, 308.",
+    "ref": "Harrison 22e, Ch. 49, pp. 307, 308",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307, 308",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bile acids escaping into his colon are provoking secretion.** His 60 cm resection is below 100 cm, so dihydroxy bile acids can escape absorption and stimulate the colon to secrete fluid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". An unabsorbed solute is drawing water in after his meals.** Worsening with food does not make this osmotic, because secretory diarrhea after bowel resection also tends to worsen with eating. This would fit intake of a poorly absorbed solute such as sorbitol, with stools that cease on fasting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Excess gastric acid is inactivating his pancreatic enzymes.** This is the usual way a gastrinoma causes diarrhea. It would fit a patient with refractory peptic ulcers, whereas his symptoms followed an ileal resection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A persisting bacterial infection is driving his watery output.** Most causes of chronic diarrhea are noninfectious, and his began with the resection. This would fit secretory diarrhea that persisted after a bacterial infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Resection of less than 100 cm of terminal ileum can let bile acids reach the colon and stimulate secretion. This secretory diarrhea can still worsen with eating.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An unabsorbed solute is drawing water in after his meals is tempting because food aggravates the stools, but diarrhea from this short ileal resection is secretory despite worsening with eating.\n\nReference · Harrison 22e, Ch. 49, pp. 307, 308."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b27e1c8449cf380966edd7c3",
+    "sourceIndex": 41134,
+    "kind": "practice",
+    "q": "An 82-year-old woman has had watery stools for 2 months. She takes olmesartan, semaglutide, senna and an Mg-based acid neutralizer. The stool osmotic gap is 110 mosmol/L. Which drug change should be made first?",
+    "o": [
+      "Stop the olmesartan tablets",
+      "Stop the magnesium antacid",
+      "Stop the semaglutide therapy",
+      "Stop the senna laxative"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A stool osmotic gap above 50 mosmol/L points to an osmotic cause. Among her drugs, the magnesium antacid is the one that acts this way.**\n\n**A. Stop the olmesartan tablets.** Olmesartan is linked to diarrhea through a sprue-like enteropathy, but her large gap points first to the ingested magnesium. It would be the target if that enteropathy were found and she took no osmotic agent.\n**B. Stop the magnesium antacid.** Her gap of 110 mosmol/L exceeds 50 mosmol/L, which typifies magnesium-induced diarrhea. Osmotic diarrhea characteristically ceases when the causative agent is withdrawn.\n**C. Stop the semaglutide therapy.** Diarrhea is a relatively infrequent effect of semaglutide, and it does not account for this gap as magnesium does. It would be suspect if stools without an osmotic gap began after it was started.\n**D. Stop the senna laxative.** Senna is a stimulant laxative that causes secretory diarrhea, which shows no fecal osmotic gap. It would be the target in a habitual user whose stool findings were secretory.\n\nTrap: Stop the senna laxative is tempting because a laxative is an obvious cause of loose stools, but senna produces secretory diarrhea and does not explain the large osmotic gap.\n\nReference · Harrison 22e, Ch. 49, pp. 307, 308.",
+    "ref": "Harrison 22e, Ch. 49, pp. 307, 308",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307, 308",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop the olmesartan tablets.** Olmesartan is linked to diarrhea through a sprue-like enteropathy, but her large gap points first to the ingested magnesium. It would be the target if that enteropathy were found and she took no osmotic agent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the magnesium antacid.** Her gap of 110 mosmol/L exceeds 50 mosmol/L, which typifies magnesium-induced diarrhea. Osmotic diarrhea characteristically ceases when the causative agent is withdrawn."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop the semaglutide therapy.** Diarrhea is a relatively infrequent effect of semaglutide, and it does not account for this gap as magnesium does. It would be suspect if stools without an osmotic gap began after it was started."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop the senna laxative.** Senna is a stimulant laxative that causes secretory diarrhea, which shows no fecal osmotic gap. It would be the target in a habitual user whose stool findings were secretory."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A stool osmotic gap above 50 mosmol/L points to an osmotic cause. Among her drugs, the magnesium antacid is the one that acts this way.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the senna laxative is tempting because a laxative is an obvious cause of loose stools, but senna produces secretory diarrhea and does not explain the large osmotic gap.\n\nReference · Harrison 22e, Ch. 49, pp. 307, 308."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8d529758d2ad6a0a3973de85",
+    "sourceIndex": 41135,
+    "kind": "practice",
+    "q": "A 77-year-old man returns from Asia with one day of diarrhea and cramps. His temperature is 38.9 °C and the stool is visibly bloody. He is drinking well and hemodynamically stable. Which drug is most appropriate now?",
+    "o": [
+      "Oral rifaximin",
+      "Oral loperamide",
+      "Oral metronidazole",
+      "Oral azithromycin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Fever with bloody stool points to invasive infection. In an older traveler this calls for empirical antibiotic treatment suited to invasive disease, such as a macrolide.**\n\n**A. Oral rifaximin.** This agent treats uncomplicated traveler's diarrhea and is not suitable for invasive disease. It would be a reasonable choice if he had watery stool without fever.\n**B. Oral loperamide.** Antimotility treatment may prolong febrile dysentery and should be avoided here. It can be a useful adjunct in moderately severe diarrhea without fever or blood.\n**C. Oral metronidazole.** Empirical use can be considered for suspected giardiasis. Persistent watery diarrhea lasting weeks after travel would point that way, unlike this one-day bloody illness.\n**D. Oral azithromycin.** His temperature of 38.9 °C and bloody stool indicate febrile dysentery, and his age supports antibiotic coverage. A single 500 mg dose of this macrolide is an accepted empirical regimen.\n\nTrap: Oral rifaximin is attractive for diarrhea after travel, but his fever and bloody stool indicate invasive disease, for which it is unsuitable.\n\nReference · Harrison 22e, Ch. 49, pp. 305–307.",
+    "ref": "Harrison 22e, Ch. 49, pp. 305–307",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 305–307",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral rifaximin.** This agent treats uncomplicated traveler's diarrhea and is not suitable for invasive disease. It would be a reasonable choice if he had watery stool without fever."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral loperamide.** Antimotility treatment may prolong febrile dysentery and should be avoided here. It can be a useful adjunct in moderately severe diarrhea without fever or blood."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral metronidazole.** Empirical use can be considered for suspected giardiasis. Persistent watery diarrhea lasting weeks after travel would point that way, unlike this one-day bloody illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral azithromycin.** His temperature of 38.9 °C and bloody stool indicate febrile dysentery, and his age supports antibiotic coverage. A single 500 mg dose of this macrolide is an accepted empirical regimen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever with bloody stool points to invasive infection. In an older traveler this calls for empirical antibiotic treatment suited to invasive disease, such as a macrolide.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral rifaximin is attractive for diarrhea after travel, but his fever and bloody stool indicate invasive disease, for which it is unsuitable.\n\nReference · Harrison 22e, Ch. 49, pp. 305–307."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b7c54db2cd90f0d55e1824fd",
+    "sourceIndex": 41136,
+    "kind": "practice",
+    "q": "An 81-year-old woman who had a hysterectomy decades ago has recurrent abdominal distension and vomiting. Computed tomography shows uniform dilation of the small bowel from duodenum to terminal ileum. What is the most likely diagnosis?",
+    "o": [
+      "Adhesive small-bowel obstruction",
+      "Radiation-induced stricture",
+      "Intestinal pseudo-obstruction",
+      "Gastroparesis with pyloric spasm"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Dilation along the whole small bowel points to disrupted contractility from enteric nerve or smooth-muscle injury, rather than a blockage at one site.**\n\n**A. Adhesive small-bowel obstruction.** Adhesions commonly obstruct the small bowel, but a mechanical block does not explain dilation continuing to the terminal ileum. It would be likely if dilated loops ended abruptly at one point, with collapsed bowel beyond.\n**B. Radiation-induced stricture.** Radiation strictures can obstruct the small bowel, but her history gives no radiation and her dilation has no narrowed segment. Previous abdominal radiation with a focal narrowing would support it.\n**C. Intestinal pseudo-obstruction.** Her recurrent distension and vomiting with uniformly dilated loops fit impaired small-bowel contractility. The previous hysterectomy does not by itself make this picture mechanical.\n**D. Gastroparesis with pyloric spasm.** Gastroparesis is delayed gastric emptying, which does not explain dilation of the entire small bowel. It would fit vomiting with a distended stomach and a small bowel of normal caliber.\n\nTrap: Adhesive small-bowel obstruction is tempting after a hysterectomy, but dilation reaching the terminal ileum argues against a blockage at an adhesion.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460.",
+    "ref": "Harrison 22e, Ch. 332, pp. 2459–2460",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch332",
+    "chapterTitle": "Harrison 22e ch. 332 – Approach to the Patient with Gastrointestinal Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 332, pp. 2459–2460",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adhesive small-bowel obstruction.** Adhesions commonly obstruct the small bowel, but a mechanical block does not explain dilation continuing to the terminal ileum. It would be likely if dilated loops ended abruptly at one point, with collapsed bowel beyond."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radiation-induced stricture.** Radiation strictures can obstruct the small bowel, but her history gives no radiation and her dilation has no narrowed segment. Previous abdominal radiation with a focal narrowing would support it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intestinal pseudo-obstruction.** Her recurrent distension and vomiting with uniformly dilated loops fit impaired small-bowel contractility. The previous hysterectomy does not by itself make this picture mechanical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Gastroparesis with pyloric spasm.** Gastroparesis is delayed gastric emptying, which does not explain dilation of the entire small bowel. It would fit vomiting with a distended stomach and a small bowel of normal caliber."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dilation along the whole small bowel points to disrupted contractility from enteric nerve or smooth-muscle injury, rather than a blockage at one site.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adhesive small-bowel obstruction is tempting after a hysterectomy, but dilation reaching the terminal ileum argues against a blockage at an adhesion.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7959483cd9e8edfec98df88d",
+    "sourceIndex": 41137,
+    "kind": "practice",
+    "q": "An 81-year-old woman has felt nauseated and unwell since yesterday. Blood pressure is 138/76 mmHg. Alanine aminotransferase is 1,250 units/L. Two days later it is 320 units/L, while alkaline phosphatase and bilirubin have climbed. What is the most likely diagnosis?",
+    "o": [
+      "Passing bile duct stone",
+      "Ischemic liver injury",
+      "Acute viral hepatitis",
+      "Malignant bile duct obstruction"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A very high aminotransferase level that falls within days, while the tests turn cholestatic, points to a gallstone passing through the common bile duct.**\n\n**A. Passing bile duct stone.** Her level fell from 1,250 to 320 units/L within two days as alkaline phosphatase and bilirubin rose. This is the short-lived aminotransferase surge of the acute phase of stone passage.\n**B. Ischemic liver injury.** Ischemic injury can reach this level after prolonged hypotension or acute heart failure. Her blood pressure is 138/76 mmHg, and a preceding long spell of low pressure would be needed to favor this diagnosis.\n**C. Acute viral hepatitis.** Viral hepatitis can raise aminotransferases above 1,000 units/L, but it does not account for this brief peak as well as a passing stone does. The quick fall with a turn to cholestasis is the deciding feature here.\n**D. Malignant bile duct obstruction.** Aminotransferases are usually not greatly elevated in obstructive jaundice. This diagnosis would fit a cholestatic picture with a much smaller aminotransferase rise.\n\nTrap: Acute viral hepatitis is tempting because the first level exceeds 1,000 units/L, but the rapid fall into a cholestatic picture points to a stone.\n\nReference · Harrison 22e, Ch. 348, p. 2635.",
+    "ref": "Harrison 22e, Ch. 348, p. 2635",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch348",
+    "chapterTitle": "Harrison 22e ch. 348 – Evaluation of Liver Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 348, p. 2635",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Passing bile duct stone.** Her level fell from 1,250 to 320 units/L within two days as alkaline phosphatase and bilirubin rose. This is the short-lived aminotransferase surge of the acute phase of stone passage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ischemic liver injury.** Ischemic injury can reach this level after prolonged hypotension or acute heart failure. Her blood pressure is 138/76 mmHg, and a preceding long spell of low pressure would be needed to favor this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute viral hepatitis.** Viral hepatitis can raise aminotransferases above 1,000 units/L, but it does not account for this brief peak as well as a passing stone does. The quick fall with a turn to cholestasis is the deciding feature here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Malignant bile duct obstruction.** Aminotransferases are usually not greatly elevated in obstructive jaundice. This diagnosis would fit a cholestatic picture with a much smaller aminotransferase rise."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A very high aminotransferase level that falls within days, while the tests turn cholestatic, points to a gallstone passing through the common bile duct.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute viral hepatitis is tempting because the first level exceeds 1,000 units/L, but the rapid fall into a cholestatic picture points to a stone.\n\nReference · Harrison 22e, Ch. 348, p. 2635."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0d2ca5d9aadff30cc5f989b4",
+    "sourceIndex": 41138,
+    "kind": "practice",
+    "q": "A 79-year-old woman feels well. A fasting blood test shows alkaline phosphatase at 2.5 times the upper limit, with normal bilirubin and aminotransferases. Gamma-glutamyl transpeptidase is normal. What is the most likely explanation?",
+    "o": [
+      "Early primary biliary cholangitis",
+      "Paget disease of bone",
+      "Age-related enzyme rise",
+      "Intestinal enzyme after eating"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A normal gamma-glutamyl transpeptidase points away from the liver as the origin of her raised alkaline phosphatase, and a rise of this size exceeds what age explains.**\n\n**A. Early primary biliary cholangitis.** This disorder can cause an isolated rise of liver-derived alkaline phosphatase. Her normal gamma-glutamyl transpeptidase argues against a liver origin, whereas a raised value would make this a leading choice.\n**B. Paget disease of bone.** The normal gamma-glutamyl transpeptidase makes bone the likely origin. Paget disease has rapid bone turnover, which raises the bone form of the enzyme.\n**C. Age-related enzyme rise.** People older than 60 years can have a mild elevation of 1 to 1.5 times normal. Her value of 2.5 times the upper limit goes beyond that range.\n**D. Intestinal enzyme after eating.** People with blood group O or B can have a rise from intestinal enzyme after a fatty meal. Her sample was taken fasting, so this explanation would need a sample drawn after such a meal.\n\nTrap: Early primary biliary cholangitis is tempting when alkaline phosphatase is the single abnormal result, but her normal gamma-glutamyl transpeptidase points away from a liver origin.\n\nReference · Harrison 22e, Ch. 348, p. 2635.",
+    "ref": "Harrison 22e, Ch. 348, p. 2635",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch348",
+    "chapterTitle": "Harrison 22e ch. 348 – Evaluation of Liver Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 348, p. 2635",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early primary biliary cholangitis.** This disorder can cause an isolated rise of liver-derived alkaline phosphatase. Her normal gamma-glutamyl transpeptidase argues against a liver origin, whereas a raised value would make this a leading choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Paget disease of bone.** The normal gamma-glutamyl transpeptidase makes bone the likely origin. Paget disease has rapid bone turnover, which raises the bone form of the enzyme."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Age-related enzyme rise.** People older than 60 years can have a mild elevation of 1 to 1.5 times normal. Her value of 2.5 times the upper limit goes beyond that range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intestinal enzyme after eating.** People with blood group O or B can have a rise from intestinal enzyme after a fatty meal. Her sample was taken fasting, so this explanation would need a sample drawn after such a meal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A normal gamma-glutamyl transpeptidase points away from the liver as the origin of her raised alkaline phosphatase, and a rise of this size exceeds what age explains.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early primary biliary cholangitis is tempting when alkaline phosphatase is the single abnormal result, but her normal gamma-glutamyl transpeptidase points away from a liver origin.\n\nReference · Harrison 22e, Ch. 348, p. 2635."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2f6ffa80d86c448b2da1f9bf",
+    "sourceIndex": 41139,
+    "kind": "practice",
+    "q": "A 77-year-old man with years of heavy drinking has had jaundice for 2 weeks. Bilirubin is 9 mg/dL, aspartate aminotransferase 640 units/L, alanine aminotransferase 310 units/L and discriminant function 41. Viral and autoimmune tests are negative; bile ducts are of normal calibre. What is the most appropriate next step?",
+    "o": [
+      "Start oral prednisolone at 40 mg daily",
+      "Arrange magnetic resonance imaging of the bile ducts",
+      "Start empirical broad-spectrum antibiotics",
+      "Arrange a transjugular liver biopsy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**An aspartate aminotransferase above 400 units/L is atypical for alcohol-associated hepatitis. The diagnosis should be confirmed by biopsy, even when the enzyme ratio and severity score fit.**\n\n**A. Start oral prednisolone at 40 mg daily.** His discriminant function of 41 indicates severe disease if this is alcohol-associated hepatitis, but that diagnosis is not yet secure. Prednisolone would be the step with typical enzyme results and no contraindication.\n**B. Arrange magnetic resonance imaging of the bile ducts.** Ducts of normal calibre give no sign of biliary obstruction to pursue. Further imaging of the ducts would be the step if ultrasound showed them dilated.\n**C. Start empirical broad-spectrum antibiotics.** Infection should be sought with a chest radiograph and cultures, but nothing reported here shows one. Antibiotics would be the priority with a proven infection, which must be controlled before corticosteroids are given.\n**D. Arrange a transjugular liver biopsy.** His aspartate aminotransferase of 640 units/L is above 400, so another or additional cause of liver injury has to be examined on tissue before treatment is chosen.\n\nTrap: Start oral prednisolone at 40 mg daily is tempting because the discriminant function is at least 32 and the enzyme ratio is above 1.5, but the aspartate aminotransferase above 400 units/L makes the diagnosis uncertain.\n\nReference · Harrison 22e, Ch. 353, pp. 2698–2699.",
+    "ref": "Harrison 22e, Ch. 353, pp. 2698–2699",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch353",
+    "chapterTitle": "Harrison 22e ch. 353 – Alcohol-Associated Liver Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 353, pp. 2698–2699",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral prednisolone at 40 mg daily.** His discriminant function of 41 indicates severe disease if this is alcohol-associated hepatitis, but that diagnosis is not yet secure. Prednisolone would be the step with typical enzyme results and no contraindication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange magnetic resonance imaging of the bile ducts.** Ducts of normal calibre give no sign of biliary obstruction to pursue. Further imaging of the ducts would be the step if ultrasound showed them dilated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start empirical broad-spectrum antibiotics.** Infection should be sought with a chest radiograph and cultures, but nothing reported here shows one. Antibiotics would be the priority with a proven infection, which must be controlled before corticosteroids are given."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a transjugular liver biopsy.** His aspartate aminotransferase of 640 units/L is above 400, so another or additional cause of liver injury has to be examined on tissue before treatment is chosen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An aspartate aminotransferase above 400 units/L is atypical for alcohol-associated hepatitis. The diagnosis should be confirmed by biopsy, even when the enzyme ratio and severity score fit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start oral prednisolone at 40 mg daily is tempting because the discriminant function is at least 32 and the enzyme ratio is above 1.5, but the aspartate aminotransferase above 400 units/L makes the diagnosis uncertain.\n\nReference · Harrison 22e, Ch. 353, pp. 2698–2699."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c3b28b39cf50da852b6d4f00",
+    "sourceIndex": 41140,
+    "kind": "practice",
+    "q": "A 78-year-old woman receiving cisplatin vomited after both earlier cycles despite ondansetron. At the third cycle, she began retching on reaching the hospital car park, before any drug was given. Which drug best targets this new symptom?",
+    "o": [
+      "Aprepitant",
+      "Dexamethasone",
+      "Metoclopramide",
+      "Lorazepam"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Retching that starts before any chemotherapy drug is given is anticipatory. It responds better to anxiety-relieving treatment, such as lorazepam or behavioral therapy, than to antiemetics.**\n\n**A. Aprepitant.** This neurokinin receptor blocker targets delayed vomiting, which begins more than a day after chemotherapy. It would fit if her new symptom started then.\n**B. Dexamethasone.** A glucocorticoid helps control vomiting after highly emetogenic chemotherapy, in combination with serotonin and neurokinin blockers. It would be the missing addition if vomiting followed the infusion despite those two.\n**C. Metoclopramide.** It has a role in chemotherapy-induced emesis, but anticipatory symptoms respond better to an anxiolytic. It would be the choice if delayed gastric emptying explained her symptom.\n**D. Lorazepam.** Her retching began on arrival and before any drug, which marks it as anticipatory. A benzodiazepine addresses this, although its sedating effect needs weighing at 78.\n\nTrap: Aprepitant is tempting after two cycles of vomiting despite ondansetron, but the new retching began before any drug was given.\n\nReference · Harrison 22e, Ch. 48, pp. 298–299.",
+    "ref": "Harrison 22e, Ch. 48, pp. 298–299",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch48",
+    "chapterTitle": "Harrison 22e ch. 48 – Nausea, Vomiting, and Indigestion",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 48, pp. 298–299",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Aprepitant.** This neurokinin receptor blocker targets delayed vomiting, which begins more than a day after chemotherapy. It would fit if her new symptom started then."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dexamethasone.** A glucocorticoid helps control vomiting after highly emetogenic chemotherapy, in combination with serotonin and neurokinin blockers. It would be the missing addition if vomiting followed the infusion despite those two."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Metoclopramide.** It has a role in chemotherapy-induced emesis, but anticipatory symptoms respond better to an anxiolytic. It would be the choice if delayed gastric emptying explained her symptom."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lorazepam.** Her retching began on arrival and before any drug, which marks it as anticipatory. A benzodiazepine addresses this, although its sedating effect needs weighing at 78."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Retching that starts before any chemotherapy drug is given is anticipatory. It responds better to anxiety-relieving treatment, such as lorazepam or behavioral therapy, than to antiemetics.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Aprepitant is tempting after two cycles of vomiting despite ondansetron, but the new retching began before any drug was given.\n\nReference · Harrison 22e, Ch. 48, pp. 298–299."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b6950a5f71af67c0f5e2c664",
+    "sourceIndex": 41141,
+    "kind": "practice",
+    "q": "An 83-year-old woman became jaundiced after sudden severe right-upper-quadrant pain with shaking chills. Direct bilirubin is 3.6 of 4.8 mg/dL total, alkaline phosphatase 420 U/L and alanine aminotransferase 90 U/L. Ultrasound shows bile ducts of normal caliber. Which test should come next?",
+    "o": [
+      "Serum antimitochondrial antibody testing",
+      "Magnetic resonance cholangiopancreatography",
+      "Percutaneous needle biopsy of the liver",
+      "Serology for hepatitis A and cytomegalovirus"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Sudden severe right-upper-quadrant pain with shaking chills points to a bile duct stone. Ducts of normal caliber on ultrasound do not exclude it, so magnetic resonance cholangiopancreatography comes next.**\n\n**A. Serum antimitochondrial antibody testing.** This test looks for primary biliary cholangitis, a cause within the liver that predominantly affects women. It would be a reasonable next step if her jaundice had appeared without this painful attack.\n**B. Magnetic resonance cholangiopancreatography.** Her attack suggests choledocholithiasis with ascending cholangitis, and ultrasound can miss a partial obstruction of the common bile duct. This test is better for finding stones in the distal duct, particularly when the ducts are not dilated.\n**C. Percutaneous needle biopsy of the liver.** Biopsy, often combined with serologic testing, helps diagnose cholestasis arising within the liver. It would fit if duct imaging and serologic tests had been unrevealing, but a duct stone has not yet been excluded.\n**D. Serology for hepatitis A and cytomegalovirus.** These infections can cause cholestasis, but her abrupt pain with chills points to the bile duct. Joint and muscle aching before the jaundice would instead suggest viral or drug-related hepatitis.\n\nTrap: Serum antimitochondrial antibody testing is tempting for a woman with cholestasis and ducts of normal caliber, but the sudden pain with shaking chills means obstruction must still be pursued.\n\nReference · Harrison 22e, Ch. 52, pp. 323–325.",
+    "ref": "Harrison 22e, Ch. 52, pp. 323–325",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch52",
+    "chapterTitle": "Harrison 22e ch. 52 – Jaundice",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 52, pp. 323–325",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum antimitochondrial antibody testing.** This test looks for primary biliary cholangitis, a cause within the liver that predominantly affects women. It would be a reasonable next step if her jaundice had appeared without this painful attack."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Magnetic resonance cholangiopancreatography.** Her attack suggests choledocholithiasis with ascending cholangitis, and ultrasound can miss a partial obstruction of the common bile duct. This test is better for finding stones in the distal duct, particularly when the ducts are not dilated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Percutaneous needle biopsy of the liver.** Biopsy, often combined with serologic testing, helps diagnose cholestasis arising within the liver. It would fit if duct imaging and serologic tests had been unrevealing, but a duct stone has not yet been excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serology for hepatitis A and cytomegalovirus.** These infections can cause cholestasis, but her abrupt pain with chills points to the bile duct. Joint and muscle aching before the jaundice would instead suggest viral or drug-related hepatitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sudden severe right-upper-quadrant pain with shaking chills points to a bile duct stone. Ducts of normal caliber on ultrasound do not exclude it, so magnetic resonance cholangiopancreatography comes next.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum antimitochondrial antibody testing is tempting for a woman with cholestasis and ducts of normal caliber, but the sudden pain with shaking chills means obstruction must still be pursued.\n\nReference · Harrison 22e, Ch. 52, pp. 323–325."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7c6b31f28157c63e6b0af929",
+    "sourceIndex": 41142,
+    "kind": "practice",
+    "q": "An 81-year-old woman had a partial gastrectomy with gastrojejunostomy years ago. She has abdominal pain, bloating and diarrhea after meals. Her stools are greasy and serum vitamin B12 is low. Which statement best describes her problem?",
+    "o": [
+      "Refluxed bile is injuring the lining of her remaining stomach",
+      "Bacteria are multiplying in a stagnant afferent intestinal limb",
+      "Concentrated food is emptying too fast into her small intestine",
+      "A narrowed afferent intestinal limb is trapping bile and pancreatic juice"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**After a gastrojejunostomy (Billroth II), meal-related pain, bloating and diarrhea with fat and vitamin B12 malabsorption point to bacterial overgrowth from stasis in the afferent limb.**\n\n**A. Refluxed bile is injuring the lining of her remaining stomach.** Bile reflux gastropathy presents with pain, early satiety, nausea and vomiting, with redness of the gastric remnant. It does not account for her greasy stools.\n**B. Bacteria are multiplying in a stagnant afferent intestinal limb.** Her greasy stools and low vitamin B12 accompany the symptoms after meals, which fits the more common afferent loop syndrome. Antibiotics are used, and refractory cases may need surgical revision.\n**C. Concentrated food is emptying too fast into her small intestine.** This is the mechanism of early dumping, which would fit cramps and diarrhea 15 to 30 minutes after meals with palpitations and sweating. Her picture is instead one of fat and vitamin B12 malabsorption.\n**D. A narrowed afferent intestinal limb is trapping bile and pancreatic juice.** This less common syndrome causes severe pain and bloating 20 to 60 minutes after meals, often followed by bilious vomiting that may bring relief. Diarrhea with malabsorption points to the stasis form instead.\n\nTrap: Concentrated food is emptying too fast into her small intestine is tempting because diarrhea follows meals after this operation, but dumping does not explain the low vitamin B12 with greasy stools as well as bacterial overgrowth does.\n\nReference · Harrison 22e, Ch. 335, pp. 2533–2534.",
+    "ref": "Harrison 22e, Ch. 335, pp. 2533–2534",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch335",
+    "chapterTitle": "Harrison 22e ch. 335 – Peptic Ulcer Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 335, pp. 2533–2534",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refluxed bile is injuring the lining of her remaining stomach.** Bile reflux gastropathy presents with pain, early satiety, nausea and vomiting, with redness of the gastric remnant. It does not account for her greasy stools."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bacteria are multiplying in a stagnant afferent intestinal limb.** Her greasy stools and low vitamin B12 accompany the symptoms after meals, which fits the more common afferent loop syndrome. Antibiotics are used, and refractory cases may need surgical revision."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Concentrated food is emptying too fast into her small intestine.** This is the mechanism of early dumping, which would fit cramps and diarrhea 15 to 30 minutes after meals with palpitations and sweating. Her picture is instead one of fat and vitamin B12 malabsorption."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A narrowed afferent intestinal limb is trapping bile and pancreatic juice.** This less common syndrome causes severe pain and bloating 20 to 60 minutes after meals, often followed by bilious vomiting that may bring relief. Diarrhea with malabsorption points to the stasis form instead."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After a gastrojejunostomy (Billroth II), meal-related pain, bloating and diarrhea with fat and vitamin B12 malabsorption point to bacterial overgrowth from stasis in the afferent limb.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Concentrated food is emptying too fast into her small intestine is tempting because diarrhea follows meals after this operation, but dumping does not explain the low vitamin B12 with greasy stools as well as bacterial overgrowth does.\n\nReference · Harrison 22e, Ch. 335, pp. 2533–2534."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c4232d0d806a735b5be099d5",
+    "sourceIndex": 41143,
+    "kind": "practice",
+    "q": "A 76-year-old woman with polymyalgia rheumatica takes prednisone 15 mg daily. Shoulder aching has returned with a new headache. Twice today, vision in her right eye greyed out for several minutes; acuity is now normal. Which glucocorticoid plan is most appropriate?",
+    "o": [
+      "Continue 15 mg by mouth each day",
+      "Increase to 25 mg by mouth each day",
+      "Increase to 60 mg by mouth each day",
+      "Give 1000 mg intravenously each day"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Transient visual loss in suspected giant cell arteritis is an active visual symptom that warns of permanent blindness, so high-dose intravenous glucocorticoid is started at once.**\n\n**A. Continue 15 mg by mouth each day.** This dose has not prevented new symptoms that suggest arteritis with a threat to sight. Holding the dose could suit a raised sedimentation rate without symptoms, because symptoms matter more than that value alone.\n**B. Increase to 25 mg by mouth each day.** This is the top of the usual polymyalgia rheumatica range and could suit a return of shoulder aching alone. It is far below what arteritis requires.\n**C. Increase to 60 mg by mouth each day.** A dose of 40 to 60 mg is the standard start for giant cell arteritis without active visual symptoms. Her two episodes today call for more, even though acuity has recovered.\n**D. Give 1000 mg intravenously each day.** Her episodes of greyed vision are warning signs of permanent visual loss, and this higher regimen is suggested for active visual symptoms. Treatment starts before temporal artery biopsy.\n\nTrap: Increase to 60 mg by mouth each day is the familiar starting dose and tempts because her acuity is normal, but two episodes of visual loss today mean the threat to sight is active.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1602, 1604–1605.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1601–1602, 1604–1605",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1601–1602, 1604–1605",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue 15 mg by mouth each day.** This dose has not prevented new symptoms that suggest arteritis with a threat to sight. Holding the dose could suit a raised sedimentation rate without symptoms, because symptoms matter more than that value alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase to 25 mg by mouth each day.** This is the top of the usual polymyalgia rheumatica range and could suit a return of shoulder aching alone. It is far below what arteritis requires."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase to 60 mg by mouth each day.** A dose of 40 to 60 mg is the standard start for giant cell arteritis without active visual symptoms. Her two episodes today call for more, even though acuity has recovered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give 1000 mg intravenously each day.** Her episodes of greyed vision are warning signs of permanent visual loss, and this higher regimen is suggested for active visual symptoms. Treatment starts before temporal artery biopsy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Transient visual loss in suspected giant cell arteritis is an active visual symptom that warns of permanent blindness, so high-dose intravenous glucocorticoid is started at once.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increase to 60 mg by mouth each day is the familiar starting dose and tempts because her acuity is normal, but two episodes of visual loss today mean the threat to sight is active.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1602, 1604–1605."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b34944bbafa120ae2d3d7c46",
+    "sourceIndex": 41144,
+    "kind": "practice",
+    "q": "An 83-year-old man has 3 months of difficulty rising from chairs. Electromyography of his cool thigh shows polyphasic motor unit potentials, fibrillation potentials and positive sharp waves. Which statement best describes this study?",
+    "o": [
+      "Muscle fibers here are actively degenerating",
+      "Low limb temperature accounts for these findings",
+      "Normal aging accounts for these findings",
+      "The sampled muscle is suitable for biopsy now"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fibrillation potentials and positive sharp waves signal active degeneration. Neither aging alone nor a cool limb explains them.**\n\n**A. Muscle fibers here are actively degenerating.** His fibrillations and positive sharp waves reflect unstable, damaged fibers and are features of inflammatory myopathy, which warrants further evaluation.\n**B. Low limb temperature accounts for these findings.** A cool limb can add long and polyphasic potentials, but it reduces spontaneous activity and so does not explain his discharges. It would be a fair reading if polyphasic potentials appeared without them.\n**C. Normal aging accounts for these findings.** Aging can slightly prolong motor unit potentials and increase polyphasic ones, but it does not produce fibrillations or positive sharp waves. It would be a fair reading of a small increase in polyphasic potentials alone.\n**D. The sampled muscle is suitable for biopsy now.** Electromyography can point to an informative muscle group, but a muscle that has recently been needled should not be biopsied. It would be suitable if the abnormality had been located by magnetic resonance imaging without needle testing.\n\nTrap: The sampled muscle is suitable for biopsy now sounds efficient because the abnormality was found there, but recent needle testing rules out that muscle.\n\nReference · Hazzard 8e, Ch. 100, pp. 1590–1591",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1590–1591",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1590–1591",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Muscle fibers here are actively degenerating.** His fibrillations and positive sharp waves reflect unstable, damaged fibers and are features of inflammatory myopathy, which warrants further evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low limb temperature accounts for these findings.** A cool limb can add long and polyphasic potentials, but it reduces spontaneous activity and so does not explain his discharges. It would be a fair reading if polyphasic potentials appeared without them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal aging accounts for these findings.** Aging can slightly prolong motor unit potentials and increase polyphasic ones, but it does not produce fibrillations or positive sharp waves. It would be a fair reading of a small increase in polyphasic potentials alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The sampled muscle is suitable for biopsy now.** Electromyography can point to an informative muscle group, but a muscle that has recently been needled should not be biopsied. It would be suitable if the abnormality had been located by magnetic resonance imaging without needle testing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fibrillation potentials and positive sharp waves signal active degeneration. Neither aging alone nor a cool limb explains them.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The sampled muscle is suitable for biopsy now sounds efficient because the abnormality was found there, but recent needle testing rules out that muscle.\n\nReference · Hazzard 8e, Ch. 100, pp. 1590–1591"
+      }
+    ]
+  },
+  {
+    "id": "mcq-a7a300b9703c5d6665033b48",
+    "sourceIndex": 41145,
+    "kind": "practice",
+    "q": "A 79-year-old woman cannot hold her head up, although it lifts easily with passive extension. Creatine kinase is normal. Electromyography shows myopathic changes in neck extensors; biopsy from the opposite side shows dense inflammatory infiltrates with degenerating fibers. What is the most appropriate management?",
+    "o": [
+      "Provide a collar with exercise therapy",
+      "Refer for surgical fixation of the neck",
+      "Refer to a motor neuron disease clinic",
+      "Begin treatment with oral prednisone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dropped head syndrome caused by isolated neck extensor myositis may respond to corticosteroids. A normal creatine kinase does not argue against this.**\n\n**A. Provide a collar with exercise therapy.** Supportive treatment suits a primary noninflammatory axial myopathy. It would be the preferred plan if the biopsy showed nonspecific mild changes without active inflammation.\n**B. Refer for surgical fixation of the neck.** Her head lifts easily with passive extension, which fits postural muscle weakness. Surgical referral would become a consideration if a structural disorder of the cervical spine held the deformity.\n**C. Refer to a motor neuron disease clinic.** Motor neuron disease can cause a dropped head, but her findings point to muscle inflammation. This referral would fit if electromyography showed a neuropathic pattern.\n**D. Begin treatment with oral prednisone.** Her biopsy shows active inflammation in the weak muscle group, and electromyography supports a myopathy. This is the form of dropped head syndrome that may improve with corticosteroids.\n\nTrap: Provide a collar with exercise therapy is tempting because creatine kinase is normal, but the inflammatory biopsy identifies a cause that may respond to corticosteroids.\n\nReference · Hazzard 8e, Ch. 100, p. 1600",
+    "ref": "Hazzard 8e, Ch. 100, p. 1600",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, p. 1600",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Provide a collar with exercise therapy.** Supportive treatment suits a primary noninflammatory axial myopathy. It would be the preferred plan if the biopsy showed nonspecific mild changes without active inflammation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for surgical fixation of the neck.** Her head lifts easily with passive extension, which fits postural muscle weakness. Surgical referral would become a consideration if a structural disorder of the cervical spine held the deformity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer to a motor neuron disease clinic.** Motor neuron disease can cause a dropped head, but her findings point to muscle inflammation. This referral would fit if electromyography showed a neuropathic pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin treatment with oral prednisone.** Her biopsy shows active inflammation in the weak muscle group, and electromyography supports a myopathy. This is the form of dropped head syndrome that may improve with corticosteroids."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dropped head syndrome caused by isolated neck extensor myositis may respond to corticosteroids. A normal creatine kinase does not argue against this.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Provide a collar with exercise therapy is tempting because creatine kinase is normal, but the inflammatory biopsy identifies a cause that may respond to corticosteroids.\n\nReference · Hazzard 8e, Ch. 100, p. 1600"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1e7d61b70e35eee8f111ee7d",
+    "sourceIndex": 41146,
+    "kind": "practice",
+    "q": "A 74-year-old woman has weight loss and new temple headache. Her right arm aches when hanging washing and eases with rest. Arm pressures are 104/70 mm Hg right and 146/82 left. Sedimentation rate is 92 mm per hour. A 2.5-cm temporal artery biopsy, reviewed twice, shows only ageing changes. Which test comes next?",
+    "o": [
+      "Biopsy of the temporal artery on the other side",
+      "Doppler ultrasonography of both temporal arteries",
+      "Computed tomography angiography of the aortic arch",
+      "Biopsy of an occipital artery in the posterior scalp"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Arm claudication with unequal pressures suggests large-vessel giant cell arteritis despite a negative temporal artery biopsy. Angiography of the aorta and its proximal branches can show the responsible occlusion.**\n\n**A. Biopsy of the temporal artery on the other side.** A second side infrequently provides confirmation after a negative first biopsy. It may be pursued when systemic symptoms predominate and suspicion is very high, but her arm findings direct attention to larger arteries.\n**B. Doppler ultrasonography of both temporal arteries.** A halo sign can indicate active temporal artery inflammation, but this test is not sensitive or specific enough to routinely replace biopsy. It also leaves the cause of her arm claudication unassessed.\n**C. Computed tomography angiography of the aortic arch.** Her right arm pain with use and lower pressure on that side point to limb claudication. This study can demonstrate an occlusion in the proximal major branches, and a negative biopsy is more common when disease mainly involves the subclavian artery.\n**D. Biopsy of an occipital artery in the posterior scalp.** Biopsy of a symptomatic occipital artery can confirm the diagnosis. Her headache is at the temples, whereas pain or tenderness over an occipital artery would make that site reasonable.\n\nTrap: Biopsy of the temporal artery on the other side is tempting after a negative result, but her arm claudication with unequal pressures calls for imaging of the large arteries.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1604–1605",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1604–1605",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Biopsy of the temporal artery on the other side.** A second side infrequently provides confirmation after a negative first biopsy. It may be pursued when systemic symptoms predominate and suspicion is very high, but her arm findings direct attention to larger arteries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Doppler ultrasonography of both temporal arteries.** A halo sign can indicate active temporal artery inflammation, but this test is not sensitive or specific enough to routinely replace biopsy. It also leaves the cause of her arm claudication unassessed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Computed tomography angiography of the aortic arch.** Her right arm pain with use and lower pressure on that side point to limb claudication. This study can demonstrate an occlusion in the proximal major branches, and a negative biopsy is more common when disease mainly involves the subclavian artery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Biopsy of an occipital artery in the posterior scalp.** Biopsy of a symptomatic occipital artery can confirm the diagnosis. Her headache is at the temples, whereas pain or tenderness over an occipital artery would make that site reasonable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Arm claudication with unequal pressures suggests large-vessel giant cell arteritis despite a negative temporal artery biopsy. Angiography of the aorta and its proximal branches can show the responsible occlusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Biopsy of the temporal artery on the other side is tempting after a negative result, but her arm claudication with unequal pressures calls for imaging of the large arteries.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605"
+      }
+    ]
+  },
+  {
+    "id": "mcq-cd64bc33eeffd53778ef4da1",
+    "sourceIndex": 41147,
+    "kind": "practice",
+    "q": "A 76-year-old man with alcohol-related cirrhosis still drinks daily. He feels well. Screening endoscopy finds medium esophageal varices. Blood pressure is repeatedly 84/52 mm Hg. What is the best next step?",
+    "o": [
+      "Start treatment with carvedilol",
+      "Arrange endoscopic band ligation",
+      "Arrange a transjugular intrahepatic shunt",
+      "Repeat endoscopy in two years"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Medium varices need primary prophylaxis, and when systolic pressure is too low for beta-blockade, band ligation is the appropriate method.**\n\n**A. Start treatment with carvedilol.** Carvedilol is generally a first choice when tolerated, but his systolic pressure of 84 mm Hg is below the 90 mm Hg needed for beta-blockade, and carvedilol also dilates blood vessels. It would be right if his systolic pressure stayed above 90 mm Hg.\n**B. Arrange endoscopic band ligation.** His medium varices warrant prophylaxis, and his systolic pressure of 84 mm Hg argues against a beta-blocker. Ligation is the other accepted method and appears equally effective at preventing bleeding.\n**C. Arrange a transjugular intrahepatic shunt.** A shunt is not used as primary prophylaxis for varices found on screening. It would be right if variceal bleeding had recurred despite band ligation and beta-blockade.\n**D. Repeat endoscopy in two years.** Surveillance alone would leave medium varices untreated. This interval would fit if endoscopy had shown no varices, because his continued drinking means the liver disease is active.\n\nTrap: Start treatment with carvedilol is tempting because it is generally preferred for primary prophylaxis, but his systolic pressure of 84 mm Hg is below 90 mm Hg.\n\nReference · Harrison 22e, Ch. 355, p. 2714.",
+    "ref": "Harrison 22e, Ch. 355, p. 2714",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2714",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start treatment with carvedilol.** Carvedilol is generally a first choice when tolerated, but his systolic pressure of 84 mm Hg is below the 90 mm Hg needed for beta-blockade, and carvedilol also dilates blood vessels. It would be right if his systolic pressure stayed above 90 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange endoscopic band ligation.** His medium varices warrant prophylaxis, and his systolic pressure of 84 mm Hg argues against a beta-blocker. Ligation is the other accepted method and appears equally effective at preventing bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange a transjugular intrahepatic shunt.** A shunt is not used as primary prophylaxis for varices found on screening. It would be right if variceal bleeding had recurred despite band ligation and beta-blockade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat endoscopy in two years.** Surveillance alone would leave medium varices untreated. This interval would fit if endoscopy had shown no varices, because his continued drinking means the liver disease is active."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Medium varices need primary prophylaxis, and when systolic pressure is too low for beta-blockade, band ligation is the appropriate method.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start treatment with carvedilol is tempting because it is generally preferred for primary prophylaxis, but his systolic pressure of 84 mm Hg is below 90 mm Hg.\n\nReference · Harrison 22e, Ch. 355, p. 2714."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1935e8761bc3cf2dbe4ddce3",
+    "sourceIndex": 41148,
+    "kind": "practice",
+    "q": "A 74-year-old woman who abstains from alcohol is found to have cirrhosis. Viral serology is negative; antinuclear and anti-smooth-muscle antibodies are positive. Liver enzymes are slightly raised. Biopsy shows regenerative nodules with minimal inflammatory infiltrate. Which statement best describes her condition?",
+    "o": [
+      "Her raised enzymes reflect ongoing injury that prednisolone will settle",
+      "Her steatohepatitis has advanced to cirrhosis and shed its visible fat",
+      "Her cirrhosis is cryptogenic, leaving immunosuppression without a target",
+      "Her autoimmune hepatitis has burned out, leaving prednisolone little to treat"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In autoimmune hepatitis presenting as cirrhosis, inflammatory activity decides the value of immunosuppression. Her minimal infiltrate with positive antibodies indicates burned-out disease, so little benefit is expected.**\n\n**A. Her raised enzymes reflect ongoing injury that prednisolone will settle.** A slight enzyme rise does not establish active disease when the biopsy shows no significant inflammation. Considerable benefit from immunosuppression would be expected with active inflammation accompanied by raised enzymes.\n**B. Her steatohepatitis has advanced to cirrhosis and shed its visible fat.** Nothing in her history or biopsy documents fatty liver disease, while her antibodies point to an autoimmune cause. This account would fit if an earlier biopsy had shown steatohepatitis, since the fat can disappear as cirrhosis progresses.\n**C. Her cirrhosis is cryptogenic, leaving immunosuppression without a target.** Her positive antibodies provide the support needed to name an autoimmune cause. A cryptogenic label would be considered if these markers were negative and no other cause emerged.\n**D. Her autoimmune hepatitis has burned out, leaving prednisolone little to treat.** Her antinuclear and anti-smooth-muscle antibodies support the diagnosis, and her nearly quiet biopsy indicates burned-out disease. Such patients typically do not benefit from glucocorticoids or azathioprine.\n\nTrap: Her raised enzymes reflect ongoing injury that prednisolone will settle, an appealing reading of positive antibodies and abnormal blood tests, but her biopsy shows minimal inflammatory infiltrate.\n\nReference · Harrison 22e, Ch. 355, p. 2710.",
+    "ref": "Harrison 22e, Ch. 355, p. 2710",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2710",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her raised enzymes reflect ongoing injury that prednisolone will settle.** A slight enzyme rise does not establish active disease when the biopsy shows no significant inflammation. Considerable benefit from immunosuppression would be expected with active inflammation accompanied by raised enzymes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her steatohepatitis has advanced to cirrhosis and shed its visible fat.** Nothing in her history or biopsy documents fatty liver disease, while her antibodies point to an autoimmune cause. This account would fit if an earlier biopsy had shown steatohepatitis, since the fat can disappear as cirrhosis progresses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her cirrhosis is cryptogenic, leaving immunosuppression without a target.** Her positive antibodies provide the support needed to name an autoimmune cause. A cryptogenic label would be considered if these markers were negative and no other cause emerged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her autoimmune hepatitis has burned out, leaving prednisolone little to treat.** Her antinuclear and anti-smooth-muscle antibodies support the diagnosis, and her nearly quiet biopsy indicates burned-out disease. Such patients typically do not benefit from glucocorticoids or azathioprine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In autoimmune hepatitis presenting as cirrhosis, inflammatory activity decides the value of immunosuppression. Her minimal infiltrate with positive antibodies indicates burned-out disease, so little benefit is expected.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her raised enzymes reflect ongoing injury that prednisolone will settle, an appealing reading of positive antibodies and abnormal blood tests, but her biopsy shows minimal inflammatory infiltrate.\n\nReference · Harrison 22e, Ch. 355, p. 2710."
+      }
+    ]
+  },
+  {
+    "id": "mcq-707da41519931bf2e3579d7e",
+    "sourceIndex": 41149,
+    "kind": "practice",
+    "q": "An 86-year-old woman in a nursing home has had frequent liquid stools with new soiling for 3 days. Her care chart records only scant hard pellets during the preceding 9 days. Which statement best describes her bowel problem?",
+    "o": [
+      "Fluid is seeping around a mass of feces lodged in her rectum",
+      "A side effect of one of her medicines is loosening her stool",
+      "An enteric pathogen acquired at the home is inflaming her colon",
+      "Reduced blood flow has injured the lining of her left colon"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In a nursing home resident, liquid stool after days of scant hard pellets fits overflow around impacted feces. A rectal examination readily detects this impaction.**\n\n**A. Fluid is seeping around a mass of feces lodged in her rectum.** Her 9 days of scant hard pellets followed by liquid stools and new soiling point to overflow from fecal impaction. A rectal examination should come before this is managed as true diarrhea.\n**B. A side effect of one of her medicines is loosening her stool.** Medicines are a common noninfectious cause of acute diarrhea, but her record of scant hard pellets points to retained feces. This would fit if, in place of that record, the loose stools had begun soon after a new medicine was started.\n**C. An enteric pathogen acquired at the home is inflaming her colon.** Infectious diarrhea is frequent in long-term care, most often from Clostridioides difficile, but her liquid stools followed 9 days of scant hard pellets. Infection would lead if, in place of that record, other residents had developed new diarrhea at the same time.\n**D. Reduced blood flow has injured the lining of her left colon.** Ischemic colitis often presents as acute lower abdominal pain preceding watery, then bloody diarrhea. Her illness instead followed 9 days of scant hard pellets; that sequence of pain and bleeding would make ischemia the leading explanation.\n\nTrap: An enteric pathogen acquired at the home is inflaming her colon is tempting for new diarrhea in a care-home resident, but the preceding 9 days of scant hard pellets point to impaction.\n\nReference · Harrison 22e, Ch. 49, pp. 305–306.",
+    "ref": "Harrison 22e, Ch. 49, pp. 305–306",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 305–306",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fluid is seeping around a mass of feces lodged in her rectum.** Her 9 days of scant hard pellets followed by liquid stools and new soiling point to overflow from fecal impaction. A rectal examination should come before this is managed as true diarrhea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A side effect of one of her medicines is loosening her stool.** Medicines are a common noninfectious cause of acute diarrhea, but her record of scant hard pellets points to retained feces. This would fit if, in place of that record, the loose stools had begun soon after a new medicine was started."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". An enteric pathogen acquired at the home is inflaming her colon.** Infectious diarrhea is frequent in long-term care, most often from Clostridioides difficile, but her liquid stools followed 9 days of scant hard pellets. Infection would lead if, in place of that record, other residents had developed new diarrhea at the same time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reduced blood flow has injured the lining of her left colon.** Ischemic colitis often presents as acute lower abdominal pain preceding watery, then bloody diarrhea. Her illness instead followed 9 days of scant hard pellets; that sequence of pain and bleeding would make ischemia the leading explanation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a nursing home resident, liquid stool after days of scant hard pellets fits overflow around impacted feces. A rectal examination readily detects this impaction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An enteric pathogen acquired at the home is inflaming her colon is tempting for new diarrhea in a care-home resident, but the preceding 9 days of scant hard pellets point to impaction.\n\nReference · Harrison 22e, Ch. 49, pp. 305–306."
+      }
+    ]
+  },
+  {
+    "id": "mcq-95b9d9652c67758a2a5b3c3c",
+    "sourceIndex": 41150,
+    "kind": "practice",
+    "q": "An 81-year-old man has had watery diarrhea for 4 months. Semaglutide was started 5 months ago; he has taken omeprazole, olmesartan and bisacodyl for years. Duodenal biopsy shows villous atrophy. Which of his medicines is the most likely cause?",
+    "o": [
+      "Proton pump inhibitor",
+      "Glucagon-like peptide 1 receptor agonist",
+      "Angiotensin receptor blocker",
+      "Stimulant laxative"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Villous atrophy calls for a medicine that can injure the small-bowel lining. A recently started drug with diarrhea as a side effect does not explain that lesion.**\n\n**A. Proton pump inhibitor.** This class is associated with microscopic colitis, which is diagnosed on colonic biopsy and does not account for his duodenal lesion. It would be the leading suspect if biopsies of a normal-appearing colon showed that colitis.\n**B. Glucagon-like peptide 1 receptor agonist.** Diarrhea is a relatively infrequent adverse effect of this class, but that association does not explain villous atrophy. It would be the leading suspect if his duodenal biopsy were normal, given the recent start of semaglutide.\n**C. Angiotensin receptor blocker.** Olmesartan is associated with diarrhea due to a sprue-like enteropathy, which accounts for the villous atrophy in his duodenum. Stopping the offending drug treats the cause, and celiac disease can also be checked with antibody testing while he eats gluten.\n**D. Stimulant laxative.** Habitual use of drugs such as bisacodyl causes a secretory diarrhea, which does not account for villous atrophy. It would be the likely cause if the diarrhea stopped when bisacodyl was withheld.\n\nTrap: Glucagon-like peptide 1 receptor agonist is tempting because semaglutide is his newest medicine, but diarrhea linked to this class does not explain villous atrophy in the duodenum.\n\nReference · Harrison 22e, Ch. 49, pp. 307–309, 311.",
+    "ref": "Harrison 22e, Ch. 49, pp. 307–309, 311",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307–309, 311",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Proton pump inhibitor.** This class is associated with microscopic colitis, which is diagnosed on colonic biopsy and does not account for his duodenal lesion. It would be the leading suspect if biopsies of a normal-appearing colon showed that colitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glucagon-like peptide 1 receptor agonist.** Diarrhea is a relatively infrequent adverse effect of this class, but that association does not explain villous atrophy. It would be the leading suspect if his duodenal biopsy were normal, given the recent start of semaglutide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Angiotensin receptor blocker.** Olmesartan is associated with diarrhea due to a sprue-like enteropathy, which accounts for the villous atrophy in his duodenum. Stopping the offending drug treats the cause, and celiac disease can also be checked with antibody testing while he eats gluten."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stimulant laxative.** Habitual use of drugs such as bisacodyl causes a secretory diarrhea, which does not account for villous atrophy. It would be the likely cause if the diarrhea stopped when bisacodyl was withheld."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Villous atrophy calls for a medicine that can injure the small-bowel lining. A recently started drug with diarrhea as a side effect does not explain that lesion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Glucagon-like peptide 1 receptor agonist is tempting because semaglutide is his newest medicine, but diarrhea linked to this class does not explain villous atrophy in the duodenum.\n\nReference · Harrison 22e, Ch. 49, pp. 307–309, 311."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c89794a7ebfee98d31947700",
+    "sourceIndex": 41151,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had watery diarrhea for 2 months. Stool sodium is 30 mmol/L, potassium 35 mmol/L and pH 5.3. Which statement best describes her diarrhea?",
+    "o": [
+      "It fits regular intake of senna tablets",
+      "It fits regular intake of olmesartan tablets",
+      "It fits regular intake of magnesium antacids",
+      "It fits regular intake of sorbitol candies"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A wide stool osmotic gap marks osmotic diarrhea, and her low stool pH then points to a poorly absorbed sugar such as sorbitol.**\n\n**A. It fits regular intake of senna tablets.** Stimulant laxatives such as senna cause secretory diarrhea without an osmotic gap, whereas her stool electrolytes leave a wide one. High stool sodium and potassium that closed the gap would favor this explanation.\n**B. It fits regular intake of olmesartan tablets.** Olmesartan causes a sprue-like enteropathy with mucosal malabsorption, whereas her findings indicate a watery, acidic, osmotic diarrhea. Greasy, difficult-to-flush stool with weight loss would make this drug a better suspect.\n**C. It fits regular intake of magnesium antacids.** Magnesium also causes osmotic diarrhea with a wide gap, but her low stool pH points instead to a carbohydrate. A neutral pH with the same electrolytes would make magnesium a fitting cause.\n**D. It fits regular intake of sorbitol candies.** Her stool sodium and potassium are low, which leaves a wide osmotic gap typical of osmotic diarrhea. Her stool pH of 5.3 is low, which suggests carbohydrate malabsorption, and sorbitol may be incompletely absorbed.\n\nTrap: It fits regular intake of magnesium antacids may seem right once the wide gap is recognized, but her stool pH of 5.3 is low.\n\nReference · Harrison 22e, Ch. 49, pp. 307–309, 311.",
+    "ref": "Harrison 22e, Ch. 49, pp. 307–309, 311",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307–309, 311",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It fits regular intake of senna tablets.** Stimulant laxatives such as senna cause secretory diarrhea without an osmotic gap, whereas her stool electrolytes leave a wide one. High stool sodium and potassium that closed the gap would favor this explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It fits regular intake of olmesartan tablets.** Olmesartan causes a sprue-like enteropathy with mucosal malabsorption, whereas her findings indicate a watery, acidic, osmotic diarrhea. Greasy, difficult-to-flush stool with weight loss would make this drug a better suspect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It fits regular intake of magnesium antacids.** Magnesium also causes osmotic diarrhea with a wide gap, but her low stool pH points instead to a carbohydrate. A neutral pH with the same electrolytes would make magnesium a fitting cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It fits regular intake of sorbitol candies.** Her stool sodium and potassium are low, which leaves a wide osmotic gap typical of osmotic diarrhea. Her stool pH of 5.3 is low, which suggests carbohydrate malabsorption, and sorbitol may be incompletely absorbed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A wide stool osmotic gap marks osmotic diarrhea, and her low stool pH then points to a poorly absorbed sugar such as sorbitol.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It fits regular intake of magnesium antacids may seem right once the wide gap is recognized, but her stool pH of 5.3 is low.\n\nReference · Harrison 22e, Ch. 49, pp. 307–309, 311."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8473866b513f8b2d7907457b",
+    "sourceIndex": 41152,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had gas and diarrhea after rich, creamy dairy meals for 6 months. Her hemoglobin is 9.6 g/dL. Which statement best describes her condition?",
+    "o": [
+      "Her illness fits an isolated deficiency of intestinal lactase",
+      "Her illness fits a diffuse disorder of intestinal absorption",
+      "Her illness fits a disturbance of gut and brain interaction",
+      "Her illness fits an impaired release of pancreatic enzymes"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Isolated lactase deficiency causes gas and diarrhea after dairy without adverse outcomes. Her anemia points instead to a disorder that impairs absorption more diffusely.**\n\n**A. Her illness fits an isolated deficiency of intestinal lactase.** This is the most common maldigestion syndrome and follows dairy intake, but it has no adverse outcomes and leaves her hemoglobin of 9.6 g/dL unexplained. It would be the likely answer with a normal hemoglobin.\n**B. Her illness fits a diffuse disorder of intestinal absorption.** Her hemoglobin of 9.6 g/dL shows anemia, which diffuse disorders such as celiac disease, bacterial overgrowth or Crohn's ileitis produce. The link with dairy meals alone does not account for that finding.\n**C. Her illness fits a disturbance of gut and brain interaction.** Disorders of gut-brain interaction show no abnormalities on biochemical or structural testing, so her anemia argues against one. This would fit meal-related symptoms with normal test results.\n**D. Her illness fits an impaired release of pancreatic enzymes.** Chronic pancreatitis or pancreatic cancer can impair digestion in this way and lead to malnutrition, but her case points through anemia to a diffuse disorder. It would be considered if she had known chronic pancreatitis.\n\nTrap: Her illness fits an isolated deficiency of intestinal lactase is tempting because her symptoms follow dairy meals, but that deficiency has no adverse outcomes such as anemia.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460.",
+    "ref": "Harrison 22e, Ch. 332, pp. 2459–2460",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch332",
+    "chapterTitle": "Harrison 22e ch. 332 – Approach to the Patient with Gastrointestinal Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 332, pp. 2459–2460",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her illness fits an isolated deficiency of intestinal lactase.** This is the most common maldigestion syndrome and follows dairy intake, but it has no adverse outcomes and leaves her hemoglobin of 9.6 g/dL unexplained. It would be the likely answer with a normal hemoglobin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her illness fits a diffuse disorder of intestinal absorption.** Her hemoglobin of 9.6 g/dL shows anemia, which diffuse disorders such as celiac disease, bacterial overgrowth or Crohn's ileitis produce. The link with dairy meals alone does not account for that finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her illness fits a disturbance of gut and brain interaction.** Disorders of gut-brain interaction show no abnormalities on biochemical or structural testing, so her anemia argues against one. This would fit meal-related symptoms with normal test results."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her illness fits an impaired release of pancreatic enzymes.** Chronic pancreatitis or pancreatic cancer can impair digestion in this way and lead to malnutrition, but her case points through anemia to a diffuse disorder. It would be considered if she had known chronic pancreatitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Isolated lactase deficiency causes gas and diarrhea after dairy without adverse outcomes. Her anemia points instead to a disorder that impairs absorption more diffusely.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her illness fits an isolated deficiency of intestinal lactase is tempting because her symptoms follow dairy meals, but that deficiency has no adverse outcomes such as anemia.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460."
+      }
+    ]
+  },
+  {
+    "id": "mcq-18ac2ee0f5fddb57c37c8672",
+    "sourceIndex": 41153,
+    "kind": "practice",
+    "q": "A 66-year-old woman with severe alcohol-associated hepatitis has taken oral prednisolone for 7 days. She remains deeply jaundiced but swallows tablets well. Temperature is 36.8°C, cultures are sterile, bilirubin has fallen from 15 to 12 mg/dL, and her Lille score is 0.38. What is the best plan?",
+    "o": [
+      "Continue oral prednisolone to complete a 28-day course",
+      "Pause oral prednisolone and treat a presumed infection",
+      "Stop oral prednisolone and move to supportive care",
+      "Change to intravenous methylprednisolone to complete 28 days"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A Lille score below 0.45 supports continuing prednisolone for 28 days in total. Persisting deep jaundice does not override this result.**\n\n**A. Continue oral prednisolone to complete a 28-day course.** Her score of 0.38 is below 0.45, so she completes the course although she remains jaundiced. Alcohol abstinence and nutritional support remain part of her care.\n**B. Pause oral prednisolone and treat a presumed infection.** Her temperature is 36.8°C and her cultures are sterile, which gives no ground for interrupting treatment for infection. An uncontrolled infection would be a contraindication, and corticosteroids can be used once it is adequately controlled.\n**C. Stop oral prednisolone and move to supportive care.** Her score of 0.38 is below 0.45, so stopping is not indicated. This would be appropriate with a score of at least 0.45 in a patient who is not eligible for early liver transplantation.\n**D. Change to intravenous methylprednisolone to complete 28 days.** She swallows tablets well, so there is no reason to leave the oral route. Intravenous methylprednisolone 32 mg daily is used for a patient who cannot take oral medication.\n\nTrap: Stop oral prednisolone and move to supportive care looks reasonable because she is still deeply jaundiced, but her Lille score of 0.38 is below the 0.45 limit for stopping.\n\nReference · Harrison 22e, Ch. 353, p. 2699.",
+    "ref": "Harrison 22e, Ch. 353, p. 2699",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch353",
+    "chapterTitle": "Harrison 22e ch. 353 – Alcohol-Associated Liver Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 353, p. 2699",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue oral prednisolone to complete a 28-day course.** Her score of 0.38 is below 0.45, so she completes the course although she remains jaundiced. Alcohol abstinence and nutritional support remain part of her care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pause oral prednisolone and treat a presumed infection.** Her temperature is 36.8°C and her cultures are sterile, which gives no ground for interrupting treatment for infection. An uncontrolled infection would be a contraindication, and corticosteroids can be used once it is adequately controlled."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop oral prednisolone and move to supportive care.** Her score of 0.38 is below 0.45, so stopping is not indicated. This would be appropriate with a score of at least 0.45 in a patient who is not eligible for early liver transplantation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Change to intravenous methylprednisolone to complete 28 days.** She swallows tablets well, so there is no reason to leave the oral route. Intravenous methylprednisolone 32 mg daily is used for a patient who cannot take oral medication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A Lille score below 0.45 supports continuing prednisolone for 28 days in total. Persisting deep jaundice does not override this result.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop oral prednisolone and move to supportive care looks reasonable because she is still deeply jaundiced, but her Lille score of 0.38 is below the 0.45 limit for stopping.\n\nReference · Harrison 22e, Ch. 353, p. 2699."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6117c99445c7aeb70d50ab2f",
+    "sourceIndex": 41154,
+    "kind": "practice",
+    "q": "A 78-year-old man had vagotomy with antrectomy. Endoscopy for epigastric pain shows an anastomotic ulcer without Helicobacter pylori. He uses no anti-inflammatory drugs. While he takes a daily proton pump inhibitor, fasting gastrin is 420 pg/mL (usually below 150). What is the best next step?",
+    "o": [
+      "Repeat gastrin after a week on famotidine instead of his current drug",
+      "Repeat gastrin one day after stopping his current acid-suppressing drug",
+      "Measure gastric acid output while he chews food without swallowing",
+      "Measure serum calcium, parathyroid hormone and prolactin concentrations"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A raised fasting gastrin measured during proton pump inhibitor therapy may be caused by the drug. Repeat it after at least 7 days off that drug, using famotidine as cover.**\n\n**A. Repeat gastrin after a week on famotidine instead of his current drug.** His level of 420 pg/mL was measured on a proton pump inhibitor, whose effect lingers for several days, so famotidine covers the time without it. Famotidine is stopped 24 hours before the sample, and he needs watching for acid complications during the change.\n**B. Repeat gastrin one day after stopping his current acid-suppressing drug.** One day is too short here, because a proton pump inhibitor can still affect gastrin for several days after it is stopped. This timing would fit if his drug were famotidine, which is stopped 24 hours before the sample.\n**C. Measure gastric acid output while he chews food without swallowing.** This sham feeding test shows whether the vagus nerve is still intact, which addresses a different cause of recurrent ulcer. It would be the next step if fasting gastrin were normal and incomplete vagotomy remained the question.\n**D. Measure serum calcium, parathyroid hormone and prolactin concentrations.** These tests help screen a patient with gastrinoma for multiple endocrine neoplasia type 1, but his level on a proton pump inhibitor does not establish that tumor. They would fit once a gastrinoma had been confirmed.\n\nTrap: Repeat gastrin one day after stopping his current acid-suppressing drug seems to remove the drug effect, but a proton pump inhibitor needs to be stopped for at least 7 days before testing.\n\nReference · Harrison 22e, Ch. 335, pp. 2533, 2535",
+    "ref": "Harrison 22e, Ch. 335, pp. 2533, 2535",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch335",
+    "chapterTitle": "Harrison 22e ch. 335 – Peptic Ulcer Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 335, pp. 2533, 2535",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat gastrin after a week on famotidine instead of his current drug.** His level of 420 pg/mL was measured on a proton pump inhibitor, whose effect lingers for several days, so famotidine covers the time without it. Famotidine is stopped 24 hours before the sample, and he needs watching for acid complications during the change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat gastrin one day after stopping his current acid-suppressing drug.** One day is too short here, because a proton pump inhibitor can still affect gastrin for several days after it is stopped. This timing would fit if his drug were famotidine, which is stopped 24 hours before the sample."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure gastric acid output while he chews food without swallowing.** This sham feeding test shows whether the vagus nerve is still intact, which addresses a different cause of recurrent ulcer. It would be the next step if fasting gastrin were normal and incomplete vagotomy remained the question."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure serum calcium, parathyroid hormone and prolactin concentrations.** These tests help screen a patient with gastrinoma for multiple endocrine neoplasia type 1, but his level on a proton pump inhibitor does not establish that tumor. They would fit once a gastrinoma had been confirmed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A raised fasting gastrin measured during proton pump inhibitor therapy may be caused by the drug. Repeat it after at least 7 days off that drug, using famotidine as cover.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat gastrin one day after stopping his current acid-suppressing drug seems to remove the drug effect, but a proton pump inhibitor needs to be stopped for at least 7 days before testing.\n\nReference · Harrison 22e, Ch. 335, pp. 2533, 2535"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d3202e3c5fff69a9225bbf7b",
+    "sourceIndex": 41155,
+    "kind": "practice",
+    "q": "A 72-year-old woman with insulin-treated diabetes and two osteoporotic vertebral fractures has aching shoulders and hips and a raised sedimentation rate. Chewing hurts her jaw, and temporal artery biopsy shows mononuclear infiltrates with giant cells. Prednisone has begun. Which plan for steroid-sparing therapy is best?",
+    "o": [
+      "Add methotrexate to prednisone now",
+      "Add tocilizumab if the disease relapses",
+      "Add tocilizumab to prednisone now",
+      "Add methotrexate if the disease relapses"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Jaw claudication and this biopsy establish giant cell arteritis, and her high risk of glucocorticoid harm calls for tocilizumab early, alongside prednisone.**\n\n**A. Add methotrexate to prednisone now.** In giant cell arteritis, methotrexate may modestly lower relapse rates and total steroid dose, but steroid side effects are not reduced. With polymyalgia rheumatica alone, her diabetes and fractures would make early methotrexate the choice.\n**B. Add tocilizumab if the disease relapses.** Her diabetes and fractures already justify tocilizumab at the outset, without waiting for a relapse. Waiting could be reasonable in giant cell arteritis without added risk of steroid harm, relapse or prolonged therapy.\n**C. Add tocilizumab to prednisone now.** She has biopsy-proven arteritis, and diabetes with vertebral fractures raises her risk of glucocorticoid complications. This is an indication to start tocilizumab early in new disease, with prednisone as the base treatment.\n**D. Add methotrexate if the disease relapses.** This delays added treatment and uses a drug that does not reduce steroid side effects in giant cell arteritis. It could be considered for a flare of polymyalgia rheumatica in a patient without these added risks.\n\nTrap: Add methotrexate to prednisone now tempts because her aching shoulders and hips suggest polymyalgia rheumatica, but her biopsy shows giant cell arteritis, where methotrexate does not reduce steroid side effects.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1603, 1605–1606",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1601–1603, 1605–1606",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1601–1603, 1605–1606",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add methotrexate to prednisone now.** In giant cell arteritis, methotrexate may modestly lower relapse rates and total steroid dose, but steroid side effects are not reduced. With polymyalgia rheumatica alone, her diabetes and fractures would make early methotrexate the choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add tocilizumab if the disease relapses.** Her diabetes and fractures already justify tocilizumab at the outset, without waiting for a relapse. Waiting could be reasonable in giant cell arteritis without added risk of steroid harm, relapse or prolonged therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add tocilizumab to prednisone now.** She has biopsy-proven arteritis, and diabetes with vertebral fractures raises her risk of glucocorticoid complications. This is an indication to start tocilizumab early in new disease, with prednisone as the base treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add methotrexate if the disease relapses.** This delays added treatment and uses a drug that does not reduce steroid side effects in giant cell arteritis. It could be considered for a flare of polymyalgia rheumatica in a patient without these added risks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Jaw claudication and this biopsy establish giant cell arteritis, and her high risk of glucocorticoid harm calls for tocilizumab early, alongside prednisone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add methotrexate to prednisone now tempts because her aching shoulders and hips suggest polymyalgia rheumatica, but her biopsy shows giant cell arteritis, where methotrexate does not reduce steroid side effects.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1603, 1605–1606"
+      }
+    ]
+  },
+  {
+    "id": "mcq-fd815884857e83af4e0f4d20",
+    "sourceIndex": 41156,
+    "kind": "practice",
+    "q": "A 76-year-old woman with polymyalgia rheumatica has her first flare while tapering prednisone. Since treatment began, she has developed diabetes and an osteoporotic vertebral fracture. Shoulder and hip stiffness now limit dressing. Which plan is most appropriate?",
+    "o": [
+      "Raise prednisone and add methotrexate",
+      "Raise prednisone, then resume tapering",
+      "Raise prednisone and arrange temporal artery biopsy",
+      "Keep the prednisone dose and recheck the sedimentation rate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A flare during tapering calls for more prednisone. When glucocorticoid harm has already appeared, adding methotrexate early is favored to spare further steroid exposure.**\n\n**A. Raise prednisone and add methotrexate.** Her returning stiffness calls for a higher dose, and her new diabetes and vertebral fracture make further glucocorticoid exposure a particular concern. Methotrexate has proved effective for this disease in randomized trials and should be considered early in patients at increased risk of such side effects.\n**B. Raise prednisone, then resume tapering.** This is the usual handling of a flare and would be a sound plan without added concern about relapse or glucocorticoid harm. Her new diabetes and fracture favor adding a steroid-sparing drug now.\n**C. Raise prednisone and arrange temporal artery biopsy.** Biopsy referral is needed when symptoms of giant cell arteritis appear, such as new headache or jaw pain with chewing. Her complaint is shoulder and hip stiffness, which fits a flare of polymyalgia.\n**D. Keep the prednisone dose and recheck the sedimentation rate.** Symptoms, more than the sedimentation rate alone, are the main guide to dosing. Holding the dose could suit a rise in that test while she felt well, but her stiffness now limits dressing.\n\nTrap: Raise prednisone, then resume tapering is the familiar response to a first flare, but her new diabetes and fracture make steroid-sparing treatment important.\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1602–1603",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1602–1603",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Raise prednisone and add methotrexate.** Her returning stiffness calls for a higher dose, and her new diabetes and vertebral fracture make further glucocorticoid exposure a particular concern. Methotrexate has proved effective for this disease in randomized trials and should be considered early in patients at increased risk of such side effects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Raise prednisone, then resume tapering.** This is the usual handling of a flare and would be a sound plan without added concern about relapse or glucocorticoid harm. Her new diabetes and fracture favor adding a steroid-sparing drug now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Raise prednisone and arrange temporal artery biopsy.** Biopsy referral is needed when symptoms of giant cell arteritis appear, such as new headache or jaw pain with chewing. Her complaint is shoulder and hip stiffness, which fits a flare of polymyalgia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Keep the prednisone dose and recheck the sedimentation rate.** Symptoms, more than the sedimentation rate alone, are the main guide to dosing. Holding the dose could suit a rise in that test while she felt well, but her stiffness now limits dressing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A flare during tapering calls for more prednisone. When glucocorticoid harm has already appeared, adding methotrexate early is favored to spare further steroid exposure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise prednisone, then resume tapering is the familiar response to a first flare, but her new diabetes and fracture make steroid-sparing treatment important.\n\nReference · Hazzard 8e, Ch. 100, pp. 1602–1603"
+      }
+    ]
+  },
+  {
+    "id": "mcq-ee39d4719ebf1ba49f7a7326",
+    "sourceIndex": 41157,
+    "kind": "practice",
+    "q": "A 77-year-old woman with diabetes has taken prednisone 25 mg daily for 4 weeks for polymyalgia rheumatica. Shoulder and hip aching and morning stiffness are essentially unchanged. Proximal strength is full and creatine kinase is 64 U/L. What is the most appropriate next step?",
+    "o": [
+      "Investigate for occult cancer or chronic infection",
+      "Investigate for an inflammatory disease of muscle",
+      "Start lowering prednisone toward 10 mg daily",
+      "Add methotrexate to limit glucocorticoid exposure"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Polymyalgia rheumatica should respond nearly completely within 4 weeks of adequate glucocorticoid therapy. Her unchanged symptoms on 25 mg daily call for a search for another diagnosis.**\n\n**A. Investigate for occult cancer or chronic infection.** No change after 4 weeks at 25 mg, the top of the recommended range, argues against the working diagnosis, and both of these illnesses can present with similar complaints. The search should also consider giant cell arteritis, connective tissue disease and spinal disorders.\n**B. Investigate for an inflammatory disease of muscle.** Full strength and a creatine kinase of 64 U/L give little reason to pursue a muscle disease first. This would be the better route if she had true proximal weakness with a raised enzyme level.\n**C. Start lowering prednisone toward 10 mg daily.** Gradual reduction to 10 mg daily within 4 to 8 weeks suits a patient who is responding. It would be the next step if her aching and stiffness had nearly resolved.\n**D. Add methotrexate to limit glucocorticoid exposure.** Early methotrexate is worth considering when established disease carries an increased risk of relapse or glucocorticoid harm, as diabetes may. It would fit if she had responded and then relapsed during tapering, but she has had no initial response.\n\nTrap: Add methotrexate to limit glucocorticoid exposure is tempting because she has diabetes, but her lack of initial response means the diagnosis needs to be checked before treatment is built on it.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1602.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1601–1602",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1601–1602",
+      "outcome": "VERIFIED",
+      "release": "v876"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Investigate for occult cancer or chronic infection.** No change after 4 weeks at 25 mg, the top of the recommended range, argues against the working diagnosis, and both of these illnesses can present with similar complaints. The search should also consider giant cell arteritis, connective tissue disease and spinal disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Investigate for an inflammatory disease of muscle.** Full strength and a creatine kinase of 64 U/L give little reason to pursue a muscle disease first. This would be the better route if she had true proximal weakness with a raised enzyme level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start lowering prednisone toward 10 mg daily.** Gradual reduction to 10 mg daily within 4 to 8 weeks suits a patient who is responding. It would be the next step if her aching and stiffness had nearly resolved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add methotrexate to limit glucocorticoid exposure.** Early methotrexate is worth considering when established disease carries an increased risk of relapse or glucocorticoid harm, as diabetes may. It would fit if she had responded and then relapsed during tapering, but she has had no initial response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Polymyalgia rheumatica should respond nearly completely within 4 weeks of adequate glucocorticoid therapy. Her unchanged symptoms on 25 mg daily call for a search for another diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add methotrexate to limit glucocorticoid exposure is tempting because she has diabetes, but her lack of initial response means the diagnosis needs to be checked before treatment is built on it.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601–1602."
+      }
+    ]
   }
 ]
