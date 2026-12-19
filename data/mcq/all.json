@@ -639965,6 +639965,2055 @@
     ]
   },
   {
+    "id": "mcq-e982aae3a776fad3ed18f5f0",
+    "sourceIndex": 41172,
+    "kind": "practice",
+    "q": "An 82-year-old woman received hypotonic infusions after hip surgery; these have now stopped. She is tired but oriented, with blood pressure and weight at baseline. Serum sodium is 126 mmol/L and urine osmolality 90 mOsm/kg. Which statement best describes her situation?",
+    "o": [
+      "Her symptoms mark an emergency that warrants hypertonic saline.",
+      "Her own kidneys are able to return her sodium toward normal.",
+      "Her sodium is in the mild range, where correction may add little.",
+      "Her antidiuretic hormone excess may persist and hold back water."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dilute urine shows that she is already excreting free water. With the hypotonic load stopped and no severe symptoms, her sodium may correct without specific treatment, under frequent monitoring.**\n\n**A. Her symptoms mark an emergency that warrants hypertonic saline.** Tiredness with preserved orientation is not a severe, life-threatening presentation. Immediate treatment would be warranted if she had severe symptoms such as seizures or coma.\n**B. Her own kidneys are able to return her sodium toward normal.** A urine osmolality of 90 mOsm/kg indicates that her kidneys are clearing water. Frequent sodium measurements are still needed to confirm that correction is adequate but not excessive.\n**C. Her sodium is in the mild range, where correction may add little.** Mild hyponatremia spans 130 to 135 mmol/L, and her value of 126 mmol/L lies below it. This description would fit an asymptomatic patient within that range.\n**D. Her antidiuretic hormone excess may persist and hold back water.** Excess hormone activity would leave the urine inappropriately concentrated, whereas hers is dilute. This explanation would fit after surgery if urine osmolality were high.\n\nTrap: Her antidiuretic hormone excess may persist and hold back water is a tempting reading after surgery and anaesthesia, but a urine osmolality of 90 mOsm/kg shows that water is being excreted.\n\nReference · Hazzard 8e, Ch. 39, p. 587.",
+    "ref": "Hazzard 8e, Ch. 39, p. 587",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 39, p. 587",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her symptoms mark an emergency that warrants hypertonic saline.** Tiredness with preserved orientation is not a severe, life-threatening presentation. Immediate treatment would be warranted if she had severe symptoms such as seizures or coma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her own kidneys are able to return her sodium toward normal.** A urine osmolality of 90 mOsm/kg indicates that her kidneys are clearing water. Frequent sodium measurements are still needed to confirm that correction is adequate but not excessive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her sodium is in the mild range, where correction may add little.** Mild hyponatremia spans 130 to 135 mmol/L, and her value of 126 mmol/L lies below it. This description would fit an asymptomatic patient within that range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her antidiuretic hormone excess may persist and hold back water.** Excess hormone activity would leave the urine inappropriately concentrated, whereas hers is dilute. This explanation would fit after surgery if urine osmolality were high."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dilute urine shows that she is already excreting free water. With the hypotonic load stopped and no severe symptoms, her sodium may correct without specific treatment, under frequent monitoring.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her antidiuretic hormone excess may persist and hold back water is a tempting reading after surgery and anaesthesia, but a urine osmolality of 90 mOsm/kg shows that water is being excreted.\n\nReference · Hazzard 8e, Ch. 39, p. 587."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ec5b6af393f9d441cebb2332",
+    "sourceIndex": 41173,
+    "kind": "practice",
+    "q": "An 81-year-old man with squamous cell lung cancer has worsening confusion. After full rehydration, corrected calcium is 13.4 mg/dL, parathyroid hormone is suppressed, and estimated glomerular filtration rate remains 26 mL/min/1.73 m². Calcitonin has been started. Which drug should be added for sustained control?",
+    "o": [
+      "Zoledronic acid",
+      "Prednisone",
+      "Denosumab",
+      "Cinacalcet"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When glomerular filtration rate is below 35 mL/min/1.73 m², intravenous aminobisphosphonates are contraindicated. Low-dose denosumab can then treat persisting hypercalcemia of malignancy.**\n\n**A. Zoledronic acid.** It is a mainstay after hydration in hypercalcemia of malignancy, but his filtration rate of 26 is below the limit of 35. It would be a standard choice with adequate kidney function.\n**B. Prednisone.** Glucocorticoids are foundational when vitamin D or 1,25-dihydroxyvitamin D drives hypercalcemia, as in lymphoma. His solid lung tumor with suppressed parathyroid hormone does not indicate that mechanism, since many solid tumors act through parathyroid hormone-related peptide.\n**C. Denosumab.** His reduced filtration rate excludes intravenous aminobisphosphonates, whereas this antiresorptive antibody is cleared by the reticuloendothelial system. A lower dose, such as 0.3 mg/kg, can be used in advanced kidney disease.\n**D. Cinacalcet.** This calcium-sensing receptor agonist is used for parathyroid hormone-driven disease, such as parathyroid carcinoma. His parathyroid hormone is suppressed.\n\nTrap: Zoledronic acid is the familiar drug to give with hydration and calcitonin, but a filtration rate of 26 mL/min/1.73 m² contraindicates it.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 363–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 363–365",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Zoledronic acid.** It is a mainstay after hydration in hypercalcemia of malignancy, but his filtration rate of 26 is below the limit of 35. It would be a standard choice with adequate kidney function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prednisone.** Glucocorticoids are foundational when vitamin D or 1,25-dihydroxyvitamin D drives hypercalcemia, as in lymphoma. His solid lung tumor with suppressed parathyroid hormone does not indicate that mechanism, since many solid tumors act through parathyroid hormone-related peptide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Denosumab.** His reduced filtration rate excludes intravenous aminobisphosphonates, whereas this antiresorptive antibody is cleared by the reticuloendothelial system. A lower dose, such as 0.3 mg/kg, can be used in advanced kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cinacalcet.** This calcium-sensing receptor agonist is used for parathyroid hormone-driven disease, such as parathyroid carcinoma. His parathyroid hormone is suppressed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When glomerular filtration rate is below 35 mL/min/1.73 m², intravenous aminobisphosphonates are contraindicated. Low-dose denosumab can then treat persisting hypercalcemia of malignancy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Zoledronic acid is the familiar drug to give with hydration and calcitonin, but a filtration rate of 26 mL/min/1.73 m² contraindicates it.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-53df733bd869d412b8032548",
+    "sourceIndex": 41174,
+    "kind": "practice",
+    "q": "A 76-year-old woman, whose only regular medication is sertraline, has had corrected serum calcium of 10.8 to 11.0 mg/dL for over 10 years. Parathyroid hormone is slightly elevated. Urine calcium-to-creatinine clearance ratio is 0.006. What is the most likely diagnosis?",
+    "o": [
+      "Primary hyperparathyroidism",
+      "Lithium-associated hyperparathyroidism",
+      "Hypercalcemia of malignancy",
+      "Familial hypocalciuric hypercalcemia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In long-standing mild hypercalcemia with inappropriate parathyroid hormone secretion, a urine calcium-to-creatinine clearance ratio below 0.01 suggests familial hypocalciuric hypercalcemia.**\n\n**A. Primary hyperparathyroidism.** It can look the same in blood tests, but her clearance ratio of 0.006 is below 0.01. A raised 24-hour urinary fractional excretion of calcium, above 0.02, would support this diagnosis.\n**B. Lithium-associated hyperparathyroidism.** Prolonged lithium therapy raises the set point of the calcium-sensing receptor and can cause hyperparathyroidism. Her only regular drug is sertraline, so this would require a history of lithium treatment.\n**C. Hypercalcemia of malignancy.** It usually follows a more acute course, most often with suppressed parathyroid hormone when another tumor product or bone destruction is responsible. Her calcium has been mildly raised for over 10 years with an elevated hormone level.\n**D. Familial hypocalciuric hypercalcemia.** Impaired calcium sensing in the parathyroid glands and kidneys explains her raised hormone level and ratio of 0.006. Recognizing it matters because parathyroid surgery is ineffective.\n\nTrap: Primary hyperparathyroidism is the reflex answer when calcium and parathyroid hormone are both high, but her clearance ratio of 0.006 is below 0.01.\n\nReference · Harrison 22e, Ch. 57, pp. 363–364.",
+    "ref": "Harrison 22e, Ch. 57, pp. 363–364",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 363–364",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Primary hyperparathyroidism.** It can look the same in blood tests, but her clearance ratio of 0.006 is below 0.01. A raised 24-hour urinary fractional excretion of calcium, above 0.02, would support this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lithium-associated hyperparathyroidism.** Prolonged lithium therapy raises the set point of the calcium-sensing receptor and can cause hyperparathyroidism. Her only regular drug is sertraline, so this would require a history of lithium treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hypercalcemia of malignancy.** It usually follows a more acute course, most often with suppressed parathyroid hormone when another tumor product or bone destruction is responsible. Her calcium has been mildly raised for over 10 years with an elevated hormone level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Familial hypocalciuric hypercalcemia.** Impaired calcium sensing in the parathyroid glands and kidneys explains her raised hormone level and ratio of 0.006. Recognizing it matters because parathyroid surgery is ineffective."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In long-standing mild hypercalcemia with inappropriate parathyroid hormone secretion, a urine calcium-to-creatinine clearance ratio below 0.01 suggests familial hypocalciuric hypercalcemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary hyperparathyroidism is the reflex answer when calcium and parathyroid hormone are both high, but her clearance ratio of 0.006 is below 0.01.\n\nReference · Harrison 22e, Ch. 57, pp. 363–364."
+      }
+    ]
+  },
+  {
+    "id": "mcq-42b79293b5c0bf07eda701da",
+    "sourceIndex": 41175,
+    "kind": "practice",
+    "q": "An 83-year-old woman, bedbound for 8 weeks after a stroke, has constipation and back pain. Serum calcium is 11.6 mg/dL with albumin 4.0 g/dL. Parathyroid hormone is 58 pg/mL (reference 15–65), and urine calcium-to-creatinine clearance ratio is 0.03. What is the most likely cause?",
+    "o": [
+      "Immobilization hypercalcemia",
+      "Multiple myeloma",
+      "Primary hyperparathyroidism",
+      "Familial hypocalciuric hypercalcemia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When a cause outside the parathyroid glands raises calcium, parathyroid hormone is suppressed. Her value within the reference range is therefore inappropriate and indicates primary hyperparathyroidism despite prolonged immobility.**\n\n**A. Immobilization hypercalcemia.** Reduced mechanical loading increases bone resorption, but with normal parathyroid function the resulting high calcium would suppress the hormone. This would fit a suppressed value after other causes had been considered.\n**B. Multiple myeloma.** Myeloma should be considered in an older immobile patient, but her hormone level is not suppressed as expected when bone disease drives the calcium. It would lead if the hormone were suppressed and testing, including serum free light chains, showed myeloma.\n**C. Primary hyperparathyroidism.** Her calcium of 11.6 mg/dL needs no correction at an albumin of 4.0 g/dL, yet parathyroid hormone remains at 58 pg/mL. Immobility can bring a previously unrecognized parathyroid disorder to light, and her clearance ratio above 0.02 supports this diagnosis.\n**D. Familial hypocalciuric hypercalcemia.** This inherited disorder can also cause inappropriate hormone secretion, but it is suggested by a clearance ratio below 0.01. Her ratio of 0.03 argues against it.\n\nTrap: Immobilization hypercalcemia is tempting after 8 weeks in bed, but a parathyroid hormone level of 58 pg/mL is not suppressed.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364.",
+    "ref": "Harrison 22e, Ch. 57, pp. 362–364",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 362–364",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Immobilization hypercalcemia.** Reduced mechanical loading increases bone resorption, but with normal parathyroid function the resulting high calcium would suppress the hormone. This would fit a suppressed value after other causes had been considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Multiple myeloma.** Myeloma should be considered in an older immobile patient, but her hormone level is not suppressed as expected when bone disease drives the calcium. It would lead if the hormone were suppressed and testing, including serum free light chains, showed myeloma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Primary hyperparathyroidism.** Her calcium of 11.6 mg/dL needs no correction at an albumin of 4.0 g/dL, yet parathyroid hormone remains at 58 pg/mL. Immobility can bring a previously unrecognized parathyroid disorder to light, and her clearance ratio above 0.02 supports this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Familial hypocalciuric hypercalcemia.** This inherited disorder can also cause inappropriate hormone secretion, but it is suggested by a clearance ratio below 0.01. Her ratio of 0.03 argues against it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When a cause outside the parathyroid glands raises calcium, parathyroid hormone is suppressed. Her value within the reference range is therefore inappropriate and indicates primary hyperparathyroidism despite prolonged immobility.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Immobilization hypercalcemia is tempting after 8 weeks in bed, but a parathyroid hormone level of 58 pg/mL is not suppressed.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364."
+      }
+    ]
+  },
+  {
+    "id": "mcq-002db3f771274eccf99093b0",
+    "sourceIndex": 41176,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had watery diarrhea for 2 weeks. She is weak but drinks and swallows normally. Serum potassium is 2.9 mmol/L, venous pH 7.29 and bicarbonate 15 mmol/L. Electrocardiogram shows flat T waves. Which potassium replacement is most appropriate?",
+    "o": [
+      "Oral potassium chloride",
+      "Intravenous potassium chloride",
+      "Oral potassium phosphate",
+      "Oral potassium citrate"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Her low potassium comes with metabolic acidosis and she can swallow, so replace it by mouth with an alkali salt such as potassium citrate.**\n\n**A. Oral potassium chloride.** This is the mainstay of replacement and would fit without the acid-base disturbance. Her bicarbonate of 15 mmol/L with a pH of 7.29 calls for an alkali salt instead.\n**B. Intravenous potassium chloride.** The intravenous route is for patients unable to use the enteral route or with severe complications such as paralysis or arrhythmia. She swallows normally, and flat T waves are an electrocardiographic effect of hypokalemia rather than an arrhythmia.\n**C. Oral potassium phosphate.** This salt suits combined hypokalemia and hypophosphatemia. The disturbance accompanying her low potassium is acidosis, and no low phosphate level has been found.\n**D. Oral potassium citrate.** Her pH and bicarbonate show metabolic acidosis, in which potassium citrate or potassium bicarbonate should be considered. Her normal swallowing allows it to be given by mouth.\n\nTrap: Oral potassium chloride is the usual replacement salt, but her metabolic acidosis favors citrate or bicarbonate.\n\nReference · Harrison 22e, Ch. 56, pp. 356, 357.",
+    "ref": "Harrison 22e, Ch. 56, pp. 356, 357",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 356, 357",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral potassium chloride.** This is the mainstay of replacement and would fit without the acid-base disturbance. Her bicarbonate of 15 mmol/L with a pH of 7.29 calls for an alkali salt instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous potassium chloride.** The intravenous route is for patients unable to use the enteral route or with severe complications such as paralysis or arrhythmia. She swallows normally, and flat T waves are an electrocardiographic effect of hypokalemia rather than an arrhythmia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral potassium phosphate.** This salt suits combined hypokalemia and hypophosphatemia. The disturbance accompanying her low potassium is acidosis, and no low phosphate level has been found."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral potassium citrate.** Her pH and bicarbonate show metabolic acidosis, in which potassium citrate or potassium bicarbonate should be considered. Her normal swallowing allows it to be given by mouth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her low potassium comes with metabolic acidosis and she can swallow, so replace it by mouth with an alkali salt such as potassium citrate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral potassium chloride is the usual replacement salt, but her metabolic acidosis favors citrate or bicarbonate.\n\nReference · Harrison 22e, Ch. 56, pp. 356, 357."
+      }
+    ]
+  },
+  {
+    "id": "mcq-83f8ed6c337da346f3774869",
+    "sourceIndex": 41177,
+    "kind": "practice",
+    "q": "An 84-year-old care-home resident is tired but alert. Volume status is hard to judge. Serum sodium is 126 mmol/L, urine sodium 42 mmol/L, urine osmolality 460 mOsm/kg and uric acid 8.6 mg/dL. Thyroid and adrenal tests are normal. What is the best next step?",
+    "o": [
+      "Infuse isotonic saline",
+      "Give daily oral urea",
+      "Restrict daily fluid intake",
+      "Give 3% saline boluses"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A high uric acid level points to volume depletion, even with urine sodium above 30 mmol/L in an older person. A sodium rise with isotonic saline then confirms it.**\n\n**A. Infuse isotonic saline.** Her uric acid of 8.6 mg/dL favors hypovolemia, and urine sodium of 42 mmol/L does not exclude it because values overlap with the syndrome of inappropriate antidiuresis (SIAD) in older people. Correction with saline is the diagnostic standard, with frequent sodium checks to avoid too rapid a rise.\n**B. Give daily oral urea.** Urea increases free water excretion in SIAD, which her high uric acid argues against. It would fit SIAD with sodium that stayed low despite fluid restriction.\n**C. Restrict daily fluid intake.** Her urine results resemble SIAD, but that syndrome typically lowers uric acid below 4 mg/dL. Restriction would be the choice if her uric acid were that low.\n**D. Give 3% saline boluses.** Hypertonic saline treats acute symptomatic hyponatremia, whereas she is alert and tired. Seizures or obtundation from an acute fall in sodium would make this the right choice.\n\nTrap: Restrict daily fluid intake is tempting because the urine is concentrated and contains more than 30 mmol/L of sodium, but the high uric acid argues against SIAD.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351",
+    "ref": "Harrison 22e, Ch. 56, pp. 350–351",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 350–351",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Infuse isotonic saline.** Her uric acid of 8.6 mg/dL favors hypovolemia, and urine sodium of 42 mmol/L does not exclude it because values overlap with the syndrome of inappropriate antidiuresis (SIAD) in older people. Correction with saline is the diagnostic standard, with frequent sodium checks to avoid too rapid a rise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give daily oral urea.** Urea increases free water excretion in SIAD, which her high uric acid argues against. It would fit SIAD with sodium that stayed low despite fluid restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Restrict daily fluid intake.** Her urine results resemble SIAD, but that syndrome typically lowers uric acid below 4 mg/dL. Restriction would be the choice if her uric acid were that low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give 3% saline boluses.** Hypertonic saline treats acute symptomatic hyponatremia, whereas she is alert and tired. Seizures or obtundation from an acute fall in sodium would make this the right choice."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high uric acid level points to volume depletion, even with urine sodium above 30 mmol/L in an older person. A sodium rise with isotonic saline then confirms it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Restrict daily fluid intake is tempting because the urine is concentrated and contains more than 30 mmol/L of sodium, but the high uric acid argues against SIAD.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351"
+      }
+    ]
+  },
+  {
+    "id": "mcq-62107d435d7c5b769628f009",
+    "sourceIndex": 41178,
+    "kind": "practice",
+    "q": "An 80-year-old man with chronic obstructive lung disease is reviewed in clinic, clinically unchanged for months. Arterial carbon dioxide pressure is 65 mm Hg and bicarbonate 42 mmol/L. Which statement best describes his acid–base state?",
+    "o": [
+      "Renal adaptation to carbon dioxide retention explains his bicarbonate",
+      "A metabolic acidosis coexists with his carbon dioxide retention",
+      "Ventilatory adaptation to alkalosis explains his carbon dioxide level",
+      "A metabolic alkalosis coexists with his carbon dioxide retention"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In chronic carbon dioxide retention, bicarbonate rises about 0.4 mmol/L per mm Hg. A value well above that prediction indicates a separate metabolic alkalosis.**\n\n**A. Renal adaptation to carbon dioxide retention explains his bicarbonate.** His pressure is 25 mm Hg above the usual 40 mm Hg, which predicts bicarbonate near 35 mmol/L from a normal of 25 mmol/L. This reading would fit a value close to that prediction, but his is 42 mmol/L.\n**B. A metabolic acidosis coexists with his carbon dioxide retention.** An added acidosis would pull bicarbonate below the predicted level of about 35 mmol/L, whereas his is higher. It would fit if bicarbonate were still 25 mmol/L despite this degree of retention.\n**C. Ventilatory adaptation to alkalosis explains his carbon dioxide level.** Compensation for a primary metabolic alkalosis predicts a pressure of about bicarbonate plus 15, here 57 mm Hg, and his 65 mm Hg exceeds it. This reading would fit a pressure near 57 mm Hg without a separate cause of retention.\n**D. A metabolic alkalosis coexists with his carbon dioxide retention.** His bicarbonate of 42 mmol/L exceeds what chronic retention produces, so a second process is raising it. Diuretic use should be sought, since obstructive lung disease treated with diuretics is a typical setting for this combination.\n\nTrap: Renal adaptation to carbon dioxide retention explains his bicarbonate is the easy reading in long-standing lung disease, but the expected value is about 35 mmol/L and his is 42 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 366–369.",
+    "ref": "Harrison 22e, Ch. 58, pp. 366–369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 366–369",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Renal adaptation to carbon dioxide retention explains his bicarbonate.** His pressure is 25 mm Hg above the usual 40 mm Hg, which predicts bicarbonate near 35 mmol/L from a normal of 25 mmol/L. This reading would fit a value close to that prediction, but his is 42 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A metabolic acidosis coexists with his carbon dioxide retention.** An added acidosis would pull bicarbonate below the predicted level of about 35 mmol/L, whereas his is higher. It would fit if bicarbonate were still 25 mmol/L despite this degree of retention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventilatory adaptation to alkalosis explains his carbon dioxide level.** Compensation for a primary metabolic alkalosis predicts a pressure of about bicarbonate plus 15, here 57 mm Hg, and his 65 mm Hg exceeds it. This reading would fit a pressure near 57 mm Hg without a separate cause of retention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A metabolic alkalosis coexists with his carbon dioxide retention.** His bicarbonate of 42 mmol/L exceeds what chronic retention produces, so a second process is raising it. Diuretic use should be sought, since obstructive lung disease treated with diuretics is a typical setting for this combination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In chronic carbon dioxide retention, bicarbonate rises about 0.4 mmol/L per mm Hg. A value well above that prediction indicates a separate metabolic alkalosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Renal adaptation to carbon dioxide retention explains his bicarbonate is the easy reading in long-standing lung disease, but the expected value is about 35 mmol/L and his is 42 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 366–369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3f44ec3fdf46b884c76d983d",
+    "sourceIndex": 41179,
+    "kind": "practice",
+    "q": "An 81-year-old woman with advanced, progressive chronic kidney disease has worsening fatigue. Urea and creatinine have climbed well above her baseline. Arterial pH is 7.22, bicarbonate 8 mmol/L and anion gap 26 mmol/L. Which approach to her acidosis is most appropriate?",
+    "o": [
+      "Gradual alkali therapy toward bicarbonate 22 mmol/L",
+      "Alkali deferred unless arterial pH falls below 7.00",
+      "Gradual alkali therapy toward bicarbonate 10–12 mmol/L",
+      "Alkali deferred while retained anions regenerate bicarbonate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Anions retained in kidney failure cannot be converted to bicarbonate. This uremic acidosis therefore needs alkali that slowly raises bicarbonate to 22 mmol/L, without overcorrection.**\n\n**A. Gradual alkali therapy toward bicarbonate 22 mmol/L.** Advanced, progressive kidney disease with rising urea and creatinine identifies uremic acidosis. Her retained anions offer no potential bicarbonate, so oral or intravenous alkali is indicated to this target.\n**B. Alkali deferred unless arterial pH falls below 7.00.** This threshold governs bicarbonate use in adults with diabetic ketoacidosis, in whom shock is also considered. It does not justify waiting when the acidosis comes from kidney failure.\n**C. Gradual alkali therapy toward bicarbonate 10–12 mmol/L.** This range is a reasonable initial goal when diabetic ketoacidosis needs bicarbonate for severe acidemia or shock. It would leave her uremic acidosis undertreated.\n**D. Alkali deferred while retained anions regenerate bicarbonate.** Lactate and ketoacid anions can be metabolized to bicarbonate, so this reasoning can fit lactic acidosis or ketoacidosis without severe acidemia. The anions retained in advanced kidney failure are not metabolizable.\n\nTrap: Alkali deferred unless arterial pH falls below 7.00 applies a familiar threshold, but that threshold belongs to diabetic ketoacidosis, while her acidosis comes from kidney failure.\n\nReference · Harrison 22e, Ch. 58, p. 369.",
+    "ref": "Harrison 22e, Ch. 58, p. 369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, p. 369",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gradual alkali therapy toward bicarbonate 22 mmol/L.** Advanced, progressive kidney disease with rising urea and creatinine identifies uremic acidosis. Her retained anions offer no potential bicarbonate, so oral or intravenous alkali is indicated to this target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Alkali deferred unless arterial pH falls below 7.00.** This threshold governs bicarbonate use in adults with diabetic ketoacidosis, in whom shock is also considered. It does not justify waiting when the acidosis comes from kidney failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Gradual alkali therapy toward bicarbonate 10–12 mmol/L.** This range is a reasonable initial goal when diabetic ketoacidosis needs bicarbonate for severe acidemia or shock. It would leave her uremic acidosis undertreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alkali deferred while retained anions regenerate bicarbonate.** Lactate and ketoacid anions can be metabolized to bicarbonate, so this reasoning can fit lactic acidosis or ketoacidosis without severe acidemia. The anions retained in advanced kidney failure are not metabolizable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anions retained in kidney failure cannot be converted to bicarbonate. This uremic acidosis therefore needs alkali that slowly raises bicarbonate to 22 mmol/L, without overcorrection.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Alkali deferred unless arterial pH falls below 7.00 applies a familiar threshold, but that threshold belongs to diabetic ketoacidosis, while her acidosis comes from kidney failure.\n\nReference · Harrison 22e, Ch. 58, p. 369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-122c5ba9ccf6ae17cba49024",
+    "sourceIndex": 41180,
+    "kind": "practice",
+    "q": "A malnourished 83-year-old woman taking metformin, a sodium-glucose cotransporter inhibitor and regular acetaminophen becomes drowsy. Anion gap is 24 mmol/L, plasma lactate 1.1 mmol/L, plasma beta-hydroxybutyrate 0.2 mmol/L and osmolar gap 5 mOsm/kg. Which step is directed at the likely cause?",
+    "o": [
+      "Discontinue the metformin treatment",
+      "Discontinue the sodium-glucose cotransporter inhibitor",
+      "Discontinue the scheduled acetaminophen",
+      "Begin intravenous fomepizole treatment"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**An unexplained high anion gap without a raised osmolar gap in a malnourished patient taking acetaminophen suggests pyroglutamic acid accumulation. The first step is to stop acetaminophen.**\n\n**A. Discontinue the metformin treatment.** Metformin is a biguanide that can cause lactic acidosis, but her lactate of 1.1 mmol/L does not account for this gap. It would be the target if lactate were markedly raised.\n**B. Discontinue the sodium-glucose cotransporter inhibitor.** These drugs can cause ketoacidosis with a normal glucose concentration, but her plasma beta-hydroxybutyrate does not show ketosis. A high level would make this the right step.\n**C. Discontinue the scheduled acetaminophen.** Standard doses can lead to 5-oxoproline (pyroglutamic acid) accumulation in malnourished people. Her lactate, beta-hydroxybutyrate and osmolar gap leave this as the likely cause.\n**D. Begin intravenous fomepizole treatment.** Fomepizole is used for toxic alcohols such as ethylene glycol or methanol, which raise the osmolar gap. Her gap of 5 mOsm/kg does not support this, although a high gap with suspected ingestion would.\n\nTrap: Discontinue the sodium-glucose cotransporter inhibitor is tempting because the resulting ketoacidosis can occur without high glucose, but her plasma beta-hydroxybutyrate is only 0.2 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371.",
+    "ref": "Harrison 22e, Ch. 58, pp. 369–371",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 369–371",
+      "outcome": "VERIFIED",
+      "release": "v880",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discontinue the metformin treatment.** Metformin is a biguanide that can cause lactic acidosis, but her lactate of 1.1 mmol/L does not account for this gap. It would be the target if lactate were markedly raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discontinue the sodium-glucose cotransporter inhibitor.** These drugs can cause ketoacidosis with a normal glucose concentration, but her plasma beta-hydroxybutyrate does not show ketosis. A high level would make this the right step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue the scheduled acetaminophen.** Standard doses can lead to 5-oxoproline (pyroglutamic acid) accumulation in malnourished people. Her lactate, beta-hydroxybutyrate and osmolar gap leave this as the likely cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin intravenous fomepizole treatment.** Fomepizole is used for toxic alcohols such as ethylene glycol or methanol, which raise the osmolar gap. Her gap of 5 mOsm/kg does not support this, although a high gap with suspected ingestion would."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An unexplained high anion gap without a raised osmolar gap in a malnourished patient taking acetaminophen suggests pyroglutamic acid accumulation. The first step is to stop acetaminophen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discontinue the sodium-glucose cotransporter inhibitor is tempting because the resulting ketoacidosis can occur without high glucose, but her plasma beta-hydroxybutyrate is only 0.2 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f97e30837dce4ee10c310426",
+    "sourceIndex": 41181,
+    "kind": "practice",
+    "q": "A 77-year-old man with dementia is drowsy but rousable after drinking from an unlabelled workshop bottle. Blood pressure is 128/74 mm Hg, arterial pH 7.39, anion gap 9 mmol/L and osmolar gap 42 mOsm/kg. Blood acetone is high. What is the most appropriate treatment?",
+    "o": [
+      "Antidote therapy with intravenous fomepizole",
+      "Intravenous sodium bicarbonate infusion",
+      "Acute hemodialysis with fluid support",
+      "Supportive care with intravenous fluids"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A high osmolar gap with raised acetone and a normal anion gap indicates isopropyl alcohol ingestion. In a hemodynamically stable, rousable patient, treatment is supportive.**\n\n**A. Antidote therapy with intravenous fomepizole.** Fomepizole suits ethylene glycol or methanol poisoning, where metabolites cause the harm. Isopropyl alcohol is itself the toxic compound and is metabolized to acetone, which his blood shows.\n**B. Intravenous sodium bicarbonate infusion.** His arterial pH of 7.39 and normal anion gap give no acidosis to correct. Bicarbonate has a role in salicylate poisoning, where it alkalinizes the urine.\n**C. Acute hemodialysis with fluid support.** For isopropyl alcohol, dialysis is considered for prolonged coma, hemodynamic instability or levels above 400 mg/dL. He is rousable with a stable blood pressure, and no such level is reported.\n**D. Supportive care with intravenous fluids.** His acetone, osmolar gap and normal anion gap fit isopropyl alcohol, and he has neither hemodynamic instability nor prolonged coma. Glucose should be watched because hypoglycemia is common.\n\nTrap: Antidote therapy with intravenous fomepizole is tempting because a large osmolar gap suggests a toxic alcohol, but the high acetone with a normal anion gap points to isopropyl alcohol.\n\nReference · Harrison 22e, Ch. 58, pp. 370–371.",
+    "ref": "Harrison 22e, Ch. 58, pp. 370–371",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 370–371",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Antidote therapy with intravenous fomepizole.** Fomepizole suits ethylene glycol or methanol poisoning, where metabolites cause the harm. Isopropyl alcohol is itself the toxic compound and is metabolized to acetone, which his blood shows."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous sodium bicarbonate infusion.** His arterial pH of 7.39 and normal anion gap give no acidosis to correct. Bicarbonate has a role in salicylate poisoning, where it alkalinizes the urine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute hemodialysis with fluid support.** For isopropyl alcohol, dialysis is considered for prolonged coma, hemodynamic instability or levels above 400 mg/dL. He is rousable with a stable blood pressure, and no such level is reported."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Supportive care with intravenous fluids.** His acetone, osmolar gap and normal anion gap fit isopropyl alcohol, and he has neither hemodynamic instability nor prolonged coma. Glucose should be watched because hypoglycemia is common."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high osmolar gap with raised acetone and a normal anion gap indicates isopropyl alcohol ingestion. In a hemodynamically stable, rousable patient, treatment is supportive.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Antidote therapy with intravenous fomepizole is tempting because a large osmolar gap suggests a toxic alcohol, but the high acetone with a normal anion gap points to isopropyl alcohol.\n\nReference · Harrison 22e, Ch. 58, pp. 370–371."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b9cc15601fdf9af591edb682",
+    "sourceIndex": 41182,
+    "kind": "practice",
+    "q": "A 78-year-old woman is admitted hypotensive after days of vomiting and diarrhea. Arterial pH is 7.29, carbon dioxide pressure 26 mm Hg, bicarbonate 12 mmol/L, anion gap 15 mmol/L and albumin 4.5 g/dL. Which statement best describes her acid–base status?",
+    "o": [
+      "The size of her bicarbonate fall indicates an added normal-gap acidosis",
+      "Her carbon dioxide pressure indicates an added respiratory alkalosis",
+      "The size of her bicarbonate fall indicates an added metabolic alkalosis",
+      "Her carbon dioxide pressure indicates an added respiratory acidosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In a high anion gap acidosis, compare the rise in the gap with the fall in bicarbonate. A fall well beyond the rise means a normal-gap acidosis coexists.**\n\n**A. The size of her bicarbonate fall indicates an added normal-gap acidosis.** Her gap is 5 mmol/L above the normal 10 mmol/L, while her bicarbonate is 13 mmol/L below the normal 25 mmol/L. The high-gap process therefore leaves much of the bicarbonate fall unexplained.\n**B. Her carbon dioxide pressure indicates an added respiratory alkalosis.** A bicarbonate of 12 mmol/L predicts a carbon dioxide pressure of about 26 mm Hg, which is her value. This statement would fit a pressure below 24 mm Hg.\n**C. The size of her bicarbonate fall indicates an added metabolic alkalosis.** An added metabolic alkalosis shows as a gap rise larger than the bicarbonate fall. Her findings run the other way, although vomiting can cause such an alkalosis.\n**D. Her carbon dioxide pressure indicates an added respiratory acidosis.** Her pressure matches the compensation expected for her bicarbonate. This statement would fit a pressure above 28 mm Hg.\n\nTrap: Her carbon dioxide pressure indicates an added respiratory alkalosis looks right because 26 mm Hg is well below the usual 40 mm Hg, but this is the compensation expected at a bicarbonate of 12 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 366–369.",
+    "ref": "Harrison 22e, Ch. 58, pp. 366–369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 366–369",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The size of her bicarbonate fall indicates an added normal-gap acidosis.** Her gap is 5 mmol/L above the normal 10 mmol/L, while her bicarbonate is 13 mmol/L below the normal 25 mmol/L. The high-gap process therefore leaves much of the bicarbonate fall unexplained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her carbon dioxide pressure indicates an added respiratory alkalosis.** A bicarbonate of 12 mmol/L predicts a carbon dioxide pressure of about 26 mm Hg, which is her value. This statement would fit a pressure below 24 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The size of her bicarbonate fall indicates an added metabolic alkalosis.** An added metabolic alkalosis shows as a gap rise larger than the bicarbonate fall. Her findings run the other way, although vomiting can cause such an alkalosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her carbon dioxide pressure indicates an added respiratory acidosis.** Her pressure matches the compensation expected for her bicarbonate. This statement would fit a pressure above 28 mm Hg."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a high anion gap acidosis, compare the rise in the gap with the fall in bicarbonate. A fall well beyond the rise means a normal-gap acidosis coexists.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her carbon dioxide pressure indicates an added respiratory alkalosis looks right because 26 mm Hg is well below the usual 40 mm Hg, but this is the compensation expected at a bicarbonate of 12 mmol/L.\n\nReference · Harrison 22e, Ch. 58, pp. 366–369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-78eac84a799eb9e692d0850c",
+    "sourceIndex": 41183,
+    "kind": "practice",
+    "q": "An 81-year-old woman is found confused at home beside several medicine bottles and household chemicals. Bicarbonate is 12 mmol/L, anion gap 24 mmol/L, arterial carbon dioxide pressure 18 mm Hg and plasma lactate 1.1 mmol/L. Which test is most likely to identify the cause?",
+    "o": [
+      "Urine microscopy for oxalate crystals",
+      "Serum salicylate concentration",
+      "Plasma beta-hydroxybutyrate concentration",
+      "Plasma D-lactate concentration"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A high anion gap acidosis with carbon dioxide pressure below the compensatory range carries an added respiratory alkalosis. With medicines at hand, this pairing points to salicylate intoxication.**\n\n**A. Urine microscopy for oxalate crystals.** Oxalate crystals point to ethylene glycol ingestion, which raises the anion gap but is not the clue given by her excess ventilation. This test would lead if that ingestion were suspected and her carbon dioxide pressure matched the expected compensation.\n**B. Serum salicylate concentration.** At a bicarbonate of 12 mmol/L the expected pressure is about 26 mm Hg, and hers is 18 mm Hg. Salicylate intoxication combines a high-gap acidosis with respiratory alkalosis, and the medicine bottles make exposure plausible.\n**C. Plasma beta-hydroxybutyrate concentration.** This test pursues ketoacidosis, for instance with diabetes or alcohol abuse. Ketoacid accumulation with simple compensation would not push her carbon dioxide pressure down to 18 mm Hg.\n**D. Plasma D-lactate concentration.** D-lactate is formed by gut bacteria in settings such as short bowel syndrome, jejunoileal bypass or intestinal obstruction. Her history offers no such setting, and this cause does not account for the added respiratory alkalosis.\n\nTrap: Urine microscopy for oxalate crystals looks right because household chemicals suggest a toxic ingestion, but a carbon dioxide pressure of 18 mm Hg, below the expected 24 to 28 mm Hg, reveals a respiratory alkalosis that points to salicylate.\n\nReference · Harrison 22e, Ch. 58, pp. 367, 369.",
+    "ref": "Harrison 22e, Ch. 58, pp. 367, 369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 367, 369",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urine microscopy for oxalate crystals.** Oxalate crystals point to ethylene glycol ingestion, which raises the anion gap but is not the clue given by her excess ventilation. This test would lead if that ingestion were suspected and her carbon dioxide pressure matched the expected compensation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum salicylate concentration.** At a bicarbonate of 12 mmol/L the expected pressure is about 26 mm Hg, and hers is 18 mm Hg. Salicylate intoxication combines a high-gap acidosis with respiratory alkalosis, and the medicine bottles make exposure plausible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plasma beta-hydroxybutyrate concentration.** This test pursues ketoacidosis, for instance with diabetes or alcohol abuse. Ketoacid accumulation with simple compensation would not push her carbon dioxide pressure down to 18 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plasma D-lactate concentration.** D-lactate is formed by gut bacteria in settings such as short bowel syndrome, jejunoileal bypass or intestinal obstruction. Her history offers no such setting, and this cause does not account for the added respiratory alkalosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high anion gap acidosis with carbon dioxide pressure below the compensatory range carries an added respiratory alkalosis. With medicines at hand, this pairing points to salicylate intoxication.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urine microscopy for oxalate crystals looks right because household chemicals suggest a toxic ingestion, but a carbon dioxide pressure of 18 mm Hg, below the expected 24 to 28 mm Hg, reveals a respiratory alkalosis that points to salicylate.\n\nReference · Harrison 22e, Ch. 58, pp. 367, 369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d909a59f200764b69944d952",
+    "sourceIndex": 41184,
+    "kind": "practice",
+    "q": "An 82-year-old woman with bowel obstruction is managed conservatively with continuing nasogastric suction. Saline has restored circulating volume, and potassium is 4.3 mmol/L after replacement. Arterial pH remains 7.52 and bicarbonate 40 mmol/L. Kidney function is normal. Which addition is most appropriate?",
+    "o": [
+      "A carbonic anhydrase inhibitor",
+      "Additional isotonic saline",
+      "Additional potassium chloride",
+      "A proton pump inhibitor"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**While gastric acid is still being drained, bicarbonate continues to be generated. With volume and potassium repaired, reducing that acid loss is the next target.**\n\n**A. A carbonic anhydrase inhibitor.** Acetazolamide speeds renal bicarbonate loss but leaves the gastric source active and can lower potassium. It would suit persistent alkalosis with adequate kidney function when a condition such as congestive heart failure precludes saline.\n**B. Additional isotonic saline.** Saline helps reverse alkalosis when extracellular volume is contracted, and hers has been restored. It would be the choice if volume depletion persisted.\n**C. Additional potassium chloride.** Potassium deficiency sustains alkalosis and needs repair, but her level is 4.3 mmol/L after replacement. Further potassium would be the priority if she remained hypokalemic.\n**D. A proton pump inhibitor.** Her continuing suction removes hydrochloric acid and so adds bicarbonate to the extracellular fluid. Reducing gastric acid loss treats this active stimulus.\n\nTrap: A carbonic anhydrase inhibitor is tempting because her kidney function is normal, but continuing gastric drainage is still generating bicarbonate and should be addressed at its source.\n\nReference · Harrison 22e, Ch. 58, pp. 373, 375.",
+    "ref": "Harrison 22e, Ch. 58, pp. 373, 375",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 373, 375",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A carbonic anhydrase inhibitor.** Acetazolamide speeds renal bicarbonate loss but leaves the gastric source active and can lower potassium. It would suit persistent alkalosis with adequate kidney function when a condition such as congestive heart failure precludes saline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Additional isotonic saline.** Saline helps reverse alkalosis when extracellular volume is contracted, and hers has been restored. It would be the choice if volume depletion persisted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Additional potassium chloride.** Potassium deficiency sustains alkalosis and needs repair, but her level is 4.3 mmol/L after replacement. Further potassium would be the priority if she remained hypokalemic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A proton pump inhibitor.** Her continuing suction removes hydrochloric acid and so adds bicarbonate to the extracellular fluid. Reducing gastric acid loss treats this active stimulus."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**While gastric acid is still being drained, bicarbonate continues to be generated. With volume and potassium repaired, reducing that acid loss is the next target.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A carbonic anhydrase inhibitor is tempting because her kidney function is normal, but continuing gastric drainage is still generating bicarbonate and should be addressed at its source.\n\nReference · Harrison 22e, Ch. 58, pp. 373, 375."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b094fad9329bb2361d677650",
+    "sourceIndex": 41185,
+    "kind": "practice",
+    "q": "A 76-year-old man has worsening hypertension despite amlodipine. Potassium is 2.9 mmol/L, bicarbonate 33 mmol/L and arterial pH 7.48. Plasma renin and aldosterone are both high. What is the most likely cause?",
+    "o": [
+      "Renal artery stenosis",
+      "Primary aldosteronism",
+      "Cushing syndrome",
+      "Excess licorice intake"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypertension with hypokalemic alkalosis suggests mineralocorticoid excess. High renin with high aldosterone points to secondary aldosterone secretion, as occurs in renal artery stenosis.**\n\n**A. Renal artery stenosis.** His high renin drives secondary aldosterone secretion, which increases urinary acid and potassium loss and can produce this alkalosis.\n**B. Primary aldosteronism.** Autonomous adrenal aldosterone production belongs to the low-renin causes, whereas his renin is high. It would fit high aldosterone with suppressed renin.\n**C. Cushing syndrome.** This is a low-renin cause of hypertensive alkalosis, so his high renin argues against it. It would be considered with suppressed renin and evidence of cortisol excess.\n**D. Excess licorice intake.** Licorice is also a low-renin cause of this picture. It would be favored by suppressed renin and a history of regular intake.\n\nTrap: Primary aldosteronism is tempting with hypertension, low potassium and high aldosterone, but his renin is high rather than suppressed.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374.",
+    "ref": "Harrison 22e, Ch. 58, pp. 373–374",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 373–374",
+      "outcome": "VERIFIED",
+      "release": "v880",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Renal artery stenosis.** His high renin drives secondary aldosterone secretion, which increases urinary acid and potassium loss and can produce this alkalosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Primary aldosteronism.** Autonomous adrenal aldosterone production belongs to the low-renin causes, whereas his renin is high. It would fit high aldosterone with suppressed renin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cushing syndrome.** This is a low-renin cause of hypertensive alkalosis, so his high renin argues against it. It would be considered with suppressed renin and evidence of cortisol excess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Excess licorice intake.** Licorice is also a low-renin cause of this picture. It would be favored by suppressed renin and a history of regular intake."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypertension with hypokalemic alkalosis suggests mineralocorticoid excess. High renin with high aldosterone points to secondary aldosterone secretion, as occurs in renal artery stenosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary aldosteronism is tempting with hypertension, low potassium and high aldosterone, but his renin is high rather than suppressed.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ddf38690a7887752642bf41d",
+    "sourceIndex": 41186,
+    "kind": "practice",
+    "q": "A 76-year-old woman has weakness and dizziness on standing. Blood pressure is 112/68 mm Hg, serum potassium 2.8 mmol/L, arterial pH 7.51 and bicarbonate 36 mmol/L. Urine chloride is 8 mmol/L. What is the most likely cause?",
+    "o": [
+      "Ongoing diuretic use",
+      "Primary aldosteronism",
+      "Unreported vomiting",
+      "Magnesium deficiency"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In hypokalemic metabolic alkalosis without hypertension, a low urine chloride separates loss of gastric acid from causes that keep wasting chloride through the kidney.**\n\n**A. Ongoing diuretic use.** While a diuretic is still acting, urine chloride is not depressed, so 8 mmol/L argues against it. With a raised urine chloride it would be a leading cause, and a urine diuretic screen could reveal concealed use.\n**B. Primary aldosteronism.** Autonomous aldosterone excess causes hypokalemic alkalosis in which urine chloride is not low. It would be favored by hypertension, urine chloride above 20 mmol/L and low plasma renin activity.\n**C. Unreported vomiting.** Loss of gastric acid generates the alkalosis, and depletion of volume, chloride and potassium then maintains it while the kidney conserves chloride. Her urine chloride of 8 mmol/L fits this even though no such history has been given.\n**D. Magnesium deficiency.** It can cause hypokalemic alkalosis without hypertension, but urine chloride is then not depressed. It would merit consideration if urine chloride were raised and diuretic use had been excluded.\n\nTrap: Ongoing diuretic use can produce the same blood results and blood pressure, but a urine chloride of 8 mmol/L is too low for a diuretic that is still acting.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374.",
+    "ref": "Harrison 22e, Ch. 58, pp. 373–374",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 373–374",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ongoing diuretic use.** While a diuretic is still acting, urine chloride is not depressed, so 8 mmol/L argues against it. With a raised urine chloride it would be a leading cause, and a urine diuretic screen could reveal concealed use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Primary aldosteronism.** Autonomous aldosterone excess causes hypokalemic alkalosis in which urine chloride is not low. It would be favored by hypertension, urine chloride above 20 mmol/L and low plasma renin activity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Unreported vomiting.** Loss of gastric acid generates the alkalosis, and depletion of volume, chloride and potassium then maintains it while the kidney conserves chloride. Her urine chloride of 8 mmol/L fits this even though no such history has been given."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnesium deficiency.** It can cause hypokalemic alkalosis without hypertension, but urine chloride is then not depressed. It would merit consideration if urine chloride were raised and diuretic use had been excluded."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In hypokalemic metabolic alkalosis without hypertension, a low urine chloride separates loss of gastric acid from causes that keep wasting chloride through the kidney.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ongoing diuretic use can produce the same blood results and blood pressure, but a urine chloride of 8 mmol/L is too low for a diuretic that is still acting.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374."
+      }
+    ]
+  },
+  {
+    "id": "mcq-331bffa9ae98d3b989a51881",
+    "sourceIndex": 41187,
+    "kind": "practice",
+    "q": "An 82-year-old woman with obstructive lung disease is drowsy on the ward. Arterial blood gases taken yesterday were normal. Now arterial pH is 7.22, carbon dioxide pressure 70 mm Hg and bicarbonate 28 mmol/L. Which statement best describes her acid–base state?",
+    "o": [
+      "She has a chronic respiratory acidosis with an added metabolic acidosis",
+      "She has an acute respiratory acidosis with the expected metabolic response",
+      "She has an acute respiratory acidosis with an added metabolic alkalosis",
+      "She has a chronic respiratory acidosis with the expected metabolic response"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Normal blood gases yesterday make this carbon dioxide retention acute, and a bicarbonate of 28 mmol/L is the expected response to it.**\n\n**A. She has a chronic respiratory acidosis with an added metabolic acidosis.** Her normal gases yesterday argue against long-standing retention. This reading would fit established retention, where bicarbonate rises by 0.4 mmol/L per mm Hg of carbon dioxide and 28 mmol/L would be too low.\n**B. She has an acute respiratory acidosis with the expected metabolic response.** Acute retention raises bicarbonate by only 0.1 mmol/L for each mm Hg rise in carbon dioxide pressure above the normal 40 mm Hg. Her value is about 3 mmol/L above the normal 25 mmol/L, which matches this small rise.\n**C. She has an acute respiratory acidosis with an added metabolic alkalosis.** The timing is right, but her bicarbonate shows no meaningful excess over the acute prediction. An added alkalosis would fit a clearly higher value.\n**D. She has a chronic respiratory acidosis with the expected metabolic response.** Her retention developed since yesterday, so the chronic rule does not apply. Long-standing retention at this carbon dioxide pressure would also be expected to raise bicarbonate well above 28 mmol/L.\n\nTrap: She has a chronic respiratory acidosis with an added metabolic acidosis is tempting because obstructive lung disease suggests long-standing retention and a low bicarbonate for it, but her blood gases were normal yesterday.\n\nReference · Harrison 22e, Ch. 58, pp. 367–369.",
+    "ref": "Harrison 22e, Ch. 58, pp. 367–369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 367–369",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She has a chronic respiratory acidosis with an added metabolic acidosis.** Her normal gases yesterday argue against long-standing retention. This reading would fit established retention, where bicarbonate rises by 0.4 mmol/L per mm Hg of carbon dioxide and 28 mmol/L would be too low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She has an acute respiratory acidosis with the expected metabolic response.** Acute retention raises bicarbonate by only 0.1 mmol/L for each mm Hg rise in carbon dioxide pressure above the normal 40 mm Hg. Her value is about 3 mmol/L above the normal 25 mmol/L, which matches this small rise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She has an acute respiratory acidosis with an added metabolic alkalosis.** The timing is right, but her bicarbonate shows no meaningful excess over the acute prediction. An added alkalosis would fit a clearly higher value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She has a chronic respiratory acidosis with the expected metabolic response.** Her retention developed since yesterday, so the chronic rule does not apply. Long-standing retention at this carbon dioxide pressure would also be expected to raise bicarbonate well above 28 mmol/L."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Normal blood gases yesterday make this carbon dioxide retention acute, and a bicarbonate of 28 mmol/L is the expected response to it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: She has a chronic respiratory acidosis with an added metabolic acidosis is tempting because obstructive lung disease suggests long-standing retention and a low bicarbonate for it, but her blood gases were normal yesterday.\n\nReference · Harrison 22e, Ch. 58, pp. 367–369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f9ba9afb333c543a046254b9",
+    "sourceIndex": 41188,
+    "kind": "practice",
+    "q": "An 84-year-old woman, tube-fed since a head injury, receives added protein for a pressure ulcer. She passes 3.8 liters of urine daily. Serum sodium is 150 mmol/L, capillary glucose 110 to 150 mg/dL, creatinine unchanged for weeks, and urine osmolality 420 mosmol/L. What is the most likely diagnosis explaining this patient's polyuria?",
+    "o": [
+      "Reduced release of vasopressin from the pituitary",
+      "Urea produced from her extra nutrition",
+      "Salt wasting by tubules recovering from injury",
+      "Glucose spilling over into her urine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Output above 3 liters daily with urine osmolality above 300 mosmol/L is a solute diuresis. In this patient, the added protein increases urea production and excretion.**\n\n**A. Reduced release of vasopressin from the pituitary.** Central diabetes insipidus can follow head trauma, but it causes a water diuresis with urine osmolality below 250 mosmol/L. Hers is 420 mosmol/L.\n**B. Urea produced from her extra nutrition.** She excretes about 1,600 mosmol daily, above the average of 600 to 800. High-protein feeding supplies this solute as urea.\n**C. Salt wasting by tubules recovering from injury.** Her unchanged creatinine gives no sign of recent tubular injury. This mechanism would fit polyuria during recovery from acute tubular necrosis.\n**D. Glucose spilling over into her urine.** Glucose diuresis typically arises from poorly controlled diabetes, whereas her capillary values are 110 to 150 mg/dL. It would fit marked hyperglycemia with glucose in the urine.\n\nTrap: Reduced release of vasopressin from the pituitary is tempting after a head injury with a high serum sodium, but concentrated urine at 420 mosmol/L argues for a solute diuresis.\n\nReference · Harrison 22e, Ch. 55, p. 343.",
+    "ref": "Harrison 22e, Ch. 55, p. 343",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch55",
+    "chapterTitle": "Harrison 22e ch. 55 – Azotemia and Urinary Abnormalities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 55, p. 343",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced release of vasopressin from the pituitary.** Central diabetes insipidus can follow head trauma, but it causes a water diuresis with urine osmolality below 250 mosmol/L. Hers is 420 mosmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urea produced from her extra nutrition.** She excretes about 1,600 mosmol daily, above the average of 600 to 800. High-protein feeding supplies this solute as urea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Salt wasting by tubules recovering from injury.** Her unchanged creatinine gives no sign of recent tubular injury. This mechanism would fit polyuria during recovery from acute tubular necrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Glucose spilling over into her urine.** Glucose diuresis typically arises from poorly controlled diabetes, whereas her capillary values are 110 to 150 mg/dL. It would fit marked hyperglycemia with glucose in the urine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Output above 3 liters daily with urine osmolality above 300 mosmol/L is a solute diuresis. In this patient, the added protein increases urea production and excretion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced release of vasopressin from the pituitary is tempting after a head injury with a high serum sodium, but concentrated urine at 420 mosmol/L argues for a solute diuresis.\n\nReference · Harrison 22e, Ch. 55, p. 343."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f3480f13efb39d13420ce627",
+    "sourceIndex": 41189,
+    "kind": "practice",
+    "q": "A 79-year-old woman assessed for osteoporosis has corrected total calcium of 9.0 mg/dL, within the reference range, and raised intact parathyroid hormone. Serum 25-hydroxyvitamin D is 10 ng/mL and creatinine clearance 72 mL/min. Which statement best describes her findings?",
+    "o": [
+      "A nutrient deficiency is prompting a compensatory gland response",
+      "Prolonged stimulation has left her glands secreting on their own",
+      "Reduced kidney function is the main driver of her gland activity",
+      "A primary gland disorder without hypercalcemia is causing her results"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Raised parathyroid hormone with calcium that is not high, alongside marked vitamin D deficiency, points to secondary hyperparathyroidism. Her gland activity is best read as a response to that deficiency.**\n\n**A. A nutrient deficiency is prompting a compensatory gland response.** Her 25-hydroxyvitamin D of 10 ng/mL is in the deficient range, and secondary hyperparathyroidism occurs in about 50% of patients at this level. Calcium stays low-normal or normal in this physiological response.\n**B. Prolonged stimulation has left her glands secreting on their own.** Tertiary hyperparathyroidism follows chronic severe secondary disease and produces hypercalcemia, whereas her calcium is within the reference range. It would fit a high calcium in a patient with end-stage chronic kidney disease.\n**C. Reduced kidney function is the main driver of her gland activity.** Chronic kidney disease can cause secondary hyperparathyroidism, but with a clearance of 72 mL/min her very low vitamin D level is the stronger explanation. Advanced kidney disease with adequate vitamin D would favor this statement.\n**D. A primary gland disorder without hypercalcemia is causing her results.** Primary disease occasionally occurs with normal calcium, but her 25-hydroxyvitamin D of 10 ng/mL supplies a physiological cause for the hormone rise. This reading would gain priority if her vitamin D level were sufficient.\n\nTrap: A primary gland disorder without hypercalcemia is tempting when the hormone is high and calcium is normal, but her 25-hydroxyvitamin D of 10 ng/mL gives a cause for a compensatory rise.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1539.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1536, 1539",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1536, 1539",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A nutrient deficiency is prompting a compensatory gland response.** Her 25-hydroxyvitamin D of 10 ng/mL is in the deficient range, and secondary hyperparathyroidism occurs in about 50% of patients at this level. Calcium stays low-normal or normal in this physiological response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolonged stimulation has left her glands secreting on their own.** Tertiary hyperparathyroidism follows chronic severe secondary disease and produces hypercalcemia, whereas her calcium is within the reference range. It would fit a high calcium in a patient with end-stage chronic kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced kidney function is the main driver of her gland activity.** Chronic kidney disease can cause secondary hyperparathyroidism, but with a clearance of 72 mL/min her very low vitamin D level is the stronger explanation. Advanced kidney disease with adequate vitamin D would favor this statement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A primary gland disorder without hypercalcemia is causing her results.** Primary disease occasionally occurs with normal calcium, but her 25-hydroxyvitamin D of 10 ng/mL supplies a physiological cause for the hormone rise. This reading would gain priority if her vitamin D level were sufficient."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Raised parathyroid hormone with calcium that is not high, alongside marked vitamin D deficiency, points to secondary hyperparathyroidism. Her gland activity is best read as a response to that deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A primary gland disorder without hypercalcemia is tempting when the hormone is high and calcium is normal, but her 25-hydroxyvitamin D of 10 ng/mL gives a cause for a compensatory rise.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1539."
+      }
+    ]
+  },
+  {
+    "id": "mcq-12e40830f2b4b0de3f8cb5cb",
+    "sourceIndex": 41190,
+    "kind": "practice",
+    "q": "An 82-year-old man is admitted after 3 days of vomiting. Blood pressure is 96/58 mm Hg and creatinine 3.4 mg/dL; no earlier results are available. Ultrasound shows small, echogenic kidneys with normal renal pelves. What do these findings most strongly indicate?",
+    "o": [
+      "Long-standing kidney disease preceding this illness",
+      "Acute loss of perfusion to previously healthy kidneys",
+      "Infiltrative kidney disease such as amyloidosis",
+      "Acute obstruction caused by an enlarged prostate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Small, echogenic kidneys point to long-standing kidney disease even without an earlier creatinine result. Fluid loss may add an acute insult but does not explain this appearance.**\n\n**A. Long-standing kidney disease preceding this illness.** Small size with increased echogenicity indicates disease older than these 3 days of vomiting. Earlier results should still be sought to establish the rate of change.\n**B. Acute loss of perfusion to previously healthy kidneys.** Vomiting can cause prerenal injury, but the ultrasound argues against previously healthy kidneys. This would be the leading reading if their size and echogenicity were normal.\n**C. Infiltrative kidney disease such as amyloidosis.** Infiltration can increase echogenicity, but amyloidosis is associated with enlarged kidneys. His kidneys are small.\n**D. Acute obstruction caused by an enlarged prostate.** Severe bladder outflow obstruction can dilate the renal pelves, whereas his are normal. Pelvic dilatation with a distended bladder would support this choice.\n\nTrap: Acute loss of perfusion to previously healthy kidneys is tempting after vomiting with low blood pressure, but his small, echogenic kidneys indicate earlier disease.\n\nReference · Hazzard 8e, Ch. 83, pp. 1278, 1279, 1282.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1278, 1279, 1282",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1278, 1279, 1282",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Long-standing kidney disease preceding this illness.** Small size with increased echogenicity indicates disease older than these 3 days of vomiting. Earlier results should still be sought to establish the rate of change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute loss of perfusion to previously healthy kidneys.** Vomiting can cause prerenal injury, but the ultrasound argues against previously healthy kidneys. This would be the leading reading if their size and echogenicity were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Infiltrative kidney disease such as amyloidosis.** Infiltration can increase echogenicity, but amyloidosis is associated with enlarged kidneys. His kidneys are small."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute obstruction caused by an enlarged prostate.** Severe bladder outflow obstruction can dilate the renal pelves, whereas his are normal. Pelvic dilatation with a distended bladder would support this choice."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Small, echogenic kidneys point to long-standing kidney disease even without an earlier creatinine result. Fluid loss may add an acute insult but does not explain this appearance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute loss of perfusion to previously healthy kidneys is tempting after vomiting with low blood pressure, but his small, echogenic kidneys indicate earlier disease.\n\nReference · Hazzard 8e, Ch. 83, pp. 1278, 1279, 1282."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6535babe08fdbf997929afea",
+    "sourceIndex": 41191,
+    "kind": "practice",
+    "q": "An 80-year-old man with long-standing urinary hesitancy and an enlarged prostate has 3 weeks of fatigue. Creatinine has risen from 1.1 to 4.6 mg/dL. Ultrasonography shows both kidneys and ureters dilated. After he voids, the bladder is nearly empty. What is the most likely cause?",
+    "o": [
+      "Prostatic hypertrophy blocking outflow",
+      "Malignant mass in the lower abdomen",
+      "Calculus lodged in a single ureter",
+      "Stricture narrowing the urethra"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When both ureters are obstructed but the bladder is not retaining urine, a malignant mass in the lower abdomen is highly suspect. A known enlarged prostate does not explain this pattern.**\n\n**A. Prostatic hypertrophy blocking outflow.** Obstruction at the bladder outlet would be expected to leave urine retained, whereas his bladder is nearly empty after voiding. A distended bladder would make this the leading explanation.\n**B. Malignant mass in the lower abdomen.** Bilateral ureteral obstruction without bladder retention is highly suspicious for such a mass. In an older man, the malignancies to consider include prostate cancer.\n**C. Calculus lodged in a single ureter.** Blocking one ureter usually does not raise creatinine markedly, and both of his are dilated. It would fit one-sided dilation in a man with a single functioning kidney.\n**D. Stricture narrowing the urethra.** A urethral narrowing obstructs urine below the bladder and does not account for dilated ureters above a nearly empty one. It would be considered if the bladder stayed distended and the urethra were narrowed.\n\nTrap: Prostatic hypertrophy blocking outflow is tempting because of his hesitancy and enlarged gland, but his bladder is nearly empty after voiding.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1281–1282",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1281–1282",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prostatic hypertrophy blocking outflow.** Obstruction at the bladder outlet would be expected to leave urine retained, whereas his bladder is nearly empty after voiding. A distended bladder would make this the leading explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Malignant mass in the lower abdomen.** Bilateral ureteral obstruction without bladder retention is highly suspicious for such a mass. In an older man, the malignancies to consider include prostate cancer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Calculus lodged in a single ureter.** Blocking one ureter usually does not raise creatinine markedly, and both of his are dilated. It would fit one-sided dilation in a man with a single functioning kidney."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stricture narrowing the urethra.** A urethral narrowing obstructs urine below the bladder and does not account for dilated ureters above a nearly empty one. It would be considered if the bladder stayed distended and the urethra were narrowed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When both ureters are obstructed but the bladder is not retaining urine, a malignant mass in the lower abdomen is highly suspect. A known enlarged prostate does not explain this pattern.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prostatic hypertrophy blocking outflow is tempting because of his hesitancy and enlarged gland, but his bladder is nearly empty after voiding.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282"
+      }
+    ]
+  },
+  {
+    "id": "mcq-c31de73aa5dd57728500e07b",
+    "sourceIndex": 41192,
+    "kind": "practice",
+    "q": "A 72-year-old woman has had corrected calcium of 11.5 to 11.8 mg/dL for a year and passed a kidney stone. Parathyroid hormone is raised and phosphate is low. Urine calcium-to-creatinine clearance ratio is 0.03. Because of severe lung disease, anesthetists have declined to let her undergo surgery. What is the best next step?",
+    "o": [
+      "Start oral prednisone",
+      "Infuse zoledronic acid",
+      "Refer for parathyroidectomy",
+      "Start oral cinacalcet"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Primary hyperparathyroidism with raised calcium in a patient who is not a candidate for parathyroid surgery is treated medically with cinacalcet.**\n\n**A. Start oral prednisone.** Glucocorticoids are foundational when hypercalcemia is mediated by vitamin D or 1,25-dihydroxyvitamin D, whereas her raised parathyroid hormone and low phosphate point to the parathyroid glands. It would fit a patient with lymphoma, a raised 1,25-dihydroxyvitamin D level and suppressed parathyroid hormone.\n**B. Infuse zoledronic acid.** Intravenous bisphosphonates are a mainstay when significant symptomatic hypercalcemia needs acute intervention, but her calcium has stayed in a narrow range for a year. It would be right if she became confused with severe hypercalcemia, after volume expansion had begun.\n**C. Refer for parathyroidectomy.** Surgery would be considered for her parathyroid disease if she could undergo it. The anesthetists have declined, so this route is closed to her.\n**D. Start oral cinacalcet.** Raised parathyroid hormone, low phosphate and a clearance ratio of 0.03, above 0.02, indicate primary hyperparathyroidism. Because she is not a surgical candidate, this calcium-sensing receptor agonist is used to treat her.\n\nTrap: Refer for parathyroidectomy is tempting because the findings establish primary hyperparathyroidism, but the anesthetists' refusal means she is not a candidate for surgery.\n\nReference · Harrison 22e, Ch. 57, pp. 364–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 364–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 364–365",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral prednisone.** Glucocorticoids are foundational when hypercalcemia is mediated by vitamin D or 1,25-dihydroxyvitamin D, whereas her raised parathyroid hormone and low phosphate point to the parathyroid glands. It would fit a patient with lymphoma, a raised 1,25-dihydroxyvitamin D level and suppressed parathyroid hormone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Infuse zoledronic acid.** Intravenous bisphosphonates are a mainstay when significant symptomatic hypercalcemia needs acute intervention, but her calcium has stayed in a narrow range for a year. It would be right if she became confused with severe hypercalcemia, after volume expansion had begun."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for parathyroidectomy.** Surgery would be considered for her parathyroid disease if she could undergo it. The anesthetists have declined, so this route is closed to her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start oral cinacalcet.** Raised parathyroid hormone, low phosphate and a clearance ratio of 0.03, above 0.02, indicate primary hyperparathyroidism. Because she is not a surgical candidate, this calcium-sensing receptor agonist is used to treat her."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Primary hyperparathyroidism with raised calcium in a patient who is not a candidate for parathyroid surgery is treated medically with cinacalcet.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer for parathyroidectomy is tempting because the findings establish primary hyperparathyroidism, but the anesthetists' refusal means she is not a candidate for surgery.\n\nReference · Harrison 22e, Ch. 57, pp. 364–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e99e0c9a8aa4b337a30d4d6c",
+    "sourceIndex": 41193,
+    "kind": "practice",
+    "q": "An 81-year-old woman has tingling fingers and carpal spasm. Years ago she had one thyroid lobe removed, then neck radiotherapy. She takes long-term omeprazole and received zoledronic acid last month. Corrected calcium is 6.9 mg/dL, parathyroid hormone low-normal and magnesium 0.8 mg/dL (reference 1.7–2.4). What most likely explains her hypocalcemia?",
+    "o": [
+      "Her proton pump inhibitor",
+      "Her neck radiotherapy",
+      "Her zoledronic acid infusion",
+      "Her thyroid lobe removal"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A low-normal parathyroid hormone level during hypocalcemia is inappropriately low. Marked magnesium deficiency, which proton pump inhibitors can cause, impairs secretion of the hormone and needs recognition before other causes are blamed.**\n\n**A. Her proton pump inhibitor.** Omeprazole is a proton pump inhibitor, a class that can cause drug-induced magnesium loss with hypocalcemia. Her magnesium of 0.8 mg/dL is far below the reference range and explains the inadequate hormone response.\n**B. Her neck radiotherapy.** Neck irradiation can cause parathyroid involution and would be a leading explanation if her magnesium were normal. Her marked deficiency is itself a cause of impaired hormone secretion.\n**C. Her zoledronic acid infusion.** Zoledronic acid potently inhibits bone resorption and so can oppose the maintenance of serum calcium. Low calcium should then prompt a compensatory rise in parathyroid hormone, so it would be a stronger explanation if the hormone were raised and magnesium normal.\n**D. Her thyroid lobe removal.** Surgical hypoparathyroidism results from inadvertent damage to all four parathyroid glands, which makes removal of a single lobe a weak explanation. It would become likely if symptoms had followed removal of the whole thyroid and magnesium were normal.\n\nTrap: Her neck radiotherapy is tempting because irradiation can cause parathyroid involution, but her magnesium of 0.8 mg/dL shows a deficiency that itself impairs parathyroid hormone secretion.\n\nReference · Harrison 22e, Ch. 57, pp. 364, 365",
+    "ref": "Harrison 22e, Ch. 57, pp. 364, 365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 364, 365",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her proton pump inhibitor.** Omeprazole is a proton pump inhibitor, a class that can cause drug-induced magnesium loss with hypocalcemia. Her magnesium of 0.8 mg/dL is far below the reference range and explains the inadequate hormone response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her neck radiotherapy.** Neck irradiation can cause parathyroid involution and would be a leading explanation if her magnesium were normal. Her marked deficiency is itself a cause of impaired hormone secretion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her zoledronic acid infusion.** Zoledronic acid potently inhibits bone resorption and so can oppose the maintenance of serum calcium. Low calcium should then prompt a compensatory rise in parathyroid hormone, so it would be a stronger explanation if the hormone were raised and magnesium normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her thyroid lobe removal.** Surgical hypoparathyroidism results from inadvertent damage to all four parathyroid glands, which makes removal of a single lobe a weak explanation. It would become likely if symptoms had followed removal of the whole thyroid and magnesium were normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A low-normal parathyroid hormone level during hypocalcemia is inappropriately low. Marked magnesium deficiency, which proton pump inhibitors can cause, impairs secretion of the hormone and needs recognition before other causes are blamed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her neck radiotherapy is tempting because irradiation can cause parathyroid involution, but her magnesium of 0.8 mg/dL shows a deficiency that itself impairs parathyroid hormone secretion.\n\nReference · Harrison 22e, Ch. 57, pp. 364, 365"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d6573390eb64de3fa72ff647",
+    "sourceIndex": 41194,
+    "kind": "practice",
+    "q": "An 82-year-old woman has had diarrhea for 5 days. Serum sodium is 112 mmol/L and urine sodium 10 mmol/L. She receives isotonic saline. Eight hours later she is alert and her sodium is 114 mmol/L. What is the best next step?",
+    "o": [
+      "Reduce isotonic saline to half the current rate",
+      "Continue isotonic saline at the current rate",
+      "Replace isotonic saline with desmopressin and 5% dextrose",
+      "Replace isotonic saline with boluses of 3% saline"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A rise of 2 mmol/L in 8 hours is within the first-day limit for chronic hyponatremia, so keep the same saline infusion and monitor sodium closely.**\n\n**A. Reduce isotonic saline to half the current rate.** Her present rate of correction does not call for slowing, and less saline would delay repair of her volume deficit. Slowing would suit a faster rise that threatened to pass the limit.\n**B. Continue isotonic saline at the current rate.** Her sodium has risen only from 112 to 114 mmol/L, well within a first-day limit of below 6 to 8 mmol/L, while diarrhea and urine sodium of 10 mmol/L point to volume depletion that saline treats. Frequent sodium checks remain necessary because saline can set off a brisk water diuresis.\n**C. Replace isotonic saline with desmopressin and 5% dextrose.** Desmopressin and free water are used to stabilize or reverse overcorrection, which has not occurred here. They would be right if her sodium had already risen past the limit.\n**D. Replace isotonic saline with boluses of 3% saline.** Hypertonic boluses treat acute symptomatic hyponatremia, whereas she is alert and her 5-day illness suggests a chronic disorder. They would suit severe symptoms such as seizures or obtundation.\n\nTrap: Reduce isotonic saline to half the current rate is tempting because saline can correct this kind of hyponatremia rapidly, but her sodium has risen only 2 mmol/L in 8 hours.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351.",
+    "ref": "Harrison 22e, Ch. 56, pp. 350–351",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 350–351",
+      "outcome": "VERIFIED",
+      "release": "v880"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduce isotonic saline to half the current rate.** Her present rate of correction does not call for slowing, and less saline would delay repair of her volume deficit. Slowing would suit a faster rise that threatened to pass the limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue isotonic saline at the current rate.** Her sodium has risen only from 112 to 114 mmol/L, well within a first-day limit of below 6 to 8 mmol/L, while diarrhea and urine sodium of 10 mmol/L point to volume depletion that saline treats. Frequent sodium checks remain necessary because saline can set off a brisk water diuresis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace isotonic saline with desmopressin and 5% dextrose.** Desmopressin and free water are used to stabilize or reverse overcorrection, which has not occurred here. They would be right if her sodium had already risen past the limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace isotonic saline with boluses of 3% saline.** Hypertonic boluses treat acute symptomatic hyponatremia, whereas she is alert and her 5-day illness suggests a chronic disorder. They would suit severe symptoms such as seizures or obtundation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A rise of 2 mmol/L in 8 hours is within the first-day limit for chronic hyponatremia, so keep the same saline infusion and monitor sodium closely.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduce isotonic saline to half the current rate is tempting because saline can correct this kind of hyponatremia rapidly, but her sodium has risen only 2 mmol/L in 8 hours.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351."
+      }
+    ]
+  },
+  {
     "id": "mcq-04417c208d04f29d98f77b77",
     "sourceIndex": 41087,
     "kind": "practice",

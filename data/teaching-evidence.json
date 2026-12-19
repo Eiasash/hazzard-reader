@@ -189403,6 +189403,1464 @@
       "firstSix": "The disease is called benign because",
       "sha256": "87fa28e4c081fc68c451a69eb3938a419f2a685b7e89c48e10bfce18929d74cf"
     },
+    "question/mcq-002db3f771274eccf99093b0/opening@b6a1cdbf6a720e8a6677af269f6506f612dc1f6f2c9f89016f50e945f53dfc07": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium bicarbonate or potassium citrate should",
+      "sha256": "abfec7bfcff716b251b9193959c92bac804b1e49e7d623e2f96d5b44c9b29f1d"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/0@0aecd6cb942a177dc8b04a3cc73c9b602aef2aad16a07b30719d2349244cb1c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium bicarbonate or potassium citrate should",
+      "sha256": "abfec7bfcff716b251b9193959c92bac804b1e49e7d623e2f96d5b44c9b29f1d"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/0@d5a29f69f0af1d57de446fc0d365c0ea254c1e252bf5e5304eb01edee2056943": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Oral replacement with K-Cl is the",
+      "sha256": "f0682375234b6ae2b4b6b0a3930edb4461bc85a4f7f6bd3b4bea95fc8b876f81"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/1@b299eb9a8deadadfecfb66263e10c063e72ee7ff9c1d1148fe64dad84c39c6ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Electrocardiographic changes in hypokalemia include broad",
+      "sha256": "2f1fc2be3b137b264676cb9dbc9d1c019b316c60bef4c754f8427406721f7799"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/1@f8357a8381543f30166ca24c0bb40a88166d5a4807d3defda30d935010a044cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "The use of intravenous administration should",
+      "sha256": "2a92521116337a853f0361f8f581bbf32bdf48e1927aebe002137b99b13efcff"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/2@4037995d4c3e27b34876dc5c7879ca05ab530f7fdad6606a94075b2910e0f042": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium phosphate oral or IV may",
+      "sha256": "387012a09d624bf565bea48ceda3775b57f11b734cda0fb30c431fac4ac579b0"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/2@fd38aebf5813fec6b4d9c676837e8ca92933037fe68c13685962e5b4723aade5": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium phosphate oral or IV may",
+      "sha256": "387012a09d624bf565bea48ceda3775b57f11b734cda0fb30c431fac4ac579b0"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/3@cad05a59886b8d90ead4bde58444c9180a5b8db5954bacac9683739420bc0f15": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium bicarbonate or potassium citrate should",
+      "sha256": "abfec7bfcff716b251b9193959c92bac804b1e49e7d623e2f96d5b44c9b29f1d"
+    },
+    "question/mcq-002db3f771274eccf99093b0/option/3@ded0679f93781b08726eba0efb890b9778c8ffb523185a41a0e930c4de446e92": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "The use of intravenous administration should",
+      "sha256": "2a92521116337a853f0361f8f581bbf32bdf48e1927aebe002137b99b13efcff"
+    },
+    "question/mcq-002db3f771274eccf99093b0/trap@d7529980bccfa7a00e96172c5c08e3d593fec42192ab9e06b193422fe4f500ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium bicarbonate or potassium citrate should",
+      "sha256": "abfec7bfcff716b251b9193959c92bac804b1e49e7d623e2f96d5b44c9b29f1d"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/opening@4fb49976ad12498029bf8fb46a5052f011869a007d8560bc45c41e4b52ea1fc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "5-Oxoproline accumulation after acetaminophen should be",
+      "sha256": "68bc141f8fec282ff1402767a3800a611c3245bdbf3f769f4366d892da271df2"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/opening@5f9c969552948b4ef3451e34f1a9c5a03d1c93a895d9d4d60b1465fe9f36e15b": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "The first step in treatment is",
+      "sha256": "fbaf118e2a156dc5f2089af70521d6221f961959f189c1c38aea6c994a0cbbae"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/0@8e782b0f732cbcb6627bef1f74e3367df4a0a0ca6b77f7428707a721db123cfe": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Lactic Acidosis An increase in plasma",
+      "sha256": "6b1b671edc580127fc23f3e85399fd99a99bb288f4b44d476672824369a55926"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/0@a36d129f4cae6ca7d4525be40f018de6df3162322c5367e13f9cb3e42c86dff8": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "APPROACH TO THE PATIENT L-Lactic Acid",
+      "sha256": "3ac2f70e34288679ec397216df2a6ad4a590339b298be4591cf759245ba89ca0"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/1@323fcb7927fa6274a15c2f3e9a3d36678f5580d818a9eba40bc006f1603af35e": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Nevertheless the plasma glucose may be",
+      "sha256": "f8a0f5e91fd8eaf2f65d16a5589ce578cd4b13d7c21410dce9cbd8122c254bc2"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/1@c7fcc0e2c522826d633d7922f3ac5482d18d92f84b73e9544cd0fe7efec6764d": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Although the accumulation of ketoacids in",
+      "sha256": "f9320f48a0407460f324da54906987ab911869f811405f89c6394d8f3e4f937e"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/2@b78a452d4c47948174fb689d9e6b69a3cc4c52e768d9d1d562b328d947b0c965": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "5-Oxoproline accumulation after acetaminophen should be",
+      "sha256": "68bc141f8fec282ff1402767a3800a611c3245bdbf3f769f4366d892da271df2"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/2@e6f71da6b72cb0f0c168f0a1b899a9f2d5d96679ee9f10097c62db90961d02ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "PYROGLUTAMIC ACID Acetaminophen-induced high-AG metabolic acidosis",
+      "sha256": "3e642e2b048b6d28d5f2ca44dd558a31d40055ef26c4ff1f9e5a4e1399b13c83"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/3@8035f6a1d2ea90f823a52887893ecf4936919158deaa5922fc909b81fcebf9cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Methanol Intoxication Treatment of methanol",
+      "sha256": "0b0a1508ca1177d52413bbe7aa2fdc1e02c2dcbc55f66ab50a7b4fd4a810e89c"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/option/3@82c90674520ee006b6bc3ca74d7ff8628410906b9d49aac3368aadd97c6ced02": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "The combination of a high AG",
+      "sha256": "a440d5cfe4ccb522b57d6fa951ecea87dc432ae612a7a11c91928580d4c61b1d"
+    },
+    "question/mcq-122c5ba9ccf6ae17cba49024/trap@0f1d09d1dfa365f245ffe53b4faa1deb6a9ca8ae8f99424c019e4ce964d5eaaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Nevertheless the plasma glucose may be",
+      "sha256": "f8a0f5e91fd8eaf2f65d16a5589ce578cd4b13d7c21410dce9cbd8122c254bc2"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/opening@1f8cc35ca5f1d820b7f635058396c4106f35109c0ef1699a0fff4180db28232f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "intravascular volume depletion due to fluid",
+      "sha256": "5378ebccfd802b06a6177fb8ccaa07169674e2530170c6522efcb687e473bab5"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/opening@86dfa2102ae245c1c3f5546c94a329c87a4be6a564028bcd816b65a18002a60a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/0@26da38a5aeb60a13b95d2fb7887cf82d8a2774b371d27e99835e96831d8f10d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/0@d84de5abf0a3383dc5037e7048a0b8a634e1c391c47942d4e5333fac588e9bc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Previous blood urine and imaging test",
+      "sha256": "121c79c02d8c93f545fb9a044f4db3fa0779e7d539b56440d7460f02a059f988"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/1@12897554fa0816ec66cd5a2f48e06dab6d5233ecbd69925fb6ddaa891c077d7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/1@ceb8129d23be36b9412edfa4d4b0fb78fa89ae1eb1a43bc9620456fca1a53a95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "intravascular volume depletion due to fluid",
+      "sha256": "5378ebccfd802b06a6177fb8ccaa07169674e2530170c6522efcb687e473bab5"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/2@73faea132030b0514fdfc0c08b750fc53ccb59e88e625e9f5d2bab2106bc185b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/2@c07bac8ac595b7d0b514706e08a5c5fb669f6b487f4cf2515487760d8295b1e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/3@39ab7fcdbc40ef6fed51d15b278ab72f54d50cf924800795f5083c4cf8abe77d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "including after renal infarct and renal",
+      "sha256": "36170339a101c3b073984102d2bd624c672753dc9a1ce8faf061ead22da488eb"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/option/3@4253a7ec1a97369dfce8e4d0017f4beec8d21c747ce3a6d96dede3c4ba1e258e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "including after renal infarct and renal",
+      "sha256": "36170339a101c3b073984102d2bd624c672753dc9a1ce8faf061ead22da488eb"
+    },
+    "question/mcq-12e40830f2b4b0de3f8cb5cb/trap@2f7185b3953d7211ea57dcd8992f0f81e9abc29a6fcff8e878726defd901ad03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1278",
+      "firstSix": "If these tests are abnormal further",
+      "sha256": "6890d1c59f90c1b79f32c59fa76d1df248fd5a566d0256d67b62edf41ad5d191"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/opening@c69461b5a6bdeb1d887e5d17cc486430aebc9659b9be0260b1c8f7539a0d6f9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/0@05ca85f629676bd4e3e69580b2ad6809d7eed5744e00c0fb6b10a66a779c9db5": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/0@a34dbbcbef764805c52c0407c81ba0755810fcd22786cd016a8636c5cca5f276": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/1@1a6671e790d80fbc99d2d8846992e34c5527caf19e628c56eed6f19bcd310c25": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "Assum ing a normal value for",
+      "sha256": "0273cdbd1226d77deb2592db9d980357dd016d7dbd8160238f4bac357c2d85a6"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/1@c3674cec0cd8711476c5dcb17010fa55e3e1731676396b1d96b96f9b56f6d738": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/2@be8c361916863d591996c2ff0f84b3dd4e12a6d443411570cca62a34af59dde0": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/2@f3f0cc19caee673219a1f214466c9bd9aca210507d851f15307595b5c58de2d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/3@05b177327cf854328ffe91f225f354577813894be86091484ebf8474e5375f72": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/option/3@51761e65b7b5014e06d20d0b4da5f5487a1fde30fe8c3cb642fe6fa5c4f71902": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-331bffa9ae98d3b989a51881/trap@bae45e2471679d03be20964833e746b69e08f36874b0e80056936b9f0488f021": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/opening@7085567ee1642c5d4e2032b48e49cc6a518910a638ec53a6c8aee95099fbfca8": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conse quently patients with a non-AG",
+      "sha256": "0e0b570a5054eb86cde906dbf20e12dc5a103f3ae9711eae1cb6620570f75633"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/opening@7bf27123c5215c2bafc555790304ac9a4188b288e2ce7b5f36db932968acc775": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conversely nonmetabolizable anions that may accumulate",
+      "sha256": "05f7291fe11ad69f2c368ef58cdd66c1f6a90f2a8785bea84f1838fb78d0e6cb"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/0@06fc3254296943b536a23757be9423c138848fc2adf8dc9e5c28792f1b5ba064": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conse quently patients with a non-AG",
+      "sha256": "0e0b570a5054eb86cde906dbf20e12dc5a103f3ae9711eae1cb6620570f75633"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/0@75330012576dfec561335ec9fe2d247fa60b67c208cd74ecefafb52f0ddf53ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conse quently patients with a non-AG",
+      "sha256": "0e0b570a5054eb86cde906dbf20e12dc5a103f3ae9711eae1cb6620570f75633"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/1@761bdffbfcc5401f7bcf111b9f55b009ea5bc3f44da5d37137791f3680b7259a": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Bicarbonate therapy in diabetic ketoacidosis DKA",
+      "sha256": "1e020e8812831fe3594ea5c80295d9b8696e710df9089fafe504de151aab5b2f"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/1@f2a9900eddacaf26bdc21ee4b68af7ebce23623ef2cfa8e0de597fb34e5de00d": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conse quently patients with a non-AG",
+      "sha256": "0e0b570a5054eb86cde906dbf20e12dc5a103f3ae9711eae1cb6620570f75633"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/2@16ccea0f0f8a0b39f0efd51290adfa645d16c5b50317dcc0ca568836a1287eff": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "A reasonable initial goal in DKA",
+      "sha256": "65a9351e00ed6c0f3f9d4226a1208cfdabcf2bd783f2d94d032cc7e103b07dd0"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/2@8a5580c7fef99981177d7e61d444979716437afad6dc9d319797e148dc603471": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conse quently patients with a non-AG",
+      "sha256": "0e0b570a5054eb86cde906dbf20e12dc5a103f3ae9711eae1cb6620570f75633"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/3@9037887e56b695356fb31ea98556e2e6a7bf277c960a0178db8e77da8b132502": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Conversely nonmetabolizable anions that may accumulate",
+      "sha256": "05f7291fe11ad69f2c368ef58cdd66c1f6a90f2a8785bea84f1838fb78d0e6cb"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/option/3@d5871d1721210c51694d065202df38ac1f4aea2d39611bf4ea2609d7ef287562": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "The potential HCO can be estimated",
+      "sha256": "3bf92210deff56a6506aabf9876df66544765c779eadb2f8ea193215e7eb4b1d"
+    },
+    "question/mcq-3f44ec3fdf46b884c76d983d/trap@2b081d93c6b5bdc338d3ddeb3827bd2e82e904c73b4651702d9d6f9a112c9460": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Bicarbonate therapy in diabetic ketoacidosis DKA",
+      "sha256": "1e020e8812831fe3594ea5c80295d9b8696e710df9089fafe504de151aab5b2f"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/opening@2f1bf15e9cb011d766751bcefec1c6cf6fc3ab1a54d7397710accf41b5459480": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "In hypercalcemic disorders with normal parathyroid",
+      "sha256": "0c1b9803783384e663e45e3276ef8ad083435d2e0acd03d5b31a01aada772a0f"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/opening@bf23c288b4bbd08a2333082f1d1c9b2da86401e5ca0579aadf99e8ab6b1076b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "However if the PTH level is",
+      "sha256": "ab3f876d3235eba24de0fc377ab246a38c073a3f9065521f3671c812133c927f"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/0@95869b071b902ab77f192efa3c3bbd52555b31cacfe2612003fede7a17a5f722": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "Hypercalcemia associated with prolonged immobilization arises",
+      "sha256": "09d1557a9ddea2c8f1a1f084e1a30b85d5da6f52b38bc78b2cc31a703eb9bb97"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/0@ab195f74bcec8107207a96096c9830d1858ba3a78e03e88607452f385bdcb7b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "A suppressed PTH level in the",
+      "sha256": "ed3716902f46d308a61dec19555a9171c275b5961b0447d7f788b72e45d1e29a"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/1@4f0e3e27383878eb35ef1585634311119e5962d47aa7c2f0d9056bc84e174792": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "In this setting particularly with older",
+      "sha256": "eb03b4f792243e70173f528d2b99626b4a87d73e2b30686f13075d0520ee06a7"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/1@e29a265d774e8221c2c2b2701916271fc1a48f5690047d54f1158cc849ea4086": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Multiple myeloma must be evaluated in",
+      "sha256": "6e0e287371fec8c3f23985627871dc1ecd660b3075e8ddf3491aa36c98828c4a"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/2@165bef4cabb22aa4ab9a2eab29769584e8877a5a2a532440291017777b889b0a": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "However if the PTH level is",
+      "sha256": "ab3f876d3235eba24de0fc377ab246a38c073a3f9065521f3671c812133c927f"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/2@c94e762194a52f8cbe29e713cb9f05b7d529d44daa77314fc02d3f3b442662ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/3@e60a5bd1b062a87fdfba212ed9ba12db6ff651480215fa5d099eb46a9b3b9e71": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/option/3@e65451afada1c8aadac805a134aa75b06e04a74af0f8ec4ef0ad9733ac973ea2": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-42b79293b5c0bf07eda701da/trap@c55106f18c396ad61d93fc15081439fffd06d257ce385d892a9a9ff7d8be7204": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "In hypercalcemic disorders with normal parathyroid",
+      "sha256": "0c1b9803783384e663e45e3276ef8ad083435d2e0acd03d5b31a01aada772a0f"
+    },
+    "question/mcq-53df733bd869d412b8032548/opening@fce892618f5091aabfbd9f143ffe25dad51292fe548618325549f1b1237870c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/0@377b1fa03a17b1550deb92f7444d7c5d42df560eb4bad0ebdb7302786af8f405": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "However if the PTH level is",
+      "sha256": "ab3f876d3235eba24de0fc377ab246a38c073a3f9065521f3671c812133c927f"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/0@6b017ab00b167812a1cb9b0085bf3adcf7656ed5ffbdfbe982762a08d79d8f44": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/1@56c889260e3188c77ceeb5819002b60209d1e770c0d9c3a66d28b4cbbd1b1907": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Prolonged lithium therapy increases the CaSR",
+      "sha256": "0c820c14a0bc43102d0d5eac67afc9ab966bf6b1ca45f38058338b9faf18b9c0"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/1@ff64b976c614a84f5cbc94b8e105a63cc07cb2fb744895646874fe8791018e3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Prolonged lithium therapy increases the CaSR",
+      "sha256": "0c820c14a0bc43102d0d5eac67afc9ab966bf6b1ca45f38058338b9faf18b9c0"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/2@50976ed4108aa4d3fef1e71ecc958cb6f6e4eb4c089220baada537a3ecf876ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Chronic hypercalcemia many months to several",
+      "sha256": "8220e2c81dc96f7105a8c2bae49c602b7b641622f5730efa6f3d27d606838951"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/2@df5bad9a0f034f9147b33d07cd139195a69c62478e8403a6ead0a52cbb38e80a": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Most malignancy associated hypercalcemia presents with",
+      "sha256": "a67af2decfa4a73918bb685c82ddbca77348303d79ea0089db4d98b5eb806869"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/3@853008501e9098c59ad2c195497a937b790dac0d7e62c28c4b8ec6ac2b6e2e44": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "All FHH mutations impair extracellular calcium",
+      "sha256": "1071fa0f435ee8721d91f67bd64ed12a18e1b9a8fe6dfc77813f8020a5c8a96e"
+    },
+    "question/mcq-53df733bd869d412b8032548/option/3@dd4bd202d89973abea73107934593c7e149356a0fc85209cba80cba166129248": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Because individuals with FHH may also",
+      "sha256": "1ff256c7ed4198abc28e195e1544d741f0311c7760a3d9e0256054e5c1f83d2a"
+    },
+    "question/mcq-53df733bd869d412b8032548/trap@7a144697f5883378a9d13cbb4e0f0ca09a7146becf5dd681f6100aa0648781e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-62107d435d7c5b769628f009/opening@96ab7d17375a4ec69b298df604ae10ba83f39fab1ba7f9677d60fa98664f08b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-62107d435d7c5b769628f009/opening@bcf5a9eedb3fb5334a6ecb98c9760ef38f8edd402c1d19efeb24b08e1abb9894": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/0@4fe062d8fb64b25893f811e97188e046abe3930da0bb0f787f4fda9bbfcc4378": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "Therefore in a patient with a",
+      "sha256": "4e97bd045a41a2114c2ea305ba683fc4eb3690261b49abe2b1931239990d6366"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/1@053f1f2f03ce673dc22b5d51e96fc6c32b9029e5a72a3fa9f9ec1123003beb8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/1@cc0b4c3026329afa6df76ba36afbefcf30e25e73be278a024a266266734fc427": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/2@5d5d2b0e2147dea7da9203d7465384778ee2d3814cff4f6cea156799ad814abd": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/2@ef8054bd6224b966d6c49e4a3ff31155c51d9efa22fcecc25e80a04445f33541": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/3@098e88de9b1ab04f94745de46e7d994c140c0235a336dd96768fc7b4db08d9b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-62107d435d7c5b769628f009/option/3@25093738b1bf9e74c5a8edb876a0d7b127872a9811c6fce34a39cd1d8f204ec2": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-62107d435d7c5b769628f009/trap@b0f92fc36e7b3a9e976dd7b342581df0a9e585982c0694ddba053a3d312b5297": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-6535babe08fdbf997929afea/opening@7f0a1268a7a409cdbd84c1603c880677a07c71af7c36296f3e5d74db387b1917": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In particular bilateral ureteral obstruction without",
+      "sha256": "5f9ab1715248ac370cf9f22f1fab9204be56c7bab6592de722171e34d6116223"
+    },
+    "question/mcq-6535babe08fdbf997929afea/opening@8c2cbaa53f112ef0102fc4087be64f3a59aa1af9d1ddcdfb1941cbc2651251ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In particular bilateral ureteral obstruction without",
+      "sha256": "5f9ab1715248ac370cf9f22f1fab9204be56c7bab6592de722171e34d6116223"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/0@3adea6d37187e6929b55a85bf77a59052abddb1b28980ce4e2248c1d99e8aef2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Postrenal etiologies for AKI include bladder",
+      "sha256": "fb03e15ee9e92b2924341404f0faf5092fa4fb7418adb970eb01fd17713877c7"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/0@db8080acf250438e5508ff887b5d4fd083f48800cf307b89afb70c77a9ac1e6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Postrenal etiologies for AKI include bladder",
+      "sha256": "fb03e15ee9e92b2924341404f0faf5092fa4fb7418adb970eb01fd17713877c7"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/1@5904ab755abb0a5d71c157297be7ca9ce982249cff33e6598b9a57b689ce06ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In older adults benign prostate hypertrophy",
+      "sha256": "02d605767feccefe8f7e5c07d3f66824ce4a7d58dab64d6305c2da5ef7e12175"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/1@7732b3a54cf6f0dfd31532f3e4a0379790876c8f48d32456c79969ab898a9a8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In particular bilateral ureteral obstruction without",
+      "sha256": "5f9ab1715248ac370cf9f22f1fab9204be56c7bab6592de722171e34d6116223"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/2@4b435ae3e3ee3717d4496292b450eefb79925f8156933672faaacf068f6f51f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/2@acb5beacc9beafd92a2c24f17b473ac5e49a628cc5d203186745366346ea8105": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/3@991298c9b3c102522aea34911306a1d2e165928697024fe5c7695fc4bf5cf0b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Postrenal etiologies for AKI include bladder",
+      "sha256": "fb03e15ee9e92b2924341404f0faf5092fa4fb7418adb970eb01fd17713877c7"
+    },
+    "question/mcq-6535babe08fdbf997929afea/option/3@c77b3a3763be70583bef2a5aa06b6abb30c21834b4bb64ec4deb13b28232c2cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Postrenal etiologies for AKI include bladder",
+      "sha256": "fb03e15ee9e92b2924341404f0faf5092fa4fb7418adb970eb01fd17713877c7"
+    },
+    "question/mcq-6535babe08fdbf997929afea/trap@491afe5d9780f355d61d89df1309af6b24f70f678a4ed0bd8e13860797148448": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In older adults benign prostate hypertrophy",
+      "sha256": "02d605767feccefe8f7e5c07d3f66824ce4a7d58dab64d6305c2da5ef7e12175"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/opening@7c2c9850ec89b65476ffadf49e203d3c97a64f1d2c81af77f3e337caf8daf8fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/opening@b9b1437817cb27c3dfaebeb16b15d2550f64fa8670ddadae0a7649c1ebccb376": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Initial screening to differenti ate the",
+      "sha256": "76f3e2d271941602ab8c9fd761eab480ff746e70d2ad56671e19302a5bf1622a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/0@0b6d4f18ef860ad346913676ce23f2fa7b5531ea8da4311a149bf6edfe023410": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Initial screening to differenti ate the",
+      "sha256": "76f3e2d271941602ab8c9fd761eab480ff746e70d2ad56671e19302a5bf1622a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/0@808a29a4f8b32eb49602ba6b40b1c28cddb2ab4b43cbb2b73ec710405bf7dd14": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "TABLE 58-4 Causes of High-Anion Gap",
+      "sha256": "6260fbd46c089ac1d87b9b7df904823d8c95401164fe78908d5aed97e6fb77ed"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/1@a45b4fd0739819c5a7b5016da0b10c65ad3abd2ea73ad5c3cd2672cc6a2df1fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Initial screening to differenti ate the",
+      "sha256": "76f3e2d271941602ab8c9fd761eab480ff746e70d2ad56671e19302a5bf1622a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/1@aa576b79aeec6f004e0798dd34fd93f92265e83a383f427cba88f74e93f6f9af": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "For example applying this equation a",
+      "sha256": "2cf9df78c63526aff87fc67b3efebfccd29d424eea7d1b7578df62ebd0860346"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/2@ea9bbc54ad0b482fbc0513ccbcd7b008adbf5382500ad84ced1663cf26f6421b": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "If a patient with diabetic ketoacidosis",
+      "sha256": "d3bb3d4c031a97f921abf7e2da8df6586c9781a5de3ff7e4914b858601a48e3a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/2@ed2c90b7dd62b06425a6cdbf783fad6dcc2f447b925c516120959aef2d9b10ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Initial screening to differenti ate the",
+      "sha256": "76f3e2d271941602ab8c9fd761eab480ff746e70d2ad56671e19302a5bf1622a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/3@6da306285c926cc68b7e390ce9b349dfc8556f0852dc99350457e590245a5e07": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "Initial screening to differenti ate the",
+      "sha256": "76f3e2d271941602ab8c9fd761eab480ff746e70d2ad56671e19302a5bf1622a"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/option/3@9d9846219ba5bf0ff59a689f634f43f893264dbb80a3f39b9e5515cbf64e9ef7": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "p-Lactic acid acidosis which may be",
+      "sha256": "56a427db365cf83456b063bc199ecef09a9267ee15c8411ba8f62d8777cd2196"
+    },
+    "question/mcq-78eac84a799eb9e692d0850c/trap@0bfa27060edb9a6da1fe07425eb301851c40768335b1fa42719e40f13de9ce0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/opening@8f9fdfc5007acdc4a8e33e683ad4cf526a21a2ab02a5ccbd1240308af5503efe": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The measured osmolality should also be",
+      "sha256": "eedeac5d860b29210593956c851857efa56d35cd996fc4aa7038f54494893632"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/opening@cff1b9af06f6e67c0b474bd3fb32d77edd9f7dd1343599a782984e12ff5ceb8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "However there can be substantial overlap",
+      "sha256": "f406c5604f6fb22c0be212d42e982800541985e11cab7c576e2e9f7be0944bca"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/0@4bbd56d18a8db01893f7311b4e7376d7c6d8a8a79de8c04319ed4f04d9bc64c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "However there can be substantial overlap",
+      "sha256": "f406c5604f6fb22c0be212d42e982800541985e11cab7c576e2e9f7be0944bca"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/0@9c50952b7834f3271ac964863a99af4af002a082bbf1f79a543903aaf42ab378": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "However there can be substantial overlap",
+      "sha256": "f406c5604f6fb22c0be212d42e982800541985e11cab7c576e2e9f7be0944bca"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/1@08dbbb1fde3163b43c1ec62ab83d6096776d9f54d6c277c8835e4c4d79ae13f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Patients in whom therapy with fluid",
+      "sha256": "af0281621aa9794c684647a238ea382be2a37fbe926c044a7b71c2345e7a62e4"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/1@76358a12fada24b59e056b4cf95d6be7a50a2e683126bf1b9096abf55b429de8": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "If avail able palatable preparations of",
+      "sha256": "2539af3af2a49bce70b99f25f1b277ee6e8f41dcf6fc907f0536c5994b3a55f8"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/2@490b54cf86ac661f2fb3ac69be448e667f1988458e66f33f3ba8efc2c1578788": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Measurement of serum uric acid should",
+      "sha256": "7942e075217810eb285a29b59e0ba02e14ad07235a1487ca5a7d2efd8fb37a12"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/2@7abfdd894bdfc44ac4e0ec2e6ad1f31845d3a75571fa08ed62ea4c97e8e388ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Measurement of serum uric acid should",
+      "sha256": "7942e075217810eb285a29b59e0ba02e14ad07235a1487ca5a7d2efd8fb37a12"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/3@a9c4414ad38ccd0a57ff93ecfc24cc472ef550e1fade13c420533d2148dff121": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/option/3@df58cba9194fdc6d0dd037956e30a60e0a53d61e525aa869ee5f2a04994f7200": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "question/mcq-83f8ed6c337da346f3774869/trap@2bc4a784d6558574cf5ca6d57aa03042ce4ec3819543cd0d6043b7c376fe7051": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Approximately 10 of patients treated with",
+      "sha256": "1cffb088ec39e950c4a471ba558ef4e00b40979f0da4fddc5db636abf975dc2e"
+    },
+    "question/mcq-b094fad9329bb2361d677650/opening@46f8358f2052802ce9591a3114369de9b30bedbef5d968b9a457c28c12fece4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "E METABOLIC ALKALOSIS ASSOCIATED WITH ECFV",
+      "sha256": "c8e12fec6ef8dc41aeca21fc188d381690cec36c32b31e0b0adc8c494c697eb7"
+    },
+    "question/mcq-b094fad9329bb2361d677650/opening@85174833147c4db432ea453dd1ad61f48a23a696c639a4ebb7e48a92644562e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "For example the presence of chronic",
+      "sha256": "9f6dfcfa047f9ea7d40a27f035dab21da4af07ae87c28c4ee205222cb5127630"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/0@17cdeeab6e3703d23372757b8683d6587aad3737b525b198b7359c468bd3ba84": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Mineralocorti coid excess increases net acid",
+      "sha256": "e3c0c7100e50ad09430ef83a9e7393a0c3ec80a6cbd37149772a2520bc32326b"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/1@4b2bab61c560dd939c194752bc3cb57063a3e452bd8dbe90af640e5f43e26407": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Low plasma renin activity and values",
+      "sha256": "373ff7fed7dd9aec87931f804ad39ff227c2775a0da9f184670662f2e1065490"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/1@b8ca8f1a52c68b76396a2a83d8e751ca56b46c66d9a00133360f2d9a4159345c": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Low plasma renin activity and values",
+      "sha256": "373ff7fed7dd9aec87931f804ad39ff227c2775a0da9f184670662f2e1065490"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/2@2503c5aa0f6a1902ed3e2153f91ad8efe28a6462b1f1c42b3ae65527f3febdf6": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Cushing's syndrome or disease 4",
+      "sha256": "2ec27c02bc68d2950126083208e703113ac876d0d968b4f7e9614fa9cfa6005b"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/2@5c27c816cb3c475c39ef329232a9ef4c2b73782f30426affb6b9b76244003d77": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Low plasma renin activity and values",
+      "sha256": "373ff7fed7dd9aec87931f804ad39ff227c2775a0da9f184670662f2e1065490"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/3@f18b7f1bb0720cd20edba61eec0cae8cf883a89e74cb8c8ee41b633a629baf6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Licorice b",
+      "sha256": "ce95aca666e5bd001dfe3ca5feac5754f102498da267c8b0cb1f862c3280a564"
+    },
+    "question/mcq-b094fad9329bb2361d677650/option/3@f7e3e4d3b180a9e64790c522045adf903f262fda45ace344556dfab03a62d6cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Licorice b",
+      "sha256": "ce95aca666e5bd001dfe3ca5feac5754f102498da267c8b0cb1f862c3280a564"
+    },
+    "question/mcq-b094fad9329bb2361d677650/trap@f2f6a1a779d589a1a099da44ba9e292d738539d086ccd17dce0e6af4d4019c42": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Low plasma renin activity and values",
+      "sha256": "373ff7fed7dd9aec87931f804ad39ff227c2775a0da9f184670662f2e1065490"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/opening@779ae29384b6e32b69411eea6adc68da6f9640fa566e6689dadefd7ac9301dc7": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "In cases of high-AG metabolic acidosis",
+      "sha256": "d4689fa64f1e0fa811521f5e6c0d2a9412070aa84515939ae77fadadf8a48264"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/opening@92ade61cdeb38c23fc7be1b6e7fd5d33989e6eebc66ba724ac5997ff1420dfcf": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "In cases of high-AG metabolic acidosis",
+      "sha256": "d4689fa64f1e0fa811521f5e6c0d2a9412070aa84515939ae77fadadf8a48264"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/0@e56336e930ae009f72520493f84cb886f29b4fbec5f3cb3035ec9dbd403c61d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 369",
+      "firstSix": "In cases of high-AG metabolic acidosis",
+      "sha256": "d4689fa64f1e0fa811521f5e6c0d2a9412070aa84515939ae77fadadf8a48264"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/1@1263890f1d12e194c394958acf18228925f136b0e064a89aa23b6ef932164683": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "For example applying this equation a",
+      "sha256": "2cf9df78c63526aff87fc67b3efebfccd29d424eea7d1b7578df62ebd0860346"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/1@8c86228c9657df9bf306dbcbbec887a7ae7e70de0195a7a2f7c53ac7d7528817": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "Therefore if values for Paco were",
+      "sha256": "e6cb0ce0beff9f9b5db77424b7075c19592c71dc53da7183d451be57967f8f4d"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/2@cba3c0077fe3a68069a6334b934d94fa0827c49fef56a135b8b8351c9c6f5fd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "Assum ing a normal value for",
+      "sha256": "0273cdbd1226d77deb2592db9d980357dd016d7dbd8160238f4bac357c2d85a6"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/2@f4b476070d2daea876c1adcd0fa9d988648a5e4b659db3b080542fd2231ec775": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "For example patients with metabolic acidosis",
+      "sha256": "67ba0fd57c2109788082d631b02a848c08d8b2dacc1cd0d638c0bff9d4ec081e"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/3@78940506c6559f5b2f35d017f532af7ec12acf3ca853a92bded868d1dea4b8a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "7.4 7.5 28 mmHg values that",
+      "sha256": "186794ba680abf2a9e447034d6e6f1246f929be652716559cafb8ff0e2d8d21d"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/option/3@9d72ce75d10597f3ef89492d0cb14f6c0ab6b8129613d0b7a8bb54e137a20feb": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "For example applying this equation a",
+      "sha256": "2cf9df78c63526aff87fc67b3efebfccd29d424eea7d1b7578df62ebd0860346"
+    },
+    "question/mcq-b9cc15601fdf9af591edb682/trap@f4fa0f97276385ef7f54bba5ef3e2e356660835df4475a174d987b8e926e3809": {
+      "source": "Harrison 22e",
+      "locator": "p. 366",
+      "firstSix": "The metabolic and respiratory components that",
+      "sha256": "c99ec33a8bfdb07f3c9d6ace3cbaaadc0549c4624d1c574f1a33dbc7a00259d8"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/opening@6f06ac0ea25f52347eadbe1417bdbddf4ae604e2e58a90c9d81ed3f5e83772bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Of note cinacalcet is also used",
+      "sha256": "6b593844fcb2e45a57fb1132a13725d2289c8d2723aea5afc38a67860d6cd658"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/0@336852c09fedc8da4899bb1d04d13d675adb58ba7a9f25397bf788ea66a14c6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "In hypercalcemia caused by granulomatous disorders",
+      "sha256": "5fc493ad3430bded1ae14fc7069ab0e5517b657214e77ec852ba79766de381d7"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/0@a1574447b854435d48aeaccb9ecca198e45d540533c8a0e30392cf74431969e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "In patients with vitamin D or",
+      "sha256": "32d34a3799b1bca5fb2003ea929c5bd6c2c1f68cac60a792cdf80795e5c0f92e"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/1@9840393b1dce3265d42c6547fe3bda3db812616098905f46ee5a6dd14482a326": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Following intravenous hydration which helps to",
+      "sha256": "66ef8ca294d1e6f96e72fba101bb7cd0079cf980b45bd935b0ac4be00293c36b"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/1@d84c88cf88f776c7ce4115903ec2cff125ba95c0cb77b227ce226db4ec1048b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Following intravenous hydration which helps to",
+      "sha256": "66ef8ca294d1e6f96e72fba101bb7cd0079cf980b45bd935b0ac4be00293c36b"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/2@23a133f7a927fd257884ce4bd3f063594ae453bc6469d9af5e2cca28be93f120": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Of note cinacalcet is also used",
+      "sha256": "6b593844fcb2e45a57fb1132a13725d2289c8d2723aea5afc38a67860d6cd658"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/2@940c9a946401fd8fd2d07852956116928d66e582a3541610de61baefd45ce9f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Of note cinacalcet is also used",
+      "sha256": "6b593844fcb2e45a57fb1132a13725d2289c8d2723aea5afc38a67860d6cd658"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/3@715814465596e31d0d3618f0fb4c77a17ff4ef4bdd4c92e60dccf4975b287c78": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "However if the PTH level is",
+      "sha256": "ab3f876d3235eba24de0fc377ab246a38c073a3f9065521f3671c812133c927f"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/option/3@9b6966577f7214be16031393b8bc9c53ad103a547fac354f0e0da779ae04921b": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Of note cinacalcet is also used",
+      "sha256": "6b593844fcb2e45a57fb1132a13725d2289c8d2723aea5afc38a67860d6cd658"
+    },
+    "question/mcq-c31de73aa5dd57728500e07b/trap@32c8b31f91442c4ae0c1d229cecabec0872245fb8e61f1ddd5a4853449f977f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Of note cinacalcet is also used",
+      "sha256": "6b593844fcb2e45a57fb1132a13725d2289c8d2723aea5afc38a67860d6cd658"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/opening@793a6a0e6b7f17fbb520ba753d8b2fc1ff37268d741c29caf048894095fee6d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/0@97f3c58150408b137d254597c67a34f9b8518221fd4616e3ef0e7892d5744047": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Hypovolemic hyponatre mia will respond to",
+      "sha256": "a41e174980d419a20ab616ca5e19378f13c760ead1fbf77df646c73e1d71b98d"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/0@beb3882c8fa6f7dbf221efaba68c046687b69f06c2a31770dec4f2cc12c07ee9": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Hypovolemic hyponatre mia will respond to",
+      "sha256": "a41e174980d419a20ab616ca5e19378f13c760ead1fbf77df646c73e1d71b98d"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/1@41e128a3e6e373e94f22a05fa5929c2d731d4d06a24c2b21f6f7ccae5f153a51": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Third the response to interventions such",
+      "sha256": "57ebc66aee33e7960ca6f047b0f1608a406eb051b82c72ad78a630254ca188d7"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/1@6d76c42cd9220f13e65b1bd62a8dc42c946db1e3112d570d6038d3e8f1285e71": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/2@abbf6938f28ba86a32e1d3086801e799a05922a9289edf5b79e15564c0101ea5": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In the event that the plasma",
+      "sha256": "44504b5f31d1b7635f7c2a5a3e44de0e2caa0df27debf6e59ae31480a0c22370"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/2@fd5a4dcbecbbbaade86b390d40c644c0e2f8b6cc9bc7ba29da186e68b95b6ebd": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In the event that the plasma",
+      "sha256": "44504b5f31d1b7635f7c2a5a3e44de0e2caa0df27debf6e59ae31480a0c22370"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/3@5988958494489c053ab514506babeff5bdbf2a0e941f5872b30fe722f866046f": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/option/3@71804a01a09694393a0a370c228afc098d03fa9201119271fdc6a7938345a869": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "question/mcq-d6573390eb64de3fa72ff647/trap@776e5643f7a9b6efc129c10d90233dc0fa3fe140ad638ca40f6abb7663558a5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Hypovolemic hyponatre mia will respond to",
+      "sha256": "a41e174980d419a20ab616ca5e19378f13c760ead1fbf77df646c73e1d71b98d"
+    },
+    "question/mcq-d909a59f200764b69944d952/opening@0ec2906f6dc41e122eb959ffe334ca31b2f5eaec69d58f308a05c7f938dbe3bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "H loss by the stomach or",
+      "sha256": "6548318089a7f57b59c8763bcc3d2f41de69afff15db985911fcea9c5d741f1e"
+    },
+    "question/mcq-d909a59f200764b69944d952/opening@bcbfc8dcc23adda292e8451b7f6cf6faf94bf7622575ecb802057be691944bc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Thus vomiting or nasogastric suction is",
+      "sha256": "30724c590e7572c4282ab8d4b9d4c0120a54b1fced096bce6985a6e6205139b4"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/0@1314dfa58b8ba2277b66e51e358e66cae18b492880a60b2a0dd5359efddfdcae": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "If associ ated conditions such as",
+      "sha256": "78eaa73f8531ccd2f4a4fcfe502ac0b3f15208e351bf11a88955ce1d0da5f2f0"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/0@57877dbacbb1fd4922718357047e925dd54eac53b22cef0406e84f6b3426c230": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "Close monitoring is required since acetazolamide",
+      "sha256": "6a7dc0e579233e7dc13b65b25527c16111d0479b02169d75702f6d81e70d8f05"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/1@82c4d2eab53ace15d3c4d6bb853f3d004b5c64c1c14b9b0ddea23c8a2eecb5df": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "Isotonic saline is recommended to reverse",
+      "sha256": "b9d79491278f5cb758647be67029c82e42b3736e2786e8ddbc89199fe2c0558d"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/1@b321cf72594ad2b1a840f9cef926f97ee76a6d0cd20c1dd6f21cbcb87951754c": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "Isotonic saline is recommended to reverse",
+      "sha256": "b9d79491278f5cb758647be67029c82e42b3736e2786e8ddbc89199fe2c0558d"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/2@84ad67f5c0efbede18a3356c90baa02f8ba3a98234c2dbe1489b9f768d6e9a2f": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "K deficits should always be repaired",
+      "sha256": "f2a111d6c30aa14103fb7711af35a26efe72f92e3c1fc59af18a1cd9e03ca6dd"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/2@de10d7c35c81e9ac7700e53c72badf2a68ec4494cb4223b151f704275c542572": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "The second aspect of treatment is",
+      "sha256": "2410a7134cb9abe7393115ba4e2ec37a5898950e8d38bcb0add88543ddb45c13"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/3@274ca72d08bfb7d8ffd92bc6703fad35a29f9bd5f9c22c2ddb4418e04b211ae0": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "TREATMENT Metabolic Alkalosis The first goal",
+      "sha256": "324d57be17ca5b354f4d26093f9cc822996db7bedf342a20a7a3901e2a2856c5"
+    },
+    "question/mcq-d909a59f200764b69944d952/option/3@c12c5ce68b1674b82617ec885f56fe966bd4e18102d95ff19952b30ee8f83244": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "E METABOLIC ALKALOSIS ASSOCIATED WITH ECFV",
+      "sha256": "9fcf40178295af0184e3e559faad6f7ed81efa23067108cc521d6666ee1d69d4"
+    },
+    "question/mcq-d909a59f200764b69944d952/trap@d1ad8db813312cd0160eff862688f893bbbf9ba9eff5aa4498077c0e5121ddac": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "TREATMENT Metabolic Alkalosis The first goal",
+      "sha256": "324d57be17ca5b354f4d26093f9cc822996db7bedf342a20a7a3901e2a2856c5"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/opening@d05b7b367fd911cc275087540ee305a80ff38f86b50e9c1c6270d7b0d1d4b8f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine is alkaline with",
+      "sha256": "6fc43801842cadf8eb20118d0fdda6177c2098069c00412bffad2329b05f329f"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/0@2b8400df1d2a403565e7dedf219531d9ae8150592ad1be1f4774093308033ac2": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Measurement of urine elec trolytes especially",
+      "sha256": "bcab4618294f830b30ae73e48923fae1d00b3c56aee0c17f4406b331f3931d1b"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/0@b5bf4ff3f236dfd555ca4f799fc4409aa73997f9ab018281b02aa4597eb5496d": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine sodium potassium and",
+      "sha256": "3b72f68aab58671c4bec108320a2a1de07261a3c5d8dd4ab5b9d8ef173a44288"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/1@5fcc21e10741c08c5692c738e9978150c76b92c80b648b0805ea85176bae52b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "The kidneys will retain rather than",
+      "sha256": "94a5eb417401a8b3ebdd8fb9d43101e8b18bb8989f414b38909405ed31c22def"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/1@7ca9a14aaab8217dcbadc8ba190d6010995c380b9bfe9bc6dd01cfbfb6fc5c32": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Low plasma renin activity and values",
+      "sha256": "373ff7fed7dd9aec87931f804ad39ff227c2775a0da9f184670662f2e1065490"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/2@94a571df75e8f4f151f336775d6c678a38735ab255135ac157b3a219deac7f51": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine is alkaline with",
+      "sha256": "6fc43801842cadf8eb20118d0fdda6177c2098069c00412bffad2329b05f329f"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/2@9b97e67f877b228cfbd9bf6e3b20ba31d78f88069365eb2d28f0346061eba575": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "When vomiting ceases the persistence of",
+      "sha256": "ed41ace778bb0f4f25305daa462d6255ca2ea4bb3ece68cb2c81c938ca879570"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/3@1b0533476646ec7ebee34db63b5788a733bd6444f9c9dd4acad59ae86f88613f": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine sodium potassium and",
+      "sha256": "3b72f68aab58671c4bec108320a2a1de07261a3c5d8dd4ab5b9d8ef173a44288"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/option/3@850eeb51e0b662912ce3e5b045e192fbf6badf6ee393566b73bf387f360af670": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine sodium potassium and",
+      "sha256": "3b72f68aab58671c4bec108320a2a1de07261a3c5d8dd4ab5b9d8ef173a44288"
+    },
+    "question/mcq-ddf38690a7887752642bf41d/trap@592e95de144bf4fd3cd91096fb10ac7f69a9422b66519719c212569bc2b9acf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine sodium potassium and",
+      "sha256": "3b72f68aab58671c4bec108320a2a1de07261a3c5d8dd4ab5b9d8ef173a44288"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/opening@a200126824e246a76a8348b5217ed1253636fb83c1737e44757989bb862ecd8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In contrast individuals who are already",
+      "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/opening@ff0c20c6c6b37d1965624f531bb923529a1f9f5ec08544afe4376fd0d8c624e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In contrast individuals who are already",
+      "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/0@5d762661578a4a71b7d15b1dfcbe94df9256d8ec104d6cb1d182fd0b4e2c957f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Severe symptomatic hyponatremia is a medical",
+      "sha256": "5e1e80186a268f4cafbb7cf65f3f8e323feb27065e4444564eebdfa748233d4a"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/0@eca6e25d57867fad64ed9388d9f12689f22c7a7520187ed5362bba261e4a89e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Severe symptomatic hyponatremia is a medical",
+      "sha256": "5e1e80186a268f4cafbb7cf65f3f8e323feb27065e4444564eebdfa748233d4a"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/1@115e8ec0ca8d8564c54f2b06e5e11895dda2199ada6315a6ddc89d4a70663fa3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Renal Diluting Capacity Ability of the",
+      "sha256": "f5b61d4be9144407ee080d229a3d563b982e076e135a6c259d8e6ad7e015135c"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/1@dd1bc058911b5a90038407e7d42c67d049d0cfbd73ee19a2626c93cad042e8dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "In all circumstances frequent monitoring of",
+      "sha256": "fe3714856e2a567b65320c1942ac249ea2e669c3cdb1523f23abf45944639c4c"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/2@83f2e6a4bcbbf5bccf1a5c45a517abaf9b29e06ec5828417b04a68c279647636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Most instances of hyponatremia are mild",
+      "sha256": "c92019efbaf0888e1370284ca3a71e956c292b99ca37479a1ea139c86cb2dac6"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/2@956fd93adea6be33f17d1695253ddba6e3e559392630f6916aa0ff3b97ff46a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Most instances of hyponatremia are mild",
+      "sha256": "c92019efbaf0888e1370284ca3a71e956c292b99ca37479a1ea139c86cb2dac6"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/3@a48450287a76743da767c4ee44dd59cdf0eaba446a02a50990a7657b182fc88b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The vast majority of cases of",
+      "sha256": "e67839cfe2ca67b30f4d7b8f973800240bddd3e016ddd3c249a93184cbc59554"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/option/3@c6f4084fd7c4e4770a93eb54798af7a2756b432daddf07e554bb0ac8e65214a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The vast majority of cases of",
+      "sha256": "e67839cfe2ca67b30f4d7b8f973800240bddd3e016ddd3c249a93184cbc59554"
+    },
+    "question/mcq-e982aae3a776fad3ed18f5f0/trap@fcf50daf14d86f56df858f383ef9846d8e7b15d3743fb8bd0634ec1abd0d2269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Ability to excrete excess water by",
+      "sha256": "52e38269fa9fac2321e2f600a26c3ab7fea7e3094b19da07b083f28b61aac286"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/opening@530e96aabfd92a24bddb985f9635233b9276d9d6dc91ae782857afece0654586": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "More commonly impaired PTH secretion may",
+      "sha256": "d9203c8e0cdd123c1d1f55613ca545c674421df848752809d3060aa4e59ac280"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/opening@96d9b1c0decbf7f4e0e1385fa4a70b618f15c0b452a520a6c292242ece3f8e30": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "A suppressed or inappropriately low PTH",
+      "sha256": "a12a59fa9541eddce889e49f989de386ecde21f9e00e0409a1bc6f09f051ec5c"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/0@238ef0cfd8f21f5e3a9673a7e2bcfe84ff5729a79be90f53c3c7eb1aabb7d84b": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "More commonly impaired PTH secretion may",
+      "sha256": "d9203c8e0cdd123c1d1f55613ca545c674421df848752809d3060aa4e59ac280"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/0@26f43c0e969adfb2235267bceb99f1331f1a0aa91c81da485b571659960fbe91": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Hypomagnesemia with hypocalcemia can arise from",
+      "sha256": "8071b6abe414c589da7a09b03cc71c6efbc7a998aea3fbb07e8c9b78c901fd0b"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/1@4d1bd08d2dc0a7b4f9aaeae254a7ecf7b526b8afcb0f13dcfdc6482f326edd67": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "More commonly impaired PTH secretion may",
+      "sha256": "d9203c8e0cdd123c1d1f55613ca545c674421df848752809d3060aa4e59ac280"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/1@cd5aee76050ac5ba17d6c11ef41fe6f47142344d8b38f0f25a17c3ab0980ab67": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Hypoparathyroidism may be associated with infiltrative",
+      "sha256": "f5bdcb05f0e739d0f2547689cf2121c23bf71e2a0575f60885255bce08b3cdfc"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/2@aa87eac5c933c9924047dc9307823927fb3a5b1c2cffd2b5909cb6823ecd64dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "By contrast an elevated PTH level",
+      "sha256": "1053aa0e2d0f4637bdd73df79a8d071f9f0ce4fd7bc9b0905bd73aeb5cd2463c"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/2@cd2295e62fb888401df407e74c94def11cfd9c5003aa381f9512b37e9f7c1bf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Aminobisphosphonates are potent inhibi tors of",
+      "sha256": "70595cc8770790dd32fc14b7ef9af5ec42b943249163535b6f29c053022e248d"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/3@5118926a1217c9b3334502a8175f1164e3669b5232a43726a585cdb61d58c18f": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "In adults hypoparathyroidism most commonly results",
+      "sha256": "24d48b0753804b13e1edcba8dcbf0b2511b86540cc77196d060a200f8d2247c2"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/option/3@9775ce00ecc967abb689329f690a29664d31064b99f1d69ab871319af4d889e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "In adults hypoparathyroidism most commonly results",
+      "sha256": "24d48b0753804b13e1edcba8dcbf0b2511b86540cc77196d060a200f8d2247c2"
+    },
+    "question/mcq-e99e0c9a8aa4b337a30d4d6c/trap@dcd8819d91e75463f6787f0c811d56e9f54a741ad18d72cfddc79faf9d3e5b7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "More commonly impaired PTH secretion may",
+      "sha256": "d9203c8e0cdd123c1d1f55613ca545c674421df848752809d3060aa4e59ac280"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/opening@812392593272624c0f78a8cb5f6460f0229cf2f20c69aa6c80311981ecd769fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/opening@9be1f5aebcca7a1087f2fdd3ecb62d295ac0828f043916259d8c398eb3f55630": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/0@0a43fd38a94aa0459ec59597a308d4c034d2a45a4e2f9df9eb752a41a1420207": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/0@382f5364d0929045b67d72c96dafebd500077e90fbf92e3527d7ce9cc4106858": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Zoledronic acid 4 mg intravenously over",
+      "sha256": "881cc2d2381bbc6538c64dd16b7e845b8241b34fd7271109e15bc67a6430b8e6"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/1@532c6985a51ef8ee5a4461979a248bfde5d18585423d7e4ab6b0f3e2b7f396ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "In patients with vitamin D or",
+      "sha256": "32d34a3799b1bca5fb2003ea929c5bd6c2c1f68cac60a792cdf80795e5c0f92e"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/1@cff524383bb35d813bfcd730469d2602296e710ce7987558438d87f8fe94f7ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "Many solid tumors produce PTH-related pep",
+      "sha256": "edeb0281bfab1785f1e6d3c3d0dc087c857d85bd275e997c4e3c42cc97e6e638"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/2@064928cc01670440aa612d30fc3fc00795c00322090447234b7a8fe33e9a5111": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/2@12581ba5c188adc46876a694fec60c9b02271e2b811d153cbbd4896a378bc50e": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/3@451111d29b149400922dd8f77fef75c4e6946a2e100dddaf7818b7017cedb931": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "A suppressed PTH level in the",
+      "sha256": "ed3716902f46d308a61dec19555a9171c275b5961b0447d7f788b72e45d1e29a"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/option/3@a5f34f5afd5dde8a9b387a5ec1d98fe9e4c2ab0853acc3fbe6ab2ced9b60702e": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "When diagnosed parathyroid carcinoma a rare",
+      "sha256": "15980a3e88016e6d318d7bb11d511a93e2e858ecac05a0e28792c716e0e0bbda"
+    },
+    "question/mcq-ec5b6af393f9d441cebb2332/trap@42a15c57f63477c617c2ecb1803346b5312f8e7851aa76a5ad31441aa3183573": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "6baba48ff89df4293e6bbcaca8f8e1c3080af5682822e6c6ddf47ae324f7c407"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/opening@5c46d93fa43e8b0efbaa6b3b80f033e72da2c664b87e51dccbc8747012e75008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/opening@78614be86f7d2b25541e8502fb171d867eb21a9428108b77bcf3f6499d106fea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/0@34a1000aedaab934e0b291a7d2ad6a70d9de319c089c96711995442fa32beb71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/0@7459c9240c06be03b48e02877236a769484240346feeb4447dc8a0d3beef4db9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Secondary hyperparathyroidism occurs in 40 and",
+      "sha256": "58e1b1d9fe436dc4d9153b1cd82049e9bbcbad89e24f2134dec1a11549086c52"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/1@1a3513a6508f885405dc4615564cf3620c98169f4262b234822e54e9cf2fd28d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/1@86c35150133ff0544e18da7b70fcc585dee7051cf0946ccf3a0436a704a0caa7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/2@2b59c82e642b9c49f58403a85283377fa15a6d69d56eeb9657a2007a5aeaf43e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/2@6be9dd607d21705b7e97fae1af4c50b483a3f13b1c815397540bdbc6ca48a9a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/3@943e72d3e7870f59c06b5363e73a0763fd6fa2bf710e9f2ec8f8a06249417af3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/option/3@9748ff78bf235b4aa4efab11bc573c00add1d32efbe79194f0e3a8ee14b1fb6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c"
+    },
+    "question/mcq-f3480f13efb39d13420ce627/trap@f929cdd105ece9c64e3cdf284778179828551c47d2c2907df74f2b06b4667db3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Primary Hyperparathyroidism Background Primary hyperparathyroidism is",
+      "sha256": "2bee63ad193e9438991cc773cb9d2bcbec3d00c2c91432bce3ffa1ab6208117c"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/opening@1d8321a3b645c0e2641ed022f77d71f78e573df30c476bb9834c7f9b15ef7b4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "All cause an elevated osmolar gap",
+      "sha256": "4b6cf3bd893c3e2039c78d9c3daeb0e7ebc6568fd647af3c795de6943cb41ca8"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/opening@cb32db634d45e6f7d37a565cfffd89257572988cbab16fc82a62fa472f9d6d20": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Isopropyl Alcohol Toxicity Isopropanol alcohol",
+      "sha256": "a9dbbe81c5cf62d5ff343f4b70c45f1353b2f7b98527211fcd9cd38d7ca63220"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/0@a1d85ad4b84d57d09d982aaaf20deacbf1d3cfd6ada7b1fb2ed6e92901ccf46e": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Methanol Intoxication Treatment of methanol",
+      "sha256": "0b0a1508ca1177d52413bbe7aa2fdc1e02c2dcbc55f66ab50a7b4fd4a810e89c"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/0@f2016fddf54a91f934c6dd19e43aefa05fcecd8ee2e1d39135c043551f8881b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "The characteristic features differ significantly from",
+      "sha256": "b6042acb5636dfde354bb14c7b996d9c08f46c49d0c1ee5cac44e6b40f716b2a"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/1@383e3bec3279fddf5d12455953094ad5a72621525902b3310a6100e2e30325d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "To facilitate excretion of salicylate in",
+      "sha256": "48eb9e3cbb59cf43a8927919574cdc14a844207ebedcf503bea5ba1027b360e2"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/1@b24fa317a6c64b5c133a704c882bbb266ebac24235d95dcd05ebe51f7504a915": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Alkali therapy is generally advocated for",
+      "sha256": "45a634a0011b57baf621537bf0c87e2224f06fcfa178764c61b8c6a269637110"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/2@3795871ee67c514d7b6384d4d20b0d18040370d70dfb7f12b6a9b56a7ae90ea6": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Isopropyl Alcohol Toxicity Isopropanol alcohol",
+      "sha256": "a9dbbe81c5cf62d5ff343f4b70c45f1353b2f7b98527211fcd9cd38d7ca63220"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/2@a674c873ffc854e41d2b2965ba2c4bc44b2cec72ef74d8505cdf5ac834942d53": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Isopropyl Alcohol Toxicity Isopropanol alcohol",
+      "sha256": "a9dbbe81c5cf62d5ff343f4b70c45f1353b2f7b98527211fcd9cd38d7ca63220"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/3@08092585f9b31e5292b19fbb06108d8284ec1546845fd147b98fc7c27ee735fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "TREATMENT Isopropyl Alcohol Toxicity Isopropanol alcohol",
+      "sha256": "a9dbbe81c5cf62d5ff343f4b70c45f1353b2f7b98527211fcd9cd38d7ca63220"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/option/3@1c0b4944b58d78f4eddbbce07dcf7034764b9ca4f538c8d98b0ed0769318011c": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "Both isopropyl alcohol and acetone increase",
+      "sha256": "afcbe4a27dee139cd258a67ccbcf204a2af19a29d501ae74dfb3494988f8c146"
+    },
+    "question/mcq-f97e30837dce4ee10c310426/trap@72cb86449eed9c0263b9bfc7a1f0aa6e16980f54241bfbebc314f8ab1038c670": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "All cause an elevated osmolar gap",
+      "sha256": "4b6cf3bd893c3e2039c78d9c3daeb0e7ebc6568fd647af3c795de6943cb41ca8"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/opening@ac6d12abe2eebe31730b889820b72b5edee46bcb979865c3fc27d423c3a18e6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Common iatrogenic solute diuresis occurs in",
+      "sha256": "ac6a18fbbc47bb3607a776bcbfeee708b35e11855d5b7a83840c782db4aa6653"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/opening@c195ef26f2808cde807fd93bed37b7285a1f8098e048d26df34c8c88cdfe923c": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "If the urine volume is 3",
+      "sha256": "62881711b6897c695dbc54734b13ff809f37249ae40f93f5bb0a7d69db501ddb"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/0@cb871c96c0206b42d59ff5f13529acf03f613700f7251abd0a78d2418732a585": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "If the urine output is 3",
+      "sha256": "3c251767490675cb002b34bbe989c8dd56723952029b6b3f7c74d4158388d417"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/1@94255f522f14123b60232ff08c57b62724a3baa0164d25aaf42e3f048b9539fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Common iatrogenic solute diuresis occurs in",
+      "sha256": "ac6a18fbbc47bb3607a776bcbfeee708b35e11855d5b7a83840c782db4aa6653"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/1@a5083fe79a99e76afb2a7273ca11cd790e927f714be5b8eefcf36488f192e802": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "The average person excretes between 600",
+      "sha256": "0d26f49f235cd64cf0c37e77cc80940106f3314807f9e94b04ef4c7596f877c5"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/2@05327ad88e7fbc0eb0206ae2ac3e7c62a7dd67cafd2316550273de8cba8eb3c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Less commonly excessive sodium loss may",
+      "sha256": "a11d6491b98e462bee591b845c7b250e5eb83523fade2047496587d2eaa97e43"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/2@e7f9f2af64dc0abfc785000b28b0ceba81a0c56e15aa169fa857a356e9a98fd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Usually the sodium losses are mild",
+      "sha256": "68921d75c6c2b4fe504a781086e81640dd7392c1956fbd5cb5c0ed0e0246eb7d"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/3@44772de542a1da21d376dcc6d51387a2362d3057d4513679c1e6068535fe94c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Poorly controlled diabetes mellitus with glucosuria",
+      "sha256": "4ccc915c7c8479379a26418f56099701d91fb5b1475abf1376e1c37fdfa0f3cf"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/option/3@ec89303a9f2eff08fc10a6d6ba21d46266602dcb82b99fd24ffe140d5bb1080d": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Poorly controlled diabetes mellitus with glucosuria",
+      "sha256": "4ccc915c7c8479379a26418f56099701d91fb5b1475abf1376e1c37fdfa0f3cf"
+    },
+    "question/mcq-f9ba9afb333c543a046254b9/trap@6450cfc7762ac2b7dab328430f1872ad7e94f8bf201f627192a4ba5b6c638d25": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "If the urine volume is 3",
+      "sha256": "62881711b6897c695dbc54734b13ff809f37249ae40f93f5bb0a7d69db501ddb"
+    },
     "question/mcq-04417c208d04f29d98f77b77/opening@d2d5a0297eaf6f467a2823020ba9a7d273e3e662e83e83a2b1bafa12281fcefa": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
