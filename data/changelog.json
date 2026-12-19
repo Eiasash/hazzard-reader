@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v866",
+      "date": "2026-12-19",
+      "changes": [
+        "15 new practice questions on infections in older adults: pneumonia, urinary and Clostridioides difficile infection, vertebral osteomyelitis and shingles."
+      ]
+    },
+    {
       "version": "v865",
       "date": "2026-12-19",
       "changes": [
