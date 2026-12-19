@@ -616733,5 +616733,2319 @@
         "text": "\nTrap: Give antibiotics for 3 months, then stop and keep the plate looks right for an early infection around a stable plate, but resistance to ciprofloxacin rules it out.\n\nReference · Harrison 22e, Ch. 136, p. 1065"
       }
     ]
+  },
+  {
+    "id": "mcq-80cc947668d001526974c853",
+    "sourceIndex": 30179,
+    "kind": "practice",
+    "q": "An 82-year-old woman in rehabilitation has a healing sacral pressure injury with exposed bone documented on admission six weeks ago. Today the clean wound bed is filled with red granulation tissue and visible adipose tissue. How should this injury be classified?",
+    "o": [
+      "Stage 4 pressure injury",
+      "Stage 3 pressure injury",
+      "Stage 2 pressure injury",
+      "Unstageable pressure injury"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A pressure injury is staged by the deepest layer initially involved and is not restaged downward as it heals, so initial bone exposure classifies this wound as stage 4.**\n\n**A. Stage 4 pressure injury.** Full-thickness skin loss with exposed bone, muscle, tendon, ligament, or cartilage defines stage 4 injury, and injuries are not restaged unless deeper tissue becomes exposed. Healing stage 4 wounds filled with granulation tissue often resemble stage 3 wounds yet keep their initial classification.\n**B. Stage 3 pressure injury.** Stage 3 denotes full-thickness skin loss with visible adipose tissue and granulation tissue when deeper structures such as bone or muscle were never exposed.\n**C. Stage 2 pressure injury.** Stage 2 describes partial-thickness skin loss with exposed viable pink or red dermis without visible adipose tissue or granulation tissue.\n**D. Unstageable pressure injury.** Unstageable classification applies when slough or eschar obscures the wound bed so a clinician cannot determine whether tissue loss is stage 3 or stage 4.\n\nTrap: Stage 3 pressure injury is tempting because granulation tissue and adipose tissue fill the bed today, but documented bone exposure on admission fixes the classification at the deepest tissue layer involved.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–687.",
+    "explanationParts": [
+      {
+        "text": "**A pressure injury is staged by the deepest layer initially involved and is not restaged downward as it heals, so initial bone exposure classifies this wound as stage 4.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 3 pressure injury is tempting because granulation tissue and adipose tissue fill the bed today, but documented bone exposure on admission fixes the classification at the deepest tissue layer involved.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–687."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 4 pressure injury.** Full-thickness skin loss with exposed bone, muscle, tendon, ligament, or cartilage defines stage 4 injury, and injuries are not restaged unless deeper tissue becomes exposed. Healing stage 4 wounds filled with granulation tissue often resemble stage 3 wounds yet keep their initial classification."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 3 pressure injury.** Stage 3 denotes full-thickness skin loss with visible adipose tissue and granulation tissue when deeper structures such as bone or muscle were never exposed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 2 pressure injury.** Stage 2 describes partial-thickness skin loss with exposed viable pink or red dermis without visible adipose tissue or granulation tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unstageable pressure injury.** Unstageable classification applies when slough or eschar obscures the wound bed so a clinician cannot determine whether tissue loss is stage 3 or stage 4."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 686–687",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 686–687",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ed9e0819482ca4fd571a30f7",
+    "sourceIndex": 30180,
+    "kind": "practice",
+    "q": "An 80-year-old man remained immobilized in a chair for several hours after a fall. Two days later, epidermal separation over the lateral buttock exposes a dark maroon wound bed. How should this wound be classified?",
+    "o": [
+      "Stage 2 pressure injury",
+      "Deep tissue pressure injury",
+      "Stage 3 pressure injury",
+      "Unstageable pressure injury"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Epidermal separation exposing a dark maroon wound bed after prolonged pressure represents a deep tissue pressure injury rather than a superficial partial-thickness ulcer.**\n\n**A. Stage 2 pressure injury.** Stage 2 describes partial-thickness loss with a viable, pink or red, moist exposed dermis or an intact or ruptured serum-filled blister rather than a dark wound bed.\n**B. Deep tissue pressure injury.** Intact or nonintact skin with localized persistent nonblanchable deep red, maroon, or purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister defines deep tissue pressure injury. This injury stems from intense or prolonged pressure and shear at the bone-muscle interface.\n**C. Stage 3 pressure injury.** Stage 3 indicates full-thickness skin loss in which adipose tissue is visible, often accompanied by granulation tissue or rolled wound edges.\n**D. Unstageable pressure injury.** Unstageable full-thickness injury applies when slough or eschar obscures the wound base so the extent of stage 3 or stage 4 damage cannot be confirmed.\n\nTrap: Stage 2 pressure injury is tempting because epidermal separation produces a shallow open wound, but the exposed dark maroon wound bed indicates underlying injury at the bone-muscle interface.\n\nReference · Hazzard 8e, Ch. 46, pp. 687–688.",
+    "explanationParts": [
+      {
+        "text": "**Epidermal separation exposing a dark maroon wound bed after prolonged pressure represents a deep tissue pressure injury rather than a superficial partial-thickness ulcer.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 2 pressure injury is tempting because epidermal separation produces a shallow open wound, but the exposed dark maroon wound bed indicates underlying injury at the bone-muscle interface.\n\nReference · Hazzard 8e, Ch. 46, pp. 687–688."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 2 pressure injury.** Stage 2 describes partial-thickness loss with a viable, pink or red, moist exposed dermis or an intact or ruptured serum-filled blister rather than a dark wound bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Deep tissue pressure injury.** Intact or nonintact skin with localized persistent nonblanchable deep red, maroon, or purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister defines deep tissue pressure injury. This injury stems from intense or prolonged pressure and shear at the bone-muscle interface."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 3 pressure injury.** Stage 3 indicates full-thickness skin loss in which adipose tissue is visible, often accompanied by granulation tissue or rolled wound edges."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Unstageable pressure injury.** Unstageable full-thickness injury applies when slough or eschar obscures the wound base so the extent of stage 3 or stage 4 damage cannot be confirmed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 687–688",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 687–688",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-efaf8828cf409170cbb125d6",
+    "sourceIndex": 30181,
+    "kind": "practice",
+    "q": "An 81-year-old nursing home resident has a sacral pressure injury undergoing routine local wound care. Examination shows a full-thickness bed containing abundant necrotic debris, thick slough, and heavy drainage. Which statement about her local wound care is most accurate?",
+    "o": [
+      "Her wound profile calls for physiologic saline cleansing and gentle irrigation",
+      "Her wound profile calls for a self-adhesive transparent film dressing",
+      "Her wound profile calls for surfactant antimicrobial cleansing and vigorous lavage",
+      "Her wound profile calls for semi-occlusive hydrocolloid dressing every four days"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Wounds with abundant necrotic debris and thick slough warrant stronger antimicrobial solutions and more vigorous mechanical lavage, because reducing bioburden and debris outweighs minimizing cellular trauma.**\n\n**A. Her wound profile calls for physiologic saline cleansing and gentle irrigation.** Less mechanical force and physiologic solutions such as normal saline are reserved for clean wounds rather than heavily sloughy beds.\n**B. Her wound profile calls for a self-adhesive transparent film dressing.** Transparent film is nonabsorbent, indicated for partial-thickness wounds with minimal exudate, and unsuitable for moderate to heavy drainage.\n**C. Her wound profile calls for surfactant antimicrobial cleansing and vigorous lavage.** Surfactant antimicrobial solutions such as polyhexamethylene biguanide or octenidine dihydrochloride help loosen slough in the wound bed. For wounds with large amounts of debris, more vigorous mechanical force and stronger solutions are used to lift adherent debris.\n**D. Her wound profile calls for semi-occlusive hydrocolloid dressing every four days.** Semi-occlusive hydrocolloids changed every 3 to 5 days aid stage 2 wounds with low to moderate exudate and are unsuitable for heavy drainage.\n\nTrap: Physiologic saline cleansing and gentle irrigation is tempting to avoid fibroblast toxicity, but abundant necrotic debris and thick slough require stronger antimicrobial cleansers and vigorous lavage force.\n\nReference · Hazzard 8e, Ch. 46, pp. 692–693.",
+    "explanationParts": [
+      {
+        "text": "**Wounds with abundant necrotic debris and thick slough warrant stronger antimicrobial solutions and more vigorous mechanical lavage, because reducing bioburden and debris outweighs minimizing cellular trauma.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physiologic saline cleansing and gentle irrigation is tempting to avoid fibroblast toxicity, but abundant necrotic debris and thick slough require stronger antimicrobial cleansers and vigorous lavage force.\n\nReference · Hazzard 8e, Ch. 46, pp. 692–693."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her wound profile calls for physiologic saline cleansing and gentle irrigation.** Less mechanical force and physiologic solutions such as normal saline are reserved for clean wounds rather than heavily sloughy beds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her wound profile calls for a self-adhesive transparent film dressing.** Transparent film is nonabsorbent, indicated for partial-thickness wounds with minimal exudate, and unsuitable for moderate to heavy drainage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her wound profile calls for surfactant antimicrobial cleansing and vigorous lavage.** Surfactant antimicrobial solutions such as polyhexamethylene biguanide or octenidine dihydrochloride help loosen slough in the wound bed. For wounds with large amounts of debris, more vigorous mechanical force and stronger solutions are used to lift adherent debris."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her wound profile calls for semi-occlusive hydrocolloid dressing every four days.** Semi-occlusive hydrocolloids changed every 3 to 5 days aid stage 2 wounds with low to moderate exudate and are unsuitable for heavy drainage."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 692–693",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 692–693",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a1fbaaf4dad1ea13217e7e2f",
+    "sourceIndex": 30182,
+    "kind": "practice",
+    "q": "A 76-year-old man in rehabilitation has a sacral pressure injury with adequate nutrition and offloading for eight weeks. Examination shows a clean, shallow, partial-thickness open dermis with scant drainage. Which statement about advanced wound therapy is most accurate?",
+    "o": [
+      "His wound profile aligns with electrical stimulation therapy",
+      "His wound profile aligns with myocutaneous flap reconstruction",
+      "His wound profile aligns with noncontact low-frequency ultrasound",
+      "His wound profile aligns with negative pressure wound therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Electrical stimulation has compelling randomized trial evidence supporting its use across stage 2 through 4 pressure injuries, matching this clean, slow-healing partial-thickness wound.**\n\n**A. His wound profile aligns with electrical stimulation therapy.** Compelling evidence from randomized trials supports electrical stimulation to treat stage 2 through 4 pressure injuries, and physical therapists frequently deliver this modality.\n**B. His wound profile aligns with myocutaneous flap reconstruction.** Flap reconstruction is considered when a full-thickness wound fails to heal despite adequate nutrition, risk-factor control, and offloading, rather than for a shallow partial-thickness injury.\n**C. His wound profile aligns with noncontact low-frequency ultrasound.** Noncontact low-frequency ultrasound is used for resolving a deep tissue pressure injury while that injury is still evolving.\n**D. His wound profile aligns with negative pressure wound therapy.** Vacuum therapy has greatest efficacy in reducing wound volume and helping debrided wounds with poor granulation tissue or excess exudate, neither of which fits a shallow, scant-drainage dermis.\n\nTrap: Negative pressure wound therapy is tempting for a clean nonhealing pressure injury, but this shallow partial-thickness open dermis with scant drainage lacks deep cavity volume or excess exudate.\n\nReference · Hazzard 8e, Ch. 46, p. 697.",
+    "explanationParts": [
+      {
+        "text": "**Electrical stimulation has compelling randomized trial evidence supporting its use across stage 2 through 4 pressure injuries, matching this clean, slow-healing partial-thickness wound.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Negative pressure wound therapy is tempting for a clean nonhealing pressure injury, but this shallow partial-thickness open dermis with scant drainage lacks deep cavity volume or excess exudate.\n\nReference · Hazzard 8e, Ch. 46, p. 697."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His wound profile aligns with electrical stimulation therapy.** Compelling evidence from randomized trials supports electrical stimulation to treat stage 2 through 4 pressure injuries, and physical therapists frequently deliver this modality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His wound profile aligns with myocutaneous flap reconstruction.** Flap reconstruction is considered when a full-thickness wound fails to heal despite adequate nutrition, risk-factor control, and offloading, rather than for a shallow partial-thickness injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His wound profile aligns with noncontact low-frequency ultrasound.** Noncontact low-frequency ultrasound is used for resolving a deep tissue pressure injury while that injury is still evolving."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His wound profile aligns with negative pressure wound therapy.** Vacuum therapy has greatest efficacy in reducing wound volume and helping debrided wounds with poor granulation tissue or excess exudate, neither of which fits a shallow, scant-drainage dermis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 697",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 697",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-686d1f4aea6723805f58c2f3",
+    "sourceIndex": 30183,
+    "kind": "practice",
+    "q": "A 79-year-old man hospitalized with a stage 3 sacral pressure injury develops surrounding cellulitis, fever of 38.4 degrees Celsius, and leukocytosis requiring parenteral therapy. Deep tissue culture grows methicillin-resistant Staphylococcus aureus. Which intravenous agent is most appropriate?",
+    "o": [
+      "Cefazolin",
+      "Ceftriaxone",
+      "Metronidazole",
+      "Vancomycin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Systemic parenteral antibiotics are indicated for pressure injury cellulitis with fever and leukocytosis, and vancomycin is required when methicillin-resistant Staphylococcus aureus is isolated.**\n\n**A. Cefazolin.** Cefazolin is commonly used for empiric parenteral therapy when methicillin-resistant Staphylococcus aureus is not implicated.\n**B. Ceftriaxone.** Ceftriaxone serves as an empiric parenteral antibiotic option for nonresistant pathogens rather than confirmed methicillin-resistant Staphylococcus aureus.\n**C. Metronidazole.** Metronidazole, carbapenems, and beta-lactamase inhibitors are selected when anaerobic infection is suspected.\n**D. Vancomycin.** Systemic antibiotics are indicated for cellulitis accompanied by fever and elevated white blood cell count, and parenteral vancomycin may be required when methicillin-resistant Staphylococcus aureus is present.\n\nTrap: Cefazolin is tempting as standard empiric parenteral coverage for pressure injury cellulitis, but deep tissue culture isolating methicillin-resistant Staphylococcus aureus requires targeted parenteral therapy.\n\nReference · Hazzard 8e, Ch. 46, p. 697.",
+    "explanationParts": [
+      {
+        "text": "**Systemic parenteral antibiotics are indicated for pressure injury cellulitis with fever and leukocytosis, and vancomycin is required when methicillin-resistant Staphylococcus aureus is isolated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cefazolin is tempting as standard empiric parenteral coverage for pressure injury cellulitis, but deep tissue culture isolating methicillin-resistant Staphylococcus aureus requires targeted parenteral therapy.\n\nReference · Hazzard 8e, Ch. 46, p. 697."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cefazolin.** Cefazolin is commonly used for empiric parenteral therapy when methicillin-resistant Staphylococcus aureus is not implicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone.** Ceftriaxone serves as an empiric parenteral antibiotic option for nonresistant pathogens rather than confirmed methicillin-resistant Staphylococcus aureus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Metronidazole.** Metronidazole, carbapenems, and beta-lactamase inhibitors are selected when anaerobic infection is suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vancomycin.** Systemic antibiotics are indicated for cellulitis accompanied by fever and elevated white blood cell count, and parenteral vancomycin may be required when methicillin-resistant Staphylococcus aureus is present."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 697",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 697",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f2e9a5f53178966bc629c411",
+    "sourceIndex": 30184,
+    "kind": "practice",
+    "q": "An 84-year-old nursing home resident at high risk for pressure injury has lost weight over two months. She pushes away her low-salt, sugar-free trays because the food tastes bland, reducing both her meal and water intake. What is the most appropriate nutritional intervention?",
+    "o": [
+      "Start a daily multivitamin supplement",
+      "Liberalize her prescribed meal limits",
+      "Check her independent eating function",
+      "Add an oral protein-energy supplement"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dietary restrictions should be modified or liberalized with a registered dietitian whenever those limits reduce food and fluid intake in older adults at risk for pressure injury.**\n\n**A. Start a daily multivitamin supplement.** Vitamin and mineral supplementation is indicated when dietary intake remains inadequate or specific deficiencies are suspected or confirmed.\n**B. Liberalize her prescribed meal limits.** Dietary restrictions should be revised, modified, or liberalized—ideally with a registered dietitian—when limitations result in decreased food and fluid intake.\n**C. Check her independent eating function.** Evaluating ability to eat independently is part of comprehensive nutritional assessment when self-feeding difficulty is suspected, rather than unpalatable menus.\n**D. Add an oral protein-energy supplement.** Oral nutritional supplements carry modest evidence for a 25% relative reduction in pressure injury incidence when intake still needs optimization beyond regular meals.\n\nTrap: Adding an oral protein-energy supplement is tempting for weight loss in a resident at high pressure injury risk, but her intake fell specifically because bland low-salt, sugar-free trays deter eating and drinking.\n\nReference · Hazzard 8e, Ch. 46, p. 685.",
+    "explanationParts": [
+      {
+        "text": "**Dietary restrictions should be modified or liberalized with a registered dietitian whenever those limits reduce food and fluid intake in older adults at risk for pressure injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adding an oral protein-energy supplement is tempting for weight loss in a resident at high pressure injury risk, but her intake fell specifically because bland low-salt, sugar-free trays deter eating and drinking.\n\nReference · Hazzard 8e, Ch. 46, p. 685."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a daily multivitamin supplement.** Vitamin and mineral supplementation is indicated when dietary intake remains inadequate or specific deficiencies are suspected or confirmed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Liberalize her prescribed meal limits.** Dietary restrictions should be revised, modified, or liberalized—ideally with a registered dietitian—when limitations result in decreased food and fluid intake."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Check her independent eating function.** Evaluating ability to eat independently is part of comprehensive nutritional assessment when self-feeding difficulty is suspected, rather than unpalatable menus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add an oral protein-energy supplement.** Oral nutritional supplements carry modest evidence for a 25% relative reduction in pressure injury incidence when intake still needs optimization beyond regular meals."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 685",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 685",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-00c716278a7b75a579257063",
+    "sourceIndex": 30185,
+    "kind": "practice",
+    "q": "An 88-year-old woman with end-stage cancer in palliative care has a stage 4 sacral pressure injury managed for comfort on an active support surface. She experiences severe pain during each bed turn, while the clean wound drains lightly. What is the most appropriate next step?",
+    "o": [
+      "Administer analgesia prior to scheduled repositioning",
+      "Place topical metronidazole into the wound",
+      "Switch to a highly absorptive dressing",
+      "Perform targeted debridement of necrotic tissue"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In palliative pressure injury care, pain management is a priority, and giving pain medication 30 to 40 minutes before repositioning eases movement-related pain.**\n\n**A. Administer analgesia prior to scheduled repositioning.** Palliative wound care prioritizes comfort by using reactive or active support surfaces, lengthening turning intervals as needed, using positioning devices, and giving pain medication 30 to 40 minutes prior to repositioning for patients with pain on movement.\n**B. Place topical metronidazole into the wound.** Placing metronidazole into the wound bed is used specifically to control odorous drainage rather than movement-induced pain.\n**C. Switch to a highly absorptive dressing.** Highly absorptive dressings reduce the frequency of dressing changes when heavy exudate is burdensome.\n**D. Perform targeted debridement of necrotic tissue.** Palliative wound care may include debridement when necrotic tissue requires removal, which is unnecessary in a clean wound bed.\n\nTrap: Switching to a highly absorptive dressing is tempting in palliative wound care to reduce dressing changes, but her clean wound drains lightly while each bed turn provokes severe pain.\n\nReference · Hazzard 8e, Ch. 46, p. 698.",
+    "explanationParts": [
+      {
+        "text": "**In palliative pressure injury care, pain management is a priority, and giving pain medication 30 to 40 minutes before repositioning eases movement-related pain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switching to a highly absorptive dressing is tempting in palliative wound care to reduce dressing changes, but her clean wound drains lightly while each bed turn provokes severe pain.\n\nReference · Hazzard 8e, Ch. 46, p. 698."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer analgesia prior to scheduled repositioning.** Palliative wound care prioritizes comfort by using reactive or active support surfaces, lengthening turning intervals as needed, using positioning devices, and giving pain medication 30 to 40 minutes prior to repositioning for patients with pain on movement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Place topical metronidazole into the wound.** Placing metronidazole into the wound bed is used specifically to control odorous drainage rather than movement-induced pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to a highly absorptive dressing.** Highly absorptive dressings reduce the frequency of dressing changes when heavy exudate is burdensome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform targeted debridement of necrotic tissue.** Palliative wound care may include debridement when necrotic tissue requires removal, which is unnecessary in a clean wound bed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 698",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 698",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bb3c283f55103abbd9c45b25",
+    "sourceIndex": 30186,
+    "kind": "practice",
+    "q": "An 80-year-old man with peripheral arterial disease has a dark eschar covering a left heel pressure injury. Foot pulses are diminished. On examination today, the dark tissue feels wet and boggy on gentle palpation. Which wound management step is most appropriate now?",
+    "o": [
+      "Leave the eschar intact and offload the heel",
+      "Continue the current wound care for two weeks",
+      "Debride thin yellow slough from the wound bed",
+      "Perform surgical debridement of the heel eschar"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Wet, boggy heel eschar is unstable eschar and requires surgical debridement because of wound sepsis, even in a patient with peripheral arterial disease.**\n\n**A. Leave the eschar intact and offload the heel.** Leaving eschar intact applies strictly to stable eschar that is dry, adherent, and not boggy on an ischemic limb or heel. Once the tissue becomes wet and boggy, keeping it intact risks worsening wound sepsis.\n**B. Continue the current wound care for two weeks.** Waiting 2 weeks to reconsider treatment applies to a stagnant, non-deteriorating wound. When a wound is deteriorating or shows unstable eschar, there is no benefit to delaying a change in treatment.\n**C. Debride thin yellow slough from the wound bed.** Debriding thin yellow slough applies to open beds coated with superficial yellow material rather than a wet, boggy necrotic cap. Unstable dark eschar requires surgical removal.\n**D. Perform surgical debridement of the heel eschar.** Eschar that is wet and boggy to palpation represents unstable eschar requiring surgical debridement due to wound sepsis. This overrides the usual rule of leaving stable dry heel eschar undisturbed.\n\nTrap: Leaving the eschar intact and offloading the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689.",
+    "explanationParts": [
+      {
+        "text": "**Wet, boggy heel eschar is unstable eschar and requires surgical debridement because of wound sepsis, even in a patient with peripheral arterial disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Leaving the eschar intact and offloading the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Leave the eschar intact and offload the heel.** Leaving eschar intact applies strictly to stable eschar that is dry, adherent, and not boggy on an ischemic limb or heel. Once the tissue becomes wet and boggy, keeping it intact risks worsening wound sepsis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue the current wound care for two weeks.** Waiting 2 weeks to reconsider treatment applies to a stagnant, non-deteriorating wound. When a wound is deteriorating or shows unstable eschar, there is no benefit to delaying a change in treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Debride thin yellow slough from the wound bed.** Debriding thin yellow slough applies to open beds coated with superficial yellow material rather than a wet, boggy necrotic cap. Unstable dark eschar requires surgical removal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform surgical debridement of the heel eschar.** Eschar that is wet and boggy to palpation represents unstable eschar requiring surgical debridement due to wound sepsis. This overrides the usual rule of leaving stable dry heel eschar undisturbed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 688–689",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 688–689",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e7a82981826a68e56bca3f46",
+    "sourceIndex": 30187,
+    "kind": "practice",
+    "q": "A 78-year-old woman completes the nine-item Patient Health Questionnaire during a clinic visit. Although she falls asleep easily at bedtime, her daughter reports she has been sleeping far longer than usual on 13 of the past 14 days. How should her sleep item be rated?",
+    "o": [
+      "Score 0 for unaffected sleep",
+      "Score 1 for several days",
+      "Score 2 for over half the days",
+      "Score 3 for nearly daily symptoms"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The sleep item includes sleeping too much as well as insomnia, and occurrence on 13 of the past 14 days earns a score of 3.**\n\n**A. Score 0 for unaffected sleep.** Falling asleep easily does not yield a zero rating because the questionnaire explicitly includes sleeping too much alongside trouble falling or staying asleep.\n**B. Score 1 for several days.** A rating of 1 reflects symptoms on several days during the last 2 weeks, which understates symptoms occurring on 13 of 14 days.\n**C. Score 2 for over half the days.** A rating of 2 applies when a symptom occurs on more than half the days over 2 weeks, whereas 13 of 14 days reaches the highest frequency category.\n**D. Score 3 for nearly daily symptoms.** Sleeping too much qualifies on the sleep item, and occurring on 13 of the past 14 days corresponds to the top rating of 3 over the last 2 weeks.\n\nTrap: Score 0 for unaffected sleep is tempting because she falls asleep easily at bedtime, but sleeping far longer than usual on 13 of the past 14 days meets the sleeping too much criterion at the highest frequency.\n\nReference · Hazzard 8e, Ch. 65, p. 1010.",
+    "explanationParts": [
+      {
+        "text": "**The sleep item includes sleeping too much as well as insomnia, and occurrence on 13 of the past 14 days earns a score of 3.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Score 0 for unaffected sleep is tempting because she falls asleep easily at bedtime, but sleeping far longer than usual on 13 of the past 14 days meets the sleeping too much criterion at the highest frequency.\n\nReference · Hazzard 8e, Ch. 65, p. 1010."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Score 0 for unaffected sleep.** Falling asleep easily does not yield a zero rating because the questionnaire explicitly includes sleeping too much alongside trouble falling or staying asleep."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Score 1 for several days.** A rating of 1 reflects symptoms on several days during the last 2 weeks, which understates symptoms occurring on 13 of 14 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Score 2 for over half the days.** A rating of 2 applies when a symptom occurs on more than half the days over 2 weeks, whereas 13 of 14 days reaches the highest frequency category."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Score 3 for nearly daily symptoms.** Sleeping too much qualifies on the sleep item, and occurring on 13 of the past 14 days corresponds to the top rating of 3 over the last 2 weeks."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1010",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1010",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e1e5dc1bb10390b3a87b7b83",
+    "sourceIndex": 30188,
+    "kind": "practice",
+    "q": "A 78-year-old woman with major depression has participated in primary care collaborative care for 6 months. Today her nine-item Patient Health Questionnaire score is 10, down from 20 at baseline, with points solely from sleep, fatigue, appetite, and concentration. Which statement best describes her reassessment?",
+    "o": [
+      "Her score drop meets the threshold for treatment response.",
+      "Her current score lies within the mild subsyndromal range.",
+      "Her current score reflects clinically insignificant depressive symptoms.",
+      "Her item pattern signals active suicidal ideation."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A score decrease from 20 to 10 at 6 months represents a 50% symptom reduction, meeting the standard threshold for depression response.**\n\n**A. Her score drop meets the threshold for treatment response.** Depression response at 6 months is defined as at least a 50% reduction in a symptom scale, which her drop from 20 to 10 achieves.\n**B. Her current score lies within the mild subsyndromal range.** Scores of 5 to 9 indicate mild subsyndromal depression, whereas a score of 10 or higher still correlates with clinical major depression.\n**C. Her current score reflects clinically insignificant depressive symptoms.** Clinically insignificant depressive symptoms fall below the mild range, while a score of 10 remains at the threshold warranting further clinical intervention.\n**D. Her item pattern signals active suicidal ideation.** Item 9 screens for death wishes or suicidal ideation, whereas her points come solely from sleep, fatigue, appetite, and concentration.\n\nTrap: Her current score lies within the mild subsyndromal range is tempting after a substantial decline, but mild subsyndromal depression spans scores of 5 to 9 while 10 still correlates with major depression.\n\nReference · Hazzard 8e, Ch. 65, p. 1012.",
+    "explanationParts": [
+      {
+        "text": "**A score decrease from 20 to 10 at 6 months represents a 50% symptom reduction, meeting the standard threshold for depression response.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her current score lies within the mild subsyndromal range is tempting after a substantial decline, but mild subsyndromal depression spans scores of 5 to 9 while 10 still correlates with major depression.\n\nReference · Hazzard 8e, Ch. 65, p. 1012."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her score drop meets the threshold for treatment response.** Depression response at 6 months is defined as at least a 50% reduction in a symptom scale, which her drop from 20 to 10 achieves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her current score lies within the mild subsyndromal range.** Scores of 5 to 9 indicate mild subsyndromal depression, whereas a score of 10 or higher still correlates with clinical major depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her current score reflects clinically insignificant depressive symptoms.** Clinically insignificant depressive symptoms fall below the mild range, while a score of 10 remains at the threshold warranting further clinical intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her item pattern signals active suicidal ideation.** Item 9 screens for death wishes or suicidal ideation, whereas her points come solely from sleep, fatigue, appetite, and concentration."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1012",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1012",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f59d335b08fc12953b21d1f0",
+    "sourceIndex": 30189,
+    "kind": "practice",
+    "q": "A 76-year-old woman has remained in complete remission for a year after her first episode of major depression and wishes to stop her medication. Her stable regimen consists of a tricyclic antidepressant. What is the best discontinuation plan?",
+    "o": [
+      "Discontinue immediately without a taper",
+      "Taper steadily over two to four weeks",
+      "Continue indefinitely as maintenance therapy",
+      "Taper steadily over several months"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Discontinuing a tricyclic antidepressant after remission of a first depressive episode requires a slow taper over several months.**\n\n**A. Discontinue immediately without a taper.** Stopping without tapering applies to fluoxetine because of its long half-life, whereas stopping a tricyclic abruptly risks distressing withdrawal symptoms.\n**B. Taper steadily over two to four weeks.** Tapering over 2 to 4 weeks is appropriate for most selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, yet it is too brief for tricyclics.\n**C. Continue indefinitely as maintenance therapy.** Indefinite maintenance continuation applies when patients have multiple prior depressive episodes or non-withdrawal relapse after stopping rather than a remitted first episode.\n**D. Taper steadily over several months.** After a first remitted episode, deliberate slow discontinuation with monitoring is appropriate, and tricyclic antidepressants specifically require several months to taper.\n\nTrap: Taper steadily over two to four weeks is tempting as the usual schedule for newer antidepressants, but her regimen is a tricyclic antidepressant that requires several months to taper.\n\nReference · Hazzard 8e, Ch. 65, p. 1016.",
+    "explanationParts": [
+      {
+        "text": "**Discontinuing a tricyclic antidepressant after remission of a first depressive episode requires a slow taper over several months.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Taper steadily over two to four weeks is tempting as the usual schedule for newer antidepressants, but her regimen is a tricyclic antidepressant that requires several months to taper.\n\nReference · Hazzard 8e, Ch. 65, p. 1016."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discontinue immediately without a taper.** Stopping without tapering applies to fluoxetine because of its long half-life, whereas stopping a tricyclic abruptly risks distressing withdrawal symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Taper steadily over two to four weeks.** Tapering over 2 to 4 weeks is appropriate for most selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, yet it is too brief for tricyclics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue indefinitely as maintenance therapy.** Indefinite maintenance continuation applies when patients have multiple prior depressive episodes or non-withdrawal relapse after stopping rather than a remitted first episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Taper steadily over several months.** After a first remitted episode, deliberate slow discontinuation with monitoring is appropriate, and tricyclic antidepressants specifically require several months to taper."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1016",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1016",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5fdb1c84f845820cd821c1d8",
+    "sourceIndex": 30190,
+    "kind": "practice",
+    "q": "A 76-year-old retired mechanic with newly diagnosed major depression lives independently and manages his own household. After discussing treatment options, he chooses to begin an antidepressant today and operates his car daily for errands. Which clinical action is most appropriate during this visit?",
+    "o": [
+      "Recommend regular exercise to reduce future recurrence",
+      "Advise extra driving caution with medication initiation",
+      "Outline a three-month structured psychotherapy course",
+      "Schedule periodic symptom check-ins for watchful waiting"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When starting a new antidepressant, patients who drive should be warned about sedation and impaired decision making and advised to use extra caution until effects are known.**\n\n**A. Recommend regular exercise to reduce future recurrence.** Physical activity is associated with lower rates of depression onset or recurrence rather than serving as acute treatment or replacing immediate safety counseling when starting medication.\n**B. Advise extra driving caution with medication initiation.** Starting a new medication carries risks of sedation and impaired decision making, so active drivers should use extra caution until any negative effects affecting driving are known.\n**C. Outline a three-month structured psychotherapy course.** Structured short-term psychotherapy typically lasts up to roughly 3 months, yet this patient chose pharmacotherapy rather than counseling.\n**D. Schedule periodic symptom check-ins for watchful waiting.** Watchful waiting fits patients with mild depression who prefer not to take action and have no safety concerns, whereas he elected to begin medication today.\n\nTrap: Recommend regular exercise to reduce future recurrence is tempting as routine wellness advice, but starting a new antidepressant in a daily driver requires immediate counseling on sedation and impaired decision making while driving.\n\nReference · Hazzard 8e, Ch. 65, pp. 1013–1014.",
+    "explanationParts": [
+      {
+        "text": "**When starting a new antidepressant, patients who drive should be warned about sedation and impaired decision making and advised to use extra caution until effects are known.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recommend regular exercise to reduce future recurrence is tempting as routine wellness advice, but starting a new antidepressant in a daily driver requires immediate counseling on sedation and impaired decision making while driving.\n\nReference · Hazzard 8e, Ch. 65, pp. 1013–1014."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Recommend regular exercise to reduce future recurrence.** Physical activity is associated with lower rates of depression onset or recurrence rather than serving as acute treatment or replacing immediate safety counseling when starting medication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Advise extra driving caution with medication initiation.** Starting a new medication carries risks of sedation and impaired decision making, so active drivers should use extra caution until any negative effects affecting driving are known."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Outline a three-month structured psychotherapy course.** Structured short-term psychotherapy typically lasts up to roughly 3 months, yet this patient chose pharmacotherapy rather than counseling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Schedule periodic symptom check-ins for watchful waiting.** Watchful waiting fits patients with mild depression who prefer not to take action and have no safety concerns, whereas he elected to begin medication today."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, pp. 1013–1014",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, pp. 1013–1014",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-71c9fcee35b8f8da08c857ff",
+    "sourceIndex": 30191,
+    "kind": "practice",
+    "q": "A 79-year-old man has worsening major depression despite initial clinic care and needs a revised treatment plan. He also has progressive cognitive impairment alongside multiple complex medical illnesses that heighten medication risks. Which care option is best suited for him?",
+    "o": [
+      "Medication revision within primary care",
+      "Consultation with a general psychiatrist",
+      "Referral to geriatric subspecialty care",
+      "Outpatient psychotherapy with a psychologist"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Medically complex or cognitively impaired older adults with major depression are best suited for geriatric subspecialty care given heightened medication risks.**\n\n**A. Medication revision within primary care.** His depression is worsening despite initial clinic care, and his cognitive impairment and complex medical illnesses heighten drug risks beyond routine primary care adjustment.\n**B. Consultation with a general psychiatrist.** Although general psychiatrists are comfortable evaluating and treating most older adults, medically complex and cognitively impaired patients are better suited for geriatric subspecialty care.\n**C. Referral to geriatric subspecialty care.** Medically complex or cognitively impaired patients, as well as those with bipolar or psychotic depression, are best suited for geriatric subspecialty care because of the risks of medications in this population.\n**D. Outpatient psychotherapy with a psychologist.** Psychotherapy alone does not address complex medication prescribing risks in worsening depression complicated by progressive cognitive impairment and multiple medical illnesses.\n\nTrap: Consultation with a general psychiatrist is tempting because general psychiatrists comfortably evaluate and treat most older adults, but his progressive cognitive impairment and complex medical illnesses heighten medication risks and point to geriatric subspecialty care.\n\nReference · Hazzard 8e, Ch. 65, p. 1019.",
+    "explanationParts": [
+      {
+        "text": "**Medically complex or cognitively impaired older adults with major depression are best suited for geriatric subspecialty care given heightened medication risks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Consultation with a general psychiatrist is tempting because general psychiatrists comfortably evaluate and treat most older adults, but his progressive cognitive impairment and complex medical illnesses heighten medication risks and point to geriatric subspecialty care.\n\nReference · Hazzard 8e, Ch. 65, p. 1019."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Medication revision within primary care.** His depression is worsening despite initial clinic care, and his cognitive impairment and complex medical illnesses heighten drug risks beyond routine primary care adjustment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consultation with a general psychiatrist.** Although general psychiatrists are comfortable evaluating and treating most older adults, medically complex and cognitively impaired patients are better suited for geriatric subspecialty care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral to geriatric subspecialty care.** Medically complex or cognitively impaired patients, as well as those with bipolar or psychotic depression, are best suited for geriatric subspecialty care because of the risks of medications in this population."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Outpatient psychotherapy with a psychologist.** Psychotherapy alone does not address complex medication prescribing risks in worsening depression complicated by progressive cognitive impairment and multiple medical illnesses."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1019",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1019",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-68918772b466c2e93bb506f0",
+    "sourceIndex": 30192,
+    "kind": "practice",
+    "q": "An 80-year-old woman with a 2-year history of Alzheimer dementia develops new irritability, anxiety, poor sleep, and anhedonia over 2 months. Her prescriptions have been stable for 3 years, and routine laboratory studies are normal. Attention and alertness remain steady. What is the most likely etiology?",
+    "o": [
+      "Illness-related acute delirium",
+      "Underlying neurodegenerative disease",
+      "Separate late-onset mood disorder",
+      "Anticholinergic drug side effect"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When new depressive symptoms emerge in a patient with established dementia, the underlying etiology is presumed to be neurodegeneration rather than a separate concurrent psychiatric disorder.**\n\n**A. Illness-related acute delirium.** Delirium presents with acute onset over hours or days, a fluctuating course, and inattention or altered consciousness rather than steady alertness over 2 months.\n**B. Underlying neurodegenerative disease.** In individuals with dementia who develop new depressive symptoms such as irritability, anxiety, sleep disturbance, and anhedonia, underlying neurodegeneration is presumed to be the cause.\n**C. Separate late-onset mood disorder.** Late-onset depression is common in older adults without dementia, whereas new depressive symptoms arising during established dementia are attributed to the dementia itself.\n**D. Anticholinergic drug side effect.** Anticholinergic medications can cause sedation, sleep-wake changes, and worse confusion or agitation, yet her prescriptions have remained stable for 3 years.\n\nTrap: A separate late-onset mood disorder is tempting given her depressive symptoms and steady attention, but her 2-year history of Alzheimer dementia indicates that new depression is presumed due to underlying neurodegeneration.\n\nReference · Hazzard 8e, Ch. 60, pp. 922–923.",
+    "explanationParts": [
+      {
+        "text": "**When new depressive symptoms emerge in a patient with established dementia, the underlying etiology is presumed to be neurodegeneration rather than a separate concurrent psychiatric disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A separate late-onset mood disorder is tempting given her depressive symptoms and steady attention, but her 2-year history of Alzheimer dementia indicates that new depression is presumed due to underlying neurodegeneration.\n\nReference · Hazzard 8e, Ch. 60, pp. 922–923."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Illness-related acute delirium.** Delirium presents with acute onset over hours or days, a fluctuating course, and inattention or altered consciousness rather than steady alertness over 2 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Underlying neurodegenerative disease.** In individuals with dementia who develop new depressive symptoms such as irritability, anxiety, sleep disturbance, and anhedonia, underlying neurodegeneration is presumed to be the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Separate late-onset mood disorder.** Late-onset depression is common in older adults without dementia, whereas new depressive symptoms arising during established dementia are attributed to the dementia itself."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anticholinergic drug side effect.** Anticholinergic medications can cause sedation, sleep-wake changes, and worse confusion or agitation, yet her prescriptions have remained stable for 3 years."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 922–923",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 922–923",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9b8c39d066027b7ff8f8e609",
+    "sourceIndex": 30193,
+    "kind": "practice",
+    "q": "An 81-year-old man with Alzheimer dementia started risperidone for dangerous aggression that persisted despite behavioral care. He tolerates titration with steady gait and alertness. After 4 weeks of treatment, aggressive episodes remain unchanged in frequency and severity. What is the best next step?",
+    "o": [
+      "Continue risperidone for three more months",
+      "Shift dosing before morning personal care",
+      "Defer medication changes for two weeks",
+      "Begin tapering off the antipsychotic"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When an antipsychotic produces no significant clinical response in dementia-related aggression after a 4-week trial, guidelines recommend tapering and withdrawing the medication.**\n\n**A. Continue risperidone for three more months.** Antipsychotic use in dementia should be time-limited and reserved for responders, rather than continuing an ineffective medication beyond a 4-week trial.\n**B. Shift dosing before morning personal care.** Timing doses around difficult routines such as half an hour before morning care can help responsive behaviors clustered around care, whereas this regimen has shown no benefit.\n**C. Defer medication changes for two weeks.** Waiting longer applies during early titration before a 4-week trial concludes, not after 4 weeks without significant response.\n**D. Begin tapering off the antipsychotic.** Practice guidelines recommend tapering and withdrawing an antipsychotic if there is no significant response after a 4-week period, with monthly monitoring during tapering and for at least 4 months afterward.\n\nTrap: Continuing risperidone for three more months is tempting when dangerous aggression persists and side effects are absent, but lack of significant response after 4 weeks warrants tapering and withdrawal.\n\nReference · Hazzard 8e, Ch. 60, p. 927.",
+    "explanationParts": [
+      {
+        "text": "**When an antipsychotic produces no significant clinical response in dementia-related aggression after a 4-week trial, guidelines recommend tapering and withdrawing the medication.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing risperidone for three more months is tempting when dangerous aggression persists and side effects are absent, but lack of significant response after 4 weeks warrants tapering and withdrawal.\n\nReference · Hazzard 8e, Ch. 60, p. 927."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue risperidone for three more months.** Antipsychotic use in dementia should be time-limited and reserved for responders, rather than continuing an ineffective medication beyond a 4-week trial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shift dosing before morning personal care.** Timing doses around difficult routines such as half an hour before morning care can help responsive behaviors clustered around care, whereas this regimen has shown no benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defer medication changes for two weeks.** Waiting longer applies during early titration before a 4-week trial concludes, not after 4 weeks without significant response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin tapering off the antipsychotic.** Practice guidelines recommend tapering and withdrawing an antipsychotic if there is no significant response after a 4-week period, with monthly monitoring during tapering and for at least 4 months afterward."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 927",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 927",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-cefbcfb0c1f9c2cc757da6d1",
+    "sourceIndex": 30194,
+    "kind": "practice",
+    "q": "An 80-year-old woman fell yesterday and walks slowly with right groin pain. Gentle rolling of the right leg reproduces deep hip pain. Initial x-rays show intact bone alignment, and full hospital radiology services are available today. What is the best next step?",
+    "o": [
+      "Obtain standard hip radiographs",
+      "Perform hip computed tomography",
+      "Perform magnetic resonance imaging",
+      "Proceed directly to in situ fixation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When hip fracture is suspected after trauma despite negative plain radiographs, magnetic resonance imaging is the preferred next test because it is more sensitive than computed tomography for bone marrow edema and occult fracture.**\n\n**A. Obtain standard hip radiographs.** Plain radiographs are the initial evaluation when hip trauma causes pain on gentle leg rolling, and initial x-rays have already been completed.\n**B. Perform hip computed tomography.** Computed tomography is less sensitive than magnetic resonance imaging for detecting bone marrow edema and occult nondisplaced hip fracture when full radiology services are available.\n**C. Perform magnetic resonance imaging.** Nondisplaced hairline fractures may allow painful ambulation and progress to displacement if missed, so magnetic resonance imaging should be performed after negative plain radiographs to detect bone marrow edema and fracture.\n**D. Proceed directly to in situ fixation.** In situ fixation or non-weight bearing is initiated to prevent fracture propagation only after a nondisplaced fracture is confirmed on imaging.\n\nTrap: Hip computed tomography is tempting after intact initial x-rays, but full radiology services are available today and magnetic resonance imaging is more sensitive for bone marrow edema and occult fracture.\n\nReference · Hazzard 8e, Ch. 53, p. 794.",
+    "explanationParts": [
+      {
+        "text": "**When hip fracture is suspected after trauma despite negative plain radiographs, magnetic resonance imaging is the preferred next test because it is more sensitive than computed tomography for bone marrow edema and occult fracture.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hip computed tomography is tempting after intact initial x-rays, but full radiology services are available today and magnetic resonance imaging is more sensitive for bone marrow edema and occult fracture.\n\nReference · Hazzard 8e, Ch. 53, p. 794."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obtain standard hip radiographs.** Plain radiographs are the initial evaluation when hip trauma causes pain on gentle leg rolling, and initial x-rays have already been completed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform hip computed tomography.** Computed tomography is less sensitive than magnetic resonance imaging for detecting bone marrow edema and occult nondisplaced hip fracture when full radiology services are available."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform magnetic resonance imaging.** Nondisplaced hairline fractures may allow painful ambulation and progress to displacement if missed, so magnetic resonance imaging should be performed after negative plain radiographs to detect bone marrow edema and fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Proceed directly to in situ fixation.** In situ fixation or non-weight bearing is initiated to prevent fracture propagation only after a nondisplaced fracture is confirmed on imaging."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, p. 794",
+    "images": [],
+    "topic": 48,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, p. 794",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6f8426ae4684b83a52880f44",
+    "sourceIndex": 30195,
+    "kind": "practice",
+    "q": "A 77-year-old woman visits clinic 3 months after hip fracture repair after completing formal rehabilitation. She walks outdoors and takes osteoporosis therapy. Her home environment, medications, vision, and postural blood pressure were recently evaluated and addressed. What is the best next recommendation?",
+    "o": [
+      "Home-based independent exercise program",
+      "Extended venous thrombosis prophylaxis",
+      "Multidisciplinary fall risk assessment",
+      "Progressive-resistance exercise training"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**After formal hip fracture rehabilitation ends, continuing an exercise program with progressive-resistance training is most effective for improving physical function and quality of life during the postfracture year.**\n\n**A. Home-based independent exercise program.** Home-based exercise programs offer modest functional improvement for patients who remain at home, whereas progressive-resistance training provides greater gains in physical function and quality of life.\n**B. Extended venous thrombosis prophylaxis.** Deep venous thrombosis prophylaxis is recommended for 21 to 31 days after hip fracture surgery, whereas she is already 3 months postfracture.\n**C. Multidisciplinary fall risk assessment.** Multidisciplinary fall risk assessment reduces recurrent falls when not yet done, yet her home environment, medications, vision, and postural blood pressure have already been evaluated and addressed.\n**D. Progressive-resistance exercise training.** Continuing exercise after formal rehabilitation improves physical function over the year after surgical repair, and programs including progressive-resistance training appear most effective for physical function and quality of life.\n\nTrap: Multidisciplinary fall risk assessment is tempting after formal hip fracture rehabilitation ends, but her home environment, medications, vision, and postural blood pressure were already evaluated and addressed.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802.",
+    "explanationParts": [
+      {
+        "text": "**After formal hip fracture rehabilitation ends, continuing an exercise program with progressive-resistance training is most effective for improving physical function and quality of life during the postfracture year.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Multidisciplinary fall risk assessment is tempting after formal hip fracture rehabilitation ends, but her home environment, medications, vision, and postural blood pressure were already evaluated and addressed.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Home-based independent exercise program.** Home-based exercise programs offer modest functional improvement for patients who remain at home, whereas progressive-resistance training provides greater gains in physical function and quality of life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Extended venous thrombosis prophylaxis.** Deep venous thrombosis prophylaxis is recommended for 21 to 31 days after hip fracture surgery, whereas she is already 3 months postfracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Multidisciplinary fall risk assessment.** Multidisciplinary fall risk assessment reduces recurrent falls when not yet done, yet her home environment, medications, vision, and postural blood pressure have already been evaluated and addressed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Progressive-resistance exercise training.** Continuing exercise after formal rehabilitation improves physical function over the year after surgical repair, and programs including progressive-resistance training appear most effective for physical function and quality of life."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, pp. 801–802",
+    "images": [],
+    "topic": 48,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, pp. 801–802",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d2a23f1b5d60330b67d40a66",
+    "sourceIndex": 30196,
+    "kind": "practice",
+    "q": "A 76-year-old woman is medically stable 4 days after hip fracture repair. She lives alone and has complex mobility and self-care deficits requiring both physical and occupational therapy. She demonstrates strong endurance and can participate in 3 hours of daily therapy. Which statement best describes her placement?",
+    "o": [
+      "She qualifies best for subacute facility rehabilitation.",
+      "She qualifies best for homebound visiting rehabilitation.",
+      "She qualifies best for acute inpatient rehabilitation.",
+      "She qualifies best for outpatient clinic rehabilitation."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute inpatient rehabilitation is indicated for hip fracture patients with complex needs and good endurance who can participate in at least 3 hours of daily therapy across at least two rehabilitation disciplines.**\n\n**A. She qualifies best for subacute facility rehabilitation.** Subacute rehabilitation serves patients unable to return home who have less complex needs and cannot participate in 3 hours per day of therapy, typically offering less intense therapy 5 days per week.\n**B. She qualifies best for homebound visiting rehabilitation.** Home rehabilitation requires sufficient caregiver support at home, homebound status, and no need for heavy equipment, whereas she lives alone with complex mobility and self-care deficits.\n**C. She qualifies best for acute inpatient rehabilitation.** Her complex rehabilitation needs involving physical and occupational therapy plus strong endurance for 3 hours of daily therapy meet the requirements for acute inpatient rehabilitation.\n**D. She qualifies best for outpatient clinic rehabilitation.** Outpatient clinic rehabilitation is suited for patients with mild or less complex needs who live at home with support and can attend clinic appointments.\n\nTrap: Subacute facility rehabilitation is tempting for a patient living alone after hip fracture repair, but her strong endurance for 3 hours of daily therapy across physical and occupational therapy qualifies her for acute inpatient rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 800.",
+    "explanationParts": [
+      {
+        "text": "**Acute inpatient rehabilitation is indicated for hip fracture patients with complex needs and good endurance who can participate in at least 3 hours of daily therapy across at least two rehabilitation disciplines.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Subacute facility rehabilitation is tempting for a patient living alone after hip fracture repair, but her strong endurance for 3 hours of daily therapy across physical and occupational therapy qualifies her for acute inpatient rehabilitation.\n\nReference · Hazzard 8e, Ch. 53, p. 800."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She qualifies best for subacute facility rehabilitation.** Subacute rehabilitation serves patients unable to return home who have less complex needs and cannot participate in 3 hours per day of therapy, typically offering less intense therapy 5 days per week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She qualifies best for homebound visiting rehabilitation.** Home rehabilitation requires sufficient caregiver support at home, homebound status, and no need for heavy equipment, whereas she lives alone with complex mobility and self-care deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She qualifies best for acute inpatient rehabilitation.** Her complex rehabilitation needs involving physical and occupational therapy plus strong endurance for 3 hours of daily therapy meet the requirements for acute inpatient rehabilitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She qualifies best for outpatient clinic rehabilitation.** Outpatient clinic rehabilitation is suited for patients with mild or less complex needs who live at home with support and can attend clinic appointments."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, p. 800",
+    "images": [],
+    "topic": 48,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, p. 800",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7d7059c225d1171e5bf8616c",
+    "sourceIndex": 30197,
+    "kind": "practice",
+    "q": "An 81-year-old nursing home resident with dark skin tones and limited mobility has intact sacral skin after prolonged rest. Floor nurses want a tool to detect preclinical pressure damage, using a handheld meter measuring subepidermal water content within seconds. Which method best fits this need?",
+    "o": [
+      "Surface electrical capacitance",
+      "High-resolution ultrasound",
+      "Thermographic skin assessment",
+      "Visual erythema assessment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Surface electrical capacitance uses portable handheld dermal phase meters to measure subepidermal water content within 3 to 8 seconds and detects early pressure damage in dark skin tones.**\n\n**A. Surface electrical capacitance.** Portable handheld dermal phase meters detect subepidermal water accumulation as an early inflammatory response with light skin touch in 3 to 8 seconds. This method identifies preclinical, stage 1, and deep tissue pressure injury in nursing home residents and persons with dark skin tones.\n**B. High-resolution ultrasound.** Ultrasound provides echogenic images of skin and deeper tissues and detects tissue edema before visual erythema in nearly 80 percent of abnormal scans. However, the equipment is large and expensive and requires skilled technicians and trained providers to interpret.\n**C. Thermographic skin assessment.** Thermography measures skin surface and subsurface temperatures to detect nonvisual pressure damage and temperature variability associated with ischemia or inflammation. It identifies cooler areas of blanchable erythema prone to necrotic ulceration within 7 days rather than measuring subepidermal water.\n**D. Visual erythema assessment.** Visual inspection identifies visible blanchable or nonblanchable erythema larger than 1 cm once surface discoloration emerges. Visual color changes can appear differently in darkly pigmented skin and miss preclinical tissue edema before surface signs occur.\n\nTrap: High-resolution ultrasound detects early tissue edema before visible redness appears, but the equipment is large and expensive and requires skilled technicians rather than a handheld bedside meter.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–687.",
+    "explanationParts": [
+      {
+        "text": "**Surface electrical capacitance uses portable handheld dermal phase meters to measure subepidermal water content within 3 to 8 seconds and detects early pressure damage in dark skin tones.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: High-resolution ultrasound detects early tissue edema before visible redness appears, but the equipment is large and expensive and requires skilled technicians rather than a handheld bedside meter.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–687."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surface electrical capacitance.** Portable handheld dermal phase meters detect subepidermal water accumulation as an early inflammatory response with light skin touch in 3 to 8 seconds. This method identifies preclinical, stage 1, and deep tissue pressure injury in nursing home residents and persons with dark skin tones."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". High-resolution ultrasound.** Ultrasound provides echogenic images of skin and deeper tissues and detects tissue edema before visual erythema in nearly 80 percent of abnormal scans. However, the equipment is large and expensive and requires skilled technicians and trained providers to interpret."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thermographic skin assessment.** Thermography measures skin surface and subsurface temperatures to detect nonvisual pressure damage and temperature variability associated with ischemia or inflammation. It identifies cooler areas of blanchable erythema prone to necrotic ulceration within 7 days rather than measuring subepidermal water."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Visual erythema assessment.** Visual inspection identifies visible blanchable or nonblanchable erythema larger than 1 cm once surface discoloration emerges. Visual color changes can appear differently in darkly pigmented skin and miss preclinical tissue edema before surface signs occur."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 686–687",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 686–687",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-316a203bd720b477fe34a231",
+    "sourceIndex": 30198,
+    "kind": "practice",
+    "q": "An 84-year-old resident with urinary incontinence has a shallow open lesion over the lateral pelvis with moist, pink exposed dermis. The lesion appeared immediately after the skin scraped sharply against a transfer board edge. How should this lesion be classified?",
+    "o": [
+      "Stage 2 pressure injury",
+      "Traumatic skin abrasion",
+      "Medical adhesive-related skin injury",
+      "Moisture-associated skin damage"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Partial-thickness skin loss caused by an acute mechanical scrape against a hard surface is classified as a traumatic wound rather than a stage 2 pressure injury.**\n\n**A. Stage 2 pressure injury.** Stage 2 pressure injury describes partial-thickness skin loss with a viable, moist, pink or red exposed dermis, commonly resulting from adverse microclimate and shear over the pelvis. This classification should not be applied to acute traumatic abrasions.\n**B. Traumatic skin abrasion.** Traumatic wounds, including skin tears, burns, and abrasions, are excluded from stage 2 pressure injury staging. Because the exposed dermis resulted directly from scraping against a transfer board edge, it is classified as a traumatic abrasion.\n**C. Medical adhesive-related skin injury.** Medical adhesive-related skin injury is a distinct nonpressure partial-thickness classification excluded from stage 2 pressure injury staging. It applies when skin injury follows adhesive removal rather than mechanical scraping against transfer equipment.\n**D. Moisture-associated skin damage.** Moisture-associated skin damage, including incontinence-associated dermatitis and intertriginous dermatitis, is excluded from stage 2 pressure injury staging. Although this resident has urinary incontinence, the abrupt onset after a transfer board scrape identifies acute trauma rather than moisture breakdown.\n\nTrap: Stage 2 pressure injury is tempting for a moist, pink exposed-dermis pelvic lesion, but acute onset immediately after scraping against a transfer board edge identifies a traumatic wound.\n\nReference · Hazzard 8e, Ch. 46, p. 687.",
+    "explanationParts": [
+      {
+        "text": "**Partial-thickness skin loss caused by an acute mechanical scrape against a hard surface is classified as a traumatic wound rather than a stage 2 pressure injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 2 pressure injury is tempting for a moist, pink exposed-dermis pelvic lesion, but acute onset immediately after scraping against a transfer board edge identifies a traumatic wound.\n\nReference · Hazzard 8e, Ch. 46, p. 687."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 2 pressure injury.** Stage 2 pressure injury describes partial-thickness skin loss with a viable, moist, pink or red exposed dermis, commonly resulting from adverse microclimate and shear over the pelvis. This classification should not be applied to acute traumatic abrasions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Traumatic skin abrasion.** Traumatic wounds, including skin tears, burns, and abrasions, are excluded from stage 2 pressure injury staging. Because the exposed dermis resulted directly from scraping against a transfer board edge, it is classified as a traumatic abrasion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Medical adhesive-related skin injury.** Medical adhesive-related skin injury is a distinct nonpressure partial-thickness classification excluded from stage 2 pressure injury staging. It applies when skin injury follows adhesive removal rather than mechanical scraping against transfer equipment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Moisture-associated skin damage.** Moisture-associated skin damage, including incontinence-associated dermatitis and intertriginous dermatitis, is excluded from stage 2 pressure injury staging. Although this resident has urinary incontinence, the abrupt onset after a transfer board scrape identifies acute trauma rather than moisture breakdown."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 687",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 687",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-96fa7e5f9b4ab7a66978c605",
+    "sourceIndex": 30199,
+    "kind": "practice",
+    "q": "An 87-year-old woman in hospice care for advanced heart failure has a nonhealing stage 4 sacral pressure injury managed for comfort. Today examination reveals trapped purulent fluid beneath an intact slough roof. What is the most appropriate wound-bed management?",
+    "o": [
+      "Defer debridement and keep comfort dressings",
+      "Use occlusive dressings for autolytic debridement",
+      "Apply collagenase ointment for enzymatic debridement",
+      "Perform targeted debridement to unroof and drain"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Even in end-of-life care when healing is not possible, wound debridement is indicated to unroof the wound and drain pockets of purulence.**\n\n**A. Defer debridement and keep comfort dressings.** Patients at the end of life or with severe comorbid burden should not undergo repeated debridement when healing is not possible. However, localized trapped purulence requires targeted unroofing and drainage rather than passive observation.\n**B. Use occlusive dressings for autolytic debridement.** Autolytic debridement uses occlusive dressings so endogenous enzymes slowly digest nonviable tissue in stagnant wounds. It is contraindicated in the presence of untreated infection or large ulcers with undermining and sinus tracts.\n**C. Apply collagenase ointment for enzymatic debridement.** Enzymatic debridement with collagenase is a conservative option for stagnant, non-acutely infected wounds in long-term or home care. It does not rapidly unroof and drain a pocket of trapped purulent fluid.\n**D. Perform targeted debridement to unroof and drain.** Although repeated debridement aimed at healing is avoided at the end of life, debridement may be performed specifically to control odor or to unroof the wound and drain pockets of purulence.\n\nTrap: Deferring debridement and keeping comfort dressings is standard when healing is not possible at the end of life, but trapped purulent fluid beneath the slough roof calls for unroofing and drainage.\n\nReference · Hazzard 8e, Ch. 46, p. 696.",
+    "explanationParts": [
+      {
+        "text": "**Even in end-of-life care when healing is not possible, wound debridement is indicated to unroof the wound and drain pockets of purulence.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deferring debridement and keeping comfort dressings is standard when healing is not possible at the end of life, but trapped purulent fluid beneath the slough roof calls for unroofing and drainage.\n\nReference · Hazzard 8e, Ch. 46, p. 696."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Defer debridement and keep comfort dressings.** Patients at the end of life or with severe comorbid burden should not undergo repeated debridement when healing is not possible. However, localized trapped purulence requires targeted unroofing and drainage rather than passive observation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Use occlusive dressings for autolytic debridement.** Autolytic debridement uses occlusive dressings so endogenous enzymes slowly digest nonviable tissue in stagnant wounds. It is contraindicated in the presence of untreated infection or large ulcers with undermining and sinus tracts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Apply collagenase ointment for enzymatic debridement.** Enzymatic debridement with collagenase is a conservative option for stagnant, non-acutely infected wounds in long-term or home care. It does not rapidly unroof and drain a pocket of trapped purulent fluid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform targeted debridement to unroof and drain.** Although repeated debridement aimed at healing is avoided at the end of life, debridement may be performed specifically to control odor or to unroof the wound and drain pockets of purulence."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 696",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 696",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-292d5fd8aa0335490d13a588",
+    "sourceIndex": 30200,
+    "kind": "practice",
+    "q": "An 80-year-old nursing home resident has a clean stage 4 sacral pressure injury receiving moist dressings and adequate nutrition. Seeking the surface associated with the fastest weekly healing rate, the team upgrades from a standard foam bed. Which support surface is most appropriate?",
+    "o": [
+      "Pressure-reduction mattress overlay",
+      "Low-air-loss therapy bed",
+      "Upscaled bed with wedges",
+      "Air-fluidized therapy bed"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Air-fluidized therapy beds achieved a faster weekly pressure-injury healing rate than both low-air-loss therapy beds and pressure-reduction support surfaces in comparative multisite data.**\n\n**A. Pressure-reduction mattress overlay.** Reactive mattress overlays are used for patients with stage 1 or 2 pressure injuries who cannot be positioned off the wound. In comparative data, pressure-reduction support surfaces achieved a mean healing rate of 1.5 square centimeters per week.\n**B. Low-air-loss therapy bed.** Low-air-loss therapy beds aid healing of full-thickness pressure injuries and are also used for stage 1 or 2 wounds that cannot be offloaded. However, their mean healing rate was 1.8 square centimeters per week, slower than air-fluidized therapy.\n**C. Upscaled bed with wedges.** Upscaled beds paired with side-lying wedges at angles below 90 degrees and knee or ankle protection are tailored to patients with bilateral trochanteric injuries and flexed leg contractures. They are not the fastest-healing modality for a stage 4 sacral ulcer.\n**D. Air-fluidized therapy bed.** Healing of full-thickness pressure injuries is aided by air-fluidized therapy beds. In a retrospective multisite comparison, air-fluidized therapy achieved a mean healing rate of 5.2 square centimeters per week, outperforming both pressure-reduction surfaces and low-air-loss therapy.\n\nTrap: Low-air-loss therapy bed also assists full-thickness pressure injury healing, but the team specifically seeks the support surface associated with the fastest weekly healing rate.\n\nReference · Hazzard 8e, Ch. 46, p. 692.",
+    "explanationParts": [
+      {
+        "text": "**Air-fluidized therapy beds achieved a faster weekly pressure-injury healing rate than both low-air-loss therapy beds and pressure-reduction support surfaces in comparative multisite data.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Low-air-loss therapy bed also assists full-thickness pressure injury healing, but the team specifically seeks the support surface associated with the fastest weekly healing rate.\n\nReference · Hazzard 8e, Ch. 46, p. 692."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pressure-reduction mattress overlay.** Reactive mattress overlays are used for patients with stage 1 or 2 pressure injuries who cannot be positioned off the wound. In comparative data, pressure-reduction support surfaces achieved a mean healing rate of 1.5 square centimeters per week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low-air-loss therapy bed.** Low-air-loss therapy beds aid healing of full-thickness pressure injuries and are also used for stage 1 or 2 wounds that cannot be offloaded. However, their mean healing rate was 1.8 square centimeters per week, slower than air-fluidized therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Upscaled bed with wedges.** Upscaled beds paired with side-lying wedges at angles below 90 degrees and knee or ankle protection are tailored to patients with bilateral trochanteric injuries and flexed leg contractures. They are not the fastest-healing modality for a stage 4 sacral ulcer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Air-fluidized therapy bed.** Healing of full-thickness pressure injuries is aided by air-fluidized therapy beds. In a retrospective multisite comparison, air-fluidized therapy achieved a mean healing rate of 5.2 square centimeters per week, outperforming both pressure-reduction surfaces and low-air-loss therapy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 692",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 692",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a0054c003417616c8fe2a81b",
+    "sourceIndex": 30201,
+    "kind": "practice",
+    "q": "A 78-year-old retired nurse reports mild low mood during a busy geriatric primary care visit. She already walks daily, reads avidly, and attends weekly social gatherings, yet wants greater personal purpose and contribution. Which clinic-guided intervention best addresses her primary unmet need?",
+    "o": [
+      "Solitary physical or hobby activities",
+      "Shared community club participation",
+      "Meaningful value-driven volunteer work",
+      "Specialist interpersonal psychotherapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Value-driven volunteer work corresponds to the commit pillar of Act-Belong-Commit, targeting esteem and self-actualization needs in primary care.**\n\n**A. Solitary physical or hobby activities.** Doing solitary activities like physical activity, reading, or hobbies represents the behavioral activation pillar of Act-Belong-Commit. She already walks daily and reads avidly, so this domain is already met.\n**B. Shared community club participation.** Doing group activities like game nights or book clubs fosters inclusion and community to address love and belonging needs. She already attends weekly social gatherings.\n**C. Meaningful value-driven volunteer work.** Doing meaningful, value-driven volunteer work corresponds to the commit pillar, targeting esteem and self-actualization needs systematically in busy geriatric clinics. This directly fits her desire for greater personal purpose and contribution.\n**D. Specialist interpersonal psychotherapy.** Interpersonal psychotherapy effectively treats the social aspects of clinical depression, yet it requires specialist expertise not always available in geriatric medicine settings. Her mild low mood reflects a practical purpose gap suited to clinic-guided activity.\n\nTrap: Shared community club participation addresses social disconnection in older adults, but she already attends weekly social gatherings and wants greater personal purpose and contribution.\n\nReference · Hazzard 8e, Ch. 65, p. 1009.",
+    "explanationParts": [
+      {
+        "text": "**Value-driven volunteer work corresponds to the commit pillar of Act-Belong-Commit, targeting esteem and self-actualization needs in primary care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Shared community club participation addresses social disconnection in older adults, but she already attends weekly social gatherings and wants greater personal purpose and contribution.\n\nReference · Hazzard 8e, Ch. 65, p. 1009."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Solitary physical or hobby activities.** Doing solitary activities like physical activity, reading, or hobbies represents the behavioral activation pillar of Act-Belong-Commit. She already walks daily and reads avidly, so this domain is already met."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shared community club participation.** Doing group activities like game nights or book clubs fosters inclusion and community to address love and belonging needs. She already attends weekly social gatherings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Meaningful value-driven volunteer work.** Doing meaningful, value-driven volunteer work corresponds to the commit pillar, targeting esteem and self-actualization needs systematically in busy geriatric clinics. This directly fits her desire for greater personal purpose and contribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Specialist interpersonal psychotherapy.** Interpersonal psychotherapy effectively treats the social aspects of clinical depression, yet it requires specialist expertise not always available in geriatric medicine settings. Her mild low mood reflects a practical purpose gap suited to clinic-guided activity."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1009",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1009",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-824d928f2c45fe22a9473e8d",
+    "sourceIndex": 30202,
+    "kind": "practice",
+    "q": "A 79-year-old woman completes the nine-item Patient Health Questionnaire in geriatric clinic. Six weeks ago she felt hopeless daily after hip surgery. Throughout the past 2 weeks her mood has stayed completely steady and cheerful. How should the hopelessness item be scored?",
+    "o": [
+      "Assign 3 for nearly every day",
+      "Assign 2 for over half the days",
+      "Assign 1 for several affected days",
+      "Assign 0 for symptom-free status"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The questionnaire rates symptom frequency strictly over the last 2 weeks, so steady cheerful mood throughout that window scores 0.**\n\n**A. Assign 3 for nearly every day.** A score of 3 applies when a patient is bothered by a symptom nearly every day during the last 2 weeks. Her daily hopelessness occurred earlier after surgery rather than during the recent 2-week period.\n**B. Assign 2 for over half the days.** A score of 2 applies when a symptom occurs on more than half the days during the last 2 weeks. Her mood stayed steady throughout this window.\n**C. Assign 1 for several affected days.** A score of 1 applies when a symptom bothers the patient on several days during the last 2 weeks. She remained cheerful throughout the entire 2-week timeframe.\n**D. Assign 0 for symptom-free status.** The instrument asks how often symptoms occurred over the last 2 weeks, with 0 indicating the problem did not occur. Because her mood stayed completely steady and cheerful across the past 2 weeks, hopelessness scores 0.\n\nTrap: Assigning 3 for nearly every day is tempting given her earlier daily postoperative distress, but the questionnaire scores only the last 2 weeks, during which her mood stayed steady and cheerful.\n\nReference · Hazzard 8e, Ch. 65, p. 1010.",
+    "explanationParts": [
+      {
+        "text": "**The questionnaire rates symptom frequency strictly over the last 2 weeks, so steady cheerful mood throughout that window scores 0.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Assigning 3 for nearly every day is tempting given her earlier daily postoperative distress, but the questionnaire scores only the last 2 weeks, during which her mood stayed steady and cheerful.\n\nReference · Hazzard 8e, Ch. 65, p. 1010."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Assign 3 for nearly every day.** A score of 3 applies when a patient is bothered by a symptom nearly every day during the last 2 weeks. Her daily hopelessness occurred earlier after surgery rather than during the recent 2-week period."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Assign 2 for over half the days.** A score of 2 applies when a symptom occurs on more than half the days during the last 2 weeks. Her mood stayed steady throughout this window."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Assign 1 for several affected days.** A score of 1 applies when a symptom bothers the patient on several days during the last 2 weeks. She remained cheerful throughout the entire 2-week timeframe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Assign 0 for symptom-free status.** The instrument asks how often symptoms occurred over the last 2 weeks, with 0 indicating the problem did not occur. Because her mood stayed completely steady and cheerful across the past 2 weeks, hopelessness scores 0."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1010",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1010",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bdc70f6f36da28ebbe06ec78",
+    "sourceIndex": 30203,
+    "kind": "practice",
+    "q": "A 75-year-old woman taking an antidepressant for moderate major depression reports unchanged mood and questions whether the drug works. She started the prescription 10 days ago, has realistic thinking and intact safety, and tolerates the regimen well. What is the most appropriate next step?",
+    "o": [
+      "Switch to a different antidepressant",
+      "Continue treatment with expectation counseling",
+      "Refer early for electroconvulsive therapy",
+      "Observe symptoms with periodic check-ins"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Most antidepressants take 6 to 8 weeks for measurable benefit, so patients questioning efficacy at 10 days should continue therapy while receiving sincere positive expectation counseling.**\n\n**A. Switch to a different antidepressant.** Changing medications is premature before giving a well-tolerated drug sufficient time to act. Most antidepressants take 6 to 8 weeks to produce measurable clinical improvement.\n**B. Continue treatment with expectation counseling.** Patients expecting relief within a week or two often question whether the antidepressant has any value before the usual 6-to-8-week onset window. Clinicians can sincerely counsel that believing the medication will help increases the likelihood that it helps.\n**C. Refer early for electroconvulsive therapy.** Early electroconvulsive therapy is considered for severe or psychotic depression or limited medication response. She has moderate depression with realistic thinking and has taken the prescription for only 10 days.\n**D. Observe symptoms with periodic check-ins.** Watching and waiting is reasonable mainly for mild symptoms when a patient prefers not to take active treatment and safety is intact. She has moderate major depression and is tolerating her chosen regimen well.\n\nTrap: Switching to a different antidepressant is tempting when mood feels unchanged, but she started the prescription 10 days ago and most antidepressants take 6 to 8 weeks for measurable benefit.\n\nReference · Hazzard 8e, Ch. 65, p. 1014.",
+    "explanationParts": [
+      {
+        "text": "**Most antidepressants take 6 to 8 weeks for measurable benefit, so patients questioning efficacy at 10 days should continue therapy while receiving sincere positive expectation counseling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switching to a different antidepressant is tempting when mood feels unchanged, but she started the prescription 10 days ago and most antidepressants take 6 to 8 weeks for measurable benefit.\n\nReference · Hazzard 8e, Ch. 65, p. 1014."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to a different antidepressant.** Changing medications is premature before giving a well-tolerated drug sufficient time to act. Most antidepressants take 6 to 8 weeks to produce measurable clinical improvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue treatment with expectation counseling.** Patients expecting relief within a week or two often question whether the antidepressant has any value before the usual 6-to-8-week onset window. Clinicians can sincerely counsel that believing the medication will help increases the likelihood that it helps."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer early for electroconvulsive therapy.** Early electroconvulsive therapy is considered for severe or psychotic depression or limited medication response. She has moderate depression with realistic thinking and has taken the prescription for only 10 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Observe symptoms with periodic check-ins.** Watching and waiting is reasonable mainly for mild symptoms when a patient prefers not to take active treatment and safety is intact. She has moderate major depression and is tolerating her chosen regimen well."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1014",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1014",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8ad2940b02c754634f4e25b6",
+    "sourceIndex": 30204,
+    "kind": "practice",
+    "q": "An 80-year-old woman with Alzheimer dementia and depression started escitalopram 5 days ago. She now reports nausea, reduced appetite, and drowsiness. She is alert and steady on examination, with a serum sodium of 138 mmol/L. What is the most appropriate next step?",
+    "o": [
+      "Switch treatment to oral bupropion",
+      "Switch treatment to oral mirtazapine",
+      "Withdraw the current antidepressant",
+      "Continue the current antidepressant"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nausea, anorexia, and drowsiness are common side effects of selective serotonin reuptake inhibitors. Because these adverse effects usually improve after 1 to 2 weeks, continuing therapy is appropriate at day 5.**\n\n**A. Switch treatment to oral bupropion.** Although bupropion is effective in depressed older adults, its use for neuropsychiatric symptoms in dementia has not been extensively studied. Switching at day 5 is premature because early selective serotonin reuptake inhibitor side effects usually improve after 1 to 2 weeks.\n**B. Switch treatment to oral mirtazapine.** In a trial of patients with dementia, mirtazapine increased daytime sleepiness, which limits its use in a drowsy patient. Moreover, mirtazapine showed no overall difference from placebo or sertraline for depressive symptoms in dementia.\n**C. Withdraw the current antidepressant.** Hyponatremia may occur with selective serotonin reuptake inhibitor treatment and should be assessed particularly in older adults. With a normal serum sodium of 138 mmol/L and expected early adverse effects at day 5, stopping therapy is unnecessary.\n**D. Continue the current antidepressant.** Common side effects of selective serotonin reuptake inhibitors include nausea, anorexia, and drowsiness. These side effects usually improve after 1 to 2 weeks, making continuation appropriate after 5 days of treatment.\n\nTrap: Switching treatment to oral mirtazapine is tempting for nausea and reduced appetite in a depressed patient with dementia, but her symptoms began 5 days after starting escitalopram and usually improve after 1 to 2 weeks.\n\nReference · Hazzard 8e, Ch. 60, p. 930.",
+    "explanationParts": [
+      {
+        "text": "**Nausea, anorexia, and drowsiness are common side effects of selective serotonin reuptake inhibitors. Because these adverse effects usually improve after 1 to 2 weeks, continuing therapy is appropriate at day 5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switching treatment to oral mirtazapine is tempting for nausea and reduced appetite in a depressed patient with dementia, but her symptoms began 5 days after starting escitalopram and usually improve after 1 to 2 weeks.\n\nReference · Hazzard 8e, Ch. 60, p. 930."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch treatment to oral bupropion.** Although bupropion is effective in depressed older adults, its use for neuropsychiatric symptoms in dementia has not been extensively studied. Switching at day 5 is premature because early selective serotonin reuptake inhibitor side effects usually improve after 1 to 2 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch treatment to oral mirtazapine.** In a trial of patients with dementia, mirtazapine increased daytime sleepiness, which limits its use in a drowsy patient. Moreover, mirtazapine showed no overall difference from placebo or sertraline for depressive symptoms in dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Withdraw the current antidepressant.** Hyponatremia may occur with selective serotonin reuptake inhibitor treatment and should be assessed particularly in older adults. With a normal serum sodium of 138 mmol/L and expected early adverse effects at day 5, stopping therapy is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue the current antidepressant.** Common side effects of selective serotonin reuptake inhibitors include nausea, anorexia, and drowsiness. These side effects usually improve after 1 to 2 weeks, making continuation appropriate after 5 days of treatment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 930",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 930",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
