@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v861",
+      "date": "2026-12-19",
+      "changes": [
+        "Clear them on Practice now takes every overdue review off your list at once, after one check and with a short Undo; tap Overdue reviews to work through them instead. A review question also offers Remove from reviews. Your answers and scores stay as they were."
+      ]
+    },
+    {
       "version": "v860",
       "date": "2026-12-18",
       "changes": [
