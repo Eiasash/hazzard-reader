@@ -619500,8 +619500,8 @@
     "kind": "practice",
     "q": "A 72-year-old man with cirrhosis and ascites has severe dyspnea from a large right-sided effusion with low-protein fluid. The effusion has recurred despite treatment of the ascites. What is the best next step?",
     "o": [
-      "Perform pleurodesis",
-      "Treat the pulmonary emboli",
+      "Refer for a transjugular shunt",
+      "Treat for tuberculous pleuritis",
       "Insert a chest tube",
       "Treat the ascites"
     ],
@@ -619510,7 +619510,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, pleurodesis, a transjugular intrahepatic portosystemic shunt or liver transplant might be required. This effusion has recurred despite ascites treatment.**\n\n**A. Perform pleurodesis.** In a recurrent or persistent hepatic hydrothorax, pleurodesis is one of the procedures that might be required. This patient's effusion recurred despite treatment of the ascites.\n**B. Treat the pulmonary emboli.** The fluid of an effusion from pulmonary embolism is almost always an exudate, whereas this fluid is low in protein. It would be right if the fluid were an exudate and computed tomography angiography showed emboli.\n**C. Insert a chest tube.** Most patients with hemothorax are treated with tube thoracostomy, and hemothorax is diagnosed when pleural fluid hematocrit is more than one-half of the blood hematocrit. This fluid is low in protein, so it would be right only if bloody fluid met that hematocrit criterion.\n**D. Treat the ascites.** Treatment of hepatic hydrothorax is that of ascites, but this effusion has already recurred despite that treatment. It would be right for a first effusion before the ascites had been treated.\n\nTrap: Treat the ascites ... but the effusion has already recurred despite that treatment, which is when pleurodesis might be required.\n\nReference · Harrison 22e, Ch. 305, p. 2270",
+    "explanation": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, a transjugular intrahepatic portosystemic shunt is among the measures that might be required. This effusion has recurred despite ascites treatment.**\n\n**A. Refer for a transjugular shunt.** In a recurrent or persistent hepatic hydrothorax, a transjugular intrahepatic portosystemic shunt is among the measures that might be required. This patient's effusion recurred despite treatment of the ascites.\n**B. Treat for tuberculous pleuritis.** Tuberculous pleural fluid is exudative and predominantly lymphocytic, whereas this fluid is low in protein. It would be right if the fluid were a lymphocytic exudate with high tuberculosis markers.\n**C. Insert a chest tube.** Most patients with hemothorax are treated with tube thoracostomy, and hemothorax is diagnosed when pleural fluid hematocrit is more than one-half of the blood hematocrit. This fluid is low in protein, so it would be right only if bloody fluid met that hematocrit criterion.\n**D. Treat the ascites.** Treatment of hepatic hydrothorax is that of ascites, but this effusion has already recurred despite that treatment. It would be right for a first effusion before the ascites had been treated.\n\nTrap: Treat the ascites, but the effusion has already recurred despite that treatment, so treating the ascites alone is no longer enough.\n\nReference · Harrison 22e, Ch. 305, p. 2270",
     "ref": "Harrison 22e, Ch. 305, p. 2270",
     "images": [],
     "topic": 63,
@@ -619522,9 +619522,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 305, p. 2270",
       "outcome": "VERIFIED",
-      "release": "gaps1912-1",
+      "release": "gaps1912-2",
       "route": "gaps1912",
-      "changedAt": "2026-12-19T20:18:07+00:00",
+      "changedAt": "2026-12-19T21:00:08+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -619532,14 +619532,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Perform pleurodesis.** In a recurrent or persistent hepatic hydrothorax, pleurodesis is one of the procedures that might be required. This patient's effusion recurred despite treatment of the ascites."
+          "body": ". Refer for a transjugular shunt.** In a recurrent or persistent hepatic hydrothorax, a transjugular intrahepatic portosystemic shunt is among the measures that might be required. This patient's effusion recurred despite treatment of the ascites."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat the pulmonary emboli.** The fluid of an effusion from pulmonary embolism is almost always an exudate, whereas this fluid is low in protein. It would be right if the fluid were an exudate and computed tomography angiography showed emboli."
+          "body": ". Treat for tuberculous pleuritis.** Tuberculous pleural fluid is exudative and predominantly lymphocytic, whereas this fluid is low in protein. It would be right if the fluid were a lymphocytic exudate with high tuberculosis markers."
         }
       ],
       [
@@ -619559,7 +619559,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, pleurodesis, a transjugular intrahepatic portosystemic shunt or liver transplant might be required. This effusion has recurred despite ascites treatment.**\n"
+        "text": "**Hepatic hydrothorax is treated as ascites, but when the effusion recurs or persists, a transjugular intrahepatic portosystemic shunt is among the measures that might be required. This effusion has recurred despite ascites treatment.**\n"
       },
       {
         "options": [
@@ -619582,7 +619582,1204 @@
         ]
       },
       {
-        "text": "\nTrap: Treat the ascites ... but the effusion has already recurred despite that treatment, which is when pleurodesis might be required.\n\nReference · Harrison 22e, Ch. 305, p. 2270"
+        "text": "\nTrap: Treat the ascites, but the effusion has already recurred despite that treatment, so treating the ascites alone is no longer enough.\n\nReference · Harrison 22e, Ch. 305, p. 2270"
+      }
+    ],
+    "content_changed": true
+  },
+  {
+    "id": "mcq-113de45b4a580f9897f76d3a",
+    "sourceIndex": 41032,
+    "kind": "practice",
+    "q": "An 81-year-old woman has taken prednisone daily for polymyalgia rheumatica for 4 years. On the morning after hip fracture surgery, she is lethargic with blood pressure 78/40 mmHg, heart rate 108 per minute and warm extremities. Temperature is 36.9 °C. What is the most likely cause of her shock?",
+    "o": [
+      "Septic shock",
+      "Spinal cord injury",
+      "Anaphylaxis",
+      "Adrenal insufficiency"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Long-term glucocorticoid use can leave the adrenal glands unable to raise cortisol under stress such as surgery, causing vasodilation and distributive shock; this patient's prednisone history and postoperative hypotension point to adrenal insufficiency.**\n\n**A. Septic shock.** Distributive shock from sepsis usually presents with fever and a history suggesting a focal site of infection, and her temperature is 36.9 °C with no focal site described. It would be right if she had fever and, for example, a new cough with sputum.\n**B. Spinal cord injury.** Severe spinal cord injury lowers systemic vascular resistance by disrupting the autonomic pathways that regulate vascular tone, but she has no neurologic injury. It would be right after a traumatic cord injury with new loss of limb function.\n**C. Anaphylaxis.** Anaphylactic distributive shock is suggested by pruritus, hives, dyspnea and new facial edema after exposure to common allergens, and she has none of these findings. It would be right if hives and dyspnea followed an allergen exposure.\n**D. Adrenal insufficiency.** Four years of prednisone is chronic steroid use, and surgery is a stress in which the adrenal deficit becomes apparent as an inability to increase cortisol, leading to vasodilation. This is why her shock is distributive.\n\nTrap: Septic shock, the most common cause of distributive shock ... but she has a temperature of 36.9 °C and no focal infection, while four years of prednisone and the stress of surgery explain the vasodilation.\n\nReference · Harrison 22e, Ch. 314, pp. 2311–2312.",
+    "ref": "Harrison 22e, Ch. 314, pp. 2311–2312",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch314",
+    "chapterTitle": "Harrison 22e ch. 314 – Approach to the Patient with Shock",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 314, pp. 2311–2312",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Septic shock.** Distributive shock from sepsis usually presents with fever and a history suggesting a focal site of infection, and her temperature is 36.9 °C with no focal site described. It would be right if she had fever and, for example, a new cough with sputum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spinal cord injury.** Severe spinal cord injury lowers systemic vascular resistance by disrupting the autonomic pathways that regulate vascular tone, but she has no neurologic injury. It would be right after a traumatic cord injury with new loss of limb function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Anaphylaxis.** Anaphylactic distributive shock is suggested by pruritus, hives, dyspnea and new facial edema after exposure to common allergens, and she has none of these findings. It would be right if hives and dyspnea followed an allergen exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adrenal insufficiency.** Four years of prednisone is chronic steroid use, and surgery is a stress in which the adrenal deficit becomes apparent as an inability to increase cortisol, leading to vasodilation. This is why her shock is distributive."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Long-term glucocorticoid use can leave the adrenal glands unable to raise cortisol under stress such as surgery, causing vasodilation and distributive shock; this patient's prednisone history and postoperative hypotension point to adrenal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Septic shock, the most common cause of distributive shock ... but she has a temperature of 36.9 °C and no focal infection, while four years of prednisone and the stress of surgery explain the vasodilation.\n\nReference · Harrison 22e, Ch. 314, pp. 2311–2312."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d8226c28d15572052534c07a",
+    "sourceIndex": 41033,
+    "kind": "practice",
+    "q": "An 81-year-old woman remains comatose after out-of-hospital ventricular fibrillation arrest treated with targeted temperature management. Sedation stopped when normothermia returned 80 hours ago. Pupils do not react to light; electroencephalography shows no reactivity to external stimuli. What is the best next step?",
+    "o": [
+      "Plan implantable defibrillator insertion",
+      "Defer neurologic prognostication for several more days",
+      "Start antiseizure treatment",
+      "Conclude poor neurologic prognosis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Neurologic prognosis is deferred for at least 72 hours after return to normothermia. At 80 hours, her absent pupillary light reflex and absent electroencephalography reactivity both predict a poor outcome.**\n\n**A. Plan implantable defibrillator insertion.** Further treatment guided by the cause of the arrest applies to survivors who have neurologic recovery, and she remains comatose with findings that predict poor outcome. It would be right if she had awakened with neurologic recovery.\n**B. Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if normothermia had returned only about 30 hours earlier, because hypothermia and sedation preclude reliable prognostication.\n**C. Start antiseizure treatment.** Treatment of clinically apparent seizures is indicated, but this patient has no seizure finding described, only absent reflexes. It would be right if she had clinically apparent seizures.\n**D. Conclude poor neurologic prognosis.** Functional neurologic assessment is generally deferred for at least 72 hours after return to normothermia, and 80 hours have passed. Absence of pupillary reflex to light and absence of electroencephalography reactivity to external stimuli predict poor outcome.\n\nTrap: Defer neurologic prognostication for several more days ... but 80 hours already exceeds the 72 hours after return to normothermia that assessment requires.\n\nReference · Harrison 22e, Ch. 317, p. 2338.",
+    "ref": "Harrison 22e, Ch. 317, p. 2338",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch317",
+    "chapterTitle": "Harrison 22e ch. 317 – Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 317, p. 2338",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Plan implantable defibrillator insertion.** Further treatment guided by the cause of the arrest applies to survivors who have neurologic recovery, and she remains comatose with findings that predict poor outcome. It would be right if she had awakened with neurologic recovery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Defer neurologic prognostication for several more days.** Deferral applies only until 72 hours after return to normothermia, and she is already past that point. It would be right if normothermia had returned only about 30 hours earlier, because hypothermia and sedation preclude reliable prognostication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start antiseizure treatment.** Treatment of clinically apparent seizures is indicated, but this patient has no seizure finding described, only absent reflexes. It would be right if she had clinically apparent seizures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Conclude poor neurologic prognosis.** Functional neurologic assessment is generally deferred for at least 72 hours after return to normothermia, and 80 hours have passed. Absence of pupillary reflex to light and absence of electroencephalography reactivity to external stimuli predict poor outcome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Neurologic prognosis is deferred for at least 72 hours after return to normothermia. At 80 hours, her absent pupillary light reflex and absent electroencephalography reactivity both predict a poor outcome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Defer neurologic prognostication for several more days ... but 80 hours already exceeds the 72 hours after return to normothermia that assessment requires.\n\nReference · Harrison 22e, Ch. 317, p. 2338."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e48e85421fdde420c0a26b36",
+    "sourceIndex": 41034,
+    "kind": "practice",
+    "q": "A 72-year-old man has exertional dyspnea. Forced expiratory volume in 1 second and total exhaled volume are each 55 percent of predicted, so the ratio is normal. Residual volume is 170 percent of predicted. Diffusing capacity is 40 percent of predicted, and hemoglobin is 14 g/dL. Which statement best describes him?",
+    "o": [
+      "The normal ratio shows his forced expiration is unobstructed.",
+      "Airflow obstruction is lowering his forced vital capacity.",
+      "His diffusing capacity fits asthma.",
+      "His diffusing capacity reflects reduced hemoglobin."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Airflow obstruction can lower forced vital capacity by raising residual volume, which makes the ratio artifactually normal. His residual volume of 170 percent of predicted shows this mechanism, so the normal ratio does not rule out obstruction.**\n\n**A. The normal ratio shows his forced expiration is unobstructed.** Obstruction can reduce forced vital capacity by raising residual volume, leaving the ratio artifactually normal with the erroneous implication that obstruction is absent. His residual volume is 170 percent of predicted, so the normal ratio cannot be taken as proof of unobstructed airflow.\n**B. Airflow obstruction is lowering his forced vital capacity.** Obstruction can reduce forced vital capacity by raising residual volume. His residual volume of 170 percent of predicted fits this and explains why the ratio looks normal.\n**C. His diffusing capacity fits asthma.** Single-breath diffusing capacity may be elevated in asthma, whereas his is 40 percent of predicted. It would fit asthma if his diffusing capacity were raised.\n**D. His diffusing capacity reflects reduced hemoglobin.** Diffusing capacity decreases when alveolar capillary hemoglobin is reduced, as in anemia, but his hemoglobin is 14 g/dL. It would apply if his hemoglobin were low.\n\nTrap: The normal ratio shows his forced expiration is unobstructed ... but his residual volume of 170 percent of predicted lowers forced vital capacity and leaves the ratio artifactually normal.\n\nReference · Harrison 22e, Ch. 296, p. 2207.",
+    "ref": "Harrison 22e, Ch. 296, p. 2207",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch296",
+    "chapterTitle": "Harrison 22e ch. 296 – Disturbances of Respiratory Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 296, p. 2207",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The normal ratio shows his forced expiration is unobstructed.** Obstruction can reduce forced vital capacity by raising residual volume, leaving the ratio artifactually normal with the erroneous implication that obstruction is absent. His residual volume is 170 percent of predicted, so the normal ratio cannot be taken as proof of unobstructed airflow."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Airflow obstruction is lowering his forced vital capacity.** Obstruction can reduce forced vital capacity by raising residual volume. His residual volume of 170 percent of predicted fits this and explains why the ratio looks normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His diffusing capacity fits asthma.** Single-breath diffusing capacity may be elevated in asthma, whereas his is 40 percent of predicted. It would fit asthma if his diffusing capacity were raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His diffusing capacity reflects reduced hemoglobin.** Diffusing capacity decreases when alveolar capillary hemoglobin is reduced, as in anemia, but his hemoglobin is 14 g/dL. It would apply if his hemoglobin were low."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Airflow obstruction can lower forced vital capacity by raising residual volume, which makes the ratio artifactually normal. His residual volume of 170 percent of predicted shows this mechanism, so the normal ratio does not rule out obstruction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The normal ratio shows his forced expiration is unobstructed ... but his residual volume of 170 percent of predicted lowers forced vital capacity and leaves the ratio artifactually normal.\n\nReference · Harrison 22e, Ch. 296, p. 2207."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1f9ab186e79ac4367d27c5e1",
+    "sourceIndex": 41035,
+    "kind": "practice",
+    "q": "An 81-year-old woman had a deep venous thrombosis two years ago. Admission screening shows a prolonged activated partial thromboplastin time and a normal prothrombin time. Mixing with normal plasma corrects the prolongation, and it stays corrected after 2 hours at 37 degrees Celsius. What is the next test?",
+    "o": [
+      "Dilute Russell viper venom test",
+      "Thrombin time measurement",
+      "Specific clotting factor assays",
+      "Anti-factor Xa activity assay"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A prolonged activated partial thromboplastin time that corrects on mixing and stays corrected after incubation points to a factor deficiency, so the next step is assay of the individual clotting factors.**\n\n**A. Dilute Russell viper venom test.** A lupus anticoagulant must show lack of correction when mixed with normal plasma, and this patient's prolongation corrected and stayed corrected. It would be the next test if the mixing study showed no correction in a patient with prior thrombosis.\n**B. Thrombin time measurement.** The thrombin time is prolonged in the presence of heparin, but failure to correct with mixing is the setting where heparin is a suspect, and here the prolongation corrected. It would be the next test if she were receiving heparin and the prolongation did not correct.\n**C. Specific clotting factor assays.** With isolated factor deficiencies the activated partial thromboplastin time (aPTT) corrects with mixing and stays corrected with incubation. Precise diagnosis then needs quantitation of the relevant factors, which is done by mixing her plasma with plasma deficient in each factor being studied.\n**D. Anti-factor Xa activity assay.** This assay measures low-molecular-weight heparin or direct Xa inhibitor levels, and nothing in her history suggests such a drug. It would be the next test if she were receiving one of those drugs and the mixing study did not correct.\n\nTrap: Dilute Russell viper venom test for a patient with prior thrombosis and a prolonged aPTT ... but a lupus anticoagulant does not correct when mixed with normal plasma, and hers did.\n\nReference · Harrison 22e, Ch. 69, p. 475.",
+    "ref": "Harrison 22e, Ch. 69, p. 475",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch69",
+    "chapterTitle": "Harrison 22e ch. 69 – Bleeding and Thrombosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 69, p. 475",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dilute Russell viper venom test.** A lupus anticoagulant must show lack of correction when mixed with normal plasma, and this patient's prolongation corrected and stayed corrected. It would be the next test if the mixing study showed no correction in a patient with prior thrombosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Thrombin time measurement.** The thrombin time is prolonged in the presence of heparin, but failure to correct with mixing is the setting where heparin is a suspect, and here the prolongation corrected. It would be the next test if she were receiving heparin and the prolongation did not correct."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Specific clotting factor assays.** With isolated factor deficiencies the activated partial thromboplastin time (aPTT) corrects with mixing and stays corrected with incubation. Precise diagnosis then needs quantitation of the relevant factors, which is done by mixing her plasma with plasma deficient in each factor being studied."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anti-factor Xa activity assay.** This assay measures low-molecular-weight heparin or direct Xa inhibitor levels, and nothing in her history suggests such a drug. It would be the next test if she were receiving one of those drugs and the mixing study did not correct."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A prolonged activated partial thromboplastin time that corrects on mixing and stays corrected after incubation points to a factor deficiency, so the next step is assay of the individual clotting factors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dilute Russell viper venom test for a patient with prior thrombosis and a prolonged aPTT ... but a lupus anticoagulant does not correct when mixed with normal plasma, and hers did.\n\nReference · Harrison 22e, Ch. 69, p. 475."
+      }
+    ]
+  },
+  {
+    "id": "mcq-de34faa7f4456f3b96a46afe",
+    "sourceIndex": 41036,
+    "kind": "practice",
+    "q": "An 80-year-old woman with urinary sepsis and acute respiratory distress syndrome is ventilated and breathes in synchrony with the ventilator. Hypoxemia persists, and mean arterial pressure is 55 mmHg despite fluids and two vasopressors. Which drug should be added?",
+    "o": [
+      "Low-dose hydrocortisone",
+      "Neuromuscular blockade infusion",
+      "Inhaled nitric oxide",
+      "Inhaled epoprostenol"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Low-dose hydrocortisone (200 mg over 24 hours) is supported in sepsis with refractory hypotension, which she has despite fluids and two vasopressors. Routine glucocorticoids are not supported in acute respiratory distress syndrome.**\n\n**A. Low-dose hydrocortisone.** Recent guidelines support low-dose hydrocortisone (200 mg over 24 hours) in sepsis patients with refractory hypotension. Her pressure of 55 mmHg persists despite fluids and two vasopressors.\n**B. Neuromuscular blockade infusion.** Selective use might benefit patients with ventilatory dyssynchrony despite sedation. She breathes in synchrony with the ventilator, so this would be right only if dyssynchrony persisted despite sedation.\n**C. Inhaled nitric oxide.** It can transiently improve oxygenation in some patients but has not been shown to improve survival or decrease time on mechanical ventilation. It would fit if the only aim were a transient oxygenation gain and she had no refractory hypotension.\n**D. Inhaled epoprostenol.** Like inhaled nitric oxide, it can transiently improve oxygenation in some patients but has not been shown to improve survival or decrease time on mechanical ventilation. It would fit if the only aim were a transient oxygenation gain and she had no refractory hypotension.\n\nTrap: Inhaled nitric oxide for her persistent hypoxemia ... but it has not been shown to improve survival or decrease time on mechanical ventilation, whereas her refractory hypotension despite fluids and two vasopressors has a supported drug.\n\nReference · Harrison 22e, Ch. 312, p. 2303.",
+    "ref": "Harrison 22e, Ch. 312, p. 2303",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch312",
+    "chapterTitle": "Harrison 22e ch. 312 – Acute Respiratory Distress Syndrome",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 312, p. 2303",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low-dose hydrocortisone.** Recent guidelines support low-dose hydrocortisone (200 mg over 24 hours) in sepsis patients with refractory hypotension. Her pressure of 55 mmHg persists despite fluids and two vasopressors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neuromuscular blockade infusion.** Selective use might benefit patients with ventilatory dyssynchrony despite sedation. She breathes in synchrony with the ventilator, so this would be right only if dyssynchrony persisted despite sedation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inhaled nitric oxide.** It can transiently improve oxygenation in some patients but has not been shown to improve survival or decrease time on mechanical ventilation. It would fit if the only aim were a transient oxygenation gain and she had no refractory hypotension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inhaled epoprostenol.** Like inhaled nitric oxide, it can transiently improve oxygenation in some patients but has not been shown to improve survival or decrease time on mechanical ventilation. It would fit if the only aim were a transient oxygenation gain and she had no refractory hypotension."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low-dose hydrocortisone (200 mg over 24 hours) is supported in sepsis with refractory hypotension, which she has despite fluids and two vasopressors. Routine glucocorticoids are not supported in acute respiratory distress syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inhaled nitric oxide for her persistent hypoxemia ... but it has not been shown to improve survival or decrease time on mechanical ventilation, whereas her refractory hypotension despite fluids and two vasopressors has a supported drug.\n\nReference · Harrison 22e, Ch. 312, p. 2303."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fa543b51c6508ed6e31669ab",
+    "sourceIndex": 41037,
+    "kind": "practice",
+    "q": "A 77-year-old man was ventilated for pneumonia-related acute respiratory distress syndrome and extubated 9 months ago. Spirometry is mildly reduced. Which statement best describes his lung function?",
+    "o": [
+      "Maximal recovery has probably already occurred.",
+      "Normal spirometry is probably expected by one year.",
+      "Severity of early injury probably does not affect recovery.",
+      "Maximal recovery probably lies months ahead."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients usually recover maximal lung function within 6 months. Nine months after extubation, his mildly reduced spirometry has therefore probably reached its maximum.**\n\n**A. Maximal recovery has probably already occurred.** Patients usually recover maximal lung function within 6 months, and he is 9 months past extubation, so further gain is not expected.\n**B. Normal spirometry is probably expected by one year.** One year after extubation, more than one-third of survivors have normal spirometry values and diffusion capacity, so normal values are not expected for every patient. Most of the remaining patients have only mild abnormalities, as he does.\n**C. Severity of early injury probably does not affect recovery.** Recovery of lung function is strongly associated with the extent of lung injury in early acute respiratory distress syndrome (ARDS), so severity does affect it. The lack of association applies to mortality risk, which is not what the stem asks.\n**D. Maximal recovery probably lies months ahead.** This would be right for a survivor extubated about 3 months ago, still inside the usual 6 months of recovery. At 9 months it is past that window.\n\nTrap: Maximal recovery probably lies months ahead ... but he is 9 months past extubation, beyond the 6 months in which patients usually recover maximal lung function.\n\nReference · Harrison 22e, Ch. 312, p. 2304.",
+    "ref": "Harrison 22e, Ch. 312, p. 2304",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch312",
+    "chapterTitle": "Harrison 22e ch. 312 – Acute Respiratory Distress Syndrome",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 312, p. 2304",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maximal recovery has probably already occurred.** Patients usually recover maximal lung function within 6 months, and he is 9 months past extubation, so further gain is not expected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal spirometry is probably expected by one year.** One year after extubation, more than one-third of survivors have normal spirometry values and diffusion capacity, so normal values are not expected for every patient. Most of the remaining patients have only mild abnormalities, as he does."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Severity of early injury probably does not affect recovery.** Recovery of lung function is strongly associated with the extent of lung injury in early acute respiratory distress syndrome (ARDS), so severity does affect it. The lack of association applies to mortality risk, which is not what the stem asks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Maximal recovery probably lies months ahead.** This would be right for a survivor extubated about 3 months ago, still inside the usual 6 months of recovery. At 9 months it is past that window."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients usually recover maximal lung function within 6 months. Nine months after extubation, his mildly reduced spirometry has therefore probably reached its maximum.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maximal recovery probably lies months ahead ... but he is 9 months past extubation, beyond the 6 months in which patients usually recover maximal lung function.\n\nReference · Harrison 22e, Ch. 312, p. 2304."
+      }
+    ]
+  },
+  {
+    "id": "mcq-dc403665e816c76fc7bc6c41",
+    "sourceIndex": 41038,
+    "kind": "practice",
+    "q": "A 77-year-old man with diabetes and a smoking history returns from a 9-hour flight. Imaging shows an acute thrombotic occlusion of a coronary artery; he carries factor V Leiden. Which statement best describes his clot?",
+    "o": [
+      "Tissue factor exposure with stasis mainly started his clot",
+      "Factor V Leiden is a well-established cause of his clot",
+      "Platelet adhesion to injured wall mainly started his clot",
+      "His long flight doubled the risk of his clot"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Arterial thrombosis is primarily promoted by platelet adhesion to an injured vessel, whereas venous thrombosis starts mainly with tissue factor exposure; his occlusion is in a coronary artery.**\n\n**A. Tissue factor exposure with stasis mainly started his clot.** Venous thrombosis is initiated primarily by tissue factor exposure in stasis or hypercoagulability, and his occlusion is arterial. It would be right if imaging showed a deep leg vein clot.\n**B. Factor V Leiden is a well-established cause of his clot.** Factor V Leiden is a risk factor for deep-vein thrombosis and pulmonary embolism, but many thrombophilic factors have not been found clinically important for arterial events such as acute coronary syndromes. It would be right if the occlusion were in a deep leg vein.\n**C. Platelet adhesion to injured wall mainly started his clot.** In the artery, thrombosis is primarily promoted by the adhesion of platelets to an injured vessel, and his occlusion is in a coronary artery.\n**D. His long flight doubled the risk of his clot.** The risk of venous thromboembolism doubles after air travel lasting 4 hours, which does not describe an arterial coronary occlusion. It would be right if the clot were in a deep leg vein.\n\nTrap: Factor V Leiden is a well-established cause of his clot ... but thrombophilic factors such as factor V Leiden have not been found clinically important for arterial events such as acute coronary syndromes.\n\nReference · Harrison 22e, Ch. 122, pp. 940–941.",
+    "ref": "Harrison 22e, Ch. 122, pp. 940–941",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch122",
+    "chapterTitle": "Harrison 22e ch. 122 – Arterial and Venous Thrombosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 122, pp. 940–941",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tissue factor exposure with stasis mainly started his clot.** Venous thrombosis is initiated primarily by tissue factor exposure in stasis or hypercoagulability, and his occlusion is arterial. It would be right if imaging showed a deep leg vein clot."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Factor V Leiden is a well-established cause of his clot.** Factor V Leiden is a risk factor for deep-vein thrombosis and pulmonary embolism, but many thrombophilic factors have not been found clinically important for arterial events such as acute coronary syndromes. It would be right if the occlusion were in a deep leg vein."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Platelet adhesion to injured wall mainly started his clot.** In the artery, thrombosis is primarily promoted by the adhesion of platelets to an injured vessel, and his occlusion is in a coronary artery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His long flight doubled the risk of his clot.** The risk of venous thromboembolism doubles after air travel lasting 4 hours, which does not describe an arterial coronary occlusion. It would be right if the clot were in a deep leg vein."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Arterial thrombosis is primarily promoted by platelet adhesion to an injured vessel, whereas venous thrombosis starts mainly with tissue factor exposure; his occlusion is in a coronary artery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Factor V Leiden is a well-established cause of his clot ... but thrombophilic factors such as factor V Leiden have not been found clinically important for arterial events such as acute coronary syndromes.\n\nReference · Harrison 22e, Ch. 122, pp. 940–941."
+      }
+    ]
+  },
+  {
+    "id": "mcq-065096d7ac5d14e8a0024edb",
+    "sourceIndex": 41039,
+    "kind": "practice",
+    "q": "A 74-year-old man weighing 80 kg with acute coronary syndrome is scheduled for percutaneous coronary intervention. He is homozygous for the loss-of-function allele of the enzyme that activates clopidogrel, and had a transient ischemic attack 2 years ago. Which platelet receptor blocker should accompany aspirin?",
+    "o": [
+      "Clopidogrel 75 mg once daily",
+      "Prasugrel 5 mg once daily",
+      "Prasugrel 10 mg once daily",
+      "Ticagrelor 90 mg twice daily"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Prasugrel is contraindicated with a history of cerebrovascular disease such as a transient ischemic attack, and clopidogrel is weakened by the loss-of-function allele, leaving ticagrelor for this patient.**\n\n**A. Clopidogrel 75 mg once daily.** Clopidogrel-treated patients homozygous for the loss-of-function allele have reduced platelet inhibition and a higher rate of cardiovascular events, and prasugrel or ticagrelor may be better choices. It would be reasonable with a full-function allele if ticagrelor needed caution, as with a potent inhibitor of the liver enzyme that metabolizes ticagrelor.\n**B. Prasugrel 5 mg once daily.** The 5 mg dose is for patients older than 75 years or weighing below 60 kg, which this patient is not, and prasugrel is contraindicated after cerebrovascular disease. It would be considered for a patient weighing below 60 kg with no cerebrovascular history, using caution.\n**C. Prasugrel 10 mg once daily.** Prasugrel is contraindicated in patients with a history of cerebrovascular disease, and this patient had a transient ischemic attack. The full 10 mg dose would fit a patient of this age and weight who had no cerebrovascular history.\n**D. Ticagrelor 90 mg twice daily.** Ticagrelor does not require metabolic activation, so the loss-of-function allele does not weaken it, and it is indicated for secondary prevention after acute coronary syndrome treated with percutaneous coronary intervention. It is started with a 180 mg loading dose and continued at 90 mg twice daily.\n\nTrap: Prasugrel 10 mg once daily because it lowered cardiovascular events more than clopidogrel in percutaneous coronary intervention ... but his transient ischemic attack is cerebrovascular disease, which contraindicates prasugrel.\n\nReference · Harrison 22e, Ch. 123, p. 944.",
+    "ref": "Harrison 22e, Ch. 123, p. 944",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, p. 944",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clopidogrel 75 mg once daily.** Clopidogrel-treated patients homozygous for the loss-of-function allele have reduced platelet inhibition and a higher rate of cardiovascular events, and prasugrel or ticagrelor may be better choices. It would be reasonable with a full-function allele if ticagrelor needed caution, as with a potent inhibitor of the liver enzyme that metabolizes ticagrelor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prasugrel 5 mg once daily.** The 5 mg dose is for patients older than 75 years or weighing below 60 kg, which this patient is not, and prasugrel is contraindicated after cerebrovascular disease. It would be considered for a patient weighing below 60 kg with no cerebrovascular history, using caution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prasugrel 10 mg once daily.** Prasugrel is contraindicated in patients with a history of cerebrovascular disease, and this patient had a transient ischemic attack. The full 10 mg dose would fit a patient of this age and weight who had no cerebrovascular history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ticagrelor 90 mg twice daily.** Ticagrelor does not require metabolic activation, so the loss-of-function allele does not weaken it, and it is indicated for secondary prevention after acute coronary syndrome treated with percutaneous coronary intervention. It is started with a 180 mg loading dose and continued at 90 mg twice daily."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prasugrel is contraindicated with a history of cerebrovascular disease such as a transient ischemic attack, and clopidogrel is weakened by the loss-of-function allele, leaving ticagrelor for this patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prasugrel 10 mg once daily because it lowered cardiovascular events more than clopidogrel in percutaneous coronary intervention ... but his transient ischemic attack is cerebrovascular disease, which contraindicates prasugrel.\n\nReference · Harrison 22e, Ch. 123, p. 944."
+      }
+    ]
+  },
+  {
+    "id": "mcq-55f92ba4964dc2db9ec06291",
+    "sourceIndex": 41040,
+    "kind": "practice",
+    "q": "An 80-year-old woman has acute pulmonary embolism on computed tomography angiography. The right ventricle is larger than the left on the same scan, and troponin is raised. Blood pressure is 80/50 mmHg. What is the best initial management?",
+    "o": [
+      "Anticoagulation alone",
+      "Individualized therapy by echocardiography",
+      "Anticoagulation plus thrombolysis",
+      "Inferior vena cava filter placement"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypotension places acute pulmonary embolism in the highest risk tier, where the acute management scheme pairs anticoagulation with thrombolysis. Right ventricular enlargement and raised troponin add risk but do not decide it.**\n\n**A. Anticoagulation alone.** The scheme reserves anticoagulation alone for normotension with normal right ventricular function. This patient has hypotension and an enlarged right ventricle, so it would be right only if her pressure and right ventricular size were normal.\n**B. Individualized therapy by echocardiography.** The scheme individualizes therapy for normotension with right ventricular hypokinesis. It would be right if her blood pressure were normal and echocardiography showed hypokinesis of the right ventricle.\n**C. Anticoagulation plus thrombolysis.** Her pressure of 80/50 mmHg is hypotension, which the scheme pairs with anticoagulation plus thrombolysis. Hemodynamic instability is named as a marker of high risk of adverse outcomes despite anticoagulation.\n**D. Inferior vena cava filter placement.** The scheme lists the filter as a separate branch, apart from the anticoagulation plus thrombolysis pairing that her hypotension directs. A filter does not replace that pairing for her.\n\nTrap: Anticoagulation alone is the scheme's choice for normotension with normal right ventricular function, but her pressure of 80/50 mmHg puts her in the hypotension branch, which adds thrombolysis.\n\nReference · Harrison 22e, Ch. 290, pp. 2161–2162.",
+    "ref": "Harrison 22e, Ch. 290, pp. 2161–2162",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch290",
+    "chapterTitle": "Harrison 22e ch. 290 – Deep-Venous Thrombosis and Pulmonary Thromboembolism",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 290, pp. 2161–2162",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Anticoagulation alone.** The scheme reserves anticoagulation alone for normotension with normal right ventricular function. This patient has hypotension and an enlarged right ventricle, so it would be right only if her pressure and right ventricular size were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Individualized therapy by echocardiography.** The scheme individualizes therapy for normotension with right ventricular hypokinesis. It would be right if her blood pressure were normal and echocardiography showed hypokinesis of the right ventricle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Anticoagulation plus thrombolysis.** Her pressure of 80/50 mmHg is hypotension, which the scheme pairs with anticoagulation plus thrombolysis. Hemodynamic instability is named as a marker of high risk of adverse outcomes despite anticoagulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Inferior vena cava filter placement.** The scheme lists the filter as a separate branch, apart from the anticoagulation plus thrombolysis pairing that her hypotension directs. A filter does not replace that pairing for her."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypotension places acute pulmonary embolism in the highest risk tier, where the acute management scheme pairs anticoagulation with thrombolysis. Right ventricular enlargement and raised troponin add risk but do not decide it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Anticoagulation alone is the scheme's choice for normotension with normal right ventricular function, but her pressure of 80/50 mmHg puts her in the hypotension branch, which adds thrombolysis.\n\nReference · Harrison 22e, Ch. 290, pp. 2161–2162."
+      }
+    ]
+  },
+  {
+    "id": "mcq-83434e71bb3f79c110416eee",
+    "sourceIndex": 41041,
+    "kind": "practice",
+    "q": "A 76-year-old woman has a first unprovoked proximal leg deep vein thrombosis. Lupus anticoagulant, anticardiolipin and anti-beta-2-glycoprotein I antibodies are all positive at high titer, and remain so 12 weeks later. What is the best long-term treatment?",
+    "o": [
+      "Low-dose aspirin indefinitely",
+      "Warfarin indefinitely",
+      "Enoxaparin plus aspirin indefinitely",
+      "Apixaban indefinitely"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n\n**A. Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event.\n**B. Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies.\n**C. Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug.\n**D. Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, so this class is the wrong choice; without the antibodies this rule would not apply.\n\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839.",
+    "ref": "Harrison 22e, Ch. 369, p. 2839",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch369",
+    "chapterTitle": "Harrison 22e ch. 369 – Antiphospholipid Syndrome",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 369, p. 2839",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, so this class is the wrong choice; without the antibodies this rule would not apply."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7cd47618bcbf8e6c29387839",
+    "sourceIndex": 41042,
+    "kind": "practice",
+    "q": "An 83-year-old woman arrests on the ward 2 days after hip fracture surgery. The monitor shows an organized rhythm without a pulse, and compressions, ventilation and epinephrine continue. Blood gas shows potassium 7.9 mmol/L. Which additional treatment is best?",
+    "o": [
+      "Intravenous naloxone",
+      "Intravenous bicarbonate",
+      "Intravenous calcium",
+      "Intravenous fluid bolus"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Pulseless electrical activity is managed with compressions, ventilation and epinephrine, and a cause needing specific therapy should be treated. Her potassium of 7.9 mmol/L is hyperkalemia, which should respond to calcium.**\n\n**A. Intravenous naloxone.** Naloxone is given when opiate overdose is suspected, and nothing in this stem suggests it. It would be right if she had been given an opioid and showed signs of overdose.\n**B. Intravenous bicarbonate.** Sodium bicarbonate 1 mEq/kg is considered when metabolic acidosis persists after successful defibrillation and with adequate ventilation. She has had no defibrillation, so it would be right only after both.\n**C. Intravenous calcium.** Hyperkalemia should respond to administration of calcium, while other measures are implemented to reduce serum potassium. Her potassium of 7.9 mmol/L makes hyperkalemia the cause to treat.\n**D. Intravenous fluid bolus.** Hypovolemia is a cause of pulseless electrical activity that needs specific therapy, but nothing in this stem shows bleeding or volume loss. It would be right if she had exsanguination with a normal potassium.\n\nTrap: Intravenous fluid bolus ... but a recent operation does not outweigh her potassium of 7.9 mmol/L, and hyperkalemia should respond to calcium.\n\nReference · Harrison 22e, Ch. 317, p. 2336.",
+    "ref": "Harrison 22e, Ch. 317, p. 2336",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch317",
+    "chapterTitle": "Harrison 22e ch. 317 – Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 317, p. 2336",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous naloxone.** Naloxone is given when opiate overdose is suspected, and nothing in this stem suggests it. It would be right if she had been given an opioid and showed signs of overdose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous bicarbonate.** Sodium bicarbonate 1 mEq/kg is considered when metabolic acidosis persists after successful defibrillation and with adequate ventilation. She has had no defibrillation, so it would be right only after both."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous calcium.** Hyperkalemia should respond to administration of calcium, while other measures are implemented to reduce serum potassium. Her potassium of 7.9 mmol/L makes hyperkalemia the cause to treat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous fluid bolus.** Hypovolemia is a cause of pulseless electrical activity that needs specific therapy, but nothing in this stem shows bleeding or volume loss. It would be right if she had exsanguination with a normal potassium."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulseless electrical activity is managed with compressions, ventilation and epinephrine, and a cause needing specific therapy should be treated. Her potassium of 7.9 mmol/L is hyperkalemia, which should respond to calcium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous fluid bolus ... but a recent operation does not outweigh her potassium of 7.9 mmol/L, and hyperkalemia should respond to calcium.\n\nReference · Harrison 22e, Ch. 317, p. 2336."
+      }
+    ]
+  },
+  {
+    "id": "mcq-08994e2ffe65cfaff62f98d5",
+    "sourceIndex": 41043,
+    "kind": "practice",
+    "q": "An 82-year-old man at home collapses and is found unresponsive and not breathing. Computed tomography angiography last week showed pulmonary emboli. Which statement best describes his arrest?",
+    "o": [
+      "Ventricular fibrillation is the likely rhythm.",
+      "Pulseless electrical activity is the likely rhythm.",
+      "Scar-related ventricular tachycardia is the likely rhythm.",
+      "Heart block with slow escape is the likely rhythm."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Pulmonary emboli cause cardiovascular collapse through pulseless electrical activity (PEA). His emboli therefore point to PEA rather than to a primary ventricular arrhythmia.**\n\n**A. Ventricular fibrillation is the likely rhythm.** Acute myocardial infarction or transient ischemia is the most common coronary cause of polymorphic ventricular tachycardia and ventricular fibrillation, but he has emboli. It would be right if he had an acute infarction.\n**B. Pulseless electrical activity is the likely rhythm.** Pulmonary embolism is listed as a cause of cardiovascular collapse and arrest with PEA as the rhythm, and his emboli are the deciding finding.\n**C. Scar-related ventricular tachycardia is the likely rhythm.** Areas of ventricular scar from prior infarcts predispose to reentrant ventricular tachycardia. It would be right if he had a healed infarct years ago.\n**D. Heart block with slow escape is the likely rhythm.** Severe bradyarrhythmia such as heart block with a slow escape rhythm is a mechanism of arrest in coronary artery disease, and his stem names emboli instead. It would be right if coronary disease with new heart block were documented.\n\nTrap: Ventricular fibrillation is the likely rhythm, but his pulmonary emboli lead to pulseless electrical activity, and nothing in the stem suggests an acute infarction.\n\nReference · Harrison 22e, Ch. 317, pp. 2334–2335.",
+    "ref": "Harrison 22e, Ch. 317, pp. 2334–2335",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch317",
+    "chapterTitle": "Harrison 22e ch. 317 – Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 317, pp. 2334–2335",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ventricular fibrillation is the likely rhythm.** Acute myocardial infarction or transient ischemia is the most common coronary cause of polymorphic ventricular tachycardia and ventricular fibrillation, but he has emboli. It would be right if he had an acute infarction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pulseless electrical activity is the likely rhythm.** Pulmonary embolism is listed as a cause of cardiovascular collapse and arrest with PEA as the rhythm, and his emboli are the deciding finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Scar-related ventricular tachycardia is the likely rhythm.** Areas of ventricular scar from prior infarcts predispose to reentrant ventricular tachycardia. It would be right if he had a healed infarct years ago."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Heart block with slow escape is the likely rhythm.** Severe bradyarrhythmia such as heart block with a slow escape rhythm is a mechanism of arrest in coronary artery disease, and his stem names emboli instead. It would be right if coronary disease with new heart block were documented."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary emboli cause cardiovascular collapse through pulseless electrical activity (PEA). His emboli therefore point to PEA rather than to a primary ventricular arrhythmia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ventricular fibrillation is the likely rhythm, but his pulmonary emboli lead to pulseless electrical activity, and nothing in the stem suggests an acute infarction.\n\nReference · Harrison 22e, Ch. 317, pp. 2334–2335."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bb61a18769fde96386994820",
+    "sourceIndex": 41044,
+    "kind": "practice",
+    "q": "A 74-year-old man with proximal limb weakness has exertional dyspnea. Total lung capacity is 68 percent of predicted. Maximal inspiratory and expiratory pressures at functional residual capacity are 85 centimetres of water. What is the best next test?",
+    "o": [
+      "Carbon monoxide diffusion measurement",
+      "Supine spirometry",
+      "Plethysmographic lung volume measurement",
+      "Spirometry with flow-volume loop"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Mouth pressures above 60 centimetres of water at functional residual capacity make respiratory muscle weakness unlikely as the cause of a ventilatory dysfunction. His pressures of 85 therefore point away from weakness, and gas exchange is tested next.**\n\n**A. Carbon monoxide diffusion measurement.** Diffusing capacity decreases in diseases that thicken or destroy alveolar membranes, such as pulmonary fibrosis. With weakness made unlikely by adequate mouth pressures, this tests the process that remains unexplained.\n**B. Supine spirometry.** Supine spirometry is a more sensitive and better tolerated way to identify inspiratory muscle weakness, because the supine position increases diaphragmatic work. His pressures of 85 centimetres of water are above 60, so weakness is unlikely, and it would be right if mouth pressures had not been measured.\n**C. Plethysmographic lung volume measurement.** Plethysmography gives functional residual capacity, from which total lung capacity is calculated, and his total lung capacity is already known to be 68 percent of predicted. It would be right if lung volumes had not yet been measured.\n**D. Spirometry with flow-volume loop.** The flow-volume loop shows the site of airflow obstruction, with scooping in lower airway disease and plateaus in fixed upper-airway obstruction. He has a reduced lung volume rather than a suspected flow problem, so it would be right if airflow obstruction were suspected.\n\nTrap: Supine spirometry ... but mouth pressures above 60 centimetres of water already make respiratory muscle weakness unlikely.\n\nReference · Harrison 22e, Ch. 296, p. 2207.",
+    "ref": "Harrison 22e, Ch. 296, p. 2207",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch296",
+    "chapterTitle": "Harrison 22e ch. 296 – Disturbances of Respiratory Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 296, p. 2207",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-2",
+      "route": "gaps1912",
+      "changedAt": "2026-12-19T20:57:52+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Carbon monoxide diffusion measurement.** Diffusing capacity decreases in diseases that thicken or destroy alveolar membranes, such as pulmonary fibrosis. With weakness made unlikely by adequate mouth pressures, this tests the process that remains unexplained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Supine spirometry.** Supine spirometry is a more sensitive and better tolerated way to identify inspiratory muscle weakness, because the supine position increases diaphragmatic work. His pressures of 85 centimetres of water are above 60, so weakness is unlikely, and it would be right if mouth pressures had not been measured."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plethysmographic lung volume measurement.** Plethysmography gives functional residual capacity, from which total lung capacity is calculated, and his total lung capacity is already known to be 68 percent of predicted. It would be right if lung volumes had not yet been measured."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Spirometry with flow-volume loop.** The flow-volume loop shows the site of airflow obstruction, with scooping in lower airway disease and plateaus in fixed upper-airway obstruction. He has a reduced lung volume rather than a suspected flow problem, so it would be right if airflow obstruction were suspected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mouth pressures above 60 centimetres of water at functional residual capacity make respiratory muscle weakness unlikely as the cause of a ventilatory dysfunction. His pressures of 85 therefore point away from weakness, and gas exchange is tested next.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supine spirometry ... but mouth pressures above 60 centimetres of water already make respiratory muscle weakness unlikely.\n\nReference · Harrison 22e, Ch. 296, p. 2207."
       }
     ]
   }
