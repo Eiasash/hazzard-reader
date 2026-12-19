@@ -619524,7 +619524,7 @@
       "outcome": "VERIFIED",
       "release": "gaps1912-2",
       "route": "gaps1912",
-      "changedAt": "2026-12-19T21:01:29+00:00",
+      "changedAt": "2026-12-19T21:02:00+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -620431,7 +620431,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n\n**A. Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event.\n**B. Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies.\n**C. Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug.\n**D. Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, the profile in which direct oral anticoagulants increase arterial events.\n\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839.",
+    "explanation": "**Antiphospholipid syndrome after a first unprovoked venous thrombosis calls for lifelong vitamin K antagonist therapy, aiming for an international normalized ratio of 2.0 to 3.0, and her triple positivity argues against a direct oral anticoagulant.**\n\n**A. Low-dose aspirin indefinitely.** Low-dose aspirin is recommended as prophylaxis for individuals with a high-risk antibody profile and no previous thrombotic event or pregnancy morbidity. This patient already had a venous thrombosis, so it would be right only if she had never had a thrombotic event.\n**B. Warfarin indefinitely.** After the first thrombotic event, patients with this syndrome are placed on vitamin K antagonists for life, with an international normalized ratio of 2.0 to 3.0 for unprovoked venous thrombosis. Her thrombosis was venous and unprovoked, so this target applies.\n**C. Enoxaparin plus aspirin indefinitely.** Low-dose aspirin plus therapeutic-dose low-molecular-weight heparin is the regimen for pregnant women with thrombotic antiphospholipid syndrome. It would be right if she were pregnant; as a 76-year-old woman she needs a long-term oral drug.\n**D. Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She has triple positivity, the profile in which direct oral anticoagulants increase arterial events.\n\nTrap: Apixaban indefinitely ... but triple positivity is the profile in which direct oral anticoagulants raise the risk of arterial events.\n\nReference · Harrison 22e, Ch. 369, p. 2839.",
     "ref": "Harrison 22e, Ch. 369, p. 2839",
     "images": [],
     "topic": 58,
@@ -620474,7 +620474,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She is positive for all three antibodies, the profile in which direct oral anticoagulants increase arterial events."
+          "body": ". Apixaban indefinitely.** Direct oral anticoagulants have been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. She has triple positivity, the profile in which direct oral anticoagulants increase arterial events."
         }
       ]
     ],
