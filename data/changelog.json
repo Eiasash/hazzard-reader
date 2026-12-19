@@ -2,6 +2,34 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v874",
+      "date": "2026-12-20",
+      "changes": [
+        "15 new practice questions on blood clotting, kidney disease, seizures, edema and heatstroke"
+      ]
+    },
+    {
+      "version": "v873",
+      "date": "2026-12-20",
+      "changes": [
+        "43 new practice questions on cancer emergencies and late effects, liver disease, ascites and gastrointestinal bleeding, and infections in older adults."
+      ]
+    },
+    {
+      "version": "v872",
+      "date": "2026-12-19",
+      "changes": [
+        "Add geriatric pressure injury, depression, and hip fracture practice questions"
+      ]
+    },
+    {
+      "version": "v871",
+      "date": "2026-12-19",
+      "changes": [
+        "42 new practice questions on infections and cancer in older adults: endocarditis, sepsis, meningitis, spleen, fever of unknown origin, leukemia and gastrointestinal cancer."
+      ]
+    },
+    {
       "version": "v869",
       "date": "2026-12-19",
       "changes": [
