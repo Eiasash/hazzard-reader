@@ -185047,42 +185047,6 @@
       "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
       "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
     },
-    "question/mcq-0ed43815683985e6519b7028/opening@f9b22f48a88112854dca5ea0dbd227cb63c192f93b5e6fa9ca8591cd38ca5c61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Invasive conventional DSA is reserved for",
-      "sha256": "1aaa4f226f0cc61677826e67f16f2468726286a53e2b78a40150b83a4e586eea"
-    },
-    "question/mcq-0ed43815683985e6519b7028/option/0@89661482e3bdd34b0380a53fe342ef369eb80fd1cfb0f799da588358b645e637": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "DUS is an accurate reliable noninvasive",
-      "sha256": "58d76280da9d9c10fb1bcf78c0c6701b7db7fc1b93e18f348d32eb4f896a7339"
-    },
-    "question/mcq-0ed43815683985e6519b7028/option/1@6ffd24773d3e6ca26c45a935da07e4b56ef1e40383496143cfaeaf398521910f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Even though DSA is considered the",
-      "sha256": "9e1ea44d76daa2a657ca748e54e03b384033b77c7b3cea525691605dc570b79f"
-    },
-    "question/mcq-0ed43815683985e6519b7028/option/2@b6e3ab4283544cce11793a01c900c52d6cbf0c9251c76636edebccf4d35615b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "However both studies are very effective",
-      "sha256": "c34142a199ba70a78118cd1f40323edff3e29902161399e7d83c1741f0892881"
-    },
-    "question/mcq-0ed43815683985e6519b7028/option/3@ae8c80a527bdbf1212a918c0936c814a86bf60b696cf1b84509616cc0615d657": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "In contrast a patient with clear",
-      "sha256": "8a7724c44ddbe0bfafac0e16b895013d17f481ba5117b9f2f7b3414e0471bb25"
-    },
-    "question/mcq-0ed43815683985e6519b7028/trap@25a933fa543169587b68af184b7ef09ba73565bcf8c408edb5223864715c765e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1213",
-      "firstSix": "Invasive conventional DSA is reserved for",
-      "sha256": "1aaa4f226f0cc61677826e67f16f2468726286a53e2b78a40150b83a4e586eea"
-    },
     "question/mcq-105b4094fc740f214a35ad29/opening@03dc1ffb020e46fca57c6c3f8d8ce958bf0db083a2018e25765e4a851c2b20a3": {
       "source": "Hazzard 8e",
       "locator": "p. 1640",
@@ -185143,42 +185107,6 @@
       "firstSix": "Clinicians should inquire about different concomitant",
       "sha256": "1cda9dde95e9696dbc25166c3ce68f406f86c96bd2bf81f60f1eb40d70f6e508"
     },
-    "question/mcq-112064526599bf9399354175/opening@a3a9a3140e6bce6c98e44b7d58523b022babf016da931ad82cef580138cd2891": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "Patients with an FEV 20 of",
-      "sha256": "38c76f9ea05fe19becc54e5eafa3f99030a648e44f1a7af932739c5df143e9cf"
-    },
-    "question/mcq-112064526599bf9399354175/option/0@75a7e0710d73af38b6f46bb0d482cef4ce654eeb69b3ac003612af9ee5177c6b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "Patients with an FEV 20 of",
-      "sha256": "38c76f9ea05fe19becc54e5eafa3f99030a648e44f1a7af932739c5df143e9cf"
-    },
-    "question/mcq-112064526599bf9399354175/option/1@8cfd5d0ba5d29d64cfb5c8a715d1e7c5c65d5d6acd38da17a36fc31c672b5ec9": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "Current recom mendations are that candidates",
-      "sha256": "df6020d27d8f851ed22d9f54492a807abadacafd2d69a0faa0e4bb7e728242ed"
-    },
-    "question/mcq-112064526599bf9399354175/option/2@4ee901d6d50f7a369d79f23e82144c542ab76cdcc295af0ef7ac84e3c10cf9cb": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "Two different endobronchial one-way valves for",
-      "sha256": "9cef2ba0ddafd8764437f1aa28a511c59b6e92ba7fc855c9c04d8755cfe8e547"
-    },
-    "question/mcq-112064526599bf9399354175/option/3@9fd7d547bb2496727aac99876ccfcfaade9025e574b2ac5c6d0802d65d38ad26": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "It has also been shown to",
-      "sha256": "af7bc110395d2dc854923ddcc8c240f239a14b2285d3c083593a00d1091cf4e9"
-    },
-    "question/mcq-112064526599bf9399354175/trap@f48ba5062677e8fd8803a95e75f395d0c1fbda8472bb11b7f246e2c134ca6228": {
-      "source": "Harrison 22e",
-      "locator": "p. 2258",
-      "firstSix": "Patients with an FEV 20 of",
-      "sha256": "38c76f9ea05fe19becc54e5eafa3f99030a648e44f1a7af932739c5df143e9cf"
-    },
     "question/mcq-1deb5e18771625d8c375a2d9/opening@c809f40b29300d830712d29827f1e35aee838ae9a734927755bdc0366c304528": {
       "source": "Harrison 22e",
       "locator": "p. 3428",
@@ -185214,126 +185142,6 @@
       "locator": "p. 3428",
       "firstSix": "When blood flow is quickly restored",
       "sha256": "af92cd68c08d580487f2281c3d73ae00502cbce2a0ae39967137e0f51172d808"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/opening@506922f9c5a6cd9204e4df8356f9864190c731638e5990ce83a6bad349b4085e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1247",
-      "firstSix": "The age-related predisposition for polypharmacy may",
-      "sha256": "2c455dd501dd21e796ec7054cd544a2bf99155f547c102b8bcc61b4bb63d1717"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/0@2f4f4a0c76916e616b2192625a44de0b9ed5a4524d2aa291019e425ded3ebfbe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "DPI dry powder inhaler EXIT-25 a",
-      "sha256": "e2f21c03e4e0e48966b37a8775e701ebc27d7ae77e93465d763ab9001cada79d"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/0@3fa949e5b9060280f26771547e6d9293531afe83651f183c1433737a2dfb7527": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1247",
-      "firstSix": "The interaction between these adverse medication",
-      "sha256": "510fc1c24b94f4702893cf0eb8befb9399841a99ea339cc0bffcb8597ebd0b85"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/1@b180375dba0e482794ee4acf071fe565a636a396d62789c61ac0a87bec0da54c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "MMSE 24 unable to draw intersecting",
-      "sha256": "1b73d156331aa10556275b059a0d07672cdd1948f47ffea2ac2cd960e35188fc"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/1@e2b604c123fd0496c2315997aecf0c9098606d1ef0be278bdd59e7f4190d727c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "Yes No Yes No Will someone",
-      "sha256": "fe38296dc54277a8b5c86c6ef024ce44d6b358057d81db85dd6ba3c7c21d2700"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/2@1bb24b368d81d513cba020078f9efda06c53d76b625b83821875e0bd0625e579": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "DPI dry powder inhaler EXIT-25 a",
-      "sha256": "e2f21c03e4e0e48966b37a8775e701ebc27d7ae77e93465d763ab9001cada79d"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/2@c83aaddddf651202f8bf67bb03cbd474e43b1ea18be42efe5816f50659e00d3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "MMSE 24 unable to draw intersecting",
-      "sha256": "1b73d156331aa10556275b059a0d07672cdd1948f47ffea2ac2cd960e35188fc"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/3@09aa6b02dfb008b06dbf9852c516e5e635e9f41868fecd0ad7268a8e8e5d31b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1247",
-      "firstSix": "Lastly advancing age is characterized by",
-      "sha256": "240b3a77c9df21fd3e555cf17d6053310ed080699b2b1a7d7f1611dcd084faad"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/option/3@0b39cec0a8f6cda592d958ad5a35c39d230334f634717ca21f6408e47037c703": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "DPI dry powder inhaler EXIT-25 a",
-      "sha256": "e2f21c03e4e0e48966b37a8775e701ebc27d7ae77e93465d763ab9001cada79d"
-    },
-    "question/mcq-343439e9ecf9e8e6f4e8c89e/trap@b0e0640b4286998b431cada7fa283aea9492843f2c4cd822339ab40148055231": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1247",
-      "firstSix": "Pharmacologic Therapies Treatment options Medication regimens",
-      "sha256": "53d06c6e9e6cb9e056d0776f2e7688e97a6616b51f80942671b58eecb4ae90c7"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/opening@e029c6a19b3830d90ebf6e2f60daa6dbb829c0272175aed9931700b89b75439b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "Striverdi Respimat 2 inhalations once daily",
-      "sha256": "64bbd44922776d1d9dd206c0ab3e19ed300cb6469b982d20ef2164614efcc121"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/0@67d8fe0f0a363b2785e131671ef37bb6dbd4c4c123936cde0ac210f4d8667d48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "pMDI 2 puffs Q4 6 h",
-      "sha256": "cd6e5c09dac70da873e15d60c23b305c394e38e622b5934d5988e9d20d81f025"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/0@ffdeb9d45f7fc36560253691b05922b7a1c1a248a832071690b32cff5592ff8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "DPI 1 capsule 12 μg Q12",
-      "sha256": "a28a625dbe50ec5e2c06086a1736e942a6db9e707b507144def58b43a4670a5f"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/1@00856606b95173d547f5051dc8dfe7173286133c4b4a39a5220a00d0014b54e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "DPI 1 capsule 12 μg Q12",
-      "sha256": "a28a625dbe50ec5e2c06086a1736e942a6db9e707b507144def58b43a4670a5f"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/1@3df363c3955255a9a31df141c167053029c55d223b0a71ab9e2892bb77aea0cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "Nebulizer 1 vial Q6 8 h",
-      "sha256": "7737db1a3132d8093eb504d63d8f964a74ee0af6ac382853a0adaa6244eb157a"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/2@280dce686f83200c113d4a956f7bcc6321041938b781c6388241890284584e3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "Striverdi Respimat 2 inhalations once daily",
-      "sha256": "64bbd44922776d1d9dd206c0ab3e19ed300cb6469b982d20ef2164614efcc121"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/2@7f0eda913b393c7a338ccc24636d9e281eb290c44cb841c927f6389ba3124f28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "Striverdi Respimat 2 inhalations once daily",
-      "sha256": "64bbd44922776d1d9dd206c0ab3e19ed300cb6469b982d20ef2164614efcc121"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/3@cab4e7d1bb51c9e7bf439fba1ea8f9b7e774ba619c41e8b0b81f6f00c6a3a121": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "MMSE 24 unable to draw intersecting",
-      "sha256": "1b73d156331aa10556275b059a0d07672cdd1948f47ffea2ac2cd960e35188fc"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/option/3@f83565a37a981dd47218fee17c4de3365b8e6692836572ac0efc505f660f5bc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "Striverdi Respimat 2 inhalations once daily",
-      "sha256": "64bbd44922776d1d9dd206c0ab3e19ed300cb6469b982d20ef2164614efcc121"
-    },
-    "question/mcq-3dbe7cbe90479cef2d01c0b6/trap@0f774428e61bfb823f9d6bcea83d8df9b116403ab11bff0c0e618062d200e749": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1249",
-      "firstSix": "DPI 1 capsule 75 μg once",
-      "sha256": "59289b8ee14e6a84049feb6b5efa5b35ec8ecf3039e6922ff36d124bedf9f9ea"
     },
     "question/mcq-4848306c814784d0e7cd36f1/opening@d281b9d7af4217545c7ed2b5f24d6d003dd15b332b012eb3f0bf9a58b42f4620": {
       "source": "Hazzard 8e",
@@ -185839,42 +185647,6 @@
       "firstSix": "Usual maintenance therapies such as long-acting",
       "sha256": "5c38f232289a961be2e7a5f33c03011368f4974fac1749e2c8d488b08dbc7abd"
     },
-    "question/mcq-f45a73dbe98f377cf289f5d2/opening@759fda2fa42ffe22d8d2041b5a289e14abe8d7fc88952a74172f4152cc29ed78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Bracing is not usually needed for",
-      "sha256": "ca8591e20bc38dfdebee0110054a2c2af7cc92c37af70895fb40a67b828a2555"
-    },
-    "question/mcq-f45a73dbe98f377cf289f5d2/option/0@f3ab32bd7ad604158052bf09e2a85da194c22dc87b91bcf22f63faa0bdd9764e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Calcitonin 2 to 4-week course does",
-      "sha256": "9705b64113d827c39412dfec55ae2f8442cb1f131cef93559ff0119d0efe3f22"
-    },
-    "question/mcq-f45a73dbe98f377cf289f5d2/option/1@18d801280262fa64023e5a9e44629369c8e65ac96b8f0cd6a50a1d957e1c563b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Bracing is not usually needed for",
-      "sha256": "ca8591e20bc38dfdebee0110054a2c2af7cc92c37af70895fb40a67b828a2555"
-    },
-    "question/mcq-f45a73dbe98f377cf289f5d2/option/2@edbf0aeae6d1a14fc5aaf84cd8c8208fe35dbf0fbde9acea6c681e5119a429a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Most experts in this field suggest",
-      "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27"
-    },
-    "question/mcq-f45a73dbe98f377cf289f5d2/option/3@e3b397ea9e6f826485484f63179176544a0e63ad522d756576a20fc23e12dee4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "The goal of therapy is to",
-      "sha256": "af05e28b395f96bb87dcc7c8395c5e77b217c8bbdae9e0c13a4f1f5ae4354d47"
-    },
-    "question/mcq-f45a73dbe98f377cf289f5d2/trap@d21731e93e84cd6c0421cc0bff919216a85e10c6f34c457860ba0eff33a07bde": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Bracing is not usually needed for",
-      "sha256": "ca8591e20bc38dfdebee0110054a2c2af7cc92c37af70895fb40a67b828a2555"
-    },
     "question/mcq-0721dbc42768fe60e9953361/opening@c81d100694551e5a1a7d69a7a843c4692513b73297818f1a3c9cf3e6b4e88b75": {
       "source": "Hazzard 8e",
       "locator": "p. 1630",
@@ -186354,66 +186126,6 @@
       "locator": "p. 2256",
       "firstSix": "In population studies patients with an",
       "sha256": "43afe26adb915d5974d15337b88d9b32b50bfd278f2406423b2990b1030ef174"
-    },
-    "question/mcq-9bc15312756357b61051b837/opening@cc9ef993370fed1a7c74e6c3ff495f408a619b6106fa6eda4300e393200e2247": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "After an IV bolus of contrast",
-      "sha256": "b0be634a623382f9f11626aed6eb1c43cc1ed19a779f354d4d5860c1bc887d61"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/0@4012defd3a2ae2a2b7f37d1042fd5ff9fd8aefad8b8ff75719e6ff092d77879b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "Brain CT scans obtained in the",
-      "sha256": "8d2ff9297a6ffc23dd4e2fa175e837a3c0b75aa2d9773c7a8a188c516d049a7e"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/0@51ef576f771a05a18c7c9e2670d23f3fd5f73b64389c61245ead7f561bf34909": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "Brain CT scans obtained in the",
-      "sha256": "8d2ff9297a6ffc23dd4e2fa175e837a3c0b75aa2d9773c7a8a188c516d049a7e"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/1@da318700eb677b68feeb7c5eea7eda3cda033d7eb29115e55e6755a40e886412": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "Contrast-enhanced CT scans add specificity by",
-      "sha256": "c82fb4b2dc061bb3cc63d550c685d0ca618e166e5bb4e2033753e74ec73e706e"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/1@e855704006a96983d730e57932466bf660057ed83315ea9e352cc9987a1a7bd3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "After an IV bolus of contrast",
-      "sha256": "b0be634a623382f9f11626aed6eb1c43cc1ed19a779f354d4d5860c1bc887d61"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/2@4c84859b7830b3446a5d43829cd9e9f480d86572a9af6aa700590c6db7b79013": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "After an IV bolus of contrast",
-      "sha256": "b0be634a623382f9f11626aed6eb1c43cc1ed19a779f354d4d5860c1bc887d61"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/2@c52aa4f702ce7728bbf41f9af1f639ba8af12ae43aa7e121a95c03f30a678275": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "After an IV bolus of contrast",
-      "sha256": "b0be634a623382f9f11626aed6eb1c43cc1ed19a779f354d4d5860c1bc887d61"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/3@65ce088c9899556ea37842b5e6d941cef522a13a82a4a6c3aec28a9109f72d29": {
-      "source": "Harrison 22e",
-      "locator": "p. 3434",
-      "firstSix": "A series of TIAs and a",
-      "sha256": "2bf3b51249685ae75032bdbdedcf10b908b60469dbb4b98980a8955d41b5c667"
-    },
-    "question/mcq-9bc15312756357b61051b837/option/3@bebf44eead116aa8d66a20ccda7193124fa320a3708cc4a8c87c472c60162840": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "Coupled with multidetector scanners CT angiography",
-      "sha256": "c73ad82c87398492548c2d0563d8be49f7535bc701abbe395804bc586f96baaa"
-    },
-    "question/mcq-9bc15312756357b61051b837/trap@e24f6902f3021b38dad560e4d264a0d86ca3cf25636a44111e96a32e80c338e3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3435",
-      "firstSix": "After an IV bolus of contrast",
-      "sha256": "b0be634a623382f9f11626aed6eb1c43cc1ed19a779f354d4d5860c1bc887d61"
     },
     "question/mcq-9c84a7f03553be7d5bd547c0/opening@3d0a1980f5477311acab75aba235abb49fbe39e3b70922a9d4efd0017d86291e": {
       "source": "Harrison 22e",
