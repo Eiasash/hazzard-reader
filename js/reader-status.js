@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v881', RELEASED = '20.12.2026';
+  const VERSION = 'v883', RELEASED = '20.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v883",
+      "date": "2026-12-20",
+      "changes": [
+        "22 new practice questions across eight topics"
+      ]
+    },
+    {
       "version": "v881",
       "date": "2026-12-20",
       "changes": [
