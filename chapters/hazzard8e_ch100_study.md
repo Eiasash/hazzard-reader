@@ -98,7 +98,7 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 
 Supervised physical therapy and rehabilitation are safe and recommended across all IIMs. Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuity and organ involvement) with a slow taper. Pair steroids early with steroid-sparing agents, preferring rituximab (anti-CD20) over cyclophosphamide in refractory IIM for lower toxicity.
 
-- **Methotrexate** or **azathioprine**, after confirming normal thiopurine methyltransferase (TPMT) activity.
+- **Methotrexate** (not preferred in ILD) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
 - **Mycophenolate mofetil** or calcineurin inhibitors (cyclosporine or tacrolimus).
 - **Intravenous immunoglobulin (IVIG)** for DM and IMNM.
 
@@ -146,7 +146,7 @@ Endocrine, metabolic, and infiltrative disorders are reversible or systemic mimi
 | Condition | Clinical and laboratory profile | Course and treatment |
 | :--- | :--- | :--- |
 | **Hypothyroidism** | ~7% prevalence in older adults (women > men); neuromuscular symptoms in up to 80% (weakness in 53% >70 years); myalgias with normal CK, stiffness or cramps, elevated-CK myopathy, rare rhabdomyolysis, pseudomyotonia | Rapid improvement with thyroid replacement; most recover by 6 months, up to 10% remain weak at 1 year |
-| **Hyperthyroidism** | Up to 4% prevalence (10%–17% of hyperthyroid patients >60 years; 35% of thyrotoxicosis); insidious proximal weakness disproportionate to atrophy; paradoxically normal or minimally elevated CK | Improves with control of underlying thyroid hormone excess |
+| **Hyperthyroidism** | Up to 4% prevalence in older adults (adults >60 years account for 10%–17% of all hyperthyroid patients and 35% of thyrotoxicosis); insidious proximal weakness disproportionate to atrophy; paradoxically normal or minimally elevated CK | Improves with control of underlying thyroid hormone excess |
 | **Osteomalacia** | Usually vitamin D deficiency; bone pain or tenderness with or without fractures, proximal weakness, waddling gait, typically normal CK, myopathic EMG | Responds to vitamin D replacement with calcium and phosphate as indicated |
 | **Amyloid myopathy** | Classic pseudohypertrophy, palpable nodules, and "wooden consistency" firmness; or progressive proximal weakness, dysphagia, elevated CK, inflammatory EMG | Biopsy shows extracellular amyloid around myofibers and small vessels |
 
@@ -419,7 +419,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 <details class="study-self-check" data-check-key="100s:recall-1"><summary>What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?</summary>
 
-<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, tibialis anterior weakness; use strength training, bracing, dysphagia care because immunosuppression fails (CK ≤12×). (<a href="?chapter=100#p1595">p. 1595</a>)
+<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with CK usually ≤12× normal [<a href="?chapter=100#p1595">p. 1595</a>]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [<a href="?chapter=100#p1596">p. 1596</a>].
 
 </details>
 
@@ -493,7 +493,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 <details class="study-self-check" data-check-key="100s:recall-11"><summary>How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?</summary>
 
-<strong>Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal</strong>; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (<a href="?chapter=100#p1596">pp. 1596, 1599</a>)
+<strong>Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal</strong>; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. [<a href="?chapter=100#p1596">pp. 1596–1597, 1599</a>]
 
 </details>
 
