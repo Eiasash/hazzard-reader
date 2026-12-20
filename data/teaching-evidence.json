@@ -237739,12 +237739,6 @@
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
     },
-    "flashcard/ch51-study-recall-6@da3b61d3e82da61544b506dd349bb9c19f0126f1db9095e7ca76310a6be41b98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "These laboratory tests should be considered",
-      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
-    },
     "flashcard/ch51-study-recall-9@0d805307eae36b567267f3b39ce515b34dfdaf927adf3b56f5917c098d2007d8": {
       "source": "Hazzard 8e",
       "locator": "p. 772",
@@ -243120,6 +243114,12 @@
       "locator": "p. 482",
       "firstSix": "The splenectomized patient should avoid areas",
       "sha256": "81a54d5ca0bd856d699700761cfa206da7eccc86e41345d3db58b3a19071d70b"
+    },
+    "flashcard/ch51-study-recall-6@8e7393828ef4381f046e1a8c886f6a982abc0c5de61eea54b2924838b73ca61d": {
+      "firstSix": "These laboratory tests should be considered",
+      "locator": "p. 768",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -244573,7 +244573,7 @@
     },
     "question/mcq-74d6daf19b65312a43dd6422": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-74d6daf19b65312a43dd6422",
-      "change": "233469937893a6423ba3fbd31a5b69d28363be0707baad34875992ab0cfc2243"
+      "change": "55747d7ef815627d33190d3df7d07e229be523ae3f363738212d730e26fb391f"
     },
     "question/mcq-75e38041467ddc34ddbfc115": {
       "issue": "review-B7-mcq-75e38041467ddc34ddbfc115",
@@ -245361,7 +245361,7 @@
     },
     "question/mcq-52800532ecec81ea317c0bbf": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-52800532ecec81ea317c0bbf",
-      "change": "ff75e362de8405413689b45963d39c511c99e8db327c8246a8bf3d23fb8fc7df"
+      "change": "3c2642aeb3b480ca6ecad96cdd8fef785082be3d54a75e47773e49ec8e1f1d7c"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
       "issue": "weakfix-batch02-mcq-53d73bf4c0a4e3dc615c8cd4",
@@ -252989,7 +252989,7 @@
     },
     "question/mcq-02df4347afa815f96ffd12a0": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-02df4347afa815f96ffd12a0",
-      "change": "50e7d0005c3f167ca7b166d66a400ea71e2816f460719b7a38db83ab75779780"
+      "change": "d56a93e061ac88e8134637332a7c11e7a1a05f464ead04bd6104fdb691da3a07"
     },
     "question/mcq-03581b2dba5cf0b2be22dcc9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -253677,7 +253677,7 @@
     },
     "question/mcq-ad9d83be9e99900482b72838": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-ad9d83be9e99900482b72838",
-      "change": "253ffbdccb85122357b5656d5cb0b50db24897ef5d9c56c940df16c7e31906dd"
+      "change": "8f1e69deeb187d8ec8519336948f5fa375c26c56cc4db8e64d3b1baca58fefd5"
     },
     "question/mcq-6f02957b95d36b575ea9e289": {
       "issue": "cover-6/clinical-decision-mcq-6f02957b95d36b575ea9e289",
@@ -254365,11 +254365,11 @@
     },
     "question/mcq-e6f8098d395ff99d1bd7f305": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-e6f8098d395ff99d1bd7f305",
-      "change": "ab99b06dca1f7a1754371fdc93a3bd27eeb48d44a2cad2cbfae78c195cb02da4"
+      "change": "856d9588a48958c9c7bfaa22eb97c65914ef0c6c5d18b94c56c17d2ab48b4c2c"
     },
     "question/mcq-7e1ecf73481f8b6dfdb566e0": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-7e1ecf73481f8b6dfdb566e0",
-      "change": "f1f7defddff7da84505556bfac4c4b211273cfe82e2a5f846074cf2cc93d585b"
+      "change": "a6991a29d336d6f6e2a3b46ea0e571b3acec9c0873d9fc1f4861164a3db6b859"
     },
     "question/mcq-26eecd2eabd3f0f09bf062e6": {
       "issue": "cover-8/clinical-decision-mcq-26eecd2eabd3f0f09bf062e6",
@@ -254389,7 +254389,7 @@
     },
     "question/mcq-5e8fdc7b0a711207cdfdfb0f": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-5e8fdc7b0a711207cdfdfb0f",
-      "change": "0652c5f4dbefb426c51f2450ce2076222b9066623d4e9811d6173df7352c5267"
+      "change": "1e84565c94fb6c08d4c7bd4a0c6dbd4f75876eaf0879528f5eeb205828e2ff65"
     },
     "question/mcq-8fc5cd5a3c33775082ac9141": {
       "issue": "weakfix-batch02-mcq-8fc5cd5a3c33775082ac9141",
@@ -254437,7 +254437,7 @@
     },
     "question/mcq-2a98558ad5630e49964afd55": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-2a98558ad5630e49964afd55",
-      "change": "c3388504c4c83fc8fa43655f7f36fa7ac3af85ade79b6dd16005cec44cb609c5"
+      "change": "c9beb78be8a410fd2820671f3b8777b723ac66475d2ef93e3a2a13e78f493a30"
     },
     "question/mcq-62349cbe16a19eb0ff21199d": {
       "issue": "cover-11/clinical-decision-mcq-62349cbe16a19eb0ff21199d",
@@ -254533,7 +254533,7 @@
     },
     "question/mcq-d395c70b56fb704455cf3e08": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-d395c70b56fb704455cf3e08",
-      "change": "ca136cb6ae96bf4a995ffb34e4ddea251833fb9d1594fc79e05e9fcb0918bf67"
+      "change": "e9a9b3024014cb678626ff49088a14dfecf2639d07cc9995b5a34175f20095f1"
     },
     "question/mcq-a0f0930ec8107ebe4ba2ebf6": {
       "issue": "weakfix-batch02-mcq-a0f0930ec8107ebe4ba2ebf6",
@@ -254545,7 +254545,7 @@
     },
     "question/mcq-3c3d1e09c1e9b32d1f73f820": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-3c3d1e09c1e9b32d1f73f820",
-      "change": "848cd0b0c58f54c9d77c3a5a778dd85deadcadd3d481aa649d711c4010002575"
+      "change": "19562f6a241d0ab249cb396925d4b29f0a7903f8084eccb4bf3af623c84ca195"
     },
     "question/mcq-a38a0960ff44d5f32d5124d7": {
       "issue": "cover-14/clinical-decision-mcq-a38a0960ff44d5f32d5124d7",
@@ -254673,7 +254673,7 @@
     },
     "question/mcq-d06e285df0048bcdb6e98522": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-d06e285df0048bcdb6e98522",
-      "change": "12c982e382b18cdb675545e49509e569de419932b0f2299513db73522e8bc095"
+      "change": "45bc9f935b607e58167ce6a627dbd268ca7f6b3c2adba2e24c1d3a2e70ab4ddf"
     },
     "question/mcq-562985b1bbdf197d50d67d75": {
       "issue": "cover-17/clinical-decision-mcq-562985b1bbdf197d50d67d75",
@@ -254701,7 +254701,7 @@
     },
     "question/mcq-8acdb2f245dc87771bb60339": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-8acdb2f245dc87771bb60339",
-      "change": "30367051402111a55700b6582086c5ac5152da34f84263fb172e993ee7f2f84e"
+      "change": "87fd78813a14ec7350a87f588e591ea4e4990d6d0e7a0d925ab706da911983f9"
     },
     "question/mcq-6ee4de838c92f50dd07e0d72": {
       "issue": "cover-17/clinical-decision-mcq-6ee4de838c92f50dd07e0d72",
@@ -254713,7 +254713,7 @@
     },
     "question/mcq-9e8317e4999ee070d8e1de82": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-9e8317e4999ee070d8e1de82",
-      "change": "308c49f74f0ee4c15204b53d1d2a3a439a9edd9597e718294953f2f92e605b63"
+      "change": "abcb52959f6f8082fddf5de7b7ea0ef26668669d9e87fd597635e0514e23f0aa"
     },
     "question/mcq-a1c45e36244c0c0b6d7ad4e9": {
       "issue": "cover-17/clinical-decision-mcq-a1c45e36244c0c0b6d7ad4e9",
@@ -254797,7 +254797,7 @@
     },
     "question/mcq-7f305fad6d80bcc05afcae72": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-7f305fad6d80bcc05afcae72",
-      "change": "56c152c915bc323a53b1b66b878aa08339eac18cf2bfcbefede9e291aba455b2"
+      "change": "ab8a74d2ed1d4597b3c144b4473d9a7f7377ff02c6d181ab59197533aa06b585"
     },
     "question/mcq-93b284dfc4d5668ada0aa526": {
       "issue": "coordinator-final-B-mcq-93b284dfc4d5668ada0aa526",
@@ -255133,7 +255133,7 @@
     },
     "question/mcq-5e5574bbfc8585a98abea808": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-5e5574bbfc8585a98abea808",
-      "change": "24fe64d849975b2ee0314579981ef0996a2be337be2661be30f3086a18056c79"
+      "change": "d0d52a6efe70b992b78db2203343608f9a1fa8f7149a8ae780189f94a2f5a1ad"
     },
     "question/mcq-627ff19f2b46bf76ced241ee": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-627ff19f2b46bf76ced241ee",
@@ -255429,7 +255429,7 @@
     },
     "question/mcq-adcf54cee53dc1acabd9a0c9": {
       "issue": "weakfix-batch05-sweep-and-law-mcq-adcf54cee53dc1acabd9a0c9",
-      "change": "a38cd22ab6ac9dda2d878368c9da2b81f2df8f2d64fd5a0a49d170cda92e9239"
+      "change": "a548482b14a2e3125750acee0fa8c2cde1d374c771f4c076b450dfdbc153311c"
     },
     "question/mcq-a536a1ab14ec9f13c82502d7": {
       "issue": "review-B7-mcq-a536a1ab14ec9f13c82502d7",
@@ -268721,7 +268721,7 @@
     },
     "flashcard/ch51-study-recall-6": {
       "issue": "hazzard-study#ch51",
-      "change": "dc3b274ca615ab168544d5663f3a6d5f14adabaf92c70d0ce29200d3e3e430e8"
+      "change": "1926fa1b53a7507dd20097a84df4dc1e9307549b31e32f5da6aa243957efce7b"
     },
     "flashcard/ch51-study-recall-9": {
       "issue": "hazzard-study#ch51",
