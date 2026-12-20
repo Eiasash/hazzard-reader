@@ -667174,6 +667174,2409 @@
     ]
   },
   {
+    "id": "mcq-d33ac86e05fc22384fc94b8e",
+    "sourceIndex": 42768,
+    "kind": "practice",
+    "q": "A 78-year-old smoker has 2 months of fatigue and weight loss. His only medicine is paracetamol. Sodium is 125 mmol/L, potassium 5.7 mmol/L, creatinine normal, urine sodium 68 mmol/L and urine osmolality 480 mOsm/kg. A chest radiograph is clear. Which test should come next?",
+    "o": [
+      "Computed tomography of the chest",
+      "Serum thyroid function testing",
+      "Magnetic resonance imaging of the pituitary",
+      "Cosyntropin stimulation test"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Raised potassium with hyponatremia and high urine sodium points to primary adrenal insufficiency. It should be tested before the picture is attributed to inappropriate antidiuresis.**\n\n**A. Computed tomography of the chest.** A smoker is at high risk of small-cell lung carcinoma, which a screening radiograph may miss. His raised potassium directs testing to the adrenal glands first, whereas with a normal potassium this scan would be the next step.\n**B. Serum thyroid function testing.** Hypothyroidism is a cause of hyponatremia with normal volume. It would move to the front with a normal potassium and a presentation suggesting an underactive thyroid, but it leaves the high potassium here unexplained.\n**C. Magnetic resonance imaging of the pituitary.** Pituitary disease causes secondary adrenal failure, in which glucocorticoid deficiency predominates and volume stays normal. This imaging would suit hormone results showing a pituitary cause, not the pattern of aldosterone lack seen here.\n**D. Cosyntropin stimulation test.** His potassium of 5.7 mmol/L with urine sodium well above 20 mmol/L suggests a lack of aldosterone. This test is needed to assess for primary adrenal insufficiency.\n\nTrap: Computed tomography of the chest is tempting in a smoker with weight loss and a clear radiograph, but his potassium of 5.7 mmol/L points to the adrenal glands first.\n\nReference · Harrison 22e, Ch. 56, pp. 347, 348, 350.",
+    "ref": "Harrison 22e, Ch. 56, pp. 347, 348, 350",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 347, 348, 350",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography of the chest.** A smoker is at high risk of small-cell lung carcinoma, which a screening radiograph may miss. His raised potassium directs testing to the adrenal glands first, whereas with a normal potassium this scan would be the next step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum thyroid function testing.** Hypothyroidism is a cause of hyponatremia with normal volume. It would move to the front with a normal potassium and a presentation suggesting an underactive thyroid, but it leaves the high potassium here unexplained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnetic resonance imaging of the pituitary.** Pituitary disease causes secondary adrenal failure, in which glucocorticoid deficiency predominates and volume stays normal. This imaging would suit hormone results showing a pituitary cause, not the pattern of aldosterone lack seen here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cosyntropin stimulation test.** His potassium of 5.7 mmol/L with urine sodium well above 20 mmol/L suggests a lack of aldosterone. This test is needed to assess for primary adrenal insufficiency."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Raised potassium with hyponatremia and high urine sodium points to primary adrenal insufficiency. It should be tested before the picture is attributed to inappropriate antidiuresis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Computed tomography of the chest is tempting in a smoker with weight loss and a clear radiograph, but his potassium of 5.7 mmol/L points to the adrenal glands first.\n\nReference · Harrison 22e, Ch. 56, pp. 347, 348, 350."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3819d7b3507e40c5ee4ec5ce",
+    "sourceIndex": 42769,
+    "kind": "practice",
+    "q": "An 84-year-old woman with heart failure takes furosemide and spironolactone. She is oliguric and 4 kg below her usual dry weight. Potassium is 6.3 mmol/L, bicarbonate 23 mmol/L, creatinine doubled and T waves peaked. After calcium and insulin with glucose, what should follow to remove potassium?",
+    "o": [
+      "Intravenous furosemide",
+      "Intravenous isotonic saline",
+      "Isotonic bicarbonate infusion",
+      "Urgent hemodialysis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In an oliguric, volume-depleted patient with hyperkalemia, saline can restore sodium delivery to the distal nephron and with it potassium excretion.**\n\n**A. Intravenous furosemide.** A loop diuretic suits a volume-replete or overloaded patient whose kidneys can respond. She is below her dry weight, so further diuresis is the wrong direction at this point.\n**B. Intravenous isotonic saline.** Her weight 4 kg below usual and her low urine output indicate depletion that can limit renal potassium excretion. The aim is to restore normal volume, so a history of heart failure does not by itself rule out saline.\n**C. Isotonic bicarbonate infusion.** A delayed fall in potassium after 4 to 6 hours is described in patients with metabolic acidosis. Her bicarbonate of 23 mmol/L does not point to that setting.\n**D. Urgent hemodialysis.** It is the most effective and reliable way to remove potassium, but acute kidney injury requires temporary venous access with its risks. Her volume depletion can be corrected first, whereas anuric end-stage kidney disease would favor dialysis.\n\nTrap: Intravenous furosemide is tempting because she has heart failure and already takes it, but her weight below the usual dry weight shows that she is not volume replete.\n\nReference · Harrison 22e, Ch. 56, p. 361",
+    "ref": "Harrison 22e, Ch. 56, p. 361",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, p. 361",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous furosemide.** A loop diuretic suits a volume-replete or overloaded patient whose kidneys can respond. She is below her dry weight, so further diuresis is the wrong direction at this point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous isotonic saline.** Her weight 4 kg below usual and her low urine output indicate depletion that can limit renal potassium excretion. The aim is to restore normal volume, so a history of heart failure does not by itself rule out saline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Isotonic bicarbonate infusion.** A delayed fall in potassium after 4 to 6 hours is described in patients with metabolic acidosis. Her bicarbonate of 23 mmol/L does not point to that setting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Urgent hemodialysis.** It is the most effective and reliable way to remove potassium, but acute kidney injury requires temporary venous access with its risks. Her volume depletion can be corrected first, whereas anuric end-stage kidney disease would favor dialysis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an oliguric, volume-depleted patient with hyperkalemia, saline can restore sodium delivery to the distal nephron and with it potassium excretion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous furosemide is tempting because she has heart failure and already takes it, but her weight below the usual dry weight shows that she is not volume replete.\n\nReference · Harrison 22e, Ch. 56, p. 361"
+      }
+    ]
+  },
+  {
+    "id": "mcq-47f7c98b3f765c5f82724d9f",
+    "sourceIndex": 42770,
+    "kind": "practice",
+    "q": "A malnourished 76-year-old man, on day 3 of treatment for alcohol withdrawal with continuous intravenous lorazepam and regular acetaminophen, becomes increasingly drowsy. Admission acid–base results were normal. Now arterial pH is 7.31, anion gap 23 mmol/L and osmolar gap 32 mOsm/kg. What is the best first step?",
+    "o": [
+      "Start intravenous fomepizole",
+      "Stop the current analgesic",
+      "Stop the current sedative",
+      "Start urgent hemodialysis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A new high anion gap acidosis with a raised osmolar gap during continuous intravenous lorazepam points to propylene glycol toxicity. The first response is to stop the offending infusion.**\n\n**A. Start intravenous fomepizole.** Fomepizole may be added when propylene glycol toxicity causes severe acidosis, but removing the cause comes first. It is the agent of choice after ethylene glycol ingestion.\n**B. Stop the current analgesic.** Acetaminophen can cause pyroglutamic acid (5-oxoproline) accumulation in malnourished patients, but this is suspected when the osmolar gap is not raised. With a normal osmolar gap, stopping it would be the first step.\n**C. Stop the current sedative.** Intravenous lorazepam is formulated with propylene glycol, which can accumulate during continuous treatment for alcohol withdrawal. His osmolar gap of 32 mOsm/kg with a high anion gap fits this cause.\n**D. Start urgent hemodialysis.** Hemodialysis is used in ethylene glycol or methanol poisoning, for example when the osmolar gap exceeds 20 mOsm/kg. His likely exposure is a hospital infusion, so withdrawing it is the first response.\n\nTrap: Stop the current analgesic is tempting in a malnourished patient taking acetaminophen who develops a high anion gap, but his raised osmolar gap points away from 5-oxoproline accumulation.\n\nReference · Harrison 22e, Ch. 58, p. 371.",
+    "ref": "Harrison 22e, Ch. 58, p. 371",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, p. 371",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start intravenous fomepizole.** Fomepizole may be added when propylene glycol toxicity causes severe acidosis, but removing the cause comes first. It is the agent of choice after ethylene glycol ingestion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the current analgesic.** Acetaminophen can cause pyroglutamic acid (5-oxoproline) accumulation in malnourished patients, but this is suspected when the osmolar gap is not raised. With a normal osmolar gap, stopping it would be the first step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop the current sedative.** Intravenous lorazepam is formulated with propylene glycol, which can accumulate during continuous treatment for alcohol withdrawal. His osmolar gap of 32 mOsm/kg with a high anion gap fits this cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start urgent hemodialysis.** Hemodialysis is used in ethylene glycol or methanol poisoning, for example when the osmolar gap exceeds 20 mOsm/kg. His likely exposure is a hospital infusion, so withdrawing it is the first response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A new high anion gap acidosis with a raised osmolar gap during continuous intravenous lorazepam points to propylene glycol toxicity. The first response is to stop the offending infusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the current analgesic is tempting in a malnourished patient taking acetaminophen who develops a high anion gap, but his raised osmolar gap points away from 5-oxoproline accumulation.\n\nReference · Harrison 22e, Ch. 58, p. 371."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6276a378c97c8ed10aea7dc3",
+    "sourceIndex": 42771,
+    "kind": "practice",
+    "q": "An 81-year-old man with diabetes and bulky lymphoma had an iodinated contrast study 4 days ago and began chemotherapy 2 days ago. Creatinine has risen from 1.1 to 2.9 mg/dL. Potassium is 6.1 mmol/L, phosphate 7.8 mg/dL and uric acid 12 mg/dL. What is the most likely cause?",
+    "o": [
+      "Tumor lysis syndrome from his treatment",
+      "Lymphomatous infiltration of both kidneys",
+      "Injury from the iodinated contrast medium",
+      "Obstruction of both ureters by large nodes"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Kidney injury during lymphoma treatment with high potassium, phosphate and uric acid indicates tumor lysis syndrome, even when a recent contrast exposure offers another explanation for the creatinine rise.**\n\n**A. Tumor lysis syndrome from his treatment.** He is receiving treatment for lymphoma and now has high potassium, phosphate and uric acid with kidney injury. This combination is characteristic of the syndrome.\n**B. Lymphomatous infiltration of both kidneys.** Lymphoma can injure the kidney by infiltrating it, but the abrupt metabolic pattern after treatment points elsewhere. Infiltration would merit consideration if function had declined before treatment without this pattern.\n**C. Injury from the iodinated contrast medium.** Age and diabetes raise his risk of this injury, but it does not account as well for the three metabolic disturbances after chemotherapy. It would be a leading explanation if the rise followed the study without cancer treatment or these abnormalities.\n**D. Obstruction of both ureters by large nodes.** A malignant mass can obstruct both ureters, but the findings here point to release of cell contents during treatment. Obstruction would be favored if imaging showed both ureters dilated without bladder retention.\n\nTrap: Injury from the iodinated contrast medium is tempting given his age, diabetes and recent exposure, but the raised potassium, phosphate and uric acid after chemotherapy identify tumor lysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1281–1282",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1281–1282",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tumor lysis syndrome from his treatment.** He is receiving treatment for lymphoma and now has high potassium, phosphate and uric acid with kidney injury. This combination is characteristic of the syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lymphomatous infiltration of both kidneys.** Lymphoma can injure the kidney by infiltrating it, but the abrupt metabolic pattern after treatment points elsewhere. Infiltration would merit consideration if function had declined before treatment without this pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Injury from the iodinated contrast medium.** Age and diabetes raise his risk of this injury, but it does not account as well for the three metabolic disturbances after chemotherapy. It would be a leading explanation if the rise followed the study without cancer treatment or these abnormalities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obstruction of both ureters by large nodes.** A malignant mass can obstruct both ureters, but the findings here point to release of cell contents during treatment. Obstruction would be favored if imaging showed both ureters dilated without bladder retention."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Kidney injury during lymphoma treatment with high potassium, phosphate and uric acid indicates tumor lysis syndrome, even when a recent contrast exposure offers another explanation for the creatinine rise.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Injury from the iodinated contrast medium is tempting given his age, diabetes and recent exposure, but the raised potassium, phosphate and uric acid after chemotherapy identify tumor lysis.\n\nReference · Hazzard 8e, Ch. 83, pp. 1281–1282"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1f4d2619334a9181f0470c9a",
+    "sourceIndex": 42772,
+    "kind": "practice",
+    "q": "An 84-year-old man with ischemic cardiomyopathy takes oral furosemide. Creatinine has risen from 1.3 to 2.2 mg/dL within a week. Pulse is 104/min, blood pressure 102/64 mm Hg and potassium 4.8 mmol/L. He is alert, with pulmonary and leg edema. What is the most appropriate next step?",
+    "o": [
+      "Give intravenous isotonic saline",
+      "Suspend furosemide and observe",
+      "Give intravenous furosemide",
+      "Start temporary hemodialysis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low cardiac output can cause prerenal kidney injury despite pulmonary and peripheral edema. His congestion calls for diuretic treatment even though creatinine has risen.**\n\n**A. Give intravenous isotonic saline.** Isotonic fluid treats prerenal volume depletion and would fit if fluid losses had left him dry, with this fast pulse and low pressure. His pulmonary and leg edema show fluid overload, which added volume would worsen.\n**B. Suspend furosemide and observe.** Diuretics can contribute to acute kidney injury, and holding one would suit a patient with a dry mouth and other signs of depletion. He remains congested, so stopping it would leave the overload untreated.\n**C. Give intravenous furosemide.** His cardiomyopathy can lower kidney perfusion while excess fluid collects in his lungs and legs. A diuretic addresses this overload and helps prevent respiratory failure, with close monitoring of kidney function, electrolytes and urine output.\n**D. Start temporary hemodialysis.** Dialysis is used for life-threatening fluid, electrolyte or acid-base problems that medical treatment cannot control, or for uremic symptoms. He is alert with potassium of 4.8 mmol/L; dangerous overload persisting despite diuretic treatment would change the choice.\n\nTrap: Suspend furosemide and observe is tempting when creatinine rises during diuretic treatment, but his pulmonary and leg edema show that he is still overloaded.\n\nReference · Hazzard 8e, Ch. 83, pp. 1282–1283.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1282–1283",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1282–1283",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give intravenous isotonic saline.** Isotonic fluid treats prerenal volume depletion and would fit if fluid losses had left him dry, with this fast pulse and low pressure. His pulmonary and leg edema show fluid overload, which added volume would worsen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Suspend furosemide and observe.** Diuretics can contribute to acute kidney injury, and holding one would suit a patient with a dry mouth and other signs of depletion. He remains congested, so stopping it would leave the overload untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give intravenous furosemide.** His cardiomyopathy can lower kidney perfusion while excess fluid collects in his lungs and legs. A diuretic addresses this overload and helps prevent respiratory failure, with close monitoring of kidney function, electrolytes and urine output."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start temporary hemodialysis.** Dialysis is used for life-threatening fluid, electrolyte or acid-base problems that medical treatment cannot control, or for uremic symptoms. He is alert with potassium of 4.8 mmol/L; dangerous overload persisting despite diuretic treatment would change the choice."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low cardiac output can cause prerenal kidney injury despite pulmonary and peripheral edema. His congestion calls for diuretic treatment even though creatinine has risen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Suspend furosemide and observe is tempting when creatinine rises during diuretic treatment, but his pulmonary and leg edema show that he is still overloaded.\n\nReference · Hazzard 8e, Ch. 83, pp. 1282–1283."
+      }
+    ]
+  },
+  {
+    "id": "mcq-548de36dc8d6e3f21133eec6",
+    "sourceIndex": 42773,
+    "kind": "practice",
+    "q": "A 79-year-old woman being treated for diverticulitis has a flushed, patent bladder catheter whose drainage bag has remained completely empty for 13 hours. Creatinine has risen from 1.0 to 1.7 mg/dL since yesterday morning. How should her acute kidney injury be staged?",
+    "o": [
+      "Stage 1, by the creatinine rise",
+      "Stage 2, by the creatinine rise",
+      "Stage 2, by the urine output",
+      "Stage 3, by the urine output"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Anuria lasting at least 12 hours places acute kidney injury in stage 3. Her 13 hours without urine outweigh a creatinine rise that alone would indicate stage 1.**\n\n**A. Stage 1, by the creatinine rise.** Her creatinine is 1.7 times baseline, which alone fits stage 1, but her absent urine output meets a higher criterion. This would be her stage if urine output had stayed at least 0.5 mL per kg per hour.\n**B. Stage 2, by the creatinine rise.** This requires creatinine at 2.0 to 2.9 times baseline, and a rise from 1.0 to 1.7 mg/dL falls short. It would fit a current value of 2.0 mg/dL with urine output maintained.\n**C. Stage 2, by the urine output.** This fits output below 0.5 mL per kg per hour for at least 12 hours, such as small volumes still draining over these 13 hours. Her catheter has drained nothing, which meets the anuria criterion of a higher stage.\n**D. Stage 3, by the urine output.** No urine for 13 hours exceeds the 12-hour anuria criterion. This places her in stage 3 although her creatinine has neither tripled nor reached 4.0 mg/dL.\n\nTrap: Stage 1, by the creatinine rise, matches the laboratory change, but 13 hours of anuria already meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372, Table 321-1.",
+    "ref": "Harrison 22e, Ch. 321, p. 2372, Table 321-1",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2372, Table 321-1",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 1, by the creatinine rise.** Her creatinine is 1.7 times baseline, which alone fits stage 1, but her absent urine output meets a higher criterion. This would be her stage if urine output had stayed at least 0.5 mL per kg per hour."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 2, by the creatinine rise.** This requires creatinine at 2.0 to 2.9 times baseline, and a rise from 1.0 to 1.7 mg/dL falls short. It would fit a current value of 2.0 mg/dL with urine output maintained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 2, by the urine output.** This fits output below 0.5 mL per kg per hour for at least 12 hours, such as small volumes still draining over these 13 hours. Her catheter has drained nothing, which meets the anuria criterion of a higher stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stage 3, by the urine output.** No urine for 13 hours exceeds the 12-hour anuria criterion. This places her in stage 3 although her creatinine has neither tripled nor reached 4.0 mg/dL."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anuria lasting at least 12 hours places acute kidney injury in stage 3. Her 13 hours without urine outweigh a creatinine rise that alone would indicate stage 1.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 1, by the creatinine rise, matches the laboratory change, but 13 hours of anuria already meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372, Table 321-1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ddecf787e54b1ff48d7abf04",
+    "sourceIndex": 42774,
+    "kind": "practice",
+    "q": "An 80-year-old man on day 10 of antibiotics for a foot infection has been drinking little and has dry mucous membranes. He has no rash. Creatinine has risen from 1.0 to 2.4 mg/dL. Urine shows white-cell casts, and its culture is sterile. What is the most likely diagnosis?",
+    "o": [
+      "Prerenal azotemia",
+      "Acute interstitial nephritis",
+      "Acute tubular necrosis",
+      "Acute bacterial pyelonephritis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**White-cell casts with sterile urine during an antibiotic course point to acute interstitial nephritis, even when the skin is clear.**\n\n**A. Prerenal azotemia.** His low intake and dry mucous membranes suggest volume depletion, but a prerenal sediment is usually unremarkable or shows hyaline casts. It would lead if hyaline casts were the only finding and kidney function recovered with fluid.\n**B. Acute interstitial nephritis.** Antibiotics are a recognized cause, and his white-cell casts with a sterile culture fit this diagnosis. A missing rash does not exclude it, and kidney biopsy can give a definitive answer.\n**C. Acute tubular necrosis.** Antibiotics and poor intake can set up tubular injury, but its characteristic sediment is pigmented granular casts and tubular epithelial cell casts. Those findings in place of white-cell casts would favor it.\n**D. Acute bacterial pyelonephritis.** Kidney infection can also produce white-cell casts, but his urine culture is sterile. A culture growing bacteria would make this a serious candidate.\n\nTrap: Acute tubular necrosis is tempting after an antibiotic course with poor intake, but white-cell casts point to interstitial inflammation rather than the granular and epithelial cell casts of tubular injury.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2379–2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2379–2381",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prerenal azotemia.** His low intake and dry mucous membranes suggest volume depletion, but a prerenal sediment is usually unremarkable or shows hyaline casts. It would lead if hyaline casts were the only finding and kidney function recovered with fluid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute interstitial nephritis.** Antibiotics are a recognized cause, and his white-cell casts with a sterile culture fit this diagnosis. A missing rash does not exclude it, and kidney biopsy can give a definitive answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute tubular necrosis.** Antibiotics and poor intake can set up tubular injury, but its characteristic sediment is pigmented granular casts and tubular epithelial cell casts. Those findings in place of white-cell casts would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute bacterial pyelonephritis.** Kidney infection can also produce white-cell casts, but his urine culture is sterile. A culture growing bacteria would make this a serious candidate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**White-cell casts with sterile urine during an antibiotic course point to acute interstitial nephritis, even when the skin is clear.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute tubular necrosis is tempting after an antibiotic course with poor intake, but white-cell casts point to interstitial inflammation rather than the granular and epithelial cell casts of tubular injury.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-57b45fa184a50b6e225f454a",
+    "sourceIndex": 42775,
+    "kind": "practice",
+    "q": "An 81-year-old man with widespread atherosclerosis and a shrunken, nonfunctioning left kidney develops sudden right flank pain. Blood pressure is 172/94 mm Hg. A newly placed bladder catheter drains nothing for 8 hours. Ultrasound shows a normal-sized right kidney with a collecting system of normal caliber. What is the most likely cause?",
+    "o": [
+      "Occlusion of the right renal artery",
+      "Cholesterol emboli showering the right kidney",
+      "Stone impacted in the right ureter",
+      "Septic shock shutting down the right kidney"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Abrupt anuria in a single working kidney whose collecting system is not dilated points to lost arterial inflow. Widespread atherosclerosis supports renal artery occlusion.**\n\n**A. Occlusion of the right renal artery.** Complete anuria is uncommon early in acute kidney injury, and arterial occlusion is one of its causes. He has extensive vascular disease, depends on the right kidney, and its normal-caliber collecting system argues against blocked outflow.\n**B. Cholesterol emboli showering the right kidney.** Atheroembolic injury generally lowers function over weeks rather than days, which does not match urine stopping abruptly. It would suit a gradual creatinine rise after aortic catheterization, with livedo reticularis.\n**C. Stone impacted in the right ureter.** A stone blocking his single working kidney could stop urine flow, and flank pain makes this a serious contender. It would be the answer if ultrasound showed a dilated right collecting system above an obstructing stone.\n**D. Septic shock shutting down the right kidney.** Overwhelming septic shock can cause anuria, but his blood pressure is 172/94 mm Hg. It would suit severe infection with circulatory collapse.\n\nTrap: Stone impacted in the right ureter is tempting because of the sudden flank pain and the single working kidney, but the right collecting system is of normal caliber.\n\nReference · Harrison 22e, Ch. 321, pp. 2376, 2378–2380",
+    "ref": "Harrison 22e, Ch. 321, pp. 2376, 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2376, 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Occlusion of the right renal artery.** Complete anuria is uncommon early in acute kidney injury, and arterial occlusion is one of its causes. He has extensive vascular disease, depends on the right kidney, and its normal-caliber collecting system argues against blocked outflow."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cholesterol emboli showering the right kidney.** Atheroembolic injury generally lowers function over weeks rather than days, which does not match urine stopping abruptly. It would suit a gradual creatinine rise after aortic catheterization, with livedo reticularis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stone impacted in the right ureter.** A stone blocking his single working kidney could stop urine flow, and flank pain makes this a serious contender. It would be the answer if ultrasound showed a dilated right collecting system above an obstructing stone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Septic shock shutting down the right kidney.** Overwhelming septic shock can cause anuria, but his blood pressure is 172/94 mm Hg. It would suit severe infection with circulatory collapse."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Abrupt anuria in a single working kidney whose collecting system is not dilated points to lost arterial inflow. Widespread atherosclerosis supports renal artery occlusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stone impacted in the right ureter is tempting because of the sudden flank pain and the single working kidney, but the right collecting system is of normal caliber.\n\nReference · Harrison 22e, Ch. 321, pp. 2376, 2378–2380"
+      }
+    ]
+  },
+  {
+    "id": "mcq-a415a3d0f0d552a4acc4206d",
+    "sourceIndex": 42776,
+    "kind": "practice",
+    "q": "A 77-year-old woman has taken maintenance lenalidomide for a year for a cancer in remission. For 3 months, persistent diarrhea has kept her largely at home. Stool testing for infection is negative. What is the most appropriate next step?",
+    "o": [
+      "Reduce the maintenance drug dose",
+      "Begin a tapering glucocorticoid course",
+      "Discontinue the maintenance drug",
+      "Begin a bile acid sequestrant"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Late diarrhea during lenalidomide maintenance is caused by bile acid malabsorption. It often responds to a bile acid sequestrant, which is the next step for her.**\n\n**A. Reduce the maintenance drug dose.** A smaller dose does not directly treat bile acid malabsorption. Reducing or stopping the drug would be considered for developing peripheral neuropathy, a toxicity of lenalidomide, to prevent permanent damage.\n**B. Begin a tapering glucocorticoid course.** A glucocorticoid course with a long taper may be needed for colitis caused by an immune checkpoint inhibitor. Her drug is lenalidomide, an immunomodulatory agent, which points to a different mechanism.\n**C. Discontinue the maintenance drug.** Persistent diarrhea often leads to stopping targeted therapy, but her likely cause has a specific remedy to try first. Discontinuation would fit severe drug-induced pneumonitis.\n**D. Begin a bile acid sequestrant.** Her diarrhea arose during long-term lenalidomide maintenance, and infection testing is negative. A sequestrant targets the bile acid malabsorption that this drug causes.\n\nTrap: Reduce the maintenance drug dose is tempting when a cancer drug causes a troublesome effect, but diarrhea from lenalidomide has a specific cause that often responds to a bile acid sequestrant.\n\nReference · Harrison 22e, Ch. 100, pp. 753, 755, 756, 757",
+    "ref": "Harrison 22e, Ch. 100, pp. 753, 755, 756, 757",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch100",
+    "chapterTitle": "Harrison 22e ch. 100 – Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 100, pp. 753, 755, 756, 757",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduce the maintenance drug dose.** A smaller dose does not directly treat bile acid malabsorption. Reducing or stopping the drug would be considered for developing peripheral neuropathy, a toxicity of lenalidomide, to prevent permanent damage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin a tapering glucocorticoid course.** A glucocorticoid course with a long taper may be needed for colitis caused by an immune checkpoint inhibitor. Her drug is lenalidomide, an immunomodulatory agent, which points to a different mechanism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue the maintenance drug.** Persistent diarrhea often leads to stopping targeted therapy, but her likely cause has a specific remedy to try first. Discontinuation would fit severe drug-induced pneumonitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin a bile acid sequestrant.** Her diarrhea arose during long-term lenalidomide maintenance, and infection testing is negative. A sequestrant targets the bile acid malabsorption that this drug causes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Late diarrhea during lenalidomide maintenance is caused by bile acid malabsorption. It often responds to a bile acid sequestrant, which is the next step for her.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduce the maintenance drug dose is tempting when a cancer drug causes a troublesome effect, but diarrhea from lenalidomide has a specific cause that often responds to a bile acid sequestrant.\n\nReference · Harrison 22e, Ch. 100, pp. 753, 755, 756, 757"
+      }
+    ]
+  },
+  {
+    "id": "mcq-fbddedd1a98a16cbeb492144",
+    "sourceIndex": 42777,
+    "kind": "practice",
+    "q": "A 74-year-old woman with metastatic lung cancer completed chemotherapy and whole-brain radiotherapy 14 months ago. She is now drowsy, unsteady and forgetful. Magnetic resonance imaging shows her treated brain metastases unchanged in size. Which statement best describes her expected course?",
+    "o": [
+      "Her symptoms are likely to clear as early demyelination reverses",
+      "Her symptoms are likely to ease as chemotherapy-related impairment fades",
+      "Her symptoms are likely to increase as late radiation injury advances",
+      "Her symptoms are likely to increase as her brain metastases advance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Global brain dysfunction 14 months after whole-brain radiation, with metastases unchanged in size, fits chronic late radiation injury, in which dysfunction increases over time.**\n\n**A. Her symptoms are likely to clear as early demyelination reverses.** Reversible demyelination with drowsiness and ataxia is a delayed toxicity that occurs weeks to months after therapy, and her radiotherapy ended 14 months ago. This would fit if treatment had ended a few weeks ago.\n**B. Her symptoms are likely to ease as chemotherapy-related impairment fades.** Most chemotherapy-related cognitive symptoms improve within a year of therapy, but she is past that point and also had whole-brain radiation. This would fit recent memory and attention complaints after chemotherapy without brain irradiation.\n**C. Her symptoms are likely to increase as late radiation injury advances.** At 14 months she is within the period of 9 months to 10 years for chronic injury. Her age above 60 also put her at high risk of neurocognitive impairment after whole-brain radiation.\n**D. Her symptoms are likely to increase as her brain metastases advance.** Imaging shows the treated metastases unchanged in size, so tumor growth does not account for her decline. This would fit if the metastases had enlarged.\n\nTrap: Her symptoms are likely to clear as early demyelination reverses may appeal because she is drowsy and unsteady, but 14 months after radiotherapy places her in the late phase.\n\nReference · Harrison 22e, Ch. 100, p. 756.",
+    "ref": "Harrison 22e, Ch. 100, p. 756",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch100",
+    "chapterTitle": "Harrison 22e ch. 100 – Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 100, p. 756",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her symptoms are likely to clear as early demyelination reverses.** Reversible demyelination with drowsiness and ataxia is a delayed toxicity that occurs weeks to months after therapy, and her radiotherapy ended 14 months ago. This would fit if treatment had ended a few weeks ago."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her symptoms are likely to ease as chemotherapy-related impairment fades.** Most chemotherapy-related cognitive symptoms improve within a year of therapy, but she is past that point and also had whole-brain radiation. This would fit recent memory and attention complaints after chemotherapy without brain irradiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her symptoms are likely to increase as late radiation injury advances.** At 14 months she is within the period of 9 months to 10 years for chronic injury. Her age above 60 also put her at high risk of neurocognitive impairment after whole-brain radiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her symptoms are likely to increase as her brain metastases advance.** Imaging shows the treated metastases unchanged in size, so tumor growth does not account for her decline. This would fit if the metastases had enlarged."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Global brain dysfunction 14 months after whole-brain radiation, with metastases unchanged in size, fits chronic late radiation injury, in which dysfunction increases over time.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her symptoms are likely to clear as early demyelination reverses may appeal because she is drowsy and unsteady, but 14 months after radiotherapy places her in the late phase.\n\nReference · Harrison 22e, Ch. 100, p. 756."
+      }
+    ]
+  },
+  {
+    "id": "mcq-557fc216f5b65c38936b54f2",
+    "sourceIndex": 42778,
+    "kind": "practice",
+    "q": "An 82-year-old woman with stable moderate chronic kidney disease takes each of the medicines listed below. Sodium is 138, chloride 109, potassium 3.7 and bicarbonate 19 mmol/L. Arterial pH is 7.44 and carbon dioxide pressure 28 mm Hg. Which medicine most likely explains these results?",
+    "o": [
+      "Spironolactone",
+      "Topiramate",
+      "Paracetamol",
+      "Theophylline"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Her pH of 7.44 with low carbon dioxide pressure and low bicarbonate indicates chronic respiratory alkalosis, so the responsible medicine is one that stimulates ventilation.**\n\n**A. Spironolactone.** This potassium-sparing diuretic can contribute to hyperkalemia and a normal anion gap acidosis in kidney disease, but her potassium is 3.7 mmol/L and her pH does not show acidemia. It would fit an acidosis of that kind with a raised potassium.\n**B. Topiramate.** It can cause proximal renal tubular acidosis, a metabolic acidosis with a normal anion gap, but her arterial results show that the low bicarbonate is compensation. It would fit if the pH were low with an appropriately reduced carbon dioxide pressure.\n**C. Paracetamol.** In malnourished or critically ill patients it can cause a high anion gap acidosis from pyroglutamic acid, even at standard doses. Her anion gap is 10 mmol/L, which does not show such an acidosis.\n**D. Theophylline.** It stimulates ventilation and increases the ventilatory response to carbon dioxide. Her carbon dioxide pressure is 12 mm Hg below the normal 40, and chronic compensation of 0.4 to 0.5 mmol/L per mm Hg accounts for her bicarbonate of 19 mmol/L.\n\nTrap: Topiramate is tempting because it can lower bicarbonate while the anion gap stays normal, but a pH of 7.44 with a carbon dioxide pressure of 28 mm Hg points to respiratory alkalosis rather than metabolic acidosis.\n\nReference · Harrison 22e, Ch. 58, pp. 368–369, 371–372, 376",
+    "ref": "Harrison 22e, Ch. 58, pp. 368–369, 371–372, 376",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 368–369, 371–372, 376",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Spironolactone.** This potassium-sparing diuretic can contribute to hyperkalemia and a normal anion gap acidosis in kidney disease, but her potassium is 3.7 mmol/L and her pH does not show acidemia. It would fit an acidosis of that kind with a raised potassium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topiramate.** It can cause proximal renal tubular acidosis, a metabolic acidosis with a normal anion gap, but her arterial results show that the low bicarbonate is compensation. It would fit if the pH were low with an appropriately reduced carbon dioxide pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Paracetamol.** In malnourished or critically ill patients it can cause a high anion gap acidosis from pyroglutamic acid, even at standard doses. Her anion gap is 10 mmol/L, which does not show such an acidosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Theophylline.** It stimulates ventilation and increases the ventilatory response to carbon dioxide. Her carbon dioxide pressure is 12 mm Hg below the normal 40, and chronic compensation of 0.4 to 0.5 mmol/L per mm Hg accounts for her bicarbonate of 19 mmol/L."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her pH of 7.44 with low carbon dioxide pressure and low bicarbonate indicates chronic respiratory alkalosis, so the responsible medicine is one that stimulates ventilation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Topiramate is tempting because it can lower bicarbonate while the anion gap stays normal, but a pH of 7.44 with a carbon dioxide pressure of 28 mm Hg points to respiratory alkalosis rather than metabolic acidosis.\n\nReference · Harrison 22e, Ch. 58, pp. 368–369, 371–372, 376"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1f82189aa5099baa4a8f72c2",
+    "sourceIndex": 42779,
+    "kind": "practice",
+    "q": "A 79-year-old woman being treated for pneumonia has nausea. She is alert and euvolemic. Serum sodium is 124 mmol/L; yesterday it was 138 mmol/L. Urine osmolality is 520 mOsm/kg and urine sodium 64 mmol/L. What is the best next treatment?",
+    "o": [
+      "A 100 mL bolus of hypertonic saline",
+      "Water restriction to under 1 L daily",
+      "A continuous infusion of 0.9% saline",
+      "Oral tolvaptan with liberal water intake"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Her sodium fell from 138 to 124 mmol/L within a day and she has nausea. Acute symptomatic hyponatremia is a medical emergency that calls for hypertonic saline, even while she is alert.**\n\n**A. A 100 mL bolus of hypertonic saline.** Yesterday's value shows that the fall is acute, and nausea can be an early symptom of brain swelling. A bolus of 3% saline rapidly improves sodium and symptoms, aiming for a total rise of 4 to 6 mmol/L with frequent sodium measurements.\n**B. Water restriction to under 1 L daily.** Water restriction is a mainstay for chronic hyponatremia, present for more than 48 hours, but her fall is recent and symptomatic. It would be a suitable choice if her sodium had already been 124 mmol/L for weeks.\n**C. A continuous infusion of 0.9% saline.** She is euvolemic with a urine sodium of 64 mmol/L, and her acute symptoms call for a targeted rise with hypertonic saline. Isotonic saline would suit hyponatremia from volume depletion, such as after gastrointestinal losses with a low urine sodium.\n**D. Oral tolvaptan with liberal water intake.** Vasopressin antagonists have no approved role in acute hyponatremia. Tolvaptan is better suited to significant, persistent inappropriate antidiuresis that has not responded to measures such as water restriction.\n\nTrap: Water restriction to under 1 L daily looks right for a euvolemic patient with concentrated urine, but the fall from 138 mmol/L since yesterday makes this an acute symptomatic emergency.\n\nReference · Harrison 22e, Ch. 56, pp. 349–351",
+    "ref": "Harrison 22e, Ch. 56, pp. 349–351",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 349–351",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A 100 mL bolus of hypertonic saline.** Yesterday's value shows that the fall is acute, and nausea can be an early symptom of brain swelling. A bolus of 3% saline rapidly improves sodium and symptoms, aiming for a total rise of 4 to 6 mmol/L with frequent sodium measurements."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Water restriction to under 1 L daily.** Water restriction is a mainstay for chronic hyponatremia, present for more than 48 hours, but her fall is recent and symptomatic. It would be a suitable choice if her sodium had already been 124 mmol/L for weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A continuous infusion of 0.9% saline.** She is euvolemic with a urine sodium of 64 mmol/L, and her acute symptoms call for a targeted rise with hypertonic saline. Isotonic saline would suit hyponatremia from volume depletion, such as after gastrointestinal losses with a low urine sodium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral tolvaptan with liberal water intake.** Vasopressin antagonists have no approved role in acute hyponatremia. Tolvaptan is better suited to significant, persistent inappropriate antidiuresis that has not responded to measures such as water restriction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her sodium fell from 138 to 124 mmol/L within a day and she has nausea. Acute symptomatic hyponatremia is a medical emergency that calls for hypertonic saline, even while she is alert.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Water restriction to under 1 L daily looks right for a euvolemic patient with concentrated urine, but the fall from 138 mmol/L since yesterday makes this an acute symptomatic emergency.\n\nReference · Harrison 22e, Ch. 56, pp. 349–351"
+      }
+    ]
+  },
+  {
+    "id": "mcq-fde109b7eca102cd82ed5694",
+    "sourceIndex": 42780,
+    "kind": "practice",
+    "q": "An 83-year-old woman is admitted after swallowing many aspirin tablets. She is breathing fast. Her stomach has been washed out and activated charcoal given. Serum salicylate is high and arterial pH 7.49. Creatinine is four times her baseline and she passes almost no urine. Which treatment should now remove the salicylate?",
+    "o": [
+      "Alkaline diuresis with intravenous sodium bicarbonate",
+      "Hemodialysis with a standard dialysate",
+      "Gastric lavage with isotonic saline",
+      "Further activated charcoal by nasogastric tube"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**When acute kidney injury prevents rapid salicylate clearance, hemodialysis is indicated. Her raised creatinine and near absence of urine put her in this position.**\n\n**A. Alkaline diuresis with intravenous sodium bicarbonate.** This works through urinary excretion, and her urine output has almost ceased. With preserved kidney function it would be appropriate, given cautiously because she is already alkalemic.\n**B. Hemodialysis with a standard dialysate.** Her acute kidney injury prevents rapid renal clearance, so salicylate should be removed by hemodialysis against a standard bicarbonate dialysate.\n**C. Gastric lavage with isotonic saline.** Her stomach has already been washed out, and repeating this does not replace the lost kidney clearance. If it had not been done, lavage with saline rather than sodium bicarbonate would be started immediately.\n**D. Further activated charcoal by nasogastric tube.** She has already had the initial charcoal, and more does not replace the lost kidney clearance. If none had been given, at least one round would be needed.\n\nTrap: Alkaline diuresis with intravenous sodium bicarbonate is the usual way to speed salicylate loss, but it depends on urine flow, and hers has almost ceased.\n\nReference · Harrison 22e, Ch. 58, p. 370.",
+    "ref": "Harrison 22e, Ch. 58, p. 370",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, p. 370",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Alkaline diuresis with intravenous sodium bicarbonate.** This works through urinary excretion, and her urine output has almost ceased. With preserved kidney function it would be appropriate, given cautiously because she is already alkalemic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hemodialysis with a standard dialysate.** Her acute kidney injury prevents rapid renal clearance, so salicylate should be removed by hemodialysis against a standard bicarbonate dialysate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Gastric lavage with isotonic saline.** Her stomach has already been washed out, and repeating this does not replace the lost kidney clearance. If it had not been done, lavage with saline rather than sodium bicarbonate would be started immediately."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Further activated charcoal by nasogastric tube.** She has already had the initial charcoal, and more does not replace the lost kidney clearance. If none had been given, at least one round would be needed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When acute kidney injury prevents rapid salicylate clearance, hemodialysis is indicated. Her raised creatinine and near absence of urine put her in this position.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Alkaline diuresis with intravenous sodium bicarbonate is the usual way to speed salicylate loss, but it depends on urine flow, and hers has almost ceased.\n\nReference · Harrison 22e, Ch. 58, p. 370."
+      }
+    ]
+  },
+  {
+    "id": "mcq-59311dadeabe05c540814218",
+    "sourceIndex": 42781,
+    "kind": "practice",
+    "q": "A 78-year-old woman has taken naproxen daily for 4 months for knee pain. Within a week, creatinine has risen from 0.9 to 2.1 mg/dL. Urine protein, previously normal, is now 6 g/day, mostly albumin. Which statement best describes her kidney disorder?",
+    "o": [
+      "Naproxen has cut her renal blood flow without damaging tissue",
+      "Naproxen injury is confined to her tubules and interstitium",
+      "Her protein loss is an overflow of filtered free light chains",
+      "Naproxen injury has reached her glomerular filtration barrier"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Heavy albumin loss with acute kidney injury points to damage of the glomerular filtration barrier. Non-steroidal anti-inflammatory drugs (NSAIDs) can affect the glomerulus as well as the tubulointerstitium.**\n\n**A. Naproxen has cut her renal blood flow without damaging tissue.** NSAIDs can cause prerenal azotemia, but reduced perfusion without tissue damage does not explain 6 g of mostly albumin a day. It would fit if her urine protein had stayed normal and kidney function had recovered once perfusion was restored.\n**B. Naproxen injury is confined to her tubules and interstitium.** Kidney injury from nephrotoxins without a glomerular leak usually brings protein below 1 g/day, far less than hers. This description would fit mild proteinuria with sterile pyuria and eosinophilia.\n**C. Her protein loss is an overflow of filtered free light chains.** Her urine protein is mostly albumin, whereas light chains are a different protein that the conventional albumin dipstick does not detect. Light-chain overflow would fit a large measured protein loss with little protein on dipstick testing.\n**D. Naproxen injury has reached her glomerular filtration barrier.** Her protein excretion was previously normal and is now above the nephrotic range of more than 3.5 g/day, mostly as albumin. This indicates a leaking glomerular barrier, and NSAIDs are among the medicines that can cause such heavy loss.\n\nTrap: Naproxen injury is confined to her tubules and interstitium is tempting because this drug is a known cause of tubulointerstitial nephritis, but protein loss of 6 g/day points to glomerular damage too.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Naproxen has cut her renal blood flow without damaging tissue.** NSAIDs can cause prerenal azotemia, but reduced perfusion without tissue damage does not explain 6 g of mostly albumin a day. It would fit if her urine protein had stayed normal and kidney function had recovered once perfusion was restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Naproxen injury is confined to her tubules and interstitium.** Kidney injury from nephrotoxins without a glomerular leak usually brings protein below 1 g/day, far less than hers. This description would fit mild proteinuria with sterile pyuria and eosinophilia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her protein loss is an overflow of filtered free light chains.** Her urine protein is mostly albumin, whereas light chains are a different protein that the conventional albumin dipstick does not detect. Light-chain overflow would fit a large measured protein loss with little protein on dipstick testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Naproxen injury has reached her glomerular filtration barrier.** Her protein excretion was previously normal and is now above the nephrotic range of more than 3.5 g/day, mostly as albumin. This indicates a leaking glomerular barrier, and NSAIDs are among the medicines that can cause such heavy loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Heavy albumin loss with acute kidney injury points to damage of the glomerular filtration barrier. Non-steroidal anti-inflammatory drugs (NSAIDs) can affect the glomerulus as well as the tubulointerstitium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Naproxen injury is confined to her tubules and interstitium is tempting because this drug is a known cause of tubulointerstitial nephritis, but protein loss of 6 g/day points to glomerular damage too.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-01534aa4cf6736a43b065c0f",
+    "sourceIndex": 42782,
+    "kind": "practice",
+    "q": "An 83-year-old man with heart failure takes apixaban, and his furosemide dose was raised last week. Blood urea nitrogen has climbed from 24 to 78 mg/dL and creatinine from 1.1 to 1.4 mg/dL. Hemoglobin has fallen from 12.6 to 9.1 g/dL. Which statement best describes his results?",
+    "o": [
+      "Bleeding into the upper digestive tract is driving the urea rise",
+      "Fluid loss from the stronger diuretic is driving the urea rise",
+      "Faster breakdown of body tissue is driving the urea rise",
+      "Tubular blockage from glomerular bleeding is driving the urea rise"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A urea rise far out of proportion to creatinine, with falling hemoglobin, points to upper gastrointestinal bleeding. A recent diuretic increase does not explain the lost hemoglobin.**\n\n**A. Bleeding into the upper digestive tract is driving the urea rise.** His ratio of blood urea nitrogen to creatinine is about 56, and hemoglobin has dropped by 3.5 g/dL while he takes an anticoagulant. A bleed in the upper gut explains both changes and should be sought.\n**B. Fluid loss from the stronger diuretic is driving the urea rise.** Volume depletion can raise urea out of proportion to creatinine, but it does not account for his marked hemoglobin fall. This would be the leading reading if his hemoglobin had held steady.\n**C. Faster breakdown of body tissue is driving the urea rise.** Increased tissue catabolism can raise urea disproportionately, but it does not explain this acute loss of hemoglobin. It would merit consideration in a catabolic illness with a stable blood count.\n**D. Tubular blockage from glomerular bleeding is driving the urea rise.** Anticoagulants can cause glomerular bleeding with obstructing red-cell casts and tubular injury, but his creatinine has risen only slightly while urea has more than tripled. A marked creatinine rise with red-cell casts in the urine would favor this process.\n\nTrap: Fluid loss from the stronger diuretic is driving the urea rise is tempting because a ratio above 20 is the usual prerenal pattern, but his hemoglobin has fallen from 12.6 to 9.1 g/dL.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2379, 2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378, 2379, 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378, 2379, 2381",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bleeding into the upper digestive tract is driving the urea rise.** His ratio of blood urea nitrogen to creatinine is about 56, and hemoglobin has dropped by 3.5 g/dL while he takes an anticoagulant. A bleed in the upper gut explains both changes and should be sought."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fluid loss from the stronger diuretic is driving the urea rise.** Volume depletion can raise urea out of proportion to creatinine, but it does not account for his marked hemoglobin fall. This would be the leading reading if his hemoglobin had held steady."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Faster breakdown of body tissue is driving the urea rise.** Increased tissue catabolism can raise urea disproportionately, but it does not explain this acute loss of hemoglobin. It would merit consideration in a catabolic illness with a stable blood count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tubular blockage from glomerular bleeding is driving the urea rise.** Anticoagulants can cause glomerular bleeding with obstructing red-cell casts and tubular injury, but his creatinine has risen only slightly while urea has more than tripled. A marked creatinine rise with red-cell casts in the urine would favor this process."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A urea rise far out of proportion to creatinine, with falling hemoglobin, points to upper gastrointestinal bleeding. A recent diuretic increase does not explain the lost hemoglobin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fluid loss from the stronger diuretic is driving the urea rise is tempting because a ratio above 20 is the usual prerenal pattern, but his hemoglobin has fallen from 12.6 to 9.1 g/dL.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2379, 2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6ed063c77e4f91c2bc5a71df",
+    "sourceIndex": 42783,
+    "kind": "practice",
+    "q": "An 81-year-old woman has tight, thickened skin on her fingers and forearms. Within a week, blood pressure reached 194/112 mm Hg and creatinine rose from 0.9 to 2.6 mg/dL. Platelets are low, red cells fragmented and lungs clear. Which treatment should start now?",
+    "o": [
+      "Arrange urgent treatment with plasma exchange",
+      "Start an intravenous loop diuretic infusion",
+      "Start high-dose intravenous glucocorticoid therapy",
+      "Start an angiotensin-converting enzyme inhibitor"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Tight, thickened skin with new kidney injury points to scleroderma renal crisis. Treat it with an angiotensin-converting enzyme (ACE) inhibitor, although general management of acute kidney injury withdraws such drugs where possible.**\n\n**A. Arrange urgent treatment with plasma exchange.** Plasma exchange is the prompt treatment for idiopathic thrombotic thrombocytopenic purpura. Her skin changes indicate scleroderma as the cause, so this is not the idiopathic disorder.\n**B. Start an intravenous loop diuretic infusion.** A diuretic infusion can be used for severe volume overload in acute kidney injury. Her lungs are clear, and the problem to treat is scleroderma renal crisis.\n**C. Start high-dose intravenous glucocorticoid therapy.** Glucocorticoids have been used when drug-induced allergic interstitial nephritis persists or worsens after the drug is stopped. Her findings point to scleroderma rather than that drug reaction.\n**D. Start an angiotensin-converting enzyme inhibitor.** Her skin findings identify this rapid kidney injury as scleroderma renal crisis. That diagnosis calls for an ACE inhibitor despite the rising creatinine.\n\nTrap: Arrange urgent treatment with plasma exchange is tempting when platelets are low and red cells are fragmented, but her thickened skin points to scleroderma renal crisis.\n\nReference · Harrison 22e, Ch. 321, pp. 2383–2384.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2383–2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2383–2384",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange urgent treatment with plasma exchange.** Plasma exchange is the prompt treatment for idiopathic thrombotic thrombocytopenic purpura. Her skin changes indicate scleroderma as the cause, so this is not the idiopathic disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an intravenous loop diuretic infusion.** A diuretic infusion can be used for severe volume overload in acute kidney injury. Her lungs are clear, and the problem to treat is scleroderma renal crisis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start high-dose intravenous glucocorticoid therapy.** Glucocorticoids have been used when drug-induced allergic interstitial nephritis persists or worsens after the drug is stopped. Her findings point to scleroderma rather than that drug reaction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start an angiotensin-converting enzyme inhibitor.** Her skin findings identify this rapid kidney injury as scleroderma renal crisis. That diagnosis calls for an ACE inhibitor despite the rising creatinine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Tight, thickened skin with new kidney injury points to scleroderma renal crisis. Treat it with an angiotensin-converting enzyme (ACE) inhibitor, although general management of acute kidney injury withdraws such drugs where possible.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange urgent treatment with plasma exchange is tempting when platelets are low and red cells are fragmented, but her thickened skin points to scleroderma renal crisis.\n\nReference · Harrison 22e, Ch. 321, pp. 2383–2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8d73f6e16b980e2b23ef53c5",
+    "sourceIndex": 42784,
+    "kind": "practice",
+    "q": "A 77-year-old man with bladder cancer receives a platinum agent, a nucleoside analogue and an anti-PD-1 antibody. He had a contrast-enhanced scan 3 weeks ago. Over the past 2 weeks, creatinine has risen from 1.0 to 2.4 mg/dL. He has a new widespread rash and raised blood eosinophils. Which exposure most likely explains his kidney injury?",
+    "o": [
+      "Cisplatin",
+      "Gemcitabine",
+      "Pembrolizumab",
+      "Iodinated contrast"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A new rash with raised blood eosinophils suggests an allergic or immune-mediated kidney injury. Among his exposures, the immune checkpoint inhibitor fits this pattern best.**\n\n**A. Cisplatin.** It accumulates in proximal tubular cells and causes necrosis and apoptosis, which does not account for his rash and eosinophils. It would be the leading cause if creatinine had risen after treatment without these immune features.\n**B. Gemcitabine.** Its recognized kidney injury is thrombotic microangiopathy, a disorder of small vessels. It would be the choice if his findings showed that process instead of an allergic pattern.\n**C. Pembrolizumab.** This immune checkpoint inhibitor can cause acute interstitial nephritis through immune hyperactivity. His rash suggests an immune reaction outside the kidney, which predisposes to this injury, and the eosinophilia supports an allergic-type inflammation.\n**D. Iodinated contrast.** Contrast-associated injury typically begins 24 to 48 hours after exposure and resolves within 1 week. His creatinine has been climbing over the past 2 weeks, a course that does not match a scan 3 weeks ago.\n\nTrap: Cisplatin is the familiar nephrotoxin in this regimen, but direct tubular cell injury does not explain a new rash with raised eosinophils.\n\nReference · Harrison 22e, Ch. 321, pp. 2377–2378",
+    "ref": "Harrison 22e, Ch. 321, pp. 2377–2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2377–2378",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cisplatin.** It accumulates in proximal tubular cells and causes necrosis and apoptosis, which does not account for his rash and eosinophils. It would be the leading cause if creatinine had risen after treatment without these immune features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Gemcitabine.** Its recognized kidney injury is thrombotic microangiopathy, a disorder of small vessels. It would be the choice if his findings showed that process instead of an allergic pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pembrolizumab.** This immune checkpoint inhibitor can cause acute interstitial nephritis through immune hyperactivity. His rash suggests an immune reaction outside the kidney, which predisposes to this injury, and the eosinophilia supports an allergic-type inflammation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Iodinated contrast.** Contrast-associated injury typically begins 24 to 48 hours after exposure and resolves within 1 week. His creatinine has been climbing over the past 2 weeks, a course that does not match a scan 3 weeks ago."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A new rash with raised blood eosinophils suggests an allergic or immune-mediated kidney injury. Among his exposures, the immune checkpoint inhibitor fits this pattern best.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cisplatin is the familiar nephrotoxin in this regimen, but direct tubular cell injury does not explain a new rash with raised eosinophils.\n\nReference · Harrison 22e, Ch. 321, pp. 2377–2378"
+      }
+    ]
+  },
+  {
+    "id": "mcq-800ebe5dd76f6ad34ff89cd8",
+    "sourceIndex": 42785,
+    "kind": "practice",
+    "q": "An 81-year-old woman with type 2 diabetes for 25 years and retinopathy is admitted with pneumonia. No earlier blood results are available. Creatinine is 2.8 mg/dL. Ultrasound shows normal-sized kidneys without dilation. Which statement best describes her kidney findings?",
+    "o": [
+      "Her kidney size is more in keeping with injury of recent onset",
+      "Her kidney size is compatible with long-established disease",
+      "Her admission creatinine meets the definition of acute injury",
+      "Her admission creatinine is a reasonable guide to her usual level"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic kidney disease usually shrinks the kidneys, but diabetic nephropathy is an exception. With long-standing diabetes, normal size leaves chronic disease possible.**\n\n**A. Her kidney size is more in keeping with injury of recent onset.** Normal size is expected in acute injury, but it can also persist in diabetic nephropathy, so here it does not separate the two. This reading would fit better without diabetes or another condition that preserves size in chronic disease.\n**B. Her kidney size is compatible with long-established disease.** Her 25 years of diabetes with retinopathy make diabetic nephropathy a relevant exception to the usual shrinkage. Acute injury from her current illness may still be present as well.\n**C. Her admission creatinine meets the definition of acute injury.** The creatinine definition needs a rise of at least 0.3 mg/dL within 48 hours or at least 50% within 1 week, and one value shows no change. A much lower result from the past week would make this statement fit.\n**D. Her admission creatinine is a reasonable guide to her usual level.** No earlier result shows that 2.8 mg/dL is usual for her, and acute injury may be superimposed on chronic disease. An unchanged result from some months earlier would support this reading.\n\nTrap: Her kidney size is more in keeping with injury of recent onset sounds right because acute injury leaves size normal, but diabetic nephropathy can do the same despite chronic damage.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378, 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378, 2381",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her kidney size is more in keeping with injury of recent onset.** Normal size is expected in acute injury, but it can also persist in diabetic nephropathy, so here it does not separate the two. This reading would fit better without diabetes or another condition that preserves size in chronic disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her kidney size is compatible with long-established disease.** Her 25 years of diabetes with retinopathy make diabetic nephropathy a relevant exception to the usual shrinkage. Acute injury from her current illness may still be present as well."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her admission creatinine meets the definition of acute injury.** The creatinine definition needs a rise of at least 0.3 mg/dL within 48 hours or at least 50% within 1 week, and one value shows no change. A much lower result from the past week would make this statement fit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her admission creatinine is a reasonable guide to her usual level.** No earlier result shows that 2.8 mg/dL is usual for her, and acute injury may be superimposed on chronic disease. An unchanged result from some months earlier would support this reading."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chronic kidney disease usually shrinks the kidneys, but diabetic nephropathy is an exception. With long-standing diabetes, normal size leaves chronic disease possible.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her kidney size is more in keeping with injury of recent onset sounds right because acute injury leaves size normal, but diabetic nephropathy can do the same despite chronic damage.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a532dff819030b5d3d126397",
+    "sourceIndex": 42786,
+    "kind": "practice",
+    "q": "An 83-year-old man with diabetic kidney disease had coronary angiography, with difficult catheter passage through a heavily plaqued aorta. Pantoprazole, started that day, continues. Blood pressure has stayed at his usual level. Creatinine, 1.6 mg/dL beforehand, began rising on day 2, reached 2.4 on day 4 and was 1.7 on day 7. What is the likeliest cause?",
+    "o": [
+      "Cholesterol crystals lodging in small renal arteries",
+      "Injury from the iodinated contrast agent",
+      "Allergic interstitial nephritis from pantoprazole",
+      "Tubular necrosis from poor kidney perfusion"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A creatinine rise that starts 24 to 48 hours after contrast, peaks within 3 to 5 days and resolves within 1 week points to contrast-associated injury, as this patient's values do.**\n\n**A. Cholesterol crystals lodging in small renal arteries.** Catheterization of a plaqued aorta can release these crystals, but the resulting decline is generally subacute, over weeks rather than days. They would be favored if creatinine had kept climbing over the following weeks.\n**B. Injury from the iodinated contrast agent.** Diabetic kidney disease raises his risk, and his creatinine began rising on day 2, peaked on day 4 and had nearly returned to baseline by day 7.\n**C. Allergic interstitial nephritis from pantoprazole.** Proton pump inhibitors can cause this reaction, but his creatinine fell while he continued pantoprazole. It would deserve priority for a rise that persisted on the drug without another explanation.\n**D. Tubular necrosis from poor kidney perfusion.** This injury follows renal hypoperfusion, while his blood pressure stayed at its usual level. A sustained fall in pressure during the procedure would make it a leading concern.\n\nTrap: Cholesterol crystals lodging in small renal arteries is tempting after difficult catheter passage through a plaqued aorta, but a creatinine that has nearly recovered by day 7 does not fit their course over weeks.\n\nReference · Harrison 22e, Ch. 321, pp. 2375–2377",
+    "ref": "Harrison 22e, Ch. 321, pp. 2375–2377",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2375–2377",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cholesterol crystals lodging in small renal arteries.** Catheterization of a plaqued aorta can release these crystals, but the resulting decline is generally subacute, over weeks rather than days. They would be favored if creatinine had kept climbing over the following weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Injury from the iodinated contrast agent.** Diabetic kidney disease raises his risk, and his creatinine began rising on day 2, peaked on day 4 and had nearly returned to baseline by day 7."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Allergic interstitial nephritis from pantoprazole.** Proton pump inhibitors can cause this reaction, but his creatinine fell while he continued pantoprazole. It would deserve priority for a rise that persisted on the drug without another explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tubular necrosis from poor kidney perfusion.** This injury follows renal hypoperfusion, while his blood pressure stayed at its usual level. A sustained fall in pressure during the procedure would make it a leading concern."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A creatinine rise that starts 24 to 48 hours after contrast, peaks within 3 to 5 days and resolves within 1 week points to contrast-associated injury, as this patient's values do.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cholesterol crystals lodging in small renal arteries is tempting after difficult catheter passage through a plaqued aorta, but a creatinine that has nearly recovered by day 7 does not fit their course over weeks.\n\nReference · Harrison 22e, Ch. 321, pp. 2375–2377"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d38cf7257cf8e586d612b220",
+    "sourceIndex": 42787,
+    "kind": "practice",
+    "q": "An 81-year-old woman had an instrumented lumbar fusion 24 days ago. Her wound is draining, and deep tissue cultures grow Staphylococcus aureus. She is fit for another anaesthetic. Which management plan is most appropriate?",
+    "o": [
+      "Debridement, implant retention and long-term suppressive antibiotics",
+      "Debridement, implant removal and a 6-week course of antibiotics",
+      "A 6-week course of antibiotics with no further operation",
+      "Debridement, implant retention and a 3-month course of antibiotics"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A spinal implant infection arising within 30 days of stabilization can be cured while keeping the hardware. This requires debridement and a 3-month antibiotic course.**\n\n**A. Debridement, implant retention and long-term suppressive antibiotics.** Oral suppression follows initial intravenous treatment when implants cannot be removed, for example in a late infection. Her early infection can instead be treated for cure with a defined course.\n**B. Debridement, implant removal and a 6-week course of antibiotics.** This plan is required for late infection, beyond 30 days. It would be right if her fusion had been performed several months ago.\n**C. A 6-week course of antibiotics with no further operation.** Implant-associated spinal infection always needs surgical treatment. This approach would suit acute hematogenous infection of a native spine without complications.\n**D. Debridement, implant retention and a 3-month course of antibiotics.** At 24 days after stabilization, her infection is early. The implants can therefore stay once the wound has been debrided, with antibiotics continued for 3 months.\n\nTrap: Debridement, implant removal and a 6-week course of antibiotics is tempting because a foreign device is infected, but her operation was 24 days ago, within the 30-day limit for retaining the implants.\n\nReference · Harrison 22e, Ch. 136, pp. 1062–1063.",
+    "ref": "Harrison 22e, Ch. 136, pp. 1062–1063",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, pp. 1062–1063",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Debridement, implant retention and long-term suppressive antibiotics.** Oral suppression follows initial intravenous treatment when implants cannot be removed, for example in a late infection. Her early infection can instead be treated for cure with a defined course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Debridement, implant removal and a 6-week course of antibiotics.** This plan is required for late infection, beyond 30 days. It would be right if her fusion had been performed several months ago."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A 6-week course of antibiotics with no further operation.** Implant-associated spinal infection always needs surgical treatment. This approach would suit acute hematogenous infection of a native spine without complications."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Debridement, implant retention and a 3-month course of antibiotics.** At 24 days after stabilization, her infection is early. The implants can therefore stay once the wound has been debrided, with antibiotics continued for 3 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A spinal implant infection arising within 30 days of stabilization can be cured while keeping the hardware. This requires debridement and a 3-month antibiotic course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Debridement, implant removal and a 6-week course of antibiotics is tempting because a foreign device is infected, but her operation was 24 days ago, within the 30-day limit for retaining the implants.\n\nReference · Harrison 22e, Ch. 136, pp. 1062–1063."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f046b110ba2833f73a95b3f6",
+    "sourceIndex": 42788,
+    "kind": "practice",
+    "q": "A 78-year-old man had open aortic valve replacement 18 months ago. He has 4 months of low-grade fever, weight loss and splenomegaly. Echocardiography shows a prosthetic vegetation; routine blood cultures are sterile. The operation's heater-cooler unit has since proved contaminated. Which investigation should be added?",
+    "o": [
+      "Serologic testing for Coxiella burnetii",
+      "Special-medium blood cultures for mycobacteria",
+      "Prolonged blood culture for Cutibacterium acnes",
+      "Serologic testing for Brucella species"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Indolent, culture-negative prosthetic valve infection after exposure to a contaminated heater-cooler unit points to Mycobacterium chimaera, which may be missed unless special culture media are used.**\n\n**A. Serologic testing for Coxiella burnetii.** This organism favors prosthetic valves and causes very indolent disease, but it does not explain the risk created by contaminated bypass equipment. It would be a stronger choice with exposure in a setting where it occurs, such as parts of Europe, and no equipment hazard.\n**B. Special-medium blood cultures for mycobacteria.** Aerosols from his contaminated heater-cooler unit may have carried Mycobacterium chimaera during valve replacement. His months of low-grade fever, splenomegaly and sterile routine cultures fit this indolent prosthetic valve and disseminated infection.\n**C. Prolonged blood culture for Cutibacterium acnes.** This slow-growing organism may involve intracardiac devices, but the exposure here is to equipment used during cardiopulmonary bypass. Longer incubation would lead for an infected implanted cardiac device without this exposure.\n**D. Serologic testing for Brucella species.** Brucella is a consideration for culture-negative endocarditis in the Middle East. It would lead if the history pointed to acquiring that organism rather than to contaminated operating equipment.\n\nTrap: Serologic testing for Coxiella burnetii is tempting because the organism has a predilection for prosthetic valves, but the contaminated heater-cooler unit points to a different organism.\n\nReference · Harrison 22e, Ch. 133, pp. 1037–1038.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1037–1038",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1037–1038",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serologic testing for Coxiella burnetii.** This organism favors prosthetic valves and causes very indolent disease, but it does not explain the risk created by contaminated bypass equipment. It would be a stronger choice with exposure in a setting where it occurs, such as parts of Europe, and no equipment hazard."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Special-medium blood cultures for mycobacteria.** Aerosols from his contaminated heater-cooler unit may have carried Mycobacterium chimaera during valve replacement. His months of low-grade fever, splenomegaly and sterile routine cultures fit this indolent prosthetic valve and disseminated infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prolonged blood culture for Cutibacterium acnes.** This slow-growing organism may involve intracardiac devices, but the exposure here is to equipment used during cardiopulmonary bypass. Longer incubation would lead for an infected implanted cardiac device without this exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serologic testing for Brucella species.** Brucella is a consideration for culture-negative endocarditis in the Middle East. It would lead if the history pointed to acquiring that organism rather than to contaminated operating equipment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Indolent, culture-negative prosthetic valve infection after exposure to a contaminated heater-cooler unit points to Mycobacterium chimaera, which may be missed unless special culture media are used.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serologic testing for Coxiella burnetii is tempting because the organism has a predilection for prosthetic valves, but the contaminated heater-cooler unit points to a different organism.\n\nReference · Harrison 22e, Ch. 133, pp. 1037–1038."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9535d460a5ffd9655e15f444",
+    "sourceIndex": 42789,
+    "kind": "practice",
+    "q": "An 81-year-old woman receives oxacillin for susceptible Staphylococcus aureus endocarditis. On day six, her temperature remains 38.2 °C. Echocardiography shows a 12 mm vegetation confined to the native tricuspid valve, with mild regurgitation. Which statement best describes her management?",
+    "o": [
+      "Her affected valve supports continuing drug therapy without an operation",
+      "Her large vegetation supports early valve surgery to prevent emboli",
+      "Her persisting fever supports early valve surgery for uncontrolled infection",
+      "Her persisting fever supports replacing oxacillin with a different antibiotic"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Staphylococcus aureus infection confined to the tricuspid valve rarely needs surgery, even when fever persists. This favors continued oxacillin for her susceptible organism.**\n\n**A. Her affected valve supports continuing drug therapy without an operation.** Her infection is limited to the tricuspid valve, where surgery is rarely required despite ongoing fever. Her isolate is susceptible to the drug she is receiving, and her response needs continued review.\n**B. Her large vegetation supports early valve surgery to prevent emboli.** In a small trial, early surgery prevented emboli in low-risk patients with vegetations above 10 mm and significant valve dysfunction, without improving survival. Her regurgitation is mild and her vegetation is on the right side, so size does not make the case for an operation.\n**C. Her persisting fever supports early valve surgery for uncontrolled infection.** Unexplained fever despite optimal antibiotics can signal uncontrolled infection that warrants surgery, but isolated tricuspid disease rarely requires it. This concern would carry more weight if the vegetation were on her mitral valve.\n**D. Her persisting fever supports replacing oxacillin with a different antibiotic.** Her isolate is susceptible to oxacillin, so fever on day six does not by itself show that the drug is wrong. A change would fit an isolate reported as resistant to oxacillin.\n\nTrap: Her persisting fever supports early valve surgery for uncontrolled infection is tempting after six days of therapy, but infection confined to the tricuspid valve rarely requires an operation even with continuing fever.\n\nReference · Harrison 22e, Ch. 133, p. 1047.",
+    "ref": "Harrison 22e, Ch. 133, p. 1047",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, p. 1047",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her affected valve supports continuing drug therapy without an operation.** Her infection is limited to the tricuspid valve, where surgery is rarely required despite ongoing fever. Her isolate is susceptible to the drug she is receiving, and her response needs continued review."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her large vegetation supports early valve surgery to prevent emboli.** In a small trial, early surgery prevented emboli in low-risk patients with vegetations above 10 mm and significant valve dysfunction, without improving survival. Her regurgitation is mild and her vegetation is on the right side, so size does not make the case for an operation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her persisting fever supports early valve surgery for uncontrolled infection.** Unexplained fever despite optimal antibiotics can signal uncontrolled infection that warrants surgery, but isolated tricuspid disease rarely requires it. This concern would carry more weight if the vegetation were on her mitral valve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her persisting fever supports replacing oxacillin with a different antibiotic.** Her isolate is susceptible to oxacillin, so fever on day six does not by itself show that the drug is wrong. A change would fit an isolate reported as resistant to oxacillin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Staphylococcus aureus infection confined to the tricuspid valve rarely needs surgery, even when fever persists. This favors continued oxacillin for her susceptible organism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her persisting fever supports early valve surgery for uncontrolled infection is tempting after six days of therapy, but infection confined to the tricuspid valve rarely requires an operation even with continuing fever.\n\nReference · Harrison 22e, Ch. 133, p. 1047."
+      }
+    ]
+  },
+  {
+    "id": "mcq-be965697744aaf8473030eec",
+    "sourceIndex": 42790,
+    "kind": "practice",
+    "q": "A 78-year-old man has native mitral valve endocarditis due to Streptococcus sanguinis, with a penicillin minimum inhibitory concentration of 0.25 micrograms/mL. Creatinine clearance is 72 mL/min, and recent audiometry was normal. Which intravenous regimen is most appropriate?",
+    "o": [
+      "Ceftriaxone alone for 4 weeks",
+      "Ceftriaxone for 6 weeks",
+      "Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks",
+      "Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A penicillin inhibitory concentration of 0.25 micrograms/mL makes this streptococcus relatively resistant. His native valve needs 4 weeks of ceftriaxone, with gentamicin during the first 2 weeks.**\n\n**A. Ceftriaxone alone for 4 weeks.** Single-drug treatment for this duration suits native-valve infection when the penicillin inhibitory concentration is below 0.12 micrograms/mL. His value of 0.25 is above that limit.\n**B. Ceftriaxone for 6 weeks.** This course is an option for a prosthetic valve infected by a susceptible streptococcus, with a value below 0.12 micrograms/mL. His valve is native and his organism is less susceptible.\n**C. Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks.** This longer combination is for moderately resistant streptococci, with values of at least 0.5 and below 8 micrograms/mL. His value of 0.25 does not reach that group.\n**D. Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks.** His value falls in the range from 0.12 to below 0.5 micrograms/mL, which calls for this combination. His kidney function and hearing test give no specific reason to withhold the short aminoglycoside course.\n\nTrap: Ceftriaxone alone for 4 weeks is tempting at his age because it avoids aminoglycoside toxicity, but this single-drug regimen suits a penicillin inhibitory concentration below 0.12 micrograms/mL, and his value of 0.25 micrograms/mL is too high for it.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1041, 1043",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1041, 1043",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ceftriaxone alone for 4 weeks.** Single-drug treatment for this duration suits native-valve infection when the penicillin inhibitory concentration is below 0.12 micrograms/mL. His value of 0.25 is above that limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone for 6 weeks.** This course is an option for a prosthetic valve infected by a susceptible streptococcus, with a value below 0.12 micrograms/mL. His valve is native and his organism is less susceptible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks.** This longer combination is for moderately resistant streptococci, with values of at least 0.5 and below 8 micrograms/mL. His value of 0.25 does not reach that group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks.** His value falls in the range from 0.12 to below 0.5 micrograms/mL, which calls for this combination. His kidney function and hearing test give no specific reason to withhold the short aminoglycoside course."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A penicillin inhibitory concentration of 0.25 micrograms/mL makes this streptococcus relatively resistant. His native valve needs 4 weeks of ceftriaxone, with gentamicin during the first 2 weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ceftriaxone alone for 4 weeks is tempting at his age because it avoids aminoglycoside toxicity, but this single-drug regimen suits a penicillin inhibitory concentration below 0.12 micrograms/mL, and his value of 0.25 micrograms/mL is too high for it.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9cd07d96747870d78496bc0c",
+    "sourceIndex": 42791,
+    "kind": "practice",
+    "q": "An 84-year-old man comes from home with community-acquired pneumonia, new confusion and blood pressure 86/50 mm Hg. Eleven months ago he was admitted with pneumonia, and his sputum grew Pseudomonas aeruginosa. Which statement best describes his empirical antibiotic therapy?",
+    "o": [
+      "His arrival from home supports ceftriaxone with azithromycin",
+      "His previous culture supports using piperacillin-tazobactam",
+      "His new confusion supports adding ampicillin to ceftriaxone",
+      "His hospital stay supports adding vancomycin to ceftriaxone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Isolation of Pseudomonas aeruginosa from a respiratory specimen in the previous year calls for antipseudomonal coverage in place of the standard regimen for community-acquired pneumonia.**\n\n**A. His arrival from home supports ceftriaxone with azithromycin.** This is a standard regimen for community-acquired pneumonia, but his earlier Pseudomonas isolate calls for replacing it. It would suit him without that isolate or another validated risk factor for resistant organisms.\n**B. His previous culture supports using piperacillin-tazobactam.** His sputum grew Pseudomonas aeruginosa 11 months ago, within the previous year. Piperacillin-tazobactam provides the antipseudomonal coverage that should replace standard therapy.\n**C. His new confusion supports adding ampicillin to ceftriaxone.** Ampicillin is added to meningitis treatment in patients older than 50, whereas his infection is pneumonia. Suspected meningitis would call for ampicillin together with vancomycin and ceftriaxone.\n**D. His hospital stay supports adding vancomycin to ceftriaxone.** Vancomycin targets methicillin-resistant Staphylococcus aureus, but his culture grew a different organism. Earlier isolation of that staphylococcus, or locally validated risk factors for it, would support adding the drug.\n\nTrap: His arrival from home supports ceftriaxone with azithromycin, the usual community regimen, but his sputum grew Pseudomonas aeruginosa within the previous year.\n\nReference · Harrison 22e, Ch. 315, p. 2321",
+    "ref": "Harrison 22e, Ch. 315, p. 2321",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch315",
+    "chapterTitle": "Harrison 22e ch. 315 – Sepsis and Septic Shock",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 315, p. 2321",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His arrival from home supports ceftriaxone with azithromycin.** This is a standard regimen for community-acquired pneumonia, but his earlier Pseudomonas isolate calls for replacing it. It would suit him without that isolate or another validated risk factor for resistant organisms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His previous culture supports using piperacillin-tazobactam.** His sputum grew Pseudomonas aeruginosa 11 months ago, within the previous year. Piperacillin-tazobactam provides the antipseudomonal coverage that should replace standard therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His new confusion supports adding ampicillin to ceftriaxone.** Ampicillin is added to meningitis treatment in patients older than 50, whereas his infection is pneumonia. Suspected meningitis would call for ampicillin together with vancomycin and ceftriaxone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His hospital stay supports adding vancomycin to ceftriaxone.** Vancomycin targets methicillin-resistant Staphylococcus aureus, but his culture grew a different organism. Earlier isolation of that staphylococcus, or locally validated risk factors for it, would support adding the drug."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Isolation of Pseudomonas aeruginosa from a respiratory specimen in the previous year calls for antipseudomonal coverage in place of the standard regimen for community-acquired pneumonia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His arrival from home supports ceftriaxone with azithromycin, the usual community regimen, but his sputum grew Pseudomonas aeruginosa within the previous year.\n\nReference · Harrison 22e, Ch. 315, p. 2321"
+      }
+    ]
+  },
+  {
+    "id": "mcq-679a339ecf4116cf60b92b68",
+    "sourceIndex": 42792,
+    "kind": "practice",
+    "q": "A 76-year-old woman has 2 days of fever, headache and new confusion. Cerebrospinal fluid shows 240 white cells per microliter, mainly lymphocytes, and glucose 1.6 mmol/L. Gram stain shows no organisms. Which drug best targets the most likely pathogen?",
+    "o": [
+      "Acyclovir",
+      "Ceftriaxone",
+      "Vancomycin",
+      "Ampicillin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Lymphocytes with low spinal fluid glucose do not fit the usual viral picture. In an acutely ill older adult, this pattern points to Listeria, which is treated with ampicillin.**\n\n**A. Acyclovir.** It covers herpes simplex encephalitis, which can cause fever and confusion, but viral infection typically leaves spinal fluid glucose normal. It would be the answer if her glucose were normal.\n**B. Ceftriaxone.** It covers susceptible pneumococci well, but Listeria coverage in the empirical regimen comes from adding ampicillin. Ceftriaxone would be the answer if culture grew a gram-negative bacillus other than Pseudomonas.\n**C. Vancomycin.** It is included empirically because of resistant pneumococci, whereas bacterial meningitis of that kind typically produces mainly neutrophils. It would be the answer if culture grew pneumococci with a ceftriaxone minimal inhibitory concentration above 1 microgram/mL.\n**D. Ampicillin.** Her glucose of 1.6 mmol/L is below 2.2 mmol/L, and with lymphocytes this suggests Listeria, while tuberculous and fungal meningitis tend to evolve subacutely rather than over 2 days. Her age above 55 also places her in the group that needs Listeria coverage.\n\nTrap: Acyclovir is tempting because confusion with lymphocytes suggests herpes encephalitis, but her spinal fluid glucose is low.\n\nReference · Harrison 22e, Ch. 143, pp. 1121–1124",
+    "ref": "Harrison 22e, Ch. 143, pp. 1121–1124",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch143",
+    "chapterTitle": "Harrison 22e ch. 143 – Acute Meningitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 143, pp. 1121–1124",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acyclovir.** It covers herpes simplex encephalitis, which can cause fever and confusion, but viral infection typically leaves spinal fluid glucose normal. It would be the answer if her glucose were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone.** It covers susceptible pneumococci well, but Listeria coverage in the empirical regimen comes from adding ampicillin. Ceftriaxone would be the answer if culture grew a gram-negative bacillus other than Pseudomonas."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vancomycin.** It is included empirically because of resistant pneumococci, whereas bacterial meningitis of that kind typically produces mainly neutrophils. It would be the answer if culture grew pneumococci with a ceftriaxone minimal inhibitory concentration above 1 microgram/mL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ampicillin.** Her glucose of 1.6 mmol/L is below 2.2 mmol/L, and with lymphocytes this suggests Listeria, while tuberculous and fungal meningitis tend to evolve subacutely rather than over 2 days. Her age above 55 also places her in the group that needs Listeria coverage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lymphocytes with low spinal fluid glucose do not fit the usual viral picture. In an acutely ill older adult, this pattern points to Listeria, which is treated with ampicillin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acyclovir is tempting because confusion with lymphocytes suggests herpes encephalitis, but her spinal fluid glucose is low.\n\nReference · Harrison 22e, Ch. 143, pp. 1121–1124"
+      }
+    ]
+  },
+  {
+    "id": "mcq-0c890b7e97a583ffd9a6e701",
+    "sourceIndex": 42793,
+    "kind": "practice",
+    "q": "A 74-year-old kidney transplant recipient has fever, headache and neck stiffness. She struck her head in a fall 3 years ago. She is alert, with normal optic discs and limb examination. Which statement best describes her initial management?",
+    "o": [
+      "Her alertness makes lumbar puncture safe without prior cranial imaging",
+      "Her earlier head knock calls for cranial imaging before lumbar puncture",
+      "Her impaired immunity calls for cranial imaging before lumbar puncture",
+      "Her antibiotic treatment can wait until her spinal fluid has been sampled"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A kidney transplant makes her immunocompromised, so cranial imaging precedes lumbar puncture despite her alertness. Blood cultures are drawn and empirical treatment starts without waiting for the scan.**\n\n**A. Her alertness makes lumbar puncture safe without prior cranial imaging.** Alertness and a normal neurological examination support immediate puncture in an immunocompetent patient without recent head trauma. Her transplant means that she does not meet this description.\n**B. Her earlier head knock calls for cranial imaging before lumbar puncture.** The relevant history is recent head trauma, whereas her fall was 3 years ago. A recent blow to the head would make this a valid reason to image first.\n**C. Her impaired immunity calls for cranial imaging before lumbar puncture.** Organ transplantation impairs cell-mediated immunity, so puncture without prior imaging cannot be considered safe on her examination alone. Blood cultures, dexamethasone and empirical antibiotics, including ampicillin for Listeria, should not wait for the scan.\n**D. Her antibiotic treatment can wait until her spinal fluid has been sampled.** Imaging will delay her puncture, so treatment starts once blood cultures are drawn. Antibiotics given a few hours before puncture are unlikely to prevent detection of the organism by Gram stain or nucleic acid testing.\n\nTrap: Her alertness makes lumbar puncture safe without prior cranial imaging is tempting with a normal neurological examination, but her kidney transplant removes the immunocompetence that this approach requires.\n\nReference · Harrison 22e, Ch. 143, pp. 1120, 1122.",
+    "ref": "Harrison 22e, Ch. 143, pp. 1120, 1122",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch143",
+    "chapterTitle": "Harrison 22e ch. 143 – Acute Meningitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 143, pp. 1120, 1122",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her alertness makes lumbar puncture safe without prior cranial imaging.** Alertness and a normal neurological examination support immediate puncture in an immunocompetent patient without recent head trauma. Her transplant means that she does not meet this description."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her earlier head knock calls for cranial imaging before lumbar puncture.** The relevant history is recent head trauma, whereas her fall was 3 years ago. A recent blow to the head would make this a valid reason to image first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her impaired immunity calls for cranial imaging before lumbar puncture.** Organ transplantation impairs cell-mediated immunity, so puncture without prior imaging cannot be considered safe on her examination alone. Blood cultures, dexamethasone and empirical antibiotics, including ampicillin for Listeria, should not wait for the scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her antibiotic treatment can wait until her spinal fluid has been sampled.** Imaging will delay her puncture, so treatment starts once blood cultures are drawn. Antibiotics given a few hours before puncture are unlikely to prevent detection of the organism by Gram stain or nucleic acid testing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A kidney transplant makes her immunocompromised, so cranial imaging precedes lumbar puncture despite her alertness. Blood cultures are drawn and empirical treatment starts without waiting for the scan.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her alertness makes lumbar puncture safe without prior cranial imaging is tempting with a normal neurological examination, but her kidney transplant removes the immunocompetence that this approach requires.\n\nReference · Harrison 22e, Ch. 143, pp. 1120, 1122."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6f403eb4018d15d0544cec3c",
+    "sourceIndex": 42794,
+    "kind": "practice",
+    "q": "In August, an 81-year-old man has 3 days of fever, confusion, tremor, double vision and facial weakness. Magnetic resonance imaging shows brainstem inflammation. Cerebrospinal fluid shows 180 cells per microliter, mostly lymphocytes, and glucose 24 mg/dL; serum glucose is 110 mg/dL. What is the most likely cause?",
+    "o": [
+      "West Nile virus",
+      "Listeria monocytogenes",
+      "Naegleria fowleri",
+      "Herpes simplex virus"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Low spinal fluid glucose is distinctly unusual in viral encephalitis. In this acute brainstem illness with mostly lymphocytes, it points to Listeria monocytogenes.**\n\n**A. West Nile virus.** August, tremor and brainstem disease make this a reasonable suspicion, but his low spinal fluid glucose argues against it. With a normal glucose level, it would be a leading choice.\n**B. Listeria monocytogenes.** This bacterium can cause rapidly progressive disease with prominent brainstem findings. His glucose of 24 mg/dL, against a serum value of 110 mg/dL, separates it from the viral causes of that pattern.\n**C. Naegleria fowleri.** This ameba can lower spinal fluid glucose, but the fluid often shows a neutrophilic pleocytosis resembling bacterial meningitis. It would fit a neutrophil-predominant sample after swimming in warm water.\n**D. Herpes simplex virus.** It can affect the brainstem, but low spinal fluid glucose is a rare finding in advanced disease, and his illness is only 3 days old. A normal glucose level with temporal lobe changes would favor it.\n\nTrap: West Nile virus is tempting with summer onset, tremor and brainstem disease, but low spinal fluid glucose is distinctly unusual in viral encephalitis.\n\nReference · Harrison 22e, Ch. 142, pp. 1112, 1114.",
+    "ref": "Harrison 22e, Ch. 142, pp. 1112, 1114",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch142",
+    "chapterTitle": "Harrison 22e ch. 142 – Encephalitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 142, pp. 1112, 1114",
+      "outcome": "VERIFIED",
+      "release": "v896"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". West Nile virus.** August, tremor and brainstem disease make this a reasonable suspicion, but his low spinal fluid glucose argues against it. With a normal glucose level, it would be a leading choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Listeria monocytogenes.** This bacterium can cause rapidly progressive disease with prominent brainstem findings. His glucose of 24 mg/dL, against a serum value of 110 mg/dL, separates it from the viral causes of that pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Naegleria fowleri.** This ameba can lower spinal fluid glucose, but the fluid often shows a neutrophilic pleocytosis resembling bacterial meningitis. It would fit a neutrophil-predominant sample after swimming in warm water."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Herpes simplex virus.** It can affect the brainstem, but low spinal fluid glucose is a rare finding in advanced disease, and his illness is only 3 days old. A normal glucose level with temporal lobe changes would favor it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low spinal fluid glucose is distinctly unusual in viral encephalitis. In this acute brainstem illness with mostly lymphocytes, it points to Listeria monocytogenes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: West Nile virus is tempting with summer onset, tremor and brainstem disease, but low spinal fluid glucose is distinctly unusual in viral encephalitis.\n\nReference · Harrison 22e, Ch. 142, pp. 1112, 1114."
+      }
+    ]
+  },
+  {
     "id": "mcq-0958034dd389d0e0b0d42989",
     "sourceIndex": 41209,
     "kind": "practice",
