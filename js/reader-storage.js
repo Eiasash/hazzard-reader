@@ -521,6 +521,13 @@ window.HazzardStorage = (() => {
   const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
   const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
   const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
+  // Opening Today materializes a dated batch before the first grade. A
+  // rollback may retain yesterday's batch or regenerate today's with a
+  // different timestamp. Match the actual schedule, not that derived view.
+  function gradeBase([answers,log,review]){
+    const {batch,batchAt,...schedule}=JSON.parse(review);
+    return hash([answers,log,schedule]);
+  }
   let beforeGrade=null,graded=null,gradeBases=[];
   function rememberGradeBase(){
     if(beforeGrade)return;
@@ -531,15 +538,15 @@ window.HazzardStorage = (() => {
     if(!beforeGrade||!beforeGrade.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
     const after=gradeBytes();
     if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
-    const prior=matchesGrades(graded,beforeGrade)?gradeBases:[];
-    gradeBases=[...prior,hash(beforeGrade).catch(()=>null)].slice(-KEEP);
+    const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
+    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-KEEP);
     graded=after;
     checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
   });
   async function checkpointGrade(after,bases){
     const previous=(await Promise.all(bases)).filter(Boolean);
     const digest=await hash([after,previous]);
-    if(graded!==after||!matchesGrades(after,gradeBytes()))return;
+    if(graded!==after||after[0]!==localStorage.getItem(gradeKeys[0])||after[1]!==localStorage.getItem(gradeKeys[1]))return;
     await transaction('readwrite',store=>store.put({id:gradeId,after,previous,digest}));
   }
   async function recoverInterruptedGrades(){
@@ -550,7 +557,8 @@ window.HazzardStorage = (() => {
     if(matchesGrades(after,local)||!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
     // A clear, restore or newer grade must win. Recheck after the async hash
     // so a concurrent tab cannot be overwritten during startup.
-    if(!Object.keys(JSON.parse(local[0]).answers).length||!previous.includes(await hash(local))||
+    if(local[1]===after[1]||JSON.parse(local[2]).batchAt>JSON.parse(after[2]).batchAt||
+       !Object.keys(JSON.parse(local[0]).answers).length||!previous.includes(await gradeBase(local))||
        row.digest!==await hash([after,previous])||!matchesGrades(local,gradeBytes()))return;
     const written=[];
     try{
