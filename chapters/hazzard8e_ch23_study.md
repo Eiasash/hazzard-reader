@@ -176,7 +176,7 @@ DSM-5 criteria frequently underdiagnose older adults. Physiologic sensitivity pr
 Several clinical pitfalls further obscure the diagnosis. Clinicians must watch for these limitations:
 - Cognitive impairment or misattribution to aging hides substance links
 - Withdrawal can be subtle and protracted
-- Appropriately prescribed benzodiazepines or opioids cause physical dependence without SUD
+- Appropriately prescribed medications such as benzodiazepines may cause physical dependence without SUD
 
 <p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a></p>
 

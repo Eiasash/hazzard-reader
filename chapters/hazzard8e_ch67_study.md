@@ -395,7 +395,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 <details class="study-self-check" data-check-key="67s:recall-9"><summary>How did aspiration-pneumonia antibiotics affect survival and comfort in advanced dementia?</summary>
 
-<strong>Improved survival but not comfort</strong>; survival was similar across routes, whereas IV therapy and hospitalization caused the greatest discomfort (use opioids, fans, acetaminophen). (<a href="?chapter=67#p1048">p. 1048</a>)
+<strong>Associated with improved survival but not comfort</strong>; survival was similar across routes, whereas IV therapy and hospitalization were associated with the greatest discomfort (use opioids, fans, acetaminophen). (<a href="?chapter=67#p1048">p. 1048</a>)
 
 </details>
 
