@@ -504,7 +504,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-6"><summary>When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?</summary>
 
-<strong>Evaluate acute compression fracture, osteoporosis on DXA (particularly a Z-score below 2 SD), or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p. 768</a>)
+<strong>Evaluate acute compression fracture, osteoporosis on DXA (particularly a Z-score 2 SD or more below the age-matched mean), or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p. 768</a>)
 
 </details>
 
