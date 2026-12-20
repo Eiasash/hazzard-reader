@@ -245479,6 +245479,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/103s/sentence/217a05c937ba9dc3f8e8@217a05c937ba9dc3f8e8ec3aa2229dc0ccc5dd7e599b6a42df60bcc5f19e1d76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1664",
+      "firstSix": "For instance in older adults with",
+      "sha256": "1d1f600c78944b5de0e08e5f55365792a5ef477913720c9957becd04d1c6363a"
+    },
+    "study/103s/sentence/e10a5b02dd585d86720a@e10a5b02dd585d86720a03b4a38844ecf6dee94b83f232568e2c9efdc17364c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1664",
+      "firstSix": "For example if a patient has",
+      "sha256": "c477790d1c83c75bf7d244a127fdf65b8d9f890c3ffb8423051d42736ce1e35a"
+    },
     "study/93s/sentence/bc16f72b49cc5f55557c@bc16f72b49cc5f55557c1e9c70a9ad61925143acb0fdb3e1999ac9330b3e78a3": {
       "source": "Hazzard 8e",
       "locator": "p. 1462",
@@ -252640,8 +252652,8 @@
       "change": "4cda8a4c3ba63abae9cb281be7287691ae4e5f9a4a615802a547caef8933cbc6"
     },
     "study/103s": {
-      "issue": "r4-guide#84",
-      "change": "e3851c3cf25e4cb1993db1e87965cea6f2bf3877de65182be5be294373900d9b"
+      "issue": "hazzard-study#ch103",
+      "change": "0511b3a07b22ce3b6e90e706a20b07a097b1c10955b03d7cbba3a6d881e15830"
     },
     "study/106s": {
       "issue": "agystudy-b1-study-106s",
