@@ -207079,66 +207079,6 @@
       "firstSix": "Although it does not appear that",
       "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
     },
-    "question/mcq-17305d023b1e9d8f99666a5e/opening@35929b42a04bb090ce5053da16c82d8649928cd3f0cd30d5a0afd8d059682bdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "If no improvements have occurred after",
-      "sha256": "35cf272397c1c5b86c95a3707014b32e7e3939b3153ad6c35fbcc6378fef6002"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/0@e6daf9efcfcd42045fb94c035f132ff30ef19bd2b25e464b9d1b09fe75326d11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1013",
-      "firstSix": "He/she was advised to use extra",
-      "sha256": "020c553f1a5d5aa7bf6353adf85b2edd2547f51b9ba9e2db4e361b27e7af96f5"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/0@f8037eb7c300cd96b32be8e1a0e2402263fdd0a1704b011a6dc69c6b3ddd93b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Research studies of psychotherapy have used",
-      "sha256": "371265e2d6a9cede14939c172ee1c5f8e9dcece8cc927b2140d2980033de9a00"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/1@7cf34787145b04e9374513eec1291a21d4680608f68a2ab69fd74b88fa77981b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Although it does not appear that",
-      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/1@8102122fd1a327b8b943afb0bc3264fb2c9a00f310c51700ec0f03b07a14dc31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Appreciating this point is especially important",
-      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/2@c8a80c79cae221f19715ba09c1f418ae10b13e435b92ea757d6d7f182868e626": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Watch and wait Patients may recognize",
-      "sha256": "2640616be808df726f0b52f0aca7856ef26c3ed45d8242c662f71ee8d4ab854c"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/2@ecd6f82289570e1ba723f11fd18cfcbf7e3597d323cc801c0103625f34e308a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "ECT should be considered as an",
-      "sha256": "e9fdc8a60e10aa3c3c69589a38dc7992167bd05a65c11e0df87799b218e83405"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/3@6558f67f8b5f585343a32800a15fd66893933a9e41a23667890bec32907358ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Individual or group psychotherapy Various types",
-      "sha256": "1c9c0f93d4efb3cbbacd2689b78cc81a974cc89ff85c55ebc9d36f4a4659ada0"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/option/3@d87c3696941b5cd5370f9d7c35b3e384fe6da44de8afc5bf769a556da7b884d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Individual or group psychotherapy Various types",
-      "sha256": "1c9c0f93d4efb3cbbacd2689b78cc81a974cc89ff85c55ebc9d36f4a4659ada0"
-    },
-    "question/mcq-17305d023b1e9d8f99666a5e/trap@dbf3bfc3bbded4121f14306c22e3c5bba37174e20f65ac1fd38d5be79811344b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "If no improvements have occurred after",
-      "sha256": "35cf272397c1c5b86c95a3707014b32e7e3939b3153ad6c35fbcc6378fef6002"
-    },
     "question/mcq-1d5097c8c53b3d410b5548c1/opening@c0ee00c3b6ef25af1182192ff48e8dac067fd1a2f5e9221a72e59a119ad7059a": {
       "source": "Hazzard 8e",
       "locator": "p. 1015",
@@ -207318,48 +207258,6 @@
       "locator": "p. 3459",
       "firstSix": "Chronic hydrocephalus may develop weeks to",
       "sha256": "3df0fdabcf72c2f47318ef75ea8f0f31be6f9fda98af709a75c8d985b5f11b8d"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/opening@c653b65baf6ee1a142565129f297158ed71b25f108f3ee623dcfd6deda253f54": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "Patients without any prior history of",
-      "sha256": "6c61618340995c2b58022d7e53e2d0534d86eaaef501a7e4e423d4fb71e7baab"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/option/0@a8a28368081039f1c283038977871e64995a1b6fa55b6e02276731f4a1722d30": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "A sensory disturbance is often prominent",
-      "sha256": "a606c7290516d56ebb67b3571c855cda765486424fb5abe2d021e19b8a24cad5"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/option/1@93eda6afc5d859df9036e67f479f34c6af4e0238bc48689f2a90975f77aa2e91": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "436 although ongoing complex partial seizures",
-      "sha256": "d700febc362046ad843c9ec4614057261126eb69abbbf2050c6a4e29d77a8fbb"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/option/2@38665a08889df3a47ae809785c94edec65b599b3e990ed16b131cb61df8e4572": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "Patients without any prior history of",
-      "sha256": "6c61618340995c2b58022d7e53e2d0534d86eaaef501a7e4e423d4fb71e7baab"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/option/2@6bc18c938fd6b66f6f8b951c7d4b252d227afe2af8331c3a5c3ab15281974177": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "At times it may be impossible",
-      "sha256": "b8dcc8e19e8c9e24740fe1306f4887c2b8494312d5b4a7f17827d1386f5e151c"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/option/3@42e7615f14788e077d0094afefca8514f4b45104f4d0314291d4b78abc6f4cf0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3429",
-      "firstSix": "fever or sepsis may manifest a",
-      "sha256": "5e86fff991f0c6b4b90998d5a36bdaf8518b652fbbdb96b44f0e3ee742883c35"
-    },
-    "question/mcq-375ce4eb48c5412b105242a1/trap@855f41e177b1d6a16755238683f1096fab581047bd07bfbeb672e7444f223ec7": {
-      "source": "Harrison 22e",
-      "locator": "p. 3428",
-      "firstSix": "A sensory disturbance is often prominent",
-      "sha256": "a606c7290516d56ebb67b3571c855cda765486424fb5abe2d021e19b8a24cad5"
     },
     "question/mcq-51478dfb13c736d9f4b9f882/opening@90e15f362861548c28c988d95cb53aa56cfcb970b037ef1d0ab9d9166ce5a566": {
       "source": "Harrison 22e",
