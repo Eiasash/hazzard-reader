@@ -96,7 +96,7 @@ Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reve
 
 ### Regional blocks and hip fracture evidence
 
-Regional anesthesia targets peripheral nerves (axillary, femoral, interscalene, intercostal) or the spinal and epidural spaces. Sodium-channel blockade lasts **8 to 12 hours**, or continuously via catheter. It improves pain control while reducing opioid nausea, ileus, and respiratory depression. Incremental IV fentanyl or remifentanil eases positioning, paired with low-dose propofol or dexmedetomidine.
+Regional anesthesia targets peripheral nerves (axillary, femoral, interscalene, intercostal) or the spinal and epidural spaces. Sodium-channel blockade can last **8 to 12 hours**, depending on the dose, or continuously via catheter. It improves pain control while reducing opioid nausea, ileus, and respiratory depression. Incremental IV fentanyl or remifentanil eases positioning, paired with low-dose propofol or dexmedetomidine.
 
 Hip fracture data show no clear mortality or delirium advantage for regional anesthesia over GA. Support comes from the International Fragility Fracture Network, a 2018 meta-analysis, and a >56,000-patient cohort aged ≥50 years. Tailor the modality to patient comorbidities and preferences.
 
@@ -180,7 +180,7 @@ Keep BP within 20% of baseline, maintain normothermia, and avoid Beers Criteria 
 
 TIVA versus volatile agents (including xenon) made no difference to POD, and the effect of regional versus GA on POD remains inconclusive. Adjuvant gabapentin or ketamine also fails to prevent POD. Intraoperative **dexmedetomidine** lowered POD in three noncardiac meta-analyses, with potential bradycardia. Evidence for dexmedetomidine in cardiac surgery remains insufficient.
 
-Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested limiting burst suppression helps vulnerable patients. Thus, pEEG is practical in preexisting PND or rapid emergence rather than routine prevention.
+Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested cognitively vulnerable older patients may benefit from less time in burst suppression. Thus, pEEG is practical in preexisting PND or rapid emergence rather than routine prevention.
 
 Counsel patients that POD and long-term POCD appear to be **distinct entities**. One cohort showed earlier cognitive crossing after delirium (12 vs 36 months). Another cohort (n = 560; 24% POD) tracked POCD falling from 47% at 1 month to 23% at 2 months. By 6 months, POCD reached 16%, and POCD can occur without prior delirium.
 
@@ -217,7 +217,7 @@ No drug prevents POD across the **major guidelines**. These panels are the Ameri
 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
-| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (especially >4 mg), diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
+| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (especially >4 mg); avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
 | CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
 
@@ -231,9 +231,9 @@ Cardiac structural and electrical diseases are common past age 75. A cardiac ane
 
 ### Coronary artery bypass grafting
 
-Coronary artery disease (CAD) affects **30%** of adults >75 years versus 8% <65 years. Superiority of coronary artery bypass grafting (CABG) over percutaneous coronary intervention (PCI) remains unclear. Standard CABG uses GA, intubation, an arterial line, and central venous access, sometimes adding a pulmonary artery catheter.
+Clinically significant coronary artery disease (CAD) affects an estimated **30%** of adults >75 years versus 8% <65 years. Superiority of coronary artery bypass grafting (CABG) over percutaneous coronary intervention (PCI) remains unclear. Standard CABG uses GA, intubation, an arterial line, and central venous access, sometimes adding a pulmonary artery catheter.
 
-Off-pump CABG (OPCAB) avoids cardiopulmonary bypass (CPB) and aortic manipulation. This may benefit older subgroups despite no proved overall superiority. Minimally invasive left-thoracotomy OPCAB increases pain and requires one-lung ventilation. Hybrid revascularization pairs off-pump grafting with PCI to shorten GA.
+Off-pump CABG (OPCAB) avoids cardiopulmonary bypass (CPB) and aortic manipulation. This may benefit older subgroups despite no proved overall superiority. Minimally invasive left-thoracotomy OPCAB often has higher pain scores and requires one-lung ventilation. Hybrid revascularization pairs off-pump grafting with PCI to shorten GA.
 
 ### Aortic stenosis and TAVR
 
@@ -258,7 +258,7 @@ Stroke | 2% | p. 394
 
 Mitral regurgitation (MR) affects **up to 50%** of patients with left ventricular dysfunction. Surgical repair uses CPB, GA, arterial monitoring, and TEE. Correcting MR sharply raises left ventricular afterload. The cited <2% surgical mortality reflects 60-year-old averages, not frail older adults.
 
-MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients at prohibitive surgical risk. MitraClip requires GA, an arterial line, continuous TEE, and hours supine. Keep patients who cannot lie flat intubated.
+MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients at prohibitive surgical risk. MitraClip requires GA, an arterial line, continuous TEE, and hours supine. Patients who cannot tolerate lying flat may need to remain intubated with sedation.
 
 > Current practice (not the book): TEER for secondary MR is for patients who still have symptoms on optimized drug treatment and meet the COAPT trial criteria, including left ventricular ejection fraction 20%–50% — ESC/EACTS valvular heart disease guideline (Praz et al.), 2025.
 
