@@ -713543,5 +713543,3212 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-f70ada06f759e9a7ba9f6514",
+    "sourceIndex": 44454,
+    "kind": "practice",
+    "q": "A 78-year-old woman with type 2 diabetes reliably takes full doses of metformin, glipizide and sitagliptin. Glycated hemoglobin is 9.8%. She has unintentionally lost 5 kg over 3 months and would accept injections. Which treatment change is most appropriate?",
+    "o": [
+      "Add a once-daily long-acting insulin injection",
+      "Add a daily empagliflozin tablet to her regimen",
+      "Replace sitagliptin with weekly injected semaglutide",
+      "Add acarbose tablets with each of her main meals"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**High glucose despite three drugs, now with unintended weight loss, is the point to start insulin. Agents that reduce weight or lower glucose only modestly do not fit.**\n\n**A. Add a once-daily long-acting insulin injection.** Three drugs have left her glycated hemoglobin at 9.8% while she is losing weight, and insulin can lower glucose effectively when adequately dosed. It is started at a low dose with glucose monitoring, since both insulin and glipizide can cause hypoglycemia.\n**B. Add a daily empagliflozin tablet to her regimen.** This sodium–glucose cotransporter 2 inhibitor lowers glucose only modestly, reduces weight and can cause volume depletion. Its benefit would carry more weight if she had heart failure without this weight loss.\n**C. Replace sitagliptin with weekly injected semaglutide.** This glucagon-like peptide-1 agonist lowers glucose more than sitagliptin, but it reduces food intake and weight, which is unwanted after her 5 kg loss. It would be a reasonable step if her weight were stable and some weight loss were acceptable.\n**D. Add acarbose tablets with each of her main meals.** Acarbose lowers glycated hemoglobin by only about 0.5%, too little at 9.8%, and causes gut side effects. It suits fairly well-controlled diabetes, particularly when glucose rises mainly after meals.\n\nTrap: Replace sitagliptin with weekly injected semaglutide is tempting as a stronger drug of a related class, but her unintended weight loss argues against an agent that reduces food intake.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576, 1578, 1580–1581.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1576, 1578, 1580–1581",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1576, 1578, 1580–1581",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add a once-daily long-acting insulin injection.** Three drugs have left her glycated hemoglobin at 9.8% while she is losing weight, and insulin can lower glucose effectively when adequately dosed. It is started at a low dose with glucose monitoring, since both insulin and glipizide can cause hypoglycemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a daily empagliflozin tablet to her regimen.** This sodium–glucose cotransporter 2 inhibitor lowers glucose only modestly, reduces weight and can cause volume depletion. Its benefit would carry more weight if she had heart failure without this weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace sitagliptin with weekly injected semaglutide.** This glucagon-like peptide-1 agonist lowers glucose more than sitagliptin, but it reduces food intake and weight, which is unwanted after her 5 kg loss. It would be a reasonable step if her weight were stable and some weight loss were acceptable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add acarbose tablets with each of her main meals.** Acarbose lowers glycated hemoglobin by only about 0.5%, too little at 9.8%, and causes gut side effects. It suits fairly well-controlled diabetes, particularly when glucose rises mainly after meals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**High glucose despite three drugs, now with unintended weight loss, is the point to start insulin. Agents that reduce weight or lower glucose only modestly do not fit.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Replace sitagliptin with weekly injected semaglutide is tempting as a stronger drug of a related class, but her unintended weight loss argues against an agent that reduces food intake.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576, 1578, 1580–1581."
+      }
+    ]
+  },
+  {
+    "id": "mcq-73bbeef71dd5cba9d41894f2",
+    "sourceIndex": 44455,
+    "kind": "practice",
+    "q": "A 76-year-old woman with type 2 diabetes attends clinic. Her soles have been numb for years. Over two months she developed numbness of the right thumb, index and middle fingers, then weakness lifting the left foot. Which diabetic syndrome best explains the new complaints?",
+    "o": [
+      "Distal symmetric polyneuropathy",
+      "Focal median mononeuropathy",
+      "Mononeuropathy multiplex",
+      "Lumbar polyradiculopathy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New deficits in separate nerve territories on opposite sides point to asymmetric involvement of several peripheral nerves, which is a mononeuropathy multiplex.**\n\n**A. Distal symmetric polyneuropathy.** Her long-standing numb soles may reflect this syndrome, but it does not explain new deficits confined to the right hand and the left foot. It would be the better answer if the new numbness had spread evenly in both legs and hands.\n**B. Focal median mononeuropathy.** A median nerve lesion can account for the right hand symptoms but leaves the left foot weakness unexplained. It would fit if the finger numbness were the sole new complaint.\n**C. Mononeuropathy multiplex.** The right hand and the left foot are served by different peripheral nerves, so her new complaints show asymmetric involvement of more than one nerve.\n**D. Lumbar polyradiculopathy.** Disease of the lumbar nerve roots could weaken the left leg but cannot explain numbness in the right fingers. It would be considered for new weakness limited to the lower limb in a root distribution.\n\nTrap: Distal symmetric polyneuropathy is tempting because her soles have long been numb, but the new deficits are asymmetric, affecting one hand and the opposite foot.\n\nReference · Hazzard 8e, Ch. 99, p. 1573.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1573",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, p. 1573",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Distal symmetric polyneuropathy.** Her long-standing numb soles may reflect this syndrome, but it does not explain new deficits confined to the right hand and the left foot. It would be the better answer if the new numbness had spread evenly in both legs and hands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Focal median mononeuropathy.** A median nerve lesion can account for the right hand symptoms but leaves the left foot weakness unexplained. It would fit if the finger numbness were the sole new complaint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mononeuropathy multiplex.** The right hand and the left foot are served by different peripheral nerves, so her new complaints show asymmetric involvement of more than one nerve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lumbar polyradiculopathy.** Disease of the lumbar nerve roots could weaken the left leg but cannot explain numbness in the right fingers. It would be considered for new weakness limited to the lower limb in a root distribution."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New deficits in separate nerve territories on opposite sides point to asymmetric involvement of several peripheral nerves, which is a mononeuropathy multiplex.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Distal symmetric polyneuropathy is tempting because her soles have long been numb, but the new deficits are asymmetric, affecting one hand and the opposite foot.\n\nReference · Hazzard 8e, Ch. 99, p. 1573."
+      }
+    ]
+  },
+  {
+    "id": "mcq-68e6a15686c41b3b0daef239",
+    "sourceIndex": 44456,
+    "kind": "practice",
+    "q": "A 68-year-old man manages type 2 diabetes with diet; glycated hemoglobin is 7.9%. Liver biopsy shows steatosis, inflammation and ballooned hepatocytes; albumin and bilirubin are normal. Last year he had acute pancreatitis of unknown cause. Which drug would best address both his diabetes and his liver disease?",
+    "o": [
+      "Semaglutide",
+      "Pioglitazone",
+      "Empagliflozin",
+      "Insulin glargine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In type 2 diabetes with steatohepatitis, consider a glucagon-like peptide-1 receptor agonist or pioglitazone. His previous acute pancreatitis makes pioglitazone the better choice.**\n\n**A. Semaglutide.** This drug class is an option for steatohepatitis, but it is prudent to avoid it in people with pancreatic disease or a significant risk of acute pancreatitis. Without last year's episode, it would be a strong choice.\n**B. Pioglitazone.** It reduces insulin resistance and liver fat and is suggested for diabetes with steatohepatitis, offering an option outside the incretin drugs after his pancreatitis. His normal albumin and bilirubin do not suggest hepatic insufficiency, which would rule it out.\n**C. Empagliflozin.** It has cardiovascular and kidney benefits, but its class is not among those suggested specifically for steatohepatitis. Heart failure would favor it and argue against pioglitazone.\n**D. Insulin glargine.** Basal insulin lowers glucose but is not a suggested treatment for steatohepatitis. It would suit severe or symptomatic hyperglycemia, severe weight loss, or liver disease that precludes oral drugs.\n\nTrap: Semaglutide is attractive for diabetes with steatohepatitis, but his acute pancreatitis of unknown cause argues against it.\n\nReference · Harrison 22e, Ch. 416, pp. 3213–3215.",
+    "ref": "Harrison 22e, Ch. 416, pp. 3213–3215",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch416",
+    "chapterTitle": "Harrison 22e ch. 416 – Diabetes Mellitus: Management and Therapies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 416, pp. 3213–3215",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Semaglutide.** This drug class is an option for steatohepatitis, but it is prudent to avoid it in people with pancreatic disease or a significant risk of acute pancreatitis. Without last year's episode, it would be a strong choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pioglitazone.** It reduces insulin resistance and liver fat and is suggested for diabetes with steatohepatitis, offering an option outside the incretin drugs after his pancreatitis. His normal albumin and bilirubin do not suggest hepatic insufficiency, which would rule it out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Empagliflozin.** It has cardiovascular and kidney benefits, but its class is not among those suggested specifically for steatohepatitis. Heart failure would favor it and argue against pioglitazone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Insulin glargine.** Basal insulin lowers glucose but is not a suggested treatment for steatohepatitis. It would suit severe or symptomatic hyperglycemia, severe weight loss, or liver disease that precludes oral drugs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In type 2 diabetes with steatohepatitis, consider a glucagon-like peptide-1 receptor agonist or pioglitazone. His previous acute pancreatitis makes pioglitazone the better choice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Semaglutide is attractive for diabetes with steatohepatitis, but his acute pancreatitis of unknown cause argues against it.\n\nReference · Harrison 22e, Ch. 416, pp. 3213–3215."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fed10c2896a9bc4e58f34b8e",
+    "sourceIndex": 44457,
+    "kind": "practice",
+    "q": "An 82-year-old man with dilated cardiomyopathy has taken warfarin since echocardiography showed an ejection fraction of 22% two years ago. Angiography showed smooth coronary arteries. Repeated ambulatory electrocardiograms show sinus rhythm. His heart failure is stable. What is the best plan?",
+    "o": [
+      "Replace warfarin with aspirin",
+      "Continue warfarin at the same target",
+      "Withdraw warfarin without substitute",
+      "Replace warfarin with apixaban"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In sinus rhythm, a low ejection fraction by itself is not an established reason for anticoagulation. Smooth coronary arteries also remove the coronary reason to substitute aspirin.**\n\n**A. Replace warfarin with aspirin.** Aspirin is justified in known coronary disease and recommended with peripheral arterial disease or diabetes, but his coronary arteries are smooth and neither other condition is recorded. It would fit if he had coronary disease, such as a previous bypass operation.\n**B. Continue warfarin at the same target.** In heart failure with sinus rhythm, warfarin meant fewer ischemic strokes but more major bleeding, with no difference in the combined primary outcome against aspirin. It would be right with atrial fibrillation, a previous stroke, an unexplained arterial embolus or a mobile ventricular thrombus.\n**C. Withdraw warfarin without substitute.** His recordings show sinus rhythm, and the reduced ejection fraction does not by itself establish a need for antithrombotic treatment. In trial participants older than 60 with this profile, warfarin had no advantage over aspirin, and adverse events were more frequent when major bleeding was counted.\n**D. Replace warfarin with apixaban.** Apixaban is an alternative to warfarin in atrial fibrillation unrelated to valve disease, whereas his recordings show sinus rhythm. Changing the agent would continue anticoagulation without an established indication.\n\nTrap: Replace warfarin with aspirin looks like a safer step down, but his smooth coronary arteries provide no coronary indication for it.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1183–1184",
+      "outcome": "VERIFIED",
+      "release": "v921",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace warfarin with aspirin.** Aspirin is justified in known coronary disease and recommended with peripheral arterial disease or diabetes, but his coronary arteries are smooth and neither other condition is recorded. It would fit if he had coronary disease, such as a previous bypass operation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue warfarin at the same target.** In heart failure with sinus rhythm, warfarin meant fewer ischemic strokes but more major bleeding, with no difference in the combined primary outcome against aspirin. It would be right with atrial fibrillation, a previous stroke, an unexplained arterial embolus or a mobile ventricular thrombus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Withdraw warfarin without substitute.** His recordings show sinus rhythm, and the reduced ejection fraction does not by itself establish a need for antithrombotic treatment. In trial participants older than 60 with this profile, warfarin had no advantage over aspirin, and adverse events were more frequent when major bleeding was counted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace warfarin with apixaban.** Apixaban is an alternative to warfarin in atrial fibrillation unrelated to valve disease, whereas his recordings show sinus rhythm. Changing the agent would continue anticoagulation without an established indication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In sinus rhythm, a low ejection fraction by itself is not an established reason for anticoagulation. Smooth coronary arteries also remove the coronary reason to substitute aspirin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Replace warfarin with aspirin looks like a safer step down, but his smooth coronary arteries provide no coronary indication for it.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c222d3f1aebae5f9dbf59b7f",
+    "sourceIndex": 44458,
+    "kind": "practice",
+    "q": "An 82-year-old woman with type 2 diabetes uses glargine and long-term bisoprolol. Kidney function has slipped since last year. This autumn she began missing supper for Monday and Wednesday lectures and drinking wine with friends Fridays and Saturdays. Low glucose now wakes her before dawn on Tuesdays and Thursdays. Which statement best explains this?",
+    "o": [
+      "Her bisoprolol is now blunting her response to falling glucose",
+      "Her weekend wine is now impairing her recovery from low glucose",
+      "Her weaker kidneys are now clearing injected insulin more slowly",
+      "Her irregular eating is now leaving her short of stored glucose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low glucose that follows her missed suppers, rather than her wine evenings, points to irregular eating with inadequate glycogen stores as the explanation.**\n\n**A. Her bisoprolol is now blunting her response to falling glucose.** Beta-adrenergic blockers can interfere with recovery from hypoglycemia, but long-term use of one does not explain why her lows fall on particular days. It would be a stronger explanation if it had been newly started and the lows came on any day of the week.\n**B. Her weekend wine is now impairing her recovery from low glucose.** Alcohol is best avoided with glucose-lowering drugs that cause hypoglycemia, but she drinks on Fridays and Saturdays and wakes low on Tuesdays and Thursdays. It would fit if the lows came on Saturday and Sunday mornings.\n**C. Her weaker kidneys are now clearing injected insulin more slowly.** Insulin is partly cleared by the kidney, so her declining function deserves attention, but it does not explain why the lows follow her lecture evenings. It would be the better explanation if function had fallen markedly and the lows came on every day of the week.\n**D. Her irregular eating is now leaving her short of stored glucose.** Poor nutrition and irregular meals raise risk partly through inadequate muscle and liver glycogen stores. Her lows come in the hours after the Monday and Wednesday evenings on which she goes without supper.\n\nTrap: Her weekend wine is now impairing her recovery from low glucose is tempting because alcohol is a recognized risk with insulin, but her lows do not follow the evenings on which she drinks.\n\nReference · Hazzard 8e, Ch. 99, p. 1584.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1584",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, p. 1584",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her bisoprolol is now blunting her response to falling glucose.** Beta-adrenergic blockers can interfere with recovery from hypoglycemia, but long-term use of one does not explain why her lows fall on particular days. It would be a stronger explanation if it had been newly started and the lows came on any day of the week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her weekend wine is now impairing her recovery from low glucose.** Alcohol is best avoided with glucose-lowering drugs that cause hypoglycemia, but she drinks on Fridays and Saturdays and wakes low on Tuesdays and Thursdays. It would fit if the lows came on Saturday and Sunday mornings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her weaker kidneys are now clearing injected insulin more slowly.** Insulin is partly cleared by the kidney, so her declining function deserves attention, but it does not explain why the lows follow her lecture evenings. It would be the better explanation if function had fallen markedly and the lows came on every day of the week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her irregular eating is now leaving her short of stored glucose.** Poor nutrition and irregular meals raise risk partly through inadequate muscle and liver glycogen stores. Her lows come in the hours after the Monday and Wednesday evenings on which she goes without supper."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low glucose that follows her missed suppers, rather than her wine evenings, points to irregular eating with inadequate glycogen stores as the explanation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her weekend wine is now impairing her recovery from low glucose is tempting because alcohol is a recognized risk with insulin, but her lows do not follow the evenings on which she drinks.\n\nReference · Hazzard 8e, Ch. 99, p. 1584."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f994df802cb9e9d2e63927dd",
+    "sourceIndex": 44459,
+    "kind": "practice",
+    "q": "An 84-year-old woman who feels well attends routine screening. Last month her glycated hemoglobin was 6.6%. Today her fasting plasma glucose is 128 mg/dL, and her blood count is normal. Which statement best describes her diagnostic status?",
+    "o": [
+      "Diabetes became established with today's fasting glucose result",
+      "Diabetes became established with last month's glycated hemoglobin result",
+      "Diabetes stays unproven until today's fasting glucose is repeated",
+      "Diabetes stays unproven until last month's glycated hemoglobin is repeated"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Without clear symptoms of hyperglycemia, diabetes is confirmed when two different tests each reach their diagnostic threshold. These thresholds are not adjusted for age.**\n\n**A. Diabetes became established with today's fasting glucose result.** Her glycated hemoglobin of 6.6% was already at least 6.5%, and today's fasting glucose of 128 mg/dL is at least 126 mg/dL. This second, different test, done on a separate day, therefore confirms the diagnosis.\n**B. Diabetes became established with last month's glycated hemoglobin result.** She feels well, so that single screening result still needed confirmation. It could have been enough if she had had clear symptoms of hyperglycemia.\n**C. Diabetes stays unproven until today's fasting glucose is repeated.** Her earlier glycated hemoglobin was also above its threshold, so the two tests agree. Repeating the fasting glucose would be right if the glycated hemoglobin had been below 6.5%.\n**D. Diabetes stays unproven until last month's glycated hemoglobin is repeated.** Today's fasting glucose already supports the glycated hemoglobin result. Repeating the glycated hemoglobin would be right if it were raised but the fasting glucose were below 126 mg/dL.\n\nTrap: Diabetes stays unproven until today's fasting glucose is repeated may seem careful because the glucose is just above the threshold, but her glycated hemoglobin of 6.6% already provides a second diagnostic test.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1560–1561",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1560–1561",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Diabetes became established with today's fasting glucose result.** Her glycated hemoglobin of 6.6% was already at least 6.5%, and today's fasting glucose of 128 mg/dL is at least 126 mg/dL. This second, different test, done on a separate day, therefore confirms the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diabetes became established with last month's glycated hemoglobin result.** She feels well, so that single screening result still needed confirmation. It could have been enough if she had had clear symptoms of hyperglycemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diabetes stays unproven until today's fasting glucose is repeated.** Her earlier glycated hemoglobin was also above its threshold, so the two tests agree. Repeating the fasting glucose would be right if the glycated hemoglobin had been below 6.5%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diabetes stays unproven until last month's glycated hemoglobin is repeated.** Today's fasting glucose already supports the glycated hemoglobin result. Repeating the glycated hemoglobin would be right if it were raised but the fasting glucose were below 126 mg/dL."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Without clear symptoms of hyperglycemia, diabetes is confirmed when two different tests each reach their diagnostic threshold. These thresholds are not adjusted for age.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diabetes stays unproven until today's fasting glucose is repeated may seem careful because the glucose is just above the threshold, but her glycated hemoglobin of 6.6% already provides a second diagnostic test.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561"
+      }
+    ]
+  },
+  {
+    "id": "mcq-74b325097612f903fdddaef5",
+    "sourceIndex": 44460,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had type 2 diabetes for 15 years. Urine microscopy and kidney ultrasound are unremarkable. Estimated glomerular filtration rate was 41 mL/min/1.73 m² in June and 39 in October; urine albumin-to-creatinine ratios were 14 and 19 mg/g. Which statement best describes her kidney status?",
+    "o": [
+      "Her albumin results argue against diabetic kidney disease",
+      "Her filtration results support diabetic kidney disease",
+      "Her albumin results support diabetic kidney disease",
+      "Her filtration results suggest another kidney disorder"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduced filtration can identify diabetic kidney disease without albuminuria. Her rate was below 60 mL/min/1.73 m² in both June and October, although both urine albumin ratios were below 30 mg/g.**\n\n**A. Her albumin results argue against diabetic kidney disease.** Diabetic kidney disease may appear as albuminuria, impaired filtration or both, so low ratios do not remove it when filtration is reduced. This statement would fit if her filtration rate were above 60 mL/min/1.73 m².\n**B. Her filtration results support diabetic kidney disease.** Her filtration rate was below 60 mL/min/1.73 m² on both occasions after 15 years of diabetes. Her urine microscopy and kidney ultrasound show nothing that points to a different cause.\n**C. Her albumin results support diabetic kidney disease.** Both ratios are below 30 mg/g, so albumin does not show kidney damage here. This statement would fit if filtration were preserved and at least two of three samples over 3 to 6 months showed raised albumin.\n**D. Her filtration results suggest another kidney disorder.** Impaired filtration without albuminuria is a recognized form of diabetic kidney disease, and her other tests are unremarkable. Referral to assess another cause would be more pressing if findings pointed to a different kidney disorder.\n\nTrap: Her albumin results argue against diabetic kidney disease is a tempting reading of two ratios below 30 mg/g, but her filtration rate is below 60 mL/min/1.73 m².\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1567.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1562, 1567",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1562, 1567",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her albumin results argue against diabetic kidney disease.** Diabetic kidney disease may appear as albuminuria, impaired filtration or both, so low ratios do not remove it when filtration is reduced. This statement would fit if her filtration rate were above 60 mL/min/1.73 m²."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her filtration results support diabetic kidney disease.** Her filtration rate was below 60 mL/min/1.73 m² on both occasions after 15 years of diabetes. Her urine microscopy and kidney ultrasound show nothing that points to a different cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her albumin results support diabetic kidney disease.** Both ratios are below 30 mg/g, so albumin does not show kidney damage here. This statement would fit if filtration were preserved and at least two of three samples over 3 to 6 months showed raised albumin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her filtration results suggest another kidney disorder.** Impaired filtration without albuminuria is a recognized form of diabetic kidney disease, and her other tests are unremarkable. Referral to assess another cause would be more pressing if findings pointed to a different kidney disorder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reduced filtration can identify diabetic kidney disease without albuminuria. Her rate was below 60 mL/min/1.73 m² in both June and October, although both urine albumin ratios were below 30 mg/g.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her albumin results argue against diabetic kidney disease is a tempting reading of two ratios below 30 mg/g, but her filtration rate is below 60 mL/min/1.73 m².\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1567."
+      }
+    ]
+  },
+  {
+    "id": "mcq-35c75b2486b07bbc1ed036ef",
+    "sourceIndex": 44461,
+    "kind": "practice",
+    "q": "A 76-year-old man with type 2 diabetes and hypertension takes amlodipine. Blood pressure is 126/76 mmHg and kidney function is stable. Urine albumin-to-creatinine ratio was 210 mg/g in March, 18 mg/g in May and 22 mg/g in July. What is the best next step?",
+    "o": [
+      "Resume checking for albuminuria at yearly reviews",
+      "Collect more urine samples over the coming months",
+      "Start a low dose of an angiotensin receptor blocker",
+      "Refer him to a nephrologist to seek other causes"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Increased albuminuria is confirmed when two of three samples are raised over 3 to 6 months. Only one of his three is raised, so routine yearly checks can resume.**\n\n**A. Resume checking for albuminuria at yearly reviews.** His raised value of 210 mg/g was not reproduced in two later samples, so increased albuminuria is not confirmed. Urine albumin and serum creatinine should still be followed at least annually.\n**B. Collect more urine samples over the coming months.** The three samples from March to July already answer the question, since the May and July values are below 30 mg/g. More samples would be needed if the March result were still the only one.\n**C. Start a low dose of an angiotensin receptor blocker.** Treatment aimed at albuminuria is premature because increased albuminuria has not been confirmed. It would become a consideration if the May or July sample had also been raised.\n**D. Refer him to a nephrologist to seek other causes.** Referral can help to assess other causes of renal insufficiency, but his kidney function is stable. It would fit better if kidney function were declining without a clear explanation.\n\nTrap: Collect more urine samples over the coming months is tempting because the March value of 210 mg/g looks large, but two of the three samples are already below 30 mg/g.\n\nReference · Hazzard 8e, Ch. 99, p. 1567.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1567",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, p. 1567",
+      "outcome": "VERIFIED",
+      "release": "v921",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume checking for albuminuria at yearly reviews.** His raised value of 210 mg/g was not reproduced in two later samples, so increased albuminuria is not confirmed. Urine albumin and serum creatinine should still be followed at least annually."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Collect more urine samples over the coming months.** The three samples from March to July already answer the question, since the May and July values are below 30 mg/g. More samples would be needed if the March result were still the only one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start a low dose of an angiotensin receptor blocker.** Treatment aimed at albuminuria is premature because increased albuminuria has not been confirmed. It would become a consideration if the May or July sample had also been raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer him to a nephrologist to seek other causes.** Referral can help to assess other causes of renal insufficiency, but his kidney function is stable. It would fit better if kidney function were declining without a clear explanation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Increased albuminuria is confirmed when two of three samples are raised over 3 to 6 months. Only one of his three is raised, so routine yearly checks can resume.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Collect more urine samples over the coming months is tempting because the March value of 210 mg/g looks large, but two of the three samples are already below 30 mg/g.\n\nReference · Hazzard 8e, Ch. 99, p. 1567."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8ce9f44c9b1c4605927bad22",
+    "sourceIndex": 44462,
+    "kind": "practice",
+    "q": "An 81-year-old man with heart failure, ejection fraction 30%, takes enalapril 5 mg twice daily, begun 6 weeks ago, and furosemide 20 mg daily. He has had a dry cough for 2 weeks and gained 3 kg. Blood pressure is 118/70 mm Hg; kidney function and potassium are stable. What is the best next step?",
+    "o": [
+      "Replace enalapril with valsartan",
+      "Increase the enalapril dose",
+      "Add metolazone to the furosemide",
+      "Increase the furosemide dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Weight gain with a new cough in heart failure points to congestion, even when an angiotensin-converting enzyme (ACE) inhibitor was recently started. The loop diuretic is increased first and the cough reassessed.**\n\n**A. Replace enalapril with valsartan.** An angiotensin receptor blocker avoids the bradykinin-mediated cough of ACE inhibitors and would suit a troublesome cough with a stable weight. Here the switch would leave his 3 kg fluid gain untreated.\n**B. Increase the enalapril dose.** His dose is below the target of 10 to 20 mg twice daily, so raising it would suit a stable weight with a slight cough that does not trouble him. It is not the step that relieves his retained fluid.\n**C. Add metolazone to the furosemide.** Adding metolazone can help when the response to a loop diuretic is inadequate. He takes only 20 mg, and the combination can cause life-threatening falls in sodium and potassium.\n**D. Increase the furosemide dose.** His 3 kg gain indicates retained fluid, and diuretics are the most effective drugs for relieving pulmonary congestion. His 20 mg is at the bottom of the typical daily range of 20 to 160 mg, so there is room to increase it, with electrolyte monitoring and review of the cough once the fluid has cleared.\n\nTrap: Replace enalapril with valsartan is tempting because the drug is recent and the cough is dry, but his weight has risen 3 kg.\n\nReference · Hazzard 8e, Ch. 76, pp. 1180 and 1182.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1180 and 1182",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1180 and 1182",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace enalapril with valsartan.** An angiotensin receptor blocker avoids the bradykinin-mediated cough of ACE inhibitors and would suit a troublesome cough with a stable weight. Here the switch would leave his 3 kg fluid gain untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase the enalapril dose.** His dose is below the target of 10 to 20 mg twice daily, so raising it would suit a stable weight with a slight cough that does not trouble him. It is not the step that relieves his retained fluid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add metolazone to the furosemide.** Adding metolazone can help when the response to a loop diuretic is inadequate. He takes only 20 mg, and the combination can cause life-threatening falls in sodium and potassium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase the furosemide dose.** His 3 kg gain indicates retained fluid, and diuretics are the most effective drugs for relieving pulmonary congestion. His 20 mg is at the bottom of the typical daily range of 20 to 160 mg, so there is room to increase it, with electrolyte monitoring and review of the cough once the fluid has cleared."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weight gain with a new cough in heart failure points to congestion, even when an angiotensin-converting enzyme (ACE) inhibitor was recently started. The loop diuretic is increased first and the cough reassessed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Replace enalapril with valsartan is tempting because the drug is recent and the cough is dry, but his weight has risen 3 kg.\n\nReference · Hazzard 8e, Ch. 76, pp. 1180 and 1182."
+      }
+    ]
+  },
+  {
+    "id": "mcq-07b0bf7d0797d1c50f04d65f",
+    "sourceIndex": 44463,
+    "kind": "practice",
+    "q": "An 82-year-old woman with heart failure, ejection fraction 60% and permanent atrial fibrillation takes bisoprolol and furosemide. Dressing and indoor walking leave her breathless. Neck veins are flat and weight is stable. Resting pulse is 74; during these activities, monitoring shows 130 to 145 beats/min. Which statement best describes her situation?",
+    "o": [
+      "Her ventricular rate on exertion warrants tighter control.",
+      "Her bisoprolol is blunting the rise in rate with exertion.",
+      "Her resting pulse shows that rate control is sufficient.",
+      "Her symptoms reflect retained fluid that needs more diuretic."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In heart failure with preserved ejection fraction and atrial fibrillation, heart rate needs control during activity as well as at rest. Her calm resting pulse hides rapid rates during the tasks that make her breathless.**\n\n**A. Her ventricular rate on exertion warrants tighter control.** Both resting and exercise rates should be controlled in atrial fibrillation, and hers is rapid during the activities that provoke breathlessness. Digoxin has a place in preserved ejection fraction as an adjunct for this kind of rate control.\n**B. Her bisoprolol is blunting the rise in rate with exertion.** Beta-blockers can worsen chronotropic incompetence, an inability to raise the heart rate enough during exercise. Her rate climbs steeply, whereas a rate that barely rose during activity would point to this problem.\n**C. Her resting pulse shows that rate control is sufficient.** A pulse of 74 describes her at rest, while her rate reaches 130 to 145 during daily activity. This reading would fit if the rate stayed moderate while she dressed and walked.\n**D. Her symptoms reflect retained fluid that needs more diuretic.** Flat neck veins and stable weight give no sign of congestion. Excess diuresis in these volume-sensitive patients can lower cardiac output and cause fatigue and low blood pressure.\n\nTrap: Her resting pulse shows that rate control is sufficient, a tempting reading of 74 beats/min, but the rate reaches 130 to 145 beats/min during daily activities.\n\nReference · Hazzard 8e, Ch. 76, pp. 1186, 1188",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1186, 1188",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1186, 1188",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her ventricular rate on exertion warrants tighter control.** Both resting and exercise rates should be controlled in atrial fibrillation, and hers is rapid during the activities that provoke breathlessness. Digoxin has a place in preserved ejection fraction as an adjunct for this kind of rate control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her bisoprolol is blunting the rise in rate with exertion.** Beta-blockers can worsen chronotropic incompetence, an inability to raise the heart rate enough during exercise. Her rate climbs steeply, whereas a rate that barely rose during activity would point to this problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her resting pulse shows that rate control is sufficient.** A pulse of 74 describes her at rest, while her rate reaches 130 to 145 during daily activity. This reading would fit if the rate stayed moderate while she dressed and walked."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her symptoms reflect retained fluid that needs more diuretic.** Flat neck veins and stable weight give no sign of congestion. Excess diuresis in these volume-sensitive patients can lower cardiac output and cause fatigue and low blood pressure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In heart failure with preserved ejection fraction and atrial fibrillation, heart rate needs control during activity as well as at rest. Her calm resting pulse hides rapid rates during the tasks that make her breathless.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her resting pulse shows that rate control is sufficient, a tempting reading of 74 beats/min, but the rate reaches 130 to 145 beats/min during daily activities.\n\nReference · Hazzard 8e, Ch. 76, pp. 1186, 1188"
+      }
+    ]
+  },
+  {
+    "id": "mcq-cbb1b4b0f5f7bc542908e061",
+    "sourceIndex": 44464,
+    "kind": "practice",
+    "q": "An independent 81-year-old woman is breathless while dressing despite months of maximally tolerated heart failure therapy. She is euvolemic, in sinus rhythm at 64 beats/min, with ventricular complexes lasting 118 milliseconds. Ejection fraction is 30% and secondary mitral regurgitation remains severe. Easier breathing is her priority. What is the best next step?",
+    "o": [
+      "Referral for resynchronization pacing",
+      "Addition of ivabradine to her treatment",
+      "Referral for an implantable defibrillator",
+      "Referral for transcatheter leaflet repair"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the ventricular complex is too narrow for resynchronization.**\n\n**A. Referral for resynchronization pacing.** Resynchronization requires a ventricular complex of at least 150 milliseconds, and hers lasts 118 milliseconds. A complex meeting that width, particularly with left bundle branch block, would make this the appropriate referral.\n**B. Addition of ivabradine to her treatment.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration.\n**C. Referral for an implantable defibrillator.** A defibrillator reduces sudden death but does not improve quality of life, so it does not address her priority of easier breathing. It would be central after resuscitation from a cardiac arrest due to a ventricular tachyarrhythmia.\n**D. Referral for transcatheter leaflet repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully.\n\nTrap: Referral for resynchronization pacing is tempting because her ejection fraction is low and symptoms are disabling, but her ventricular complex is narrower than the required 150 milliseconds.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1183–1184",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Referral for resynchronization pacing.** Resynchronization requires a ventricular complex of at least 150 milliseconds, and hers lasts 118 milliseconds. A complex meeting that width, particularly with left bundle branch block, would make this the appropriate referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Addition of ivabradine to her treatment.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral for an implantable defibrillator.** A defibrillator reduces sudden death but does not improve quality of life, so it does not address her priority of easier breathing. It would be central after resuscitation from a cardiac arrest due to a ventricular tachyarrhythmia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Referral for transcatheter leaflet repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the ventricular complex is too narrow for resynchronization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referral for resynchronization pacing is tempting because her ejection fraction is low and symptoms are disabling, but her ventricular complex is narrower than the required 150 milliseconds.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c9acf8ca1e271e50e48f5c60",
+    "sourceIndex": 44465,
+    "kind": "practice",
+    "q": "An 84-year-old woman with mitral valve prolapse has had 6 weeks of increasing fatigue and breathlessness. She had a tooth extracted 2 months ago. Temperature is 36.8 °C, hemoglobin 11.3 g/dL, and her systolic murmur is louder than before. Which diagnosis should be pursued first?",
+    "o": [
+      "Progression of degenerative regurgitation",
+      "High-output failure from anemia",
+      "Subacute infective endocarditis",
+      "Ischemic papillary muscle dysfunction"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A louder murmur over a prolapsing mitral valve after a tooth extraction calls for pursuing infective endocarditis first, even when the temperature is normal.**\n\n**A. Progression of degenerative regurgitation.** Worsening myxomatous prolapse can explain her breathlessness and louder murmur, but it leaves the recent dental procedure unaddressed. It would be the leading explanation if the same decline had appeared without that procedure.\n**B. High-output failure from anemia.** Chronic anemia can cause high-output failure that is easily overlooked, but a single hemoglobin of 11.3 g/dL after a dental procedure does not explain away the change in her valve murmur. It would deserve priority with marked, long-standing anemia and an unchanged valve.\n**C. Subacute infective endocarditis.** She has a preexisting valve lesion, recent dental work and a worsening murmur. A temperature of 36.8 °C does not exclude this diagnosis in an older person, and curative drug treatment is available.\n**D. Ischemic papillary muscle dysfunction.** Ischemia affecting a papillary muscle can cause mitral regurgitation, but her history offers a dental trigger rather than a coronary one. It would be favored if the murmur had changed after a myocardial infarction.\n\nTrap: Progression of degenerative regurgitation tempts because her temperature is normal and prolapse can explain a louder murmur, but the preceding tooth extraction makes endocarditis the diagnosis to pursue first.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1171–1172",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1171–1172",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Progression of degenerative regurgitation.** Worsening myxomatous prolapse can explain her breathlessness and louder murmur, but it leaves the recent dental procedure unaddressed. It would be the leading explanation if the same decline had appeared without that procedure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". High-output failure from anemia.** Chronic anemia can cause high-output failure that is easily overlooked, but a single hemoglobin of 11.3 g/dL after a dental procedure does not explain away the change in her valve murmur. It would deserve priority with marked, long-standing anemia and an unchanged valve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Subacute infective endocarditis.** She has a preexisting valve lesion, recent dental work and a worsening murmur. A temperature of 36.8 °C does not exclude this diagnosis in an older person, and curative drug treatment is available."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ischemic papillary muscle dysfunction.** Ischemia affecting a papillary muscle can cause mitral regurgitation, but her history offers a dental trigger rather than a coronary one. It would be favored if the murmur had changed after a myocardial infarction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A louder murmur over a prolapsing mitral valve after a tooth extraction calls for pursuing infective endocarditis first, even when the temperature is normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Progression of degenerative regurgitation tempts because her temperature is normal and prolapse can explain a louder murmur, but the preceding tooth extraction makes endocarditis the diagnosis to pursue first.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172."
+      }
+    ]
+  },
+  {
+    "id": "mcq-43becc0f388988cbe2fec520",
+    "sourceIndex": 44466,
+    "kind": "practice",
+    "q": "A 79-year-old man received anthracyclines for lymphoma 14 years ago. Echocardiography was normal two months ago, before he started a checkpoint inhibitor for lung cancer. Now breathless, he has sinus rhythm, smooth coronary arteries on angiography, ejection fraction 35% and trace pericardial fluid. Which statement best describes his condition?",
+    "o": [
+      "His findings point to delayed anthracycline damage",
+      "His findings point to inflammation of the heart muscle",
+      "His findings point to silent coronary artery disease",
+      "His findings point to compression by pericardial fluid"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A ventricle that was normal before a checkpoint inhibitor and is weak soon after it points to treatment-related myocarditis, despite an older anthracycline exposure.**\n\n**A. His findings point to delayed anthracycline damage.** Anthracyclines can cause a nonischemic dilated cardiomyopathy, but his ventricle was still normal two months ago. A ventricle already weak before the new treatment would make this the stronger explanation.\n**B. His findings point to inflammation of the heart muscle.** Myocarditis is increasingly described with cancer therapies, particularly immune checkpoint inhibitors, and his ventricular function fell after he started one.\n**C. His findings point to silent coronary artery disease.** Ischemic cardiomyopathy is the most common cause of heart failure in older adults, but his angiogram shows smooth arteries. Diseased arteries with evidence of earlier infarction would favor it.\n**D. His findings point to compression by pericardial fluid.** Pericardial effusion can present with breathlessness, but he has only a trace of fluid and a weakened ventricle. A large effusion with preserved ventricular contraction would make it a leading candidate.\n\nTrap: His findings point to delayed anthracycline damage is tempting because of his lymphoma treatment, but the ventricle was normal 14 years later, just before the checkpoint inhibitor.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1171–1172",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1171–1172",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His findings point to delayed anthracycline damage.** Anthracyclines can cause a nonischemic dilated cardiomyopathy, but his ventricle was still normal two months ago. A ventricle already weak before the new treatment would make this the stronger explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His findings point to inflammation of the heart muscle.** Myocarditis is increasingly described with cancer therapies, particularly immune checkpoint inhibitors, and his ventricular function fell after he started one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His findings point to silent coronary artery disease.** Ischemic cardiomyopathy is the most common cause of heart failure in older adults, but his angiogram shows smooth arteries. Diseased arteries with evidence of earlier infarction would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His findings point to compression by pericardial fluid.** Pericardial effusion can present with breathlessness, but he has only a trace of fluid and a weakened ventricle. A large effusion with preserved ventricular contraction would make it a leading candidate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A ventricle that was normal before a checkpoint inhibitor and is weak soon after it points to treatment-related myocarditis, despite an older anthracycline exposure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His findings point to delayed anthracycline damage is tempting because of his lymphoma treatment, but the ventricle was normal 14 years later, just before the checkpoint inhibitor.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172."
+      }
+    ]
+  },
+  {
+    "id": "mcq-677f5b3ac5c4b5025d0c0ac7",
+    "sourceIndex": 44467,
+    "kind": "practice",
+    "q": "A 79-year-old man with heart failure, ejection fraction 25% and infarction six years ago takes aspirin and bruises easily. Last month his arm suddenly turned cold and pale, and a clot was removed from an otherwise healthy brachial artery. Electrocardiograms show sinus rhythm. Which antithrombotic plan is best?",
+    "o": [
+      "Replace aspirin with warfarin",
+      "Add warfarin to the aspirin",
+      "Continue aspirin as before",
+      "Replace aspirin with clopidogrel"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Previous embolism changes antithrombotic treatment in systolic heart failure despite sinus rhythm. Without it or another specific indication, the value of such treatment for preventing emboli is unproven.**\n\n**A. Replace aspirin with warfarin.** The sudden cold, pale arm and the clot in an otherwise healthy artery indicate an embolus, so he should receive warfarin with a target international normalized ratio of 2 to 3.\n**B. Add warfarin to the aspirin.** Anticoagulation is appropriate, but his infarction six years ago does not by itself call for both drugs, and he already bruises easily while warfarin adds bleeding risk.\n**C. Continue aspirin as before.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm.\n**D. Replace aspirin with clopidogrel.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for.\n\nTrap: Continue aspirin as before is tempting because his rhythm is regular and trials found no overall advantage for warfarin, but his recent embolism is a specific reason to anticoagulate.\n\nReference · Hazzard 8e, Ch. 76, p. 1183",
+    "ref": "Hazzard 8e, Ch. 76, p. 1183",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, p. 1183",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace aspirin with warfarin.** The sudden cold, pale arm and the clot in an otherwise healthy artery indicate an embolus, so he should receive warfarin with a target international normalized ratio of 2 to 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add warfarin to the aspirin.** Anticoagulation is appropriate, but his infarction six years ago does not by itself call for both drugs, and he already bruises easily while warfarin adds bleeding risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue aspirin as before.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace aspirin with clopidogrel.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Previous embolism changes antithrombotic treatment in systolic heart failure despite sinus rhythm. Without it or another specific indication, the value of such treatment for preventing emboli is unproven.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue aspirin as before is tempting because his rhythm is regular and trials found no overall advantage for warfarin, but his recent embolism is a specific reason to anticoagulate.\n\nReference · Hazzard 8e, Ch. 76, p. 1183"
+      }
+    ]
+  },
+  {
+    "id": "mcq-aec133a95d9dc7c236ac727f",
+    "sourceIndex": 44468,
+    "kind": "practice",
+    "q": "A 79-year-old woman taking losartan has a 20-second spell of dizziness each time she gets out of bed. The same spell wakes her when she rolls over at night. She is well between spells. What is the most likely cause?",
+    "o": [
+      "Positional vertigo",
+      "Orthostatic hypotension",
+      "Meniere disease",
+      "Cardiac arrhythmia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dizziness lasting seconds that also comes on turning over in bed points to positional vertigo rather than a fall in blood pressure.**\n\n**A. Positional vertigo.** Episodes of less than 1 minute set off by particular movements suggest benign paroxysmal positional vertigo. Rolling over in bed sets off hers.\n**B. Orthostatic hypotension.** This is a fall in blood pressure on sitting or standing up. Her spells also come while she is lying down.\n**C. Meniere disease.** Its episodes last from more than 120 minutes to 2 days. Hers last seconds.\n**D. Cardiac arrhythmia.** A cardiac cause gives a feeling of impending blackout. Her spells follow movements of the head.\n\nTrap: Orthostatic hypotension is tempting because she takes a blood pressure drug and feels dizzy on rising, but the spells also come while she lies in bed.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 670.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 667, 670",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 667, 670",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Positional vertigo.** Episodes of less than 1 minute set off by particular movements suggest benign paroxysmal positional vertigo. Rolling over in bed sets off hers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Orthostatic hypotension.** This is a fall in blood pressure on sitting or standing up. Her spells also come while she is lying down."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Meniere disease.** Its episodes last from more than 120 minutes to 2 days. Hers last seconds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiac arrhythmia.** A cardiac cause gives a feeling of impending blackout. Her spells follow movements of the head."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dizziness lasting seconds that also comes on turning over in bed points to positional vertigo rather than a fall in blood pressure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Orthostatic hypotension is tempting because she takes a blood pressure drug and feels dizzy on rising, but the spells also come while she lies in bed.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 670."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f3c0f02a741a5bd47384684d",
+    "sourceIndex": 44469,
+    "kind": "practice",
+    "q": "An 82-year-old man with diabetes has had two attacks of spinning this week, each lasting about 40 minutes. During both he saw double and his speech was slurred. He is well between attacks. What is the most likely cause?",
+    "o": [
+      "Vestibular migraine",
+      "Transient ischemia",
+      "Positional vertigo",
+      "Meniere disease"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Vertigo lasting 20 to 120 minutes with double vision and slurred speech suggests transient vertebrobasilar ischemia.**\n\n**A. Vestibular migraine.** Migraine also gives episodes of 20 to 120 minutes. Double vision and slurred speech in a man with diabetes make ischemia the first concern.\n**B. Transient ischemia.** Episodes of 20 to 120 minutes suggest a transient ischemic attack or migraine. Double vision and slurred speech point to the vertebrobasilar circulation.\n**C. Positional vertigo.** Its episodes last less than 1 minute and follow particular movements. His last about 40 minutes.\n**D. Meniere disease.** Its episodes last from more than 120 minutes to 2 days. It does not cause double vision.\n\nTrap: Vestibular migraine is tempting because migraine lasts about as long, but double vision and slurred speech point to the brain stem.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 670, 673",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 670, 673",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vestibular migraine.** Migraine also gives episodes of 20 to 120 minutes. Double vision and slurred speech in a man with diabetes make ischemia the first concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transient ischemia.** Episodes of 20 to 120 minutes suggest a transient ischemic attack or migraine. Double vision and slurred speech point to the vertebrobasilar circulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Positional vertigo.** Its episodes last less than 1 minute and follow particular movements. His last about 40 minutes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Meniere disease.** Its episodes last from more than 120 minutes to 2 days. It does not cause double vision."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Vertigo lasting 20 to 120 minutes with double vision and slurred speech suggests transient vertebrobasilar ischemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Vestibular migraine is tempting because migraine lasts about as long, but double vision and slurred speech point to the brain stem.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ba2e56e90a463b6c79eeaeeb",
+    "sourceIndex": 44470,
+    "kind": "practice",
+    "q": "Three weeks after transcatheter aortic valve replacement, an 84-year-old man is breathless again on one flight of stairs. Blood pressure is 152/54 mm Hg, and a diastolic murmur is heard for the first time along the left sternal border. What is the most likely cause?",
+    "o": [
+      "Delayed block of conduction",
+      "Bleeding at the access artery",
+      "Regurgitation beside the prosthesis",
+      "Atrial fibrillation of new onset"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New breathlessness with a diastolic murmur and wide pulse pressure after transcatheter valve replacement suggests a leak around the valve.**\n\n**A. Delayed block of conduction.** Pacemaker implantation is needed more often after this procedure. A slow pulse would point to it, whereas he has a new murmur.\n**B. Bleeding at the access artery.** Vascular complications are also more common after this procedure. They would not cause a diastolic murmur.\n**C. Regurgitation beside the prosthesis.** A leak beside the new valve is more common after transcatheter than after surgical replacement. A diastolic murmur with a wide pulse pressure indicates aortic regurgitation.\n**D. Atrial fibrillation of new onset.** This is less frequent after transcatheter than after surgical replacement. An irregular pulse would point to it.\n\nTrap: Delayed block of conduction is tempting because conduction problems are well known after this procedure, but the new murmur and wide pulse pressure indicate regurgitation.\n\nReference · Hazzard 8e, Ch. 75, pp. 1153–1154.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1153–1154",
+    "images": [],
+    "topic": 52,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1153–1154",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Delayed block of conduction.** Pacemaker implantation is needed more often after this procedure. A slow pulse would point to it, whereas he has a new murmur."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bleeding at the access artery.** Vascular complications are also more common after this procedure. They would not cause a diastolic murmur."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Regurgitation beside the prosthesis.** A leak beside the new valve is more common after transcatheter than after surgical replacement. A diastolic murmur with a wide pulse pressure indicates aortic regurgitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Atrial fibrillation of new onset.** This is less frequent after transcatheter than after surgical replacement. An irregular pulse would point to it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New breathlessness with a diastolic murmur and wide pulse pressure after transcatheter valve replacement suggests a leak around the valve.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Delayed block of conduction is tempting because conduction problems are well known after this procedure, but the new murmur and wide pulse pressure indicate regurgitation.\n\nReference · Hazzard 8e, Ch. 75, pp. 1153–1154."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3bdaf1e5e7374caad30ea80e",
+    "sourceIndex": 44471,
+    "kind": "practice",
+    "q": "A 78-year-old woman has new atrial fibrillation at 118 per minute. Over three months she has lost 5 kg despite eating well, and her hands tremble. Blood pressure is 134/78 mm Hg. Which test is most likely to show the cause?",
+    "o": [
+      "Thyroid function tests",
+      "Exercise stress test",
+      "Echocardiography",
+      "Overnight sleep study"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**New atrial fibrillation with weight loss despite eating well and a tremor points to an overactive thyroid.**\n\n**A. Thyroid function tests.** These are part of the basic laboratory work-up of atrial fibrillation. Weight loss with a good appetite and tremor makes an overactive thyroid likely.\n**B. Exercise stress test.** Testing for ischemia is considered when the clinical picture suggests it. Exertional chest discomfort would be a reason.\n**C. Echocardiography.** Echocardiography assesses chamber size, valves and filling pressures and is part of the work-up. A murmur or signs of heart failure would make it the most revealing test.\n**D. Overnight sleep study.** Obstructive sleep apnea is a treatable risk factor for atrial fibrillation. Snoring or daytime sleepiness would point to it.\n\nTrap: Echocardiography is tempting because every patient with new atrial fibrillation needs an echocardiogram, but her weight loss and tremor point to the thyroid.\n\nReference · Hazzard 8e, Ch. 77, p. 1200.",
+    "ref": "Hazzard 8e, Ch. 77, p. 1200",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 77, p. 1200",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thyroid function tests.** These are part of the basic laboratory work-up of atrial fibrillation. Weight loss with a good appetite and tremor makes an overactive thyroid likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exercise stress test.** Testing for ischemia is considered when the clinical picture suggests it. Exertional chest discomfort would be a reason."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Echocardiography.** Echocardiography assesses chamber size, valves and filling pressures and is part of the work-up. A murmur or signs of heart failure would make it the most revealing test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Overnight sleep study.** Obstructive sleep apnea is a treatable risk factor for atrial fibrillation. Snoring or daytime sleepiness would point to it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New atrial fibrillation with weight loss despite eating well and a tremor points to an overactive thyroid.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Echocardiography is tempting because every patient with new atrial fibrillation needs an echocardiogram, but her weight loss and tremor point to the thyroid.\n\nReference · Hazzard 8e, Ch. 77, p. 1200."
+      }
+    ]
+  },
+  {
+    "id": "mcq-abf6c67a3b5f0df6e5f85c5b",
+    "sourceIndex": 44472,
+    "kind": "practice",
+    "q": "An 86-year-old woman has not been outdoors for a year. Calcium is 8.7 mg/dL (range 8.6–10.2), parathyroid hormone 148 pg/mL (upper limit 65), and estimated filtration rate 74 mL/min/1.73 m². Her 25-hydroxyvitamin D is 8 ng/mL. What best explains the raised hormone?",
+    "o": [
+      "Overactivity of a single gland",
+      "Response to failing kidneys",
+      "Response to a lack of vitamin D",
+      "Independent growth of four glands"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**High parathyroid hormone with low-normal calcium, normal kidney function and very low vitamin D is secondary to vitamin D deficiency.**\n\n**A. Overactivity of a single gland.** A single adenoma is the usual cause of primary hyperparathyroidism, in which calcium is generally high. Hers is at the lower limit.\n**B. Response to failing kidneys.** Advanced kidney disease is another cause of secondary hyperparathyroidism. Her filtration rate is 74 mL/min/1.73 m².\n**C. Response to a lack of vitamin D.** Low vitamin D lowers calcium absorption, and the parathyroid glands respond by releasing more hormone. A level of 8 ng/mL is clearly deficient.\n**D. Independent growth of four glands.** This is tertiary hyperparathyroidism, which follows long and severe secondary disease and raises calcium. Hers is low-normal.\n\nTrap: Overactivity of a single gland is tempting because the hormone is clearly raised, but primary disease would raise the calcium as well.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1539.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1536, 1539",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1536, 1539",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Overactivity of a single gland.** A single adenoma is the usual cause of primary hyperparathyroidism, in which calcium is generally high. Hers is at the lower limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Response to failing kidneys.** Advanced kidney disease is another cause of secondary hyperparathyroidism. Her filtration rate is 74 mL/min/1.73 m²."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Response to a lack of vitamin D.** Low vitamin D lowers calcium absorption, and the parathyroid glands respond by releasing more hormone. A level of 8 ng/mL is clearly deficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Independent growth of four glands.** This is tertiary hyperparathyroidism, which follows long and severe secondary disease and raises calcium. Hers is low-normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**High parathyroid hormone with low-normal calcium, normal kidney function and very low vitamin D is secondary to vitamin D deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Overactivity of a single gland is tempting because the hormone is clearly raised, but primary disease would raise the calcium as well.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1539."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d5fffa4509343c59d2efac40",
+    "sourceIndex": 44473,
+    "kind": "practice",
+    "q": "A 75-year-old woman has become thirsty and constipated over a month. Corrected calcium is 13.4 mg/dL; it was normal last year. Parathyroid hormone is 6 pg/mL (range 15–65). She takes no tablets or supplements. Which test is most useful next?",
+    "o": [
+      "Tumor-derived peptide in the blood",
+      "Calcium in a 24-hour urine sample",
+      "Scan of the parathyroid glands",
+      "Serum 25-hydroxyvitamin D level"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**High calcium with a suppressed parathyroid hormone points to malignancy, so parathyroid hormone–related peptide is measured.**\n\n**A. Tumor-derived peptide in the blood.** Calcium that is high with a low parathyroid hormone is most often due to malignancy. Many of these tumors produce parathyroid hormone–related peptide.\n**B. Calcium in a 24-hour urine sample.** This excludes familial hypocalciuric hypercalcemia when parathyroid hormone is not low. Hers is suppressed.\n**C. Scan of the parathyroid glands.** Imaging helps to plan surgery in primary hyperparathyroidism, where the hormone is high or high-normal. Hers is suppressed.\n**D. Serum 25-hydroxyvitamin D level.** This detects deficiency that may accompany primary hyperparathyroidism, or intoxication in a person taking supplements. She takes none.\n\nTrap: Calcium in a 24-hour urine sample is tempting as part of the usual work-up of high calcium, but it applies when parathyroid hormone is high or normal.\n\nReference · Hazzard 8e, Ch. 97, p. 1538.",
+    "ref": "Hazzard 8e, Ch. 97, p. 1538",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, p. 1538",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tumor-derived peptide in the blood.** Calcium that is high with a low parathyroid hormone is most often due to malignancy. Many of these tumors produce parathyroid hormone–related peptide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calcium in a 24-hour urine sample.** This excludes familial hypocalciuric hypercalcemia when parathyroid hormone is not low. Hers is suppressed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Scan of the parathyroid glands.** Imaging helps to plan surgery in primary hyperparathyroidism, where the hormone is high or high-normal. Hers is suppressed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum 25-hydroxyvitamin D level.** This detects deficiency that may accompany primary hyperparathyroidism, or intoxication in a person taking supplements. She takes none."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**High calcium with a suppressed parathyroid hormone points to malignancy, so parathyroid hormone–related peptide is measured.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Calcium in a 24-hour urine sample is tempting as part of the usual work-up of high calcium, but it applies when parathyroid hormone is high or normal.\n\nReference · Hazzard 8e, Ch. 97, p. 1538."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c416b7692f594a362d8cbf48",
+    "sourceIndex": 44474,
+    "kind": "practice",
+    "q": "A 76-year-old woman with asthma stopped her high-dose fluticasone inhaler six weeks ago because her breathing was good. Since then she has been exhausted and nauseated and has lost 4 kg. Examination of the abdomen and chest is normal. Which blood test is most useful?",
+    "o": [
+      "Thyrotropin",
+      "Morning cortisol",
+      "Corrected calcium",
+      "Glycated hemoglobin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fatigue, nausea and weight loss after abruptly stopping a high-dose inhaled glucocorticoid suggest adrenal insufficiency.**\n\n**A. Thyrotropin.** Hypothyroidism is one of the conditions that become more common with age. Her illness began when she stopped a glucocorticoid.\n**B. Morning cortisol.** Inhaled glucocorticoids in high doses can suppress the adrenal axis. Abrupt withdrawal within the past year makes adrenal insufficiency the first concern.\n**C. Corrected calcium.** High calcium from primary hyperparathyroidism can also cause fatigue and nausea. The timing points to her inhaler instead.\n**D. Glycated hemoglobin.** This test looks for diabetes, which would not begin because a glucocorticoid inhaler was stopped.\n\nTrap: Thyrotropin is tempting because fatigue in an older woman often leads to a thyroid test, but the illness followed withdrawal of a glucocorticoid.\n\nReference · Hazzard 8e, Ch. 97, pp. 1530, 1531, 1537.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1530, 1531, 1537",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1530, 1531, 1537",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thyrotropin.** Hypothyroidism is one of the conditions that become more common with age. Her illness began when she stopped a glucocorticoid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Morning cortisol.** Inhaled glucocorticoids in high doses can suppress the adrenal axis. Abrupt withdrawal within the past year makes adrenal insufficiency the first concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Corrected calcium.** High calcium from primary hyperparathyroidism can also cause fatigue and nausea. The timing points to her inhaler instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Glycated hemoglobin.** This test looks for diabetes, which would not begin because a glucocorticoid inhaler was stopped."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fatigue, nausea and weight loss after abruptly stopping a high-dose inhaled glucocorticoid suggest adrenal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Thyrotropin is tempting because fatigue in an older woman often leads to a thyroid test, but the illness followed withdrawal of a glucocorticoid.\n\nReference · Hazzard 8e, Ch. 97, pp. 1530, 1531, 1537."
+      }
+    ]
+  },
+  {
+    "id": "mcq-47df415f454f58a8a330c956",
+    "sourceIndex": 44475,
+    "kind": "practice",
+    "q": "A 78-year-old man's blood pressure was well controlled on two drugs for years. It is now 168/86 mm Hg on repeated readings. He takes his tablets reliably. Two months ago he began daily naproxen for hip pain. What is the most likely reason for the change?",
+    "o": [
+      "Narrowing of a renal artery",
+      "Pauses in breathing at night",
+      "Effect of his hip treatment",
+      "Stiffening of his arteries"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When blood pressure control is lost in an older patient, a newly started nonsteroidal anti-inflammatory drug is a leading suspect.**\n\n**A. Narrowing of a renal artery.** A renovascular cause is sought when high diastolic pressure appears abruptly. His rise is mainly systolic and followed a new drug.\n**B. Pauses in breathing at night.** Sleep apnea is common in older hypertensive patients. Nothing in his history suggests it, and a new drug coincides with the change.\n**C. Effect of his hip treatment.** Nonsteroidal anti-inflammatory drugs can raise blood pressure. A medication review comes first when control is lost.\n**D. Stiffening of his arteries.** Arterial stiffness raises systolic pressure slowly over the years. His control was lost within two months.\n\nTrap: Stiffening of his arteries is tempting because arterial stiffness is the usual cause of systolic hypertension at his age, but it does not develop in two months.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1221–1222",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "HYPERTENSION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1221–1222",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Narrowing of a renal artery.** A renovascular cause is sought when high diastolic pressure appears abruptly. His rise is mainly systolic and followed a new drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pauses in breathing at night.** Sleep apnea is common in older hypertensive patients. Nothing in his history suggests it, and a new drug coincides with the change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Effect of his hip treatment.** Nonsteroidal anti-inflammatory drugs can raise blood pressure. A medication review comes first when control is lost."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stiffening of his arteries.** Arterial stiffness raises systolic pressure slowly over the years. His control was lost within two months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When blood pressure control is lost in an older patient, a newly started nonsteroidal anti-inflammatory drug is a leading suspect.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stiffening of his arteries is tempting because arterial stiffness is the usual cause of systolic hypertension at his age, but it does not develop in two months.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1f51c78057115b1cc454bb4c",
+    "sourceIndex": 44476,
+    "kind": "practice",
+    "q": "A 76-year-old man's systolic pressure still averages 146 mm Hg after six months of diet and exercise. Urine albumin is 420 mg/g on two samples. Creatinine is 1.1 mg/dL, potassium 4.3 mmol/L and pulse 62. Which drug should be started first?",
+    "o": [
+      "Ramipril",
+      "Amlodipine",
+      "Chlorthalidone",
+      "Bisoprolol"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent albuminuria makes an angiotensin-converting enzyme inhibitor the first choice, ahead of the thiazide-type diuretic usual at this age.**\n\n**A. Ramipril.** Angiotensin-converting enzyme inhibitors preserve renal function and decrease proteinuria. His potassium and creatinine permit it.\n**B. Amlodipine.** A long-acting calcium channel blocker suits systolic hypertension and has no metabolic effects. It offers no specific benefit for his albuminuria.\n**C. Chlorthalidone.** This is the usual first drug for most older patients. It does not protect the kidney in a patient losing albumin.\n**D. Bisoprolol.** Beta blockers are not recommended as the only drug in uncomplicated hypertension. An earlier infarction would be a reason to choose one.\n\nTrap: Chlorthalidone is tempting as the preferred first drug in older patients, but his albuminuria calls for a drug that protects the kidney.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1225–1226",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "HYPERTENSION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1225–1226",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ramipril.** Angiotensin-converting enzyme inhibitors preserve renal function and decrease proteinuria. His potassium and creatinine permit it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amlodipine.** A long-acting calcium channel blocker suits systolic hypertension and has no metabolic effects. It offers no specific benefit for his albuminuria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chlorthalidone.** This is the usual first drug for most older patients. It does not protect the kidney in a patient losing albumin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bisoprolol.** Beta blockers are not recommended as the only drug in uncomplicated hypertension. An earlier infarction would be a reason to choose one."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent albuminuria makes an angiotensin-converting enzyme inhibitor the first choice, ahead of the thiazide-type diuretic usual at this age.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chlorthalidone is tempting as the preferred first drug in older patients, but his albuminuria calls for a drug that protects the kidney.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8b3048d4d124d3f690df5bda",
+    "sourceIndex": 44477,
+    "kind": "practice",
+    "q": "A 70-year-old woman with type 2 diabetes has blood pressure averaging 136/76 mm Hg on nine readings over three visits. She walks daily, eats little salt and has a normal weight. What is the best plan for her blood pressure?",
+    "o": [
+      "Lifestyle measures, with review in six months",
+      "Lisinopril at a low dose, started now",
+      "Twenty-four-hour monitoring, then a decision",
+      "Bisoprolol at a low dose, started now"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In stage 1 hypertension, diabetes is the reason to start a drug now rather than wait through six months of lifestyle change.**\n\n**A. Lifestyle measures, with review in six months.** Six months of lifestyle change is the first step in stage 1 hypertension without diabetes. She has diabetes and already lives this way.\n**B. Lisinopril at a low dose, started now.** Diabetes removes the waiting period, and this class is recommended when type 2 diabetes coexists. Treatment begins at half the usual dose.\n**C. Twenty-four-hour monitoring, then a decision.** This helps when office readings may be misleading. Nine readings on three visits already establish the diagnosis.\n**D. Bisoprolol at a low dose, started now.** Beta blockers are not an initial choice in older patients without a compelling reason. Type 2 diabetes counts against them.\n\nTrap: Lifestyle measures, with review in six months is tempting because 136 mm Hg is only stage 1, but the six-month trial of lifestyle change applies to patients without diabetes.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "HYPERTENSION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1222, 1224, 1225, 1226",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lifestyle measures, with review in six months.** Six months of lifestyle change is the first step in stage 1 hypertension without diabetes. She has diabetes and already lives this way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lisinopril at a low dose, started now.** Diabetes removes the waiting period, and this class is recommended when type 2 diabetes coexists. Treatment begins at half the usual dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Twenty-four-hour monitoring, then a decision.** This helps when office readings may be misleading. Nine readings on three visits already establish the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bisoprolol at a low dose, started now.** Beta blockers are not an initial choice in older patients without a compelling reason. Type 2 diabetes counts against them."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In stage 1 hypertension, diabetes is the reason to start a drug now rather than wait through six months of lifestyle change.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lifestyle measures, with review in six months is tempting because 136 mm Hg is only stage 1, but the six-month trial of lifestyle change applies to patients without diabetes.\n\nReference · Hazzard 8e, Ch. 79, pp. 1222, 1224, 1225, 1226."
+      }
+    ]
+  },
+  {
+    "id": "mcq-24036432e80b07afe9167631",
+    "sourceIndex": 44478,
+    "kind": "practice",
+    "q": "A carotid scan in a 78-year-old man shows a 2.4 cm thyroid nodule. Dedicated ultrasound shows that it is filled entirely with fluid, and the neck nodes look normal. Thyrotropin is 1.9 mIU/L. What is the most appropriate next step?",
+    "o": [
+      "Fine-needle aspiration now",
+      "Radionuclide thyroid scan",
+      "Referral for thyroid surgery",
+      "Repeat imaging at intervals"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A purely cystic thyroid nodule with normal thyrotropin needs ultrasound follow-up rather than aspiration, whatever its size.**\n\n**A. Fine-needle aspiration now.** Aspiration is indicated for solid nodules above a certain size or for abnormal lymph nodes. It is not required for a purely cystic nodule.\n**B. Radionuclide thyroid scan.** A scan is for a nodule with a low thyrotropin, to see whether it is functioning. His is normal.\n**C. Referral for thyroid surgery.** Surgery is for malignant or suspicious nodules, or for pressure symptoms. He has neither.\n**D. Repeat imaging at intervals.** A purely cystic nodule does not meet the criteria for aspiration. Periodic ultrasound looks for new suspicious features.\n\nTrap: Fine-needle aspiration now is tempting because the nodule measures more than 2 cm, but size leads to aspiration only when the nodule has a solid part.\n\nReference · Hazzard 8e, Ch. 98, pp. 1555–1556.",
+    "ref": "Hazzard 8e, Ch. 98, pp. 1555–1556",
+    "images": [],
+    "topic": 23,
+    "law": false,
+    "chapter": "98",
+    "chapterTitle": "Thyroid Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 98, pp. 1555–1556",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fine-needle aspiration now.** Aspiration is indicated for solid nodules above a certain size or for abnormal lymph nodes. It is not required for a purely cystic nodule."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radionuclide thyroid scan.** A scan is for a nodule with a low thyrotropin, to see whether it is functioning. His is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral for thyroid surgery.** Surgery is for malignant or suspicious nodules, or for pressure symptoms. He has neither."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat imaging at intervals.** A purely cystic nodule does not meet the criteria for aspiration. Periodic ultrasound looks for new suspicious features."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A purely cystic thyroid nodule with normal thyrotropin needs ultrasound follow-up rather than aspiration, whatever its size.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fine-needle aspiration now is tempting because the nodule measures more than 2 cm, but size leads to aspiration only when the nodule has a solid part.\n\nReference · Hazzard 8e, Ch. 98, pp. 1555–1556."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8dfb4bf0646c5a9e78486f80",
+    "sourceIndex": 44479,
+    "kind": "practice",
+    "q": "A 77-year-old woman feels well at a routine review. White cells number 15,800 per microliter, 84% of them mature neutrophils; last month the count was 7,200. Two weeks ago she started prednisone 15 mg daily. C-reactive protein is normal. What is the most likely cause of the rise?",
+    "o": [
+      "Effect of a new drug",
+      "Early chronic leukemia",
+      "Hidden bacterial infection",
+      "Cigarette smoking"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A rise in mature neutrophils soon after starting a glucocorticoid, in a patient who feels well, is usually an effect of the drug.**\n\n**A. Effect of a new drug.** Glucocorticoids release neutrophils from the marrow and from vessel walls. The rise followed two weeks of prednisone.\n**B. Early chronic leukemia.** Myeloproliferative diseases increase neutrophil production. Her count was normal a month ago.\n**C. Hidden bacterial infection.** Infection is the most important acute cause of neutrophilia. She feels well and her C-reactive protein is normal.\n**D. Cigarette smoking.** Smoking can raise the neutrophil count above the normal range. It would not double her count within a month.\n\nTrap: Hidden bacterial infection is tempting because infection is the most important acute cause and steroids can mask it, but she feels well and her C-reactive protein is normal.\n\nReference · Harrison 22e, Ch. 67, p. 458.",
+    "ref": "Harrison 22e, Ch. 67, p. 458",
+    "images": [],
+    "topic": 85,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch67",
+    "chapterTitle": "Harrison 22e ch. 67 – Disorders of Granulocytes and Monocytes",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 67, p. 458",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Effect of a new drug.** Glucocorticoids release neutrophils from the marrow and from vessel walls. The rise followed two weeks of prednisone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Early chronic leukemia.** Myeloproliferative diseases increase neutrophil production. Her count was normal a month ago."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hidden bacterial infection.** Infection is the most important acute cause of neutrophilia. She feels well and her C-reactive protein is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cigarette smoking.** Smoking can raise the neutrophil count above the normal range. It would not double her count within a month."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A rise in mature neutrophils soon after starting a glucocorticoid, in a patient who feels well, is usually an effect of the drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hidden bacterial infection is tempting because infection is the most important acute cause and steroids can mask it, but she feels well and her C-reactive protein is normal.\n\nReference · Harrison 22e, Ch. 67, p. 458."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c69df75f45927d1cec24bcda",
+    "sourceIndex": 44480,
+    "kind": "practice",
+    "q": "An 82-year-old woman has vomited for four days while still taking her furosemide. Hemoglobin is 17.6 g/dL; it was 14.1 last month. Her tongue is dry, and urea and creatinine have doubled. Oxygen saturation is 96%. What best explains the high hemoglobin?",
+    "o": [
+      "A fall in plasma volume",
+      "A growing clone in the marrow",
+      "A response to low oxygen",
+      "A tumor making erythropoietin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A high hemoglobin during dehydration is usually spurious, from loss of plasma rather than a gain in red cells.**\n\n**A. A fall in plasma volume.** Polycythemia can be spurious when plasma volume falls. Vomiting on a diuretic has dried her out, and the value should be repeated after fluids.\n**B. A growing clone in the marrow.** Polycythemia vera raises the red cell mass gradually. Her hemoglobin rose within a month, during fluid loss.\n**C. A response to low oxygen.** Hypoxia raises erythropoietin and then the red cell mass. Her oxygen saturation is 96%.\n**D. A tumor making erythropoietin.** Some tumors overproduce erythropoietin and raise the red cell mass. That would not happen over a few days of vomiting.\n\nTrap: A growing clone in the marrow is tempting because polycythemia vera must be considered with a high hemoglobin, but hers rose within weeks while she was losing fluid.\n\nReference · Harrison 22e, Ch. 66, p. 451.",
+    "ref": "Harrison 22e, Ch. 66, p. 451",
+    "images": [],
+    "topic": 85,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch66",
+    "chapterTitle": "Harrison 22e ch. 66 – Anemia and Polycythemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 66, p. 451",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A fall in plasma volume.** Polycythemia can be spurious when plasma volume falls. Vomiting on a diuretic has dried her out, and the value should be repeated after fluids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A growing clone in the marrow.** Polycythemia vera raises the red cell mass gradually. Her hemoglobin rose within a month, during fluid loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A response to low oxygen.** Hypoxia raises erythropoietin and then the red cell mass. Her oxygen saturation is 96%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A tumor making erythropoietin.** Some tumors overproduce erythropoietin and raise the red cell mass. That would not happen over a few days of vomiting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high hemoglobin during dehydration is usually spurious, from loss of plasma rather than a gain in red cells.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A growing clone in the marrow is tempting because polycythemia vera must be considered with a high hemoglobin, but hers rose within weeks while she was losing fluid.\n\nReference · Harrison 22e, Ch. 66, p. 451."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9d2ab94bab8e0a1a71f92056",
+    "sourceIndex": 44481,
+    "kind": "practice",
+    "q": "A 79-year-old woman has hemoglobin 10.6 g/dL, mean corpuscular volume 107 fL and a low reticulocyte count. The large red cells are round. Vitamin B12, folate and liver tests are normal, and she drinks no alcohol. She has become slow, hoarse and constipated. Which test is most useful next?",
+    "o": [
+      "Bone marrow examination",
+      "Serum thyrotropin",
+      "Serum haptoglobin",
+      "Serum erythropoietin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Round macrocytes with normal vitamin levels in a slow, constipated patient suggest hypothyroidism.**\n\n**A. Bone marrow examination.** Marrow testing is the next step when the large cells are oval and vitamin levels are normal. Hers are round.\n**B. Serum thyrotropin.** Hypothyroidism is a cause of round macrocytes. Her slowness, hoarse voice and constipation make it likely.\n**C. Serum haptoglobin.** This tests for hemolysis, which is suspected when the reticulocyte count is high. Hers is low.\n**D. Serum erythropoietin.** Erythropoietin is measured in the workup of anemia with normal-sized cells. Her cells are large.\n\nTrap: Bone marrow examination is tempting because normal vitamin levels raise concern for myelodysplasia, but that applies to oval rather than round macrocytes.\n\nReference · Harrison 22e, Ch. 66, pp. 448–450.",
+    "ref": "Harrison 22e, Ch. 66, pp. 448–450",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch66",
+    "chapterTitle": "Harrison 22e ch. 66 – Anemia and Polycythemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 66, pp. 448–450",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bone marrow examination.** Marrow testing is the next step when the large cells are oval and vitamin levels are normal. Hers are round."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum thyrotropin.** Hypothyroidism is a cause of round macrocytes. Her slowness, hoarse voice and constipation make it likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum haptoglobin.** This tests for hemolysis, which is suspected when the reticulocyte count is high. Hers is low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum erythropoietin.** Erythropoietin is measured in the workup of anemia with normal-sized cells. Her cells are large."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Round macrocytes with normal vitamin levels in a slow, constipated patient suggest hypothyroidism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bone marrow examination is tempting because normal vitamin levels raise concern for myelodysplasia, but that applies to oval rather than round macrocytes.\n\nReference · Harrison 22e, Ch. 66, pp. 448–450."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0f6a16dbb93838dd5aacb459",
+    "sourceIndex": 44482,
+    "kind": "practice",
+    "q": "A 76-year-old woman is assessed before hernia repair. Activated partial thromboplastin time is 61 seconds (upper limit 35) on two samples, and prothrombin time is normal. She has never bled, even after two operations, but had a clot in her leg last year. She takes no blood thinner. What is the most likely cause?",
+    "o": [
+      "Factor eleven deficiency",
+      "Lupus anticoagulant",
+      "Von Willebrand disease",
+      "Antibody to factor eight"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A long activated partial thromboplastin time in a patient who clots rather than bleeds suggests a lupus anticoagulant.**\n\n**A. Factor eleven deficiency.** This prolongs the same test, with variable bleeding that often follows surgery. She has had two operations without bleeding.\n**B. Lupus anticoagulant.** This is the most common acquired inhibitor, and it causes thrombosis instead of bleeding. Her clot and uneventful operations fit it.\n**C. Von Willebrand disease.** This typically causes nosebleeds, easy bruising and heavy menstrual bleeding. She has had none.\n**D. Antibody to factor eight.** Acquired hemophilia causes sudden bleeding into skin or muscle in older adults. She has never bled.\n\nTrap: Antibody to factor eight is tempting as an acquired inhibitor of older adults, but it causes bleeding, whereas she has had a clot and no bleeding.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
+    "ref": "Hazzard 8e, Ch. 96, p. 1512",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, p. 1512",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Factor eleven deficiency.** This prolongs the same test, with variable bleeding that often follows surgery. She has had two operations without bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lupus anticoagulant.** This is the most common acquired inhibitor, and it causes thrombosis instead of bleeding. Her clot and uneventful operations fit it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Von Willebrand disease.** This typically causes nosebleeds, easy bruising and heavy menstrual bleeding. She has had none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Antibody to factor eight.** Acquired hemophilia causes sudden bleeding into skin or muscle in older adults. She has never bled."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A long activated partial thromboplastin time in a patient who clots rather than bleeds suggests a lupus anticoagulant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Antibody to factor eight is tempting as an acquired inhibitor of older adults, but it causes bleeding, whereas she has had a clot and no bleeding.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a06d27ed43c30ee4f75efed0",
+    "sourceIndex": 44483,
+    "kind": "practice",
+    "q": "An 85-year-old man without symptoms has an echocardiogram before surgery. It reports a trace central aortic leak, a mildly enlarged left atrium, slow early filling of the ventricle and a moderate off-center mitral leak. Which finding points to disease rather than to age?",
+    "o": [
+      "The leaking aortic valve",
+      "The left atrial size",
+      "The leaking mitral valve",
+      "The ventricular filling"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Valve leaks caused by normal aging are trivial or mild and central, so a moderate off-center leak points to valve disease.**\n\n**A. The leaking aortic valve.** Aging widens the aortic annulus, and trace central leaks are common by the age of 80. A larger or off-center jet would suggest disease.\n**B. The left atrial size.** After the age of 70 the left atrium can enlarge from aging alone. Clear enlargement at a younger age would suggest disease.\n**C. The leaking mitral valve.** Leaks due to aging are trivial or mild, central, and associated with normal leaflets. A moderate off-center jet needs an explanation.\n**D. The ventricular filling.** Aging stiffens the heart muscle and slows its relaxation. This change is expected at his age.\n\nTrap: The left atrial size is tempting because an enlarged atrium often reflects raised pressure, but mild enlargement can come from age alone after 70.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118–1120.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1118–1120",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, pp. 1118–1120",
+      "outcome": "VERIFIED",
+      "release": "v921",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The leaking aortic valve.** Aging widens the aortic annulus, and trace central leaks are common by the age of 80. A larger or off-center jet would suggest disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The left atrial size.** After the age of 70 the left atrium can enlarge from aging alone. Clear enlargement at a younger age would suggest disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The leaking mitral valve.** Leaks due to aging are trivial or mild, central, and associated with normal leaflets. A moderate off-center jet needs an explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The ventricular filling.** Aging stiffens the heart muscle and slows its relaxation. This change is expected at his age."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Valve leaks caused by normal aging are trivial or mild and central, so a moderate off-center leak points to valve disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The left atrial size is tempting because an enlarged atrium often reflects raised pressure, but mild enlargement can come from age alone after 70.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118–1120."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0860a46cf97558241f4bcc7f",
+    "sourceIndex": 44484,
+    "kind": "practice",
+    "q": "An 81-year-old woman with heart failure, ejection fraction 30%, takes enalapril, candesartan, bisoprolol and spironolactone, prescribed by two clinics. She is euvolemic. A dry, hacking cough has disturbed her sleep for weeks. Potassium is 5.2 mmol/L. What is the best next step in her treatment?",
+    "o": [
+      "Change both to hydralazine with nitrates",
+      "Stop candesartan and keep enalapril",
+      "Stop spironolactone and keep the rest",
+      "Stop enalapril and keep candesartan"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An angiotensin-converting enzyme (ACE) inhibitor and an angiotensin receptor blocker (ARB) should not be combined. Her disruptive dry cough marks enalapril, the ACE inhibitor, as the one to stop.**\n\n**A. Change both to hydralazine with nitrates.** This pairing is an alternative for patients who cannot tolerate an ACE inhibitor or an ARB. Her cough gives no reason to abandon the ARB.\n**B. Stop candesartan and keep enalapril.** This ends the combination but leaves her on the drug that typically causes a dry, hacking cough. It could suit a patient without cough whose new adverse effect had followed the addition of candesartan.\n**C. Stop spironolactone and keep the rest.** This keeps the ACE inhibitor and ARB together and does not address the cough. Stopping spironolactone would fit a problem it causes, such as painful breast enlargement.\n**D. Stop enalapril and keep candesartan.** This ends the combination and removes the likely cause of her cough, because an ARB does not block the breakdown of bradykinin. Candesartan also has outcome benefit in heart failure when an ACE inhibitor is not tolerated.\n\nTrap: Change both to hydralazine with nitrates is tempting because the cough shows that she cannot tolerate an ACE inhibitor, but the ARB she already takes does not cause this cough.\n\nReference · Hazzard 8e, Ch. 76, pp. 1180–1181.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1180–1181",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1180–1181",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Change both to hydralazine with nitrates.** This pairing is an alternative for patients who cannot tolerate an ACE inhibitor or an ARB. Her cough gives no reason to abandon the ARB."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop candesartan and keep enalapril.** This ends the combination but leaves her on the drug that typically causes a dry, hacking cough. It could suit a patient without cough whose new adverse effect had followed the addition of candesartan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop spironolactone and keep the rest.** This keeps the ACE inhibitor and ARB together and does not address the cough. Stopping spironolactone would fit a problem it causes, such as painful breast enlargement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop enalapril and keep candesartan.** This ends the combination and removes the likely cause of her cough, because an ARB does not block the breakdown of bradykinin. Candesartan also has outcome benefit in heart failure when an ACE inhibitor is not tolerated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An angiotensin-converting enzyme (ACE) inhibitor and an angiotensin receptor blocker (ARB) should not be combined. Her disruptive dry cough marks enalapril, the ACE inhibitor, as the one to stop.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Change both to hydralazine with nitrates is tempting because the cough shows that she cannot tolerate an ACE inhibitor, but the ARB she already takes does not cause this cough.\n\nReference · Hazzard 8e, Ch. 76, pp. 1180–1181."
+      }
+    ]
+  },
+  {
+    "id": "mcq-99dfdc7aaaa879002dbadef2",
+    "sourceIndex": 44485,
+    "kind": "practice",
+    "q": "An 82-year-old man with heart failure and ejection fraction 30% started amlodipine for angina 3 weeks ago and now has ankle swelling. He sometimes skips furosemide. Weight, walking tolerance and creatinine are unchanged, and neck veins are flat. Which statement best describes his swelling?",
+    "o": [
+      "Skipped furosemide has caused his heart failure to retain fluid again",
+      "Amlodipine has weakened cardiac contraction and worsened his heart failure",
+      "Amlodipine is causing the swelling while his heart failure remains stable",
+      "Kidney deterioration is causing the swelling while his heart remains stable"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New ankle swelling after starting a calcium channel blocker points to a drug effect when weight, exercise tolerance and neck veins give no sign of worsening heart failure.**\n\n**A. Skipped furosemide has caused his heart failure to retain fluid again.** Nonadherence is the most common precipitant of exacerbations, but his weight and walking are unchanged and his neck veins are flat; weight gain with distended neck veins after missed doses would support this.\n**B. Amlodipine has weakened cardiac contraction and worsened his heart failure.** Calcium channel blockers are negative inotropes that can exacerbate heart failure when used in excess, but his walking tolerance is unchanged; new breathlessness and declining exercise capacity would raise this concern.\n**C. Amlodipine is causing the swelling while his heart failure remains stable.** Calcium channel blockers can cause peripheral edema in older patients, and his steady weight, unchanged walking and flat neck veins show no accompanying deterioration.\n**D. Kidney deterioration is causing the swelling while his heart remains stable.** Renal disease can cause peripheral edema, but his unchanged creatinine does not show a decline in kidney function; a clear rise would make this a candidate.\n\nTrap: Skipped furosemide has caused his heart failure to retain fluid again is tempting because missed medication is a common trigger, but his weight is unchanged and his neck veins are flat.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1172–1173",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1172–1173",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Skipped furosemide has caused his heart failure to retain fluid again.** Nonadherence is the most common precipitant of exacerbations, but his weight and walking are unchanged and his neck veins are flat; weight gain with distended neck veins after missed doses would support this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amlodipine has weakened cardiac contraction and worsened his heart failure.** Calcium channel blockers are negative inotropes that can exacerbate heart failure when used in excess, but his walking tolerance is unchanged; new breathlessness and declining exercise capacity would raise this concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amlodipine is causing the swelling while his heart failure remains stable.** Calcium channel blockers can cause peripheral edema in older patients, and his steady weight, unchanged walking and flat neck veins show no accompanying deterioration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Kidney deterioration is causing the swelling while his heart remains stable.** Renal disease can cause peripheral edema, but his unchanged creatinine does not show a decline in kidney function; a clear rise would make this a candidate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New ankle swelling after starting a calcium channel blocker points to a drug effect when weight, exercise tolerance and neck veins give no sign of worsening heart failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Skipped furosemide has caused his heart failure to retain fluid again is tempting because missed medication is a common trigger, but his weight is unchanged and his neck veins are flat.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ba6213d1b47448f8fdcc9f2d",
+    "sourceIndex": 44486,
+    "kind": "practice",
+    "q": "An 81-year-old man with chronic kidney disease takes high-dose furosemide, doxazosin, amitriptyline and lorazepam. For a month he has been unsteady, and voices have become faint in both ears. Standing pressures are steady and he is alert. Which drug class best explains his symptoms?",
+    "o": [
+      "Loop diuretic",
+      "Tricyclic antidepressant",
+      "Benzodiazepine",
+      "Alpha blocker"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**New unsteadiness with hearing loss in a patient with kidney disease on high-dose furosemide suggests ototoxicity.**\n\n**A. Loop diuretic.** Loop diuretics cause dizziness through ototoxicity, especially when renal function is impaired. This accounts for both his unsteadiness and his hearing.\n**B. Tricyclic antidepressant.** These drugs cause dizziness through sedation and anticholinergic effects. He is alert, and his hearing has changed.\n**C. Benzodiazepine.** Anxiolytics cause dizziness through a direct effect on the central nervous system. He is alert, and his hearing has changed.\n**D. Alpha blocker.** Alpha blockers can bring on orthostatic hypotension and fainting in older adults. His standing pressures are steady.\n\nTrap: Alpha blocker is tempting because alpha blockers often cause dizziness in older men, but his standing pressures are steady and he has lost hearing.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 671.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 668, 671",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 668, 671",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loop diuretic.** Loop diuretics cause dizziness through ototoxicity, especially when renal function is impaired. This accounts for both his unsteadiness and his hearing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tricyclic antidepressant.** These drugs cause dizziness through sedation and anticholinergic effects. He is alert, and his hearing has changed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Benzodiazepine.** Anxiolytics cause dizziness through a direct effect on the central nervous system. He is alert, and his hearing has changed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alpha blocker.** Alpha blockers can bring on orthostatic hypotension and fainting in older adults. His standing pressures are steady."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New unsteadiness with hearing loss in a patient with kidney disease on high-dose furosemide suggests ototoxicity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Alpha blocker is tempting because alpha blockers often cause dizziness in older men, but his standing pressures are steady and he has lost hearing.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 671."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3634a5c074c0bfcb867bdef4",
+    "sourceIndex": 44487,
+    "kind": "practice",
+    "q": "A 78-year-old man has had months of fatigue, poor appetite and weight loss. He has never taken steroids. The creases of his palms have darkened. Sodium is 128 mmol/L and potassium 5.8 mmol/L. What is the most likely source of his illness?",
+    "o": [
+      "The pituitary gland",
+      "The adrenal glands",
+      "The thyroid gland",
+      "The lungs"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low sodium with high potassium and darkened palm creases in a man with weight loss points to primary adrenal insufficiency.**\n\n**A. The pituitary gland.** Pituitary disease lowers cortisol but usually spares aldosterone, because the renin-angiotensin system remains intact. His potassium of 5.8 mmol/L shows that aldosterone is lost.\n**B. The adrenal glands.** Loss of both cortisol and aldosterone makes a high potassium likely. Darkened palm creases are a sign of long-standing primary adrenal insufficiency.\n**C. The thyroid gland.** Hypothyroidism is one of the conditions that contribute to a low sodium in older people. It does not account for dark palm creases.\n**D. The lungs.** Lung disease is another cause of inappropriate antidiuretic hormone secretion with a low sodium. It does not account for dark palm creases.\n\nTrap: The lungs is tempting because weight loss with a low sodium raises concern for a lung tumor, but high potassium and dark palm creases point to the adrenal glands.\n\nReference · Hazzard 8e, Ch. 97, pp. 1530–1531.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1530–1531",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1530–1531",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The pituitary gland.** Pituitary disease lowers cortisol but usually spares aldosterone, because the renin-angiotensin system remains intact. His potassium of 5.8 mmol/L shows that aldosterone is lost."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The adrenal glands.** Loss of both cortisol and aldosterone makes a high potassium likely. Darkened palm creases are a sign of long-standing primary adrenal insufficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The thyroid gland.** Hypothyroidism is one of the conditions that contribute to a low sodium in older people. It does not account for dark palm creases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The lungs.** Lung disease is another cause of inappropriate antidiuretic hormone secretion with a low sodium. It does not account for dark palm creases."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low sodium with high potassium and darkened palm creases in a man with weight loss points to primary adrenal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The lungs is tempting because weight loss with a low sodium raises concern for a lung tumor, but high potassium and dark palm creases point to the adrenal glands.\n\nReference · Hazzard 8e, Ch. 97, pp. 1530–1531."
+      }
+    ]
+  },
+  {
+    "id": "mcq-63d4fb39b0d4e130bd5ac7d2",
+    "sourceIndex": 44488,
+    "kind": "practice",
+    "q": "An 84-year-old man has eaten almost nothing for three weeks and bruises easily. Prothrombin time is 24 seconds (upper limit 13). Activated partial thromboplastin time, platelet count and liver enzymes are normal. What is the most likely cause?",
+    "o": [
+      "Early liver disease",
+      "Hidden warfarin use",
+      "Factor eleven deficiency",
+      "Vitamin K deficiency"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An isolated long prothrombin time in an older patient who has barely eaten for weeks is most likely vitamin K deficiency.**\n\n**A. Early liver disease.** Early liver disease can also prolong the prothrombin time alone. His weeks without food give a more direct explanation.\n**B. Hidden warfarin use.** Warfarin, taken knowingly or not, also prolongs the prothrombin time. His poor intake explains the result without it.\n**C. Factor eleven deficiency.** This prolongs the activated partial thromboplastin time, with bleeding often after surgery. His is normal.\n**D. Vitamin K deficiency.** Older patients who eat little often become deficient in vitamin K. This prolongs the prothrombin time while the other test stays normal.\n\nTrap: Early liver disease is tempting because early liver disease gives the same pattern, but weeks without food point to vitamin K deficiency.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
+    "ref": "Hazzard 8e, Ch. 96, p. 1512",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, p. 1512",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early liver disease.** Early liver disease can also prolong the prothrombin time alone. His weeks without food give a more direct explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hidden warfarin use.** Warfarin, taken knowingly or not, also prolongs the prothrombin time. His poor intake explains the result without it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Factor eleven deficiency.** This prolongs the activated partial thromboplastin time, with bleeding often after surgery. His is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin K deficiency.** Older patients who eat little often become deficient in vitamin K. This prolongs the prothrombin time while the other test stays normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An isolated long prothrombin time in an older patient who has barely eaten for weeks is most likely vitamin K deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early liver disease is tempting because early liver disease gives the same pattern, but weeks without food point to vitamin K deficiency.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
+      }
+    ]
+  },
+  {
+    "id": "mcq-301dc0644594574dc95b4f33",
+    "sourceIndex": 44489,
+    "kind": "practice",
+    "q": "An 83-year-old woman with systolic heart failure has raised neck veins and leg edema despite furosemide. She follows a low-salt diet and drinks about 2.5 liters daily. Serum sodium is 127 mmol/L and potassium 4.2 mmol/L. What is the best next step?",
+    "o": [
+      "Add a daily dose of metolazone",
+      "Limit her total fluid intake",
+      "Tighten her dietary salt restriction",
+      "Lower her dose of furosemide"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A congested patient who drinks more than 2 liters daily should limit fluid, especially when serum sodium is below 130 mmol/L.**\n\n**A. Add a daily dose of metolazone.** Her sodium is already 127 mmol/L, and metolazone can cause life-threatening hyponatremia even after relatively short-term use. It is an option when the response to a loop diuretic is inadequate, with close electrolyte monitoring.\n**B. Limit her total fluid intake.** She is still congested and drinks about 2.5 liters daily, which exceeds the advised ceiling of 2 liters. Her sodium of 127 mmol/L makes this limit especially important.\n**C. Tighten her dietary salt restriction.** She already follows a low-salt diet while drinking above the advised limit, and aggressive sodium reduction can cause low blood volume and poor nutrition. Stronger salt advice would fit a congested patient who eats salty packaged food and drinks modestly.\n**D. Lower her dose of furosemide.** Diuretics can cause hyponatremia, but a lower dose risks worsening the congestion she still has. A reduction would fit dizziness or other signs of excessive diuresis.\n\nTrap: Add a daily dose of metolazone looks attractive for persistent congestion, but her serum sodium is already low at 127 mmol/L.\n\nReference · Hazzard 8e, Ch. 76, pp. 1176–1177, 1182.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1176–1177, 1182",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1176–1177, 1182",
+      "outcome": "VERIFIED",
+      "release": "v921"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add a daily dose of metolazone.** Her sodium is already 127 mmol/L, and metolazone can cause life-threatening hyponatremia even after relatively short-term use. It is an option when the response to a loop diuretic is inadequate, with close electrolyte monitoring."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Limit her total fluid intake.** She is still congested and drinks about 2.5 liters daily, which exceeds the advised ceiling of 2 liters. Her sodium of 127 mmol/L makes this limit especially important."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tighten her dietary salt restriction.** She already follows a low-salt diet while drinking above the advised limit, and aggressive sodium reduction can cause low blood volume and poor nutrition. Stronger salt advice would fit a congested patient who eats salty packaged food and drinks modestly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower her dose of furosemide.** Diuretics can cause hyponatremia, but a lower dose risks worsening the congestion she still has. A reduction would fit dizziness or other signs of excessive diuresis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A congested patient who drinks more than 2 liters daily should limit fluid, especially when serum sodium is below 130 mmol/L.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add a daily dose of metolazone looks attractive for persistent congestion, but her serum sodium is already low at 127 mmol/L.\n\nReference · Hazzard 8e, Ch. 76, pp. 1176–1177, 1182."
+      }
+    ]
   }
 ]
