@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v898",
+      "version": "v901",
       "date": "2026-12-20",
       "changes": [
-        "Added 33 new geriatric practice questions on frailty, advance directives, perioperative care, falls, constipation, palliative care, and pain management."
+        "32 new practice questions, mostly Israeli demography and services for older adults, plus aging biology, joints, critical care and seizures"
+      ]
+    },
+    {
+      "version": "v900",
+      "date": "2026-12-20",
+      "changes": [
+        "gapsB batch 13: 29 new infection, cancer, autoimmune, electrolyte, kidney and gastrointestinal practice questions"
       ]
     },
     {
