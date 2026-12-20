@@ -78,6 +78,9 @@ US_UNITS = re.compile(
 ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
 # Units, technical notation, and words often set in uppercase in English.
 NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE".split())
+# Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
+# choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
+EXAM_ABBREVIATIONS = set()
 
 
 def source_language(q, reference=None):
@@ -130,12 +133,12 @@ def sentence_count(text):
     return len(re.findall(r"""[.!?]+['"’”)]*(?=\s|$)""", text))
 
 
-def unexplained(text):
+def unexplained(text, allowed=frozenset()):
     """Conservative first-use screen. A reader still checks names, links and short forms."""
     seen = set()
     for match in ABBREVIATION.finditer(text):
         code = match.group()
-        if code in seen or code in NOT_ABBREVIATIONS:
+        if code in seen or code in NOT_ABBREVIATIONS or code in allowed:
             continue
         seen.add(code)
         # Full name followed by (ABC), or ABC (full name).
@@ -689,7 +692,7 @@ def item_rules(q, reference=None, *, revision=True):
             rules.add("choices.units")
         if SYMBOL.search(material):
             rules.add("choices.relations")
-        if unexplained(material):
+        if unexplained(material, EXAM_ABBREVIATIONS):
             rules.add("stem.abbreviation")
         if (language(material) == "he") != (source_language(q, reference) == "he"):
             rules.add("stem.language")
@@ -785,6 +788,8 @@ def validate_bank(bank):
 
 
 def scan(bank, refs, *, previous=()):
+    EXAM_ABBREVIATIONS.update(code for q in bank if q.get("kind") == "past"
+                              for code in ABBREVIATION.findall(q.get("q", "") + " " + " ".join(q.get("o") or [])))
     by_rule = defaultdict(set)
     # A full inventory (no previous bank) measures every item. The release
     # ratchet must leave existing entries unchanged until edited: admitting
