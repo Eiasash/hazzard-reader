@@ -244099,6 +244099,30 @@
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
     },
+    "study/13s/row/698b75c0fdbc0245c97f@698b75c0fdbc0245c97fb9f798ef09a0cb1702d75a6b03cdda3ca48445279a2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "For example in Israel geriatricians can",
+      "sha256": "64be92d4c6e7c3210a592ee89ce1e3821cf78f5e880784a520272061644b6af6"
+    },
+    "study/13s/sentence/a105e6d15eadf8cb543a@a105e6d15eadf8cb543a6da203326223b0c271ac49764cf72db0ba3cc5adfb64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "DECLINE OF THE DISEASE MODEL As",
+      "sha256": "3f10bee3289e6800f91f18b9833e97ac186fffd3fde147d955c8913eacf623b1"
+    },
+    "study/13s/sentence/aa8424e9728b1ee41709@aa8424e9728b1ee417093950437527baf1d725f9c166950860db5cab55ec6cd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "In contrast with the slow process",
+      "sha256": "f091c64ba577e8df171087ba7c9d25bb6835f43b8ac11a666be4c45e7be19027"
+    },
+    "study/13s/sentence/e91eef605d602261cecc@e91eef605d602261cecc4f4c2f63a7f67d11be7d73a52b73b484856e00759dde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Data extracted from large databases in",
+      "sha256": "598cb47e3379460c5ea08264ce86a201b6559d1f4b9c913be1840f7cf5aa7e61"
+    },
     "study/12s/sentence/447dc2a3a090eaeb1ea2@447dc2a3a090eaeb1ea268649d38d6e8be127fb36523f6268ffb35d14bb0b2ee": {
       "source": "Hazzard 8e",
       "locator": "p. 176",
@@ -252684,8 +252708,8 @@
       "change": "2ecfff90d7ef166eb4a9523f325cff70d21e52f0e4734d4bdd267da8c03045d5"
     },
     "study/13s": {
-      "change": "d64c691ed07b3d265546c57da9f156e3f18e603bbdbd7e8c79910912532444e5",
-      "issue": "r2-pg6#96"
+      "issue": "hazzard-study#ch13",
+      "change": "b740339e1dd01d7bde9d6650ac067e1cfa19eaf29f96460df581c624df81aa7e"
     },
     "study/60s": {
       "issue": "r2-pg6#43/44/45/46/47/48/49/50/51/r3-mem#0",
