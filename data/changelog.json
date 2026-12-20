@@ -2,7 +2,7 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v900",
+      "version": "v901",
       "date": "2026-12-20",
       "changes": [
         "The installed reader can recover answers lost during a sudden shutdown. Law and article screens start loading their sources sooner.",
