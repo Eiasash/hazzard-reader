@@ -244099,6 +244099,30 @@
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
     },
+    "flashcard/ch88-study-recall-3@f335e67edee14523ac1383275e09c35bff94b0ab3c5b5649d73431385c59f46c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy approximates the",
+      "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+    },
+    "flashcard/ch88-study-recall-3@fd2c4e16665deb46e93f9dc2baf1a56ee9ee82c57b828a7745457dd3244635d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Colorectal Cancer Time-to-benefit for colorectal cancer",
+      "sha256": "717bb56d17575ddbfe2fb9a1e2ee617c06b1a10f17284fa4f6a59455bce70491"
+    },
+    "study/88s/row/8b877026d44e3f765f0c@8b877026d44e3f765f0c4f8b7122761c93cb8895c887536257a6e62beac042d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Short-course EBRT is an alternative to",
+      "sha256": "e5d3d52cf4eab1e85efda56e99deece3f894034a7660bd486a15a2b4e05bcad7"
+    },
+    "study/88s/sentence/dfa1423099355e6973f2@dfa1423099355e6973f2390324da5c9076ea2c11de720c21463d94df2b011b35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy approximates the",
+      "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
+    },
     "concept/aging-heart-fibrosis-and-sinoatrial-pacemaker-loss@9aa561cbf8e8f517b79c24e7189958f6f1ecb5f80dd9101b3cb647d62c2ce5c1": {
       "source": "Hazzard 8e",
       "locator": "p. 1117",
@@ -250856,8 +250880,8 @@
       "change": "b0cc5ea24a45fba37b67c0e3e079f32e06f08a35d0bf55edadb316c5b6948917"
     },
     "study/88s": {
-      "issue": "r2-pg1#48/49/50/51/r2fix/r2fix2/r2fix3",
-      "change": "df53a2ae49c2f14072bafc7f85048e1647722a881dd977da82ef2f2d7e33f691"
+      "issue": "hazzard-study#ch88",
+      "change": "848c120b96310c6381c1e26efdbb69c15acff7a56ef70c5352a333545a4f4060"
     },
     "study/94s": {
       "issue": "r3-cram#4/r3-cram#5",
@@ -272790,6 +272814,10 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "flashcard/ch88-study-recall-3": {
+      "issue": "hazzard-study#ch88",
+      "change": "769070601ad6cf3c2777e5b7cbf475ca63694964e3a52d56ee3af194d44c6c09"
     },
     "concept/aging-heart-fibrosis-and-sinoatrial-pacemaker-loss": {
       "issue": "hazzard-study#ch73",
