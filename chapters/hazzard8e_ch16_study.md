@@ -134,7 +134,7 @@ Acute changes demand **onsite evaluation by a physician, nurse practitioner (`NP
 
 Daily care plans must balance medical targets with comfort and autonomy. Restrictive diets may not be medically necessary and can be unappetizing, and weight loss should be reported to nursing and medical staff. Direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus.
 
-Residents with dementia can still participate in many care decisions. Because capacity fluctuates, treatable barriers must be addressed first:
+Residents with varying degrees of dementia may still be capable of participating in many care decisions. Because capacity fluctuates, treatable barriers must be addressed first:
 
 - Delirium and depression
 - Fear
@@ -168,7 +168,7 @@ Strong leadership from a trained **medical director** sets clinical standards an
 
 ### Screening, health maintenance, and infection prevention
 
-Preventive care must always be **individualized to prognosis and goals** (<a href="?chapter=16#book-table-16-6">Table 16-6</a>). Routine annual screening is inappropriate for short-stay patients. It is also inappropriate for long-stay residents with end-stage dementia whose time to benefit exceeds life expectancy:
+Preventive care must always be **individualized to prognosis and goals** (<a href="?chapter=16#book-table-16-6">Table 16-6</a>). Some annual screening examinations are inappropriate for short-stay patients. They are also inappropriate for many long-stay residents with end-stage dementia or other life-limiting illness whose time to benefit exceeds life expectancy:
 
 **Long-stay nursing home screening and monitoring schedule**
 

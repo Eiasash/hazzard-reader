@@ -248910,6 +248910,24 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/16s/sentence/6b38c087f2b2dfbceb82@6b38c087f2b2dfbceb8293474770b0654457b282f7112388477de23ac82de7bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 228",
+      "firstSix": "For example some of the annual",
+      "sha256": "8c27b3c867fd15126e1c7c7199a5db6e8628cf6d076b3a7daf8782b14bd7b9c3"
+    },
+    "study/16s/sentence/7d47285f847c06787a3f@7d47285f847c06787a3ffdf0d8686223be5d36517a42ad13e984c28e1d297ccd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 227",
+      "firstSix": "Psychosocial Within 1 2 wk of",
+      "sha256": "e0548c94a211f42a9a3d8f82df6e294277d12e973fe0f18aefd491e149cb3f78"
+    },
+    "study/16s/sentence/dfbcf28ed88879527972@dfbcf28ed888795279723e1191c177ff199577dbc7d94abe32a4ccd7ea0b6cde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 228",
+      "firstSix": "For example some of the annual",
+      "sha256": "8c27b3c867fd15126e1c7c7199a5db6e8628cf6d076b3a7daf8782b14bd7b9c3"
     }
   },
   "corrections": {
@@ -254438,8 +254456,8 @@
       "change": "e76dffcd5a6c0d0e067a9589543d6c1caa1f38ec78d76f3887ab65b909cdfb8d"
     },
     "study/16s": {
-      "issue": "r4-guide#116",
-      "change": "2b46859a99035610248b91192f7e54fd68f4810f462c3297eccb7ab9bd849b8f"
+      "issue": "hazzard-study#ch16",
+      "change": "f01720d610c83c76f7dfae1ada88d9097b7da58ca9c2efc98b3c3ba676fe01ed"
     },
     "study/1s": {
       "issue": "r4-guide#112",
