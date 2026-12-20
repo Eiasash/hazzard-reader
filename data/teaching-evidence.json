@@ -244620,6 +244620,36 @@
       "locator": "p. 1127",
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
+    },
+    "study/107s/row/3973ae45845b4148f2d7@3973ae45845b4148f2d7862528b7c04b4ee6153a0c625878f78d30fa7cd034e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "The protease inhibitors are particularly problematic",
+      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
+    },
+    "study/107s/sentence/6c72288a36620d5e6308@6c72288a36620d5e6308bf542ac0c2d4626d7da69f19de2caf0393ede06aae9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "Adjuvant Agents If moderate-to-severe herpes zoster",
+      "sha256": "9a572212fd08c6e79a3951a481fb5b3e3ce53bd6ea1dfdd624d7d61408c360ec"
+    },
+    "study/107s/sentence/9c960bce7f0ae3e730fe@9c960bce7f0ae3e730fe8f1431ac01146bb41650381f0dbb5eb74c8d6e730fb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "The protease inhibitors are particularly problematic",
+      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
+    },
+    "study/107s/sentence/abd53a2abf3e4100d504@abd53a2abf3e4100d504991d5bf5f939479ffca26c5f0a1d94c0a139da1bfe15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "Importantly the Mini-Mental State Examination may",
+      "sha256": "dc3375f8cdcf0f2f06eba4aff4fd3fbd8051d7d59b0c76f781fa5b171187f845"
+    },
+    "study/107s/sentence/f4fc005a5d085758e06f@f4fc005a5d085758e06f729c6dfdfd167b4d998a28436f5e08749a9a52df9a50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1723",
+      "firstSix": "These harms include decreased medication adherence",
+      "sha256": "235a4177e10ae994cb9c9c1afeb21b1edf8dd140a74676856fac121a00eaf0c3"
     }
   },
   "corrections": {
@@ -248560,8 +248590,8 @@
       "change": "7c95d871e0c7c40b00377b83c396ee8728a6e2efc893174ed7699e752da6954d"
     },
     "study/107s": {
-      "change": "af25f9fdde23a09bbc7a484edc1866c73a654fb8fac4422d58373bd9e95462ae",
-      "issue": "numbers-n2#71/72"
+      "issue": "hazzard-study#ch107",
+      "change": "d8ab95bbceeea7fb852bc711fbfd5d02a9b03d43f80e06464180cd4c66d7b703"
     },
     "study/11s": {
       "issue": "r4-guide#89",

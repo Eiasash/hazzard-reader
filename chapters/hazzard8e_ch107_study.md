@@ -132,9 +132,9 @@ The **Montreal Cognitive Assessment (MoCA)** is more sensitive than the Mini-Men
 
 ### Medications and Mobility
 
-**Polypharmacy** begins roughly a decade earlier in people with HIV, increasing pill fatigue and adverse events. Protease inhibitors can raise atorvastatin and other co-medications by over 800%, so guidelines avoid them. Check every prescription, supplement, and dose change with interaction tools like HIV-druginteractions.org.
+**Polypharmacy** begins roughly a decade earlier in people with HIV, increasing pill fatigue and adverse events. Protease inhibitors can raise atorvastatin and other co-medications by over 800%, so treatment guidelines emphasize a shift away from certain medication classes, particularly among older people with HIV. Check every prescription, supplement, and dose change with interaction tools like HIV-druginteractions.org.
 
-Pre-existing organ injury heightens **toxicity risks**, including falls, fractures, delirium, and hospitalization. Keep one unified medication list, and ask routinely about affordability and missed doses.
+Pre-existing organ injury heightens **toxicity risks**, including falls, fractures, cognitive decline, and hospitalization. Keep one unified medication list, and ask routinely about affordability and missed doses.
 
 Grip strength, chair rises, and balance decline faster from **age 50 onward**. Neuropathy, sarcopenia, mitochondrial toxicity, and inactivity drive this loss. Fall rates at ages 45 to 65 match rates seen at age 65 or older without HIV. Incorporate cardiovascular and strength training, observe gait and chair rises, and ask directly about falls.
 
@@ -302,7 +302,7 @@ Acute zoster pain requires standardized assessment, **scheduled analgesia**, and
 
 Randomized trials show **corticosteroids do not prevent PHN**, so adverse effects and dissemination risk preclude routine use. In one randomized trial in patients without relative contraindications, prednisone sped uninterrupted sleep, return to routine activities, and stopping analgesics. The taper uses 60 mg/day on days 1–7, 30 mg on days 8–14, and 15 mg on days 15–21. Corticosteroids also treat VZV facial paralysis and cranial polyneuritis, always paired with an antiviral.
 
-If antivirals, analgesics, and corticosteroids fail, consider **gabapentin or pregabalin** for severe acute pain. Monitor closely for sedation, dizziness, ataxia, and edema. A single epidural block with bupivacaine and methylprednisolone reduces acute pain but does not prevent PHN.
+If antivirals with analgesics and/or corticosteroids fail, consider **gabapentin or pregabalin** for moderate-to-severe acute pain. Monitor closely for sedation, dizziness, ataxia, and edema. A single epidural block with bupivacaine and methylprednisolone reduces acute pain but does not prevent PHN.
 
 > Current practice (not the book): Lidocaine patches, gabapentin, and pregabalin may help acute neuritis and PHN. The American Geriatrics Society Beers Criteria strongly advise avoiding amitriptyline and strongly anticholinergic antidepressants — Harrison 22e, p. 1507; AGS Beers Criteria, 2023.
 
@@ -407,7 +407,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 | ~6 mo / ≥12 mo | Viral load / CD4 check interval once suppressed 6–12 mo (>350–500 cells/µL) | — |
 | Age 50 yr | Clinical HIV aging onset (~5 yr biologically older; screen bone/frailty) | — |
 | Age 40–75 yr | Pitavastatin 4 mg in HIV at low-to-moderate cardiovascular risk: hazard ratio 0.65 for major events (REPRIEVE 2023) | — |
-| >800% | Atorvastatin exposure rise with protease inhibitors (avoid co-administration) | — |
+| >800% | Atorvastatin exposure rise with protease inhibitors (guidelines emphasize shifting away from certain classes; check interactions) | — |
 | 1 g q8h / 500 mg q8h | Oral valacyclovir / famciclovir × 7 d (7–10 d mild compromise) | — |
 | CrCl 30–49 / 10–25 mL/min | Creatinine clearance (CrCl) cutoffs for valacyclovir q12h / oral acyclovir q8h (labels) | — |
 | CrCl 25–50 / 10–25 mL/min | IV acyclovir spaced to q12h / q24h; infuse over 1 h | — |
