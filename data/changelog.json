@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v896",
+      "date": "2026-12-20",
+      "changes": [
+        "gapsB batch 12: 27 new kidney injury, infection, electrolyte and cancer practice questions"
+      ]
+    },
+    {
       "version": "v894",
       "date": "2026-12-20",
       "changes": [
