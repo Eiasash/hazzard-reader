@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v916",
+      "date": "2026-12-20",
+      "changes": [
+        "Twenty questions and explanations corrected after the full audit, two taken off until they are rewritten, and five new infection, cancer and calcium questions"
+      ]
+    },
+    {
       "version": "v915",
       "date": "2026-12-20",
       "changes": [
-        "Add 21 behavioral symptoms, osteoporosis, nutrition, and back pain practice questions with verified evidence."
+        "Add 60 practice questions on ECG reading, arrhythmia, blood counts, anemia, endocrine, valve disease, heart failure, thyroid, blood pressure and fainting."
       ]
     },
     {
