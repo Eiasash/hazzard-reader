@@ -245467,6 +245467,12 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/70s/sentence/389f151622e45d571948@389f151622e45d571948a2ad3d8b9ced7d302978764e77c973c555d41247fa62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1081",
+      "firstSix": "for older adults is more likely",
+      "sha256": "17c1e3e3be35f61f7c6b45ea6d04db9244f9a0e719afbfd146fa24681a924650"
+    },
     "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@6c1714177e6a0b46c94bc7b23eab2c33143b706f84473c589649e98a5ee2c9a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1074",
@@ -252770,8 +252776,8 @@
       "issue": "numbers-n1#53/118/119/120/121"
     },
     "study/70s": {
-      "change": "45ffe1cbc5882332ab14f8973bcee06da893fa1fbd335277a83242c5ab515f69",
-      "issue": "numbers-n1#4/54/122/123"
+      "issue": "hazzard-study#ch70",
+      "change": "39d14f9fe724fd739a9094a21e128ac9e213ec4ed90296ce0b4c62c81dc2c267"
     },
     "study/73s": {
       "issue": "hazzard-study#ch73",
