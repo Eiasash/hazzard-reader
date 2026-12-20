@@ -246685,6 +246685,18 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/92s/sentence/3ff675dc2172449260e2@3ff675dc2172449260e267490601bf5cd0470562c05e3bb2c4ec5d990fdb4a53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "While severe neutropenia 40.4 vs 33.6",
+      "sha256": "05657b7ddf93d15ec7c67da363c0b2f7b37f396f101e817bcbffec2746303c5c"
+    },
+    "study/92s/sentence/bf992e1ff220916f999b@bf992e1ff220916f999bbc7c346e73bb4213ce26c3d0c5b7db3d9dc73371be60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1448",
+      "firstSix": "Only 34 of adults with solitary",
+      "sha256": "186fc218aaa3c576b0760855262e5149df910f861c91c02f443de57029b5663f"
+    },
     "study/84s/sentence/2ad87fb2514876be9e3f@2ad87fb2514876be9e3f5a118cc94a1fd80163b4c573fcff32eeda1efa510ab9": {
       "source": "Hazzard 8e",
       "locator": "p. 1310",
@@ -256768,8 +256780,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "r2-pg8#5/7/9/10/11/15/16/21/r2fix",
-      "change": "ea167161ce1cbe0f117bd71cf7a1a3b4d5092c10f16665b89ed92cabb5b543e1"
+      "issue": "hazzard-study#ch92",
+      "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
     },
     "study/95s": {
       "issue": "agystudy-b4-study-95s",
