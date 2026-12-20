@@ -653419,6 +653419,558 @@
     ]
   },
   {
+    "id": "mcq-f104bfe00193e8de392241b3",
+    "sourceIndex": 42204,
+    "kind": "practice",
+    "q": "A 76-year-old woman has recurrent episodes of twitching in all four limbs lasting 2 minutes, during which she stays awake and answers questions. Brain magnetic resonance imaging is normal. What is the most likely diagnosis?",
+    "o": [
+      "Generalized tonic-clonic seizures",
+      "Psychogenic seizures",
+      "Convulsive syncope",
+      "Focal seizures with impaired awareness"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Twitching of all four extremities without loss of consciousness is more commonly associated with psychogenic than epileptic seizures. This woman stays awake and answers questions throughout each episode.**\n\n**A. Generalized tonic-clonic seizures.** Characteristics of a seizure include unconsciousness and postictal disorientation, and she remains awake. It would be right if she lost consciousness and was disoriented afterward.\n**B. Psychogenic seizures.** Psychogenic seizures are nonepileptic behaviors that resemble seizures, and twitching of all four extremities without loss of consciousness is more commonly associated with them. She answers questions during the episodes, so awareness is intact.\n**C. Convulsive syncope.** In syncope the tonic or clonic movements never last more than 15 seconds, so 2 minutes of twitching does not fit. It would be right if 1 to 10 seconds of convulsive activity began right after she stood up, preceded by tiredness, sweating, nausea and tunneling of vision.\n**D. Focal seizures with impaired awareness.** Her awareness is preserved, which is the feature that separates this picture from a focal seizure with a transient impairment of awareness. It would be right if a recorded spell with impaired awareness showed a burst of repetitive spikes in one temporal region.\n\nTrap: Generalized tonic-clonic seizures ... but she stays awake, and twitching of all four extremities without loss of consciousness is more commonly psychogenic.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3418–3419",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, pp. 3418–3419",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Generalized tonic-clonic seizures.** Characteristics of a seizure include unconsciousness and postictal disorientation, and she remains awake. It would be right if she lost consciousness and was disoriented afterward."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Psychogenic seizures.** Psychogenic seizures are nonepileptic behaviors that resemble seizures, and twitching of all four extremities without loss of consciousness is more commonly associated with them. She answers questions during the episodes, so awareness is intact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Convulsive syncope.** In syncope the tonic or clonic movements never last more than 15 seconds, so 2 minutes of twitching does not fit. It would be right if 1 to 10 seconds of convulsive activity began right after she stood up, preceded by tiredness, sweating, nausea and tunneling of vision."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Focal seizures with impaired awareness.** Her awareness is preserved, which is the feature that separates this picture from a focal seizure with a transient impairment of awareness. It would be right if a recorded spell with impaired awareness showed a burst of repetitive spikes in one temporal region."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Twitching of all four extremities without loss of consciousness is more commonly associated with psychogenic than epileptic seizures. This woman stays awake and answers questions throughout each episode.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Generalized tonic-clonic seizures ... but she stays awake, and twitching of all four extremities without loss of consciousness is more commonly psychogenic.\n\nReference · Harrison 22e, Ch. 436, pp. 3418–3419."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4e973a3fc1b37780e53c4b0c",
+    "sourceIndex": 42205,
+    "kind": "practice",
+    "q": "A 77-year-old woman takes lamotrigine for focal seizures. Her neurologist adds valproic acid for a new seizure type. What is the best adjustment of her lamotrigine?",
+    "o": [
+      "Raise the lamotrigine dose",
+      "Stop the lamotrigine",
+      "Keep the lamotrigine dose",
+      "Lower the lamotrigine dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Valproic acid raises the lamotrigine level, so a regimen that contains it calls for a lower daily lamotrigine dose. This woman has just had valproic acid added.**\n\n**A. Raise the lamotrigine dose.** The higher daily dose is for regimens with an enzyme inducer, which lowers the level. Valproic acid raises the level instead, so this would be right only if the added drug were an enzyme inducer.\n**B. Stop the lamotrigine.** Skin rash, including Stevens-Johnson syndrome, is a listed adverse effect of lamotrigine, but no rash is described in her. Valproic acid changes the lamotrigine level and the daily dose, not the need for the drug.\n**C. Keep the lamotrigine dose.** Levetiracetam has no known significant interactions, so keeping the dose would fit if it had been added instead. Valproic acid is the drug she received.\n**D. Lower the lamotrigine dose.** Lamotrigine level is increased by valproic acid, and the lower daily dose is for regimens with valproic acid. Its half-life is 59 hours with valproic acid.\n\nTrap: Keep the lamotrigine dose, but valproic acid, which she has just had added, increases the lamotrigine level, so the daily dose must be lowered and not left unchanged.\n\nReference · Harrison 22e, Ch. 436, p. 3422.",
+    "ref": "Harrison 22e, Ch. 436, p. 3422",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3422",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Raise the lamotrigine dose.** The higher daily dose is for regimens with an enzyme inducer, which lowers the level. Valproic acid raises the level instead, so this would be right only if the added drug were an enzyme inducer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the lamotrigine.** Skin rash, including Stevens-Johnson syndrome, is a listed adverse effect of lamotrigine, but no rash is described in her. Valproic acid changes the lamotrigine level and the daily dose, not the need for the drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep the lamotrigine dose.** Levetiracetam has no known significant interactions, so keeping the dose would fit if it had been added instead. Valproic acid is the drug she received."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower the lamotrigine dose.** Lamotrigine level is increased by valproic acid, and the lower daily dose is for regimens with valproic acid. Its half-life is 59 hours with valproic acid."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Valproic acid raises the lamotrigine level, so a regimen that contains it calls for a lower daily lamotrigine dose. This woman has just had valproic acid added.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Keep the lamotrigine dose, but valproic acid, which she has just had added, increases the lamotrigine level, so the daily dose must be lowered and not left unchanged.\n\nReference · Harrison 22e, Ch. 436, p. 3422."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c463ba6a4bb04dafdc57c2b1",
+    "sourceIndex": 42206,
+    "kind": "practice",
+    "q": "A 76-year-old man with human immunodeficiency virus infection has a first generalized tonic-clonic seizure and is now alert. Temperature is 36.8 °C and the neck is supple. Serum sodium and glucose are normal. Besides brain imaging, which test is mandatory?",
+    "o": [
+      "Cerebrospinal fluid examination",
+      "Serum calcium and magnesium levels",
+      "Blood and urine toxin screen",
+      "Serum and cerebrospinal fluid autoantibodies"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A lumbar puncture is mandatory in every patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This patient is infected, so cerebrospinal fluid is examined.**\n\n**A. Cerebrospinal fluid examination.** A lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection alone makes it mandatory.\n**B. Serum calcium and magnesium levels.** Routine blood studies identify metabolic causes of seizures, including abnormalities of calcium or magnesium. It is a reasonable test but not the mandatory one here, and it would be the answer in an uninfected patient whose calcium and magnesium had not been checked.\n**C. Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor.\n**D. Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset.\n\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417.",
+    "ref": "Harrison 22e, Ch. 436, p. 3417",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3417",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cerebrospinal fluid examination.** A lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection alone makes it mandatory."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum calcium and magnesium levels.** Routine blood studies identify metabolic causes of seizures, including abnormalities of calcium or magnesium. It is a reasonable test but not the mandatory one here, and it would be the answer in an uninfected patient whose calcium and magnesium had not been checked."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A lumbar puncture is mandatory in every patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This patient is infected, so cerebrospinal fluid is examined.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417."
+      }
+    ]
+  },
+  {
+    "id": "mcq-06ca962a936a8ede9461f96b",
+    "sourceIndex": 42207,
+    "kind": "practice",
+    "q": "A 78-year-old man has had dyspnea for 3 weeks. Chest radiograph shows an isolated right pleural effusion. Diagnostic thoracentesis shows pleural fluid N-terminal pro-brain natriuretic peptide 3400 pg/mL. Which cause is most likely?",
+    "o": [
+      "Congestive heart failure",
+      "Pulmonary embolization",
+      "Metastatic disease",
+      "Tuberculosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A pleural fluid N-terminal pro-brain natriuretic peptide level above 1500 pg/mL suggests an effusion secondary to congestive heart failure. This patient's level of 3400 pg/mL fits that.**\n\n**A. Congestive heart failure.** A pleural fluid level above 1500 pg/mL is suggestive of an effusion secondary to congestive heart failure, and it correlates well with serum values. This patient's level of 3400 pg/mL is above that threshold.\n**B. Pulmonary embolization.** Pulmonary embolization is a listed cause of exudative effusion, but a level of 3400 pg/mL is well above 1500 pg/mL and points to heart failure. It would be considered if the level did not exceed 1500 pg/mL and another finding supported it.\n**C. Metastatic disease.** Metastatic disease is a listed cause of exudative effusion, but the raised level points to heart failure here. It would become the choice if the level did not exceed 1500 pg/mL and pleural fluid cytology pointed to it.\n**D. Tuberculosis.** Tuberculosis is a listed infectious cause of exudative effusion, but the raised level points to heart failure here. It would be considered if the level did not exceed 1500 pg/mL and microbiologic studies supported it.\n\nTrap: Metastatic disease is tempting for an isolated effusion in an older man, but a pleural fluid level of 3400 pg/mL, above 1500 pg/mL, suggests an effusion secondary to heart failure, so the choice fails.\n\nReference · Harrison 22e, Ch. 305, p. 2268.",
+    "ref": "Harrison 22e, Ch. 305, p. 2268",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 305, p. 2268",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Congestive heart failure.** A pleural fluid level above 1500 pg/mL is suggestive of an effusion secondary to congestive heart failure, and it correlates well with serum values. This patient's level of 3400 pg/mL is above that threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pulmonary embolization.** Pulmonary embolization is a listed cause of exudative effusion, but a level of 3400 pg/mL is well above 1500 pg/mL and points to heart failure. It would be considered if the level did not exceed 1500 pg/mL and another finding supported it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Metastatic disease.** Metastatic disease is a listed cause of exudative effusion, but the raised level points to heart failure here. It would become the choice if the level did not exceed 1500 pg/mL and pleural fluid cytology pointed to it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tuberculosis.** Tuberculosis is a listed infectious cause of exudative effusion, but the raised level points to heart failure here. It would be considered if the level did not exceed 1500 pg/mL and microbiologic studies supported it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A pleural fluid N-terminal pro-brain natriuretic peptide level above 1500 pg/mL suggests an effusion secondary to congestive heart failure. This patient's level of 3400 pg/mL fits that.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Metastatic disease is tempting for an isolated effusion in an older man, but a pleural fluid level of 3400 pg/mL, above 1500 pg/mL, suggests an effusion secondary to heart failure, so the choice fails.\n\nReference · Harrison 22e, Ch. 305, p. 2268."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2fe3db56c0570fb4f1d6ac08",
+    "sourceIndex": 42208,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had dyspnea for 2 days. Chest radiograph, spirometry, electrocardiogram and blood counts are normal. Auscultation reveals a third heart sound. What is the best next test?",
+    "o": [
+      "Chest computed tomography angiography",
+      "Echocardiography",
+      "Lung volumes and diffusing capacity",
+      "Cardiopulmonary exercise testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Echocardiography is indicated when systolic dysfunction is suspected. This patient's third heart sound raises that suspicion after the first-line tests are normal.**\n\n**A. Chest computed tomography angiography.** Chest computed tomography is generally reserved for the lung parenchyma and for possible pulmonary embolism, with angiography, if diagnostic uncertainty remains. It would be chosen if possible embolism stayed unresolved and there were no sign of left ventricular dysfunction.\n**B. Echocardiography.** A third heart sound is a sign of left ventricular dysfunction, so systolic dysfunction is suspected here. Echocardiography is indicated when systolic dysfunction, pulmonary hypertension, or valvular heart disease is suspected.\n**C. Lung volumes and diffusing capacity.** These follow spirometry only when it suggests a restrictive ventilatory defect, and her spirometry is normal. They would be next if spirometry had suggested restriction.\n**D. Cardiopulmonary exercise testing.** This test is used when evidence of both pulmonary and cardiac disease does not respond to treatment, or when it is unclear which system drives the dyspnea. It would be right if she had both diseases and had not improved with treatment.\n\nTrap: Chest computed tomography angiography ... but the third heart sound points to left ventricular dysfunction, for which echocardiography is indicated.\n\nReference · Harrison 22e, Ch. 39, pp. 270–271.",
+    "ref": "Harrison 22e, Ch. 39, pp. 270–271",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch39",
+    "chapterTitle": "Harrison 22e ch. 39 – Dyspnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 39, pp. 270–271",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest computed tomography angiography.** Chest computed tomography is generally reserved for the lung parenchyma and for possible pulmonary embolism, with angiography, if diagnostic uncertainty remains. It would be chosen if possible embolism stayed unresolved and there were no sign of left ventricular dysfunction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Echocardiography.** A third heart sound is a sign of left ventricular dysfunction, so systolic dysfunction is suspected here. Echocardiography is indicated when systolic dysfunction, pulmonary hypertension, or valvular heart disease is suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lung volumes and diffusing capacity.** These follow spirometry only when it suggests a restrictive ventilatory defect, and her spirometry is normal. They would be next if spirometry had suggested restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiopulmonary exercise testing.** This test is used when evidence of both pulmonary and cardiac disease does not respond to treatment, or when it is unclear which system drives the dyspnea. It would be right if she had both diseases and had not improved with treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Echocardiography is indicated when systolic dysfunction is suspected. This patient's third heart sound raises that suspicion after the first-line tests are normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chest computed tomography angiography ... but the third heart sound points to left ventricular dysfunction, for which echocardiography is indicated.\n\nReference · Harrison 22e, Ch. 39, pp. 270–271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-10d50c61bfdfc4dc0f8f1b98",
+    "sourceIndex": 42209,
+    "kind": "practice",
+    "q": "A 74-year-old woman has exertional dyspnea. Functional residual capacity is 65 percent of predicted and total lung capacity is 95 percent of predicted. Which statement best describes her?",
+    "o": [
+      "Raised lung recoil is lowering every lung volume.",
+      "Blunted chest wall recoil is lowering her resting lung volume.",
+      "Weak respiratory muscles are limiting both volume extremes.",
+      "Lost lung recoil is trapping air at the end of expiration."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In moderate obesity, outward chest wall recoil is blunted and functional residual capacity (FRC) falls, while total lung capacity (TLC) stays unchanged, as in her 65 and 95 percent.**\n\n**A. Raised lung recoil is lowering every lung volume.** Raised lung recoil, as in idiopathic pulmonary fibrosis, lowers TLC as well as FRC, and her TLC of 95 percent is not lowered. It would be right if her TLC were also reduced.\n**B. Blunted chest wall recoil is lowering her resting lung volume.** Chest wall fat and intraabdominal fat blunt outward chest wall recoil while inward lung recoil is preserved, so FRC falls and TLC is typically unchanged. This matches her FRC of 65 percent with TLC of 95 percent.\n**C. Weak respiratory muscles are limiting both volume extremes.** In muscle weakness FRC remains normal while TLC is low, and her FRC is reduced to 65 percent. It would be right if her FRC were normal and her TLC low.\n**D. Lost lung recoil is trapping air at the end of expiration.** In severe emphysema, loss of lung recoil elevates TLC and elevates FRC even more, whereas her FRC is low and her TLC normal. It would be right if her FRC were far above normal with a raised TLC.\n\nTrap: Raised lung recoil lowering every lung volume, as in fibrosis, is tempting because a low FRC suggests restriction, but her TLC of 95 percent is unchanged and fibrosis lowers it.\n\nReference · Harrison 22e, Ch. 296, pp. 2205–2206.",
+    "ref": "Harrison 22e, Ch. 296, pp. 2205–2206",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch296",
+    "chapterTitle": "Harrison 22e ch. 296 – Disturbances of Respiratory Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 296, pp. 2205–2206",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-5",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T00:48:27+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Raised lung recoil is lowering every lung volume.** Raised lung recoil, as in idiopathic pulmonary fibrosis, lowers TLC as well as FRC, and her TLC of 95 percent is not lowered. It would be right if her TLC were also reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Blunted chest wall recoil is lowering her resting lung volume.** Chest wall fat and intraabdominal fat blunt outward chest wall recoil while inward lung recoil is preserved, so FRC falls and TLC is typically unchanged. This matches her FRC of 65 percent with TLC of 95 percent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Weak respiratory muscles are limiting both volume extremes.** In muscle weakness FRC remains normal while TLC is low, and her FRC is reduced to 65 percent. It would be right if her FRC were normal and her TLC low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lost lung recoil is trapping air at the end of expiration.** In severe emphysema, loss of lung recoil elevates TLC and elevates FRC even more, whereas her FRC is low and her TLC normal. It would be right if her FRC were far above normal with a raised TLC."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In moderate obesity, outward chest wall recoil is blunted and functional residual capacity (FRC) falls, while total lung capacity (TLC) stays unchanged, as in her 65 and 95 percent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raised lung recoil lowering every lung volume, as in fibrosis, is tempting because a low FRC suggests restriction, but her TLC of 95 percent is unchanged and fibrosis lowers it.\n\nReference · Harrison 22e, Ch. 296, pp. 2205–2206."
+      }
+    ]
+  },
+  {
     "id": "mcq-0083dd8e473c3c176e97e2cf",
     "sourceIndex": 41158,
     "kind": "practice",
