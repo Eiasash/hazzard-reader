@@ -168,7 +168,7 @@ Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular
 | OMEMI (post-myocardial infarction [MI]) | 1.8 g/day EPA + DHA × 2 years | No reduction in clinical events |
 | VITAL (primary prevention) | 840 mg/day omega-3 × 5 years | No lower major cardiovascular events or cancer |
 | Depression | ≥ 60% EPA (> 1.5 g EPA + DHA) | Mixed in older adults; still debated |
-| Alzheimer dementia & macular degeneration | Various doses | No convincing evidence of benefit |
+| Mild to moderate Alzheimer dementia & age-related macular degeneration | Various doses | No convincing evidence of benefit |
 
 For depression, formulations with at least 60% EPA relative to DHA appear most effective. However, debate continues, and monotherapy trials remain inconclusive against antidepressants. In rheumatoid arthritis, fish oil eases tender joints and morning stiffness. It also reduces **nonsteroidal anti-inflammatory drug (NSAID)** use.
 
@@ -192,7 +192,7 @@ CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkin
 
 Dried *Ginkgo biloba* leaves contain flavonoids and terpene lactones that increase nitric oxide and activate central neurotransmitters. The best-studied preparation is **standardized extract EGb761** (24% flavonoid glycosides and 6% terpene lactones). The German Commission E approves it for cognitive impairment and intermittent claudication.
 
-In a 2018 dementia meta-analysis, EGb761 (240 mg/day for 22 to 24 weeks) improved behavioral and psychological symptoms. It also reduced caregiver distress. Another 2018 review noted possible relief of concomitant tinnitus and dizziness.
+In a 2018 dementia meta-analysis, EGb761 (240 mg daily for 22 to 24 weeks) may improve behavioral and psychological symptoms. It may also decrease caregiver distress. Another 2018 review noted possible relief of concomitant tinnitus and dizziness.
 
 Distinguish behavioral relief in established dementia from dementia prevention. **Overall cognitive evidence conflicts**, and ginkgo did not prevent dementia in a trial of over 3,000 people aged 75 or older. In a 2020 review, 240 mg/day for over 24 weeks may improve cognition in mild dementia or cognitive decline. Long-term data remain sparse, though ginkgo may be considered given scarce options.
 
@@ -218,7 +218,7 @@ Glucosamine and chondroitin are naturally occurring proteoglycan substrates with
 
 **S-adenosyl-L-methionine (SAM-e)** is an endogenous methyl donor. It supports cartilage proteoglycan synthesis, myelination, neurotrophic and antioxidant pathways, and DNA repair. Large RCTs are limited, yet clinical consensus holds it may be useful in treatment-resistant depression, especially as an adjunct. Data for OA, fibromyalgia, liver disease, and migraine remain sparse or preliminary.
 
-Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic. Because SAM-e may **precipitate mania** in some cases, often in unrecognized bipolar disorder, screen for bipolar disorder before recommending it for depression.
+Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic. Because SAM-e may **precipitate mania** in some cases (uncommon; some such patients may have unrecognized bipolar disorder), screen for bipolar disorder before recommending it for depression.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a>; DeKosky et al. 2008; hand-osteoarthritis reversal: ACR guideline update, 2026</p>
 
@@ -302,7 +302,7 @@ For chronic low back pain, a 2017 Cochrane review showed small-to-moderate funct
 
 ### Yoga safety and referral
 
-Safety requires individualized referral. In ~2,500 yoga attendees (mean age 58), 27% reported adverse events, mainly muscle/joint pain and dizziness. Adults older than 70 had fewer total events but more orthostasis. Spinal flexion or forward folding links to vertebral compression fractures, and **inversions should be avoided in hypertension or glaucoma**.
+Safety requires individualized referral. In ~2,500 yoga attendees (mean age 58), 27% reported adverse events, mainly muscle/joint pain and dizziness. Adults older than 70 had fewer total events but more orthostasis. Case reports describe vertebral compression fractures, particularly in postures with flexion or forward folding, and **inversions should be avoided in hypertension or glaucoma**.
 
 Slower styles such as Iyengar, chair, and restorative yoga fit older adults best. Medically complex patients benefit from one-on-one instruction with a medically trained yoga therapist rather than group classes.
 
