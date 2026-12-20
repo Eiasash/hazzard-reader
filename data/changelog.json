@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v904",
+      "date": "2026-12-20",
+      "changes": [
+        "68 new practice questions on heart disease, diabetes and heart failure, written from the pages past exam questions cite"
+      ]
+    },
+    {
       "version": "v902",
       "date": "2026-12-20",
       "changes": [
