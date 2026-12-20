@@ -203,7 +203,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-10"><summary>What share of daily energy expenditure is resting metabolic rate (RMR), and how does RMR change as frailty develops?</summary>
 
-<strong>60%–70% of daily expenditure; initially rises then falls</strong> as costly homeostatic compensation gives way to limiting energy production, predicting multimorbidity and mortality. (<a href="?chapter=42#p626">p. 626</a>)
+<strong>Resting metabolic rate accounts for 60%–70% of daily energy expenditure.</strong> It may rise early to support compensation, then falls as frailty limits energy production. (<a href="?chapter=42#p626">p. 626</a>)
 
 </details>
 
