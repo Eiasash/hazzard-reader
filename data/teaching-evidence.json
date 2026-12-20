@@ -200053,12 +200053,6 @@
       "firstSix": "The term prediabetes refers to those",
       "sha256": "082bde0e1a576216d8518ccbdf97376916139b715334479c06223f0286e4c5c3"
     },
-    "study/65s/row/e3efc4b3213d578de618@58a141890d80b58dfc7938ec03797e9f385708c8533861cf683d645db149c4e5": {
-      "firstSix": "Sertraline 25 200 GI distress sexual",
-      "locator": "p. 929",
-      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch73-study-recall-2@b73676c08282cc53291ad9cb35b42c8fa02f753d2be0f90ecac7e5dbe032ee58": {
       "firstSix": "Conduction system fibrosis and loss of",
       "locator": "p. 1116",
@@ -200070,12 +200064,6 @@
       "locator": "p. 705",
       "sha256": "4274a24fa9dbc9360123dbb636f5cb0c0339de07961b778824a98b6c0d62e146",
       "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@10884995ae8f544b9e106a9afef9f9ad1ccc7ac5763bb171793e5d8e86a7d9bc": {
-      "firstSix": "An acute course often consists of",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
     },
     "study/61s/sentence/091b330d56813ce19bce@091b330d56813ce19bce0446eb70af9ab0fa14d08041abafee69e6bc760493ae": {
       "firstSix": "If quetiapine or pimavanserin are ineffective",
@@ -200105,12 +200093,6 @@
       "firstSix": "Adjunctive treatment can begin with the",
       "locator": "p. 946",
       "sha256": "0c2d8ebee82a923723f90d8ef4e4731bd7bdc99fa6620e85dc60e1d0702a07f8",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@a9702d9669e677ea2eb0300e55cde38a4c8a4ee9179f321dcf65e850d2563fca": {
-      "firstSix": "It remains by far the most",
-      "locator": "p. 1014",
-      "sha256": "e19d298401797561d7a38ef59fae23e37ac719b3f416e315fbd08677257cc71d",
       "source": "Hazzard 8e"
     },
     "study/105s/sentence/95a03ee5fd9a6e375a5f@95a03ee5fd9a6e375a5f402ea2a87df7cfa3fa941b50348ab0803ac92d5262bd": {
@@ -200185,18 +200167,6 @@
       "sha256": "fdc37c3887d5669587b0528e1a07aae0511fcc2be92d44cede56ed6745b03561",
       "source": "Hazzard 8e"
     },
-    "study/65s/row/e3efc4b3213d578de618@042e678a87d866059471f5132fe78077686e71621c61c5dc83a01d6c4f498da2": {
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "locator": "p. 929",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@e01e3e9cff42464a149bf81ddd489532f3c7f3490e84e6c51ac561e5945d5d9f": {
-      "firstSix": "Escitalopram 5 10 GI distress sexual",
-      "locator": "p. 929",
-      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a",
-      "source": "Hazzard 8e"
-    },
     "study/99s/sentence/829fcdd8eb080fd8412b@829fcdd8eb080fd8412ba098dbcbf2862ce22b27b03b41f60033dacde3e03d85": {
       "firstSix": "If 2 doses of rapid-acting insulin",
       "locator": "p. 1586",
@@ -200227,22 +200197,10 @@
       "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218",
       "source": "Hazzard 8e"
     },
-    "study/65s/row/e3efc4b3213d578de618@f839256f556e134734cfd8aa8429c97f6c355e576bda950a0079fec115d88b67": {
-      "firstSix": "The average initial course involves three",
-      "locator": "p. 1014",
-      "sha256": "dde1f75afedfea0c6becc3fb84600b78ead50d2d1005375700436add53d1f41a",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch73-study-recall-2@5bcbf4e867625fe588c8c57ba73b7527c31204973e503537e3680fc0b73a21be": {
       "firstSix": "Conduction system fibrosis and loss of",
       "locator": "p. 1116",
       "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@983d513fe0dbe651ab1062bdc5a474d79d5cc7c1fafcb249581f5886e8e8ae9b": {
-      "firstSix": "Appreciating this point is especially important",
-      "locator": "p. 1014",
-      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3",
       "source": "Hazzard 8e"
     },
     "flashcard/ch42-study-recall-10@26ebb6f73deb6920ee3e58adc3fb38cb2aba426ddfc20dcb934f315ec7da0140": {
@@ -200280,18 +200238,6 @@
       "locator": "p. 946",
       "sha256": "3cc2b59b49efc7ba093c6f34f4ab76cf08e5c9629248965575b4c591704e27d8",
       "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@a70e844d5cd4bb7f411243b2c78bd4429bfbf25a5876a0958307c4cc514e3171": {
-      "firstSix": "Citalopram 5 10 20 GI distress",
-      "locator": "p. 929",
-      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/e3efc4b3213d578de618@4ceabe92a030ef92ef98d5ca493d67b1567d87893d8b985b38fb092e8e331e5b": {
-      "firstSix": "ECT is typically given two or",
-      "locator": "section: What are the Steps Involved When Getting ECT?",
-      "sha256": "61b0a13b2febc33efe2f615d112825efdf744ab9750e7a22a4ac1fbb50627bc6",
-      "source": "guidelines/APA-ECT-patients-families-current-page.html"
     },
     "study/47s/row/e50082a7bb2a91f15b7c@e50082a7bb2a91f15b7ca3ac637cd01325e4582192bba09cd95796b297e1e410": {
       "firstSix": "Leakage simultaneously with coughing documents stress",
@@ -250525,6 +250471,48 @@
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
     },
+    "study/65s/row/495ff2e8a2ff531ad211@042e678a87d866059471f5132fe78077686e71621c61c5dc83a01d6c4f498da2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@58a141890d80b58dfc7938ec03797e9f385708c8533861cf683d645db149c4e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "ad4ede983187d5c2db80dbb8db7c392bab01c2932b6cd94eeda4771061fe492e"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@983d513fe0dbe651ab1062bdc5a474d79d5cc7c1fafcb249581f5886e8e8ae9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@a70e844d5cd4bb7f411243b2c78bd4429bfbf25a5876a0958307c4cc514e3171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@a9702d9669e677ea2eb0300e55cde38a4c8a4ee9179f321dcf65e850d2563fca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "It remains by far the most",
+      "sha256": "e19d298401797561d7a38ef59fae23e37ac719b3f416e315fbd08677257cc71d"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@e01e3e9cff42464a149bf81ddd489532f3c7f3490e84e6c51ac561e5945d5d9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+    },
+    "study/65s/row/495ff2e8a2ff531ad211@f839256f556e134734cfd8aa8429c97f6c355e576bda950a0079fec115d88b67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "The average initial course involves three",
+      "sha256": "dde1f75afedfea0c6becc3fb84600b78ead50d2d1005375700436add53d1f41a"
+    },
     "flashcard/ch100-gca-1990-criteria@021d4020b91e92e87c27a038a37a4b03144ca3371c926ca24caf3332c2075fff": {
       "source": "Hazzard 8e",
       "locator": "p. 1605",
@@ -258232,8 +258220,8 @@
       "change": "f91d8c21d5e6b4c781749aa7cde26fcdbd0285e60e296242324c0b67feec0139"
     },
     "study/65s": {
-      "change": "0d16151df2b53d844d8489460cbbfef0589f777325d393869bf40bef8bb30265",
-      "issue": "audit-az-65s"
+      "issue": "hazzard-study#ch65",
+      "change": "93cce9282d2fd2676ae5a994357abac43f3be7ed9f306baa556a5e1adc6d0021"
     },
     "study/68s": {
       "change": "b09e6791fcee38176f1edd0c24eae7c1d56add66f63702415863f93484cbaeb0",
