@@ -650,7 +650,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-20"><summary>How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?</summary>
 
-<strong>Hazzard:</strong> lipid-rich attenuation &lt;10 HU excludes malignancy and pheochromocytoma [<a href="?chapter=97#p1532">p. 1532</a>]. Masses &gt;4 cm are more likely to be malignant [<a href="?chapter=97#p1532">p. 1532</a>]. <strong>ESE/ENSAT guideline:</strong> homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses &gt;4 cm that are inhomogeneous or &gt;20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol &gt;1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).
+<strong>Hazzard:</strong> lipid-rich attenuation &lt;10 HU excludes malignancy and pheochromocytoma [<a href="?chapter=97#p1532">p. 1532</a>]. Masses &gt;4 cm are more likely to be malignant [<a href="?chapter=97#p1532">p. 1532</a>]. <strong>ESE/ENSAT guideline:</strong> homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm that are inhomogeneous or &gt;20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol &gt;1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).
 
 </details>
 
