@@ -471,7 +471,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-3"><summary>Why is cellular senescence called "antagonistically pleiotropic," and what life-expectancy and time-to-benefit thresholds guide cancer screening?</summary>
 
-<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (<a href="?chapter=88#p1383">p. 1383</a>; <a href="?chapter=11#p161">Ch. 11 pp. 161–164</a>)
+<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close [<a href="?chapter=11#p160">p. 160</a>]. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (<a href="?chapter=88#p1383">p. 1383</a>; <a href="?chapter=11#p161">Ch. 11 pp. 161–164</a>)
 
 </details>
 
