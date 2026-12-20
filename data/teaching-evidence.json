@@ -205039,66 +205039,6 @@
       "firstSix": "Parkinsonism can be defined as a",
       "sha256": "a05a5ad311f68c38c42decdbcbd43eb8df80d57fc0d3ed43cf03f3d4e56dcd26"
     },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/opening@4268ca3ae56ba1905165a472886d77e8942046d74f7144f998910428356e2825": {
-      "source": "Hazzard 8e",
-      "locator": "p. 940",
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/0@d40bf62cefe3da8e8336c4b24f66fa8e2fcf07627b709b008f766e714c57ce8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "More recent revisions of this model",
-      "sha256": "afdb730b16573a78f6954333052e56fb572c1618ab4cdd7ddaeff54db906c487"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/0@fc07afaf286d6dbea68ba5c25c4d93231ff3707ba40a581c54910870362a9b81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 940",
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/1@0dce10748831f3b2fd0510db19c76b306c7598aeb7306d0ae2c3e08086d3fb0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 940",
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/1@cbd040496381134f80a1c3bf639759b444154268bd7faed6c2d70d4497c46c13": {
-      "source": "Hazzard 8e",
-      "locator": "p. 940",
-      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
-      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/2@1618d9beb7f8418e2f97a2ebff6f3093bb683ea12db1aac8788b358e4faaa3b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "Although different in the temporal profile",
-      "sha256": "b131a78679c7f664789a46997f32b527f130f6e6c27a520ead77ee2462b114e7"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/2@64ff3caab3072d98b78dabc9b4cf5b36e14c34dca72e973c8d3d5155d5c4fcb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "PDD is clinically defined by the",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/3@9990f7724a010fec58b430e756f68b7c97a3b7a6ee0cd6ee5a8411675b544f2e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "PDD is clinically defined by the",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/option/3@edfbb0c63e6ead2b374e9bc99a329bc2a386a3eb70d768906f2e36526bc555dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "Although different in the temporal profile",
-      "sha256": "b131a78679c7f664789a46997f32b527f130f6e6c27a520ead77ee2462b114e7"
-    },
-    "question/mcq-ae3d4cb02d3b5dec054953a8/trap@1afc723e2d7282830f2955e145befb517885dfeca524ddcc19724a8dfa9d543a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "Although different in the temporal profile",
-      "sha256": "b131a78679c7f664789a46997f32b527f130f6e6c27a520ead77ee2462b114e7"
-    },
     "question/mcq-afe2625d3a06431d774d5deb/opening@b06f58d97d0c84ea1096b190048b185e13c9abb1759cef9e4479f21019485033": {
       "source": "Harrison 22e",
       "locator": "p. 3493",
@@ -205920,42 +205860,6 @@
       "locator": "p. 3480",
       "firstSix": "Antiamyloid antibody therapy is currently restricted",
       "sha256": "a4a54572a89b8d30bacadb56ae5cd8ed9f36346e8ae1489126d80e9e7787872a"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/opening@7ecfa1379825167caa2cd907d8dbd985564689da9472fd20cd8141a69b4e20c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/option/0@b1ed9d91d3c6780654a9d832fc86ee6b315e2b74cb46c36ebb76330f1c2ada60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/option/1@d3b849114364953298aafb7376a2fe52f52973e533bb5fe278c2312a7e5542fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Memory problems in particular anterograde amnesia",
-      "sha256": "09a4f136ca931e1ca367b42cf362f11bca750bfa72f6cd5670bf8ed9e7ccca98"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/option/2@8ceaba40a74c059b8d9bf88f2fc21964f88f1080e342e99eef06f8f9c2a0bc9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Wernicke Korsakoff syndrome The most severe",
-      "sha256": "d7c506a97e2ff1c3ff138509a10b8aa9a68a632303c66e34aec0652c6ee7a079"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/option/3@4af8f72f23e808ea195aad6f1d1ddb9fd8cb301923d3e0c1c059830871c8225c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
-    },
-    "question/mcq-a92e6a3bbf9a1aaea8b40126/trap@6f303b10eb8b1744a2c93754776a1d0e4908ea7fe382fccad27a3f8b4f77ec37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 875",
-      "firstSix": "Unlike persistent alcohol dementia Korsakoff patients",
-      "sha256": "49975b4349352f946d7719fc8430cbad7ca6490d90a1fb709e296af30369824b"
     },
     "question/mcq-b67df6d14dc5ffb693bfe29c/opening@2fc06f864f3a1f13afcfccebeaa4ee3b5dabe6b1f8759b883901acb5d4f51538": {
       "source": "Harrison 22e",
