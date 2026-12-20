@@ -201296,12 +201296,6 @@
       "sha256": "fc7a323e46a831647ddf98dfc727b1d83b73facfb6d699b1229b21cb965604e8",
       "source": "Harrison 22e"
     },
-    "study/87s/sentence/bdd5c99a0c63431f94b7@bdd5c99a0c63431f94b75cab77130e8162c07dcc7e67086ee30a86188432ed87": {
-      "firstSix": "1 INDICATIONS AND USAGE Alvimopan capsules",
-      "locator": "section: indications_and_usage",
-      "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3",
-      "source": "guidelines/FDA-label-alvimopan-openFDA.json"
-    },
     "study/87s/sentence/c14af16fb333a845d7fa@c14af16fb333a845d7faf02a0fdda850164fb4d3f95e03407075fa9b4bbc22b4": {
       "firstSix": "Avoid Moderate Strong Mineral oil given",
       "locator": "section: TABLE 2",
