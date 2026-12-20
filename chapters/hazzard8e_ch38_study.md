@@ -263,7 +263,7 @@ Men over 80 experience more early (30%–40%) and late (13%–22%) complications
 
 Transurethral needle ablation gave less durable relief than TURP, while microwave thermotherapy and urethral stents lack efficacy. Reserve stents only for high-risk men with recurrent AUR unfit for surgery or chronic catheterization. Stents carry high risks of migration, infection, stricture, and encrustation.
 
-Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, clinical trials have not proved prevention.
+Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, no intervention trials support prevention.
 
 > Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. The AUA BPH guideline removed statements on transurethral needle ablation and microwave thermotherapy — AUA BPH guideline amendment.
 

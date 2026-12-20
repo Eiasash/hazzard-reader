@@ -81,9 +81,9 @@ Reassess model fit as health, function, and caregiver support evolve across the 
 
 ## Who receives home- and community-based care
 
-Target populations span the frailty spectrum across community settings. Preventive home visits and geriatric assessments target robust, functionally independent older adults. Continuing care retirement communities (CCRCs) support robust residents through progressive decline. In contrast, home-based primary care (HBPC) serves frailer, impaired patients.
+Target populations span the frailty spectrum across community settings. Preventive home visits and geriatric assessments tend to target relatively robust, functionally independent older adults. Continuing care retirement communities (CCRCs) support robust residents through progressive decline. In contrast, home-based primary care (HBPC) serves frailer, impaired patients.
 
-Post-acute home health, rehabilitation at home, and Hospital at Home (HaH) serve both robust and frail adults. Most **long-term services and support (LTSS)** and home-based medical care (HBMC) serve adults with chronic illness and disability.
+Post-acute home health, rehabilitation at home, and Hospital at Home (HaH) may be used by both robust and frail adults in specific circumstances. Most **long-term services and support (LTSS)** and home-based medical care (HBMC) serve adults with chronic illness and disability.
 
 Formal care becomes more likely as dependence in activities of daily living (ADLs) increases. Greater dependence in instrumental activities of daily living (IADLs) has the same effect. Among people with dementia, unmarried people are more likely to receive paid care. Paid care is also more common in advanced dementia than in dementia overall.
 

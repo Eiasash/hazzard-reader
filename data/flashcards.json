@@ -7279,7 +7279,7 @@
     "id": "ch15-quiet-delirium",
     "chapter": "15",
     "front": "A quiet, drowsy older ED patient abruptly loses track of questions. Which delirium subtype is more common yet easier to miss, what is the ED prevalence range, and what outcomes follow?",
-    "back": "Hypoactive delirium predominates, often missed (6%–38% ED prevalence, >65). It predicts longer stays, cognitive and functional decline, and post-hospital depression.",
+    "back": "Hypoactive delirium predominates and is often missed (6%–38% prevalent or incident ED delirium in adults >65). It is associated with longer stays, cognitive and functional decline, and post-hospital depression.",
     "page": 209,
     "anchor": "exam-p209-mcq-c040b7a76725684cad927088",
     "questionIds": [
@@ -9896,7 +9896,7 @@
     "id": "ch73-study-recall-14",
     "chapter": "73",
     "front": "Can a restrictive/pseudonormal filling pattern or a regional wall-motion abnormality be dismissed as normal aging?",
-    "back": "No; pseudonormal/restrictive filling means HF and wall-motion abnormalities (0.4% F, 0.5% M) are abnormal. Delayed relaxation (S4 >75 y) is expected; e' is load-independent.",
+    "back": "No; pseudonormal/restrictive filling is more specific for disease (pseudonormalization marks the tip into HF) and wall-motion abnormalities (0.4% F, 0.5% M) are abnormal. Delayed relaxation (S4 >75 y) is expected; e' is load-independent.",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-14"
@@ -9930,7 +9930,7 @@
     "id": "ch73-valves-sclerosis-regurg-septum",
     "chapter": "73",
     "front": "What separates normal aging from disease in valvular regurgitation, aortic sclerosis, and the atrial septum?",
-    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. Disease: aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a hypermobile septum is linked to PFO or ASD.",
+    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. May simulate disease (questioned as normal): aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Likely disease: gross mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a thin, hypermobile atrial septum is linked to atrial septal aneurysm, PFO, or ASD.",
     "questionIds": [
       "mcq-e5cc2cb095584f3c6b127a3d",
       "mcq-383b8e2c7d2822050725e688",
@@ -15449,7 +15449,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
-    "back": "It predicted disease outcome (7-day mortality); postacute and long-term care had >25% of deaths despite only 2% of confirmed cases. (p. 1739)",
+    "back": "It predicted disease outcome (7-day mortality in hospitalized adults). Postacute and long-term care had over a quarter of deaths despite only 2% of confirmed cases as of November 2020. (p. 1739)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
@@ -16463,7 +16463,7 @@
     "id": "ch88-study-recall-3",
     "chapter": "88",
     "front": "Why is cellular senescence called \"antagonistically pleiotropic,\" and what life-expectancy and time-to-benefit thresholds guide cancer screening?",
-    "back": "Senescence halts early tumors yet SASP fuels late cancer; screen only if life expectancy exceeds time to benefit (~10 yr mammography/colorectal, >10 yr PSA). (p. 1383; Ch. 11 pp. 161–164)",
+    "back": "Senescence halts early tumors yet SASP fuels late cancer; encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (p. 1383; Ch. 11 pp. 161–164)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-3"
@@ -17456,7 +17456,7 @@
     "id": "ch73-study-recall-8",
     "chapter": "73",
     "front": "How do cardiomyocyte number, stem-cell repopulation, cell size, and lipofuscin change across the lifespan?",
-    "back": "Cardiomyocytes fall 50% as loss exceeds stem-cell repopulation; surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of cell volume. (p. 1116)",
+    "back": "Cardiomyocytes may fall 50% as loss exceeds stem-cell repopulation. Surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of myocyte volume in very old hearts. (p. 1116)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-8"
@@ -25560,7 +25560,7 @@
     "id": "ch7-study-3",
     "chapter": "7",
     "front": "Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?",
-    "back": "About 70% lack capacity, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
+    "back": "Up to 70% lose decision-making capacity before death, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
     "questionIds": [],
     "recallKeys": [
       "7s:3"
@@ -25586,7 +25586,7 @@
     "id": "ch7-study-5",
     "chapter": "7",
     "front": "An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?",
-    "back": "Ask if the patient would consider carotid endarterectomy; if not, or given advanced dementia or poor function, further imaging is unwarranted. (p. 112)",
+    "back": "Ask if the patient would consider carotid endarterectomy; if not, further imaging is unwarranted; advanced dementia and poor functional status also make the benefit of surgery questionable. (p. 112)",
     "questionIds": [],
     "recallKeys": [
       "7s:5"

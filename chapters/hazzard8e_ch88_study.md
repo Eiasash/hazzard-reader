@@ -50,7 +50,7 @@ Senescence is **antagonistically pleiotropic**. It suppresses cancer through rep
 
 Older adults experience both **underscreening** and overscreening. Mammography and Papanicolaou (Pap) tests are underused in certain minority groups. They are also underused among people in poverty or without high school completion. Conversely, routine screening often continues despite under 5-year life expectancy or severe nursing-home disability.
 
-Overscreening causes net harm from diagnostic cascades and overtreatment. Offer screening only when life expectancy exceeds the test's **time to benefit**. That threshold is about 10 years for mammography and colorectal screening, and over 10 years for prostate-specific antigen (PSA) screening. In Israel at age 65, women have 23.0 remaining years and men have 20.2 years (Central Bureau of Statistics [CBS] press release 344/2026, data 2025).
+Overscreening causes net harm from diagnostic cascades and overtreatment. Encourage screening when life expectancy exceeds the test's **time to benefit**, do not offer it when life expectancy is shorter, and let patient preferences decide when they are similar. That threshold is about 10 years for mammography and colorectal screening, and over 10 years for prostate-specific antigen (PSA) screening. In Israel at age 65, women have 23.0 remaining years and men have 20.2 years (Central Bureau of Statistics [CBS] press release 344/2026, data 2025).
 
 **Israeli Ministry of Health cancer screening guidelines**
 
@@ -238,7 +238,7 @@ Oral and pharyngeal RT causes taste loss, mucosal dryness, and salivary gland in
 | Early pancreatic cancer (inoperable) | SBRT when comorbidities preclude surgery |
 | Lymphoma | Positron emission tomography (PET)-guided involved-field radiotherapy (IFRT) |
 | Intermediate-risk prostate cancer | **4 to 6 months** of hormonal therapy plus external-beam radiotherapy (EBRT) |
-| Rectal cancer | Short-course EBRT, or endorectal RT in early disease |
+| Rectal cancer | Short-course EBRT (alternative to combined-modality therapy in older patients without significant comorbidities), or endorectal RT in early disease |
 | Primary brain tumors | Shorter postoperative RT after maximal debulking |
 | Limited brain metastases | Stereotactic RT instead of whole-brain RT |
 | Head and neck / esophageal cancer | Intensity-modulated radiotherapy (IMRT) to spare carotids or improve locoregional control |
@@ -471,7 +471,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-3"><summary>Why is cellular senescence called "antagonistically pleiotropic," and what life-expectancy and time-to-benefit thresholds guide cancer screening?</summary>
 
-<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> screen only if life expectancy exceeds time to benefit (~10 yr mammography/colorectal, >10 yr PSA). (<a href="?chapter=88#p1383">p. 1383</a>; <a href="?chapter=11#p161">Ch. 11 pp. 161–164</a>)
+<strong>Senescence halts early tumors yet SASP fuels late cancer;</strong> encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (<a href="?chapter=88#p1383">p. 1383</a>; <a href="?chapter=11#p161">Ch. 11 pp. 161–164</a>)
 
 </details>
 

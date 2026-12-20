@@ -167,7 +167,7 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 | Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
 | Diastolic transmitral pattern | Delayed relaxation, S4 past age 75 | Pseudonormalized or restrictive filling |
 | Right ventricle | Lower mass and TAPSE, preserved EF | — |
-| Ectopy on testing | Atrial premature beats in 88% on ambulatory monitoring. Isolated exercise-related ventricular beats in more than half of screened adults over age 80. | — |
+| Ectopy on testing | Atrial premature beats reach 88% on 24-hour ambulatory monitoring in highly screened older adults. Isolated exercise-related ventricular beats in more than half of screened adults over age 80. | — |
 
 **Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**
 
@@ -426,7 +426,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-8"><summary>How do cardiomyocyte number, stem-cell repopulation, cell size, and lipofuscin change across the lifespan?</summary>
 
-<strong>Cardiomyocytes fall 50% as loss exceeds stem-cell repopulation</strong>; surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of cell volume. (<a href="?chapter=73#p1116">p. 1116</a>)
+<strong>Cardiomyocytes may fall 50% as loss exceeds stem-cell repopulation</strong>. Surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of myocyte volume in very old hearts. (<a href="?chapter=73#p1116">p. 1116</a>)
 
 </details>
 

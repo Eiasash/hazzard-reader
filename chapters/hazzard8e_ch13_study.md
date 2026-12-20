@@ -12,7 +12,7 @@ Rising survival into very old age and falling birth rates drive global aging. Wo
 
 In industrialized countries, life-expectancy gains outpaced forecasts from bodies like the United Nations (UN). This trend expanded the eighth and ninth decades of life. Global life expectancy rose from 58.8 years in 1970 to 73.5 years in 2019. In 2019, noncommunicable diseases caused 74% of deaths and 63% of disability-adjusted life years (DALYs).
 
-Older adults are the fastest-growing population group. Their numbers grow faster in developing nations than in developed nations. Less-developed countries face a **much shorter adaptation window** across larger populations. At the same time, they still manage infectious diseases and maternal-child health.
+Older adults are the fastest-growing population group. Their numbers grow faster in developing nations than in developed nations. Most less-developed countries face a **much shorter adaptation window** across larger populations. At the same time, they still manage infectious diseases and maternal-child health.
 
 <a href="?chapter=13#book-figure-13-1">Figure 13-1</a> displays absolute counts of adults aged 65 or older in millions. It does not show population percentages or specialist demand.
 
@@ -34,7 +34,7 @@ Falling fertility leaves fewer working-age adults for each older person. Demogra
 
 ### Why the acute disease model falls short for complex older adults
 
-Aging brings an exponential rise in chronic, degenerative diseases and their co-occurrence as **multimorbidity**. Traditional acute hospitals and organ-based specialists still assume a single-disease model: treat one pathology and function returns. Four common chronic conditions often overlap in older adults:
+Aging brings a progressive, exponential rise in most chronic, degenerative, and progressive diseases and their co-occurrence as **multimorbidity**. Traditional acute hospitals and organ-based specialists still assume a single-disease model: treat one pathology and function returns. Four common chronic conditions often overlap in older adults:
 
 - Cardiovascular disease
 - Cancer
@@ -86,7 +86,7 @@ Standardized assessments enable valid comparisons across services and countries.
 - Medication use
 - Care quality
 
-Large databases holding millions of assessments support benchmarking across programs. Analysts must adjust for baseline case mix during comparisons. Without adjustment, facilities serving sicker residents appear less effective.
+Large databases (in some cases millions of assessments) support benchmarking across programs. Analysts must adjust for baseline case mix during comparisons. Without adjustment, facilities serving sicker residents appear less effective.
 
 Adoption ranges from individual nursing homes to national programs. New Zealand adopted interRAI Home Care and Long-Term Care nationally. Belgium and Ontario, Canada implemented multiple compatible instruments.
 
@@ -248,7 +248,7 @@ No single policy template fits every nation. Countries deploy mandates, incentiv
 | United Kingdom | National Health Service (NHS) framework | Specialist geriatrician required for all hip fracture patients |
 | Germany | Clinical mandate | Geriatricians obligatory for hip fracture patients aged 70 or older |
 | Japan | Financial incentives | Hospital-admission comprehensive geriatric assessment and polypharmacy evaluation/deprescribing |
-| Israel | Eligibility assessment | Geriatricians assess people aged 90 or older for home services |
+| Israel | Eligibility assessment | Geriatricians assess people aged 90 or older with functional impairment for eligibility for home services |
 | Australia | Royal Commission | Expand geriatricians in long-term care, indigenous, and correctional care |
 | Norway & Malta | Hospital deployment | Norway: all large acute hospitals; Malta: post-acute/rehabilitation focus |
 | Turkey, France & North Macedonia | Workforce rules | Turkey: unmet-need service; France: trained general practitioners in nursing homes; North Macedonia: organizing specialty |

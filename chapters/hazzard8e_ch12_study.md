@@ -165,7 +165,7 @@ Dementia becomes more common with age but is not normal aging. **Person-centered
 
 ### Delirium recognition, sequelae, and family-involved prevention
 
-The American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) defines **delirium** as an acute disturbance in attention and awareness. It develops over hours to days from baseline, and severity fluctuates across the day. Direct physiological causes include medical illness (excluding dementia) or medication toxicity.
+The American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) defines **delirium** as an acute disturbance in attention and awareness. It usually develops over hours to a few days from baseline, and severity tends to fluctuate across the day. Direct physiological causes include medical illness (excluding dementia) or medication toxicity.
 
 Hospitalized patients with delirium face major postoperative complications and prolonged length of stay (LOS). They also experience functional loss, cognitive decline, higher mortality, and greater system burden. Because delirium changes from baseline, input from family and bedside caregivers is vital.
 
