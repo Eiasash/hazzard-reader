@@ -211495,66 +211495,6 @@
       "firstSix": "1590 CHAPTER 100 MYOPATHIES POLYMYALGIA RHEUMATICA",
       "sha256": "29b0688d9dd104a27f0203a1fff6f8a88b7de73005cd9ab0f790b6c49dff6484"
     },
-    "question/mcq-39c859b1db93447e8ed8b70a/opening@676f71ddced406b9d295ad0d4bf4b5b915c2a5292bb3159d0e9de437dd2ae010": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "In hyperosmolar coma the serum osmolarity",
-      "sha256": "131fd9bbb655b1930ecd0ca6ba2d996c05404cd9a0f270205af62ba8f14b25ae"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/0@b8c252953eadb934d54857421bd8a3437d33466094bd4bdac5aa0d656af60fa3": {
-      "source": "Harrison 22e",
-      "locator": "p. 187",
-      "firstSix": "There are typically accompanying signs that",
-      "sha256": "efa1c0b9466d0d102258ae77c4a92bf0470f7147d22323a5f335037423eecb5d"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/0@ce6f241b8ee8855d176dca6c71611539a3b93cbd207e3c4071ed12a7de22e783": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "Sodium levels 125 mmol/L especially if",
-      "sha256": "b374a8989b312bfc5eb781b794e1640b30e47218faf6a681d698631e58f1ad45"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/1@1b23bce981eb5a4373d0aa65feca8c57789ff2e39b9e8f32ce87001a06afde13": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "The mechanism of the encephalopathy of",
-      "sha256": "2988bff437718e25db432830f9a2b722efa7e01eb8393b77b0844a89720b8ce0"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/1@79f5d562700ccc7c4db891d8876ddf0d2683844e535a726b6553220cb5f1e152": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "The mechanism of the encephalopathy of",
-      "sha256": "2988bff437718e25db432830f9a2b722efa7e01eb8393b77b0844a89720b8ce0"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/2@949ac97232969c7c76bc95bf7b49ce5c9b7f0a67090e9f7a8776d63dfd883ba9": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "These changes in osmolarity arise from",
-      "sha256": "8063fa8643473225a53cc5c027001169f28774a0d97ef31340282ca669306b5f"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/2@b5a3a4da4a80d41a71d04dc27fa7dcf84a58273c3be93b1c7a83d83d59d56c38": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "In hyperosmolar coma the serum osmolarity",
-      "sha256": "131fd9bbb655b1930ecd0ca6ba2d996c05404cd9a0f270205af62ba8f14b25ae"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/3@03fad993546b0b091c5165baf9483c7b5428e94188fec065a12fb6d76a8654e3": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "In hyperosmolar coma the serum osmolarity",
-      "sha256": "131fd9bbb655b1930ecd0ca6ba2d996c05404cd9a0f270205af62ba8f14b25ae"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/option/3@0469bf75ee04b02ac5114b267149062650a0da6cf766f710ace38fdc34761c4b": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "In hyperosmolar coma the serum osmolarity",
-      "sha256": "131fd9bbb655b1930ecd0ca6ba2d996c05404cd9a0f270205af62ba8f14b25ae"
-    },
-    "question/mcq-39c859b1db93447e8ed8b70a/trap@21086784f7e6d801aaf1a424fbf3c66dee81a9c63827542ceee777e6a2169dc4": {
-      "source": "Harrison 22e",
-      "locator": "p. 188",
-      "firstSix": "In hyperosmolar coma the serum osmolarity",
-      "sha256": "131fd9bbb655b1930ecd0ca6ba2d996c05404cd9a0f270205af62ba8f14b25ae"
-    },
     "question/mcq-6b8fe8efbddf1a5eb79a49c3/opening@8990b3ed476487a554af2cd75f3120ed899b74770d3b4bb1574dbcae445a1629": {
       "source": "Hazzard 8e",
       "locator": "p. 861",
@@ -212035,66 +211975,6 @@
       "firstSix": "Using these methods one can calculate",
       "sha256": "d39831157404cba9a232b8329f08798b7fb9773e910ffbbc5c5cf335043017a4"
     },
-    "question/mcq-22855e762c62b5cc33914aaa/opening@78b0e52100712c7782dd2cf5ea1ad8700fb705582c09650d881e11c7ca3f56e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/0@8e9ae02da98538bcf9051c07bea3ed76ced7562fdf7c8f94e1ae866f865c2849": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/0@f5bffb08621624e1186c3739b08ba5ca8f70feca156c76f87d24cb5ee2fd65b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "In hip OA there may be",
-      "sha256": "bd6ceefb3e77a6ed34350e58624fdc35a13da18593a5b2484dffd2b72c6910ca"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/1@0b9e0594dff3fcd524db767c3b3d595b83fbafecdda70e247b7d21b63e8bc809": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/1@429b5b71801c623e037249b78884ac16f1ad5f6541b049cdaf0e5a9337cac30a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "At the very least OA should",
-      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/2@596e4f4e88f2989cd4285f756614a7a4836bfe05aa456c095dda9a96844c1b4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Rarely large osteophytes may compromise the",
-      "sha256": "851c4fcab37d1c3c12c4cd8e355af7aa165de489787f39e3245d584f48ac4c79"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/2@6d64d7a9ec76a412174ec85eb95cec4835de927d44dadbffc35c473a9432825e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/3@22b46e793c991d5340685f72aed838c748db951341a7ff4319b5d9aeafc696aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/option/3@c38f459bac33146453d00d1c2212b2c52aad3f038eac766365131df9c5fb8d5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
-    "question/mcq-22855e762c62b5cc33914aaa/trap@74365aaa9ce7d7cf07bfcbaebcb170873a8d891240c79c3f3b44f722d357f89e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 782",
-      "firstSix": "Lumbar facet joint osteophytes can lead",
-      "sha256": "5739cfb8f26ae03d5b6cfacbbe4ae86e6a029918699bfbaa516d282ed0210da2"
-    },
     "question/mcq-428fd709c8a5b99849616566/opening@4ebb6b64f4c3db4d7f0cb6d164088fcda904fab925d1aaf3589f7a7699cd95fc": {
       "source": "Hazzard 8e",
       "locator": "p. 785",
@@ -212466,60 +212346,6 @@
       "locator": "p. 682",
       "firstSix": "Urinary incontinence leads to moisture-associated skin",
       "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/opening@01538b7f2f3ad078686fd44e5141d83e7d30c3df46a207d9b809d0efcb8ba756": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "In contrast joint stiffness lasting more",
-      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/0@f02081cc74bf41c296b67b835ddd334d765799b83b7ff3314d8c76ed16fb0d80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "In contrast joint stiffness lasting more",
-      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/1@31fb390f9947d38f9b4e4e0ca70120ef85566dbb711cc7d70eaa955d0ffa9218": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "Patients may also complain of morning",
-      "sha256": "a0583a3a299de25b9ffd8677795ce29855d366d898cdd8fdaa4964f5eb13c8a8"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/1@56e93f3a6373077f01b0046bde8a1ebe8618c8e00ee97057259467b86fed83e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 780",
-      "firstSix": "Erosive OA is a variant that",
-      "sha256": "5dcdf57c726d1f7dbf9b753157f6f814edebb238c7bf39a63b548f696d752bb3"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/2@41ea91974c176631e3759e1b5005b695424f32a930fa3b495a691a5db3ce2025": {
-      "source": "Hazzard 8e",
-      "locator": "p. 780",
-      "firstSix": "Nodal generalized OA is characterized by",
-      "sha256": "c35ff3fb90592e38f78e5df1cd8c7f520800394f49b3e35f8d2f6c44151605e6"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/2@f65a128137475a91aa8c7743ab978b41b9e04f8b17c97b2d990a891b70bb83b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "Pain tends to worsen with increased",
-      "sha256": "f23cdb41025d9eedb0671fb98fd704300ac79a41ae037e5b0fbedcbc2306674c"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/3@3d1fbb94f0c1d225b36197b2e55d5febf41be7355d708da000b11d59dcf6d9f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 780",
-      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
-      "sha256": "b2b337172b0a691fb1c239760f770b8e24c4265b65f8caf5829d52ff20e0900f"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/option/3@5241c18fc6d3eb4857a3479e5569c7b6071116b8e5a470bc5294918e06d00382": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "In contrast joint stiffness lasting more",
-      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
-    },
-    "question/mcq-d0074d3f9981f455ced1dcce/trap@e2f98602aaa12f502a0daa7030ea6cd657220ac33fd96b4ebfc0450f19ddba26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 781",
-      "firstSix": "In contrast joint stiffness lasting more",
-      "sha256": "c3b89d0d425da2f8d806bef662481f5344e4be5e5290400735ca5e0b7c46573f"
     },
     "question/mcq-dd5f3e1bbbe6c1c6197785b2/opening@a12ecc667f20c2b37a2286a8449fe534b34c4258c6e4cc3d04a26a5c86708033": {
       "source": "Hazzard 8e",
