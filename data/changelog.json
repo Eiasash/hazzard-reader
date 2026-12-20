@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v946",
+      "date": "2026-12-21",
+      "changes": [
+        "Better answer choices and corrected explanations in nine practice questions"
+      ]
+    },
+    {
       "version": "v945",
       "date": "2026-12-20",
       "changes": [
