@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v900",
+      "date": "2026-12-20",
+      "changes": [
+        "The installed reader can recover answers lost during a sudden shutdown. Law and article screens start loading their sources sooner.",
+        "Clarified study guidance, including end-of-life diabetes care, Parkinson medicines and cough testing. Two duplicate flashcard prompts now test distinct decisions."
+      ]
+    },
+    {
       "version": "v897",
       "date": "2026-12-20",
       "changes": [

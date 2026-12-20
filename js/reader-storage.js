@@ -514,6 +514,51 @@ window.HazzardStorage = (() => {
       if(launchValue===value)store.put({id:screenId,value});
     }).catch(()=>{if(launchValue===value)launchValue=null;});
   }
+  // Chrome can lose an entire grade turn on process death while retaining
+  // three well-formed older stores. Only a published grade may authorize
+  // recovery. Keep hashes of the exact pre-grade bytes, never a second log.
+  const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
+  const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
+  const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
+  let beforeGrade=null,graded=null,gradeBases=[];
+  function rememberGradeBase(){
+    if(beforeGrade)return;
+    beforeGrade=gradeBytes();
+    queueMicrotask(()=>{beforeGrade=null;});
+  }
+  if(installed)addEventListener('hazzard-answers-saved',()=>{
+    if(!beforeGrade||!beforeGrade.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    const after=gradeBytes();
+    if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
+    const prior=matchesGrades(graded,beforeGrade)?gradeBases:[];
+    gradeBases=[...prior,hash(beforeGrade).catch(()=>null)].slice(-KEEP);
+    graded=after;
+  });
+  async function recoverInterruptedGrades(row){
+    if(!installed||!Array.isArray(row?.gradeBases)||!row.gradeBases.length)return;
+    const after=gradeKeys.map(key=>row.storage[key]),local=gradeBytes();
+    if(matchesGrades(after,local)||!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
+    // A clear, restore or newer grade must win. Recheck after the async hash
+    // so a concurrent tab cannot be overwritten during startup.
+    if(!Object.keys(JSON.parse(local[0]).answers).length||!row.gradeBases.includes(await hash(local))||
+       !matchesGrades(local,gradeBytes()))return;
+    const written=[];
+    try{
+      for(const [i,key] of gradeKeys.entries()){
+        if(after[i]===local[i])continue;
+        localStorage.setItem(key,after[i]);written.push(i);
+      }
+    }catch(error){
+      for(const i of written.reverse())localStorage.setItem(gradeKeys[i],local[i]);
+      throw error;
+    }
+    // A second kill can precede Chrome's flush of this recovery itself.
+    // Carry the verified chain until the browser starts with the same bytes.
+    graded=after;
+    gradeBases=row.gradeBases.slice(-KEEP);
+    invalidateStudyValues();
+    status.restored+=written.length;
+  }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
   // and the latest verified snapshot. Never replace a cleared notebook.
@@ -626,19 +671,20 @@ window.HazzardStorage = (() => {
     // The database retains the newest KEEP copies. Bound the unwritten backlog the
     // same way. Existing promises consume the newer rows in order, so a caller
     // awaiting a superseded capture still waits for its replacement to commit.
-    pendingSnapshots.push({storage,at});
+    const bases=installed&&matchesGrades(graded,gradeKeys.map(key=>storage[key]))?gradeBases:[];
+    pendingSnapshots.push({storage,at,bases});
     if(pendingSnapshots.length>KEEP){pendingSnapshots.shift();return tail;}
     return scheduleSnapshot(pendingSnapshots);
   }
   function scheduleSnapshot(batch){
     return tail=tail.then(()=>commitSnapshot(batch.shift()));
   }
-  async function commitSnapshot({storage,at}){
+  async function commitSnapshot({storage,at,bases=[]}){
     const writeRow=async()=>{
       if(!snapshotsAvailable)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
-      const digest=await hash(storage);
+      const digest=await hash(storage),gradeBases=(await Promise.all(bases)).filter(Boolean);
       await transaction('readwrite',store=>{
-        store.add({version:1,at,storage,hash:digest});
+        store.add({version:1,at,storage,hash:digest,...(gradeBases.length?{gradeBases}:{})});
         const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(snapshotRow).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
       });
       await indexSnapshots();
@@ -671,6 +717,7 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
+      await recoverInterruptedGrades(latest);
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
@@ -703,6 +750,7 @@ window.HazzardStorage = (() => {
     if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
     const study=studyValues.get(key);
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
+    if(installed&&key===HazzardMCQ.KEY)rememberGradeBase();
     let change=null;
     if(opts?.relocationRemovals){
       const {chapterId,keys:rKeys,at:rAt}=opts.relocationRemovals;
