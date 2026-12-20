@@ -2,6 +2,98 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v912",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 22 rehabilitation, pressure injury, and geriatric neurology practice questions with verified evidence."
+      ]
+    },
+    {
+      "version": "v911",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 21 dementia and movement disorder practice questions with verified evidence."
+      ]
+    },
+    {
+      "version": "v910",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 19 dementia and cognitive impairment practice questions with verified evidence."
+      ]
+    },
+    {
+      "version": "v909",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 22 reviewed practice questions across chronic kidney disease, prevention, ethics, neurology, renal aging, and interstitial lung disease"
+      ]
+    },
+    {
+      "version": "v908",
+      "date": "2026-12-20",
+      "changes": [
+        "4 new practice questions on shoulder, drug-induced joint pain, knee osteoarthritis exercise and a first seizure"
+      ]
+    },
+    {
+      "version": "v907",
+      "date": "2026-12-20",
+      "changes": [
+        "5 new practice questions on ventilator weaning, antiphospholipid testing, aging biology and kidney disease"
+      ]
+    },
+    {
+      "version": "v906",
+      "date": "2026-12-20",
+      "changes": [
+        "The installed reader can recover answers lost during a sudden shutdown. Law and article screens start loading their sources sooner.",
+        "Clarified study guidance, including end-of-life diabetes care, Parkinson medicines and cough testing. Two duplicate flashcard prompts now test distinct decisions."
+      ]
+    },
+    {
+      "version": "v904",
+      "date": "2026-12-20",
+      "changes": [
+        "68 new practice questions on heart disease, diabetes and heart failure, written from the pages past exam questions cite"
+      ]
+    },
+    {
+      "version": "v902",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 33 reviewed practice questions across frailty, advance directives, perioperative care, falls, constipation, palliative care, and pain"
+      ]
+    },
+    {
+      "version": "v901",
+      "date": "2026-12-20",
+      "changes": [
+        "32 new practice questions, mostly Israeli demography and services for older adults, plus aging biology, joints, critical care and seizures"
+      ]
+    },
+    {
+      "version": "v900",
+      "date": "2026-12-20",
+      "changes": [
+        "gapsB batch 13: 29 new infection, cancer, autoimmune, electrolyte, kidney and gastrointestinal practice questions"
+      ]
+    },
+    {
+      "version": "v897",
+      "date": "2026-12-20",
+      "changes": [
+        "Added 45 new geriatric practice questions on delirium, polypharmacy, and urinary incontinence."
+      ]
+    },
+    {
+      "version": "v896",
+      "date": "2026-12-20",
+      "changes": [
+        "gapsB batch 12: 27 new kidney injury, infection, electrolyte and cancer practice questions"
+      ]
+    },
+    {
       "version": "v894",
       "date": "2026-12-20",
       "changes": [

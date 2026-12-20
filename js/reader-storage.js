@@ -500,12 +500,12 @@ window.HazzardStorage = (() => {
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
   const archivedValues=()=>({...archived});
-  const archiveId='retired-notebook-values',screenId='installed-launch';
+  const archiveId='retired-notebook-values',screenId='installed-launch',gradeId='installed-grade';
   // Android can discard a recent localStorage write on a process kill. Keep a
   // separate device-only launch record using the existing durable transaction.
   // It never occupies one of the five snapshots or enters a notebook export.
   const installed=window.matchMedia?.('(display-mode: standalone)').matches;
-  const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId;
+  const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId&&row.id!==gradeId;
   let launchValue=null;
   function saveLaunch(value){
     if(!installed||!snapshotsAvailable||value===launchValue)return;
@@ -513,6 +513,69 @@ window.HazzardStorage = (() => {
     transaction('readwrite',store=>{
       if(launchValue===value)store.put({id:screenId,value});
     }).catch(()=>{if(launchValue===value)launchValue=null;});
+  }
+  // Chrome can lose an entire grade turn on process death while retaining
+  // three well-formed older stores. Only a published grade may authorize
+  // recovery. Checkpoint the three stores together without waiting behind
+  // a whole-notebook snapshot. Only the latest checkpoint is retained.
+  const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
+  const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
+  const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
+  // Opening Today materializes a dated batch before the first grade. A
+  // rollback may retain yesterday's batch or regenerate today's with a
+  // different timestamp. Match the actual schedule, not that derived view.
+  function gradeBase([answers,log,review]){
+    const {batch,batchAt,...schedule}=JSON.parse(review);
+    return hash([answers,log,schedule]);
+  }
+  let beforeGrade=null,graded=null,gradeBases=[];
+  function rememberGradeBase(){
+    if(beforeGrade)return;
+    beforeGrade=gradeBytes();
+    queueMicrotask(()=>{beforeGrade=null;});
+  }
+  if(installed)addEventListener('hazzard-answers-saved',()=>{
+    if(!beforeGrade||!beforeGrade.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    const after=gradeBytes();
+    if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
+    const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
+    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-KEEP);
+    graded=after;
+    checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
+  });
+  async function checkpointGrade(after,bases){
+    const previous=(await Promise.all(bases)).filter(Boolean);
+    const digest=await hash([after,previous]);
+    if(graded!==after||after[0]!==localStorage.getItem(gradeKeys[0])||after[1]!==localStorage.getItem(gradeKeys[1]))return;
+    await transaction('readwrite',store=>store.put({id:gradeId,after,previous,digest}));
+  }
+  async function recoverInterruptedGrades(){
+    if(!installed)return;
+    const row=await transaction('readonly',store=>store.get(gradeId));
+    if(!row||!Array.isArray(row.previous)||!Array.isArray(row.after)||row.after.length!==gradeKeys.length)return;
+    const {after,previous}=row,local=gradeBytes();
+    if(matchesGrades(after,local)||!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
+    // A clear, restore or newer grade must win. Recheck after the async hash
+    // so a concurrent tab cannot be overwritten during startup.
+    if(local[1]===after[1]||JSON.parse(local[2]).batchAt>JSON.parse(after[2]).batchAt||
+       !Object.keys(JSON.parse(local[0]).answers).length||!previous.includes(await gradeBase(local))||
+       row.digest!==await hash([after,previous])||!matchesGrades(local,gradeBytes()))return;
+    const written=[];
+    try{
+      for(const [i,key] of gradeKeys.entries()){
+        if(after[i]===local[i])continue;
+        localStorage.setItem(key,after[i]);written.push(i);
+      }
+    }catch(error){
+      for(const i of written.reverse())localStorage.setItem(gradeKeys[i],local[i]);
+      throw error;
+    }
+    // A second kill can precede Chrome's flush of this recovery itself.
+    // Carry the verified chain until the browser starts with the same bytes.
+    graded=after;
+    gradeBases=previous.slice(-KEEP);
+    invalidateStudyValues();
+    status.restored+=written.length;
   }
   // Android may roll back a valid localStorage write on force-stop. Only
   // recover a later reading save confirmed by BOTH the durable launch row
@@ -671,6 +734,7 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
+      await recoverInterruptedGrades();
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
@@ -703,6 +767,7 @@ window.HazzardStorage = (() => {
     if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
     const study=studyValues.get(key);
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
+    if(installed&&key===HazzardMCQ.KEY)rememberGradeBase();
     let change=null;
     if(opts?.relocationRemovals){
       const {chapterId,keys:rKeys,at:rAt}=opts.relocationRemovals;

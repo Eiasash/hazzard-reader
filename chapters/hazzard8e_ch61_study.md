@@ -124,7 +124,7 @@ Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental
 
 Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, orthostatic hypotension, sialorrhea, urinary urgency, and dementia — often precede motor onset and are often the strongest drivers of quality of life.
 
-- **Psychosis (visual hallucinations, delusions):** (1) **Rule out delirium/infection/metabolic triggers** first; (2) **simplify and lower dopaminergic load** in order (stop anticholinergics → amantadine → MAO-B/COMT → dopamine agonists → cautiously lower levodopa; **never stop abruptly** — taper stepwise over **3 days** to avoid neuroleptic-malignant-like parkinsonism-hyperpyrexia syndrome); (3) if distressing psychosis persists, start **bedtime quetiapine (25 mg)**, **pimavanserin (34 mg/d)**, or **clozapine** (~1%–2% agranulocytosis; mandatory weekly blood counts). Avoid all typical antipsychotics, risperidone, and olanzapine.
+- **Psychosis (visual hallucinations, delusions):** After checking for delirium, infection, metabolic triggers and drugs that worsen confusion, **reduce dopaminergic therapy as tolerated** — the **3-day taper** applies to temporary drug withdrawal for severe psychosis to avoid a neuroleptic malignant-like syndrome from abruptly stopping levodopa. For persistent distress, consider quetiapine or pimavanserin (clozapine if these fail or hallucinations frighten) and avoid typical antipsychotics, risperidone, and olanzapine.
 - **Depression & anxiety:** common intrinsic PD features (NOT a dopaminergic side effect — **lowering dopamine does NOT treat PD depression**); treat with selective serotonin reuptake inhibitors (SSRIs, e.g., sertraline, citalopram/escitalopram), serotonin-norepinephrine reuptake inhibitors (SNRIs), bupropion, nortriptyline, or cognitive behavioral therapy.
 - **RBD (dream enactment):** secure bedroom safety first, remove exacerbating antidepressants if feasible, and treat severe episodes with **melatonin** (less effective, may be tried first) or **clonazepam 0.5–2 mg at bedtime** (the mainstay; caution falls and cognition).
 - **Cognition & autonomic care:** **rivastigmine** (or donepezil) for PDD/DLB; fluids/salt, compression stockings, head-up tilt, **midodrine**, **fludrocortisone**, or droxidopa for orthostatic hypotension; polyethylene glycol (macrogol) for constipation; sublingual atropine drops or botulinum toxin for sialorrhea.
@@ -215,7 +215,7 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 |---|---|---|
 | Initial levodopa & antimuscarinics | Prefer levodopa and avoid antimuscarinics (trihexyphenidyl/benztropine) at >70 yr | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) · 2024 |
 | Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
-| Antiparkinsonian taper | Stepwise 3-day taper (avoids neuroleptic-malignant-like syndrome) | [p. 946](?chapter=61#p946) · 2026 |
+| Antiparkinsonian drugs in severe psychosis | If temporary withdrawal is needed, taper over 3 days to avoid a neuroleptic malignant-like syndrome | [<a href="?chapter=61#p946">p. 946</a>] · <span class="exam-chip">2026</span> |
 | Lewy dementias (1-year rule) | Dementia before or ≤1 yr of motor onset = dementia with Lewy bodies (DLB); >1 yr after = Parkinson disease dementia (PDD; ~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
 | Early falls / atypical parkinsonism | Freezing of gait within 3 years of motor onset argues against Parkinson disease (PD). Tendency to fall in the first year of motor symptoms favors progressive supranuclear palsy (PSP). Recurrent balance falls within 3 years of onset are a red flag <span class="study-source-link">(MDS, 2015)</span>. PSP, multiple system atrophy, and corticobasal syndrome together have ~5%–10% of PD prevalence. | [<a href="?chapter=61#p938">pp. 938, 941</a>] · 2026. 2024 |
 | MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
@@ -315,7 +315,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-13"><summary>What is the stepwise management of Parkinson disease psychosis, including the safe drug-withdrawal rule and antipsychotic selection?</summary>
 
-<strong>Reduce dopaminergic/encephalopathic drugs, tapering over 3 days</strong> to prevent neuroleptic-malignant-like syndrome; use quetiapine 25 mg, pimavanserin, or clozapine (1%–2% agranulocytosis; weekly CBC). (<a href="?chapter=61#p946">p. 946</a>)
+Reduce dopaminergic therapy as tolerated. <strong>If severe psychosis requires temporary withdrawal, taper over 3 days</strong> to avoid a neuroleptic malignant-like syndrome. Consider quetiapine 25 mg at bedtime or pimavanserin. Consider clozapine if these fail or hallucinations are frightening. Clozapine carries a 1%–2% risk of agranulocytosis. Monitor blood counts weekly. (<a href="?chapter=61#p946">p. 946</a>)
 
 </details>
 
