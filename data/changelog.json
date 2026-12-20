@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v922",
+      "date": "2026-12-20",
+      "changes": [
+        "33 older practice questions rewritten so one finding in the case decides the answer, and 21 weak ones taken off."
+      ]
+    },
+    {
       "version": "v921",
       "date": "2026-12-20",
       "changes": [
