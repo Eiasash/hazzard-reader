@@ -18319,9 +18319,7 @@
         "text": "\nTrap: Mild disease seems plausible if the full recording is used, but the denominator is the 6 hours asleep.\n\nReference · Hazzard 8e, Ch. 44, pp. 645–646, 648. Chinese Guidelines for the Diagnosis and Surgical Treatment of Adult Obstructive Sleep Apnea, 2024, section 2.11."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Taken off 20.12.2026: arithmetic on a laboratory or sleep report with no clinical decision."
+    "content_changed": true
   },
   {
     "id": "mcq-a132dcb6466e825db60524c4",
@@ -149421,9 +149419,7 @@
         "text": "\nTrap: Below 100 mg/dL is tempting for primary prevention. Her 12% risk already exceeds the moderate category.\n\nReference · Hazzard 8e, Ch. 74, p. 1141. European Society of Cardiology and European Atherosclerosis Society dyslipidaemia guideline 2019, treatment goals, PDF p. 18 and 2025 focused update, Table 3 and Figure 1, PDF pp. 6–9."
       }
     ],
-    "content_changed": true,
-    "retired": true,
-    "retiredReason": "Taken off 20.12.2026: a cholesterol target to recall that differs between current guidelines."
+    "content_changed": true
   },
   {
     "id": "mcq-241cac70dee6479d4651d0ce",
