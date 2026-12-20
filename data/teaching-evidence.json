@@ -247080,6 +247080,12 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/2s/sentence/253a3e6e84601a226374@253a3e6e84601a226374cce6da89da004e104d24bbc0e3329a658f23aaf9077e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 23",
+      "firstSix": "As a result many developing countries",
+      "sha256": "07ba338330dd372fef28dc729d243e42af64ae3defdc59f978175558705c5ab6"
     }
   },
   "corrections": {
@@ -251048,8 +251054,8 @@
       "change": "118e41fb7aaff20070324a3e9fafce5d50fdb10496f0b38e9c904b5cb6669752"
     },
     "study/2s": {
-      "change": "762010c8fc5aabe497d4a9ef394ecbdad660f503982598b380c32863b55cc31f",
-      "issue": "numbers-n2#0/11/12/13/77"
+      "issue": "hazzard-study#ch2",
+      "change": "80fb8ce815901ed5801847ee5b39eb976bf5fe1e03dcf759c270d433d9309975"
     },
     "study/32s": {
       "change": "ddf3bf15e752843de10cf4e7903786b5973aad622fbd2c58d86bf8e16cc25154",
