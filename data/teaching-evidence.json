@@ -223003,12 +223003,6 @@
       "firstSix": "For a large 1 cm pituitary",
       "sha256": "e1be6296e3b4e6a1c44277cbe88c7e669c584887eca847af9ff13b4a728b5c7d"
     },
-    "flashcard/ch97-study-recall-20@82d527f9e307cfec603dea308a3c07cf85f8b561d4eeb0a884656e3385bd9b33": {
-      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
-      "locator": "section: ASSESSMENT OF MALIGNANCY RISK",
-      "firstSix": "Nonfunctioning adrenal tumors with 11 to",
-      "sha256": "5ee6ba997a36d9d0b3c13500ab5a937793f957114ae79a792c380b5f2a39157b"
-    },
     "flashcard/ch97-study-recall-23@4f8af3c4de425cdfa0c45b11c4a54bcd7e7ff1c032d8dd419d5fd89141c0c62b": {
       "source": "Hazzard 8e",
       "locator": "p. 1541",
@@ -252540,6 +252534,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch97-study-recall-20@a0a95d12542d6d5b757ba1799ccf50f76c46231ad5de13ec988b0b22388f3581": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: ASSESSMENT OF HORMONE SECRETION",
+      "firstSix": "In all patients considered for surgery",
+      "sha256": "76f88e545ce78a75cc270d7ec841597fe51ce5719555da5646b1972d98383fa7"
     }
   },
   "corrections": {
@@ -256140,8 +256140,8 @@
       "issue": "numbers-n1#80"
     },
     "flashcard/ch97-study-recall-20": {
-      "issue": "agystudy-b1-flashcard-ch97-study-recall-20",
-      "change": "c46d03ebaa8824fd0a44a2527a4176ed79059da6be99db64418bc64bdb0917df"
+      "issue": "hazzard-study#ch97",
+      "change": "c209ec0c4acccdcd087bb829d531dc01e31a162ad1ab88b11ee6a9ee53dc0662"
     },
     "flashcard/ch97-study-recall-21": {
       "change": "7183f31cda5b905d05fd623ac208f7581eb51b48c31636af83b60728f8932700",
