@@ -245479,6 +245479,12 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/48s/row/cb7f40d40b7c7034622a@cb7f40d40b7c7034622a56cf3249c6721865a86adc052a4d3199075592eb3446": {
+      "source": "Hazzard 8e",
+      "locator": "p. 725",
+      "firstSix": "After violent or abusive episode Recognize",
+      "sha256": "b895da7307f1cca4493f9f5673b0e4080fd03105cd7ebcfcce32dbf09452fb9b"
+    },
     "study/90s/sentence/55d901267d54174c45c0@55d901267d54174c45c0b1ba7c3072130533dae8897e9c47c0ec55e16daf31a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1415",
@@ -258824,8 +258830,8 @@
       "change": "ecf76d8a03ed5d33453a371f9ef551159272850afae81ab54a2358586f475f6b"
     },
     "study/48s": {
-      "issue": "agy-area6#2",
-      "change": "4035f703e89d6d43963b96e2eb6e3c99ef927671bcac0cb6ae2bf9d7b4855e8c"
+      "issue": "hazzard-study#ch48",
+      "change": "d5a7ceb4940694eff2c73693364a122d6e4c544b0aadb3a4154be336d476de8e"
     },
     "question/mcq-615da4372f3d7cd89c632fe0": {
       "issue": "agy-v802#6",
