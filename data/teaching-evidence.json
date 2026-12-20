@@ -235261,6 +235261,36 @@
       "firstSix": "Low risk A goal of 3.0",
       "sha256": "518ceff1e0e9ba6e46c78f65ebbb1323e70d7df36155448283daaf9f9f995509"
     },
+    "flashcard/ch49-study-recall-7@68d1852175fc2fe30f1ad939f1278680cddea20112018782e79ec0bfa700a336": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Practical algorithm: sarcopenia case-finding, diagnosis and severity",
+      "firstSix": "The steps of the pathway are",
+      "sha256": "26c8b6a19eb09cbbfbd24596a96f970337e090dbe4e1e4ab5c422fa739aca50e"
+    },
+    "flashcard/ch49-study-recall-8@467fbb48220297eb15d48c867b248a576c128b402de2ef8d3ca0d9eb04ef01bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When both low muscle mass and",
+      "sha256": "5154cf4dbe9abdc164777f1ec0ea74fd30583c4851cc6e8e08b229c60badd38d"
+    },
+    "study/49s/sentence/88ce246266c6400c36eb@88ce246266c6400c36ebd99f68bd265a0abb59046dc6ae179591c6b20339e126": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "However the differential diagnosis is wide",
+      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
+    },
+    "study/49s/sentence/a24b7ebdd9e821a4e096@a24b7ebdd9e821a4e0961ccfd890df9adb28c3d67502e32e45cd1f91860979c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 736",
+      "firstSix": "When low muscle mass is not",
+      "sha256": "58c294c2a714bfe7684673b97e4550cd61669cb6dfe5b5709f997ef549567de0"
+    },
+    "study/49s/sentence/d955bc1922fe926de9e1@d955bc1922fe926de9e1d42383bf28d0dee1b51078a07472e70c2798d32a0b34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "However the differential diagnosis is wide",
+      "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
+    },
     "flashcard/ch104-vaccination-record@205eba9a4c17a5b4a9548034a0fd27b86c85cf65792c6436dff8ebae8aab06c7": {
       "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -244094,8 +244124,8 @@
       "issue": "numbers-n1#31/107/109"
     },
     "study/49s": {
-      "issue": "r2-pg4#38/r2-pg4#39",
-      "change": "7c711a008d69c6c0d9e3d3a099824cdb711891d853ead1019bb94c911b2da878"
+      "issue": "hazzard-study#ch49",
+      "change": "586dd0ae5f76015c26da1e8401cd1f88a9623eb099f56dc7be5f69bb60398dda"
     },
     "study/52s": {
       "issue": "r2-pg6#65/66/67/68/69/70/r2fix",
@@ -265948,6 +265978,14 @@
     "question/pq-ef346120cc790c80": {
       "issue": "weakfix-batch02-pq-ef346120cc790c80",
       "change": "dc2cdab254c5f5b10a18d2c820a4a88c37b4967b6a19b5bfa67567b263b3c28c"
+    },
+    "flashcard/ch49-study-recall-7": {
+      "issue": "hazzard-study#ch49",
+      "change": "626bc323b35033462bf4139c680dd29acf424f77dc41bac981b7ade2466c348c"
+    },
+    "flashcard/ch49-study-recall-8": {
+      "issue": "hazzard-study#ch49",
+      "change": "4f68987d0de4ccab071aa40e871a96bb26fba309063ac4caca86303a5675b1bb"
     },
     "question/mcq-0be18c9cc3478403f8a92640": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-0be18c9cc3478403f8a92640",

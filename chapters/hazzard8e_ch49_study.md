@@ -218,7 +218,7 @@ Under EWGSOP2, **muscle strength** is tested first. Leg strength testing require
 
 ![Table 49-4: Cutoff points for low grip strength and reduced gait speed (p. 735)](hazzard8e_ch49_table-49-4_p735.webp)
 
-Low grip points to sarcopenia, though clinicians must exclude other causes. However, low grip predicts adverse outcomes regardless of cause. Therefore, **start treatment even when further tests are unavailable**. Rule out these competing causes of weakness:
+Low grip points to sarcopenia, though clinicians should consider other causes. However, low grip predicts adverse outcomes regardless of cause. Therefore, **start treatment even when further tests are unavailable**. Consider these competing causes of weakness:
 
 - Hand osteoarthritis or poor motivation
 - Neurologic disorders or stroke
@@ -303,7 +303,7 @@ Always evaluate **muscle function** before naming a wasting syndrome. Comparing 
 
 ### Distinguishing overlapping syndromes
 
-When low muscle mass is found, checking the other four **Global Leadership Initiative on Malnutrition (GLIM)** criteria helps determine whether malnutrition is present. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. When low mass coexists with preserved handgrip strength and gait speed, malnutrition is the main diagnosis.
+When low muscle mass is found, checking the other four **Global Leadership Initiative on Malnutrition (GLIM)** criteria helps determine whether malnutrition is present. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. When low mass coexists with preserved handgrip strength and gait speed, malnutrition is probably the main diagnosis.
 
 - **GLIM criteria:** Phenotypic (weight loss, low BMI, low muscle mass) plus etiologic (reduced intake or inflammation).
 - **Malnutrition-driven sarcopenia:** When both mass and function drop in an undernourished patient, malnutrition has usually triggered secondary sarcopenia.
@@ -497,13 +497,13 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-7"><summary>What may cause low grip strength other than sarcopenia, and why still act on the finding?</summary>
 
-<strong>Hand osteoarthritis, low motivation, depression, stroke, neurologic/balance, or peripheral vascular disease</strong>; intervene because low grip predicts adverse outcomes regardless of cause. (<a href="?chapter=49#p735">p. 735</a>)
+<strong>Hand osteoarthritis, low motivation, or neurologic disorders</strong> (the European Working Group on Sarcopenia in Older People also lists depression, stroke, balance disorders, or peripheral vascular disease); intervene because low grip predicts adverse outcomes regardless of cause. (<a href="?chapter=49#p735">p. 735</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-8"><summary>How do you interpret low muscle mass when grip strength and gait speed are normal and food intake is poor?</summary>
 
-<strong>Malnutrition (GLIM: low mass phenotypic, poor intake etiologic)</strong>; normal strength and gait argue against sarcopenia, whereas both low suggests secondary sarcopenia. (<a href="?chapter=49#p736">p. 736</a>)
+<strong>Malnutrition (GLIM: low mass phenotypic, poor intake etiologic)</strong>; normal strength and gait argue against sarcopenia, whereas both low in a malnourished patient usually means malnutrition has caused the sarcopenia. (<a href="?chapter=49#p736">p. 736</a>)
 
 </details>
 
