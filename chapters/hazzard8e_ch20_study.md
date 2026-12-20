@@ -154,7 +154,7 @@ Hospital social workers practice across every unit, from emergency departments t
 - Cultural, linguistic, sexual, ethnic, and religious diversity affirmation
 - Team advocacy and required abuse documentation or reporting
 
-Acute hospital stays are short. Priorities therefore center on **high-risk screening, brief counseling, bereavement support, discharge planning, referral, follow-up, and emergency on-call coverage**. Patients reach social work via screening, team meetings, clinician referrals, or patient and family requests. Having a social worker present when serious news is delivered eases shock, supports decision-making, and clarifies options.
+Acute hospital stays are short. Priorities therefore center on **high-risk screening, brief counseling, bereavement support, discharge planning, referral, follow-up, and emergency on-call coverage**. Patients reach social work via screening, team meetings, clinician referrals, or patient and family requests. Having a social worker present when serious news is delivered can ease shock, support decision-making, and clarify options.
 
 During **discharge planning**, social workers assess key factors before sending a patient home. They communicate actively with receiving teams. Handing out a service list alone does not confirm safe home capacity. Discharge evaluations check:
 

@@ -245479,6 +245479,12 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/20s/sentence/ef546ae1bcbee8586c5b@ef546ae1bcbee8586c5b3cbbfeb6e54ea03ab7c46443f0b8f079f8715ef06180": {
+      "source": "Hazzard 8e",
+      "locator": "p. 280",
+      "firstSix": "A social worker's presence when a",
+      "sha256": "37c18867738849641f764deec88a68c1b21b80c72cc7ca2e9db11f60d70e70b2"
+    },
     "study/103s/sentence/217a05c937ba9dc3f8e8@217a05c937ba9dc3f8e8ec3aa2229dc0ccc5dd7e599b6a42df60bcc5f19e1d76": {
       "source": "Hazzard 8e",
       "locator": "p. 1664",
@@ -252980,8 +252986,8 @@
       "change": "0007c47bc4b318a39d3137c4f10b0ee294ea9bdbd7ec953f12fd5b69aab21750"
     },
     "study/20s": {
-      "issue": "agy-area6#2",
-      "change": "3af4698e957e50dedd1a471ed19b1fcfab20c21d1a92bc7f2867c940fb7dd8cd"
+      "issue": "hazzard-study#ch20",
+      "change": "be5ecc4157d42410d9f0bce93cb23c9faf6c7c9f8fd6185215326adec0d1ec72"
     },
     "study/23s": {
       "issue": "r4-guide#120",
