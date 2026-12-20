@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v939",
+      "date": "2026-12-20",
+      "changes": [
+        "Infection: new questions on Whipple disease testing in unexplained fever, finishing vertebral osteomyelitis treatment by mouth, slow-settling pneumonia with heart failure, hospital-acquired pneumonia, short treatment of tricuspid endocarditis, Q fever on a prosthetic valve and brain biopsy in encephalitis",
+        "Electrolytes and kidneys: new questions on free water by tube, low potassium behind kidney water loss and renal tubular acidosis, alkalosis that only potassium corrects, low phosphate during refeeding, peritonitis behind kidney injury in cirrhosis and furosemide for fluid overload",
+        "Cancer and muscle: new questions on mastectomy after chest radiation, repeat lung biopsy, adrenal insufficiency on megestrol, IgG4-related disease and osteomalacia myopathy"
+      ]
+    },
+    {
       "version": "v938",
       "date": "2026-12-20",
       "changes": [

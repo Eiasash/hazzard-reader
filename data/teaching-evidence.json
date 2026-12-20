@@ -256662,6 +256662,954 @@
       "locator": "p. 1048",
       "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
       "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "question/mcq-c4d648b922b878081003fed6/opening@102350521704abd359aca450ed4727b8d0de031637045f733a8b80e3ae45faed": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In patients with unexplained symptoms localized",
+      "sha256": "4f0ecdf9ed452b7fa05aef603d4179f5c5479ed499fb38278cf8c5a53b8529bd"
+    },
+    "question/mcq-c4d648b922b878081003fed6/opening@856485c0e5c1c124907169c382c99e85c09cb1647f8669cf9fb35a870ad32d6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Q fever Coxiella burnetii and Whipple",
+      "sha256": "785f3419ca036db24aa7c87d8b30e5b22984f99150341679b3d405366791c9cf"
+    },
+    "question/mcq-c4d648b922b878081003fed6/option/0@ada3ce611435ccd81139d6ab518ee9fe170741f124043170c41e71b9a0124000": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Serologic test ing for Q fever",
+      "sha256": "79a90862810c26fe5a816d7c5a4b982bbd3dafedcbe6adb715208e9b5d7b294e"
+    },
+    "question/mcq-c4d648b922b878081003fed6/option/1@ef89ea1fbebb255efcd37871d1874f082306acf5910e5e6c67de4c92fbc893f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "Repeating blood or urine cultures is",
+      "sha256": "48bd469668e4ad9223d0b2b6fa956ae544e0f9eb5fd9cea548ef664583d9bc36"
+    },
+    "question/mcq-c4d648b922b878081003fed6/option/2@bfda6b01c4c1984f3d50a2bcef1d7e114f9b61b76f0c9bd64e0a5a45655c1f4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In patients with unexplained symptoms localized",
+      "sha256": "4f0ecdf9ed452b7fa05aef603d4179f5c5479ed499fb38278cf8c5a53b8529bd"
+    },
+    "question/mcq-c4d648b922b878081003fed6/option/3@109256ba2fb6bbf49ff78060985faf32627a1afd13f265bf96fab2ecbaa4f500": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf"
+    },
+    "question/mcq-c4d648b922b878081003fed6/option/3@3b7f83e652d428c452a9df8d6eba02ce2499ad7e293259ece55952e9df689573": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In patients with unexplained symptoms localized",
+      "sha256": "4f0ecdf9ed452b7fa05aef603d4179f5c5479ed499fb38278cf8c5a53b8529bd"
+    },
+    "question/mcq-c4d648b922b878081003fed6/trap@b8a79959a0bd3f810254421ac6c4e52fa9f7767f741a77746658b9e2b67ba0ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Serologic test ing for Q fever",
+      "sha256": "79a90862810c26fe5a816d7c5a4b982bbd3dafedcbe6adb715208e9b5d7b294e"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/opening@9bd256cc5dc5067e5ff25f55c53b320bdc63a681c8699e96afd3c0b8c2fd9010": {
+      "source": "Harrison 22e",
+      "locator": "p. 1064",
+      "firstSix": "Methicillin-susceptible Nafcillin or oxacillin 2 g",
+      "sha256": "8fc08f408963f53aa6d01da171b4f6b98e0ee6fa8d2bf0d92ce4878c03534c81"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/opening@d4a27914854c617adea5fe79b81ab0706ec258527e8641af329c62417fdc97c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "There are no good arguments for",
+      "sha256": "4878c1ce72d0c5d6c4d6b1c72e268d04a8dc431abb436f6e480348c141454880"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/0@17784c91e81483e55a469a3597d3ace70b215dbfd79fce2fbf588fb131c26552": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "However the preference for the IV",
+      "sha256": "424d19108d59c46497a93a2e667b477e3826753cfa0c40a6dc172c544ffeea23"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/0@1f80348d286b2e8cd616d1b45d9df0092aa51679d77c2056fc88d082c7c47df0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "There are no good arguments for",
+      "sha256": "4878c1ce72d0c5d6c4d6b1c72e268d04a8dc431abb436f6e480348c141454880"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/1@248f18d1b6c0b296f1ceab64515daad45846231051ff246c3c841771c47dd878": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "Indeed in a controlled trial in",
+      "sha256": "7230bafb42f2a5a67506cbd71bbc63aaf541b5a6c6f575d745061418d267b505"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/1@ec662f3cf8e26129220f4b46d4e209f94c4eca6cf7b5d59c5bbdf6cad5f86f32": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "Nevertheless a short initial course of",
+      "sha256": "bda4fe26e06f7e0a20c894405a63625a1ace623c2f79ae4fe7207337ece3fb3c"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/2@2bb82dfbd66f4761d46c0112745b10900f39f7c513a89eb0d23452ead8331cb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1064",
+      "firstSix": "Methicillin-susceptible Nafcillin or oxacillin 2 g",
+      "sha256": "8fc08f408963f53aa6d01da171b4f6b98e0ee6fa8d2bf0d92ce4878c03534c81"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/3@26feb2315c1397c83c4ad1427e74a16862196a4cb3f3a3a797c5f23f21146533": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "A randomized controlled trial showed that",
+      "sha256": "0085ff28680a76e0c8a5d1387520f55ab52c5a222bc52a68edcdde2fc58bb14d"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/option/3@c8584fdbc7533b347f11a2a52da19662c43bd8e9c829f918e0882da631119801": {
+      "source": "Harrison 22e",
+      "locator": "p. 1063",
+      "firstSix": "Thus prolonged antibiotic therapy is required",
+      "sha256": "121e18ad8c81b569d6048afcb68120d3fd13d2588f4005ecb0edaf01eb7c0c14"
+    },
+    "question/mcq-d9fdf1fc1371be8c7754ddba/trap@7f7056ed717c4d5dc79546ad06eda824cfd1febd0a734f6ae3984bf59c063ffc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1064",
+      "firstSix": "Methicillin-susceptible Nafcillin or oxacillin 2 g",
+      "sha256": "8fc08f408963f53aa6d01da171b4f6b98e0ee6fa8d2bf0d92ce4878c03534c81"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/opening@002919eaa8995f03d8228ca132307c0487ff4112943bc5c26ff853a49d24163b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Fluid and sodium should be restricted",
+      "sha256": "08eebc16e92a79bdbdac4748059c15e3017ea656c53d748cfa514496af5b017f"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/opening@d5564dded0e5118868ef3c8b75db840bce8caf20be854255b1fd5b8b9828b90a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "E SUPPORTIVE MEASURES FOR AKI Volume",
+      "sha256": "4b768e57938003ada5e4c2d7c12d3965d98d8b81c9d8eee92e3591a9e8eb19ba"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/0@0681869f583d6455e0c5c4444ffc80a045fb4f3d3a48207be6374eed3dd47806": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Intravascular hypovole mia should be the",
+      "sha256": "221179d1aa4b0d248fda852f3f0b040dd47ca92d0805b2f082214de1daa47e8e"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/0@3b6aa8342bdcbbb2ec934b38dc023d0223ef9874825dcde16ba3696ab966f987": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "In AKI oliguria alone is not",
+      "sha256": "3b6aa8342bdcbbb2ec934b38dc023d0223ef9874825dcde16ba3696ab966f987"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/1@0f64a6f219a2aad3a9aa0ba577db951f2e5bbce8b9fd5fe576d0f9abaec26691": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Administration of intravenous fluids as a",
+      "sha256": "3af9466e9b6113b05e74f9bb055185481afca027ca0a17133a35ee30a67e886c"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/1@3f578bc48989c319dcbb612271c9755769adfa10c0afd002e397f46c9cf048d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Crystalloids are in general favored over",
+      "sha256": "b9201cd3321748c634f98d8f727d3656a81ec259cac8b680aa1d48f2da33691c"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/2@8388b70d3ad41561eb3b918e09aadf90426412fb55143fccf2cb84ae68559f13": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "In randomized controlled trials earlier versus",
+      "sha256": "8388b70d3ad41561eb3b918e09aadf90426412fb55143fccf2cb84ae68559f13"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/2@97cf067aa642f5e5da59755d20b8c1b217d0c5ed9b6691c694fac060538c4726": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Dialysis is indicated when medical management",
+      "sha256": "43e244241c351aeb4a9fcfb37693b6ec09eac38efbed11c81668621c45b42fa7"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/3@71c8b71549c072b5dae6b9e7fc2318a8d955cfdff0f44179af40d5397c24cadf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "There is no evidence that increasing",
+      "sha256": "31e25273eca4afb7ca31727a16b2401b22cecec06f3b4f8b609d42a197e474d1"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/option/3@d191aab944ab84362fde34399863410155fd82720fa3f33f3a92fa209da29def": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "In severe cases of volume overload",
+      "sha256": "4980c695f4a11daf4f2f5685a0a38df922a43f375f442f396967071720db3a20"
+    },
+    "question/mcq-00f88913ed0e19c4c6e8311c/trap@d6f41702f2d49f7d440c22f13f2886a2bb78c9d4ce474648437654aab22eb5dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Dialysis is indicated when medical management",
+      "sha256": "43e244241c351aeb4a9fcfb37693b6ec09eac38efbed11c81668621c45b42fa7"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/opening@817dfc1322e114c3c6b90bc094988e6135a395e7385b8bc7133355ba8d5718a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Patients taking megestrol may develop adrenal",
+      "sha256": "de82d7c65895cd877552440ce38bfc23c8129a1bd91102533510ded90081ce2f"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/option/0@b10e4048ee387e33bd431345c5c8678b00df9426134c18697447e12a7b84c43d": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "METABOLIC EMERGENCIES E HYPERCALCEMIA Hypercalcemia is",
+      "sha256": "d6f28b07cac15bd31ed687bf84e73e7631273783b9f31f773cb43a0793160235"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/option/1@5a9c3162cc2c43b980245fbb7f5fa2ec2ca4337567f8a9996783bde94958ee48": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "E SYNDROME OF INAPPROPRIATE SECRETION OF",
+      "sha256": "e91780469db4a60c46b82435d39b83421ae84303981b71cdd7e9111c9b58d45b"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/option/2@e42ff6eaa1f4f2588798dc6ff6e36ea7a77b649ca22b157b46d3880122d7a969": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Symptoms of lactic acidosis include tachypnea",
+      "sha256": "432ee816017a3805e6bb22dc34aab980198212982a74f072900958dfa12b27a3"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/option/3@eb92f14334dc50a304a53906e00a0c4149cdc169397c9b8ec0ac144550ce778a": {
+      "source": "Harrison 22e",
+      "locator": "p. 593",
+      "firstSix": "Megestrol acetate used to manage cancer",
+      "sha256": "e0cb2d26fa3a3868d7725a0f7443b936c19dd04767b17945f76634c7ce6e30a0"
+    },
+    "question/mcq-0b170bb40ecc3e48e0fbed56/trap@9306d89f61ec3ec33a669ddd212d5d91b44d7d719b55cf3d2791a167319ece5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "METABOLIC EMERGENCIES E HYPERCALCEMIA Hypercalcemia is",
+      "sha256": "d6f28b07cac15bd31ed687bf84e73e7631273783b9f31f773cb43a0793160235"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/opening@c7db44122eb2dc545fc33f3989f2ff98301c53a1fd62f47c26bc11f93bbdb131": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "for at least 18 native valve",
+      "sha256": "a00f035ec1025e3e58cc30045e10bea1f35dcb91d39e70ece28165a8aaa05afc"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/0@1ccbc350eb6f39d1ac8176d3ab2af080074b8de07c0e8a20d5ffc5a872e66779": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "C burnetii has a predilection for",
+      "sha256": "afa01d1d17daed7a7cc7ca845dc0ad33a328c892e50db228e9778652eef5d385"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/0@3158dcfa36a4f5b423f030b1f41affa7f7d113a2e314657ad09339a99b05f999": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "for at least 18 native valve",
+      "sha256": "a00f035ec1025e3e58cc30045e10bea1f35dcb91d39e70ece28165a8aaa05afc"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/1@57d495088fb8a804a1dcd50f77e1e182123c9f578e779a656d066ca2980f88a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "for at least 18 native valve",
+      "sha256": "a00f035ec1025e3e58cc30045e10bea1f35dcb91d39e70ece28165a8aaa05afc"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/1@659eae078345800011eca10e2641786c4d640bcd5026508e7a173b0ba7ee4fd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Positive laboratory tests Positive polymerase chain",
+      "sha256": "01684405bc3cb9b3501bcca5040feaa3029a29b45e20e3a9ef3797e063af3c56"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/2@43c548e0527d78c7c188ed1d640681a805c6bef5f4aa9aa45e002f02c216b8cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "e Doxycycline 100 mg q12h PO",
+      "sha256": "22a89f787c9a4b5bf1310fdc830e4117d9b4b4fe95855b3fd55b3efb98c34ecb"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/2@71d54792d0bacc07bab863b3a92987270543168ae90653f091c673eb6c93e832": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Positive laboratory tests Positive polymerase chain",
+      "sha256": "01684405bc3cb9b3501bcca5040feaa3029a29b45e20e3a9ef3797e063af3c56"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/3@807c5e4d3cde8ecdce43c8558efa2231141d2993a3be4fbc529a73b66c4dab26": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Positive blood culture Microorganism that commonly",
+      "sha256": "ac032f11f51159da9695b5266533e78f3e1793f9ee734f098d8e5987b0ebc45e"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/option/3@f890647f0130389ebb99133603256e3e67f9d4dd8dbf0c0b216f35aef0da0ccd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "e Ceftriaxone 2 g once daily",
+      "sha256": "1e0cc86d6d2cb1aa51986c7aaae6039d31a0024e9039e7fdb5aef12d320a0567"
+    },
+    "question/mcq-0e3b4796a1c65c517d331adc/trap@0007be2139479fc4bef60d24151c66948c3220c6f01cf0898fe78475b56f6074": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "for at least 18 native valve",
+      "sha256": "a00f035ec1025e3e58cc30045e10bea1f35dcb91d39e70ece28165a8aaa05afc"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/opening@70d5054725f9a131741d03e145930927bcf093431f92fb6328924f8cee58267f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "However reaching clinical stability may take",
+      "sha256": "beef2e851815cd0a3f0568158e9a1cc9d3a6529350ca3b7ffaba0fe74843b56d"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/option/0@fa44cb206e70e5044b95e611f8548a9b88ca179b54739e8e9540a7d0f2b450ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "When treatment failure is suspected antibiotics",
+      "sha256": "5efa6096b1d91b5f5a14d1c7782add57918ea5d8b20034dd8976698c9c49281d"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/option/1@d80d2b7e2194af6ec4efceb2b39dc1e8bc602f38228bee65c6a503ad971d76a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1684",
+      "firstSix": "Computed tomography CT is very accurate",
+      "sha256": "2bc52be56f28ff56ffc0ec7e72a87a8d425a5b073240b6e5d2bfcd1ae636aaf9"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/option/2@16a620fb1dfc3c345241a3191e3782aa0f94b43b9bcd42aba5e3b9719b9b40b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Concomitant Treatment In conjunction with antibiotic",
+      "sha256": "f608a6d6a65ddfdfedb1ee1a631f7edeacd85564b6867360dd92359f61961a73"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/option/3@ac0c04c3653c33e7df984cc2c4ef884e5875502bdcbe5736b6d614d94d89e1a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "However reaching clinical stability may take",
+      "sha256": "beef2e851815cd0a3f0568158e9a1cc9d3a6529350ca3b7ffaba0fe74843b56d"
+    },
+    "question/mcq-22c929e2b4fc8d702b43c281/trap@42ea94aa76271eb6aca8b64680979f2be8d84a18eca4ab1de34e2f001b39424f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "However reaching clinical stability may take",
+      "sha256": "beef2e851815cd0a3f0568158e9a1cc9d3a6529350ca3b7ffaba0fe74843b56d"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/opening@6096ac3885f03f7752135706c9367f1f618548a5a480bf8cf1d8380de43c3157": {
+      "source": "Harrison 22e",
+      "locator": "p. 616",
+      "firstSix": "In such cases particularly in patients",
+      "sha256": "00e0cf68ee14a2849a3a26f732a625fbcd5980074e6960f159a111a15adb42ca"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/option/0@23f2b1deca6d1c17cac36b255ce6b58da89ad25d8fd50e62123b59341eb06e05": {
+      "source": "Harrison 22e",
+      "locator": "p. 616",
+      "firstSix": "The distinction between squamous and nonsquamous",
+      "sha256": "db2ad2b6d5c723a47099c5833dfdd9fe69f941657d9a3460e954b5b5829622d2"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/option/0@f5e3b82e3c856d9c929bd493f4126da11603ad33772869cd356a7f2c5504e19f": {
+      "source": "Harrison 22e",
+      "locator": "p. 620",
+      "firstSix": "Given the greater emphasis placed on",
+      "sha256": "d2d0df329addbc0d30718c40f83cbe57bba7dc12436cb0cf9afe60935ebaa682"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/option/1@523debfbab41a3f0332a1ff890411cb88d891056cc2d25d1e95732ef137365da": {
+      "source": "Harrison 22e",
+      "locator": "p. 616",
+      "firstSix": "This distinction can be achieved using",
+      "sha256": "66953d12200161a1ae4df4750d91a440731b1858de2256ad4032f4ce48655c91"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/option/2@b9eed97a20e92a3634bc5dec4c9f9fb3f3b75e3f9bc5b64e5fa6635b606da7b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 620",
+      "firstSix": "This strategy may be particularly useful",
+      "sha256": "d261c690799e58ee68706b8463eb57c83a70979616cc062218036b0111129aec"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/option/3@61f63888e117496cddaa5b6bedfdec7753ba357ae44fc7ece52e85049db1e707": {
+      "source": "Harrison 22e",
+      "locator": "p. 620",
+      "firstSix": "If imaging is concerning for metastatic",
+      "sha256": "69b1df0d60faa704d159058a22ac6b030d8596727a203036e0348483462016e1"
+    },
+    "question/mcq-42dfe7e32acf271212d48d0e/trap@2df345aa2f8a3a3bad69d32d4f5023cc2f05f0246b1d638722d095490caa33f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 616",
+      "firstSix": "The distinction between squamous and nonsquamous",
+      "sha256": "db2ad2b6d5c723a47099c5833dfdd9fe69f941657d9a3460e954b5b5829622d2"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/opening@308635d2246e9336ab52f6cbbf9c045c4e88c78012320a7c764d1e58c2315e9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "MSSA IE that is uncomplicated and",
+      "sha256": "61efcc1ee205bec0e05b9dc110dcf229ab6733a16038fa8d64b723cf9bd6d84e"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/0@19e65d3a0531c6038263064bf63dc124bfdf221a78279ea080ea787150fde97e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "Prolonged fever 25 days during therapy",
+      "sha256": "7ca3ce933c7b8477caebd85b205209c09b91d114b6c9c987d25e2e2071fa3c47"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/0@c035017e8b59978a889ce205b2adc117d19307494b2c00b24e5904763366932d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "Prolonged fever 25 days during therapy",
+      "sha256": "7ca3ce933c7b8477caebd85b205209c09b91d114b6c9c987d25e2e2071fa3c47"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/1@3dccba5f613e87909bf2ce06b3cda38c7114ecc9204684c2b8d396c3b1ca75fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "15 mg/kg IV q12h for 4-6",
+      "sha256": "2cc125d10c36f7ac6ab3ea98d048fea6805807adcf0926bb41a42f2b36ae3006"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/1@84630bd94089a0809450063ff11c176c2918f3e261d1a2dc7c2cd3e3d50d5027": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "15 mg/kg IV q12h for 4-6",
+      "sha256": "2cc125d10c36f7ac6ab3ea98d048fea6805807adcf0926bb41a42f2b36ae3006"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/2@0fc389ef3ebad15f3d9d7fffc37725cf8fcd4109d36e557a65c4c09e2b83c71d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "Prolonged fever 25 days during therapy",
+      "sha256": "7ca3ce933c7b8477caebd85b205209c09b91d114b6c9c987d25e2e2071fa3c47"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/2@6734bc2fab31f42685451647b9bb2421e5776e14685c10e3ba2d963174ef2801": {
+      "source": "Harrison 22e",
+      "locator": "p. 1044",
+      "firstSix": "MSSA IE that is uncomplicated and",
+      "sha256": "61efcc1ee205bec0e05b9dc110dcf229ab6733a16038fa8d64b723cf9bd6d84e"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/3@81d27f6164f02caf67fb32752fef21a09813db6fb9333c244574c7dc2d604262": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "MSSA infecting prosthetic valves Nafcillin oxacillin",
+      "sha256": "005fa7b7989d177a962ccd3b1b84c8a12399baf500c5d6fa1a241e34b217da5e"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/option/3@b810269dacdd62bab71cd6e2587637769ed426db231db2af4952544e1154eee9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "coagulase-negative e Nafcillin oxacillin orflucloxacillin 2",
+      "sha256": "0355fa78d0d9dcd5f800feb19c667350b4bd69ae86a12a386973ca62646d8564"
+    },
+    "question/mcq-45db9fdc68faf2bc82aa80fa/trap@01b380372205a384bdc2c15df8cdb3805065bb0de2f268f459140a14bf10674a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "coagulase-negative e Nafcillin oxacillin orflucloxacillin 2",
+      "sha256": "0355fa78d0d9dcd5f800feb19c667350b4bd69ae86a12a386973ca62646d8564"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/opening@0f8999d81294df39e6f7e721b2b37eaf414f308a96c967ccb48589b7c7be11a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Peritonitis should be ruled out by",
+      "sha256": "f0b2ebfa692fa0b128320ee9ece7c50458de7a1ea2f0b5b8d37a6d263c44e4f1"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/opening@a330d7887355ff82737be41e92c647807f52df3777cc2c4e2b7ce921d0cc1782": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Excessive volume administration may however result",
+      "sha256": "18f0b92ff78d51b0092d49172358ea41a6f0b49272e4eaf4656ae751e9d1de0e"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/0@01a4b23d3c647edc9f109c0498239ad43371eb126f8fe00157fb5e85dd4fe561": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Excessive volume administration may however result",
+      "sha256": "18f0b92ff78d51b0092d49172358ea41a6f0b49272e4eaf4656ae751e9d1de0e"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/0@99813533e2b2ddd452116c415ce5ffb83432c7e013efa02d167c34c3a3f52953": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Administration of intravenous fluids as a",
+      "sha256": "3af9466e9b6113b05e74f9bb055185481afca027ca0a17133a35ee30a67e886c"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/1@be631d15f4c3dc779eaf797786661081cf853c69c61074522d2490cb7934e0d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Peritonitis should be ruled out by",
+      "sha256": "f0b2ebfa692fa0b128320ee9ece7c50458de7a1ea2f0b5b8d37a6d263c44e4f1"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/2@2aebed6332e197ae89b80d0d74edaa5b5480ce6ecff8422d56cb2720eabf5d43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Bridge therapies that have shown promise",
+      "sha256": "368f09b13fd8878b267be84db8f81186b2f403a450e4ac2ce017b2881584a6e1"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/3@4e698a743dc3d6456a6314c508c6d6f16ea0a29be14de6d4fb5f0eae42328e37": {
+      "source": "Harrison 22e",
+      "locator": "p. 2382",
+      "firstSix": "Kidney biopsy is associated with a",
+      "sha256": "6d55cca1da5a750df6859e99053b321b1361a316a3456ad82b97305619f04cbb"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/option/3@6f0541fe1b7ae500f34dba63f49136cdf5ed86e8ff329bd470fcb47140c0fae8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "E KIDNEY BIOPSY If the cause",
+      "sha256": "053f7ee2ca7298a4f59623eaab4c9a1ba1e4e2199849f66a18e6ceff1960c204"
+    },
+    "question/mcq-5d0fb2bf84933d0645233583/trap@e0dff0051759a04711e40859f51c4bb4b16e37c0e4b993fd72f8c54d639042c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Excessive volume administration may however result",
+      "sha256": "18f0b92ff78d51b0092d49172358ea41a6f0b49272e4eaf4656ae751e9d1de0e"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/opening@75f340c443033bf44dc4d26d22dfaefca88c06692c689deac47a728a345e1ef3": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "When accomplished alkali therapy with either",
+      "sha256": "a89d30b4e98ce8fca50c55e53b9198c47499dde724377903a8da4e6ecb18e1d0"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/opening@c0955b7792df55ae3667b9d08d5988eea54a20c8ea157fa9868b43c4bb710499": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "In classical distal RTA type 1",
+      "sha256": "b329601e69631e641e2c548fb9c71764535fe0fd111bf840d3c25184c283c6f3"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/option/0@7ef1e8b72eff3de10980a9bf9a5fc825ef3b4f4c79b4a3d6e90edbcec15e5265": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "In classical distal RTA type 1",
+      "sha256": "b329601e69631e641e2c548fb9c71764535fe0fd111bf840d3c25184c283c6f3"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/option/1@1d09388750f4fe1665de4efedfa97e7a66699410ac069076b5adcee4d74734be": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "When accomplished alkali therapy with either",
+      "sha256": "a89d30b4e98ce8fca50c55e53b9198c47499dde724377903a8da4e6ecb18e1d0"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/option/2@a09d2611340ac7b40ea59102ca130a2c946680ea234aee90716214355df3997d": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "Finally patients with documented isolated hypoaldosteronism",
+      "sha256": "af67e72d7ad81b8375843e43b3011f96a7caf07fd15aba6949eac40cc926b12f"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/option/3@f5a180053deda3ff8e2dc36a21a3c7e6440eae631386eba3ca640440256fec7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "The nonabsorbed calcium-potassium cation exchange polymer",
+      "sha256": "53410f3a1e2fa1a64d601b101ca1c37aedf69c58be2d335588a9d78f96bea170"
+    },
+    "question/mcq-6ba1fa0672c6449eb407bfb3/trap@c0036d8ad1f81333bdfe953dd05391c626390142e7d9decee0f96098afdde6ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "When accomplished alkali therapy with either",
+      "sha256": "a89d30b4e98ce8fca50c55e53b9198c47499dde724377903a8da4e6ecb18e1d0"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/opening@2f27d99a831118019a1726356d13809b3134c16d03a475909d7aae7dcd2e34d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "This heterogeneous collection of disorders shares",
+      "sha256": "dd879c5a5039d93b623bc020e9dc03d57db7ba8dc421255fd3fd51fee5ff2602"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/opening@396d1aaea9cca4958a1a1412bb21526b175bec6adaed5b2b0c14b2867682050a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "This disease should be considered in",
+      "sha256": "dab9fc78129cd6a572537660882d02743017c76ffdfc3742da5c8f2ee6507176"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/0@ee70f455085e0fa51079f408869cc7060bed870e4e6bb5f02faeb84cdeee3cee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "The differential diagnosis of unilateral or",
+      "sha256": "8a5f25c6a2de0aecb3336fccf1c15c409a506820c35c6887ebb38f6d404053e6"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/1@816b71ff10fa5a41947f15e633f47b30ac38afa941f07d218ed25eb0ae6a8a41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "Parotid sialography and salivary gland scintigraphy",
+      "sha256": "8c38030821ace22c6517bfd67544480bc8ebf00f203b5d30e4762f7fd7f47980"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/2@dbdd5482f1927e2c2e3657f8eef518a14787b5ff29aa409357311a2a32fa8fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "This heterogeneous collection of disorders shares",
+      "sha256": "dd879c5a5039d93b623bc020e9dc03d57db7ba8dc421255fd3fd51fee5ff2602"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/option/3@efad60b48fbd4df009a761a27d41f2ea63cc743632212c9de0b1fdcbb6d6472e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "In addition to the sicca symptoms",
+      "sha256": "1eca7cd1f5e68f01722a2219335d62ead4d12fa7ec8902fcbe0f858f74e42d02"
+    },
+    "question/mcq-72becbbac8fad71fc6ce7dd8/trap@6d5f12d69415f73c6575426b15b88f244426e2be8f33c77b02ad5a8f66c5d62d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "The Schirmer test in which a",
+      "sha256": "7dd5db0fc12fc4a299732203d1d90f3e91d7c25e55cb9522a2b29023812d734b"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/opening@593b86d4545535697be26f3feef9e981f1c2f88c01632f4790b5c6d757309053": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Brain Biopsy Brain biopsy is now",
+      "sha256": "0c0cc6c5f8f54f4383790eac2d95727bf92670e8ffe34b71ed3a0dc18e4f955a"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/0@236eb62b0e325d86fc9e68a21f3091ad9ad2a8a0e41587efadef46ff09c9abd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Brain Biopsy Brain biopsy is now",
+      "sha256": "0c0cc6c5f8f54f4383790eac2d95727bf92670e8ffe34b71ed3a0dc18e4f955a"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/1@bfd991e103fd21f5e7ea942354dbea3c1b8aefe5e43aed7ec925b8dab4d5b6d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Ganciclovir and foscarnet as combination therapy",
+      "sha256": "56a75aebb726ede5491c00872c5861e5e12901538518351770c35d545e47e522"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/1@ef755d12ca1d44c0b6cea6d5454a8b84c4bf6f41799ce272018fcd28ff63f3e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Ganciclovir and foscarnet as combination therapy",
+      "sha256": "56a75aebb726ede5491c00872c5861e5e12901538518351770c35d545e47e522"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/2@37a3eaf942d9ec09f0512ff4b72d89b7cac747c58139e4b8637c12f799dbe971": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "In most cases diagnosis is made",
+      "sha256": "a584274b0576ae2efbbe970f189eda9e35dd6ab60e87cbae8f084bbed8b57d49"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/3@572ce06be063f5faaa57c634317361c448f019fef029a3d32e5c142728c21faf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Adults should receive a dose of",
+      "sha256": "860af8c89ca4e50da2bf3c2d80d601c17e237648b7a688fe5a79e6832ad24d67"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/option/3@8543922f10960648a0b8b8e7bac7b6e3257e87ea174029749b6732c25837acbb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Brain Biopsy Brain biopsy is now",
+      "sha256": "0c0cc6c5f8f54f4383790eac2d95727bf92670e8ffe34b71ed3a0dc18e4f955a"
+    },
+    "question/mcq-9a4f32bbfddf7f4222caea35/trap@b8a21c5dea8899aaefc7eaa25f7900c62c3f14b7a97453454f5f481d0eafa2fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Brain Biopsy Brain biopsy is now",
+      "sha256": "0c0cc6c5f8f54f4383790eac2d95727bf92670e8ffe34b71ed3a0dc18e4f955a"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/opening@156c1cfec5771520bff1362d303baff97a79a149353eec0286115167eb328b2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Mastectomy A mastectomy is indicated for",
+      "sha256": "4ed3d1e53ee57b60ae88772b4c8479be1d9fa8bca32b05cf680e7760a7118959"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/opening@6a612ee1fa0764fbfe3f4b0b63257830822f1b571133d721b2640114e16b909d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Criteria that preclude breast-conserving surgery include",
+      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/0@15672eaacdffb069e6c5145f4a5dc3cbb99a1458f4dc58d6d304b362ff973bef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Surgical Management Breast-conserving therapy The breast-conserving",
+      "sha256": "fb07e6f0712ade752100692136f5d15a5a9a9e06efec452715854f2222908187"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/1@863b95a28d1d270e94c0c215f45075c500ac64bb7cadc3ba84248ff5e309f9d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Although radiation after breast conservation is",
+      "sha256": "0f016a0fcb24791eb676780d6edf5f5865185a7910270a158dcf80e3f56afe81"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/2@6700af08cd1a2dd9c8ae3da3f46ae1e2abbe1d2b8acb7b4f70ed9ee90d7845b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "In the authors opinion older women",
+      "sha256": "6d5882d30d4cf0af2ff1b58065aebb11b0e576b88b675841604f4724d763dc1a"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/2@aefdff7af286fc9d1bed1435c66a70c305f557d8cf05a8072f5d4740d7e17574": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "anesthesia is contraindicated initial treatment with",
+      "sha256": "7ca3a63dd5dbe16b6dce3b3bcb5a1025ad4b7c23dfdca5742ac961e01c8fa9c6"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/3@6aeaf80cfe88080bc43f1d8d5a5beaa191e453b7f687442710f2166934822b1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1402",
+      "firstSix": "Endocrine therapy Almost all patients with",
+      "sha256": "a45c33fd86bceb4cb4b0f151a92b01c81c71e4dfe73c69a565c6e573530f04b4"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/option/3@fc6d8dbe61e2384caef69fd8983b84c07be146bebcb75f6b64798dd689cbb0d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Reasonably healthy older women tolerate simple",
+      "sha256": "fc6d8dbe61e2384caef69fd8983b84c07be146bebcb75f6b64798dd689cbb0d5"
+    },
+    "question/mcq-aea8e8560da00e1606d6e0b1/trap@be56fc0676c84557a8323c278cc32a4a19e270f505463d114ef64acd565e96e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1400",
+      "firstSix": "Criteria that preclude breast-conserving surgery include",
+      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/opening@6bbcc3c984d47f9c769e56a0a3a7d08c11c882e22175d67c276f455197f5ee0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "TREATMENT Hypernatremia The underlying cause of",
+      "sha256": "cb1c8099bf1a9cbb83fe3270f79cbb2e8609dc587cf415e15e49e3897f567fab"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/opening@6d79e60da243d63844f2e66b4725b5e5596a7926e1a4aa8408d8be07f0359124": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Another common acquired cause of NDI",
+      "sha256": "0094ae2aaa242ab7e5cc8e3a9c41948f5e93995d358a7a02c47089df602336e1"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/0@afcded05ca5d05f3ddd59717e5e1a6b38be8d52c497d5335971f5f447202ed23": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Another common acquired cause of NDI",
+      "sha256": "0094ae2aaa242ab7e5cc8e3a9c41948f5e93995d358a7a02c47089df602336e1"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/0@ca9b205e6010eebc76ccd1cd7ab81537c1d49ead19d83f267aa844d298ebaeef": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Their low urine osmolality will also",
+      "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/1@630ccac68052404d9f0d037ba35a5e5fba4350b92592615c1bd4b40fa5c0c105": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Patients with central DI should respond",
+      "sha256": "118c1f09ae3c1c2ea86a9a06d105b766196144de1908b3ed01b9203988f83419"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/2@334b282bf13879f8ced15339dea49058a0ae2ecfea5ca6e2183404b271086542": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Patients with NDI due to lithium",
+      "sha256": "e62703bda526bc379c06a8297fd61609268b3c66808b1d775fc9acd1b4fa12e0"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/3@125ed46321f3b2b84786fecd4a7cab93ab1908b8126a6b0bdb3af2377d93b9b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Occasionally nonsteroidal anti-inflammatory drugs NSAIDs have",
+      "sha256": "573cf3e3267e34782dbbe7a0da4e24ba8386cae2f8451d34f3af0bc65cde2309"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/option/3@bccf4c92f7a483c3bd3be0ed2b9d66bd7e6c3f3646284310e334b2613f40233d": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Furthermore it must be emphasized that",
+      "sha256": "01822ed78fc1d2e3f1f23f0186b0df9afad0f443ef423c1866fb0f704f23dd11"
+    },
+    "question/mcq-bd990ba8311e83576fc996dd/trap@a05763536564b6caad4393c2697393fe734e5b75691f525576413fcc0903f8ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Their low urine osmolality will also",
+      "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/opening@7667193d3dadd3ada35fe773bca66eb46579a250504c2eee9523dbf6bfa88697": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Alkalosis associated with severe K depletion",
+      "sha256": "37cf9e48fb6c661569f4f6f273227a135b490adc5901a1753689d32080d48d8e"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/0@18f9e90b375669fecbf93746df7a31d1ad240a08a9a603e475ee3dbf1ee00718": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "Isotonic saline is recommended to reverse",
+      "sha256": "b9d79491278f5cb758647be67029c82e42b3736e2786e8ddbc89199fe2c0558d"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/1@62e5bcbcd4ab2a890996cbb6dcaee0015fc87554f96d3da42a364ca0011d370c": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "Close monitoring is required since acetazolamide",
+      "sha256": "6a7dc0e579233e7dc13b65b25527c16111d0479b02169d75702f6d81e70d8f05"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/1@66113a6d777cb95d4ed6261bb52eafbe5f4cb3847260a75eaa1748dc6035c741": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "If associ ated conditions such as",
+      "sha256": "78eaa73f8531ccd2f4a4fcfe502ac0b3f15208e351bf11a88955ce1d0da5f2f0"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/2@525eda7414b95f6810712e165bf1c420c730c328963052ed7b0f62a28c3c0f21": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "K deficits should always be repaired",
+      "sha256": "f2a111d6c30aa14103fb7711af35a26efe72f92e3c1fc59af18a1cd9e03ca6dd"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/2@a5324deb2c03f88e7617c06c2478a7a5c6b4ffa86806fb9c98b48469f736ebe0": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Alkalosis associated with severe K depletion",
+      "sha256": "37cf9e48fb6c661569f4f6f273227a135b490adc5901a1753689d32080d48d8e"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/option/3@8999c0a8b1e1d06f4d647720c972b66be00a4ee34089a69455ad331c80a77fad": {
+      "source": "Harrison 22e",
+      "locator": "p. 375",
+      "firstSix": "H loss by the stomach or",
+      "sha256": "6548318089a7f57b59c8763bcc3d2f41de69afff15db985911fcea9c5d741f1e"
+    },
+    "question/mcq-c24cfa69f2591d5911caf51a/trap@c7ff08c27ad76d42a518028bc3186b9906c97f6f7cc6e9fa055a86630a7bc728": {
+      "source": "Harrison 22e",
+      "locator": "p. 374",
+      "firstSix": "Alkalosis associated with severe K depletion",
+      "sha256": "37cf9e48fb6c661569f4f6f273227a135b490adc5901a1753689d32080d48d8e"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/opening@0fdc2180163da0f0f200f56ea8247e879164f0fc860a180585389cd3ea37616f": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypophosphatemia typically emerges 12-24 h after",
+      "sha256": "6547204ff774a2815dd56037db79c3516154b445686bfaf53cb672992953d932"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/opening@6ff843cd17ecb327658f9b0937edb9fc3e26839808dc8989a64e147bb9a435a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypophosphate mia is exacerbated by glucose",
+      "sha256": "00a9a11e4a22b7981f0e1208d1098ff9c77293caaa8d0e5b85a06d2884df7f45"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/option/0@0174c1bebeb74c8451c10c102786ca0bb87573cd484551a2feee1054d976b8de": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "With an appropriate clinical history and",
+      "sha256": "d08ad30bcb83982ab6533f38226cf712810cd083a7e916dd83597e52750c21ca"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/option/1@48a247b6e65e322081fdc427824e8d66db0fc8ae1d0464303bbbfd1ae1689482": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "The nitroprusside reaction can detect acetoacetic",
+      "sha256": "5fe765888ed1f6246a38fbb6df628bc95eecf9e0fe32b2b6032f56bbff67e4f6"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/option/2@731977fcae4f2e65a0ee0efd1f6d0d642d88efbce940041c889aa222ed9e02cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypoperfusion may enhance lactic acid production",
+      "sha256": "7d842ca51c91ae0618666bf9a331b851e7b54a74cca037be26f1f1dba5ca7d95"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/option/3@13b3f32e1806c3ed32d4229d6bc2c7dc373aed8ee99b0fb60b30586ff3db6a0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypophosphate mia is exacerbated by glucose",
+      "sha256": "00a9a11e4a22b7981f0e1208d1098ff9c77293caaa8d0e5b85a06d2884df7f45"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/option/3@43faa05a313d661604824ed816c272afd464e8bdae7eb02b7725780fd0f710b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypophosphatemia hypoka lemia and hypomagnesemia may",
+      "sha256": "c0ba932138b1e33c24201a905584b2df56fbd99e72bbee67c7318cf791f03af8"
+    },
+    "question/mcq-c5ae341fc41a007f388f430c/trap@d595c24d498349bd380caf8a409c4d7f17b91dec0497e009c95b01bfb7a4b42d": {
+      "source": "Harrison 22e",
+      "locator": "p. 370",
+      "firstSix": "Hypophosphatemia typically emerges 12-24 h after",
+      "sha256": "6547204ff774a2815dd56037db79c3516154b445686bfaf53cb672992953d932"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/opening@4d8f826bded99a0277ea506d4707d30354f155c8714be57c2f64af83739d4745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Nonspecific bone pain and tenderness with",
+      "sha256": "c54e9b0d372b7039583af9a638b3901106465bd14f01f4d1056eb92d499bc881"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/opening@a7820fcac7f2a037e4261ff18f8e10045d335709e4629a2bf9ef847ed71307af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Myopathy usually responds to vitamin D",
+      "sha256": "df7820311b40fd9fc381257ca198b87c8c3c36e6b7094a80d8e360898b81c1e7"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/0@2fc567e0b9f0b9ecd766bc87a711a6bab3b5701faef1290a5b575b08f89df409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Patients with severe weakness may mimic",
+      "sha256": "bc18e9fd1406a728cd18901462573cc0c4d08cd55f180e9e691dfbcbff7202d0"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/0@358bb8d24db4556aa23e499562324d4f0c7c90f60a469a06952facecfb448ff0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Minimal inflammatory infiltrates may be found",
+      "sha256": "8cebe1d5bdff77c49acc0365f70f593c0d1f0542e5447f0ccff77d322cf87087"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/1@1f45f919e525fca0402133800ba15550a9ecc5c96f9ea6013123736d5731659a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "In this way the presentation may",
+      "sha256": "c6ebf6f775f3f5086142d2c9f84a658da87bf7967be030d727ab211eba0f0b30"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/1@c009b5cca91687320a4068848769aa8a1d282fba447eb1e6a49c2a13b8da6231": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "This disease most often affects older",
+      "sha256": "612e8775cb0b6f7eba4dbcb27abe0286cd76169060515fd18a4759a04fce7fc3"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/2@1f9b1e1f13bb04439a743b669c0848c25fabe88c9e6651fcbcfa55048a4d23d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "CK levels are typically normal and",
+      "sha256": "b48b926e181e13a720bc6eac3dc1360da0189e89a5c8786d01188e21c9edd390"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/2@df7820311b40fd9fc381257ca198b87c8c3c36e6b7094a80d8e360898b81c1e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Myopathy usually responds to vitamin D",
+      "sha256": "df7820311b40fd9fc381257ca198b87c8c3c36e6b7094a80d8e360898b81c1e7"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/3@1e23a6a0c81314a30b838731ae2401bc271aa853d52a182bd3b76b8cd66b02ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "In hypothyroid myopathy without rhabdomyolysis serum",
+      "sha256": "932f1184752c645ce27647926c357a0293fced0b1de2ad2147540f73e91be535"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/option/3@f4b1cc0b6d0b3a06b0483cfe5e05cb7b3a295178cb906713483c2f97e1149acd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "Thyroid hormone replacement therapy leads to",
+      "sha256": "2133ad75e0cda82d4cafdebb0d4c13d58c4283dbb2f86d94d48a1684287f784e"
+    },
+    "question/mcq-d9456b2f5c7dbf7f2d6c437f/trap@64509ea2e0d93f69578b87dcccce8c630c7bb76ce0c31af59faa57e3bb6094c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Patients with severe weakness may mimic",
+      "sha256": "bc18e9fd1406a728cd18901462573cc0c4d08cd55f180e9e691dfbcbff7202d0"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/opening@2b4e5d9898a00690b6ec6f5ea8ec685811a3238b064bacc1853845e613a24c30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-10 EMPIRICAL ANTIBIOTIC TREATMENT FOR",
+      "sha256": "d767ac449b6b9c8a005640453e7b8dbf2da59f407e08bc143b366659698931f0"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/option/0@a7565431270cb423e5439ddf07d67d53a67afaeb21708c5d5412e4cb2a1b1c3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Regarding HAP treatment depends on start",
+      "sha256": "15a21b6233e0227818dcb2c4d647f9376ca7b3590cdb7070d177131251071b85"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/option/1@a76f168a6ec81cd761af6d7ae579e355c66049a4c27dcbfc89b7fc5f4565b4c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-10 EMPIRICAL ANTIBIOTIC TREATMENT FOR",
+      "sha256": "d767ac449b6b9c8a005640453e7b8dbf2da59f407e08bc143b366659698931f0"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/option/2@22dbf959ad48fc34eaf3beaa37192f691c6a426bd94473b8438402e0a68f894a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-10 EMPIRICAL ANTIBIOTIC TREATMENT FOR",
+      "sha256": "d767ac449b6b9c8a005640453e7b8dbf2da59f407e08bc143b366659698931f0"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/option/3@94efa5b6258090b8a017b6cdc86ffacbdf98bd86adc784503d2046e946d75afc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
+    },
+    "question/mcq-ef2f99ecad0e60f0df1a9045/trap@c425d9c9b8063f2ce3cd5230385b0cf6f2903f14aed7588695dea43ac276e980": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-10 EMPIRICAL ANTIBIOTIC TREATMENT FOR",
+      "sha256": "d767ac449b6b9c8a005640453e7b8dbf2da59f407e08bc143b366659698931f0"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/opening@fe8023b236b42258dcdab8f5611729dd6f7a73f080487426ef23676c55c4274a": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Water should ideally be administered by",
+      "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/0@f09595fe950d5e2d1c4974613fff80a85e45d60a2a6bdec1d5d1a706e60a60e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Water should ideally be administered by",
+      "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/1@12d972184f092ccfcce576a6818073edab5c26f09f3e5d1311b4ea5dcd1454fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "The appropriate response to hypernatremia and",
+      "sha256": "81893177d17b084e3bc6f02173be5128628b384ade68e69a8ef1164457dd8c10"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/1@95e84dde6cf5227a70801ece972e9c44066c994df9b9c2d1ac5174c03fe5a821": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Water should ideally be administered by",
+      "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/2@56f27ccfe0ad1c693b61fb3e5a5b16d3d13f766038d4d7ab4d86b33b72c18083": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Alternatively patients can receive free water",
+      "sha256": "79734d94b57a5683d57fcabd5fd9b997b2a6c6dee099ee895de766615af151e3"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/3@5e737ecee68a936b2f0268bea0109420b17f530fbbbe94e4424344eec27cb85f": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Hypernatremic patients should receive a hypotonic",
+      "sha256": "4e519de480c0d390df64c3fdb705aa8f1e81ff2e67049f07d12b4823907b6acf"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/option/3@8814972c3a4605065fe40a46487952b449ec8e4ebb7fccfc1c668d490b424cdc": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "The physical examination should include a",
+      "sha256": "f79b497e4d387a1e0ec1c284e787fe5767c9126ce89d07ffb78845cc1d80128e"
+    },
+    "question/mcq-fdf1884224976c9640f7e81e/trap@ee1e197859bd7eb933b92efff29ea60a9eb282549d003a4ea4f7f37802173eab": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Water should ideally be administered by",
+      "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
     }
   },
   "corrections": {

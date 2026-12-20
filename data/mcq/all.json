@@ -756044,5 +756044,1696 @@
         "text": "\nTrap: Endoscopic biliary stenting is the nearest miss for a pancreatic head tumor, but stents relieve biliary obstruction and he has no jaundice.\n\nReference · Hazzard 8e, Ch. 92, p. 1446."
       }
     ]
+  },
+  {
+    "id": "mcq-c4d648b922b878081003fed6",
+    "sourceIndex": 45094,
+    "kind": "practice",
+    "q": "A 76-year-old man has had 7 weeks of fever, weight loss, intermittent diarrhea and migratory joint pains. Blood cultures taken before any antibiotic, chest film, abdominal ultrasound and the routine rheumatologic panel are unrevealing. He lives in a city and has no valve disease. What is the best next test?",
+    "o": [
+      "Serologic testing for Coxiella burnetii",
+      "Repeat blood cultures",
+      "PCR for Tropheryma whipplei on stool and blood",
+      "PET/CT with fluorodeoxyglucose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In unexplained fever with gastrointestinal or joint symptoms, polymerase chain reaction (PCR) testing for Tropheryma whipplei on stool and blood should be done early. Whipple disease is rare but should always be kept in mind.**\n\n**A. Serologic testing for Coxiella burnetii.** Serologic testing for Q fever is performed when the patient lives in a rural area or has heart valve disease, an aortic aneurysm or a vascular prosthesis, and he has none of these.\n**B. Repeat blood cultures.** Repeating blood or urine cultures is useful only when earlier samples were collected during antibiotic treatment or within 1 week after it, whereas his were drawn before any antibiotic.\n**C. PCR for Tropheryma whipplei on stool and blood.** This man has diarrhea and migratory joint pains, which are unexplained symptoms localized to the gastrointestinal tract and joints.\n**D. PET/CT with fluorodeoxyglucose.** Fluorodeoxyglucose positron emission tomography with computed tomography (PET/CT) is performed when tests guided by potentially diagnostic clues do not lead to a diagnosis. His gastrointestinal and joint clues point first to a specific test.\n\nTrap: Serologic testing for Coxiella burnetii is tempting in a prolonged fever, but it is reserved for rural residents and patients with heart valve disease, an aortic aneurysm or a vascular prosthesis.\n\nReference · Harrison 22e, Ch. 22, pp. 150, 153.",
+    "ref": "Harrison 22e, Ch. 22, pp. 150, 153",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 22, pp. 150, 153",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serologic testing for Coxiella burnetii.** Serologic testing for Q fever is performed when the patient lives in a rural area or has heart valve disease, an aortic aneurysm or a vascular prosthesis, and he has none of these."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat blood cultures.** Repeating blood or urine cultures is useful only when earlier samples were collected during antibiotic treatment or within 1 week after it, whereas his were drawn before any antibiotic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". PCR for Tropheryma whipplei on stool and blood.** This man has diarrhea and migratory joint pains, which are unexplained symptoms localized to the gastrointestinal tract and joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". PET/CT with fluorodeoxyglucose.** Fluorodeoxyglucose positron emission tomography with computed tomography (PET/CT) is performed when tests guided by potentially diagnostic clues do not lead to a diagnosis. His gastrointestinal and joint clues point first to a specific test."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In unexplained fever with gastrointestinal or joint symptoms, polymerase chain reaction (PCR) testing for Tropheryma whipplei on stool and blood should be done early. Whipple disease is rare but should always be kept in mind.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serologic testing for Coxiella burnetii is tempting in a prolonged fever, but it is reserved for rural residents and patients with heart valve disease, an aortic aneurysm or a vascular prosthesis.\n\nReference · Harrison 22e, Ch. 22, pp. 150, 153."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d9fdf1fc1371be8c7754ddba",
+    "sourceIndex": 45095,
+    "kind": "practice",
+    "q": "An 81-year-old woman has native L3–L4 vertebral osteomyelitis from methicillin-susceptible Staphylococcus aureus, with no abscess or implant. After 5 days of intravenous nafcillin she is afebrile and C-reactive protein is falling. She eats and drinks normally and wants to avoid weeks of infusions. What is the best plan?",
+    "o": [
+      "Intravenous nafcillin by catheter for 6 weeks",
+      "Oral rifampin plus levofloxacin to complete 6 weeks",
+      "Oral levofloxacin alone for 6 weeks",
+      "Oral rifampin plus levofloxacin for 12 weeks"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Oral therapy is not inferior to intravenous therapy when intestinal function is normal and there is no vomiting. Methicillin-susceptible staphylococcal infection is treated with nafcillin followed by oral rifampin plus levofloxacin for 6 weeks in total.**\n\n**A. Intravenous nafcillin by catheter for 6 weeks.** The preference for the intravenous route is not evidence based. She meets the requirements for oral therapy, including normal intestinal function and no vomiting.\n**B. Oral rifampin plus levofloxacin to complete 6 weeks.** In a controlled trial that included vertebral osteomyelitis, oral therapy was noninferior to intravenous therapy during the first 6 weeks. A short initial parenteral β-lactam course may lower the risk of fluoroquinolone resistance when staphylococcal infection is treated with a fluoroquinolone plus rifampin.\n**C. Oral levofloxacin alone for 6 weeks.** For methicillin-susceptible staphylococci, nafcillin is followed by oral rifampin plus levofloxacin, not by a fluoroquinolone alone.\n**D. Oral rifampin plus levofloxacin for 12 weeks.** Six weeks of antibiotic treatment is not inferior to a 12-week course in pyogenic vertebral osteomyelitis. Prolonged therapy is required only for undrained abscesses and spinal implants, and she has neither.\n\nTrap: Oral levofloxacin alone for 6 weeks is tempting because she is improving, but staphylococcal infection is treated with rifampin plus levofloxacin, not a fluoroquinolone alone.\n\nReference · Harrison 22e, Ch. 136, pp. 1062–1064.",
+    "ref": "Harrison 22e, Ch. 136, pp. 1062–1064",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, pp. 1062–1064",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous nafcillin by catheter for 6 weeks.** The preference for the intravenous route is not evidence based. She meets the requirements for oral therapy, including normal intestinal function and no vomiting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral rifampin plus levofloxacin to complete 6 weeks.** In a controlled trial that included vertebral osteomyelitis, oral therapy was noninferior to intravenous therapy during the first 6 weeks. A short initial parenteral β-lactam course may lower the risk of fluoroquinolone resistance when staphylococcal infection is treated with a fluoroquinolone plus rifampin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral levofloxacin alone for 6 weeks.** For methicillin-susceptible staphylococci, nafcillin is followed by oral rifampin plus levofloxacin, not by a fluoroquinolone alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral rifampin plus levofloxacin for 12 weeks.** Six weeks of antibiotic treatment is not inferior to a 12-week course in pyogenic vertebral osteomyelitis. Prolonged therapy is required only for undrained abscesses and spinal implants, and she has neither."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Oral therapy is not inferior to intravenous therapy when intestinal function is normal and there is no vomiting. Methicillin-susceptible staphylococcal infection is treated with nafcillin followed by oral rifampin plus levofloxacin for 6 weeks in total.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral levofloxacin alone for 6 weeks is tempting because she is improving, but staphylococcal infection is treated with rifampin plus levofloxacin, not a fluoroquinolone alone.\n\nReference · Harrison 22e, Ch. 136, pp. 1062–1064."
+      }
+    ]
+  },
+  {
+    "id": "mcq-aea8e8560da00e1606d6e0b1",
+    "sourceIndex": 45094,
+    "kind": "practice",
+    "q": "A healthy 74-year-old woman has a 2-cm estrogen receptor-positive invasive carcinoma and a normal axillary examination. She asks for lumpectomy. At age 35 she received chest radiation for Hodgkin disease. Which local treatment do you advise?",
+    "o": [
+      "Lumpectomy, then breast irradiation and letrozole",
+      "Lumpectomy, then letrozole alone",
+      "Letrozole alone, without surgery",
+      "Simple mastectomy, then letrozole"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A history of therapeutic irradiation to the chest, such as for Hodgkin disease, precludes breast-conserving surgery. A mastectomy is indicated for patients who are not candidates for breast-conserving therapy.**\n\n**A. Lumpectomy, then breast irradiation and letrozole.** Breast-conserving therapy involves removing the tumor with a clear margin and, for many, delivering local breast irradiation afterward, but a history of therapeutic irradiation to the chest precludes it.\n**B. Lumpectomy, then letrozole alone.** Older women with smaller, hormone receptor–positive breast cancers of 3 cm or less may be spared breast irradiation if they are willing to take adjuvant endocrine therapy, but this still assumes breast-conserving surgery, which her prior chest irradiation precludes.\n**C. Letrozole alone, without surgery.** Older women with localized breast cancer amenable to surgery should be offered surgical treatment at diagnosis unless they are extremely frail or have dramatically reduced life expectancy, and she is healthy. Initial endocrine therapy is appropriate in hormone receptor–positive tumors when anesthesia is contraindicated.\n**D. Simple mastectomy, then letrozole.** Reasonably healthy older women tolerate simple or modified mastectomies as well as younger women do and should be offered the option when clinically appropriate. Almost all patients with hormone receptor–positive breast cancer should be offered adjuvant endocrine therapy.\n\nTrap: Lumpectomy, then letrozole alone is the nearest miss, because small receptor-positive tumors may spare irradiation, but prior chest irradiation precludes breast-conserving surgery.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403.",
+    "ref": "Hazzard 8e, Ch. 89, pp. 1400, 1402–1403",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "89",
+    "chapterTitle": "BREAST DISEASE",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 89, pp. 1400, 1402–1403",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lumpectomy, then breast irradiation and letrozole.** Breast-conserving therapy involves removing the tumor with a clear margin and, for many, delivering local breast irradiation afterward, but a history of therapeutic irradiation to the chest precludes it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lumpectomy, then letrozole alone.** Older women with smaller, hormone receptor–positive breast cancers of 3 cm or less may be spared breast irradiation if they are willing to take adjuvant endocrine therapy, but this still assumes breast-conserving surgery, which her prior chest irradiation precludes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Letrozole alone, without surgery.** Older women with localized breast cancer amenable to surgery should be offered surgical treatment at diagnosis unless they are extremely frail or have dramatically reduced life expectancy, and she is healthy. Initial endocrine therapy is appropriate in hormone receptor–positive tumors when anesthesia is contraindicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Simple mastectomy, then letrozole.** Reasonably healthy older women tolerate simple or modified mastectomies as well as younger women do and should be offered the option when clinically appropriate. Almost all patients with hormone receptor–positive breast cancer should be offered adjuvant endocrine therapy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A history of therapeutic irradiation to the chest, such as for Hodgkin disease, precludes breast-conserving surgery. A mastectomy is indicated for patients who are not candidates for breast-conserving therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lumpectomy, then letrozole alone is the nearest miss, because small receptor-positive tumors may spare irradiation, but prior chest irradiation precludes breast-conserving surgery.\n\nReference · Hazzard 8e, Ch. 89, pp. 1400, 1402–1403."
+      }
+    ]
+  },
+  {
+    "id": "mcq-42dfe7e32acf271212d48d0e",
+    "sourceIndex": 45095,
+    "kind": "practice",
+    "q": "A 79-year-old woman has advanced-stage lung cancer confined to the chest, with a peripheral right lower lobe mass reachable by percutaneous needle. A small biopsy reports non-small-cell carcinoma, not otherwise specified, and no tissue remains. What is the best next step?",
+    "o": [
+      "Repeat core biopsy of the mass",
+      "Immunostaining of the original sample",
+      "Liquid biopsy of plasma",
+      "Biopsy of a distant metastatic site"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In advanced lung cancer, when a small biopsy leaves the tumor type unclear, a repeat biopsy is recommended to obtain additional tissue.**\n\n**A. Repeat core biopsy of the mass.** The distinction between squamous and nonsquamous lung cancer is critical to therapeutic decision-making, and a diagnosis of non-small-cell carcinoma, not otherwise specified, is no longer acceptable. A core biopsy is preferred to ensure adequate tissue for analysis.\n**B. Immunostaining of the original sample.** The distinction can be achieved using a single marker for adenocarcinoma plus a squamous marker, but staining needs tissue, and none remains here.\n**C. Liquid biopsy of plasma.** Circulating tumor deoxyribonucleic acid (DNA) may be particularly useful where obtaining a tissue biopsy may be challenging or not feasible due to a tumor's location, and this mass is reachable by needle.\n**D. Biopsy of a distant metastatic site.** Biopsy of a distant site of disease is preferred when imaging is concerning for metastatic disease, and here the disease is confined to the chest.\n\nTrap: Immunostaining of the original sample is the nearest miss, but the squamous and nonsquamous distinction needs specimen material to stain, and no tissue remains.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620.",
+    "ref": "Harrison 22e, Ch. 83, pp. 616, 620",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch83",
+    "chapterTitle": "Harrison 22e ch. 83 – Neoplasms of the Lung",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 83, pp. 616, 620",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat core biopsy of the mass.** The distinction between squamous and nonsquamous lung cancer is critical to therapeutic decision-making, and a diagnosis of non-small-cell carcinoma, not otherwise specified, is no longer acceptable. A core biopsy is preferred to ensure adequate tissue for analysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Immunostaining of the original sample.** The distinction can be achieved using a single marker for adenocarcinoma plus a squamous marker, but staining needs tissue, and none remains here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Liquid biopsy of plasma.** Circulating tumor deoxyribonucleic acid (DNA) may be particularly useful where obtaining a tissue biopsy may be challenging or not feasible due to a tumor's location, and this mass is reachable by needle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Biopsy of a distant metastatic site.** Biopsy of a distant site of disease is preferred when imaging is concerning for metastatic disease, and here the disease is confined to the chest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In advanced lung cancer, when a small biopsy leaves the tumor type unclear, a repeat biopsy is recommended to obtain additional tissue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Immunostaining of the original sample is the nearest miss, but the squamous and nonsquamous distinction needs specimen material to stain, and no tissue remains.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0b170bb40ecc3e48e0fbed56",
+    "sourceIndex": 45096,
+    "kind": "practice",
+    "q": "An 82-year-old woman with metastatic breast cancer has taken megestrol acetate for cachexia for 4 months. Over 5 days she has had nausea, anorexia and light-headedness on standing; systolic pressure falls 24 mmHg on standing. Fever is absent and the abdomen is soft. Which test should be arranged next?",
+    "o": [
+      "Serum calcium level",
+      "Serum sodium level",
+      "Serum lactate level",
+      "Serum cortisol level"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients taking megestrol acetate may develop adrenal insufficiency, whose nonspecific symptoms can be mistaken for progressive cancer, so this patient's adrenal axis needs testing.**\n\n**A. Serum calcium level.** Hypercalcemia is the most common paraneoplastic syndrome, and calcium would lead the work-up if she were not taking megestrol.\n**B. Serum sodium level.** Hyponatremia is common in patients with cancer, with the syndrome of inappropriate secretion of antidiuretic hormone the most common cause, but her megestrol points to the adrenal axis instead.\n**C. Serum lactate level.** Symptoms of lactic acidosis include tachypnea, tachycardia, change of mental status and hepatomegaly, and it would be tested if she showed these.\n**D. Serum cortisol level.** Megestrol acetate may suppress plasma levels of cortisol and adrenocorticotropic hormone (ACTH), so her nausea, anorexia and postural fall call for a cortisol measurement.\n\nTrap: Serum calcium is the nearest miss because hypercalcemia is the most common paraneoplastic syndrome; her megestrol use, which may cause adrenal insufficiency, makes the adrenal axis the first check.\n\nReference · Harrison 22e, Ch. 80, pp. 592–593.",
+    "ref": "Harrison 22e, Ch. 80, pp. 592–593",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 592–593",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum calcium level.** Hypercalcemia is the most common paraneoplastic syndrome, and calcium would lead the work-up if she were not taking megestrol."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum sodium level.** Hyponatremia is common in patients with cancer, with the syndrome of inappropriate secretion of antidiuretic hormone the most common cause, but her megestrol points to the adrenal axis instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum lactate level.** Symptoms of lactic acidosis include tachypnea, tachycardia, change of mental status and hepatomegaly, and it would be tested if she showed these."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum cortisol level.** Megestrol acetate may suppress plasma levels of cortisol and adrenocorticotropic hormone (ACTH), so her nausea, anorexia and postural fall call for a cortisol measurement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients taking megestrol acetate may develop adrenal insufficiency, whose nonspecific symptoms can be mistaken for progressive cancer, so this patient's adrenal axis needs testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum calcium is the nearest miss because hypercalcemia is the most common paraneoplastic syndrome; her megestrol use, which may cause adrenal insufficiency, makes the adrenal axis the first check.\n\nReference · Harrison 22e, Ch. 80, pp. 592–593."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fdf1884224976c9640f7e81e",
+    "sourceIndex": 45097,
+    "kind": "practice",
+    "q": "An 84-year-old woman with post-stroke dysphagia is fed by nasogastric tube. She has pneumonia and fever. Sodium is 156 mmol/L, urine osmolality 850 mOsm/kg, and blood pressure 126/74 mm Hg without orthostatic change. Bowel function is normal. What is the best way to correct the sodium?",
+    "o": [
+      "Water by mouth",
+      "Water by nasogastric tube",
+      "Intravenous 5% dextrose",
+      "Intravenous half-normal saline"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Free water should ideally be given by mouth or by nasogastric tube, the most direct way to provide it.**\n\n**A. Water by mouth.** Oral water is the ideal route, but her post-stroke dysphagia makes swallowing unsafe, so it would be right only if she could swallow safely.\n**B. Water by nasogastric tube.** Her urine osmolality above 800 mOsm/kg indicates an extrarenal source of water loss. Water by tube is the most direct way to provide free water.\n**C. Intravenous 5% dextrose.** Free water can alternatively be given in dextrose-containing intravenous solutions such as 5% dextrose, which would be right if neither mouth nor tube could be used.\n**D. Intravenous half-normal saline.** Hypotonic saline is given if there has been water and sodium chloride loss. Patients with a combined deficit in electrolytes and water may be hypovolemic, with reduced jugular venous pressure (JVP) and orthostasis, which she lacks.\n\nTrap: Intravenous 5% dextrose also supplies free water, but water by mouth or nasogastric tube is the most direct route and hers is usable.\n\nReference · Harrison 22e, Ch. 56, pp. 347, 352–353.",
+    "ref": "Harrison 22e, Ch. 56, pp. 347, 352–353",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 347, 352–353",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Water by mouth.** Oral water is the ideal route, but her post-stroke dysphagia makes swallowing unsafe, so it would be right only if she could swallow safely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Water by nasogastric tube.** Her urine osmolality above 800 mOsm/kg indicates an extrarenal source of water loss. Water by tube is the most direct way to provide free water."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous 5% dextrose.** Free water can alternatively be given in dextrose-containing intravenous solutions such as 5% dextrose, which would be right if neither mouth nor tube could be used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous half-normal saline.** Hypotonic saline is given if there has been water and sodium chloride loss. Patients with a combined deficit in electrolytes and water may be hypovolemic, with reduced jugular venous pressure (JVP) and orthostasis, which she lacks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Free water should ideally be given by mouth or by nasogastric tube, the most direct way to provide it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous 5% dextrose also supplies free water, but water by mouth or nasogastric tube is the most direct route and hers is usable.\n\nReference · Harrison 22e, Ch. 56, pp. 347, 352–353."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bd990ba8311e83576fc996dd",
+    "sourceIndex": 45098,
+    "kind": "practice",
+    "q": "An 82-year-old woman has polyuria of 4 L daily. Sodium is 151 mmol/L, potassium 2.5 mmol/L and calcium normal. Urine osmolality is 190 mOsm/kg and 200 mOsm/kg after desmopressin. She takes no diuretic or lithium, and free water replacement has begun. What should be given next?",
+    "o": [
+      "Potassium chloride",
+      "Intranasal desmopressin",
+      "Amiloride",
+      "Indomethacin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypokalemia is a common acquired cause of nephrogenic diabetes insipidus (NDI) because it inhibits the renal response to vasopressin (AVP). The underlying cause of hypernatremia, including hypokalemia, should be corrected.**\n\n**A. Potassium chloride.** Hypokalemia, here 2.5 mmol/L, inhibits the renal response to AVP and downregulates aquaporin-2 expression. Her urine osmolality failing to respond to desmopressin (DDAVP), increasing by less than 50% or less than 150 mOsm/kg from baseline, fits NDI.\n**B. Intranasal desmopressin.** Patients with central diabetes insipidus should respond to the administration of DDAVP, which would be right if her urine osmolality had risen.\n**C. Amiloride.** Patients with NDI due to lithium may reduce their polyuria with amiloride, which decreases lithium entry into principal cells; she takes no lithium.\n**D. Indomethacin.** Nonsteroidal anti-inflammatory drugs (NSAIDs) have occasionally been used for polyuria associated with NDI, at the risk of gastric or renal toxicity. They are only appropriate for chronic management of polyuria from NDI and have no role in the acute management of associated hypernatremia.\n\nTrap: Desmopressin is the nearest miss, since polyuria with dilute urine suggests diabetes insipidus, but her urine osmolality did not respond to it, so the defect is renal.\n\nReference · Harrison 22e, Ch. 56, pp. 352–353.",
+    "ref": "Harrison 22e, Ch. 56, pp. 352–353",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 352–353",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Potassium chloride.** Hypokalemia, here 2.5 mmol/L, inhibits the renal response to AVP and downregulates aquaporin-2 expression. Her urine osmolality failing to respond to desmopressin (DDAVP), increasing by less than 50% or less than 150 mOsm/kg from baseline, fits NDI."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intranasal desmopressin.** Patients with central diabetes insipidus should respond to the administration of DDAVP, which would be right if her urine osmolality had risen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amiloride.** Patients with NDI due to lithium may reduce their polyuria with amiloride, which decreases lithium entry into principal cells; she takes no lithium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Indomethacin.** Nonsteroidal anti-inflammatory drugs (NSAIDs) have occasionally been used for polyuria associated with NDI, at the risk of gastric or renal toxicity. They are only appropriate for chronic management of polyuria from NDI and have no role in the acute management of associated hypernatremia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypokalemia is a common acquired cause of nephrogenic diabetes insipidus (NDI) because it inhibits the renal response to vasopressin (AVP). The underlying cause of hypernatremia, including hypokalemia, should be corrected.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Desmopressin is the nearest miss, since polyuria with dilute urine suggests diabetes insipidus, but her urine osmolality did not respond to it, so the defect is renal.\n\nReference · Harrison 22e, Ch. 56, pp. 352–353."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6ba1fa0672c6449eb407bfb3",
+    "sourceIndex": 45099,
+    "kind": "practice",
+    "q": "A 79-year-old woman with recurrent kidney stones has fatigue. Potassium is 2.7 mmol/L and bicarbonate 15 mmol/L with a normal anion gap. Urine pH is 6.5 and the urine anion gap is positive. What treatment should be started first?",
+    "o": [
+      "Potassium repletion",
+      "Sodium bicarbonate tablets",
+      "Fludrocortisone therapy",
+      "Patiromer therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In classical distal renal tubular acidosis, hypokalemia should be corrected initially. When that is accomplished, alkali therapy should be started.**\n\n**A. Potassium repletion.** Her potassium of 2.7 mmol/L comes first, because in classical distal renal tubular acidosis hypokalemia should be corrected initially.\n**B. Sodium bicarbonate tablets.** Alkali therapy with sodium citrate or sodium bicarbonate tablets is started once hypokalemia has been corrected, which has not yet happened here.\n**C. Fludrocortisone therapy.** Fludrocortisone is given to patients with documented isolated hypoaldosteronism, a hyperkalemic setting, whereas her potassium is low.\n**D. Patiromer therapy.** Patiromer may be considered for patients with type 4 renal tubular acidosis and hyperkalemia, and her potassium is low.\n\nTrap: Sodium bicarbonate tablets are the nearest miss; her potassium of 2.7 mmol/L must be corrected before alkali is started.\n\nReference · Harrison 22e, Ch. 58, pp. 372–373.",
+    "ref": "Harrison 22e, Ch. 58, pp. 372–373",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 372–373",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Potassium repletion.** Her potassium of 2.7 mmol/L comes first, because in classical distal renal tubular acidosis hypokalemia should be corrected initially."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sodium bicarbonate tablets.** Alkali therapy with sodium citrate or sodium bicarbonate tablets is started once hypokalemia has been corrected, which has not yet happened here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fludrocortisone therapy.** Fludrocortisone is given to patients with documented isolated hypoaldosteronism, a hyperkalemic setting, whereas her potassium is low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Patiromer therapy.** Patiromer may be considered for patients with type 4 renal tubular acidosis and hyperkalemia, and her potassium is low."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In classical distal renal tubular acidosis, hypokalemia should be corrected initially. When that is accomplished, alkali therapy should be started.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sodium bicarbonate tablets are the nearest miss; her potassium of 2.7 mmol/L must be corrected before alkali is started.\n\nReference · Harrison 22e, Ch. 58, pp. 372–373."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c24cfa69f2591d5911caf51a",
+    "sourceIndex": 45100,
+    "kind": "practice",
+    "q": "A 74-year-old man with alcohol dependence and months of poor intake is weak. Blood pressure shows no orthostatic fall; he takes no diuretics and has not vomited. Potassium is 2.3 mmol/L, magnesium normal, arterial pH 7.51, bicarbonate 36 mmol/L. What most directly corrects the alkalosis?",
+    "o": [
+      "Intravenous isotonic saline",
+      "Intravenous acetazolamide",
+      "Potassium chloride replacement",
+      "Proton pump inhibitor"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Alkalosis associated with severe potassium depletion is resistant to salt administration, but repair of the potassium deficiency corrects the alkalosis.**\n\n**A. Intravenous isotonic saline.** Isotonic saline is recommended to reverse alkalosis when extracellular fluid volume contraction is present, but he has no orthostatic fall.\n**B. Intravenous acetazolamide.** Acetazolamide accelerates renal bicarbonate loss when conditions such as congestive heart failure preclude isotonic saline. It also triggers urinary potassium losses, which would worsen his potassium of 2.3 mmol/L.\n**C. Potassium chloride replacement.** Potassium deficits should always be repaired. Here repair also corrects the alkalosis, which is associated with severe potassium depletion.\n**D. Proton pump inhibitor.** Proton pump inhibitors mitigate hydrogen ion loss by the stomach, and he has not vomited.\n\nTrap: Isotonic saline is the nearest miss; alkalosis associated with severe potassium depletion is resistant to salt administration.\n\nReference · Harrison 22e, Ch. 58, pp. 374–375.",
+    "ref": "Harrison 22e, Ch. 58, pp. 374–375",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 374–375",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous isotonic saline.** Isotonic saline is recommended to reverse alkalosis when extracellular fluid volume contraction is present, but he has no orthostatic fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous acetazolamide.** Acetazolamide accelerates renal bicarbonate loss when conditions such as congestive heart failure preclude isotonic saline. It also triggers urinary potassium losses, which would worsen his potassium of 2.3 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Potassium chloride replacement.** Potassium deficits should always be repaired. Here repair also corrects the alkalosis, which is associated with severe potassium depletion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Proton pump inhibitor.** Proton pump inhibitors mitigate hydrogen ion loss by the stomach, and he has not vomited."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Alkalosis associated with severe potassium depletion is resistant to salt administration, but repair of the potassium deficiency corrects the alkalosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isotonic saline is the nearest miss; alkalosis associated with severe potassium depletion is resistant to salt administration.\n\nReference · Harrison 22e, Ch. 58, pp. 374–375."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c5ae341fc41a007f388f430c",
+    "sourceIndex": 45101,
+    "kind": "practice",
+    "q": "A malnourished 71-year-old man with chronic alcohol use is admitted with a high anion gap acidosis and glucose of 110 mg/dL. Saline with dextrose is started. About 18 hours later he is alert and normotensive but has new marked muscle weakness. Which test is most useful now?",
+    "o": [
+      "Serum osmolar gap",
+      "Plasma beta-hydroxybutyrate",
+      "Arterial lactate",
+      "Serum phosphate"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypophosphatemia typically emerges 12-24 hours after admission and is exacerbated by glucose infusion. If severe, it may induce marked muscle weakness.**\n\n**A. Serum osmolar gap.** Identifying a serum osmolar gap is helpful with an appropriate clinical history and index of suspicion for toxic alcohol-associated high anion gap acidosis, which his history does not raise.\n**B. Plasma beta-hydroxybutyrate.** The nitroprusside reaction detects acetoacetic acid but not beta-hydroxybutyrate, so the plasma level should be measured specifically when urine ketones may underestimate ketosis.\n**C. Arterial lactate.** Hypoperfusion may enhance lactic acid production in alcoholic ketoacidosis, but he is normotensive.\n**D. Serum phosphate.** His weakness about 18 hours after dextrose-containing fluids fits hypophosphatemia, which is exacerbated by glucose infusion. Hypophosphatemia, hypokalemia, and hypomagnesemia may coexist and should be monitored carefully and corrected when indicated.\n\nTrap: Plasma beta-hydroxybutyrate is the nearest miss because the acidosis is ketotic, but hypophosphatemia typically emerges 12-24 hours after admission and fits his new weakness.\n\nReference · Harrison 22e, Ch. 58, pp. 370–371.",
+    "ref": "Harrison 22e, Ch. 58, pp. 370–371",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 370–371",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum osmolar gap.** Identifying a serum osmolar gap is helpful with an appropriate clinical history and index of suspicion for toxic alcohol-associated high anion gap acidosis, which his history does not raise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Plasma beta-hydroxybutyrate.** The nitroprusside reaction detects acetoacetic acid but not beta-hydroxybutyrate, so the plasma level should be measured specifically when urine ketones may underestimate ketosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arterial lactate.** Hypoperfusion may enhance lactic acid production in alcoholic ketoacidosis, but he is normotensive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum phosphate.** His weakness about 18 hours after dextrose-containing fluids fits hypophosphatemia, which is exacerbated by glucose infusion. Hypophosphatemia, hypokalemia, and hypomagnesemia may coexist and should be monitored carefully and corrected when indicated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypophosphatemia typically emerges 12-24 hours after admission and is exacerbated by glucose infusion. If severe, it may induce marked muscle weakness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Plasma beta-hydroxybutyrate is the nearest miss because the acidosis is ketotic, but hypophosphatemia typically emerges 12-24 hours after admission and fits his new weakness.\n\nReference · Harrison 22e, Ch. 58, pp. 370–371."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5d0fb2bf84933d0645233583",
+    "sourceIndex": 45102,
+    "kind": "practice",
+    "q": "A 79-year-old man with cirrhosis and ascites is admitted with 2 days of fever and diffuse abdominal tenderness. Blood pressure is 104/62 mm Hg and creatinine has risen from 1.1 to 2.3 mg/dL. Urine sediment is bland. What is the best next step?",
+    "o": [
+      "Intravenous crystalloid volume challenge",
+      "Ascitic fluid cell count and culture",
+      "Midodrine, octreotide and albumin",
+      "Percutaneous kidney biopsy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In cirrhosis with ascites and kidney injury, peritonitis should be ruled out by inflammatory cell count and culture of ascitic fluid. Excessive volume may worsen ascites when acute kidney injury (AKI) is due to superimposed spontaneous bacterial peritonitis.**\n\n**A. Intravenous crystalloid volume challenge.** Volume challenge may be required diagnostically as well as therapeutically, and would fit without the fever and tenderness. Excessive volume may, however, worsen ascites when peritonitis is superimposed.\n**B. Ascitic fluid cell count and culture.** Peritonitis should be ruled out by inflammatory cell count and culture of ascitic fluid, and this patient's fever and abdominal tenderness make that the first step.\n**C. Midodrine, octreotide and albumin.** Bridge therapies that have shown promise in hepatorenal syndrome include octreotide and midodrine with intravenous albumin, which would fit once peritonitis is excluded.\n**D. Percutaneous kidney biopsy.** Kidney biopsy should be considered when the cause of AKI is not apparent from the clinical context, physical examination, laboratory studies and radiologic evaluation. Kidney biopsy carries a risk of bleeding that can be severe in patients with thrombocytopenia or coagulopathy.\n\nTrap: the intravenous volume challenge; with fever and abdominal tenderness, peritonitis must be ruled out first because excessive volume may worsen ascites.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2381–2383",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2381–2383",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous crystalloid volume challenge.** Volume challenge may be required diagnostically as well as therapeutically, and would fit without the fever and tenderness. Excessive volume may, however, worsen ascites when peritonitis is superimposed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ascitic fluid cell count and culture.** Peritonitis should be ruled out by inflammatory cell count and culture of ascitic fluid, and this patient's fever and abdominal tenderness make that the first step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Midodrine, octreotide and albumin.** Bridge therapies that have shown promise in hepatorenal syndrome include octreotide and midodrine with intravenous albumin, which would fit once peritonitis is excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Percutaneous kidney biopsy.** Kidney biopsy should be considered when the cause of AKI is not apparent from the clinical context, physical examination, laboratory studies and radiologic evaluation. Kidney biopsy carries a risk of bleeding that can be severe in patients with thrombocytopenia or coagulopathy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In cirrhosis with ascites and kidney injury, peritonitis should be ruled out by inflammatory cell count and culture of ascitic fluid. Excessive volume may worsen ascites when acute kidney injury (AKI) is due to superimposed spontaneous bacterial peritonitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: the intravenous volume challenge; with fever and abdominal tenderness, peritonitis must be ruled out first because excessive volume may worsen ascites.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383."
+      }
+    ]
+  },
+  {
+    "id": "mcq-00f88913ed0e19c4c6e8311c",
+    "sourceIndex": 45103,
+    "kind": "practice",
+    "q": "An 82-year-old man with acute kidney injury has passed about 200 mL of urine daily for 3 days and has had no diuretic. He has gained 5 kg, with leg edema, raised jugular venous pressure and basal crackles. Oxygen saturation is 94% on room air. What is the best next step?",
+    "o": [
+      "Isotonic saline bolus",
+      "Hyperoncotic albumin infusion",
+      "Hemodialysis today",
+      "Intravenous furosemide"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Hypervolemia in oliguric or anuric acute kidney injury (AKI) may be life threatening. Fluid and sodium should be restricted, and diuretics may be used to increase the urinary flow rate.**\n\n**A. Isotonic saline bolus.** In AKI, oliguria alone is not an indication for fluid administration. Intravascular hypovolemia should be the only indication, and this patient has edema, raised jugular venous pressure and crackles instead.\n**B. Hyperoncotic albumin infusion.** Crystalloids are in general favored over colloid-containing solutions, although hyperoncotic albumin-containing solutions are still commonly used for volume resuscitation in liver failure. It would fit a patient with liver failure who needed volume resuscitation.\n**C. Hemodialysis today.** Dialysis is indicated when medical management fails to control volume overload, hyperkalemia, or acidosis, and this patient has had no diuretic yet. In randomized controlled trials, earlier versus later initiation of dialysis has not been demonstrated to improve survival and may increase the risk of adverse events.\n**D. Intravenous furosemide.** In severe cases of volume overload, furosemide may be given as a bolus followed by an intravenous drip. Diuretics may help to avoid the need for dialysis in some cases.\n\nTrap: hemodialysis today; dialysis is indicated when medical management fails, and no diuretic has been given yet.\n\nReference · Harrison 22e, Ch. 321, pp. 2383–2384.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2383–2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2383–2384",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Isotonic saline bolus.** In AKI, oliguria alone is not an indication for fluid administration. Intravascular hypovolemia should be the only indication, and this patient has edema, raised jugular venous pressure and crackles instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hyperoncotic albumin infusion.** Crystalloids are in general favored over colloid-containing solutions, although hyperoncotic albumin-containing solutions are still commonly used for volume resuscitation in liver failure. It would fit a patient with liver failure who needed volume resuscitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hemodialysis today.** Dialysis is indicated when medical management fails to control volume overload, hyperkalemia, or acidosis, and this patient has had no diuretic yet. In randomized controlled trials, earlier versus later initiation of dialysis has not been demonstrated to improve survival and may increase the risk of adverse events."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous furosemide.** In severe cases of volume overload, furosemide may be given as a bolus followed by an intravenous drip. Diuretics may help to avoid the need for dialysis in some cases."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypervolemia in oliguric or anuric acute kidney injury (AKI) may be life threatening. Fluid and sodium should be restricted, and diuretics may be used to increase the urinary flow rate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: hemodialysis today; dialysis is indicated when medical management fails, and no diuretic has been given yet.\n\nReference · Harrison 22e, Ch. 321, pp. 2383–2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-72becbbac8fad71fc6ce7dd8",
+    "sourceIndex": 45104,
+    "kind": "practice",
+    "q": "A 69-year-old man has had dry mouth and dry eyes for a year, with tumor-like swelling of both parotid glands. Antinuclear, anti-Ro and anti-La antibodies are negative. Which test should be done next?",
+    "o": [
+      "Human immunodeficiency virus serology",
+      "Parotid sialography",
+      "Serum IgG4 level",
+      "Schirmer test"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Immunoglobulin G4 (IgG4)-related disease should be considered in patients with sicca symptoms but negative autoantibodies. Serum IgG4 is elevated in 60% to 70% of affected patients with tumor-like swelling of the salivary and parotid glands.**\n\n**A. Human immunodeficiency virus serology.** The differential diagnosis of parotid gland swelling includes viral infections, including human immunodeficiency virus (HIV)-1, so it would lead the work-up if infection were suspected.\n**B. Parotid sialography.** Parotid sialography is an alternate procedure for documenting salivary gland involvement, which is already evident here and does not address his negative autoantibodies.\n**C. Serum IgG4 level.** IgG4-related disease shares features of tumor-like swelling of involved organs such as salivary and parotid glands with elevated serum IgG4 levels in 60% to 70% of affected patients, so the level fits his findings.\n**D. Schirmer test.** Serologic evidence of autoimmunity and objective assessment of oral and ocular involvement need to be documented before the diagnosis of Sjögren syndrome is made, so it would be next if his antibodies were positive.\n\nTrap: Schirmer test, the step toward documenting Sjögren syndrome; negative autoantibodies with tumor-like parotid swelling point instead to IgG4-related disease.\n\nReference · Hazzard 8e, Ch. 101, p. 1622.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1622",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1622",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Human immunodeficiency virus serology.** The differential diagnosis of parotid gland swelling includes viral infections, including human immunodeficiency virus (HIV)-1, so it would lead the work-up if infection were suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Parotid sialography.** Parotid sialography is an alternate procedure for documenting salivary gland involvement, which is already evident here and does not address his negative autoantibodies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum IgG4 level.** IgG4-related disease shares features of tumor-like swelling of involved organs such as salivary and parotid glands with elevated serum IgG4 levels in 60% to 70% of affected patients, so the level fits his findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Schirmer test.** Serologic evidence of autoimmunity and objective assessment of oral and ocular involvement need to be documented before the diagnosis of Sjögren syndrome is made, so it would be next if his antibodies were positive."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Immunoglobulin G4 (IgG4)-related disease should be considered in patients with sicca symptoms but negative autoantibodies. Serum IgG4 is elevated in 60% to 70% of affected patients with tumor-like swelling of the salivary and parotid glands.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Schirmer test, the step toward documenting Sjögren syndrome; negative autoantibodies with tumor-like parotid swelling point instead to IgG4-related disease.\n\nReference · Hazzard 8e, Ch. 101, p. 1622."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d9456b2f5c7dbf7f2d6c437f",
+    "sourceIndex": 45105,
+    "kind": "practice",
+    "q": "An 81-year-old woman has 4 months of difficulty rising from a chair, a waddling gait, and diffuse bone pain with tenderness. Creatine kinase is normal, electromyography is myopathic, and muscle biopsy shows minimal inflammatory infiltrates. Which treatment is most appropriate?",
+    "o": [
+      "Oral prednisone",
+      "Oral alendronate",
+      "Vitamin D supplementation",
+      "Levothyroxine replacement"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nonspecific bone pain and tenderness with proximal weakness suggest osteomalacia. Its myopathy usually responds to vitamin D administration.**\n\n**A. Oral prednisone.** Patients with severe weakness from osteomalacia may mimic the presentation of polymyositis. Minimal inflammatory infiltrates may be found on muscle biopsy in osteomalacia, so prednisone would be right only for a true inflammatory myopathy.\n**B. Oral alendronate.** The presentation of osteomalacia may mimic that of osteoporosis. An osteoporosis drug fits osteoporosis, but osteomalacia in older people most often arises from vitamin D deficiency.\n**C. Vitamin D supplementation.** Myopathy usually responds to vitamin D administration, with or without supplemental calcium or phosphate, depending on the etiology of osteomalacia. Creatine kinase (CK) levels are typically normal, as in this patient.\n**D. Levothyroxine replacement.** Thyroid hormone replacement therapy leads to rapid improvement of myopathic signs and symptoms in hypothyroid myopathy, but nothing here shows hypothyroidism. In hypothyroid myopathy serum CK can vary from normal to markedly elevated, so thyroid status would need confirming before treatment.\n\nTrap: Oral prednisone is the nearest miss, because myopathic electromyography and inflammatory infiltrates on biopsy resemble polymyositis; bone pain and tenderness with a waddling gait point to osteomalacia instead.\n\nReference · Hazzard 8e, Ch. 100, pp. 1596–1597.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1596–1597",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1596–1597",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral prednisone.** Patients with severe weakness from osteomalacia may mimic the presentation of polymyositis. Minimal inflammatory infiltrates may be found on muscle biopsy in osteomalacia, so prednisone would be right only for a true inflammatory myopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral alendronate.** The presentation of osteomalacia may mimic that of osteoporosis. An osteoporosis drug fits osteoporosis, but osteomalacia in older people most often arises from vitamin D deficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin D supplementation.** Myopathy usually responds to vitamin D administration, with or without supplemental calcium or phosphate, depending on the etiology of osteomalacia. Creatine kinase (CK) levels are typically normal, as in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Levothyroxine replacement.** Thyroid hormone replacement therapy leads to rapid improvement of myopathic signs and symptoms in hypothyroid myopathy, but nothing here shows hypothyroidism. In hypothyroid myopathy serum CK can vary from normal to markedly elevated, so thyroid status would need confirming before treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nonspecific bone pain and tenderness with proximal weakness suggest osteomalacia. Its myopathy usually responds to vitamin D administration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral prednisone is the nearest miss, because myopathic electromyography and inflammatory infiltrates on biopsy resemble polymyositis; bone pain and tenderness with a waddling gait point to osteomalacia instead.\n\nReference · Hazzard 8e, Ch. 100, pp. 1596–1597."
+      }
+    ]
+  },
+  {
+    "id": "mcq-22c929e2b4fc8d702b43c281",
+    "sourceIndex": 45106,
+    "kind": "practice",
+    "q": "An 82-year-old man with heart failure, off his diuretic for weeks, is on day 4 of ceftriaxone and azithromycin for lobar pneumonia. Sputum grew susceptible pneumococcus. Fever has settled, but respiratory rate is 26/min and saturation 93%, with orthopnea and leg edema. What is the best next step?",
+    "o": [
+      "Broaden antibiotic coverage",
+      "Obtain chest computed tomography",
+      "Start noninvasive ventilation",
+      "Optimize heart failure treatment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In older patients with serious comorbidity such as untreated heart failure, clinical stability may take longer without implying failure; comorbidity treatment should be optimized.**\n\n**A. Broaden antibiotic coverage.** Antibiotics should be changed if culture data suggest a pathogen resistant to the antibiotics being given; his sputum grew susceptible pneumococcus.\n**B. Obtain chest computed tomography.** Computed tomography is usually reserved as a second step in cases without response to initial treatment, and lack of optimized treatment for comorbidity is a possible cause of treatment failure.\n**C. Start noninvasive ventilation.** Initial appraisal of noninvasive mechanical ventilation is advised especially in patients with respiratory failure, which his saturation of 93% does not suggest.\n**D. Optimize heart failure treatment.** His heart failure is untreated, so late stabilization does not by itself mean failure, and management of associated comorbidities accompanies the antibiotics.\n\nTrap: Broaden antibiotic coverage is tempting because stability is late, but his organism is susceptible, and untreated heart failure is a recognized cause of slow stabilization.\n\nReference · Hazzard 8e, Ch. 105, pp. 1684, 1690.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1684, 1690",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1684, 1690",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Broaden antibiotic coverage.** Antibiotics should be changed if culture data suggest a pathogen resistant to the antibiotics being given; his sputum grew susceptible pneumococcus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain chest computed tomography.** Computed tomography is usually reserved as a second step in cases without response to initial treatment, and lack of optimized treatment for comorbidity is a possible cause of treatment failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start noninvasive ventilation.** Initial appraisal of noninvasive mechanical ventilation is advised especially in patients with respiratory failure, which his saturation of 93% does not suggest."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Optimize heart failure treatment.** His heart failure is untreated, so late stabilization does not by itself mean failure, and management of associated comorbidities accompanies the antibiotics."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In older patients with serious comorbidity such as untreated heart failure, clinical stability may take longer without implying failure; comorbidity treatment should be optimized.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Broaden antibiotic coverage is tempting because stability is late, but his organism is susceptible, and untreated heart failure is a recognized cause of slow stabilization.\n\nReference · Hazzard 8e, Ch. 105, pp. 1684, 1690."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ef2f99ecad0e60f0df1a9045",
+    "sourceIndex": 45107,
+    "kind": "practice",
+    "q": "A 79-year-old woman, admitted eight days ago for hip fracture surgery, develops fever, purulent sputum and a new lobar infiltrate. She is alert and hemodynamically stable, with no recent antibiotics or resistant isolates. Which empiric regimen fits?",
+    "o": [
+      "Ceftriaxone with azithromycin",
+      "Ceftriaxone alone",
+      "Piperacillin/tazobactam with levofloxacin",
+      "Ertapenem alone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hospital-acquired pneumonia starting at 5 days or more calls for a beta-lactam such as piperacillin/tazobactam plus levofloxacin; ceftriaxone or a fluoroquinolone is listed for early disease without risk factors.**\n\n**A. Ceftriaxone with azithromycin.** This is the inpatient regimen for community-acquired pneumonia; for hospital-acquired pneumonia, treatment depends on start time and the patient's individual risk factors.\n**B. Ceftriaxone alone.** Ceftriaxone is listed for early hospital-acquired pneumonia, less than 5 days, without risk factors; it would be right had her pneumonia started at less than 5 days.\n**C. Piperacillin/tazobactam with levofloxacin.** Piperacillin/tazobactam is a listed beta-lactam for late hospital-acquired pneumonia, 5 days or more, and is given with ciprofloxacin, levofloxacin, amikacin or tobramycin; hers began on day 8.\n**D. Ertapenem alone.** Ertapenem is the directed treatment for extended-spectrum beta-lactamase-producing Enterobacteriaceae; nothing in her history points to one.\n\nTrap: Ceftriaxone, the usual pneumonia drug; it is listed for hospital-acquired pneumonia starting at less than 5 days without risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1687–1688",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1687–1688",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ceftriaxone with azithromycin.** This is the inpatient regimen for community-acquired pneumonia; for hospital-acquired pneumonia, treatment depends on start time and the patient's individual risk factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone alone.** Ceftriaxone is listed for early hospital-acquired pneumonia, less than 5 days, without risk factors; it would be right had her pneumonia started at less than 5 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Piperacillin/tazobactam with levofloxacin.** Piperacillin/tazobactam is a listed beta-lactam for late hospital-acquired pneumonia, 5 days or more, and is given with ciprofloxacin, levofloxacin, amikacin or tobramycin; hers began on day 8."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ertapenem alone.** Ertapenem is the directed treatment for extended-spectrum beta-lactamase-producing Enterobacteriaceae; nothing in her history points to one."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hospital-acquired pneumonia starting at 5 days or more calls for a beta-lactam such as piperacillin/tazobactam plus levofloxacin; ceftriaxone or a fluoroquinolone is listed for early disease without risk factors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ceftriaxone, the usual pneumonia drug; it is listed for hospital-acquired pneumonia starting at less than 5 days without risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688."
+      }
+    ]
+  },
+  {
+    "id": "mcq-45db9fdc68faf2bc82aa80fa",
+    "sourceIndex": 45108,
+    "kind": "practice",
+    "q": "A 78-year-old woman with a native tricuspid valve has methicillin-susceptible Staphylococcus aureus endocarditis. Echocardiography shows an isolated 12 mm vegetation with no left-sided involvement. Fever resolved on day 2 of oxacillin, chest radiograph shows no septic pulmonary emboli, and she has no drug allergies. Which treatment plan is best?",
+    "o": [
+      "Oxacillin for 4 to 6 weeks",
+      "Vancomycin for 4 to 6 weeks",
+      "Oxacillin for 2 weeks",
+      "Oxacillin, gentamicin and rifampin for 6 to 8 weeks"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever is prolonged or septic pulmonary emboli are multiple.**\n\n**A. Oxacillin for 4 to 6 weeks.** Prolonged fever during therapy or multiple septic pulmonary emboli mandate standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed.\n**B. Vancomycin for 4 to 6 weeks.** Vancomycin is for patients with immediate (urticarial) or severe penicillin allergy, and the 2-week course applies to oxacillin or nafcillin, not vancomycin. She has no drug allergy.\n**C. Oxacillin for 2 weeks.** Her MSSA infection is uncomplicated and limited to the tricuspid valve, so 2 weeks of oxacillin can suffice. Her fever resolved by day 2 and she has no septic pulmonary emboli.\n**D. Oxacillin, gentamicin and rifampin for 6 to 8 weeks.** This three-drug regimen is for MSSA infecting prosthetic valves. Her valve is native, and addition of gentamicin is not recommended.\n\nTrap: Oxacillin for 4 to 6 weeks, the standard native-valve course, is ruled out because her fever resolved on day 2 and she has no septic pulmonary emboli.\n\nReference · Harrison 22e, Ch. 133, pp. 1043–1044.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1043–1044",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1043–1044",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oxacillin for 4 to 6 weeks.** Prolonged fever during therapy or multiple septic pulmonary emboli mandate standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Vancomycin for 4 to 6 weeks.** Vancomycin is for patients with immediate (urticarial) or severe penicillin allergy, and the 2-week course applies to oxacillin or nafcillin, not vancomycin. She has no drug allergy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oxacillin for 2 weeks.** Her MSSA infection is uncomplicated and limited to the tricuspid valve, so 2 weeks of oxacillin can suffice. Her fever resolved by day 2 and she has no septic pulmonary emboli."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oxacillin, gentamicin and rifampin for 6 to 8 weeks.** This three-drug regimen is for MSSA infecting prosthetic valves. Her valve is native, and addition of gentamicin is not recommended."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever is prolonged or septic pulmonary emboli are multiple.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oxacillin for 4 to 6 weeks, the standard native-valve course, is ruled out because her fever resolved on day 2 and she has no septic pulmonary emboli.\n\nReference · Harrison 22e, Ch. 133, pp. 1043–1044."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0e3b4796a1c65c517d331adc",
+    "sourceIndex": 45109,
+    "kind": "practice",
+    "q": "A 77-year-old man has had low-grade fever and weight loss for 3 months. Echocardiography shows a vegetation on a bioprosthetic aortic valve placed 4 years ago. Three blood culture sets are sterile. Serology shows a phase I IgG antibody titer of 1:1600. Which treatment is best?",
+    "o": [
+      "Doxycycline plus hydroxychloroquine for at least 18 months",
+      "Doxycycline plus hydroxychloroquine for at least 24 months",
+      "Doxycycline for 6 weeks plus gentamicin for 2 weeks",
+      "Ceftriaxone for 4 weeks"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Coxiella burnetii endocarditis is treated with doxycycline plus hydroxychloroquine for at least 18 months on a native valve and at least 24 months on a prosthetic valve.**\n\n**A. Doxycycline plus hydroxychloroquine for at least 18 months.** This is the duration for a native valve. His valve is prosthetic, and Coxiella burnetii has a predilection for prosthetic valves.\n**B. Doxycycline plus hydroxychloroquine for at least 24 months.** A phase I immunoglobulin G (IgG) titer above 1:800 identifies Coxiella burnetii as a major criterion. The valve is prosthetic, so treatment lasts at least 24 months.\n**C. Doxycycline for 6 weeks plus gentamicin for 2 weeks.** This is the regimen for Bartonella species. It would be right if indirect immunofluorescence showed IgG to Bartonella henselae or Bartonella quintana at 1:800 or higher.\n**D. Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms grouped with Haemophilus. It would be right if blood cultures had grown one; his cultures are sterile.\n\nTrap: Doxycycline plus hydroxychloroquine for at least 18 months is the nearest miss, but that duration is for a native valve and his valve is prosthetic.\n\nReference · Harrison 22e, Ch. 133, pp. 1038–1044.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1038–1044",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1038–1044",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Doxycycline plus hydroxychloroquine for at least 18 months.** This is the duration for a native valve. His valve is prosthetic, and Coxiella burnetii has a predilection for prosthetic valves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Doxycycline plus hydroxychloroquine for at least 24 months.** A phase I immunoglobulin G (IgG) titer above 1:800 identifies Coxiella burnetii as a major criterion. The valve is prosthetic, so treatment lasts at least 24 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Doxycycline for 6 weeks plus gentamicin for 2 weeks.** This is the regimen for Bartonella species. It would be right if indirect immunofluorescence showed IgG to Bartonella henselae or Bartonella quintana at 1:800 or higher."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms grouped with Haemophilus. It would be right if blood cultures had grown one; his cultures are sterile."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Coxiella burnetii endocarditis is treated with doxycycline plus hydroxychloroquine for at least 18 months on a native valve and at least 24 months on a prosthetic valve.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Doxycycline plus hydroxychloroquine for at least 18 months is the nearest miss, but that duration is for a native valve and his valve is prosthetic.\n\nReference · Harrison 22e, Ch. 133, pp. 1038–1044."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9a4f32bbfddf7f4222caea35",
+    "sourceIndex": 45110,
+    "kind": "practice",
+    "q": "An 80-year-old man has had 3 weeks of fever and progressive confusion. Magnetic resonance imaging shows a focal left temporal lesion. Repeated CSF PCR for herpes simplex and other viruses is negative, and autoimmune antibody tests are negative. He keeps deteriorating after 14 days of intravenous acyclovir. What is the next step?",
+    "o": [
+      "Brain biopsy of the temporal lesion",
+      "Ganciclovir with foscarnet",
+      "Empirical immunotherapy for autoimmune encephalitis",
+      "Continue acyclovir for 7 more days"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Brain biopsy is generally reserved for patients with nondiagnostic cerebrospinal fluid (CSF) polymerase chain reaction (PCR) results, focal magnetic resonance imaging (MRI) abnormalities, no serologic evidence of autoimmune disease and progressive deterioration despite acyclovir.**\n\n**A. Brain biopsy of the temporal lesion.** This man has a focal lesion, nondiagnostic PCR, no autoantibodies and progressive deterioration despite acyclovir, which are the conditions for biopsy.\n**B. Ganciclovir with foscarnet.** Ganciclovir and foscarnet are used as combination therapy in cytomegalovirus-related central nervous system (CNS) infections. They would be right if cytomegalovirus had been identified as the cause.\n**C. Empirical immunotherapy for autoimmune encephalitis.** In most cases the diagnosis of autoimmune encephalitis is made by detection of the specific autoantibodies in serum and CSF, and none were found.\n**D. Continue acyclovir for 7 more days.** A longer acyclovir course suits a patient who is improving on treatment. He keeps deteriorating after 14 days with nondiagnostic tests, so tissue is needed.\n\nTrap: empirical immunotherapy for autoimmune encephalitis, ruled out here because there is no serologic evidence of autoimmune disease.\n\nReference · Harrison 22e, Ch. 142, pp. 1112–1115.",
+    "ref": "Harrison 22e, Ch. 142, pp. 1112–1115",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch142",
+    "chapterTitle": "Harrison 22e ch. 142 – Encephalitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 142, pp. 1112–1115",
+      "outcome": "VERIFIED",
+      "release": "v939"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brain biopsy of the temporal lesion.** This man has a focal lesion, nondiagnostic PCR, no autoantibodies and progressive deterioration despite acyclovir, which are the conditions for biopsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ganciclovir with foscarnet.** Ganciclovir and foscarnet are used as combination therapy in cytomegalovirus-related central nervous system (CNS) infections. They would be right if cytomegalovirus had been identified as the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Empirical immunotherapy for autoimmune encephalitis.** In most cases the diagnosis of autoimmune encephalitis is made by detection of the specific autoantibodies in serum and CSF, and none were found."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue acyclovir for 7 more days.** A longer acyclovir course suits a patient who is improving on treatment. He keeps deteriorating after 14 days with nondiagnostic tests, so tissue is needed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Brain biopsy is generally reserved for patients with nondiagnostic cerebrospinal fluid (CSF) polymerase chain reaction (PCR) results, focal magnetic resonance imaging (MRI) abnormalities, no serologic evidence of autoimmune disease and progressive deterioration despite acyclovir.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: empirical immunotherapy for autoimmune encephalitis, ruled out here because there is no serologic evidence of autoimmune disease.\n\nReference · Harrison 22e, Ch. 142, pp. 1112–1115."
+      }
+    ]
   }
 ]
