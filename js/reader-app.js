@@ -4204,6 +4204,11 @@ async function loadArticle(id,force,isCurrent,superseded){
   const questionsOnly=readingRoute&&!reusable&&currentMode==='questions';
   let articleRequest=reusable?cached.copy:null;
   if(!articleRequest&&readingRoute&&!questionsOnly){
+    // Fetch the text and lesson data while the renderer loads, just as on a direct launch.
+    const entry=manifestChapters.find(c=>String(c.number)===id);
+    if(entry)loadChapterText(entry).catch(()=>{});
+    if(id==='laws'||id==='articles')HazzardLoadScript('js/law-cards.js')
+      .then(()=>HazzardLawCards.readingCards(id)).catch(()=>{});
     articleRequest=loadReadingModules(/^(?:\d+s|laws|articles)$/.test(id)).then(()=>isCurrent()?chapterArticle(id,true):null);
   }
   const metadataRequest=!reusable&&readingRoute&&!questionsOnly?Promise.all([

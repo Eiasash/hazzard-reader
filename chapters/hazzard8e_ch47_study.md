@@ -61,14 +61,14 @@ Table 47-4 (p. 703): how each drug class, alcohol and caffeine can cause or wors
 | Type | Features & mechanism | Primary care |
 |---|---|---|
 | **Stress UI** | Small leaks with cough/laugh/exercise; pelvic floor/sphincter weakness (in men, mainly post-prostate surgery/radiation) | **Simultaneous** leak on standing cough test; **Kegel (PFMT)** first-line, surgery if refractory |
-| **Urgency UI / overactive bladder (OAB)** | Sudden strong urge, often larger leaks ("wet" OAB = leaking); detrusor overactivity | **Delayed (>3 s)** leak on cough test; bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), α-blocker in men |
+| **Urgency UI / overactive bladder (OAB)** | Sudden strong urge, often larger leaks ("wet" OAB = leaking); detrusor overactivity | **Delayed** leakage after coughing suggests a bladder contraction; bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), α-blocker in men |
 | **High-PVR (overflow)** | Small leaks + hesitancy/straining; painful palpable bladder (acute) vs painless (chronic); benign prostatic hyperplasia (BPH)/stricture, acontractile bladder, dyssynergia, drugs | **PVR >200 mL** abnormal; relieve obstruction, intermittent/indwelling cath, stop culprits |
 | **Functional UI** | Inability to reach toilet (dementia, immobility, barriers); detrusor overactivity often coexists | Caregiver toileting (scheduled/habit/prompted), environmental fixes, pads |
 | **Mixed UI** | Stress + urgency (commonest in older women; urge + functional in nursing homes) | Target whichever symptoms bother the patient most first |
 
 **How to read persistent urinary incontinence types**
 
-- **Cough-test split (Stress vs Urgency):** **Stress UI** leaks **simultaneously** with cough/laugh (first-line Kegel/PFMT); **Urgency UI / OAB** leaks **>3 seconds later** with sudden strong urge (bladder training + bladder relaxants).
+- **Cough test:** Leakage **with the cough** documents stress incontinence, whereas **delayed leakage** (for example, after 3 seconds) usually reflects a cough-induced bladder contraction.
 - **High-PVR (overflow):** small leaks with hesitancy/straining and **PVR >200 mL** — relieve obstruction or catheterize and stop culprit drugs.
 - **Functional & Mixed:** **Functional UI** stems from toilet access barriers (dementia, immobility); **Mixed UI** (commonest in older women) is managed by treating whichever symptom bothers the patient most first.
 
@@ -80,12 +80,12 @@ Table 47-9 (p. 709): first treatments for stress, urgency, functional and high p
 
 ![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=47#p703">Hazzard p. 703–704</a> · <a href="?chapter=47#p714">p. 714</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p703">Hazzard pp. 703–705</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p714">p. 714</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7c2dad0adf8d1917ff506524">Asked 1x · 2020</a></p>
 
 ## Clinical evaluation, postvoid residual, and referral
 
-Basic workup for every persistent UI: **focused history** (bladder diary, 3 Incontinence Questions [3IQ], storage vs voiding, nocturia/meds), **targeted exam** (mobility, cognition, lumbosacral nerves, abdomen/rectal/pelvic), **clean urinalysis** (no routine catheterization; add glucose/calcium/culture if sudden onset), and **PVR** by ultrasound when retention risk exists (neuropathy, obstructive symptoms, prior retention, anticholinergics). Abdominal palpation detects only **≥500 mL**. **Standing cough stress test** (~200 mL fill): simultaneous leak = stress UI; delayed (>3 s) generally = cough-induced detrusor contraction.
+Basic workup for every persistent UI: **focused history** (bladder diary, 3 Incontinence Questions [3IQ], storage vs voiding, nocturia/meds), **targeted exam** (mobility, cognition, lumbosacral nerves, abdomen/rectal/pelvic), **clean urinalysis** (no routine catheterization; add glucose/calcium/culture if sudden onset), and **PVR** by ultrasound when retention risk exists (neuropathy, obstructive symptoms, prior retention, anticholinergics). Abdominal palpation detects only **≥500 mL**. **Standing cough stress test:** With a comfortably full bladder (about 200 mL), cough vigorously once and three more times if negative.
 
 **PVR cutoffs:** **<100 mL** adequate (without straining); **100–200 mL** interpret clinically; **>200 mL** abnormal. Skip routine urodynamics initially; **refer to urology** for:
 - **PVR ≥200 mL** or difficulty passing a 14-French straight catheter.
@@ -313,7 +313,7 @@ Table 47-9 (p. 709): first treatments for each type of incontinence.
 
 <details class="study-self-check" data-check-key="47s:recall-7"><summary>How is the cough stress test performed, and what does delayed leakage indicate?</summary>
 
-<strong>Stand comfortably full (~200 mL); cough once (+3 if negative).</strong> Delayed leakage (after 3 s) indicates cough-induced detrusor contraction; simultaneous leakage confirms stress UI. (<a href="?chapter=47#p705">p. 705</a>)
+<strong>Stand comfortably full (~200 mL); cough once (+3 if negative).</strong> Leakage with the cough confirms stress UI. Delayed leakage, for example after 3 seconds, usually reflects a cough-induced bladder contraction. (<a href="?chapter=47#p705">p. 705</a>)
 
 </details>
 
