@@ -10,7 +10,7 @@ Value-based care aligns health system payment and clinical delivery around patie
 
 In health care, value means **patient health outcomes achieved per unit of cost**. Value centers on the patient rather than the provider or payer. In the Porter model, outcomes form the numerator and delivery costs form the denominator.
 
-Improving value can target either side, though both usually require attention together. Cost-containment ignoring outcomes harms patients. Chasing quality without cost becomes unsustainable or diverges from patient goals.
+Improving value can target either side, though both usually require attention together. Cost-containment ignoring outcomes may harm patients. Chasing quality metrics alone may not be sustainable or may not meet patients' needs or preferences.
 
 Value-based care arose in response to traditional **fee-for-service (FFS)** payment. Under FFS, clinicians and hospitals receive a fixed sum per service. Providers bear no financial risk for poor outcomes and face incentives for excess care. Multimorbid older adults face high risk of overtesting, overtreatment, and avoidable complications.
 
@@ -116,7 +116,7 @@ Care coordination means **deliberately organizing patient-care activities and sh
 | Broad approaches | Teamwork, care management, medication management, health information technology, and the patient-centered medical home. |
 | Specific activities | Establishing accountability, sharing knowledge, supporting transitions, assessing goals, creating proactive care plans, monitoring follow-up, supporting self-management, linking community resources, and aligning population resources. |
 
-Effective coordination improves both efficiency and clinical outcomes. On the cost side, patient navigators or community health workers help vulnerable postdischarge patients reach follow-up visits. This support reduces adverse events and preventable readmissions. Sharing results through **electronic health records (EHRs)** also prevents duplicate tests that trigger incidental findings and invasive cascades.
+Effective coordination improves both efficiency and clinical outcomes. On the cost side, patient navigators or community health workers help vulnerable postdischarge patients reach follow-up visits. This support may reduce the risk of adverse events and preventable readmissions. Sharing results through **electronic health records (EHRs)** also prevents duplicate tests that trigger incidental findings and invasive cascades.
 
 On the outcome side, regular medication reconciliation counters inappropriate prescribing and poor adherence. Connecting older adults to meal delivery or specialty-visit transportation further supports health. Sending a discharge summary alone is not coordination. Teams must actively reconcile medication changes, pending tests, and follow-up duties.
 
