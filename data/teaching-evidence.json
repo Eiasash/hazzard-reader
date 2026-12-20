@@ -251622,6 +251622,30 @@
       "locator": "p. 1058",
       "firstSix": "A neurologic examination for signs of",
       "sha256": "d4bd2d52511f1a35f7ff561da74c98249ecb05901ff4bf329448a77fface2682"
+    },
+    "concept/time-to-benefit-screening-and-bp@1e00e474148fc15e437307ed5c59dbfa809c8a3d20bdafe17f90c9d277935d30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "The authors do not recommend screening",
+      "sha256": "8e85d4def01c5b8fc6ee2e0bc9415e89aaa5e85ae28b549539922457a1c93906"
+    },
+    "concept/time-to-benefit-screening-and-bp@38b47376b092b43e0d896d1e61ca3fcd5b65bf22b947dfecc38c2c5e692fcfb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 161",
+      "firstSix": "Further modeling studies suggest it is",
+      "sha256": "620ddbb5bb0e4b5f12758572ee75d506518dd5574bce75c5c3f23e97ba7b328e"
+    },
+    "flashcard/ch11-study-5@c479513d6278ffcda839dabdd3e9a9d0540933ef84a0aa75f96fbe4e183ec21a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664"
+    },
+    "study/11s/sentence/b96227c505ea7a15c188@b96227c505ea7a15c188fdabd17596506fd1789247e1d5ce97ca442e4c76bf2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 163",
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664"
     }
   },
   "corrections": {
@@ -254658,8 +254682,8 @@
       "issue": "check-concepts#29"
     },
     "concept/time-to-benefit-screening-and-bp": {
-      "change": "da41ff8b04705c9935db6f5eeb90ea4b33499350f29f24df67867590ba7c9c27",
-      "issue": "check-concepts#11"
+      "issue": "hazzard-study#ch11",
+      "change": "ec786b6dec1992e8b3124ccb9813ecb5c684e4f38e94a4c5e1039310f4cc8233"
     },
     "concept/urgent-temporary-medical-decision-maker": {
       "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91",
@@ -255566,8 +255590,8 @@
       "change": "d8ab95bbceeea7fb852bc711fbfd5d02a9b03d43f80e06464180cd4c66d7b703"
     },
     "study/11s": {
-      "issue": "r4-guide#89",
-      "change": "9c2d124aec084e18fb4452bcc54e221b976b1792f7172449f2a0c81e33568560"
+      "issue": "hazzard-study#ch11",
+      "change": "16b6b787d76bf37ba44b076d76abc246e1956e1032b32463a0f25e15c26c500f"
     },
     "study/14s": {
       "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
@@ -277344,6 +277368,10 @@
     "question/mcq-9f0a8e5a629c3fdcf3d2c82f": {
       "issue": "weakfix-batch07-classes-mcq-9f0a8e5a629c3fdcf3d2c82f",
       "change": "177ff67b1a7c5017cd69d66233aad3edfa0374dd275fbed52c597d58d6cc9a30"
+    },
+    "flashcard/ch11-study-5": {
+      "issue": "hazzard-study#ch11",
+      "change": "e1054f5cd65a5a41e793a68108e42489c3594bde10f34ee100740438c2c34e7c"
     }
   }
 }

@@ -88,7 +88,7 @@ Abnormal screens or reported hearing difficulty warrant referral for formal audi
 
 Women aged 21 to 65 undergo cytology every **3 years**. From age 30 to 65, cytology plus human papillomavirus (HPV) co-testing every 5 years is an option. Healthy older women lacking adequate prior screening may still benefit if eligible for treatment.
 
-Discontinue screening after age **65** if prior testing was adequate. Adequate history requires three consecutive negative cytology tests or two negative co-tests within 10 years. The latest negative test must fall within the past 5 years.
+Discontinue screening after age **65** if prior testing was adequate. Adequate history requires three consecutive negative cytology tests or two consecutive negative co-tests within 10 years. The latest negative test must fall within the past 5 years.
 
 Direct time-to-benefit data are absent after age 65. At ages 30 to 59, HPV testing lowered mortality within 2 to 3 years. Cytology lowered it within 6 to 7 years. Population studies link Pap screening to a marked fall in cervical cancer mortality.
 
@@ -401,7 +401,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:5"><summary>When can cervical cancer (Pap) screening safely stop after age 65?</summary>
 
-<strong>After 3 consecutive negative cytology or 2 negative HPV co-tests within 10 years</strong> (latest ≤5 years), because subsequent cervical cancer risk is minimal. (<a href="?chapter=11#p163">p. 163</a>)
+<strong>After 3 consecutive negative cytology or 2 consecutive negative HPV co-tests within 10 years</strong> (latest ≤5 years), because subsequent cervical cancer risk is minimal. (<a href="?chapter=11#p163">p. 163</a>)
 
 </details>
 
