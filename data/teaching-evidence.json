@@ -193183,78 +193183,6 @@
       "firstSix": "Helpful in the diagnosis is that",
       "sha256": "b4092cce036fa8042143bd2c68d8b3406e73efd8bd6ef9d5d7a5b14b9832e72f"
     },
-    "question/mcq-54bef51ca27227c31d8566ad/opening@473097eac01e82aab182aa925dffc4a71c463c63b0478b54248a79c545c60f69": {
-      "source": "Harrison 22e",
-      "locator": "p. 2756",
-      "firstSix": "An appreciation of the cellular and",
-      "sha256": "4607e51506596b962577f7ead8fa1f51dc92559b6080fd1bd58b62cec9aa72d5"
-    },
-    "question/mcq-54bef51ca27227c31d8566ad/option/0@8b62fc1f07e91c9bb07ca673610e4c37a3152a548c82d6efad2753bd88d3968c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2755",
-      "firstSix": "Autoimmune diseases diseases such as systemic",
-      "sha256": "e0d9c5837b3f5aef8387128d8e36135804dc15ef650b01e4d795cd9e54a042cc"
-    },
-    "question/mcq-54bef51ca27227c31d8566ad/option/1@042dcf5401e3b6984fff6a7ce6c9713518366c76f24ca168f6564e3389e66178": {
-      "source": "Harrison 22e",
-      "locator": "p. 2755",
-      "firstSix": "Autoinflammatory diseases hereditary disorders such as",
-      "sha256": "4aa595f59fe26d1fab79bbb26216e1166248441ab1e778917b712aad3a122546"
-    },
-    "question/mcq-54bef51ca27227c31d8566ad/option/2@f669185c0937491a73c50d8e7d85cb1175ed0e6566975388e22acb17fbe12686": {
-      "source": "Harrison 22e",
-      "locator": "p. 2755",
-      "firstSix": "Crystallopathies nanoparticle or microparticle-sized deposits of",
-      "sha256": "a6c5e18fc1a38c2c641bc3956a3ed030be54893268b1e2b70df61781b091159b"
-    },
-    "question/mcq-54bef51ca27227c31d8566ad/option/3@812ae6efea1717878821e009ee7f3fd3c92a419b1b59b6fe357e168832e92562": {
-      "source": "Harrison 22e",
-      "locator": "p. 2755",
-      "firstSix": "Autoinflammatory diseases hereditary disorders such as",
-      "sha256": "4aa595f59fe26d1fab79bbb26216e1166248441ab1e778917b712aad3a122546"
-    },
-    "question/mcq-54bef51ca27227c31d8566ad/trap@c3cd21f4c65a4f25a1dc77d493e5d0ac88a7521e76ac13d8d1fac2a741a91ace": {
-      "source": "Harrison 22e",
-      "locator": "p. 2755",
-      "firstSix": "Autoinflammatory diseases hereditary disorders such as",
-      "sha256": "4aa595f59fe26d1fab79bbb26216e1166248441ab1e778917b712aad3a122546"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/opening@105dda51dcd021bb96f17de0dd76edba3514bf614e4a655c7be7ed126a335c91": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "It is reasonable to administer at",
-      "sha256": "2fbc3f9f620ce64eab28a6c011dff3e7b5bb6108950ca7e5c9c664bef12a7505"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/option/0@4bc8233d47109436dd10bf20628a4787b27380b20c51211d7dc32d18f1920719": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "It is reasonable to administer at",
-      "sha256": "2fbc3f9f620ce64eab28a6c011dff3e7b5bb6108950ca7e5c9c664bef12a7505"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/option/1@78a559b0757f9e7d575c9335c49b88608373af45b305509550e23ab1d4766db7": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "In patients with intractable headache oral",
-      "sha256": "d1ca29d5c573582144be5f92879671a6eb99e6397f83f539d07d309e6e0ccf1c"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/option/2@9981a04cdf0705562396108d252b1fa537f7d3f5ac014bd47df389e8291baf94": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "It is reasonable to administer at",
-      "sha256": "2fbc3f9f620ce64eab28a6c011dff3e7b5bb6108950ca7e5c9c664bef12a7505"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/option/3@4aa1c522656c8729730057a7f3d4a44935e18daa234a3435e3b0fff2b8626caf": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "Because IV caffeine is safe and",
-      "sha256": "1683854a6e9096f028e778ee7ca7307abe27cbb2b17e23292d96188774f3ed7c"
-    },
-    "question/mcq-65da8fcc9f935913f2e8080d/trap@25bf78d7b36e3c0719ce28170e4bf76f3a5112cf0e8e7296b0adbf363f4c6204": {
-      "source": "Harrison 22e",
-      "locator": "p. 117",
-      "firstSix": "It is reasonable to administer at",
-      "sha256": "2fbc3f9f620ce64eab28a6c011dff3e7b5bb6108950ca7e5c9c664bef12a7505"
-    },
     "question/mcq-71e0d9e3f1bad84a49a75393/opening@a88d9a8f96f77fbbc247598124970dfcb7aa50f7cf7f25a2b582fccb0048de7a": {
       "source": "Harrison 22e",
       "locator": "p. 3503",
@@ -193590,42 +193518,6 @@
       "locator": "p. 781",
       "firstSix": "These criteria are based on a",
       "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/opening@80a13003eddf540ab857eb9e2ddf32ef2cb06522840c1348f1577df856a2c863": {
-      "source": "Harrison 22e",
-      "locator": "p. 3623",
-      "firstSix": "These neuropathies are associated with IgG4",
-      "sha256": "e8ab71d2aed97e9083c0d10787b2b6894f4f7d969e851320d5d2b5a55847aa45"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/option/0@c81ffb367b0b3788e72d5d31af32224068e65477acd71add029b78fde3581b5d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3622",
-      "firstSix": "Between 5 and 10 of patients",
-      "sha256": "4986089475c107dd0d4007dd136239b1c1cd0a38839fd131bd62f8abf534e45d"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/option/1@f22a29b1f707b3788ffe8732a653e0e06fa9831cf9b5023253c13cf3f52221b8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3622",
-      "firstSix": "TREATMENT Chronic Inflammatory Demyelinating Polyneuropathy Most",
-      "sha256": "a37298fef04a81f83e768b46ac5258386f2ce7b7a443ab551fc1e1db25894493"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/option/2@6ba53317382c85e3bd1914efe71328d15dd5e05bb2d1e644c1a7b892505ad4b1": {
-      "source": "Harrison 22e",
-      "locator": "p. 3623",
-      "firstSix": "Patients typically manifest with progressive symmetric",
-      "sha256": "d6613ca6acb0d8734b81c37fa0cfa51a7512a427ce351e4ac894fa5b49273f6d"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/option/3@56f99d9c59fec81a5d30789af511661f02e2c8748eea253efe142b36dbaa992d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3622",
-      "firstSix": "Patients with IgM-kappa monoclonal gammopa thy",
-      "sha256": "08c8cb895351f5592ada57cecc8227af6023f9c5d5ed0c05e2bba577d0cf04c7"
-    },
-    "question/mcq-bbdbb8badbf9bf8582bbc88e/trap@85687554b7dc954d855d8825b910ec26f5f24b12030b9b9da6183821ecc0e6be": {
-      "source": "Harrison 22e",
-      "locator": "p. 3622",
-      "firstSix": "Weakness of the limbs is usually",
-      "sha256": "2354c1afaff9fb7728988aa236a595ce0a5a8390eb66cc43c547671e6eca339b"
     },
     "question/mcq-c81b73c17e1b4afa00ca23fb/opening@97b9b0cc2137c2a287d946f8fbae0a4d18f6c3cbc923a85534f8c91ad9c6b3a0": {
       "source": "Harrison 22e",
