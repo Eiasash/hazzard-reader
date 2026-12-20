@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v904",
+      "version": "v902",
       "date": "2026-12-20",
       "changes": [
-        "68 new practice questions on heart disease, diabetes and heart failure, written from the pages past exam questions cite"
+        "Add 33 reviewed practice questions across frailty, advance directives, perioperative care, falls, constipation, palliative care, and pain"
       ]
     },
     {

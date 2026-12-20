@@ -215023,6 +215023,1800 @@
       "firstSix": "134 בני65 בישר אל 2025 בבחינת",
       "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
     },
+    "question/mcq-003c3052bdb1f598542e0838/opening@b1a81f7f6568c0209d9d3fa7eb5aaec36ee182db1643532d9507145bd00a84b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/0@772e8e95670a99e857f7be1cbf5bb62f55ef4c8749374adbc22cb978e5000aa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Beers Criteria AGS 2019 avoid SNRIs",
+      "sha256": "1f3f296c22e7f3063e839da4c22212f7157455512064adab2b3587d7c7c4943e"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/0@f2b4d65e185a925cb1a0b18b609aa31d993078b66169b1881e44b1483b186c15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-8 NONOPIOID COANALGESIC MEDICATIONS DRUG",
+      "sha256": "299716f24db59cced4a3c85d9388758724cf1b9ba4078f2398df59d1bc0362cc"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/1@b35d9ad787c05f83b11333cbb83fb47d13473ff6f4daf6bca70cb592f249ccac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/1@d8677de3ea50acdc23ffd79bf88a30a8e88331fc1f3cc676ef45cca41c0fdd0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Older adults at risk for CNS",
+      "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/2@3a7604b934e74d33cfdc7b2ad98c80f08be8d65c3dd4a7432e2f34c09751560c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "21c9ff2de0edd1cdad900ddaa1f680cda98406d397b120acf2e638300fe454f5"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/2@464842ddc2fc1a0d16406a7d999ef94c9c52dcc15a02c07e3ca352a8ff00fb36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "For patients with chronic neuropathic pain",
+      "sha256": "05c398ad00d73eff1d5f2e4c35d557069286cdf922c64328a631fb4458b2f68a"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/3@3120d9e6aa17b7143ebb098092a7c217e8ec46571b2820f6997d98979faaea9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Older adults at risk for CNS",
+      "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/option/3@c3b7d272a7c78447b45f1692205395db61a7c7b987c06b4a5cc5070760cd7537": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "For patients with chronic neuropathic pain",
+      "sha256": "05c398ad00d73eff1d5f2e4c35d557069286cdf922c64328a631fb4458b2f68a"
+    },
+    "question/mcq-003c3052bdb1f598542e0838/trap@87ec0ea426e0363972005f559137b758c868103d7979c481b353ff11a7c1323a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Tricyclic antidepressants TCAs and serotoninnorepinephrine reuptake",
+      "sha256": "3e37460d5f9baf1dad03bda604f15068c8ffd7a293f899b474c79d1bb772e733"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/opening@c77413b956249f602aa4382adff36b565a2223e6f3661cdfed70e9fd8824003e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/0@2ccb37b3bae935abad5ddcbf1126609fb6ecdf713fc4d95e9ce6346bd1f51588": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/0@faa1c9596c527b2786f44869633977a480a93604e6c58ead9026d94481b28789": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/1@29bc02bfecb810b2110a41ec0a3ea63dfeed8ceaf492e7da6756238cbcc31043": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/1@a174e1f16ceb361ccbb96a8cd05388a2c6e78ff9b96287cdfd86cc3c3f6099fe": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/2@a2df748a53ee0a31bb3a851c5f670290dc7e7ae9356f8f0a63a33840fb664c72": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/2@f25ce6e2acbe79ac0460c2563c7f729a78015b6ed7b0bf84bd2bc3144b9409c2": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "החולה במוסד הרפואי והכל על פי",
+      "sha256": "eb7ee26465d48b656e6b9f891fd8c2452b9ab25d070a8fcd8dafaa331edd80bd"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/option/3@e7823ababb564996f7637235d95c1a26e154e6a2de21c41909ed4483af9feff6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0e3f1a5ccb1e0c69beae84eb/trap@76c91946092806de153a97047063ab6c28abea38f09f6d48c52030c0a6a6fd6b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/opening@3488187af58cea2d01549d631dc798b84aca3ea88fc84fa7cf3d17dd42bd6f8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/0@20f808a97e0c70f9689b987e2ad34a40a8f7443d80d6244a7412bf0803332492": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Finally using the Fried definition nearly",
+      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/0@da302718cefa3d706030780296f0747da0f4268740ba5f5e82b89b1be1a20099": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/1@23f158e787c3d87120af7e70cc4a484e55d43c92fda48af64a1b722b89095da7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Slow gait speed and low physical",
+      "sha256": "bc54653754453db80bb6ab5eea93be6da6e05e2a6578ee1e6959cb0647a67f01"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/1@c4bce824dc855b9ae280d66c72d78353bf46fac60b31a37c3c17ad81251deb8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "dynamic process in which older adults",
+      "sha256": "634698a01fb5d8e1c5b737445ce9ac26074b1a0c0af4d32dfb68cf638932ac78"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/2@7301875f353fc8508c51717840cbcb992ae79e375e6eb5a994bdf3a222579454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Interestingly it is becoming clear that",
+      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/2@810180836dc9f3c26d1765385b97b921a3ce3ff2c3a14de250f69f1a5c520069": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Interestingly it is becoming clear that",
+      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/3@2255e6e6113e56bdfdc488f995489b3098ca5e5e7b7f9ed67f13ea20c644d2b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the risk of dementia",
+      "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/option/3@88ab87f783773d0b5726493ddc0aaf0d5822171753ed55be6c8b52fd4f8572fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the risk of dementia",
+      "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
+    },
+    "question/mcq-2711da3e1a8f5a56075b9070/trap@25270bd14447d8d134846049b464abb08801f8cbcbf5ec44a7077bd96e346685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "question/mcq-2991933007833ce0da74037c/opening@933b51394c27b786f21455ca2ca3092390abdefcd192e38cd796542618869d95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5"
+    },
+    "question/mcq-2991933007833ce0da74037c/option/0@3643268891f508669afaaf05ae0e16dc100f72d116d576e220f2fd3db7ecb73f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "Early stage or frail 3 frailty",
+      "sha256": "1c266955dd42d95971bdac968db652126df3cb0a54ee4f1558e78e4e6877b9e8"
+    },
+    "question/mcq-2991933007833ce0da74037c/option/1@569a18b425a71b0f2fc50fbb2aa272b4ea71a1ab54fd509de36902d7761afbd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5"
+    },
+    "question/mcq-2991933007833ce0da74037c/option/2@06b4a8515c407bd2855edb4e441c8f57ba0b0c785c360ca0274497575dd7f0a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "For instance severely frail older adults",
+      "sha256": "97c946835331b810c99c1bb105d7b3887454e261073eec9932da7c2e682751a7"
+    },
+    "question/mcq-2991933007833ce0da74037c/option/3@dfbc5fb314009b34d9c73f7e811a7e10eb8147dd561502f8c9bc101526fcbc4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "TABLE 67-2 A CLINICAL MANAGEMENT APPROACH",
+      "sha256": "3a1cfaef8235f752e02f41f7f7ef570970ac78aa7fafb5a575409ce2dfb6503f"
+    },
+    "question/mcq-2991933007833ce0da74037c/trap@6c0c52ab4c46efc42956ff7405365533be36e11400ecd9aeb23f7d8e22362412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1049",
+      "firstSix": "End-stage or severe frailty 4-5 frailty",
+      "sha256": "f50355a777c70bd38c0ce29b47f5f4220bb4d8ef443aa24514da200ac512a8c5"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/opening@a529499994e783a32557dc6a4d7029ea241448f1cbceb2783bc63fa384158f55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Indeed at the current time there",
+      "sha256": "6eed2a0a89bebf0a5a6f14959ef9222f62fd54f898345ec5be46f7d73189328f"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/0@c0f7b713cead6c9ed49fcf7979cc9f101d016c3983fd42d7e435c077e1046505": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/0@f91915b2d1ca506915d988e04700c4e6145e9379d96c265b5594093055388114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 618",
+      "firstSix": "TABLE 42-1 CHARACTERISTICS OF FRAILTY Increased",
+      "sha256": "09779b4fa29ed7ae4f9387f50d24ce1384efc7b0961bf50e53ce1956834694ad"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/1@17d36a0a4808f5bdbdddec44e8d1a8c758c6e3284474777e216252ee471457e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/1@bc532e6b13be211f935f0a9c834bba50f62749ba20868e74617b95428f866f06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 618",
+      "firstSix": "Because of this connection it has",
+      "sha256": "3c74697ca73e472a8e1370c68c5e59a3a680aa9e16d1308b5d823de03150fb94"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/2@53fc49da7217d9d15b6134390a1d809a0ee74a5ed57e7fa5144747ac188b76ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The lack of this information is",
+      "sha256": "0b2aa4d31c0203a7245b45337f27ae0ed3fe01c1e4ac617b6ab0f5aa6d863916"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/2@e12fc77e31f48b00623d84184ac83d18f5c04c0d8144f14453f55fa717742d96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Indeed at the current time there",
+      "sha256": "6eed2a0a89bebf0a5a6f14959ef9222f62fd54f898345ec5be46f7d73189328f"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/3@4a038d76692a91c2fbc40418e7d303e527ea7206026ea0d0030b18be8afca985": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Frailty includes impairments across multiple physiologic",
+      "sha256": "4d4caa89a549aa1caf99f864e7ad146c91d28e150fe5da7d61dae964b2c332c6"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/option/3@a0634b17acc9ef22adc9d1ce06f3fa1c4b389e32eda7cf502dbb4676fa7e5934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Frailty includes impairments across multiple physiologic",
+      "sha256": "4d4caa89a549aa1caf99f864e7ad146c91d28e150fe5da7d61dae964b2c332c6"
+    },
+    "question/mcq-2e0747ce1c73cdab323b5e6a/trap@0ee1df4341659f32b51976672c7948cc7cc5353b58f62a8f88e024700d8ef7a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 618",
+      "firstSix": "TABLE 42-1 CHARACTERISTICS OF FRAILTY Increased",
+      "sha256": "09779b4fa29ed7ae4f9387f50d24ce1384efc7b0961bf50e53ce1956834694ad"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/opening@236ebafeaa631f7ec456fce8d85a49bde112db64c250e716cd68a1976fe1de3c": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/opening@6ca6645470a9199867cb9e0afa78b743fb4981903c307eacdd9120bd44a594cd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/0@270310714d2ca2f052dccf22d0a7ea24200ef25dc652657a7f09603182c9aa58": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/0@819380dd5cd496df72674f2e6a679e72571fab0b46142208e7008713630409a8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/1@106b94f92fc5d9b1abd92921f54f57b3b67b1f6e4f826cec6ec5553b63308436": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/1@30aa5dc230a77edc13a2ef31e00a0a48d6fe1a38afe65a11ac9426582883269d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "בחתימת ידם על גבי טופס ההנחיות",
+      "sha256": "d07f2d7f30042112eb48982090b86cca3a9870cddf59a07d3256a15003b4cc3f"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/2@5647f58afcb9c4548b2bcfff393c0499bc5574d62d8a1eac1a6c16af08093251": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/2@7ce533cd8a2dce415f94059c127fd3c34d43708528ae177cf53974d525c75351": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/3@06d45ff2a988095ebddf6eeb0612955ac285bf7e489d7656cc8f44a0ca0a7a61": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/option/3@49f8d47d846b73c9a184f40d7f7fc197ba1cff81947adc7a70a430c6d5fb45c3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-31cf372ff920e37552adfd1e/trap@fbbbb0a1cab62ebf66f245e4c84376607e710b951f59c24e8982d2a501444f4a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-331ba72df38f92e009585738/opening@ab9d5187391fde97b70ddb4aea7c16020bbbbd65b25c45aaae6107e86e744cf8": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+    },
+    "question/mcq-331ba72df38f92e009585738/option/0@72cd87d6d6b9c2547d4002b181de9b33d7c2f38b7ba353ca49b8edb20abbf4a9": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+    },
+    "question/mcq-331ba72df38f92e009585738/option/1@b1656bf62caa08116e4c535178133ac4186f3d2101e7d10521833fb1567cfa1f": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הסתייגות זו נכונה אך ורק כאשר",
+      "sha256": "35822182b38980c31d02600b252dd5621e90a910632a1fc975af484bffe8da83"
+    },
+    "question/mcq-331ba72df38f92e009585738/option/2@16444867d1dc9ecb9e0210bce968b52a21014456059a8f1f354c3642d54130d6": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+    },
+    "question/mcq-331ba72df38f92e009585738/option/3@1442c6489d74a792160697b18cbdbcaa84779308c5e8ad1f7bf9a0d4129481c8": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון המוגדר כנוטה למות",
+      "sha256": "1f3a2b2bb973aa720f6c44ee80b5dbcf881e12bc6a950bd79115448e0567b25c"
+    },
+    "question/mcq-331ba72df38f92e009585738/trap@a6bf090c6606253b9dcb53052414dfb803e2f25108d0d5ea10ca22af1b87777e": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "במצבים שקיימת הוריית-נגד רפואית למתן מ",
+      "sha256": "75df7add467fb29ef6e4108c11380c0eaae9fbbd85221a73a25b81578d0064e8"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/opening@523d3d7de868372d5eac99f92e5f134074702a4a608480e86c31ab9072777818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/0@2b4ae89e1f3182ced1e18b33e773c0cd95ecf5a3ad1cbe2a6701ef220d9950d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/0@afe0474623eaef2cdcef5b400e236b7f56e14a8165833c71e282973a1786bc56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "In other words to understand and",
+      "sha256": "40d4bbc6d083f493487d25cb156a93d9175d4c76f58fe5b4b5c870167805b75c"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/1@21cd1e86424ac6c7746b9778cc8ba0157dae93fe4dee5845a14d1215a5f36d30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "Frailty ascertainment is essential to optimize",
+      "sha256": "1430ece09c2b236ed93e59ae0888f249b5773cf4692f7c24c5fb5bfc5b1cdf59"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/1@bc5e3046ab3f0d746a93e766f7079cba7f3587684b48c89dc776ecca1d78d194": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/2@9f8e134553b9a3ac8316abd519f70678b8e3f1b88e531a5d0dd27292bef12bda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Indeed at the current time there",
+      "sha256": "6eed2a0a89bebf0a5a6f14959ef9222f62fd54f898345ec5be46f7d73189328f"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/2@c0354c296cc64275872e7d7e4adf8929b7b39a2e3e76cd4788644d6cd1ab6121": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Almost surprisingly the practice of frailty",
+      "sha256": "08bba0e7fc1dc06f63a7c3d0e35f3a3bf164c39cef6f81b62c7a258bd3d455d0"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/3@47b443834dec6e5c9bbb1a285aa32636b71d07a5916442488ce1230cf042f88f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "by multimorbidity disability and geriatric syndromes",
+      "sha256": "2efdc5cac4ae5bec9648363d9632d400c6ed4f809163a5d31e9b29e9ae401921"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/option/3@708b611a0e04117d548aa42b9a0d3b0b142faee45c84010d3da8a0331ce48ce8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
+    },
+    "question/mcq-3366943ea6366a3318654eaa/trap@08667bab2983d3ca3e789789bd508243d3367d09e5877bde11b056ae2eec3055": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "In other words to understand and",
+      "sha256": "40d4bbc6d083f493487d25cb156a93d9175d4c76f58fe5b4b5c870167805b75c"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/opening@a141919320c4c3edfb5c7fa716d9f35f3dea49b7d0678212c82506f30d01709b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "In this approach frailty is considered",
+      "sha256": "1258bdd693e149bb48087dcd08e40d8f831aa773a29fb4eb507c2b206dfeed36"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/0@58d0adbb548d3a1180009945bbde57b94e96671444a2fb34218a9a514acfd1cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/0@fb54c2d2db59cf2b3d5c66623c3af26650cc5575d10aadc5ee05eb69fd821513": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/1@8db0d4f2998ae6e7b8f7c842a7c86e854cb7e379afdd5a4b481a505cc2b64618": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In addition frailty is associated with",
+      "sha256": "0fefc548b7542bf0db3aeabde82901b62c9cac9474426060077b92a0aa459738"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/1@c49b3b3d903772eb29fbb7e54c4e0cafa3fedefe3972c9a4379307b294be2c7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "In this approach frailty is considered",
+      "sha256": "1258bdd693e149bb48087dcd08e40d8f831aa773a29fb4eb507c2b206dfeed36"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/2@2912ecd87145e34bf3d180e7dd16f7b0184ef2a685c735c228f1e9bee7dd4c07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "The syndromic attribution to frailty in",
+      "sha256": "844fae238f1d5fb6e224f0d620f9e4806fcd963c86544212c6cd52b7814393f9"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/2@bcdd2b2c7a86eacc9c2f79d79d3b3b17446938d921f3038aa4fa83d381f79078": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/3@28ff38fab0b8f48750959fd87b15fee7a32df66d5a0434ef0b7ca285ee1c91f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In addition frailty is associated with",
+      "sha256": "0fefc548b7542bf0db3aeabde82901b62c9cac9474426060077b92a0aa459738"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/option/3@aa31473129674c72df222ba299f094430c85d49e1df25612a96598b4b4aa607f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In contrast the concept of frailty",
+      "sha256": "0fd3555fff9cc23aab0b98c341339330344ebb176413140233861e42782cac17"
+    },
+    "question/mcq-3b8faf6e64daca2d45b372a4/trap@80361982076c82619499a01ab71575884fac494477e166a59a6d23f1aea2405e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "In this approach frailty is considered",
+      "sha256": "1258bdd693e149bb48087dcd08e40d8f831aa773a29fb4eb507c2b206dfeed36"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/opening@f9bfc98abcfa3a8073d0f5777401eed7df22a8496dc2587554b8464bf7bed5bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "To date there is no conclusive",
+      "sha256": "893db3e26850def1c8939bee5871f56cb5a18035abeedd6c10631fd6b7c01df3"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/0@2b8bfe79332b18a0249ee5409d4c762b7f41f83c8ec492984e9d6bed385a927b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "As the incidence of comorbidity increases",
+      "sha256": "9ded9a95ec295944b332a1847269a956cc40da3a2ea8a46a745b27baa06b9dcd"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/0@f446aa4b17d15522db227185557bceaa897666e8003d758ab6418e691b676eb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "As the incidence of comorbidity increases",
+      "sha256": "9ded9a95ec295944b332a1847269a956cc40da3a2ea8a46a745b27baa06b9dcd"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/1@191df1ca01cf3ea8ff87e210d4674f54716fdf90eeeae758420f17e1e23f095b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "To date there is no conclusive",
+      "sha256": "893db3e26850def1c8939bee5871f56cb5a18035abeedd6c10631fd6b7c01df3"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/1@ce75e7a098bbf525764e6a102bfa0756a20ba7d3bfaf8b16fd140bbbc277bcbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "Given the aging demographics and expected",
+      "sha256": "bac85dd6437f0a5c12b27106ed72017c5729b8d253b929c149b2e999bf5de71e"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/2@87ba49b49d6a1572dfac9b9950db84200f797ac86b886c11ff83ecb22e477aa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "As older adults are more sensitive",
+      "sha256": "c9d50127421b0b25f781d7eef22f43e9a6a84a6950b7933fea116d08a8ba6ed8"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/2@fd6a6c6f68b8421d15b5455b7d9a0d85e47b2d4307ec9cb2aa6297136cc4429b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "Give general descriptions of the types",
+      "sha256": "8bebf4d1ac5f664f800c5b797ada2a5c58afde6e43241574770ad9f119ca6a4b"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/3@260fbc6a7c764f3e2f0228ab76d1308b613d512a84b54fb307d57aa6890cfe31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "As the incidence of comorbidity increases",
+      "sha256": "9ded9a95ec295944b332a1847269a956cc40da3a2ea8a46a745b27baa06b9dcd"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/option/3@b070ee2466b9856625992de246b3d4542e479897321eed381667b3825f019290": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "Because many of the assumptions about",
+      "sha256": "03f08ac64062f8e9b6f449324d548d336e7ae86b70efcec0e6b3bb53da111fc3"
+    },
+    "question/mcq-3be6f9cd9ee1c90131c40a83/trap@ac017660bb71afb52ba2528152e9580495cfa7b1c100bc483e0a7a00c3a16876": {
+      "source": "Hazzard 8e",
+      "locator": "p. 383",
+      "firstSix": "To date there is no conclusive",
+      "sha256": "893db3e26850def1c8939bee5871f56cb5a18035abeedd6c10631fd6b7c01df3"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/opening@f54405aab27ad5e6b4db33f4b4d09963d486fcfbbe7ff15e51105616bd13f924": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "The decrease in muscle strength exceeds",
+      "sha256": "4dd978f9c9e41f0a1437c2291c825654af9d6267003d2909021bac8ae6c0f233"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/0@08029feb3599873338948b91ff95049e1dc86f8b4bbd97d9fc544508aa0f9162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "A single hormonal alteration in fact",
+      "sha256": "b223202d7d90400c101ce6a069af342ddb3babb0f632d521fd01df46e819580d"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/0@d9f5ee73bc7f668258759c3df7f2bd0416bc8e86dc5bc4e4d122a05d5c280c49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "This fat infiltration is thought to",
+      "sha256": "845cba9425358286ac6a50d3b65dc3f1e5378b5fcbbca7e5447601c1c84220fd"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/1@07527b6b2cabe25ce520fbe97f12388f1a418e5afe9a8a5b44df661762ef680e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Furthermore the efficiency of segmental demyelinationremyelination",
+      "sha256": "333857e50994d9f5e1af9139b79859b60aacfdbcd412b54e00d18ee8c41d5ec1"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/1@8d4b7967d2aff6a75312e0fdf0637fa5d4b1764c660fc88515cbbd5489c84c58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/2@e7e13afe46479e96f18d78d8f6c8df5bbefa3c4321f1b48eb0bdfb01cb921f83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "The decrease in muscle strength exceeds",
+      "sha256": "4dd978f9c9e41f0a1437c2291c825654af9d6267003d2909021bac8ae6c0f233"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/2@fab91dfb9cdf53bfb43857a572e82f2fbcbcfa59531b88c0749d1ee773736288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "The relationship between frailty and body",
+      "sha256": "02798a0d3884a0676917e19148a72b97521f0520fdc877e023589f67c452cad7"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/3@2ccffb6dc9f6ad6cdba4a9f478f1342ba8b91440e3bb3cab28b317ef0b8ad79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "As result of these changes declining",
+      "sha256": "0bd39d75dc467a6941c0ede42b156f6001676354d88c253bbf6e854cc829a27c"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/option/3@3968e7b4c25ed151ac62d17d7852064e0253c556ceeab04f665484eaf9a5f49e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Using the CHS definition exhaustion seems",
+      "sha256": "6a0e4168af6c749d05c95601df1814d65d054bb28ac6716b26a0cea5a7a60a0b"
+    },
+    "question/mcq-4197f2c66a2bda6b9d4c43f3/trap@b48f89891e3b8b3a295ee76b9d37862202517502b418978cc6615adcf9e99c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "The decrease in muscle strength exceeds",
+      "sha256": "4dd978f9c9e41f0a1437c2291c825654af9d6267003d2909021bac8ae6c0f233"
+    },
+    "question/mcq-45a491901013de697b48b67e/opening@5d6a33beb93ef213d5e7a6761adec91e205c9be06c73089b0b511812019e1eda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/0@27bc6df0de198dda6f93594440b7dad87e1c0635db1cae369f0cd59be0cef0b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In addition frailty is associated with",
+      "sha256": "0fefc548b7542bf0db3aeabde82901b62c9cac9474426060077b92a0aa459738"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/0@3cd935dc678e2099a51332e2cfa73c564995435f39ce777a6601550288f3a018": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "The syndromic attribution to frailty in",
+      "sha256": "844fae238f1d5fb6e224f0d620f9e4806fcd963c86544212c6cd52b7814393f9"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/1@129e9c8f68530d809709ae36d2d63550a069f48c9cc2c8b304927e218a161e93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/1@dd199c3059c8c115f7aecf7aeff3f5a38e7dbc728c4f1df7910df325426462a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Of note the presence of one",
+      "sha256": "cc49035e840c378e5f0ab8970b53e32df02095e573930c7b1a5b0863d9e8fede"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/2@4c2fcfae868fc2802c970f3672cbddc8df476daf3ba81bbd06fabd043c297d3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/2@b660dec0765bb4ade9a6721109049736ae038e2a399bfcb9567bf39c2e063e92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/3@5a7ad8ad268a7823e37547e50a3f6ffd42498f4582bb1e7617e8bec00195ca6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Using this operational definition the severity",
+      "sha256": "a80142ffe840f63b1a4a991edaae11b522f30ffc3ae829ac2e4fd020e837c300"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/3@71a00c9dabce32a7275057c2ca98d3efdda0e5fd2bab8b3366bf43e67ece9710": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-45a491901013de697b48b67e/trap@390b27abe676fa20f71630b3b386f51e0ba3800a17848b264a96931a7d6427ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/opening@87b9ae070939db581c1d00f29be4b01c3420ff3ae897594777ce6ea8a32346c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "TABLE 87-6 DIAGNOSIS OF CONSTIPATION IN",
+      "sha256": "d8dc15291d977cfe4174444b95e30d02b41626a36ce90d7f71977f5d7a0d0db9"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/0@06c6b14f34a48e777dcf37bcbb73aae089e6ae3255eef903b289304ee59d30e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "TABLE 87-6 DIAGNOSIS OF CONSTIPATION IN",
+      "sha256": "d8dc15291d977cfe4174444b95e30d02b41626a36ce90d7f71977f5d7a0d0db9"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/0@78cb2f17fca4e8ef6a7dbadd5ad96d7b79ae124d957ebaafae7b6784595bef15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Colonic fecal loading patient requires education",
+      "sha256": "e02bbaef075fc52396a83f1780fa7e1ef52306f5f65410a82ab6b4e01ec9ca11"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/1@ea4e749bd4aff0d368132eae1bb6bdae5e8156067fed2aafb7ee5da9c04faa7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "TABLE 87-6 DIAGNOSIS OF CONSTIPATION IN",
+      "sha256": "d8dc15291d977cfe4174444b95e30d02b41626a36ce90d7f71977f5d7a0d0db9"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/2@2ff463d3b054cebbd30147780bee19e75748c20d53f94eba5ea18178227d8268": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal loading with a clear colon",
+      "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/2@7d7eddb4c4f8b91e75c6e57f61cad4a7a560a5fd9f4f5ca494113402714a8ab5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal loading with a clear colon",
+      "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/3@a5293a75513e6e2df9fd4400b872257e870ba9909acdcd9f4a6924acac7302b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Colonic fecal loading patient requires education",
+      "sha256": "e02bbaef075fc52396a83f1780fa7e1ef52306f5f65410a82ab6b4e01ec9ca11"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/option/3@d1661b521bebf06fc2369c82fbb32c8a50329391c160c40392ecfb83c27e6fb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "TABLE 87-6 DIAGNOSIS OF CONSTIPATION IN",
+      "sha256": "d8dc15291d977cfe4174444b95e30d02b41626a36ce90d7f71977f5d7a0d0db9"
+    },
+    "question/mcq-460880ac9d8e9344e926f741/trap@ef664155aec4e830227c3eee2c0938fc9e8785cc8831f6e342cc9e794632467d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "TABLE 87-6 DIAGNOSIS OF CONSTIPATION IN",
+      "sha256": "d8dc15291d977cfe4174444b95e30d02b41626a36ce90d7f71977f5d7a0d0db9"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/opening@533eabf923bd32a245b6c875fe21a283a415d73e3d7da33d38b45500162209dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 371",
+      "firstSix": "Thus it is imperative to fully",
+      "sha256": "a8bb4314ca87fcf9d70d90ad9243b700bd93814defb3bf4946195e73d34e872e"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/option/0@3e7fef6f21129551abc44b5d2b859ea38c33f133f99d2178b1e75c54f39f0bcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 371",
+      "firstSix": "Identifying a person's true baseline before",
+      "sha256": "268cc3abaacd83a6f56672858cb29d896a7a41bcf7d3c55c4673f76a54f60420"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/option/1@5dc5b44806efd0a8bd9a31bac1ec7970768f1e18ac9753537716e241214f05f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 372",
+      "firstSix": "More importantly the deconditioning and decreased",
+      "sha256": "67901b949909b57a1d4589d895f993ff34b7147ae5b0378c6002b2ba9a8456c6"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/option/2@67b1e781ede673e2f82f556259c72b84b1439c81f5565ecc05b0bfc3d7f308da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 371",
+      "firstSix": "Thus it is imperative to fully",
+      "sha256": "a8bb4314ca87fcf9d70d90ad9243b700bd93814defb3bf4946195e73d34e872e"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/option/3@ec41567aa2642973e9057e78d08b0da1aa75fd2d8666f76d8e13c40a838f968a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 371",
+      "firstSix": "Examples of this frequently include friends",
+      "sha256": "4fd17778bbb0219beb71a38651e6a0cdd0ba41944df2354cbb7c5a56f005937b"
+    },
+    "question/mcq-51fcf051bb23ebad77df0c21/trap@62c55fe5dafb8c81ffe3bb44b16b4aa1c2522a58819c62e14fd9ece0d59deea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 371",
+      "firstSix": "INCREASED RISK IN THE OLDER SURGICAL",
+      "sha256": "e8f4e27c0a38dd4a3f5e1a3060f6343871e3521e11f416e3823974b54c446eff"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/opening@dc0d359ad64beb3d0fd3a9076f58c496b23a60db25421112bf9aba7433960b4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/0@12efcad186aa4cd19719145b74f6345ec7ae7d874af7c3401ab6df5a2d060864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Indeed the FI is one of",
+      "sha256": "73e2ee5a87badc46cc34c4c68a2214a4f2cf01d1586566c7b15b71497cc2a963"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/0@bc8a09dc922b8e10f2c7ffbefd21de1a12c45c6ab6c76475d45f286bd29b4c83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/1@5d1c57fcf975e77e9c5d2718c925e3e2037f070e57e514b78c16d7f7196ab05b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Indeed the FI is one of",
+      "sha256": "73e2ee5a87badc46cc34c4c68a2214a4f2cf01d1586566c7b15b71497cc2a963"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/1@ce0199a01bcbd77a2cb9460b83a686e47f79f13a65fd71c71ec89b5898f8defe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/2@309ac54627277ba2b870ace6fcbfabfd6908acc3075ff5ee0f5b820e8f1d3762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 624",
+      "firstSix": "Moreover higher levels of proinflammatory biomarkers",
+      "sha256": "0befff4833eaee5f7dd7d351ca5448bfa5811daf08ab4aacf3a5022ba73d5932"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/2@4d41b0f3d2426689645653694348c7b37bc0151584e89e2dc25618b790b30604": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "tool into the Deficit Accumulation Index",
+      "sha256": "d2f88d0f103b1df864a7e6b74262ef4a27e872319b0ca90a4c90479b13541dba"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/3@d2bb54bf1065cd31a7393e01f0160de9398398d1c3c7be21aca14fe2d88936b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "For example the risk of developing",
+      "sha256": "80b3a6c5d3da986406397246f94a758f397a96e28aa06a3a9a56c83977cc101b"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/option/3@ed919ef2b3d9398239dbd9b471405bd75c1100bcd7e87244d61970e17ebb4de0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Therefore according to this definition it",
+      "sha256": "d0dad219ad9f94dae42d357496069e706c985f2cb90479adca7f73cc970963f3"
+    },
+    "question/mcq-54d381d8dd01dc5dd4debe09/trap@896256f22c52c42753afec6fabe6f8162f33839be1768b0035556e636368ab6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Indeed the FI is one of",
+      "sha256": "73e2ee5a87badc46cc34c4c68a2214a4f2cf01d1586566c7b15b71497cc2a963"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/opening@a06d2d9c8a424d2e8e41a5e2b6ae1832f255190a82848f865a99b2cb88008e98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/option/0@80884cb16397a9c87bbcadfc85ad6db6c28f45f37aeb952dbe9483de01cc0209": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Of note the presence of one",
+      "sha256": "cc49035e840c378e5f0ab8970b53e32df02095e573930c7b1a5b0863d9e8fede"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/option/1@98758d34a7ca32fb49e73ec6eb07a776bb1f0e20270f90652efe7eda3b43571c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "rises with increasing age independent of",
+      "sha256": "b5d97609cc82882b3140b18f287c3fc511c02c60396524429d69da2ce9fb85de"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/option/2@af8c4d87ad7891cf4e6aa876a9c49343813ca53e490b8bef81186f4086b653c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/option/3@cbe278e0fcfae0468088a037b3fe77b516228d7f451206fff54fe4abb5d35526": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-5adaca1e9fbc2bcc6b2f9a64/trap@902dab91e4763f29790a71cff454990fbf99154b5f3fe1b8198e164d7ed8e6f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/opening@c889c1e827a40da098494bf200d5ab275d7b6073e556224c22f19ba0bddb7aca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/0@54d068c2f76f7854853687caf67dc0047c35587bb2c15b61c22a48d3cff56386": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Alcohol dependence may be overlooked in",
+      "sha256": "337a1018f4aa306fd29d848cae2dd8bb84f51e13c0c40325094070925d8f4b3d"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/0@badf05e5ac9d3dd7a04c860bb20546d74d26557f1740cb5ed1c70dcf42952cf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/1@39d27b6b6a8cce643fc4d942be8ad94f9332159bd4e1e53490db7358981b1c37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Therefore it is critical to have",
+      "sha256": "3c76a60bd50aaa87d85caa25c4f0b19041afd83127c0a7b324b7f542276398a3"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/1@9300dfa3e61878749d84a72a70ed09c935b991a47b79ac03be387a8ad89c1ee2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Therefore it is critical to have",
+      "sha256": "3c76a60bd50aaa87d85caa25c4f0b19041afd83127c0a7b324b7f542276398a3"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/2@4716a48d74fa69f1b8e2f7f377640b9272e80580c7d178801ab5c3ee711f4103": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "If an older adult being considered",
+      "sha256": "f3ee0efe3160efe1dd216d16d3678f04357b429879266c089d07e0916773d750"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/2@9af6bf0149425c88ae3144f5a47d9eb065605ebd46bca2de2eff9d0e9edad915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "The ACS NSQIP AGS Best Practice",
+      "sha256": "f08f358dc14d63dc0aa10a2ff2886cee7a4593aa24417216debaaa5565a25bea"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/3@48b251eb8eb76dcc058149085b441d88ba3cbf4d633fbee3629dd9cd42bf79df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "TABLE 27-3 PHYSIOLOGIC CHANGES OF AGING",
+      "sha256": "9d916a31cfd65c41c7e2523bdbd4f1069d49b2a16b1b72c20c5faf951b7b22c7"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/option/3@67c2d8bea7346826dcc3f8e54f0aa945a90ca0bcccf747e3ff1b689fc6858e8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-69d3de037bcef4fffbb863e5/trap@1e7290f4919c41a9765303f03fecb2b1b4dbe34f53fceaef23e22a06d371f53f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/opening@55527f1717cc356486e6f39533ef2b662db8b117d28ff7f366caa9a4e9d0ebf7": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/0@5134123450b8ec6aa9afe2101d145cc86c5b43b365e563408664501d4d9bc456": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/0@cef50d98af8f0cb02380c0950d98b2f161c809b66ed63b60b83d0f19f31af008": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/1@6e2dd614922dcd9addc6d6cd121e0f9603212e617efd1d80b2bc7cff1641754c": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מבחינת הנוחות ואיכות החיים של המטופל",
+      "sha256": "ea8a25b16b8a287b2234ea2dbfb44dcc79c4355d112cb5006c504e11ae20ee02"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/1@e419765c38d7480b3fdd8d5389db922433d6d3ec3f1d0546b6dbc6f1f832a36d": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/2@3ed964dd3b08aa3f0b15b2bd5027b7991e3cf7e0b24545a54f3f5729db984f2e": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/2@9616666596406387456e7c5ff6ff2998c6fb1fe8ae602d7eb918fb3291b955de": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "אין להשתמש בזונדה כתחליף קבוע למתן",
+      "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/3@2d354c7e64b59e87766b2d55affef53fa04bfe9c807fdf0c120f803ae4c19019": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "על מנת להצליח בהאכלה דרך הפה",
+      "sha256": "6b2cb91403ca4bdae007164eea7c2de08dd8413f27606049c3412e3ec6d07227"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/option/3@c8153ff7a65897ecd7e05e7807a1b304edaa1752a0623378a348bdd7e0eb8455": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-6cfc83a974ce198e6b184908/trap@39f687c2ed4da7a716856582b7d309823d5d6798844cdfee34b3ab217750183a": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/opening@e54996c4db363ab9825f98eff65c7a2ef0459e5be0e1dcb8e28a81fda3e163d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "The synthetic bulking agents and the",
+      "sha256": "b1df7ee9298f650e8cd8b112b1092285fc68b43224fdb8573f8fe9e0560302ab"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/0@2f23150d27aedc6f68a1bf2c7156cd86693ff79e6700296977c8715d6187906f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "This may partly be because of",
+      "sha256": "6b452b46293821acbb293edd61205f1d1b405a3070ce7400e42b3c336534e9f9"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/0@45e4e9478158818572988ece586d0c4f5b0ec48c054586926b8ad666a2f9c132": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "The synthetic bulking agents and the",
+      "sha256": "b1df7ee9298f650e8cd8b112b1092285fc68b43224fdb8573f8fe9e0560302ab"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/1@1df402094776de953c83958126794daec65d17d56a9a2a9a466ce43caa537b37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "Bran in tablet form is considerably",
+      "sha256": "b87eed557b4d36cf3219deed9b10bba2167f84d4389170d52c5750c2f1ae5201"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/1@85f941de1a4aa9e21aa10ffb0233e51b92ec2acb3a9b49ed0c04f939da1373a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "Bran in tablet form is considerably",
+      "sha256": "b87eed557b4d36cf3219deed9b10bba2167f84d4389170d52c5750c2f1ae5201"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/2@a1262dd249584fe4643a8555824b0b621bc82cde15d751add0e4da7568b8ac24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "Available preparations are natural non-wheat fibers",
+      "sha256": "f51be72cbb02ace21478eb0c8233a3db7c9d205e6b7dfba46475309e3d966fd1"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/2@a5b01e08f961824c9d98efaed0d4958e7c3b0c512ddc7b9228ac1126cdc5940d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "The synthetic compounds tend to be",
+      "sha256": "fcb0fe732e07f976382e72eefd37686e3a399f76d931284ef7a14c7058ef08df"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/3@055b92ddbcce2068754883bdafd3d0c857415fd6b2abadaa81612f7173269063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "Magnesium salts may be favored by",
+      "sha256": "554e26cc3170a1676468a47ecb548be6dcbfe978d31111380008c013b82dc638"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/option/3@e61bd32a2f0e11476eec4a6d0d18d5c1864b5251f35af24583ed9ad94c457402": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "Magnesium salts may be favored by",
+      "sha256": "554e26cc3170a1676468a47ecb548be6dcbfe978d31111380008c013b82dc638"
+    },
+    "question/mcq-7c03c49424e31bb061f3d53c/trap@7f27a846a800efeef10cd18752a9ca6d206b0c72c045f785669ec8972ac905b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1375",
+      "firstSix": "This may partly be because of",
+      "sha256": "6b452b46293821acbb293edd61205f1d1b405a3070ce7400e42b3c336534e9f9"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/opening@f2f3d9c04b372f12107b7b5a09f54f4c9b73f6eb671f81341848b905fb4efde0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/option/0@7bd53b3d89148140b461da05f9d2149ae3699cda8fbd7625d77f318a420a8692": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/option/1@2fbb11565c4d0a92eb4dbc8477bd2acdfdea3ba5f1de4f2224c69ccbf9609634": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/option/2@b83a888d569b710093db372d51327856df1ded9dfe27568e7f4c67618e6aa6ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Third the threshold selected for the",
+      "sha256": "d13e51128e5c6e060fadb26ed4a1fb884877c346a478c8aad11a15cb264eca6b"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/option/3@cd4119da30a258d42c35dee78dbb3104384a20c5cfd158aea6c7b90802857293": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "In this approach frailty is considered",
+      "sha256": "1258bdd693e149bb48087dcd08e40d8f831aa773a29fb4eb507c2b206dfeed36"
+    },
+    "question/mcq-7e28a6065da9787a00da3f85/trap@60f448546da757c7860ba40617ba6d0d94240d661899713008582c7347aaa3aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/opening@31d0c2c828e2da65242363fcdf1a28351735a4267644513c30af6693efd6601f": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/0@9813fd7bd28d7e22171bfe108c28cd42463d2d9193d354a5dd1864329423d573": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/0@dea609093d9b02b793ab2c7a402ac9d77dc062b8ee11ee133832e1ab6851c02f": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/1@53cb3ec076db112d5a12784f2a218a6a8edf9f71090e84fc36ed64e28c124929": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "אפשר להסדיר אישור מקבל החלטות חלופי",
+      "sha256": "0dcacf39f3037504adc412f1990ea3c027d6f9294a7c387c3eee38ce6985c123"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/1@d309635a2dd23a20e9e676632a899f359ee0e8a32df4842a033b9215a72380ee": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תיקון החוק נועד לתת חלופה לפניה",
+      "sha256": "2720b281eb1675587e660026bb1e3a49c52f4a390881ebd7ae46cfccbc020f73"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/2@794b2bfec0736424193074976daef7b6fa857828293883d67521fa0e508a2615": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מקום שבו המטופל כשיר לתת הסכמה",
+      "sha256": "6524d96b2719759d3f5f5f0057f422c13e222fdc91a563b0d8cb004574f471cb"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/2@b34fc624adfa8b82e5d736f423f02e1fd7455a1352511d2a677d7442fac23854": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/3@67e66c9ede6f3f56c273a91abc37a7856fd306d9bfc351797286ae582d5cb7e8": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תיקון החוק נועד לתת חלופה לפניה",
+      "sha256": "2720b281eb1675587e660026bb1e3a49c52f4a390881ebd7ae46cfccbc020f73"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/option/3@a690ec1e477ae5e02e638e93a9a622c9a21c33fc2dff6d8d93b889a0b4b2bc44": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97/trap@3fa094ffe5a016ac4866811f0ac1552221a76a5976668f20cf2fbe3e27d59e6a": {
+      "source": "required-reading/7Temporarydecision.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אישור שניתן לפי המפורט לעיל תקף",
+      "sha256": "e82f57ba4562ce66e706360ef505268c95bfa04170d987788ce41129cd90b4b1"
+    },
+    "question/mcq-897429e29cc307a952561bdd/opening@ddaa6e3f71212718a9f8a948847f58b10061605b2f4c26112f26a15ba8f0c71c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Individuals in the CHS population with",
+      "sha256": "6fa78b244cea27ae13d2fb3f712f10cb4db181bc528e288cf438e6eb9897aa8d"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/0@a0052d60bd9938da0d3ff4e96fe97c7b8859a1a9ad3a8cc1be104625c8c63c82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frailty and cardiovascular disease CVD",
+      "sha256": "9c9b4cad4ab66b9ff93e6b6a73da3d95c43d21ecece5fa27d02c1fafc9e7837b"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/0@ecb3f33e174fbc27b811f87d0074efafd018e3141dfe24ed8872f3ed19df2917": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "A low serum albumin which may",
+      "sha256": "af3c2a6eaf9cad45c3ce980b21e3de05112d9a8a96f834d53434e7810d465ad3"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/1@150848afbde340628fdef434ee30ac669e39e673316039b6081cb56da8705aa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/1@6387795a1d2f4136c70ceb9af14673ec27a1d045a4fb28446ce97de12c49622b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frail patients are started on dialysis",
+      "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/2@c439eddd1e33f05fd3bce251dcca0b34c1e422adbbb8de6891d82231077ac057": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Individuals in the CHS population with",
+      "sha256": "6fa78b244cea27ae13d2fb3f712f10cb4db181bc528e288cf438e6eb9897aa8d"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/2@c47179fb73893b178bc253bf23495b41f8f9e7406bbbab4371a4791c1c48df40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "CKD even at earlier stages has",
+      "sha256": "021bf4e39efbc7f698af6d0c468e25c8bc179700b0d4ef8fa78dfaae98e40cbe"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/3@6d8876fbd6bdc1ad719c6bbf38c0235e66ad0345bd4460334785a67e4553d54b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frail patients are started on dialysis",
+      "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
+    },
+    "question/mcq-897429e29cc307a952561bdd/option/3@b9a7cd107d468ae9717e4e93872613f90d04022bc6bf881d670d434c0c6545fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Thus there is no doubt that",
+      "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+    },
+    "question/mcq-897429e29cc307a952561bdd/trap@f12b996c3c8824e8247fce2aa99fe6085e14fc170be8787ee1ddb93ae9dd2715": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Thus there is no doubt that",
+      "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/opening@1a43e6390f9f9817728f45cfc2e9d9347f3921b461dce5f334f74efbcf5c6118": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+      "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/0@4225f5c3d64cd3a64d90a4b022121f3e001ddf17d74ed0744d753e93203c72c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/0@d768d3c967464fd8eb417c47276e639eb37227e5640171c9ec2c2e32f37baee9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with COPD and hypoxia",
+      "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/1@5f7c4c4107ac610f2e5819883419c8861bb4b07d19f1c7f164f64548eee232bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "They should be considered alongside pharmacologic",
+      "sha256": "bf548464799139b26a7382093dfbcd3e80621c5e97e0a1de49404622dbf528ac"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/1@99788bee81c3581c232bff405b52632ff29568a2e43058dd3d6d51456563efc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "For those with cognitive impairment opioids",
+      "sha256": "22a4f2f720e6f3f8eb01b16c257f482c32c3226eb114a338e9d638cfbb352000"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/2@3d612194f36ad35f4cd4cd59614fa5139ecca051f3010f05ee8a1ad13a7fc830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "They should be considered alongside pharmacologic",
+      "sha256": "bf548464799139b26a7382093dfbcd3e80621c5e97e0a1de49404622dbf528ac"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/2@dd5fa65d29d51081cf0237212f8b0b2120bcd1d1f6202996a3ece31c356fc2c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Breathing techniques that can reduce the",
+      "sha256": "4bf1d6ae6f433f4056b92b196f3b66f41598b36b8bfe7e71dbd38fda2212fa42"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/3@03d4a0d7bb63c400c9bbb115256d984512739ce5f149eaa398f47c8217cc65c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Pharmacologic treatment for dyspnea should first",
+      "sha256": "6568c3520fab9f6fbee69f472ee5586fcdaa36fb5b01bf26cf2265dd13816ffc"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/option/3@c82cba99a4983466a73d41bc533f3ff2ee3df84463315035c59379c20a2f8f86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with advanced cancer and",
+      "sha256": "65509bf8bc56632b2ed9205da777391dc48b5243603e59c17dd5be845673bcaf"
+    },
+    "question/mcq-911f9923975adcaa5ef0a1c9/trap@c17c9dc349ddded0f465795d2086a2591945046f28b3ca20450d645cc335080e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a multisite study of 200",
+      "sha256": "f4df0a62907a6f2b1d44658a562e8cf9c5b2b868822b0e31883ca63a41d28876"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/opening@fa420df9bac98c8008561f2c70257ef251568c1c9b462df9e5ea93217ef9070e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "Frailty ascertainment is essential to optimize",
+      "sha256": "1430ece09c2b236ed93e59ae0888f249b5773cf4692f7c24c5fb5bfc5b1cdf59"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/0@22531dca226488fe78462da34f36f7f3c81879fd50feeec31aea0d2583428d72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "Frailty ascertainment is essential to optimize",
+      "sha256": "1430ece09c2b236ed93e59ae0888f249b5773cf4692f7c24c5fb5bfc5b1cdf59"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/0@f216ba21613670720f1077b840188e5aec7ba190e12b9378ce41011bae25c1ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 615",
+      "firstSix": "Although there are many operational definitions",
+      "sha256": "56ee2c002b7d606a8de339b8e1f3473e598aea03710104b71347506358547e00"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/1@add2cc98e284a05e1b3a6f0005d303955c739c21a54e694eb95993dec5d7e654": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "This effort has demonstrated unequivocally that",
+      "sha256": "e0d7db60f899dc3276f5166f4e2129e6e05b61eefc45329131a9a40c79140354"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/1@b618d7182affb7262fc4cfca3bf13b47ab0e09ad614aeabca22be76e6ce4162f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "FROM COMPREHENSIVE GERIATRIC ASSESSMENT TO FRAILTY",
+      "sha256": "ab11bbb84a27be2b94fe6efb6fa33eecfc9abfe80a97205facb145f04a2b2259"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/2@32b4cf51c1df1b523662dc45319489f1b464909d4b7445c8116237800dd82132": {
+      "source": "Hazzard 8e",
+      "locator": "p. 615",
+      "firstSix": "Prompt diagnosis and optimal care of",
+      "sha256": "fb4031b2e98b95a8f7148d0c8a159e07917055fb8ab84ff004d839fd879e6c62"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/2@9be7c668d827eacb6d76814fdf7c7115f22da0afcac1f5aa2a2580befb99c426": {
+      "source": "Hazzard 8e",
+      "locator": "p. 615",
+      "firstSix": "Geriatrics is the medical specialty that",
+      "sha256": "55aaac03965d47e3415de2381eb6d1f66f9d32626a57d4d76886a233a93ce105"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/3@61d0c0019273f8be798d350ddcbdbb617067e11250b8a676fdb30831f9e6a122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 615",
+      "firstSix": "Although there are many operational definitions",
+      "sha256": "56ee2c002b7d606a8de339b8e1f3473e598aea03710104b71347506358547e00"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/option/3@bda9245157b485fc979a31e155fb1286b5e26ad948db3209d3ece13dd16d07df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "In other words to understand and",
+      "sha256": "40d4bbc6d083f493487d25cb156a93d9175d4c76f58fe5b4b5c870167805b75c"
+    },
+    "question/mcq-94febe9ce99b2b4922de16df/trap@e8e00e162482621602321cfca73a5dbfd111c1d17ffa5a88dd0f693922e795f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 616",
+      "firstSix": "Frailty ascertainment is essential to optimize",
+      "sha256": "1430ece09c2b236ed93e59ae0888f249b5773cf4692f7c24c5fb5bfc5b1cdf59"
+    },
+    "question/mcq-a48342579a3a06a168704995/opening@0223e0e1868a6a6bda748f13025af0e85cb0270c72b2b48135275538c5bc909b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/0@1e920fbbfd2e1220e1f055c9e4924696a5f9f2f27ab32b7f83ce5686ce8c9064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/0@a7918f12d650e42b59fb0510925820bb93351fb3ad7f6ee8b59c50364d190612": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/1@0014b6356627cf2a1ae1c7c55b5c18a648882e4ce94b0eadfefdcbb081ac9ffb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 378",
+      "firstSix": "Note This table shows adapted checklist",
+      "sha256": "5fc1c282d7fa2292e2be40f0b0bd55adabbff7b9837c91213e5584eabe75b1ef"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/1@044b0310f66c7ab83efa673de16195b439a4d68cd27fd8f5ac0c3e815ba43904": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Symptomatic control of agitation to prevent",
+      "sha256": "2b0c35a0074f648c07d64d247c1c98473901ebad9f00a5a42bc6f56b68860479"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/2@0c305feee5f0f6456c19d793268c849c3e7a824a296d6aff183c41700a224d41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Behaviors can often be controlled with",
+      "sha256": "b6a68fd0a63de3addb4064ecd876379c118dd842be1eba903a8a81e1be99158e"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/2@b5a8343359da3e917a91d1c62eccba2a251b3a4335333ff0367835c533c0d88c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/3@722eea4bb32a1773b6679d484561f1b354724b84be2ac1a3e7279ffa11fb5df7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If medically appropriate the use of",
+      "sha256": "360c66db62367d9d4d111ee780d89bdbd851444efc905784adaf454d3978dc3a"
+    },
+    "question/mcq-a48342579a3a06a168704995/option/3@877da4e33d36a8a2a423c80a3c8f4a46b2135ea5c93feaa1edd74c0fb7ac3220": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-a48342579a3a06a168704995/trap@67ed934de35cb230b8bcc48a5e75f5da8b0d14c829811a1bcc6cf82a055098fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "If delirium is secondary to alcohol",
+      "sha256": "a70b0933920d065b3bfb5cb20a91d3044d8c95e4f30f65dc10d313e79da6a65a"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/opening@0e2738711c3d33d8cff958ecc4c92d446b5ed528a4725ccdf6caa4360f7f7f26": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/opening@2fbc12573cda2da0f8325566ff794f5853155f731483732ecdcd2ac6feda392a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "ד יכול שייפוי הכוח יכלול הגדרה",
+      "sha256": "9ec20288aae1fd6188e0f096ae999b6dfbb6b621426c2421faec5012e2d34e77"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/0@16c6f9e30a70b871e1a5a190eb585bdb8a5a5920cdcc1b69ecaba8d70a34006f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/0@e4b1991bf6ca6997fbf128310f2cae81dfb17bf332222bafe7b6f4f87e4b99e9": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "ד יכול שייפוי הכוח יכלול הגדרה",
+      "sha256": "9ec20288aae1fd6188e0f096ae999b6dfbb6b621426c2421faec5012e2d34e77"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/1@5eacf5f15a3f23e193ac88ee2fa2347683e40dcd5a476f5a6b7aca1a74cb597a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/1@8c90ffa112d2909e7e071ff6b2f3e392abe2cfc5f5c1f96ce125fd78903bfbd8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/2@34a0b6b1b9f193f033f21d3d229d970169d1a9890f77cff99f6edc41584e62a6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א42 מקדימות לפי הוראות סימן ב",
+      "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/2@eb7a8bc8ddf43f52b88186da57d1dab173e73c063d78711dd0e6b7d4394e8875": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/3@19980e539549c858021599e8c8c05116585bae0f5711b23b4da3f33196c0030e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "א39 וניתן להאריך את תוקפו לתקופות",
+      "sha256": "d5920d4606906e1d59cb912e95fa8e135c8f93039c294bc30c2f089aed70828e"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/option/3@382ff01403d679b526d58a7736085448f63079024135cc3bad9a78e34f55a0e8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בשינויים המחויבים2 ב33 סעיף בייפוי הכוח",
+      "sha256": "250a0148b217bffcbda052c092d5d3617d117147d807da4c72ce26515a74214e"
+    },
+    "question/mcq-c5e12fb0e1cea9748ceb1f2a/trap@39a1785d19582af3fddcf11019b427d986fe95a52b564daaadbf5a8b23db7143": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/opening@d6c610ea4d80da998336dce567d3b4dd3fc115712cb57b575659fd04a49eb01c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Using this operational definition the severity",
+      "sha256": "a80142ffe840f63b1a4a991edaae11b522f30ffc3ae829ac2e4fd020e837c300"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/option/0@e60223eac686a06c37411b0d6683d7bb6563f45284909e723cabc254a1932cb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Using this operational definition the severity",
+      "sha256": "a80142ffe840f63b1a4a991edaae11b522f30ffc3ae829ac2e4fd020e837c300"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/option/1@10a49bb89367c4a2d0ff5bac0074b45a72870a4c9bf1279a68baa0eae9d0aed0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Of note the presence of one",
+      "sha256": "cc49035e840c378e5f0ab8970b53e32df02095e573930c7b1a5b0863d9e8fede"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/option/2@4603cf434900bb18f4fff40f7a785ecdf7b8ade792ae0c9321607a00ca46652f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 618",
+      "firstSix": "Impaired orthostatic hemodynamics heart rate control",
+      "sha256": "88b4eb12027deb1b16d8079cb39a95df3f2609722416b15a2bf746648b74799e"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/option/3@6a0c0467ffa8dfe2442e19a5fd393e621cf34377d66e4707bb0577cf9695fc1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 618",
+      "firstSix": "Frailty is associated with leukoaraiosis as",
+      "sha256": "ffa967ca6d417559fa4f55eae60ae1ce15cb5f80fe399380d63f4c82bf5249d9"
+    },
+    "question/mcq-d4ffcaf62406056cf53956ea/trap@1d31137ba11e3b423ceeaeda9f5a4fc3d33649204658727efb015d1565c648ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Using this operational definition the severity",
+      "sha256": "a80142ffe840f63b1a4a991edaae11b522f30ffc3ae829ac2e4fd020e837c300"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/opening@42fde3e3e413e24541cd53141ccf80ba0d48b8984b2ab7769f9f9bd1db200706": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/0@7a54b2e47113753251cfdfef10ee20eeaa68e20d0b160646b7e7ae1ebffc9433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/0@ecba5965ebcd0c35ea5652e7daee3f33c90cb23867cd621db586df23c5edc0a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/1@89e5dfcae190376194ce13729f06127590fdfd2244d7d9bc60bfcfc165fd7273": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/1@a41edced4080f7db55fa9f102f353ac651a94b52f1aa502b193a5b606fa9fac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Falls that do not result in",
+      "sha256": "6957938f6aaa7f90127712cb04f7f8a50dd581032a18a6326e84f301a6e66383"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@e17a66514f46000b852163dd5c8156780c091d82ec2e29bd7f47ba8e5d3709b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@ffd896b680552596c17834bd2d140037131a539663f8aaebf1009ecbd02361f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Prospective studies undertaken in community settings",
+      "sha256": "803ed8e4e1d12000780c55b31667c42ab4ea30348a6117d8104b8b55962afa87"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/3@4c6cc2406cc269a5c30413fcfd10b176f48e4eaae8dac80f219684255f1c643f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/3@f272755786e2a96f54fbee4a3cf52859deef56e19f8ab0c0b93bc7acb00f7636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/trap@604ddd838130f37998c2f6019308488ef00164ad8d2f6ba9da43fce054b4b476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/opening@1adc3e91066fc2c8b73fe9b37dd8494cd076b2bdf769f980be299e8a2936ab45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "The recognition of any mental health",
+      "sha256": "85605454413a7f57157e696ef814521a9f3c81d468ce0b3d3148b49ab7710eb0"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/option/0@fd4a4e36e9f047cdc2816988aec54af5d1768d9ade52a34bf5a448b025b1e792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "When dementia-level cognitive impairment is present",
+      "sha256": "7d0e2a01adf38ffbb9d48191f1a343809f36ce671fc254c8a04a67ad37284f97"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/option/1@745bf53886832f66e9e7fd29d409ae09b39612f6ca9739d59fca4323fe392530": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/option/2@5096cde83ac3dc69becf7488e115017c3d9aa5a7d668e69619138e228996df61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "The recognition of any mental health",
+      "sha256": "85605454413a7f57157e696ef814521a9f3c81d468ce0b3d3148b49ab7710eb0"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/option/3@bfbab4c931e134b80f3347b99277e2bb4686feb0e0fda1f2130390dbcf68ad00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "When examined in older adults undergoing",
+      "sha256": "1f9f133c9469e87e2561f7d5025e5790fa720c5015bb22ecaa2633817c4bf822"
+    },
+    "question/mcq-dd9a4620bfc677dcf4c0a62c/trap@db2a239097c77aede8d43ff6992e7eb8bf807d4c742ac23c819c51801bcbb001": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Because neurologic events that may impair",
+      "sha256": "86f01e9a79322ec7680b7c66467476dbe2ff74645d9d30b5e505ee265020b9ac"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/opening@0ddc7e49a992d3143958c25166d6d6ffe6c5391c4236f0f1b6b3d953271930ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Emergency department data for fall-related presentations",
+      "sha256": "40a2671f9a6f073dd22a15557bae902b6adbaa0b4bc2e0de956595e075a0fd1f"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/0@346a5da2c436d0bd1b86383f3dd837d1b2809cdfa171dd6b8644d6fe85889c9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "On the other hand certain conditions",
+      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/0@9228508a5ef32588eb44136cd6ca89e7323df40074928163d178a1c4b89d08b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "However being more physically active does",
+      "sha256": "0a2581c5b90aa8acad8dbcf696439e21845edb87c96302cb2fb4ec5327a0cc81"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/1@678d4c95b68e94ca7732255e5adc6f98df772cb1bb421d5c222dc5f1b942f381": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "The most surprising finding regarding associations",
+      "sha256": "6fef757379423a8a1b88cde3f0299ab56a275e80441b63bfd1dc4689f257a2fa"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/1@fe2cf90863633d710a8b702d74ba0c4f50db2ae3444797878642d7f5d692c6d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Emergency department data for fall-related presentations",
+      "sha256": "40a2671f9a6f073dd22a15557bae902b6adbaa0b4bc2e0de956595e075a0fd1f"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/2@13b2cf97d4445e5a6041f42e3f20bb68c40fcf42f31769516251c07064052725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "These studies indicate that use of",
+      "sha256": "c787c4ddc2942354ea2e136d358f898c857ebfa85200b15d17430be3f65a55ff"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/2@275c184af0146b6e2932ed161c376edc10bde59583708f9fa00ff2269462f5df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Emergency department data for fall-related presentations",
+      "sha256": "40a2671f9a6f073dd22a15557bae902b6adbaa0b4bc2e0de956595e075a0fd1f"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/3@59bb1e8c5cb6d74409ac0f2fe8aef3b457183f6a8e22e5a032fdcd38311111d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "There is strong evidence that long-term",
+      "sha256": "e6d5c1f5a12b890c4be8c9c96f981a2ace53dc103cc88f26559e93be03086407"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/option/3@feafac1616dfe4d3b5fde54065996f8f56b523c265bc119bedec8c555785fe90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "There is strong evidence that long-term",
+      "sha256": "e6d5c1f5a12b890c4be8c9c96f981a2ace53dc103cc88f26559e93be03086407"
+    },
+    "question/mcq-e682a6eb87b835873f6eacff/trap@3f11f48750b74130fa446c5e46b90e028178decb62fef8559182a33a93ec45da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Emergency department data for fall-related presentations",
+      "sha256": "40a2671f9a6f073dd22a15557bae902b6adbaa0b4bc2e0de956595e075a0fd1f"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/opening@3ad4f12993ecdfce1a77d66b23df415202e98ef4794cac77d332c553497bc82e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/0@95b4efea860d01f152f85e3a5c16b88fdf5e9a30a8d437eea435e9dbc121cbe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/0@c8736179c02db2bbff9b39a9d5fd6e064a5492efae59436c91a98e15065978d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "The recognition of any mental health",
+      "sha256": "85605454413a7f57157e696ef814521a9f3c81d468ce0b3d3148b49ab7710eb0"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/1@19647b402548ffb4111ba23af3eda5afec54a8da39305fe10323630eb0860c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Older patients who present with depressive",
+      "sha256": "c4e7343ceb9cebc8c2afe48f9231d86e4d6fc430226e36c56fccad48d8aaeb55"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/1@eeadada8aa316191f28e5305c039cadab879332a1d93f817869675764cd229d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/2@14d07744fc4704ee553a0b4c62e30d73156a37d3c957427bb599f17ec07de3f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Cognition Cognitive impairment dementia or history",
+      "sha256": "6d0cd43406624a78718cfac4b599aebf801ec4b121a1c378405dc29ae8154911"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/2@4fcb74514176ce6549b1807a2a8b45c588e38b6c75690940719053e5e54a9176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/3@172f9631d676de466c99ceff2e71d9005cfa9c1c44066cec3a742924cabebf7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Alcohol dependence may be overlooked in",
+      "sha256": "337a1018f4aa306fd29d848cae2dd8bb84f51e13c0c40325094070925d8f4b3d"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/option/3@c52d1c85bf15853fc4894b7c76ab602db41c804ff693c0c44bceb72c2af8c21e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ea830d91a15dc0953bfe4f83/trap@cdfbd5146e0d29a6ba59930c785dac0684b86bfe956a4e1e7f3343fa9de62144": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Anxiety is also associated with increased",
+      "sha256": "0c6cbe9811b62863b776f3b938192aa4b2de6372b5d6438a122463bdedfbda08"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/opening@c6b6bc0b5ca0436e8781dc5761dad9c14cd57d2d25781e86abc84657b8ae1671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A third RCT provided single lens",
+      "sha256": "c90cf8e1b224877a9c71bbb9caa7357dda85bbb1cc4bcd48afe2800fc0a63919"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/0@a53c5ca74c3e7e94f9928b20cb92c2c61e95f8cb1a2eccd053d4784f1115a3d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This visual intervention involved counseling as",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/0@da60797dc180a03b0815c2491aabe2afd98104e08e256ad3163caf6391142f75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This visual intervention involved counseling as",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/1@1b934988e9421de4713cd6267c984175058351a652582fa74c20c7304bcff532": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Multifactorial interventions which target risk factors",
+      "sha256": "5e5f5f23b3408c94ef5f0f5dc0a243d21aac3300b19a3492c9d731e0bb075cde"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/1@5bb619472ffe3aa3d3dc16d55a5dede23434dfa4769f019d6e9b249a948a1553": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/2@913787938346100367f43c9040d7e1145db18a55eb435bc5ceb42e22b3e19872": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The second trial showed that cataract",
+      "sha256": "dc2b999cc69fd5b010493ba65903b45682c7c67a09be229733b9898c4b39025a"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/2@f6d1cca1a4de3b0c9aa97cb13db5d493ad5e8e257bbb22204625c6f1f21e1b9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The first examined the efficacy of",
+      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/3@34bb68188f04aaaa36b3d1669cfde55d57e3572b05e1a04f19fe3cb1f15c0108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A targeted home safety assessment and",
+      "sha256": "fe5c58dfcea48e7cc262281f0872dfa6f4d7f7b74822eb6c0c09f2ee5ebc4ec9"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/3@697250c0ec7e477ad2a7210789e8df8cfb89bba9badfa390f5385f34edbfbdfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A targeted home safety assessment and",
+      "sha256": "fe5c58dfcea48e7cc262281f0872dfa6f4d7f7b74822eb6c0c09f2ee5ebc4ec9"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/trap@2757cbf1e4ee96ffdb7c704f9402568b8666ca109f1e7ff5d16d74474b1ce752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/opening@0a96caaffa714e7b4acc6081eb641ba13c416bfe5aa0eb064193e6bf4570a309": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/opening@2c9855b610af1a01b1cd6f2a471e155f12c070e98105e822e364c26fdd97988d": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/option/0@0ff2f68336319fb4a1ed74547febb34ddbaf49e1859904d64df6e873f9716620": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א33 גבי טופס הנחיות רפואיות מקדימות",
+      "sha256": "cf9234c20075f80e1a0f05c0aeee7d0b5598cb34e52e13eb7fc63763728e4030"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/option/1@464e1152473dfd13a10bcd9a092f36a6636ffdcf7f5d08b34e800eb280e04279": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/option/2@b6d454eb7f19720a240c19b46280e1b57f65b78b9cf56486dd9279698b7f5766": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/option/3@0cb396acb7ceadb8f4f8b86cdfedb6668681be98c256d0efa72094bfe19cc78f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-fccaf2b555d1a00211be787b/trap@05346bb005101a17e1accf75a1ce54a99dee1ff2b0a91e608c833f100fb35260": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א32 שהנותן קיבל מרופא או מאחות",
+      "sha256": "11985fe745bea584489ca1e703850710ea6c8a6d7606ab51fb199bc480def1d6"
+    },
     "question/mcq-0005ddfe9a1a1b6a089152bb/opening@098cf31330883b93f110f5bf5c15cb446c22e1ceffbe0e1c91a521681524bc99": {
       "source": "Hazzard 8e",
       "locator": "p. 1572",
