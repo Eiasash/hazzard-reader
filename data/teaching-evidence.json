@@ -207475,66 +207475,6 @@
       "firstSix": "Overall aerobic exercise training programs or",
       "sha256": "5746f49a9950dd93f2b21e3df575a025659903b909ef2bf2798629ab4d4483d0"
     },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/opening@17ed1fd30c1d9f550447834b1d79eb6c5df49f929972697efef8668ad3baa1ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "After knee surgery or injury persons",
-      "sha256": "adfaff5c17fca59f0023d32438e23fb367d3e37e422ec4880b31bd11e1f1d046"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/0@1727162256b782db8d37cd96b9672cb2969bc926cdec3d7983809bb9f3d36333": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "An important difference between normal muscle",
-      "sha256": "6c7d8507ece0b5973e31a61f786cdd15787eb227ef60891a9bb8e26e5a4adc5f"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/0@33775e7d74abc22b46f753d3fc24312dacb08800608909c3e2d193827d1e1c48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Ultrasound is often used for tissue",
-      "sha256": "a7bf859a7bd34a258991cedf39b6a7b4b2a6951359ff4c6d9eb6e462e57a0368"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/1@015cfdd986c56818899465779b250d9b6e7360f29a296af42cfe083f140600c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "After knee surgery or injury persons",
-      "sha256": "adfaff5c17fca59f0023d32438e23fb367d3e37e422ec4880b31bd11e1f1d046"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/1@a13cb0caa9b8c13e4f2d2c3dce43e7527047e1029b80da26dc86f8b0d61a231e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Transcutaneous electrical nerve stimulation TENS a",
-      "sha256": "03dab1130336b4f4559f7d03912ddc36118e3cff22da325163468d2ac44a3ef1"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/2@658b8406e6afcfe5a1471178553f96b69c1c72e93f3393202e54163abd46c96b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "After knee surgery or injury persons",
-      "sha256": "adfaff5c17fca59f0023d32438e23fb367d3e37e422ec4880b31bd11e1f1d046"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/2@b0718438ac1276cf51e8da91b8021537b466d6cab1b205a6bbd41e3d6a42fe65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Neuromuscular simulation can be used to",
-      "sha256": "2f0199abb76f00acd93393a7d822c09eb5cee5e6c080e5e19969a968d5e850cb"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/3@a7ea471f2cb14d04e31b5d0f70c4de0da0510708fa3402c08fdb46a5bdefac29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Because specific guidelines for persons with",
-      "sha256": "8d4ddf115284e91d919d4771cd28b2dbf73f5ca73de797342d69da628ec70f00"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/option/3@abe4dd1105ff0628fab6692839d8633480bcb4a2ad71b1317100d6ba79f836b5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Cold therapy provides short-term analgesia and",
-      "sha256": "2bf4e8f8d9baa28548f211d8d514028e376b1afc82caa80fb7e68022be3fa79f"
-    },
-    "question/mcq-9c6e4aef41f9faf01bead5d0/trap@15283cee5d6dc011eb9de90ce472e18ae8ba6ec4c7912040fad19f21caa58e05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "After knee surgery or injury persons",
-      "sha256": "adfaff5c17fca59f0023d32438e23fb367d3e37e422ec4880b31bd11e1f1d046"
-    },
     "question/mcq-aa19159161d922be471765ec/opening@357979c960d0c22b659e9cc57a7caa4922cb7c05f297c54ba03317fdc04493d5": {
       "source": "Hazzard 8e",
       "locator": "p. 820",
@@ -207906,66 +207846,6 @@
       "locator": "p. 808",
       "firstSix": "In fact individuals with stable coronary",
       "sha256": "f8730a1fe3d821ad96fd907500f4a78cd1ee7688d7c185e7ca560bc059925800"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/opening@456d7a31ee9bc638a743f011a1ff42c9f3f80344522b58aa17f7545aa986314a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "In persons with severe dementia or",
-      "sha256": "a1626a0d0c50ebb3f469043a8b5830b37b428da83acf326f3d6189890bd4d3fa"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/0@73acf062ce20c911eca3c2382de7429d46dc411efbdb90f11bdac90cf8735c29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Persons who are not independent in",
-      "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/0@9372badf1a03ca7fe6089002d5f1ebc859850b25e1c7146921b047ba3879475d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "In persons with severe dementia or",
-      "sha256": "a1626a0d0c50ebb3f469043a8b5830b37b428da83acf326f3d6189890bd4d3fa"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/1@12266454f2d0e882a04ff4eb84ff72b709ed40e3a83a73cb4b75f8c8e84ef5a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Persons who are not independent in",
-      "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/1@6fd30abbf9abc09b4d0fc7e0d183e1ff677e1a5a157fa41e102bbc14caa03a94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "To achieve the optimal outcome the",
-      "sha256": "868227790c0ebc5972b7fbed8a54734e91dc2154de2e5f79eca0b03807c2124a"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/2@0ab915483851e27310f9b81aa1afbed263e775e6c02c78f9c5543832f0458291": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "The physician should work closely with",
-      "sha256": "1c470932eb9fce918b892b0179c4148e39c0a0beb57be3a25fa2d87208c0e8de"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/2@422e1574ed0f16192f367e8c00f668738dee54255b5aee419a78f24a85817e2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Devices are available for use in",
-      "sha256": "05cc1f02147b2bf606e9df328efeceab0b73577fc0c13307a59fb291a61b7002"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/3@7c04c970d27d56b527f2d6d55df220d423546d285b11c35527e75d163bb2837b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 830",
-      "firstSix": "Amputation During the initial postoperative period",
-      "sha256": "ef00795574605eb5f215863cc6afbae4a6fa00d3235d228650f9da4e0ec55f5b"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/option/3@a5cfa811d9342a796b32f2cac3c252b4f4a8cebbea02438e148ce22dcfd75a4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Appropriate use of foot and ankle",
-      "sha256": "84778fdfdbdbdc38dfc12a9d8c13cf10a9e2349cbcaa2518118d282c4cbc51ba"
-    },
-    "question/mcq-f8f0ccaa7d9f22349e981c12/trap@211f480f3b9aac023a0ac04fab17b8d9cd272af80bfaa0b3f70e51029658270a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "To achieve the optimal outcome the",
-      "sha256": "868227790c0ebc5972b7fbed8a54734e91dc2154de2e5f79eca0b03807c2124a"
     },
     "question/mcq-20dd7ce83c32148bd168762c/opening@f2f79604071075bbf7c2e23086a3894a6ddddf50afef4f3cd0416ea8a00cc656": {
       "source": "Hazzard 8e",
