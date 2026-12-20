@@ -707493,6 +707493,1875 @@
     }
   },
   {
+    "id": "mcq-02afcbfcc9cade7dcec49c99",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "An 80-year-old woman arrives comatose with stable breathing and circulation, reactive 3-millimeter pupils, and symmetric motor responses. Point-of-care glucose is 6.2 millimoles per liter. Her temperature is 39.2 degrees Celsius, and neck flexion meets marked resistance. Which immediate step should come first?",
+    "o": [
+      "Draw blood cultures and start antimicrobials",
+      "Obtain cranial imaging before lumbar puncture",
+      "Perform electroencephalography and toxicology screening",
+      "Arrange urgent computed tomographic angiography"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**When coma is accompanied by fever and neck stiffness suggesting infectious meningitis, blood cultures and empiric antimicrobials should precede cranial imaging and lumbar puncture.**\n\n**A. Draw blood cultures and start antimicrobials.** Fever and stiff neck place this patient in the meningitis syndrome category of coma. Whenever infectious meningitis is suspected, blood cultures and antimicrobial administration should precede cranial imaging.\n**B. Obtain cranial imaging before lumbar puncture.** Cranial imaging is generally performed before lumbar puncture to exclude a large intracranial mass lesion that could cause herniation. However, obtaining imaging before drawing blood cultures and giving antimicrobials delays urgent therapy for suspected infectious meningitis.\n**C. Perform electroencephalography and toxicology screening.** Electroencephalography is essential for nonconvulsive seizures, and toxicologic analysis helps when the cause of acute coma is unclear. Neither should delay empiric antimicrobial therapy when fever and neck stiffness indicate suspected meningitis.\n**D. Arrange urgent computed tomographic angiography.** Computed tomographic angiography is obtained when acute posterior circulation stroke is considered. Her symmetric motor responses, reactive 3-millimeter pupils, fever, and nuchal rigidity instead point to infectious meningitis rather than basilar occlusion.\n\nTrap: Obtaining cranial imaging before lumbar puncture is necessary to exclude a mass lesion in coma, but her fever of 39.2 degrees Celsius and stiff neck mandate blood cultures and antimicrobials prior to imaging.\n\nReference · Harrison 22e, Ch. 30, p. 191.",
+    "explanationParts": [
+      {
+        "text": "**When coma is accompanied by fever and neck stiffness suggesting infectious meningitis, blood cultures and empiric antimicrobials should precede cranial imaging and lumbar puncture.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Obtaining cranial imaging before lumbar puncture is necessary to exclude a mass lesion in coma, but her fever of 39.2 degrees Celsius and stiff neck mandate blood cultures and antimicrobials prior to imaging.\n\nReference · Harrison 22e, Ch. 30, p. 191."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Draw blood cultures and start antimicrobials.** Fever and stiff neck place this patient in the meningitis syndrome category of coma. Whenever infectious meningitis is suspected, blood cultures and antimicrobial administration should precede cranial imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain cranial imaging before lumbar puncture.** Cranial imaging is generally performed before lumbar puncture to exclude a large intracranial mass lesion that could cause herniation. However, obtaining imaging before drawing blood cultures and giving antimicrobials delays urgent therapy for suspected infectious meningitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform electroencephalography and toxicology screening.** Electroencephalography is essential for nonconvulsive seizures, and toxicologic analysis helps when the cause of acute coma is unclear. Neither should delay empiric antimicrobial therapy when fever and neck stiffness indicate suspected meningitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange urgent computed tomographic angiography.** Computed tomographic angiography is obtained when acute posterior circulation stroke is considered. Her symmetric motor responses, reactive 3-millimeter pupils, fever, and nuchal rigidity instead point to infectious meningitis rather than basilar occlusion."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 30, p. 191",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch30",
+    "chapterTitle": "Harrison 22e ch. 30 – Coma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 30, p. 191",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0766ef56c307cbd1a49d5b17",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "A 76-year-old woman with osteoporosis and hypertension has confirmed dermatomyositis with symmetric hip and shoulder weakness and elevated creatine kinase. Renal and hepatic function are normal as she starts oral glucocorticoid therapy. High-resolution chest computed tomography reveals interstitial lung disease. What is the best next step?",
+    "o": [
+      "Add oral methotrexate",
+      "Add oral mycophenolate mofetil",
+      "Add intravenous cyclophosphamide",
+      "Continue oral glucocorticoid monotherapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In older adults with dermatomyositis, early steroid-sparing therapy limits glucocorticoid toxicity, and mycophenolate mofetil is preferred over methotrexate when interstitial lung disease is present.**\n\n**A. Add oral methotrexate.** Methotrexate is an established early steroid-sparing therapy for idiopathic inflammatory myopathy when hepatic and renal function are normal. However, methotrexate is not preferred when interstitial lung disease is present.\n**B. Add oral mycophenolate mofetil.** Steroid-sparing therapy is initiated early alongside systemic glucocorticoids to limit cumulative steroid dose, reduce adverse effects such as osteoporosis and hypertension, and maintain remission. Mycophenolate mofetil is an appropriate steroid-sparing choice when interstitial lung disease makes methotrexate unpreferred.\n**C. Add intravenous cyclophosphamide.** Cyclophosphamide is reserved for refractory idiopathic inflammatory myopathy and carries higher toxicity and poorer tolerance than alternative agents. It is not appropriate as initial steroid-sparing therapy for newly diagnosed disease.\n**D. Continue oral glucocorticoid monotherapy.** Although systemic glucocorticoid therapy is the initial treatment of choice, it is rarely used as monotherapy because of adverse effects including osteoporosis, hypertension, and weight gain. Early steroid-sparing therapy is warranted here to limit cumulative glucocorticoid exposure.\n\nTrap: Add oral methotrexate is tempting as an early steroid-sparing agent when liver and kidney function are normal, but chest imaging showing interstitial lung disease makes methotrexate unpreferred.\n\nReference · Hazzard 8e, Ch. 100, pp. 1593–1594.",
+    "explanationParts": [
+      {
+        "text": "**In older adults with dermatomyositis, early steroid-sparing therapy limits glucocorticoid toxicity, and mycophenolate mofetil is preferred over methotrexate when interstitial lung disease is present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add oral methotrexate is tempting as an early steroid-sparing agent when liver and kidney function are normal, but chest imaging showing interstitial lung disease makes methotrexate unpreferred.\n\nReference · Hazzard 8e, Ch. 100, pp. 1593–1594."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add oral methotrexate.** Methotrexate is an established early steroid-sparing therapy for idiopathic inflammatory myopathy when hepatic and renal function are normal. However, methotrexate is not preferred when interstitial lung disease is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add oral mycophenolate mofetil.** Steroid-sparing therapy is initiated early alongside systemic glucocorticoids to limit cumulative steroid dose, reduce adverse effects such as osteoporosis and hypertension, and maintain remission. Mycophenolate mofetil is an appropriate steroid-sparing choice when interstitial lung disease makes methotrexate unpreferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add intravenous cyclophosphamide.** Cyclophosphamide is reserved for refractory idiopathic inflammatory myopathy and carries higher toxicity and poorer tolerance than alternative agents. It is not appropriate as initial steroid-sparing therapy for newly diagnosed disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue oral glucocorticoid monotherapy.** Although systemic glucocorticoid therapy is the initial treatment of choice, it is rarely used as monotherapy because of adverse effects including osteoporosis, hypertension, and weight gain. Early steroid-sparing therapy is warranted here to limit cumulative glucocorticoid exposure."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, pp. 1593–1594",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, pp. 1593–1594",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0e335bd4c81af49a44385390",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "A 77-year-old retired accountant visits clinic for slower flexible reasoning. He recalls general facts accurately and keeps steady focus, while scores on novel clinic problem-solving tasks are reduced. His wife reports he now fails to pay bills or coordinate multistep errands. Which interpretation and step is most appropriate?",
+    "o": [
+      "Normal age-related change; arrange routine follow-up",
+      "Cognitive processing slowing; repeat untimed testing",
+      "Primary attentional deficit; check sensory function",
+      "Dysexecutive syndrome; investigate underlying causes"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Normal aging minimally affects real-world executive planning, so impaired bill paying and multistep errands indicate a dysexecutive syndrome requiring evaluation for underlying causes.**\n\n**A. Normal age-related change; arrange routine follow-up.** Normal aging preserves crystallized knowledge and sustained attention while causing slight declines in fluid reasoning and novel executive tasks. However, successful aging produces little impact on real-world planning and multitasking, ruling out benign aging here.\n**B. Cognitive processing slowing; repeat untimed testing.** Reduced speed of information processing contributes to age-related declines in fluid intelligence and performance on formal executive tasks. Processing slowing alone does not account for real-world failure to pay bills and coordinate multistep errands.\n**C. Primary attentional deficit; check sensory function.** Pronounced attentional impairment warrants checking sensory, medical, medication, and psychosocial contributors because attention underpins other cognitive functions. This patient keeps steady focus, pointing to impaired real-world executive control rather than primary attentional loss.\n**D. Dysexecutive syndrome; investigate underlying causes.** Real-world deficits in planning and executing multiple tasks are far more severe than normal age-related executive changes. Such dysexecutive syndromes warrant evaluation for stroke, heavy prolonged alcohol use, head injury, or neurodegenerative disease.\n\nTrap: Normal age-related change; arrange routine follow-up is tempting because slower flexible reasoning and mild decline on novel tasks occur with aging, but failing to pay bills and coordinate multistep errands exceeds normal aging and signals a dysexecutive syndrome.\n\nReference · Hazzard 8e, Ch. 57, pp. 853–854.",
+    "explanationParts": [
+      {
+        "text": "**Normal aging minimally affects real-world executive planning, so impaired bill paying and multistep errands indicate a dysexecutive syndrome requiring evaluation for underlying causes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal age-related change; arrange routine follow-up is tempting because slower flexible reasoning and mild decline on novel tasks occur with aging, but failing to pay bills and coordinate multistep errands exceeds normal aging and signals a dysexecutive syndrome.\n\nReference · Hazzard 8e, Ch. 57, pp. 853–854."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal age-related change; arrange routine follow-up.** Normal aging preserves crystallized knowledge and sustained attention while causing slight declines in fluid reasoning and novel executive tasks. However, successful aging produces little impact on real-world planning and multitasking, ruling out benign aging here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cognitive processing slowing; repeat untimed testing.** Reduced speed of information processing contributes to age-related declines in fluid intelligence and performance on formal executive tasks. Processing slowing alone does not account for real-world failure to pay bills and coordinate multistep errands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Primary attentional deficit; check sensory function.** Pronounced attentional impairment warrants checking sensory, medical, medication, and psychosocial contributors because attention underpins other cognitive functions. This patient keeps steady focus, pointing to impaired real-world executive control rather than primary attentional loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dysexecutive syndrome; investigate underlying causes.** Real-world deficits in planning and executing multiple tasks are far more severe than normal age-related executive changes. Such dysexecutive syndromes warrant evaluation for stroke, heavy prolonged alcohol use, head injury, or neurodegenerative disease."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 853–854",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 853–854",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1341fd447de92e9ea2e81282",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "A 75-year-old woman presents with acute diplopia, dysarthria, dysphagia, and limb weakness. Sensation is intact, reflexes are present, and breathing is stable. Examination reveals dilated, poorly reactive pupils, paralytic ileus, and urinary retention. Alongside supportive inpatient care, what is the best immediate treatment?",
+    "o": [
+      "Start oral pyridostigmine",
+      "Administer botulinum antitoxin",
+      "Start 3,4-diaminopyridine therapy",
+      "Administer intravenous immunoglobulin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute myasthenia-like bulbar and limb weakness with intact sensation, early preserved reflexes, dilated poorly reactive pupils, paralytic ileus, and urinary retention indicates botulism, requiring prompt antitoxin administration alongside inpatient supportive care.**\n\n**A. Start oral pyridostigmine.** Oral pyridostigmine is the most widely used anticholinesterase medication for symptomatic improvement in myasthenia gravis. It does not neutralize the bacterial toxin that cleaves presynaptic proteins required for acetylcholine release in botulism.\n**B. Administer botulinum antitoxin.** Botulism causes bulbar and limb weakness without sensory signs, preserved early reflexes, and autonomic findings including dilated poorly reactive pupils, paralytic ileus, and urinary retention. Antitoxin should be given as early as possible to be effective, without waiting for serum toxin bioassay results that take a long time and may be negative.\n**C. Start 3,4-diaminopyridine therapy.** Symptomatic therapy with 3,4-diaminopyridine and pyridostigmine is initial treatment for Lambert-Eaton myasthenic syndrome, which typically presents with proximal lower-limb weakness, depressed reflexes, dry mouth, and orthostasis. It does not address acute toxin-mediated presynaptic blockade in botulism.\n**D. Administer intravenous immunoglobulin.** Intravenous immunoglobulin is used for severe or life-threatening Lambert-Eaton myasthenic syndrome or to maximize strength before surgery in weak myasthenic patients. It is not effective therapy for bacterial neurotoxin injury in botulism.\n\nTrap: Start oral pyridostigmine is tempting for acute bulbar and limb weakness with preserved reflexes and intact sensation, but dilated poorly reactive pupils, paralytic ileus, and urinary retention indicate botulism.\n\nReference · Harrison 22e, Ch. 459, pp. 3628–3629.",
+    "explanationParts": [
+      {
+        "text": "**Acute myasthenia-like bulbar and limb weakness with intact sensation, early preserved reflexes, dilated poorly reactive pupils, paralytic ileus, and urinary retention indicates botulism, requiring prompt antitoxin administration alongside inpatient supportive care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start oral pyridostigmine is tempting for acute bulbar and limb weakness with preserved reflexes and intact sensation, but dilated poorly reactive pupils, paralytic ileus, and urinary retention indicate botulism.\n\nReference · Harrison 22e, Ch. 459, pp. 3628–3629."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral pyridostigmine.** Oral pyridostigmine is the most widely used anticholinesterase medication for symptomatic improvement in myasthenia gravis. It does not neutralize the bacterial toxin that cleaves presynaptic proteins required for acetylcholine release in botulism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Administer botulinum antitoxin.** Botulism causes bulbar and limb weakness without sensory signs, preserved early reflexes, and autonomic findings including dilated poorly reactive pupils, paralytic ileus, and urinary retention. Antitoxin should be given as early as possible to be effective, without waiting for serum toxin bioassay results that take a long time and may be negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start 3,4-diaminopyridine therapy.** Symptomatic therapy with 3,4-diaminopyridine and pyridostigmine is initial treatment for Lambert-Eaton myasthenic syndrome, which typically presents with proximal lower-limb weakness, depressed reflexes, dry mouth, and orthostasis. It does not address acute toxin-mediated presynaptic blockade in botulism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer intravenous immunoglobulin.** Intravenous immunoglobulin is used for severe or life-threatening Lambert-Eaton myasthenic syndrome or to maximize strength before surgery in weak myasthenic patients. It is not effective therapy for bacterial neurotoxin injury in botulism."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 459, pp. 3628–3629",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch459",
+    "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 459, pp. 3628–3629",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-343d0ad8938aa66f24eae349",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "A 78-year-old woman reports four months of difficulty rising from chairs unassisted and mild shoulder and thigh pain. Sensation and reflexes are normal. Bilateral hip flexion and shoulder abduction give way before two seconds against full resistance, while distal strength holds. Which condition is most likely?",
+    "o": [
+      "Polymyalgia rheumatica",
+      "Fibromyalgia syndrome",
+      "Peripheral polyneuropathy",
+      "Primary proximal myopathy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Objective symmetric proximal weakness—failing to sustain contraction against full resistance for two to four seconds—with normal neurologic findings indicates a primary proximal myopathy rather than an age-related functional difficulty or pain syndrome.**\n\n**A. Polymyalgia rheumatica.** Polymyalgia rheumatica can cause symmetric proximal muscle pain and rarely muscle tenderness in older adults without demonstrated significant weakness. Her inability to sustain hip flexion and shoulder abduction against resistance establishes objective proximal weakness.\n**B. Fibromyalgia syndrome.** Fibromyalgia syndrome presents with chronic widespread pain and muscle tenderness in older people without demonstrated significant weakness. Localized proximal weakness on resistance testing argues against a generalized pain syndrome.\n**C. Peripheral polyneuropathy.** Peripheral polyneuropathy is a neuropathic cause of motor weakness that typically produces distal, combined distal and proximal, or asymmetric weakness. Here, weakness is strictly symmetric and proximal with preserved distal strength and normal reflexes.\n**D. Primary proximal myopathy.** Healthy older adults should sustain individual muscle contraction against full resistance for two to four seconds even when rising from chairs without arm support is difficult. Symmetric proximal extremity weakness with a normal neurologic examination suggests a primary myopathy, even though muscle pain is uncommon.\n\nTrap: Polymyalgia rheumatica is tempting because shoulder and thigh pain with difficulty rising from chairs is familiar, but giving way before two seconds against full resistance establishes objective symmetric proximal weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590.",
+    "explanationParts": [
+      {
+        "text": "**Objective symmetric proximal weakness—failing to sustain contraction against full resistance for two to four seconds—with normal neurologic findings indicates a primary proximal myopathy rather than an age-related functional difficulty or pain syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Polymyalgia rheumatica is tempting because shoulder and thigh pain with difficulty rising from chairs is familiar, but giving way before two seconds against full resistance establishes objective symmetric proximal weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Polymyalgia rheumatica.** Polymyalgia rheumatica can cause symmetric proximal muscle pain and rarely muscle tenderness in older adults without demonstrated significant weakness. Her inability to sustain hip flexion and shoulder abduction against resistance establishes objective proximal weakness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fibromyalgia syndrome.** Fibromyalgia syndrome presents with chronic widespread pain and muscle tenderness in older people without demonstrated significant weakness. Localized proximal weakness on resistance testing argues against a generalized pain syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peripheral polyneuropathy.** Peripheral polyneuropathy is a neuropathic cause of motor weakness that typically produces distal, combined distal and proximal, or asymmetric weakness. Here, weakness is strictly symmetric and proximal with preserved distal strength and normal reflexes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Primary proximal myopathy.** Healthy older adults should sustain individual muscle contraction against full resistance for two to four seconds even when rising from chairs without arm support is difficult. Symmetric proximal extremity weakness with a normal neurologic examination suggests a primary myopathy, even though muscle pain is uncommon."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6b8fe8efbddf1a5eb79a49c3",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "A 78-year-old man visits clinic for six months of gradual poor concentration, low initiative, and bill-paying errors. He stays fully alert on a stable statin. His wife notes calm mood, steady sleep and appetite, and stable family support. Which diagnosis is most likely?",
+    "o": [
+      "Primary major depressive disorder",
+      "Medication-induced cognitive impairment",
+      "Early neurodegenerative dementia",
+      "Persistent delirium syndrome"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Insidious cognitive and motivational symptoms impairing complex finances without central affective disturbance or situational stressors point to early neurodegenerative dementia rather than primary depression.**\n\n**A. Primary major depressive disorder.** Major depressive disorder causes cognitive slowing and poor concentration alongside affective and vegetative symptoms, and late-onset affective disorders are rare without situational stressors. His calm mood, steady sleep and appetite, and stable family support argue against primary depression.\n**B. Medication-induced cognitive impairment.** Centrally acting prescriptions such as anticholinergics, benzodiazepines, opioids, and adverse drug interactions commonly cause cognitive changes in older adults. This patient takes a stable daily statin rather than a high-risk cognitive-impairing regimen.\n**C. Early neurodegenerative dementia.** Depressive-like symptoms in early dementia predominantly involve poor concentration and lack of initiation in the relative absence of central affective disturbance. His gradual course and trouble managing finances reflect classic early dementia impacting complex daily tasks.\n**D. Persistent delirium syndrome.** Delirium is distinguished from neurodegenerative disease by rapid onset and altered consciousness as its primary indicator, though it can persist for weeks. His six-month gradual course and preserved alertness exclude delirium.\n\nTrap: Primary major depressive disorder is tempting because poor concentration and low initiative mimic depression, but his calm mood, steady sleep and appetite, and stable family support favor early neurodegenerative dementia.\n\nReference · Hazzard 8e, Ch. 57, pp. 861–862.",
+    "explanationParts": [
+      {
+        "text": "**Insidious cognitive and motivational symptoms impairing complex finances without central affective disturbance or situational stressors point to early neurodegenerative dementia rather than primary depression.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary major depressive disorder is tempting because poor concentration and low initiative mimic depression, but his calm mood, steady sleep and appetite, and stable family support favor early neurodegenerative dementia.\n\nReference · Hazzard 8e, Ch. 57, pp. 861–862."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Primary major depressive disorder.** Major depressive disorder causes cognitive slowing and poor concentration alongside affective and vegetative symptoms, and late-onset affective disorders are rare without situational stressors. His calm mood, steady sleep and appetite, and stable family support argue against primary depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Medication-induced cognitive impairment.** Centrally acting prescriptions such as anticholinergics, benzodiazepines, opioids, and adverse drug interactions commonly cause cognitive changes in older adults. This patient takes a stable daily statin rather than a high-risk cognitive-impairing regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Early neurodegenerative dementia.** Depressive-like symptoms in early dementia predominantly involve poor concentration and lack of initiation in the relative absence of central affective disturbance. His gradual course and trouble managing finances reflect classic early dementia impacting complex daily tasks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Persistent delirium syndrome.** Delirium is distinguished from neurodegenerative disease by rapid onset and altered consciousness as its primary indicator, though it can persist for weeks. His six-month gradual course and preserved alertness exclude delirium."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 861–862",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 861–862",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a41d65ea58b8e2467ede4da4",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "A 78-year-old man visits clinic six months after hip fracture repair. He uses a cane outdoors and needs stair handrails and housecleaning help. Recently he lost four kilograms, stopped seeing friends, and struggles with grooming and concentration. What is the most appropriate next step?",
+    "o": [
+      "Investigate reversible barriers to full recovery",
+      "Reassure that mobility gains continue longer",
+      "Refer for outpatient clinic physical therapy",
+      "Conduct a multidisciplinary fall risk assessment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients recovering more slowly than expected after hip fracture require targeted assessment for reversible barriers including nutritional deficiency, depression, persistent delirium, polypharmacy, and social isolation.**\n\n**A. Investigate reversible barriers to full recovery.** Upper-extremity tasks, depression, and cognition normally peak by four months postfracture, so stalled grooming and concentration at six months signal delayed recovery. Assessing contributing factors such as nutritional decline, social isolation, depression, delirium, and polypharmacy enables a targeted multidisciplinary plan.\n**B. Reassure that mobility gains continue longer.** Balance and gait typically reach a plateau around nine months postfracture, so isolated mobility limitations can still improve. Simple reassurance is insufficient because weight loss, social withdrawal, and stalled cognitive and grooming recovery warrant active barrier evaluation.\n**C. Refer for outpatient clinic physical therapy.** Outpatient clinic rehabilitation serves patients with less complex needs to continue pursuing mobility goals after earlier services end. Exercise therapy alone does not address systemic recovery barriers such as nutritional loss, social isolation, or cognitive impairment.\n**D. Conduct a multidisciplinary fall risk assessment.** Multidisciplinary fall risk assessment targeting medications, vision, postural blood pressure, gait, and home hazards reduces recurrent fall risk. While valuable for injury prevention, this patient's stalled gains and weight loss require evaluating barriers to expected recovery first.\n\nTrap: Reassuring that mobility gains continue longer fits residual stair and housecleaning limitations at six months, but weight loss, social isolation, and persistent grooming and concentration impairment past four months indicate delayed recovery needing reversible-barrier investigation.\n\nReference · Hazzard 8e, Ch. 53, pp. 800–801.",
+    "explanationParts": [
+      {
+        "text": "**Patients recovering more slowly than expected after hip fracture require targeted assessment for reversible barriers including nutritional deficiency, depression, persistent delirium, polypharmacy, and social isolation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassuring that mobility gains continue longer fits residual stair and housecleaning limitations at six months, but weight loss, social isolation, and persistent grooming and concentration impairment past four months indicate delayed recovery needing reversible-barrier investigation.\n\nReference · Hazzard 8e, Ch. 53, pp. 800–801."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Investigate reversible barriers to full recovery.** Upper-extremity tasks, depression, and cognition normally peak by four months postfracture, so stalled grooming and concentration at six months signal delayed recovery. Assessing contributing factors such as nutritional decline, social isolation, depression, delirium, and polypharmacy enables a targeted multidisciplinary plan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reassure that mobility gains continue longer.** Balance and gait typically reach a plateau around nine months postfracture, so isolated mobility limitations can still improve. Simple reassurance is insufficient because weight loss, social withdrawal, and stalled cognitive and grooming recovery warrant active barrier evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for outpatient clinic physical therapy.** Outpatient clinic rehabilitation serves patients with less complex needs to continue pursuing mobility goals after earlier services end. Exercise therapy alone does not address systemic recovery barriers such as nutritional loss, social isolation, or cognitive impairment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Conduct a multidisciplinary fall risk assessment.** Multidisciplinary fall risk assessment targeting medications, vision, postural blood pressure, gait, and home hazards reduces recurrent fall risk. While valuable for injury prevention, this patient's stalled gains and weight loss require evaluating barriers to expected recovery first."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, pp. 800–801",
+    "images": [],
+    "topic": 48,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, pp. 800–801",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-afa66ea8bafeaafb4f83d1cb",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "A 79-year-old man visits clinic upon finishing home physical therapy 3 months after hip fracture repair. He takes bone-strengthening therapy and walks indoors with a cane. Recently he felt lightheaded on standing, uses outdated spectacles, and tripped on a loose rug. Which intervention is most appropriate next?",
+    "o": [
+      "Initiate treatment for mild depression",
+      "Prescribe a home-based exercise program",
+      "Order a multidisciplinary fall-risk workup",
+      "Refer for continued outpatient physical therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Orthostatic lightheadedness, outdated spectacles, and tripping on a loose rug indicate remediable fall hazards requiring a multidisciplinary fall-risk assessment and targeted interventions.**\n\n**A. Initiate treatment for mild depression.** Treating mild depression after hip fracture helps prevent lingering anxiety or depression during recovery. This patient exhibits postural dizziness, visual barriers, and an environmental trip hazard rather than depressive symptoms.\n**B. Prescribe a home-based exercise program.** Home-based exercise programs provide modest gains in physical function after formal rehabilitation ends. While continued exercise supports long-term recovery, addressing his immediate postural, visual, and home environmental hazards takes precedence.\n**C. Order a multidisciplinary fall-risk workup.** Multidisciplinary fall risk assessment—including postural blood pressure measurement, vision testing, medication review, gait and balance testing, and home environment assessment—followed by targeted interventions reduces recurrent falls and is cost-effective. These measures directly address his dizziness on standing, outdated spectacles, and loose rug.\n**D. Refer for continued outpatient physical therapy.** Reevaluation upon discharge from home physical therapy helps determine whether persistent physical impairments warrant continued outpatient therapy. Although outpatient therapy can enhance recovery, it does not substitute for correcting his postural lightheadedness, outdated spectacles, and home trip hazard.\n\nTrap: Referring for continued outpatient physical therapy or prescribing a home-based exercise program is tempting after home therapy ends, but his standing lightheadedness, outdated spectacles, and rug trip require a multidisciplinary fall-risk evaluation first.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802.",
+    "explanationParts": [
+      {
+        "text": "**Orthostatic lightheadedness, outdated spectacles, and tripping on a loose rug indicate remediable fall hazards requiring a multidisciplinary fall-risk assessment and targeted interventions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referring for continued outpatient physical therapy or prescribing a home-based exercise program is tempting after home therapy ends, but his standing lightheadedness, outdated spectacles, and rug trip require a multidisciplinary fall-risk evaluation first.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate treatment for mild depression.** Treating mild depression after hip fracture helps prevent lingering anxiety or depression during recovery. This patient exhibits postural dizziness, visual barriers, and an environmental trip hazard rather than depressive symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prescribe a home-based exercise program.** Home-based exercise programs provide modest gains in physical function after formal rehabilitation ends. While continued exercise supports long-term recovery, addressing his immediate postural, visual, and home environmental hazards takes precedence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order a multidisciplinary fall-risk workup.** Multidisciplinary fall risk assessment—including postural blood pressure measurement, vision testing, medication review, gait and balance testing, and home environment assessment—followed by targeted interventions reduces recurrent falls and is cost-effective. These measures directly address his dizziness on standing, outdated spectacles, and loose rug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for continued outpatient physical therapy.** Reevaluation upon discharge from home physical therapy helps determine whether persistent physical impairments warrant continued outpatient therapy. Although outpatient therapy can enhance recovery, it does not substitute for correcting his postural lightheadedness, outdated spectacles, and home trip hazard."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, pp. 801–802",
+    "images": [],
+    "topic": 48,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, pp. 801–802",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c5a53c68c0f0d4e0564f1ae4",
+    "sourceIndex": 42804,
+    "kind": "practice",
+    "q": "A 75-year-old woman develops headache and vomiting, progressing rapidly into coma with extensor limb posturing and bilateral Babinski signs. Pupils are small and unreactive, vertical oculocephalic movements are impaired with preserved horizontal reflex gaze, and fundoscopy shows papilledema. Which intracranial process most likely explains her presentation?",
+    "o": [
+      "Large hemispheral infarction",
+      "Acute pontine hemorrhage",
+      "Acute hydrocephalus",
+      "Basal ganglia hemorrhage"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Headache and vomiting progressing rapidly to coma with extensor posturing, bilateral Babinski signs, small unreactive pupils, impaired vertical oculocephalic movements, and papilledema characterize acute hydrocephalus.**\n\n**A. Large hemispheral infarction.** Unilateral infarction in the middle cerebral artery territory does not cause coma initially. Instead, surrounding edema may expand over several days and produce coma from mass effect rather than rapid-onset coma.\n**B. Acute pontine hemorrhage.** Pontine hemorrhage presents with sudden coma, pinpoint pupils, ocular bobbing, posturing, and loss of reflex eye movements and corneal responses. Preserved horizontal reflex gaze with selectively impaired vertical oculocephalic movements argues against extensive pontine hemorrhage.\n**C. Acute hydrocephalus.** Acute hydrocephalus causes headache and sometimes vomiting progressing quickly to coma with extensor limb posturing, bilateral Babinski signs, small unreactive pupils, and impaired vertical oculocephalic movements. Papilledema is also often present even without lateralizing signs.\n**D. Basal ganglia hemorrhage.** Basal ganglia and thalamic hemorrhages typically produce acute headache, vomiting, hemiplegia, and characteristic ocular signs. Symmetric extensor posturing, isolated vertical oculocephalic impairment, and papilledema favor acute hydrocephalus instead.\n\nTrap: Acute pontine hemorrhage also presents with sudden coma, small pupils, and extensor posturing, but preserved horizontal reflex gaze with impaired vertical oculocephalic movements and papilledema identify acute hydrocephalus.\n\nReference · Harrison 22e, Ch. 30, p. 192.",
+    "explanationParts": [
+      {
+        "text": "**Headache and vomiting progressing rapidly to coma with extensor posturing, bilateral Babinski signs, small unreactive pupils, impaired vertical oculocephalic movements, and papilledema characterize acute hydrocephalus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute pontine hemorrhage also presents with sudden coma, small pupils, and extensor posturing, but preserved horizontal reflex gaze with impaired vertical oculocephalic movements and papilledema identify acute hydrocephalus.\n\nReference · Harrison 22e, Ch. 30, p. 192."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Large hemispheral infarction.** Unilateral infarction in the middle cerebral artery territory does not cause coma initially. Instead, surrounding edema may expand over several days and produce coma from mass effect rather than rapid-onset coma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute pontine hemorrhage.** Pontine hemorrhage presents with sudden coma, pinpoint pupils, ocular bobbing, posturing, and loss of reflex eye movements and corneal responses. Preserved horizontal reflex gaze with selectively impaired vertical oculocephalic movements argues against extensive pontine hemorrhage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute hydrocephalus.** Acute hydrocephalus causes headache and sometimes vomiting progressing quickly to coma with extensor limb posturing, bilateral Babinski signs, small unreactive pupils, and impaired vertical oculocephalic movements. Papilledema is also often present even without lateralizing signs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Basal ganglia hemorrhage.** Basal ganglia and thalamic hemorrhages typically produce acute headache, vomiting, hemiplegia, and characteristic ocular signs. Symmetric extensor posturing, isolated vertical oculocephalic impairment, and papilledema favor acute hydrocephalus instead."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 30, p. 192",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch30",
+    "chapterTitle": "Harrison 22e ch. 30 – Coma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 30, p. 192",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ceed0c398769d634b79f9d69",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "A 77-year-old woman is found comatose at home with unknown medications. She is afebrile with symmetric motor responses, intact corneal reflexes, and conjugate horizontal roving eye movements. Both pupils are round, reactive, and measure 2 millimeters. Which cause of coma best fits this examination?",
+    "o": [
+      "Opioid intoxication",
+      "Anticholinergic toxicity",
+      "Uncal mass herniation",
+      "Metabolic encephalopathy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Reactive, bilaterally small pupils measuring 1 to 2.5 millimeters alongside preserved brainstem reflexes point to metabolic encephalopathy rather than pinpoint opioid miosis, anticholinergic dilation, or uncal herniation.**\n\n**A. Opioid intoxication.** Opiate overdose characteristically produces pinpoint reactive pupils below 1 millimeter in diameter. Her pupils measure 2 millimeters and are not pinpoint.\n**B. Anticholinergic toxicity.** Overdose of medications with anticholinergic activity produces dilated pupils, often accompanied by tachycardia and dry skin. Her bilaterally small 2-millimeter pupils argue against anticholinergic poisoning.\n**C. Uncal mass herniation.** Compression of the third nerve by a cerebral mass above typically produces a unilaterally enlarged, poorly reactive pupil exceeding 6 millimeters. Her symmetric, reactive 2-millimeter pupils and conjugate horizontal roving eye movements exonerate extensive midbrain damage.\n**D. Metabolic encephalopathy.** Reactive, bilaterally small but not pinpoint pupils measuring 1 to 2.5 millimeters occur in metabolic encephalopathies and deep bilateral hemispheral lesions. Preserved corneal reflexes and conjugate horizontal roving eye movements further support a bihemispheric metabolic localization.\n\nTrap: Opioid intoxication also preserves brainstem reflexes and constricts pupils, but her reactive 2-millimeter pupils exceed the pinpoint threshold below 1 millimeter seen in opiate overdose.\n\nReference · Harrison 22e, Ch. 30, pp. 189–190.",
+    "explanationParts": [
+      {
+        "text": "**Reactive, bilaterally small pupils measuring 1 to 2.5 millimeters alongside preserved brainstem reflexes point to metabolic encephalopathy rather than pinpoint opioid miosis, anticholinergic dilation, or uncal herniation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Opioid intoxication also preserves brainstem reflexes and constricts pupils, but her reactive 2-millimeter pupils exceed the pinpoint threshold below 1 millimeter seen in opiate overdose.\n\nReference · Harrison 22e, Ch. 30, pp. 189–190."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Opioid intoxication.** Opiate overdose characteristically produces pinpoint reactive pupils below 1 millimeter in diameter. Her pupils measure 2 millimeters and are not pinpoint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Anticholinergic toxicity.** Overdose of medications with anticholinergic activity produces dilated pupils, often accompanied by tachycardia and dry skin. Her bilaterally small 2-millimeter pupils argue against anticholinergic poisoning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Uncal mass herniation.** Compression of the third nerve by a cerebral mass above typically produces a unilaterally enlarged, poorly reactive pupil exceeding 6 millimeters. Her symmetric, reactive 2-millimeter pupils and conjugate horizontal roving eye movements exonerate extensive midbrain damage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Metabolic encephalopathy.** Reactive, bilaterally small but not pinpoint pupils measuring 1 to 2.5 millimeters occur in metabolic encephalopathies and deep bilateral hemispheral lesions. Preserved corneal reflexes and conjugate horizontal roving eye movements further support a bihemispheric metabolic localization."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 30, pp. 189–190",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch30",
+    "chapterTitle": "Harrison 22e ch. 30 – Coma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 30, pp. 189–190",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ed6abfbf7fdd7f8b056306f8",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "A 78-year-old man with twenty-year hypertension, type 2 diabetes, and chronic kidney disease visits clinic for slowed reaction time and poorer vigilance. His seated reading is 176/96 mm Hg, while glycemic control and kidney filtration are stable. Which management step is most appropriate?",
+    "o": [
+      "Improve insulin sensitivity rather than adding insulin",
+      "Lower blood pressure through gradual dose titration",
+      "Initiate nightly continuous positive airway pressure therapy",
+      "Arrange dialysis or transplantation for cognitive stabilization"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treating long-term hypertension reduces dementia risk, and gradual medication titration prevents cerebral hypoperfusion from chronically upregulated cerebral vascular resistance.**\n\n**A. Improve insulin sensitivity rather than adding insulin.** Insulin resistance can impair brain systems mediating attention and memory, making insulin-sensitizing strategies preferable to augmenting insulin levels in uncontrolled type 2 diabetes. His glycemic control is already stable, whereas his blood pressure remains elevated.\n**B. Lower blood pressure through gradual dose titration.** Treating hypertension can reduce dementia risk and address slowed reaction time and reduced vigilance. Because sudden aggressive lowering in long-term hypertension can interact with upregulated cerebral vascular resistance to induce cerebral hypoperfusion, gradual titration with careful monitoring is essential.\n**C. Initiate nightly continuous positive airway pressure therapy.** Continuous positive airway pressure can improve aspects of cognitive functioning in older adults with obstructive sleep apnea. This patient has elevated blood pressure rather than documented sleep apnea or nocturnal hypoxia.\n**D. Arrange dialysis or transplantation for cognitive stabilization.** Cognitive performance in advanced chronic kidney disease often improves or stabilizes following dialysis or renal transplantation. Because his kidney filtration is stable while his blood pressure is 176/96 mm Hg, gradual antihypertensive titration takes priority.\n\nTrap: Improve insulin sensitivity rather than adding insulin is tempting because type 2 diabetes impairs attention and cognition, but his glycemic control is stable while his blood pressure is 176/96 mm Hg.\n\nReference · Hazzard 8e, Ch. 57, pp. 859–860.",
+    "explanationParts": [
+      {
+        "text": "**Treating long-term hypertension reduces dementia risk, and gradual medication titration prevents cerebral hypoperfusion from chronically upregulated cerebral vascular resistance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Improve insulin sensitivity rather than adding insulin is tempting because type 2 diabetes impairs attention and cognition, but his glycemic control is stable while his blood pressure is 176/96 mm Hg.\n\nReference · Hazzard 8e, Ch. 57, pp. 859–860."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Improve insulin sensitivity rather than adding insulin.** Insulin resistance can impair brain systems mediating attention and memory, making insulin-sensitizing strategies preferable to augmenting insulin levels in uncontrolled type 2 diabetes. His glycemic control is already stable, whereas his blood pressure remains elevated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower blood pressure through gradual dose titration.** Treating hypertension can reduce dementia risk and address slowed reaction time and reduced vigilance. Because sudden aggressive lowering in long-term hypertension can interact with upregulated cerebral vascular resistance to induce cerebral hypoperfusion, gradual titration with careful monitoring is essential."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate nightly continuous positive airway pressure therapy.** Continuous positive airway pressure can improve aspects of cognitive functioning in older adults with obstructive sleep apnea. This patient has elevated blood pressure rather than documented sleep apnea or nocturnal hypoxia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange dialysis or transplantation for cognitive stabilization.** Cognitive performance in advanced chronic kidney disease often improves or stabilizes following dialysis or renal transplantation. Because his kidney filtration is stable while his blood pressure is 176/96 mm Hg, gradual antihypertensive titration takes priority."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 859–860",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 859–860",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f682d4f43e27f8713800098b",
+    "sourceIndex": 42807,
+    "kind": "practice",
+    "q": "A 72-year-old woman with longstanding migraine develops a severe pounding headache with photophobia, nausea, vomiting, and neck stiffness. Temperature is 38.5 degrees Celsius, and moving her eyes causes striking pain accentuation. Visual acuity is unchanged, and both pupils react normally. Which diagnosis is most likely?",
+    "o": [
+      "Recurrent migraine",
+      "Acute meningitis",
+      "Subarachnoid hemorrhage",
+      "Acute glaucoma"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Severe headache with fever, stiff neck, and striking pain accentuation on eye movement indicates acute meningitis even when cardinal migraine features are present.**\n\n**A. Recurrent migraine.** Migraine commonly causes severe pounding headache with photophobia, nausea, and vomiting, which is why meningitis is easily mistaken for migraine. Fever, neck stiffness, and striking pain accentuation with eye movement argue against an uncomplicated migraine attack.\n**B. Acute meningitis.** Acute severe headache accompanied by stiff neck and fever strongly suggests meningitis, and striking accentuation of pain with eye movement is often present. Pounding headache, photophobia, nausea, and vomiting frequently accompany meningitis and do not exclude central nervous system infection.\n**C. Subarachnoid hemorrhage.** Subarachnoid hemorrhage typically presents with severe sudden-onset headache and stiff neck without fever. A temperature of 38.5 degrees Celsius and marked pain accentuation with eye movement instead point to meningitis.\n**D. Acute glaucoma.** Glaucoma can cause prostrating headache with nausea and vomiting, but it usually starts with severe eye pain and produces a red eye with a fixed, moderately dilated pupil. Unchanged visual acuity and normally reactive pupils exclude this presentation.\n\nTrap: Recurrent migraine is tempting given her longstanding history alongside pounding headache, photophobia, nausea, and vomiting, but fever of 38.5 degrees Celsius, neck stiffness, and striking pain accentuation with eye movement indicate acute meningitis.\n\nReference · Harrison 22e, Ch. 17, pp. 114–115.",
+    "explanationParts": [
+      {
+        "text": "**Severe headache with fever, stiff neck, and striking pain accentuation on eye movement indicates acute meningitis even when cardinal migraine features are present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recurrent migraine is tempting given her longstanding history alongside pounding headache, photophobia, nausea, and vomiting, but fever of 38.5 degrees Celsius, neck stiffness, and striking pain accentuation with eye movement indicate acute meningitis.\n\nReference · Harrison 22e, Ch. 17, pp. 114–115."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Recurrent migraine.** Migraine commonly causes severe pounding headache with photophobia, nausea, and vomiting, which is why meningitis is easily mistaken for migraine. Fever, neck stiffness, and striking pain accentuation with eye movement argue against an uncomplicated migraine attack."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute meningitis.** Acute severe headache accompanied by stiff neck and fever strongly suggests meningitis, and striking accentuation of pain with eye movement is often present. Pounding headache, photophobia, nausea, and vomiting frequently accompany meningitis and do not exclude central nervous system infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Subarachnoid hemorrhage.** Subarachnoid hemorrhage typically presents with severe sudden-onset headache and stiff neck without fever. A temperature of 38.5 degrees Celsius and marked pain accentuation with eye movement instead point to meningitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute glaucoma.** Glaucoma can cause prostrating headache with nausea and vomiting, but it usually starts with severe eye pain and produces a red eye with a fixed, moderately dilated pupil. Unchanged visual acuity and normally reactive pupils exclude this presentation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 17, pp. 114–115",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch17",
+    "chapterTitle": "Harrison 22e ch. 17 – Headache",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 17, pp. 114–115",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-088114b51963440457aedbe4",
+    "sourceIndex": 42808,
+    "kind": "practice",
+    "q": "A 76-year-old retired teacher reports six months of gradual exertional dyspnea with clear lungs on auscultation. Reproducible forced exhalation testing shows reduced vital capacity with a preserved first-second fraction. Which next diagnostic study best clarifies his lung mechanics?",
+    "o": [
+      "Lung volume plethysmography",
+      "Carbon monoxide diffusing capacity",
+      "Chest computed tomography",
+      "Standard office spirometry"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spirometry alone cannot measure air remaining after maximal exhalation, so plethysmography is required to determine total lung capacity (TLC) and residual volume (RV) when vital capacity is reduced.**\n\n**A. Lung volume plethysmography.** Forced exhalation testing cannot determine how much air stays in the lungs at maximal exhalation and therefore cannot measure total lung volumes. Plethysmography uses pressure-over-volume changes to calculate TLC and RV, distinguishing age-related air trapping from true restriction.\n**B. Carbon monoxide diffusing capacity.** Diffusing capacity uses safely inhaled low levels of carbon monoxide as a surrogate to assess oxygen extraction across the lungs. While useful for gas exchange, it does not measure TLC or RV to clarify reduced vital capacity.\n**C. Chest computed tomography.** Chest computed tomography is the primary diagnostic modality when idiopathic pulmonary fibrosis (IPF) is suspected, such as with bilateral basal crackles and reduced TLC and diffusing capacity. With clear lungs and unconfirmed restriction, lung volume measurement precedes parenchymal imaging.\n**D. Standard office spirometry.** Spirometry measures forced vital capacity (FVC) and the ratio of first-second forced expiratory volume to FVC to evaluate airway obstruction. This patient already completed reproducible forced exhalation testing, and repeating it still cannot quantify residual air or total lung volumes.\n\nTrap: Standard office spirometry is the initial evaluation for undifferentiated dyspnea, but reproducible forced exhalation testing has already shown reduced vital capacity and cannot determine total lung capacity or residual volume.\n\nReference · Hazzard 8e, Ch. 80, pp. 1230–1231.",
+    "explanationParts": [
+      {
+        "text": "**Spirometry alone cannot measure air remaining after maximal exhalation, so plethysmography is required to determine total lung capacity (TLC) and residual volume (RV) when vital capacity is reduced.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Standard office spirometry is the initial evaluation for undifferentiated dyspnea, but reproducible forced exhalation testing has already shown reduced vital capacity and cannot determine total lung capacity or residual volume.\n\nReference · Hazzard 8e, Ch. 80, pp. 1230–1231."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lung volume plethysmography.** Forced exhalation testing cannot determine how much air stays in the lungs at maximal exhalation and therefore cannot measure total lung volumes. Plethysmography uses pressure-over-volume changes to calculate TLC and RV, distinguishing age-related air trapping from true restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Carbon monoxide diffusing capacity.** Diffusing capacity uses safely inhaled low levels of carbon monoxide as a surrogate to assess oxygen extraction across the lungs. While useful for gas exchange, it does not measure TLC or RV to clarify reduced vital capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chest computed tomography.** Chest computed tomography is the primary diagnostic modality when idiopathic pulmonary fibrosis (IPF) is suspected, such as with bilateral basal crackles and reduced TLC and diffusing capacity. With clear lungs and unconfirmed restriction, lung volume measurement precedes parenchymal imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Standard office spirometry.** Spirometry measures forced vital capacity (FVC) and the ratio of first-second forced expiratory volume to FVC to evaluate airway obstruction. This patient already completed reproducible forced exhalation testing, and repeating it still cannot quantify residual air or total lung volumes."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, pp. 1230–1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1230–1231",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-428fd709c8a5b99849616566",
+    "sourceIndex": 42811,
+    "kind": "practice",
+    "q": "A 76-year-old woman with hand osteoarthritis reports daily pain that limits writing and opening jars despite topical diclofenac gel. Examination shows tenderness and squared bony enlargement at the base of her right thumb. Which nonpharmacologic intervention is most appropriate?",
+    "o": [
+      "Warm paraffin wax bath",
+      "Interphalangeal joint orthosis",
+      "Rigid carpometacarpal orthosis",
+      "Short-course acupuncture therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Neoprene or rigid orthoses for the first carpometacarpal joint are strongly recommended for thumb-base osteoarthritis, providing stronger evidence than conditional hand modalities or other finger orthoses.**\n\n**A. Warm paraffin wax bath.** Paraffin therapy is only conditionally recommended for hand osteoarthritis. Localized first carpometacarpal osteoarthritis instead merits an orthosis carrying a strong recommendation.\n**B. Interphalangeal joint orthosis.** Orthoses for hand joints other than the first carpometacarpal joint are only conditionally recommended. Evidence supporting hand orthoses for osteoarthritis in joints outside the first carpometacarpal joint has not yet been established.\n**C. Rigid carpometacarpal orthosis.** Neoprene or rigid orthoses are strongly recommended for first carpometacarpal joint osteoarthritis. Hand orthoses specifically benefit patients with first-digit carpometacarpal joint osteoarthritis.\n**D. Short-course acupuncture therapy.** Acupuncture is only conditionally recommended for osteoarthritis. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial.\n\nTrap: Warm paraffin wax bath is a valid conditional option for hand osteoarthritis, but tenderness and squared bony enlargement at the thumb base call for a strongly recommended rigid carpometacarpal orthosis.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
+    "explanationParts": [
+      {
+        "text": "**Neoprene or rigid orthoses for the first carpometacarpal joint are strongly recommended for thumb-base osteoarthritis, providing stronger evidence than conditional hand modalities or other finger orthoses.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Warm paraffin wax bath is a valid conditional option for hand osteoarthritis, but tenderness and squared bony enlargement at the thumb base call for a strongly recommended rigid carpometacarpal orthosis.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Warm paraffin wax bath.** Paraffin therapy is only conditionally recommended for hand osteoarthritis. Localized first carpometacarpal osteoarthritis instead merits an orthosis carrying a strong recommendation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Interphalangeal joint orthosis.** Orthoses for hand joints other than the first carpometacarpal joint are only conditionally recommended. Evidence supporting hand orthoses for osteoarthritis in joints outside the first carpometacarpal joint has not yet been established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rigid carpometacarpal orthosis.** Neoprene or rigid orthoses are strongly recommended for first carpometacarpal joint osteoarthritis. Hand orthoses specifically benefit patients with first-digit carpometacarpal joint osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Short-course acupuncture therapy.** Acupuncture is only conditionally recommended for osteoarthritis. Its efficacy in patients with knee, hip, or hand osteoarthritis remains controversial."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, pp. 785–786",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 785–786",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5627762dc44ac0e30e2e43d9",
+    "sourceIndex": 42812,
+    "kind": "practice",
+    "q": "A 76-year-old man with chronic silvery elbow plaques started high-dose prednisone 2 weeks ago for polymyalgia rheumatica and develops a widespread pustular truncal eruption. Examination reveals uniform follicular pustules in the same stage of development, and culture grows normal flora. What is the most likely diagnosis?",
+    "o": [
+      "Glucocorticoid-induced folliculitis",
+      "Generalized pustular psoriasis",
+      "Bacterial or fungal septic emboli",
+      "Staphylococcus aureus folliculitis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**High-dose systemic glucocorticoids characteristically cause a widespread truncal eruption of noninfectious follicular pustules all in the same stage of development.**\n\n**A. Glucocorticoid-induced folliculitis.** Administration of high-dose systemic glucocorticoids such as prednisone produces a widespread noninfectious eruption of follicular pustules on the trunk with lesions in the same stage of development. Culture growing normal flora confirms a noninfectious drug-induced folliculitis.\n**B. Generalized pustular psoriasis.** Pustular psoriasis is characterized by sterile nonfollicular-based pustules rather than follicular pustules. Although chronic silvery elbow plaques suggest underlying psoriasis, uniform follicular pustules in the same developmental stage after high-dose prednisone indicate glucocorticoid-induced folliculitis.\n**C. Bacterial or fungal septic emboli.** Cutaneous septic emboli of bacterial or fungal origin present with nonfollicular-based pustules rather than follicular pustules. A culture yielding only normal flora and uniform truncal follicular lesions also argue against an embolic infection.\n**D. Staphylococcus aureus folliculitis.** Staphylococcus aureus is an infectious pathogen that causes follicular pustules. In this patient, culture yielding only normal flora and widespread uniform truncal lesions in the same stage of development after high-dose prednisone point instead to glucocorticoid-induced folliculitis.\n\nTrap: Generalized pustular psoriasis is tempting given the chronic silvery elbow plaques, but uniform follicular pustules in the same stage of development after high-dose prednisone distinguish glucocorticoid-induced folliculitis from nonfollicular pustular psoriasis.\n\nReference · Harrison 22e, Ch. 61, p. 395.",
+    "explanationParts": [
+      {
+        "text": "**High-dose systemic glucocorticoids characteristically cause a widespread truncal eruption of noninfectious follicular pustules all in the same stage of development.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Generalized pustular psoriasis is tempting given the chronic silvery elbow plaques, but uniform follicular pustules in the same stage of development after high-dose prednisone distinguish glucocorticoid-induced folliculitis from nonfollicular pustular psoriasis.\n\nReference · Harrison 22e, Ch. 61, p. 395."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid-induced folliculitis.** Administration of high-dose systemic glucocorticoids such as prednisone produces a widespread noninfectious eruption of follicular pustules on the trunk with lesions in the same stage of development. Culture growing normal flora confirms a noninfectious drug-induced folliculitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Generalized pustular psoriasis.** Pustular psoriasis is characterized by sterile nonfollicular-based pustules rather than follicular pustules. Although chronic silvery elbow plaques suggest underlying psoriasis, uniform follicular pustules in the same developmental stage after high-dose prednisone indicate glucocorticoid-induced folliculitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bacterial or fungal septic emboli.** Cutaneous septic emboli of bacterial or fungal origin present with nonfollicular-based pustules rather than follicular pustules. A culture yielding only normal flora and uniform truncal follicular lesions also argue against an embolic infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Staphylococcus aureus folliculitis.** Staphylococcus aureus is an infectious pathogen that causes follicular pustules. In this patient, culture yielding only normal flora and widespread uniform truncal lesions in the same stage of development after high-dose prednisone point instead to glucocorticoid-induced folliculitis."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 61, p. 395",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch61",
+    "chapterTitle": "Harrison 22e ch. 61 – Skin Manifestations of Internal Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 61, p. 395",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-73e136b917bcc1a1691fc9c9",
+    "sourceIndex": 42813,
+    "kind": "practice",
+    "q": "An 86-year-old man presents to geriatrics clinic after biopsy confirms a small, asymptomatic, low-risk basal cell carcinoma on his upper back. He has advanced frailty and a limited life expectancy from severe comorbid illness. Which management option is most appropriate to discuss?",
+    "o": [
+      "Referral for definitive local treatment",
+      "Active surveillance for lesion growth",
+      "Close regional lymph node monitoring",
+      "Initiation of oral sonidegib therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Active surveillance is an appropriate option to discuss for indolent, low-risk basal cell carcinomas in older adults with limited life expectancy. Closely monitoring for tumor growth or symptoms helps avoid unnecessary treatment.**\n\n**A. Referral for definitive local treatment.** Although active surveillance is not the standard of care for basal cell carcinoma, it is an appropriate option to discuss for lesions in low-risk areas in patients with limited life expectancy. Proceeding directly to definitive treatment could expose this frail man to unnecessary intervention.\n**B. Active surveillance for lesion growth.** Because basal cell carcinomas are generally indolent and slow-growing, active surveillance is appropriate to consider when lesions are in low-risk areas in patients with limited life expectancy. This strategy helps patients avoid unnecessary treatments while closely monitoring for tumor growth or development of symptoms.\n**C. Close regional lymph node monitoring.** Evaluating regional lymph nodes for lymphadenopathy indicative of metastatic disease is emphasized during follow-up after cutaneous squamous cell carcinoma. This patient instead has an untreated, indolent basal cell carcinoma in a low-risk area.\n**D. Initiation of oral sonidegib therapy.** Oral sonidegib is used for metastatic or locally advanced basal cell carcinoma rather than small, asymptomatic, low-risk tumors. Moreover, older adults taking sonidegib experience a higher incidence of serious adverse events and events requiring medication discontinuation.\n\nTrap: Referral for definitive local treatment is standard for robust older adults with longer life expectancy, but this patient's limited life expectancy and small, asymptomatic, low-risk basal cell carcinoma make active surveillance an appropriate option to discuss.\n\nReference · Hazzard 8e, Ch. 93, p. 1463.",
+    "explanationParts": [
+      {
+        "text": "**Active surveillance is an appropriate option to discuss for indolent, low-risk basal cell carcinomas in older adults with limited life expectancy. Closely monitoring for tumor growth or symptoms helps avoid unnecessary treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referral for definitive local treatment is standard for robust older adults with longer life expectancy, but this patient's limited life expectancy and small, asymptomatic, low-risk basal cell carcinoma make active surveillance an appropriate option to discuss.\n\nReference · Hazzard 8e, Ch. 93, p. 1463."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Referral for definitive local treatment.** Although active surveillance is not the standard of care for basal cell carcinoma, it is an appropriate option to discuss for lesions in low-risk areas in patients with limited life expectancy. Proceeding directly to definitive treatment could expose this frail man to unnecessary intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Active surveillance for lesion growth.** Because basal cell carcinomas are generally indolent and slow-growing, active surveillance is appropriate to consider when lesions are in low-risk areas in patients with limited life expectancy. This strategy helps patients avoid unnecessary treatments while closely monitoring for tumor growth or development of symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Close regional lymph node monitoring.** Evaluating regional lymph nodes for lymphadenopathy indicative of metastatic disease is emphasized during follow-up after cutaneous squamous cell carcinoma. This patient instead has an untreated, indolent basal cell carcinoma in a low-risk area."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiation of oral sonidegib therapy.** Oral sonidegib is used for metastatic or locally advanced basal cell carcinoma rather than small, asymptomatic, low-risk tumors. Moreover, older adults taking sonidegib experience a higher incidence of serious adverse events and events requiring medication discontinuation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 93, p. 1463",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 93, p. 1463",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ad27e373fc3376d50475f59c",
+    "sourceIndex": 42815,
+    "kind": "practice",
+    "q": "A 79-year-old retired farmer presents to geriatrics clinic with a newly noticed, ill-defined, flat, pink, scaly plaque on his upper chest. On palpation, the thin plaque feels gritty and sandpaper-like, with more texture felt than seen. What is the most appropriate initial step?",
+    "o": [
+      "Perform a diagnostic skin biopsy",
+      "Treat empirically for chronic eczema",
+      "Diagnose actinic keratosis clinically",
+      "Reassure as a seborrheic keratosis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Classic actinic keratoses on sun-exposed skin feel gritty and sandpaper-like and are diagnosed clinically without biopsy. Tissue sampling is reserved for thick, indurated, hypertrophic, or treatment-unresponsive lesions.**\n\n**A. Perform a diagnostic skin biopsy.** Biopsy is indicated to rule out keratinocyte carcinoma when a lesion is thick, indurated, hypertrophic, or unresponsive to appropriate treatment. This newly noted, flat, thin plaque lacks those high-risk features and does not require tissue sampling.\n**B. Treat empirically for chronic eczema.** Eczema, dry skin, and guttate psoriasis can be confused with actinic keratoses on visual inspection. However, a gritty, sandpaper-like surface that is easier to feel than see points to actinic keratosis rather than eczema.\n**C. Diagnose actinic keratosis clinically.** Actinic keratoses present on chronically sun-exposed areas such as the upper chest as ill-defined, rough plaques that feel gritty or sandpaper-like and are often more readily detected by palpation than visual inspection. Because this newly noted flat, thin lesion is neither thick nor indurated, it is diagnosed clinically and does not require biopsy.\n**D. Reassure as a seborrheic keratosis.** Seborrheic keratoses are benign confounders distinguished by well-defined borders and a stuck-on appearance. An ill-defined, flat, scaly, sandpaper-like plaque on sun-exposed skin does not match seborrheic keratosis.\n\nTrap: Perform a diagnostic skin biopsy is mandatory for thick, indurated, or treatment-unresponsive plaques, but this newly noticed flat, thin, gritty plaque represents a classic actinic keratosis diagnosed clinically.\n\nReference · Hazzard 8e, Ch. 93, p. 1457.",
+    "explanationParts": [
+      {
+        "text": "**Classic actinic keratoses on sun-exposed skin feel gritty and sandpaper-like and are diagnosed clinically without biopsy. Tissue sampling is reserved for thick, indurated, hypertrophic, or treatment-unresponsive lesions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Perform a diagnostic skin biopsy is mandatory for thick, indurated, or treatment-unresponsive plaques, but this newly noticed flat, thin, gritty plaque represents a classic actinic keratosis diagnosed clinically.\n\nReference · Hazzard 8e, Ch. 93, p. 1457."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform a diagnostic skin biopsy.** Biopsy is indicated to rule out keratinocyte carcinoma when a lesion is thick, indurated, hypertrophic, or unresponsive to appropriate treatment. This newly noted, flat, thin plaque lacks those high-risk features and does not require tissue sampling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat empirically for chronic eczema.** Eczema, dry skin, and guttate psoriasis can be confused with actinic keratoses on visual inspection. However, a gritty, sandpaper-like surface that is easier to feel than see points to actinic keratosis rather than eczema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diagnose actinic keratosis clinically.** Actinic keratoses present on chronically sun-exposed areas such as the upper chest as ill-defined, rough plaques that feel gritty or sandpaper-like and are often more readily detected by palpation than visual inspection. Because this newly noted flat, thin lesion is neither thick nor indurated, it is diagnosed clinically and does not require biopsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reassure as a seborrheic keratosis.** Seborrheic keratoses are benign confounders distinguished by well-defined borders and a stuck-on appearance. An ill-defined, flat, scaly, sandpaper-like plaque on sun-exposed skin does not match seborrheic keratosis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 93, p. 1457",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 93, p. 1457",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ae57d7e3dbf3fae93069f0a6",
+    "sourceIndex": 42816,
+    "kind": "practice",
+    "q": "An 81-year-old resident has a stagnant stage 3 pressure injury covered by yellow slough. Surrounding skin is calm, and he is afebrile with adequate nutrition. The wound lies over his left lateral malleolus, and pedal pulses are faint. Which step is most appropriate next?",
+    "o": [
+      "Apply topical collagenase enzymatic ointment",
+      "Perform bedside sharp surgical debridement",
+      "Collect a deep wound-bed tissue biopsy",
+      "Order lower-extremity vascular testing"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Debridement of a lower-extremity pressure injury requires confirming sufficient arterial blood supply beforehand, because an inadequately perfused wound cannot heal after tissue removal.**\n\n**A. Apply topical collagenase enzymatic ointment.** Conservative enzymatic debridement digests devitalized tissue in stagnant, non-infected wounds. However, debridement should proceed only after confirming adequate perfusion to a lower-extremity wound.\n**B. Perform bedside sharp surgical debridement.** Rapid sharp excision is reserved for extensive necrosis, undermining or tunneling, advancing cellulitis, infected bone, or sepsis. Proceeding without verifying adequate arterial perfusion risks nonhealing necrosis on an ischemic limb.\n**C. Collect a deep wound-bed tissue biopsy.** Tissue biopsy is the gold standard for diagnosing tissue bioburden when acute or chronic infection is suspected. Here, surrounding skin is calm and the resident is afebrile, making arterial sufficiency the priority before debridement.\n**D. Order lower-extremity vascular testing.** A vascular assessment should precede debridement of any lower-extremity pressure injury to confirm that arterial supply can support wound healing. Without adequate arterial supply, a debrided lower-extremity wound cannot heal.\n\nTrap: Topical collagenase enzymatic ointment is standard conservative therapy for stagnant sloughy wounds in long-term care, but the lateral malleolar location and faint pedal pulses require confirming adequate arterial perfusion before any debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 695–696.",
+    "explanationParts": [
+      {
+        "text": "**Debridement of a lower-extremity pressure injury requires confirming sufficient arterial blood supply beforehand, because an inadequately perfused wound cannot heal after tissue removal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Topical collagenase enzymatic ointment is standard conservative therapy for stagnant sloughy wounds in long-term care, but the lateral malleolar location and faint pedal pulses require confirming adequate arterial perfusion before any debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 695–696."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply topical collagenase enzymatic ointment.** Conservative enzymatic debridement digests devitalized tissue in stagnant, non-infected wounds. However, debridement should proceed only after confirming adequate perfusion to a lower-extremity wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform bedside sharp surgical debridement.** Rapid sharp excision is reserved for extensive necrosis, undermining or tunneling, advancing cellulitis, infected bone, or sepsis. Proceeding without verifying adequate arterial perfusion risks nonhealing necrosis on an ischemic limb."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Collect a deep wound-bed tissue biopsy.** Tissue biopsy is the gold standard for diagnosing tissue bioburden when acute or chronic infection is suspected. Here, surrounding skin is calm and the resident is afebrile, making arterial sufficiency the priority before debridement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order lower-extremity vascular testing.** A vascular assessment should precede debridement of any lower-extremity pressure injury to confirm that arterial supply can support wound healing. Without adequate arterial supply, a debrided lower-extremity wound cannot heal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 695–696",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 695–696",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c50f238495750a0e504f0106",
+    "sourceIndex": 42817,
+    "kind": "practice",
+    "q": "A 74-year-old woman with severe obesity, diabetes, and urinary incontinence develops an open ulcer on her upper anterior thigh. Pedal pulses are strong, and the surrounding skin is supple. Her heavy abdominal pannus rests continuously over this dry, focal site. Which diagnosis is most likely?",
+    "o": [
+      "Moisture-associated skin damage",
+      "Localized pressure injury",
+      "Chronic friction injury",
+      "Diabetic neuropathic ulcer"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severe obesity creates tissue-on-tissue pressure when an overhanging abdominal pannus rests continuously on the thighs or pubis, producing a true localized pressure injury.**\n\n**A. Moisture-associated skin damage.** Urinary incontinence produces moisture-associated skin damage with many small open wounds in urine-exposed skin. This woman has a dry, focal ulcer directly compressed beneath her pannus.\n**B. Localized pressure injury.** In severely obese patients, heavy soft tissue is difficult to offload and creates tissue-on-tissue pressure. An abdominal pannus resting on the thighs or pubis directly causes pressure injury.\n**C. Chronic friction injury.** Chronic friction injuries develop along sliding contact surfaces and produce hyperkeratotic, hyperpigmented skin changes. Her surrounding skin remains supple.\n**D. Diabetic neuropathic ulcer.** Lack of sensory perception from diabetic neuropathy is a major risk factor for heel ulcers, although overlapping signs can occur. Direct compression from a heavy pannus on the anterior thigh points instead to pressure injury.\n\nTrap: Moisture-associated skin damage is tempting given her urinary incontinence and non-bony thigh location, but the ulcer lies in a dry, focal site compressed continuously beneath her heavy abdominal pannus.\n\nReference · Hazzard 8e, Ch. 46, pp. 681–682.",
+    "explanationParts": [
+      {
+        "text": "**Severe obesity creates tissue-on-tissue pressure when an overhanging abdominal pannus rests continuously on the thighs or pubis, producing a true localized pressure injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moisture-associated skin damage is tempting given her urinary incontinence and non-bony thigh location, but the ulcer lies in a dry, focal site compressed continuously beneath her heavy abdominal pannus.\n\nReference · Hazzard 8e, Ch. 46, pp. 681–682."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Moisture-associated skin damage.** Urinary incontinence produces moisture-associated skin damage with many small open wounds in urine-exposed skin. This woman has a dry, focal ulcer directly compressed beneath her pannus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Localized pressure injury.** In severely obese patients, heavy soft tissue is difficult to offload and creates tissue-on-tissue pressure. An abdominal pannus resting on the thighs or pubis directly causes pressure injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chronic friction injury.** Chronic friction injuries develop along sliding contact surfaces and produce hyperkeratotic, hyperpigmented skin changes. Her surrounding skin remains supple."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diabetic neuropathic ulcer.** Lack of sensory perception from diabetic neuropathy is a major risk factor for heel ulcers, although overlapping signs can occur. Direct compression from a heavy pannus on the anterior thigh points instead to pressure injury."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 681–682",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 681–682",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-dd5f3e1bbbe6c1c6197785b2",
+    "sourceIndex": 42819,
+    "kind": "practice",
+    "q": "A 76-year-old woman with bilateral knee osteoarthritis has persistent pain despite supervised exercise and topical analgesia. Her kidney function is normal, and she takes daily omeprazole. Last year she had a myocardial infarction and ischemic stroke and takes low-dose aspirin. Which oral medication is most appropriate?",
+    "o": [
+      "Oral celecoxib",
+      "Oral duloxetine",
+      "Oral tramadol",
+      "Oral ibuprofen"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Duloxetine provides moderate symptom relief for knee osteoarthritis while avoiding the cardiovascular, aspirin-interaction, and narcotic hazards present in this patient.**\n\n**A. Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke.\n**B. Oral duloxetine.** Serotonin and norepinephrine reuptake inhibitors such as duloxetine show moderate efficacy for knee osteoarthritis symptoms. Selecting duloxetine avoids nonsteroidal anti-inflammatory cardiovascular risks while deferring narcotic analgesics.\n**C. Oral tramadol.** Tramadol relieves knee osteoarthritis pain, yet it should be reserved for patients who have contraindications to nonsteroidal agents, inadequate response to other modalities, or poor surgical candidacy. Like other narcotic agents, it can cause dizziness, somnolence, nausea, vomiting, and increased mortality risk.\n**D. Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with nonsteroidal anti-inflammatory drugs.\n\nTrap: Oral celecoxib is tempting because it lowers gastrointestinal risk compared with nonselective agents, but her recent myocardial infarction and ischemic stroke heighten its risk of recurrent vascular events.\n\nReference · Hazzard 8e, Ch. 52, p. 788.",
+    "explanationParts": [
+      {
+        "text": "**Duloxetine provides moderate symptom relief for knee osteoarthritis while avoiding the cardiovascular, aspirin-interaction, and narcotic hazards present in this patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral celecoxib is tempting because it lowers gastrointestinal risk compared with nonselective agents, but her recent myocardial infarction and ischemic stroke heighten its risk of recurrent vascular events.\n\nReference · Hazzard 8e, Ch. 52, p. 788."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral celecoxib.** Celecoxib relieves osteoarthritis pain with significantly lower gastrointestinal side-effect risk than nonselective agents. However, prescribing it to patients with cardiovascular risk factors requires caution because it may increase the risk of myocardial infarction and stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral duloxetine.** Serotonin and norepinephrine reuptake inhibitors such as duloxetine show moderate efficacy for knee osteoarthritis symptoms. Selecting duloxetine avoids nonsteroidal anti-inflammatory cardiovascular risks while deferring narcotic analgesics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral tramadol.** Tramadol relieves knee osteoarthritis pain, yet it should be reserved for patients who have contraindications to nonsteroidal agents, inadequate response to other modalities, or poor surgical candidacy. Like other narcotic agents, it can cause dizziness, somnolence, nausea, vomiting, and increased mortality risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral ibuprofen.** Concomitant ibuprofen can render low-dose aspirin less effective for cardioprotection and stroke prevention. Patients with cardiovascular disease also face increased risk of myocardial infarction or stroke with nonsteroidal anti-inflammatory drugs."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, p. 788",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, p. 788",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f7e8b978f7c03c690603dcff",
+    "sourceIndex": 42821,
+    "kind": "practice",
+    "q": "A 78-year-old man presents with fatigue, weakness, and nausea. Seated and standing blood pressures are 126/74 mm Hg, and his ankles appear normal. Serum sodium is 126 mEq/L, blood glucose is normal, and measured serum osmolality is normal. Which diagnostic step is most appropriate next?",
+    "o": [
+      "Measure urine osmolality and specific gravity",
+      "Obtain a spot urine sodium concentration",
+      "Check triglyceride and protein concentrations",
+      "Screen for pulmonary disease or malignancy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low serum sodium with normal blood glucose and normal measured serum osmolality indicates pseudohyponatremia rather than true hypo-osmolar hyponatremia. Further testing should target severe hyperlipidemia, particularly hypertriglyceridemia, or hyperproteinemia such as paraproteinemia.**\n\n**A. Measure urine osmolality and specific gravity.** Assessing renal diluting capacity with urine osmolality or specific gravity is useful in true hypo-osmolar hyponatremia, where an inappropriately high value suggests excess antidiuretic hormone (ADH). Because measured serum osmolality is normal here, true hypo-osmolar hyponatremia is excluded.\n**B. Obtain a spot urine sodium concentration.** A low urine sodium below 20 to 40 mEq/L helps support hypovolemic hyponatremia alongside low blood pressure, orthostatic hypotension, and weight loss. This patient has stable seated and standing blood pressures and normal serum osmolality, pointing away from hypovolemic hyponatremia.\n**C. Check triglyceride and protein concentrations.** Severe hyperlipidemia, particularly hypertriglyceridemia, or hyperproteinemia such as multiple myeloma or other paraproteinemias can lower measured serum sodium while measured serum osmolality remains normal. Directing further testing and therapy toward these underlying conditions is the appropriate next step.\n**D. Screen for pulmonary disease or malignancy.** Pulmonary disorders and malignancies such as small cell lung cancer are important causes of the syndrome of inappropriate antidiuretic hormone secretion (SIADH) in true hypo-osmolar euvolemic hyponatremia. Confirming true hypo-osmolar hyponatremia is required before pursuing a workup for inappropriate antidiuretic hormone release.\n\nTrap: Measuring urine osmolality and specific gravity is the standard next test for true hypo-osmolar hyponatremia, but normal measured serum osmolality with normal blood glucose establishes pseudohyponatremia instead.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587.",
+    "explanationParts": [
+      {
+        "text": "**Low serum sodium with normal blood glucose and normal measured serum osmolality indicates pseudohyponatremia rather than true hypo-osmolar hyponatremia. Further testing should target severe hyperlipidemia, particularly hypertriglyceridemia, or hyperproteinemia such as paraproteinemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Measuring urine osmolality and specific gravity is the standard next test for true hypo-osmolar hyponatremia, but normal measured serum osmolality with normal blood glucose establishes pseudohyponatremia instead.\n\nReference · Hazzard 8e, Ch. 39, pp. 586–587."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure urine osmolality and specific gravity.** Assessing renal diluting capacity with urine osmolality or specific gravity is useful in true hypo-osmolar hyponatremia, where an inappropriately high value suggests excess antidiuretic hormone (ADH). Because measured serum osmolality is normal here, true hypo-osmolar hyponatremia is excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain a spot urine sodium concentration.** A low urine sodium below 20 to 40 mEq/L helps support hypovolemic hyponatremia alongside low blood pressure, orthostatic hypotension, and weight loss. This patient has stable seated and standing blood pressures and normal serum osmolality, pointing away from hypovolemic hyponatremia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Check triglyceride and protein concentrations.** Severe hyperlipidemia, particularly hypertriglyceridemia, or hyperproteinemia such as multiple myeloma or other paraproteinemias can lower measured serum sodium while measured serum osmolality remains normal. Directing further testing and therapy toward these underlying conditions is the appropriate next step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen for pulmonary disease or malignancy.** Pulmonary disorders and malignancies such as small cell lung cancer are important causes of the syndrome of inappropriate antidiuretic hormone secretion (SIADH) in true hypo-osmolar euvolemic hyponatremia. Confirming true hypo-osmolar hyponatremia is required before pursuing a workup for inappropriate antidiuretic hormone release."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 39, pp. 586–587",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 39, pp. 586–587",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
     "id": "mcq-2c6f5ce47ff52aa0b2ec34b3",
     "sourceIndex": 44414,
     "kind": "practice",
