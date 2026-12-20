@@ -200083,12 +200083,6 @@
       "sha256": "6562830d0b2a1958f575a1bb0a2de4e416d4359f3a50c37e0aa931f99be2bf09",
       "source": "Hazzard 8e"
     },
-    "study/68s/row/5f4417f5157ae2e1b4ae@e5e4e2a628e164a977d8d69e4883f81fb3954f0c3abf815c703ea3f0ae8ec935": {
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "locator": "section: TABLE 6",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
     "flashcard/ch61-study-recall-13@3d6ffef4f2c3cdc7426dd36172da42076f13333b701440794a410edbb4b1cc3b": {
       "firstSix": "Adjunctive treatment can begin with the",
       "locator": "p. 946",
@@ -200167,12 +200161,6 @@
       "sha256": "25c05f8e164ddd31066b966f05eacbefa3f6a2df498992233118cfc847f5af8c",
       "source": "Hazzard 8e"
     },
-    "study/68s/row/5f4417f5157ae2e1b4ae@047586e9344242888c82062ec9b17c33029c70cd9762954f887a93dbb7a3e671": {
-      "firstSix": "Avoid in patients with concurrent opioid",
-      "locator": "p. 1063",
-      "sha256": "e55027657b2612b1b64a66b47b60091514d3bf9cccd693b13a62f1321acc74d1",
-      "source": "Hazzard 8e"
-    },
     "study/42s/sentence/3502aacc3c964aabc0ce@3502aacc3c964aabc0ce75d900ed99c51e74069c524166c4a4d6ea6f7ca5293b": {
       "firstSix": "In the initial phase RMR may",
       "locator": "p. 626",
@@ -200209,22 +200197,10 @@
       "sha256": "1cc4d94b8efe14fcfdaee3590ccf418606bbdf1d87aa3d191055c934b4753587",
       "source": "Hazzard 8e"
     },
-    "study/68s/row/5f4417f5157ae2e1b4ae@6bc75231548b9cfa58018738fe0fb8678eeb77f1230f8fb40e5f817ace7bb53f": {
-      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
-      "locator": "p. 1063",
-      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
-      "source": "Hazzard 8e"
-    },
     "study/57s/sentence/d93589b2773cda14a8b5@d93589b2773cda14a8b598ca61d71b8f91e601ae8847472d7c544b65b76213d5": {
       "firstSix": "Depression 10-15 Cognition Coronary artery disease",
       "locator": "p. 856",
       "sha256": "f1aecb617d672f87a37f1e76666e1d71ab48d66c74edc8db8c03fac5970c587a",
-      "source": "Hazzard 8e"
-    },
-    "study/68s/row/5f4417f5157ae2e1b4ae@2945439d4ea7abab9eff1ca028d6a29a8dec1ce428e47c0efb0f77c6698398dd": {
-      "firstSix": "Contraindicated in those with renal impairment",
-      "locator": "p. 1063",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
       "source": "Hazzard 8e"
     },
     "flashcard/ch61-study-recall-13@120d3564904a428d174b0ef1971bbbbba64cb28e5d1180a07e81f0a6c1c70d84": {
@@ -250393,6 +250369,12 @@
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
     },
+    "study/68s/row/9271e44026b0d750980b@b1f533581046620ef4fc09ea5dd14c4dd983068d190090cf58f397a2024753c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
+    },
     "study/61s/row/5e57227b22c5c7407510@5e57227b22c5c7407510544b7c1bd99b3040927ebf2d1fb3191d0c778c2f18e3": {
       "source": "Hazzard 8e",
       "locator": "p. 946",
@@ -258212,8 +258194,8 @@
       "change": "93cce9282d2fd2676ae5a994357abac43f3be7ed9f306baa556a5e1adc6d0021"
     },
     "study/68s": {
-      "change": "b09e6791fcee38176f1edd0c24eae7c1d56add66f63702415863f93484cbaeb0",
-      "issue": "audit-az-68s"
+      "issue": "hazzard-study#ch68",
+      "change": "f9df12ad85820f7c5671beb3dd8e415e975cc053986cc8f7302ca82d6e97bcae"
     },
     "study/71s": {
       "issue": "r5-held/follow#3",
