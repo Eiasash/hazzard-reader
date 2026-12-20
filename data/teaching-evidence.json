@@ -48199,18 +48199,6 @@
       "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
-    "question/mcq-4277d49611f597ee222b3159/trap@c185274bf88cfadcb939b80d2dea8c06d73d109138fbce2e5958db82533ac670": {
-      "firstSix": "על אף האמור בסעיף קטן א",
-      "locator": "PDF p. 13",
-      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
-    "question/mcq-4277d49611f597ee222b3159/trap@dba732b11f3292f720e92e1a90eb76878aadd177d8f74ee4446d6811a7a45641": {
-      "firstSix": "על אף האמור בסעיף קטן א",
-      "locator": "PDF p. 13",
-      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
     "question/mcq-427dd5d1617e80e5e1500067/opening@b37ec664f2e74a29e29f8b3c0e1379e333bc46a5441c64ac3941108e14784087": {
       "firstSix": "wood et al J Am Geriatr",
       "locator": "p. 621",
@@ -48492,18 +48480,6 @@
       "locator": "PDF p. 3",
       "firstSix": "במידה והחליט הרופא על הצורך ב",
       "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534"
-    },
-    "question/mcq-4329469d273f6fae840602f5/option/2@0e07f5fc06c38032e760c1bcb3871215cf6989196d43d55350c23b08f08d4077": {
-      "source": "required-reading/10Redefiningtheobligation.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
-      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43"
-    },
-    "question/mcq-4329469d273f6fae840602f5/option/2@9b8f7e2c57b81d93541da34dff3be0ef803edb11e15fc8735f8ea6be7d7394eb": {
-      "source": "required-reading/10Redefiningtheobligation.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "תחילת נטילת תרופה עם השפעה זמנית",
-      "sha256": "bbb0e2af1448b43608fcb3617b44c3bfe179aad938fd0608ce0095431244a698"
     },
     "question/mcq-4329469d273f6fae840602f5/option/3@8ac78a9aeea70e4b2b4ffe1671631d55ff8994248bee93c2c4a735cfe969dfce": {
       "source": "required-reading/10Redefiningtheobligation.pdf",
@@ -52022,12 +51998,6 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-479b867f28a240a0e95cbc5b/option/3@97379eca3b1c0fb5034daeb6b8a78805948350f2be4b521ba150a217a39009dc": {
-      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
-      "locator": "PDF p. 6",
-      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-479b867f28a240a0e95cbc5b/trap@69d19be4c205bb57a7792d1bebdbd64341e21ddedf44f6441aaeb4adb4aefd64": {
       "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
       "locator": "PDF p. 6",
       "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
@@ -77957,12 +77927,6 @@
       "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
     },
-    "question/mcq-70e55248744392a2e2ea1ef3/trap@5b80d74ae2676bd508e0ed27d89ea505414bc7b762b0505a0cfdf18e1bc131c9": {
-      "firstSix": "הוא לא הוכרז פושט רגל לפי",
-      "locator": "PDF p. 15",
-      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d",
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
     "question/mcq-70f9580f955a082f82f77134/opening@38822b0de9ab4b53e29a536b0392711d7b555a155bd67bd4a0e16ac2fa250bfe": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 12",
@@ -94875,72 +94839,6 @@
       "sha256": "a97cfdef619b8679c3fb9c117e0342b3d286021ef67e0545ff544d44eda31ad0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-8a606f8f8be548ad4507e14e/opening@81cdd6fdb9afd706dba59af4f24c51587bfcee67beaa7a466adaf7b4e98b49e0": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/opening@a04cd2bc5a750bd8cc83b1c5f697ffa51df3ae5d934fcc8c7d56b5bfbc41550b": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/0@67f35f4cc422f55e46232aa47d988de56114bb03106e06d22bc112d4b3360680": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/0@b61ff7841d88f8697e031ad6b43e7f501083f24c53e46fc87ade3b036f19dfc1": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "עבר מטופל ממטפל אחד לאחר או",
-      "sha256": "c5a98f912791012a5081ab67acee0285478d3e9033750dd99c0217aa3e9afc71"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/1@a2e85b18d9cce27fe30e08252630c3db2d8a37e92dffbae4f9aa8aefec472939": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/1@e7d563de497a5e9e6c2158108a98ba270db5593bc5295080a7b8d4e2b1859738": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/2@808fc45a0f8fcddd17281afd5acebf8507fc3f83db2564e43873abcb8971ada4": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/2@ceadffa308c1b9a66aeeb2f56b0d394eb3fa885b6c6e60863837aaf98cbb2ab4": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/3@6a2212fefe3aba185cfb743a852ad6fb13e45d1b773cb51a66955c531c6aa0c6": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/option/3@b79197629bafc7d71f298c29cad5edde914f837bb9e782fdfe26d62611a97f3b": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
-    "question/mcq-8a606f8f8be548ad4507e14e/trap@d8bc1e1fd1ff0947dbdb707c234088b2840c20bfc54c329afe1d961329d16686": {
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "א6 בחירתו להלן מלווה יהיה נוכח",
-      "sha256": "1fd245b26d07bcd3f91551c0f2e64c3267e0486e365c59f068c0cd041bf22823"
-    },
     "question/mcq-8a61d27740b818d564cb66db/opening@77eb4ce79e521c19be75f41c38c093520fe2a2e1563f85d3b78ef0794c6f5a6a": {
       "firstSix": "In particular ICS are associated with",
       "locator": "p. 1253",
@@ -98739,78 +98637,6 @@
       "locator": "p. 908",
       "firstSix": "The level of confidence in this",
       "sha256": "e099c43872f874a361b6102c8f5068a717a15784d251f5b4cd16b36e5854d0c7"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/opening@0b1de14ba62062804dd9c47a568ec8d3bcf084cd62dbea7aa55795848acec139": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/opening@42dd0b7b3c2b86cd5ea356faa7b9aa8d3bc1ca6f9b2cc76155904c23c6cd9f8b": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/0@36dee1d62ac5095c017342ad02fe4f23e62a7e4afc2313a768dff011ff0eae89": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/0@7982c902454fa87cef8efcbf634633d1d314e6bc1a5c96c8de5254b6a59635f7": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/1@30413675d5588274545c7ef5162952a61e97f8c02b8a878a75518c5084871062": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: עונש מזערי – הוראת שעה",
-      "firstSix": "א נעברה עבירה של גרימת חבלה",
-      "sha256": "bc352580a16669df289b0dff29ea042ed96325d49dd1d3207441a1db4f435ad2"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/1@39c71d82825a3fbbe5e0a669d7fb55415c8ba12e174ca02a5b875e816b1f326d": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/2@630ccaf8b723c51b7f70d57d9dfbc673ac29c3e7bdf72c91aa3860f317973eac": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/2@ec1f6f532185545b15e7249386b55b21e70c4119f7f0b374fa5ec918a72cf754": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/3@6e17e6e2b151139ed81c2943160f2ecefe85f64c51350eff7c8d69023699e7df": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/option/3@c60ca6f4f6a02bce4e162626be4834f14b05271d792f232bf8befa2611180590": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/trap@32008cff714568fcb10d038acf6634114ab24ba2e68a53800bacd2c2d4f7d38d": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "question/mcq-90710a884e37cee42d84cd43/trap@e7960a2731dadd83e27bce47f70e98a7d91f748f643e8e134af2a19aef1dfac6": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
     },
     "question/mcq-90962a366a2b7bb60142846b/opening@484650e0a570431276fa1ad4d8caf52fc493a09a0e13b5a5981dc442c018c9e0": {
       "source": "Hazzard 8e",
@@ -152901,72 +152727,6 @@
       "firstSix": "Setting an intermediate treatment goal of",
       "sha256": "5d1797bf3b7e3c26687def75f17b3f56bec39ddd0b5a144a3e05980fc010afb7"
     },
-    "question/mcq-e7fdd928011c4c37fd43d628/opening@9f880b4220d500909febd96f7395ff20cc8400c60b98dad0e4c00daebe7387ae": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
-      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/opening@c3abc5b1176a8662cb15daeb911006161e689ec1c4dccd89a20888274421d029": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
-      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/0@a1f3c026f747481fffe4ecf832d2e6644026ebb9e10769cf13aba4cb61181c3c": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "באותה שנה כ 80 מהגברים בני65",
-      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/0@ad390d94a9b34b0f50a9286ed2be29c61a25209f335ea068a1c25ff98002100f": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "באותה שנה כ 80 מהגברים בני65",
-      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/1@9e3df203832c442925d6f30a471682f7cd50cf9b7e26da08158d87c6998a6174": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
-      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/2@5b5428778a58cd724960d09626765106df7e67c63b2a48e992d3cfa828c236e4": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בקרב הגברים65.5 עבדו במשרה מלאה ו",
-      "sha256": "f153290285da24b2cb454aeb0ead14ab0998072c24dcc1ff8fcef83c0eaa5d68"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/2@9f45d5545a729395e0c6bdbd7af194fd3cbd12706ad13a1206dcdd75095615d5": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בקרב הגברים65.5 עבדו במשרה מלאה ו",
-      "sha256": "f153290285da24b2cb454aeb0ead14ab0998072c24dcc1ff8fcef83c0eaa5d68"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/3@42fa201c7c5aa06ebdac3687848e581593b80aabe7dbe1d2c5d6b3b4766519de": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
-      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/option/3@6a0df3271c5f83ce2f8eb44da678856e2c9a2bde71d62eb5f99227d2cf1a6f47": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
-      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/trap@0a41dce61acdcc41806ea3448a3e06acea02a8229d9e4793b3dd7e23be5e0255": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
-      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
-    },
-    "question/mcq-e7fdd928011c4c37fd43d628/trap@534d73796e9d559d7a66b6412168433f5fab5c1ea2f54259cce74863fdfd0976": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
-      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
-    },
     "question/mcq-e7fe43a7387b3068876d713c/opening@365cf7987f409a74bffbe816e8bbe8d900d87a54a0d4f7092af55fc5780589af": {
       "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json",
       "locator": "section: warnings_and_cautions",
@@ -167261,12 +167021,6 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-fe925c2381f6948c27cbe169/option/3@dac290c8f6be6832118cb85e80d3ad75e40e99f8442149ce02f93f8f445f839a": {
-      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
-      "locator": "PDF p. 10",
-      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-fe925c2381f6948c27cbe169/trap@35a6c11f7fcb0784ff6d5c9a6b0513a7341335a144adfdc981cb3b4c8a109afa": {
       "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
       "locator": "PDF p. 10",
       "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
@@ -238531,12 +238285,6 @@
       "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
       "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7"
     },
-    "question/mcq-52800532ecec81ea317c0bbf/option/1@cfa92439fab1e7c35d3694f86857b8f8e74dc6a99675b1d542dcf4bee5d6302a": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
-      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7"
-    },
     "question/mcq-52800532ecec81ea317c0bbf/option/2@12ccb58fa311c50b4bdd5f23fbd42a85a05d123f91da0019391a5220194572c8": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 20",
@@ -252606,6 +252354,306 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/opening@e96530c00dedd2b7ba7dbbedaba78bfa6b75c46d1ac3915269fa43d33f53d648": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Further evaluation of patients with Paget",
+      "sha256": "7b576208e3f4464734d530cd87ed919f382882601095872c2b886e846bd56fff"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/0@3964b2591a5a5d07c214cd158d7cbda056473b1fb3bae8ce017f26d92e080f50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/0@4bd05bf44ce9bdf29fdadfc9455cc9034262cdbdf8bcac62a655816ff69cd441": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Before administering zoledronic acid patients should",
+      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/1@3ecf8f497d07bb24a6e7c3052ef813d770f3384a8b5f91fa9d990946d99efa37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In patients with normal alkaline phosphatase",
+      "sha256": "e71f455cfc45177ae3a5d83f7a6a676fcdada27d8780b7e53c17659a0330a4d5"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/1@894625424027396916dbd1ccc29e53d58780bf147c3a17db3337ba50f6fe0e10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "TABLE 97-12 CAUSES OF INCREASED SERUM",
+      "sha256": "32268f0163234a55ce32c820c0cce246d3175cfca89fbdd57c098fa198769acb"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/2@67590f9cf38cd660b3805184b5f064b966662eb847ad39a8105859f2105124a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Patients with severe vitamin D deficiency",
+      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/2@c44ec022899b27fe1b1351a474af5df75ebe1d245ecfade71552d9a7ee6036d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "In addition to calcium patients with",
+      "sha256": "49c29d1b7b92db2cb3280c3d41b01d0a4933c3bbf7d3112acb0a3460056f1ae0"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/3@9ca48a40b8f7808e3a520dee75b74a211858c15807d30891ea689f7d7a053786": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "A radionuclide bone scan should be",
+      "sha256": "5bcdbd6b3304554dea9a16556b09c7fda52cec36cc2cdf0fbea9490fa1edc93d"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/option/3@e8f6d91c3230369ac13f954aac8744f453ff3e5f051777159d7af49c00ae587d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "A radionuclide bone scan should be",
+      "sha256": "5bcdbd6b3304554dea9a16556b09c7fda52cec36cc2cdf0fbea9490fa1edc93d"
+    },
+    "question/mcq-0ba40d17acdbad128e67f55f/trap@6e785c6e31121422fb94e6921f0a37ad309d49be710d72caefb6482e646d11d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Before administering zoledronic acid patients should",
+      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/opening@3c8482262fee56ce8975f27275c3b3e015e379e2b5b3577f8c798dd9fc201f4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/opening@af124e13c736cb0bbb2fe2e83cd14df0fd86e013e94856a816a1df092d4d7219": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/0@093f61d65e6a5e22353153e9a9df8b0ea42922c7076eca60d8849a57ee7afe19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1569",
+      "firstSix": "The health provider may need to",
+      "sha256": "86beb68ec5a251f71c64e54a05d5cd3e0762cf8b445ce01139e3d5c01efee218"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/0@376cbd775e65119d742bb932ec60ce4685441841b632a1f39d7dc73130b14c23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/1@b5dca31e49a5f5dee684a15d673134aec1237dd8ec4cddcb9e32e90f969be5d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/1@ec0f693790bc5bd73bde45b79db27a336c5a68f3267eb57bf7bad8a3a4cb6629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/2@6d956db944dcd77c151e3629c97c5451c1ad49f6338abdd1d2cebc08e02e79d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1569",
+      "firstSix": "The health provider may need to",
+      "sha256": "86beb68ec5a251f71c64e54a05d5cd3e0762cf8b445ce01139e3d5c01efee218"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/2@71813e4ccdb5c196629369720448b57fbb9b210edf9230576539a87d19197690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1569",
+      "firstSix": "The health provider may need to",
+      "sha256": "86beb68ec5a251f71c64e54a05d5cd3e0762cf8b445ce01139e3d5c01efee218"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/3@153139c9f2893654a80e3c8d6fa58573e0ea463cac7f427d3a5a01983983848d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Fourth some individuals may have in-office",
+      "sha256": "fa7aff1452413b19540b9e52f761d70d0e90f810aa7d935276b64b4a145076b8"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/option/3@bfdec52321c5df9592717dd2ec69578e322f00207029681b45cfcc9597c3a170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-a9fc6aa415a2a5c2e041dee5/trap@f35fce2c28152fbf5ba3c6b63014b29d5a1eefe1f9b6ea8573e486143af08406": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Blood pressure should be assessed both",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/opening@897f10df0801d2f2abb77d675f7d444808e580b6d493e848af4ec8499f7ce4d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Other cardiac causes include ventricular arrhythmias",
+      "sha256": "dc2273dbb87fbfaf922e3caf58b70edb3cc8507ce6f7db5d03b7b1ccc4334b47"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/0@af3c99bbf054351224029d49cf2abf6abb23a0b28c647475b31988976c8ed9db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Even β-blockers including ophthalmologic agents and",
+      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/0@d07932c65a05f41daa7ea8f83470e2bd44cff1733d7ea18fc90597e354238be1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Even β-blockers including ophthalmologic agents and",
+      "sha256": "2a30ba890c8c45a488831307af6b079e3724b9ba4912f052ab170f9986070e65"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/1@15f7b3262730fb4c2362afdb19237ea02cc09876078c16f822342d96b808163b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Calcium channel blockers",
+      "sha256": "c5c867f7ef16cb37b56cf5212ae79acb1941051707213b0b3f3dc1d77b9cd806"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/1@d0eafacb409f48c2092ad70eff24ab09ca0fe8555a7300697742d59276613aae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "However rales in older individuals may",
+      "sha256": "c756c6feb28389a0f91bc9639450540b85197614dcb4f99a186711adf186e1c8"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/2@d39af7aaad67741627d0ba08bf9f2b8d3dc77d49dffcb4c838269201a244605c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Corticosteroids and estrogen preparations can also",
+      "sha256": "8aa0bf79ba500f3e6b55fbd7f64ea320a8eb8c519daf314ba8127ecc84d449cf"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/2@d6d19d11d4d2b404617494a3acaf848d613581bca53adaad78577d15bfb44519": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Corticosteroids and estrogen preparations can also",
+      "sha256": "8aa0bf79ba500f3e6b55fbd7f64ea320a8eb8c519daf314ba8127ecc84d449cf"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/3@204d3e53b01aba99120bb473aa1177acb9aefecc6de9a4eb4accafbab5c46aae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Other cardiac causes include ventricular arrhythmias",
+      "sha256": "dc2273dbb87fbfaf922e3caf58b70edb3cc8507ce6f7db5d03b7b1ccc4334b47"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/option/3@7a67c4691c50f42a8affaefb86af3443b35bae9ca3e013fa2b02f6405e411f89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1170",
+      "firstSix": "For example impaired responsiveness of the",
+      "sha256": "9c03d7d916c84ac52a5f6e854bb46bcb9af97899aa09c5614421766a19664111"
+    },
+    "question/mcq-cf88b29ac2f42d1d3fa3c9b4/trap@5934c3a4e668e794c0416a685b0311d14b157ee1ac27bfd3213db978c9c8ce5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "Corticosteroids and estrogen preparations can also",
+      "sha256": "8aa0bf79ba500f3e6b55fbd7f64ea320a8eb8c519daf314ba8127ecc84d449cf"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/opening@c5068718e879e7dda86c5ad3140a5744d0c7f87e29ed269133dbfdb3c84ec65f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Fecal incontinence is sometimes amenable to",
+      "sha256": "5d6f7356a397a60b6147a102bb05252c2ad8fa2d7dfdaf309b4f75befef1cae6"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/opening@e2bb4dcbeb154b58401cdc1bd122619609085cb3a50972c73c47b992400637e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "For those patients with end-stage dementia",
+      "sha256": "73e89a9db8e87090ae239dfd69618bf4865647946cf6013607e5f7439d972b22"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/0@b5d5206559e26d71c9ba846b4456ce3f1985242ea9f2d7b1d392bc645a0dcb74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "TABLE 47-15 CAUSES OF FECAL INCONTINENCE",
+      "sha256": "8f72b11f1f408d4b8995dd2ea41fbb462e0079ac8f4dc26c0a0e9a240d7b09c5"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/0@bb0e289db8f227e5d046b2bf6ca651370e4f5482bbcce14f5c25918f9b610b20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Fecal incontinence is sometimes amenable to",
+      "sha256": "5d6f7356a397a60b6147a102bb05252c2ad8fa2d7dfdaf309b4f75befef1cae6"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/1@279b77410dbf8109ba687c58db84e98534f40f40dec9314937eacfcc14631d50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Functionally dependent patients should be toileted",
+      "sha256": "03570853e369b0a691f6d27641bdb9d4fa6cf74fd7d18d6ff8c3992382249669"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/1@c758139ee5d377f0ed2e716c748b3dcf90d0e97bb4d794f748524054f1936e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Functionally dependent patients should be toileted",
+      "sha256": "03570853e369b0a691f6d27641bdb9d4fa6cf74fd7d18d6ff8c3992382249669"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/2@37c4dce23efb8e1f1c140e714e2066e570b83b6843f623963ac804bc6f16a826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "For those patients with end-stage dementia",
+      "sha256": "73e89a9db8e87090ae239dfd69618bf4865647946cf6013607e5f7439d972b22"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/2@e113a63fa83f092e4259becec586a21d88ef7b8e59d4f91bbc0c8d7250520948": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "For those patients with end-stage dementia",
+      "sha256": "73e89a9db8e87090ae239dfd69618bf4865647946cf6013607e5f7439d972b22"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/3@4820358d2e8137a465580caa40a148597333f9021fc4637780bb623614862360": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "As a last resort specially designed",
+      "sha256": "6be742f6dfbf9e720a1e86ad21ab8cdf18e5f36e96fbfeee3c8bcfeec13b5064"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/option/3@fb761965063d7783be1f52acf7bb79fc3c0006c2745b3d645a4853772bfbed2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "As a last resort specially designed",
+      "sha256": "6be742f6dfbf9e720a1e86ad21ab8cdf18e5f36e96fbfeee3c8bcfeec13b5064"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/trap@36d6985aa4b09cd2cac605c3fe85d544293f791dd95afdb3d24c272c79c84648": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Functionally dependent patients should be toileted",
+      "sha256": "03570853e369b0a691f6d27641bdb9d4fa6cf74fd7d18d6ff8c3992382249669"
+    },
+    "question/mcq-3fc09d2f225103ac7d2de31c/trap@738bfd276c3cc8743eb421b2e9cc21a71244676ac09ef141c6bc38b775e00ca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "Functionally dependent patients should be toileted",
+      "sha256": "03570853e369b0a691f6d27641bdb9d4fa6cf74fd7d18d6ff8c3992382249669"
+    },
+    "question/mcq-4277d49611f597ee222b3159/trap@509d28d6ae3f4ecf659f0eb409251ee25146ede8a16a9b405fe77dcc3c15ab24": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/2@9112cb588e7a6073c594946c6425bfb3434ece6154b3670416e0c0951a6405f6": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "יש לדווח על מצבים כרוניים קבועים",
+      "sha256": "e22d4655f2b3994146da04b30bcc237f76b205fa18382dba36ae63981a141b43"
+    },
+    "question/mcq-4329469d273f6fae840602f5/option/2@bd252de52ef472c2cc9fd157e8130d97c22bc343e262a5e2a8fd6c092834f457": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "תחילת נטילת תרופה עם השפעה זמנית",
+      "sha256": "bbb0e2af1448b43608fcb3617b44c3bfe179aad938fd0608ce0095431244a698"
+    },
+    "question/mcq-479b867f28a240a0e95cbc5b/trap@9f4e059b6572564cd544af99521868a642b82491b5680709388ee7cf66ed19e7": {
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "locator": "PDF p. 6",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5",
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/1@9d323f2262598b66dd401ec63fa53f47daf7af29ec14c68168267e55f3582db0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "א43 מכן ניתנו שוב הנחיות רפואיות",
+      "sha256": "4221ad874d1f290d4f3cc60cb16e326ebd2403c50e11a338a94c7dfad94e9fc7"
+    },
+    "question/mcq-70e55248744392a2e2ea1ef3/trap@3bcc2ef3a547d26b9c546dc2929665a3af4b9791ea3960d325e8470a1de3066e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "הוא לא הוכרז פושט רגל לפי",
+      "sha256": "b9333da6e7e0144a98832038c709c0acf2756b6dbe923ebdf1d8200d6745eb9d"
+    },
+    "question/mcq-fe925c2381f6948c27cbe169/trap@9189e2bb0a6adeadf5475988034c77a2f0744cc8537025f7f407565f51757ed3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
     }
   },
   "corrections": {
@@ -254806,8 +254854,8 @@
       "change": "61bf92393a4d63a85ebde2832ca36eddd492473eb2500618b3f53b222b3bd0a1"
     },
     "question/mcq-4a31aec84848c723a049cc01": {
-      "issue": "rewrite-28/acute-illness-and-enteral-support",
-      "change": "6c429f325b47953abe6a74766e3a4e5d755c214f79a843b6fb35441517eb8d1b"
+      "issue": "meaning-meaning-b04-mcq-4a31aec84848c723a049cc01",
+      "change": "09bad3d4cd00d132fdc9ade445fb173a50c51886c8c558f284e6aa0f515192f4"
     },
     "question/mcq-4aab481a895706866b3e0388": {
       "issue": "rewrite-33/kidney-risk-in-enterococcal-endocarditis",
@@ -254846,8 +254894,8 @@
       "change": "8d2ce37136714352e179440c7eab5d5a7083c2655949c92fe6ac27965192d4bb"
     },
     "question/mcq-52800532ecec81ea317c0bbf": {
-      "issue": "weakfix-batch05-sweep-and-law-mcq-52800532ecec81ea317c0bbf",
-      "change": "3c2642aeb3b480ca6ecad96cdd8fef785082be3d54a75e47773e49ec8e1f1d7c"
+      "issue": "meaning-meaning-b04-mcq-52800532ecec81ea317c0bbf",
+      "change": "79bc37df290aee828f3f5bba69b45314c8f0638debecd525e60a02960fb97a84"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
       "issue": "weakfix-batch02-mcq-53d73bf4c0a4e3dc615c8cd4",
@@ -255006,8 +255054,8 @@
       "change": "67569437ec0ec1efdcb570f8a2efff7cc7806977846e0fa1fc32c9f253e88129"
     },
     "question/mcq-8a606f8f8be548ad4507e14e": {
-      "issue": "B8-mcq-8a606f8f8be548ad4507e14e",
-      "change": "e23d8176d60622bf2a5d9b0bba3ff39dc6d5bdd425f1ba13f24bd3cfb7f64ccd"
+      "issue": "meaning-meaning-b04-mcq-8a606f8f8be548ad4507e14e",
+      "change": "0cf5f873ec6dca8680a97937ed61ddb24c673bc930c8caaf573d8831fe70466f"
     },
     "question/mcq-8a8da145eb1b7323c151d81f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -255034,8 +255082,8 @@
       "change": "79cf0b4bcac54ee42fbefadd112ee80414fce76d32e72d2da79f0cc5bdab3ec5"
     },
     "question/mcq-90710a884e37cee42d84cd43": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "5a83c51290f178e32516988a73bda61f397cf97e5851225cc21ca4dfdf01dc13"
+      "issue": "meaning-meaning-b04-mcq-90710a884e37cee42d84cd43",
+      "change": "95b5dc780b9b15da5b10cd0dfdadd69ee9d67a45b8ab746240ef69b1b7eea96e"
     },
     "question/mcq-90affc0029710751b06319f5": {
       "issue": "parked-unchecked-16.12.2026",
@@ -255106,8 +255154,8 @@
       "change": "81bc1b059bde22779404bfec819096d2c70bec2cd755dd2a5dfc757c0df47ec4"
     },
     "question/mcq-a365d0ba98cfed40e81b4f77": {
-      "issue": "B8-mcq-a365d0ba98cfed40e81b4f77",
-      "change": "965a273316cd9dbd66a406bacf74758ab74c8c2a7b105135f7c10f76c3bc1a90"
+      "issue": "meaning-meaning-b04-mcq-a365d0ba98cfed40e81b4f77",
+      "change": "0ee7b13bcb5e4be252363f6c767f1588748298c8872e85ea7789bde6692f5b49"
     },
     "question/mcq-a4cd359ebdc75203c9ddd5a3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -255250,8 +255298,8 @@
       "change": "9e5b3720c1a4403045d0c1107c0c04804891600dec119f60f75b415036159491"
     },
     "question/mcq-d4fd47aa770b9e610bf17b41": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "95480306dd53b7fc8be9b0aecf0bf3d14a14a4c5005d18f9954c5f686ca8c205"
+      "issue": "meaning-meaning-b04-mcq-d4fd47aa770b9e610bf17b41",
+      "change": "813f5a15dba42c675b7df99c2f548a7f39b401f7b88d10a37bb82261683ae427"
     },
     "question/mcq-d7bb1df00a06d845ca207b13": {
       "issue": "parked-unchecked-16.12.2026",
@@ -264122,8 +264170,8 @@
       "change": "9788f0485c2df11254bbb64b64f7fd51292ca323970e29d8f15d0afc7f2232de"
     },
     "question/mcq-c1ccbb8fa3fae19de6db05d3": {
-      "issue": "weakfix-batch04-rejects-and-sweep-mcq-c1ccbb8fa3fae19de6db05d3",
-      "change": "ae160b39a068f00db6ce3d6528707ae7711a7d86c751cac99afc7c7bc96d2fa1"
+      "issue": "meaning-meaning-b04-mcq-c1ccbb8fa3fae19de6db05d3",
+      "change": "9af27f0b99a63537ebb8cfd98b694deea699487312b8a72e0052f27f745331e6"
     },
     "question/mcq-ccdea202780e9e5c713a30fa": {
       "issue": "cover-16/clinical-decision-mcq-ccdea202780e9e5c713a30fa",
@@ -264338,8 +264386,8 @@
       "change": "b62d40fff05812da5e7692595b729b3d7dcc173b3acf78bdea7a913e401a3489"
     },
     "question/mcq-5694c38fb949496efb4aa5f4": {
-      "issue": "coordinator-final-B-mcq-5694c38fb949496efb4aa5f4",
-      "change": "ccb44592530267554b1b13e6c0f3d07ecacf91ee9845a5e528eb460746c20d11"
+      "issue": "meaning-meaning-b04-mcq-5694c38fb949496efb4aa5f4",
+      "change": "0e67ff1369d61b86ff142538dca3b4129378a644bdd0f1b2abd2288290f4a2a4"
     },
     "question/mcq-c124165a3157317377af5fd9": {
       "issue": "coordinator-final-B-mcq-c124165a3157317377af5fd9",
@@ -268602,12 +268650,12 @@
       "change": "7789618dd09900db4fd09568d0f654a668e7d983c7c37265abe26d11ef12bdd3"
     },
     "question/mcq-4277d49611f597ee222b3159": {
-      "issue": "B8-mcq-4277d49611f597ee222b3159",
-      "change": "8e01d59163e5d9089149fe9a4a2032e01981fd8e79b78a9ee0875e926eabf97e"
+      "issue": "meaning-meaning-b04-mcq-4277d49611f597ee222b3159",
+      "change": "804ccb76bc1452111b907a95eefd1745e85886228fe641e70c7fc66888131ec9"
     },
     "question/mcq-70e55248744392a2e2ea1ef3": {
-      "issue": "B8-mcq-70e55248744392a2e2ea1ef3",
-      "change": "3a50513cd53eaca1b9dede270adacf9ab9c494564f3c32c433f7f5e1beeaded7"
+      "issue": "meaning-meaning-b04-mcq-70e55248744392a2e2ea1ef3",
+      "change": "4ff3344de433ef6427e598c3659bd0ee566edd666024ae129b4803a7f93246d1"
     },
     "question/mcq-ae981a6eee9eea1d1890d2af": {
       "issue": "B8-mcq-ae981a6eee9eea1d1890d2af",
@@ -268666,8 +268714,8 @@
       "change": "2a1e43737f7b0ff79d8893da21c76c372f376eb9e99e4a608858eead0bc3ea36"
     },
     "question/mcq-479b867f28a240a0e95cbc5b": {
-      "issue": "B8-mcq-479b867f28a240a0e95cbc5b",
-      "change": "53ebd7a3c0fb79e50b5453bc4e4c20b5bc5ed27b912c2639d1338feaa433b4bd"
+      "issue": "meaning-meaning-b04-mcq-479b867f28a240a0e95cbc5b",
+      "change": "f7481a8762d145162ff6472e2d7963b3005e0e86bb6c75f181c8dbe3b0a5ee85"
     },
     "question/mcq-d07111d2a0a1a26bceefc98a": {
       "issue": "B8-mcq-d07111d2a0a1a26bceefc98a",
@@ -268682,8 +268730,8 @@
       "change": "e7807b8ab0360421f2a9181419a1e02e355f9f33abec8ba98c414e83502c1263"
     },
     "question/mcq-fe925c2381f6948c27cbe169": {
-      "issue": "B8-mcq-fe925c2381f6948c27cbe169",
-      "change": "1a42f6ca0cef6a720714371663c61cae5ffdd1c3b9644919ed2c358fc316ce1f"
+      "issue": "meaning-meaning-b04-mcq-fe925c2381f6948c27cbe169",
+      "change": "ba4f8343a3d651b754a8448d4b540dbe486f09b1332ced9c9df5274691a883db"
     },
     "question/mcq-31e451c64140b7b80d7247dd": {
       "issue": "B8-mcq-31e451c64140b7b80d7247dd",
@@ -270482,8 +270530,8 @@
       "change": "39b219446c3c6492ba75628f640de46f682f78cb8ab8e96f06ad57f7e62fcf63"
     },
     "question/mcq-4329469d273f6fae840602f5": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "d0a665158ba7b57c85f8e926ee2a521f33e7ee51330257b396437ab12d49b6d1"
+      "issue": "meaning-meaning-b04-mcq-4329469d273f6fae840602f5",
+      "change": "859567cf109dd5fc8b82b09717cd712e2e08c5b7d3d7e67fd372c5795120f0d4"
     },
     "question/mcq-52038bdfdbe3fef469155a24": {
       "issue": "parked-unchecked-16.12.2026",
@@ -270898,8 +270946,8 @@
       "change": "3db7a7d5026bb643e477b465e9f97524b93084d3cbd24f727a067060679eb7ee"
     },
     "question/mcq-e7fdd928011c4c37fd43d628": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "f32fcebbcd55da6cca4fb67121d80a442b997cac6ae6145de15657495b859e95"
+      "issue": "meaning-meaning-b04-mcq-e7fdd928011c4c37fd43d628",
+      "change": "9f9ff7b6e77102924c73946799af8366dfbd96375d9d8427eae1b665688e7393"
     },
     "question/mcq-011b81390bb3ca8c7a1bed3e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -275978,8 +276026,8 @@
       "change": "85a66fab00e1c2c772e27086707e5353fb1c48b8ca5371b28840924b3f9e603f"
     },
     "question/mcq-0c729c0be03c0ef5873d498a": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "a895a66d5a29de126d82c2f29fd7da649826b0c6b8d001c4d5c7bb35090455f7"
+      "issue": "meaning-meaning-b04-mcq-0c729c0be03c0ef5873d498a",
+      "change": "8375de739d0c250259b6e5ac720c8718f9ca99d663c58e75f8fd9cbafd0e12a2"
     },
     "question/pq-e2f9273551450b3d": {
       "issue": "parked-unchecked-16.12.2026",
