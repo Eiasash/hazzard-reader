@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v905",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 28 reviewed practice questions across chronic kidney disease, prevention, ethics, neurology, renal aging, and interstitial lung disease"
+      ]
+    },
+    {
       "version": "v904",
       "date": "2026-12-20",
       "changes": [
