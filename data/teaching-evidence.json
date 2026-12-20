@@ -222961,18 +222961,6 @@
       "firstSix": "In case of refractory constipation peripherally",
       "sha256": "c7c035b5e2786ed2eca8f59e4579e1e2b12a2437a40eb58e0bc3961fefa74fac"
     },
-    "flashcard/ch87-study-recall-6@6dfe75486b6e8a5e518f688b4b3683a4d6b535050639267c4f44b514b41a176b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1360",
-      "firstSix": "Black coffee has been shown to",
-      "sha256": "0d0cd83951771931d62f4ef392d128db473d2d15342d6dcf24b7f9e00551fe5d"
-    },
-    "flashcard/ch87-study-recall-6@7a2958ae1668d349882d663ebcc0d64e1542bbe1c278125c6f42d8bb63016363": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Administration of iron sulfate in doses",
-      "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
-    },
     "flashcard/ch87-study-recall-6@9331800a2e55ed3a3050f50ec4967dc17bcc04f6b4b8f74d81e4f550e601acd8": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
@@ -252540,6 +252528,18 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch87-study-recall-6@0149260507fe8121ae1a111a7cde680398ed77d346510ac3625d2aea9938af04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Administration of iron sulfate in doses",
+      "sha256": "b57ea0c36c363bdef48c303e686b66a949d4f000ed753d84f27b41b556cbf562"
+    },
+    "flashcard/ch87-study-recall-6@070a9a4067e81283046aa2aff7501bb92829c8ff36729d112123637d5a024f1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1360",
+      "firstSix": "Black coffee has been shown to",
+      "sha256": "0d0cd83951771931d62f4ef392d128db473d2d15342d6dcf24b7f9e00551fe5d"
     }
   },
   "corrections": {
@@ -256844,8 +256844,8 @@
       "issue": "numbers-n3#121/122/123/124/125/126/127/128/129/130"
     },
     "flashcard/ch87-study-recall-6": {
-      "issue": "agystudy-b1-flashcard-ch87-study-recall-6",
-      "change": "3ad63d34a3c07d123a6d59b157fa8df90ac725cb0af6455c430a48c3dc59887a"
+      "issue": "hazzard-study#ch87",
+      "change": "38268f0c2f65b9d876a522c3d4569edc0933a2d9a9029cb4ecc39321f99b3a1b"
     },
     "flashcard/ch9-study-2": {
       "change": "8dfb15cb54292eb1802cdd4e3e07181f600eb915a3ea43de50d83d834df96469",
