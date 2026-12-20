@@ -25285,7 +25285,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 0,
+      "practice": 1,
       "chapterLinked": 0
     },
     "41": {
@@ -26219,7 +26219,7 @@
       "past": 10,
       "resolved": 8,
       "fallback": 1,
-      "practice": 28,
+      "practice": 30,
       "chapterLinked": 1
     },
     "84": {
