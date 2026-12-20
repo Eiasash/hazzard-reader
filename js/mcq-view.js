@@ -1410,6 +1410,41 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          render();host.scrollTop=0;
        }else HazzardRouter.go(url,{state:{mcqReviewingPaper:false}});
     }
+    // A question opened by its own link is readable once its own text arrives. Counts, Next and grading need the
+    // question summary, which follows. A choice tapped before then is made on the finished screen.
+    let early=null;
+    async function showEarly(){
+      const url=new URL(location.href),id=currentId(url.searchParams.get('q')||'');
+      if(!bankMode||!readerOwnQuestion(url)||HazzardStudyHome.ready||answers.has(id)||history.state?.mcqView||history.state?.hazzardTabReturn)return;
+      const q=await HazzardQuestionData.body(id).catch(()=>null);
+      if(!q||q.retired||excluded(id)||standoutHidden(id)||HazzardStudyHome.ready||lifetime.signal.aborted)return;
+      const page=host.querySelector('.mcq-page');
+      if(!page)return;
+      const script=questionScript(q);
+      page.setAttribute('aria-busy','true');
+      page.innerHTML='<div class="mcq-question" data-bank-id="'+escape(id)+'"><button type="button" class="question-counter">'+HazzardIcon('list')+'List</button>'+
+        '<p class="meta mcq-topic-label"><span class="mcq-topic-text">\u00a0</span></p><div class="mcq-stem mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+        '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+questionImagesHTML(q)+
+        optionRowsHTML({q,order:optionOrder(q,bankMode),accepted:q.accepted||[q.c],crossed:i=>crossed.has(q.id,i)})+
+        '<div class="mcq-actions"><button class="mcq-pill" disabled>Prev</button><button class="mcq-pill" data-mcq="next" disabled>Next</button></div></div>';
+      window.HazzardTables?.question(page.firstElementChild,q);
+      mountQuestionControls(host);
+      early={id,choice:null,scroll:0};
+      page.addEventListener('click',event=>{
+        const option=event.target.closest('[data-option]');
+        event.stopPropagation();event.preventDefault();
+        if(!option)return;
+        early.choice=option.dataset.option;
+        for(const row of page.querySelectorAll('[data-option]'))row.classList.toggle('selected',row===option);
+      },true);
+      await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
+    }
+    function finishEarly(){
+      const done=early;early=null;
+      if(!done||lifetime.signal.aborted||host.querySelector('[aria-busy]')||host.querySelector('.mcq-question')?.dataset.bankId!==done.id)return;
+      if(done.scroll)host.scrollTop=done.scroll;
+      if(done.choice!=null)host.querySelector('[data-option="'+done.choice+'"]:not(:disabled)')?.click();
+    }
     async function load(){
       if(busy)return;busy=true;host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="status">Loading questions…</p></div>';
       try{
@@ -1421,6 +1456,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           return;
         }
          if(weakTopic)await loadAliases();else await migrateSaved();
+        if(lifetime.signal.aborted)return;
+        await showEarly();
         if(lifetime.signal.aborted)return;
          let toc,context;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
@@ -1654,6 +1691,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           }
         }
         loaded=true;restoringView=restored;search.restore();
+        if(early)early.scroll=host.scrollTop;
         if(target && first?.retired){
           host.innerHTML='<div class="mcq-page" data-unavailable-question><h1>Retired practice question</h1><p role="note">This question has been retired.'+((()=>{try{return !!currentAnswers(readStore(false).answers)[currentId(first.id)];}catch{return true;}})()?' Your saved answers are kept.':'')+'</p><div class="mcq-stem" dir="auto">'+stemHTML(first)+'</div><a href="?chapter=bank">Open question bank</a></div>';
           attachUnavailableExplanation(first);
@@ -1684,7 +1722,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(restoringView&&savedDrillState&&Number.isFinite(savedDrillState.scroll))restoreScroll(savedDrillState);
         }
        }catch(error){HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button></div>';}
-      finally{busy=false;}
+      finally{busy=false;finishEarly();}
     }
     function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(freshSitting()||retakes.has(q.id))retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
     listen(host,'scroll',()=>{

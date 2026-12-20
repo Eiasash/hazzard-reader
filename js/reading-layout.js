@@ -696,7 +696,7 @@ window.HazzardReading = (() => {
        if(el!==title&&el!==syllabus&&!revision.includes(el))el.dataset.readingFullOnly='1';
     }
     for(const el of revision)copy.append(el);
-    if(examBlock&&title)title.before(examBlock);
+    if(examBlock&&title){title.before(examBlock);copy.toggleAttribute('data-exams-by-title',title.matches('h1'));}
     if(syllabus&&title)title.after(syllabus);
     for(const el of revision)el.dataset.readingQuickOnly='1';
     if(!revision.length){

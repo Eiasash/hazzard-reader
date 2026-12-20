@@ -31,7 +31,10 @@ jobs:
       - name: Stage runtime-only site artifact
         run: |
           python3 - <<'PY'
-          import hashlib, json, pathlib, re, shutil
+          import hashlib, json, pathlib, re, shutil, sys
+
+          sys.path.insert(0, 'tools')
+          from served_source import served_bytes
 
           root = pathlib.Path('.')
           out = root / '_site'
@@ -54,9 +57,7 @@ jobs:
               src = root / rel
               dst = out / rel
               dst.parent.mkdir(parents=True, exist_ok=True)
-              data = src.read_bytes()
-              if src.suffix in {'.html', '.md', '.js', '.json', '.css', '.webmanifest'}:
-                  data = data.replace(b'\r\n', b'\n')
+              data = served_bytes(rel, src.read_bytes())
               assert len(data) == entry['bytes'], f"Byte mismatch on {rel}"
               assert hashlib.sha256(data).hexdigest() == entry['sha256'], f"SHA-256 mismatch on {rel}"
               dst.write_bytes(data)

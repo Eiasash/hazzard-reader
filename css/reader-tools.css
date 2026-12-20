@@ -109,7 +109,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 :is(#copy,.mcq-explanation) {touch-action:pan-x pan-y pinch-zoom}
 :root[data-mark-style="underline"]::highlight(pen-preview) {text-decoration:underline 2px var(--underline-red)}
 :root[data-mark-style="erase"]::highlight(pen-preview) {background:color-mix(in srgb,var(--underline-red) 20%,transparent);text-decoration:line-through 2px var(--underline-red);color:inherit}
-::highlight(pen-preview) {background:var(--current-mark,var(--hl-yellow));color:var(--hl-ink)}
+:root::highlight(pen-preview) {background:var(--current-mark,var(--hl-yellow));color:var(--hl-ink)}
 :is(#copy,.mcq-explanation) :is(p,li,td,th,h1,h2,h3,h4,figcaption,blockquote) {position:relative}
 /* Reserve the rail regardless of the number of marks. The label has no
    inline width and therefore cannot push the first word or the next line. */
@@ -147,11 +147,11 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 .reader-range-paint :is(#copy,.mcq-explanation) :is([data-range],[data-answer-highlight],[data-unit])[data-marked]:not(img,svg,[data-prior-excerpt] *){
   background:transparent!important;border-radius:0!important;text-decoration:none!important;color:inherit
 }
-::highlight(reader-yellow){background-color:var(--hl-yellow);color:var(--hl-ink)}
-::highlight(reader-blue){background-color:var(--hl-blue);color:var(--hl-ink)}
-::highlight(reader-pink){background-color:var(--hl-pink);color:var(--hl-ink)}
-::highlight(reader-purple){background-color:var(--hl-purple);color:var(--hl-ink)}
-::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+:root::highlight(reader-yellow){background-color:var(--hl-yellow);color:var(--hl-ink)}
+:root::highlight(reader-blue){background-color:var(--hl-blue);color:var(--hl-ink)}
+:root::highlight(reader-pink){background-color:var(--hl-pink);color:var(--hl-ink)}
+:root::highlight(reader-purple){background-color:var(--hl-purple);color:var(--hl-ink)}
+:root::highlight(reader-green){text-decoration:underline 2px var(--underline-red)}#bottomSlot #markNote:focus{outline:1px solid var(--accent);outline-offset:0;border-color:var(--accent)}
 
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
 #chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}

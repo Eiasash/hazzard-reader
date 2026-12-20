@@ -123,6 +123,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 // out of a chapter list. A question link or a started set needs it.
 const readerListRequest=params=>!params.has('q')&&!location.hash&&(params.has('browse')||
   !['session','sitting','practiceResume','openFilters','startPractice','focus','quick','saved','concepts','concept','today'].some(key=>params.has(key)));
+const readerOwnQuestion=url=>!url.hash&&url.searchParams.get('chapter')==='bank'&&url.searchParams.has('q')&&url.searchParams.size===2;
 const readerFullPaper=params=>params.get('chapter')==='mock'&&params.get('simulation')==='1';
 const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|laws?|articles)$/.test(params.get('chapter'))&&readerListRequest(params);
 (()=>{const query=new URLSearchParams(location.search);
@@ -168,7 +169,8 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
   if(window.HazzardEarlyFetch)return;
   const routeIndex='data/reader-manifest.json';
   const urls=[routeIndex];
-  if(!isHome)urls.push('data/mcq/id-aliases.json');
+  // Home needs the older question IDs only to read a returning reader's saved answers.
+  if(!isHome||document.documentElement.dataset.homeReturning!==undefined)urls.push('data/mcq/id-aliases.json');
   if(id==='drugs')urls.push('data/drug-lookup.json');
   if(query.get('panel')==='whatsNew')urls.push('data/changelog.json');
   // The same-day hint is only for the first paint. The Practice card
@@ -178,8 +180,8 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
     const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
     if(line?.day===today&&/^\d+ of \d+ left$/.test(line.label))window.HazzardTodayHint=line;
   }catch{}
-  const needsQuestions=!readerFullPaper(query)&&(directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
-    query.get('tab')==='chapters'||query.get('tab')==='notebook'||
+  // Chapters and Notebook show their rows first and ask for the question counts themselves.
+  const needsQuestions=!readerFullPaper(query)&&!readerOwnQuestion(new URL(location.href))&&(directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
     query.has('q')||id==='bank'||id==='mock'||query.get('view')==='questions');
   if(needsQuestions)urls.push('data/home-question-summary.json');
   if(needsQuestions||readerFullPaper(query)||isHome&&!query.has('panel'))urls.push('data/home-first.json');
@@ -194,12 +196,9 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
     if(!url||early.has(url))return;
-    // On Home, let the controls load before the score. A question route
-    // needs the summary to open, so fetch it alongside that route's code.
+    // The controls come first, but the score's own request starts with them instead of a round trip later.
     const summary=url==='data/home-first.json'||url==='data/home-question-summary.json'||url==='data/reader-question-index.json';
-    const get=()=>fetch(url,{priority:summary?'low':'auto'});
-    const job=isHome&&summary&&document.readyState!=='complete'
-      ?new Promise(resolve=>addEventListener('load',resolve,{once:true})).then(get):get();
+    const job=fetch(url,{priority:summary?'low':'auto'});
     job.catch(()=>{});early.set(url,job);
   }
   if(directory&&(location.hash==='#weak-spots'||query.get('onlyWeak')==='1'))urls.push('data/mistake-cards.json');
@@ -271,7 +270,7 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v939" integrity="sha256-K+mLoZOHLXgm9dNnaXwBfdN51di0qUXE09yhIWeMUcY="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v940" integrity="sha256-Cfwjsu47wAkAPDntnmFszbHT3a6flGBNcoxhBvO24R4= sha256-wbxUJY7kzJkWJLjnsdbpdd/v7x4WdJzs4voM+aS1pWE="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -365,7 +364,7 @@ if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(
 if(readerDirectory)for(const name of ['question-data','chapter-content','search-terms','practice-directory','exam-evidence','mistake-cards'])startup.add(name);
 if(readerTab==='chapters')startup.add('chapter-search');
 if(readerTab==='settings')for(const name of ['reader-backup','chapter-content'])startup.add(name);
-if(readerParams.get('home')==='1'||!readerParams.size)startup.add('reader-whats-new');
+if(readerParams.get('home')==='1'||!readerParams.size)for(const name of ['reader-whats-new','stats','changed-questions'])startup.add(name);
 if(readerTab==='flashcards')for(const name of ['chapter-content','flashcard-reading','set-complete','flashcards'])startup.add(name);
 for(const name of startup){
   const preload=document.createElement('link');
@@ -673,8 +672,8 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #findCount{flex:1;padding:0 8px;font-variant-numeric:tabular-nums}
 body.finding #findToggle,#findBar [hidden]{display:none!important}
 .finding #reader{padding-top:160px}
-::highlight(page-find){background:var(--hl-yellow);color:var(--hl-ink)}
-::highlight(page-find-current){background:var(--action-fill,var(--accent));color:var(--on-accent)}
+:root::highlight(page-find){background:var(--hl-yellow);color:var(--hl-ink)}
+:root::highlight(page-find-current){background:var(--action-fill,var(--accent));color:var(--on-accent)}
 #markBar{position:fixed;z-index:8;left:0;right:0;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height));display:flex;gap:4px;padding:2px 6px;background:var(--surface);border-top:1px solid var(--rule);font:var(--type-label) var(--ui)}
 
 /* Floating #markBar never shrinks #readerViewport. */
@@ -820,20 +819,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </style>
 <link rel="stylesheet" href="css/reading-companion.css" media="(min-width: 1200px)">
 <link rel="stylesheet" data-screen-href="css/reader-sections.css">
-<link rel="stylesheet" href="css/reader-accessibility.css">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/reader-overhaul.css">
-<link rel="stylesheet" href="css/practice.css">
-<link rel="stylesheet" data-screen-href="css/study-plan.css">
-<link rel="stylesheet" href="css/compact.css">
-<link rel="stylesheet" href="css/reading-layout.css">
-<link rel="stylesheet" href="css/reader-theme.css">
-<link rel="stylesheet" href="css/reader-design.css">
-<link rel="stylesheet" href="css/home-dashboard.css">
-<link rel="stylesheet" href="css/reader-navigation.css">
-<link rel="stylesheet" href="css/reader-chrome.css">
-<link rel="stylesheet" href="css/content-blocks.css">
-<link rel="stylesheet" href="css/reader-controls.css">
+<link rel="stylesheet" href="css/reader-core.css">
 <link rel="stylesheet" data-screen-href="css/notebook.css">
 <script>
 {
@@ -860,12 +846,11 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   if(readerChapter==='drugs')initial.push('drug-index');
   if(readerOpensQuestions||readerDirectory||readerParams.has('practice')||readerParams.has('stats')||readerTab==='settings')initial.push('mcq');
   if(readerOpensQuestions)initial.push('law-cards');
-  if(readerOpensNotebook||readerOpensQuestions||readerParams.has('practice')||readerTab==='settings')initial.push('study-plan');
   if(readerOpensNotebook)initial.push('notebook');
   HazzardLoadScreenStyles(initial);
 }
 </script>
-<noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
+<noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"></noscript>
 <style>
 .settings-exam-date input#examDateInput{min-height:44px}
 </style>
@@ -962,7 +947,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v939</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v940</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

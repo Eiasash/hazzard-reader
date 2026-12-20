@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v940",
+      "date": "2026-12-20",
+      "changes": [
+        "Faster: Home shows your score sooner on a slow connection, and the Israeli law and other long chapters open and scroll sooner on the phone",
+        "A question opened from its own link can be read at once, while the rest of the question bank is still loading",
+        "Erasing highlights: the text you drag over now has a red tint and stays readable in dark mode"
+      ]
+    },
+    {
       "version": "v939",
       "date": "2026-12-20",
       "changes": [

@@ -155,6 +155,11 @@ window.HazzardQuestionData = (() => {
     await Promise.all(Array.from({length:Math.min(6,keys.length)},collect));
     return failure;
   }
+  // One question's own text, before the summary of the whole bank is here.
+  async function body(id){
+    await loadBodies([{id}]);
+    return bodies.get(id)||null;
+  }
   async function loadStems(items){
     await loadBodies(items);
     const missing=items.filter(q=>!bodies.has(q.id));
@@ -223,5 +228,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog(),{requireAll:true});}
-  return {catalog,searchOptions,searchPart,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};
+  return {catalog,body,searchOptions,searchPart,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};
 })();

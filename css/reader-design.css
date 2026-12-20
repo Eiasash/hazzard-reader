@@ -138,7 +138,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   content:'';display:block;width:7px;height:7px;border:solid currentColor;
   border-width:2px 2px 0 0;transform:rotate(45deg);
 }
-#panel [data-pane=practice] .practice-due:has(>small:not([hidden]),>[data-flash-due]:not([hidden]))>span:last-child {grid-row:1 / span 2}
+#panel [data-pane=practice] .practice-due>:is(small,[data-flash-due]):not([hidden])~span:last-child {grid-row:1 / span 2}
 .mini-track,.mini-value{fill:none;stroke-width:2}
 .mini-track{stroke:var(--control);opacity:.55}
 .mini-value{stroke:var(--accent);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}

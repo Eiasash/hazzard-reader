@@ -9,7 +9,8 @@ import tempfile
 from pathlib import Path
 import re
 
-TEXT = {'.html', '.md', '.js', '.json', '.css', '.webmanifest'}
+from served_source import served_bytes
+
 SHELL_DATA = {'abbreviations', 'changelog', 'home-first', 'home-question-summary', 'reader-manifest',
               'reader-question-index', 'drug-lookup',
               'flashcard-due-index', 'cram-key-numbers', 'id-aliases', 'topics', 'collections'}
@@ -73,9 +74,7 @@ def build(root, paths, chapters):
         raw = bytearray()
         index = []
         for path in entries:
-            data = (root / path).read_bytes()
-            if Path(path).suffix in TEXT:
-                data = data.replace(b'\r\n', b'\n')
+            data = served_bytes(path, (root / path).read_bytes())
             url = './' + path
             digest = hashlib.sha256(data).hexdigest()
             files.append({'url': url, 'sha256': digest, 'bytes': len(data), 'pack': group})

@@ -12,16 +12,21 @@ from generate_question_data import generate
 question_files = generate()
 from build_drug_index import build as build_drug_index
 build_drug_index()
+from build_styles import build as build_styles
+core_styles, core_sources = build_styles()
 # CACHE_VERSION is the release source; refresh release labels before hashing.
 version = re.search(r"CACHE_VERSION = '([^']+)'", (ROOT / 'sw.js').read_text(encoding='utf-8')).group(1)
 syllabus_path = 'chapters/required_syllabus.md'
 has_syllabus = (ROOT / syllabus_path).is_file()
-boot_bytes = (ROOT / 'js/reader-app.js').read_bytes().replace(b'\r\n', b'\n')
-boot_hash = base64.b64encode(hashlib.sha256(boot_bytes).digest()).decode('ascii')
+# Accept the repository copy as well as the served one, so a local preview of the tree starts too.
+from served_source import served_bytes
+boot_source = (ROOT / 'js/reader-app.js').read_bytes()
+boot_hash = ' '.join('sha256-' + base64.b64encode(hashlib.sha256(data).digest()).decode('ascii')
+                     for data in (served_bytes('js/reader-app.js', boot_source), boot_source.replace(b'\r\n', b'\n')))
 for name, pattern, replacement in [
     ('js/reader-status.js', r"const VERSION = '[^']+'", f"const VERSION = '{version}'"),
     ('index.html', r'(<small id="settingsVersion">Version )v\d+', rf'\g<1>{version}'),
-    ('index.html', r'(src="js/reader-app\.js\?release=)v\d+" integrity="sha256-[^"]+"', rf'\g<1>{version}" integrity="sha256-{boot_hash}"'),
+    ('index.html', r'(src="js/reader-app\.js\?release=)v\d+" integrity="sha256-[^"]+"', rf'\g<1>{version}" integrity="{boot_hash}"'),
     ('index.html', r'(<a id="practiceSyllabus")(?: hidden)?', r'\g<1>' if has_syllabus else r'\g<1> hidden'),
 ]:
     path = ROOT / name
@@ -157,6 +162,8 @@ paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
 # Check the generated bank in Chrome before publishing packs. Push and vet
 # independently run the trusted checks on the exact release commit.
+# The joined stylesheet replaces its sources on the site, except those the separate guide page links.
+paths -= core_sources - set(re.findall(r'href="(css/[^"?#]+\.css)"', (ROOT / 'guide.html').read_text(encoding='utf-8')))
 from site_rules_check import check as check_site, check_rendered_headings
 faults = check_site(ROOT, browser=False) or check_rendered_headings(ROOT)
 if faults:

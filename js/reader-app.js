@@ -171,6 +171,7 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   if(!entry)throw Error('Chapter unavailable');
   const [text,layout]=await Promise.all([loadChapterText(entry),entry.textLayout?readingJSON(entry.textLayout):null,
     HazzardLoadScript('js/image-dimensions.js')]);
+  if(layout?.retired)HazzardMCQ.noteRetired(layout.retired);
   let html=HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages);
   // The browser's lazy-load lookahead can fetch an entire Ham's gallery before
   // the reader sees it. Only start its plates when they enter the actual viewport.
@@ -4470,12 +4471,12 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(pane==='flashcards')styles.push('flashcards');
   if(pane==='notebook')styles.push('notebook');
   if(medicines)styles.push('drug-index');
-  if(questions||hub||pane==='tools'||pane==='backup'||pane==='notebook'||settingsParts.has(pane))styles.push('study-plan');
   if(styles.length)modules.push(HazzardLoadScreenStyles(styles));
   if(questions||books||medicines)modules.push(scripts(readerContentNames));
   if(questions||books||medicines||pane==='notebook')modules.push(loadMedia(),loadPassages());
   if(pane==='whatsNew'||screen[0]==='desk'&&!pane&&!stats)modules.push(HazzardLoadScript('js/reader-whats-new.js'));
-  if(stats||questions&&!readerFullPaper(launchParams))HazzardStudyHome.reviewContext().catch(()=>{});
+  // A question's own link shows the question first and asks for the summary itself.
+  if(stats||questions&&!readerFullPaper(launchParams)&&!readerOwnQuestion(url))HazzardStudyHome.reviewContext().catch(()=>{});
   if(stats){
     modules.push(scripts(['search-terms','mistake-cards']),
       HazzardLoadScript('js/practice-directory.js').then(()=>{HazzardPracticeDirectory.startStems();}));

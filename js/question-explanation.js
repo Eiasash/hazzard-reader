@@ -1,4 +1,341 @@
-window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML})=>{
+window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRange, proseWalker, questionScript, optionOrder, escape, plainText, optionHTML})=>{
+  // In right-to-left text, a number closing a Hebrew clause (section 21 in "... 15 and-21. Hazzard 8e")
+  // belongs to that clause, not to the Latin run that follows its punctuation.
+  function hebrewClauseNumber(before,run){
+    if(!/[\u05d0-\u05ea][\u05be"'\u05f4\u05f3-]?[ \t]?$/u.test(before))return 0;
+    return /^\d+(?:[.,\u2013-]\u2060?\d+)*[.,;:][ \t]+(?=\p{Script=Latin})/u.exec(run)?.[0].length||0;
+  }
+  // In right-to-left text a list of numbers ("... 3, 5-6, 8" or "80-84, 43%") reads right to left item by item:
+  // isolate each number on its own instead of the whole list as one left-to-right run.
+  function numberListParts(run){
+    if(/\p{L}/u.test(run)||!/[,;][ \t]/.test(run))return null;
+    const parts=[];let at=0;
+    for(const m of run.matchAll(/[,;][ \t]+/g)){parts.push([at,m.index,true],[m.index,m.index+m[0].length,false]);at=m.index+m[0].length;}
+    parts.push([at,run.length,true]);
+    return parts;
+  }
+  function latinRuns(terminal=false){
+    const base = String.raw`\p{Script=Latin}\p{Script=Greek}µ0-9\u2080-\u2089\u00b2\u00b3\u00b9\u2070-\u2079`;
+    const word = `[${base}][${base}\\p{M}]*`;
+    // An English closing bracket can also connect to the next Latin atom.
+    const connector = String.raw`(?<=[\p{Script=Latin}0-9)+-])[ \t]*[&–—-][ \t]*(?=[\p{Script=Latin}0-9])`;
+    const plus = String.raw`(?<=[\p{Script=Latin}0-9])\++[ \t]+(?=[\p{Script=Latin}0-9]|[<>\u2264\u2265][ \t]?[0-9])`;
+    // A comparison belongs to its value even beside Hebrew or a right-to-left mark.
+    // Leave the mark in the surrounding prose so the signed value reads left to right.
+    const sign = String.raw`(?:(?<![^ \t(=:])[-−](?=\d)|(?:[<>]=?|[≤≥])[ \t\u00a0]*(?=\d)|[~≈±](?=\d))?`;
+    const join = `(?:[.,'’°^/\\\\:+%−–<>=≤≥±×→←-]+\\u2060?|(?<=\\d);(?=\\d)|${connector})`;
+    const token = `${sign}${word}(?:${join}${word})*`;
+    // Only this token, not an earlier word in the run, may qualify its suffix.
+    const tail = `(?=${sign}(?:${word}${join})*[${base}\\p{M}]*\\p{Script=Latin})${token}(?!${join}${word})%?\\++(?![${base}\\p{M}+])%?`;
+    // A minus suffix belongs to this Latin token; spaced Hebrew after an
+    // uppercase ending remains a separator (for example MIXED- prose).
+    const latinToken = `(?=${sign}(?:${word}${join})*[${base}\\p{M}]*\\p{Script=Latin})${token}(?!${join}${word})%?`;
+    const minus = `(?:${tail}|${latinToken})(?:(?<=[0-9]|(?=\\p{Script=Latin})\\p{Ll})|(?!-+[ \\t]+(?=\\p{Script=Hebrew})\\p{L}))-+(?![-\\p{L}\\p{N}\\p{M}\\p{Pc}\\u200c\\u200d])(?=$|[\\s\\p{P}])`;
+    const quotes = `'"„“”‘’`;
+    const body = `[${base}][${base}\\p{M} \\t.,;${quotes}°^:/\\\\+%−–—→←<>=≤≥±×&-]*`;
+    const quoted = `(?<![${base}])[${quotes}]${body}[${quotes}](?![${base}])`;
+    const bracketed = `\\([ \\t]*[${quotes}]?${body}[ \\t]*\\)`;
+    const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
+    return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
+  }
+  function rich(value, {stem = false, explanation = false} = {}) {
+    const box = document.createElement('div');
+    const decoder = document.createElement('textarea');
+    let text = String(value).replace(/\\n/g, '\n').replace(/\\t/g, ' ');
+    for(let i=0;i<6;i++){
+      const next=text.replace(/\\+(["'“”״])/g,'$1').replace(/\\+(?=&(?:#\d+|#x[a-f0-9]+|[a-z]+);)/gi,'').replace(/&(?:#\d+|#x[a-f0-9]+|[a-z]+);/gi,entity=>{decoder.innerHTML=entity;return decoder.value;});
+      if(next===text)break;text=next;
+    }
+    // Escape source HTML before interpreting the bank's Markdown. Links and
+    // Markdown images are text only; exam images come from the copied manifest.
+    text=HazzardChapterContent.tidyBrackets(text).replace(/\(\.([א-ת])/gu,'($1').replace(/(^|[^א-ת])([בהוכלמש])\s*([-־])\s*(?=[A-Za-z0-9~≈±])/gu,'$1$2$3').replace(/([-־])\s+(?=[~≈±]?\d)/gu,'$1');
+    text=text.replace(/\n(?=\s*(?:\*\*)?[A-Dא-ד][.)׳]\s)/gu,'\n\n');
+    box.innerHTML = marked.parse(escape(text));
+    for (const node of box.querySelectorAll('a,img')) node.replaceWith(document.createTextNode(node.textContent || node.getAttribute('alt') || ''));
+    // Markdown creates independent paragraphs, list items and table cells.
+    // Hebrew prose sets RTL, including drug-first options. A Hebrew answer
+    // label alone must not turn an otherwise English explanation into RTL.
+    for (const block of box.querySelectorAll('p,li,h1,h2,h3,h4,h5,h6,blockquote,td,th')) {
+      const text = block.textContent;
+      // A lone answer letter is a label; a prefix letter joined by a hyphen (ב-AORTIC) is Hebrew prose.
+      const prose = (/[A-Za-z]/.test(text)?text.replace(/(?<![\p{L}])[אבגדה](?![\p{L}\u2060\u05be-])/gu,''):text).replace(/\b(?:options?|answers?|choices?)(?:\s+(?:is|are|correct|incorrect))*\s*[:\-]?\s*\(?[אבגדה]['׳]?/giu, '');
+      block.dir = explanation ? HazzardChapterContent.textDir(prose) : /[\u05d0-\u05ea]/.test(prose) ? 'rtl' : 'ltr';
+      // A complete English quotation keeps its trailing Hebrew page cite outside.
+      if (/^["\u201c][^\u05d0-\u05ea\n]+["\u201d]\s*\(\u05e2\u05de['\u05f3]\s*\d+(?:[-\u2013, ]\d+)*\)\.?$/.test(text.trim())) {
+        block.dir='ltr';
+        const quote=text.match(/^[\s\S]*["\u201d](?=\s*\()/)[0];
+        const cite=document.createElement('bdi');cite.dir='rtl';cite.className='mcq-quote-cite';
+        cite.textContent=text.slice(quote.length).trim();block.replaceChildren(document.createTextNode(quote+' '),cite);
+      } else if (block.dir === 'rtl' && /\bms\d+<[A-Za-z]{2,}\b/.test(text)) {
+        const tw = proseWalker(block);
+        while (tw.nextNode()) tw.currentNode.data = tw.currentNode.data.replace(/\bms(\d+)<([A-Za-z]{2,})\b/g, '$2 > $1 ms');
+      }
+
+    }
+    const citationWalker=proseWalker(box),citationNodes=[];
+    while(citationWalker.nextNode())citationNodes.push(citationWalker.currentNode);
+    for(const node of citationNodes){
+      const fragment=document.createDocumentFragment();let end=0;
+      if(node.parentElement.closest('[dir]')?.dir==='ltr')continue;
+      for(const m of node.data.matchAll(/\([^()\n]*\)|[A-Z][A-Za-z'’ \t]+,\s*מהדורה\s+\d+[.;]?/gu)){
+        const body=m[0].replace(/^\(/,''),he=(body.match(/[א-ת]/g)||[]).length,latin=(body.match(/[A-Za-z0-9]/g)||[]).length;
+        // Keep an English citation separate from a Hebrew-prefixed term.
+        if(!he && /^(?:Hazzard|Harrison)\b/.test(body) && /[\u05d0-\u05ea]+[-\u05be]\s*[^\u05d0-\u05ea()]*[A-Za-z0-9]\s*$/.test(node.data.slice(0,m.index))){
+          fragment.append(document.createTextNode(node.data.slice(end,m.index)));
+          const cite=document.createElement('bdi');cite.dir='ltr';cite.className='mcq-citation-run';cite.textContent=m[0];fragment.append(cite);end=m.index+m[0].length;continue;
+        }
+        if(!he||!/^[^\p{L}\p{N}]*[A-Za-z0-9]/u.test(body)||latin<=he||!/^\(?\s*(?:Hazzard|Harrison|NEJM|JAMA|Lancet|BMJ|Official|MOH|MoH|Brookdale|Beers|AGS|IWG|ADA|ESC|ACC|AHA|KDIGO|GOLD|NICE|WHO|USPSTF|Cochrane|CDC|ACIP|DSM|EWGSOP|PROMISE)|עמ['׳]\s?\d|\bPDF\s?p?\.?\s?\d|\bpp?\.\s?\d|et al\.?|מהדורה\s+\d/u.test(m[0]))continue;
+        fragment.append(document.createTextNode(node.data.slice(end,m.index)));
+        const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-citation-run';
+        let partEnd=0;
+        for(const part of m[0].matchAll(/[א-ת](?:[^,;()]|[,;](?=\d))*/gu)){
+          bdi.append(document.createTextNode(m[0].slice(partEnd,part.index)));
+          const rtl=document.createElement('bdi');rtl.dir='rtl';rtl.className='mcq-citation-hebrew';rtl.textContent=part[0].trimEnd();bdi.append(rtl,document.createTextNode(part[0].slice(part[0].trimEnd().length)));partEnd=part.index+part[0].length;
+        }
+        bdi.append(document.createTextNode(m[0].slice(partEnd)));fragment.append(bdi);end=m.index+m[0].length;
+      }
+      if(end){fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);}
+    }
+    const walker = proseWalker(box), nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      const block = node.parentElement.closest('[dir]');
+      // English prose uses native word wrapping. Isolate only Hebrew labels.
+      if(block?.dir==='ltr'){
+        node.data=node.data.replace(/←/g,'→');
+        const fragment=document.createDocumentFragment();let end=0;
+        for(const m of node.data.matchAll(/(?<![\p{L}])[א-ד][.)׳]/gu)){
+          fragment.append(document.createTextNode(node.data.slice(end,m.index)));
+          const label=document.createElement('bdi');label.dir='ltr';label.className='mcq-option-label';label.textContent=m[0];fragment.append(label);end=m.index+m[0].length;
+        }
+        if(end){fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);}continue;
+      }
+      const fragment = document.createDocumentFragment();
+      const prose=s=>block?.dir==='rtl'?s.replace(/→|[-–—]\s*>/g,'←'):s;
+      // Keep terms, doses and numeric ranges in logical LTR order. Leave source
+      // characters intact; CSS separates terms glued to Hebrew in the import.
+      // A run starts with a letter/number, never a Hebrew prefix's hyphen.
+      // Combining accents and Greek/micro units belong to the same LTR token.
+      const runs = latinRuns();
+      let end = 0;
+      for (const match of node.data.matchAll(runs)) {
+        let start = match.index, textMatch = match[0];
+        if (block?.dir === 'rtl') {
+          const clause = hebrewClauseNumber(node.data.slice(0, start), textMatch);
+          // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
+          if (clause) { const number = /^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(textMatch)[0].length, run = document.createElement('bdi'); run.dir = 'ltr'; run.textContent = textMatch.slice(0, number); fragment.append(document.createTextNode(prose(node.data.slice(end, start))), run); end = start + number; }
+          start += clause; textMatch = textMatch.slice(clause);
+        }
+        fragment.append(document.createTextNode(prose(node.data.slice(end, start))));
+        end = match.index + match[0].length;
+        const parts = block?.dir === 'rtl' ? numberListParts(textMatch) : null;
+        for (const [from, to, isRun] of parts || [[0, textMatch.length, true]]) {
+          if (!isRun) { fragment.append(document.createTextNode(textMatch.slice(from, to))); continue; }
+          const bdi = document.createElement('bdi'); bdi.dir = 'ltr'; bdi.textContent = textMatch.slice(from, to);
+          const runStart = start + from, runEnd = start + to;
+          // Reserve room for an RTL sentence-ending mark beside a wrapped Latin run.
+          if (block?.dir === 'rtl' && runEnd === end && /^\?\s*$/.test(node.data.slice(end)) && node === block.lastChild) bdi.classList.add('mcq-terminal-latin');
+          if (/[\u05d0-\u05ea]/.test(node.data[runStart - 1] || '')) bdi.classList.add('mcq-gap-before');
+          if (/[\u05d0-\u05ea]/.test(node.data[runEnd] || '')) bdi.classList.add('mcq-gap-after');
+          fragment.append(bdi);
+        }
+      }
+      fragment.append(document.createTextNode(prose(node.data.slice(end))));
+      node.replaceWith(fragment);
+    }
+    // Rebuild continuous Latin runs across inline emphasis, preserving the
+    // formatting of each original character and explicit Markdown line breaks.
+    const blocks='p,li,h1,h2,h3,h4,h5,h6,blockquote,td,th';
+    for(const block of box.querySelectorAll(blocks)){
+      if(block.dir!=='rtl'||block.querySelector(blocks))continue;
+      for(const bdi of [...block.querySelectorAll('bdi')])if(isProseNode(bdi)&&!bdi.closest('.mcq-citation-run'))bdi.replaceWith(...bdi.childNodes);
+      const segments=new Map();let text='';
+      function collect(node){
+        const start=text.length,whole=node.nodeName==='BR'||node.classList?.contains('mcq-citation-run')||node.nodeType===1&&!isProseNode(node);
+        if(node.nodeType===3)text+=node.data;
+        else if(whole)text+='\n';
+        else for(const child of node.childNodes)collect(child);
+        segments.set(node,{start,end:text.length,whole});
+      }
+      for(const child of block.childNodes)collect(child);
+      const runs = latinRuns();
+      function slice(start,end){
+        const fragment=document.createDocumentFragment();
+        function copy(node){
+          const seg=segments.get(node);
+          if(seg.end<=start||seg.start>=end)return null;
+          if(seg.whole)return node.cloneNode(true);
+          if(node.nodeType===3)return document.createTextNode(node.data.slice(Math.max(0,start-seg.start),Math.min(node.length,end-seg.start)));
+          const clone=node.cloneNode(false);for(const child of node.childNodes){const part=copy(child);if(part)clone.append(part);}return clone.childNodes.length?clone:null;
+        }
+        for(const child of block.childNodes){const part=copy(child);if(part)fragment.append(part);}return fragment;
+      }
+      const output=document.createDocumentFragment();let end=0;
+      for(const m of text.matchAll(runs)){
+        let start=m.index,matchText=m[0];
+        {const clause=hebrewClauseNumber(text.slice(0,start),matchText);
+          // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
+          if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
+          start+=clause;matchText=matchText.slice(clause);}
+        output.append(slice(end,start));
+        const following=start+matchText.length;
+        // Keep a Hebrew stem's final question mark with the last Latin word.
+        // The isolate can still wrap between words, and the Hebrew block stays RTL.
+        const tail=text.slice(following);
+        const terminalQuestion=stem&&/\p{Script=Latin}[\p{Script=Latin}\p{M}\d)]*$/u.test(matchText)
+          ? tail.match(/^[ \t]*\?(?=\s*$)/u)?.[0] : null;
+        if(terminalQuestion){
+          matchText+=terminalQuestion;
+        }else if(/\([^()]*[A-Za-z][^()]*\)$/.test(matchText)){
+          matchText+=tail.match(/^[ \t]*[?!.:;,…]+(?=\s*$)/u)?.[0]||'';
+        }
+        for(const [from,to,isRun] of numberListParts(matchText)||[[0,matchText.length,true]]){
+          const runStart=start+from,runEnd=start+to;
+          if(!isRun){output.append(slice(runStart,runEnd));continue;}
+          const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';bdi.append(slice(runStart,runEnd));bdi.normalize();
+          if(/[\u05d0-\u05ea]/.test(text[runStart-1]||''))bdi.classList.add('mcq-gap-before');
+          if(/[\u05d0-\u05ea]/.test(text[runEnd]||''))bdi.classList.add('mcq-gap-after');
+          // Join internal hyphens without absorbing RTL trailing clause punctuation.
+          const tw=proseWalker(bdi),nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+          for(const node of nodes)node.data=node.data.replace(/[←→]/g,'→').replace(/([\p{Script=Latin}0-9])-(?=[\p{Script=Latin}0-9])/gu,'$1\u2060-\u2060');
+          output.append(bdi);
+        }
+        end=start+matchText.length;
+      }
+      output.append(slice(end,text.length));block.replaceChildren(output);
+    }
+    // Keep short English brackets whole; long titles keep their normal wrapping.
+    const bracketWalker=proseWalker(box),bracketNodes=[];
+    while(bracketWalker.nextNode())bracketNodes.push(bracketWalker.currentNode);
+    for(const node of bracketNodes){
+      const fragment=document.createDocumentFragment();let end=0;
+      for(const m of node.data.matchAll(/(\([ \t]*['"„“”‘’]?[\p{Script=Latin}\p{Script=Greek}µ0-9][^()\nא-ת]*\))([ \t]*[?!.:;,…]+(?=\s*$))?/gu)){
+        const inner=m[1].slice(1,-1).replace(/\u2060/g,'');
+        const short=inner.length<=30&&inner.trim().split(/\s+/u).length<=4;
+        fragment.append(document.createTextNode(node.data.slice(end,m.index)));
+        if(short){const span=document.createElement('span');span.className='mcq-short-bracket';span.textContent=m[0];fragment.append(span);}
+        else {
+          const first=m[0].match(/^\([ \t]*\S+/u)[0],last=m[1].match(/\S+[ \t]*\)$/u)[0]+(m[2]||'');
+          const edge=text=>{const span=document.createElement('span');span.className='mcq-bracket-edge';span.textContent=text;return span;};
+          if(first.length+last.length>=m[0].length)fragment.append(document.createTextNode(m[0]));
+          else fragment.append(edge(first),document.createTextNode(m[0].slice(first.length,m[0].length-last.length)),edge(last));
+        }
+        end=m.index+m[0].length;
+      }
+      if(end){fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);}
+    }
+    for(const list of box.querySelectorAll('ul,ol'))list.dir=list.querySelector('li')?.dir||'auto';
+    for(const block of box.querySelectorAll(blocks)){
+      if(block.querySelector(blocks))continue;
+      // A word joiner crosses the isolate boundary without splitting the Latin
+      // phrase into independently reordered boxes. Its later words still wrap.
+      const tw=proseWalker(block),chars=[];let n;
+      while(n=tw.nextNode())for(let i=0;i<n.length;i++)chars.push({node:n,offset:i,char:n.data[i]});
+      for(const m of [...chars.map(c=>c.char).join('').matchAll(/[א-ת]+[-־](?=[~≈±<>≤≥]?[\p{Script=Latin}0-9])/gu)].reverse()){
+        const last=chars[m.index+m[0].length-1],first=chars[m.index+m[0].length];
+        last.node.insertData(last.offset+1,'\u2060');
+        const bdi=first.node.parentElement.closest('bdi');
+        if(bdi&&/^[A-Z]{2,12} [A-Z]{2,12}$/.test(bdi.textContent)&&bdi.textContent.length<=21)bdi.classList.add('mcq-prefix-run');
+      }
+      if(block.dir==='rtl')for(const bdi of block.querySelectorAll('bdi')){
+        if(!isProseNode(bdi))continue;
+        const next=bdi.nextSibling;
+        if(next?.nodeType===3&&/^\s*[?!]\s*$/.test(next.data)&&bdi.classList.contains('mcq-latin-run')){
+          const terminal=document.createElement('span');terminal.className='mcq-terminal-phrase';terminal.dir='rtl';
+          bdi.before(terminal);terminal.append(bdi);terminal.append(next.data.trim());next.remove();continue;
+        }
+        if(next?.nodeType===3&&/^[.,;:!?](?=\s*[א-ת]|\s*$)/u.test(next.data)){
+          // Keep trailing RTL punctuation outside the LTR isolate so it sits to the left of the number/Latin term.
+          if(!next.data.startsWith('\u2060')){
+            if(/^[.,;:!?][א-ת]/u.test(next.data)){
+              const ch=next.data[0];next.deleteData(0,1);
+              const p=document.createElement('span');p.className='mcq-gap-after';p.textContent='\u2060'+ch;
+              bdi.after(p);
+            }else next.insertData(0,'\u2060');
+          }
+        }
+      }
+      for(const bdi of block.querySelectorAll('bdi'))if(isProseNode(bdi)&&!bdi.textContent)bdi.remove();
+    }
+    // Keep a comparison sign with its value and a journal's page range together, without changing the text.
+    const rangeWalker=proseWalker(box),rangeNodes=[];
+    while(rangeWalker.nextNode())rangeNodes.push(rangeWalker.currentNode);
+    for(const node of rangeNodes){
+      const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)|(?:[<>]=?|[≤≥])[ \t\u00a0]+\d+(?:[.,]\d+)*%?/gu)];
+      if(!matches.length)continue;
+      const fragment=document.createDocumentFragment();let end=0;
+      for(const m of matches){
+        const value=m[1]||m[0],start=m.index+m[0].length-value.length;
+        fragment.append(document.createTextNode(node.data.slice(end,start)));
+        const span=document.createElement('span');
+        span.className=m[1]?'mcq-page-range':'mcq-lab-number';
+        span.textContent=value;fragment.append(span);end=start+value.length;
+      }
+      fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);
+    }
+    // A Hebrew source label must not reorder two independent English titles.
+    for(const block of box.querySelectorAll('p')){
+      const match=/^(\u05de\u05e7\u05d5\u05e8:\s*)([^\u05d0-\u05ea]+) \u00b7 ([^\u05d0-\u05ea]+)$/.exec(block.textContent);
+      if(!match||!/[A-Za-z]/.test(match[2])||!/[A-Za-z]/.test(match[3]))continue;
+      const source=text=>{const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-source-title';bdi.textContent=text;return bdi;};
+      block.replaceChildren(document.createTextNode(match[1]),source(match[2]),document.createTextNode(' \u00b7 '),source(match[3]));
+    }
+    return box.innerHTML;
+  }
+  function boldLabResults(text){
+    const normal = /\([ \t]*(?:(?:נורמה|נורמלי|תקין|ערך תחתון תקין|normal(?: range)?)[ \t:–-]*(?:עד[ \t]+)?[<>≤≥]?[ \t]*\d[^()\n]*|\d+(?:\.\d+)?[ \t]*[-–][ \t]*\d+(?:\.\d+)?[ \t]*)\)/giu;
+    const result = /(?<![\p{L}\p{N}./])(?:\d+(?:[.,]\d+)*)(?:[ \t]*(?:[munpfµμ]?g|[munpµμ]?mol|mEq|[munpµμ]?[iIlL]?U|mOsm)\/(?:dL|mL|L|l|kg)|[ \t]*נמול\/ל|%)?[ \t]*$/u;
+    let output='',end=0;
+    for(const m of text.matchAll(normal)){
+      const before=text.slice(end,m.index),value=result.exec(before);
+      if(!value)continue;
+      const prefix=before.slice(0,value.index);
+      // Unitless results require an explicit lab name; skip scores and strength.
+      if(!/[/%]/.test(value[0])&&!/(?:TSH|T4|FT4|CRP|CK|PTH|B12|HbA1c)\s*(?:היא|הוא|=)?\s*$/iu.test(prefix))continue;
+      // Include a directly attached test name and equals sign, as printed.
+      const label=/(?:[A-Za-z][A-Za-z0-9]*[ \t]*=[ \t]*)$/u.exec(prefix);
+      const start=end+value.index-(label?.[0].length||0),finish=m.index-before.match(/[ \t]*$/u)[0].length;
+      if(text[start-1]==='*'||text[finish]==='*')continue;
+      output+=text.slice(end,start)+'**'+text.slice(start,finish)+'**';end=finish;
+    }
+    return output+text.slice(end);
+  }
+  function stemHTML(q){
+    const table=q.labTable;
+    const stem=text=>{
+      if(!text.includes('•'))return rich(text,{stem:true});
+      const [intro,...points]=text.split('•');
+      return rich(intro,{stem:true})+'<ul class="mcq-stem-points" dir="'+questionScript(q).dir+'">'+points.filter(p=>p.trim()).map(p=>'<li>'+rich(p.trim(),{stem:true})+'</li>').join('')+'</ul>';
+    };
+    if(!table||!table.span||!q.q.includes(table.span))return stem(table?q.q:boldLabResults(q.q));
+    const at=q.q.indexOf(table.span);
+    const cell=value=>table.direction==='rtl'?rich(value):String(value).split(/(\d+(?:[.,]\d+)*(?:\s*[-\u2013\u2212]\s*\d+(?:[.,]\d+)*)?)/g).map((part,i)=>i%2?'<span class="mcq-lab-number">'+escape(part)+'</span>':escape(part)).join('');
+    let start=0;
+    const body=(table.groups||[table.rows.length]).map(size=>{
+      const rows=table.rows.slice(start,start+size);start+=size;
+      return '<tbody>'+rows.map((row,r)=>'<tr>'+row.map((v,i)=>{
+        if(!i&&table.groups)return r?'':'<th scope="rowgroup" rowspan="'+size+'">'+cell(v)+'</th>';
+        if(i===(table.groups?1:0))return '<th scope="row">'+cell(v)+'</th>';
+        return '<td>'+(table.header[i]?.startsWith('Value')?'<strong>'+cell(v)+'</strong>':cell(v))+'</td>';
+      }).join('')+'</tr>').join('')+'</tbody>';
+    }).join('');
+    return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table" dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead>'+body+'</table></div>'+stem(q.q.slice(at+table.span.length));
+  }
+  // Retain the full, ordered image list for offline and saved sessions. Only
+  // the diagnostic images belong above the choices. Teaching figures follow
+  // the graded explanation on every route that can show it.
+  function questionImagesHTML(q,feedback=false){
+    const images=q.images||[],cut=q.stemImageCount??images.length;
+    return images.flatMap((url,i)=>(i>=cut)===feedback?[questionImageHTML(url,i,feedback)]:[]).join('');
+  }
+  function questionImageHTML(url,i,feedback){
+    const label=(feedback?'Explanation image ':'Question image ')+(i+1);
+    const d=window.HazzardQuestionImages?.[String(url||'').split('/').pop()];
+    const w=d?.[0],h=d?.[1];
+    const btnStyle=w&&h?' style="width:min(100%,'+w+'px)"':'';
+    const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' loading="lazy" decoding="async"';
+    return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge '+label.toLowerCase()+'"'+btnStyle+'><img src="'+escape(url)+'" alt="'+label+'"'+imgAttrs+'></button>';
+  }
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
     const letters=questionScript(q).letters,display=new Map(order.map((original,i)=>[original,i]));
@@ -802,5 +1139,5 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
     answerOverview(section,q,order,accepted);summaryPassage(section,summary);
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
   }
-  return {explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
+  return {rich, stemHTML, questionImagesHTML, explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
 };

@@ -133,7 +133,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #copy :is(.study-group,.study-test,.study-numbers)>summary>:is(h2,h3,h4) {display:inline;min-width:0;margin:0;padding:0;border:0;font:600 var(--type-subhead)/1.24 var(--ui)}
 #copy [data-study-continuation]>summary {display:none}
 /* Where a note or search result lands: a light tint and an underline for a moment; the text keeps its own colour. */
-#copy::highlight(notebook-arrival),#copy *::highlight(notebook-arrival) {background-color:color-mix(in srgb,var(--accent) 20%,transparent);text-decoration:underline 2px var(--accent)}
+#copy::highlight(notebook-arrival) {background-color:color-mix(in srgb,var(--accent) 20%,transparent);text-decoration:underline 2px var(--accent)}
 #copy .notebook-arrival-fallback {background:color-mix(in srgb,var(--accent) 20%,transparent)!important;outline:2px solid var(--accent)}
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage>:not(.settings-active-section,.settings-section-path),
 #panel[open][data-primary=true] [data-pane=tools].settings-subpage .settings-section-path>:not(.settings-active-section,.settings-section-path),
