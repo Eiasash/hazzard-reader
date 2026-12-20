@@ -239323,17 +239323,11 @@
       "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
       "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
     },
-    "flashcard/ch77-study-recall-7@ec0db19344a6db0513cd4e884588a9f0b3b342d639ea0fcdb316b164e53369a8": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "1930 AV Block Mobitz Type Block",
-      "sha256": "9aacf7b842f217dcea7e89d2daf005e654f3f3525c761f34bdfbc85f61b72995"
-    },
-    "flashcard/ch87-study-recall-15@191905cec72df518b005e4780771e898e3e3e64a54f2e5449bcc5ac3af42c1a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1377",
-      "firstSix": "Treatment Options for Opioid-Induced Constipation Constipation",
-      "sha256": "3c84da9f0dd3bfb3774b3d9e1891600fd041a526930a6d137cc57213a6bcd813"
+    "flashcard/ch87-study-recall-15@311b09050ff851ea682a5949cdf3a699985378c2f840c10d7702091b0146bba3": {
+      "source": "guidelines/FDA-label-alvimopan-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1 INDICATIONS AND USAGE Alvimopan capsules",
+      "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3"
     },
     "flashcard/ch87-study-recall-15@d9cf111831bde20c3c29cb3fd284d114b247c397ff5918505d3ae6735b9806de": {
       "source": "Hazzard 8e",
@@ -239406,24 +239400,6 @@
       "locator": "p. 1542",
       "firstSix": "In patients with normal alkaline phosphatase",
       "sha256": "e71f455cfc45177ae3a5d83f7a6a676fcdada27d8780b7e53c17659a0330a4d5"
-    },
-    "flashcard/ch97-study-recall-3@c7c77e838d95cb045b77b365b7002e811f3554482130348abe07686c4c745494": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
-    },
-    "flashcard/ch97-study-recall-3@ea4f8b953755f546e973f5674d78c69e5455788869ed9c08f0e49efcd4da7a62": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The patient should take 100 mg",
-      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
-    },
-    "flashcard/ch97-study-recall-3@eb1a1de2b83ba8e1eca4c803a5dbc2834f4d1a0827445db7e51177a1e026c04b": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Patients should be educated on the",
-      "sha256": "94b0853fc96eb59315e10ac5c6fd4259d826d3d14fd3aa62411bf1fe871513a2"
     },
     "study/106s/row/08bbc02f20971828f6ab@4d6ad5d650cb3e118563710a63a49c421dc9bf9123a9a3963d487adbfb33b7e3": {
       "source": "Hazzard 8e",
@@ -239719,12 +239695,6 @@
       "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
       "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
     },
-    "study/87s/sentence/06fd92f7e0da9b172718@06fd92f7e0da9b172718059ad7a1cfd2a96f5f2fc348eb608258a4d0fcaaeb11": {
-      "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
-      "locator": "section: boxed_warning",
-      "firstSix": "In patients with diabetic gastroparesis avoid",
-      "sha256": "f1725905e24ff293dd8fdbfc657e9902adabf9ef83076b6bebaa1dcc236265b0"
-    },
     "study/87s/sentence/3c946fbd5b957e6ce785@3c946fbd5b957e6ce785d0e6ad7f080b67f8abbc185ac4187d3721827080c9fd": {
       "source": "Hazzard 8e",
       "locator": "p. 1371",
@@ -239748,6 +239718,12 @@
       "locator": "p. 1354",
       "firstSix": "Diagnostic criteria for IBS require recurrent",
       "sha256": "5a3d81793d95caed21506f320120093d8faa009c5520e246c6121ec96e63b31c"
+    },
+    "study/87s/sentence/5983b528e43d9e9fab60@5983b528e43d9e9fab603e26345a5d81af53e177a600a66b00611e5a56b13548": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid unless for gastroparesis with a",
+      "sha256": "94bc14b9dd8684e89c71bdb9214723a5dbbba28ebbeb335ee73107f8ebe4a43a"
     },
     "study/87s/sentence/5ff0585a9ae9a392f8b8@5ff0585a9ae9a392f8b850f2f79a2261488367ef62b3b303c4abc5aceb5573e5": {
       "source": "Hazzard 8e",
@@ -239856,18 +239832,6 @@
       "locator": "p. 1531",
       "firstSix": "Primary adrenal insufficiency due to tuberculosis",
       "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
-    },
-    "flashcard/ch87-study-recall-15@311b09050ff851ea682a5949cdf3a699985378c2f840c10d7702091b0146bba3": {
-      "source": "guidelines/FDA-label-alvimopan-openFDA.json",
-      "locator": "section: indications_and_usage",
-      "firstSix": "1 INDICATIONS AND USAGE Alvimopan capsules",
-      "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3"
-    },
-    "study/87s/sentence/5983b528e43d9e9fab60@5983b528e43d9e9fab603e26345a5d81af53e177a600a66b00611e5a56b13548": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid unless for gastroparesis with a",
-      "sha256": "94bc14b9dd8684e89c71bdb9214723a5dbbba28ebbeb335ee73107f8ebe4a43a"
     }
   },
   "corrections": {
@@ -243480,8 +243444,8 @@
       "issue": "numbers-n1#145"
     },
     "flashcard/ch97-study-recall-3": {
-      "issue": "agystudy-b1-flashcard-ch97-study-recall-3",
-      "change": "670d8e753aa67fb8edaf7e72b82af42d2ffb29850e2bbedb06cec604be579d31"
+      "change": "b96fcbc563ee8abc728c3ee8c7f89b62f7ac91a4812676061ba6af2301c918aa",
+      "issue": "numbers-n1#77"
     },
     "flashcard/ch97-study-recall-4": {
       "change": "d87213f29c1c60bf8d1d709e17670bdeccb29cdb3777a1419a6b22c6fea6efc4",
