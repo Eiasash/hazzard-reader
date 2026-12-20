@@ -211195,66 +211195,6 @@
       "firstSix": "Dementia is the leading risk factor",
       "sha256": "13348ab3243d1113409bb9307da7f33d7a8ed3d8f35f51dd7f516db4f688c2cc"
     },
-    "question/mcq-1abfee151e595e98f33fbcb0/opening@ec583c4c33c6126245b94fd053f1775214ab8ecad35cf0ddd5cb7dd22e6aad45": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Evidence of cor pulmonale suggests a",
-      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/0@18f87d9513e16e3a67632abfe3b72629d395911c4a32d2350fae21c010ff3ae3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2278",
-      "firstSix": "APPROACH TO THE PATIENT Obstructive Sleep",
-      "sha256": "66bb699d060987da67913cc41b376f80f33912dbe38a23f21654257722c228a5"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/0@adffa2eb9a1dfca56a80540f0bc748873ca2498fd1de9550599d328254e4dbd4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Evidence of cor pulmonale suggests a",
-      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/1@173719b7a500017060f746a54717ea3300af02b351b263a5166ea318128346b8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Because patients with heart failure are",
-      "sha256": "cc2b2202f3837fa9c1312b750037371388851d5a2553f4b2c6e0fe19b49a1fa4"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/1@87b6a0647397cfbeed349a3f3bc68be87741d4cc4c6982e3295133944aebe67b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "A multiple sleep latency test or",
-      "sha256": "f191d27eb2df9eef4beaf697bbea329bad2e07ec2e320ef479296f821d8e979c"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/2@2e1b59a3bdd22c0e6473d72b97c71e24a7320caf3a1e883a1e5bcebc5b4dc997": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Evidence of cor pulmonale suggests a",
-      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/2@3b47574c643809878f5506ba2c554ac09f3dfb302ae562558983ab5dcdb2faa3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Evidence of cor pulmonale suggests a",
-      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/3@dfe6bdfa865094ae67e262212fd36234e1e9b9c9c1a93c8896418f844f1e8bd8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "In-laboratory PSG also quantifies sleep latency",
-      "sha256": "13229bab2e0e2f2f2cc547b9168171d4ca6fa233b4e73ceee1cce5e3b6edc7fb"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/option/3@f8584c0edd715a562523cafe24823609b1379f5fcdef43418586ba3b47caa65a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2279",
-      "firstSix": "Evidence of cor pulmonale suggests a",
-      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
-    },
-    "question/mcq-1abfee151e595e98f33fbcb0/trap@0952a84832558c4ca501fb4011ad10326069b84ad32c4ead916b2a34c65d7eb8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2278",
-      "firstSix": "APPROACH TO THE PATIENT Obstructive Sleep",
-      "sha256": "66bb699d060987da67913cc41b376f80f33912dbe38a23f21654257722c228a5"
-    },
     "question/mcq-1b069d783a774d96945db6b6/opening@e5c28a02f01dc443a7b467d5a0429c0ab91a5784ae412605084fb3a40eebaf49": {
       "source": "Hazzard 8e",
       "locator": "p. 798",
@@ -211914,66 +211854,6 @@
       "locator": "p. 122",
       "firstSix": "Although MRI is superior for contrast",
       "sha256": "b533cbc3ee67bff6f26e65ea825c7b917952869eb9e88f4a6729af2eab24c687"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/opening@e8efab4c885e80a92b7f6cfd6b4d52c7d4cc8467e230b2cd3ec9de305af15c80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Urinary incontinence leads to moisture-associated skin",
-      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/0@7278a9621b37014c250f51ddd3f599e15cb0c26180efd2a78a419cdaba9a13d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Chronic friction injuries can develop and",
-      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/0@e3f38b5080eaa6129dcd1552e89a708ddebf1bdff942f828d7307fafe3ba813a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Stroke degenerative neurologic disease and spinal",
-      "sha256": "1f509a9513e5f9ed55fb66ffb958b4c4704bc2bc6bbebb3c2d4cd6bd6c0a9e71"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/1@7eb328d109f4f9b74ec754b70ed2f814bc1ee042705ac3a5f15f57b530416ebd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "The tissue becomes hyperkeratotic and often",
-      "sha256": "8eb217befa1d14399cbb43f9ed2d34543dd6b266afea23388529f407321f1ea8"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/1@a0b8b635e16dac46435b3cabe5331834b080d9115f1d6adb1d147e6df0f1ab2e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Chronic friction injuries can develop and",
-      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/2@568b614d27561177ad8900454dfa154e4fdb7c39e8dc30ab2f348439fc894466": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Chronic friction injuries can develop and",
-      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/2@7440327818cc83777d757a657665c4da61ef52d3704b22fc614ce5f036675d49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Urinary incontinence leads to moisture-associated skin",
-      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/3@0d9ec606d473b724b88ae858888c46fca6efe150a7e760996a6982265e533f01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Friction Friction is a superficial force",
-      "sha256": "5c9ae997d917af0d728640f3ba984f16d7bace66557aadd5c2d0c67c31074418"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/3@b3e2d81b93b5dcfb501d83bc675f5a1bd07b208179e6e87f3a3881cc4e2426ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 681",
-      "firstSix": "Muscle tissue is metabolically active and",
-      "sha256": "2fd9690475af7dc8b2e27c0ba9ca4383b0f4f264961a0cc7cccce439003fb2e1"
-    },
-    "question/mcq-f0d4fb6a51714fc84a9e00f2/trap@da21becbb857c9afd798a8b213206992cdb85db7280b4935da9f8ff2a029d9db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Stroke degenerative neurologic disease and spinal",
-      "sha256": "1f509a9513e5f9ed55fb66ffb958b4c4704bc2bc6bbebb3c2d4cd6bd6c0a9e71"
     }
   },
   "corrections": {
