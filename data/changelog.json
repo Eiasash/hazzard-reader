@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v944",
+      "date": "2026-12-20",
+      "changes": [
+        "Nutrition: one practice question comparing supplement servings by volume, energy and protein was taken out because it tested arithmetic more than clinical judgement"
+      ]
+    },
+    {
       "version": "v943",
       "date": "2026-12-20",
       "changes": [
