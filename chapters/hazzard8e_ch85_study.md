@@ -723,7 +723,7 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 
 <details class="study-self-check" data-check-key="85s:20"><summary>What is the current first-line H. pylori regimen when susceptibility is unknown?</summary>
 
-<strong>14-day bismuth quadruple therapy</strong> (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p. 1328)
+<strong>14-day bismuth quadruple therapy</strong> (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. Current regimen: <a href="https://doi.org/10.14309/ajg.0000000000002968">ACG H. pylori treatment guideline</a>. (p. 1328)
 
 </details>
 

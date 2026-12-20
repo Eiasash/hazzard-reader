@@ -8041,7 +8041,7 @@
     "page": 1605,
     "anchor": "exam-p1605-mcq-6a914458cacf7c8f2fe7390b",
     "front": "Sudden visual decline and jaw claudication suggest giant cell arteritis (GCA), but the first temporal artery biopsy is negative. What now?",
-    "back": "Start high-dose glucocorticoids immediately (15 mg/kg/day, e.g. IV methylprednisolone 1,000 mg/day, for active visual symptoms). Up to one-third of initial biopsies are negative—reevaluate the specimen first, as contralateral biopsy infrequently confirms GCA.",
+    "back": "Start glucocorticoids immediately; for active visual symptoms even higher doses of 15 mg/kg (e.g. 1,000 mg IV) per day are suggested. Up to one-third of initial biopsies are negative—reevaluate the specimen first, as contralateral biopsy infrequently confirms GCA.",
     "questionIds": [
       "mcq-6a914458cacf7c8f2fe7390b"
     ]
@@ -8063,7 +8063,7 @@
     "page": 1605,
     "anchor": "ch100-classification",
     "front": "Which findings belong to the 1990 ACR classification criteria for giant cell arteritis (GCA), and what is NOT included?",
-    "back": "≥3 of 5 criteria: age ≥50, new headache, temporal artery tenderness or decreased pulsation, ESR ≥50 mm/h, and mononuclear or granulomatous biopsy. Excludes CRP, leukopenia, and PMN infiltrates.",
+    "back": "At least three of the five criteria classify GCA. Criteria: age at onset ≥50, new headache, temporal artery tenderness or decreased pulsation, ESR ≥50 mm/h, and a biopsy with mononuclear infiltration or granulomatous inflammation. CRP, leukopenia, and PMN infiltrates are not criteria.",
     "questionIds": [
       "mcq-186034b9ada01a15d0310a5d"
     ],
@@ -8099,7 +8099,7 @@
     "page": 1601,
     "anchor": "ch100-pmr-labs",
     "front": "Which finding fits polymyalgia rheumatica (PMR) in a patient with shoulder stiffness, elevated CRP, positive RF, and an abnormal electromyogram (EMG)?",
-    "back": "Negative ANA fits PMR, whereas positive RF suggests late-onset RA. CK is normal, EMG is usually normal (rarely shows inflammatory myopathy), and anemia is normocytic (two-thirds), not microcytic.",
+    "back": "Rheumatoid factor and antinuclear antibody are negative in PMR; a positive RF points toward late-onset RA. CK is normal, EMG is usually normal (rarely shows inflammatory myopathy), and anemia is normocytic (two-thirds), not microcytic.",
     "questionIds": [
       "mcq-d9237aba5608ead24fbab02e"
     ],
@@ -12692,7 +12692,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence [p. 1358]. Black coffee boosts motility within 4 minutes unlike hot water [p. 1360] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [p. 1359]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and increases GI side effects [p. 1359].",
+    "back": "Anticholinergics have sole Level 1 evidence [p. 1358]. In young healthy volunteers, black coffee boosts motility within 4 minutes unlike hot water [p. 1360] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [p. 1359]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and may increase GI side effects [p. 1359].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -14318,7 +14318,7 @@
     "id": "ch97-study-recall-20",
     "chapter": "97",
     "front": "How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?",
-    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses >4 cm that are inhomogeneous or >20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
+    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm that are inhomogeneous or >20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-20"
@@ -16463,7 +16463,7 @@
     "id": "ch88-study-recall-3",
     "chapter": "88",
     "front": "Why is cellular senescence called \"antagonistically pleiotropic,\" and what life-expectancy and time-to-benefit thresholds guide cancer screening?",
-    "back": "Senescence halts early tumors yet SASP fuels late cancer; encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (p. 1383; Ch. 11 pp. 161–164)",
+    "back": "Senescence halts early tumors yet SASP fuels late cancer; encourage screening if life expectancy exceeds time to benefit, not if shorter, and let patient preferences decide when close [p. 160]. Time to benefit is ~10 yr for mammography/colorectal and >10 yr for PSA. (p. 1383; Ch. 11 pp. 161–164)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-3"
@@ -17092,7 +17092,7 @@
     "id": "ch27-study-recall-3",
     "chapter": "27",
     "front": "How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?",
-    "back": "One ADL dependency is associated with 75% greater odds of postoperative death. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (p. 373)",
+    "back": "One ADL dependency is associated with 75% greater odds of postoperative death. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. [pp. 373–374]",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-3"
@@ -17144,7 +17144,7 @@
     "id": "ch27-study-recall-7",
     "chapter": "27",
     "front": "How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?",
-    "back": "Major pulmonary complications affect an estimated 14% of older surgical patients. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (p. 375)",
+    "back": "Major pulmonary complications affect an estimated 14% of older surgical patients. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. [pp. 375–376]",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-7"
@@ -20006,7 +20006,7 @@
     "id": "ch89-study-recall-11",
     "chapter": "89",
     "front": "Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?",
-    "back": "Planned treatment >3 months (4 points) and anthracycline (1 point) contribute alongside falls. One or more falls in the past 6 months (≥1) add 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [p. 1403]",
+    "back": "Planned treatment >3 months (4 points) and anthracycline (1 point) contribute alongside falls. The falls item counts falls in the last 6 months. One or more (≥1) adds 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [p. 1403]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-11"
@@ -20708,7 +20708,7 @@
     "id": "ch85-study-20",
     "chapter": "85",
     "front": "What is the current first-line H. pylori regimen when susceptibility is unknown?",
-    "back": "14-day bismuth quadruple therapy (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p. 1328)",
+    "back": "14-day bismuth quadruple therapy (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. Current regimen: ACG H. pylori treatment guideline. (p. 1328)",
     "questionIds": [],
     "recallKeys": [
       "85s:20"
@@ -24364,7 +24364,7 @@
     "id": "ch100-study-recall-1",
     "chapter": "100",
     "front": "What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?",
-    "back": "Sporadic inclusion body myositis causes asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with CK usually ≤12× normal [p. 1595]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [p. 1596].",
+    "back": "Sporadic inclusion body myositis causes often asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness, with CK no more than 12 times normal in most patients [p. 1595]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [p. 1596].",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-1"
