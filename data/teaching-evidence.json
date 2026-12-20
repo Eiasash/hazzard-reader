@@ -204709,48 +204709,6 @@
       "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
-    "question/mcq-175877c848cff70843da6c91/opening@082fdad3ec914842ff00721ace8160d56d5e3d14ab64a39bbc546bccb6740144": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Pharmacologic approaches designed to increase sympathetic",
-      "sha256": "0840ba33136512e719d1e8c765cb050bdca845457029e249f433ecef9e0e90f2"
-    },
-    "question/mcq-175877c848cff70843da6c91/option/0@4ba159bf5567e779f7c4728fe96056c4da0c8951b11a3fe46410d4ad85f3a2d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Treatment is generally symptomatic with about",
-      "sha256": "51f059589478d4dbe2ee7c2cbe967b5b8a73421189606649dfc5d248caaba166"
-    },
-    "question/mcq-175877c848cff70843da6c91/option/1@968768135fb076040d2401cbb548fcb36a4f716461cfb821fde47796d1109e8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Diagnostic criteria for the orthostatic component",
-      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
-    },
-    "question/mcq-175877c848cff70843da6c91/option/2@19af006961610d2104dc2687fc749e485fcd687bf466ae13c5d1d2fa9cb65fd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Diagnostic criteria for the orthostatic component",
-      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
-    },
-    "question/mcq-175877c848cff70843da6c91/option/2@94de0873db4f2fbb03a4b6eba546af1a11b30a105db343162cb30f467b525fa7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Elastic stockings and elevating the head",
-      "sha256": "20221ab8a84666cd9909bec8a6b0601c183b4da0dc849d1f2bbbbf2db95d4f14"
-    },
-    "question/mcq-175877c848cff70843da6c91/option/3@ab930f29da38105160d29a609a486f95a7053a3593be79257722cb9b2c593a3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Nocturnal stridor and obstructive sleep apnea",
-      "sha256": "37b9d7a4e8219b6d0f72124bd7cdcfdeff7b47b0026d82add1d66b586da494f3"
-    },
-    "question/mcq-175877c848cff70843da6c91/trap@4414259857bca910fb5f00706f236c9dac6d3ff3e4b42e0a045c5deb8e77b48d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Brain MRI changes occur in some",
-      "sha256": "9e6f3a525feff38fd6f12eca80ec70ceb2bc82854f2f3b3a1d101072299d4516"
-    },
     "question/mcq-368070187b1d756b9c611d2b/opening@70569bd8ce16687cb8d2311e614449957304a89f0e2337856eab1e181d8fb7fa": {
       "source": "Hazzard 8e",
       "locator": "p. 937",
@@ -204786,84 +204744,6 @@
       "locator": "p. 936",
       "firstSix": "There are numerous adjunctive clinical diagnostic",
       "sha256": "e273b411b0342d333a5f05d4a0a9746f089ff13d3e8421ddd738ac07b4afcd22"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/opening@d4ae939ae0e6454d8ab8bd4a2388558beac43d5e559fbcf2572e4795341cf725": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Peak-dose dyskinesias occur when the plasma",
-      "sha256": "2e8bb8fb3faedfc9e75aaedbb16fba786108427a8b43a5cf514e8f3ddc13e20b"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/option/0@5df930146a627c3bf4d42104c1a60aa6267e80e6ccb14ecd482da4b76633727a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Depending on their distribution within the",
-      "sha256": "2d06047a336874a486f4033c19803211f130477a3458fc3362f8b6c5cb748266"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/option/1@12d87909ff51d0de15f44b728f3dfc37542b789dc31ac2ed4c4137cfd587a422": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Reducing the individual dosage can resolve",
-      "sha256": "a958c65e7895547c9943192ae046eb441863f52ecf9d446f617972420be1d448"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/option/2@e1e6f122669e1d84190838e8f65aba232142d3e814349145fef9a9555fbc3e26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Start with a dose of 100",
-      "sha256": "da860f2576ae6124730d3776f3640ed8815a0fef19c836cdddce171d74ae5d70"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/option/3@f9e2e7c1293aad6f8f6d4692dc8059882785f14e5530b3b06d06c8d5a1ef01c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "Common causes of insomnia in PD",
-      "sha256": "8f560d330fbb21d3fac373976f56b85d05d0c8b16d2a12c57fe1015fc7ced492"
-    },
-    "question/mcq-4887b9f9fa8372dff507983d/trap@e797d3f5a6b5dada14f70f8ac2626da1c7bdc1aab94abba080a27eeb8b26ce66": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Reducing the individual dosage can resolve",
-      "sha256": "a958c65e7895547c9943192ae046eb441863f52ecf9d446f617972420be1d448"
-    },
-    "question/mcq-54456b0068673f86bdce340c/opening@a954324f8880cddbaf02a0a85a9847c55093c5840e541c6498f1ff345d273a8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "akinesia rigidity and postural rather than",
-      "sha256": "7e4fdeaa44d35f5d7587b500aaffe025d45915304301746278d72a578757b1be"
-    },
-    "question/mcq-54456b0068673f86bdce340c/option/0@7df67c4bf4ff6e97bff525f371d757ca96c313bbf25a522de3b3ee80698db540": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "Diagnostic criteria for the orthostatic component",
-      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
-    },
-    "question/mcq-54456b0068673f86bdce340c/option/0@adeb48016ca40db432d750e4c5996a70b36b35590751bdfb7f4111daf9bed459": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "akinesia rigidity and postural rather than",
-      "sha256": "7e4fdeaa44d35f5d7587b500aaffe025d45915304301746278d72a578757b1be"
-    },
-    "question/mcq-54456b0068673f86bdce340c/option/1@bbd908498916187886be51c6ac26c04c13a2c636d8de64a1e8b74349156a96aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Possible predictors for dementia in Parkinson",
-      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
-    },
-    "question/mcq-54456b0068673f86bdce340c/option/2@d42cfd88e17b2857a10eb45311856f6f65083c0f2a8ba2c67aa6d251d38d47c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Multiple System Atrophy MSA is a",
-      "sha256": "5732209229b7ba028923b7baf310d9a1270f50e8049c465fe9920ce90b15b3fa"
-    },
-    "question/mcq-54456b0068673f86bdce340c/option/3@bdadf302b3526908f7ba46bf81b965e2b8241bbfa4e7d91070f1f5be7722a404": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "As with DLB and Parkinson disease",
-      "sha256": "2b2e715557565659f9a32bb68b4f2e95509b6295846c2c97d076392178620d86"
-    },
-    "question/mcq-54456b0068673f86bdce340c/trap@570ec09b2b2eda8f20b5f5fc84e7c715c3b53ae51cf8bd65d2e8b2533d974255": {
-      "source": "Hazzard 8e",
-      "locator": "p. 985",
-      "firstSix": "Multiple System Atrophy MSA is a",
-      "sha256": "5732209229b7ba028923b7baf310d9a1270f50e8049c465fe9920ce90b15b3fa"
     },
     "question/mcq-57e0605c895c0c91d8217dc2/opening@b8a82eff9324b23b3ff165ae951f5d15c896f1826985259a507693bc09dc3f09": {
       "source": "Hazzard 8e",
