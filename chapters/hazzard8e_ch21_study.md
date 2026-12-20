@@ -62,7 +62,7 @@ Routine refill visits rarely assess the entire regimen, and pharmacist-led CMRs 
 
 Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet some patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives. Others simply forget to discard leftover pills or do not know how to dispose of them.
 
-Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Prescribe the **exact pill quantity** needed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
+Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Give careful consideration to the **number of pills** prescribed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
 
 Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
 
