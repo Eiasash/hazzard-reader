@@ -204709,48 +204709,6 @@
       "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
-    "question/mcq-14a0101e42412263eec748e0/opening@f8d40949f8930ce32de93fe929a76195b6b6048aa910ac728414d40cbcad1fc9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "Clinicopathologic correlation studies subsequently determined that",
-      "sha256": "4bc654d978add53fccb0e5fb5d0c0b15cef1c3d511dfe72c59fb695c812bf557"
-    },
-    "question/mcq-14a0101e42412263eec748e0/option/0@c310f6204f60a3cf7a46e521dca86813fba95a44c319bdce6b1aa3e37406211c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "TABLE 446-2 Differential Diagnosis of Parkinsonism",
-      "sha256": "dc51f4e0aa93ccb2832ac396f3c07663b6b026304c5862a3f1396f38efdc252c"
-    },
-    "question/mcq-14a0101e42412263eec748e0/option/1@509a1dc2272c671eb46df100f0dc60d54f64d2bcd1df8b124aeaa8569fd187b3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "However postmortem studies found a 24",
-      "sha256": "59db79a8da57783c9f0b7747e31e89be65b1057f48b166395dc967ba1e436c61"
-    },
-    "question/mcq-14a0101e42412263eec748e0/option/2@05b73cc92b34b6e93ca4609a8b4705014bd7d869df421892f4c694259f6b1b27": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "With these revised criteria known as",
-      "sha256": "ba83be600b190223743adb7ef1ba075ff8d3cdf6b94aefff4487745b57851c96"
-    },
-    "question/mcq-14a0101e42412263eec748e0/option/2@45827074a1f04a5c93584ce9497d5c72b57ee3a8a31b6520c6346b3ea2ad2854": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "studies suggest that clinical symptoms reflecting",
-      "sha256": "82e7605c7a525f98d2c3cb892fe8ab906eb4ac513e2363c51c3a454c5b06fd8c"
-    },
-    "question/mcq-14a0101e42412263eec748e0/option/3@b194d0ca8e8307b6661937c4241e9688112aba8996dfdc827e751660028139cd": {
-      "source": "Harrison 22e",
-      "locator": "p. 3495",
-      "firstSix": "TABLE 446-2 Differential Diagnosis of Parkinsonism",
-      "sha256": "dc51f4e0aa93ccb2832ac396f3c07663b6b026304c5862a3f1396f38efdc252c"
-    },
-    "question/mcq-14a0101e42412263eec748e0/trap@7bff1b6beb089d9deb6c5575310c1ffa6f50f9631b96c18ce17228eec658beb4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3494",
-      "firstSix": "While interest has focused on the",
-      "sha256": "faf9c4bb3463cf81832ffd34a3a8e901699eddb12ae8dc069dec8bf7612ef61a"
-    },
     "question/mcq-175877c848cff70843da6c91/opening@082fdad3ec914842ff00721ace8160d56d5e3d14ab64a39bbc546bccb6740144": {
       "source": "Hazzard 8e",
       "locator": "p. 986",
@@ -204979,66 +204937,6 @@
       "firstSix": "Focal reflex myoclonus that is typically",
       "sha256": "5ec9ce0b24e851ac5da2aa59eee76171f42ae3a5cf07e280a617e2b2a8c208cc"
     },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/opening@709c275203a642c8d4c44068d9b13bae49783a6f2767ca61b13f6c18680317fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "These include a secondary parkinsonism caused",
-      "sha256": "cd2c1398c968f2b605e3087849451432bd8f98942994e03aa5d19c4eb29477b3"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/0@3fdbf8c044136926680861b1d5686736b304a083d3b9e2fbb8921c9c943c85b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "Parkinsonism can be defined as a",
-      "sha256": "a05a5ad311f68c38c42decdbcbd43eb8df80d57fc0d3ed43cf03f3d4e56dcd26"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/0@48e26f44c906d214e7b6b2bfbf280cd184481da2b064bb38eed5c2bebfba56be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "These include a secondary parkinsonism caused",
-      "sha256": "cd2c1398c968f2b605e3087849451432bd8f98942994e03aa5d19c4eb29477b3"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/1@d13fc27c2b683174d2bfe36a1145fe16c64600724719e5ae79d1728d48d7fadb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 936",
-      "firstSix": "TABLE 61-1 CLASSIFICATION OF THE PARKINSONIAN",
-      "sha256": "ca69cfed62e79d57b3bd61fe2f1fe46ea2a637aa9739e396a5591f3686f8ef72"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/1@f2b05d975b5c8826ef61a3dc0c615764640e7b7646def3c6cd97b8fc9fdd54aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "DEFINITION AND TERMINOLOGY Parkinsonism is the",
-      "sha256": "da49afac124f3d3d22bfc6ab4a1fe7045b7b5a2439eeb0c582c8e975862ab8ba"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/2@216f784b60335d3c4d59c31e47dfaf7d0a22f8a493e9ec57fac4e2517d835073": {
-      "source": "Hazzard 8e",
-      "locator": "p. 936",
-      "firstSix": "TABLE 61-1 CLASSIFICATION OF THE PARKINSONIAN",
-      "sha256": "ca69cfed62e79d57b3bd61fe2f1fe46ea2a637aa9739e396a5591f3686f8ef72"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/2@e9a2957aaf81d1a2aba5863a16691bdd5ba5bb487a0d39eb86fb1f6cfa643a24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 936",
-      "firstSix": "Many epidemiologic studies of PD identify",
-      "sha256": "367ba979e40eb984a82cb4293ccb273e9ee27086f23a883e320bee32fafdcb04"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/3@1ededfb88f546a24919c15c4f60b554377d188e3b6f652c198430406c7ccafb4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "Parkinsonism can be defined as a",
-      "sha256": "a05a5ad311f68c38c42decdbcbd43eb8df80d57fc0d3ed43cf03f3d4e56dcd26"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/option/3@3dbeb599b78b1273ab6c963502a6b27f39dbb6ea79afd94316e03019b4ca1787": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "These include a secondary parkinsonism caused",
-      "sha256": "cd2c1398c968f2b605e3087849451432bd8f98942994e03aa5d19c4eb29477b3"
-    },
-    "question/mcq-9fce0fc4e3f564624ff5a9f6/trap@594fe4ff83fb887c65da1ce3b50ebc4dd99f9abd064b0a491d1e46e0a5a2d140": {
-      "source": "Hazzard 8e",
-      "locator": "p. 935",
-      "firstSix": "Parkinsonism can be defined as a",
-      "sha256": "a05a5ad311f68c38c42decdbcbd43eb8df80d57fc0d3ed43cf03f3d4e56dcd26"
-    },
     "question/mcq-afe2625d3a06431d774d5deb/opening@b06f58d97d0c84ea1096b190048b185e13c9abb1759cef9e4479f21019485033": {
       "source": "Harrison 22e",
       "locator": "p. 3493",
@@ -205098,102 +204996,6 @@
       "locator": "p. 3493",
       "firstSix": "begin at 6.25 mg increasing up",
       "sha256": "a345b5f060d1eb0c06152b2d90b7a26fa351a8415ab226541591713e217e7b67"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/opening@bbde94521e2c107568a04fe15bfee111fe04f3da1def1b1dcff7ac3673f14293": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/0@593788359c9298784d7bc03532c763f5322698dcd7e1722cdf17287be2f6515b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3496",
-      "firstSix": "MRI can show pathologic iron accumulation",
-      "sha256": "e508eafaa30149e6a03fac613c1c25ffb559f0d80e814e748397db82c1e7eb87"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/0@c91986d3c2e0908179488646153eab2b7f4e98c82f8e3cfd52d534bc0acf13ce": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/1@09193147217dc350c352d66329cab1eb26cbe69ed94e5f7d4dae965564c3b74e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "CBS is a relatively uncommon condition",
-      "sha256": "d8cbf62b38df6dbef757fadb4133c1be891a66e197f9237bc141decfe0a3d2c9"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/1@0ba0737e14a154c0770e16450c6f6065aca2c4015553c5421323aab79b34c1e9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "MRI frequently shows asymmetric cortical atrophy",
-      "sha256": "56197114a1a9ba9ce90f92eb11d54aafe04a486404d6a0b172d62ed152f9325d"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/2@0d301db932ebd446585d3cc118ba295c75147f4c48cb0a43680d9d827e32963c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/2@c766affba8c8e12f79b4421646a0e589aa1bd2ba5bcc1a81d9ce5ea7b6f47a05": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/3@711c7e12fe8f5e10b850734e46a7d0a4e7f6ea2cb9d4b775e48fd9031e8a6687": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "MRI may reveal a characteristic atrophy",
-      "sha256": "345076bdd172317d4a6374b38c7c9509f9d25db376f540e3ed4ffd6648cdf239"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/option/3@768a17c2067d1109549545c839269753faacf8de1e078447bc4c0b63ba46543b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-b803904311134e4b9a7f8b9b/trap@b13a9a603dfa2eec93aaaf708b2c96ca86542fc79455a0f7b16c5b2698c50515": {
-      "source": "Harrison 22e",
-      "locator": "p. 3497",
-      "firstSix": "TABLE 446-3 Features Suggesting an Atypical",
-      "sha256": "315efc1e2fc32872a230d25c3118faea755182328ef05b0bcb0d63edb71a2268"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/opening@4fff682994454d5db217afc22d09df440eb86ae8b9602ce68e07de5728dc01ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 948",
-      "firstSix": "In patients with poor or complicated",
-      "sha256": "c7fafb748b61f1d02af19683271d62ec8c41cfeff2d93aef7a5dd24d45f566b0"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/option/0@2ee6534eda6a5ebc87491a475b2c2987939bf04eae16f2a98b3c225fabca903a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 948",
-      "firstSix": "In patients with poor or complicated",
-      "sha256": "c7fafb748b61f1d02af19683271d62ec8c41cfeff2d93aef7a5dd24d45f566b0"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/option/1@4e0d2cb90d1c8bd56e5b2b15fbada76944a30e3a6b8fbb4d7bbeb7dda2ea67a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
-      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/option/2@7e00a122053bf9cc827430074ab36252b70d4811d2da54ffe4ede7c565525c2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
-      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/option/3@8bc5f380322d3d85287677fbdb4355521d69d9c7f5d68d0ccd3b15eea1be2bf9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 948",
-      "firstSix": "Assessment and management of RLS in",
-      "sha256": "fa4611b1d268d4cffb2501b8a1b58ae62ebb1b9b9b0880540bdce3f53d20418e"
-    },
-    "question/mcq-daf66ddc79174deeade1cf65/trap@9aeeb1bfd88a17018dea05a7f210af5854ba6d52f16d7502488a07aadd71a207": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
-      "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
     },
     "question/mcq-dc2c0a1b8b0c7c0b07a77aff/opening@22a03d9c1ce0850a661a4e514b1aa37597ee404b79120bfc31b18756dedaec35": {
       "source": "Hazzard 8e",
@@ -205567,42 +205369,6 @@
       "firstSix": "For example depression in dementia is",
       "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
     },
-    "question/mcq-61a43dcff2323e9775c1efe2/opening@a8661e569d3f40ad2b63a25323e23bfe58452f92e408880f47f402f9dcf6e657": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "VaD subtypes include poststroke dementia the",
-      "sha256": "1ac3c502b528d6089057625486509a4414eaac6fdd1d043312d6c418a48fbc66"
-    },
-    "question/mcq-61a43dcff2323e9775c1efe2/option/0@9e2b443bc2c4734d0f1742ee94fec7a89ba34893f973582650295a0b03142d4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "VaD subtypes include poststroke dementia the",
-      "sha256": "1ac3c502b528d6089057625486509a4414eaac6fdd1d043312d6c418a48fbc66"
-    },
-    "question/mcq-61a43dcff2323e9775c1efe2/option/1@cc662f312ae2e699badc2ee3e7bc66bde4628f50be85291d57c24978aff63a0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "In contrast VaD patients had better",
-      "sha256": "6ef9138c8a372d6c1a1f474901f7e90bef445c285fe335f603e88b85bbbfeac9"
-    },
-    "question/mcq-61a43dcff2323e9775c1efe2/option/2@537a1c391eedf21a98c4f13abf2a09249ef45162b0c535a714f8ab57c470ad5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "A diagnosis of major VCI or",
-      "sha256": "1df5880adc1510f0a19c58f5da88bd5e9cf097e8ed0e6bd3db9938cffc9603f3"
-    },
-    "question/mcq-61a43dcff2323e9775c1efe2/option/3@3d2de071b3cd93d06cb2cfe512f6ee276f35415f75cd45dee60aa51cfefbd226": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "A review of studies examining early-stage",
-      "sha256": "cba79eac4082e1a0e2f80304e621d182751489294b6998457eaf19149cd69164"
-    },
-    "question/mcq-61a43dcff2323e9775c1efe2/trap@92983373caa497104aa7d745ae7faf62534fdc77dd28eec0c23cc0a795b7526b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 872",
-      "firstSix": "VaD subtypes include poststroke dementia the",
-      "sha256": "1ac3c502b528d6089057625486509a4414eaac6fdd1d043312d6c418a48fbc66"
-    },
     "question/mcq-61d999b282ecc73d10b6f05d/opening@11eef1784af5e8dc37b0f8691c25fcbead1fde697d3c89dadf7f3c1486fed559": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
@@ -205860,66 +205626,6 @@
       "locator": "p. 3480",
       "firstSix": "Antiamyloid antibody therapy is currently restricted",
       "sha256": "a4a54572a89b8d30bacadb56ae5cd8ed9f36346e8ae1489126d80e9e7787872a"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/opening@2fc06f864f3a1f13afcfccebeaa4ee3b5dabe6b1f8759b883901acb5d4f51538": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Communicating hydrocephalus with vertex efface ment",
-      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/0@02eaad6d13fc3df29b839691bd6eb5602fb92a3d45b2dcc7b31f1db76eecb926": {
-      "source": "Harrison 22e",
-      "locator": "p. 196",
-      "firstSix": "TABLE 31-4 Clinical Differentiation of the",
-      "sha256": "f9d632f29fb0cffc7fd62120fc04b6a9d8f9acd56005e2c90cdc1c6e5f2ea75f"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/0@a481274342d780905274b4be7ffba81898899a9f68f75f5f4cc6bab5b6aca269": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Patients with vascular dementia often demonstrate",
-      "sha256": "2c5fa7ee602d3dbd03e764bd4167a7fecd68e4f62a3386ef55e30898aaff88c8"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/1@57b3a9f9b992aa6e782917f27bfbb76670baf646c6ec5a01ce6767797a8cbe5c": {
-      "source": "Harrison 22e",
-      "locator": "p. 196",
-      "firstSix": "TABLE 31-4 Clinical Differentiation of the",
-      "sha256": "f9d632f29fb0cffc7fd62120fc04b6a9d8f9acd56005e2c90cdc1c6e5f2ea75f"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/1@6ea099107f2513f2a6236aea98ece6b3e7df6f109d6640f82377d4961bb0f429": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Communicating hydrocephalus with vertex efface ment",
-      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/2@9d77b8cbf233d3cb9e666f99c74ad530ef18f1b947e77646cb884dffd31c8c11": {
-      "source": "Harrison 22e",
-      "locator": "p. 196",
-      "firstSix": "TABLE 31-4 Clinical Differentiation of the",
-      "sha256": "f9d632f29fb0cffc7fd62120fc04b6a9d8f9acd56005e2c90cdc1c6e5f2ea75f"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/2@e20e3f5cbce00d667bb21f56286dc177ce85e0326e27cf7c9436335e5847e949": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Communicating hydrocephalus with vertex efface ment",
-      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/3@0b6e167539b090e609b4295938f08306823bb1a5a85c6ec9b4930b6f6ede81c3": {
-      "source": "Harrison 22e",
-      "locator": "p. 196",
-      "firstSix": "A history of recurrent head trauma",
-      "sha256": "74c86261066fc7a06014bf7e4fb059fac05d4e464061ea9d5323913ab1d52ae4"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/option/3@3d79f704a8e4db4223ee2a103854198d051017ee87a02a339e6855ad7f50235b": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Communicating hydrocephalus with vertex efface ment",
-      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
-    },
-    "question/mcq-b67df6d14dc5ffb693bfe29c/trap@2e788d0d8640bbc793162bb23fed41ad036063bc6f686827f07366d09c7fb96a": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Communicating hydrocephalus with vertex efface ment",
-      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
     },
     "question/mcq-bcf27ca7410b351944da698f/opening@d66bac797a5f8bd93ac293ee020fc519588454434902e4df0d2fa14ef0796a64": {
       "source": "Hazzard 8e",
