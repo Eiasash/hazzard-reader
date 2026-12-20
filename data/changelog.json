@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v898",
+      "date": "2026-12-20",
+      "changes": [
+        "Added 36 new geriatric practice questions on frailty, advance directives, perioperative care, falls, pain, constipation, and palliative care."
+      ]
+    },
+    {
       "version": "v897",
       "date": "2026-12-20",
       "changes": [
