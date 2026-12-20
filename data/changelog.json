@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v899",
+      "version": "v900",
       "date": "2026-12-20",
       "changes": [
-        "32 new practice questions, mostly Israeli demography and services for older adults, plus aging biology, joints, critical care and seizures"
+        "gapsB batch 13: 29 new infection, cancer, autoimmune, electrolyte, kidney and gastrointestinal practice questions"
       ]
     },
     {

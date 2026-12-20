@@ -211195,6 +211195,1788 @@
       "firstSix": "Dementia is the leading risk factor",
       "sha256": "13348ab3243d1113409bb9307da7f33d7a8ed3d8f35f51dd7f516db4f688c2cc"
     },
+    "question/mcq-05c727253f09a315e317a630/opening@22dd5471124ad30e208fb714b143bf2902f787db85ba28b3ae2e58156c17b28b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/0@4392e391951aa97539c8497346410e62584b1842fe72d61894c131eef1844b30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "In most cases home laboratory monitoring",
+      "sha256": "a91c6f8ebfaf7c967557b21b77b19da33b8227e4e33161af17bbe9446380bdb0"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/0@cb1ac6150ea4b59db342da6315325412498e4a6dd8478306189c4f0eda602506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/1@750b1fb76abf7c7ed17b8ffa6816d230679e55acbe8698b9bd57728cc1de4168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Older adults who do not want",
+      "sha256": "870457bc098819d61bb63ccca366e5b37f4af1c1eb0fcdf0672c4ea363cac9a4"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/1@898b1b875622449f518e4b422b55c1cd77911fa083882e97764b216b8877f0cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/2@67d4e0e14134c5e9ac054e5ea4207d4032f50f24525963bd930811c6ab31a6e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Biologic therapies achieve their therapeutic effect",
+      "sha256": "004f542e47a736ddac158754be3c3caa94be96858a5fcfda490c1c2c79e66d52"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/2@e97bcc8b0a0b9b92b2872950868c203967ff85f9113cbc437b887fafa0d1b27f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-05c727253f09a315e317a630/option/3@23047e1b08c7535cd0b2b2ecd4caaee810769ad9278f16c5ae952c9a52e53eb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-05c727253f09a315e317a630/trap@874426fda7e6bbd8c123a40b6610068deb1f200070d38e1b81b3cc8655efbd50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Intramuscular or subcutaneous methotrexate can be",
+      "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/opening@164296c33d39658731a433c60d81dec8a17e1f6c73eaa4464041d3b1470430d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Che motherapy is effective when the",
+      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/opening@1c04d78a2db60ce584a4809d9c4ba4e8910669705a6e16daac3c007db5a87fff": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/0@020f57c9ff1fffb5bd7d72ac79d7efd1a8c766721d50392ae0f3f4e72d0d170e": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Radiation therapy is the primary treatment",
+      "sha256": "462b5df56d1dc505cbcc014db7e0d16e3bc946f1946c1511dc3c42c776b116a3"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/0@f2c863339798e896303fdff66717a86c2df21a9f6ab19be5e411d4d15f1a7bc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Che motherapy is effective when the",
+      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/1@2395f8dda9c8acdf05551873af419d69fabb733e78b880678a0a15eb9d7f4c73": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/1@8c5aacc7d427b14d5c40f49797724ff7aef38e9848a130c0b3ef46158e732b38": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/2@eff4ed73a9a66b4d21e6526d9e6ff545f7fced5118422ad2a788bd2a9b9a0fe9": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Che motherapy is effective when the",
+      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/2@f27814ed2e2d5ffd86c2c45b9b35c3b4cf97730504912665077a99e1c53cf46c": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Che motherapy is effective when the",
+      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/3@27df70b5757bbaf296e4e15627113a30d95cbfb7c3ffbc8e3b9ca49c7128b6f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "In these cases catheter removal should",
+      "sha256": "b72fe4d7fae7a7b0303bd9f7c9c894a8e5cf006133c697ccb76f85ba81b70c28"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/option/3@6d085569c8e10ee3e25c39dcdbceac6e8dde425bb592e6cd230a70b1ed8e45b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "In these cases catheter removal should",
+      "sha256": "b72fe4d7fae7a7b0303bd9f7c9c894a8e5cf006133c697ccb76f85ba81b70c28"
+    },
+    "question/mcq-06a132f4aaf636f8950b1a1f/trap@306174bc4e116f5ea1cb8c44f25d3f59d1401acfd43bdf37334289f2dc62198d": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Che motherapy is effective when the",
+      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/opening@5ba98e175024fcf31115cecabbd4f0540e61d1a2976b3aab1274d6dcc42fdf4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "1 25 OH 2-vitamin Ddependent lymphoma",
+      "sha256": "5c56223d385c981c6fd9a7e24b6cadd845eb2f1b747b0e3f9aca8071461aa339"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/0@6aeaaa530306ede940abca3a7f08a993be16dca63eaa7db2f3131fccdbcc8733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "1 25 OH 2-vitamin Ddependent lymphoma",
+      "sha256": "5c56223d385c981c6fd9a7e24b6cadd845eb2f1b747b0e3f9aca8071461aa339"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/1@a2a188c3d95e4fa774a7acfcb818277131525ef40a8e3d6a548f0eb80d913d07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Humoral hypercalcemia of malignancy PTHrp-mediated eg",
+      "sha256": "4a01e3a3af84aa27ce6ccaae1d5906ef5960598a748641dc9014611665842da8"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/1@d2a55a4968c9cdd29d81a5255ad80ffd5c03a2106d924452c6499ff40fc46c67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Humoral hypercalcemia of malignancy PTHrp-mediated eg",
+      "sha256": "4a01e3a3af84aa27ce6ccaae1d5906ef5960598a748641dc9014611665842da8"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/2@e6f252c435c4b1dc393484fa391bd086681209c4d3b98a88950a892f86ce0cce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Vitamin D or A intoxication",
+      "sha256": "c298f5b0451355c6ca45cfa2776be93999b4d6b4349fda7a6d3b4f6c848525d7"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/2@ecc5cd5b3c0e829ce3ab343d5773c8ea18f3eb8abfb44f59d12a633e8e4e26d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "1 25 OH 2-vitamin Ddependent lymphoma",
+      "sha256": "5c56223d385c981c6fd9a7e24b6cadd845eb2f1b747b0e3f9aca8071461aa339"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/3@3a04245931bb4bad23cbc0661dc46d248ac2a743f4c168a86c2e957148cfc7c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Local osteolytic hypercalcemia eg multiple myeloma",
+      "sha256": "95713445084f729ee27d32b785e68659b1736604b3c2dff484a5b2c100ddc0a3"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/option/3@fb0787853918e19a10e372efd1d7720324a8595b0b703948f193817930b44f92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Local osteolytic hypercalcemia eg multiple myeloma",
+      "sha256": "95713445084f729ee27d32b785e68659b1736604b3c2dff484a5b2c100ddc0a3"
+    },
+    "question/mcq-073bdc4b1dcb77b830e53676/trap@8b62e7a0f0d5e0ed7079dbf29a6f98eea35209ef92dfaa58c4cd135bbb3b5d95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "1 25 OH 2-vitamin Ddependent lymphoma",
+      "sha256": "5c56223d385c981c6fd9a7e24b6cadd845eb2f1b747b0e3f9aca8071461aa339"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/opening@860f8e6860615ede1dc8440617468f20262e91187302fd2300010207d11a8bab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "Acute and chronic reactive arthritis can",
+      "sha256": "53597edf4f3beeae98c0d3c683ef4d81f25a8bebe6f5a0ef6bff25f295be156e"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/opening@9897a43a92e2beab934052839e3f72ee39cebdbbfb14579e84fced63f6b006a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/0@5c61672063f1c9d5b9160f4077258da99b1a50114dfb42ec88586a4806216348": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "Acute and chronic reactive arthritis can",
+      "sha256": "53597edf4f3beeae98c0d3c683ef4d81f25a8bebe6f5a0ef6bff25f295be156e"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/1@22dde852b14bbb4a370ea094cb84676cf328c61e899e47399cf253432e1415f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "A transient RA-like illness can be",
+      "sha256": "657ed4ed2ac10cc330d670d9879020166ec05a04ec4f421bddcf4be9038e8d2d"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/1@c4de7e632e1841e5dcc22f7bd4ccd0c21bda4383c86d4bc6f01d5174d7ca8e69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "A transient RA-like illness can be",
+      "sha256": "657ed4ed2ac10cc330d670d9879020166ec05a04ec4f421bddcf4be9038e8d2d"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/2@e576839d04a8bc70859a8c9be290158e8c3ceba2fcb29ec9edc9a51d7c3c1b10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Anti-CCP antibody measurement may be useful",
+      "sha256": "455cda5dc46fb8e53bbd0bb79c9bfad01ea460efa3022cab2f1801a823ecba6a"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/2@ed8a1a377f5d590204ff47ee2f8aeed5b1e41d0cf2ae816752742e392150c978": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "e63d09c8edcc120d6eedb4c91daf9148be2b6269011e20494c32421b9986def7"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/3@c539a168b1704b5e8af9fb523e0f09afe7e8bfa002f9f60810dcc0c028378233": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Arthritis associated with malignancy can be",
+      "sha256": "c004572f72f811b8f6befd0863026a2e595f1901001315187a55ab571340a0d4"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/option/3@f2cf52c997369ac4705702a8f27cad62295ce6745f59e5c049a7640d9c58c5cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "Arthritis associated with malignancy can be",
+      "sha256": "c004572f72f811b8f6befd0863026a2e595f1901001315187a55ab571340a0d4"
+    },
+    "question/mcq-0bd942603a4753f851e6aede/trap@3098662083b8a9fee5ab2f90c38598f45165df83f13a4f0d5449b6ea3a8caeeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "The prevalence of RF similarly increases",
+      "sha256": "3403c6b69a5b8cd93b5c53cf0aa2c5b7f66caadce554a34107c3b9f6e0b3f569"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/opening@3cdf4600223558681e6d5517809b9ac516d2c92ddb47d02e78777c6e3b9f3495": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In general the presence of a",
+      "sha256": "d8cc127f27917aaafabef257278d32eff801b0f61c2d9ab0d6751623aedaa902"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/opening@fa65a64c1a3d051a5ccced830be93b12783e99b6d2f8ed627ff527671cc01d64": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In general the presence of a",
+      "sha256": "d8cc127f27917aaafabef257278d32eff801b0f61c2d9ab0d6751623aedaa902"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/0@5deda95c1118909381246af43bcd0b130e39bc4544290cbad3f4728207de4b4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In general the presence of a",
+      "sha256": "d8cc127f27917aaafabef257278d32eff801b0f61c2d9ab0d6751623aedaa902"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/0@dac3bdfa2363ad3fa9374ee0287914d2ad3845300a2a8858a875fee3457fe2bf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "E CONSTITUTIONAL These signs and symptoms",
+      "sha256": "74844e526ea44a6becd6c724b909fd19caecf306ada1a6626ce191e32a2c5c3f"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/1@585f601e6520788b8d059a9b97f40900d56c20ec80617c5eedc0181d59754cc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "ILD may also occur in patients",
+      "sha256": "b7f3807f540bf1153a656ab58796b976c4ebe0f59c8b9d384eced0d1ec8afeb3"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/1@a746da6d01b460c2cec6a55f1aeb717fc465ed2b763807467f92ba92d4725df6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "ILD may also occur in patients",
+      "sha256": "b7f3807f540bf1153a656ab58796b976c4ebe0f59c8b9d384eced0d1ec8afeb3"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/2@98058661f82f74d41845a176cca85ae9ddaa04e42566e16a50fda29aa509741d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "375 typically occurs in patients with",
+      "sha256": "a38014a46b91b8088a97c8afa4eef5ea66b473d90124b14cbcb00b32ef9608a5"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/2@fce9a0712789bf5aef4301503e6ae1f9e8798efb2387144602f63ce30ca14de2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In general the presence of a",
+      "sha256": "d8cc127f27917aaafabef257278d32eff801b0f61c2d9ab0d6751623aedaa902"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/3@72e5c2754f42ece19da155fbc1f199811295c5aa4ef4af3a54c2f0f7ee8c3112": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "The risk of developing lymphoma increases",
+      "sha256": "635458bf3d3f2e1c6c47074ea91d353eea2d583e54917f6e4235e810c059a678"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/option/3@c2b2d5a8fc20cbc42dac92f4b1d046a26cb16a690ccc863c3b003d58fc90fcd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "E LYMPHOMA Large cohort studies have",
+      "sha256": "8a76cb361c9f6faefbff1f26fd571fd5785e4fba16f61f6dbea6f1a0e0765109"
+    },
+    "question/mcq-0d9a9da0c69afa22a479aba4/trap@06fb3cb7251ce30793d9884420a1ec9d4e6b74cf891f2dc7901b6a0cac699b98": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In general the presence of a",
+      "sha256": "d8cc127f27917aaafabef257278d32eff801b0f61c2d9ab0d6751623aedaa902"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/opening@0d880a78d6bddf851dc3564dfe18a031de069b0955b0fd0282eab9bb2e1238e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Rapidly progressive GN RPGN can be",
+      "sha256": "bc8ba979323455952852ed760fadc80d818f831267e886a1ad0b9697dcd44f7d"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/opening@3d66d416371bcb2e9af001b44426d1dc00c65c3205751689b953b404af7f46bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1284",
+      "firstSix": "If the patient presents with acute",
+      "sha256": "f676a9b8e33ee707246761032493fa92c2d75c140297fd8fe1231bc9767552bd"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/0@d3fec4b2288a32909fb42c1dfa3c39e3d98c90780221ab65ba8d98e0547adb43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prevention Older adults are at increased",
+      "sha256": "4e220cc06aaba176939e6538ff799725fc818a03f9fac833ea6be08e9c6a609d"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/0@f0b221c8176579bc72682369fdffc52bd7711dbfda47c744d5d0bac21519099b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is supported by",
+      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/1@6a7f8bdb63a84aefcc500a92aa1d9cbff1c7b67383c32057c26129f6fefd53cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Urinalysis findings including casts crystals and",
+      "sha256": "abe24a37a26df13242313f2632e4b076331ab691a1c57e9fa6b5e1a7bf3af16e"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/1@a803d3bb4011bfd0a05aa2fabc6162911c3358f0639df2e6296c46e04e02aa09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Major risk factors for CI-AKI include",
+      "sha256": "03927174d6b2182ac0954b7e3f2af55ed22ce7221704b69fea45ee3b033885d2"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/2@4ab0e9141bc4a0fb5559638cf45aee257e15b469c8502fde849d4b41cce0b158": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1284",
+      "firstSix": "In emergent and urgent presentations the",
+      "sha256": "b0489b005c34738234c497362cecd1a40234a6982667d2d398bfb64693f77190"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/2@5fd45bc7360a229ec2319af7b5972fd91676d6edd742c12e36ed950c0d5d9780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1284",
+      "firstSix": "The presence of hematuria and proteinuria",
+      "sha256": "5829888431a83deecec59695ec8bfb3363784d13e3a70628681b209134a0af9f"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/3@53266572a66db634a862c271744463eae4765d393c8597cde9355082081e2c9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Decreased cardiac output can also lead",
+      "sha256": "88eaba6ce978a265ed598ecf5854e7863e65cd06b2ba8ad2ea7c22ba3e9f6f0d"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/option/3@6488f6449af6bbf7b2b629151e6163f5d3dfe705d3bf91108aac03360f6e6294": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Decreased cardiac output can also lead",
+      "sha256": "88eaba6ce978a265ed598ecf5854e7863e65cd06b2ba8ad2ea7c22ba3e9f6f0d"
+    },
+    "question/mcq-13c2d4e8947ee3319a13aad7/trap@4dd3a171417a7556b9138d7a8e182d75c8d215774a68f3979323bbd95a8187a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "ATN can be caused by a",
+      "sha256": "78a9d703d37264879e9da5ccbed68915b85188335ed1182864e1d3670d9561e2"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/opening@4bd8ed0be6aa59a916d148a9aefcaa57e00efa46f3ba9fdd7e3af3788273cc82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/opening@bb36729f793ad3d99705f58fe22cd3124e0c32065ee611139ac782e1ea2a37c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/0@0ada34f56c20a25fb78be75394b6285cb5f5ce081b6227f6e461a299c8d31dc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/0@dd8d3108ca02c0a388adfb5b7ee5baa5595fa6f6974daa0934c9c534bbd61357": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/1@4be841a8653bdf11ded69f33a4467f251d09e26e945933eec567948b5d4de57b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For extraglandular disease azathioprine may be",
+      "sha256": "ff8ea909578c211a1844987f9c5179e7986bb8cf53987e2061bbf7095f8ebbeb"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/1@51b7d3e33221bd7725949280752e198997e27f50d6dc232c4c65dfb1da8c57a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1624",
+      "firstSix": "Rituximab may be considered for severe",
+      "sha256": "19d64f97803893f77bbb183e6e693d57ce66b5387dafc60bf8f2309a5c56c94d"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/2@0298674483221eb23c628d480cafe6c3e39d5c0e9324e34b9705a83e7a5ad2b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Muscarinic agonists pilocarpine and cevimeline may",
+      "sha256": "6f817d79abcbfe03fa905e4162a55b9d46f16d0fda28e1b25106dad20e45e2a2"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/2@5c33a2d6c2470cfdb8a046e62a2967525507e62eb6215aa82d0a1a8a6765e4e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Muscarinic agonists pilocarpine and cevimeline may",
+      "sha256": "6f817d79abcbfe03fa905e4162a55b9d46f16d0fda28e1b25106dad20e45e2a2"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/3@4785b09c06a0fb6396cb724f8ddac9c7ff37c07eab51e9652ceeaefebbdc13c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Topical low-dose cyclosporine can be used",
+      "sha256": "83ecc90950317ba191a2a4c07a3c06366a6b65f94b6d1a83b280480d5daf81e9"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/option/3@cf5dbe6dc5a376e88c187f22c3b1baa7cabf1ecc56b4756a4c948ad52c7ec99c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "Topical low-dose cyclosporine can be used",
+      "sha256": "83ecc90950317ba191a2a4c07a3c06366a6b65f94b6d1a83b280480d5daf81e9"
+    },
+    "question/mcq-15bfbb62b6181ba7e77d54e6/trap@092a8d22e526de42d8a7061c218ecfd8008ee14c68dd50ad36ba6a0110692f02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1624",
+      "firstSix": "Rituximab may be considered for severe",
+      "sha256": "19d64f97803893f77bbb183e6e693d57ce66b5387dafc60bf8f2309a5c56c94d"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/opening@d33880a7b089ec2a652b2e0f8ff450439a03b1e9ec1bebadb18121d86ebc5a31": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "The presence of vacuoles in myeloid",
+      "sha256": "0f07a66bf1a2a6e5b3e1d564edeb799c456e82e570dc971e9beefd79caf7d87f"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/0@5ad0f7029ce3048f4f98f06ef9618abe49ea94d21ea2b44b2fc2029ab2d6c5c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "VEXAS is an adult-onset multisystem auto",
+      "sha256": "c641c378405d0bb5e7f93bef68c5359779d3633e76c86a75d3244afb3e0e1266"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/0@8663f18e9214d894d6ba978473062f3dbafe6383abde126b3c0bd856b49adf71": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Schnitzler's syndrome which can present at",
+      "sha256": "91e0bf43c89e8b2e40fa43f2b8367c872778373c981a39a5e56ca7c96f24bf24"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/1@3aa5295400b60cbf5dda3d657bff18c8e6746a80250a8e33e6c8b1100f241504": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In patients with unexplained symptoms localized",
+      "sha256": "4f0ecdf9ed452b7fa05aef603d4179f5c5479ed499fb38278cf8c5a53b8529bd"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/1@ca81fa523dd9728716916c93fc4bd044f9a4ce2a9fe068de04cfd085b3df365d": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "In patients with unexplained symptoms localized",
+      "sha256": "4f0ecdf9ed452b7fa05aef603d4179f5c5479ed499fb38278cf8c5a53b8529bd"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/2@0be4510b9ef8d8dc3191e1ad8eece674fd4b60789dc8e1c44c1df30fe2a195eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Marantic endocarditis is a sterile thrombotic",
+      "sha256": "05f4337157709c8000e8bf325713fd46195e89ee7d61da4ae150ec79f4f14cf9"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/2@3b04cc19a26ddc860331b5addcf652ac53799a002c9fb5f6111bb3a841177692": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Marantic endocarditis is a sterile thrombotic",
+      "sha256": "05f4337157709c8000e8bf325713fd46195e89ee7d61da4ae150ec79f4f14cf9"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/3@25ffd519d8316313767dc33560d9f8c12e260d93325db7b96026f94c46e2c984": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "VEXAS is an adult-onset multisystem auto",
+      "sha256": "c641c378405d0bb5e7f93bef68c5359779d3633e76c86a75d3244afb3e0e1266"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/option/3@8f391faa72ce47bdb33bea2293b24866e873451b2c9f38087451403325e3032f": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "The presence of vacuoles in myeloid",
+      "sha256": "0f07a66bf1a2a6e5b3e1d564edeb799c456e82e570dc971e9beefd79caf7d87f"
+    },
+    "question/mcq-1af0dc5945e6342779a8a3c8/trap@7227203ea575a686ca3c6f6a9a196d78801d5db798030dc0f2861cc66c523a98": {
+      "source": "Harrison 22e",
+      "locator": "p. 150",
+      "firstSix": "Marantic endocarditis is a sterile thrombotic",
+      "sha256": "05f4337157709c8000e8bf325713fd46195e89ee7d61da4ae150ec79f4f14cf9"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/opening@1af055547e854c5eb2952dfa23a7bd43a38d60d7d3d6e814c9e8691d83293cba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "In particular primary adrenal insufficiency or",
+      "sha256": "5da1b529481892194bfc5efb11f4f0aa49c030d48eb254e664504babf994acde"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/opening@bd9f27bd09b0506fd57e7bced2106f5c987f2e63da5dbeac7aecda0c6f5cee13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If isolated mineralocorticoid deficiency is diagnosed",
+      "sha256": "46ea12d479affc890aad7bb795746e1d6e81ec5d8642fb17edb641c4737970ec"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/0@aa1b6e99fc29e27e923f7d7e19d56271da068355eabdc5fb0392d8a03234dc4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If frank adrenal insufficiency is diagnosed",
+      "sha256": "fcf8a856b1fefc78f5382c3ca0bd347b07575671f49e674593cecc84912c4132"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/0@bf51384b40cffb017fd96affb0e6b0e51556a66ddddea6564e08df154e87b8a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If frank adrenal insufficiency is diagnosed",
+      "sha256": "fcf8a856b1fefc78f5382c3ca0bd347b07575671f49e674593cecc84912c4132"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/1@0f33d7fa969f3c2bf229a64ba48ceaf748a0004d130045804b91e61620cf16b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "The treatment of volume depletion is",
+      "sha256": "1a6b52d7add3c5c5e5d0fbd2322bac1940bebde5c7d0287828dbf7446b4491be"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/1@2d7e70fb1f0aa3c3a6c7c595690b8cd82da3ebd63b4f42712fa13fc103606885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "The treatment of volume depletion is",
+      "sha256": "1a6b52d7add3c5c5e5d0fbd2322bac1940bebde5c7d0287828dbf7446b4491be"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/2@248994cb5dd9ac23ad65b9dcc4dc46c24699b5da1b056fda32dbf72685973988": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Frank hyperkalemia may be present but",
+      "sha256": "c266c240ec07bf1ce1cdfa07816ca48a4cae6db98b34f12a8c0e9b13bb4ae9b7"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/2@57951bf07ea5dd695b47cad37526de0693576f3fb7866f4dc0bde58393bacd2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If isolated mineralocorticoid deficiency is diagnosed",
+      "sha256": "46ea12d479affc890aad7bb795746e1d6e81ec5d8642fb17edb641c4737970ec"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/3@4bfb8613ea59d34d32fbd0346b1912fcc762d69310f1f6b39f1bf09b2c9c8a93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "The treatment of volume depletion is",
+      "sha256": "1a6b52d7add3c5c5e5d0fbd2322bac1940bebde5c7d0287828dbf7446b4491be"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/option/3@67e64f6578af875d89f24455c3502fe2c5ef41797a6cc9597054aa248c1346df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "In particular primary adrenal insufficiency or",
+      "sha256": "5da1b529481892194bfc5efb11f4f0aa49c030d48eb254e664504babf994acde"
+    },
+    "question/mcq-1c8246c567d5d3e5df583fdb/trap@2eff213c8fc65cda0b376f7621b75fc5811a2261e902d722a132b52987b8e807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "If frank adrenal insufficiency is diagnosed",
+      "sha256": "fcf8a856b1fefc78f5382c3ca0bd347b07575671f49e674593cecc84912c4132"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/opening@39cd0dda982970924c45d1332afa8fdc46ee8a73df3f5813f92072f1484e73ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/opening@b3de4194827defecc8a1168c410b729134297b0e3fd4c64cbaaede9c227ec0e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/0@b5f7b40cbcd57426b412af58808b84a9b26a56a1848e06cdd075c65916226111": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Although they are often necessary for",
+      "sha256": "b154c62515c2ef01469902447345f5378df814790fcb46e415fe907edd859a90"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/0@e57ac309aaaf485328f3dc334aa4743849dac87241d7e63ae950f1166f7272e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/1@1c167fa9ee9381bab8a3c6434d64fdb7af50ec900011e57299de0a4934b61a07": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Catheter maintenance practices are impor tant",
+      "sha256": "cb619efe0ec8478276d2fcc1d06f5bc9c033f06b65d9d324a04059c28090cf8f"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/1@2a7c767336aa921bb9fc661dd0b935b09505bd869e3d18f8fea6fb4f316370d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/2@221427f2d0b012e722a6fa0353d4a63ecbdbf9a24a51ddc12dd5c313ad7dc812": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Although they are often necessary for",
+      "sha256": "b154c62515c2ef01469902447345f5378df814790fcb46e415fe907edd859a90"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/2@a4c48495f2dd80e1534512a930efe56eb135f3ade31d6fabdeb796c4b325542d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/3@204ecd1ed7688aed74ab68ebf843944830bcc65d661e266ff7918ac230c7b356": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Daily full-body cleansing with 2 chlorhexidine",
+      "sha256": "addbc3b6e5f0d553db5b9a9f3fbf81a647b752bb886b713cd78dc68d924f0a8e"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/option/3@be5d7b70beff8042ddf0c9d35ee5e53e5083e1e77f6d32162c219828e15b9beb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Although studies outside the ICU show",
+      "sha256": "d1513b2d0c9a7860415f7582576bb00b5d7ab769c9a86b73f84dcda932b4d074"
+    },
+    "question/mcq-2bad7b94d6bb8736b008eece/trap@a891848dcce1b70ab92f92012a625eda1a20c28742d275f4313c59fd5c808cdd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
+      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/opening@49077dfcb134529e8e5aec026cdfaabc8377bef180e83ffed40ba1d9ad48e9ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Self-expanding metal stents placed in the",
+      "sha256": "20c26a51ae3bd614909127d17e9c92e85f0ba512fa43996cf20a28310f2c34fa"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/opening@77cad03334d1b731fdb2793694dc3639c6fd21bf4ea18aa4afeef3f903943662": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "TREATMENT Intestinal Obstruction The management of",
+      "sha256": "596c4c95ff1fc4e396f88eae9798312528b60faab62111cfadff5629f4a248f9"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/0@12cf297fd4c0d77ed9e5a696609933c9a72a273c3b19697d2f57d9b33edfd016": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Percutaneous endoscopic or surgical gastrostomy tube",
+      "sha256": "0c4c00369f2fc11d6fae5d6ac855e60eb04b602deb4dd18c1c32b1a8aa6c2939"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/0@38dc9b07180ef5925f8d99f204c59b5a85d7150befd2ac862c50ee252c1eb376": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Percutaneous endoscopic or surgical gastrostomy tube",
+      "sha256": "0c4c00369f2fc11d6fae5d6ac855e60eb04b602deb4dd18c1c32b1a8aa6c2939"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/1@1da7aa65e5faa3b8f3089a732b44ce5174b9f22eb6e2897839bba8f5d2fb54ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Self-expanding metal stents placed in the",
+      "sha256": "20c26a51ae3bd614909127d17e9c92e85f0ba512fa43996cf20a28310f2c34fa"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/1@c538a34ee0c110b77be379fb7c439917203d86585cbdf51a5ac1a0d93a19d6d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Patients known to have advanced intraabdominal",
+      "sha256": "23036444d9316d48539ad81c72c7e08f1bb6ddac3075a32619f57e71b561cb40"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/2@3ac9ff392d6102d7e13dfba50fe8426062338f45a9f62c5aff889b611ec057c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Acute cecal dilation to 12-14 cm",
+      "sha256": "57cd69e66b6ffe03aeb85f93db112d0b0f8be5f836ca9fe3b33c50bf3b777400"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/2@842f804230ddedf3c80a01392ae4b7837ee3496a17b1a57a1680db839a63b7f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Operation is not always successful and",
+      "sha256": "e357a9a701be5c5556b57de66720b36c9f7cdc5e53b3126ca233939a1f18cf11"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/3@dcb0d421e8a3f55404cd18f1ce97fab36cb810a456662b94507e096b1989dc4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Patients known to have advanced intraabdominal",
+      "sha256": "23036444d9316d48539ad81c72c7e08f1bb6ddac3075a32619f57e71b561cb40"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/option/3@e1f8b5b220f54abacb3cdd2410f6442c3a0d47226df99f8c46b1a86e07aed131": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Treat ment with antiemetics antispasmodics and",
+      "sha256": "769784e541d729db5cc9c073c68040eb7acb117ce89a39ff2e65f7b19811d61a"
+    },
+    "question/mcq-2ddf244121a0e429e52030d9/trap@e49de50a041b12b3cf91b6c0f3afdbbe38378b8894c18dafa380c93a5c13a97c": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "Typically obstruction occurs at mul tiple",
+      "sha256": "eee975f458b3264c80863c0560962b359ba4c3e4b2752b63f7f85b4b1233d94d"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/opening@351ce9ba3fe24daab7d20c139bbf6f0a7072c5f3acb9cd69a27f601cc68fda9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/0@0f390b84ee6d0222e37ea0111654fd2f15a2229ea604d94540317e9e9332cbc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/0@80fc6ba7153109b4d67d62b905608e2b77f69f6584d34ff5badc28ab2d9e21cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/1@37f619d0e0ff5cbe32991709d10ae9b36c6953ddde3bca69154083ac59b36d80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Furthermore almost all adults with a",
+      "sha256": "797b7f0517ed1550840e1700d816e2489aca6d640092c602a315d3547446283e"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/1@bdf3ab814460b0aba2f5d2e226b1823ba472e88d3ada3140e4e9411ddee03e64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/2@5c7ed6a3ff1a830fb6e572ecc878d8ed5de64dbd504c4fb8a324983ccc318296": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "In older adults with MRSA detected",
+      "sha256": "9316d40d8c4e599507ae84aea5a3cf64c49e8264d389364ca17c8a55e3f37251"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/2@ef682e638e3c09325564fcccbe3eb9633c87d7045cdd419faef5ab22c3bf4c6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
+      "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/3@379574ad8f27ada2e7f4ae5682c1f7b3682bed42ae89c384c64843c32f93f5c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/option/3@dcccb924bf490d81eee1bdb55be708179474682f56d573d388ac745db01ab3ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Similar to community-dwelling older adults E",
+      "sha256": "185d56778723d510a9179cbda81ec8d94ae614631a4bac580c563958563b5cac"
+    },
+    "question/mcq-33b5e0f88b8162c449fe9c75/trap@c75657ef598949079585e2ee9b855e90629b8d61b10f13b2bf91c82737b33b28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/opening@8cf8b0e5b6ac46422795e0e0cbe91d55f2ee5cf7c56bca0f7968f8b6864cfbcb": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/0@829792592a796570d914de0588563e33bcc8f385f2b41ec4997a30bd4998953d": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/0@b0987d97f54b124877fbc0c08ad044afaef758acdc1b46bbc6044c38d84e74f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/1@c676bb227d1c60c3309fe604e90b27adfd59c4097824e4ba8c57dc605c5b80b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/1@d7c6e0b59fc55300a5c3934691ca8f8683ae295dc0629880de7d844cdfd7efcf": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/2@3f7ae05409541b239a79c0e1aff308afa1e53a0b4f59d9437110b910a26de987": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/2@4189ff2348996e1a619cdbd01bd206ef1b88f5c4ab91a5f3dc46c1c92cb10027": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/3@3b80d99865347d8b616547f251282660704ddf7d471f81069820e8b8c23d45c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Recurrent hemoptysis usually responds to a",
+      "sha256": "af269bc83398f44329fcc8f9fa6d2fc85854784f797611a5cd8c51a9857c468d"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/option/3@e305c530f15f2b07f6287d898ce8c35585da9c8e55d68d3f5ae9cff9388b5f0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "In stable patients multidetector CT i",
+      "sha256": "127543f8a0060e3907f173ad00d1928cbedf33a45184872138183b0792142612"
+    },
+    "question/mcq-45fe41142507d198b2caa64b/trap@abcd562db8c84919389e9a080ac270e970d5d63ff6a0e6516e2379a73cb382af": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A postembolization syndrome charac terized by",
+      "sha256": "26b1cb5c75852b78767a98294d44982526e5f62a2e4510649ff026cb54c75025"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/opening@5a68a28754abd5706a67038438754b66f43f556bebd1b7faab02f8014e062923": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/0@043e96c05c66890d1bccb14c3f7ad5807b54ff52d2b16eae70e0042761532363": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/1@638041f6e38d38bf4d3e6bac6fb91ceeb5ca400443ab4498ac1f39c106f980cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/1@8b6f93c88fa099647b27d2c4dd15462393f7c1585d820d6183106c85ad64d5a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/2@7b976a43ed0f1c2e52275a303737151904d9db672216f045f80e207424260c51": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/2@c5d7e23f271e24ef628b35d3a7c185bf5ae77b15ae0f8d70694a8f2b02ceb516": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/option/3@c60386aab3ebfafb68b777a991c8c6f293b85f6fdf20f9ac8bec966480bcbb11": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "Symptomatic meningoencepha litis is characterized by",
+      "sha256": "112df5e66c20734ff253e8068d6fc5ea0a812aa5014077fb45b87103d1171175"
+    },
+    "question/mcq-498650d6154e42e18e6a7f21/trap@fc1aaf0cbace8ab1913dc9c01dbcb3b033161d6bd412f998ef25ae7c91d5dfb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "A rare manifestation of CNS involvement",
+      "sha256": "0d210110d4e544f2dc4fffeb110b988773b95f6025c40ab046d98de58f330c50"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/opening@3ade9e0d5d675f9702283060223dbb4bde126eb252f5c733f577dcca3e3213f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Cirrhotic patients presenting with UGIB should",
+      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/opening@c8aea068fb03fbf2d5c4d9aa78e2a579b61fa0b9827fc5e7d1250932e0a77220": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Antibiotics decrease bacterial infections rebleeding and",
+      "sha256": "8dcc92a674b175c4cdc88d0e335150d0b53fdab6a26972ee9ed4cd8b71a76a4f"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/0@d8a4aacf15f0d8d9dd32360f9dde7b5d2abb8990313a42809f97f8a1656c952d": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Randomized controlled trials document that high-dose",
+      "sha256": "56ac144e75a82b990e37281a7769ad2aeb198a7412e3fd6faecf0d862392d00d"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/0@e2584ddb7058e96e093f481ceab637e71cb83bd9515b9f100d8fc4ac05fae274": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
+      "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/1@535e177b14a153fe8821f32914dc22c0b89dff976ce98b201b9cd14f4db6eebb": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Antibiotics decrease bacterial infections rebleeding and",
+      "sha256": "8dcc92a674b175c4cdc88d0e335150d0b53fdab6a26972ee9ed4cd8b71a76a4f"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/1@f57bc8110dda7661ec19fb49ce46636df8ba646842e7682470bb60171486d869": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Cirrhotic patients presenting with UGIB should",
+      "sha256": "9863128c3271ca6557c1e168d82e804c9bcfa723528d0cf3f00c9cc69be4686f"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/2@4612c169941882d6baf300da4c95d4b850925edd3317780229d036091516d638": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "The promotility agent erythromycin 250 mg",
+      "sha256": "87fbded39d0cafd17dbbc78e6ce7d8f109ffaa9a795d33b39f70f0d1b17ee587"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/2@fd4c1617931bbbafdde21a9b12f3ca508701b35007572fe52f09a9b4c6bdd5c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "The promotility agent erythromycin 250 mg",
+      "sha256": "87fbded39d0cafd17dbbc78e6ce7d8f109ffaa9a795d33b39f70f0d1b17ee587"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/3@655d0551bb236f03996af8f3e5471a6fb634c5d3ede02ceb38256d47a8a36d6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Over the long term treatment with",
+      "sha256": "4b8845c0b0feeccdf41628a9ab1107f79205fd59c6594ed37207dbcd7de2b47d"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/option/3@a640322c86ab52c8dff49a050abcd03c913fe65182d3f2b0a82fa5b5f50da332": {
+      "source": "Harrison 22e",
+      "locator": "p. 317",
+      "firstSix": "Over the long term treatment with",
+      "sha256": "4b8845c0b0feeccdf41628a9ab1107f79205fd59c6594ed37207dbcd7de2b47d"
+    },
+    "question/mcq-4ba249ae8d74136c905cb3b2/trap@4647191764a16a11aedcc26254c78cdbbdf72b36d9bf7902955f42cb6cb52e8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 319",
+      "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
+      "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/opening@4a2b22092ec2c2a86985b1419bbe03994390bb47075d2cad5ea8981b98ccf0c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/opening@f620a584282f918a2f86da4daaa1ae1b0efef73bae62cb99bf801bc07a8be85b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/0@70c73b24dbe1adaae709398e35918620f37148d497ee5a51f7dd90d0beae6b81": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "In the absence of easily accessible",
+      "sha256": "c20e2af188ef1266dc1f698bca739be9727f58d27e07216bccae2c06294a1986"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/0@a9e24201bfc0e81eaefa61bdaacae11e7e4799fe4f6c8fd09a66dcb87d7cf2c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "In the absence of easily accessible",
+      "sha256": "c20e2af188ef1266dc1f698bca739be9727f58d27e07216bccae2c06294a1986"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/1@6b0919559b73abb13c54edb8b03088b06322bb1f0e09237d9c3b403cea1e2151": {
+      "source": "Harrison 22e",
+      "locator": "p. 2900",
+      "firstSix": "Glo merulonephritis occurs in at least",
+      "sha256": "d93f3ecd102a49e193228a1c0414e99f01250666356e6047c0f78cdbcd590475"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/1@d0126f8a1dc0f9c71c4398beed8785e6c7fb8610f8b693be1a57b880615b6b9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2900",
+      "firstSix": "Glo merulonephritis occurs in at least",
+      "sha256": "d93f3ecd102a49e193228a1c0414e99f01250666356e6047c0f78cdbcd590475"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/2@88426729dd4bb9c829061170f9f99c2fad6d2e665d7ded0034e248464ec112c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/2@ec07ab0759e2fac57b3f9a07c98f476ec8665fc838f7e0103764859eeb87d74e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "Aneurysms of vessels are not pathognomonic",
+      "sha256": "48650181a4bac91abb217858aaf32fe98ecffd8a4cf7edcb260b5b2f5ec8c3f8"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/3@4518beb67caa8d71fa7cfc60070d0d05784bfe526cb83e208fd1c0ff97bd8f8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/option/3@f5a9844135c116a052e73a956c881b52229c336cf274b17bd49e587de070bcde": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5004b5fadc93e5b16a80c6a5/trap@e60b681cc35b8bdb0269a324a5e5dd304a1b21ef6fb6b08112211536b292c071": {
+      "source": "Harrison 22e",
+      "locator": "p. 2901",
+      "firstSix": "This should consist of a catheter-directed",
+      "sha256": "c0ed2c0a717c16d0757ed9c1f246a8e760fe30be3ba08adf289148e4a6587de0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/opening@0b8d565de808d59119687403a50f1b6db2f40a47d87b6853da5cafe4f4e2f89d": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/opening@c63c09bd06c1a50bb58025b7ee7e372fbe62723e01fe37ae63752b0f834eb5a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/0@3f6a34ec06e53243bc423717d0dd06f0ea62ee86ffe2488e35d28f54dc6ccca4": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/0@7f417b329bae5e9c5b9ac271d0409d90d5587e9bc0430a4dc5d0bf77d40957dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/1@4e4fb1700f2c2858121b6163a400f3302c9953c54fd8bb798dbccafd8a4d24db": {
+      "source": "Harrison 22e",
+      "locator": "p. 564",
+      "firstSix": "Methotrexate is cleared by the kidney",
+      "sha256": "787792f15ee5478cdf568c45d474a1783ef1506d42733e313fb242f241e31137"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/1@63e255b4e1343864c7ba29d4342156aa6f2a109af5fe9361313c86872d50caf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 564",
+      "firstSix": "Methotrexate is cleared by the kidney",
+      "sha256": "787792f15ee5478cdf568c45d474a1783ef1506d42733e313fb242f241e31137"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/2@049f8d0336e2efe2115e57bc64cd587e84af10f50e17b3f14c724820f0ebe5cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is also metabolized by thiopurine",
+      "sha256": "acb45cddff5c08b076e64f2ef4418db150e2db56ba1184bc5e5217279742beb0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/2@1688939bec56c7c1538f3e8451dcc5019b5ef6d9700afb366dc3b24ac2ec424c": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is also metabolized by thiopurine",
+      "sha256": "acb45cddff5c08b076e64f2ef4418db150e2db56ba1184bc5e5217279742beb0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/3@d4af649ad553f72cc9553fe5e06de14306115fa9632daba9de8168bbd6870887": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/option/3@f1e88516d89dee7f20e8f5b9e7c972d747a0b74fc01845945389f661bceb73da": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is metabolized by xanthine oxi",
+      "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
+    },
+    "question/mcq-5876086c6dfe623b1ee957af/trap@13fea3e78166884bdbbb3f7bfb99e0555e74cd9041ef55ea8e5f62348b2410a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 565",
+      "firstSix": "6-MP is also metabolized by thiopurine",
+      "sha256": "acb45cddff5c08b076e64f2ef4418db150e2db56ba1184bc5e5217279742beb0"
+    },
+    "question/mcq-830ffe2c01d845909749374a/opening@06ad26b788840821489191cb9d9da85c959d704426c13ed7a8b43edbc85d64b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "E DIAGNOSTIC APPROACH The first step",
+      "sha256": "3490e95a38d96dd9f2f7d45acee3b75b3d8ed58229aaff6b673fb7f1c918f2d5"
+    },
+    "question/mcq-830ffe2c01d845909749374a/opening@4d8a859a1ca26c7c6ef6c54a0840e58ac7708db32351a2308ed91d1cccd284c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "E DIAGNOSTIC APPROACH The first step",
+      "sha256": "3490e95a38d96dd9f2f7d45acee3b75b3d8ed58229aaff6b673fb7f1c918f2d5"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/0@698c9b23e866fd4e00fa97ed5b7353b3e4114f8ec70377fd682e5fd68680a384": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "E DIAGNOSTIC APPROACH The first step",
+      "sha256": "3490e95a38d96dd9f2f7d45acee3b75b3d8ed58229aaff6b673fb7f1c918f2d5"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/0@e891bcc7c7706b8d4deac825c708002d69de3d4ef3af104c5ad137c2c800ec1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Although direct measurements of ion ized",
+      "sha256": "4147ac06869943cb11488509d2ea27ff63545077c94996730e28ba818b0b17d7"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/1@956bb2ff2b9f7179804faac534c36c3f2b1c30d2925fac83ecc7718cb4580985": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Once true hypercalcemia is established the",
+      "sha256": "9f489e68d4b527b74666a54f28d1669fa6be487ef23218967225c78f271933cd"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/1@c3069cdea0c7f51ccbcdbe30322805f71f8a92605ecd286081d8b6b29fa77301": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Once true hypercalcemia is established the",
+      "sha256": "9f489e68d4b527b74666a54f28d1669fa6be487ef23218967225c78f271933cd"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/2@8d91bfb1c2df15eea80d333c77ffa2b5927d600e4a35094e0ca17684abe2fff2": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Due to impaired CaSR function in",
+      "sha256": "39b32e91a2c06cb02c0ff5035437d4a8390eeef6c5a7c42c50045c1ce77d0149"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/2@ec7c6c62f59cf6771eecfe2bbd3774d521b8dda78d20f24b1f26b7d1e0e9d0c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "E DIAGNOSTIC APPROACH The first step",
+      "sha256": "3490e95a38d96dd9f2f7d45acee3b75b3d8ed58229aaff6b673fb7f1c918f2d5"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/3@954c2d7622771bfff60d2ab7f12c619e4db35093b79370fbb5a1a7bb80b972af": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "A suppressed PTH level in the",
+      "sha256": "ed3716902f46d308a61dec19555a9171c275b5961b0447d7f788b72e45d1e29a"
+    },
+    "question/mcq-830ffe2c01d845909749374a/option/3@eeaff46b04a114e0f6561b41b86bc93649a0903f30e100efed1aabdee2fe6960": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "In hypercalcemia caused by granulomatous disorders",
+      "sha256": "5fc493ad3430bded1ae14fc7069ab0e5517b657214e77ec852ba79766de381d7"
+    },
+    "question/mcq-830ffe2c01d845909749374a/trap@242884c38d8f0ad7e5d32f54a69c3fc7f8d26b674f479bf005dd32f5e9106a6c": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Once true hypercalcemia is established the",
+      "sha256": "9f489e68d4b527b74666a54f28d1669fa6be487ef23218967225c78f271933cd"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/opening@441a0d783f6e67f90a1c222ff2c76ddaa91904fc86a895c3376ecbd47077d8cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person has polyuria",
+      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/opening@6847d22ead9ace529cc11ef10994e13bb1155ca4ae6cd3b8f30ccccb0e88ccd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "More rarely partial or complete central",
+      "sha256": "db97e446bab41d6732a5a8d8c08fa58af4d9c83dd09caafd423bd82cc50b08f8"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/0@09bb64270594e1329d771ea22c6767d882a329067301a9561923d5d9821b4eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person has polyuria",
+      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/0@9faa11ba3e8971de1898d4c5fd9ed9bdf64b2fedc61319dd32081520cb86dd39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "Other situations include severe diarrhea leading",
+      "sha256": "ed6c4a75f242bb3e76157c3fb12e5ec3170708ec104d57a1ea400b670e6b0382"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/1@7b3d49eacdc4ad72d868a263a3002da1ae63124a2a00a811274de0682c6d5cb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person exhibits this",
+      "sha256": "a078fe801084bff22db5163535df5581da5f456eae0a029396373513ac8346b6"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/1@8be8ea741a63f0366fcc3a858635c7e582e19fd6501ede96f4384d30fb58ab4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "Renal Concentrating Capacity The renal response",
+      "sha256": "ac0acf820e93946fea16abaef085d7b315f4b50f0770085b1bb16935a4028348"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/2@043727f59d4fc97027f0a35d2311b7a534f36491aa8b7a0b63af2093170d3d03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "More rarely partial or complete central",
+      "sha256": "db97e446bab41d6732a5a8d8c08fa58af4d9c83dd09caafd423bd82cc50b08f8"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/2@6abe15669d8a0e1b26c3f0acc1077fb649ee1a5c753d362761a8868d6b505c0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person has polyuria",
+      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/3@2d9dd3503dbcecaf9bc3cf7f9576a9eeaae015812c4e2aea92a9c20e10139e38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person exhibits this",
+      "sha256": "a078fe801084bff22db5163535df5581da5f456eae0a029396373513ac8346b6"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/option/3@49008ded72d1e568ee961169de50f89462de533032f37b2a3e9a967c0e78214e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "If the hypernatremic person exhibits this",
+      "sha256": "a078fe801084bff22db5163535df5581da5f456eae0a029396373513ac8346b6"
+    },
+    "question/mcq-95cc0beea79684134d22ab22/trap@0a5db38c4d3c521a3697af08236e6c7001b5a31ccedeae93164111dcc6dd21d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "For example a prevalence of between",
+      "sha256": "e4851c1e466737d4f22dd797cf89cff43d0028bcce6e040d5de9b80444ef43be"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/opening@22eb8db0ed743a1476ee82135fc47fa716b712e77ce60ecd95f18acb9d9c6495": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/0@685b4dfa81987768ff38ab23ecdf4e6e49ac5130794304acf5f0d6fe9b4a25e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Most experts use unfractionated or low-molecular-weight",
+      "sha256": "68fff76efdcbb9c4e984e2cc33bae5e553a0451cf461d0476160cb9081e2f562"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/0@a390ddae8b7f483552b987b0063cb2945f6ae9e693e5104cd98b1907df6a2db2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/1@1201784930df325433e1f1eaeff38bf10e610582425ce27df1f4f4058cd46278": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Anticoagulant therapy should be reversed at",
+      "sha256": "c1857d8fdf2d9eecb4ed0650173b0e2074a91c64257b407b10622c31e3c19561"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/1@25f2a8685fc2918b76b61d07103741545a55fd7fbcf987f9a4e78bf4aec43609": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Anticoagulant therapy should be reversed at",
+      "sha256": "c1857d8fdf2d9eecb4ed0650173b0e2074a91c64257b407b10622c31e3c19561"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/2@6785d856c8198b000019e4103a40f08bb6634cdb2b9f8abd0f6dbaa89b2ade0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/2@d024c2fd8dada51a1881df4b1e6daf2a22c5c800baebe23bd51be0e3d1d18ad6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Antithrombotic therapy can render such bleeding",
+      "sha256": "ecfff47214fec5e29f01cd4b6531495b1facc005cd9c40802e83472fa8847532"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/3@c8631ab246898b44e6d5e06d5d4ac144129b8ac759fe6a40429f7b6a9c6bebf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/option/3@ff620f8e09a64018dc48a1dc3e44c809eb52616feb8d332590db3d960065c005": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a07831110830fee4e0665b1c/trap@b112ec127ac72dc8005e8ae5045e0a6e6e0bc5acfe15d58ad6d8e6081c197b81": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "607d1e36210fccc62c5e3cb8727f502044384d908ca30aed4d8c2d82c7d80016"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/opening@34d92705db07e6302682aa77e7f1f743f2e70cabe95274648692b1ccce09bb67": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
+      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/0@3d82a32e4ad07dc1bebcc17d431dbbd93cc85ff0958a9ed9cb8f36c0bfa1c6d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Gas gangrene usually follows severe penetrating",
+      "sha256": "131ac46db02d99c00d66ea9af6a548d52e4a99ad367462bc3473624681092344"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/0@f514728cba006f6d2ef6d7a07320a798e0f9e383d8d398340793323baf159bea": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Such cases of traumatic gangrene are",
+      "sha256": "1771d586ce4575a5a9e105042a4585cb2bc2063677e26dd4ec3444836fdded20"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/1@5fe624237108157338dcff1a1a40e06aac95dbb49414093acfab625493c31be5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
+      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/1@b1cc80721adf666c50cb05aa517786f89be330f02b1955323f472057e277f07d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "The tolerance of this anaerobe to",
+      "sha256": "b5adf5c0cc19fb9e68ab44eef9071e6e25b404cbc66075a6c72c611fddd373e5"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/2@1cc17137179c7a573a56818ef86466bd27221a7766b55f18144a0a6382ac0d86": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Infection remains localized and shock does",
+      "sha256": "3567d2cccdfced19826b6f53f52aecd9a676df57ac61e39dd50898312b1c5d24"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/2@6152203a36d0af84fc68e3562317fe35324d6695613c7e42c9eea08f90fa35ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Muscle infection begins at the exact",
+      "sha256": "553c81868d58e0ccc3ad00e3b888d6070551641b125059c1a815b40c9aca04d7"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/3@5d1495810cb3c01888b021c88901edfd7d4bb360d9013e48e74fd9026e3fea7d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "In contrast S pyogenes may induce",
+      "sha256": "5e9c5b19a53f974ab89ee6f94fc1c3f5ea349a1454007d6d1a241b174f189b5e"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/option/3@7e2c52fad24388c128949eda25ca96e62926621c31a1d2af7e921017b5b5aef3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Necrotizing fasciitis due to mixed aerobic-anaerobic",
+      "sha256": "eecaaf366d5ae8ceb5affb90e4f080132a47a6732b6bde4c900b2307eeffacec"
+    },
+    "question/mcq-a431beb692c7a7920da315ae/trap@bb82924d1f8f482d4dcbcb6d366e15e9d969749894fd24acadd5df269864c705": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Such cases of traumatic gangrene are",
+      "sha256": "1771d586ce4575a5a9e105042a4585cb2bc2063677e26dd4ec3444836fdded20"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/opening@33e0d759445d8d5548cb6a15895d4067f72b85824a2075d3b6a35604b3b00981": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Both trastuzumab and pertuzumab can damage",
+      "sha256": "e803c65141e1a03369e74b08751238fbed3b6f3b57bfeaf8ab7c9e0160db3dc5"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/opening@433bf0f1524aa06b5692f2718dabc7e995a303c982afb04f14d2aaad62ba6f82": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Both trastuzumab and pertuzumab can damage",
+      "sha256": "e803c65141e1a03369e74b08751238fbed3b6f3b57bfeaf8ab7c9e0160db3dc5"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/0@f65a4f01cc4ae266f5cdbf5a0f00aa76be4b171798cc4905c0b689213380b59e": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Reactivation of latent infections may also",
+      "sha256": "f1f8a8e585db8d46f96ce7f7848a0f825b17034cff129e1aa312391cccc458f9"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/0@fe6a46b48011095c1263f1a0bea43a899f0780d113d7b2980b57a2a737bfab17": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Reactivation of latent infections may also",
+      "sha256": "f1f8a8e585db8d46f96ce7f7848a0f825b17034cff129e1aa312391cccc458f9"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/1@3893a903cfa1c60c07bf143a6c7068160d4c0314eac9d454a8fe9de682f47a90": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Both trastuzumab and pertuzumab can damage",
+      "sha256": "e803c65141e1a03369e74b08751238fbed3b6f3b57bfeaf8ab7c9e0160db3dc5"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/1@52d86ab30e0245b1581ddeb8cc0f7d948f138a8c3c4c56677f8c8122d3d82cdc": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Both trastuzumab and pertuzumab can damage",
+      "sha256": "e803c65141e1a03369e74b08751238fbed3b6f3b57bfeaf8ab7c9e0160db3dc5"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/2@1ce08d3149ea0db8b0ade016f025b73d5dac62470dea88126764db86fd2309d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Anti EGER antibodies can cause an",
+      "sha256": "2c91d674733cb40a16bc1fd700c2cb9314612c6e4c6a25c23fb51ad4d6a789b3"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/2@f253b4054af8aa76d238690085062fb3885199f3a7575e85ac36bc17f55db6ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Epidermal growth factor receptor EGFR directed",
+      "sha256": "f83671ab9a777220a40b24476315f7049d6dff8cfe514d591dfccd7bf4041940"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/3@5b76fef13f0872a59013393c68ffe63955a1de0958e08bf1f32d996e2fe244df": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Anti-tumor cell antibodies also include approaches",
+      "sha256": "03399d79ce429bbce846f1621a86eb9cab1f5f0dfe13ac9ab71d16ecf6b89655"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/option/3@d689e7034836fa535156b302be60e09d9007beb2ae51f590e864dc77c99359bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Tumor lysis syndrome prophylaxis may be",
+      "sha256": "43534992e101944e738211c3402c4aa8bf2cf3256770b2b284556c9017349392"
+    },
+    "question/mcq-aa007512674b5d36138e86cf/trap@b6bbcd46a3f2397d3cdb64477fe0778f01020893182d3861fd8c9afbd5c677c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Anti EGER antibodies can cause an",
+      "sha256": "2c91d674733cb40a16bc1fd700c2cb9314612c6e4c6a25c23fb51ad4d6a789b3"
+    },
+    "question/mcq-d093701b50288f277340d15f/opening@8d913e0c2e491cb50cda58cdcc2fc2ba06a235f5c1ee9dccbb9508b55d1452c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Transfer to hospital should be under",
+      "sha256": "cf83fa74722bd4eb56b9de79055379aa55ab47422d55d2cde0cf7145f30bbde0"
+    },
+    "question/mcq-d093701b50288f277340d15f/option/0@e431cf9f070cde1283873a3cd75f5901cb7df4be06a30f7e9b518f7c4444687b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Transfer to hospital should be under",
+      "sha256": "cf83fa74722bd4eb56b9de79055379aa55ab47422d55d2cde0cf7145f30bbde0"
+    },
+    "question/mcq-d093701b50288f277340d15f/option/1@9e71a65b2c3c5ea26aeabba64299177ced3dd257c13d72d9461b0e294e01a3f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "There are other independent and dynamic",
+      "sha256": "7f1f4cd4595ce56a81d29771870288438d2e72ebf03e2ddd1cbf8e8532c253d2"
+    },
+    "question/mcq-d093701b50288f277340d15f/option/2@85987f5ed4a9ae73852b6e39d73506fc4907e50a21a71b3898f44064a3992b91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
+      "sha256": "6af9964c5fc23b6f731d5157c4e29cbfd976ecca5429efe091924cd2175f2dc9"
+    },
+    "question/mcq-d093701b50288f277340d15f/option/3@0989abeb97b0b4224b313678a1fc1fb87598b6630709d235c3d9cc43c3243911": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Transfer to hospital should be under",
+      "sha256": "cf83fa74722bd4eb56b9de79055379aa55ab47422d55d2cde0cf7145f30bbde0"
+    },
+    "question/mcq-d093701b50288f277340d15f/trap@4bccbfcdf2d8f3be0a1df82aeb0ace90c7b23d1943084e8178e16b63c7868b37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "Transfer to hospital should be under",
+      "sha256": "cf83fa74722bd4eb56b9de79055379aa55ab47422d55d2cde0cf7145f30bbde0"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/opening@42789e083bab515371c9b3161c05e611a31cbea5b0a94658367282a1f7c67a0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Community-Dwelling Older Adults Presentation In older",
+      "sha256": "cbc7db9c44b3f5a3b482adae209af55cc444c14ba60b103bfdf4b8a7b43f7336"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/opening@8ac17626d4d995869885a6e94f86fa94aa0bd4516f44912513883d9aeaafbde7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Treatment for UTI Pharmacologic therapy for",
+      "sha256": "c7fdb06c425b41b5466ca20549b68e3948604e4e360be69790c66249ffaeb53c"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/0@28acbc353e30fb0529c9ad105def01ed7c641ccadff65542540ff4d1fc30bd96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "In older adults this is problematic",
+      "sha256": "1e66c2a57a09adcdb94c2c48645121478fe3e8bbc5e004af6f41dd0f1ea7f895"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/0@58762de1b9f5e79a0e4d90cf3965e5cb1052c8941faef3afe1fa0b42d5637196": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "PRESENTATION AND EVALUATION Asymptomatic Bacteriuria It",
+      "sha256": "5271e30047ea43af83d5ecce80db8e29db4883522dd4c603ded72a005c40d459"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/1@848057101b5cb4147f5dc1ea849941b0925cc61434a14f33a93640ec517af4bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "Acute simple cystitis or uncomplicated cystitis",
+      "sha256": "13353426facd3e93f9db457602bf98df593cc06163999774a4ddee902dd704ee"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/1@ea2546c54c4e6211f5e4c13350ee9265a344aa79e8df1974b44f64ade1348d9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "Acute simple cystitis or uncomplicated cystitis",
+      "sha256": "13353426facd3e93f9db457602bf98df593cc06163999774a4ddee902dd704ee"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/2@9f4402cb9ae28b7b0eb5abcb99a9f6deeaefad8c2e2952bceac841c4fe9ac894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "MANAGEMENT Microbiology of UTI The most",
+      "sha256": "a1a9094fa6b665a82096da278b796c551dbaf1df4b8f350a2eec67efc29c0ad8"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/2@f89e0808fd73992aeab1047eef1394229c055fff9f151c56925a7012854eab05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/3@d77adb7ad8584e2b4c977834d82eda05d23b4cfbb1cbd4e529f9b4aa8b9e1c12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Patients with upper tract disease eg",
+      "sha256": "c4b65465c46629cf8e59086ba796779bcfb205d4333343bc24f8d705864150c1"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/option/3@e1dc7cf551ba34958661fb9e57bc69f1732787683de7a5e142e6dc0dbb75662a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Patients with upper tract disease eg",
+      "sha256": "c4b65465c46629cf8e59086ba796779bcfb205d4333343bc24f8d705864150c1"
+    },
+    "question/mcq-d0afeac53f98c7ae868a1713/trap@df6fd22f104aef04cf505df4404c2c4500f135d47dc7a74ea19b3d76f8bc9718": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "Acute simple cystitis or uncomplicated cystitis",
+      "sha256": "13353426facd3e93f9db457602bf98df593cc06163999774a4ddee902dd704ee"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/opening@2f2271bb8aa99117e817d8c6f70b7aec8916d487192e4dbab5adcf893e4d4634": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA and urine culture negative",
+      "sha256": "be482de87013b07c506d1067bb03d8fff63babb429e40066ad3883acf5cc5d2c"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/opening@ae9a767a7fbd20360481802275c2e072ca54a5e6674e3260a36bca042c7c0962": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA positive for pyuria 10",
+      "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/0@6422dff3825803b64eb5517c403996f4400a3bacaa4afb6100a9d58a52c9d5f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA positive for pyuria 10",
+      "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/0@eed28f9f91effd9b230309cad16399c2431b82e19d675d23868ad07d3fd785f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA positive for pyuria 10",
+      "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/1@2579d0f4f19e872e28632ec3e688be546a497ca27df1858b1baac455d33beadc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/1@e9b23122ec5e2beea18698994ae3617e3485bba47e181c10128555a5a4e4d528": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/2@163769c3863319c87442aded544f03c4a4abd09f137b2a60622687532b39a592": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Therefore current recommendations are to use",
+      "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/2@3cbf1bb4e1712b0a355089ed1f79b6e98fd9675b5498bcc47c22e1988270eb49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Fosfomycin continues to have activity against",
+      "sha256": "816f3020ad40c25b8f34a0f744b695c3829218374d8469e150fdf38f95ea80b4"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/3@86a4f9d737693951350442b9dab260fc8c5a4c30b7fdb6e5501a1aaf407b7a47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Clinical resolution of symptoms should be",
+      "sha256": "038494942694686b0c4a56b47c1bd74a8112cd21646afce222931c8fcb596415"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/option/3@9c72ade9bf2f183bb3f3ae839698a9a845ea5b47588f0ac11c15e19b8927501f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA and urine culture negative",
+      "sha256": "be482de87013b07c506d1067bb03d8fff63babb429e40066ad3883acf5cc5d2c"
+    },
+    "question/mcq-e3f9164482d4def47f14fda1/trap@fb0bf396af52951f47d80e948cee48d0f17d9a7f9d220078578221801b3461c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/opening@81f6ea7dc6bd4be376c20070b8eee2d0225c83fb6f858089f7a9dfa6f53488cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In the setting of trauma or",
+      "sha256": "29bbeb2b2919835b249721ae5dee1197cb7c4e5a5c8ffcd608078c61640ce18c"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/opening@ac1be767a6ca4ea9212f68bd72c367cbbd95c6deae7ac5de5ea28b8bd663eb9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In the setting of trauma or",
+      "sha256": "29bbeb2b2919835b249721ae5dee1197cb7c4e5a5c8ffcd608078c61640ce18c"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/0@2f3e70986cdf84b3eab690e557fa4687f8f0c0cdfecc6f22e10f6e56f16ca01a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1281",
+      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
+      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/0@51dc3eb53d67e9bacdcbfbf8e0a2ea0828142c88842850266fc73fdb2401c3bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1281",
+      "firstSix": "TABLE 83-1 ACUTE RENAL FAILURE IN",
+      "sha256": "75ea8ec074532d14ed4df83a342171052a3c11d6d738e8420835c643960e5ee8"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/1@1f2c99c6a6654d92226ba07f3fc445ac87813c494e2e146028d742c77f41fb7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/1@b04162724ea5c7f6ec5ffca5c3fe2b9e001e00f79bf20e0bb4ea9dd0a9e7c4ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/2@3e47f08f5df65d9df0bd564d8cdbe5fab63cf08d0f6e8f7b9f93f5b2adff899f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Contrast dye can cause tubular cell",
+      "sha256": "8a509f40573e15926387a2a731804510c3ddbcc29167be0e5016c17a3b967484"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/2@c93e3b5fed04ff154049d4d7590e34f3b7b3277a5eb6d3ac894568b9c4a06e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Contrast dye can cause tubular cell",
+      "sha256": "8a509f40573e15926387a2a731804510c3ddbcc29167be0e5016c17a3b967484"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/option/3@f87453e21e760d70f4989600414e0cafaa202c3e5bd2828b08cf281e8e28dd77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "In the setting of trauma or",
+      "sha256": "29bbeb2b2919835b249721ae5dee1197cb7c4e5a5c8ffcd608078c61640ce18c"
+    },
+    "question/mcq-e4a4b6407de706a0dfbc91fa/trap@e7978b7a6a0ee576bed788a6ba67846adbb8ad4efac02c3fafef985a6f3edb41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Contrast dye can cause tubular cell",
+      "sha256": "8a509f40573e15926387a2a731804510c3ddbcc29167be0e5016c17a3b967484"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/opening@13d808b76f11775a4b78def19868dff634980bd82eb6e5f7cb2f356b50865a90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "fFor patients with UTI without indwelling",
+      "sha256": "901f140f7fe976626607042d2d5694edca23e461699978d189e5eb0e02e6c157"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/opening@805d0199c2cae1321a705da34ea47d20a72cae5baf167a8eb0f17874bb1665b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Acute simple cystitis is most commonly",
+      "sha256": "2a8d399c28bc459892e444c188cb9efd96f1ea34e141bbd0494d272e7196b36c"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/0@05f64f774bf42d791b51872d5fc9be91341dd6c7f3e1773684e74a657a7fff13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "These symptoms include dysuria frequency gross",
+      "sha256": "f10f199e991df8de4cd3b4974e7ac06f5588fdf8449965ea075ad91a6126dfd2"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/0@e5e394e7ca5563cbebd7eba02f9eaddafeb45adb7f3bd89b3959781bb7f77773": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "fFor patients with UTI without indwelling",
+      "sha256": "901f140f7fe976626607042d2d5694edca23e461699978d189e5eb0e02e6c157"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/1@f56563c2e20376c07f5afd7f6c438f6c8c72289dc00221c5d435aa867f1d5bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "The signs and symptoms that usually",
+      "sha256": "03c1236e0108d18d96be09e20784a421cefb67ce442521fd9c91b683bfe654ad"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/2@1a553d43b439725e72626dfd1e65fdbf3f8b4b8681ff5571e1a54ce62ae0035f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "ASB is broadly defined as the",
+      "sha256": "387ff194e724254957ccd580ea6cb70904ee656b24c12cbc2dce15a875515eff"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/2@3c620aa6372456661bb89d40f0ef64d09b8d21fde90b91ea3dbfdf6cffb11fdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "ASB is broadly defined as the",
+      "sha256": "387ff194e724254957ccd580ea6cb70904ee656b24c12cbc2dce15a875515eff"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/3@7875880d93d24c0c42f4f0ac6b35ae343b6d50dc117556e7616e8b60ba43e374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "They account for more than 8",
+      "sha256": "dead2c3eddb80508608ecace9a21d22cc2800568970b4952e274009e8d68c034"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/option/3@a55888aef4e7b037693b57b8318683df8374a26c5db580a926c2dff0cc9e6781": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "fFor patients with UTI without indwelling",
+      "sha256": "901f140f7fe976626607042d2d5694edca23e461699978d189e5eb0e02e6c157"
+    },
+    "question/mcq-ee14c2f3ea08767bd504318c/trap@70468c90c42969122f8c4911486d9f6eb9bedbbd37da004fc301f1f5facb7ab3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "They account for more than 8",
+      "sha256": "dead2c3eddb80508608ecace9a21d22cc2800568970b4952e274009e8d68c034"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/opening@d1ac0f60fad58b2bf644c508dc7a076acaa890bffc4293da08f78c60e0b0475f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Splenic infarcts or abscess can manifest",
+      "sha256": "35027f43afb3c4ea5f274b59bd0268ff29bd9628509f9ce098ccf86e47d7c845"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/0@43abda21d5ced35b559d60fd78ab819348f093f59033c2ed5a3ebff7d55f2d02": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Patients with recalcitrant back pain or",
+      "sha256": "5bb77b2664c08e1e5682651bcd818f036d70b6ab847b6fd87a71cd5d9a5e5e33"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/0@ee558a21bb83c40d7178f1bc810d78966db2f4bbf643fdaf5eaf936bb36e32fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Patients with recalcitrant back pain or",
+      "sha256": "5bb77b2664c08e1e5682651bcd818f036d70b6ab847b6fd87a71cd5d9a5e5e33"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/1@1b3df2ec3773d413796bcebf63ef036d73d36c811137e2074f9c207364b27c72": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Septic pulmonary emboli which are common",
+      "sha256": "b4dc3b2a12c8f9ddd3b53071a514dfe2741ad573677cb3ccaf7778262c9bf770"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/1@389900ac4cfb9c1b4bf089ea1f52e5ac1ba3203f2ea2d02d321a821b0b183b34": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Septic pulmonary emboli which are common",
+      "sha256": "b4dc3b2a12c8f9ddd3b53071a514dfe2741ad573677cb3ccaf7778262c9bf770"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/2@d1efafa50226161a1ccfda0aa9ce6fbf19f065b597d9c898692c92e5f4ac7ce6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Splenic infarcts or abscess can manifest",
+      "sha256": "35027f43afb3c4ea5f274b59bd0268ff29bd9628509f9ce098ccf86e47d7c845"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/2@d1f4de3e239df1845d7ff9d3c0c6eda07d78e61ac17625d60f8b313dc115822c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Splenic infarcts or abscess can manifest",
+      "sha256": "35027f43afb3c4ea5f274b59bd0268ff29bd9628509f9ce098ccf86e47d7c845"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/3@37d85d36af9217bbe89a120421949d06e499f733f87aaa046b0da71bd6f9aa29": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Hematogenously seeded focal infection occurs most",
+      "sha256": "f3fc51495287b0861c074a3a7686396bc0585783dc994b900a4d673d9ffec6d2"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/option/3@6d79fd4f4f907240de2637e284e7e5b1bd6db1bd0f55da863821287045f6e79f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Hematogenously seeded focal infection occurs most",
+      "sha256": "f3fc51495287b0861c074a3a7686396bc0585783dc994b900a4d673d9ffec6d2"
+    },
+    "question/mcq-f0a6f2a8abdfcffa2381248f/trap@33f7e291c126c188304465766c6d672f5aeeafc5547d62b7ba32bf6b75c52d1a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Hematogenously seeded focal infection occurs most",
+      "sha256": "f3fc51495287b0861c074a3a7686396bc0585783dc994b900a4d673d9ffec6d2"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/opening@dd39fd79a8014b69dfb30f2e5adabbb30b99af0fccd4305bdd062201ef225095": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/0@0c9d1a05ece82ef68d5bfab68c920b998d5ceadc3ac7a8e7177bc789ca059df3": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/0@fc373dda4d47192793f57e38594dc02f3a75dffc8779a5605fb270456384456b": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/1@1d9b6c128b298b68d14e196f7c5e55703ceedb99176a1d2b5c0d091359ade569": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/1@b23b376b7bd6a164538be721ad2fb5fdc7c7cc92602df92601a00e2c7c596a5d": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/2@26f58a491834569bfd14aebeb81c7ebda6fa8a9cf330b09f91476e0219d07c77": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Febuxo stat does not require dosage",
+      "sha256": "290d13992f852e1778303e551b0205d358bec7b5eb015da5e404fae6427df7e1"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/2@bf22cc49d7223deb413036885d64fed09509f0c30ce462a95fbc7fc23f9d4e81": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Rasburicase is contraindicated in patients with",
+      "sha256": "48df2b8f9983ad02c98a5a5a6b52e2c10d062400d6349687f7ee7df5aef7d5f9"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/3@6ae4d35b7be2df2a5b691bd44597dd5d649256cab58b3b8681b4a356dbce8483": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Rasburicase acts rapidly decreasing uric acid",
+      "sha256": "16d5c22490a396db5a93b8f546e83981747d8e0efa0e62c4dbbbe1f6dd2df2ce"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/option/3@e3a62b959faad10749085cb1faceaa26379e84f722914d11bf4a271a797f152a": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "Samples must be cooled immediately to",
+      "sha256": "4785b83fb7a2b644c5a6c2c0315ba3975b6b6ceba9ff5c2bf3a8767b0a8c66c8"
+    },
+    "question/mcq-f29b903fff4aac6dfaebb157/trap@f8e3f4984ced8038d155f5bd998e1f51a99042920a577202bfb23891d48747c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "per day Monitor serum chemistry If",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
     "question/mcq-011d04ff834d9c53a2d8009f/opening@582c79704c9950f8ea89e469ed74122a797cb0a42ba508c064ea7b9b5656a46a": {
       "source": "law-sources-2026/cbs344.pdf",
       "locator": "PDF p. 21",
