@@ -245305,12 +245305,6 @@
       "firstSix": "In very rare circumstances punitive or",
       "sha256": "ba85ceb413352053fb5c44ea5bbdc1c77c404e615f5948d82b759250f7470933"
     },
-    "flashcard/ch89-study-recall-11@9fb7b3ef88f1d84bcc802a65a8f71f80ed005cff89d43a5f7461c7f23a60c498": {
-      "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Eight independent predictors were identified each",
-      "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
-    },
     "flashcard/ch89-study-recall-15@d54e680f5701f19258ed5c49eaab739e5ed6cd2abe617dff6cd54a47d82df1c4": {
       "source": "Hazzard 8e",
       "locator": "p. 1405",
@@ -250566,6 +250560,18 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch89-study-recall-11@271f04f55ab22e0a2defb54a36a42b176c1de48d04b5a178a886f031aff73c91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "1 0 4 0 Does your",
+      "sha256": "2964e36becff8fed475926098fe6b1f123005cd24febf3478ba75d96b1ccac4e"
+    },
+    "flashcard/ch89-study-recall-11@cff27f2c0c7b7716ccffed650bde33fb5044933567ac702b8139d48ed8576a47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "reference range 3 0 How many",
+      "sha256": "64fbe1bcbc2c9c91cb3db2971ccb18aeb19bafede4eeeb5c8c008fa76f032ab6"
     },
     "flashcard/ch87-study-recall-6@0149260507fe8121ae1a111a7cde680398ed77d346510ac3625d2aea9938af04": {
       "source": "Hazzard 8e",
@@ -259849,7 +259855,7 @@
     },
     "flashcard/ch89-study-recall-11": {
       "issue": "hazzard-study#ch89",
-      "change": "4d47125bdb9bc43421d034f8fb956cb27c9fb9b080921638576355562439a99a"
+      "change": "7028c9b92d1dc4fbaa84fa2469c6d1e327b4b5c5c80065e0f89b0187e8f407d7"
     },
     "flashcard/ch89-study-recall-7": {
       "issue": "r2-pg1#35/r2fix/r2fix3",
