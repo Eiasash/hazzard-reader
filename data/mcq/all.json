@@ -696427,5 +696427,1963 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-066e914ffb61abaf5cd53920",
+    "sourceIndex": 42768,
+    "kind": "practice",
+    "q": "An 81-year-old retired man with knee osteoarthritis and hearing loss attends clinic after leaving his weekly woodworking group. He speaks calmly about his health, yet reports losing all pleasure in activities and feeling hopeless about the future. What is the most appropriate priority?",
+    "o": [
+      "Optimize analgesia for chronic knee pain",
+      "Refer to audiology for hearing loss",
+      "Begin a diagnostic workup for depression",
+      "Provide counseling for role dissatisfaction"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Anhedonia and hopelessness are two core features that distinguish geriatric major depression from other late-life mood disturbances and warrant formal identification and treatment.**\n\n**A. Optimize analgesia for chronic knee pain.** Depression is associated with greater difficulty managing chronic pain and medical comorbidities in a bidirectional downward spiral. Adjusting analgesia alone misses the underlying depressive disorder driving his loss of pleasure and hopelessness.\n**B. Refer to audiology for hearing loss.** Social disconnection frequently overlaps with geriatric depression and health deficits. Addressing hearing loss alone does not explain pervasive anhedonia and hopelessness.\n**C. Begin a diagnostic workup for depression.** Two core features distinguishing geriatric depression from other late-life mood disturbances are anhedonia and hopelessness, which provide vital clues even when depressed mood is less apparent. Depression is not a normal part of aging and should be identified and treated when present.\n**D. Provide counseling for role dissatisfaction.** Deprivations in higher-level needs such as esteem and self-actualization manifest as dissatisfaction and inadequacy rather than full-blown depression. Pervasive loss of pleasure and hopelessness indicate major depression rather than post-retirement dissatisfaction.\n\nTrap: Provide counseling for role dissatisfaction is tempting because he is retired and speaks calmly without overt sadness, but complete loss of pleasure and hopelessness point to major depression rather than esteem dissatisfaction.\n\nReference · Hazzard 8e, Ch. 65, pp. 1007–1008.",
+    "explanationParts": [
+      {
+        "text": "**Anhedonia and hopelessness are two core features that distinguish geriatric major depression from other late-life mood disturbances and warrant formal identification and treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Provide counseling for role dissatisfaction is tempting because he is retired and speaks calmly without overt sadness, but complete loss of pleasure and hopelessness point to major depression rather than esteem dissatisfaction.\n\nReference · Hazzard 8e, Ch. 65, pp. 1007–1008."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Optimize analgesia for chronic knee pain.** Depression is associated with greater difficulty managing chronic pain and medical comorbidities in a bidirectional downward spiral. Adjusting analgesia alone misses the underlying depressive disorder driving his loss of pleasure and hopelessness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer to audiology for hearing loss.** Social disconnection frequently overlaps with geriatric depression and health deficits. Addressing hearing loss alone does not explain pervasive anhedonia and hopelessness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin a diagnostic workup for depression.** Two core features distinguishing geriatric depression from other late-life mood disturbances are anhedonia and hopelessness, which provide vital clues even when depressed mood is less apparent. Depression is not a normal part of aging and should be identified and treated when present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Provide counseling for role dissatisfaction.** Deprivations in higher-level needs such as esteem and self-actualization manifest as dissatisfaction and inadequacy rather than full-blown depression. Pervasive loss of pleasure and hopelessness indicate major depression rather than post-retirement dissatisfaction."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, pp. 1007–1008",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, pp. 1007–1008",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-123a51b4e2d7eb28e0c34004",
+    "sourceIndex": 42769,
+    "kind": "practice",
+    "q": "A 76-year-old woman recognizes persistent low mood and diminished enjoyment of hobbies for several weeks. She lives independently, sleeps well, and feels safe at home. Her symptoms remain mild, and she wishes to defer starting treatment today. What is the most appropriate next step?",
+    "o": [
+      "Start an antidepressant medication",
+      "Begin structured individual psychotherapy",
+      "Schedule periodic follow-up check-ins",
+      "Recommend regular physical exercise"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Watchful follow-up with ongoing check-ins is reasonable for mild depression when a patient recognizes symptoms, prefers to defer active treatment, and has no safety concerns.**\n\n**A. Start an antidepressant medication.** Antidepressant medications remain a mainstay of treatment, particularly in more severe depression. Because her symptoms are mild and she wishes to defer treatment today, prescribing medication now risks low adherence.\n**B. Begin structured individual psychotherapy.** Structured psychotherapy can produce lasting improvements in mood and coping skills when a patient desires active therapy. It is not the best first step when a patient with mild symptoms wishes to defer treatment.\n**C. Schedule periodic follow-up check-ins.** When a patient recognizes mild depression and prefers not to take immediate action, continuing to check in about symptoms is a reasonable watchful approach. This strategy is appropriate because there are no concerns about safety or self-harm.\n**D. Recommend regular physical exercise.** People who exercise regularly have lower rates of depression onset or recurrence, and physical activity supports general health. However, exercise does not appear to serve as a primary treatment for active depression and does not replace symptom monitoring.\n\nTrap: Recommend regular physical exercise is tempting because it avoids pills and counseling when a patient defers treatment, but exercise helps prevent onset or recurrence rather than monitoring active mild depression through scheduled check-ins.\n\nReference · Hazzard 8e, Ch. 65, p. 1014.",
+    "explanationParts": [
+      {
+        "text": "**Watchful follow-up with ongoing check-ins is reasonable for mild depression when a patient recognizes symptoms, prefers to defer active treatment, and has no safety concerns.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recommend regular physical exercise is tempting because it avoids pills and counseling when a patient defers treatment, but exercise helps prevent onset or recurrence rather than monitoring active mild depression through scheduled check-ins.\n\nReference · Hazzard 8e, Ch. 65, p. 1014."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start an antidepressant medication.** Antidepressant medications remain a mainstay of treatment, particularly in more severe depression. Because her symptoms are mild and she wishes to defer treatment today, prescribing medication now risks low adherence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin structured individual psychotherapy.** Structured psychotherapy can produce lasting improvements in mood and coping skills when a patient desires active therapy. It is not the best first step when a patient with mild symptoms wishes to defer treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Schedule periodic follow-up check-ins.** When a patient recognizes mild depression and prefers not to take immediate action, continuing to check in about symptoms is a reasonable watchful approach. This strategy is appropriate because there are no concerns about safety or self-harm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recommend regular physical exercise.** People who exercise regularly have lower rates of depression onset or recurrence, and physical activity supports general health. However, exercise does not appear to serve as a primary treatment for active depression and does not replace symptom monitoring."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1014",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1014",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1d5097c8c53b3d410b5548c1",
+    "sourceIndex": 42771,
+    "kind": "practice",
+    "q": "A 79-year-old woman with major depression started a low initial dose of escitalopram eight weeks ago and tolerates the drug well. At follow-up, she reports near-complete resolution of her sadness, insomnia, and anhedonia. Which medication plan is most appropriate?",
+    "o": [
+      "Maintain the current escitalopram dose",
+      "Increase escitalopram to a standard target dose",
+      "Switch to an antidepressant from another class",
+      "Discontinue escitalopram with close mood monitoring"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Antidepressants lack a fixed minimum effective dosage or narrow therapeutic window, so the optimal dosage is the amount that achieves clinical response and tolerability for that individual patient.**\n\n**A. Maintain the current escitalopram dose.** Dose-response evidence for antidepressants does not support a fixed minimum effective dosage or a narrow therapeutic window, showing a small relationship between dose and response. Because this patient achieved near-complete remission with good tolerance, continuing her current effective dosage is appropriate.\n**B. Increase escitalopram to a standard target dose.** Slow up-titration over visits improves adherence and reduces adverse effects when escalation is needed, while safety and interactions set the upper limit. Escalating solely to reach an arbitrary target dosage is unnecessary once symptoms have already remitted.\n**C. Switch to an antidepressant from another class.** Switching to a different antidepressant class is appropriate when troubling adverse effects threaten adherence or an adequate trial fails. This patient tolerates escitalopram well and has achieved strong symptom improvement.\n**D. Discontinue escitalopram with close mood monitoring.** Stopping an antidepressant makes sense when it provides no measurable benefit, such as in dementia or minor depression that lacks evidence for pharmacotherapy. Here the patient has major depression with clear clinical benefit.\n\nTrap: Increasing escitalopram to a standard target dose is tempting because she started on a low initial dose, but her near-complete remission with good tolerance confirms this dosage is effective for her.\n\nReference · Hazzard 8e, Ch. 65, p. 1015.",
+    "explanationParts": [
+      {
+        "text": "**Antidepressants lack a fixed minimum effective dosage or narrow therapeutic window, so the optimal dosage is the amount that achieves clinical response and tolerability for that individual patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing escitalopram to a standard target dose is tempting because she started on a low initial dose, but her near-complete remission with good tolerance confirms this dosage is effective for her.\n\nReference · Hazzard 8e, Ch. 65, p. 1015."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maintain the current escitalopram dose.** Dose-response evidence for antidepressants does not support a fixed minimum effective dosage or a narrow therapeutic window, showing a small relationship between dose and response. Because this patient achieved near-complete remission with good tolerance, continuing her current effective dosage is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Increase escitalopram to a standard target dose.** Slow up-titration over visits improves adherence and reduces adverse effects when escalation is needed, while safety and interactions set the upper limit. Escalating solely to reach an arbitrary target dosage is unnecessary once symptoms have already remitted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to an antidepressant from another class.** Switching to a different antidepressant class is appropriate when troubling adverse effects threaten adherence or an adequate trial fails. This patient tolerates escitalopram well and has achieved strong symptom improvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Discontinue escitalopram with close mood monitoring.** Stopping an antidepressant makes sense when it provides no measurable benefit, such as in dementia or minor depression that lacks evidence for pharmacotherapy. Here the patient has major depression with clear clinical benefit."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1015",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1015",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-34ff75f3517ac7ad1aa32443",
+    "sourceIndex": 42773,
+    "kind": "practice",
+    "q": "A 74-year-old woman with hypertension is recovering after aneurysmal subarachnoid hemorrhage and develops declining mental status and lethargy. Eight weeks after the bleed, she also has progressive gait difficulty and urinary incontinence. Which complication most likely explains her clinical deterioration?",
+    "o": [
+      "Delayed cerebral ischemia",
+      "Aneurysmal rerupture",
+      "Chronic hydrocephalus",
+      "Cerebral salt-wasting syndrome"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic hydrocephalus develops weeks to months after subarachnoid hemorrhage and presents with gait difficulty, urinary incontinence, and impaired mentation.**\n\n**A. Delayed cerebral ischemia.** Signs first appear four to fourteen days after hemorrhage, most often at seven days. Her presentation at eight weeks with gait difficulty and incontinence falls well past this early window.\n**B. Aneurysmal rerupture.** Untreated aneurysms carry the highest risk of rerupture during the first month after hemorrhage, peaking within the first seven days. Rerupture is associated with high mortality and poor outcome rather than a gradual syndrome emerging at eight weeks.\n**C. Chronic hydrocephalus.** Chronic hydrocephalus develops weeks to months after subarachnoid hemorrhage and manifests as gait difficulty, incontinence, or impaired mentation. Subtle features can also include reduced conversational initiative or failure to recover independence.\n**D. Cerebral salt-wasting syndrome.** Profound hyponatremia from cerebral salt wasting develops quickly during the first two weeks following subarachnoid hemorrhage. It typically clears over one to two weeks rather than presenting at eight weeks with gait difficulty and incontinence.\n\nTrap: Delayed cerebral ischemia also causes declining mental status after subarachnoid hemorrhage, but onset eight weeks after the bleed with gait difficulty and urinary incontinence points to chronic hydrocephalus.\n\nReference · Harrison 22e, Ch. 440, p. 3459.",
+    "explanationParts": [
+      {
+        "text": "**Chronic hydrocephalus develops weeks to months after subarachnoid hemorrhage and presents with gait difficulty, urinary incontinence, and impaired mentation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Delayed cerebral ischemia also causes declining mental status after subarachnoid hemorrhage, but onset eight weeks after the bleed with gait difficulty and urinary incontinence points to chronic hydrocephalus.\n\nReference · Harrison 22e, Ch. 440, p. 3459."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Delayed cerebral ischemia.** Signs first appear four to fourteen days after hemorrhage, most often at seven days. Her presentation at eight weeks with gait difficulty and incontinence falls well past this early window."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aneurysmal rerupture.** Untreated aneurysms carry the highest risk of rerupture during the first month after hemorrhage, peaking within the first seven days. Rerupture is associated with high mortality and poor outcome rather than a gradual syndrome emerging at eight weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chronic hydrocephalus.** Chronic hydrocephalus develops weeks to months after subarachnoid hemorrhage and manifests as gait difficulty, incontinence, or impaired mentation. Subtle features can also include reduced conversational initiative or failure to recover independence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cerebral salt-wasting syndrome.** Profound hyponatremia from cerebral salt wasting develops quickly during the first two weeks following subarachnoid hemorrhage. It typically clears over one to two weeks rather than presenting at eight weeks with gait difficulty and incontinence."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 440, p. 3459",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch440",
+    "chapterTitle": "Harrison 22e ch. 440 – Subarachnoid Hemorrhage",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 440, p. 3459",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-51478dfb13c736d9f4b9f882",
+    "sourceIndex": 42775,
+    "kind": "practice",
+    "q": "A 73-year-old woman is discharged after an ischemic stroke in the left middle cerebral artery territory; telemetry shows normal sinus rhythm. Vascular imaging shows 70% stenosis of the left middle cerebral artery. She takes aspirin and clopidogrel. Which discharge antithrombotic plan is most appropriate?",
+    "o": [
+      "Continue dual antiplatelet therapy for 21 days",
+      "Continue dual antiplatelet therapy for 3 months",
+      "Transition immediately to aspirin monotherapy",
+      "Transition to lifelong apixaban anticoagulation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**When intracranial atherosclerosis causes greater than 50% luminal stenosis within the territory of an ischemic stroke, dual antiplatelet therapy should be continued for at least 3 months before converting to a single antiplatelet agent.**\n\n**A. Continue dual antiplatelet therapy for 21 days.** A 21-to-30-day course of dual antiplatelet therapy followed by aspirin monotherapy is standard for noncardioembolic ischemic stroke lacking severe culprit intracranial stenosis. Because this patient has 70% narrowing of the affected left middle cerebral artery, longer dual therapy is warranted.\n**B. Continue dual antiplatelet therapy for 3 months.** Significant intracranial atherosclerosis reducing lumen caliber by more than 50% within the infarct vascular territory warrants continuing dual antiplatelet agents for at least 3 months before transitioning to a single agent.\n**C. Transition immediately to aspirin monotherapy.** Aspirin monotherapy is used after completing the initial dual antiplatelet course rather than at discharge in patients with severe symptomatic intracranial arterial stenosis.\n**D. Transition to lifelong apixaban anticoagulation.** Lifelong apixaban is favored when atrial fibrillation is established or newly discovered after ischemic stroke. This patient remained in normal sinus rhythm on telemetry and has atherothrombotic intracranial stenosis.\n\nTrap: Continue dual antiplatelet therapy for 21 days is the standard post-stroke duration for noncardioembolic stroke, but 70% stenosis of the culprit left middle cerebral artery requires extending dual antiplatelet therapy to at least 3 months.\n\nReference · Harrison 22e, Ch. 438, p. 3440.",
+    "explanationParts": [
+      {
+        "text": "**When intracranial atherosclerosis causes greater than 50% luminal stenosis within the territory of an ischemic stroke, dual antiplatelet therapy should be continued for at least 3 months before converting to a single antiplatelet agent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue dual antiplatelet therapy for 21 days is the standard post-stroke duration for noncardioembolic stroke, but 70% stenosis of the culprit left middle cerebral artery requires extending dual antiplatelet therapy to at least 3 months.\n\nReference · Harrison 22e, Ch. 438, p. 3440."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue dual antiplatelet therapy for 21 days.** A 21-to-30-day course of dual antiplatelet therapy followed by aspirin monotherapy is standard for noncardioembolic ischemic stroke lacking severe culprit intracranial stenosis. Because this patient has 70% narrowing of the affected left middle cerebral artery, longer dual therapy is warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue dual antiplatelet therapy for 3 months.** Significant intracranial atherosclerosis reducing lumen caliber by more than 50% within the infarct vascular territory warrants continuing dual antiplatelet agents for at least 3 months before transitioning to a single agent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition immediately to aspirin monotherapy.** Aspirin monotherapy is used after completing the initial dual antiplatelet course rather than at discharge in patients with severe symptomatic intracranial arterial stenosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transition to lifelong apixaban anticoagulation.** Lifelong apixaban is favored when atrial fibrillation is established or newly discovered after ischemic stroke. This patient remained in normal sinus rhythm on telemetry and has atherothrombotic intracranial stenosis."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 438, p. 3440",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 438, p. 3440",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-657d83d7171b889f8404b69d",
+    "sourceIndex": 42776,
+    "kind": "practice",
+    "q": "A 76-year-old woman hospitalized for aneurysmal subarachnoid hemorrhage develops acute dyspnea and a confirmed segmental pulmonary embolism on hospital day four. Her ruptured aneurysm was successfully repaired by endovascular coiling on day one. Which venous thromboembolism management strategy is preferred now?",
+    "o": [
+      "Inferior vena cava filter placement",
+      "Systemic anticoagulation with heparin",
+      "Prophylactic subcutaneous heparin dosing",
+      "Pneumatic compression stockings"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**After successful endovascular aneurysm repair, systemic anticoagulation with heparin is preferred for acute pulmonary embolism rather than filter placement or prophylaxis alone.**\n\n**A. Inferior vena cava filter placement.** Placement of an inferior vena cava filter may be considered when venous thromboembolism occurs during the first days following craniotomy with surgical clipping. Because her aneurysm underwent successful endovascular coiling rather than craniotomy, systemic heparin is preferred.\n**B. Systemic anticoagulation with heparin.** Systemic anticoagulation with heparin is preferred for pulmonary embolism following successful endovascular aneurysm treatment. Continuous systemic anticoagulation with heparin is contraindicated when a ruptured aneurysm remains untreated, whereas this patient's aneurysm is already repaired.\n**C. Prophylactic subcutaneous heparin dosing.** Subcutaneous unfractionated heparin or low-molecular-weight heparinoids can be initiated within one to two days after aneurysm repair for venous thromboembolism prophylaxis. Prophylactic dosing is inadequate once a segmental pulmonary embolism has already developed.\n**D. Pneumatic compression stockings.** Pneumatic compression stockings should be applied to prevent pulmonary emboli in hospitalized subarachnoid hemorrhage patients. Mechanical prophylaxis cannot serve as definitive therapy for an established acute pulmonary embolism.\n\nTrap: Inferior vena cava filter placement is considered for venous thromboembolism during the first days after craniotomy, but successful endovascular coiling of her aneurysm makes systemic anticoagulation with heparin the preferred therapy.\n\nReference · Harrison 22e, Ch. 440, p. 3461.",
+    "explanationParts": [
+      {
+        "text": "**After successful endovascular aneurysm repair, systemic anticoagulation with heparin is preferred for acute pulmonary embolism rather than filter placement or prophylaxis alone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inferior vena cava filter placement is considered for venous thromboembolism during the first days after craniotomy, but successful endovascular coiling of her aneurysm makes systemic anticoagulation with heparin the preferred therapy.\n\nReference · Harrison 22e, Ch. 440, p. 3461."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inferior vena cava filter placement.** Placement of an inferior vena cava filter may be considered when venous thromboembolism occurs during the first days following craniotomy with surgical clipping. Because her aneurysm underwent successful endovascular coiling rather than craniotomy, systemic heparin is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic anticoagulation with heparin.** Systemic anticoagulation with heparin is preferred for pulmonary embolism following successful endovascular aneurysm treatment. Continuous systemic anticoagulation with heparin is contraindicated when a ruptured aneurysm remains untreated, whereas this patient's aneurysm is already repaired."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prophylactic subcutaneous heparin dosing.** Subcutaneous unfractionated heparin or low-molecular-weight heparinoids can be initiated within one to two days after aneurysm repair for venous thromboembolism prophylaxis. Prophylactic dosing is inadequate once a segmental pulmonary embolism has already developed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pneumatic compression stockings.** Pneumatic compression stockings should be applied to prevent pulmonary emboli in hospitalized subarachnoid hemorrhage patients. Mechanical prophylaxis cannot serve as definitive therapy for an established acute pulmonary embolism."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 440, p. 3461",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch440",
+    "chapterTitle": "Harrison 22e ch. 440 – Subarachnoid Hemorrhage",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 440, p. 3461",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-70b969d20330a195846a9108",
+    "sourceIndex": 42777,
+    "kind": "practice",
+    "q": "A 78-year-old man with hypertension presents with acute right-sided weakness and sensory loss; blood pressure is 164/86 mmHg. Deficits primarily involve the right foot and leg with mild arm weakness, urinary incontinence, and abulia. Occlusion of which artery best explains this syndrome?",
+    "o": [
+      "Middle cerebral artery",
+      "Anterior choroidal artery",
+      "Anterior cerebral artery",
+      "Posterior cerebral artery"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Contralateral foot and leg weakness with milder arm paresis, urinary incontinence, and abulia localize to occlusion of the anterior cerebral artery.**\n\n**A. Middle cerebral artery.** Middle cerebral artery occlusion is the most frequent cortical stroke territory and causes contralateral paralysis and sensory loss predominantly involving the face and arm, often with aphasia. It does not characteristically spare the face while causing foot-predominant weakness and urinary incontinence.\n**B. Anterior choroidal artery.** Complete anterior choroidal artery occlusion affects the posterior limb of the internal capsule and adjacent optic radiations, producing contralateral hemiplegia, hemianesthesia, and homonymous hemianopia. It does not produce medial frontal lobe signs such as urinary incontinence and abulia.\n**C. Anterior cerebral artery.** Occlusion of the distal anterior cerebral artery affects the medial frontal cortex and paracentral lobule, causing contralateral foot and leg paralysis with lesser arm paresis and sensory loss over the leg. Medial frontal involvement also produces urinary incontinence and abulia.\n**D. Posterior cerebral artery.** Proximal posterior cerebral artery occlusion causes midbrain and thalamic syndromes such as an ipsilateral third cranial nerve palsy with contralateral hemiplegia or ataxia, while distal occlusion produces temporal and occipital lobe signs. Neither pattern explains leg-predominant weakness with urinary incontinence and abulia.\n\nTrap: Middle cerebral artery occlusion is the most common hemispheric stroke territory, but foot-and-leg predominance with urinary incontinence and abulia specifically localizes to the anterior cerebral artery.\n\nReference · Harrison 22e, Ch. 437, pp. 3430–3431.",
+    "explanationParts": [
+      {
+        "text": "**Contralateral foot and leg weakness with milder arm paresis, urinary incontinence, and abulia localize to occlusion of the anterior cerebral artery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Middle cerebral artery occlusion is the most common hemispheric stroke territory, but foot-and-leg predominance with urinary incontinence and abulia specifically localizes to the anterior cerebral artery.\n\nReference · Harrison 22e, Ch. 437, pp. 3430–3431."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Middle cerebral artery.** Middle cerebral artery occlusion is the most frequent cortical stroke territory and causes contralateral paralysis and sensory loss predominantly involving the face and arm, often with aphasia. It does not characteristically spare the face while causing foot-predominant weakness and urinary incontinence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Anterior choroidal artery.** Complete anterior choroidal artery occlusion affects the posterior limb of the internal capsule and adjacent optic radiations, producing contralateral hemiplegia, hemianesthesia, and homonymous hemianopia. It does not produce medial frontal lobe signs such as urinary incontinence and abulia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Anterior cerebral artery.** Occlusion of the distal anterior cerebral artery affects the medial frontal cortex and paracentral lobule, causing contralateral foot and leg paralysis with lesser arm paresis and sensory loss over the leg. Medial frontal involvement also produces urinary incontinence and abulia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Posterior cerebral artery.** Proximal posterior cerebral artery occlusion causes midbrain and thalamic syndromes such as an ipsilateral third cranial nerve palsy with contralateral hemiplegia or ataxia, while distal occlusion produces temporal and occipital lobe signs. Neither pattern explains leg-predominant weakness with urinary incontinence and abulia."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 437, pp. 3430–3431",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch437",
+    "chapterTitle": "Harrison 22e ch. 437 – Introduction to Cerebrovascular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 437, pp. 3430–3431",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-73aead27227f8b8e5b391910",
+    "sourceIndex": 42778,
+    "kind": "practice",
+    "q": "A 76-year-old woman is brought to clinic by her daughter because she insists her caregiver is an impostor stealing her jewelry. She has had gradual forgetfulness for a year. Over two days, her alertness and attention have fluctuated markedly. Which condition best explains her current presentation?",
+    "o": [
+      "Delirium-related psychosis",
+      "Alzheimer disease psychosis",
+      "Primary delusional disorder",
+      "Late-onset schizophrenia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sudden psychotic symptoms accompanied by fluctuating attention and alertness point to delirium rather than a primary psychiatric or dementia-related psychosis.**\n\n**A. Delirium-related psychosis.** Fluctuations in mental status, especially attention and alertness, are the clinical hallmark of delirium, which frequently presents with new or sudden psychiatric symptoms. Promptly evaluating medical conditions, medication side effects, and substance intoxication or withdrawal is essential because delirium is potentially reversible.\n**B. Alzheimer disease psychosis.** Misidentification of caregivers, suspiciousness, and delusions of theft are common psychotic symptoms in Alzheimer disease. However, marked fluctuations in attention and alertness over two days indicate superimposed delirium rather than uncomplicated dementia psychosis.\n**C. Primary delusional disorder.** Delusional disorder causes isolated delusions without hallucinations, disorganized speech, or restricted affect and typically starts in middle to late adulthood. This diagnosis requires excluding delirium, neurocognitive disorders, mood disorders, and schizophrenia first.\n**D. Late-onset schizophrenia.** Schizophrenia requires psychotic symptoms persisting for at least 6 months, including delusions, hallucinations, or disorganized speech, after excluding delirium and mood disorders. Late-onset cases typically begin between ages 40 and 60 rather than presenting abruptly with fluctuating alertness.\n\nTrap: Alzheimer disease psychosis is tempting because caregiver misidentification, theft delusions, and gradual forgetfulness occur in Alzheimer disease, but the two-day fluctuation in attention and alertness indicates delirium.\n\nReference · Hazzard 8e, Ch. 66, p. 1026.",
+    "explanationParts": [
+      {
+        "text": "**Sudden psychotic symptoms accompanied by fluctuating attention and alertness point to delirium rather than a primary psychiatric or dementia-related psychosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Alzheimer disease psychosis is tempting because caregiver misidentification, theft delusions, and gradual forgetfulness occur in Alzheimer disease, but the two-day fluctuation in attention and alertness indicates delirium.\n\nReference · Hazzard 8e, Ch. 66, p. 1026."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Delirium-related psychosis.** Fluctuations in mental status, especially attention and alertness, are the clinical hallmark of delirium, which frequently presents with new or sudden psychiatric symptoms. Promptly evaluating medical conditions, medication side effects, and substance intoxication or withdrawal is essential because delirium is potentially reversible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Alzheimer disease psychosis.** Misidentification of caregivers, suspiciousness, and delusions of theft are common psychotic symptoms in Alzheimer disease. However, marked fluctuations in attention and alertness over two days indicate superimposed delirium rather than uncomplicated dementia psychosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Primary delusional disorder.** Delusional disorder causes isolated delusions without hallucinations, disorganized speech, or restricted affect and typically starts in middle to late adulthood. This diagnosis requires excluding delirium, neurocognitive disorders, mood disorders, and schizophrenia first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Late-onset schizophrenia.** Schizophrenia requires psychotic symptoms persisting for at least 6 months, including delusions, hallucinations, or disorganized speech, after excluding delirium and mood disorders. Late-onset cases typically begin between ages 40 and 60 rather than presenting abruptly with fluctuating alertness."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 66, p. 1026",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "66",
+    "chapterTitle": "General Topics in Geriatric Psychiatry",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 66, p. 1026",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8d68857112a4db68a34a3fe7",
+    "sourceIndex": 42780,
+    "kind": "practice",
+    "q": "A 75-year-old woman is admitted with an acute posterior circulation ischemic stroke. She also reports new temporal headache, jaw pain while chewing, and transient monocular visual blurring. Vascular imaging shows patent arteries, and 24-hour rhythm monitoring shows sinus rhythm. Which diagnostic test should be obtained next?",
+    "o": [
+      "Lumbar puncture and cerebrospinal fluid analysis",
+      "Erythrocyte sedimentation rate and C-reactive protein",
+      "Transthoracic echocardiography and venous ultrasonography",
+      "Prolonged implantable cardiac rhythm monitoring"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**New-onset headache with jaw claudication, transient visual loss, and posterior circulation stroke in an older adult warrants urgent erythrocyte sedimentation rate and C-reactive protein testing for giant cell arteritis.**\n\n**A. Lumbar puncture and cerebrospinal fluid analysis.** Cerebrospinal fluid analysis helps distinguish reversible cerebral vasoconstriction syndrome, in which fluid is usually normal, from primary angiitis of the central nervous system. Those conditions typically present with severe thunderclap or nonspecific headache rather than jaw claudication and transient monocular visual loss.\n**B. Erythrocyte sedimentation rate and C-reactive protein.** Giant cell arteritis presents in older adults with headache, jaw claudication, transient monocular blindness, and occasionally vertebrobasilar ischemic stroke. High clinical suspicion in older patients with new headache and visual symptoms or ischemic stroke warrants urgent erythrocyte sedimentation rate and C-reactive protein measurement.\n**C. Transthoracic echocardiography and venous ultrasonography.** Agitated saline echocardiography detects a patent foramen ovale, which prompts screening for deep venous thrombosis as a potential indication for anticoagulation. Patent foramen ovale is less likely to explain stroke in older patients with cranial ischemic and inflammatory symptoms.\n**D. Prolonged implantable cardiac rhythm monitoring.** Prolonged monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients with embolic stroke of undetermined source. Although appropriate after negative initial work-up in cryptogenic stroke, urgent evaluation for giant cell arteritis takes priority given her visual symptoms.\n\nTrap: Prolonged implantable cardiac rhythm monitoring is indicated for cryptogenic stroke after normal vessel imaging and 24-hour telemetry, but new temporal headache, jaw pain while chewing, and transient monocular blurring require immediate testing for giant cell arteritis.\n\nReference · Hazzard 8e, Ch. 62, pp. 962–963.",
+    "explanationParts": [
+      {
+        "text": "**New-onset headache with jaw claudication, transient visual loss, and posterior circulation stroke in an older adult warrants urgent erythrocyte sedimentation rate and C-reactive protein testing for giant cell arteritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prolonged implantable cardiac rhythm monitoring is indicated for cryptogenic stroke after normal vessel imaging and 24-hour telemetry, but new temporal headache, jaw pain while chewing, and transient monocular blurring require immediate testing for giant cell arteritis.\n\nReference · Hazzard 8e, Ch. 62, pp. 962–963."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lumbar puncture and cerebrospinal fluid analysis.** Cerebrospinal fluid analysis helps distinguish reversible cerebral vasoconstriction syndrome, in which fluid is usually normal, from primary angiitis of the central nervous system. Those conditions typically present with severe thunderclap or nonspecific headache rather than jaw claudication and transient monocular visual loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Erythrocyte sedimentation rate and C-reactive protein.** Giant cell arteritis presents in older adults with headache, jaw claudication, transient monocular blindness, and occasionally vertebrobasilar ischemic stroke. High clinical suspicion in older patients with new headache and visual symptoms or ischemic stroke warrants urgent erythrocyte sedimentation rate and C-reactive protein measurement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transthoracic echocardiography and venous ultrasonography.** Agitated saline echocardiography detects a patent foramen ovale, which prompts screening for deep venous thrombosis as a potential indication for anticoagulation. Patent foramen ovale is less likely to explain stroke in older patients with cranial ischemic and inflammatory symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prolonged implantable cardiac rhythm monitoring.** Prolonged monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients with embolic stroke of undetermined source. Although appropriate after negative initial work-up in cryptogenic stroke, urgent evaluation for giant cell arteritis takes priority given her visual symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 62, pp. 962–963",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "62",
+    "chapterTitle": "Cerebrovascular Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 62, pp. 962–963",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-944969776c5c8f6ae0f8a4e3",
+    "sourceIndex": 42781,
+    "kind": "practice",
+    "q": "A 78-year-old widowed man with major depression and poorly controlled chronic back pain expresses suicidal thoughts during a clinic visit. On further questioning, he admits to rehearsing a specific plan for tonight using a firearm kept at home. Which management step is most appropriate?",
+    "o": [
+      "Arrange urgent inpatient psychiatric hospitalization",
+      "Refer to an outpatient mental health specialist",
+      "Optimize pain control and mobilize family support",
+      "Initiate antidepressant medication with close follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rehearsing an imminent suicidal plan with a firearm readily available signals very high acute risk and warrants psychiatric hospitalization to ensure a safe environment and connect supports.**\n\n**A. Arrange urgent inpatient psychiatric hospitalization.** Patients who have begun rehearsing a specified suicidal plan carry especially high risk, and hospitalization is indicated when a plan is imminent with readily available means. Inpatient care provides a safe environment to address hopelessness and connect mental health and community resources.\n**B. Refer to an outpatient mental health specialist.** Outpatient mental health referral is valuable for ongoing assessment and care, yet immediate access is typically unavailable outside an emergency setting. Deferring to an outpatient visit fails to protect a patient with an imminent firearm plan.\n**C. Optimize pain control and mobilize family support.** Uncontrolled pain raises suicide risk in older men, and strong social supports help patients navigate distress and remove lethal means. However, relying solely on outpatient pain relief and family support is insufficient once an imminent plan is rehearsed.\n**D. Initiate antidepressant medication with close follow-up.** Antidepressant therapy and scheduled clinic visits address underlying major depression over time rather than acute lethal danger. Immediate safety containment via hospitalization takes priority when suicidal action is imminent and a firearm is accessible.\n\nTrap: Optimizing pain control and mobilizing family support addresses major suicide risk factors in older men, but his rehearsed plan for tonight with a home firearm demands urgent inpatient psychiatric hospitalization.\n\nReference · Hazzard 8e, Ch. 65, p. 1018.",
+    "explanationParts": [
+      {
+        "text": "**Rehearsing an imminent suicidal plan with a firearm readily available signals very high acute risk and warrants psychiatric hospitalization to ensure a safe environment and connect supports.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Optimizing pain control and mobilizing family support addresses major suicide risk factors in older men, but his rehearsed plan for tonight with a home firearm demands urgent inpatient psychiatric hospitalization.\n\nReference · Hazzard 8e, Ch. 65, p. 1018."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange urgent inpatient psychiatric hospitalization.** Patients who have begun rehearsing a specified suicidal plan carry especially high risk, and hospitalization is indicated when a plan is imminent with readily available means. Inpatient care provides a safe environment to address hopelessness and connect mental health and community resources."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer to an outpatient mental health specialist.** Outpatient mental health referral is valuable for ongoing assessment and care, yet immediate access is typically unavailable outside an emergency setting. Deferring to an outpatient visit fails to protect a patient with an imminent firearm plan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Optimize pain control and mobilize family support.** Uncontrolled pain raises suicide risk in older men, and strong social supports help patients navigate distress and remove lethal means. However, relying solely on outpatient pain relief and family support is insufficient once an imminent plan is rehearsed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate antidepressant medication with close follow-up.** Antidepressant therapy and scheduled clinic visits address underlying major depression over time rather than acute lethal danger. Immediate safety containment via hospitalization takes priority when suicidal action is imminent and a firearm is accessible."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1018",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1018",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-980d98e974e8fd1912de30f9",
+    "sourceIndex": 42782,
+    "kind": "practice",
+    "q": "A 76-year-old man with controlled hypertension presents with subacute cognitive decline and episodic left arm weakness. Brain magnetic resonance imaging shows multiple lobar microbleeds with asymmetric white and gray matter hyperintensities, and biopsy confirms perivascular inflammation. Which treatment is most appropriate?",
+    "o": [
+      "Avoid antithrombotic therapy and monitor blood pressure",
+      "Initiate daily oral fluoxetine therapy",
+      "Administer pulse corticosteroid therapy",
+      "Start high-dose daily atorvastatin therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inflammatory cerebral amyloid angiopathy presents with cognitive impairment, focal neurologic signs, lobar microbleeds, and asymmetric white and gray matter hyperintensities, and frequently responds to pulse corticosteroid therapy.**\n\n**A. Avoid antithrombotic therapy and monitor blood pressure.** Avoiding antithrombotic medications and carefully controlling hypertension are the mainstays for sporadic noninflammatory cerebral amyloid angiopathy, which causes recurrent lobar hemorrhages and lobar microbleeds. Those measures alone do not treat active perivascular amyloid inflammation.\n**B. Initiate daily oral fluoxetine therapy.** Oral fluoxetine is reserved for mood disorders among stroke survivors and is not recommended routinely for neurologic recovery because clinical trials showed no functional benefit and an increased risk of bone fractures. It has no role in treating inflammatory amyloid angiopathy.\n**C. Administer pulse corticosteroid therapy.** Inflammatory cerebral amyloid angiopathy presents with cognitive impairment, seizures, or focal neurologic deficits alongside asymmetric white and gray matter hyperintensities and small silent hemorrhages on susceptibility imaging. This vascular or perivascular inflammatory form frequently responds to a pulse of corticosteroids.\n**D. Start high-dose daily atorvastatin therapy.** High-dose atorvastatin 80 mg daily reduces recurrent stroke in patients with large-vessel atherothrombotic or lacunar ischemic stroke and low-density lipoprotein above 100 mg/dL. It does not treat inflammatory cerebral amyloid angiopathy.\n\nTrap: Avoid antithrombotic therapy and monitor blood pressure is the mainstay for sporadic cerebral amyloid angiopathy with lobar microbleeds, but asymmetric white and gray matter hyperintensities with biopsy-confirmed perivascular inflammation require pulse corticosteroid therapy.\n\nReference · Hazzard 8e, Ch. 62, pp. 975–976.",
+    "explanationParts": [
+      {
+        "text": "**Inflammatory cerebral amyloid angiopathy presents with cognitive impairment, focal neurologic signs, lobar microbleeds, and asymmetric white and gray matter hyperintensities, and frequently responds to pulse corticosteroid therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Avoid antithrombotic therapy and monitor blood pressure is the mainstay for sporadic cerebral amyloid angiopathy with lobar microbleeds, but asymmetric white and gray matter hyperintensities with biopsy-confirmed perivascular inflammation require pulse corticosteroid therapy.\n\nReference · Hazzard 8e, Ch. 62, pp. 975–976."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Avoid antithrombotic therapy and monitor blood pressure.** Avoiding antithrombotic medications and carefully controlling hypertension are the mainstays for sporadic noninflammatory cerebral amyloid angiopathy, which causes recurrent lobar hemorrhages and lobar microbleeds. Those measures alone do not treat active perivascular amyloid inflammation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Initiate daily oral fluoxetine therapy.** Oral fluoxetine is reserved for mood disorders among stroke survivors and is not recommended routinely for neurologic recovery because clinical trials showed no functional benefit and an increased risk of bone fractures. It has no role in treating inflammatory amyloid angiopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Administer pulse corticosteroid therapy.** Inflammatory cerebral amyloid angiopathy presents with cognitive impairment, seizures, or focal neurologic deficits alongside asymmetric white and gray matter hyperintensities and small silent hemorrhages on susceptibility imaging. This vascular or perivascular inflammatory form frequently responds to a pulse of corticosteroids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start high-dose daily atorvastatin therapy.** High-dose atorvastatin 80 mg daily reduces recurrent stroke in patients with large-vessel atherothrombotic or lacunar ischemic stroke and low-density lipoprotein above 100 mg/dL. It does not treat inflammatory cerebral amyloid angiopathy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 62, pp. 975–976",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "62",
+    "chapterTitle": "Cerebrovascular Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 62, pp. 975–976",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a03e8e06177ea0cbbe7d56a2",
+    "sourceIndex": 42783,
+    "kind": "practice",
+    "q": "A 75-year-old woman caring for her husband with dementia reports severe exhaustion, new-onset low mood, and inability to leave home for appointments. Screening confirms available financial means, while all relatives live abroad and round-the-clock assistance rests entirely on her. Which next step is most appropriate?",
+    "o": [
+      "Screen for stressors, coping, and social support",
+      "Refer to a caregiver education and support group",
+      "Evaluate for loneliness-related nutrition and substance risks",
+      "Arrange a hired caregiver to ease caregiving burden"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When financial resources are available and family or close friend support is absent, a hired caregiver becomes necessary to relieve caregiving burden.**\n\n**A. Screen for stressors, coping, and social support.** Screening caregivers for stressors, coping, and social support helps clinicians direct them to helpful resources, but this assessment has already been completed and identified absent local support.\n**B. Refer to a caregiver education and support group.** Caregiver support groups provide education, stress management, community, and solidarity, yet they cannot relieve round-the-clock physical care duties when local family or friend assistance is unavailable.\n**C. Evaluate for loneliness-related nutrition and substance risks.** Loneliness in older caregivers is associated with alcohol and drug misuse, poor nutrition, and functional decline, but screening for those sequelae does not relieve her immediate lack of hands-on caregiving support.\n**D. Arrange a hired caregiver to ease caregiving burden.** Caregivers of patients with dementia face substantial physical and psychological morbidity and new-onset mental health issues. When resources are available, a hired caregiver eases caregiving burden and may be necessary when family or close friend support is unavailable.\n\nTrap: Referring to a caregiver education and support group provides valuable stress management and solidarity, but absent local family or friend support with available financial means makes a hired caregiver necessary to relieve round-the-clock burden.\n\nReference · Hazzard 8e, Ch. 66, p. 1024.",
+    "explanationParts": [
+      {
+        "text": "**When financial resources are available and family or close friend support is absent, a hired caregiver becomes necessary to relieve caregiving burden.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referring to a caregiver education and support group provides valuable stress management and solidarity, but absent local family or friend support with available financial means makes a hired caregiver necessary to relieve round-the-clock burden.\n\nReference · Hazzard 8e, Ch. 66, p. 1024."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Screen for stressors, coping, and social support.** Screening caregivers for stressors, coping, and social support helps clinicians direct them to helpful resources, but this assessment has already been completed and identified absent local support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer to a caregiver education and support group.** Caregiver support groups provide education, stress management, community, and solidarity, yet they cannot relieve round-the-clock physical care duties when local family or friend assistance is unavailable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Evaluate for loneliness-related nutrition and substance risks.** Loneliness in older caregivers is associated with alcohol and drug misuse, poor nutrition, and functional decline, but screening for those sequelae does not relieve her immediate lack of hands-on caregiving support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a hired caregiver to ease caregiving burden.** Caregivers of patients with dementia face substantial physical and psychological morbidity and new-onset mental health issues. When resources are available, a hired caregiver eases caregiving burden and may be necessary when family or close friend support is unavailable."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 66, p. 1024",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "66",
+    "chapterTitle": "General Topics in Geriatric Psychiatry",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 66, p. 1024",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a8c742ef7d15b7939469308c",
+    "sourceIndex": 42784,
+    "kind": "practice",
+    "q": "A 76-year-old woman is evaluated in geriatric clinic for ischemic stroke prevention. Her pulse is regular and blood pressure is 128/76 mmHg. Two weeks earlier, she had a medically managed transmural anteroapical myocardial infarction, and echocardiography shows a left ventricular thrombus. Which antithrombotic strategy is most appropriate?",
+    "o": [
+      "Daily aspirin monotherapy",
+      "Systemic anticoagulation",
+      "Aspirin plus clopidogrel",
+      "No antithrombotic therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Prophylactic systemic anticoagulation reduces ischemic stroke risk after a recent transmural anteroapical myocardial infarction complicated by left ventricular thrombus.**\n\n**A. Daily aspirin monotherapy.** Aspirin provides a small net benefit in acute ischemic stroke and matches anticoagulation in arterial dissection. However, it is insufficient alone when a left ventricular thrombus follows transmural myocardial infarction.\n**B. Systemic anticoagulation.** Recent transmural myocardial infarction involving the anteroapical ventricular wall is a major cardioembolic source. Prophylactic anticoagulation following myocardial infarction with left ventricular thrombus has been shown to reduce ischemic stroke risk.\n**C. Aspirin plus clopidogrel.** Short-term aspirin combined with clopidogrel prevents early recurrent stroke following minor ischemic stroke or transient ischemic attack. It does not replace prophylactic anticoagulation for an established left ventricular thrombus.\n**D. No antithrombotic therapy.** Deferring antithrombotic therapy applies to low-risk cardiac findings such as nonsevere mitral valve prolapse, which rarely causes embolism. Leaving a post-infarction left ventricular thrombus untreated exposes the patient to preventable cardioembolic stroke.\n\nTrap: Aspirin plus clopidogrel is tempting after myocardial infarction or minor stroke, but echocardiography shows a left ventricular thrombus after transmural anteroapical infarction that warrants prophylactic anticoagulation.\n\nReference · Harrison 22e, Ch. 438, pp. 3443–3444.",
+    "explanationParts": [
+      {
+        "text": "**Prophylactic systemic anticoagulation reduces ischemic stroke risk after a recent transmural anteroapical myocardial infarction complicated by left ventricular thrombus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Aspirin plus clopidogrel is tempting after myocardial infarction or minor stroke, but echocardiography shows a left ventricular thrombus after transmural anteroapical infarction that warrants prophylactic anticoagulation.\n\nReference · Harrison 22e, Ch. 438, pp. 3443–3444."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Daily aspirin monotherapy.** Aspirin provides a small net benefit in acute ischemic stroke and matches anticoagulation in arterial dissection. However, it is insufficient alone when a left ventricular thrombus follows transmural myocardial infarction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic anticoagulation.** Recent transmural myocardial infarction involving the anteroapical ventricular wall is a major cardioembolic source. Prophylactic anticoagulation following myocardial infarction with left ventricular thrombus has been shown to reduce ischemic stroke risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Aspirin plus clopidogrel.** Short-term aspirin combined with clopidogrel prevents early recurrent stroke following minor ischemic stroke or transient ischemic attack. It does not replace prophylactic anticoagulation for an established left ventricular thrombus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No antithrombotic therapy.** Deferring antithrombotic therapy applies to low-risk cardiac findings such as nonsevere mitral valve prolapse, which rarely causes embolism. Leaving a post-infarction left ventricular thrombus untreated exposes the patient to preventable cardioembolic stroke."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 438, pp. 3443–3444",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 438, pp. 3443–3444",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-aa702ab9a36f600a72b7b968",
+    "sourceIndex": 42785,
+    "kind": "practice",
+    "q": "A 75-year-old man presents with acute neurologic deficits maximal at onset and regular sinus rhythm on electrocardiography. Examination reveals multifocal signs across separate territories, and imaging shows small infarcts with focal hemorrhage and early abscess formation. Which stroke etiology is most likely?",
+    "o": [
+      "Carotid bifurcation atherosclerosis",
+      "Nonrheumatic atrial fibrillation",
+      "Bacterial valvular endocarditis",
+      "Paradoxical venous embolism"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Multifocal neurologic signs with small infarcts evolving into hemorrhage or brain abscess indicate septic emboli from bacterial valvular endocarditis.**\n\n**A. Carotid bifurcation atherosclerosis.** Artery-to-artery embolism from carotid plaque accounts for roughly 10 percent of ischemic strokes within the ipsilateral carotid distribution. It does not produce septic infarcts that evolve into brain abscesses.\n**B. Nonrheumatic atrial fibrillation.** Nonrheumatic atrial fibrillation is the most common cause of cardioembolic stroke overall and typically causes sudden maximal deficits. However, sterile atrial emboli do not evolve into brain abscesses across multifocal territories.\n**C. Bacterial valvular endocarditis.** Valvular vegetations shed septic emboli that produce multifocal neurologic symptoms and signs alongside microscopic and larger infarcts. These septic infarcts can evolve into brain abscesses or hemorrhage, which generally precludes anticoagulation or thrombolytics.\n**D. Paradoxical venous embolism.** Venous thrombi crossing a patent foramen ovale or atrial septal defect cause paradoxical arterial embolism, often confirmed by deep-venous thrombosis and a right-to-left shunt. Sterile venous clots do not cause focal abscess formation.\n\nTrap: Nonrheumatic atrial fibrillation is the most frequent source of sudden-onset cardioembolic stroke, but multifocal signs with hemorrhagic infarcts and early abscess formation point to septic emboli from bacterial endocarditis.\n\nReference · Harrison 22e, Ch. 438, pp. 3444–3445.",
+    "explanationParts": [
+      {
+        "text": "**Multifocal neurologic signs with small infarcts evolving into hemorrhage or brain abscess indicate septic emboli from bacterial valvular endocarditis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nonrheumatic atrial fibrillation is the most frequent source of sudden-onset cardioembolic stroke, but multifocal signs with hemorrhagic infarcts and early abscess formation point to septic emboli from bacterial endocarditis.\n\nReference · Harrison 22e, Ch. 438, pp. 3444–3445."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Carotid bifurcation atherosclerosis.** Artery-to-artery embolism from carotid plaque accounts for roughly 10 percent of ischemic strokes within the ipsilateral carotid distribution. It does not produce septic infarcts that evolve into brain abscesses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nonrheumatic atrial fibrillation.** Nonrheumatic atrial fibrillation is the most common cause of cardioembolic stroke overall and typically causes sudden maximal deficits. However, sterile atrial emboli do not evolve into brain abscesses across multifocal territories."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bacterial valvular endocarditis.** Valvular vegetations shed septic emboli that produce multifocal neurologic symptoms and signs alongside microscopic and larger infarcts. These septic infarcts can evolve into brain abscesses or hemorrhage, which generally precludes anticoagulation or thrombolytics."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Paradoxical venous embolism.** Venous thrombi crossing a patent foramen ovale or atrial septal defect cause paradoxical arterial embolism, often confirmed by deep-venous thrombosis and a right-to-left shunt. Sterile venous clots do not cause focal abscess formation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 438, pp. 3444–3445",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 438, pp. 3444–3445",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-aeac31ca62252849619140d3",
+    "sourceIndex": 42786,
+    "kind": "practice",
+    "q": "A 74-year-old woman returns 3 months after a noncardioembolic ischemic stroke. She takes extended-release dipyridamole plus low-dose aspirin, atorvastatin, and a thiazide diuretic. Blood pressure is 124/76 mmHg. She reports persistent daily headaches since starting the antiplatelet capsule. Which antiplatelet plan is most appropriate?",
+    "o": [
+      "Switch to clopidogrel monotherapy",
+      "Switch to aspirin plus clopidogrel",
+      "Switch to aspirin plus ticagrelor",
+      "Continue dipyridamole plus aspirin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Headache is the principal side effect of dipyridamole, and switching to clopidogrel monotherapy resolves dipyridamole-related headache while maintaining equivalent long-term secondary stroke prevention.**\n\n**A. Switch to clopidogrel monotherapy.** Headache is the principal adverse effect of dipyridamole. Clopidogrel achieves comparable recurrent stroke rates and disability outcomes to extended-release dipyridamole plus aspirin, making it an appropriate monotherapy alternative.\n**B. Switch to aspirin plus clopidogrel.** Short-term aspirin plus clopidogrel is reserved for the first 21 days after transient ischemic attack or minor ischemic stroke. Long-term dual therapy with aspirin and clopidogrel is not recommended because it increases major bleeding without reducing recurrent stroke.\n**C. Switch to aspirin plus ticagrelor.** Aspirin plus ticagrelor is used short-term after transient ischemic attack or minor stroke, particularly when genetic poor metabolism limits clopidogrel activation. It is not used as routine chronic therapy 3 months after stroke.\n**D. Continue dipyridamole plus aspirin.** Extended-release dipyridamole plus aspirin is an effective approved regimen for secondary stroke prevention when well tolerated. Continuing dipyridamole fails to address her persistent daily headaches, the principal side effect of this agent.\n\nTrap: Continue dipyridamole plus aspirin is an effective long-term secondary prevention regimen, but this patient has persistent daily headaches caused by dipyridamole and can switch to equally effective clopidogrel monotherapy.\n\nReference · Harrison 22e, Ch. 438, pp. 3448–3449.",
+    "explanationParts": [
+      {
+        "text": "**Headache is the principal side effect of dipyridamole, and switching to clopidogrel monotherapy resolves dipyridamole-related headache while maintaining equivalent long-term secondary stroke prevention.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue dipyridamole plus aspirin is an effective long-term secondary prevention regimen, but this patient has persistent daily headaches caused by dipyridamole and can switch to equally effective clopidogrel monotherapy.\n\nReference · Harrison 22e, Ch. 438, pp. 3448–3449."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to clopidogrel monotherapy.** Headache is the principal adverse effect of dipyridamole. Clopidogrel achieves comparable recurrent stroke rates and disability outcomes to extended-release dipyridamole plus aspirin, making it an appropriate monotherapy alternative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to aspirin plus clopidogrel.** Short-term aspirin plus clopidogrel is reserved for the first 21 days after transient ischemic attack or minor ischemic stroke. Long-term dual therapy with aspirin and clopidogrel is not recommended because it increases major bleeding without reducing recurrent stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to aspirin plus ticagrelor.** Aspirin plus ticagrelor is used short-term after transient ischemic attack or minor stroke, particularly when genetic poor metabolism limits clopidogrel activation. It is not used as routine chronic therapy 3 months after stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue dipyridamole plus aspirin.** Extended-release dipyridamole plus aspirin is an effective approved regimen for secondary stroke prevention when well tolerated. Continuing dipyridamole fails to address her persistent daily headaches, the principal side effect of this agent."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 438, pp. 3448–3449",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 438, pp. 3448–3449",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-af2380717d7f92b79ed1a91c",
+    "sourceIndex": 42787,
+    "kind": "practice",
+    "q": "A 78-year-old man with a cortically based, wedge-shaped cerebral infarct has patent cerebral arteries and an echocardiogram showing normal chambers and an intact atrial septum. Seven months of continuous subcutaneous cardiac rhythm recording has shown sinus rhythm. Which management step is most appropriate next?",
+    "o": [
+      "Prescribe long-term oral anticoagulation",
+      "Screen for deep venous thrombosis",
+      "Place an implantable rhythm monitor",
+      "Prescribe long-term antiplatelet therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In embolic stroke of undetermined source, prolonged rhythm monitoring for at least 6 months screens for occult atrial fibrillation; when prolonged monitoring shows persistent sinus rhythm, antiplatelet therapy remains standard rather than empiric anticoagulation.**\n\n**A. Prescribe long-term oral anticoagulation.** Long-term oral anticoagulation offers superior secondary stroke prevention over antiplatelet therapy once atrial fibrillation is detected. In embolic stroke of undetermined source with no atrial fibrillation found after months of continuous monitoring, empiric anticoagulation remains investigational.\n**B. Screen for deep venous thrombosis.** Screening for deep venous thrombosis is indicated when a patent foramen ovale is identified because venous thrombosis itself warrants anticoagulation. This patient has an intact atrial septum on echocardiography.\n**C. Place an implantable rhythm monitor.** Prolonged implantable rhythm monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients with embolic stroke of undetermined source. This patient has already completed 7 months of continuous recording showing sinus rhythm.\n**D. Prescribe long-term antiplatelet therapy.** Antiplatelet therapy remains standard secondary prevention for embolic stroke of undetermined source when months of continuous rhythm monitoring detect no atrial fibrillation. Long-term oral anticoagulation without documented atrial fibrillation is still under investigation.\n\nTrap: Place an implantable rhythm monitor is standard for embolic stroke of undetermined source after brief inpatient telemetry, but this patient already completed 7 months of continuous cardiac rhythm recording showing sinus rhythm.\n\nReference · Hazzard 8e, Ch. 62, pp. 961–962.",
+    "explanationParts": [
+      {
+        "text": "**In embolic stroke of undetermined source, prolonged rhythm monitoring for at least 6 months screens for occult atrial fibrillation; when prolonged monitoring shows persistent sinus rhythm, antiplatelet therapy remains standard rather than empiric anticoagulation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Place an implantable rhythm monitor is standard for embolic stroke of undetermined source after brief inpatient telemetry, but this patient already completed 7 months of continuous cardiac rhythm recording showing sinus rhythm.\n\nReference · Hazzard 8e, Ch. 62, pp. 961–962."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prescribe long-term oral anticoagulation.** Long-term oral anticoagulation offers superior secondary stroke prevention over antiplatelet therapy once atrial fibrillation is detected. In embolic stroke of undetermined source with no atrial fibrillation found after months of continuous monitoring, empiric anticoagulation remains investigational."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Screen for deep venous thrombosis.** Screening for deep venous thrombosis is indicated when a patent foramen ovale is identified because venous thrombosis itself warrants anticoagulation. This patient has an intact atrial septum on echocardiography."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Place an implantable rhythm monitor.** Prolonged implantable rhythm monitoring for at least 6 months detects paroxysmal atrial fibrillation in up to 30% of patients with embolic stroke of undetermined source. This patient has already completed 7 months of continuous recording showing sinus rhythm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prescribe long-term antiplatelet therapy.** Antiplatelet therapy remains standard secondary prevention for embolic stroke of undetermined source when months of continuous rhythm monitoring detect no atrial fibrillation. Long-term oral anticoagulation without documented atrial fibrillation is still under investigation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 62, pp. 961–962",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "62",
+    "chapterTitle": "Cerebrovascular Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 62, pp. 961–962",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b5c32cd98895576a322ba009",
+    "sourceIndex": 42788,
+    "kind": "practice",
+    "q": "A 71-year-old man receiving citalopram for major depression for ten weeks has partial mood improvement but plans to stop the medication next week. When asked directly about adverse effects, he discloses distressing sexual dysfunction. Which management step is most appropriate?",
+    "o": [
+      "Increase citalopram slowly over upcoming clinic visits",
+      "Switch to an antidepressant from another class",
+      "Transition to structured cognitive behavioral therapy",
+      "Refer to a geriatric mental health specialist"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults rarely volunteer sexual adverse effects from antidepressants and may simply stop treatment; routine inquiry and switching to another antidepressant class preserve engagement and treatment options.**\n\n**A. Increase citalopram slowly over upcoming clinic visits.** Gradual dose titration over visits improves adherence and lowers side effects when starting or optimizing a well-tolerated antidepressant. Raising the citalopram dose would risk worsening his distressing sexual dysfunction and prompt abrupt discontinuation.\n**B. Switch to an antidepressant from another class.** Patients are often reluctant to report sexual dysfunction unless asked directly and may otherwise abandon treatment. When adverse effects are concerning enough, trying an antidepressant from another class is preferable to the patient rejecting pharmacotherapy altogether.\n**C. Transition to structured cognitive behavioral therapy.** Short-term structured psychotherapy can yield lasting mood improvements and coping skills, particularly when patients prefer counseling over medication. However, this patient's desire to stop stems from a remediable medication side effect rather than preference against antidepressants.\n**D. Refer to a geriatric mental health specialist.** Specialist referral offers the most benefit in complex presentations such as depression combined with cognitive impairment or other psychiatric illness. Managing an isolated antidepressant side effect in uncomplicated major depression falls well within geriatric primary care.\n\nTrap: Increasing citalopram slowly over upcoming clinic visits seems logical for partial mood improvement, but his distressing sexual dysfunction requires changing to another antidepressant class so he does not abandon therapy.\n\nReference · Hazzard 8e, Ch. 65, pp. 1014–1015.",
+    "explanationParts": [
+      {
+        "text": "**Older adults rarely volunteer sexual adverse effects from antidepressants and may simply stop treatment; routine inquiry and switching to another antidepressant class preserve engagement and treatment options.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing citalopram slowly over upcoming clinic visits seems logical for partial mood improvement, but his distressing sexual dysfunction requires changing to another antidepressant class so he does not abandon therapy.\n\nReference · Hazzard 8e, Ch. 65, pp. 1014–1015."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase citalopram slowly over upcoming clinic visits.** Gradual dose titration over visits improves adherence and lowers side effects when starting or optimizing a well-tolerated antidepressant. Raising the citalopram dose would risk worsening his distressing sexual dysfunction and prompt abrupt discontinuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to an antidepressant from another class.** Patients are often reluctant to report sexual dysfunction unless asked directly and may otherwise abandon treatment. When adverse effects are concerning enough, trying an antidepressant from another class is preferable to the patient rejecting pharmacotherapy altogether."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to structured cognitive behavioral therapy.** Short-term structured psychotherapy can yield lasting mood improvements and coping skills, particularly when patients prefer counseling over medication. However, this patient's desire to stop stems from a remediable medication side effect rather than preference against antidepressants."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer to a geriatric mental health specialist.** Specialist referral offers the most benefit in complex presentations such as depression combined with cognitive impairment or other psychiatric illness. Managing an isolated antidepressant side effect in uncomplicated major depression falls well within geriatric primary care."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, pp. 1014–1015",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, pp. 1014–1015",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-db0a388e9e21a81d861b5752",
+    "sourceIndex": 42791,
+    "kind": "practice",
+    "q": "A 77-year-old woman presents with sudden-onset right arm weakness and aphasia. Brain magnetic resonance imaging shows a left cortical wedge-shaped infarction with patent cerebral arteries. Echocardiography identifies a mobile left atrial mass confirmed as a left atrial thrombus. Which management step is most appropriate?",
+    "o": [
+      "Initiate therapeutic anticoagulant therapy",
+      "Arrange prolonged cardiac rhythm monitoring",
+      "Perform transesophageal echocardiography",
+      "Withhold systemic anticoagulant therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A documented left atrial thrombus is a definite cardioembolic stroke source for which therapeutic anticoagulant therapy is standard of practice.**\n\n**A. Initiate therapeutic anticoagulant therapy.** Left atrial thrombus is classified as a definite cardiac embolic source in which anticoagulant therapy is generally considered standard of practice. Prompt anticoagulation addresses this confirmed source of distal cortical embolism.\n**B. Arrange prolonged cardiac rhythm monitoring.** Prolonged Holter or implantable rhythm monitoring is essential to detect occult atrial fibrillation when an older adult has an embolic stroke with an unestablished etiology. Here a definite intracardiac thrombus has already been identified.\n**C. Perform transesophageal echocardiography.** Transesophageal echocardiography helps identify possible cardiac or ascending aortic embolic sources such as valvular strands, spontaneous echo contrast, or mobile aortic plaque. Because the left atrial thrombus is already confirmed, further imaging does not replace anticoagulation.\n**D. Withhold systemic anticoagulant therapy.** Anticoagulation is considered hazardous in definite cardiac embolic sources such as bacterial endocarditis or atrial myxoma. A confirmed left atrial thrombus carries the opposite therapeutic indication and warrants anticoagulation.\n\nTrap: Withhold systemic anticoagulant therapy would be indicated if the mobile left atrial mass were an atrial myxoma, but confirmation of a left atrial thrombus makes anticoagulant therapy standard practice.\n\nReference · Hazzard 8e, Ch. 62, p. 961.",
+    "explanationParts": [
+      {
+        "text": "**A documented left atrial thrombus is a definite cardioembolic stroke source for which therapeutic anticoagulant therapy is standard of practice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Withhold systemic anticoagulant therapy would be indicated if the mobile left atrial mass were an atrial myxoma, but confirmation of a left atrial thrombus makes anticoagulant therapy standard practice.\n\nReference · Hazzard 8e, Ch. 62, p. 961."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate therapeutic anticoagulant therapy.** Left atrial thrombus is classified as a definite cardiac embolic source in which anticoagulant therapy is generally considered standard of practice. Prompt anticoagulation addresses this confirmed source of distal cortical embolism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange prolonged cardiac rhythm monitoring.** Prolonged Holter or implantable rhythm monitoring is essential to detect occult atrial fibrillation when an older adult has an embolic stroke with an unestablished etiology. Here a definite intracardiac thrombus has already been identified."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform transesophageal echocardiography.** Transesophageal echocardiography helps identify possible cardiac or ascending aortic embolic sources such as valvular strands, spontaneous echo contrast, or mobile aortic plaque. Because the left atrial thrombus is already confirmed, further imaging does not replace anticoagulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Withhold systemic anticoagulant therapy.** Anticoagulation is considered hazardous in definite cardiac embolic sources such as bacterial endocarditis or atrial myxoma. A confirmed left atrial thrombus carries the opposite therapeutic indication and warrants anticoagulation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 62, p. 961",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "62",
+    "chapterTitle": "Cerebrovascular Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 62, p. 961",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-dcd74dc380d626edda4b0157",
+    "sourceIndex": 42792,
+    "kind": "practice",
+    "q": "A 75-year-old man recovering on day six after coiled aneurysmal subarachnoid hemorrhage receives oral nimodipine and parenteral isotonic fluids. He develops progressive lethargy with symmetric motor strength. His serum sodium falls from 136 to 124 mmol/L. Which medical treatment is most appropriate now?",
+    "o": [
+      "Administer intravenous hypertonic saline",
+      "Initiate intravenous norepinephrine therapy",
+      "Prescribe a seven-day levetiracetam course",
+      "Give intravenous mannitol osmotic therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Worsening hyponatremia from cerebral salt wasting despite isotonic fluids requires intravenous hypertonic saline while avoiding free-water restriction that risks cerebral ischemia.**\n\n**A. Administer intravenous hypertonic saline.** Patients with cerebral salt wasting whose serum sodium declines despite normal saline often require intravenous hypertonic 3% saline alongside sodium supplementation. Free-water restriction is contraindicated because hypovolemia and hypotension can precipitate cerebral ischemia.\n**B. Initiate intravenous norepinephrine therapy.** Raising mean arterial pressure with intravenous vasopressors such as phenylephrine or norepinephrine treats symptomatic cerebral vasospasm. Prophylactic induced hypertension is not recommended and does not address worsening hyponatremia from 136 to 124 mmol/L.\n**C. Prescribe a seven-day levetiracetam course.** A seven-day course of an anticonvulsant such as levetiracetam is reasonable in patients who present with seizures at aneurysmal rupture. This patient has declining serum sodium rather than clinical seizure activity.\n**D. Give intravenous mannitol osmotic therapy.** Osmotic therapy with mannitol is used to treat raised intracranial pressure from severe cerebral edema. It does not correct hyponatremia falling from 136 to 124 mmol/L in cerebral salt wasting.\n\nTrap: Intravenous norepinephrine therapy treats delayed cerebral ischemia from symptomatic vasospasm during this post-hemorrhage period, but his serum sodium drop from 136 to 124 mmol/L points to cerebral salt wasting needing hypertonic saline.\n\nReference · Harrison 22e, Ch. 440, pp. 3460–3461.",
+    "explanationParts": [
+      {
+        "text": "**Worsening hyponatremia from cerebral salt wasting despite isotonic fluids requires intravenous hypertonic saline while avoiding free-water restriction that risks cerebral ischemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous norepinephrine therapy treats delayed cerebral ischemia from symptomatic vasospasm during this post-hemorrhage period, but his serum sodium drop from 136 to 124 mmol/L points to cerebral salt wasting needing hypertonic saline.\n\nReference · Harrison 22e, Ch. 440, pp. 3460–3461."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer intravenous hypertonic saline.** Patients with cerebral salt wasting whose serum sodium declines despite normal saline often require intravenous hypertonic 3% saline alongside sodium supplementation. Free-water restriction is contraindicated because hypovolemia and hypotension can precipitate cerebral ischemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Initiate intravenous norepinephrine therapy.** Raising mean arterial pressure with intravenous vasopressors such as phenylephrine or norepinephrine treats symptomatic cerebral vasospasm. Prophylactic induced hypertension is not recommended and does not address worsening hyponatremia from 136 to 124 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prescribe a seven-day levetiracetam course.** A seven-day course of an anticonvulsant such as levetiracetam is reasonable in patients who present with seizures at aneurysmal rupture. This patient has declining serum sodium rather than clinical seizure activity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give intravenous mannitol osmotic therapy.** Osmotic therapy with mannitol is used to treat raised intracranial pressure from severe cerebral edema. It does not correct hyponatremia falling from 136 to 124 mmol/L in cerebral salt wasting."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 440, pp. 3460–3461",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch440",
+    "chapterTitle": "Harrison 22e ch. 440 – Subarachnoid Hemorrhage",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 440, pp. 3460–3461",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e5af08b2b6e688438dff073e",
+    "sourceIndex": 42794,
+    "kind": "practice",
+    "q": "A 75-year-old right-handed man presents after a brief, resolved visual disturbance. Brain computed tomography is normal, and carotid ultrasonography shows 75 percent right internal carotid stenosis with patent left carotid arteries. His deficits were language loss and right homonymous hemianopia. Which etiology is most likely?",
+    "o": [
+      "Right internal carotid atherothrombosis",
+      "Left anterior cerebral artery occlusion",
+      "Deep lenticulostriate lacunar infarction",
+      "Left middle cerebral artery embolism"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Language loss with right homonymous hemianopia localizes to the left middle cerebral artery territory, making the contralateral right internal carotid stenosis asymptomatic and pointing to left middle cerebral embolism.**\n\n**A. Right internal carotid atherothrombosis.** An isolated stenosis of the right internal carotid artery cannot account for left-hemisphere language loss and right homonymous hemianopia, indicating an asymptomatic carotid stenosis while the search for other stroke causes continues.\n**B. Left anterior cerebral artery occlusion.** Anterior cerebral artery occlusion involves the medial frontal and parietal cortex rather than producing language loss with homonymous hemianopia, and spares the lateral hemispheric language cortex.\n**C. Deep lenticulostriate lacunar infarction.** Occlusion of a penetrating lenticulostriate vessel produces pure motor stroke, sensorimotor stroke, or clumsy-hand dysarthria within the internal capsule rather than cortical language and visual field deficits.\n**D. Left middle cerebral artery embolism.** Language loss accompanied by right homonymous hemianopia indicates ischemia in the left middle cerebral artery distribution, which is most often caused by an embolus. Finding isolated contralateral carotid stenosis means the search for other stroke causes should continue.\n\nTrap: Right internal carotid atherothrombosis is a prominent finding on carotid ultrasonography, but language loss with right homonymous hemianopia localizes to the left hemisphere and renders the right carotid stenosis asymptomatic.\n\nReference · Harrison 22e, Ch. 437, pp. 3429–3430.",
+    "explanationParts": [
+      {
+        "text": "**Language loss with right homonymous hemianopia localizes to the left middle cerebral artery territory, making the contralateral right internal carotid stenosis asymptomatic and pointing to left middle cerebral embolism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Right internal carotid atherothrombosis is a prominent finding on carotid ultrasonography, but language loss with right homonymous hemianopia localizes to the left hemisphere and renders the right carotid stenosis asymptomatic.\n\nReference · Harrison 22e, Ch. 437, pp. 3429–3430."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Right internal carotid atherothrombosis.** An isolated stenosis of the right internal carotid artery cannot account for left-hemisphere language loss and right homonymous hemianopia, indicating an asymptomatic carotid stenosis while the search for other stroke causes continues."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Left anterior cerebral artery occlusion.** Anterior cerebral artery occlusion involves the medial frontal and parietal cortex rather than producing language loss with homonymous hemianopia, and spares the lateral hemispheric language cortex."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Deep lenticulostriate lacunar infarction.** Occlusion of a penetrating lenticulostriate vessel produces pure motor stroke, sensorimotor stroke, or clumsy-hand dysarthria within the internal capsule rather than cortical language and visual field deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Left middle cerebral artery embolism.** Language loss accompanied by right homonymous hemianopia indicates ischemia in the left middle cerebral artery distribution, which is most often caused by an embolus. Finding isolated contralateral carotid stenosis means the search for other stroke causes should continue."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 437, pp. 3429–3430",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch437",
+    "chapterTitle": "Harrison 22e ch. 437 – Introduction to Cerebrovascular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 437, pp. 3429–3430",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ea8a079d7b5651afe99f16ee",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "A 73-year-old retired man reports persistent low mood and fatigue that impair his daily quality of life. He asks whether medication could help and affirms feeling safe. Diagnostic evaluation confirms mild subsyndromal depression rather than major depression. What is the most appropriate next step?",
+    "o": [
+      "Start an antidepressant and provide driving precautions",
+      "Explain and initiate nonpharmacologic care approaches",
+      "Enroll him in structured primary care collaborative care",
+      "Complete a comprehensive suicide safety action plan"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Antidepressants do not benefit mild subsyndromal depression despite its impact on quality of life, so explaining and initiating nonpharmacologic approaches is preferred over prescribing medication or refusing care.**\n\n**A. Start an antidepressant and provide driving precautions.** Starting an antidepressant with driving precautions for sedation and impaired decision making applies when pharmacotherapy is chosen for major depression. Antidepressant medications do not produce benefit in subsyndromal depression.\n**B. Explain and initiate nonpharmacologic care approaches.** Although subsyndromal depression affects health and quality of life similarly to major depression, antidepressants lack benefit. Rather than refusing treatment with a discouraging message, clinicians should use and explain nonpharmacologic approaches.\n**C. Enroll him in structured primary care collaborative care.** Collaborative care is the most effective structured primary care approach for treating geriatric major depression. Because this patient has mild subsyndromal depression rather than major depression, explaining nonpharmacologic care is the better initial step.\n**D. Complete a comprehensive suicide safety action plan.** A structured safety action plan is indicated when suicidal ideation or acute safety risk factors such as hopelessness, impulsivity, or lethal means access are present. This patient affirms feeling safe and has mild subsyndromal symptoms.\n\nTrap: Starting an antidepressant with driving precautions addresses his interest in medication and impaired quality of life, but diagnostic evaluation confirms mild subsyndromal depression, where antidepressants do not produce benefit.\n\nReference · Hazzard 8e, Ch. 65, pp. 1012–1013.",
+    "explanationParts": [
+      {
+        "text": "**Antidepressants do not benefit mild subsyndromal depression despite its impact on quality of life, so explaining and initiating nonpharmacologic approaches is preferred over prescribing medication or refusing care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting an antidepressant with driving precautions addresses his interest in medication and impaired quality of life, but diagnostic evaluation confirms mild subsyndromal depression, where antidepressants do not produce benefit.\n\nReference · Hazzard 8e, Ch. 65, pp. 1012–1013."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start an antidepressant and provide driving precautions.** Starting an antidepressant with driving precautions for sedation and impaired decision making applies when pharmacotherapy is chosen for major depression. Antidepressant medications do not produce benefit in subsyndromal depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Explain and initiate nonpharmacologic care approaches.** Although subsyndromal depression affects health and quality of life similarly to major depression, antidepressants lack benefit. Rather than refusing treatment with a discouraging message, clinicians should use and explain nonpharmacologic approaches."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Enroll him in structured primary care collaborative care.** Collaborative care is the most effective structured primary care approach for treating geriatric major depression. Because this patient has mild subsyndromal depression rather than major depression, explaining nonpharmacologic care is the better initial step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Complete a comprehensive suicide safety action plan.** A structured safety action plan is indicated when suicidal ideation or acute safety risk factors such as hopelessness, impulsivity, or lethal means access are present. This patient affirms feeling safe and has mild subsyndromal symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, pp. 1012–1013",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, pp. 1012–1013",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ef93fd604134b1e4c9cf677d",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "A 70-year-old woman is hospitalized with acute ischemic stroke and multifocal bilateral hemispheric arterial caliber changes on cerebral angiography. Symptoms began with sudden severe headache and new-onset severe hypertension, while cerebrospinal fluid analysis is unremarkable. Which medical therapy is most appropriate?",
+    "o": [
+      "Glucocorticoid immunosuppression",
+      "Oral calcium channel blocker",
+      "Intravenous heparin infusion",
+      "Long-term oral anticoagulation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Sudden severe headache, new-onset severe hypertension, unremarkable cerebrospinal fluid, and multifocal angiographic caliber changes indicate reversible cerebral vasoconstriction syndrome, which responds to oral calcium channel blockers.**\n\n**A. Glucocorticoid immunosuppression.** Aggressive immunosuppression with glucocorticoids and often cyclophosphamide is reserved for confirmed inflammatory central nervous system vasculitis, which typically shows inflammatory cerebrospinal fluid changes and requires excluding infections such as tuberculosis first. Reversible cerebral vasoconstriction syndrome is noninflammatory.\n**B. Oral calcium channel blocker.** Reversible cerebral vasoconstriction syndrome presents with sudden severe headache mimicking subarachnoid hemorrhage, new-onset severe hypertension, possible infarction or hemorrhage, and noninflammatory hemispheric vascular caliber changes. Oral calcium channel blockers can induce remission, and recurrence is rare.\n**C. Intravenous heparin infusion.** Intravenous heparin is the acute treatment of choice for cerebral venous sinus thrombosis, even in the presence of intracranial hemorrhage. It does not reverse noninflammatory arterial vasoconstriction.\n**D. Long-term oral anticoagulation.** Indefinite anticoagulation is used for hypercoagulable stroke causes such as antiphospholipid syndrome or thrombophilia-related venous sinus thrombosis. It is not indicated for noninflammatory reversible cerebral vasoconstriction syndrome, which also carries intracerebral hemorrhage risk.\n\nTrap: Glucocorticoid immunosuppression is tempting because multifocal hemispheric caliber changes mimic vasculitis on angiography, but sudden severe headache, new-onset severe hypertension, and unremarkable cerebrospinal fluid indicate noninflammatory reversible cerebral vasoconstriction syndrome.\n\nReference · Harrison 22e, Ch. 438, pp. 3447–3448.",
+    "explanationParts": [
+      {
+        "text": "**Sudden severe headache, new-onset severe hypertension, unremarkable cerebrospinal fluid, and multifocal angiographic caliber changes indicate reversible cerebral vasoconstriction syndrome, which responds to oral calcium channel blockers.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Glucocorticoid immunosuppression is tempting because multifocal hemispheric caliber changes mimic vasculitis on angiography, but sudden severe headache, new-onset severe hypertension, and unremarkable cerebrospinal fluid indicate noninflammatory reversible cerebral vasoconstriction syndrome.\n\nReference · Harrison 22e, Ch. 438, pp. 3447–3448."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid immunosuppression.** Aggressive immunosuppression with glucocorticoids and often cyclophosphamide is reserved for confirmed inflammatory central nervous system vasculitis, which typically shows inflammatory cerebrospinal fluid changes and requires excluding infections such as tuberculosis first. Reversible cerebral vasoconstriction syndrome is noninflammatory."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral calcium channel blocker.** Reversible cerebral vasoconstriction syndrome presents with sudden severe headache mimicking subarachnoid hemorrhage, new-onset severe hypertension, possible infarction or hemorrhage, and noninflammatory hemispheric vascular caliber changes. Oral calcium channel blockers can induce remission, and recurrence is rare."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous heparin infusion.** Intravenous heparin is the acute treatment of choice for cerebral venous sinus thrombosis, even in the presence of intracranial hemorrhage. It does not reverse noninflammatory arterial vasoconstriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long-term oral anticoagulation.** Indefinite anticoagulation is used for hypercoagulable stroke causes such as antiphospholipid syndrome or thrombophilia-related venous sinus thrombosis. It is not indicated for noninflammatory reversible cerebral vasoconstriction syndrome, which also carries intracerebral hemorrhage risk."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 438, pp. 3447–3448",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 438, pp. 3447–3448",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]

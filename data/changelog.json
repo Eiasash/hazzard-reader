@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v913",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 22 late-life depression and cerebrovascular stroke practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v912",
       "date": "2026-12-20",
       "changes": [
