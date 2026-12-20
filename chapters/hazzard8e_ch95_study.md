@@ -480,7 +480,7 @@ Use mass spectrometry to type the amyloid deposit and distinguish light-chain di
 | 3–6 mo (50% in 5 y) | Smoldering myeloma monitoring and 5-y progression risk | — |
 | ≥10% + CRAB | Multiple myeloma: marrow plasma cells plus organ damage | — |
 | ≥60% | Myeloma-defining biomarker: clonal marrow plasma cells | — |
-| Ratio ≥100 (involved FLC ≥100 mg/L) | Myeloma-defining biomarker: involved/uninvolved free light-chain (FLC) ratio | — |
+| Ratio ≥100 | Involved/uninvolved free light-chain (FLC) ratio | — |
 | >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
 | 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
