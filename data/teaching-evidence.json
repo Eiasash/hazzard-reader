@@ -247080,6 +247080,12 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "flashcard/ch56-study-7@a6ab278e6e1f17987b65fdeb6577e349bc8929bb064b2da0e3973bcc54e87a32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 840",
+      "firstSix": "The synaptic loss and the number/distribution",
+      "sha256": "576b24b9cf41dc0d8dbfe3e7fec5720805e82e5dff0edc6b9770da84b4e630d4"
     }
   },
   "corrections": {
@@ -272734,6 +272740,10 @@
     "flashcard/ch101-study-recall-11": {
       "issue": "hazzard-study#ch101",
       "change": "69ce1198740247c492407c844457e4f27688d1947aa6887e9595f7ae73ba5cc8"
+    },
+    "flashcard/ch56-study-7": {
+      "issue": "hazzard-study#ch56",
+      "change": "46a4a5a45b6d9d06aae91df9a23c90c6ac962730b5c5b67f1e9ad31b5e5d4a36"
     }
   }
 }
