@@ -2,6 +2,55 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v887",
+      "date": "2026-12-20",
+      "changes": [
+        "34 new practice questions on joint disorders, lung disease and critical care, kidney disease, seizures, heatstroke and aging"
+      ]
+    },
+    {
+      "version": "v886",
+      "date": "2026-12-20",
+      "changes": [
+        "16 new practice questions on endocarditis, meningitis, encephalitis, urinary and soft-tissue infection, and giant cell arteritis and arthritis in older adults."
+      ]
+    },
+    {
+      "version": "v885",
+      "date": "2026-12-20",
+      "changes": [
+        "22 new practice questions (batch 5)"
+      ]
+    },
+    {
+      "version": "v884",
+      "date": "2026-12-20",
+      "changes": [
+        "14 new practice questions on acute kidney injury and spinal infection in older adults."
+      ]
+    },
+    {
+      "version": "v881",
+      "date": "2026-12-20",
+      "changes": [
+        "41 new practice questions across five topics"
+      ]
+    },
+    {
+      "version": "v880",
+      "date": "2026-12-20",
+      "changes": [
+        "23 new practice questions on sodium, potassium, calcium and acid-base disorders and acute kidney injury in older adults."
+      ]
+    },
+    {
+      "version": "v878",
+      "date": "2026-12-20",
+      "changes": [
+        "14 new practice questions on late-onset rheumatoid arthritis, its mimics and treatment, and vasculitis in older adults."
+      ]
+    },
+    {
       "version": "v877",
       "date": "2026-12-20",
       "changes": [
