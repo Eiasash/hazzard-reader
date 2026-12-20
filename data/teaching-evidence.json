@@ -245479,6 +245479,12 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/21s/sentence/294a33a7ad8dd92775d6@294a33a7ad8dd92775d639c5107a1b74c4321c7f1b0aa8bf5272df98009e791d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 289",
+      "firstSix": "To help ensure that antibiotic use",
+      "sha256": "75215c962176d60bc63c4d61510c48b9f79401eca9030ef17c1c47b10c4c63b3"
+    },
     "study/20s/sentence/ef546ae1bcbee8586c5b@ef546ae1bcbee8586c5b3cbbfeb6e54ea03ab7c46443f0b8f079f8715ef06180": {
       "source": "Hazzard 8e",
       "locator": "p. 280",
@@ -274684,6 +274690,10 @@
     "flashcard/ch101-study-recall-11": {
       "issue": "hazzard-study#ch101",
       "change": "69ce1198740247c492407c844457e4f27688d1947aa6887e9595f7ae73ba5cc8"
+    },
+    "study/21s": {
+      "issue": "hazzard-study#ch21",
+      "change": "a0d98d5ca13717848fa4f59ddd1d0ebc1b981af4b3e7cca3077975218463f2ee"
     },
     "study/6s": {
       "issue": "hazzard-study#ch6",
