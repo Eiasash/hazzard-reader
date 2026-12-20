@@ -145,20 +145,6 @@ button.tip:active{background:var(--tint)}
 /* Disclosure summaries used as section rows. */
 #panel[data-current-pane=tools] .settings-group>summary{font-size:var(--type-body)}
 
-/* ---------- Addendum from Eias's phone screenshots ---------- */
-/* Top / bottom scroll buttons: small, translucent, drawn inside the page margin so they never sit on the text;
-   they are hidden while the page moves (index.html showFastScroll). The tap area stays 32 px. */
-@media (max-width:899px){
-  #fastScroll{inline-size:44px;right:env(safe-area-inset-right,0px);gap:2px}
-  #fastScroll.is-visible{opacity:.6}
-  #fastScroll.is-visible:has(:active){opacity:1}
-  #fastScrollTop,#fastScrollBottom,:root[data-theme="dark"] #fastScrollTop,:root[data-theme="dark"] #fastScrollBottom{position:relative;inline-size:44px;block-size:44px;min-inline-size:44px!important;min-block-size:44px!important;padding:0 2px 0 0;border:0;background:none;box-shadow:none;color:var(--ink);font:600 var(--type-small)/1 var(--ui);text-align:end;isolation:isolate}
-  #fastScrollTop::before,#fastScrollBottom::before{content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:14px;border:1px solid var(--control);border-radius:7px;background:var(--surface)}
-  #fastScrollTrack{inline-size:44px}
-  #fastScrollTrack::before{right:5px;inline-size:3px}
-  #fastScrollThumb{inline-size:44px}
-  #fastScrollThumb::after{right:3px;inline-size:7px}
-}
 @media (max-width:480px){
   #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}
 }

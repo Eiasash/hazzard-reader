@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v936",
+      "date": "2026-12-20",
+      "changes": [
+        "Reading chapters: Sections now fits beside the bottom tabs. Drag the right edge to move quickly through a long chapter.",
+        "Book passage checks the cited pages when you open a question or summary. The weight loss question now opens page 231.",
+        "Israeli law and Required articles now count the same questions in Chapters and Practice.",
+        "Next questions keeps your place when another window is open. Pull down to check for an update before refreshing."
+      ]
+    },
+    {
       "version": "v935",
       "date": "2026-12-20",
       "changes": [

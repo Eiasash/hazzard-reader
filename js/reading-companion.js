@@ -365,6 +365,25 @@ window.HazzardRouter=(()=>{
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
   const key='hazzard-screen-resume-v1',last='hazzard-last-screen-v1';
+  const tabKey='hazzard-tab-visits:'+location.pathname;
+  let visits={};
+  try{visits=JSON.parse(localStorage.getItem(tabKey)??sessionStorage.getItem(tabKey)??'{}')||{};}catch{}
+  function rememberTab(name,snapshot,rememberNext){
+    const state={...history.state};
+    if(snapshot.mcq)state.hazzardPracticeTab=snapshot.mcq;
+    delete state.hazzardPreviousURL;delete state.hazzardDepth;delete state.hazzardTabReturn;delete state.hazzardTrail;
+    if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
+    const visit={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
+    visits[name]=visit;
+    if(rememberNext)visits.bonus=visit;
+    // An older window leaving Settings must never overwrite another window's Next set.
+    try{
+      const stored=read(tabKey);
+      stored[name]=visit;
+      if(rememberNext)stored.bonus=visit;
+      localStorage.setItem(tabKey,JSON.stringify(stored));
+    }catch{}
+  }
   function read(store=key){try{return JSON.parse(localStorage.getItem(store))||{};}catch{return {};}}
   function write(store,name,value,limit){
     const state=read(store);
@@ -392,6 +411,8 @@ window.HazzardScreenResume = (() => {
     keep(fields={},url){history.replaceState({...history.state,...fields},'',url);},
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
+    rememberTab,
+    tabVisit(name){return visits[name];},
     lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
     rememberScreen(record){
       let raw=JSON.stringify(record);

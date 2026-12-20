@@ -35,6 +35,11 @@ window.HazzardReading = (() => {
   function labelAsked(link,ids,byId,scope){
     const years=[...new Set(ids.map(id=>byId.get(id)?.slice(0,4)).filter(Boolean))].sort().reverse().join(', ');
     const related=ids.some(id=>scope&&!scope.has(id)||byId.size&&!byId.has(id));
+    // Keep this distinction when a chapter opens a set from another source.
+    const url=new URL(link.href);
+    if(related)url.searchParams.set('askedRelated','1');
+    else url.searchParams.delete('askedRelated');
+    if(url.href!==link.href)link.href=url;
     link.textContent=HazzardEvidence.askedLabel(ids.length,related);
     link.title=years;
     link.setAttribute('aria-label',[HazzardEvidence.askedDescription(ids.length,related),years].filter(Boolean).join(' \u00b7 '));
