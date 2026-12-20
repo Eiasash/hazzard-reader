@@ -94683,7 +94683,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium after surgery can be the first sign of bleeding. A fast pulse with a soaked dressing also explains low urine output, so check hemoglobin first.**\n\n**A. Bladder ultrasound.** Retention is common after a catheter is removed and can cloud the mind. This would come first if his pulse were steady and his lower abdomen full.\n**B. Urine culture.** Infection is a recognized precipitant of delirium. This would come first if he had fever or burning on passing urine.\n**C. Hemoglobin level.** Bleeding is one of the events that can precipitate delirium in hospital, and a new fast pulse points to a specific disease process.\n**D. Chest radiograph.** This film may be appropriate with a pulmonary or cardiac condition. It would come first with new cough and a low saturation.\n\nTrap: Bladder ultrasound is tempting because he passes little urine after catheter removal, but the soaked dressing and fast pulse point to blood loss.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Ch. 47, p. 711.",
+    "explanation": "**Delirium after surgery can be the first sign of bleeding. A fast pulse with a soaked dressing also explains low urine output, so check hemoglobin first.**\n\n**A. Bladder ultrasound.** Retention is common after a catheter is removed and can cloud the mind. This would come first if his pulse were steady and his lower abdomen full.\n**B. Urine culture.** Infection is a recognized precipitant of delirium. This would come first if he had fever or burning on passing urine.\n**C. Hemoglobin level.** His soaked dressing and a pulse rising from 78 to 118 point to blood loss, a recognized precipitant of delirium. The result guides transfusion and surgical review.\n**D. Chest radiograph.** This film may be appropriate with a pulmonary or cardiac condition. It would come first with new cough and a low saturation.\n\nTrap: Bladder ultrasound is tempting because he passes little urine after catheter removal, but the soaked dressing and fast pulse point to blood loss.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Ch. 47, p. 711.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 885 and Ch. 47, p. 711",
     "images": [],
     "topic": 5,
@@ -94719,7 +94719,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hemoglobin level.** Bleeding is one of the events that can precipitate delirium in hospital, and a new fast pulse points to a specific disease process."
+          "body": ". Hemoglobin level.** His soaked dressing and a pulse rising from 78 to 118 point to blood loss, a recognized precipitant of delirium. The result guides transfusion and surgical review."
         }
       ],
       [
@@ -111232,7 +111232,7 @@
     "id": "mcq-62ca0466aaece5402ce7df47",
     "sourceIndex": 1342,
     "kind": "practice",
-    "q": "An 84-year-old woman on long-term sertraline had hip surgery yesterday and was then given four new drugs. Tonight she is agitated and inattentive, her skin is sweaty, and her foot beats rhythmically when the ankle is bent up. Which new drug is the likeliest cause?",
+    "q": "An 84-year-old woman on long-term sertraline had hip surgery yesterday and was then given four new drugs. Tonight she is agitated and inattentive, with diaphoresis, brisk reflexes and inducible ankle clonus. Which new drug is the likeliest cause?",
     "o": [
       "Oxybutynin",
       "Tramadol",
@@ -111244,7 +111244,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rhythmic beating of the ankle is inducible clonus. With agitation and sweating after a serotonergic drug joins sertraline, it indicates serotonin toxicity.**\n\n**A. Oxybutynin.** Anticholinergic drugs can induce delirium. Dry mouth and constipation would point to this one.\n**B. Tramadol.** Inducible clonus with agitation or sweating supports serotonin toxicity, and this opioid adds to the serotonergic effect of sertraline. Withhold serotonergic drugs and give supportive care.\n**C. Haloperidol.** This drug can cause extrapyramidal effects and acute dystonia. Stiff limbs or a twisted neck would point to it.\n**D. Dexamethasone.** Corticosteroids can induce delirium. This one would be likelier if her skin were dry and her ankles gave no beats.\n\nTrap: Oxybutynin is tempting because anticholinergic drugs often cause delirium, but sweating and clonus point to serotonin toxicity.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804.",
+    "explanation": "**Inducible clonus with agitation and diaphoresis after a serotonergic drug joins sertraline indicates serotonin toxicity.**\n\n**A. Oxybutynin.** Anticholinergic drugs can induce delirium. Dry mouth, constipation and urinary retention would point to this one.\n**B. Tramadol.** Inducible clonus with agitation or sweating supports serotonin toxicity, and this opioid adds to the serotonergic effect of sertraline. Withhold serotonergic drugs and give supportive care.\n**C. Haloperidol.** Haloperidol can cause extrapyramidal effects and acute dystonia. Rigidity rather than clonus would point to it.\n**D. Dexamethasone.** Corticosteroids can induce delirium. They do not cause clonus or diaphoresis.\n\nTrap: Oxybutynin is tempting because anticholinergic drugs often cause delirium, but diaphoresis and clonus point to serotonin toxicity.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804.",
     "ref": "Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804",
     "images": [],
     "topic": 5,
@@ -111256,9 +111256,9 @@
       "source": "Hazzard 8e and Chiew and Isbister",
       "locator": "Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804",
       "outcome": "VERIFIED",
-      "release": "v922",
-      "route": "weakfix",
-      "changedAt": "2026-12-20T09:09:38+00:00",
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -111266,7 +111266,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxybutynin.** Anticholinergic drugs can induce delirium. Dry mouth and constipation would point to this one."
+          "body": ". Oxybutynin.** Anticholinergic drugs can induce delirium. Dry mouth, constipation and urinary retention would point to this one."
         }
       ],
       [
@@ -111280,20 +111280,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Haloperidol.** This drug can cause extrapyramidal effects and acute dystonia. Stiff limbs or a twisted neck would point to it."
+          "body": ". Haloperidol.** Haloperidol can cause extrapyramidal effects and acute dystonia. Rigidity rather than clonus would point to it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dexamethasone.** Corticosteroids can induce delirium. This one would be likelier if her skin were dry and her ankles gave no beats."
+          "body": ". Dexamethasone.** Corticosteroids can induce delirium. They do not cause clonus or diaphoresis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rhythmic beating of the ankle is inducible clonus. With agitation and sweating after a serotonergic drug joins sertraline, it indicates serotonin toxicity.**\n"
+        "text": "**Inducible clonus with agitation and diaphoresis after a serotonergic drug joins sertraline indicates serotonin toxicity.**\n"
       },
       {
         "options": [
@@ -111316,7 +111316,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oxybutynin is tempting because anticholinergic drugs often cause delirium, but sweating and clonus point to serotonin toxicity.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804."
+        "text": "\nTrap: Oxybutynin is tempting because anticholinergic drugs often cause delirium, but diaphoresis and clonus point to serotonin toxicity.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 889 and Ch. 47, p. 713. Chiew and Isbister, Br J Clin Pharmacol 2025, Clinical Assessment and Management, PMC11862804."
       }
     ],
     "content_changed": true
@@ -121739,7 +121739,7 @@
     "o": [
       "Ibuprofen 400 mg every 8 hours",
       "Oxycodone 2.5 mg every 6 hours",
-      "Morphine 2 mg when she asks",
+      "Morphine 2 mg as needed",
       "Pregabalin 75 mg twice daily"
     ],
     "c": 1,
@@ -121747,7 +121747,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Untreated pain precipitates delirium, and a patient who cannot request or rate pain needs analgesia given by the clock, not on request. A low-dose scheduled opioid suits fracture pain that persists on acetaminophen.**\n\n**A. Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant.\n**B. Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant.\n**C. Morphine 2 mg when she asks.** Dosing on request depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably.\n**D. Pregabalin 75 mg twice daily.** Pregabalin treats neuropathic pain, whereas her pain comes from the repaired hip on movement, and it adds sedation and delirium risk. It would fit burning or shooting pain in a nerve distribution.\n\nTrap: Morphine 2 mg when she asks looks like cautious opioid use, but she cannot request or rate pain, so as-needed dosing leaves her fracture pain untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9.",
+    "explanation": "**Untreated pain precipitates delirium, and a patient who cannot request or rate pain needs analgesia given by the clock, not on request. A low-dose scheduled opioid suits fracture pain that persists on acetaminophen.**\n\n**A. Ibuprofen 400 mg every 8 hours.** Her apixaban makes a nonsteroidal anti-inflammatory drug a bleeding risk on top of its renal and gastric harms in old age. A short course could be weighed in a patient taking no anticoagulant.\n**B. Oxycodone 2.5 mg every 6 hours.** Her grimacing and guarding show fracture pain that persists on acetaminophen, and because she cannot ask, a low dose given by the clock treats it and removes a delirium precipitant.\n**C. Morphine 2 mg as needed.** As-needed dosing depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably.\n**D. Pregabalin 75 mg twice daily.** Pregabalin treats neuropathic pain, whereas her pain comes from the repaired hip on movement, and it adds sedation and delirium risk. It would fit burning or shooting pain in a nerve distribution.\n\nTrap: Morphine 2 mg as needed looks like cautious opioid use, but she cannot request or rate pain, so her fracture pain would go untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9.",
     "ref": "Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9",
     "images": [],
     "topic": 5,
@@ -121759,9 +121759,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -121782,7 +121783,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Morphine 2 mg when she asks.** Dosing on request depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably."
+          "body": ". Morphine 2 mg as needed.** As-needed dosing depends on a patient who can ask for relief, and she cannot request or rate pain, so doses would be missed. It would fit a cognitively intact patient who reports pain reliably."
         }
       ],
       [
@@ -121818,7 +121819,7 @@
         ]
       },
       {
-        "text": "\nTrap: Morphine 2 mg when she asks looks like cautious opioid use, but she cannot request or rate pain, so as-needed dosing leaves her fracture pain untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9."
+        "text": "\nTrap: Morphine 2 mg as needed looks like cautious opioid use, but she cannot request or rate pain, so her fracture pain would go untreated.\n\nReference · Hazzard 8e, Ch. 58, pp. 886, 888 and NICE CG103, Delirium, recommendations 1.4.2, 1.4.8 and 1.4.9."
       }
     ],
     "content_changed": true
@@ -127663,7 +127664,7 @@
     "id": "mcq-84045a58c6dbb9d528a8b641",
     "sourceIndex": 1519,
     "kind": "practice",
-    "q": "An 84-year-old with hearing loss develops delirium during treatment for cellulitis. At the evening handover, soon after his daughter leaves, he sees a stranger by his bed. The figure changes shape as a hanging coat shifts. Which adjustment best targets these episodes?",
+    "q": "An 84-year-old with hearing loss develops delirium during treatment for cellulitis. For two evenings, at dusk, he has seen a stranger standing by his bed, where his coat hangs. He recognizes the coat by day. He follows conversation with his hearing aids. Which adjustment best targets these episodes?",
     "o": [
       "Check hearing amplification",
       "Arrange family visits",
@@ -127675,7 +127676,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Misinterpreting a real object suggests a visual illusion. Adequate illumination helps the patient identify objects in his surroundings.**\n\n**A. Check hearing amplification.** Misunderstood instructions or voices would suggest impaired auditory input. Here a changing shape provokes the fear.\n**B. Arrange family visits.** Familiar company would particularly help distress on separation. His episodes instead track a misidentified object.\n**C. Improve bedside lighting.** The coat appears threatening when its outline is ambiguous. He needs enough light to distinguish the object clearly.\n**D. Limit changes of staff.** Consistent caregivers help when unfamiliar staff prompt agitation. This episode follows the movement of an object.\n\nTrap: Family visits can provide reassurance, but the changing outline of the apparent stranger points to a visual trigger.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3.",
+    "explanation": "**Misinterpreting a real object suggests a visual illusion. Adequate illumination helps the patient identify objects in his surroundings.**\n\n**A. Check hearing amplification.** Misunderstood instructions or voices would suggest impaired auditory input. He follows conversation, and what frightens him is something he sees.\n**B. Arrange family visits.** Familiar company would particularly help distress on separation. His episodes instead track a misidentified object.\n**C. Improve bedside lighting.** The coat appears threatening when its outline is ambiguous. He needs enough light to distinguish the object clearly.\n**D. Limit changes of staff.** Consistent caregivers help when unfamiliar staff prompt agitation. These episodes follow the poor light at dusk.\n\nTrap: Arrange family visits can provide reassurance, but a real object misread in poor light points to a visual trigger.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3.",
     "ref": "Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3",
     "images": [],
     "topic": 5,
@@ -127685,18 +127686,19 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and NICE CG103",
-      "locator": "Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3",
       "outcome": "VERIFIED",
-      "route": "practice-cover",
-      "release": "v806-audit",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "route": "meaning",
+      "release": "v934",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Check hearing amplification.** Misunderstood instructions or voices would suggest impaired auditory input. Here a changing shape provokes the fear."
+          "body": ". Check hearing amplification.** Misunderstood instructions or voices would suggest impaired auditory input. He follows conversation, and what frightens him is something he sees."
         }
       ],
       [
@@ -127717,7 +127719,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Limit changes of staff.** Consistent caregivers help when unfamiliar staff prompt agitation. This episode follows the movement of an object."
+          "body": ". Limit changes of staff.** Consistent caregivers help when unfamiliar staff prompt agitation. These episodes follow the poor light at dusk."
         }
       ]
     ],
@@ -127746,7 +127748,7 @@
         ]
       },
       {
-        "text": "\nTrap: Family visits can provide reassurance, but the changing outline of the apparent stranger points to a visual trigger.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3."
+        "text": "\nTrap: Arrange family visits can provide reassurance, but a real object misread in poor light points to a visual trigger.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, recommendations 1.4.4, 1.4.12, 1.7.2 and 1.7.3."
       }
     ],
     "content_changed": true
@@ -129064,17 +129066,17 @@
     "kind": "practice",
     "q": "An 85-year-old develops headache, nausea and fluctuating inattention on a night with a power outage, and his wife has the same symptoms. Both are afebrile. He has not lost consciousness, and pulse oximetry reads 99%. Which treatment should start now?",
     "o": [
-      "Titrate oxygen to 94% saturation",
+      "Observe, with oxygen if saturation falls",
       "Give intravenous methylene blue",
       "Give intravenous hydroxocobalamin",
-      "Give 100% oxygen by tight mask"
+      "Give 100% oxygen by non-rebreather mask"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Shared headache and nausea with new delirium during a power outage point to carbon monoxide poisoning. Start 100% oxygen at once, because conventional pulse oximetry reads carboxyhemoglobin as oxygenated hemoglobin.**\n\n**A. Titrate oxygen to 94% saturation.** Saturation targets suit hypoxemic illness such as pneumonia. Here a reading of 99% is falsely reassuring because standard oximeters cannot separate carboxyhemoglobin from oxyhemoglobin.\n**B. Give intravenous methylene blue.** Methylene blue treats methemoglobinemia after oxidant drugs, where oximetry reads low despite oxygen. A shared household illness with a 99% reading points to carbon monoxide instead.\n**C. Give intravenous hydroxocobalamin.** Hydroxocobalamin is the antidote for cyanide, which fits smoke inhalation from a fire. A power outage with a shared household illness points to carbon monoxide.\n**D. Give 100% oxygen by tight mask.** High-flow oxygen speeds carbon monoxide elimination and should begin while blood is drawn for carboxyhemoglobin, not after the result.\n\nTrap: Titrating oxygen to 94% saturation looks standard, but the 99% reading is unreliable in carbon monoxide poisoning and 100% oxygen is needed whatever the oximeter shows.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis.",
+    "explanation": "**Shared headache and nausea with new delirium during a power outage point to carbon monoxide poisoning. Start 100% oxygen at once, because conventional pulse oximetry reads carboxyhemoglobin as oxygenated hemoglobin.**\n\n**A. Observe, with oxygen if saturation falls.** Saturation-guided oxygen suits hypoxemic illness such as pneumonia. Here a reading of 99% is falsely reassuring because standard oximeters cannot separate carboxyhemoglobin from oxyhemoglobin.\n**B. Give intravenous methylene blue.** Methylene blue treats methemoglobinemia after oxidant drugs, where oximetry reads low despite oxygen. A shared household illness with a 99% reading points to carbon monoxide instead.\n**C. Give intravenous hydroxocobalamin.** Hydroxocobalamin is the antidote for cyanide, which fits smoke inhalation from a fire. A power outage with a shared household illness points to carbon monoxide.\n**D. Give 100% oxygen by non-rebreather mask.** High-flow oxygen speeds carbon monoxide elimination and should begin while blood is drawn for carboxyhemoglobin, not after the result.\n\nTrap: Observe, with oxygen if saturation falls looks reasonable at 99%, but the reading is unreliable in carbon monoxide poisoning and 100% oxygen is needed whatever the oximeter shows.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis.",
     "ref": "Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis",
     "images": [],
     "topic": 5,
@@ -129086,16 +129088,17 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Titrate oxygen to 94% saturation.** Saturation targets suit hypoxemic illness such as pneumonia. Here a reading of 99% is falsely reassuring because standard oximeters cannot separate carboxyhemoglobin from oxyhemoglobin."
+          "body": ". Observe, with oxygen if saturation falls.** Saturation-guided oxygen suits hypoxemic illness such as pneumonia. Here a reading of 99% is falsely reassuring because standard oximeters cannot separate carboxyhemoglobin from oxyhemoglobin."
         }
       ],
       [
@@ -129116,7 +129119,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give 100% oxygen by tight mask.** High-flow oxygen speeds carbon monoxide elimination and should begin while blood is drawn for carboxyhemoglobin, not after the result."
+          "body": ". Give 100% oxygen by non-rebreather mask.** High-flow oxygen speeds carbon monoxide elimination and should begin while blood is drawn for carboxyhemoglobin, not after the result."
         }
       ]
     ],
@@ -129145,7 +129148,7 @@
         ]
       },
       {
-        "text": "\nTrap: Titrating oxygen to 94% saturation looks standard, but the 99% reading is unreliable in carbon monoxide poisoning and 100% oxygen is needed whatever the oximeter shows.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis."
+        "text": "\nTrap: Observe, with oxygen if saturation falls looks reasonable at 99%, but the reading is unreliable in carbon monoxide poisoning and 100% oxygen is needed whatever the oximeter shows.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and CDC Clinical Guidance for Carbon Monoxide Poisoning 2024, Recognition, Management and Confirmation of Diagnosis."
       }
     ],
     "content_changed": true
@@ -129154,19 +129157,19 @@
     "id": "mcq-45b58f340222ad48c888ec10",
     "sourceIndex": 1535,
     "kind": "practice",
-    "q": "Two days after hip repair, a 78-year-old woman has delirium. She has an indwelling catheter because she wets the bed at night, nasal oxygen for a saturation of 89% on air, a cannula for intravenous antibiotics for pneumonia, and continuous monitoring for new rapid atrial fibrillation. Which change best targets her delirium?",
+    "q": "Two days after hip repair, a 78-year-old woman has delirium. She has an indwelling urinary catheter for nocturnal incontinence, nasal oxygen for a saturation of 89% on air, a cannula for intravenous antibiotics for pneumonia, and continuous monitoring for new rapid atrial fibrillation. Which change best targets her delirium?",
     "o": [
       "Stop supplemental oxygen",
-      "Stop intravenous access",
-      "Stop cardiac telemetry",
-      "Stop bladder drainage"
+      "Remove the intravenous cannula",
+      "Discontinue cardiac telemetry",
+      "Remove the urinary catheter"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An indwelling catheter is a precipitant of delirium, and night incontinence is not an indication for one. Of her four devices it alone lacks a current indication, so removing it targets her delirium.**\n\n**A. Stop supplemental oxygen.** Oxygen can stop once saturation on air reaches the 94 to 98% target. At 89% on air she still needs it, and hypoxia itself worsens delirium.\n**B. Stop intravenous access.** A cannula is removed once treatment can be given by mouth. She is still receiving intravenous antibiotics for pneumonia.\n**C. Stop cardiac telemetry.** Monitoring can end once a new arrhythmia is rate-controlled and stable. Her atrial fibrillation is new and still rapid.\n**D. Stop bladder drainage.** Wetting the bed at night is managed with prompted toileting and pads, not a catheter, which tethers her and adds infection and delirium risk. Unlike her other devices, it has no valid indication.\n\nTrap: Stop supplemental oxygen tempts because nasal prongs also tether a delirious patient, but at 89% on air she still needs oxygen.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 888 and NICE CG103, recommendations 1.4.6 and 1.4.7 and British Thoracic Society guideline for oxygen use in adults 2017, target saturation recommendations.",
+    "explanation": "**An indwelling catheter is a precipitant of delirium, and night incontinence is not an indication for one. Of her four devices it alone lacks a current indication, so removing it targets her delirium.**\n\n**A. Stop supplemental oxygen.** Oxygen can stop once saturation on air reaches the 94 to 98% target. At 89% on air she still needs it, and hypoxia itself worsens delirium.\n**B. Remove the intravenous cannula.** A cannula is removed once treatment can be given by mouth. She is still receiving intravenous antibiotics for pneumonia.\n**C. Discontinue cardiac telemetry.** Monitoring can end once a new arrhythmia is rate-controlled and stable. Her atrial fibrillation is new and still rapid.\n**D. Remove the urinary catheter.** Nocturnal incontinence is managed with prompted toileting and pads, not a catheter, which tethers her and adds infection and delirium risk. Unlike her other devices, it has no valid indication.\n\nTrap: Stop supplemental oxygen tempts because nasal prongs also tether a delirious patient, but at 89% on air she still needs oxygen.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 888 and NICE CG103, recommendations 1.4.6 and 1.4.7 and British Thoracic Society guideline for oxygen use in adults 2017, target saturation recommendations.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 888 and NICE CG103, recommendations 1.4.6 and 1.4.7 and British Thoracic Society guideline for oxygen use in adults 2017, target saturation recommendations",
     "images": [],
     "topic": 5,
@@ -129179,9 +129182,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, pp. 882, 888 and NICE CG103, recommendations 1.4.6 and 1.4.7 and British Thoracic Society guideline for oxygen use in adults 2017, target saturation recommendations",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -129195,21 +129199,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop intravenous access.** A cannula is removed once treatment can be given by mouth. She is still receiving intravenous antibiotics for pneumonia."
+          "body": ". Remove the intravenous cannula.** A cannula is removed once treatment can be given by mouth. She is still receiving intravenous antibiotics for pneumonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop cardiac telemetry.** Monitoring can end once a new arrhythmia is rate-controlled and stable. Her atrial fibrillation is new and still rapid."
+          "body": ". Discontinue cardiac telemetry.** Monitoring can end once a new arrhythmia is rate-controlled and stable. Her atrial fibrillation is new and still rapid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop bladder drainage.** Wetting the bed at night is managed with prompted toileting and pads, not a catheter, which tethers her and adds infection and delirium risk. Unlike her other devices, it has no valid indication."
+          "body": ". Remove the urinary catheter.** Nocturnal incontinence is managed with prompted toileting and pads, not a catheter, which tethers her and adds infection and delirium risk. Unlike her other devices, it has no valid indication."
         }
       ]
     ],
@@ -147674,19 +147678,19 @@
     "id": "mcq-9c8e1cf01c5a17bbddfa202f",
     "sourceIndex": 1734,
     "kind": "practice",
-    "q": "An 83-year-old man is drowsy and inattentive the morning after coronary stenting. His sleeping tablet, anxiety medicine and anticholinergic bladder medicine are long-standing and unchanged. Morphine was first given yesterday, with three doses overnight. Which medication change should accompany medical assessment?",
+    "q": "An 83-year-old man is drowsy and inattentive the morning after coronary stenting. He has taken zolpidem, buspirone and tolterodine unchanged for years. Morphine was started yesterday for back pain, with three doses overnight. He now has no pain. Which medication change should accompany medical assessment?",
     "o": [
-      "Minimize the sedative hypnotic",
-      "Minimize the anxiolytic agent",
-      "Minimize the anticholinergic drug",
-      "Minimize the opioid pain reliever"
+      "Stop zolpidem",
+      "Stop buspirone",
+      "Stop tolterodine",
+      "Stop morphine"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Psychoactive medicines should be stopped or minimized whenever possible; for this patient, start with the opioid, the exposure that is new before the acute change.**\n\n**A. Minimize the sedative hypnotic.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been newly started yesterday.\n**B. Minimize the anxiolytic agent.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the medicine first given yesterday and morphine were long-standing.\n**C. Minimize the anticholinergic drug.** Anticholinergic activity can contribute, but the bladder medicine is unchanged. It would be preferred if it were the new exposure and morphine were a stable treatment.\n**D. Minimize the opioid pain reliever.** Morphine is a narcotic first given yesterday, with three doses overnight before this drowsiness and inattention.\n\nTrap: Choosing to minimize the sedative hypnotic is tempting because sleeping tablets are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885.",
+    "explanation": "**Psychoactive medicines should be stopped or minimized whenever possible; for this patient, start with the opioid, the exposure that is new before the acute change.**\n\n**A. Stop zolpidem.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been started yesterday.\n**B. Stop buspirone.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the drug first given yesterday.\n**C. Stop tolterodine.** Anticholinergic activity can contribute, but this drug is unchanged. It would be preferred if it were the new exposure.\n**D. Stop morphine.** Opioids are among the commonest drug causes of delirium. Morphine is the one new exposure, with three doses before the change, and he no longer has pain.\n\nTrap: Stop zolpidem is tempting because hypnotics are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 885",
     "images": [],
     "topic": 5,
@@ -147698,37 +147702,38 @@
       "source": "Hazzard 8e and Ticagrelor prescribing information",
       "locator": "Hazzard 8e, Ch. 58, pp. 882, 885",
       "outcome": "VERIFIED",
-      "release": "unpark-v828",
-      "route": "unpark",
-      "changedAt": "2026-12-16T18:02:46+00:00"
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Minimize the sedative hypnotic.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been newly started yesterday."
+          "body": ". Stop zolpidem.** Sedative hypnotics are common culprits, but this one is long-standing and unchanged. It would be the first target if it, rather than morphine, had been started yesterday."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Minimize the anxiolytic agent.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the medicine first given yesterday and morphine were long-standing."
+          "body": ". Stop buspirone.** Anxiolytics can contribute, but this treatment has not changed. It would be the answer if it were the drug first given yesterday."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Minimize the anticholinergic drug.** Anticholinergic activity can contribute, but the bladder medicine is unchanged. It would be preferred if it were the new exposure and morphine were a stable treatment."
+          "body": ". Stop tolterodine.** Anticholinergic activity can contribute, but this drug is unchanged. It would be preferred if it were the new exposure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Minimize the opioid pain reliever.** Morphine is a narcotic first given yesterday, with three doses overnight before this drowsiness and inattention."
+          "body": ". Stop morphine.** Opioids are among the commonest drug causes of delirium. Morphine is the one new exposure, with three doses before the change, and he no longer has pain."
         }
       ]
     ],
@@ -147757,7 +147762,7 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing to minimize the sedative hypnotic is tempting because sleeping tablets are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885."
+        "text": "\nTrap: Stop zolpidem is tempting because hypnotics are familiar culprits, but it misses that the opioid is the new exposure.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885."
       }
     ],
     "content_changed": true
@@ -155939,10 +155944,10 @@
     "id": "mcq-86175617f99098e659f10da9",
     "sourceIndex": 1823,
     "kind": "practice",
-    "q": "An 81-year-old man with severe chronic obstructive pulmonary disease on home oxygen is drowsy and confused a week after starting temazepam. His other medicines are inhaled bronchodilators. He breathes 16 times a minute with saturation 91%, has not fallen and has no focal signs. Which test comes first?",
+    "q": "An 81-year-old man with severe chronic obstructive pulmonary disease on home oxygen is drowsy and confused a week after starting temazepam. His other medicines are inhaled bronchodilators. He is afebrile, breathes 16 times a minute with saturation 91%, has not fallen and has no focal signs. Which test comes first?",
     "o": [
       "Computed tomography of the brain",
-      "Serum digoxin concentration",
+      "Urine culture",
       "Arterial blood gas analysis",
       "Serum theophylline concentration"
     ],
@@ -155951,7 +155956,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In severe lung disease a new sedative can cause carbon dioxide retention, and older adults may not become tachypneic. Arterial blood gases measure the carbon dioxide and acidity that oximetry misses.**\n\n**A. Computed tomography of the brain.** Imaging comes first after a fall, with focal signs or on anticoagulation. He has not fallen and has no focal signs, while a respiratory cause is likely.\n**B. Serum digoxin concentration.** Digoxin toxicity causes confusion and the level would come first in a patient taking it. His only other medicines are inhaled bronchodilators.\n**C. Arterial blood gas analysis.** Severe obstructive lung disease plus a new benzodiazepine points to hypercapnia, which a rate of 16 and a saturation of 91% on oxygen cannot exclude.\n**D. Serum theophylline concentration.** Theophylline toxicity causes confusion in lung disease, and the level would come first if he took it. He takes inhaled bronchodilators alone.\n\nTrap: Computed tomography of the brain tempts in new confusion, but he has not fallen, has no focal signs and has a likely respiratory cause.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and NICE NG115, recommendations 1.3.28 and 1.3.29.",
+    "explanation": "**In severe lung disease a new sedative can cause carbon dioxide retention, and older adults may not become tachypneic. Arterial blood gases measure the carbon dioxide and acidity that oximetry misses.**\n\n**A. Computed tomography of the brain.** Imaging comes first after a fall, with focal signs or on anticoagulation. He has not fallen and has no focal signs, while a respiratory cause is likely.\n**B. Urine culture.** Infection is a recognized precipitant of delirium. It would come first with fever or urinary symptoms, and he has neither fever nor urinary complaints.\n**C. Arterial blood gas analysis.** Severe obstructive lung disease plus a new benzodiazepine points to hypercapnia, which a rate of 16 and a saturation of 91% on oxygen cannot exclude.\n**D. Serum theophylline concentration.** Theophylline toxicity causes confusion in lung disease, and the level would come first if he took it. He takes inhaled bronchodilators alone.\n\nTrap: Computed tomography of the brain tempts in new confusion, but he has not fallen, has no focal signs and has a likely respiratory cause.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 883, 885 and NICE NG115, recommendations 1.3.28 and 1.3.29.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and NICE NG115, recommendations 1.3.28 and 1.3.29",
     "images": [],
     "topic": 5,
@@ -155963,9 +155968,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 58, pp. 882, 883, 885 and NICE NG115, recommendations 1.3.28 and 1.3.29",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B5",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T03:03:54+00:00"
+      "release": "v934",
+      "route": "meaning",
+      "changedAt": "2026-12-20T12:51:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -155979,7 +155985,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serum digoxin concentration.** Digoxin toxicity causes confusion and the level would come first in a patient taking it. His only other medicines are inhaled bronchodilators."
+          "body": ". Urine culture.** Infection is a recognized precipitant of delirium. It would come first with fever or urinary symptoms, and he has neither fever nor urinary complaints."
         }
       ],
       [
@@ -745006,6 +745012,1786 @@
       },
       {
         "text": "\nTrap: Schedule assisted toileting after each main meal ... but she is independent and her leaks come at unpredictable times, so the routine meant for functionally dependent patients does not apply.\n\nReference · Hazzard 8e, Ch. 47, pp. 716–717"
+      }
+    ]
+  },
+  {
+    "id": "mcq-ba2c2e5758161cc53ba6a168",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "A 78-year-old woman with rheumatoid arthritis and pseudogout has had increasing proximal leg weakness for six months. For eight years she has taken long-term medicines for both conditions and for high cholesterol. Creatine kinase is twice normal, and creatinine clearance is 70 mL/min. She also has new heart failure and a long QT interval. Which medicine is the most likely cause?",
+    "o": [
+      "Atorvastatin",
+      "Colchicine",
+      "Prednisone",
+      "Hydroxychloroquine"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**After years of use hydroxychloroquine can cause a myopathy that also involves the heart. Proximal weakness with new heart failure and QT prolongation points to it.**\n\n**A. Atorvastatin.** Statins are the usual suspect for muscle symptoms with a raised creatine kinase. New heart failure with QT prolongation fits hydroxychloroquine toxicity better.\n**B. Colchicine.** Colchicine causes a neuromyopathy, mainly when kidney function is reduced. Her kidney function is adequate, and it would lead if she had severe kidney disease without the cardiac findings.\n**C. Prednisone.** Glucocorticoid myopathy is common, but creatine kinase stays normal. It does not explain heart failure with a long QT interval.\n**D. Hydroxychloroquine.** Symptoms can begin from 6 months to 21 years after starting the drug. The drug is stopped, and weakness may improve only in part.\n\nTrap: Atorvastatin is tempting because statins often cause muscle symptoms with a raised creatine kinase, but it does not explain her heart failure and long QT interval.\n\nReference · Hazzard 8e, Ch. 100, pp. 1597, 1598, 1599.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1597, 1598, 1599",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1597, 1598, 1599",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atorvastatin.** Statins are the usual suspect for muscle symptoms with a raised creatine kinase. New heart failure with QT prolongation fits hydroxychloroquine toxicity better."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Colchicine.** Colchicine causes a neuromyopathy, mainly when kidney function is reduced. Her kidney function is adequate, and it would lead if she had severe kidney disease without the cardiac findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prednisone.** Glucocorticoid myopathy is common, but creatine kinase stays normal. It does not explain heart failure with a long QT interval."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hydroxychloroquine.** Symptoms can begin from 6 months to 21 years after starting the drug. The drug is stopped, and weakness may improve only in part."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After years of use hydroxychloroquine can cause a myopathy that also involves the heart. Proximal weakness with new heart failure and QT prolongation points to it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atorvastatin is tempting because statins often cause muscle symptoms with a raised creatine kinase, but it does not explain her heart failure and long QT interval.\n\nReference · Hazzard 8e, Ch. 100, pp. 1597, 1598, 1599."
+      }
+    ]
+  },
+  {
+    "id": "mcq-53e2057fa8e20833f278d093",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 72-year-old woman's rheumatoid arthritis is quiet on methotrexate and tofacitinib. Tofacitinib was added two years ago, after triple therapy with hydroxychloroquine, sulfasalazine and methotrexate had failed. Last month she had an unprovoked pulmonary embolism and started apixaban. Which regimen is most appropriate for her arthritis now?",
+    "o": [
+      "Methotrexate with tofacitinib",
+      "Methotrexate alone",
+      "Methotrexate with etanercept",
+      "Methotrexate with sulfasalazine and hydroxychloroquine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Janus kinase inhibitors carry a higher risk of thrombosis than tumor necrosis factor inhibitors. After an unprovoked embolism tofacitinib is replaced by a drug of the other class.**\n\n**A. Methotrexate with tofacitinib.** Continuing a regimen that holds the disease in remission would be right without a clot. Her embolism makes the thrombotic risk of tofacitinib decisive.\n**B. Methotrexate alone.** Methotrexate alone would remove the thrombotic risk. Her arthritis was already active on methotrexate with two other drugs, so a relapse is likely.\n**C. Methotrexate with etanercept.** Tumor necrosis factor inhibitors had fewer thrombotic events than tofacitinib in older patients. They are usually combined with methotrexate, which she already takes.\n**D. Methotrexate with sulfasalazine and hydroxychloroquine.** This combination has already failed her. It would suit a patient whose disease is not controlled by methotrexate alone and who has not tried it.\n\nTrap: Methotrexate alone is tempting because it stops the suspect drug and her joints are quiet, but her arthritis was active before tofacitinib was added.\n\nReference · Harrison 22e, Ch. 370, pp. 2849, 2851, 2852.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2849, 2851, 2852",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2849, 2851, 2852",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Methotrexate with tofacitinib.** Continuing a regimen that holds the disease in remission would be right without a clot. Her embolism makes the thrombotic risk of tofacitinib decisive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Methotrexate alone.** Methotrexate alone would remove the thrombotic risk. Her arthritis was already active on methotrexate with two other drugs, so a relapse is likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Methotrexate with etanercept.** Tumor necrosis factor inhibitors had fewer thrombotic events than tofacitinib in older patients. They are usually combined with methotrexate, which she already takes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Methotrexate with sulfasalazine and hydroxychloroquine.** This combination has already failed her. It would suit a patient whose disease is not controlled by methotrexate alone and who has not tried it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Janus kinase inhibitors carry a higher risk of thrombosis than tumor necrosis factor inhibitors. After an unprovoked embolism tofacitinib is replaced by a drug of the other class.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Methotrexate alone is tempting because it stops the suspect drug and her joints are quiet, but her arthritis was active before tofacitinib was added.\n\nReference · Harrison 22e, Ch. 370, pp. 2849, 2851, 2852."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2c887f3258ec49e879e0de80",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "A 66-year-old woman has active seropositive rheumatoid arthritis despite full doses of methotrexate. Last year she had a deep vein thrombosis. She would much prefer a tablet. Heart failure leaves her breathless when she dresses. Tests for tuberculosis and hepatitis are negative. Which drug is the best addition?",
+    "o": [
+      "Adalimumab",
+      "Tofacitinib",
+      "Rituximab",
+      "Abatacept"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Advanced heart failure rules out tumor necrosis factor inhibitors, and a previous clot counts against tofacitinib. Abatacept fits her, while rituximab is approved for arthritis that a tumor necrosis factor inhibitor failed to control.**\n\n**A. Adalimumab.** Adalimumab is a usual next step after methotrexate and would suit her if her heart were healthy. It is contraindicated in advanced heart failure, and breathlessness on dressing shows that hers is advanced.\n**B. Tofacitinib.** Tofacitinib is the tablet she would like, and it could be considered had she never had a clot. It carries more risk of thrombosis than tumor necrosis factor inhibitors, most of all in older people.\n**C. Rituximab.** Rituximab is approved with methotrexate after a tumor necrosis factor inhibitor has failed, and she has not received one. It would be a stronger choice with rheumatoid interstitial lung disease, for which it is often used.\n**D. Abatacept.** Abatacept reduces disease activity and slows joint damage, and neither her heart failure nor her clot bars its use. Infection remains a risk, and it can weaken the response to vaccines.\n\nTrap: Adalimumab is tempting as the usual choice after methotrexate, but she is breathless on dressing because of heart failure.\n\nReference · Harrison 22e, Ch. 370, pp. 2851, 2852.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2851, 2852",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2851, 2852",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adalimumab.** Adalimumab is a usual next step after methotrexate and would suit her if her heart were healthy. It is contraindicated in advanced heart failure, and breathlessness on dressing shows that hers is advanced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tofacitinib.** Tofacitinib is the tablet she would like, and it could be considered had she never had a clot. It carries more risk of thrombosis than tumor necrosis factor inhibitors, most of all in older people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rituximab.** Rituximab is approved with methotrexate after a tumor necrosis factor inhibitor has failed, and she has not received one. It would be a stronger choice with rheumatoid interstitial lung disease, for which it is often used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Abatacept.** Abatacept reduces disease activity and slows joint damage, and neither her heart failure nor her clot bars its use. Infection remains a risk, and it can weaken the response to vaccines."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Advanced heart failure rules out tumor necrosis factor inhibitors, and a previous clot counts against tofacitinib. Abatacept fits her, while rituximab is approved for arthritis that a tumor necrosis factor inhibitor failed to control.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adalimumab is tempting as the usual choice after methotrexate, but she is breathless on dressing because of heart failure.\n\nReference · Harrison 22e, Ch. 370, pp. 2851, 2852."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5807448ca8000fc254127101",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "A 78-year-old man with type 2 diabetes takes lisinopril. Estimated glomerular filtration rate is 48 mL/min per 1.73 m². Serum potassium is 5.9 mmol/L and 5.8 mmol/L on a repeat sample. His platelet count is 1,350 billion per liter. What is the best next step?",
+    "o": [
+      "Continue lisinopril and measure plasma potassium",
+      "Stop lisinopril and measure plasma renin and aldosterone",
+      "Stop lisinopril and start oral furosemide",
+      "Continue lisinopril and start oral furosemide"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A marked rise in platelets can raise serum potassium artificially, so a high result is checked in plasma before treatment changes.**\n\n**A. Continue lisinopril and measure plasma potassium.** With a platelet count of 1,350 billion per liter, potassium leaking from cells after sampling may have raised his serum value. A normal plasma value would keep lisinopril in place and spare him treatment for hyperkalemia he does not have.\n**B. Stop lisinopril and measure plasma renin and aldosterone.** Hyporeninemic hypoaldosteronism commonly predisposes older diabetic patients with renal insufficiency to hyperkalemia, and this work-up would suit a rise confirmed in plasma. His serum result is still in doubt, so stopping lisinopril to investigate it is premature.\n**C. Stop lisinopril and start oral furosemide.** Angiotensin-converting enzyme (ACE) inhibitors are a common cause of hyperkalemia, so this plan could suit a plasma-confirmed rise in a patient who also needs a diuretic. His platelet count means that both changes might be treating an artifact.\n**D. Continue lisinopril and start oral furosemide.** Furosemide may reduce plasma potassium, so adding it while keeping lisinopril could suit true hyperkalemia when distal sodium delivery limits potassium excretion. Here the rise has not been confirmed in plasma, and his platelet count gives a reason to doubt it.\n\nTrap: Stop lisinopril and start oral furosemide looks safe because this drug commonly raises potassium, but his platelet count means the serum value may be artifactual.\n\nReference · Harrison 22e, Ch. 56, pp. 358–360.",
+    "ref": "Harrison 22e, Ch. 56, pp. 358–360",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 358–360",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue lisinopril and measure plasma potassium.** With a platelet count of 1,350 billion per liter, potassium leaking from cells after sampling may have raised his serum value. A normal plasma value would keep lisinopril in place and spare him treatment for hyperkalemia he does not have."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop lisinopril and measure plasma renin and aldosterone.** Hyporeninemic hypoaldosteronism commonly predisposes older diabetic patients with renal insufficiency to hyperkalemia, and this work-up would suit a rise confirmed in plasma. His serum result is still in doubt, so stopping lisinopril to investigate it is premature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop lisinopril and start oral furosemide.** Angiotensin-converting enzyme (ACE) inhibitors are a common cause of hyperkalemia, so this plan could suit a plasma-confirmed rise in a patient who also needs a diuretic. His platelet count means that both changes might be treating an artifact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue lisinopril and start oral furosemide.** Furosemide may reduce plasma potassium, so adding it while keeping lisinopril could suit true hyperkalemia when distal sodium delivery limits potassium excretion. Here the rise has not been confirmed in plasma, and his platelet count gives a reason to doubt it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A marked rise in platelets can raise serum potassium artificially, so a high result is checked in plasma before treatment changes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop lisinopril and start oral furosemide looks safe because this drug commonly raises potassium, but his platelet count means the serum value may be artifactual.\n\nReference · Harrison 22e, Ch. 56, pp. 358–360."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d3211b6d766fd7cff9ab9ddd",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "A 72-year-old man has had painful, profound weakness of his thighs and shoulders for four days, beginning during a drinking binge. Creatine kinase is 18,000 U/L. Electromyography shows an inflammatory myopathy, and muscle biopsy shows necrosis with inflammation. What is the most appropriate management now?",
+    "o": [
+      "Start oral prednisone today",
+      "Defer corticosteroids and follow creatine kinase over one week",
+      "Start oral prednisone with methotrexate today",
+      "Defer corticosteroids until anti-hydroxymethylglutaryl reductase antibodies are reported"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute alcoholic myopathy can mimic severe polymyositis. His weakness began during a drinking binge, so conservative care comes first and corticosteroids are held while creatine kinase is followed.**\n\n**A. Start oral prednisone today.** Systemic corticosteroids are the initial treatment of choice for a confirmed idiopathic inflammatory myopathy without a toxic trigger. His illness began during a binge, which makes early corticosteroid use inappropriate.\n**B. Defer corticosteroids and follow creatine kinase over one week.** His weakness began with acute intoxication, and with conservative care creatine kinase may fall rapidly over days to a week. Inflammatory findings on electromyography and biopsy are expected in this form of alcoholic myopathy.\n**C. Start oral prednisone with methotrexate today.** Immunosuppressant therapy, sometimes aggressive, suits statin-exposed patients with immune-mediated necrotizing myopathy. His binge points instead to a disorder that is first managed conservatively.\n**D. Defer corticosteroids until anti-hydroxymethylglutaryl reductase antibodies are reported.** This antibody is sought when myopathy progresses despite stopping a statin. It may also appear after toxic muscle damage without statin exposure, so it would not settle his case.\n\nTrap: Start oral prednisone today is tempting because electromyography and biopsy look inflammatory, but acute alcoholic myopathy produces the same findings.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1594–1598",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1594–1598",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral prednisone today.** Systemic corticosteroids are the initial treatment of choice for a confirmed idiopathic inflammatory myopathy without a toxic trigger. His illness began during a binge, which makes early corticosteroid use inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Defer corticosteroids and follow creatine kinase over one week.** His weakness began with acute intoxication, and with conservative care creatine kinase may fall rapidly over days to a week. Inflammatory findings on electromyography and biopsy are expected in this form of alcoholic myopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral prednisone with methotrexate today.** Immunosuppressant therapy, sometimes aggressive, suits statin-exposed patients with immune-mediated necrotizing myopathy. His binge points instead to a disorder that is first managed conservatively."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer corticosteroids until anti-hydroxymethylglutaryl reductase antibodies are reported.** This antibody is sought when myopathy progresses despite stopping a statin. It may also appear after toxic muscle damage without statin exposure, so it would not settle his case."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute alcoholic myopathy can mimic severe polymyositis. His weakness began during a drinking binge, so conservative care comes first and corticosteroids are held while creatine kinase is followed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start oral prednisone today is tempting because electromyography and biopsy look inflammatory, but acute alcoholic myopathy produces the same findings.\n\nReference · Hazzard 8e, Ch. 100, pp. 1594–1598."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3f0a1a2f8beaefaa2993056d",
+    "sourceIndex": 45076,
+    "kind": "practice",
+    "q": "An 81-year-old man with urinary retention, creatinine of 6.8 mg/dL and bilateral hydronephrosis was catheterized 12 hours ago. He still passes 300 mL of urine hourly. Sodium is 138 mmol/L. Blood pressure is 128/76 mm Hg lying and 92/56 mm Hg standing, with dizziness. Which intravenous fluid plan is best?",
+    "o": [
+      "0.45% saline in a volume below the urine output",
+      "0.45% saline in a volume above the urine output",
+      "0.9% saline in a volume above the urine output",
+      "0.9% saline in a volume below the urine output"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A standing fall in blood pressure during postobstructive diuresis signals a volume deficit. Salt-containing fluid should then replace the sodium and volume deficits as well as the continuing losses.**\n\n**A. 0.45% saline in a volume below the urine output.** Replacing less than the losses suits the usual diuresis that is only clearing retained salt and water. His dizziness and standing pressure fall show that he is now depleted, so this plan would deepen the deficit.\n**B. 0.45% saline in a volume above the urine output.** This gives ample volume at half the sodium concentration of the other saline, although his deficit is of sodium as well as water. It would be the better fluid if urea-driven water loss had made him hypernatremic.\n**C. 0.9% saline in a volume above the urine output.** His symptomatic fall on standing calls for salt-containing fluid that restores the lost sodium and volume while covering continuing urine losses. Measured urine output and serum and urine electrolytes should then guide the replacement.\n**D. 0.9% saline in a volume below the urine output.** The fluid supplies salt, but giving less than he is losing cannot correct the deficit. A volume below the losses fits a patient who is still clearing an excess and has a stable pressure.\n\nTrap: 0.45% saline in a volume below the urine output is the familiar plan after relief of obstruction, but his standing fall in blood pressure calls for more aggressive replacement.\n\nReference · Harrison 22e, Ch. 331, p. 2457.",
+    "ref": "Harrison 22e, Ch. 331, p. 2457",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch331",
+    "chapterTitle": "Harrison 22e ch. 331 – Urinary Tract Obstruction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 331, p. 2457",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 0.45% saline in a volume below the urine output.** Replacing less than the losses suits the usual diuresis that is only clearing retained salt and water. His dizziness and standing pressure fall show that he is now depleted, so this plan would deepen the deficit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 0.45% saline in a volume above the urine output.** This gives ample volume at half the sodium concentration of the other saline, although his deficit is of sodium as well as water. It would be the better fluid if urea-driven water loss had made him hypernatremic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 0.9% saline in a volume above the urine output.** His symptomatic fall on standing calls for salt-containing fluid that restores the lost sodium and volume while covering continuing urine losses. Measured urine output and serum and urine electrolytes should then guide the replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 0.9% saline in a volume below the urine output.** The fluid supplies salt, but giving less than he is losing cannot correct the deficit. A volume below the losses fits a patient who is still clearing an excess and has a stable pressure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A standing fall in blood pressure during postobstructive diuresis signals a volume deficit. Salt-containing fluid should then replace the sodium and volume deficits as well as the continuing losses.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: 0.45% saline in a volume below the urine output is the familiar plan after relief of obstruction, but his standing fall in blood pressure calls for more aggressive replacement.\n\nReference · Harrison 22e, Ch. 331, p. 2457."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9d0d22c4ba04c04115a2fc4e",
+    "sourceIndex": 45077,
+    "kind": "practice",
+    "q": "A 79-year-old man with an enlarged prostate has had fever and rigors since last night. Temperature is 39.1 °C and blood pressure 94/56 mm Hg. Creatinine has risen from 1.1 to 2.6 mg/dL. Intravenous fluids and ceftriaxone have been started. Ultrasonography shows right hydronephrosis from a proximal ureteric stone; the bladder is empty. What should be done now?",
+    "o": [
+      "Percutaneous nephrostomy",
+      "Urethral catheterization",
+      "Suprapubic catheterization",
+      "Nephrectomy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**An infected kidney above a blocked ureter needs immediate drainage above the block. His stone is in the ureter and his bladder is empty, so nephrostomy is chosen over a bladder catheter.**\n\n**A. Percutaneous nephrostomy.** His fever, low blood pressure and blocked right ureter point to infected obstruction, which needs immediate relief. A nephrostomy places a catheter percutaneously into the renal pelvis and can decompress one obstructed side at once.\n**B. Urethral catheterization.** A urethral catheter is a recognized drainage route, but his bladder is empty and the block is higher, in the right ureter. It would be the choice if ultrasonography showed a distended bladder with hydronephrosis on both sides.\n**C. Suprapubic catheterization.** A suprapubic catheter also drains the bladder, so it cannot decompress a kidney above a ureteric stone. It would be right for a distended bladder when the urethra is blocked.\n**D. Nephrectomy.** His kidney has not been shown to be irreversibly damaged, so it should be decompressed rather than removed. Nephrectomy may be needed for chronic or recurrent infections in a poorly functioning obstructed kidney.\n\nTrap: Urethral catheterization is tempting with his enlarged prostate, but the empty bladder shows that the bladder outlet is not what is holding back the urine from this kidney.\n\nReference · Harrison 22e, Ch. 331, pp. 2455–2457.",
+    "ref": "Harrison 22e, Ch. 331, pp. 2455–2457",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch331",
+    "chapterTitle": "Harrison 22e ch. 331 – Urinary Tract Obstruction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 331, pp. 2455–2457",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Percutaneous nephrostomy.** His fever, low blood pressure and blocked right ureter point to infected obstruction, which needs immediate relief. A nephrostomy places a catheter percutaneously into the renal pelvis and can decompress one obstructed side at once."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urethral catheterization.** A urethral catheter is a recognized drainage route, but his bladder is empty and the block is higher, in the right ureter. It would be the choice if ultrasonography showed a distended bladder with hydronephrosis on both sides."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Suprapubic catheterization.** A suprapubic catheter also drains the bladder, so it cannot decompress a kidney above a ureteric stone. It would be right for a distended bladder when the urethra is blocked."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nephrectomy.** His kidney has not been shown to be irreversibly damaged, so it should be decompressed rather than removed. Nephrectomy may be needed for chronic or recurrent infections in a poorly functioning obstructed kidney."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An infected kidney above a blocked ureter needs immediate drainage above the block. His stone is in the ureter and his bladder is empty, so nephrostomy is chosen over a bladder catheter.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urethral catheterization is tempting with his enlarged prostate, but the empty bladder shows that the bladder outlet is not what is holding back the urine from this kidney.\n\nReference · Harrison 22e, Ch. 331, pp. 2455–2457."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bc2a1b525329f9109fdca894",
+    "sourceIndex": 45078,
+    "kind": "practice",
+    "q": "A 79-year-old man with heart failure is admitted with weakness. Blood pressure is 136/78 mm Hg, his lungs are clear, and he passes 35 mL of urine hourly. Creatinine has risen from 1.0 to 1.9 mg/dL. Creatine kinase is 62,000 U/L. Which fluid management should start now?",
+    "o": [
+      "Isotonic saline at a high rate",
+      "Isotonic saline at a maintenance rate",
+      "Restriction of fluid and sodium",
+      "Intravenous furosemide infusion"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Rhabdomyolysis with acute kidney injury calls for early and aggressive volume repletion. Clear lungs mean that his history of heart failure does not justify holding fluid back.**\n\n**A. Isotonic saline at a high rate.** His creatine kinase of 62,000 U/L indicates rhabdomyolysis, which may initially require 10 L of fluid a day. His lungs are clear, so it starts now, with repeated checks for pulmonary edema.\n**B. Isotonic saline at a maintenance rate.** A maintenance rate falls far short of the volume that rhabdomyolysis may initially require. His history of heart failure is a reason to monitor him closely, not to choose this rate while his lungs are clear.\n**C. Restriction of fluid and sodium.** This is the treatment for volume overload in oliguric or anuric acute kidney injury. It would be right if he had pulmonary edema, but his lungs are clear.\n**D. Intravenous furosemide infusion.** A diuretic may be used in rhabdomyolysis when fluid repletion is adequate but urine flow remains low. He has not yet been repleted, and giving it now skips that step.\n\nTrap: Isotonic saline at a maintenance rate is tempting because of his age and heart failure, but rhabdomyolysis with clear lungs requires early high-volume fluid.\n\nReference · Harrison 22e, Ch. 321, p. 2384.",
+    "ref": "Harrison 22e, Ch. 321, p. 2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2384",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Isotonic saline at a high rate.** His creatine kinase of 62,000 U/L indicates rhabdomyolysis, which may initially require 10 L of fluid a day. His lungs are clear, so it starts now, with repeated checks for pulmonary edema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Isotonic saline at a maintenance rate.** A maintenance rate falls far short of the volume that rhabdomyolysis may initially require. His history of heart failure is a reason to monitor him closely, not to choose this rate while his lungs are clear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Restriction of fluid and sodium.** This is the treatment for volume overload in oliguric or anuric acute kidney injury. It would be right if he had pulmonary edema, but his lungs are clear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous furosemide infusion.** A diuretic may be used in rhabdomyolysis when fluid repletion is adequate but urine flow remains low. He has not yet been repleted, and giving it now skips that step."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rhabdomyolysis with acute kidney injury calls for early and aggressive volume repletion. Clear lungs mean that his history of heart failure does not justify holding fluid back.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isotonic saline at a maintenance rate is tempting because of his age and heart failure, but rhabdomyolysis with clear lungs requires early high-volume fluid.\n\nReference · Harrison 22e, Ch. 321, p. 2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8859c80a825fd296109f344d",
+    "sourceIndex": 45079,
+    "kind": "practice",
+    "q": "An 82-year-old man with a previous myocardial infarction takes enalapril 2.5 mg twice daily and long-term sertraline. He now has orthopnea and leg edema. Blood pressure is 126/74 mm Hg, creatinine normal, sodium 127 mmol/L and urine sodium 9 mmol/L. Which statement best describes correcting his low sodium?",
+    "o": [
+      "His sodium is likely to rise with an isotonic saline infusion",
+      "His sodium is likely to rise with withdrawal of sertraline",
+      "His sodium is likely to rise with added oral salt tablets",
+      "His sodium is likely to rise with a higher enalapril dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Orthopnea and edema make his hyponatremia hypervolemic, from heart failure. Sodium then often rises with better cardiac therapy, such as stronger angiotensin-converting enzyme inhibition.**\n\n**A. His sodium is likely to rise with an isotonic saline infusion.** Low urine sodium suggests depletion when a sodium-retaining state such as heart failure is absent, but his orthopnea and edema indicate one. Saline would fit if fluid losses had left him volume depleted.\n**B. His sodium is likely to rise with withdrawal of sertraline.** Sertraline can cause inappropriate antidiuresis, but urine sodium is then typically high, unlike his very low value. Withdrawal would suit a euvolemic patient in whom this drug was the underlying cause.\n**C. His sodium is likely to rise with added oral salt tablets.** Salt tablets raise solute intake and so help water excretion, as in chronic inappropriate antidiuresis. His congestion shows a sodium-avid state, so added salt is the wrong choice for him.\n**D. His sodium is likely to rise with a higher enalapril dose.** His orthopnea and edema indicate hypervolemic heart failure, in which improved treatment of the heart often raises sodium. A higher enalapril dose intensifies angiotensin-converting enzyme inhibition, and his blood pressure and creatinine leave room for it.\n\nTrap: His sodium is likely to rise with an isotonic saline infusion seems right with a urine sodium of 9 mmol/L, but orthopnea and edema point away from depletion.\n\nReference · Harrison 22e, Ch. 56, pp. 349–351",
+    "ref": "Harrison 22e, Ch. 56, pp. 349–351",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 349–351",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His sodium is likely to rise with an isotonic saline infusion.** Low urine sodium suggests depletion when a sodium-retaining state such as heart failure is absent, but his orthopnea and edema indicate one. Saline would fit if fluid losses had left him volume depleted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His sodium is likely to rise with withdrawal of sertraline.** Sertraline can cause inappropriate antidiuresis, but urine sodium is then typically high, unlike his very low value. Withdrawal would suit a euvolemic patient in whom this drug was the underlying cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His sodium is likely to rise with added oral salt tablets.** Salt tablets raise solute intake and so help water excretion, as in chronic inappropriate antidiuresis. His congestion shows a sodium-avid state, so added salt is the wrong choice for him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His sodium is likely to rise with a higher enalapril dose.** His orthopnea and edema indicate hypervolemic heart failure, in which improved treatment of the heart often raises sodium. A higher enalapril dose intensifies angiotensin-converting enzyme inhibition, and his blood pressure and creatinine leave room for it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Orthopnea and edema make his hyponatremia hypervolemic, from heart failure. Sodium then often rises with better cardiac therapy, such as stronger angiotensin-converting enzyme inhibition.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His sodium is likely to rise with an isotonic saline infusion seems right with a urine sodium of 9 mmol/L, but orthopnea and edema point away from depletion.\n\nReference · Harrison 22e, Ch. 56, pp. 349–351"
+      }
+    ]
+  },
+  {
+    "id": "mcq-2c1b837a6bbb6ce877a2d81d",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "An 88-year-old woman has had a painful hip replacement for two months. Aspirated joint fluid grew a Staphylococcus susceptible to several oral antibiotics, and radiography shows loosening. She is afebrile and stable. She has advanced heart failure and dementia and has not walked for a year. Which plan is most appropriate?",
+    "o": [
+      "Removal of the prosthesis with later reimplantation",
+      "Surgical debridement with the prosthesis left in place",
+      "Intravenous antibiotics for six weeks, then observation",
+      "Intravenous antibiotics, then long-term oral suppression"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Baseline function and expected outcome guide the treatment of an infected prosthetic joint. When walking is unlikely and surgical risk is high, control of the infection replaces cure as the goal.**\n\n**A. Removal of the prosthesis with later reimplantation.** Removal and replacement offer the highest cure rate, especially with a loose prosthesis. They demand surgery and long immobility, which suit a patient who can regain walking.\n**B. Surgical debridement with the prosthesis left in place.** Debridement with retention suits symptoms of short duration around a stable prosthesis. Hers have lasted two months, and the prosthesis is loose.\n**C. Intravenous antibiotics for six weeks, then observation.** Antibiotics rarely eradicate infection while the prosthesis remains. Stopping them after six weeks invites relapse.\n**D. Intravenous antibiotics, then long-term oral suppression.** She cannot expect to walk again, and her heart failure makes surgery dangerous. Long-term suppression controls pain and infection without an operation.\n\nTrap: Removal of the prosthesis with later reimplantation is tempting because it cures most often, but she has not walked for a year and has advanced heart failure.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1674",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1674",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Removal of the prosthesis with later reimplantation.** Removal and replacement offer the highest cure rate, especially with a loose prosthesis. They demand surgery and long immobility, which suit a patient who can regain walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Surgical debridement with the prosthesis left in place.** Debridement with retention suits symptoms of short duration around a stable prosthesis. Hers have lasted two months, and the prosthesis is loose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous antibiotics for six weeks, then observation.** Antibiotics rarely eradicate infection while the prosthesis remains. Stopping them after six weeks invites relapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous antibiotics, then long-term oral suppression.** She cannot expect to walk again, and her heart failure makes surgery dangerous. Long-term suppression controls pain and infection without an operation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Baseline function and expected outcome guide the treatment of an infected prosthetic joint. When walking is unlikely and surgical risk is high, control of the infection replaces cure as the goal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Removal of the prosthesis with later reimplantation is tempting because it cures most often, but she has not walked for a year and has advanced heart failure.\n\nReference · Hazzard 8e, Ch. 104, p. 1674."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bbc3ab7ba98813252e74f1bf",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 78-year-old man was cured of hepatitis C, acquired from a 1985 blood transfusion, with direct-acting antivirals three years ago. He feels well and abstains from alcohol. Liver enzymes and albumin are normal. Elastography before treatment showed cirrhosis. Which follow-up plan is best?",
+    "o": [
+      "Continue liver cancer surveillance; continue viral load testing",
+      "Stop liver cancer surveillance; continue viral load testing",
+      "Continue liver cancer surveillance; stop viral load testing",
+      "Neither liver cancer surveillance nor viral load testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Clearing hepatitis C lowers but does not remove the risk of liver cancer once cirrhosis is established, so cancer surveillance continues. A past transfusion gives no ongoing reason to repeat viral testing.**\n\n**A. Continue liver cancer surveillance; continue viral load testing.** Cancer surveillance is right here, but a transfusion in 1985 is not an ongoing source of reinfection. Both would be needed if he were injecting drugs, the main setting for new infection.\n**B. Stop liver cancer surveillance; continue viral load testing.** His cirrhosis predated the cure, so stopping cancer surveillance is unsafe even though the virus is gone. This plan would suit a man without cirrhosis who had started injecting drugs.\n**C. Continue liver cancer surveillance; stop viral load testing.** His cirrhosis was established before treatment, so the risk of hepatocellular carcinoma persists and surveillance continues. The virus has been eradicated and his known exposure was a past transfusion, so routine viral testing adds nothing.\n**D. Neither liver cancer surveillance nor viral load testing.** Stopping both ignores the liver cancer risk that remains after cure in a cirrhotic liver. This plan would suit a man whose infection was cleared before cirrhosis developed.\n\nTrap: Neither liver cancer surveillance nor viral load testing is tempting because he is cured and his blood tests are normal, but cirrhosis was already present before treatment.\n\nReference · Hazzard 8e, Ch. 86, p. 1341.",
+    "ref": "Hazzard 8e, Ch. 86, p. 1341",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "86",
+    "chapterTitle": "Hepatic, Pancreatic, and Biliary Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 86, p. 1341",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue liver cancer surveillance; continue viral load testing.** Cancer surveillance is right here, but a transfusion in 1985 is not an ongoing source of reinfection. Both would be needed if he were injecting drugs, the main setting for new infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop liver cancer surveillance; continue viral load testing.** His cirrhosis predated the cure, so stopping cancer surveillance is unsafe even though the virus is gone. This plan would suit a man without cirrhosis who had started injecting drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue liver cancer surveillance; stop viral load testing.** His cirrhosis was established before treatment, so the risk of hepatocellular carcinoma persists and surveillance continues. The virus has been eradicated and his known exposure was a past transfusion, so routine viral testing adds nothing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neither liver cancer surveillance nor viral load testing.** Stopping both ignores the liver cancer risk that remains after cure in a cirrhotic liver. This plan would suit a man whose infection was cleared before cirrhosis developed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Clearing hepatitis C lowers but does not remove the risk of liver cancer once cirrhosis is established, so cancer surveillance continues. A past transfusion gives no ongoing reason to repeat viral testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Neither liver cancer surveillance nor viral load testing is tempting because he is cured and his blood tests are normal, but cirrhosis was already present before treatment.\n\nReference · Hazzard 8e, Ch. 86, p. 1341."
+      }
+    ]
+  },
+  {
+    "id": "mcq-334717748005375cd854f4ba",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "A malnourished 77-year-old woman was admitted with sodium of 108 mmol/L and confusion that had developed over weeks. She received hypertonic saline and is now awake. Twenty hours later sodium is 124 mmol/L, and she is passing 300 mL of dilute urine hourly. What should she receive now?",
+    "o": [
+      "Desmopressin with intravenous 3% saline",
+      "Desmopressin with intravenous 5% dextrose",
+      "Desmopressin with fluid restriction",
+      "Intravenous 5% dextrose without desmopressin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic hyponatremia corrected by more than 8 to 10 mmol/L in 24 hours risks osmotic demyelination, especially with malnutrition. Here sodium must be lowered again with free water, while desmopressin halts the water diuresis.**\n\n**A. Desmopressin with intravenous 3% saline.** This pairing raises sodium slowly and in a controlled way, so it suits the start of treatment or a sodium still too low. Her sodium has already risen by 16 mmol/L, far faster than is safe in chronic hyponatremia.\n**B. Desmopressin with intravenous 5% dextrose.** Sodium has risen by 16 mmol/L in 20 hours, and continuing dilute urine will push it higher. Dextrose in water brings it down, while desmopressin stops the kidneys from losing more free water.\n**C. Desmopressin with fluid restriction.** This would hold sodium where it is, which suits a rise that has only just reached the limit. At 124 mmol/L it leaves the overcorrection in place, so sodium has to be lowered.\n**D. Intravenous 5% dextrose without desmopressin.** Dextrose in water lowers sodium, but her dilute urine keeps removing free water at 300 mL an hour and works against it. It would be enough if the water diuresis had already stopped.\n\nTrap: Desmopressin with fluid restriction halts the water diuresis, but it leaves her sodium 16 mmol/L above the admission value.\n\nReference · Harrison 22e, Ch. 56, pp. 350, 351, 352.",
+    "ref": "Harrison 22e, Ch. 56, pp. 350, 351, 352",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, pp. 350, 351, 352",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Desmopressin with intravenous 3% saline.** This pairing raises sodium slowly and in a controlled way, so it suits the start of treatment or a sodium still too low. Her sodium has already risen by 16 mmol/L, far faster than is safe in chronic hyponatremia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Desmopressin with intravenous 5% dextrose.** Sodium has risen by 16 mmol/L in 20 hours, and continuing dilute urine will push it higher. Dextrose in water brings it down, while desmopressin stops the kidneys from losing more free water."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Desmopressin with fluid restriction.** This would hold sodium where it is, which suits a rise that has only just reached the limit. At 124 mmol/L it leaves the overcorrection in place, so sodium has to be lowered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous 5% dextrose without desmopressin.** Dextrose in water lowers sodium, but her dilute urine keeps removing free water at 300 mL an hour and works against it. It would be enough if the water diuresis had already stopped."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chronic hyponatremia corrected by more than 8 to 10 mmol/L in 24 hours risks osmotic demyelination, especially with malnutrition. Here sodium must be lowered again with free water, while desmopressin halts the water diuresis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Desmopressin with fluid restriction halts the water diuresis, but it leaves her sodium 16 mmol/L above the admission value.\n\nReference · Harrison 22e, Ch. 56, pp. 350, 351, 352."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3b42f7d6c00e7b44d3649242",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "A 77-year-old man with cirrhosis has increasing fatigue and iron-deficiency anemia. Endoscopy shows a mosaic pattern of the stomach lining with central red spots. Besides iron replacement, which drug should he start?",
+    "o": [
+      "Pantoprazole",
+      "Spironolactone",
+      "Octreotide",
+      "Propranolol"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In cirrhosis, a mosaic, red-spotted stomach lining with iron loss signals portal hypertensive gastropathy. Its bleeding is treated with a nonselective beta blocker plus iron.**\n\n**A. Pantoprazole.** His gastric changes stem from portal hypertension, and their bleeding is treated with a beta blocker and iron rather than acid suppression.\n**B. Spironolactone.** Spironolactone is the usual starting diuretic for moderate ascites, which is a different complication from blood loss through the stomach lining.\n**C. Octreotide.** Octreotide is used to control acute variceal hemorrhage, whereas he has slow loss from the gastric lining.\n**D. Propranolol.** His endoscopy shows portal hypertensive gastropathy with chronic blood loss, and propranolol is a nonselective beta blocker that treats it alongside iron.\n\nTrap: Pantoprazole feels natural for a stomach lesion that causes iron loss, but this mosaic pattern arises from portal hypertension.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715.",
+    "ref": "Harrison 22e, Ch. 355, pp. 2714, 2715",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, pp. 2714, 2715",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pantoprazole.** His gastric changes stem from portal hypertension, and their bleeding is treated with a beta blocker and iron rather than acid suppression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spironolactone.** Spironolactone is the usual starting diuretic for moderate ascites, which is a different complication from blood loss through the stomach lining."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Octreotide.** Octreotide is used to control acute variceal hemorrhage, whereas he has slow loss from the gastric lining."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Propranolol.** His endoscopy shows portal hypertensive gastropathy with chronic blood loss, and propranolol is a nonselective beta blocker that treats it alongside iron."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In cirrhosis, a mosaic, red-spotted stomach lining with iron loss signals portal hypertensive gastropathy. Its bleeding is treated with a nonselective beta blocker plus iron.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pantoprazole feels natural for a stomach lesion that causes iron loss, but this mosaic pattern arises from portal hypertension.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ed4d2bbcd90a14655e17c9a4",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "During a nursing home influenza outbreak, an 84-year-old woman who walks unaided and eats without coughing was recovering from influenza. On day six, her fever returns with purulent sputum and lobar consolidation. What should this patient's antibacterial treatment chiefly target?",
+    "o": [
+      "Streptococcus pneumoniae and Enterobacteriaceae",
+      "Pseudomonas aeruginosa and Enterobacteriaceae",
+      "Staphylococcus aureus and Aspergillus species",
+      "Streptococcus pneumoniae and Staphylococcus aureus"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pneumonia arising during an influenza outbreak in an institution may be bacterial superinfection with Streptococcus pneumoniae, Staphylococcus aureus or Hemophilus influenzae.**\n\n**A. Streptococcus pneumoniae and Enterobacteriaceae.** Enterobacteriaceae are linked to functional impairment, while she walks unaided and eats without coughing. This pair would suit a functionally impaired resident whose pneumonia followed aspiration instead of influenza.\n**B. Pseudomonas aeruginosa and Enterobacteriaceae.** Pseudomonas is infrequent in older adults, and chronic respiratory disease and nasogastric tube use are its main risks. Nothing in her account points to either, whereas tube feeding would bring this pair into consideration.\n**C. Staphylococcus aureus and Aspergillus species.** These organisms are linked to steroid treatment, and her history gives no such exposure. Long-term corticosteroids would bring Aspergillus into consideration alongside Staphylococcus aureus.\n**D. Streptococcus pneumoniae and Staphylococcus aureus.** Her fever returned after influenza during an institutional outbreak, the setting for bacterial superinfection with these organisms. Staphylococcal colonization is also more frequent after an episode of influenza.\n\nTrap: Streptococcus pneumoniae and Enterobacteriaceae is tempting for an 84-year-old in a nursing home, but pneumonia after influenza in an outbreak points to superinfection that includes Staphylococcus aureus.\n\nReference · Hazzard 8e, Ch. 105, p. 1683.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1683",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, p. 1683",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Streptococcus pneumoniae and Enterobacteriaceae.** Enterobacteriaceae are linked to functional impairment, while she walks unaided and eats without coughing. This pair would suit a functionally impaired resident whose pneumonia followed aspiration instead of influenza."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pseudomonas aeruginosa and Enterobacteriaceae.** Pseudomonas is infrequent in older adults, and chronic respiratory disease and nasogastric tube use are its main risks. Nothing in her account points to either, whereas tube feeding would bring this pair into consideration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Staphylococcus aureus and Aspergillus species.** These organisms are linked to steroid treatment, and her history gives no such exposure. Long-term corticosteroids would bring Aspergillus into consideration alongside Staphylococcus aureus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Streptococcus pneumoniae and Staphylococcus aureus.** Her fever returned after influenza during an institutional outbreak, the setting for bacterial superinfection with these organisms. Staphylococcal colonization is also more frequent after an episode of influenza."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pneumonia arising during an influenza outbreak in an institution may be bacterial superinfection with Streptococcus pneumoniae, Staphylococcus aureus or Hemophilus influenzae.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Streptococcus pneumoniae and Enterobacteriaceae is tempting for an 84-year-old in a nursing home, but pneumonia after influenza in an outbreak points to superinfection that includes Staphylococcus aureus.\n\nReference · Hazzard 8e, Ch. 105, p. 1683."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1328cfa278778872dadc1dda",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "An 81-year-old man received a single-chamber ventricular pacemaker for sinus node dysfunction 8 months ago. He now has dyspnea and fatigue. Electrocardiography shows P waves, and each pacing spike captures the ventricle. Echocardiography shows worse mitral regurgitation and an unchanged ejection fraction of 58%. What is the most likely diagnosis?",
+    "o": [
+      "Pacemaker syndrome",
+      "Atrial fibrillation",
+      "Loss of ventricular capture",
+      "Pacing-induced cardiomyopathy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Heart failure symptoms with a preserved ejection fraction during single-chamber ventricular pacing point to pacemaker syndrome, caused by uncoordinated atrial and ventricular depolarization.**\n\n**A. Pacemaker syndrome.** His ventricular pacemaker does not coordinate atrial and ventricular depolarization, which can cause valvular regurgitation and heart failure symptoms. The unchanged ejection fraction separates this from cardiomyopathy due to pacing.\n**B. Atrial fibrillation.** Ventricular-based pacing carries a higher incidence of this arrhythmia than atrial-based pacing, but his electrocardiogram shows P waves. It would be the answer if the electrocardiogram had shown atrial fibrillation as the new change.\n**C. Loss of ventricular capture.** Each pacing spike captures the ventricle, so failure of the device to stimulate the heart does not explain his symptoms. Spikes not followed by ventricular depolarization would suggest it.\n**D. Pacing-induced cardiomyopathy.** Right ventricular pacing can enlarge the left ventricle, worsen mitral regurgitation and reduce ejection fraction, but his ejection fraction is unchanged at 58%. A clear fall in ejection fraction would make this the leading diagnosis.\n\nTrap: Pacing-induced cardiomyopathy is tempting because mitral regurgitation has worsened during ventricular pacing, but his ejection fraction is unchanged.\n\nReference · Hazzard 8e, Ch. 77, pp. 1197 and 1199.",
+    "ref": "Hazzard 8e, Ch. 77, pp. 1197 and 1199",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 77, pp. 1197 and 1199",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pacemaker syndrome.** His ventricular pacemaker does not coordinate atrial and ventricular depolarization, which can cause valvular regurgitation and heart failure symptoms. The unchanged ejection fraction separates this from cardiomyopathy due to pacing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Atrial fibrillation.** Ventricular-based pacing carries a higher incidence of this arrhythmia than atrial-based pacing, but his electrocardiogram shows P waves. It would be the answer if the electrocardiogram had shown atrial fibrillation as the new change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Loss of ventricular capture.** Each pacing spike captures the ventricle, so failure of the device to stimulate the heart does not explain his symptoms. Spikes not followed by ventricular depolarization would suggest it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pacing-induced cardiomyopathy.** Right ventricular pacing can enlarge the left ventricle, worsen mitral regurgitation and reduce ejection fraction, but his ejection fraction is unchanged at 58%. A clear fall in ejection fraction would make this the leading diagnosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Heart failure symptoms with a preserved ejection fraction during single-chamber ventricular pacing point to pacemaker syndrome, caused by uncoordinated atrial and ventricular depolarization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pacing-induced cardiomyopathy is tempting because mitral regurgitation has worsened during ventricular pacing, but his ejection fraction is unchanged.\n\nReference · Hazzard 8e, Ch. 77, pp. 1197 and 1199."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6afa07ebb9fc3a763d0c4b44",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 76-year-old man with moderate dementia has blood pressure of 184/102 mm Hg despite amlodipine and losartan. After correction of spontaneous hypokalemia, plasma aldosterone is 24 ng/dL and renin activity 0.2 ng/mL/hour. He and his family prefer to avoid invasive procedures. What is the best next step?",
+    "o": [
+      "Refer for assessment for adrenalectomy",
+      "Repeat the aldosterone to renin ratio four weeks after stopping losartan",
+      "Start treatment with eplerenone",
+      "Measure plasma-free metanephrines"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When an older patient with probable primary hyperaldosteronism wishes to avoid invasive care, treatment with an aldosterone antagonist is appropriate, even if the biochemical abnormality is marked.**\n\n**A. Refer for assessment for adrenalectomy.** Aldosterone above 20 ng/dL, severe hypertension and spontaneous hypokalemia can justify endocrinology consultation about surgery, but he has moderate dementia and prefers to avoid invasive procedures.\n**B. Repeat the aldosterone to renin ratio four weeks after stopping losartan.** Spironolactone is the drug that must be stopped for 4 weeks before this test, so withdrawing losartan is unnecessary and could worsen his blood pressure control.\n**C. Start treatment with eplerenone.** Aldosterone above 10 ng/dL with renin activity below 1 ng/mL/hour fits primary hyperaldosteronism, and drug treatment respects his preference, particularly as older patients are less likely to benefit significantly from adrenalectomy.\n**D. Measure plasma-free metanephrines.** This screens for pheochromocytoma, which can raise aldosterone by activating the renin-angiotensin pathway, whereas his renin activity is markedly suppressed; new severe headaches or paroxysmal sweating and tachycardia would prompt it.\n\nTrap: Refer for assessment for adrenalectomy is tempting with such marked findings, but he and his family prefer to avoid invasive procedures.\n\nReference · Hazzard 8e, Ch. 97, p. 1533.",
+    "ref": "Hazzard 8e, Ch. 97, p. 1533",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, p. 1533",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer for assessment for adrenalectomy.** Aldosterone above 20 ng/dL, severe hypertension and spontaneous hypokalemia can justify endocrinology consultation about surgery, but he has moderate dementia and prefers to avoid invasive procedures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat the aldosterone to renin ratio four weeks after stopping losartan.** Spironolactone is the drug that must be stopped for 4 weeks before this test, so withdrawing losartan is unnecessary and could worsen his blood pressure control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start treatment with eplerenone.** Aldosterone above 10 ng/dL with renin activity below 1 ng/mL/hour fits primary hyperaldosteronism, and drug treatment respects his preference, particularly as older patients are less likely to benefit significantly from adrenalectomy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure plasma-free metanephrines.** This screens for pheochromocytoma, which can raise aldosterone by activating the renin-angiotensin pathway, whereas his renin activity is markedly suppressed; new severe headaches or paroxysmal sweating and tachycardia would prompt it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When an older patient with probable primary hyperaldosteronism wishes to avoid invasive care, treatment with an aldosterone antagonist is appropriate, even if the biochemical abnormality is marked.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer for assessment for adrenalectomy is tempting with such marked findings, but he and his family prefer to avoid invasive procedures.\n\nReference · Hazzard 8e, Ch. 97, p. 1533."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6ef82f786661170254075434",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "A 73-year-old woman has paroxysmal episodes of chest pain, diaphoresis and tachycardia. Coronary angiography showed normal arteries. Her previously controlled blood pressure is now 172/98 mm Hg and potassium is 3.3 mmol/L. She is well today. Which test is most likely to identify the cause?",
+    "o": [
+      "Plasma aldosterone to renin ratio",
+      "Ambulatory electrocardiographic monitoring",
+      "Computed tomography of the adrenal glands",
+      "Plasma-free metanephrines"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Unexplained paroxysmal chest pain, sweating and tachycardia with worsening hypertension call for pheochromocytoma screening, even when low potassium suggests an aldosterone disorder.**\n\n**A. Plasma aldosterone to renin ratio.** This is the initial test for primary hyperaldosteronism and would suit hypertension with hypokalemia alone, but her attacks point to catecholamine excess, which can cause secondary hyperaldosteronism.\n**B. Ambulatory electrocardiographic monitoring.** This could document the rhythm when an arrhythmia is the main concern, but it would not identify an explanation for her attacks together with worsening blood pressure and low potassium.\n**C. Computed tomography of the adrenal glands.** Imaging helps localize the lesion once catecholamine excess is suspected on biochemical grounds, so it is not the initial screening test for her.\n**D. Plasma-free metanephrines.** Her attacks and rising blood pressure suggest pheochromocytoma, and sampling while she is well avoids the acute stress that can cause a false-positive result.\n\nTrap: Plasma aldosterone to renin ratio is tempting because her potassium is low, but the paroxysmal attacks point to catecholamine excess as the underlying cause.\n\nReference · Hazzard 8e, Ch. 97, p. 1533.",
+    "ref": "Hazzard 8e, Ch. 97, p. 1533",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, p. 1533",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Plasma aldosterone to renin ratio.** This is the initial test for primary hyperaldosteronism and would suit hypertension with hypokalemia alone, but her attacks point to catecholamine excess, which can cause secondary hyperaldosteronism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ambulatory electrocardiographic monitoring.** This could document the rhythm when an arrhythmia is the main concern, but it would not identify an explanation for her attacks together with worsening blood pressure and low potassium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Computed tomography of the adrenal glands.** Imaging helps localize the lesion once catecholamine excess is suspected on biochemical grounds, so it is not the initial screening test for her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plasma-free metanephrines.** Her attacks and rising blood pressure suggest pheochromocytoma, and sampling while she is well avoids the acute stress that can cause a false-positive result."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Unexplained paroxysmal chest pain, sweating and tachycardia with worsening hypertension call for pheochromocytoma screening, even when low potassium suggests an aldosterone disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Plasma aldosterone to renin ratio is tempting because her potassium is low, but the paroxysmal attacks point to catecholamine excess as the underlying cause.\n\nReference · Hazzard 8e, Ch. 97, p. 1533."
+      }
+    ]
+  },
+  {
+    "id": "mcq-490e86c11b1dc9713582343b",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "An 81-year-old man with chronic kidney disease has received epoetin alfa for 10 weeks. Hemoglobin was 8.6 g/dL at the start and is now 8.8 g/dL. Reticulocyte count is low and serum ferritin is 18 micrograms/L. He remains tired. What is the most appropriate next step?",
+    "o": [
+      "Start iron replacement therapy",
+      "Perform bone marrow aspiration",
+      "Increase the epoetin alfa dose",
+      "Transfuse packed red blood cells"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Erythropoietin can raise red cell production only when enough iron is available. Replace his depleted iron before attributing the poor response to drug dose or marrow disease.**\n\n**A. Start iron replacement therapy.** His ferritin of 18 micrograms/L indicates depleted iron, a substrate the marrow needs in order to respond to epoetin.\n**B. Perform bone marrow aspiration.** His low ferritin already gives a correctable reason for the failed response. Marrow examination would help if anemia remained unexplained with adequate iron stores, particularly if other blood counts also became abnormal.\n**C. Increase the epoetin alfa dose.** More stimulation does not supply the iron needed for hemoglobin synthesis. A dose change would be considered if iron stores were adequate and the response still fell short.\n**D. Transfuse packed red blood cells.** Transfusion does not address why epoetin is failing in a man whose complaint is tiredness. It would enter consideration if anemia provoked ischemia, such as angina in a patient with atherosclerosis.\n\nTrap: Increase the epoetin alfa dose is tempting because hemoglobin has barely risen, but his serum ferritin of 18 micrograms/L shows that the marrow lacks iron.\n\nReference · Harrison 22e, Ch. 66, pp. 444, 447",
+    "ref": "Harrison 22e, Ch. 66, pp. 444, 447",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch66",
+    "chapterTitle": "Harrison 22e ch. 66 – Anemia and Polycythemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 66, pp. 444, 447",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start iron replacement therapy.** His ferritin of 18 micrograms/L indicates depleted iron, a substrate the marrow needs in order to respond to epoetin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform bone marrow aspiration.** His low ferritin already gives a correctable reason for the failed response. Marrow examination would help if anemia remained unexplained with adequate iron stores, particularly if other blood counts also became abnormal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase the epoetin alfa dose.** More stimulation does not supply the iron needed for hemoglobin synthesis. A dose change would be considered if iron stores were adequate and the response still fell short."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transfuse packed red blood cells.** Transfusion does not address why epoetin is failing in a man whose complaint is tiredness. It would enter consideration if anemia provoked ischemia, such as angina in a patient with atherosclerosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Erythropoietin can raise red cell production only when enough iron is available. Replace his depleted iron before attributing the poor response to drug dose or marrow disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increase the epoetin alfa dose is tempting because hemoglobin has barely risen, but his serum ferritin of 18 micrograms/L shows that the marrow lacks iron.\n\nReference · Harrison 22e, Ch. 66, pp. 444, 447"
+      }
+    ]
+  },
+  {
+    "id": "mcq-0b7f5c5fa1fbd8978e021306",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "A 79-year-old woman who walks daily takes losartan 50 mg daily. Clinic and home readings average 158/66 mm Hg, and standing pressure is 154/66 mm Hg. Her son worries that her diastolic pressure is already low. Which statement best describes her situation?",
+    "o": [
+      "Her low diastolic pressure makes further drug treatment unsafe",
+      "Her systolic pressure justifies a further step in drug treatment",
+      "Her systolic pressure is acceptable for a woman of her age",
+      "Her wide pulse pressure calls for a renovascular work-up"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older patient, systolic pressure guides treatment. A level of 158 mm Hg, confirmed in clinic and at home and maintained on standing, warrants more treatment despite the lower diastolic value.**\n\n**A. Her low diastolic pressure makes further drug treatment unsafe.** Systolic pressure carries more cardiovascular significance than diastolic pressure at her age, and her standing readings show no meaningful fall that would argue against a further step. Caution would apply if standing produced a marked drop with symptoms.\n**B. Her systolic pressure justifies a further step in drug treatment.** Her systolic average is well above the goal of below 130 mm Hg favored for most older adults at high cardiovascular or cognitive risk, and it persists when she stands.\n**C. Her systolic pressure is acceptable for a woman of her age.** Blood pressure often rises with age, but high blood pressure is not a normal aspect of aging. Continuing unchanged would suit a systolic average already at her goal.\n**D. Her wide pulse pressure calls for a renovascular work-up.** A high systolic with a wide pulse pressure is the usual result of age-related arterial stiffness. A renovascular cause deserves focus when hypertension is mainly diastolic, especially with abrupt onset.\n\nTrap: Her low diastolic pressure makes further drug treatment unsafe is tempting because 66 mm Hg looks modest beside the systolic value, but her systolic pressure of 158 mm Hg is the measure that should steer treatment.\n\nReference · Hazzard 8e, Ch. 79, pp. 1219–1222.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1219–1222",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "HYPERTENSION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1219–1222",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her low diastolic pressure makes further drug treatment unsafe.** Systolic pressure carries more cardiovascular significance than diastolic pressure at her age, and her standing readings show no meaningful fall that would argue against a further step. Caution would apply if standing produced a marked drop with symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her systolic pressure justifies a further step in drug treatment.** Her systolic average is well above the goal of below 130 mm Hg favored for most older adults at high cardiovascular or cognitive risk, and it persists when she stands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her systolic pressure is acceptable for a woman of her age.** Blood pressure often rises with age, but high blood pressure is not a normal aspect of aging. Continuing unchanged would suit a systolic average already at her goal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her wide pulse pressure calls for a renovascular work-up.** A high systolic with a wide pulse pressure is the usual result of age-related arterial stiffness. A renovascular cause deserves focus when hypertension is mainly diastolic, especially with abrupt onset."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older patient, systolic pressure guides treatment. A level of 158 mm Hg, confirmed in clinic and at home and maintained on standing, warrants more treatment despite the lower diastolic value.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her low diastolic pressure makes further drug treatment unsafe is tempting because 66 mm Hg looks modest beside the systolic value, but her systolic pressure of 158 mm Hg is the measure that should steer treatment.\n\nReference · Hazzard 8e, Ch. 79, pp. 1219–1222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-df9b9e34e5430cadd79fa429",
+    "sourceIndex": 45076,
+    "kind": "practice",
+    "q": "A 78-year-old man with diet-treated type 2 diabetes has had back pain for 3 months. His only drug is daily ibuprofen. Hemoglobin is 9.8 g/dL, creatinine 1.7 mg/dL, calcium 9.4 mg/dL, bicarbonate 18 mmol/L and glucose 104 mg/dL. Urine shows glucose 3+ and increased amino acids. What most likely explains his kidney disorder?",
+    "o": [
+      "Kidney injury caused by filtered monoclonal light chains",
+      "Kidney injury caused by hypercalcemia",
+      "Kidney injury caused by a nonsteroidal anti-inflammatory drug",
+      "Kidney injury caused by diabetic kidney disease"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Urinary loss of glucose and amino acids with near-normal blood glucose indicates adult Fanconi syndrome, an early sign of light-chain tubular damage. With back pain and anemia, this points to a plasma cell disorder.**\n\n**A. Kidney injury caused by filtered monoclonal light chains.** An excess of filtered light chains overloads and damages the tubular cells. His glucose and amino acid loss with low bicarbonate fits the resulting type 2 proximal renal tubular acidosis.\n**B. Kidney injury caused by hypercalcemia.** Hypercalcemia is the most common cause of renal failure in multiple myeloma, but his calcium of 9.4 mg/dL does not support it here. It would be the leading explanation if his calcium were clearly raised.\n**C. Kidney injury caused by a nonsteroidal anti-inflammatory drug.** Daily ibuprofen may add to kidney dysfunction, but it does not account well for this combined proximal tubular defect. It would be a stronger explanation for a raised creatinine without these urinary losses or other signs of a plasma cell disorder.\n**D. Kidney injury caused by diabetic kidney disease.** His blood glucose of 104 mg/dL does not explain the heavy glucose loss, and diabetes does not account here for the accompanying amino acid loss. It would merit consideration if the picture were one of sustained high blood glucose without this tubular pattern.\n\nTrap: Kidney injury caused by hypercalcemia is tempting because it is the leading cause of renal failure in myeloma, but his calcium is 9.4 mg/dL.\n\nReference · Harrison 22e, Ch. 116, pp. 883 and 886.",
+    "ref": "Harrison 22e, Ch. 116, pp. 883 and 886",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch116",
+    "chapterTitle": "Harrison 22e ch. 116 – Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 116, pp. 883 and 886",
+      "outcome": "VERIFIED",
+      "release": "v934"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Kidney injury caused by filtered monoclonal light chains.** An excess of filtered light chains overloads and damages the tubular cells. His glucose and amino acid loss with low bicarbonate fits the resulting type 2 proximal renal tubular acidosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney injury caused by hypercalcemia.** Hypercalcemia is the most common cause of renal failure in multiple myeloma, but his calcium of 9.4 mg/dL does not support it here. It would be the leading explanation if his calcium were clearly raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Kidney injury caused by a nonsteroidal anti-inflammatory drug.** Daily ibuprofen may add to kidney dysfunction, but it does not account well for this combined proximal tubular defect. It would be a stronger explanation for a raised creatinine without these urinary losses or other signs of a plasma cell disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Kidney injury caused by diabetic kidney disease.** His blood glucose of 104 mg/dL does not explain the heavy glucose loss, and diabetes does not account here for the accompanying amino acid loss. It would merit consideration if the picture were one of sustained high blood glucose without this tubular pattern."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Urinary loss of glucose and amino acids with near-normal blood glucose indicates adult Fanconi syndrome, an early sign of light-chain tubular damage. With back pain and anemia, this points to a plasma cell disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Kidney injury caused by hypercalcemia is tempting because it is the leading cause of renal failure in myeloma, but his calcium is 9.4 mg/dL.\n\nReference · Harrison 22e, Ch. 116, pp. 883 and 886."
       }
     ]
   }
