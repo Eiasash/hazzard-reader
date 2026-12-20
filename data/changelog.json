@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v940",
+      "date": "2026-12-20",
+      "changes": [
+        "New practice questions on infection, rheumatology and cancer."
+      ]
+    },
+    {
       "version": "v939",
       "date": "2026-12-20",
       "changes": [
