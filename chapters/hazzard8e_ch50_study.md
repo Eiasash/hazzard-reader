@@ -32,7 +32,7 @@ The **International Classification of Functioning, Disability and Health (ICF)**
 
 Impaired **dual-task capacity**, such as thinking while walking, is a key sign of mobility disability. Limited mobility also triggers a vicious cycle of inactivity and multisystem deconditioning.
 
-Older adults generally fall into **nonambulatory, ambulatory, or vigorous** mobility levels. These groups match Tinetti's frail, transitional, and vigorous tiers. Day-to-day mobility stays stable unless an acute event intervenes.
+Older adults generally fall into **nonambulatory, ambulatory, or vigorous** mobility levels. These groups match Tinetti's frail, transitional, and vigorous tiers. Although day-to-day variability occurs, mobility level generally stays stable or declines very gradually unless a major event intervenes.
 
 In nonambulatory patients, bed mobility, self-transfer skills, and wheelchair use govern independence and caregiver demand. In vigorous patients, high-demand capacity reflects physiologic reserve against illness, surgery, or reduced activity.
 
@@ -178,7 +178,7 @@ Poor performance in nondisabled adults >70 predicts incident activities of daily
 - Pneumonia
 - Dehydration
 
-Slow or abnormal gait precedes cognitive decline and **vascular dementia**. Mobility, cognitive, and mood impairments co-occur more often than by chance.
+Slow or abnormal gait has been found to precede cognitive decline and dementia, especially **vascular dementia**. Mobility, cognitive, and mood impairments co-occur more often than by chance.
 
 ### Consequences of severe immobility
 
@@ -232,7 +232,7 @@ Clinically, these subsystems map onto an **input → central processing → effe
 
 An emerging contributor is **small-vessel cerebrovascular disease** without overt stroke. Magnetic resonance imaging (MRI) shows white matter hyperintensities and gray matter atrophy. These lesions affect perfusion-vulnerable frontal lobes and basal ganglia. Other possible contributors include subclinical dopaminergic loss (presenting differently from Parkinson disease), anemia, and poorly controlled diabetes.
 
-Mobility fails when one system is severely impaired, several moderately, or many mildly. During flat corridor walking, **physiologic reserve** hides subclinical deficits. Stressors like walking on ice at night unmask this stress-induced disability. Clinicians can challenge reserve directly with dual-task testing, obstacle navigation, and gait-variability testing.
+Mobility can be affected when one system is severely impaired, several moderately, or many mildly. During flat corridor walking, **physiologic reserve** hides subclinical deficits. Stressors like walking on ice at night unmask this stress-induced disability. Clinicians can challenge reserve directly with dual-task testing, obstacle navigation, and gait-variability testing.
 
 ### Biopsychosocial fit and gait speed as an integrator
 

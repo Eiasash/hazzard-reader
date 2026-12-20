@@ -244620,6 +244620,24 @@
       "locator": "p. 1127",
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
+    },
+    "study/50s/sentence/36d641aafbcd02718747@36d641aafbcd027187478a70349cfc4d0777f6d200a8dc9a226132b5ddabf54b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 746",
+      "firstSix": "Abnormalities of gait and slow gait",
+      "sha256": "441c875d0bf7997d2986cc173fc626dbd066c471fc77d676f0d9094c9d1ffb3b"
+    },
+    "study/50s/sentence/5aae682ed52356146113@5aae682ed52356146113827884cf77df5c81fddb5855398327e05b5724c214e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 742",
+      "firstSix": "While day-to-day variability does occur people",
+      "sha256": "d3747af33933ebb74d28b138fac8452d3cf926f047f73c6e34810396795e1c2a"
+    },
+    "study/50s/sentence/87ee687a5aad6eeca77e@87ee687a5aad6eeca77e74e3754b3187c91c001ac60a5ce64cc49af34d49d171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 749",
+      "firstSix": "Thus mobility can be affected when",
+      "sha256": "61c072fa057993e3c18c8bad4dba4cca50f57a4b0cb8e843b3f848b9557d938a"
     }
   },
   "corrections": {
@@ -248616,8 +248634,8 @@
       "issue": "audit-az-47s"
     },
     "study/50s": {
-      "issue": "r2-pg1#80/81",
-      "change": "c6aba4760dfbba329e72035f275ab78db2dcf6946fb68637804971829e8672c0"
+      "issue": "hazzard-study#ch50",
+      "change": "113bd8fd9193fdb08079a5cacc896afb3f6128efbe288970740a43dbd45f59ab"
     },
     "study/53s": {
       "issue": "agy-area6#1",
