@@ -246685,6 +246685,18 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/74s/sentence/4ef7a7bf6f2a64302efa@4ef7a7bf6f2a64302efa401694c4fc49b24f47a8c7dd6bf23c63dc9a792d0fb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "The Objective Randomised Blinded Investigation With",
+      "sha256": "3e1aae4a16de61cea3087863fdf0b05029f4f8e1f8fc2a87109bff8efc38b84d"
+    },
+    "study/74s/sentence/8d06f1341de87f0d017b@8d06f1341de87f0d017b696857208290271dc95394bf215541c73515238b0011": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1145",
+      "firstSix": "Despite older patients achieving a smaller",
+      "sha256": "d52917308124806ff2c79cd24f13eebc7af32e7cb0582538102a9c4b0d26f2cd"
+    },
     "study/54s/sentence/285f02fe4867e59e1e25@285f02fe4867e59e1e25d36d60a65348f3f18f19f1a20ee35207ccc0a73c7203": {
       "source": "Hazzard 8e",
       "locator": "p. 813",
@@ -256702,8 +256714,8 @@
       "change": "e88092fa7fd2dca9f1e24cdf37d8a19db1ee7c70fe1275e9ff33b4b8c8258221"
     },
     "study/74s": {
-      "issue": "r4-guide#54/r4-guide#55/r4-guide#56/r4-guide#57/r4-guide#58",
-      "change": "121b3ea3ef2379644d825a5634410443440a6313baf55eaaab12313c613b16e9"
+      "issue": "hazzard-study#ch74",
+      "change": "83ae6b1ac145029833fc4182ad76fab4a2886fbb41f63c2986cc8f7b7d07213a"
     },
     "study/77s": {
       "issue": "agystudy-b1-study-77s",
