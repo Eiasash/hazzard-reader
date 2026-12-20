@@ -120,7 +120,7 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 | Metronidazole (short-term) | 400 mg three times daily for 7–10 days |
 | Subantimicrobial doxycycline | 20 mg (anticollagenase) |
 
-Postsurgical healing is slower in older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
+Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
 > Current practice (not the book): Systemic antibiotics, including clindamycin and metronidazole, are not routine alongside scaling and root planing, and clindamycin carries a high *Clostridioides difficile* risk. Subantimicrobial doxycycline is not suggested either. Locally placed sustained-release antibiotics may be considered in selected patients, and chlorhexidine rinse (which can stain teeth and alter taste) only for a limited period — European Federation of Periodontology guideline (Sanz et al.), 2020; European Society of Cardiology (ESC) endocarditis guideline, 2023 (clindamycin risk).
 
