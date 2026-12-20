@@ -664947,5 +664947,2230 @@
         "text": "\nTrap: Review recently started medicines ... but samples drawn the same morning at two sites with different reagents disagree, which a drug effect on her own blood cannot explain.\n\nReference · Harrison 22e, Ch. 123, p. 951."
       }
     ]
+  },
+  {
+    "id": "mcq-9fb06edb484ffb016ba4fe4a",
+    "sourceIndex": 42743,
+    "kind": "practice",
+    "q": "An 82-year-old woman who manages independently has community-acquired pneumonia. She is alert and drinking well. Respiratory rate is 28/min, blood pressure 106/64 mm Hg, room-air saturation 94% and blood urea nitrogen 27 mg/dL. Which statement best describes her care?",
+    "o": [
+      "Her risk level suits treatment in her own home",
+      "Her risk level is in the high mortality category",
+      "Her risk level suits care in a short stay unit",
+      "Her risk level warrants review for intensive care"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her confusion, urea, respiratory rate, blood pressure and age (CURB-65) score is 2, as diastolic pressure stays above its threshold. A short stay unit can safely replace conventional admission.**\n\n**A. Her risk level suits treatment in her own home.** Outpatient treatment is possible with a score of 0 or 1, whereas her score of 2 meets admission criteria. Home care would fit these findings in a woman younger than 65.\n**B. Her risk level is in the high mortality category.** High mortality begins at 3 points, and her blood pressure adds none because systolic pressure is above 90 mm Hg and diastolic pressure is above 60 mm Hg. A diastolic pressure of 60 mm Hg or less would make this statement fit.\n**C. Her risk level suits care in a short stay unit.** She earns 1 point for age at least 65 and 1 for urea nitrogen above 20 mg/dL. For a score of 2, a short stay unit is a safe and cost-effective alternative to conventional hospital care.\n**D. Her risk level warrants review for intensive care.** Intensive care is considered at 4 or 5 points, and she has 2. A major severity criterion such as septic shock would change this judgment.\n\nTrap: Her risk level is in the high mortality category may seem right if her fairly low pressure is counted, but a diastolic pressure of 64 mm Hg is above the limit of 60 mm Hg.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1686–1687",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1686–1687",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her risk level suits treatment in her own home.** Outpatient treatment is possible with a score of 0 or 1, whereas her score of 2 meets admission criteria. Home care would fit these findings in a woman younger than 65."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her risk level is in the high mortality category.** High mortality begins at 3 points, and her blood pressure adds none because systolic pressure is above 90 mm Hg and diastolic pressure is above 60 mm Hg. A diastolic pressure of 60 mm Hg or less would make this statement fit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her risk level suits care in a short stay unit.** She earns 1 point for age at least 65 and 1 for urea nitrogen above 20 mg/dL. For a score of 2, a short stay unit is a safe and cost-effective alternative to conventional hospital care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her risk level warrants review for intensive care.** Intensive care is considered at 4 or 5 points, and she has 2. A major severity criterion such as septic shock would change this judgment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her confusion, urea, respiratory rate, blood pressure and age (CURB-65) score is 2, as diastolic pressure stays above its threshold. A short stay unit can safely replace conventional admission.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her risk level is in the high mortality category may seem right if her fairly low pressure is counted, but a diastolic pressure of 64 mm Hg is above the limit of 60 mm Hg.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687."
+      }
+    ]
+  },
+  {
+    "id": "mcq-58c4e20355063878b4e4c93f",
+    "sourceIndex": 42744,
+    "kind": "practice",
+    "q": "An 82-year-old woman is on day 4 of antibiotics for radiographically confirmed right lower lobe pneumonia. Fever and tachypnea persist. The right base has newly become dull to percussion, with faint breath sounds. Which investigation should come next?",
+    "o": [
+      "Computed tomography of the chest",
+      "Bronchoscopy with airway sampling",
+      "Bedside ultrasound of the chest",
+      "A second plain chest radiograph"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New basal dullness with faint breath sounds during treatment raises suspicion of a pleural effusion. Bedside ultrasound evaluates that suspicion and can guide a possible thoracentesis.**\n\n**A. Computed tomography of the chest.** This accurate test is a reasonable second step when pneumonia does not respond, and would lead if her new findings did not point to pleural fluid.\n**B. Bronchoscopy with airway sampling.** Sampling the airways does not assess the pleural space, which is the immediate question raised by the change at her right base.\n**C. Bedside ultrasound of the chest.** Her newly dull and quiet base calls for a search for fluid, and this test can also guide needle sampling if fluid is found.\n**D. A second plain chest radiograph.** Repeating the film after 24 to 48 hours is advised when suspected pneumonia is not visible initially, whereas hers was already confirmed.\n\nTrap: Computed tomography of the chest fits a pneumonia that fails to respond, but her newly dull and quiet base points first to pleural fluid, which ultrasound can assess at the bedside.\n\nReference · Hazzard 8e, Ch. 105, p. 1684.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1684",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, p. 1684",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography of the chest.** This accurate test is a reasonable second step when pneumonia does not respond, and would lead if her new findings did not point to pleural fluid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bronchoscopy with airway sampling.** Sampling the airways does not assess the pleural space, which is the immediate question raised by the change at her right base."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bedside ultrasound of the chest.** Her newly dull and quiet base calls for a search for fluid, and this test can also guide needle sampling if fluid is found."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A second plain chest radiograph.** Repeating the film after 24 to 48 hours is advised when suspected pneumonia is not visible initially, whereas hers was already confirmed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New basal dullness with faint breath sounds during treatment raises suspicion of a pleural effusion. Bedside ultrasound evaluates that suspicion and can guide a possible thoracentesis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Computed tomography of the chest fits a pneumonia that fails to respond, but her newly dull and quiet base points first to pleural fluid, which ultrasound can assess at the bedside.\n\nReference · Hazzard 8e, Ch. 105, p. 1684."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e6b5753ac75eb659758d641a",
+    "sourceIndex": 42745,
+    "kind": "practice",
+    "q": "An 83-year-old woman who walks daily and is fit for surgery has 8 days of pain around a 4-year-old knee prosthesis. Aspirate grows staphylococci highly susceptible to well-absorbed oral antibiotics. Radiographs show the tibial component has shifted since last year. What is the best plan?",
+    "o": [
+      "Replacement of the implant, combined with antibiotics",
+      "Lifelong oral antibiotic suppression without an operation",
+      "Debridement with the implant retained, then antibiotics",
+      "Removal of the implant without a new joint, then antibiotics"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her shifted component indicates an unstable implant, which favours replacing it. Brief symptoms and a susceptible organism do not outweigh this in a patient who walks and can undergo surgery.**\n\n**A. Replacement of the implant, combined with antibiotics.** The shifted tibial component makes removal and replacement the route with the best prospect of cure. Her daily walking and surgical fitness support accepting the recovery it requires, and age alone is no reason to withhold it.\n**B. Lifelong oral antibiotic suppression without an operation.** Long-term suppression requires a stable prosthesis and is usually considered when life expectancy is below 5 years or curative options are contraindicated. Her component has shifted and she is fit for surgery.\n**C. Debridement with the implant retained, then antibiotics.** Her 8 days of symptoms and susceptible organism would support this attempt at cure if the components were still fixed. With an unstable device, removal and replacement offers the better chance of cure.\n**D. Removal of the implant without a new joint, then antibiotics.** Baseline function and likely long-term outcome should drive the choice. She walks daily and is fit for surgery, so a plan that leaves her without a working joint gives up function that replacement aims to restore.\n\nTrap: Debridement with the implant retained, then antibiotics is tempting because symptoms are brief and the organism is highly susceptible, but the shifted tibial component shows that the implant is no longer stable.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1674",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1674",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replacement of the implant, combined with antibiotics.** The shifted tibial component makes removal and replacement the route with the best prospect of cure. Her daily walking and surgical fitness support accepting the recovery it requires, and age alone is no reason to withhold it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lifelong oral antibiotic suppression without an operation.** Long-term suppression requires a stable prosthesis and is usually considered when life expectancy is below 5 years or curative options are contraindicated. Her component has shifted and she is fit for surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Debridement with the implant retained, then antibiotics.** Her 8 days of symptoms and susceptible organism would support this attempt at cure if the components were still fixed. With an unstable device, removal and replacement offers the better chance of cure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Removal of the implant without a new joint, then antibiotics.** Baseline function and likely long-term outcome should drive the choice. She walks daily and is fit for surgery, so a plan that leaves her without a working joint gives up function that replacement aims to restore."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her shifted component indicates an unstable implant, which favours replacing it. Brief symptoms and a susceptible organism do not outweigh this in a patient who walks and can undergo surgery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Debridement with the implant retained, then antibiotics is tempting because symptoms are brief and the organism is highly susceptible, but the shifted tibial component shows that the implant is no longer stable.\n\nReference · Hazzard 8e, Ch. 104, p. 1674."
+      }
+    ]
+  },
+  {
+    "id": "mcq-73eecd0d0c477d33aba348bc",
+    "sourceIndex": 42746,
+    "kind": "practice",
+    "q": "A 76-year-old woman returns from a tour of a developing country with 2 days of cramps, bloody stools and temperature 38.3 °C. Blood pressure is 126/74 mm Hg. A stool test detects Shiga toxin. Which statement best describes her treatment?",
+    "o": [
+      "Her stool test favors oral vancomycin over a fluoroquinolone",
+      "Her bloody stools favor a fluoroquinolone with fluid replacement",
+      "Her stool test favors fluid replacement without antibiotics",
+      "Her brief illness favors deferring antibiotics unless it persists"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A positive Shiga toxin test rules out antibiotics despite fever and bloody stools, which would otherwise justify a quinolone. Treatment rests on fluid and electrolyte replacement.**\n\n**A. Her stool test favors oral vancomycin over a fluoroquinolone.** The test detected Shiga toxin, which does not indicate Clostridioides difficile infection. Oral vancomycin would fit if testing had identified that infection.\n**B. Her bloody stools favor a fluoroquinolone with fluid replacement.** Blood or fever ordinarily supports a quinolone for traveler's diarrhea, but her positive Shiga toxin test overrides that indication. This would be the right plan if the illness were a bacterial diarrhea without Shiga toxin.\n**C. Her stool test favors fluid replacement without antibiotics.** Antibiotics are withheld with Shiga toxin because of the risk of hemolytic uremic syndrome or thrombotic thrombocytopenic purpura. Replacing her fluids and electrolytes is the primary treatment.\n**D. Her brief illness favors deferring antibiotics unless it persists.** This leaves room for an antibiotic if diarrhea continues, although her toxin result argues against one. Waiting for persistence would suit brief diarrhea without fever, blood or Shiga toxin.\n\nTrap: Her bloody stools favor a fluoroquinolone with fluid replacement is tempting because she also has fever, but the positive Shiga toxin test rules out antibiotics.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672, 1676.",
+    "ref": "Hazzard 8e, Ch. 104, pp. 1672, 1676",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, pp. 1672, 1676",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her stool test favors oral vancomycin over a fluoroquinolone.** The test detected Shiga toxin, which does not indicate Clostridioides difficile infection. Oral vancomycin would fit if testing had identified that infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her bloody stools favor a fluoroquinolone with fluid replacement.** Blood or fever ordinarily supports a quinolone for traveler's diarrhea, but her positive Shiga toxin test overrides that indication. This would be the right plan if the illness were a bacterial diarrhea without Shiga toxin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her stool test favors fluid replacement without antibiotics.** Antibiotics are withheld with Shiga toxin because of the risk of hemolytic uremic syndrome or thrombotic thrombocytopenic purpura. Replacing her fluids and electrolytes is the primary treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her brief illness favors deferring antibiotics unless it persists.** This leaves room for an antibiotic if diarrhea continues, although her toxin result argues against one. Waiting for persistence would suit brief diarrhea without fever, blood or Shiga toxin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A positive Shiga toxin test rules out antibiotics despite fever and bloody stools, which would otherwise justify a quinolone. Treatment rests on fluid and electrolyte replacement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her bloody stools favor a fluoroquinolone with fluid replacement is tempting because she also has fever, but the positive Shiga toxin test rules out antibiotics.\n\nReference · Hazzard 8e, Ch. 104, pp. 1672, 1676."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b75999e1a66d4b697716138f",
+    "sourceIndex": 42747,
+    "kind": "practice",
+    "q": "An 86-year-old nursing-home resident has been drowsier for 2 days. She takes mirtazapine and furosemide; the furosemide was doubled last week for ankle swelling. Temperature is her usual 36.4 °C, pulse 88, blood pressure 118/70 mm Hg. Urine dipstick shows nitrites and leukocytes. What is the best next step?",
+    "o": [
+      "Send a urine culture and await the result",
+      "Check hydration and reduce the diuretic dose",
+      "Check for sedation and stop the antidepressant",
+      "Send a urine culture and start an antibiotic"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In a frail resident with a nonspecific decline, assess dehydration and recent medication changes before attributing the decline to bacteria in the urine.**\n\n**A. Send a urine culture and await the result.** Asymptomatic bacteriuria is common, so a positive culture here could reflect colonization and divert attention from the recent drug change. Culture would be more useful if she had new urinary complaints.\n**B. Check hydration and reduce the diuretic dose.** Her furosemide was doubled last week, and dehydration or this medication change may explain the drowsiness. She also needs reassessment for emerging signs of infection.\n**C. Check for sedation and stop the antidepressant.** Her mirtazapine has not changed, while the new drowsiness follows a change in another drug. This step would be more fitting if the antidepressant dose had recently been increased.\n**D. Send a urine culture and start an antibiotic.** A positive dipstick with nonspecific drowsiness does not establish a urinary infection in her. This would be more fitting with a temperature of at least 38 °C and flank pain, although serious infection can occur without fever.\n\nTrap: Send a urine culture and await the result is tempting because infection often presents atypically, but her recent diuretic increase gives a more direct explanation to assess first.\n\nReference · Hazzard 8e, Ch. 104, pp. 1668, 1669.",
+    "ref": "Hazzard 8e, Ch. 104, pp. 1668, 1669",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, pp. 1668, 1669",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Send a urine culture and await the result.** Asymptomatic bacteriuria is common, so a positive culture here could reflect colonization and divert attention from the recent drug change. Culture would be more useful if she had new urinary complaints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Check hydration and reduce the diuretic dose.** Her furosemide was doubled last week, and dehydration or this medication change may explain the drowsiness. She also needs reassessment for emerging signs of infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Check for sedation and stop the antidepressant.** Her mirtazapine has not changed, while the new drowsiness follows a change in another drug. This step would be more fitting if the antidepressant dose had recently been increased."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Send a urine culture and start an antibiotic.** A positive dipstick with nonspecific drowsiness does not establish a urinary infection in her. This would be more fitting with a temperature of at least 38 °C and flank pain, although serious infection can occur without fever."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a frail resident with a nonspecific decline, assess dehydration and recent medication changes before attributing the decline to bacteria in the urine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Send a urine culture and await the result is tempting because infection often presents atypically, but her recent diuretic increase gives a more direct explanation to assess first.\n\nReference · Hazzard 8e, Ch. 104, pp. 1668, 1669."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5c6d21f55e5f0300da954ca8",
+    "sourceIndex": 42748,
+    "kind": "practice",
+    "q": "An 84-year-old woman who walks with a frame and is fit for surgery has 3 days of pain and swelling in a knee replaced 6 years ago. Temperature is 37.9 °C. Blood pressure is 84/48 mm Hg, usually 146/82. Blood cultures have been drawn. What is the best next step?",
+    "o": [
+      "Aspirate the knee, then start intravenous antibiotics immediately",
+      "Arrange debridement and give antibiotics after deep tissue sampling",
+      "Aspirate the knee and choose antibiotics when the organism is known",
+      "Aspirate the knee, then begin long-term oral antibiotic suppression"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sepsis with a suspected prosthetic joint infection justifies empirical antibiotics without waiting for culture results. A clinically stable patient can usually wait.**\n\n**A. Aspirate the knee, then start intravenous antibiotics immediately.** Fever and new hypotension with a painful, swollen prosthetic knee point to sepsis, an overt reason for empirical therapy. Sampling the joint first still allows treatment to be refined once an organism is identified.\n**B. Arrange debridement and give antibiotics after deep tissue sampling.** Debridement with implant retention may well suit her short history, but holding antibiotics until surgery would leave sepsis untreated. In a stable patient going promptly to surgery, sampling before treatment would be reasonable.\n**C. Aspirate the knee and choose antibiotics when the organism is known.** This suits a clinically stable patient, in whom there is almost always time to base treatment on culture data. Her blood pressure is far below its usual level, so treatment should not wait.\n**D. Aspirate the knee, then begin long-term oral antibiotic suppression.** Suppression is considered when future walking is unlikely, or when life expectancy is short and surgical risk high. She walks with a frame and is fit for surgery, so treatment with curative intent remains appropriate.\n\nTrap: Aspirate the knee and choose antibiotics when the organism is known is the usual approach to a suspected prosthetic joint infection, but her hypotension signals sepsis, which changes the timing.\n\nReference · Hazzard 8e, Ch. 104, p. 1674.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1674",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1674",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Aspirate the knee, then start intravenous antibiotics immediately.** Fever and new hypotension with a painful, swollen prosthetic knee point to sepsis, an overt reason for empirical therapy. Sampling the joint first still allows treatment to be refined once an organism is identified."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange debridement and give antibiotics after deep tissue sampling.** Debridement with implant retention may well suit her short history, but holding antibiotics until surgery would leave sepsis untreated. In a stable patient going promptly to surgery, sampling before treatment would be reasonable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Aspirate the knee and choose antibiotics when the organism is known.** This suits a clinically stable patient, in whom there is almost always time to base treatment on culture data. Her blood pressure is far below its usual level, so treatment should not wait."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Aspirate the knee, then begin long-term oral antibiotic suppression.** Suppression is considered when future walking is unlikely, or when life expectancy is short and surgical risk high. She walks with a frame and is fit for surgery, so treatment with curative intent remains appropriate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sepsis with a suspected prosthetic joint infection justifies empirical antibiotics without waiting for culture results. A clinically stable patient can usually wait.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Aspirate the knee and choose antibiotics when the organism is known is the usual approach to a suspected prosthetic joint infection, but her hypotension signals sepsis, which changes the timing.\n\nReference · Hazzard 8e, Ch. 104, p. 1674."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b5157ce2d4c403165425ae69",
+    "sourceIndex": 42749,
+    "kind": "practice",
+    "q": "An 84-year-old vaccinated nursing-home resident with wheeze and temperature 37.4 °C started treatment-dose oseltamivir yesterday. Today's nucleic acid panel, covering influenza, detects respiratory syncytial virus alone. Three residents on her unit have developed confirmed influenza this week. What is the best antiviral plan?",
+    "o": [
+      "Stop oseltamivir and rely on supportive care",
+      "Continue oseltamivir at the prophylaxis dose",
+      "Complete a treatment course of oseltamivir",
+      "Keep the treatment dose until a repeat swab"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her illness is respiratory syncytial virus infection, but influenza is spreading on her unit. As a resident not infected with influenza, she needs oseltamivir at the prophylaxis dose.**\n\n**A. Stop oseltamivir and rely on supportive care.** Supportive care suits her viral illness, but stopping the drug removes protection during an influenza outbreak, and vaccination protects incompletely. This would be right if influenza were not spreading in her facility.\n**B. Continue oseltamivir at the prophylaxis dose.** A nursing-home influenza outbreak warrants chemoprophylaxis for noninfected residents, including this vaccinated woman, while her respiratory syncytial virus infection receives supportive care. The prophylaxis dose differs from the treatment dose, and oseltamivir dosing also follows renal function.\n**C. Complete a treatment course of oseltamivir.** Treatment doses are meant for symptomatic influenza, whereas respiratory syncytial virus explains her illness and the panel did not find influenza. This would be right if influenza had also been detected.\n**D. Keep the treatment dose until a repeat swab.** Nucleic acid amplification testing is over 95% sensitive and specific, so her result supports stepping down now. Waiting for a repeat test would be reasonable after a negative rapid antigen result, which is very insensitive in older adults.\n\nTrap: Stop oseltamivir and rely on supportive care looks right once another virus is identified, but the confirmed influenza cases on her unit still call for chemoprophylaxis.\n\nReference · Hazzard 8e, Ch. 108, pp. 1734–1737.",
+    "ref": "Hazzard 8e, Ch. 108, pp. 1734–1737",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "108",
+    "chapterTitle": "Influenza, COVID-19, and Other Respiratory Viruses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 108, pp. 1734–1737",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop oseltamivir and rely on supportive care.** Supportive care suits her viral illness, but stopping the drug removes protection during an influenza outbreak, and vaccination protects incompletely. This would be right if influenza were not spreading in her facility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue oseltamivir at the prophylaxis dose.** A nursing-home influenza outbreak warrants chemoprophylaxis for noninfected residents, including this vaccinated woman, while her respiratory syncytial virus infection receives supportive care. The prophylaxis dose differs from the treatment dose, and oseltamivir dosing also follows renal function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Complete a treatment course of oseltamivir.** Treatment doses are meant for symptomatic influenza, whereas respiratory syncytial virus explains her illness and the panel did not find influenza. This would be right if influenza had also been detected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Keep the treatment dose until a repeat swab.** Nucleic acid amplification testing is over 95% sensitive and specific, so her result supports stepping down now. Waiting for a repeat test would be reasonable after a negative rapid antigen result, which is very insensitive in older adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her illness is respiratory syncytial virus infection, but influenza is spreading on her unit. As a resident not infected with influenza, she needs oseltamivir at the prophylaxis dose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop oseltamivir and rely on supportive care looks right once another virus is identified, but the confirmed influenza cases on her unit still call for chemoprophylaxis.\n\nReference · Hazzard 8e, Ch. 108, pp. 1734–1737."
+      }
+    ]
+  },
+  {
+    "id": "mcq-41131d8b307d049e426c7659",
+    "sourceIndex": 42750,
+    "kind": "practice",
+    "q": "An 81-year-old woman with metastatic breast cancer and a long-term central venous catheter develops facial swelling and distended neck veins. Computed tomography shows enlarged mediastinal lymph nodes compressing the superior vena cava. What is the most appropriate primary treatment?",
+    "o": [
+      "Fibrinolysis with the catheter retained",
+      "Anticoagulation with catheter removal",
+      "Combination chemotherapy for her cancer",
+      "Radiation therapy to the tumor masses"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When nodes from a metastatic solid tumor compress the superior vena cava, radiation therapy is the primary treatment. An indwelling catheter does not by itself make catheter thrombosis the cause.**\n\n**A. Fibrinolysis with the catheter retained.** This would suit catheter-related thrombosis detected early. Her scan instead shows enlarged nodes pressing on the vein, a cause that dissolving clot would not remove.\n**B. Anticoagulation with catheter removal.** Catheter removal combined with anticoagulation is used when the line has led to major vessel thrombosis, to prevent embolization. Her finding is compression by nodes, so removing her access would not treat the cause.\n**C. Combination chemotherapy for her cancer.** Chemotherapy is effective for this obstruction when the cause is small-cell lung carcinoma, lymphoma or a germ cell tumor. Her compression comes from metastatic breast carcinoma, for which radiation is preferred.\n**D. Radiation therapy to the tumor masses.** Breast carcinoma in the mediastinal nodes is a metastatic solid tumor, for which radiation is the primary treatment of this obstruction. Her cancer is already known and the scan shows the cause, so a detailed further workup is usually unnecessary.\n\nTrap: Anticoagulation with catheter removal is tempting because she has a long-term line, but the scan shows nodes compressing the vein rather than a thrombus.\n\nReference · Harrison 22e, Ch. 80, pp. 585, 586.",
+    "ref": "Harrison 22e, Ch. 80, pp. 585, 586",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 585, 586",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fibrinolysis with the catheter retained.** This would suit catheter-related thrombosis detected early. Her scan instead shows enlarged nodes pressing on the vein, a cause that dissolving clot would not remove."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Anticoagulation with catheter removal.** Catheter removal combined with anticoagulation is used when the line has led to major vessel thrombosis, to prevent embolization. Her finding is compression by nodes, so removing her access would not treat the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Combination chemotherapy for her cancer.** Chemotherapy is effective for this obstruction when the cause is small-cell lung carcinoma, lymphoma or a germ cell tumor. Her compression comes from metastatic breast carcinoma, for which radiation is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Radiation therapy to the tumor masses.** Breast carcinoma in the mediastinal nodes is a metastatic solid tumor, for which radiation is the primary treatment of this obstruction. Her cancer is already known and the scan shows the cause, so a detailed further workup is usually unnecessary."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When nodes from a metastatic solid tumor compress the superior vena cava, radiation therapy is the primary treatment. An indwelling catheter does not by itself make catheter thrombosis the cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Anticoagulation with catheter removal is tempting because she has a long-term line, but the scan shows nodes compressing the vein rather than a thrombus.\n\nReference · Harrison 22e, Ch. 80, pp. 585, 586."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ecbf077fc443cbf51d3d80f0",
+    "sourceIndex": 42751,
+    "kind": "practice",
+    "q": "An 84-year-old woman is admitted with community-acquired pneumonia. She is alert. Respiratory rate is 26/min, blood pressure 112/64 mm Hg, room-air saturation 95%, urea 40 mg/dL and serum lactate 2.6 mmol/L. Which statement best describes her risk assessment?",
+    "o": [
+      "Her lactate signals a mortality risk that her low bedside score misses",
+      "Her lactate and bedside score agree that her mortality risk is low",
+      "Her lactate and bedside score agree that her mortality risk is raised",
+      "Her oxygen level signals a mortality risk that her low bedside score misses"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older adult with pneumonia, serum lactate of at least 2 mmol/L predicts death within 30 days. Her value gives that warning although her five-item bedside score is low.**\n\n**A. Her lactate signals a mortality risk that her low bedside score misses.** Her lactate of 2.6 mmol/L is at least 2 mmol/L, which predicts 30-day mortality. Her bedside score is 1, from age alone, which places her in the low-mortality group.\n**B. Her lactate and bedside score agree that her mortality risk is low.** Her score is low, but her lactate of 2.6 mmol/L points the other way. This would be right with a lactate below 2 mmol/L.\n**C. Her lactate and bedside score agree that her mortality risk is raised.** Her score is 1 because urea is not above 44 mg/dL, breathing is below 30 per minute and blood pressure crosses neither cut-off. This would be right with a respiratory rate of at least 30 per minute, which would raise the score to 2.\n**D. Her oxygen level signals a mortality risk that her low bedside score misses.** Her saturation of 95% gives no such warning. This would be the point to make with a saturation below 90%, since the score omits oxygenation, which studies suggest is the best prognostic indicator in older adults.\n\nTrap: Her lactate and bedside score agree that her mortality risk is low is tempting because the score counts age alone, but her lactate of 2.6 mmol/L is at least 2 mmol/L.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1685–1686",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1685–1686",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her lactate signals a mortality risk that her low bedside score misses.** Her lactate of 2.6 mmol/L is at least 2 mmol/L, which predicts 30-day mortality. Her bedside score is 1, from age alone, which places her in the low-mortality group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her lactate and bedside score agree that her mortality risk is low.** Her score is low, but her lactate of 2.6 mmol/L points the other way. This would be right with a lactate below 2 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her lactate and bedside score agree that her mortality risk is raised.** Her score is 1 because urea is not above 44 mg/dL, breathing is below 30 per minute and blood pressure crosses neither cut-off. This would be right with a respiratory rate of at least 30 per minute, which would raise the score to 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her oxygen level signals a mortality risk that her low bedside score misses.** Her saturation of 95% gives no such warning. This would be the point to make with a saturation below 90%, since the score omits oxygenation, which studies suggest is the best prognostic indicator in older adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older adult with pneumonia, serum lactate of at least 2 mmol/L predicts death within 30 days. Her value gives that warning although her five-item bedside score is low.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her lactate and bedside score agree that her mortality risk is low is tempting because the score counts age alone, but her lactate of 2.6 mmol/L is at least 2 mmol/L.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f008013ef783339cf5090e7b",
+    "sourceIndex": 42752,
+    "kind": "practice",
+    "q": "An 84-year-old nursing home resident finished ten days of oral vancomycin for a first recurrence of Clostridioides difficile infection. One week later, nurses notice foul-smelling stool and send a toxin test, which is positive. She passes one formed stool daily. Which statement best describes this result?",
+    "o": [
+      "It marks a second recurrence that warrants a tapering vancomycin course",
+      "It marks a slow response that warrants more time before any new drug",
+      "It marks failed treatment that warrants a switch to fidaxomicin",
+      "It marks lingering carriage that warrants no further antibiotic"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Diagnosing recurrence takes diarrhea as well as a positive test. With formed stools after treatment, a positive toxin result calls for no further antibiotic.**\n\n**A. It marks a second recurrence that warrants a tapering vancomycin course.** Her formed stool does not meet the diarrhea requirement, whatever its odor. Had watery diarrhea returned with a positive test, this would be a second recurrence, for which a tapered and pulsed vancomycin course is a practical choice.\n**B. It marks a slow response that warrants more time before any new drug.** Her course is over and her stools are formed, so there is no pending response to wait for. This would fit on day four of treatment with watery stools, because a drug is not judged to have failed before at least six days.\n**C. It marks failed treatment that warrants a switch to fidaxomicin.** Her formed stools show a clinical response despite the positive test. Had watery diarrhea continued unchanged through the whole course, a change of drug such as to fidaxomicin would be reasonable.\n**D. It marks lingering carriage that warrants no further antibiotic.** She passes formed stool, and more than half of patients still harbor the organism and its toxin after diarrhea has ceased. The result does not predict recurrence, which is why a test of cure is not recommended.\n\nTrap: It marks a second recurrence that warrants a tapering vancomycin course is tempting with foul-smelling stool and a positive toxin test, but she has no diarrhea.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085",
+    "ref": "Harrison 22e, Ch. 139, pp. 1084–1085",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch139",
+    "chapterTitle": "Harrison 22e ch. 139 – Clostridioides difficile Infection, Including Pseudomembranous Colitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 139, pp. 1084–1085",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It marks a second recurrence that warrants a tapering vancomycin course.** Her formed stool does not meet the diarrhea requirement, whatever its odor. Had watery diarrhea returned with a positive test, this would be a second recurrence, for which a tapered and pulsed vancomycin course is a practical choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It marks a slow response that warrants more time before any new drug.** Her course is over and her stools are formed, so there is no pending response to wait for. This would fit on day four of treatment with watery stools, because a drug is not judged to have failed before at least six days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It marks failed treatment that warrants a switch to fidaxomicin.** Her formed stools show a clinical response despite the positive test. Had watery diarrhea continued unchanged through the whole course, a change of drug such as to fidaxomicin would be reasonable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It marks lingering carriage that warrants no further antibiotic.** She passes formed stool, and more than half of patients still harbor the organism and its toxin after diarrhea has ceased. The result does not predict recurrence, which is why a test of cure is not recommended."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diagnosing recurrence takes diarrhea as well as a positive test. With formed stools after treatment, a positive toxin result calls for no further antibiotic.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It marks a second recurrence that warrants a tapering vancomycin course is tempting with foul-smelling stool and a positive toxin test, but she has no diarrhea.\n\nReference · Harrison 22e, Ch. 139, pp. 1084–1085"
+      }
+    ]
+  },
+  {
+    "id": "mcq-7b4c742b17f583b661bcb250",
+    "sourceIndex": 42753,
+    "kind": "practice",
+    "q": "An 83-year-old woman has her third Clostridioides difficile episode in five months, after earlier courses of vancomycin and then fidaxomicin. She has six watery stools daily with positive stool toxin. Blood pressure is 82/46 mm Hg and leukocytes are 19,000/µL. What treatment should be started?",
+    "o": [
+      "Tapered, then pulsed, course of oral vancomycin",
+      "Ten days of oral vancomycin, followed by rifaximin",
+      "High-dose oral vancomycin with intravenous metronidazole",
+      "Standard ten-day course of oral fidaxomicin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Severe Clostridioides difficile infection with hypotension is fulminant. This takes priority over the recurrence count and calls for high-dose oral vancomycin with intravenous metronidazole.**\n\n**A. Tapered, then pulsed, course of oral vancomycin.** This is a practical approach to multiple recurrences, but her blood pressure of 82/46 mm Hg marks fulminant disease. It would suit this third episode if she were hemodynamically stable.\n**B. Ten days of oral vancomycin, followed by rifaximin.** This sequence is an option for multiple recurrences, but it does not provide the intensified treatment that her hypotension requires. Rifaximin would be a reasonable next step if she were well after just completing vancomycin for this episode.\n**C. High-dose oral vancomycin with intravenous metronidazole.** Her leukocyte count of 19,000/µL indicates severe infection, and her hypotension makes it fulminant. Treatment is vancomycin 500 mg by mouth or nasogastric tube plus intravenous metronidazole 500 mg every 8 hours.\n**D. Standard ten-day course of oral fidaxomicin.** This course fits an initial episode that is not fulminant. She is hypotensive, and her illness has recurred after earlier treatment that included fidaxomicin.\n\nTrap: Tapered, then pulsed, course of oral vancomycin may seem right for a third episode, but her hypotension makes this fulminant disease.\n\nReference · Harrison 22e, Ch. 139, p. 1085.",
+    "ref": "Harrison 22e, Ch. 139, p. 1085",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch139",
+    "chapterTitle": "Harrison 22e ch. 139 – Clostridioides difficile Infection, Including Pseudomembranous Colitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 139, p. 1085",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tapered, then pulsed, course of oral vancomycin.** This is a practical approach to multiple recurrences, but her blood pressure of 82/46 mm Hg marks fulminant disease. It would suit this third episode if she were hemodynamically stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ten days of oral vancomycin, followed by rifaximin.** This sequence is an option for multiple recurrences, but it does not provide the intensified treatment that her hypotension requires. Rifaximin would be a reasonable next step if she were well after just completing vancomycin for this episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". High-dose oral vancomycin with intravenous metronidazole.** Her leukocyte count of 19,000/µL indicates severe infection, and her hypotension makes it fulminant. Treatment is vancomycin 500 mg by mouth or nasogastric tube plus intravenous metronidazole 500 mg every 8 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Standard ten-day course of oral fidaxomicin.** This course fits an initial episode that is not fulminant. She is hypotensive, and her illness has recurred after earlier treatment that included fidaxomicin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Severe Clostridioides difficile infection with hypotension is fulminant. This takes priority over the recurrence count and calls for high-dose oral vancomycin with intravenous metronidazole.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tapered, then pulsed, course of oral vancomycin may seem right for a third episode, but her hypotension makes this fulminant disease.\n\nReference · Harrison 22e, Ch. 139, p. 1085."
+      }
+    ]
+  },
+  {
+    "id": "mcq-90f27745807d086d6178433f",
+    "sourceIndex": 42754,
+    "kind": "practice",
+    "q": "A 76-year-old man feels well after finishing first-line treatment for Hodgkin lymphoma. End-of-treatment positron emission tomography shows that tracer uptake has resolved, although a retroperitoneal mass persists. How should he be managed now?",
+    "o": [
+      "Manage him as having an indeterminate response",
+      "Manage him as having refractory lymphoma",
+      "Manage him as being in complete remission",
+      "Manage him as having relapsed lymphoma"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Resolved tracer uptake is a complete metabolic response, so he is in complete remission despite the mass. He can be followed without routine surveillance imaging.**\n\n**A. Manage him as having an indeterminate response.** His scan shows that uptake has resolved, so the remaining mass does not make the result indeterminate. An indeterminate scan would need to be interpreted together with the clinical picture.\n**B. Manage him as having refractory lymphoma.** A persisting mass without tracer uptake does not show that treatment failed. In refractory disease, an early step is judging his suitability for autologous stem cell transplantation.\n**C. Manage him as being in complete remission.** A complete metabolic response counts as complete remission even with a persistent mass, and has been associated with similar outcomes. Routine surveillance imaging in remission is increasingly discouraged, given no demonstrated survival benefit and concern about radiation.\n**D. Manage him as having relapsed lymphoma.** He has just finished first-line treatment, and his scan shows remission rather than returning disease. Relapse would also prompt an assessment of his fitness for transplantation.\n\nTrap: Manage him as having an indeterminate response is tempting because a mass is still visible, but resolved tracer uptake establishes a complete metabolic response.\n\nReference · Hazzard 8e, Ch. 95, pp. 1500–1501.",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1500–1501",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, pp. 1500–1501",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Manage him as having an indeterminate response.** His scan shows that uptake has resolved, so the remaining mass does not make the result indeterminate. An indeterminate scan would need to be interpreted together with the clinical picture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Manage him as having refractory lymphoma.** A persisting mass without tracer uptake does not show that treatment failed. In refractory disease, an early step is judging his suitability for autologous stem cell transplantation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Manage him as being in complete remission.** A complete metabolic response counts as complete remission even with a persistent mass, and has been associated with similar outcomes. Routine surveillance imaging in remission is increasingly discouraged, given no demonstrated survival benefit and concern about radiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Manage him as having relapsed lymphoma.** He has just finished first-line treatment, and his scan shows remission rather than returning disease. Relapse would also prompt an assessment of his fitness for transplantation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Resolved tracer uptake is a complete metabolic response, so he is in complete remission despite the mass. He can be followed without routine surveillance imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Manage him as having an indeterminate response is tempting because a mass is still visible, but resolved tracer uptake establishes a complete metabolic response.\n\nReference · Hazzard 8e, Ch. 95, pp. 1500–1501."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3733c04cd783cecc3a8cd1f9",
+    "sourceIndex": 42755,
+    "kind": "practice",
+    "q": "A previously healthy 78-year-old man has 3 weeks of facial swelling and distended neck veins. He is alert and breathing comfortably. Computed tomography shows a mediastinal mass compressing the superior vena cava, with collateral veins. Needle aspiration shows small-cell lung carcinoma. What is the most appropriate initial treatment?",
+    "o": [
+      "Radiation therapy to the mediastinum",
+      "Chemotherapy directed at the tumor",
+      "Stenting of the superior vena cava",
+      "Fibrinolytic therapy for the blocked vein"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**For superior vena cava syndrome caused by small-cell lung carcinoma, with symptoms that are not severe, chemotherapy aimed at the cancer is the treatment to choose.**\n\n**A. Radiation therapy to the mediastinum.** Radiation is the primary treatment when non-small-cell lung cancer or another metastatic solid tumor causes the syndrome. His aspirate shows small-cell carcinoma, for which chemotherapy is effective.\n**B. Chemotherapy directed at the tumor.** His aspirate shows small-cell lung carcinoma, a cancer in which chemotherapy is effective against this syndrome. He is alert and breathing comfortably, so treatment can be directed at the cause.\n**C. Stenting of the superior vena cava.** A stent gives rapid relief and may be needed early for severe symptoms such as cerebral or laryngeal edema or postural hypotension. His present condition does not show that urgency, and a stent can also palliate a later recurrence.\n**D. Fibrinolytic therapy for the blocked vein.** Fibrinolytic therapy can treat early thrombosis related to a central venous catheter without removing the catheter. His obstruction comes from a tumor compressing the vein.\n\nTrap: Radiation therapy to the mediastinum is tempting because it is the usual primary treatment for many solid tumors causing this syndrome, but his tumor is a small-cell carcinoma.\n\nReference · Harrison 22e, Ch. 80, p. 586",
+    "ref": "Harrison 22e, Ch. 80, p. 586",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 586",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Radiation therapy to the mediastinum.** Radiation is the primary treatment when non-small-cell lung cancer or another metastatic solid tumor causes the syndrome. His aspirate shows small-cell carcinoma, for which chemotherapy is effective."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chemotherapy directed at the tumor.** His aspirate shows small-cell lung carcinoma, a cancer in which chemotherapy is effective against this syndrome. He is alert and breathing comfortably, so treatment can be directed at the cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stenting of the superior vena cava.** A stent gives rapid relief and may be needed early for severe symptoms such as cerebral or laryngeal edema or postural hypotension. His present condition does not show that urgency, and a stent can also palliate a later recurrence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fibrinolytic therapy for the blocked vein.** Fibrinolytic therapy can treat early thrombosis related to a central venous catheter without removing the catheter. His obstruction comes from a tumor compressing the vein."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For superior vena cava syndrome caused by small-cell lung carcinoma, with symptoms that are not severe, chemotherapy aimed at the cancer is the treatment to choose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Radiation therapy to the mediastinum is tempting because it is the usual primary treatment for many solid tumors causing this syndrome, but his tumor is a small-cell carcinoma.\n\nReference · Harrison 22e, Ch. 80, p. 586"
+      }
+    ]
+  },
+  {
+    "id": "mcq-bd7ee7af8475f7a99014343e",
+    "sourceIndex": 42756,
+    "kind": "practice",
+    "q": "A 78-year-old man with lung cancer has walked unsteadily, with a broad base, for 2 weeks. Leg power and pinprick sensation are intact. He also describes a new tight squeezing around both sides of his lower chest. Which investigation should be arranged next?",
+    "o": [
+      "Magnetic resonance imaging of the spine",
+      "Radionuclide scanning of the skeleton",
+      "Magnetic resonance imaging of the brain",
+      "Cytology of the cerebrospinal fluid"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In a person with cancer, new band-like trunk pain with an unsteady gait suggests thoracic cord compression, even when strength and sensation are intact. Image the spine with magnetic resonance.**\n\n**A. Magnetic resonance imaging of the spine.** Bilateral band-like pain fits thoracic root involvement, and cord compression can present as gait ataxia from spinocerebellar tract involvement without motor or sensory loss. This is the imaging procedure of choice and shows the full length of the cord, with dexamethasone started when the findings suggest compression.\n**B. Radionuclide scanning of the skeleton.** Bone scanning can detect vertebral deposits, but it is less specific than spinal radiography and its role in detecting cord compression is unclear. It does not answer whether a mass is now pressing on his cord.\n**C. Magnetic resonance imaging of the brain.** A brain lesion could unsteady his gait, but it would not explain a new tight band around both sides of the trunk. Brain imaging would lead if the unsteadiness came with features pointing inside the skull rather than to the thoracic roots.\n**D. Cytology of the cerebrospinal fluid.** Neoplastic leptomeningitis can mimic cord compression, but fluid cytology cannot show an extradural mass. It would become relevant if spinal imaging showed no compressing lesion and leptomeningeal disease remained suspected.\n\nTrap: Magnetic resonance imaging of the brain is tempting when gait is ataxic and leg strength and sensation are preserved, but the band-like trunk pain places the problem in the thoracic spine.\n\nReference · Harrison 22e, Ch. 80, pp. 588–589.",
+    "ref": "Harrison 22e, Ch. 80, pp. 588–589",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 588–589",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Magnetic resonance imaging of the spine.** Bilateral band-like pain fits thoracic root involvement, and cord compression can present as gait ataxia from spinocerebellar tract involvement without motor or sensory loss. This is the imaging procedure of choice and shows the full length of the cord, with dexamethasone started when the findings suggest compression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radionuclide scanning of the skeleton.** Bone scanning can detect vertebral deposits, but it is less specific than spinal radiography and its role in detecting cord compression is unclear. It does not answer whether a mass is now pressing on his cord."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnetic resonance imaging of the brain.** A brain lesion could unsteady his gait, but it would not explain a new tight band around both sides of the trunk. Brain imaging would lead if the unsteadiness came with features pointing inside the skull rather than to the thoracic roots."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cytology of the cerebrospinal fluid.** Neoplastic leptomeningitis can mimic cord compression, but fluid cytology cannot show an extradural mass. It would become relevant if spinal imaging showed no compressing lesion and leptomeningeal disease remained suspected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a person with cancer, new band-like trunk pain with an unsteady gait suggests thoracic cord compression, even when strength and sensation are intact. Image the spine with magnetic resonance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Magnetic resonance imaging of the brain is tempting when gait is ataxic and leg strength and sensation are preserved, but the band-like trunk pain places the problem in the thoracic spine.\n\nReference · Harrison 22e, Ch. 80, pp. 588–589."
+      }
+    ]
+  },
+  {
+    "id": "mcq-86bc705f8d3e16f13d4bd482",
+    "sourceIndex": 42757,
+    "kind": "practice",
+    "q": "A 76-year-old man has recovered his neutrophil count after leukemia chemotherapy complicated by pulmonary aspergillosis. He coughed up a cupful of blood, which has now stopped. Platelets are 170,000 per cubic millimeter. Computed tomography shows a new cavity within the previous infiltrate. Which statement best describes his care?",
+    "o": [
+      "His lung appearances warrant an opinion from a thoracic surgeon.",
+      "His bleeding episode warrants embolization as definitive treatment.",
+      "His platelet level warrants transfusion ahead of other measures.",
+      "His settled symptoms warrant continued observation on the ward."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A cavity from pulmonary aspergillosis in a patient who has bled calls for surgical evaluation. Such lesions can appear as neutrophils recover and may cause massive hemoptysis.**\n\n**A. His lung appearances warrant an opinion from a thoracic surgeon.** His new cavity is an aspergillosis-related lesion for which surgical evaluation is recommended, even though the present bleed has stopped.\n**B. His bleeding episode warrants embolization as definitive treatment.** Bronchial artery embolization can control brisk bleeding, but without definitive surgery rebleeding follows in 20–50% of patients, and his cavity needs surgical assessment. It would be the immediate step for brisk continuing hemorrhage.\n**C. His platelet level warrants transfusion ahead of other measures.** Low platelets should be corrected where possible, but his count of 170,000 does not point to thrombocytopenia as the problem to treat. A markedly low count would make correction a priority.\n**D. His settled symptoms warrant continued observation on the ward.** Cessation of bleeding does not remove the danger, because a cavitating infiltrate can go on to cause massive hemoptysis. Observation would be more reasonable if imaging showed no cavitation.\n\nTrap: His bleeding episode warrants embolization as definitive treatment sounds attractive because embolization is a first-line procedure for hemoptysis, but his aspergillosis cavity calls for surgical evaluation.\n\nReference · Harrison 22e, Ch. 80, p. 592.",
+    "ref": "Harrison 22e, Ch. 80, p. 592",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 592",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His lung appearances warrant an opinion from a thoracic surgeon.** His new cavity is an aspergillosis-related lesion for which surgical evaluation is recommended, even though the present bleed has stopped."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His bleeding episode warrants embolization as definitive treatment.** Bronchial artery embolization can control brisk bleeding, but without definitive surgery rebleeding follows in 20–50% of patients, and his cavity needs surgical assessment. It would be the immediate step for brisk continuing hemorrhage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His platelet level warrants transfusion ahead of other measures.** Low platelets should be corrected where possible, but his count of 170,000 does not point to thrombocytopenia as the problem to treat. A markedly low count would make correction a priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His settled symptoms warrant continued observation on the ward.** Cessation of bleeding does not remove the danger, because a cavitating infiltrate can go on to cause massive hemoptysis. Observation would be more reasonable if imaging showed no cavitation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A cavity from pulmonary aspergillosis in a patient who has bled calls for surgical evaluation. Such lesions can appear as neutrophils recover and may cause massive hemoptysis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His bleeding episode warrants embolization as definitive treatment sounds attractive because embolization is a first-line procedure for hemoptysis, but his aspergillosis cavity calls for surgical evaluation.\n\nReference · Harrison 22e, Ch. 80, p. 592."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9195daa0f4290e7315cb2c1b",
+    "sourceIndex": 42758,
+    "kind": "practice",
+    "q": "A 79-year-old man completed radiotherapy for right upper lobe lung cancer 3 months ago and receives durvalumab. He has 1 week of dry cough, breathlessness and temperature of 37.8°C. Cultures and viral tests are negative. Computed tomography shows new ground-glass opacities in both lower lobes. What is the most likely diagnosis?",
+    "o": [
+      "Radiation pneumonitis",
+      "Immune-mediated pneumonitis",
+      "Delayed radiation fibrosis",
+      "Congestive heart failure"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**New ground-glass opacities away from the irradiated field during durvalumab treatment point to immune-mediated pneumonitis, because radiation injury is usually confined to that field.**\n\n**A. Radiation pneumonitis.** His timing and symptoms fit, since it usually develops 2–6 months after radiotherapy with breathlessness, cough and low-grade fever. Its infiltrate is usually confined to the radiation field, so it would be the answer if the opacities lay in the treated right upper lobe.\n**B. Immune-mediated pneumonitis.** Durvalumab can cause this, with cough, breathlessness, fever and ground-glass changes mainly in the lower lobes. His opacities are in both lower lobes, away from the treated right upper lobe, so management is temporary or permanent drug withdrawal plus high-dose glucocorticoids.\n**C. Delayed radiation fibrosis.** This may occur years after radiotherapy and is signaled by breathlessness on exertion. His illness began 1 week ago, only 3 months after treatment.\n**D. Congestive heart failure.** Heart failure belongs in the differential diagnosis of lung infiltrates in a person without fever. His temperature is 37.8°C, and new ground-glass opacities during this immunotherapy favor drug-related lung injury.\n\nTrap: Radiation pneumonitis matches the 3-month interval and his low-grade fever, but his opacities are in both lower lobes rather than the treated right upper lobe.\n\nReference · Harrison 22e, Ch. 80, pp. 596, 597.",
+    "ref": "Harrison 22e, Ch. 80, pp. 596, 597",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 596, 597",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Radiation pneumonitis.** His timing and symptoms fit, since it usually develops 2–6 months after radiotherapy with breathlessness, cough and low-grade fever. Its infiltrate is usually confined to the radiation field, so it would be the answer if the opacities lay in the treated right upper lobe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Immune-mediated pneumonitis.** Durvalumab can cause this, with cough, breathlessness, fever and ground-glass changes mainly in the lower lobes. His opacities are in both lower lobes, away from the treated right upper lobe, so management is temporary or permanent drug withdrawal plus high-dose glucocorticoids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Delayed radiation fibrosis.** This may occur years after radiotherapy and is signaled by breathlessness on exertion. His illness began 1 week ago, only 3 months after treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Congestive heart failure.** Heart failure belongs in the differential diagnosis of lung infiltrates in a person without fever. His temperature is 37.8°C, and new ground-glass opacities during this immunotherapy favor drug-related lung injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New ground-glass opacities away from the irradiated field during durvalumab treatment point to immune-mediated pneumonitis, because radiation injury is usually confined to that field.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Radiation pneumonitis matches the 3-month interval and his low-grade fever, but his opacities are in both lower lobes rather than the treated right upper lobe.\n\nReference · Harrison 22e, Ch. 80, pp. 596, 597."
+      }
+    ]
+  },
+  {
+    "id": "mcq-579dcf71c1e2668a83de4b59",
+    "sourceIndex": 42759,
+    "kind": "practice",
+    "q": "A 77-year-old man with lymphoma is due for high-dose methotrexate with hydration, urine alkalinization and leucovorin rescue. Serum creatinine is normal. He has moderate ascites. A month ago he switched from ibuprofen to paracetamol for knee pain. Which statement best describes what to expect?",
+    "o": [
+      "His blood drug level is likely to fall as quickly as it usually does",
+      "His earlier ibuprofen is likely to slow renal secretion of the drug",
+      "Drug crystals are likely to form in his tubules and injure the kidneys",
+      "Fluid in his abdomen is likely to prolong suppression of his marrow"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Ascites is a third-space collection that can hold methotrexate and return it to the circulation, so he risks prolonged myelosuppression although his serum creatinine is normal.**\n\n**A. His blood drug level is likely to fall as quickly as it usually does.** His ascites can take up methotrexate and let it diffuse back into the blood, so normal creatinine does not assure the usual course. This would be the expected course in a patient with normal kidney function and no such collection.\n**B. His earlier ibuprofen is likely to slow renal secretion of the drug.** He stopped ibuprofen a month ago, and paracetamol is not one of the interacting drugs, which include salicylates, probenecid and nonsteroidal anti-inflammatory agents. This would be a real concern if he were still taking ibuprofen.\n**C. Drug crystals are likely to form in his tubules and injure the kidneys.** High-dose methotrexate can crystallize in the tubules, which is why his plan includes alkaline urine and increased flow by hydration. This would become a leading worry if those protections were left out.\n**D. Fluid in his abdomen is likely to prolong suppression of his marrow.** His moderate ascites can sequester methotrexate and release it back into the general circulation, which prolongs myelosuppression.\n\nTrap: His blood drug level is likely to fall as quickly as it usually does is tempting when the creatinine is normal, but his ascites can return stored drug to the circulation.\n\nReference · Harrison 22e, Ch. 78, pp. 564–565.",
+    "ref": "Harrison 22e, Ch. 78, pp. 564–565",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch78",
+    "chapterTitle": "Harrison 22e ch. 78 – Principles of Cancer Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 78, pp. 564–565",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His blood drug level is likely to fall as quickly as it usually does.** His ascites can take up methotrexate and let it diffuse back into the blood, so normal creatinine does not assure the usual course. This would be the expected course in a patient with normal kidney function and no such collection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His earlier ibuprofen is likely to slow renal secretion of the drug.** He stopped ibuprofen a month ago, and paracetamol is not one of the interacting drugs, which include salicylates, probenecid and nonsteroidal anti-inflammatory agents. This would be a real concern if he were still taking ibuprofen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Drug crystals are likely to form in his tubules and injure the kidneys.** High-dose methotrexate can crystallize in the tubules, which is why his plan includes alkaline urine and increased flow by hydration. This would become a leading worry if those protections were left out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fluid in his abdomen is likely to prolong suppression of his marrow.** His moderate ascites can sequester methotrexate and release it back into the general circulation, which prolongs myelosuppression."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ascites is a third-space collection that can hold methotrexate and return it to the circulation, so he risks prolonged myelosuppression although his serum creatinine is normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His blood drug level is likely to fall as quickly as it usually does is tempting when the creatinine is normal, but his ascites can return stored drug to the circulation.\n\nReference · Harrison 22e, Ch. 78, pp. 564–565."
+      }
+    ]
+  },
+  {
+    "id": "mcq-274813fb8397b9ce7229320a",
+    "sourceIndex": 42760,
+    "kind": "practice",
+    "q": "An 81-year-old man has newly diagnosed gastric cancer with liver metastases. He manages part of his washing and dressing and is up and about for about 5 of his 16 waking hours. He hopes for treatment. Which statement best describes his situation?",
+    "o": [
+      "Chemotherapy may cure this cancer, so it merits use at his activity level",
+      "Chemotherapy may palliate this cancer, and his activity level permits it",
+      "Chemotherapy may palliate this cancer, but his activity level argues against it",
+      "Chemotherapy may do little for this cancer, making his activity level secondary"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Chemotherapy can palliate advanced gastric cancer but does not cure it. A patient active less than half of the day is generally unsuitable for such palliative treatment.**\n\n**A. Chemotherapy may cure this cancer, so it merits use at his activity level.** Advanced gastric cancer is not among the cancers that chemotherapy can cure. This would fit Hodgkin lymphoma, where the potential for cure can justify treatment despite poor activity.\n**B. Chemotherapy may palliate this cancer, and his activity level permits it.** This would suit him if he were up and about for at least half of the day. At about 5 of 16 waking hours, he falls below that level.\n**C. Chemotherapy may palliate this cancer, but his activity level argues against it.** Limited self-care with activity for less than half of the day places him at Eastern Cooperative Oncology Group (ECOG) performance status 3. Palliative anticancer treatment is generally reserved for status 0 to 2, so supportive care fits him.\n**D. Chemotherapy may do little for this cancer, making his activity level secondary.** Gastric cancer can gain useful palliation from chemotherapy, so it is not one of the poorly responsive tumors. This statement would fit advanced pancreatic cancer.\n\nTrap: Chemotherapy may palliate this cancer, and his activity level permits it is tempting because useful palliation is possible in gastric cancer, but he is active for less than half of the day.\n\nReference · Harrison 22e, Ch. 78, pp. 557–558.",
+    "ref": "Harrison 22e, Ch. 78, pp. 557–558",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch78",
+    "chapterTitle": "Harrison 22e ch. 78 – Principles of Cancer Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 78, pp. 557–558",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chemotherapy may cure this cancer, so it merits use at his activity level.** Advanced gastric cancer is not among the cancers that chemotherapy can cure. This would fit Hodgkin lymphoma, where the potential for cure can justify treatment despite poor activity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chemotherapy may palliate this cancer, and his activity level permits it.** This would suit him if he were up and about for at least half of the day. At about 5 of 16 waking hours, he falls below that level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chemotherapy may palliate this cancer, but his activity level argues against it.** Limited self-care with activity for less than half of the day places him at Eastern Cooperative Oncology Group (ECOG) performance status 3. Palliative anticancer treatment is generally reserved for status 0 to 2, so supportive care fits him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chemotherapy may do little for this cancer, making his activity level secondary.** Gastric cancer can gain useful palliation from chemotherapy, so it is not one of the poorly responsive tumors. This statement would fit advanced pancreatic cancer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chemotherapy can palliate advanced gastric cancer but does not cure it. A patient active less than half of the day is generally unsuitable for such palliative treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chemotherapy may palliate this cancer, and his activity level permits it is tempting because useful palliation is possible in gastric cancer, but he is active for less than half of the day.\n\nReference · Harrison 22e, Ch. 78, pp. 557–558."
+      }
+    ]
+  },
+  {
+    "id": "mcq-910a846a1c1081972e3026f2",
+    "sourceIndex": 42761,
+    "kind": "practice",
+    "q": "A fit 76-year-old man has a 2 cm squamous cell carcinoma in the inner third of the right lung. Positron emission tomography with computed tomography shows uptake confined to this lesion and a normal-appearing space between the lungs. Pulmonary function permits resection. What is the most appropriate next step?",
+    "o": [
+      "Refer now for tumor resection",
+      "Sample the mediastinal lymph nodes",
+      "Obtain brain magnetic resonance imaging",
+      "Give chemotherapy ahead of resection"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A tumor in the inner third of the lung calls for mediastinal lymph node sampling before treatment is chosen, even when imaging shows a normal mediastinum.**\n\n**A. Refer now for tumor resection.** His fitness and lung function support surgery, but the position of this tumor means that nodal staging is still incomplete. Proceeding without prior sampling could be reasonable for a small tumor in the outer lung with the same imaging.\n**B. Sample the mediastinal lymph nodes.** His tumor occupies the inner third of the lung, which is an indication for nodal sampling despite reassuring imaging. Mediastinal spread would change the definitive treatment plan, and positron emission tomography should not be used alone to exclude it.\n**C. Obtain brain magnetic resonance imaging.** This test does not establish the status of his mediastinal nodes and plays no major role in usual non-small-cell staging. It belongs to the staging of small-cell carcinoma, even without neurologic symptoms.\n**D. Give chemotherapy ahead of resection.** The choice of treatment before surgery depends on the extent of mediastinal node involvement, which has not yet been established. This approach could be considered if sampling showed nodal spread that still allowed resection.\n\nTrap: Refer now for tumor resection is tempting because he is fit and the scan looks reassuring, but a tumor in the inner third of the lung needs nodal sampling first.\n\nReference · Harrison 22e, Ch. 83, p. 620.",
+    "ref": "Harrison 22e, Ch. 83, p. 620",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch83",
+    "chapterTitle": "Harrison 22e ch. 83 – Neoplasms of the Lung",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 83, p. 620",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer now for tumor resection.** His fitness and lung function support surgery, but the position of this tumor means that nodal staging is still incomplete. Proceeding without prior sampling could be reasonable for a small tumor in the outer lung with the same imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sample the mediastinal lymph nodes.** His tumor occupies the inner third of the lung, which is an indication for nodal sampling despite reassuring imaging. Mediastinal spread would change the definitive treatment plan, and positron emission tomography should not be used alone to exclude it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain brain magnetic resonance imaging.** This test does not establish the status of his mediastinal nodes and plays no major role in usual non-small-cell staging. It belongs to the staging of small-cell carcinoma, even without neurologic symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give chemotherapy ahead of resection.** The choice of treatment before surgery depends on the extent of mediastinal node involvement, which has not yet been established. This approach could be considered if sampling showed nodal spread that still allowed resection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A tumor in the inner third of the lung calls for mediastinal lymph node sampling before treatment is chosen, even when imaging shows a normal mediastinum.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer now for tumor resection is tempting because he is fit and the scan looks reassuring, but a tumor in the inner third of the lung needs nodal sampling first.\n\nReference · Harrison 22e, Ch. 83, p. 620."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a5c9c684793d1a606dbf65e8",
+    "sourceIndex": 42762,
+    "kind": "practice",
+    "q": "An 80-year-old woman had an actively bleeding duodenal ulcer treated two days ago. Today she passes black stool. Hemoglobin was 11.4 g/dL on admission and is now 9.2 g/dL; mean corpuscular volume is 91 fL. Pulse is 76 per minute lying and 79 standing, with unchanged blood pressure. Which statement best describes her hemoglobin result?",
+    "o": [
+      "Today's result reflects delayed dilution after the first bleed",
+      "Today's result calls for transfusion of packed red cells",
+      "Today's result reflects renewed bleeding from the treated ulcer",
+      "Today's result reflects slow blood loss that began months ago"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Hemoglobin can keep falling for up to 72 hours after an acute bleed. With a steady pulse and blood pressure on standing, her lower value and black stool do not by themselves show rebleeding.**\n\n**A. Today's result reflects delayed dilution after the first bleed.** Hemoglobin does not fall at once, but declines as extravascular fluid restores the circulating volume, here only two days into that process. Black stool fits too, since melena can come from blood that has been in the gut for as long as 3 to 5 days.\n**B. Today's result calls for transfusion of packed red cells.** Transfusion is recommended when hemoglobin drops below 7 g/dL, and hers is 9.2 g/dL. A value under that threshold would make this the right statement.\n**C. Today's result reflects renewed bleeding from the treated ulcer.** Clinically significant bleeding leads to tachycardia or postural changes, but her pulse moves only from 76 to 79 and her blood pressure is unchanged. A marked rise in pulse or a fall in pressure on standing would make renewed bleeding the concern.\n**D. Today's result reflects slow blood loss that began months ago.** Iron-deficiency anemia from blood loss brings a low mean corpuscular volume, whereas hers is 91 fL. A low volume with an increased red cell distribution width would point toward longer-standing loss.\n\nTrap: Today's result reflects renewed bleeding from the treated ulcer is tempting when black stool accompanies a lower value, but her pulse and blood pressure hold steady on standing.\n\nReference · Harrison 22e, Ch. 51, p. 318.",
+    "ref": "Harrison 22e, Ch. 51, p. 318",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch51",
+    "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 51, p. 318",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Today's result reflects delayed dilution after the first bleed.** Hemoglobin does not fall at once, but declines as extravascular fluid restores the circulating volume, here only two days into that process. Black stool fits too, since melena can come from blood that has been in the gut for as long as 3 to 5 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Today's result calls for transfusion of packed red cells.** Transfusion is recommended when hemoglobin drops below 7 g/dL, and hers is 9.2 g/dL. A value under that threshold would make this the right statement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Today's result reflects renewed bleeding from the treated ulcer.** Clinically significant bleeding leads to tachycardia or postural changes, but her pulse moves only from 76 to 79 and her blood pressure is unchanged. A marked rise in pulse or a fall in pressure on standing would make renewed bleeding the concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Today's result reflects slow blood loss that began months ago.** Iron-deficiency anemia from blood loss brings a low mean corpuscular volume, whereas hers is 91 fL. A low volume with an increased red cell distribution width would point toward longer-standing loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hemoglobin can keep falling for up to 72 hours after an acute bleed. With a steady pulse and blood pressure on standing, her lower value and black stool do not by themselves show rebleeding.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Today's result reflects renewed bleeding from the treated ulcer is tempting when black stool accompanies a lower value, but her pulse and blood pressure hold steady on standing.\n\nReference · Harrison 22e, Ch. 51, p. 318."
+      }
+    ]
+  },
+  {
+    "id": "mcq-be0689901c3e980f8b6fa510",
+    "sourceIndex": 42763,
+    "kind": "practice",
+    "q": "An 81-year-old woman in assisted living reports using the toilet constantly. A 24-hour collection yields 4.2 liters of urine with osmolality 120 mosmol/L. Serum sodium is 130 mmol/L. Which statement best describes her problem?",
+    "o": [
+      "A poorly reabsorbed solute is the likeliest source of her water loss",
+      "Too little vasopressin release is the likeliest source of her water loss",
+      "Frequent small voids are the likeliest explanation for her complaint",
+      "Drinking far more than she needs is the likeliest source of her water loss"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Urine above 3 liters daily with osmolality below 250 mosmol/L is a water diuresis. Her low serum sodium points to primary polydipsia rather than diabetes insipidus.**\n\n**A. A poorly reabsorbed solute is the likeliest source of her water loss.** A solute diuresis, as from glucose, gives urine osmolality above 300 mosmol/L. Her urine is dilute at 120 mosmol/L.\n**B. Too little vasopressin release is the likeliest source of her water loss.** Central diabetes insipidus also causes dilute polyuria and is pursued with a water deprivation test or hormone level. Her serum sodium of 130 mmol/L favors excess water intake instead.\n**C. Frequent small voids are the likeliest explanation for her complaint.** History alone often fails to separate frequency from polyuria. Her measured 4.2 liters exceeds 3 liters, which establishes true polyuria.\n**D. Drinking far more than she needs is the likeliest source of her water loss.** Her 4.2 liters of dilute urine with low serum sodium fits primary polydipsia. It can arise from habit, psychiatric disorders, neurologic lesions or medications.\n\nTrap: Too little vasopressin release is the likeliest source of her water loss, a reader may conclude from very dilute urine, but her serum sodium of 130 mmol/L points to excess intake.\n\nReference · Harrison 22e, Ch. 55, p. 343.",
+    "ref": "Harrison 22e, Ch. 55, p. 343",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch55",
+    "chapterTitle": "Harrison 22e ch. 55 – Azotemia and Urinary Abnormalities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 55, p. 343",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A poorly reabsorbed solute is the likeliest source of her water loss.** A solute diuresis, as from glucose, gives urine osmolality above 300 mosmol/L. Her urine is dilute at 120 mosmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Too little vasopressin release is the likeliest source of her water loss.** Central diabetes insipidus also causes dilute polyuria and is pursued with a water deprivation test or hormone level. Her serum sodium of 130 mmol/L favors excess water intake instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Frequent small voids are the likeliest explanation for her complaint.** History alone often fails to separate frequency from polyuria. Her measured 4.2 liters exceeds 3 liters, which establishes true polyuria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Drinking far more than she needs is the likeliest source of her water loss.** Her 4.2 liters of dilute urine with low serum sodium fits primary polydipsia. It can arise from habit, psychiatric disorders, neurologic lesions or medications."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Urine above 3 liters daily with osmolality below 250 mosmol/L is a water diuresis. Her low serum sodium points to primary polydipsia rather than diabetes insipidus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Too little vasopressin release is the likeliest source of her water loss, a reader may conclude from very dilute urine, but her serum sodium of 130 mmol/L points to excess intake.\n\nReference · Harrison 22e, Ch. 55, p. 343."
+      }
+    ]
+  },
+  {
+    "id": "mcq-95cbb3aff39930b203419440",
+    "sourceIndex": 42764,
+    "kind": "practice",
+    "q": "An 82-year-old woman with hypercalcemia from lung cancer received zoledronic acid and 5 L of saline over 20 hours. Calcium has fallen from 14.4 to 12.6 mg/dL. Urine output is 150 mL per hour. Her neck veins are now distended, with basal crackles. What is the next step?",
+    "o": [
+      "Continue intravenous saline",
+      "Give subcutaneous denosumab",
+      "Arrange urgent hemodialysis",
+      "Give intravenous furosemide"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A loop diuretic may be used transiently once volume has been restored. Her new fluid overload and good urine output make this the time for it.**\n\n**A. Continue intravenous saline.** Her distended neck veins and crackles argue against further volume expansion. It would be right if she were still dehydrated, since initial treatment may require 4 to 6 L over the first 24 hours.\n**B. Give subcutaneous denosumab.** Zoledronic acid takes 1 to 2 days to act, so failure of this treatment cannot yet be judged. Denosumab would suit hypercalcemia of malignancy that proves refractory to such a drug.\n**C. Arrange urgent hemodialysis.** Her calcium is falling, is now in the moderate range, and her urine output is good. Dialysis would fit severe hypercalcemia with anuric acute renal failure.\n**D. Give intravenous furosemide.** Her volume has been restored and now appears excessive, while she is still passing urine well. A loop diuretic can increase sodium and calcium excretion, but it should not be started before volume is restored.\n\nTrap: Continue intravenous saline is tempting while her calcium remains high, but her distended neck veins and crackles show that more volume is not what she needs.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 363–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 363–365",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue intravenous saline.** Her distended neck veins and crackles argue against further volume expansion. It would be right if she were still dehydrated, since initial treatment may require 4 to 6 L over the first 24 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give subcutaneous denosumab.** Zoledronic acid takes 1 to 2 days to act, so failure of this treatment cannot yet be judged. Denosumab would suit hypercalcemia of malignancy that proves refractory to such a drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange urgent hemodialysis.** Her calcium is falling, is now in the moderate range, and her urine output is good. Dialysis would fit severe hypercalcemia with anuric acute renal failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give intravenous furosemide.** Her volume has been restored and now appears excessive, while she is still passing urine well. A loop diuretic can increase sodium and calcium excretion, but it should not be started before volume is restored."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A loop diuretic may be used transiently once volume has been restored. Her new fluid overload and good urine output make this the time for it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue intravenous saline is tempting while her calcium remains high, but her distended neck veins and crackles show that more volume is not what she needs.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f8bfc62d07374474b7997c61",
+    "sourceIndex": 42765,
+    "kind": "practice",
+    "q": "An 83-year-old woman with known primary hyperparathyroidism, unfit for neck surgery, is stuporous. Calcium is 14.9 mg/dL, albumin 4.0 g/dL and estimated glomerular filtration rate 58 mL/min/1.73 m². Her volume has been restored with saline. Which drug should she receive now?",
+    "o": [
+      "Intravenous zoledronic acid",
+      "Subcutaneous denosumab",
+      "Oral cinacalcet tablets",
+      "Oral prednisone tablets"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Stupor with marked parathyroid-driven hypercalcemia needs rapid control: after rehydration, give an intravenous aminobisphosphonate. Being unfit for surgery does not change this acute step.**\n\n**A. Intravenous zoledronic acid.** It is used for parathyroid crisis and inhibits the bone resorption behind severe hypercalcemia, and her restored volume and kidney function allow it now. Its action begins within 1 to 2 days, so calcitonin is routinely added during the first 48 hours.\n**B. Subcutaneous denosumab.** Denosumab treats hypercalcemia of malignancy that resists aminobisphosphonates, and lower doses can be used in advanced kidney disease. She has had no aminobisphosphonate, and her filtration rate of 58 is above the level of 35 below which these drugs are contraindicated.\n**C. Oral cinacalcet tablets.** Cinacalcet is used in primary hyperparathyroidism when surgery is not an option, and it could suit her if she were well with a mildly raised calcium. Stupor with a calcium of 14.9 mg/dL calls instead for acute blockade of bone resorption.\n**D. Oral prednisone tablets.** Glucocorticoids reduce intestinal calcium absorption and 1,25-dihydroxyvitamin D production, so they suit hypercalcemia mediated by vitamin D. Her known cause is excess parathyroid hormone.\n\nTrap: Oral cinacalcet tablets match her inoperable parathyroid disease, but stupor with a calcium of 14.9 mg/dL calls for acute treatment with an aminobisphosphonate.\n\nReference · Harrison 22e, Ch. 57, pp. 364–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 364–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 364–365",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous zoledronic acid.** It is used for parathyroid crisis and inhibits the bone resorption behind severe hypercalcemia, and her restored volume and kidney function allow it now. Its action begins within 1 to 2 days, so calcitonin is routinely added during the first 48 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Subcutaneous denosumab.** Denosumab treats hypercalcemia of malignancy that resists aminobisphosphonates, and lower doses can be used in advanced kidney disease. She has had no aminobisphosphonate, and her filtration rate of 58 is above the level of 35 below which these drugs are contraindicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral cinacalcet tablets.** Cinacalcet is used in primary hyperparathyroidism when surgery is not an option, and it could suit her if she were well with a mildly raised calcium. Stupor with a calcium of 14.9 mg/dL calls instead for acute blockade of bone resorption."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral prednisone tablets.** Glucocorticoids reduce intestinal calcium absorption and 1,25-dihydroxyvitamin D production, so they suit hypercalcemia mediated by vitamin D. Her known cause is excess parathyroid hormone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stupor with marked parathyroid-driven hypercalcemia needs rapid control: after rehydration, give an intravenous aminobisphosphonate. Being unfit for surgery does not change this acute step.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral cinacalcet tablets match her inoperable parathyroid disease, but stupor with a calcium of 14.9 mg/dL calls for acute treatment with an aminobisphosphonate.\n\nReference · Harrison 22e, Ch. 57, pp. 364–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-da50538c18a0cee065166ba8",
+    "sourceIndex": 42766,
+    "kind": "practice",
+    "q": "A 76-year-old woman preoccupied with her weight reports new weakness. Her medicine list shows only vitamins; electrolytes were normal last year. Blood pressure is 108/66 mm Hg, arterial pH 7.50, potassium 2.7 mmol/L, bicarbonate 34 mmol/L and magnesium normal. Urine chloride is 72 mmol/L. What is the most appropriate next step?",
+    "o": [
+      "Plasma renin and aldosterone levels",
+      "Trial of intravenous isotonic saline",
+      "Urine screen for diuretics",
+      "Measurement of urine calcium excretion"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**With normal blood pressure, hypokalemic alkalosis and a urine chloride that is not low, current diuretic use remains a likely cause. Suspected hidden use calls for a urine diuretic screen.**\n\n**A. Plasma renin and aldosterone levels.** Her blood pressure of 108/66 mm Hg does not fit the hypertensive pattern of mineralocorticoid excess. These levels would lead if she had chronic hypertension with chronic hypokalemia and alkalosis.\n**B. Trial of intravenous isotonic saline.** Saline corrects alkalosis maintained by volume and chloride depletion, which is associated with a low urine chloride, as after vomiting. Her value of 72 mmol/L points away from that state.\n**C. Urine screen for diuretics.** Her urine chloride of 72 mmol/L allows for current diuretic ingestion despite a medicine list showing only vitamins. Normal magnesium, earlier normal electrolytes and concern about weight make hidden use the possibility to test.\n**D. Measurement of urine calcium excretion.** Low urine calcium distinguishes Gitelman syndrome from Bartter syndrome. It would become useful if a diuretic screen were negative and one of these tubular disorders remained likely.\n\nTrap: Plasma renin and aldosterone levels may seem right because a urine chloride above 20 mmol/L can accompany mineralocorticoid excess, but her blood pressure is 108/66 mm Hg rather than raised.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374, Table 58-6.",
+    "ref": "Harrison 22e, Ch. 58, pp. 373–374, Table 58-6",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 373–374, Table 58-6",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Plasma renin and aldosterone levels.** Her blood pressure of 108/66 mm Hg does not fit the hypertensive pattern of mineralocorticoid excess. These levels would lead if she had chronic hypertension with chronic hypokalemia and alkalosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Trial of intravenous isotonic saline.** Saline corrects alkalosis maintained by volume and chloride depletion, which is associated with a low urine chloride, as after vomiting. Her value of 72 mmol/L points away from that state."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urine screen for diuretics.** Her urine chloride of 72 mmol/L allows for current diuretic ingestion despite a medicine list showing only vitamins. Normal magnesium, earlier normal electrolytes and concern about weight make hidden use the possibility to test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measurement of urine calcium excretion.** Low urine calcium distinguishes Gitelman syndrome from Bartter syndrome. It would become useful if a diuretic screen were negative and one of these tubular disorders remained likely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With normal blood pressure, hypokalemic alkalosis and a urine chloride that is not low, current diuretic use remains a likely cause. Suspected hidden use calls for a urine diuretic screen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Plasma renin and aldosterone levels may seem right because a urine chloride above 20 mmol/L can accompany mineralocorticoid excess, but her blood pressure is 108/66 mm Hg rather than raised.\n\nReference · Harrison 22e, Ch. 58, pp. 373–374, Table 58-6."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f1a8ffe3a8d08ff66bcb2b61",
+    "sourceIndex": 42767,
+    "kind": "practice",
+    "q": "A 78-year-old woman awaiting a first zoledronic acid infusion has tingling fingers. She had Roux-en-Y gastric bypass long ago and total thyroidectomy last year. Calcium is 7.4 mg/dL, albumin 4.0 g/dL, parathyroid hormone 142 pg/mL (reference 15 to 65), and creatinine is normal. Which statement best describes her hypocalcemia?",
+    "o": [
+      "Parathyroid damage from her neck operation is the main cause",
+      "Impaired absorption in her small bowel is the main cause",
+      "Phosphate retention by her failing kidneys is the main cause",
+      "A drug that blocks breakdown of her bones is the main cause"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A raised parathyroid hormone level shows her glands are responding to the low calcium. With a previous intestinal bypass, impaired absorption is the main cause despite recent neck surgery.**\n\n**A. Parathyroid damage from her neck operation is the main cause.** Surgical damage leaves parathyroid hormone low or inappropriately low for the calcium level, whereas hers is well above the reference range. This would be the answer if her level were suppressed.\n**B. Impaired absorption in her small bowel is the main cause.** Her level of 142 pg/mL is a compensatory rise, which directs attention to the vitamin D axis or the small intestine, and Roux-en-Y bypass is a recognized cause. Serum 25-hydroxyvitamin D measurement helps to define the deficit.\n**C. Phosphate retention by her failing kidneys is the main cause.** Renal insufficiency can raise parathyroid hormone through phosphate retention and impaired 1,25-dihydroxyvitamin D production, but her creatinine is normal. It would fit a patient with significant kidney failure.\n**D. A drug that blocks breakdown of her bones is the main cause.** Bisphosphonates can cause hypocalcemia with a raised hormone level, but she is still awaiting her first zoledronic acid infusion. This would fit symptoms that began after the drug was given.\n\nTrap: Parathyroid damage from her neck operation is the main cause is tempting after a total thyroidectomy, but a parathyroid hormone level of 142 pg/mL shows that her glands are mounting a response.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 363–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 363–365",
+      "outcome": "VERIFIED",
+      "release": "v894"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Parathyroid damage from her neck operation is the main cause.** Surgical damage leaves parathyroid hormone low or inappropriately low for the calcium level, whereas hers is well above the reference range. This would be the answer if her level were suppressed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Impaired absorption in her small bowel is the main cause.** Her level of 142 pg/mL is a compensatory rise, which directs attention to the vitamin D axis or the small intestine, and Roux-en-Y bypass is a recognized cause. Serum 25-hydroxyvitamin D measurement helps to define the deficit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Phosphate retention by her failing kidneys is the main cause.** Renal insufficiency can raise parathyroid hormone through phosphate retention and impaired 1,25-dihydroxyvitamin D production, but her creatinine is normal. It would fit a patient with significant kidney failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A drug that blocks breakdown of her bones is the main cause.** Bisphosphonates can cause hypocalcemia with a raised hormone level, but she is still awaiting her first zoledronic acid infusion. This would fit symptoms that began after the drug was given."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A raised parathyroid hormone level shows her glands are responding to the low calcium. With a previous intestinal bypass, impaired absorption is the main cause despite recent neck surgery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Parathyroid damage from her neck operation is the main cause is tempting after a total thyroidectomy, but a parathyroid hormone level of 142 pg/mL shows that her glands are mounting a response.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365."
+      }
+    ]
   }
 ]
