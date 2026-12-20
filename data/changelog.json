@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v897",
+      "date": "2026-12-20",
+      "changes": [
+        "Added 45 new geriatric practice questions on delirium, polypharmacy, and urinary incontinence."
+      ]
+    },
+    {
       "version": "v896",
       "date": "2026-12-20",
       "changes": [
