@@ -227269,42 +227269,6 @@
       "firstSix": "It may seem logically that a",
       "sha256": "1d85583046ef00990a02dc863e60ed4001586b75c1913a88bd5f09f9895ba1a2"
     },
-    "question/mcq-c19efc1c4dcba353865bffd9/opening@8a8f9042c56bb9712ebe4e52e48cbf2ce4e31570861827b456d27dbfb6b5064c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A third cranial nerve palsy particularly",
-      "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
-    },
-    "question/mcq-c19efc1c4dcba353865bffd9/option/0@50623f02343bd4108410155bdc7ff544e6bf36d9dee671fa1f1727f9db13b735": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A third cranial nerve palsy particularly",
-      "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
-    },
-    "question/mcq-c19efc1c4dcba353865bffd9/option/1@04d90739ae3cda795617bf3154aea8ef9e386811ef33368d7887a145f6f5ca94": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A third cranial nerve palsy particularly",
-      "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
-    },
-    "question/mcq-c19efc1c4dcba353865bffd9/option/2@ab9076f4c002f74890643c374dc069d5cf835bdd97e6a601ac8acbe0dc962a12": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A sixth nerve palsy may indicate",
-      "sha256": "855919ae7d786fb155599f5cf9dbaff38b43fb44d36b705b3d87cab0d04db682"
-    },
-    "question/mcq-c19efc1c4dcba353865bffd9/option/3@03195c20c4bb0e8c6f9e1dbac88ae0f6ba51681ce0cfc95a93130215637cf417": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A third cranial nerve palsy particularly",
-      "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
-    },
-    "question/mcq-c19efc1c4dcba353865bffd9/trap@e8f190ad2bd651410f26521569f31fd478b5f025c684265f830d0bf1dee2dc6b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3458",
-      "firstSix": "A third cranial nerve palsy particularly",
-      "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
-    },
     "question/mcq-db0a388e9e21a81d861b5752/opening@4cde10652ad13b2626b9dd308076f06ba065221ed3ef2542e82468cffccaa336": {
       "source": "Hazzard 8e",
       "locator": "p. 961",
