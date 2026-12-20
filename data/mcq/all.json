@@ -679133,5 +679133,2942 @@
       }
     ],
     "studyChapter": "13"
+  },
+  {
+    "id": "mcq-e682a6eb87b835873f6eacff",
+    "sourceIndex": 41705,
+    "kind": "practice",
+    "q": "A 79-year-old man is brought to the emergency department after an unwitnessed fall outside his apartment. Paramedics report he drank alcohol at a family dinner prior to the fall, and he is awake with minor limb abrasions. Which targeted evaluation takes highest immediate priority?",
+    "o": [
+      "Postural assessment for blood pressure drop",
+      "Cranial assessment for traumatic brain injury",
+      "Pelvic assessment for fall-related fracture",
+      "Sensory assessment for peripheral neuropathy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Emergency department data show traumatic brain injuries are twice as prevalent when older adults present after a fall with prior alcohol use.**\n\n**A. Postural assessment for blood pressure drop.** Orthostatic hypotension is not a strong fall risk factor in community-based studies, though it matters in clinical groups such as Parkinson disease. It does not take immediate emergency priority over intracranial injury after an alcohol-associated fall.\n**B. Cranial assessment for traumatic brain injury.** Traumatic brain injuries are twice as prevalent among older adults presenting to the emergency department with an indication of alcohol use prior to a fall. Because this fall was unwitnessed after alcohol intake, prompt cranial evaluation is essential.\n**C. Pelvic assessment for fall-related fracture.** Fall-related fractures are especially prominent in older women with osteoporosis and in patients taking psychoactive medications, which confer a twofold hip fracture risk. Neither osteoporosis nor psychoactive therapy is described here, whereas pre-fall alcohol use directly elevates brain injury prevalence.\n**D. Sensory assessment for peripheral neuropathy.** Peripheral neuropathy results from long-term high alcohol intake rather than an isolated dinner drink. Evaluating chronic neuropathy can wait until acute intracranial injury is excluded.\n\nTrap: Sensory assessment for peripheral neuropathy reflects chronic heavy alcohol toxicity, but this patient drank alcohol at a dinner immediately prior to an emergency fall, which specifically doubles traumatic brain injury prevalence.\n\nReference · Hazzard 8e, Ch. 43, p. 634.",
+    "explanationParts": [
+      {
+        "text": "**Emergency department data show traumatic brain injuries are twice as prevalent when older adults present after a fall with prior alcohol use.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sensory assessment for peripheral neuropathy reflects chronic heavy alcohol toxicity, but this patient drank alcohol at a dinner immediately prior to an emergency fall, which specifically doubles traumatic brain injury prevalence.\n\nReference · Hazzard 8e, Ch. 43, p. 634."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Postural assessment for blood pressure drop.** Orthostatic hypotension is not a strong fall risk factor in community-based studies, though it matters in clinical groups such as Parkinson disease. It does not take immediate emergency priority over intracranial injury after an alcohol-associated fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cranial assessment for traumatic brain injury.** Traumatic brain injuries are twice as prevalent among older adults presenting to the emergency department with an indication of alcohol use prior to a fall. Because this fall was unwitnessed after alcohol intake, prompt cranial evaluation is essential."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pelvic assessment for fall-related fracture.** Fall-related fractures are especially prominent in older women with osteoporosis and in patients taking psychoactive medications, which confer a twofold hip fracture risk. Neither osteoporosis nor psychoactive therapy is described here, whereas pre-fall alcohol use directly elevates brain injury prevalence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sensory assessment for peripheral neuropathy.** Peripheral neuropathy results from long-term high alcohol intake rather than an isolated dinner drink. Evaluating chronic neuropathy can wait until acute intracranial injury is excluded."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 43, p. 634",
+    "images": [],
+    "topic": 4,
+    "law": false,
+    "chapter": "43",
+    "chapterTitle": "Falls",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 43, p. 634",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ed6e77e2d26c2c83ba4d4c6d",
+    "sourceIndex": 41706,
+    "kind": "practice",
+    "q": "A 79-year-old woman living independently has fallen twice while walking to shops in her neighborhood. She regularly wears multifocal glasses during daily outside activities and has mild vitamin D deficiency. Which single intervention is best supported to reduce her falls?",
+    "o": [
+      "Single-lens distance spectacles",
+      "Daily vitamin D supplementation",
+      "Expedited first-eye cataract surgery",
+      "Low-vision home hazard modification"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Providing single-lens distance glasses with counseling significantly reduces falls in active community-dwelling older adults who regularly wear multifocal glasses outdoors.**\n\n**A. Single-lens distance spectacles.** Trial evidence demonstrates that providing single-lens distance glasses with counseling on how multifocal lenses blur ground-level hazards reduces all falls by 40%, as well as outside and injurious falls, in community-dwelling older adults who regularly engage in outside activities. This matches her daily neighborhood walking in multifocal glasses.\n**B. Daily vitamin D supplementation.** Systematic reviews and large trials show vitamin D supplementation does not prevent falls in community-dwelling older adults even when vitamin D deficiency is present. Its fall-prevention benefit applies to residents of aged care facilities.\n**C. Expedited first-eye cataract surgery.** Expedited cataract surgery on the first eye reduces falls by 34% in older adults with cataracts. No cataract is identified in this patient.\n**D. Low-vision home hazard modification.** Targeted home safety modification for low vision reduces falls by 41% in older adults with severe uncorrectable visual impairment. Her falls occur outdoors and stem from multifocal lens wear rather than severe uncorrectable low vision.\n\nTrap: Daily vitamin D supplementation is tempting given her documented mild vitamin D deficiency, but vitamin D does not prevent falls in community-dwelling older adults whereas single-lens spectacles directly address outdoor multifocal use.\n\nReference · Hazzard 8e, Ch. 43, p. 639.",
+    "explanationParts": [
+      {
+        "text": "**Providing single-lens distance glasses with counseling significantly reduces falls in active community-dwelling older adults who regularly wear multifocal glasses outdoors.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily vitamin D supplementation is tempting given her documented mild vitamin D deficiency, but vitamin D does not prevent falls in community-dwelling older adults whereas single-lens spectacles directly address outdoor multifocal use.\n\nReference · Hazzard 8e, Ch. 43, p. 639."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Single-lens distance spectacles.** Trial evidence demonstrates that providing single-lens distance glasses with counseling on how multifocal lenses blur ground-level hazards reduces all falls by 40%, as well as outside and injurious falls, in community-dwelling older adults who regularly engage in outside activities. This matches her daily neighborhood walking in multifocal glasses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Daily vitamin D supplementation.** Systematic reviews and large trials show vitamin D supplementation does not prevent falls in community-dwelling older adults even when vitamin D deficiency is present. Its fall-prevention benefit applies to residents of aged care facilities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Expedited first-eye cataract surgery.** Expedited cataract surgery on the first eye reduces falls by 34% in older adults with cataracts. No cataract is identified in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-vision home hazard modification.** Targeted home safety modification for low vision reduces falls by 41% in older adults with severe uncorrectable visual impairment. Her falls occur outdoors and stem from multifocal lens wear rather than severe uncorrectable low vision."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 43, p. 639",
+    "images": [],
+    "topic": 4,
+    "law": false,
+    "chapter": "43",
+    "chapterTitle": "Falls",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 43, p. 639",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-003c3052bdb1f598542e0838",
+    "sourceIndex": 41707,
+    "kind": "practice",
+    "q": "A 76-year-old woman with normal renal and cardiovascular function seeks oral analgesia for knee osteoarthritis after acetaminophen failed. She needs short-term flare relief with minimal gastrointestinal and platelet risk and fractured her wrist after two falls last year. Which medication is most appropriate?",
+    "o": [
+      "Oral duloxetine",
+      "Oral celecoxib",
+      "Oral pregabalin",
+      "Oral carbamazepine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Celecoxib selectively inhibits cyclooxygenase-2 to provide short-term anti-inflammatory analgesia with lower gastrointestinal and platelet toxicity, whereas serotonin-norepinephrine reuptake inhibitors are avoided after falls and fractures.**\n\n**A. Oral duloxetine.** Although serotonin-norepinephrine reuptake inhibitors treat musculoskeletal pain with low anticholinergic burden, they should be avoided in older adults with a history of falls or fractures. Her recent wrist fracture after falls makes this agent inappropriate.\n**B. Oral celecoxib.** Celecoxib selectively inhibits cyclooxygenase-2 and carries reduced gastrointestinal toxicity and platelet effects compared with other nonsteroidal anti-inflammatory drugs. With normal renal and cardiovascular function, it is the best short-term oral choice for her flare.\n**C. Oral pregabalin.** Gabapentinoids are used for chronic neuropathic pain conditions such as diabetic neuropathy or postherpetic neuralgia and carry high risks of dizziness, fatigue, and disorientation that can precipitate falls. They do not target inflammatory joint flares.\n**D. Oral carbamazepine.** Sodium channel blockers are used for chronic neuropathic conditions such as trigeminal neuralgia and require monitoring for hyponatremia and central nervous system depression. They are not indicated for acute musculoskeletal osteoarthritis flares.\n\nTrap: Oral duloxetine is effective for chronic musculoskeletal pain with lower sedation than tricyclic antidepressants, but this patient fractured her wrist after two falls last year, which argues against serotonin-norepinephrine reuptake inhibitors.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064.",
+    "explanationParts": [
+      {
+        "text": "**Celecoxib selectively inhibits cyclooxygenase-2 to provide short-term anti-inflammatory analgesia with lower gastrointestinal and platelet toxicity, whereas serotonin-norepinephrine reuptake inhibitors are avoided after falls and fractures.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral duloxetine is effective for chronic musculoskeletal pain with lower sedation than tricyclic antidepressants, but this patient fractured her wrist after two falls last year, which argues against serotonin-norepinephrine reuptake inhibitors.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral duloxetine.** Although serotonin-norepinephrine reuptake inhibitors treat musculoskeletal pain with low anticholinergic burden, they should be avoided in older adults with a history of falls or fractures. Her recent wrist fracture after falls makes this agent inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral celecoxib.** Celecoxib selectively inhibits cyclooxygenase-2 and carries reduced gastrointestinal toxicity and platelet effects compared with other nonsteroidal anti-inflammatory drugs. With normal renal and cardiovascular function, it is the best short-term oral choice for her flare."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral pregabalin.** Gabapentinoids are used for chronic neuropathic pain conditions such as diabetic neuropathy or postherpetic neuralgia and carry high risks of dizziness, fatigue, and disorientation that can precipitate falls. They do not target inflammatory joint flares."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral carbamazepine.** Sodium channel blockers are used for chronic neuropathic conditions such as trigeminal neuralgia and require monitoring for hyponatremia and central nervous system depression. They are not indicated for acute musculoskeletal osteoarthritis flares."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 68, pp. 1063–1064",
+    "images": [],
+    "topic": 14,
+    "law": false,
+    "chapter": "68",
+    "chapterTitle": "Pain Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 68, pp. 1063–1064",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-331ba72df38f92e009585738",
+    "sourceIndex": 41708,
+    "kind": "practice",
+    "q": "בת 89 עם קיהיון מתקדם נקבעה כחולה הנוטה למות שאינה כשירה ואינה בשלב הסופי. אין ביכולתה לאכול או לשתות דרך הפה, ובתה מתנגדת להזנה בשל איכות חייה ורצונה בעבר. הצוות קבע הוריית־נגד רפואית ברורה למזון ונוזלים בשל סיבוכים וסבל משמעותי. מהי ההחלטה המתאימה?",
+    "o": [
+      "להתקין פיום קיבה למתן מזון ונוזלים קבוע",
+      "להימנע ממתן מזון ונוזלים ולתעד את הנימוקים",
+      "להחדיר זונדה זמנית למזון ונוזלים עד להכרעה",
+      "לספק נוזלים בעירוי ולהימנע מהזנה מלאכותית"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**בחולה עם קיהיון הנוטה למות מספקים מזון ונוזלים גם באמצעים מלאכותיים, אך בהימצא הוריית־נגד רפואית ברורה וספציפית עקב סיבוכים או סבל משמעותי נמנעים כליל ממתן מזון ונוזלים ומתעדים זאת.**\n\n**א. להתקין פיום קיבה למתן מזון ונוזלים קבוע.** התקנת פיום קיבה עדיפה להזנה ארוכת טווח רק כשאין הוריית־נגד רפואית, ואילו כאן קיימת הוריית־נגד רפואית ברורה למזון ונוזלים.\n**ב. להימנע ממתן מזון ונוזלים ולתעד את הנימוקים.** אף שאין היתר להימנע מהזנה משיקולי איכות חיים או רצון קודם, כאשר קיימת הוריית־נגד רפואית ברורה עקב סיבוכים וסבל משמעותי יש להימנע כליל ממתן מזון ונוזלים ולתעד את ההחלטה ונימוקיה בתיק.\n**ג. להחדיר זונדה זמנית למזון ונוזלים עד להכרעה.** זונדה זמנית משמשת כחלופה קצרת טווח כשאין מניעה רפואית להזנה, ולא כאשר קיימת הוריית־נגד רפואית ברורה למזון ונוזלים.\n**ד. לספק נוזלים בעירוי ולהימנע מהזנה מלאכותית.** מתן נוזלים ללא מזון מותאם לחולה בשלב הסופי כשאין הוריית־נגד רפואית לנוזלים, ואילו כאן קיימת הוריית־נגד רפואית גם לנוזלים.\n\nמלכודת: התקנת פיום קיבה למתן מזון ונוזלים היא המהלך הנדרש כשהתנגדות המשפחה נשענת על איכות חיים או רצון קודם, אך הוריית־נגד רפואית ברורה בשל סיבוכים וסבל משמעותי מחייבת הימנעות כליל ותיעוד.\n\nאסמכתא · משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6.",
+    "explanationParts": [
+      {
+        "text": "**בחולה עם קיהיון הנוטה למות מספקים מזון ונוזלים גם באמצעים מלאכותיים, אך בהימצא הוריית־נגד רפואית ברורה וספציפית עקב סיבוכים או סבל משמעותי נמנעים כליל ממתן מזון ונוזלים ומתעדים זאת.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: התקנת פיום קיבה למתן מזון ונוזלים היא המהלך הנדרש כשהתנגדות המשפחה נשענת על איכות חיים או רצון קודם, אך הוריית־נגד רפואית ברורה בשל סיבוכים וסבל משמעותי מחייבת הימנעות כליל ותיעוד.\n\nאסמכתא · משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להתקין פיום קיבה למתן מזון ונוזלים קבוע.** התקנת פיום קיבה עדיפה להזנה ארוכת טווח רק כשאין הוריית־נגד רפואית, ואילו כאן קיימת הוריית־נגד רפואית ברורה למזון ונוזלים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להימנע ממתן מזון ונוזלים ולתעד את הנימוקים.** אף שאין היתר להימנע מהזנה משיקולי איכות חיים או רצון קודם, כאשר קיימת הוריית־נגד רפואית ברורה עקב סיבוכים וסבל משמעותי יש להימנע כליל ממתן מזון ונוזלים ולתעד את ההחלטה ונימוקיה בתיק."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". להחדיר זונדה זמנית למזון ונוזלים עד להכרעה.** זונדה זמנית משמשת כחלופה קצרת טווח כשאין מניעה רפואית להזנה, ולא כאשר קיימת הוריית־נגד רפואית ברורה למזון ונוזלים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לספק נוזלים בעירוי ולהימנע מהזנה מלאכותית.** מתן נוזלים ללא מזון מותאם לחולה בשלב הסופי כשאין הוריית־נגד רפואית לנוזלים, ואילו כאן קיימת הוריית־נגד רפואית גם לנוזלים."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-fccaf2b555d1a00211be787b",
+    "sourceIndex": 41709,
+    "kind": "practice",
+    "q": "בת 77 בעלת כשרות עם מחלת ריאות מתקדמת מבקשת לראשונה לערוך במרפאה הנחיות רפואיות מקדימות. רופאה האחראי קבע כי אינה חולה הנוטה למות. אחות מוסמכת פירטה לה את ההשלכות והמונחים, ואיתה ממתינה שכנה המעוניינת להעיד. מה מאפשר להשלים את החתימה כעת?",
+    "o": [
+      "להחתים את מוסרת המידע כעדה נוספת על הטופס",
+      "להפנותה תחילה לקבלת מידע רפואי מרופא מומחה",
+      "למלא עמה טופס הארכה במקום טופס ראשוני",
+      "לצרף להנחיות מינוי מיופה כוח בטופס נפרד"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**לאדם שאינו מוגדר כחולה הנוטה למות די במידע רפואי מאחות מוסמכת לשם מתן הנחיות מקדימות. במעמד החתימה בפני שני עדים רשאי מוסר המידע לשמש אחד העדים.**\n\n**א. להחתים את מוסרת המידע כעדה נוספת על הטופס.** הנחיות מקדימות נחתמות בפני שני עדים ללא אינטרס כלכלי או אחר שאינם מיופה כוח, ואחד העדים יכול להיות מוסר המידע.\n**ב. להפנותה תחילה לקבלת מידע רפואי מרופא מומחה.** חובת קבלת מידע רפואי מרופא מומחה חלה כאשר המטופל כבר נקבע כחולה הנוטה למות, ואילו כאן נקבע כי אינה חולה הנוטה למות.\n**ג. למלא עמה טופס הארכה במקום טופס ראשוני.** טופס ההארכה מיועד להארכת תוקף של הנחיות קיימות לתקופות של עד חמש שנים, ואילו כאן היא עורכת הנחיות לראשונה.\n**ד. לצרף להנחיות מינוי מיופה כוח בטופס נפרד.** אדם רשאי לבחור במתן הנחיות מקדימות, בייפוי כוח או בשילוב ביניהם, ואין חובה למנות מיופה כוח לצורך השלמת ההנחיות.\n\nמלכודת: הפניה תחילה לקבלת מידע רפואי מרופא מומחה מתבקשת רק אצל מי שנקבע כחולה הנוטה למות, אך אצל מטופלת שאינה נוטה למות מספיק הסבר מאחות מוסמכת והיא רשאית להעיד כעדה נוספת.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–18.",
+    "explanationParts": [
+      {
+        "text": "**לאדם שאינו מוגדר כחולה הנוטה למות די במידע רפואי מאחות מוסמכת לשם מתן הנחיות מקדימות. במעמד החתימה בפני שני עדים רשאי מוסר המידע לשמש אחד העדים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הפניה תחילה לקבלת מידע רפואי מרופא מומחה מתבקשת רק אצל מי שנקבע כחולה הנוטה למות, אך אצל מטופלת שאינה נוטה למות מספיק הסבר מאחות מוסמכת והיא רשאית להעיד כעדה נוספת.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–18."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להחתים את מוסרת המידע כעדה נוספת על הטופס.** הנחיות מקדימות נחתמות בפני שני עדים ללא אינטרס כלכלי או אחר שאינם מיופה כוח, ואחד העדים יכול להיות מוסר המידע."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להפנותה תחילה לקבלת מידע רפואי מרופא מומחה.** חובת קבלת מידע רפואי מרופא מומחה חלה כאשר המטופל כבר נקבע כחולה הנוטה למות, ואילו כאן נקבע כי אינה חולה הנוטה למות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". למלא עמה טופס הארכה במקום טופס ראשוני.** טופס ההארכה מיועד להארכת תוקף של הנחיות קיימות לתקופות של עד חמש שנים, ואילו כאן היא עורכת הנחיות לראשונה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לצרף להנחיות מינוי מיופה כוח בטופס נפרד.** אדם רשאי לבחור במתן הנחיות מקדימות, בייפוי כוח או בשילוב ביניהם, ואין חובה למנות מיופה כוח לצורך השלמת ההנחיות."
+        }
+      ]
+    ],
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–18",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–18",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5adaca1e9fbc2bcc6b2f9a64",
+    "sourceIndex": 41710,
+    "kind": "practice",
+    "q": "A 79-year-old woman with well-controlled hypertension attends geriatric clinic for progressive fatigue and slower walking. Her body mass index has remained 35 kg/m² over the past year. Which clinical consideration is most relevant when applying the physical frailty phenotype?",
+    "o": [
+      "An isolated phenotypic impairment signals risk before frailty",
+      "Chronic inflammatory disease can drive secondary physical frailty",
+      "The weight-loss criterion can miss sarcopenic-obesity frailty",
+      "Concurrent cognitive slowing indicates high-risk dual decline"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recognize that the weight-loss criterion can miss sarcopenic-obesity frailty because her body mass index remained 35 kg/m² despite progressive fatigue and slower walking.**\n\n**A. An isolated phenotypic impairment signals risk before frailty.** Meeting one criterion alone constitutes a risk factor rather than multisystemic frailty, whereas this patient already presents with both progressive fatigue and slower walking.\n**B. Chronic inflammatory disease can drive secondary physical frailty.** Inflammatory cardiovascular, kidney, or rheumatologic diseases can produce secondary frailty, but she has only well-controlled hypertension.\n**C. The weight-loss criterion can miss sarcopenic-obesity frailty.** A recognized limitation of including unintentional weight loss in the physical frailty phenotype is that the increasingly common sarcopenic-obesity variant of frailty may go unrecognized when weight remains elevated and stable.\n**D. Concurrent cognitive slowing indicates high-risk dual decline.** Dual mobility and cognitive decline carries very high disability risk, yet no cognitive impairment is described in this patient.\n\nTrap: Chronic inflammatory disease driving secondary physical frailty is tempting in a patient with hypertension, but her constant body mass index of 35 kg/m² specifically highlights how the weight-loss criterion can miss sarcopenic-obesity frailty.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620.",
+    "explanationParts": [
+      {
+        "text": "**Recognize that the weight-loss criterion can miss sarcopenic-obesity frailty because her body mass index remained 35 kg/m² despite progressive fatigue and slower walking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chronic inflammatory disease driving secondary physical frailty is tempting in a patient with hypertension, but her constant body mass index of 35 kg/m² specifically highlights how the weight-loss criterion can miss sarcopenic-obesity frailty.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". An isolated phenotypic impairment signals risk before frailty.** Meeting one criterion alone constitutes a risk factor rather than multisystemic frailty, whereas this patient already presents with both progressive fatigue and slower walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chronic inflammatory disease can drive secondary physical frailty.** Inflammatory cardiovascular, kidney, or rheumatologic diseases can produce secondary frailty, but she has only well-controlled hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The weight-loss criterion can miss sarcopenic-obesity frailty.** A recognized limitation of including unintentional weight loss in the physical frailty phenotype is that the increasingly common sarcopenic-obesity variant of frailty may go unrecognized when weight remains elevated and stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Concurrent cognitive slowing indicates high-risk dual decline.** Dual mobility and cognitive decline carries very high disability risk, yet no cognitive impairment is described in this patient."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 619–620",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 619–620",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7e28a6065da9787a00da3f85",
+    "sourceIndex": 41711,
+    "kind": "practice",
+    "q": "An 81-year-old woman attends geriatric clinic for physical frailty phenotype assessment after developing slower walking. Her son also reports worsening forgetfulness and trouble managing appointments over the past year. Which addition to her frailty evaluation is most appropriate?",
+    "o": [
+      "Perform dedicated cognitive testing for dual decline",
+      "Evaluate body composition for sarcopenic obesity frailty",
+      "Adjust phenotypic cutoffs for local population distributions",
+      "Compile multisystem illness and laboratory deficit counts"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Perform dedicated cognitive testing because the physical frailty phenotype lacks a cognitive dimension, and dual decline of mobility and cognition carries a very high risk of disability.**\n\n**A. Perform dedicated cognitive testing for dual decline.** A key drawback of the physical frailty phenotype is the absence of a specific cognitive dimension, and patients with concurrent mobility and cognitive decline face very high risk of functional decline and disability.\n**B. Evaluate body composition for sarcopenic obesity frailty.** Sarcopenic-obesity frailty is a concern when obesity obscures the weight-loss criterion, which is not the clinical cue presented here.\n**C. Adjust phenotypic cutoffs for local population distributions.** Cohort-derived phenotypic thresholds may not represent every clinical population, yet recalibrating cutoffs does not capture her emerging cognitive deterioration.\n**D. Compile multisystem illness and laboratory deficit counts.** Deficit accumulation scores track broad multisystem illnesses and laboratory abnormalities, whereas her presentation specifically requires evaluating concurrent cognitive decline alongside slowed mobility.\n\nTrap: Compiling multisystem illness and laboratory deficit counts is tempting as a broader frailty measure, but her worsening forgetfulness alongside slower walking specifically signals high-risk dual cognitive and mobility decline missed by the physical phenotype.\n\nReference · Hazzard 8e, Ch. 42, p. 620.",
+    "explanationParts": [
+      {
+        "text": "**Perform dedicated cognitive testing because the physical frailty phenotype lacks a cognitive dimension, and dual decline of mobility and cognition carries a very high risk of disability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Compiling multisystem illness and laboratory deficit counts is tempting as a broader frailty measure, but her worsening forgetfulness alongside slower walking specifically signals high-risk dual cognitive and mobility decline missed by the physical phenotype.\n\nReference · Hazzard 8e, Ch. 42, p. 620."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform dedicated cognitive testing for dual decline.** A key drawback of the physical frailty phenotype is the absence of a specific cognitive dimension, and patients with concurrent mobility and cognitive decline face very high risk of functional decline and disability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluate body composition for sarcopenic obesity frailty.** Sarcopenic-obesity frailty is a concern when obesity obscures the weight-loss criterion, which is not the clinical cue presented here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adjust phenotypic cutoffs for local population distributions.** Cohort-derived phenotypic thresholds may not represent every clinical population, yet recalibrating cutoffs does not capture her emerging cognitive deterioration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Compile multisystem illness and laboratory deficit counts.** Deficit accumulation scores track broad multisystem illnesses and laboratory abnormalities, whereas her presentation specifically requires evaluating concurrent cognitive decline alongside slowed mobility."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, p. 620",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 620",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-94febe9ce99b2b4922de16df",
+    "sourceIndex": 41712,
+    "kind": "practice",
+    "q": "An 81-year-old man with heart failure and diabetes visits clinic with unchanged organ-specific test results. He has lost weight, tired easily, and faces an upcoming major surgical procedure. Which clinical step best optimizes his care plan?",
+    "o": [
+      "Measure physical frailty to guide treatment",
+      "Track daily function to estimate prognosis",
+      "Diagnose specific disease to target therapy",
+      "Screen cognitive function to plan support"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ascertaining physical frailty is essential to optimize medical and surgical treatment in older adults with weight loss and exhaustion who face vulnerability to adverse outcomes.**\n\n**A. Measure physical frailty to guide treatment.** Frailty ascertainment is essential to optimize medical and surgical treatment of older adults vulnerable to adverse outcomes. His weight loss and exhaustion reflect physical frailty features that directly inform perioperative treatment decisions.\n**B. Track daily function to estimate prognosis.** Environmental functional status strongly predicts adverse outcomes and quality of life independent of disease stage. Here, however, an upcoming major surgical procedure makes formal frailty ascertainment the immediate priority for treatment optimization.\n**C. Diagnose specific disease to target therapy.** Prompt diagnosis and optimal care of specific diseases remain necessary components of geriatric medicine. His chronic illnesses and organ-specific test results are already established and unchanged, so identifying a new organ disease is not the primary gap.\n**D. Screen cognitive function to plan support.** Evaluating cognitive impairment helps determine long-term care needs and expected treatment responses in older adults. No cognitive decline is reported here, whereas his physical exhaustion and weight loss before surgery call for frailty measurement.\n\nTrap: Track daily function to estimate prognosis is valuable for general risk estimation in chronic disease, but this patient has weight loss and exhaustion before major surgery, making frailty ascertainment essential to optimize surgical treatment.\n\nReference · Hazzard 8e, Ch. 42, pp. 615–616.",
+    "explanationParts": [
+      {
+        "text": "**Ascertaining physical frailty is essential to optimize medical and surgical treatment in older adults with weight loss and exhaustion who face vulnerability to adverse outcomes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Track daily function to estimate prognosis is valuable for general risk estimation in chronic disease, but this patient has weight loss and exhaustion before major surgery, making frailty ascertainment essential to optimize surgical treatment.\n\nReference · Hazzard 8e, Ch. 42, pp. 615–616."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure physical frailty to guide treatment.** Frailty ascertainment is essential to optimize medical and surgical treatment of older adults vulnerable to adverse outcomes. His weight loss and exhaustion reflect physical frailty features that directly inform perioperative treatment decisions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Track daily function to estimate prognosis.** Environmental functional status strongly predicts adverse outcomes and quality of life independent of disease stage. Here, however, an upcoming major surgical procedure makes formal frailty ascertainment the immediate priority for treatment optimization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diagnose specific disease to target therapy.** Prompt diagnosis and optimal care of specific diseases remain necessary components of geriatric medicine. His chronic illnesses and organ-specific test results are already established and unchanged, so identifying a new organ disease is not the primary gap."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen cognitive function to plan support.** Evaluating cognitive impairment helps determine long-term care needs and expected treatment responses in older adults. No cognitive decline is reported here, whereas his physical exhaustion and weight loss before surgery call for frailty measurement."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 615–616",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 615–616",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d4ffcaf62406056cf53956ea",
+    "sourceIndex": 41714,
+    "kind": "practice",
+    "q": "An 83-year-old man living alone attends geriatric clinic with his daughter for an annual care-planning visit. He has severe physical frailty, and his chronic illnesses have remained stable throughout the past year. Which clinical priority is most appropriate?",
+    "o": [
+      "Arrange home support for functional disability risk",
+      "Follow isolated impairment as a risk factor",
+      "Investigate orthostatic hemodynamics and reduced bowel motility",
+      "Evaluate dual-task mobility and cognitive reaction speed"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Arrange home support for functional disability risk because the severity of physical frailty predicts disability and loss of independence even without an acute medical precipitant.**\n\n**A. Arrange home support for functional disability risk.** In the operational physical frailty phenotype, greater frailty severity is strongly associated with disability and loss of independence even in the absence of an acute precipitating illness, warranting proactive support for a severely frail patient living alone.\n**B. Follow isolated impairment as a risk factor.** Treating a finding solely as a risk factor applies when only one criterion is present, not in severe multisystemic frailty.\n**C. Investigate orthostatic hemodynamics and reduced bowel motility.** Impaired orthostatic hemodynamics, heart rate control, and reduced intestinal peristalsis reflect autonomic nervous system dysfunction in frailty when postural or bowel symptoms arise.\n**D. Evaluate dual-task mobility and cognitive reaction speed.** Longer reaction time and impaired cognitive-physical dual-task performance reflect central white matter involvement when cognitive-motor interference is the presenting concern.\n\nTrap: Following isolated impairment as a risk factor is tempting because his chronic illnesses remained stable all year, but severe physical frailty carries high risk for disability and loss of independence even without an acute precipitant.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–619.",
+    "explanationParts": [
+      {
+        "text": "**Arrange home support for functional disability risk because the severity of physical frailty predicts disability and loss of independence even without an acute medical precipitant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Following isolated impairment as a risk factor is tempting because his chronic illnesses remained stable all year, but severe physical frailty carries high risk for disability and loss of independence even without an acute precipitant.\n\nReference · Hazzard 8e, Ch. 42, pp. 618–619."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange home support for functional disability risk.** In the operational physical frailty phenotype, greater frailty severity is strongly associated with disability and loss of independence even in the absence of an acute precipitating illness, warranting proactive support for a severely frail patient living alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Follow isolated impairment as a risk factor.** Treating a finding solely as a risk factor applies when only one criterion is present, not in severe multisystemic frailty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Investigate orthostatic hemodynamics and reduced bowel motility.** Impaired orthostatic hemodynamics, heart rate control, and reduced intestinal peristalsis reflect autonomic nervous system dysfunction in frailty when postural or bowel symptoms arise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluate dual-task mobility and cognitive reaction speed.** Longer reaction time and impaired cognitive-physical dual-task performance reflect central white matter involvement when cognitive-motor interference is the presenting concern."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 618–619",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 618–619",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-460880ac9d8e9344e926f741",
+    "sourceIndex": 41715,
+    "kind": "practice",
+    "q": "An 82-year-old woman taking daily oral laxatives continues to report troublesome constipation. Her abdomen is soft, and digital rectal examination shows an empty vault. A plain abdominal radiograph confirms complete clearance of feces throughout the bowel. What is the best next management step?",
+    "o": [
+      "Add lifestyle coaching and raise laxatives",
+      "Reassure on normal habit and reduce laxatives",
+      "Give rectal suppositories and reduce laxatives",
+      "Order anorectal manometry and balloon testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When an abdominal radiograph shows no retained stool despite persistent constipation complaints on regular laxatives, educate on normal bowel habits and reduce laxatives.**\n\n**A. Add lifestyle coaching and raise laxatives.** Lifestyle education combined with a higher dose or different class of laxative is indicated when plain radiography demonstrates colonic fecal loading. Her radiograph confirms complete bowel clearance.\n**B. Reassure on normal habit and reduce laxatives.** Although an empty rectal vault alone does not exclude constipation, finding no stool on plain abdominal radiography guides clinicians to educate the patient on normal bowel habits without increasing, and possibly reducing, laxatives.\n**C. Give rectal suppositories and reduce laxatives.** Suppositories or enemas with possible laxative reduction are indicated when radiography reveals rectal fecal loading accompanied by a clear proximal colon. Both her colon and rectum are clear.\n**D. Order anorectal manometry and balloon testing.** Anorectal manometry and balloon expulsion testing are considered for severe persistent rectal outlet delay, suspected pelvic dyssynergia, or persistent incontinence of formed stool after clearance. Without radiographic fecal retention, education and laxative review come first.\n\nTrap: Add lifestyle coaching and raise laxatives is tempting when constipation symptoms persist despite daily therapy, but her plain abdominal radiograph confirms complete clearance of feces throughout the bowel.\n\nReference · Hazzard 8e, Ch. 87, pp. 1364–1365.",
+    "explanationParts": [
+      {
+        "text": "**When an abdominal radiograph shows no retained stool despite persistent constipation complaints on regular laxatives, educate on normal bowel habits and reduce laxatives.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add lifestyle coaching and raise laxatives is tempting when constipation symptoms persist despite daily therapy, but her plain abdominal radiograph confirms complete clearance of feces throughout the bowel.\n\nReference · Hazzard 8e, Ch. 87, pp. 1364–1365."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add lifestyle coaching and raise laxatives.** Lifestyle education combined with a higher dose or different class of laxative is indicated when plain radiography demonstrates colonic fecal loading. Her radiograph confirms complete bowel clearance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reassure on normal habit and reduce laxatives.** Although an empty rectal vault alone does not exclude constipation, finding no stool on plain abdominal radiography guides clinicians to educate the patient on normal bowel habits without increasing, and possibly reducing, laxatives."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give rectal suppositories and reduce laxatives.** Suppositories or enemas with possible laxative reduction are indicated when radiography reveals rectal fecal loading accompanied by a clear proximal colon. Both her colon and rectum are clear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order anorectal manometry and balloon testing.** Anorectal manometry and balloon expulsion testing are considered for severe persistent rectal outlet delay, suspected pelvic dyssynergia, or persistent incontinence of formed stool after clearance. Without radiographic fecal retention, education and laxative review come first."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 87, pp. 1364–1365",
+    "images": [],
+    "topic": 12,
+    "law": false,
+    "chapter": "87",
+    "chapterTitle": "Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 87, pp. 1364–1365",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7c03c49424e31bb061f3d53c",
+    "sourceIndex": 41716,
+    "kind": "practice",
+    "q": "An 81-year-old woman with mild chronic constipation and iron-deficiency anemia drinks ample fluids daily. She prefers a gradual bulk-forming option to restore regular bowel habits. She gags when swallowing mixed powders and requests a tablet form. Which oral agent is most appropriate?",
+    "o": [
+      "Calcium polycarbophil",
+      "Wheat bran",
+      "Psyllium husk",
+      "Magnesium hydroxide"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Synthetic bulk-forming agents such as calcium polycarbophil provide easier-to-swallow tablets that match natural fibers in increasing stool frequency and volume without impairing iron absorption.**\n\n**A. Calcium polycarbophil.** Synthetic bulking compounds such as calcium polycarbophil come in more easily administered tablet forms than reconstituted powders and match natural fibers in increasing stool frequency and volume. Adequate fluid intake supports safe bulk laxative use.\n**B. Wheat bran.** Although bran tablets are cheaper, they cause more bloating and bowel unpredictability and predispose older adults to malabsorption of iron or calcium. That risk makes bran unsuitable in iron-deficiency anemia.\n**C. Psyllium husk.** Natural non-wheat fibers such as psyllium increase stool frequency and lower cholesterol, but reconstituted powders can be hard for older adults to swallow. Her gagging with mixed powders favors a synthetic tablet.\n**D. Magnesium hydroxide.** Magnesium salts provide rapid saline catharsis with risks of magnesium toxicity, dehydration, and incontinence. In older adults, gradual catharsis is generally preferable to restore regular bowel habits.\n\nTrap: Psyllium husk is tempting as a first-line bulk-forming fiber with good fluid intake, but she gags when swallowing mixed powders and requests a tablet form.\n\nReference · Hazzard 8e, Ch. 87, pp. 1374–1375.",
+    "explanationParts": [
+      {
+        "text": "**Synthetic bulk-forming agents such as calcium polycarbophil provide easier-to-swallow tablets that match natural fibers in increasing stool frequency and volume without impairing iron absorption.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Psyllium husk is tempting as a first-line bulk-forming fiber with good fluid intake, but she gags when swallowing mixed powders and requests a tablet form.\n\nReference · Hazzard 8e, Ch. 87, pp. 1374–1375."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Calcium polycarbophil.** Synthetic bulking compounds such as calcium polycarbophil come in more easily administered tablet forms than reconstituted powders and match natural fibers in increasing stool frequency and volume. Adequate fluid intake supports safe bulk laxative use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Wheat bran.** Although bran tablets are cheaper, they cause more bloating and bowel unpredictability and predispose older adults to malabsorption of iron or calcium. That risk makes bran unsuitable in iron-deficiency anemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Psyllium husk.** Natural non-wheat fibers such as psyllium increase stool frequency and lower cholesterol, but reconstituted powders can be hard for older adults to swallow. Her gagging with mixed powders favors a synthetic tablet."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnesium hydroxide.** Magnesium salts provide rapid saline catharsis with risks of magnesium toxicity, dehydration, and incontinence. In older adults, gradual catharsis is generally preferable to restore regular bowel habits."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 87, pp. 1374–1375",
+    "images": [],
+    "topic": 12,
+    "law": false,
+    "chapter": "87",
+    "chapterTitle": "Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 87, pp. 1374–1375",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2991933007833ce0da74037c",
+    "sourceIndex": 41717,
+    "kind": "practice",
+    "q": "An 86-year-old woman living with her daughter has slow gait, weak grip, and exhaustion after pneumonia. She also has unintentional weight loss, minimal daily activity, low serum albumin, and low serum cholesterol. She wants to stay in her apartment. Which care plan best fits her stage?",
+    "o": [
+      "Resistance training with nutritional supplementation",
+      "Home modification with added caregiver support",
+      "Intensive inpatient physical rehabilitation therapy",
+      "Precipitant control with vitamin D supplementation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**End-stage severe frailty with 4 to 5 frailty criteria plus low serum albumin and cholesterol warrants palliative compensation through environmental modification and added caregiver support.**\n\n**A. Resistance training with nutritional supplementation.** Strengthening exercise combined with nutritional supplementation is most responsive in early-stage frailty when 3 frailty criteria are met.\n**B. Home modification with added caregiver support.** Meeting 4 to 5 frailty criteria alongside low albumin and cholesterol marks severe frailty with high 6 to 12 month mortality, favoring living-environment modification and increased caregiver support.\n**C. Intensive inpatient physical rehabilitation therapy.** Severely frail older adults show poor response to intensive rehabilitation efforts, and attempting rehabilitation in the most frail may cause harm.\n**D. Precipitant control with vitamin D supplementation.** Minimizing precipitants and preventing vitamin D inadequacy represent primary prevention suited to the latent pre-frail stage with 1 to 2 criteria.\n\nTrap: Resistance training with nutritional supplementation improves strength and walking speed in early frailty, but meeting all 5 criteria alongside low albumin and cholesterol places her in end-stage severe frailty requiring palliative compensation.\n\nReference · Hazzard 8e, Ch. 67, pp. 1048–1049.",
+    "explanationParts": [
+      {
+        "text": "**End-stage severe frailty with 4 to 5 frailty criteria plus low serum albumin and cholesterol warrants palliative compensation through environmental modification and added caregiver support.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Resistance training with nutritional supplementation improves strength and walking speed in early frailty, but meeting all 5 criteria alongside low albumin and cholesterol places her in end-stage severe frailty requiring palliative compensation.\n\nReference · Hazzard 8e, Ch. 67, pp. 1048–1049."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resistance training with nutritional supplementation.** Strengthening exercise combined with nutritional supplementation is most responsive in early-stage frailty when 3 frailty criteria are met."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Home modification with added caregiver support.** Meeting 4 to 5 frailty criteria alongside low albumin and cholesterol marks severe frailty with high 6 to 12 month mortality, favoring living-environment modification and increased caregiver support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intensive inpatient physical rehabilitation therapy.** Severely frail older adults show poor response to intensive rehabilitation efforts, and attempting rehabilitation in the most frail may cause harm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Precipitant control with vitamin D supplementation.** Minimizing precipitants and preventing vitamin D inadequacy represent primary prevention suited to the latent pre-frail stage with 1 to 2 criteria."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 67, pp. 1048–1049",
+    "images": [],
+    "topic": 28,
+    "law": false,
+    "chapter": "67",
+    "chapterTitle": "Palliative Care and Special Management Issues",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 67, pp. 1048–1049",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-911f9923975adcaa5ef0a1c9",
+    "sourceIndex": 41718,
+    "kind": "practice",
+    "q": "An 83-year-old woman with advanced cancer develops persistent breathlessness on minimal exertion. Chest examination shows clear lung fields with slim ankles, and room-air oxygen saturation is 96%. She has mild cognitive impairment and considers any mental dulling unacceptable. Which first-line therapy is most appropriate?",
+    "o": [
+      "Start nasal cannula oxygen",
+      "Start regular oral morphine",
+      "Start pursed-lip breathing training",
+      "Start an inhaled bronchodilator"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nonpharmacologic breathing techniques are first-line therapy for dyspnea with few side effects, especially when non-hypoxic patients with cognitive impairment decline opioid-related mental dulling.**\n\n**A. Start nasal cannula oxygen.** In non-hypoxic patients with advanced cancer, nasal cannula oxygen offers no greater dyspnea relief than nasal cannula air. With a saturation of 96%, supplemental oxygen lacks benefit.\n**B. Start regular oral morphine.** Opioids can help refractory dyspnea, yet they decrease mental functioning and can make confusion more marked in patients with cognitive impairment. Because mental dulling is unacceptable to her, morphine is inappropriate first-line therapy.\n**C. Start pursed-lip breathing training.** Nonpharmacologic approaches such as pursed-lip breathing, prolonged exhalation, and posture modification reduce dyspnea with few side effects and avoid polypharmacy. They belong in first-line dyspnea management alongside patient preferences.\n**D. Start an inhaled bronchodilator.** Pharmacologic therapy for dyspnea should target a known underlying cause, such as a beta-agonist for chronic obstructive pulmonary disease. Her clear lung fields and advanced cancer provide no airway-obstruction indication.\n\nTrap: Start regular oral morphine is tempting for persistent cancer dyspnea on minimal exertion, but she has cognitive impairment and considers any mental dulling unacceptable.\n\nReference · Hazzard 8e, Ch. 69, p. 1074.",
+    "explanationParts": [
+      {
+        "text": "**Nonpharmacologic breathing techniques are first-line therapy for dyspnea with few side effects, especially when non-hypoxic patients with cognitive impairment decline opioid-related mental dulling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start regular oral morphine is tempting for persistent cancer dyspnea on minimal exertion, but she has cognitive impairment and considers any mental dulling unacceptable.\n\nReference · Hazzard 8e, Ch. 69, p. 1074."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start nasal cannula oxygen.** In non-hypoxic patients with advanced cancer, nasal cannula oxygen offers no greater dyspnea relief than nasal cannula air. With a saturation of 96%, supplemental oxygen lacks benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start regular oral morphine.** Opioids can help refractory dyspnea, yet they decrease mental functioning and can make confusion more marked in patients with cognitive impairment. Because mental dulling is unacceptable to her, morphine is inappropriate first-line therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start pursed-lip breathing training.** Nonpharmacologic approaches such as pursed-lip breathing, prolonged exhalation, and posture modification reduce dyspnea with few side effects and avoid polypharmacy. They belong in first-line dyspnea management alongside patient preferences."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start an inhaled bronchodilator.** Pharmacologic therapy for dyspnea should target a known underlying cause, such as a beta-agonist for chronic obstructive pulmonary disease. Her clear lung fields and advanced cancer provide no airway-obstruction indication."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 69, p. 1074",
+    "images": [],
+    "topic": 28,
+    "law": false,
+    "chapter": "69",
+    "chapterTitle": "Management of Common Nonpain Symptoms",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 69, p. 1074",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2711da3e1a8f5a56075b9070",
+    "sourceIndex": 41719,
+    "kind": "practice",
+    "q": "An 81-year-old woman with intact cognition attends clinic with her son to discuss her functional outlook over the next several years. On physical examination she has slow gait, weak handgrip, exhaustion, and unintentional weight loss. Which prognostic point best guides care planning?",
+    "o": [
+      "Transition back to nonfrail status is rare",
+      "Preventive measures target delaying initial frailty onset",
+      "Dual decline signals heightened incident dementia risk",
+      "Neuroimaging brain pathology magnifies future dementia risk"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once an older adult enters the frail state, transitions toward greater frailty are more common than improvement and returning to nonfrail status is very unlikely.**\n\n**A. Transition back to nonfrail status is rare.** Nearly 60% of adults older than 70 experience a transition between frailty states over 4.5 years, with worsening more common than improvement. Once frailty is established, the probability of transitioning back to a nonfrail state is very low.\n**B. Preventive measures target delaying initial frailty onset.** The dynamic progression through earlier frailty states creates an opportunity for prevention before established frailty develops. This patient already exhibits slow gait, weak handgrip, exhaustion, and unintentional weight loss rather than an earlier nonfrail stage.\n**C. Dual decline signals heightened incident dementia risk.** Simultaneous decline in both mobility and cognitive function carries a particularly high risk of dementia and adverse health outcomes. Because her cognitive testing is intact, she does not currently demonstrate dual mobility-cognitive decline.\n**D. Neuroimaging brain pathology magnifies future dementia risk.** Frailty acts as an effect modifier that substantially increases dementia risk when brain pathology accumulates on neuroimaging. That counseling point applies when neuroimaging demonstrates accumulated brain pathology alongside frailty.\n\nTrap: Preventive measures target delaying initial frailty onset is tempting because frailty states are dynamic over time, but slow gait, weak handgrip, exhaustion, and unintentional weight loss indicate established frailty from which returning to nonfrail status is unlikely.\n\nReference · Hazzard 8e, Ch. 42, pp. 626–627.",
+    "explanationParts": [
+      {
+        "text": "**Once an older adult enters the frail state, transitions toward greater frailty are more common than improvement and returning to nonfrail status is very unlikely.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Preventive measures target delaying initial frailty onset is tempting because frailty states are dynamic over time, but slow gait, weak handgrip, exhaustion, and unintentional weight loss indicate established frailty from which returning to nonfrail status is unlikely.\n\nReference · Hazzard 8e, Ch. 42, pp. 626–627."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Transition back to nonfrail status is rare.** Nearly 60% of adults older than 70 experience a transition between frailty states over 4.5 years, with worsening more common than improvement. Once frailty is established, the probability of transitioning back to a nonfrail state is very low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Preventive measures target delaying initial frailty onset.** The dynamic progression through earlier frailty states creates an opportunity for prevention before established frailty develops. This patient already exhibits slow gait, weak handgrip, exhaustion, and unintentional weight loss rather than an earlier nonfrail stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dual decline signals heightened incident dementia risk.** Simultaneous decline in both mobility and cognitive function carries a particularly high risk of dementia and adverse health outcomes. Because her cognitive testing is intact, she does not currently demonstrate dual mobility-cognitive decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neuroimaging brain pathology magnifies future dementia risk.** Frailty acts as an effect modifier that substantially increases dementia risk when brain pathology accumulates on neuroimaging. That counseling point applies when neuroimaging demonstrates accumulated brain pathology alongside frailty."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 626–627",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 626–627",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-54d381d8dd01dc5dd4debe09",
+    "sourceIndex": 41720,
+    "kind": "practice",
+    "q": "An 84-year-old woman visits clinic with her daughter to align medical decisions for the coming year. Her daughter asks what her overall health profile indicates. Records show 27 of 40 chronic clinical and laboratory deficits, yielding a ratio of 0.68. Which clinical focus is most appropriate?",
+    "o": [
+      "Prioritize goals-of-care planning for mortality risk",
+      "Emphasize long-term screening for incident dementia",
+      "Pursue restorative training for independent living",
+      "Target single-organ management for isolated disease"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A deficit accumulation ratio of 0.68 approaches the universal upper limit around 0.7 and strongly predicts mortality, making goals-of-care planning the top clinical focus.**\n\n**A. Prioritize goals-of-care planning for mortality risk.** The deficit accumulation index expresses frailty severity as the proportion of deficits present, shows strong associations with mortality, and reaches a universal limit near 0.7. At a ratio of 0.68 from 27 of 40 deficits, mortality risk is extreme and aligns care around advance planning.\n**B. Emphasize long-term screening for incident dementia.** Although deficit accumulation strongly predicts future dementia development, long-horizon memory screening is better suited to lower-burden patients with longer life expectancy. Approaching the universal ceiling near 0.7 makes immediate mortality-informed care decisions the overriding priority.\n**C. Pursue restorative training for independent living.** Intensive restorative rehabilitation fits patients with lower deficit proportions and remaining physiologic reserve. A deficit proportion of 0.68 signals severe multisystem accumulation nearing the maximal survivable threshold.\n**D. Target single-organ management for isolated disease.** Isolated diseases such as coronary artery disease do not reflect pervasive multisystem aging across organs. Because severity is driven by the overall proportion of 27 accumulated deficits across systems rather than a single condition, single-organ focus is insufficient.\n\nTrap: Emphasize long-term screening for incident dementia is tempting because deficit accumulation strongly predicts dementia, but a ratio of 0.68 approaches the universal upper limit near 0.7 where extreme mortality risk makes goals-of-care planning paramount.\n\nReference · Hazzard 8e, Ch. 42, p. 623.",
+    "explanationParts": [
+      {
+        "text": "**A deficit accumulation ratio of 0.68 approaches the universal upper limit around 0.7 and strongly predicts mortality, making goals-of-care planning the top clinical focus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Emphasize long-term screening for incident dementia is tempting because deficit accumulation strongly predicts dementia, but a ratio of 0.68 approaches the universal upper limit near 0.7 where extreme mortality risk makes goals-of-care planning paramount.\n\nReference · Hazzard 8e, Ch. 42, p. 623."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prioritize goals-of-care planning for mortality risk.** The deficit accumulation index expresses frailty severity as the proportion of deficits present, shows strong associations with mortality, and reaches a universal limit near 0.7. At a ratio of 0.68 from 27 of 40 deficits, mortality risk is extreme and aligns care around advance planning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Emphasize long-term screening for incident dementia.** Although deficit accumulation strongly predicts future dementia development, long-horizon memory screening is better suited to lower-burden patients with longer life expectancy. Approaching the universal ceiling near 0.7 makes immediate mortality-informed care decisions the overriding priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pursue restorative training for independent living.** Intensive restorative rehabilitation fits patients with lower deficit proportions and remaining physiologic reserve. A deficit proportion of 0.68 signals severe multisystem accumulation nearing the maximal survivable threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Target single-organ management for isolated disease.** Isolated diseases such as coronary artery disease do not reflect pervasive multisystem aging across organs. Because severity is driven by the overall proportion of 27 accumulated deficits across systems rather than a single condition, single-organ focus is insufficient."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, p. 623",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 623",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3be6f9cd9ee1c90131c40a83",
+    "sourceIndex": 41722,
+    "kind": "practice",
+    "q": "An 82-year-old man with knee osteoarthritis, controlled hypertension, and mild chronic kidney disease visits geriatric clinic before elective knee replacement. His family asks to avoid general anesthesia specifically to prevent acute postoperative confusion. Which consultation recommendation is most appropriate?",
+    "o": [
+      "Coordinate individualized risk stratification for comorbidities",
+      "Advise comparable delirium risk across anesthetic techniques",
+      "Request age-adjusted dosing of anesthetic and opioid agents",
+      "Suggest brain function monitoring for anesthetic depth"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**No conclusive evidence shows any single anesthetic technique is superior to others for preventing postoperative delirium or cognitive dysfunction in older surgical patients.**\n\n**A. Coordinate individualized risk stratification for comorbidities.** Comorbidities increase postoperative complications and length of stay, making individualized risk stratification and collaboration across geriatricians, surgeons, and anesthesiologists valuable in surgical planning. However, this general measure does not answer the family's specific request to avoid general anesthesia to prevent confusion.\n**B. Advise comparable delirium risk across anesthetic techniques.** Delirium and cognitive dysfunction are the most common postoperative complications in older adults, yet no conclusive evidence demonstrates that any anesthetic technique is superior to others for limiting these outcomes. Counseling the family directly corrects the assumption that avoiding general anesthesia prevents delirium.\n**C. Request age-adjusted dosing of anesthetic and opioid agents.** Because age-related pharmacokinetic and pharmacodynamic changes heighten sensitivity to intravenous anesthetics, volatile agents, and opiates, anesthetic dosing is age-adjusted in older patients. This dosing principle applies regardless of anesthetic modality and does not resolve the family's request regarding general anesthesia.\n**D. Suggest brain function monitoring for anesthetic depth.** Because standard assumptions about anesthetic depth can be less reliable in older adults, processed electroencephalography or bispectral index monitoring is often used during surgery. This intraoperative monitoring step does not address whether avoiding general anesthesia prevents postoperative confusion.\n\nTrap: Requesting age-adjusted dosing of anesthetic and opioid agents is a standard geriatric precaution, but the family specifically asked to avoid general anesthesia to prevent postoperative confusion, which requires counseling that no anesthetic technique is proven superior for delirium prevention.\n\nReference · Hazzard 8e, Ch. 27, p. 383.",
+    "explanationParts": [
+      {
+        "text": "**No conclusive evidence shows any single anesthetic technique is superior to others for preventing postoperative delirium or cognitive dysfunction in older surgical patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Requesting age-adjusted dosing of anesthetic and opioid agents is a standard geriatric precaution, but the family specifically asked to avoid general anesthesia to prevent postoperative confusion, which requires counseling that no anesthetic technique is proven superior for delirium prevention.\n\nReference · Hazzard 8e, Ch. 27, p. 383."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Coordinate individualized risk stratification for comorbidities.** Comorbidities increase postoperative complications and length of stay, making individualized risk stratification and collaboration across geriatricians, surgeons, and anesthesiologists valuable in surgical planning. However, this general measure does not answer the family's specific request to avoid general anesthesia to prevent confusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Advise comparable delirium risk across anesthetic techniques.** Delirium and cognitive dysfunction are the most common postoperative complications in older adults, yet no conclusive evidence demonstrates that any anesthetic technique is superior to others for limiting these outcomes. Counseling the family directly corrects the assumption that avoiding general anesthesia prevents delirium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Request age-adjusted dosing of anesthetic and opioid agents.** Because age-related pharmacokinetic and pharmacodynamic changes heighten sensitivity to intravenous anesthetics, volatile agents, and opiates, anesthetic dosing is age-adjusted in older patients. This dosing principle applies regardless of anesthetic modality and does not resolve the family's request regarding general anesthesia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Suggest brain function monitoring for anesthetic depth.** Because standard assumptions about anesthetic depth can be less reliable in older adults, processed electroencephalography or bispectral index monitoring is often used during surgery. This intraoperative monitoring step does not address whether avoiding general anesthesia prevents postoperative confusion."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, p. 383",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, p. 383",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-51fcf051bb23ebad77df0c21",
+    "sourceIndex": 41723,
+    "kind": "practice",
+    "q": "An 87-year-old woman with knee osteoarthritis is evaluated before elective joint replacement. She lives independently, walks with a cane, has intact cognition, and takes acetaminophen. After hearing surgery framed as a quick fix, she expects effortless walking immediately. Which preoperative step comes next?",
+    "o": [
+      "Document baseline physical and cognitive functioning",
+      "Discontinue potentially inappropriate pain medications",
+      "Reconcile surgical goals with health priorities",
+      "Coordinate temporary family or facility support"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When a restorative surgical framing creates unrealistic recovery expectations, the geriatrician must align anticipated risks, benefits, and recovery impact with the patient's surgical and overall health goals.**\n\n**A. Document baseline physical and cognitive functioning.** Establishing true baseline physical and cognitive status is essential before surgery, and her independent living, cane ambulation, and intact cognition are already established.\n**B. Discontinue potentially inappropriate pain medications.** Potentially inappropriate drugs used for degenerative musculoskeletal symptoms worsen surgical outcomes, whereas she takes acetaminophen.\n**C. Reconcile surgical goals with health priorities.** Presenting surgery as restoring normalcy can obscure its actual impact, making it imperative to address goal discordance and verify alignment with overall health goals.\n**D. Coordinate temporary family or facility support.** Arranging family assistance or choosing a postacute recovery facility follows once realistic expectations and surgical goals are confirmed.\n\nTrap: Coordinating temporary family or facility support is important for an 87-year-old living independently after joint replacement, but her expectation of effortless walking immediately after a quick fix first demands reconciling her surgical goals with realistic outcomes.\n\nReference · Hazzard 8e, Ch. 27, pp. 371–372.",
+    "explanationParts": [
+      {
+        "text": "**When a restorative surgical framing creates unrealistic recovery expectations, the geriatrician must align anticipated risks, benefits, and recovery impact with the patient's surgical and overall health goals.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Coordinating temporary family or facility support is important for an 87-year-old living independently after joint replacement, but her expectation of effortless walking immediately after a quick fix first demands reconciling her surgical goals with realistic outcomes.\n\nReference · Hazzard 8e, Ch. 27, pp. 371–372."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Document baseline physical and cognitive functioning.** Establishing true baseline physical and cognitive status is essential before surgery, and her independent living, cane ambulation, and intact cognition are already established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discontinue potentially inappropriate pain medications.** Potentially inappropriate drugs used for degenerative musculoskeletal symptoms worsen surgical outcomes, whereas she takes acetaminophen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reconcile surgical goals with health priorities.** Presenting surgery as restoring normalcy can obscure its actual impact, making it imperative to address goal discordance and verify alignment with overall health goals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Coordinate temporary family or facility support.** Arranging family assistance or choosing a postacute recovery facility follows once realistic expectations and surgical goals are confirmed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, pp. 371–372",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, pp. 371–372",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a48342579a3a06a168704995",
+    "sourceIndex": 41724,
+    "kind": "practice",
+    "q": "Two days after elective colectomy, a 76-year-old man becomes acutely disoriented, inattentive, and agitated, pulling repeatedly at his surgical dressing. His wife reports heavy daily alcohol intake until admission, and examination shows tremor and sweating. Oxygen saturation and glucose are normal. Which initial management is most appropriate?",
+    "o": [
+      "Give a short-acting benzodiazepine",
+      "Titrate low-dose oral haloperidol",
+      "Arrange a bedside family sitter",
+      "Initiate a nighttime sleep protocol"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Postoperative delirium secondary to alcohol withdrawal should be managed with short-acting benzodiazepines under close monitoring for excessive sedation.**\n\n**A. Give a short-acting benzodiazepine.** Heavy daily alcohol intake stopped at admission with acute tremor, sweating, and confusion points to alcohol withdrawal delirium. When postoperative delirium is secondary to alcohol withdrawal, short-acting benzodiazepines can be used with close monitoring for excessive sedation.\n**B. Titrate low-dose oral haloperidol.** Cautious titration of high-potency antipsychotics such as haloperidol is occasionally used for symptomatic agitation control to prevent harm in general postoperative delirium. It does not address the underlying alcohol withdrawal driving this acute presentation.\n**C. Arrange a bedside family sitter.** Environmental measures such as a bedside sitter, family visitation, and frequent orientation can often control general postoperative delirium behaviors. However, delirium secondary to alcohol withdrawal requires pharmacologic management with a short-acting benzodiazepine.\n**D. Initiate a nighttime sleep protocol.** When medically appropriate, a sleep protocol is often helpful as a supportive measure for restoring a normal day-night cycle in postoperative delirium. Alone, it does not treat acute delirium caused by alcohol withdrawal.\n\nTrap: Titrating low-dose oral haloperidol is tempting for an agitated patient pulling at a surgical dressing, but heavy daily alcohol intake with tremor and sweating identifies alcohol withdrawal delirium requiring a short-acting benzodiazepine.\n\nReference · Hazzard 8e, Ch. 27, p. 379.",
+    "explanationParts": [
+      {
+        "text": "**Postoperative delirium secondary to alcohol withdrawal should be managed with short-acting benzodiazepines under close monitoring for excessive sedation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Titrating low-dose oral haloperidol is tempting for an agitated patient pulling at a surgical dressing, but heavy daily alcohol intake with tremor and sweating identifies alcohol withdrawal delirium requiring a short-acting benzodiazepine.\n\nReference · Hazzard 8e, Ch. 27, p. 379."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give a short-acting benzodiazepine.** Heavy daily alcohol intake stopped at admission with acute tremor, sweating, and confusion points to alcohol withdrawal delirium. When postoperative delirium is secondary to alcohol withdrawal, short-acting benzodiazepines can be used with close monitoring for excessive sedation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Titrate low-dose oral haloperidol.** Cautious titration of high-potency antipsychotics such as haloperidol is occasionally used for symptomatic agitation control to prevent harm in general postoperative delirium. It does not address the underlying alcohol withdrawal driving this acute presentation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange a bedside family sitter.** Environmental measures such as a bedside sitter, family visitation, and frequent orientation can often control general postoperative delirium behaviors. However, delirium secondary to alcohol withdrawal requires pharmacologic management with a short-acting benzodiazepine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate a nighttime sleep protocol.** When medically appropriate, a sleep protocol is often helpful as a supportive measure for restoring a normal day-night cycle in postoperative delirium. Alone, it does not treat acute delirium caused by alcohol withdrawal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, p. 379",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, p. 379",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-dd9a4620bfc677dcf4c0a62c",
+    "sourceIndex": 41725,
+    "kind": "practice",
+    "q": "A 78-year-old man awaiting elective colectomy takes amlodipine and handles his own meals, shopping, and dressing. He walks steadily and scores normally on cognitive screening. Further inquiry uncovers chronic depression and posttraumatic stress symptoms. Which additional preoperative review is most directly warranted?",
+    "o": [
+      "In-depth cognitive and goals review",
+      "Swallowing and airway protection review",
+      "Benzodiazepine, opioid, and alcohol review",
+      "Sensory, neuromuscular, and fall review"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recognizing any preoperative mental health disorder should immediately prompt scrutiny for actual use of benzodiazepines, opioids, alcohol, illicit substances, and nonprescription medications.**\n\n**A. In-depth cognitive and goals review.** Further cognitive assessment and surrogate-assisted goal discussions are triggered when preoperative cognitive screening detects impairment, whereas his screening is normal.\n**B. Swallowing and airway protection review.** Postoperative aspiration-reduction planning is prompted by a history of swallowing difficulty, prior aspiration, or subtle neurologic injury.\n**C. Benzodiazepine, opioid, and alcohol review.** Preoperative depression and posttraumatic stress increase delirium risk and directly trigger scrutiny for prescribed sedatives, opioids, alcohol, illicit substances, and over-the-counter drugs.\n**D. Sensory, neuromuscular, and fall review.** Checking sensory deficits, neuromuscular limits, and environmental barriers is specifically prompted by a positive history of falling within the prior 6 months.\n\nTrap: Swallowing and airway protection review helps prevent postoperative aspiration after abdominal surgery when dysphagia or neurologic injury is present, but his depression and posttraumatic stress specifically require auditing sedative, opioid, and alcohol exposure.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–375.",
+    "explanationParts": [
+      {
+        "text": "**Recognizing any preoperative mental health disorder should immediately prompt scrutiny for actual use of benzodiazepines, opioids, alcohol, illicit substances, and nonprescription medications.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Swallowing and airway protection review helps prevent postoperative aspiration after abdominal surgery when dysphagia or neurologic injury is present, but his depression and posttraumatic stress specifically require auditing sedative, opioid, and alcohol exposure.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–375."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". In-depth cognitive and goals review.** Further cognitive assessment and surrogate-assisted goal discussions are triggered when preoperative cognitive screening detects impairment, whereas his screening is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Swallowing and airway protection review.** Postoperative aspiration-reduction planning is prompted by a history of swallowing difficulty, prior aspiration, or subtle neurologic injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Benzodiazepine, opioid, and alcohol review.** Preoperative depression and posttraumatic stress increase delirium risk and directly trigger scrutiny for prescribed sedatives, opioids, alcohol, illicit substances, and over-the-counter drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sensory, neuromuscular, and fall review.** Checking sensory deficits, neuromuscular limits, and environmental barriers is specifically prompted by a positive history of falling within the prior 6 months."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, pp. 374–375",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, pp. 374–375",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0e3f1a5ccb1e0c69beae84eb",
+    "sourceIndex": 41726,
+    "kind": "practice",
+    "q": "בן 88 עם סרטן לבלב גרורתי נקבע כחולה בשלב סופי שאינו בעל כשרות, הסובל סבל משמעותי, ובהנחיות תקפות סירב לכל טיפול מאריך חיים. כעת אובחן זיהום בדרכי השתן והוא חדל לשתות, והרופא האחראי קבע שמתן נוזלים גורם לו סבל ונזק. מהי הגישה המתאימה כעת?",
+    "o": [
+      "להימנע מאנטיביוטיקה וממתן נוזלים מלאכותיים",
+      "להימנע מאנטיביוטיקה ולתת נוזלים מלאכותיים",
+      "לתת אנטיביוטיקה ולהימנע מנוזלים מלאכותיים",
+      "לתת אנטיביוטיקה ולתת נוזלים מלאכותיים"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**בחולה בשלב סופי שאינו בעל כשרות, הסובל סבל משמעותי וסירב להארכת חיים, נמנעים מכל טיפול לרבות טיפול נלווה, ונמנעים גם מנוזלים כשקבע הרופא האחראי שהם גורמים סבל או נזק.**\n\n**א. להימנע מאנטיביוטיקה וממתן נוזלים מלאכותיים.** בחולה בשלב סופי שאינו בעל כשרות הסובל סבל משמעותי ונקבע שאינו רוצה שחייו יוארכו, יש להימנע מכל טיפול רפואי לרבות טיפול נלווה כגון אנטיביוטיקה לזיהום. אף שככלל אין להימנע ממתן נוזלים, קביעת הרופא האחראי שמתן הנוזלים גורם סבל ונזק מתירה להימנע גם מהם.\n**ב. להימנע מאנטיביוטיקה ולתת נוזלים מלאכותיים.** הימנעות מטיפול נלווה תוך המשך מתן נוזלים אף באמצעים מלאכותיים היא הכלל בחולה בשלב סופי כאשר הנוזלים אינם גורמים סבל או נזק. כאן הרופא האחראי קבע במפורש שמתן הנוזלים גורם למטופל סבל ונזק.\n**ג. לתת אנטיביוטיקה ולהימנע מנוזלים מלאכותיים.** חולה בשלב סופי שאינו בעל כשרות, הסובל סבל משמעותי וסירב להארכת חייו, אינו מקבל טיפול רפואי נלווה בניגוד לרצונו. לכן אין מקום למתן אנטיביוטיקה לטיפול בזיהום בדרכי השתן.\n**ד. לתת אנטיביוטיקה ולתת נוזלים מלאכותיים.** מתן טיפול רפואי נלווה ונוזלים אינו הולם חולה בשלב סופי שאינו בעל כשרות הסובל סבל משמעותי ונקבע שאינו רוצה בהארכת חייו, במיוחד כשמתן הנוזלים גורם לו סבל ונזק.\n\nמלכודת: הבחירה להימנע מאנטיביוטיקה ולתת נוזלים מלאכותיים מפתה כי בחולה בשלב סופי נשמרת ככלל החובה לספק נוזלים אף באמצעים מלאכותיים, אך קביעת הרופא האחראי שמתן הנוזלים גורם לו סבל ונזק מתירה להימנע גם מהם.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 11.",
+    "explanationParts": [
+      {
+        "text": "**בחולה בשלב סופי שאינו בעל כשרות, הסובל סבל משמעותי וסירב להארכת חיים, נמנעים מכל טיפול לרבות טיפול נלווה, ונמנעים גם מנוזלים כשקבע הרופא האחראי שהם גורמים סבל או נזק.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הבחירה להימנע מאנטיביוטיקה ולתת נוזלים מלאכותיים מפתה כי בחולה בשלב סופי נשמרת ככלל החובה לספק נוזלים אף באמצעים מלאכותיים, אך קביעת הרופא האחראי שמתן הנוזלים גורם לו סבל ונזק מתירה להימנע גם מהם.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 11."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להימנע מאנטיביוטיקה וממתן נוזלים מלאכותיים.** בחולה בשלב סופי שאינו בעל כשרות הסובל סבל משמעותי ונקבע שאינו רוצה שחייו יוארכו, יש להימנע מכל טיפול רפואי לרבות טיפול נלווה כגון אנטיביוטיקה לזיהום. אף שככלל אין להימנע ממתן נוזלים, קביעת הרופא האחראי שמתן הנוזלים גורם סבל ונזק מתירה להימנע גם מהם."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להימנע מאנטיביוטיקה ולתת נוזלים מלאכותיים.** הימנעות מטיפול נלווה תוך המשך מתן נוזלים אף באמצעים מלאכותיים היא הכלל בחולה בשלב סופי כאשר הנוזלים אינם גורמים סבל או נזק. כאן הרופא האחראי קבע במפורש שמתן הנוזלים גורם למטופל סבל ונזק."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". לתת אנטיביוטיקה ולהימנע מנוזלים מלאכותיים.** חולה בשלב סופי שאינו בעל כשרות, הסובל סבל משמעותי וסירב להארכת חייו, אינו מקבל טיפול רפואי נלווה בניגוד לרצונו. לכן אין מקום למתן אנטיביוטיקה לטיפול בזיהום בדרכי השתן."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לתת אנטיביוטיקה ולתת נוזלים מלאכותיים.** מתן טיפול רפואי נלווה ונוזלים אינו הולם חולה בשלב סופי שאינו בעל כשרות הסובל סבל משמעותי ונקבע שאינו רוצה בהארכת חייו, במיוחד כשמתן הנוזלים גורם לו סבל ונזק."
+        }
+      ]
+    ],
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 11",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 11",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-31cf372ff920e37552adfd1e",
+    "sourceIndex": 41727,
+    "kind": "practice",
+    "q": "בן 79 כשיר עם אי־ספיקת לב מאוזנת ותוחלת חיים של שנים מבקש לחתום במרפאה על הנחיות רפואיות מקדימות. אחות מוסמכת מסרה לו הסבר מלא וחתמה על תמצית המידע בטופס. כעדים מוצעים האחות ושכנו המנהל עמו עסק משותף. מהו הצעד הנדרש כעת?",
+    "o": [
+      "להפנות את המטופל להסבר אצל רופא מומחה",
+      "להוסיף תמצית מידע רפואי חתומה על הטופס",
+      "להביא עד חלופי חסר אינטרס כלכלי לחתימה",
+      "להשלים כעת את חתימת המטופל והעדים בטופס"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**חתימה על הנחיות רפואיות מקדימות מחייבת שני עדים שאין להם אינטרס כלכלי או אחר בנותן ההנחיות. מאחר שהשכן מנהל עמו עסק משותף, יש להביא עד חלופי חסר אינטרס כלכלי לפני החתימה.**\n\n**א. להפנות את המטופל להסבר אצל רופא מומחה.** קבלת מידע רפואי מרופא מומחה נדרשת כאשר המטופל כבר הוגדר כחולה הנוטה למות. מטופל שאינו מוגדר כנוטה למות רשאי לקבל את המידע הרפואי גם מאחות מוסמכת.\n**ב. להוסיף תמצית מידע רפואי חתומה על הטופס.** תמצית המידע הרפואי החתומה בידי מוסר המידע היא תנאי נדרש בטופס ההנחיות. במקרה זה האחות המוסמכת כבר מסרה הסבר מלא וחתמה על תמצית המידע בטופס.\n**ג. להביא עד חלופי חסר אינטרס כלכלי לחתימה.** הנחיות רפואיות מקדימות נחתמות בפני שני עדים שאין להם אינטרס כלכלי או אחר בנותן ההנחיות, ואחד מהם יכול להיות מוסר המידע. האחות המוסמכת כשירה לשמש עדה, אך השכן המנהל עמו עסק משותף פסול עקב אינטרס כלכלי.\n**ד. להשלים כעת את חתימת המטופל והעדים בטופס.** ניתן להשלים את החתימה מיד כאשר שני העדים כשירים לשמש עדים וכל תנאי הטופס מתקיימים. זיקתו העסקית של השכן מונעת ממנו לשמש עד ומחייבת החלפתו לפני החתימה.\n\nמלכודת: להשלים כעת את חתימת המטופל מפתה משום שהאחות המוסמכת רשאית למסור את המידע ולשמש עדה, אך העובדה שהשכן מנהל עמו עסק משותף יוצרת אינטרס כלכלי הפוסל אותו מלשמש עד.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–17.",
+    "explanationParts": [
+      {
+        "text": "**חתימה על הנחיות רפואיות מקדימות מחייבת שני עדים שאין להם אינטרס כלכלי או אחר בנותן ההנחיות. מאחר שהשכן מנהל עמו עסק משותף, יש להביא עד חלופי חסר אינטרס כלכלי לפני החתימה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: להשלים כעת את חתימת המטופל מפתה משום שהאחות המוסמכת רשאית למסור את המידע ולשמש עדה, אך העובדה שהשכן מנהל עמו עסק משותף יוצרת אינטרס כלכלי הפוסל אותו מלשמש עד.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–17."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להפנות את המטופל להסבר אצל רופא מומחה.** קבלת מידע רפואי מרופא מומחה נדרשת כאשר המטופל כבר הוגדר כחולה הנוטה למות. מטופל שאינו מוגדר כנוטה למות רשאי לקבל את המידע הרפואי גם מאחות מוסמכת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להוסיף תמצית מידע רפואי חתומה על הטופס.** תמצית המידע הרפואי החתומה בידי מוסר המידע היא תנאי נדרש בטופס ההנחיות. במקרה זה האחות המוסמכת כבר מסרה הסבר מלא וחתמה על תמצית המידע בטופס."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". להביא עד חלופי חסר אינטרס כלכלי לחתימה.** הנחיות רפואיות מקדימות נחתמות בפני שני עדים שאין להם אינטרס כלכלי או אחר בנותן ההנחיות, ואחד מהם יכול להיות מוסר המידע. האחות המוסמכת כשירה לשמש עדה, אך השכן המנהל עמו עסק משותף פסול עקב אינטרס כלכלי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". להשלים כעת את חתימת המטופל והעדים בטופס.** ניתן להשלים את החתימה מיד כאשר שני העדים כשירים לשמש עדים וכל תנאי הטופס מתקיימים. זיקתו העסקית של השכן מונעת ממנו לשמש עד ומחייבת החלפתו לפני החתימה."
+        }
+      ]
+    ],
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–17",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 16–17",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c5e12fb0e1cea9748ceb1f2a",
+    "sourceIndex": 41729,
+    "kind": "practice",
+    "q": "בת 84 עם אי־ספיקת לב סופנית נקבעה כחולה הנוטה למות שאינה כשירה ונזקקת להנשמה. לפני שנתיים חתמה באותו מעמד על הנחיות מקדימות המסרבות להנשמה ועל ייפוי כוח לבתה, המורה כעת להנשימה. במסמכים קבעה שבסתירה תועדף דעת הבת. כיצד יש לנהוג?",
+    "o": [
+      "להנשים את המטופלת לפי הכרעת מיופת הכוח",
+      "להימנע מן ההנשמה לפי הכתוב בהנחיות המקדימות",
+      "להעביר את ההכרעה הטיפולית לדיון הוועדה המוסדית",
+      "לעיין בשני המסמכים ולהכריע בלי תוקף מחייב"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**אדם רשאי לכלול בהנחיות הרפואיות המקדימות ובייפוי הכוח הוראה מפורשת למקרה של ניגוד ביניהם. מאחר שהמטופלת קבעה במסמכים שבסתירה תועדף דעת הבת, יש להנשימה לפי הכרעת מיופת הכוח.**\n\n**א. להנשים את המטופלת לפי הכרעת מיופת הכוח.** כאשר משלבים הנחיות רפואיות מקדימות עם ייפוי כוח, ניתן לקבוע בהם מראש איזו הוראה תגבר במקרה של ניגוד ביניהם. ההוראה המפורשת של המטופלת המעדיפה את דעת הבת מחייבת להנשימה לפי הכרעת מיופת הכוח.\n**ב. להימנע מן ההנשמה לפי הכתוב בהנחיות המקדימות.** עדיפות ההנחיה המקדימה על פני הוראת מיופה הכוח חלה בהיעדר הוראה מפורשת למקרה של ניגוד ביניהן. משום שהמטופלת קבעה מראש עדיפות לדעת בתה, כלל ברירת המחדל אינו חל.\n**ג. להעביר את ההכרעה הטיפולית לדיון הוועדה המוסדית.** העברה לוועדה המוסדית לקביעת העדיפות נדרשת בהיעדר הוראת הכרעה מפורשת וכאשר ייפוי הכוח ניתן תקופה משמעותית לאחר ההנחיות. כאן המסמכים נחתמו באותו מעמד וכוללים הוראת עדיפות מפורשת.\n**ד. לעיין בשני המסמכים ולהכריע בלי תוקף מחייב.** עיון ושיקול דעת בלי תוקף מחייב חלים כאשר ייפוי הכוח לא חודש לאחר חמש שנים. המסמכים נחתמו לפני שנתיים ולכן הם בתוקף מחייב.\n\nמלכודת: להימנע מן ההנשמה לפי הכתוב מפתה משום שברירת המחדל בסתירה בין מסמכים שנחתמו באותו מעמד היא עדיפות ההנחיות המקדימות, אך העובדה שהמטופלת קבעה במסמכים שבסתירה תועדף דעת הבת גוברת על ברירת המחדל.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 19–20.",
+    "explanationParts": [
+      {
+        "text": "**אדם רשאי לכלול בהנחיות הרפואיות המקדימות ובייפוי הכוח הוראה מפורשת למקרה של ניגוד ביניהם. מאחר שהמטופלת קבעה במסמכים שבסתירה תועדף דעת הבת, יש להנשימה לפי הכרעת מיופת הכוח.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: להימנע מן ההנשמה לפי הכתוב מפתה משום שברירת המחדל בסתירה בין מסמכים שנחתמו באותו מעמד היא עדיפות ההנחיות המקדימות, אך העובדה שהמטופלת קבעה במסמכים שבסתירה תועדף דעת הבת גוברת על ברירת המחדל.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 19–20."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להנשים את המטופלת לפי הכרעת מיופת הכוח.** כאשר משלבים הנחיות רפואיות מקדימות עם ייפוי כוח, ניתן לקבוע בהם מראש איזו הוראה תגבר במקרה של ניגוד ביניהם. ההוראה המפורשת של המטופלת המעדיפה את דעת הבת מחייבת להנשימה לפי הכרעת מיופת הכוח."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להימנע מן ההנשמה לפי הכתוב בהנחיות המקדימות.** עדיפות ההנחיה המקדימה על פני הוראת מיופה הכוח חלה בהיעדר הוראה מפורשת למקרה של ניגוד ביניהן. משום שהמטופלת קבעה מראש עדיפות לדעת בתה, כלל ברירת המחדל אינו חל."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". להעביר את ההכרעה הטיפולית לדיון הוועדה המוסדית.** העברה לוועדה המוסדית לקביעת העדיפות נדרשת בהיעדר הוראת הכרעה מפורשת וכאשר ייפוי הכוח ניתן תקופה משמעותית לאחר ההנחיות. כאן המסמכים נחתמו באותו מעמד וכוללים הוראת עדיפות מפורשת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לעיין בשני המסמכים ולהכריע בלי תוקף מחייב.** עיון ושיקול דעת בלי תוקף מחייב חלים כאשר ייפוי הכוח לא חודש לאחר חמש שנים. המסמכים נחתמו לפני שנתיים ולכן הם בתוקף מחייב."
+        }
+      ]
+    ],
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 19–20",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, עמ׳ 19–20",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6cfc83a974ce198e6b184908",
+    "sourceIndex": 41730,
+    "kind": "practice",
+    "q": "בן 85 עם קיהיון מתקדם הוכר כחולה הנוטה למות ואינו בשלב הסופי. מצבו הגופני תקין, ובהאכלה סבלנית בסיוע מטפל הוא צורך מזון ושתייה בכמות נאותה ובבליעה בטוחה. ואולם הוא זקוק לתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה. מהי ההחלטה המתאימה כעת?",
+    "o": [
+      "להמשיך בהאכלה זהירה דרך הפה",
+      "להתקין פיום קיבה כדרך מלאכותית",
+      "להחדיר זונדה לתקופה זמנית קצרה",
+      "לשנות את מרקם המזון והרכבו"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**צורך במתן תרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מהווה התוויה למעבר לדרך מלאכותית, ובמטופל במצב גופני תקין מועדף פיום קיבה.**\n\n**א. להמשיך בהאכלה זהירה דרך הפה.** האכלה זהירה, איטית וסבלנית דרך הפה היא הדרך המועדפת כאשר היא עונה על צורכי המטופל בלא קשיים מונעים. כאן הצורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מחייב הקמת נתיב מלאכותי, גם אם ממשיכים באכילה פומית ככל האפשר.\n**ב. להתקין פיום קיבה כדרך מלאכותית.** מעבר לדרך מלאכותית נדרש כאשר יש צורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה. מכיוון שהמטופל אינו בשלב הסופי ומצבו הגופני תקין, קיימת עדיפות לפיום קיבה מבחינת נוחות ואיכות חיים.\n**ג. להחדיר זונדה לתקופה זמנית קצרה.** שימוש קצר וזמני בזונדה מתאים עד לקבלת החלטה אחרת או בזמן מחלה חריפה, אך אין להשתמש בזונדה כתחליף קבוע בשל אי־נוחות וסיבוכים. במטופל יציב הזקוק לתרופות קבועות יש להעדיף פיום קיבה.\n**ד. לשנות את מרקם המזון והרכבו.** התאמת הרכב המזון ומרקמו מסייעת להצליח בהאכלה דרך הפה כשקיים קושי בצריכת מזון. במטופל זה צריכת המזון והבליעה תקינות, והקושי נעוץ באי־יכולת ליטול תרופות חיוניות דרך הפה.\n\nמלכודת: האפשרות להמשיך בהאכלה זהירה דרך הפה מפתה מפני שהמטופל אוכל ושותה בכמות נאותה ובבליעה בטוחה, אך הצורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מהווה התוויה מפורשת לנתיב מלאכותי.\n\nאסמכתא · משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6.",
+    "explanationParts": [
+      {
+        "text": "**צורך במתן תרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מהווה התוויה למעבר לדרך מלאכותית, ובמטופל במצב גופני תקין מועדף פיום קיבה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: האפשרות להמשיך בהאכלה זהירה דרך הפה מפתה מפני שהמטופל אוכל ושותה בכמות נאותה ובבליעה בטוחה, אך הצורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מהווה התוויה מפורשת לנתיב מלאכותי.\n\nאסמכתא · משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". להמשיך בהאכלה זהירה דרך הפה.** האכלה זהירה, איטית וסבלנית דרך הפה היא הדרך המועדפת כאשר היא עונה על צורכי המטופל בלא קשיים מונעים. כאן הצורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה מחייב הקמת נתיב מלאכותי, גם אם ממשיכים באכילה פומית ככל האפשר."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". להתקין פיום קיבה כדרך מלאכותית.** מעבר לדרך מלאכותית נדרש כאשר יש צורך בתרופות חיוניות קבועות שאי אפשר לתיתן דרך הפה. מכיוון שהמטופל אינו בשלב הסופי ומצבו הגופני תקין, קיימת עדיפות לפיום קיבה מבחינת נוחות ואיכות חיים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". להחדיר זונדה לתקופה זמנית קצרה.** שימוש קצר וזמני בזונדה מתאים עד לקבלת החלטה אחרת או בזמן מחלה חריפה, אך אין להשתמש בזונדה כתחליף קבוע בשל אי־נוחות וסיבוכים. במטופל יציב הזקוק לתרופות קבועות יש להעדיף פיום קיבה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". לשנות את מרקם המזון והרכבו.** התאמת הרכב המזון ומרקמו מסייעת להצליח בהאכלה דרך הפה כשקיים קושי בצריכת מזון. במטופל זה צריכת המזון והבליעה תקינות, והקושי נעוץ באי־יכולת ליטול תרופות חיוניות דרך הפה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-85b9fc66315558621cd7fe97",
+    "sourceIndex": 41731,
+    "kind": "practice",
+    "q": "בן 83 עם ירידה קוגניטיבית אושפז לפני שלושה חודשים, ובאותו אשפוז אושר בנו כמקבל החלטות זמני לעניינים רפואיים. כעת הוא נזקק לפעולה רפואית נוספת במרפאה בקהילה. בבדיקה העדכנית הוא מבין את ההסבר ומסוגל לתת הסכמה מדעת לפעולה זו. מהו הצעד המתאים כעת?",
+    "o": [
+      "לקבל הסכמה מהבן שכבר אושר",
+      "לקבל אישור מעודכן ממנהל המוסד",
+      "לפעול לפי החלטת המטופל עצמו",
+      "להפנות את המשפחה לערכאה המוסמכת"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**לפני כל טיפול יש לבדוק את כשירות המטופל, וכשמטופל מסוגל לתת הסכמה מדעת בעצמו יש לפעול לפי החלטותיו ולא לפנות למקבל החלטות זמני.**\n\n**א. לקבל הסכמה מהבן שכבר אושר.** אישור מקבל החלטות זמני תקף למשך שישה חודשים לכל פעולה רפואית נדרשת לרבות בקהילה, אך מותנה בכך שהמטופל אינו מסוגל להסכים בעצמו. מאחר שכאן המטופל מסוגל לתת הסכמה מדעת, אין לפנות לבן.\n**ב. לקבל אישור מעודכן ממנהל המוסד.** מנהל המוסד הרפואי או מי שהוסמך לכך מאשר מקבל החלטות זמני רק כאשר המטופל אינו מסוגל לתת הסכמה מדעת לטיפול דחוף ונדרש אישור חדש. במטופל שכשיר להחליט בעצמו אין מקום לאישור חלופי.\n**ג. לפעול לפי החלטת המטופל עצמו.** טרם ביצוע כל טיפול על המטפל לבדוק אם המטופל מסוגל לתת הסכמה מדעת בעצמו לגבי הטיפול המסוים. מקום שבו המטופל כשיר לתת הסכמה מדעת, יש לפעול בהתאם להחלטותיו ולהימנע מפנייה למקבל ההחלטות הזמני.\n**ד. להפנות את המשפחה לערכאה המוסמכת.** הפניה לערכאה המוסמכת למינוי אפוטרופוס נדרשת כשהמטופל אינו מסוגל להבין בענייניו והכלי הזמני אינו מתאים, למשל בהיעדר הסכמה משפחתית. כאן המטופל כשיר לקבל החלטה בעצמו.\n\nמלכודת: האפשרות לקבל הסכמה מהבן שכבר אושר מפתה מפני שאישורו ניתן לפני שלושה חודשים והוא בתוך תקופת התוקף של שישה חודשים גם בקהילה, אך בבדיקה העדכנית המטופל מסוגל לתת הסכמה מדעת בעצמו.\n\nאסמכתא · משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, עמ׳ 1–3.",
+    "explanationParts": [
+      {
+        "text": "**לפני כל טיפול יש לבדוק את כשירות המטופל, וכשמטופל מסוגל לתת הסכמה מדעת בעצמו יש לפעול לפי החלטותיו ולא לפנות למקבל החלטות זמני.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: האפשרות לקבל הסכמה מהבן שכבר אושר מפתה מפני שאישורו ניתן לפני שלושה חודשים והוא בתוך תקופת התוקף של שישה חודשים גם בקהילה, אך בבדיקה העדכנית המטופל מסוגל לתת הסכמה מדעת בעצמו.\n\nאסמכתא · משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, עמ׳ 1–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". לקבל הסכמה מהבן שכבר אושר.** אישור מקבל החלטות זמני תקף למשך שישה חודשים לכל פעולה רפואית נדרשת לרבות בקהילה, אך מותנה בכך שהמטופל אינו מסוגל להסכים בעצמו. מאחר שכאן המטופל מסוגל לתת הסכמה מדעת, אין לפנות לבן."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". לקבל אישור מעודכן ממנהל המוסד.** מנהל המוסד הרפואי או מי שהוסמך לכך מאשר מקבל החלטות זמני רק כאשר המטופל אינו מסוגל לתת הסכמה מדעת לטיפול דחוף ונדרש אישור חדש. במטופל שכשיר להחליט בעצמו אין מקום לאישור חלופי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". לפעול לפי החלטת המטופל עצמו.** טרם ביצוע כל טיפול על המטפל לבדוק אם המטופל מסוגל לתת הסכמה מדעת בעצמו לגבי הטיפול המסוים. מקום שבו המטופל כשיר לתת הסכמה מדעת, יש לפעול בהתאם להחלטותיו ולהימנע מפנייה למקבל ההחלטות הזמני."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". להפנות את המשפחה לערכאה המוסמכת.** הפניה לערכאה המוסמכת למינוי אפוטרופוס נדרשת כשהמטופל אינו מסוגל להבין בענייניו והכלי הזמני אינו מתאים, למשל בהיעדר הסכמה משפחתית. כאן המטופל כשיר לקבל החלטה בעצמו."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, עמ׳ 1–3",
+    "images": [],
+    "topic": 34,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק החולה הנוטה למות",
+      "locator": "משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, עמ׳ 1–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2e0747ce1c73cdab323b5e6a",
+    "sourceIndex": 41732,
+    "kind": "practice",
+    "q": "A 74-year-old woman with well-controlled diabetes visits geriatric clinic after her sister became disabled from frailty. Functional evaluation confirms brisk gait, strong handgrip, steady weight, and full independence. She asks what she should focus on next to address frailty. Which clinical step is most appropriate?",
+    "o": [
+      "Adjust specialty disease treatment targets",
+      "Measure walking speed and leg strength",
+      "Recommend Mediterranean diet and physical activity",
+      "Screen for anemia and poor nutrition"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Observational evidence links a Mediterranean-style diet and regular physical activity with lower risk of developing frailty in older adults confirmed to be nonfrail.**\n\n**A. Adjust specialty disease treatment targets.** Diverse medical societies publish guidelines showing how confirmed frailty modifies treatment strategies in conditions including diabetes. Because functional testing confirms brisk gait, strong grip, steady weight, and independence, modifying well-controlled diabetes targets for frailty is premature.\n**B. Measure walking speed and leg strength.** Screening individuals aged 70 and older with clinical tools such as walking speed and lower extremity performance provides key prognostic information. This step has already been completed during her current functional evaluation.\n**C. Recommend Mediterranean diet and physical activity.** Although no strong trial evidence proves that frailty can be prevented or reversed, observational studies associate a Mediterranean-style diet and physical activity with lower risk of developing frailty. In a screened nonfrail older adult seeking proactive steps, this lifestyle guidance is the best recommendation.\n**D. Screen for anemia and poor nutrition.** Anemia and malnutrition are prominent clinical features of established frailty across multiple physiologic systems. This woman has steady weight, preserved strength, and full independence rather than clinical frailty.\n\nTrap: Measure walking speed and leg strength is the first step when an older adult has not yet been screened, but her clinic exam already confirms brisk gait, strong handgrip, steady weight, and full independence.\n\nReference · Hazzard 8e, Ch. 42, pp. 617–618.",
+    "explanationParts": [
+      {
+        "text": "**Observational evidence links a Mediterranean-style diet and regular physical activity with lower risk of developing frailty in older adults confirmed to be nonfrail.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Measure walking speed and leg strength is the first step when an older adult has not yet been screened, but her clinic exam already confirms brisk gait, strong handgrip, steady weight, and full independence.\n\nReference · Hazzard 8e, Ch. 42, pp. 617–618."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Adjust specialty disease treatment targets.** Diverse medical societies publish guidelines showing how confirmed frailty modifies treatment strategies in conditions including diabetes. Because functional testing confirms brisk gait, strong grip, steady weight, and independence, modifying well-controlled diabetes targets for frailty is premature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure walking speed and leg strength.** Screening individuals aged 70 and older with clinical tools such as walking speed and lower extremity performance provides key prognostic information. This step has already been completed during her current functional evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Recommend Mediterranean diet and physical activity.** Although no strong trial evidence proves that frailty can be prevented or reversed, observational studies associate a Mediterranean-style diet and physical activity with lower risk of developing frailty. In a screened nonfrail older adult seeking proactive steps, this lifestyle guidance is the best recommendation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen for anemia and poor nutrition.** Anemia and malnutrition are prominent clinical features of established frailty across multiple physiologic systems. This woman has steady weight, preserved strength, and full independence rather than clinical frailty."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 617–618",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 617–618",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3366943ea6366a3318654eaa",
+    "sourceIndex": 41733,
+    "kind": "practice",
+    "q": "A 79-year-old woman with diabetes, knee osteoarthritis pain, and emphysema visits geriatric clinic for annual review. She manages personal care independently at home. Functional testing today confirms physical frailty with slow gait, weak grip, and exhaustion. Which management step is most appropriate?",
+    "o": [
+      "Perform operational frailty screening tests",
+      "Adapt specialty medical treatment targets",
+      "Counsel on lifestyle frailty prevention",
+      "Arrange supportive long-term disability care"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Confirming frailty is essential to optimize medical care, and specialty guidelines for diabetes, pain management, and pulmonary diseases modify treatment strategies when frailty is present.**\n\n**A. Perform operational frailty screening tests.** Consensus guidelines support screening all adults aged 70 and older with validated operational criteria because multimorbidity alone does not define frailty. Here, functional testing has already confirmed physical frailty.\n**B. Adapt specialty medical treatment targets.** Frailty ascertainment is essential to optimize medical treatment for vulnerable older adults. Diverse medical societies, including diabetes, pain management, and pulmonary diseases, publish specific guidelines on how frailty should modify treatment strategies.\n**C. Counsel on lifestyle frailty prevention.** Observational studies link a Mediterranean-style diet and physical activity with lower risk of developing frailty, but no randomized controlled trial has shown that established frailty can be reversed. Because frailty is already present, adapting her specialty treatment plans takes priority.\n**D. Arrange supportive long-term disability care.** Consensus experts emphasize that frailty and disability should not overlap because frailty identifies individuals at risk of future disability. Because she still manages personal care independently, long-term disability support is premature.\n\nTrap: Perform operational frailty screening tests is the priority before frailty status is known in an older adult with multimorbidity, but today's functional testing already confirms slow gait, weak grip, and exhaustion.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–617.",
+    "explanationParts": [
+      {
+        "text": "**Confirming frailty is essential to optimize medical care, and specialty guidelines for diabetes, pain management, and pulmonary diseases modify treatment strategies when frailty is present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Perform operational frailty screening tests is the priority before frailty status is known in an older adult with multimorbidity, but today's functional testing already confirms slow gait, weak grip, and exhaustion.\n\nReference · Hazzard 8e, Ch. 42, pp. 616–617."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform operational frailty screening tests.** Consensus guidelines support screening all adults aged 70 and older with validated operational criteria because multimorbidity alone does not define frailty. Here, functional testing has already confirmed physical frailty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Adapt specialty medical treatment targets.** Frailty ascertainment is essential to optimize medical treatment for vulnerable older adults. Diverse medical societies, including diabetes, pain management, and pulmonary diseases, publish specific guidelines on how frailty should modify treatment strategies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Counsel on lifestyle frailty prevention.** Observational studies link a Mediterranean-style diet and physical activity with lower risk of developing frailty, but no randomized controlled trial has shown that established frailty can be reversed. Because frailty is already present, adapting her specialty treatment plans takes priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange supportive long-term disability care.** Consensus experts emphasize that frailty and disability should not overlap because frailty identifies individuals at risk of future disability. Because she still manages personal care independently, long-term disability support is premature."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 616–617",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 616–617",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3b8faf6e64daca2d45b372a4",
+    "sourceIndex": 41734,
+    "kind": "practice",
+    "q": "A 79-year-old woman with stable weight and a body mass index of 34 kg/m² attends clinic for baseline risk stratification. She has diabetes, heart failure, osteoarthritis, vision loss, mild cognitive impairment, chronic anemia, and hyponatremia. Which evaluation best captures her overall frailty?",
+    "o": [
+      "Perform physical frailty phenotype screening",
+      "Perform multisystem deficit accumulation scoring",
+      "Perform targeted cognitive function testing",
+      "Perform chronic inflammatory disease workup"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A multisystem deficit accumulation approach integrates chronic illnesses, clinical signs, symptoms, and laboratory abnormalities into a broad graded frailty score, capturing vulnerability missed by weight-loss-based physical screening.**\n\n**A. Perform physical frailty phenotype screening.** The five-characteristic physical phenotype lacks a specific cognitive dimension, and its weight-loss criterion can miss the sarcopenic-obesity variant of frailty. Given her stable-weight obesity and mild cognitive impairment, physical screening alone underestimates her vulnerability.\n**B. Perform multisystem deficit accumulation scoring.** The deficit accumulation approach views frailty as an accumulation of illnesses, signs, symptoms, and laboratory abnormalities, combining multisystem measurements into a broad, graded assessment. This framework captures her chronic diseases, sensory and cognitive impairments, and hematologic and electrolyte abnormalities together.\n**C. Perform targeted cognitive function testing.** Cognitive assessment is vital when dual mobility and cognitive decline is suspected, yet mild cognitive impairment is already established here. Testing cognition in isolation does not quantify her multisystem medical and laboratory deficit burden.\n**D. Perform chronic inflammatory disease workup.** Chronic inflammatory disorders can contribute to secondary frailty, yet her medical conditions are already documented without signs of an undiagnosed inflammatory flare. Synthesizing her existing multisystem deficits provides the clearest baseline frailty stratification.\n\nTrap: Perform physical frailty phenotype screening is quick for routine bedside use, but her stable-weight obesity, mild cognitive impairment, multiple chronic illnesses, and laboratory abnormalities are better captured by multisystem deficit accumulation scoring.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620.",
+    "explanationParts": [
+      {
+        "text": "**A multisystem deficit accumulation approach integrates chronic illnesses, clinical signs, symptoms, and laboratory abnormalities into a broad graded frailty score, capturing vulnerability missed by weight-loss-based physical screening.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Perform physical frailty phenotype screening is quick for routine bedside use, but her stable-weight obesity, mild cognitive impairment, multiple chronic illnesses, and laboratory abnormalities are better captured by multisystem deficit accumulation scoring.\n\nReference · Hazzard 8e, Ch. 42, pp. 619–620."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform physical frailty phenotype screening.** The five-characteristic physical phenotype lacks a specific cognitive dimension, and its weight-loss criterion can miss the sarcopenic-obesity variant of frailty. Given her stable-weight obesity and mild cognitive impairment, physical screening alone underestimates her vulnerability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform multisystem deficit accumulation scoring.** The deficit accumulation approach views frailty as an accumulation of illnesses, signs, symptoms, and laboratory abnormalities, combining multisystem measurements into a broad, graded assessment. This framework captures her chronic diseases, sensory and cognitive impairments, and hematologic and electrolyte abnormalities together."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform targeted cognitive function testing.** Cognitive assessment is vital when dual mobility and cognitive decline is suspected, yet mild cognitive impairment is already established here. Testing cognition in isolation does not quantify her multisystem medical and laboratory deficit burden."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform chronic inflammatory disease workup.** Chronic inflammatory disorders can contribute to secondary frailty, yet her medical conditions are already documented without signs of an undiagnosed inflammatory flare. Synthesizing her existing multisystem deficits provides the clearest baseline frailty stratification."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 619–620",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 619–620",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-4197f2c66a2bda6b9d4c43f3",
+    "sourceIndex": 41735,
+    "kind": "practice",
+    "q": "A 76-year-old woman with controlled hypertension and body mass index 37 kg/m² visits geriatric clinic reporting progressive trouble managing household tasks over four months. She describes persistent exhaustion and weaker chair rises despite preserved lean mass on imaging. Which next step is most appropriate?",
+    "o": [
+      "Investigate a specific endocrine gland disorder",
+      "Examine distal sensation and fine dexterity",
+      "Measure muscle strength and physical frailty",
+      "Test executive function and cognitive multitasking"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Frailty shows a U-shaped relationship with body mass index, exhaustion typically appears first, and muscle strength declines faster than muscle mass after age 60 to 70 due to poor muscle quality.**\n\n**A. Investigate a specific endocrine gland disorder.** A single hormonal alteration is unusual in older adults and typically signals a specific impending disease. Her presentation reflects exhaustion and declining leg force rather than signs of an isolated endocrine abnormality.\n**B. Examine distal sensation and fine dexterity.** Peripheral nervous system aging causes motor unit remodeling that impairs fine motor control and slower nerve conduction that reduces sensation and reflexes. Her primary complaints are persistent exhaustion and weaker chair rises rather than sensory loss or hand clumsiness.\n**C. Measure muscle strength and physical frailty.** Especially after age 60 to 70, muscle strength declines more than expected from muscle mass alone because fat infiltration degrades muscle quality and force production. Frailty also follows a U-shaped relationship with body mass index with higher rates at very high values, and exhaustion is the phenotype criterion most likely to appear first.\n**D. Test executive function and cognitive multitasking.** Declining fluid cognitive abilities such as memory, processing speed, executive function, and multitasking impair everyday independence and carry high dementia risk when paired with mobility decline. Here, persistent exhaustion and weaker chair rises point first toward physical strength and frailty testing.\n\nTrap: Test executive function and cognitive multitasking is reasonable when household task difficulty stems from cognitive lapses, but persistent exhaustion and weaker chair rises despite preserved lean mass point to muscle quality loss and physical frailty.\n\nReference · Hazzard 8e, Ch. 42, pp. 625–626.",
+    "explanationParts": [
+      {
+        "text": "**Frailty shows a U-shaped relationship with body mass index, exhaustion typically appears first, and muscle strength declines faster than muscle mass after age 60 to 70 due to poor muscle quality.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Test executive function and cognitive multitasking is reasonable when household task difficulty stems from cognitive lapses, but persistent exhaustion and weaker chair rises despite preserved lean mass point to muscle quality loss and physical frailty.\n\nReference · Hazzard 8e, Ch. 42, pp. 625–626."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Investigate a specific endocrine gland disorder.** A single hormonal alteration is unusual in older adults and typically signals a specific impending disease. Her presentation reflects exhaustion and declining leg force rather than signs of an isolated endocrine abnormality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Examine distal sensation and fine dexterity.** Peripheral nervous system aging causes motor unit remodeling that impairs fine motor control and slower nerve conduction that reduces sensation and reflexes. Her primary complaints are persistent exhaustion and weaker chair rises rather than sensory loss or hand clumsiness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure muscle strength and physical frailty.** Especially after age 60 to 70, muscle strength declines more than expected from muscle mass alone because fat infiltration degrades muscle quality and force production. Frailty also follows a U-shaped relationship with body mass index with higher rates at very high values, and exhaustion is the phenotype criterion most likely to appear first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Test executive function and cognitive multitasking.** Declining fluid cognitive abilities such as memory, processing speed, executive function, and multitasking impair everyday independence and carry high dementia risk when paired with mobility decline. Here, persistent exhaustion and weaker chair rises point first toward physical strength and frailty testing."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, pp. 625–626",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 625–626",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-45a491901013de697b48b67e",
+    "sourceIndex": 41736,
+    "kind": "practice",
+    "q": "An 80-year-old man with rheumatoid arthritis and stable kidney disease visits clinic during steady baseline health. His weight and handgrip strength are normal. He walks slowly and stays seated most days. Routine daily tasks now leave him exhausted. Which clinical interpretation best fits his status?",
+    "o": [
+      "Chronic inflammatory comorbidity predisposing to future frailty",
+      "Isolated phenotype finding without established clinical frailty",
+      "Prefrail syndrome below the full frailty threshold",
+      "Established physical frailty threatening loss of independence"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Meeting at least three of the five physical frailty phenotype criteria establishes clinical frailty, which predicts disability and loss of independence even without an acute precipitant.**\n\n**A. Chronic inflammatory comorbidity predisposing to future frailty.** Frailty is associated with inflammatory chronic diseases and chronic multimorbidity, which raise the risk of developing frailty. However, this man already meets clinical criteria for established frailty rather than future risk alone.\n**B. Isolated phenotype finding without established clinical frailty.** A single physical frailty criterion alone may represent a risk factor without constituting frailty itself because frailty is a multisystemic syndrome. This patient meets three phenotype criteria rather than a single isolated feature.\n**C. Prefrail syndrome below the full frailty threshold.** Individuals who meet two of the five physical frailty criteria are classified as prefrail. Adding persistent exhaustion to slow walking and low physical activity brings this patient across the threshold of at least three criteria.\n**D. Established physical frailty threatening loss of independence.** The physical frailty phenotype comprises five criteria (unintentional weight loss, weakness, exhaustion, slowness, and low activity), and meeting at least three criteria defines frailty. Even in the absence of an acute precipitant, established frailty predicts disability and loss of independence.\n\nTrap: Prefrail syndrome below the full frailty threshold applies when only two criteria are present, but exhaustion during routine daily tasks joins slow walking and prolonged sitting to meet three of five criteria.\n\nReference · Hazzard 8e, Ch. 42, p. 619.",
+    "explanationParts": [
+      {
+        "text": "**Meeting at least three of the five physical frailty phenotype criteria establishes clinical frailty, which predicts disability and loss of independence even without an acute precipitant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prefrail syndrome below the full frailty threshold applies when only two criteria are present, but exhaustion during routine daily tasks joins slow walking and prolonged sitting to meet three of five criteria.\n\nReference · Hazzard 8e, Ch. 42, p. 619."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chronic inflammatory comorbidity predisposing to future frailty.** Frailty is associated with inflammatory chronic diseases and chronic multimorbidity, which raise the risk of developing frailty. However, this man already meets clinical criteria for established frailty rather than future risk alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Isolated phenotype finding without established clinical frailty.** A single physical frailty criterion alone may represent a risk factor without constituting frailty itself because frailty is a multisystemic syndrome. This patient meets three phenotype criteria rather than a single isolated feature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prefrail syndrome below the full frailty threshold.** Individuals who meet two of the five physical frailty criteria are classified as prefrail. Adding persistent exhaustion to slow walking and low physical activity brings this patient across the threshold of at least three criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Established physical frailty threatening loss of independence.** The physical frailty phenotype comprises five criteria (unintentional weight loss, weakness, exhaustion, slowness, and low activity), and meeting at least three criteria defines frailty. Even in the absence of an acute precipitant, established frailty predicts disability and loss of independence."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, p. 619",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 619",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-897429e29cc307a952561bdd",
+    "sourceIndex": 41737,
+    "kind": "practice",
+    "q": "A 78-year-old man presents with six months of slow walking, weak handgrip, and exhaustion. He lives independently with stable weight and normal blood pressure. Recent testing shows chronic kidney disease with an estimated glomerular filtration rate of 44 mL/min/1.73 m². Which workup should be prioritized?",
+    "o": [
+      "Evaluation for coronary ischemia and arrhythmia",
+      "Evaluation for glucose intolerance and neuropathy",
+      "Evaluation for anemia and metabolic acidosis",
+      "Evaluation for thyroid and adrenal deficiency"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Even earlier-stage chronic kidney disease doubles the risk of physical frailty and disability through disease-related contributors including anemia, metabolic acidosis, protein-energy wasting, inflammation, and hormonal disturbances.**\n\n**A. Evaluation for coronary ischemia and arrhythmia.** Although cardiovascular disease and frailty frequently coexist, this patient has no chest discomfort, dyspnea, or palpitations. His documented renal impairment points first to kidney-related metabolic drivers of frailty.\n**B. Evaluation for glucose intolerance and neuropathy.** Diabetes accelerates skeletal muscle strength loss and coexists closely with frailty, yet this presentation includes no hyperglycemia or neuropathic symptoms. Addressing renal disease complications takes priority given his reduced filtration rate.\n**C. Evaluation for anemia and metabolic acidosis.** Chronic kidney disease even at earlier stages is associated with clinical manifestations of frailty. Reduced kidney function carries a twofold risk of frailty and disability mediated by anemia, acidosis, protein-energy wasting, inflammation, and hormonal disturbances.\n**D. Evaluation for thyroid and adrenal deficiency.** Endocrine disorders can contribute to nonspecific weakness, but no clinical features suggest primary thyroid or adrenal failure here. His reduced glomerular filtration rate directly identifies renal-associated frailty contributors.\n\nTrap: Evaluation for glucose intolerance and neuropathy is a plausible frailty workup because diabetes accelerates muscle weakness, but his documented estimated glomerular filtration rate of 44 mL/min/1.73 m² points directly to renal-related anemia and acidosis.\n\nReference · Hazzard 8e, Ch. 42, p. 628.",
+    "explanationParts": [
+      {
+        "text": "**Even earlier-stage chronic kidney disease doubles the risk of physical frailty and disability through disease-related contributors including anemia, metabolic acidosis, protein-energy wasting, inflammation, and hormonal disturbances.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Evaluation for glucose intolerance and neuropathy is a plausible frailty workup because diabetes accelerates muscle weakness, but his documented estimated glomerular filtration rate of 44 mL/min/1.73 m² points directly to renal-related anemia and acidosis.\n\nReference · Hazzard 8e, Ch. 42, p. 628."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Evaluation for coronary ischemia and arrhythmia.** Although cardiovascular disease and frailty frequently coexist, this patient has no chest discomfort, dyspnea, or palpitations. His documented renal impairment points first to kidney-related metabolic drivers of frailty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluation for glucose intolerance and neuropathy.** Diabetes accelerates skeletal muscle strength loss and coexists closely with frailty, yet this presentation includes no hyperglycemia or neuropathic symptoms. Addressing renal disease complications takes priority given his reduced filtration rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Evaluation for anemia and metabolic acidosis.** Chronic kidney disease even at earlier stages is associated with clinical manifestations of frailty. Reduced kidney function carries a twofold risk of frailty and disability mediated by anemia, acidosis, protein-energy wasting, inflammation, and hormonal disturbances."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluation for thyroid and adrenal deficiency.** Endocrine disorders can contribute to nonspecific weakness, but no clinical features suggest primary thyroid or adrenal failure here. His reduced glomerular filtration rate directly identifies renal-associated frailty contributors."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, p. 628",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 628",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-da9aa58405e2699ebfa6a2f6",
+    "sourceIndex": 41739,
+    "kind": "practice",
+    "q": "An 82-year-old community-living woman avoids daily activities after an uninjured fall caused fear of falling, leading to reduced mobility and frailty. Focused fall-risk evaluation identifies carotid sinus hypersensitivity. Which single preventive intervention is most specifically indicated?",
+    "o": [
+      "Arrange expedited cataract extraction",
+      "Refer for cardiac pacing",
+      "Start vitamin D supplementation",
+      "Provide enhanced podiatry care"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Cardiac pacing is an effective single fall-prevention intervention when fall evaluation identifies carotid sinus hypersensitivity.**\n\n**A. Arrange expedited cataract extraction.** Expedited cataract extraction prevents falls in older adults with visual impairment from cataracts. No visual or lens impairment is identified in her evaluation.\n**B. Refer for cardiac pacing.** Cardiac pacing is a single intervention strategy proven to prevent falls in patients with carotid sinus hypersensitivity. Addressing this modifiable cause helps interrupt fear of falling, activity avoidance, and advancing frailty.\n**C. Start vitamin D supplementation.** Vitamin D supplementation prevents falls specifically in people with low vitamin D levels living in residential aged care facilities. This patient lives in the community and has no documented deficiency.\n**D. Provide enhanced podiatry care.** Enhanced podiatry is a proven single intervention for preventing falls driven by foot pathology. Her evaluation instead points to carotid sinus hypersensitivity.\n\nTrap: Start vitamin D supplementation is a familiar fall-prevention measure for older adults, but this patient lives in the community without documented low vitamin D and has confirmed carotid sinus hypersensitivity.\n\nReference · Hazzard 8e, Ch. 42, p. 633.",
+    "explanationParts": [
+      {
+        "text": "**Cardiac pacing is an effective single fall-prevention intervention when fall evaluation identifies carotid sinus hypersensitivity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start vitamin D supplementation is a familiar fall-prevention measure for older adults, but this patient lives in the community without documented low vitamin D and has confirmed carotid sinus hypersensitivity.\n\nReference · Hazzard 8e, Ch. 42, p. 633."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange expedited cataract extraction.** Expedited cataract extraction prevents falls in older adults with visual impairment from cataracts. No visual or lens impairment is identified in her evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for cardiac pacing.** Cardiac pacing is a single intervention strategy proven to prevent falls in patients with carotid sinus hypersensitivity. Addressing this modifiable cause helps interrupt fear of falling, activity avoidance, and advancing frailty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start vitamin D supplementation.** Vitamin D supplementation prevents falls specifically in people with low vitamin D levels living in residential aged care facilities. This patient lives in the community and has no documented deficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Provide enhanced podiatry care.** Enhanced podiatry is a proven single intervention for preventing falls driven by foot pathology. Her evaluation instead points to carotid sinus hypersensitivity."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 42, p. 633",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 633",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-69d3de037bcef4fffbb863e5",
+    "sourceIndex": 41740,
+    "kind": "practice",
+    "q": "A 79-year-old man is evaluated in geriatric clinic before elective abdominal surgery. He lives independently, scores well on cognitive testing, and had a minor stroke two years ago. On focused inquiry, he reports occasional swallowing difficulties during meals. Which perioperative action is most specifically indicated?",
+    "o": [
+      "Arrange targeted airway aspiration precautions",
+      "Perform in-depth cognitive deficit evaluation",
+      "Complete comprehensive daily function inventory",
+      "Conduct multifactorial fall risk assessment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Preoperative swallowing difficulties, often following subtle neurologic events, warrant targeted postoperative interventions to reduce aspiration risk.**\n\n**A. Arrange targeted airway aspiration precautions.** Neurologic events that impair airway protection can be subtle, so a history of swallowing difficulties prompts postoperative interventions to reduce aspiration risk. Abdominal surgery also carries substantial risk for major postoperative pulmonary complications.\n**B. Perform in-depth cognitive deficit evaluation.** More detailed cognitive assessment is warranted when patients underperform on preoperative cognitive screening or have previously unrecognized cognitive impairment. This patient scored well on preoperative cognitive testing.\n**C. Complete comprehensive daily function inventory.** A full inquiry into basic and instrumental daily activities is prompted when an older surgical candidate cannot perform basic transfer, dressing, meal, or shopping tasks. He lives independently without reported functional dependency.\n**D. Conduct multifactorial fall risk assessment.** A positive preoperative inquiry about falling in the prior 6 months triggers assessment for high-risk medications, sensory deficits, neuromuscular limitations, and environmental barriers. His screening instead identifies swallowing difficulties.\n\nTrap: Conduct multifactorial fall risk assessment is a standard preoperative step when recent falls are identified, but this patient specifically reports swallowing difficulties after a prior stroke, prioritizing airway aspiration precautions.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–375.",
+    "explanationParts": [
+      {
+        "text": "**Preoperative swallowing difficulties, often following subtle neurologic events, warrant targeted postoperative interventions to reduce aspiration risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Conduct multifactorial fall risk assessment is a standard preoperative step when recent falls are identified, but this patient specifically reports swallowing difficulties after a prior stroke, prioritizing airway aspiration precautions.\n\nReference · Hazzard 8e, Ch. 27, pp. 374–375."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange targeted airway aspiration precautions.** Neurologic events that impair airway protection can be subtle, so a history of swallowing difficulties prompts postoperative interventions to reduce aspiration risk. Abdominal surgery also carries substantial risk for major postoperative pulmonary complications."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform in-depth cognitive deficit evaluation.** More detailed cognitive assessment is warranted when patients underperform on preoperative cognitive screening or have previously unrecognized cognitive impairment. This patient scored well on preoperative cognitive testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Complete comprehensive daily function inventory.** A full inquiry into basic and instrumental daily activities is prompted when an older surgical candidate cannot perform basic transfer, dressing, meal, or shopping tasks. He lives independently without reported functional dependency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Conduct multifactorial fall risk assessment.** A positive preoperative inquiry about falling in the prior 6 months triggers assessment for high-risk medications, sensory deficits, neuromuscular limitations, and environmental barriers. His screening instead identifies swallowing difficulties."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, pp. 374–375",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, pp. 374–375",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ea830d91a15dc0953bfe4f83",
+    "sourceIndex": 41742,
+    "kind": "practice",
+    "q": "A 76-year-old man undergoes elective abdominal surgery under general anesthesia. Postoperatively, he develops acute agitation while oxygenation and vital signs remain stable. The episode consists of fearful, aggressive behavior beginning immediately upon awakening from anesthetic agents. Which preoperative condition is most specifically linked to this presentation?",
+    "o": [
+      "Posttraumatic stress disorder",
+      "Active depressive symptoms",
+      "Baseline cognitive impairment",
+      "Chronic alcohol dependence"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fearful, aggressive agitation immediately upon awakening from anesthetic agents defines emergence delirium, which is specifically associated with preoperative posttraumatic stress disorder.**\n\n**A. Posttraumatic stress disorder.** Preoperative posttraumatic stress disorder is specifically associated with emergence delirium, characterized by fearful, aggressive, and agitated behaviors immediately upon awakening from anesthetic agents. Identifying any mental health disorder should also prompt scrutiny of actual sedative, opioid, and alcohol use.\n**B. Active depressive symptoms.** Older adults with depressive symptoms before surgery face a greater risk of postoperative delirium and longer hospital stays. Depression is not specifically linked to fearful, aggressive awakening immediately after anesthesia.\n**C. Baseline cognitive impairment.** Preexisting cognitive impairment, dementia, or prior delirium significantly increases the risk of developing postoperative delirium. These conditions do not specifically characterize immediate emergence agitation upon waking from anesthetic agents.\n**D. Chronic alcohol dependence.** Unrecognized alcohol dependence increases overall postoperative complications and warrants deliberate preoperative screening. It is not specifically associated with fearful, aggressive behavior immediately upon awakening from anesthesia.\n\nTrap: Baseline cognitive impairment is a major risk factor for postoperative delirium after surgery, but fearful, aggressive behavior beginning immediately upon awakening from anesthetic agents points specifically to emergence delirium associated with posttraumatic stress disorder.\n\nReference · Hazzard 8e, Ch. 27, p. 374.",
+    "explanationParts": [
+      {
+        "text": "**Fearful, aggressive agitation immediately upon awakening from anesthetic agents defines emergence delirium, which is specifically associated with preoperative posttraumatic stress disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Baseline cognitive impairment is a major risk factor for postoperative delirium after surgery, but fearful, aggressive behavior beginning immediately upon awakening from anesthetic agents points specifically to emergence delirium associated with posttraumatic stress disorder.\n\nReference · Hazzard 8e, Ch. 27, p. 374."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Posttraumatic stress disorder.** Preoperative posttraumatic stress disorder is specifically associated with emergence delirium, characterized by fearful, aggressive, and agitated behaviors immediately upon awakening from anesthetic agents. Identifying any mental health disorder should also prompt scrutiny of actual sedative, opioid, and alcohol use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Active depressive symptoms.** Older adults with depressive symptoms before surgery face a greater risk of postoperative delirium and longer hospital stays. Depression is not specifically linked to fearful, aggressive awakening immediately after anesthesia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Baseline cognitive impairment.** Preexisting cognitive impairment, dementia, or prior delirium significantly increases the risk of developing postoperative delirium. These conditions do not specifically characterize immediate emergence agitation upon waking from anesthetic agents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic alcohol dependence.** Unrecognized alcohol dependence increases overall postoperative complications and warrants deliberate preoperative screening. It is not specifically associated with fearful, aggressive behavior immediately upon awakening from anesthesia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 27, p. 374",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "Perioperative Care: Evaluation and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, p. 374",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
