@@ -248910,6 +248910,18 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/54s/sentence/285f02fe4867e59e1e25@285f02fe4867e59e1e25d36d60a65348f3f18f19f1a20ee35207ccc0a73c7203": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In older patients with diabetes mellitus",
+      "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "study/54s/sentence/9fb85bed232b83413beb@9fb85bed232b83413bebde0a9100195d9c2b63cb31d41f106e9e4fd83377725d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 810",
+      "firstSix": "In postmenopausal women exercise may increase",
+      "sha256": "3b569b63e32ece405bb87549df4cfe648039990000706fcd4bb4f53e596430aa"
     }
   },
   "corrections": {
@@ -253302,8 +253314,8 @@
       "change": "a88d9a9fc56b8350b8a07394ce016ae9f1c9cf4c88ba55e65c8bf2fa3c39dbe2"
     },
     "study/54s": {
-      "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
-      "change": "228148df6f8d8f26315360fb99db2540613542b6f4fdf514361ff6bee872fd77"
+      "issue": "hazzard-study#ch54",
+      "change": "c841ad7213843af702a1ef66b257f25a0de93ece5cdc8584749874dbab9b1a9b"
     },
     "study/57s": {
       "change": "4163d769f1cf63e584173f7da1f754a75a76e9bb7a5f678ef33de76984e54f33",
