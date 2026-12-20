@@ -11005,6 +11005,72 @@
       "firstSix": "In people with delirium tremens offer",
       "sha256": "2375a76ddc80d03ff416666df77cd4a2b4947f852adc80ae635371eba6a78118"
     },
+    "question/mcq-06ca962a936a8ede9461f96b/opening@3b7b6c07241c29b7ebb486552b231e9f028a4f3ca800075a4a001d38945d435e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/opening@596a2ce1c40071b5e0467943ab0b7612bac727118f2cabd29dd03cbb70078123": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/0@76aeb0e23ec69064ec0204939fbcc04015c79858c03ffe6ffd8788d119b23744": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/0@acc3503057ef90e89bf2b77ddcdd6c976153ff691e3eba708be9eeaec3740eea": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/1@0f2b3c6405c2ddf63f8fa6bf5b1273fa5c93e8e0282734b3d205c3ced8a17da2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/1@4047931ffd9af53366e74c66122af46311a8955f2fddb8d447ccd3d1cb71a698": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/2@5dcdf887038255be419e4494061ee2d275d3d8cc0af64ecf08eb50573048e339": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/2@832d5a63cc1447dc709b5eb0d5ad39ffc755436e992dce0f9063533882566a84": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Metastatic disease b",
+      "sha256": "a1d35d9194a43c8ac365030269b859d1bc5e074808650654fee40280d1669212"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/3@5c04a8ccf2485c763f3246fc5156efb6749dda9e99e06141e92c9c1bf693146b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Tuberculosis c",
+      "sha256": "1eed4188da91b9486067e3d4ca07979734a86ac559afd294853dfa425dc86943"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/option/3@c67142c8403336efccad9e813806196fff6634649b4f77536d9bf450e72ed3f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
+    "question/mcq-06ca962a936a8ede9461f96b/trap@cca7aca80942acf6b70d53ba608a8dd444e3488ca47a52a09ef51bc7fbd06c5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "A pleural fluid N-terminal pro-brain natriuretic",
+      "sha256": "19b8861bc6f8530416635ad369b30158081800e1a7d9ac5e4fb6d33660f3e6da"
+    },
     "question/mcq-06cf245c971609dcd84176ca/opening@677f0deabe40d07ce9ea6547a9ac144821e3924d09ac041d4e668b52aa798889": {
       "source": "Hazzard 8e",
       "locator": "p. 1200",
@@ -17929,6 +17995,66 @@
       "locator": "p. 2630",
       "firstSix": "The hepatopulmonary syndrome is characterized by",
       "sha256": "a603dbc6c3abd4993ca5b49253a41ee663166806e00f178a4ac04035e4c54c99"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/opening@99c29abee3dc5e580f1bb0779bee36d959cb09c327be7617a53bd8e4fc3d8324": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "In moderate obesity the outward recoil",
+      "sha256": "8af25c6e145995e23526b338854522503206520550e977745e31b3fddaf3d7b0"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/0@6e8ec427c7a713e059aa6a2b135c0e93573c116ffcac0ac731b17a474053f9d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/0@c35614b948fead29f483f70857958511c0d849cb7f15ed1cda1321cd694f8d5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/1@5c36b19c6dc2f57d2387ede3483a52558fc7b986944dd75c6bb75e7d0197fa02": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "2206 Restriction due to Restriction due",
+      "sha256": "b1b815bd77b697592647f2d5bdee8d607f527358ee25abca399eeacee9de3ceb"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/1@819ffb080a51563bd8678834643ccf06c16039b9947e53f2cfe5380d03f0007a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "In this situation preserved inward recoil",
+      "sha256": "a8d230a979e20621108348b80e06fcaf02604c5c2d6facd895395875dcb05c21"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/2@4794d409ba424155ac538a3162ae43444b4d4befadcb66ec798dd02cf119533f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "normal as both lung recoil and",
+      "sha256": "49e6b20529cc6f5ca11d38cdfe8a0f9c73ab0d22f0fba4e519a53a73142831bd"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/2@854aecc71a281a4acef07e303ac2d8db95b76926d85963496f3b95866894c654": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "normal as both lung recoil and",
+      "sha256": "49e6b20529cc6f5ca11d38cdfe8a0f9c73ab0d22f0fba4e519a53a73142831bd"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/3@09f59b647ece16e11779e31e0b9ed6a10a4e15a567edfe126c9e9424773286ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "FRC is more severely elevated due",
+      "sha256": "f144ac0d1be81717db58ea643f8d5636e6f454e32fecdf4ce2d4d30bcfe6e6e7"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/option/3@46dc7fdec429f7a3a48423a0998078dc8d5e1b4b96a4c786fc0763e19e02a78f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2206",
+      "firstSix": "Airflow Obstruction due to Decreased Elastic",
+      "sha256": "33161ef2080bd9957c9adc007c2ae5f4e38ab9496ae442a75c8646a90d65e23f"
+    },
+    "question/mcq-10d50c61bfdfc4dc0f8f1b98/trap@6073a52b09c87116d62a6335e988ab038153b873d867c1d50fe6e51835c7c2f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2205",
+      "firstSix": "Ventilatory Restriction due to Increased Elastic",
+      "sha256": "bb5922c6d4be54ce1017e48201ccf66113d68d9efc7ddfc260005f1ee3f6f064"
     },
     "question/mcq-10f0de0773043fed8129feaf/opening@fab18fd716c54a1cd16b1deb4cd2c24531fecca8585bc8902e9dba9823d2a74e": {
       "firstSix": "Adhesive capsulitis occurs more commonly in",
@@ -38605,6 +38731,78 @@
       "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef",
       "source": "Hazzard 8e"
     },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/opening@3122ea948a5441c46ed9f65733187a8a6c1780ac2703bf39db5c290d74b2e496": {
+      "source": "Harrison 22e",
+      "locator": "p. 270",
+      "firstSix": "The cardiac examina tion should focus",
+      "sha256": "78f30697f88c1a5927154d9c510bca2a320317fd02dfba30fdd4e31e0ef15e11"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/opening@c2be23d1ef8baeaf249079c4cce65cabdb0b4d315b2f25e6b0b9c292fed935a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Echocardiography is indicated when systolic dysfunction",
+      "sha256": "41853fd8ea1a53018b72fe4dcdbd22ea5008ddde21c7c87d22fa7b10211162b9"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/0@7ce1ca27ddb05c24cc5c9576620d32dc0bcb5ef5e5465c0c3d39d3433af6a374": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "CT of the chest is generally",
+      "sha256": "a111ed72e88af0f58a17544e4d0668648e5996caa5edf41fa4c0922989427d64"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/0@adae2652689b49d5d75f5634edafd714081e0d74c1075e533655e5bc2852116d": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "CT of the chest is generally",
+      "sha256": "a111ed72e88af0f58a17544e4d0668648e5996caa5edf41fa4c0922989427d64"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/1@2a36476d3a0e2625c2f6ab75b432a70ac11edb7d2f1b2a0d57e2ae73fb6fa861": {
+      "source": "Harrison 22e",
+      "locator": "p. 270",
+      "firstSix": "The cardiac examina tion should focus",
+      "sha256": "78f30697f88c1a5927154d9c510bca2a320317fd02dfba30fdd4e31e0ef15e11"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/1@41853fd8ea1a53018b72fe4dcdbd22ea5008ddde21c7c87d22fa7b10211162b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Echocardiography is indicated when systolic dysfunction",
+      "sha256": "41853fd8ea1a53018b72fe4dcdbd22ea5008ddde21c7c87d22fa7b10211162b9"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/2@7f980923d930b43042b3ddd6b1a84bd177f83e76df4de781bf95d438ef521bc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additional laboratory studies should include electrocardiography",
+      "sha256": "ea75d0e9b2938597efa99e2efa2b2185333a614039ff2cc3ec2fc1a1b8d3e72b"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/2@c74327a7a51861edd8b525e889f6eaf2e858a8583f2d1db1f931b92c0672b6a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Additional laboratory studies should include electrocardiography",
+      "sha256": "ea75d0e9b2938597efa99e2efa2b2185333a614039ff2cc3ec2fc1a1b8d3e72b"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/3@030070d5f40a9366913057ca3ddc2161e99321cf795363280cf427a3135a4383": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "DISTINGUISHING CARDIOVASCULAR FROM RESPIRATORY SYSTEM DYSPNEA",
+      "sha256": "ed2041b8b33ba10d078be17524254e439a0deb9520ae9bc1b439b87d1b5df842"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/option/3@7926590af2d58a02efd877f842e39d2bd236cc0b40ef61649dbd0fcf251ddd30": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "DISTINGUISHING CARDIOVASCULAR FROM RESPIRATORY SYSTEM DYSPNEA",
+      "sha256": "ed2041b8b33ba10d078be17524254e439a0deb9520ae9bc1b439b87d1b5df842"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/trap@03d8203f2b3ea2619b67b1d8fe1b069df159f1775550ff40ef5b1e710a174b9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "Echocardiography is indicated when systolic dysfunction",
+      "sha256": "41853fd8ea1a53018b72fe4dcdbd22ea5008ddde21c7c87d22fa7b10211162b9"
+    },
+    "question/mcq-2fe3db56c0570fb4f1d6ac08/trap@bf97b50aa537432ddb6953ff7fea4972ab9d6c35f36fc3cf4445ddfb7bbd89bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 271",
+      "firstSix": "CT of the chest is generally",
+      "sha256": "a111ed72e88af0f58a17544e4d0668648e5996caa5edf41fa4c0922989427d64"
+    },
     "question/mcq-3000a3b52a1c7be7af13bd6b/opening@b7c16832f42a8103cb1f0d74fa2ba657fcee2097e9b12d456c7b7a80771fbe4a": {
       "source": "Hazzard 8e",
       "locator": "p. 1268",
@@ -57954,6 +58152,72 @@
       "locator": "p. 114",
       "firstSix": "Identify a trusted person as a",
       "sha256": "1c0314017df1ced2056c100ddaf5665e844f0117740de7bc04e0ed71a60c50cd"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/opening@178afdf6a95fbe428f9d6f072c947aa5f8a3f85e440b7b005ec10c3dd11b9396": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/opening@5b9135c0633ca221cc3c993e75671b3562e66a9082698ef1dfd9425151f4a482": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/0@222015a646a7fbb711db111edfdcdeedb867953c175391819350abfb9339e745": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/0@e1ad791f038603d652810599b1fd9d41d9c781a23d741d643f89c1175ef02212": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/1@b2088853e7b54f5bb83a716201c7fd03cfd3f582a43cb68f4ef850f750b2b205": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/1@db2eeac359c8c9cc018ba8d150b0e089116b41da52a80d5e85eb87453103303b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/2@0e140d9197730266ad6917e013093324f9e053787716cabdbcbc4fcda5b1a13e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/2@8d986ea8874d75fcd81c345ffab679d43d5f6c1cf401b424f6e43706f33b284c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/3@7857e11369a955302c2ff5d97367583af0e214e4dfcfaaaf62b5b4cde59d09de": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/option/3@b25f49b63d2404870c653c6edee520cf0111109a1c5e06f15c61fcd63f61a0db": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
+    },
+    "question/mcq-4e973a3fc1b37780e53c4b0c/trap@b47b690c2c0ee367ae68492bbb4ac7ccd3bbb0b5d5ef295b4ec342583a879119": {
+      "source": "Harrison 22e",
+      "locator": "p. 3422",
+      "firstSix": "lower daily dose with valproic Ataxia",
+      "sha256": "437aada149ae19a41bf11cc8a54fa6c533fdff61b5070bd120ab9eeb06ad48a3"
     },
     "question/mcq-4ea0e38022bf9d5645f8e014/opening@b5e6a38417cfd4bbd53f963495140b0293416730aac6327ee42a0da485b31205": {
       "firstSix": "Haloperidol 0.25 0.5 mg oral or",
@@ -137665,6 +137929,78 @@
       "firstSix": "Initial doses of 1 mg/kg eg",
       "sha256": "078e10ec056c21c1200105e1137590d7f13b99b1ba4a6a9f3bd5a1aa86fb9733"
     },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/opening@9dce853a3912e49d6db8e1be09f3dac0aac2475f17cd205ebccac5ea514351ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A lumbar puncture is indicated if",
+      "sha256": "40477d4a84b3a4b4e62349ca9d3f251f82e6396f29da69d5217ac6f0a3972da6"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/opening@caa4ca96566117ab24113c2fc9cc412f3aa1ad07683e17378cf0bdac13f8d269": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A lumbar puncture is indicated if",
+      "sha256": "40477d4a84b3a4b4e62349ca9d3f251f82e6396f29da69d5217ac6f0a3972da6"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/0@063ac9bb43ff2a8358a703db569e6c8727ef75ec9519d02cbfd41359f922335c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A lumbar puncture is indicated if",
+      "sha256": "40477d4a84b3a4b4e62349ca9d3f251f82e6396f29da69d5217ac6f0a3972da6"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/0@938f33ad7845c9514bbc57634aa75d40284083dddd18b354ef5ab7a028bdcacf": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A lumbar puncture is indicated if",
+      "sha256": "40477d4a84b3a4b4e62349ca9d3f251f82e6396f29da69d5217ac6f0a3972da6"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/1@16940820e9e51dcd9f6a91adcb6e246f337820ffed16d384453ac276a80c2b97": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "E LABORATORY STUDIES Routine blood studies",
+      "sha256": "c191db7d6dc904c23b21e11d64baef3807b1c277399d966dd177640312989b7f"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/1@e08f95ae0aea629c49596b3fbd71fcfac4b7da6df1405db932213c678533bb20": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "E LABORATORY STUDIES Routine blood studies",
+      "sha256": "c191db7d6dc904c23b21e11d64baef3807b1c277399d966dd177640312989b7f"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/2@13cb40e0d1eb7d2151e01e9826c4c938cad5ee74da2369ca34be6580b2b3980e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A screen for toxins in blood",
+      "sha256": "f2d4b93c2c20357009d43a9444b39bc614afae8abbc331b6272e181aff2b21a5"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/2@4c56e0ce997f889e1acdf9bc001025d3fb66fde4e16e802c0f98d4f97377c3dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A screen for toxins in blood",
+      "sha256": "f2d4b93c2c20357009d43a9444b39bc614afae8abbc331b6272e181aff2b21a5"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/3@900e3108b76d715348cbe80c782b3a7d4ba70aafc1012e9b8db83ab89f24666b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "Testing for autoantibodies in the serum",
+      "sha256": "8d14edd5a225a4a7d0c7b90b8b3b8a0ec7a9e396944d70368da3626b43e59d79"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/option/3@c8e2c7c39400a7e73fb82e03edff6e626914d522a2f571a608b74ff2110a6d69": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "Testing for autoantibodies in the serum",
+      "sha256": "8d14edd5a225a4a7d0c7b90b8b3b8a0ec7a9e396944d70368da3626b43e59d79"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/trap@16b56ea902f8728ba170d6f1642e0223db8b0b4d1153386bd471ae32e8bb0350": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A screen for toxins in blood",
+      "sha256": "f2d4b93c2c20357009d43a9444b39bc614afae8abbc331b6272e181aff2b21a5"
+    },
+    "question/mcq-c463ba6a4bb04dafdc57c2b1/trap@db6520ace6c4b36998c4e77d436ab8daeec24e5b1fdf3172fe5e9dca11730270": {
+      "source": "Harrison 22e",
+      "locator": "p. 3417",
+      "firstSix": "A screen for toxins in blood",
+      "sha256": "f2d4b93c2c20357009d43a9444b39bc614afae8abbc331b6272e181aff2b21a5"
+    },
     "question/mcq-c466bc6055937daf6da1a150/opening@ac3579cf005a29d5539a284601431aeaf2f0de685d6ea7682d4c66449bfb817d": {
       "source": "Hazzard 8e",
       "locator": "p. 1306",
@@ -167247,6 +167583,78 @@
       "locator": "p. 682",
       "firstSix": "Urinary incontinence leads to moisture-associated skin",
       "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/opening@37421398b3878b65c7f737f55fa10bf48ed512f5a744ec69debcde2fd80066a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "loss of consciousness and pelvic thrusting",
+      "sha256": "c5fbd6ef97ffd626b012d1de6324735cf2b0c49ef7c490d01d37f4eee67f8fb6"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/opening@e24013196912c0108ecea527ffefb97d21b045b028eafa2a29a14232a517ff25": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "loss of consciousness and pelvic thrusting",
+      "sha256": "c5fbd6ef97ffd626b012d1de6324735cf2b0c49ef7c490d01d37f4eee67f8fb6"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/0@4bce499191e1b17571b143e947b96e3109ce68978b899fab794c3c1d9446bd03": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Characteristics of a seizure include the",
+      "sha256": "aeda5dbbc7e95f62af9d7f116c7691fe105f5650ac747b24a0bcc55fa684f03f"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/0@f03f140fe4ae2c0abb38f945c3f3f45104bb7f7741c77cc46ad969c319d4da75": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "Characteristics of a seizure include the",
+      "sha256": "aeda5dbbc7e95f62af9d7f116c7691fe105f5650ac747b24a0bcc55fa684f03f"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/1@f7f9a8dd498dbbf34c964d50ed502c0b146f36ca7685145b3adb986b3a677901": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "E PSYCHOGENIC SEIZURES Psychogenic seizures are",
+      "sha256": "ee95e4e5487532b488cf9212ada318ff7449237f6c516131da6d5f2fce694faf"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/1@fcba31573daa0e8982d5aafe7554de4af0bac0afedfeb845ede0f5110ccf8af1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "loss of consciousness and pelvic thrusting",
+      "sha256": "c5fbd6ef97ffd626b012d1de6324735cf2b0c49ef7c490d01d37f4eee67f8fb6"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/2@7c3daad9e24674532f5b2d1707f798454b6dbc11ce6079949e90b0ccd6f63818": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/2@cdf555675f535ccce19e4a7971284fc02ee7dc7ee1395109555c9925c5851fed": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "A brief period i.e 1-10 s",
+      "sha256": "e073ec94a70ec04e68d6c413368098e2580b48016b87a2468321de1d101e2048"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/3@1ac4db0a7b7c1932ddf8a93eaedcb9159678902afe81f36fe7d131f29bc28a45": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "B Burst of repetitive spikes occurring",
+      "sha256": "124296ab2089693f7b5fc4917c8d9402811e9edc8afd45143ace4d3da80ca79d"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/option/3@cb724877db4ecdda50ca5e3c64d1b3a778bc4dfb4954c403aae896c86802626b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3418",
+      "firstSix": "B Burst of repetitive spikes occurring",
+      "sha256": "124296ab2089693f7b5fc4917c8d9402811e9edc8afd45143ace4d3da80ca79d"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/trap@72e9cdd4fbb34262a8d7b198cda3d0fa3013aa510faa60ca865d0c2ea0b0e576": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Generalized tonic-clonic seizures always produce marked",
+      "sha256": "27cb2a53306c20b96fdd728ef89a911813399cdc5a126daae933582099cd6ac2"
+    },
+    "question/mcq-f104bfe00193e8de392241b3/trap@b5229592341120fb50a541eadda334f71c4b4811c44e433cb9aa2800c9db2caf": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "loss of consciousness and pelvic thrusting",
+      "sha256": "c5fbd6ef97ffd626b012d1de6324735cf2b0c49ef7c490d01d37f4eee67f8fb6"
     },
     "question/mcq-f10a2bec4877e1920aecd0b6/opening@4b416757d704c2395bfae47c2a124ff47984cdf0ca254a5825112476b263b18b": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
