@@ -247080,6 +247080,18 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/8s/sentence/5f12dc7742e36da11515@5f12dc7742e36da11515a75b2e066105e19af78ba672a49d410c1aa0a895b5d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 124",
+      "firstSix": "Economic Assessment Many older adults live",
+      "sha256": "52ebda2e9ff6666e4ac861856f7a8b726f30e00ba92429086b9dada740fff070"
+    },
+    "study/8s/sentence/dbea86919eefb639c620@dbea86919eefb639c620a94ac619ea5f02b833325e649b3c011fe20e6b1d3d0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 131",
+      "firstSix": "CGA with geriatric comanagement of frail",
+      "sha256": "4edb7a4a76a28330e55ce90861398d84f6b44fad14567a4440d499781455369b"
     }
   },
   "corrections": {
@@ -251124,8 +251136,8 @@
       "change": "f3d5774d9a3c29c4b9186ae36a8aeee37484828e05ade3d1e6f6048d268d2619"
     },
     "study/8s": {
-      "issue": "r4-guide#46",
-      "change": "26ed3bc01ad6dced7a5c88f6aa7984724f00757d11cae01c46ef9f6e4caa0d0f"
+      "issue": "hazzard-study#ch8",
+      "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
       "issue": "r2-pg8#5/7/9/10/11/15/16/21/r2fix",
