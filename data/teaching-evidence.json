@@ -1940,12 +1940,6 @@
       "sha256": "b10d720d19cad89d00393101ef408406c3eb928fe6bb3d557118d168e3769df4",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch44-study-recall-13@eab2f5ebcfd0d0cc47f18a59e81651dc9f2bbe3fffd9cb066aa46081eba9ee0f": {
-      "firstSix": "Cognitive behavioral therapy for insomnia CBT-I",
-      "locator": "p. 659",
-      "sha256": "4f8bfad9bb360e970f8cf19255fe0d0e686a7ab34f67bde7756d303fe833c8dc",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch44-study-recall-14@1a4f91566eba4542bf91cacec0e97c2ef96b4aad385f3770747bb0da9b68823d": {
       "firstSix": "The tricyclic antidepressant doxepin has recently",
       "locator": "p. 661",
@@ -240426,6 +240420,24 @@
       "locator": "p. 1489",
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
+    },
+    "flashcard/ch44-study-recall-13@5d40f6cdf051143c0bcb4d495ffe1c96ff4498f109db82a5463b33c7fc1a0c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "It is the recommended first-line treatment",
+      "sha256": "86d9ab99fadd1ea727e2c4ee3eab57ce91f19f18aaac577138436b3851f9fbf5"
+    },
+    "flashcard/ch44-study-recall-13@c59c8143d83bf476e655554fd6daef9a283e758ac8a2aa646d93e68f4c7c7a88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Effective behavioral interventions for insomnia go",
+      "sha256": "080caca987a4112176f1b949c84becbdb006b7bf599d16bea87493f8e4927d55"
+    },
+    "study/44s/sentence/01225ae650a807264c37@01225ae650a807264c37ca45fdcd592457f853a5dd3910c3d5b8e229c25be57f": {
+      "source": "guidelines/FDA-label-Ambien-CR-zolpidem-2025-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "WARNING COMPLEX SLEEP BEHAVIORS Complex sleep",
+      "sha256": "04b2c247b0cad2fd9717ace93eb011673fd08dfc95081144abac4ec76abd58d1"
     }
   },
   "corrections": {
@@ -244242,8 +244254,8 @@
       "issue": "numbers-n2#27"
     },
     "flashcard/ch44-study-recall-13": {
-      "change": "264484ef5ff894907960480ce42fab919c2377c0196d5665e97c140bfb10886d",
-      "issue": "numbers-n2#28"
+      "issue": "hazzard-study#ch44",
+      "change": "f1110634f59e5fec9a5761a4703e6a00a1ca502853f589dd4dc48de20eb72731"
     },
     "flashcard/ch44-study-recall-7": {
       "change": "7f95746afd998ca26d0e5eab5387288f113c986a3a79987d826f6ce5efab9a0f",
@@ -244414,8 +244426,8 @@
       "issue": "numbers-n2#96"
     },
     "study/44s": {
-      "issue": "r4-guide#39/r4-guide#40/r4-guide#41/r4-guide#42",
-      "change": "88078e880f9f09856674cb4cf28930b204424395f99af087c612f6142e414189"
+      "issue": "hazzard-study#ch44",
+      "change": "f6c484ed28bfe04f67a386ae4e198e6003b6cd9d2dd6f4162ab9186aaff11e21"
     },
     "study/47s": {
       "change": "acb6f5f1447f7a8925053fc8724d4120ffc10da163f19e0e51523469f9695a4c",
