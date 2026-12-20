@@ -135710,7 +135710,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Inattention with fluctuating arousal marks delirium, whereas a primary psychotic disorder typically leaves attention and alertness intact. Her failed months-backward test and dozing show delirium on top of her chronic delusions.**\n\n**A. Delirium from the acute infection.** Acute onset during cellulitis, failure on months backward and drowsiness alternating with alertness are the features of delirium. The new paranoid belief is one of its symptoms.\n**B. Her delusional disorder relapsing.** A relapse would bring new beliefs with intact attention and normal arousal. Her inattention and fluctuating alertness are not explained by her chronic delusions.\n**C. Psychotic depression in hospital.** Depression with psychosis would show low mood with mood-congruent delusions of guilt or ruin. Depression does not cause drowsiness alternating with alertness.\n**D. Lewy body dementia with delusions.** Fluctuations in Lewy body dementia evolve over months with visual hallucinations and parkinsonism. Her change began on day three of an acute illness.\n\nTrap: Her delusional disorder relapsing is tempting because paranoia is her known illness, but dozing mid-conversation and failing months backward show inattention and altered arousal, which a primary psychotic disorder spares.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 886 and NICE CG103, recommendations 1.3.1 and 1.6.3.",
+    "explanation": "**Delirium brings impaired attention with a level of consciousness that waxes and wanes, whereas acute psychosis keeps consciousness normal. Her dozing that alternates with alertness, with a failed months-backward test, shows delirium on top of her chronic delusions.**\n\n**A. Delirium from the acute infection.** Acute onset during cellulitis, failure on months backward and drowsiness alternating with alertness are the features of delirium. The new paranoid belief is one of its symptoms.\n**B. Her delusional disorder relapsing.** In acute psychosis the level of consciousness stays normal, although attention can vary. Her drowsiness alternating with alertness is not explained by her chronic delusions.\n**C. Psychotic depression in hospital.** Depression with psychosis would show low mood with mood-congruent delusions of guilt or ruin. Depression does not cause drowsiness alternating with alertness.\n**D. Lewy body dementia with delusions.** Fluctuations in Lewy body dementia evolve over months with visual hallucinations and parkinsonism. Her change began on day three of an acute illness.\n\nTrap: Her delusional disorder relapsing is tempting because paranoia is her known illness, but dozing mid-conversation that alternates with alertness shows an altered level of consciousness, which acute psychosis does not cause.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 886 and NICE CG103, recommendations 1.3.1 and 1.6.3.",
     "ref": "Hazzard 8e, Ch. 58, pp. 883, 886 and NICE CG103, recommendations 1.3.1 and 1.6.3",
     "images": [],
     "topic": 5,
@@ -135739,7 +135739,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her delusional disorder relapsing.** A relapse would bring new beliefs with intact attention and normal arousal. Her inattention and fluctuating alertness are not explained by her chronic delusions."
+          "body": ". Her delusional disorder relapsing.** In acute psychosis the level of consciousness stays normal, although attention can vary. Her drowsiness alternating with alertness is not explained by her chronic delusions."
         }
       ],
       [
@@ -135759,7 +135759,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Inattention with fluctuating arousal marks delirium, whereas a primary psychotic disorder typically leaves attention and alertness intact. Her failed months-backward test and dozing show delirium on top of her chronic delusions.**\n"
+        "text": "**Delirium brings impaired attention with a level of consciousness that waxes and wanes, whereas acute psychosis keeps consciousness normal. Her dozing that alternates with alertness, with a failed months-backward test, shows delirium on top of her chronic delusions.**\n"
       },
       {
         "options": [
@@ -135782,7 +135782,7 @@
         ]
       },
       {
-        "text": "\nTrap: Her delusional disorder relapsing is tempting because paranoia is her known illness, but dozing mid-conversation and failing months backward show inattention and altered arousal, which a primary psychotic disorder spares.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 886 and NICE CG103, recommendations 1.3.1 and 1.6.3."
+        "text": "\nTrap: Her delusional disorder relapsing is tempting because paranoia is her known illness, but dozing mid-conversation that alternates with alertness shows an altered level of consciousness, which acute psychosis does not cause.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 886 and NICE CG103, recommendations 1.3.1 and 1.6.3."
       }
     ],
     "content_changed": true
@@ -210141,7 +210141,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Apolipoprotein E is the only established susceptibility gene consistently associated with late-onset Alzheimer disease, which accounts for more than 95% of cases.**\n\n**A. יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** Familial younger-onset disease is linked to the amyloid precursor protein and presenilin genes, which explain about 40% of familial cases.\n**B. הגן APOE נמצא על כרומוזום 21 וקשור לסיכון לדמנציה באנשים עם תסמונת דאון.** The apolipoprotein E gene maps to chromosome 19, whereas chromosome 21 carries the amyloid precursor protein gene.\n**C. המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin 1 and 2 mutations cause familial younger-onset disease, typically with symptoms in the late 40s or early 50s.\n**D. הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** Inheriting a single copy of the apolipoprotein E epsilon-4 allele raises Alzheimer risk fourfold, and two copies raise it 12-fold. Unlike autosomal dominant familial mutations, this susceptibility allele alone is insufficient to cause disease without additional factors.\n\nTrap: Presenilin genes are tempting because they are well-known Alzheimer genes, but they cause younger-onset familial disease.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898.",
+    "explanation": "**Apolipoprotein E is the only established susceptibility gene consistently found associated with late-onset Alzheimer disease. More than 40 other polymorphisms have been associated with increased risk, but none has been uniformly confirmed in every population group studied.**\n\n**A. יותר מחצי מהמקרים של YOUNGER-ONSET ALZHEIMER’S DISEASE קשורים למוטציה בגן CARD11 על כרומוזום 7.** Familial younger-onset disease is linked to the amyloid precursor protein and presenilin genes, which explain about 40% of familial cases.\n**B. הגן APOE נמצא על כרומוזום 21 וקשור לסיכון לדמנציה באנשים עם תסמונת דאון.** The apolipoprotein E gene maps to chromosome 19, whereas chromosome 21 carries the amyloid precursor protein gene.\n**C. המוטציות בגנים ל- PRESENILIN 1 ו- PRESENILIN 2 נמצאו קשורות ל-LATER ONSET ALZHEIMER’S DISEASE.** Presenilin 1 and 2 mutations cause familial younger-onset disease, typically with symptoms in the late 40s or early 50s.\n**D. הגן APOE הוא היחיד שנמצא בקשר ברור עם LATER-ONSET ALZHEIMER’S DISEASE.** Inheriting a single copy of the apolipoprotein E epsilon-4 allele raises Alzheimer risk fourfold, and two copies raise it 12-fold. Unlike autosomal dominant familial mutations, this susceptibility allele alone is insufficient to cause disease without additional factors.\n\nTrap: Presenilin genes are tempting because they are well-known Alzheimer genes, but they cause younger-onset familial disease.\n\nReference · Hazzard 8e, ch. 59, pp. 897–898.",
     "ref": "Hazzard 8e · p. 897-898",
     "images": [],
     "topic": 6,
@@ -210186,7 +210186,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Apolipoprotein E is the only established susceptibility gene consistently associated with late-onset Alzheimer disease, which accounts for more than 95% of cases.**\n"
+        "text": "**Apolipoprotein E is the only established susceptibility gene consistently found associated with late-onset Alzheimer disease. More than 40 other polymorphisms have been associated with increased risk, but none has been uniformly confirmed in every population group studied.**\n"
       },
       {
         "options": [
@@ -482243,20 +482243,20 @@
     "id": "mcq-c03ed33ac5da281ba9d159d1",
     "sourceIndex": 6919,
     "kind": "practice",
-    "q": "A 73-year-old man with chronic obstructive pulmonary disease is admitted with community-acquired pneumonia. Forced expiratory volume in one second is 32% predicted, and he received five antibiotic courses for exacerbations last year. He was hospitalized with intravenous antibiotics 5 months ago. Radiography shows lower-lobe consolidation without cavity or effusion. Which pathogen needs added coverage?",
+    "q": "A 73-year-old man with chronic obstructive pulmonary disease is admitted to intensive care with severe community-acquired pneumonia. His forced expiratory volume in one second is 30% predicted, and he had five antibiotic courses in the past year, the last given intravenously in hospital 2 months ago. Which beta-lactam should his empirical regimen include?",
     "o": [
-      "Pseudomonas aeruginosa",
-      "Methicillin-resistant S. aureus",
-      "Mycobacterium tuberculosis",
-      "Oral anaerobic bacteria"
+      "Cefepime",
+      "Ertapenem",
+      "Ceftriaxone",
+      "Amoxicillin/clavulanate"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Forced expiratory volume below 35% predicted with more than four antibiotic courses a year marks risk of Pseudomonas aeruginosa in pneumonia. That risk justifies coverage beyond the routine regimen.**\n\n**A. Pseudomonas aeruginosa.** His forced expiratory volume of 32% predicted and five courses last year both meet markers of risk for this organism.\n**B. Methicillin-resistant S. aureus.** Hospitalization with intravenous antibiotics within the past 90 days, or a prior respiratory isolate, would call for this coverage, whereas his admission was 5 months ago.\n**C. Mycobacterium tuberculosis.** An upper-lobe cavity or a high-risk exposure such as prison would raise concern for tuberculosis, whereas his film shows lower-lobe consolidation without cavity.\n**D. Oral anaerobic bacteria.** Lung abscess or empyema would justify anaerobic coverage, whereas his radiograph shows simple consolidation without cavity or effusion.\n\nTrap: Methicillin-resistant S. aureus is tempting after a recent admission, but that risk needs hospitalization with intravenous antibiotics within 90 days, and his was 5 months ago.\n\nReference · Hazzard 8e, ch. 105, pp. 1682–1684, Tables 105-2 and 105-3. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
-    "ref": "Hazzard 8e, ch. 105, pp. 1682–1684, Tables 105-2 and 105-3. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
+    "explanation": "**Severe pneumonia with very severe airflow limitation, repeated antibiotic courses and recent intravenous treatment in hospital calls for a beta-lactam active against Pseudomonas aeruginosa, such as cefepime, until cultures return.**\n\n**A. Cefepime.** Airflow limitation below 35% predicted, multiple antibiotic courses and intensive care admission raise suspicion of Pseudomonas, against which cefepime is directed. After recent hospital treatment with intravenous antibiotics, severe pneumonia is covered empirically and treatment is narrowed at 48 hours if cultures are negative.\n**B. Ertapenem.** This carbapenem is directed at Enterobacteriaceae that produce extended-spectrum beta-lactamase, and it is not among the drugs directed at Pseudomonas. It would fit if his sputum had grown such a Klebsiella.\n**C. Ceftriaxone.** Ceftriaxone is a standard beta-lactam for severe pneumonia, but an antipseudomonal one is added when there are risk factors for Pseudomonas. Ceftriaxone would fit if he had mild airflow limitation and no recent antibiotics or hospital stay.\n**D. Amoxicillin/clavulanate.** This drug suits community-acquired pneumonia treated at home or on a ward, and it is not among those directed at Pseudomonas. It would fit milder pneumonia without these risk factors.\n\nTrap: Ertapenem is tempting as a broad carbapenem, but it is not directed at Pseudomonas, the organism his lung disease and recent antibiotics put at issue.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
     "images": [],
     "topic": 27,
     "law": false,
@@ -482264,46 +482264,47 @@
     "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-A5-final",
-      "route": "practice-rewrite",
+      "release": "v916",
+      "route": "gapsB",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
-      "locator": "Hazzard 8e, ch. 105, pp. 1682–1684, Tables 105-2 and 105-3. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
+      "locator": "Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:59:39+00:00"
+      "changedAt": "2026-12-20T08:07:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pseudomonas aeruginosa.** His forced expiratory volume of 32% predicted and five courses last year both meet markers of risk for this organism."
+          "body": ". Cefepime.** Airflow limitation below 35% predicted, multiple antibiotic courses and intensive care admission raise suspicion of Pseudomonas, against which cefepime is directed. After recent hospital treatment with intravenous antibiotics, severe pneumonia is covered empirically and treatment is narrowed at 48 hours if cultures are negative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methicillin-resistant S. aureus.** Hospitalization with intravenous antibiotics within the past 90 days, or a prior respiratory isolate, would call for this coverage, whereas his admission was 5 months ago."
+          "body": ". Ertapenem.** This carbapenem is directed at Enterobacteriaceae that produce extended-spectrum beta-lactamase, and it is not among the drugs directed at Pseudomonas. It would fit if his sputum had grown such a Klebsiella."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mycobacterium tuberculosis.** An upper-lobe cavity or a high-risk exposure such as prison would raise concern for tuberculosis, whereas his film shows lower-lobe consolidation without cavity."
+          "body": ". Ceftriaxone.** Ceftriaxone is a standard beta-lactam for severe pneumonia, but an antipseudomonal one is added when there are risk factors for Pseudomonas. Ceftriaxone would fit if he had mild airflow limitation and no recent antibiotics or hospital stay."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral anaerobic bacteria.** Lung abscess or empyema would justify anaerobic coverage, whereas his radiograph shows simple consolidation without cavity or effusion."
+          "body": ". Amoxicillin/clavulanate.** This drug suits community-acquired pneumonia treated at home or on a ward, and it is not among those directed at Pseudomonas. It would fit milder pneumonia without these risk factors."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Forced expiratory volume below 35% predicted with more than four antibiotic courses a year marks risk of Pseudomonas aeruginosa in pneumonia. That risk justifies coverage beyond the routine regimen.**\n"
+        "text": "**Severe pneumonia with very severe airflow limitation, repeated antibiotic courses and recent intravenous treatment in hospital calls for a beta-lactam active against Pseudomonas aeruginosa, such as cefepime, until cultures return.**\n"
       },
       {
         "options": [
@@ -482326,7 +482327,7 @@
         ]
       },
       {
-        "text": "\nTrap: Methicillin-resistant S. aureus is tempting after a recent admission, but that risk needs hospitalization with intravenous antibiotics within 90 days, and his was 5 months ago.\n\nReference · Hazzard 8e, ch. 105, pp. 1682–1684, Tables 105-2 and 105-3. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11."
+        "text": "\nTrap: Ertapenem is tempting as a broad carbapenem, but it is not directed at Pseudomonas, the organism his lung disease and recent antibiotics put at issue.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11."
       }
     ],
     "content_changed": true
@@ -524097,20 +524098,20 @@
     "id": "mcq-f66aaf2eca8cf506cc5f0163",
     "sourceIndex": 12007,
     "kind": "practice",
-    "q": "At a memory clinic, a 79-year-old woman reports 1 year of worsening memory and now misses bill payments. A brain scan 3 years ago, after a fall, was normal. Blood tests are unremarkable. Which investigation is most appropriate now?",
+    "q": "At a memory clinic, a 79-year-old man with hypertension has 18 months of forgetfulness. Twice weekly he stares, smacks his lips and is unresponsive for a minute, then stays muddled. Blood tests and brain magnetic resonance imaging are unremarkable. Which investigation is most appropriate next?",
     "o": [
-      "Positron emission tomography for amyloid deposits",
-      "Non-contrast computed tomography of the head",
-      "Electroencephalography of cerebral activity",
-      "Magnetic resonance angiography of head and neck"
+      "Cerebrospinal fluid amyloid and tau assay",
+      "Positron emission tomography with fluorodeoxyglucose",
+      "Magnetic resonance angiography of head and neck",
+      "Electroencephalography of cerebral activity"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Brain imaging obtained for another reason before cognitive symptoms began should usually be repeated. Her normal scan preceded her decline by about 2 years.**\n\n**A. Positron emission tomography for amyloid deposits.** Amyloid imaging to separate frontotemporal dementia from Alzheimer disease is reserved for specialty clinics. It would fit if current structural imaging were available and that distinction remained in question.\n**B. Non-contrast computed tomography of the head.** Her earlier scan cannot show changes arising since then, so she should be reimaged. This study is usually sufficient to screen for significant cerebrovascular disease, tumors, subdural hematoma and normal pressure hydrocephalus.\n**C. Electroencephalography of cerebral activity.** This may be considered when a seizure disorder or Creutzfeldt–Jakob disease is suspected. It would fit if her history had raised either concern.\n**D. Magnetic resonance angiography of head and neck.** Angiography may help identify significant stenosis that could cause hypoperfusion. It would fit if current imaging were available and findings such as carotid bruits suggested a vascular contribution.\n\nTrap: Positron emission tomography for amyloid deposits is tempting in a memory clinic after a normal scan, but that scan preceded her symptoms and current structural imaging is still needed.\n\nReference · Hazzard 8e, ch. 59, p. 906.",
-    "ref": "Hazzard 8e, ch. 59, p. 906",
+    "explanation": "**Recurrent brief spells of unresponsiveness raise concern for a seizure disorder, so electroencephalography is the investigation to add for this man.**\n\n**A. Cerebrospinal fluid amyloid and tau assay.** This may improve diagnostic accuracy for Alzheimer disease but is generally not recommended for widespread practice, and it does not address his spells. Specialty clinics may use cerebrospinal fluid to differentiate between dementias, such as when normal pressure hydrocephalus is in question.\n**B. Positron emission tomography with fluorodeoxyglucose.** This imaging to differentiate frontotemporal dementia from Alzheimer disease is reserved for specialty clinics. It would fit if that distinction were the open question, rather than a possible seizure disorder.\n**C. Magnetic resonance angiography of head and neck.** Angiography may help identify significant stenosis causing hypoperfusion, but hypertension alone does not explain these episodes. It would be more relevant if a finding such as a carotid bruit suggested a vascular contribution.\n**D. Electroencephalography of cerebral activity.** His repeated staring and lip smacking with unresponsiveness, followed by muddle, suggest possible seizures. This study may be considered when a seizure disorder is suspected.\n\nTrap: Cerebrospinal fluid amyloid and tau assay is tempting in a memory clinic when imaging is unremarkable, but his episodes of unresponsiveness point to a possible seizure disorder that needs its own evaluation.\n\nReference · Hazzard 8e, Ch. 59, p. 906.",
+    "ref": "Hazzard 8e, Ch. 59, p. 906",
     "images": [],
     "topic": 6,
     "law": false,
@@ -524122,34 +524123,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Positron emission tomography for amyloid deposits.** Amyloid imaging to separate frontotemporal dementia from Alzheimer disease is reserved for specialty clinics. It would fit if current structural imaging were available and that distinction remained in question."
+          "body": ". Cerebrospinal fluid amyloid and tau assay.** This may improve diagnostic accuracy for Alzheimer disease but is generally not recommended for widespread practice, and it does not address his spells. Specialty clinics may use cerebrospinal fluid to differentiate between dementias, such as when normal pressure hydrocephalus is in question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Non-contrast computed tomography of the head.** Her earlier scan cannot show changes arising since then, so she should be reimaged. This study is usually sufficient to screen for significant cerebrovascular disease, tumors, subdural hematoma and normal pressure hydrocephalus."
+          "body": ". Positron emission tomography with fluorodeoxyglucose.** This imaging to differentiate frontotemporal dementia from Alzheimer disease is reserved for specialty clinics. It would fit if that distinction were the open question, rather than a possible seizure disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Electroencephalography of cerebral activity.** This may be considered when a seizure disorder or Creutzfeldt–Jakob disease is suspected. It would fit if her history had raised either concern."
+          "body": ". Magnetic resonance angiography of head and neck.** Angiography may help identify significant stenosis causing hypoperfusion, but hypertension alone does not explain these episodes. It would be more relevant if a finding such as a carotid bruit suggested a vascular contribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Magnetic resonance angiography of head and neck.** Angiography may help identify significant stenosis that could cause hypoperfusion. It would fit if current imaging were available and findings such as carotid bruits suggested a vascular contribution."
+          "body": ". Electroencephalography of cerebral activity.** His repeated staring and lip smacking with unresponsiveness, followed by muddle, suggest possible seizures. This study may be considered when a seizure disorder is suspected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Brain imaging obtained for another reason before cognitive symptoms began should usually be repeated. Her normal scan preceded her decline by about 2 years.**\n"
+        "text": "**Recurrent brief spells of unresponsiveness raise concern for a seizure disorder, so electroencephalography is the investigation to add for this man.**\n"
       },
       {
         "options": [
@@ -524172,16 +524173,17 @@
         ]
       },
       {
-        "text": "\nTrap: Positron emission tomography for amyloid deposits is tempting in a memory clinic after a normal scan, but that scan preceded her symptoms and current structural imaging is still needed.\n\nReference · Hazzard 8e, ch. 59, p. 906."
+        "text": "\nTrap: Cerebrospinal fluid amyloid and tau assay is tempting in a memory clinic when imaging is unremarkable, but his episodes of unresponsiveness point to a possible seizure disorder that needs its own evaluation.\n\nReference · Hazzard 8e, Ch. 59, p. 906."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 906",
+      "locator": "Hazzard 8e, Ch. 59, p. 906",
       "outcome": "VERIFIED",
-      "release": "v852",
-      "route": "unpark",
-      "changedAt": "2026-12-18T03:12:11+00:00"
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
+      "blindTest": "two-step decision"
     },
     "content_changed": true
   },
@@ -530791,20 +530793,20 @@
     "id": "mcq-f694c48f21f8f2a221eb1736",
     "sourceIndex": 7439,
     "kind": "practice",
-    "q": "An 82-year-old woman with moderately severe Alzheimer disease has completed two weeks of the usual stepwise memantine schedule without side effects. Her creatinine clearance is 26 mL/min. Which dose should she take next week?",
+    "q": "An 81-year-old woman with moderate Alzheimer disease has taken memantine for a year without complaints. Galantamine was added 3 weeks ago. For the past 2 weeks she has had headache and dizziness. Pulse and blood pressure are at her usual values. Which medication change is most appropriate?",
     "o": [
-      "5 mg once daily",
-      "5 mg twice daily",
-      "10 mg morning and 5 mg evening",
-      "10 mg twice daily"
+      "Stop memantine",
+      "Stop galantamine",
+      "Switch memantine to its once-daily form",
+      "Switch galantamine to its once-daily form"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**With severe renal impairment, a creatinine clearance of 5 to 29 mL/min, the memantine target is 5 mg twice daily. Two weeks of titration have already brought her to it.**\n\n**A. 5 mg once daily.** This is the first-week starting dose. It would be right if memantine were only now being started.\n**B. 5 mg twice daily.** Her clearance of 26 mL/min places her in the severe impairment range. The dose reached in the second week is therefore her target, and she stays on it.\n**C. 10 mg morning and 5 mg evening.** This is the usual third-week step. It would be right if her creatinine clearance were above 29 mL/min.\n**D. 10 mg twice daily.** This is the usual target of 20 mg a day. It would be right after the third week in a patient without severe renal impairment.\n\nTrap: 10 mg morning and 5 mg evening is the next step on the usual schedule, but that step leads to a target that her renal function does not allow.\n\nReference · Hazzard 8e, Ch. 59, pp. 911 and 913.",
-    "ref": "Hazzard 8e, Ch. 59, pp. 911 and 913",
+    "explanation": "**Headache and dizziness are listed effects of both drugs, so timing decides. They began after galantamine was added to memantine she had tolerated for a year, making galantamine the likelier cause.**\n\n**A. Stop memantine.** Memantine can cause headache and dizziness, but she took it for a year without complaints before these began. This would be the choice if memantine had been added 3 weeks ago to long-tolerated galantamine.\n**B. Stop galantamine.** She started it 3 weeks ago, the symptoms followed, and both are among its adverse effects. In moderate-to-severe disease, combining it with memantine has not been shown superior to either drug alone, so returning to memantine alone gives up no proven gain.\n**C. Switch memantine to its once-daily form.** The extended-release capsule also lists headache and dizziness among its adverse effects, and the new complaints need more than a change of schedule. It would fit if she were established on memantine, tolerating it, and her family wanted fewer daily doses.\n**D. Switch galantamine to its once-daily form.** Conversion to extended-release capsules keeps the same daily dosage, so it continues the likely culprit. It would fit if galantamine were well tolerated and once-daily dosing were wanted.\n\nTrap: Stop memantine is tempting because headache and dizziness are among its adverse effects, but she had taken it for a year without complaints before the new drug was added.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–914.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 911–914",
     "images": [],
     "topic": 6,
     "law": false,
@@ -530813,45 +530815,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Exelon Patch prescribing information 2024",
-      "locator": "Hazzard 8e, Ch. 59, pp. 911 and 913",
+      "locator": "Hazzard 8e, Ch. 59, pp. 911–914",
       "outcome": "VERIFIED",
-      "release": "v853",
-      "route": "unpark",
-      "changedAt": "2026-12-18T04:00:32+00:00"
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 5 mg once daily.** This is the first-week starting dose. It would be right if memantine were only now being started."
+          "body": ". Stop memantine.** Memantine can cause headache and dizziness, but she took it for a year without complaints before these began. This would be the choice if memantine had been added 3 weeks ago to long-tolerated galantamine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 5 mg twice daily.** Her clearance of 26 mL/min places her in the severe impairment range. The dose reached in the second week is therefore her target, and she stays on it."
+          "body": ". Stop galantamine.** She started it 3 weeks ago, the symptoms followed, and both are among its adverse effects. In moderate-to-severe disease, combining it with memantine has not been shown superior to either drug alone, so returning to memantine alone gives up no proven gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 10 mg morning and 5 mg evening.** This is the usual third-week step. It would be right if her creatinine clearance were above 29 mL/min."
+          "body": ". Switch memantine to its once-daily form.** The extended-release capsule also lists headache and dizziness among its adverse effects, and the new complaints need more than a change of schedule. It would fit if she were established on memantine, tolerating it, and her family wanted fewer daily doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 10 mg twice daily.** This is the usual target of 20 mg a day. It would be right after the third week in a patient without severe renal impairment."
+          "body": ". Switch galantamine to its once-daily form.** Conversion to extended-release capsules keeps the same daily dosage, so it continues the likely culprit. It would fit if galantamine were well tolerated and once-daily dosing were wanted."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**With severe renal impairment, a creatinine clearance of 5 to 29 mL/min, the memantine target is 5 mg twice daily. Two weeks of titration have already brought her to it.**\n"
+        "text": "**Headache and dizziness are listed effects of both drugs, so timing decides. They began after galantamine was added to memantine she had tolerated for a year, making galantamine the likelier cause.**\n"
       },
       {
         "options": [
@@ -530874,7 +530877,7 @@
         ]
       },
       {
-        "text": "\nTrap: 10 mg morning and 5 mg evening is the next step on the usual schedule, but that step leads to a target that her renal function does not allow.\n\nReference · Hazzard 8e, Ch. 59, pp. 911 and 913."
+        "text": "\nTrap: Stop memantine is tempting because headache and dizziness are among its adverse effects, but she had taken it for a year without complaints before the new drug was added.\n\nReference · Hazzard 8e, Ch. 59, pp. 911–914."
       }
     ],
     "content_changed": true
@@ -544073,20 +544076,20 @@
     "id": "mcq-f7735918f08e6078d520ac33",
     "sourceIndex": 12121,
     "kind": "practice",
-    "q": "A 79-year-old man with a prosthetic mitral valve has a stage 4 sacral pressure injury. Bedside sharp debridement of slough is booked for tomorrow. Temperature is 36.8 °C and white cell count is 7,000 per microliter. What is the best preparation for tomorrow?",
+    "q": "A 79-year-old man with a prosthetic mitral valve has a stage 4 sacral pressure injury with slough. Bedside sharp debridement is booked for tomorrow. Temperature is 36.8 °C and white cell count is 7,000 per microliter. What is the best antimicrobial step before then?",
     "o": [
       "Cadexomer iodine dressing on the wound bed",
-      "Intravenous broad-spectrum cover until cultures return",
-      "Systemic antibiotic cover given in advance",
-      "Ground metronidazole applied to the wound bed"
+      "Broad-spectrum intravenous therapy until cultures return",
+      "Systemic antibiotic given ahead of the procedure",
+      "Tissue culture, then antibiotics matched to results"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A patient with valvular heart disease who needs debridement of a pressure injury should receive systemic antibiotics to prevent endocarditis, even when there are no signs of systemic infection.**\n\n**A. Cadexomer iodine dressing on the wound bed.** It is a preferred antiseptic for full-thickness pressure injuries because it reduces bioburden in the wound bed, but it gives no systemic protection for the valve. It would be the main measure if he had no valvular heart disease.\n**B. Intravenous broad-spectrum cover until cultures return.** Broad-spectrum cover for gram-negative rods, gram-positive cocci and anaerobes pending cultures is for suspected bacteremia. His temperature of 36.8 °C and white cell count of 7,000 per microliter give no such suspicion; it would be right with fever and sepsis.\n**C. Systemic antibiotic cover given in advance.** Systemic antibiotics are indicated to prevent bacterial endocarditis in valvular heart disease when a pressure injury is to be debrided. His prosthetic mitral valve and the booked debridement meet both conditions.\n**D. Ground metronidazole applied to the wound bed.** It manages odorous drainage in patients who cannot undergo debridement. His debridement is booked; it would be right if debridement were impossible and the drainage were odorous.\n\nTrap: The cadexomer iodine dressing on the wound bed is the routine antiseptic choice for a full-thickness injury, but it only lowers local bioburden and does not give the systemic cover that valvular heart disease requires when debridement is planned.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697.",
-    "ref": "Hazzard 8e, ch. 46, pp. 695, 697",
+    "explanation": "**Systemic antibiotics are given to prevent endocarditis when a person with valvular heart disease needs debridement of a pressure injury. His prosthetic mitral valve is the reason to give them beforehand.**\n\n**A. Cadexomer iodine dressing on the wound bed.** This preferred antiseptic lowers bioburden in the bed of a full-thickness injury, but it does not supply the systemic cover his prosthetic valve calls for. It would be a suitable antimicrobial step if he had no valve disease.\n**B. Broad-spectrum intravenous therapy until cultures return.** Cover for gram-negative rods, gram-positive cocci and anaerobes pending cultures is meant for suspected bacteremia, which a temperature of 36.8 °C and a white cell count of 7,000 per microliter do not suggest. It would be right if he became septic.\n**C. Systemic antibiotic given ahead of the procedure.** His prosthetic mitral valve and the booked debridement are the reason to start a systemic antibiotic for endocarditis prevention, even without signs pointing to systemic infection.\n**D. Tissue culture, then antibiotics matched to results.** Tissue biopsy or quantitative swab is the way to diagnose wound infection, but making the antibiotic wait for results does not secure cover for his valve at tomorrow's debridement. It would suit a nonhealing or worsening injury with suspected infection in a patient without valve disease.\n\nTrap: Cadexomer iodine dressing on the wound bed is a sound choice for a full-thickness injury, but it acts locally and his prosthetic valve is the reason for systemic cover.\n\nKey note: Hazzard advises this cover for valvular heart disease in general. The 2023 European Society of Cardiology guideline says only that prophylaxis may be considered for high-risk patients before an invasive skin procedure.\n\nReference · Hazzard 8e, Ch. 46, pp. 695, 697; 2023 ESC Guidelines for the management of endocarditis, Recommendation Table 2, PDF p. 16.",
+    "ref": "Hazzard 8e, Ch. 46, pp. 695, 697; 2023 ESC Guidelines for the management of endocarditis, Recommendation Table 2, PDF p. 16",
     "images": [],
     "topic": 10,
     "law": false,
@@ -544098,34 +544101,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cadexomer iodine dressing on the wound bed.** It is a preferred antiseptic for full-thickness pressure injuries because it reduces bioburden in the wound bed, but it gives no systemic protection for the valve. It would be the main measure if he had no valvular heart disease."
+          "body": ". Cadexomer iodine dressing on the wound bed.** This preferred antiseptic lowers bioburden in the bed of a full-thickness injury, but it does not supply the systemic cover his prosthetic valve calls for. It would be a suitable antimicrobial step if he had no valve disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous broad-spectrum cover until cultures return.** Broad-spectrum cover for gram-negative rods, gram-positive cocci and anaerobes pending cultures is for suspected bacteremia. His temperature of 36.8 °C and white cell count of 7,000 per microliter give no such suspicion; it would be right with fever and sepsis."
+          "body": ". Broad-spectrum intravenous therapy until cultures return.** Cover for gram-negative rods, gram-positive cocci and anaerobes pending cultures is meant for suspected bacteremia, which a temperature of 36.8 °C and a white cell count of 7,000 per microliter do not suggest. It would be right if he became septic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Systemic antibiotic cover given in advance.** Systemic antibiotics are indicated to prevent bacterial endocarditis in valvular heart disease when a pressure injury is to be debrided. His prosthetic mitral valve and the booked debridement meet both conditions."
+          "body": ". Systemic antibiotic given ahead of the procedure.** His prosthetic mitral valve and the booked debridement are the reason to start a systemic antibiotic for endocarditis prevention, even without signs pointing to systemic infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ground metronidazole applied to the wound bed.** It manages odorous drainage in patients who cannot undergo debridement. His debridement is booked; it would be right if debridement were impossible and the drainage were odorous."
+          "body": ". Tissue culture, then antibiotics matched to results.** Tissue biopsy or quantitative swab is the way to diagnose wound infection, but making the antibiotic wait for results does not secure cover for his valve at tomorrow's debridement. It would suit a nonhealing or worsening injury with suspected infection in a patient without valve disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A patient with valvular heart disease who needs debridement of a pressure injury should receive systemic antibiotics to prevent endocarditis, even when there are no signs of systemic infection.**\n"
+        "text": "**Systemic antibiotics are given to prevent endocarditis when a person with valvular heart disease needs debridement of a pressure injury. His prosthetic mitral valve is the reason to give them beforehand.**\n"
       },
       {
         "options": [
@@ -544148,16 +544151,17 @@
         ]
       },
       {
-        "text": "\nTrap: The cadexomer iodine dressing on the wound bed is the routine antiseptic choice for a full-thickness injury, but it only lowers local bioburden and does not give the systemic cover that valvular heart disease requires when debridement is planned.\n\nReference · Hazzard 8e, ch. 46, pp. 695, 697."
+        "text": "\nTrap: Cadexomer iodine dressing on the wound bed is a sound choice for a full-thickness injury, but it acts locally and his prosthetic valve is the reason for systemic cover.\n\nKey note: Hazzard advises this cover for valvular heart disease in general. The 2023 European Society of Cardiology guideline says only that prophylaxis may be considered for high-risk patients before an invasive skin procedure.\n\nReference · Hazzard 8e, Ch. 46, pp. 695, 697; 2023 ESC Guidelines for the management of endocarditis, Recommendation Table 2, PDF p. 16."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46",
-      "locator": "Hazzard 8e, ch. 46, pp. 695, 697",
+      "locator": "Hazzard 8e, Ch. 46, pp. 695, 697; 2023 ESC Guidelines for the management of endocarditis, Recommendation Table 2, PDF p. 16",
       "outcome": "VERIFIED",
-      "release": "v850",
-      "route": "unpark",
-      "changedAt": "2026-12-18T00:18:43+00:00"
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
+      "blindTest": "two-step decision"
     },
     "content_changed": true
   },
@@ -616376,7 +616380,9 @@
       {
         "text": "\nTrap: Her hospital stay counts as a second resistance factor, so broader cover fits is tempting because the admission seems recent, but leaving hospital four months ago places it outside the 90-day window.\n\nReference · Hazzard 8e, Ch. 105, p. 1682."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Taken off 20.12.2026: it taught an automatic two-factor rule for broader pneumonia cover; returns once its corrected version passes the key-blind test."
   },
   {
     "id": "mcq-8cbe1a726835bcd14067cdf9",
@@ -632364,7 +632370,9 @@
       {
         "text": "\nTrap: Start warfarin now and continue argatroban ... but warfarin waits until the platelet count returns to baseline, and hers is 90,000 against 250,000 per microliter.\n\nReference · Harrison 22e, Ch. 123, p. 948."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Taken off 20.12.2026: it taught that every oral anticoagulant waits for platelet recovery in heparin-induced thrombocytopenia; returns once its corrected version passes the key-blind test."
   },
   {
     "id": "mcq-11e7d7acd71b4b6db5dddde0",
@@ -632738,9 +632746,9 @@
     "id": "mcq-1fc227f992c13b01bc4d8405",
     "sourceIndex": 41095,
     "kind": "practice",
-    "q": "A 70-year-old man has biopsy-proven immunoglobulin A nephropathy with recurrent macroscopic hematuria and proteinuria of 1 gram per 24 hours. Over 3 weeks, serum creatinine rises from 100 to 260 micromol/L. What is the best treatment?",
+    "q": "A 70-year-old man with immunoglobulin A nephropathy takes no kidney medication. Proteinuria is 1.5 grams per day, and creatinine has risen from 100 to 180 micromol/L in 3 months. Repeat biopsy shows cellular crescents in most glomeruli. Tests for infection, antineutrophil cytoplasmic antibodies and anti-glomerular basement membrane antibodies are negative. What is the best treatment?",
     "o": [
-      "Steroids, cytotoxic agent and plasmapheresis",
+      "Glucocorticoids and a cytotoxic agent",
       "Angiotensin-converting enzyme inhibitor",
       "Oral targeted-release budesonide",
       "Dapagliflozin and sparsentan"
@@ -632750,7 +632758,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Immunoglobulin A nephropathy that presents as rapidly progressive glomerulonephritis is treated with steroids, cytotoxic agents and plasmapheresis. A creatinine rise from 100 to 260 micromol/L in 3 weeks is a rapidly progressive course.**\n\n**A. Steroids, cytotoxic agent and plasmapheresis.** When immunoglobulin A nephropathy presents as rapidly progressive glomerulonephritis, patients typically receive steroids, cytotoxic agents and plasmapheresis. The creatinine more than doubling in 3 weeks fits this presentation.\n**B. Angiotensin-converting enzyme inhibitor.** These inhibitors are supported in patients with proteinuria or declining kidney function. Here the rapid creatinine rise is a rapidly progressive picture, so the inhibitor alone is insufficient; it would be the key if proteinuria were present without this course.\n**C. Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression. It is not the treatment for a patient already presenting with a rapidly progressive course.\n**D. Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes only in preliminary studies. They would be considered for persistent proteinuria with stable function, not for a rapidly progressive course.\n\nTrap: Angiotensin-converting enzyme inhibitor is tempting because the patient has proteinuria, but the creatinine rise from 100 to 260 micromol/L over 3 weeks is a rapidly progressive course, so the inhibitor alone is insufficient and steroids, cytotoxic agents and plasmapheresis are needed.\n\nReference · Harrison 22e, Ch. 326, p. 2419.",
+    "explanation": "**When immunoglobulin A nephropathy forms widespread cellular crescents and kidney function falls quickly, treat it as rapidly progressive glomerulonephritis with glucocorticoids and a cytotoxic agent.**\n\n**A. Glucocorticoids and a cytotoxic agent.** His creatinine has risen from 100 to 180 micromol/L in 3 months, and the repeat biopsy shows cellular crescents in most glomeruli. Patients with this rapidly progressive presentation typically receive steroids and cytotoxic agents, and plasmapheresis is also described.\n**B. Angiotensin-converting enzyme inhibitor.** Proteinuria or declining kidney function supports this drug class, but it is not sufficient treatment for a rapidly progressive, crescentic presentation. It would fit proteinuria with a biopsy showing mesangial deposits without crescents.\n**C. Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression, whereas he already has crescents and a marked creatinine rise. It could be considered for that risk while function is still preserved.\n**D. Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes in preliminary studies, which is not a basis for using them as the treatment of this crescentic presentation. They could be considered for ongoing proteinuria without crescents.\n\nTrap: Angiotensin-converting enzyme inhibitor is tempting because he has proteinuria and declining kidney function, but cellular crescents in most glomeruli call for glucocorticoids and a cytotoxic agent.\n\nReference · Harrison 22e, Ch. 326, p. 2419.",
     "ref": "Harrison 22e, Ch. 326, p. 2419",
     "images": [],
     "topic": 87,
@@ -632762,9 +632770,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 326, p. 2419",
       "outcome": "VERIFIED",
-      "release": "gaps1912-3",
-      "route": "gaps1912",
-      "changedAt": "2026-12-19T21:41:15+00:00",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -632772,34 +632780,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Steroids, cytotoxic agent and plasmapheresis.** When immunoglobulin A nephropathy presents as rapidly progressive glomerulonephritis, patients typically receive steroids, cytotoxic agents and plasmapheresis. The creatinine more than doubling in 3 weeks fits this presentation."
+          "body": ". Glucocorticoids and a cytotoxic agent.** His creatinine has risen from 100 to 180 micromol/L in 3 months, and the repeat biopsy shows cellular crescents in most glomeruli. Patients with this rapidly progressive presentation typically receive steroids and cytotoxic agents, and plasmapheresis is also described."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Angiotensin-converting enzyme inhibitor.** These inhibitors are supported in patients with proteinuria or declining kidney function. Here the rapid creatinine rise is a rapidly progressive picture, so the inhibitor alone is insufficient; it would be the key if proteinuria were present without this course."
+          "body": ". Angiotensin-converting enzyme inhibitor.** Proteinuria or declining kidney function supports this drug class, but it is not sufficient treatment for a rapidly progressive, crescentic presentation. It would fit proteinuria with a biopsy showing mesangial deposits without crescents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression. It is not the treatment for a patient already presenting with a rapidly progressive course."
+          "body": ". Oral targeted-release budesonide.** This formulation reduced proteinuria and improved preserved kidney function in patients at risk of rapid progression, whereas he already has crescents and a marked creatinine rise. It could be considered for that risk while function is still preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes only in preliminary studies. They would be considered for persistent proteinuria with stable function, not for a rapidly progressive course."
+          "body": ". Dapagliflozin and sparsentan.** These agents reduced adverse kidney outcomes in preliminary studies, which is not a basis for using them as the treatment of this crescentic presentation. They could be considered for ongoing proteinuria without crescents."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Immunoglobulin A nephropathy that presents as rapidly progressive glomerulonephritis is treated with steroids, cytotoxic agents and plasmapheresis. A creatinine rise from 100 to 260 micromol/L in 3 weeks is a rapidly progressive course.**\n"
+        "text": "**When immunoglobulin A nephropathy forms widespread cellular crescents and kidney function falls quickly, treat it as rapidly progressive glomerulonephritis with glucocorticoids and a cytotoxic agent.**\n"
       },
       {
         "options": [
@@ -632822,9 +632830,10 @@
         ]
       },
       {
-        "text": "\nTrap: Angiotensin-converting enzyme inhibitor is tempting because the patient has proteinuria, but the creatinine rise from 100 to 260 micromol/L over 3 weeks is a rapidly progressive course, so the inhibitor alone is insufficient and steroids, cytotoxic agents and plasmapheresis are needed.\n\nReference · Harrison 22e, Ch. 326, p. 2419."
+        "text": "\nTrap: Angiotensin-converting enzyme inhibitor is tempting because he has proteinuria and declining kidney function, but cellular crescents in most glomeruli call for glucocorticoids and a cytotoxic agent.\n\nReference · Harrison 22e, Ch. 326, p. 2419."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ec1d106d81841ef0d50a11f5",
@@ -638378,7 +638387,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n\n**A. Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here, the primary barrier is sustaining taught safety and pacing strategies between visits.\n**B. Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. Although valuable for home function, it does not alone resolve poor cognitive carryover between sessions.\n**C. Family caregiver therapy training.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions.\n**D. Manual spinal manipulative therapy.** Spinal manipulation has its strongest evidence in acute low back pain without radiculopathy, and chronic back pain trials frequently exclude older adults with common comorbidities. It does not address cognitive barriers to home rehabilitation.\n\nTrap: Home occupational therapy evaluation is tempting when chronic back pain restricts daily activities, but moderate cognitive impairment limiting carryover of safety and pacing requires empowering and training her family caregiver.\n\nReference · Hazzard 8e, Ch. 102, p. 1637.",
+    "explanation": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n\n**A. Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here the need is for her daughter, once trained, to reinforce safety and pacing between visits.\n**B. Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. It can help her function at home, but the techniques she forgets between sessions still need reinforcement by a caregiver.\n**C. Family caregiver therapy training.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions.\n**D. Manual spinal manipulative therapy.** Spinal manipulation has its strongest evidence in acute low back pain without radiculopathy, and chronic back pain trials frequently exclude older adults with common comorbidities. It does not address cognitive barriers to home rehabilitation.\n\nTrap: Home occupational therapy evaluation is tempting when chronic back pain restricts daily activities, but moderate cognitive impairment limiting carryover of safety and pacing requires empowering and training her family caregiver.\n\nReference · Hazzard 8e, Ch. 102, p. 1637.",
     "explanationParts": [
       {
         "text": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n"
@@ -638412,14 +638421,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here, the primary barrier is sustaining taught safety and pacing strategies between visits."
+          "body": ". Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here the need is for her daughter, once trained, to reinforce safety and pacing between visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. Although valuable for home function, it does not alone resolve poor cognitive carryover between sessions."
+          "body": ". Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. It can help her function at home, but the techniques she forgets between sessions still need reinforcement by a caregiver."
         }
       ],
       [
@@ -640425,7 +640434,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**A high uric acid level points to volume depletion, even with urine sodium above 30 mmol/L in an older person. A sodium rise with isotonic saline then confirms it.**\n\n**A. Infuse isotonic saline.** Her uric acid of 8.6 mg/dL favors hypovolemia, and urine sodium of 42 mmol/L does not exclude it because values overlap with the syndrome of inappropriate antidiuresis (SIAD) in older people. Correction with saline is the diagnostic standard, with frequent sodium checks to avoid too rapid a rise.\n**B. Give daily oral urea.** Urea increases free water excretion in SIAD, which her high uric acid argues against. It would fit SIAD with sodium that stayed low despite fluid restriction.\n**C. Restrict daily fluid intake.** Her urine results resemble SIAD, but that syndrome typically lowers uric acid below 4 mg/dL. Restriction would be the choice if her uric acid were that low.\n**D. Give 3% saline boluses.** Hypertonic saline treats acute symptomatic hyponatremia, whereas she is alert and tired. Seizures or obtundation from an acute fall in sodium would make this the right choice.\n\nTrap: Restrict daily fluid intake is tempting because the urine is concentrated and contains more than 30 mmol/L of sodium, but the high uric acid argues against SIAD.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351",
+    "explanation": "**A high uric acid level points to volume depletion, whereas inappropriate antidiuresis typically lowers it. A sodium rise with isotonic saline then confirms it.**\n\n**A. Infuse isotonic saline.** Her uric acid of 8.6 mg/dL favors hypovolemia, and urine sodium of 42 mmol/L does not exclude it because values overlap with the syndrome of inappropriate antidiuresis (SIAD) in older people. Correction with saline is the diagnostic standard, with frequent sodium checks to avoid too rapid a rise.\n**B. Give daily oral urea.** Urea increases free water excretion in SIAD, which her high uric acid argues against. It would fit SIAD with sodium that stayed low despite fluid restriction.\n**C. Restrict daily fluid intake.** Her urine results resemble SIAD, but that syndrome typically lowers uric acid below 4 mg/dL. Restriction would be the choice if her uric acid were that low.\n**D. Give 3% saline boluses.** Hypertonic saline treats acute symptomatic hyponatremia, whereas she is alert and tired. Seizures or obtundation from an acute fall in sodium would make this the right choice.\n\nTrap: Restrict daily fluid intake is tempting because the urine is concentrated and contains more than 30 mmol/L of sodium, but the high uric acid argues against SIAD.\n\nReference · Harrison 22e, Ch. 56, pp. 350–351",
     "ref": "Harrison 22e, Ch. 56, pp. 350–351",
     "images": [],
     "topic": 69,
@@ -640471,7 +640480,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A high uric acid level points to volume depletion, even with urine sodium above 30 mmol/L in an older person. A sodium rise with isotonic saline then confirms it.**\n"
+        "text": "**A high uric acid level points to volume depletion, whereas inappropriate antidiuresis typically lowers it. A sodium rise with isotonic saline then confirms it.**\n"
       },
       {
         "options": [
@@ -647357,22 +647366,22 @@
     "id": "mcq-53f0bdd6facd6499fe3610a2",
     "sourceIndex": 41092,
     "kind": "practice",
-    "q": "A 74-year-old man presents with two years of worsening right-hand shaking disrupting pouring drinks and signing checks. On examination, the hand stays quiet in his lap, oscillates when outstretched, and worsens during finger-to-nose reaching, with normal finger tapping and tone. Which diagnosis is most likely?",
+    "q": "A 74-year-old man has had shaking of both hands for four years, worse on the right, and longstanding constipation. He started metoclopramide last month. His hands are still in his lap but shake when outstretched and more on finger-to-nose reaching; finger tapping is brisk. He walks heel-to-toe steadily. Which diagnosis is most likely?",
     "o": [
-      "Early idiopathic Parkinson disease",
-      "Mixed Parkinson disease and essential tremor",
-      "Isolated unilateral essential tremor",
-      "Secondary drug-induced parkinsonism"
+      "Idiopathic Parkinson disease",
+      "Drug-induced parkinsonism",
+      "Essential tremor",
+      "Primary cerebellar ataxia"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n\n**A. Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it.\n**B. Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here.\n**C. Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing.\n**D. Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone.\n\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940.",
+    "explanation": "**A long-standing tremor of both hands that is absent at rest and appears with posture and movement, with brisk finger tapping, points to essential tremor even when one side is worse.**\n\n**A. Idiopathic Parkinson disease.** Parkinson disease requires bradykinesia and its tremor is predominantly a rest tremor, whereas his finger tapping is brisk and his hands are still in his lap. It would fit if the right hand shook mainly at rest and tapping were slow.\n**B. Drug-induced parkinsonism.** Metoclopramide can cause parkinsonism, but his shaking began years before last month's prescription and appears with posture and movement. This would fit new slowness and rigidity that followed the drug.\n**C. Essential tremor.** His hands are quiet at rest, shake when held outstretched and shake more on finger-to-nose reaching, which is the postural and kinetic pattern of essential tremor. This tremor is more often bilateral, and a worse right side does not argue against it.\n**D. Primary cerebellar ataxia.** Shaking that grows on finger-to-nose reaching also occurs in essential tremor, and his steady heel-to-toe walking gives no sign of ataxia. This would be considered if examination showed cerebellar ataxia, such as unsteady walking.\n\nTrap: Idiopathic Parkinson disease is tempting because the right side is worse and that disease often begins asymmetrically, but his hands do not shake at rest and his finger tapping is brisk.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940.",
     "explanationParts": [
       {
-        "text": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n"
+        "text": "**A long-standing tremor of both hands that is absent at rest and appears with posture and movement, with brisk finger tapping, points to essential tremor even when one side is worse.**\n"
       },
       {
         "options": [
@@ -647395,7 +647404,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940."
+        "text": "\nTrap: Idiopathic Parkinson disease is tempting because the right side is worse and that disease often begins asymmetrically, but his hands do not shake at rest and his finger tapping is brisk.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940."
       }
     ],
     "optionRationales": [
@@ -647403,28 +647412,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it."
+          "body": ". Idiopathic Parkinson disease.** Parkinson disease requires bradykinesia and its tremor is predominantly a rest tremor, whereas his finger tapping is brisk and his hands are still in his lap. It would fit if the right hand shook mainly at rest and tapping were slow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here."
+          "body": ". Drug-induced parkinsonism.** Metoclopramide can cause parkinsonism, but his shaking began years before last month's prescription and appears with posture and movement. This would fit new slowness and rigidity that followed the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing."
+          "body": ". Essential tremor.** His hands are quiet at rest, shake when held outstretched and shake more on finger-to-nose reaching, which is the postural and kinetic pattern of essential tremor. This tremor is more often bilateral, and a worse right side does not argue against it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone."
+          "body": ". Primary cerebellar ataxia.** Shaking that grows on finger-to-nose reaching also occurs in essential tremor, and his steady heel-to-toe walking gives no sign of ataxia. This would be considered if examination showed cerebellar ataxia, such as unsteady walking."
         }
       ]
     ],
@@ -647439,8 +647448,12 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 61, pp. 939–940",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-71e0d9e3f1bad84a49a75393",
@@ -648514,22 +648527,22 @@
     "id": "mcq-62c5b9db3f40ecdee6de5c27",
     "sourceIndex": 41108,
     "kind": "practice",
-    "q": "An 80-year-old woman with Parkinson disease dementia on stable carbidopa-levodopa has disrupted sleep most nights for two months, with calm daytime attention. After midnight, she repeatedly paces, becomes agitated, and calls out confusedly while walking easily. Which bedtime medication is most appropriate?",
+    "q": "An 80-year-old woman with Parkinson disease dementia takes stable carbidopa-levodopa. For two months, disrupted nights have left her distressed and twice injured despite a regular daily routine, better sleep habits and a safer bedroom. After midnight, she paces the home, confused and agitated. Which addition is most appropriate?",
     "o": [
-      "Start bedtime extended-release levodopa",
-      "Start low-dose bedtime quetiapine",
-      "Start low-dose bedtime trazodone",
-      "Start low-dose bedtime clonazepam"
+      "Extended-release levodopa at bedtime",
+      "Low-dose quetiapine at bedtime",
+      "Low-dose trazodone at bedtime",
+      "Low-dose clonazepam at bedtime"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n\n**A. Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause.\n**B. Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents.\n**C. Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia.\n**D. Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment.\n\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947.",
+    "explanation": "**For distressing, unsafe night-time confusion and agitation in Parkinson disease dementia that persist despite non-drug measures, a low bedtime dose of quetiapine may be useful.**\n\n**A. Extended-release levodopa at bedtime.** She gets up and paces, so difficulty moving in bed is not what is disrupting her nights. This would fit if levodopa wore off overnight and she woke unable to turn over or adjust the bedclothes.\n**B. Low-dose quetiapine at bedtime.** Her confused, agitated pacing is a night-time neurobehavioral disturbance in a patient with dementia, for which a low dose may be useful. Continuing distress and injuries despite the measures already tried justify a drug trial, although benefit is not assured.\n**C. Low-dose trazodone at bedtime.** Low-dose trazodone is a conventional treatment for sleep-onset insomnia, whereas her problem is confused agitation after midnight. It would fit if her difficulty were getting to sleep at bedtime.\n**D. Low-dose clonazepam at bedtime.** Bedtime clonazepam treats the dream enactment of rapid eye movement sleep behavior disorder, not confused pacing around the home. It would fit severe dream-enactment episodes, with caution because of possible cognitive effects and falls.\n\nTrap: Low-dose trazodone at bedtime is tempting for disrupted sleep, but its stated role here is sleep-onset insomnia, while her disturbance is confused agitation after midnight.\n\nReference · Hazzard 8e, Ch. 61, p. 947.",
     "explanationParts": [
       {
-        "text": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n"
+        "text": "**For distressing, unsafe night-time confusion and agitation in Parkinson disease dementia that persist despite non-drug measures, a low bedtime dose of quetiapine may be useful.**\n"
       },
       {
         "options": [
@@ -648552,7 +648565,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947."
+        "text": "\nTrap: Low-dose trazodone at bedtime is tempting for disrupted sleep, but its stated role here is sleep-onset insomnia, while her disturbance is confused agitation after midnight.\n\nReference · Hazzard 8e, Ch. 61, p. 947."
       }
     ],
     "optionRationales": [
@@ -648560,28 +648573,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause."
+          "body": ". Extended-release levodopa at bedtime.** She gets up and paces, so difficulty moving in bed is not what is disrupting her nights. This would fit if levodopa wore off overnight and she woke unable to turn over or adjust the bedclothes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents."
+          "body": ". Low-dose quetiapine at bedtime.** Her confused, agitated pacing is a night-time neurobehavioral disturbance in a patient with dementia, for which a low dose may be useful. Continuing distress and injuries despite the measures already tried justify a drug trial, although benefit is not assured."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia."
+          "body": ". Low-dose trazodone at bedtime.** Low-dose trazodone is a conventional treatment for sleep-onset insomnia, whereas her problem is confused agitation after midnight. It would fit if her difficulty were getting to sleep at bedtime."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment."
+          "body": ". Low-dose clonazepam at bedtime.** Bedtime clonazepam treats the dream enactment of rapid eye movement sleep behavior disorder, not confused pacing around the home. It would fit severe dream-enactment episodes, with caution because of possible cognitive effects and falls."
         }
       ]
     ],
@@ -648596,8 +648609,12 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 61, p. 947",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-925ab73abc0a22707ef4193c",
@@ -650570,19 +650587,19 @@
     "id": "mcq-e9186d5a2ee3912fceb4ef02",
     "sourceIndex": 41674,
     "kind": "practice",
-    "q": "A 66-year-old man taking antiretroviral therapy has kidney failure from human immunodeficiency virus nephropathy and receives dialysis. His only complication of the infection is the nephropathy, and his viral load is undetectable. Which statement applies to him?",
+    "q": "A 66-year-old man on dialysis for human immunodeficiency virus nephropathy has had no other complication of the infection. He stopped antiretroviral therapy for several months last year, then resumed it. His viral load is now undetectable. What is the most appropriate next step?",
     "o": [
-      "Renin-angiotensin inhibition should be added",
-      "Dialysis should remain the long-term plan",
-      "Antiretroviral therapy should start now",
-      "Transplantation referral should follow"
+      "Add a renin-angiotensin inhibitor for proteinuria",
+      "Check viral suppression before any transplant referral",
+      "Keep dialysis as his long-term treatment",
+      "Refer him now for kidney transplant assessment"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Harrison",
-    "explanation": "**Kidney transplantation gives human immunodeficiency virus (HIV)-infected patients without a detectable viral load or a history of opportunistic infections better survival than dialysis. His undetectable viral load and lack of other complications of the infection make him a candidate.**\n\n**A. Renin-angiotensin inhibition should be added.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, which is a problem of earlier disease than his kidney failure on dialysis. It would be the choice if he had proteinuria with kidney function not yet failed.\n**B. Dialysis should remain the long-term plan.** Survival on dialysis has improved dramatically since antiretroviral therapy, but transplantation still gives better survival when the viral load is undetectable and there is no history of opportunistic infections. It would be right if his viral load were detectable or he had a history of opportunistic infections.\n**C. Antiretroviral therapy should start now.** The presence of HIV nephropathy is an indication to start therapy in patients not yet on it, and he already takes it. It would be right if he were not yet on antiretroviral therapy.\n**D. Transplantation referral should follow.** Transplantation in HIV-infected patients without detectable viral loads or histories of opportunistic infections gives a better survival benefit than dialysis, and his viral load is undetectable. His only complication of the infection is the nephropathy.\n\nTrap: Dialysis should remain the long-term plan ... but his undetectable viral load and lack of opportunistic infections make transplantation the option with better survival than dialysis.\n\nReference · Harrison 22e, Ch. 326, p. 2428.",
+    "explanation": "**In a patient on dialysis who has an undetectable human immunodeficiency virus (HIV) load and no history of opportunistic infections, kidney transplantation gives better survival than dialysis.**\n\n**A. Add a renin-angiotensin inhibitor for proteinuria.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, but his kidneys have already failed. This treatment would fit proteinuria before kidney failure.\n**B. Check viral suppression before any transplant referral.** Viral suppression matters because the survival benefit of transplantation was shown in patients without detectable viral loads, and his current result already shows it. This step would come first if his load since restarting therapy were unknown.\n**C. Keep dialysis as his long-term treatment.** Survival on dialysis has improved dramatically since the introduction of antiretroviral therapy. Transplantation still gives a better survival benefit in a patient like him, so long-term dialysis would fit if he declined a transplant.\n**D. Refer him now for kidney transplant assessment.** His viral load is undetectable and the nephropathy has been the only complication of his infection, so transplantation offers better survival than dialysis. Patient and graft survival afterwards are similar to those of the general transplant population despite frequent rejections.\n\nTrap: Check viral suppression before any transplant referral is tempting after last year's interruption, but his viral load is already undetectable.\n\nReference · Harrison 22e, Ch. 326, p. 2428.",
     "ref": "Harrison 22e, Ch. 326, p. 2428",
     "images": [],
     "topic": 87,
@@ -650594,9 +650611,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 326, p. 2428",
       "outcome": "VERIFIED",
-      "release": "gaps1912-4",
-      "route": "gaps1912",
-      "changedAt": "2026-12-19T22:36:49+00:00",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -650604,34 +650621,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Renin-angiotensin inhibition should be added.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, which is a problem of earlier disease than his kidney failure on dialysis. It would be the choice if he had proteinuria with kidney function not yet failed."
+          "body": ". Add a renin-angiotensin inhibitor for proteinuria.** Renin-angiotensin system inhibitors decrease the proteinuria of HIV nephropathy, but his kidneys have already failed. This treatment would fit proteinuria before kidney failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dialysis should remain the long-term plan.** Survival on dialysis has improved dramatically since antiretroviral therapy, but transplantation still gives better survival when the viral load is undetectable and there is no history of opportunistic infections. It would be right if his viral load were detectable or he had a history of opportunistic infections."
+          "body": ". Check viral suppression before any transplant referral.** Viral suppression matters because the survival benefit of transplantation was shown in patients without detectable viral loads, and his current result already shows it. This step would come first if his load since restarting therapy were unknown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antiretroviral therapy should start now.** The presence of HIV nephropathy is an indication to start therapy in patients not yet on it, and he already takes it. It would be right if he were not yet on antiretroviral therapy."
+          "body": ". Keep dialysis as his long-term treatment.** Survival on dialysis has improved dramatically since the introduction of antiretroviral therapy. Transplantation still gives a better survival benefit in a patient like him, so long-term dialysis would fit if he declined a transplant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transplantation referral should follow.** Transplantation in HIV-infected patients without detectable viral loads or histories of opportunistic infections gives a better survival benefit than dialysis, and his viral load is undetectable. His only complication of the infection is the nephropathy."
+          "body": ". Refer him now for kidney transplant assessment.** His viral load is undetectable and the nephropathy has been the only complication of his infection, so transplantation offers better survival than dialysis. Patient and graft survival afterwards are similar to those of the general transplant population despite frequent rejections."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Kidney transplantation gives human immunodeficiency virus (HIV)-infected patients without a detectable viral load or a history of opportunistic infections better survival than dialysis. His undetectable viral load and lack of other complications of the infection make him a candidate.**\n"
+        "text": "**In a patient on dialysis who has an undetectable human immunodeficiency virus (HIV) load and no history of opportunistic infections, kidney transplantation gives better survival than dialysis.**\n"
       },
       {
         "options": [
@@ -650654,9 +650671,10 @@
         ]
       },
       {
-        "text": "\nTrap: Dialysis should remain the long-term plan ... but his undetectable viral load and lack of opportunistic infections make transplantation the option with better survival than dialysis.\n\nReference · Harrison 22e, Ch. 326, p. 2428."
+        "text": "\nTrap: Check viral suppression before any transplant referral is tempting after last year's interruption, but his viral load is already undetectable.\n\nReference · Harrison 22e, Ch. 326, p. 2428."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-48918fb37e825a936587166e",
@@ -653618,7 +653636,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**A lumbar puncture is mandatory in every patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This patient is infected, so cerebrospinal fluid is examined.**\n\n**A. Cerebrospinal fluid examination.** A lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection alone makes it mandatory.\n**B. Serum calcium and magnesium levels.** Routine blood studies identify metabolic causes of seizures, including abnormalities of calcium or magnesium. It is a reasonable test but not the mandatory one here, and it would be the answer in an uninfected patient whose calcium and magnesium had not been checked.\n**C. Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor.\n**D. Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset.\n\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417.",
+    "explanation": "**In the workup of a first seizure, a lumbar puncture is mandatory in a patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This man has had a first seizure, so cerebrospinal fluid is examined.**\n\n**A. Cerebrospinal fluid examination.** When a first seizure is evaluated, a lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection makes it mandatory in this workup.\n**B. Serum calcium and magnesium levels.** Routine blood studies identify metabolic causes of seizures, including abnormalities of calcium or magnesium. It is a reasonable test but not the mandatory one here, and it would be the answer in an uninfected patient whose calcium and magnesium had not been checked.\n**C. Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor.\n**D. Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset.\n\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas in a first-seizure workup infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417.",
     "ref": "Harrison 22e, Ch. 436, p. 3417",
     "images": [],
     "topic": 79,
@@ -653640,7 +653658,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cerebrospinal fluid examination.** A lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection alone makes it mandatory."
+          "body": ". Cerebrospinal fluid examination.** When a first seizure is evaluated, a lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection makes it mandatory in this workup."
         }
       ],
       [
@@ -653667,7 +653685,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A lumbar puncture is mandatory in every patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This patient is infected, so cerebrospinal fluid is examined.**\n"
+        "text": "**In the workup of a first seizure, a lumbar puncture is mandatory in a patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This man has had a first seizure, so cerebrospinal fluid is examined.**\n"
       },
       {
         "options": [
@@ -653690,7 +653708,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417."
+        "text": "\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas in a first-seizure workup infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417."
       }
     ]
   },
@@ -656111,22 +656129,22 @@
     "id": "mcq-01ea8599b4c05fa2012a4d6e",
     "sourceIndex": 41159,
     "kind": "practice",
-    "q": "A 79-year-old woman with mild Alzheimer disease has tolerated galantamine 8 mg twice daily with meals for 6 weeks. Her creatinine clearance is 42 mL/min, and liver enzymes are normal. Her family asks about increasing the dose. What is the most appropriate next step?",
+    "q": "An 86-year-old woman with mild Alzheimer disease has tolerated galantamine 8 mg twice daily with meals for a year. She has chronic kidney disease, and her creatinine clearance is now 7 mL/min. What is the most appropriate plan?",
     "o": [
-      "Increase galantamine to 12 mg twice daily",
-      "Maintain galantamine at 8 mg twice daily",
-      "Stop galantamine and start oral donepezil",
-      "Switch to rivastigmine 4.6 mg daily patch"
+      "Continue galantamine 8 mg twice daily",
+      "Switch to rivastigmine 1.5 mg twice daily",
+      "Reduce galantamine to 4 mg twice daily",
+      "Switch to memantine 5 mg once daily"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In moderate renal impairment with a creatinine clearance between 9 and 59 mL/min, the galantamine daily dose should not exceed 16 mg.**\n\n**A. Increase galantamine to 12 mg twice daily.** Advancing from 8 mg twice daily to 12 mg twice daily after at least 4 weeks applies when hepatic and renal function are unimpaired. At a creatinine clearance of 42 mL/min, 24 mg daily exceeds the renal dosing ceiling.\n**B. Maintain galantamine at 8 mg twice daily.** Patients with moderate renal impairment, defined as a creatinine clearance of 9 to 59 mL/min, should not receive more than 16 mg of galantamine daily. Her current regimen of 8 mg twice daily equals 16 mg daily and falls within the effective 16 to 24 mg range.\n**C. Stop galantamine and start oral donepezil.** Galantamine should be avoided in severe renal impairment with a creatinine clearance below 9 mL/min. Because her creatinine clearance is 42 mL/min and she tolerates the drug well, discontinuation is unnecessary.\n**D. Switch to rivastigmine 4.6 mg daily patch.** Transdermal rivastigmine is an appropriate option for mild-to-moderate Alzheimer disease when patients cannot tolerate oral therapy. This patient is tolerating oral galantamine with meals at an effective daily dose.\n\nTrap: Increase galantamine to 12 mg twice daily follows standard titration after at least 4 weeks on 8 mg twice daily, but her creatinine clearance of 42 mL/min caps the daily dose at 16 mg.\n\nReference · Hazzard 8e, Ch. 59, p. 912.",
+    "explanation": "**Galantamine should not be used when creatinine clearance is below 9 mL/min. For her mild Alzheimer disease, rivastigmine started at a low dose remains an option despite severe kidney impairment.**\n\n**A. Continue galantamine 8 mg twice daily.** Her creatinine clearance of 7 mL/min is below 9 mL/min, so good tolerance does not justify continuing. With a clearance of 9 to 59 mL/min, this dose would be within the limit of 16 mg daily and could continue.\n**B. Switch to rivastigmine 1.5 mg twice daily.** Rivastigmine capsules suit mild disease, although patients with severe renal impairment may tolerate only lower doses. She can start at this dose with meals, with any increase after at least 2 weeks and as tolerated.\n**C. Reduce galantamine to 4 mg twice daily.** A smaller dose does not solve the problem, because at her clearance the drug should not be used. A reduction could be considered for poor tolerance when kidney function still permits galantamine.\n**D. Switch to memantine 5 mg once daily.** Memantine is indicated for moderate-to-severe Alzheimer disease, and hers is mild. If her disease were severe, it would be a suitable choice, with a target of 5 mg twice daily at this clearance.\n\nTrap: Reduce galantamine to 4 mg twice daily looks like prudent kidney dosing, but a creatinine clearance of 7 mL/min is below the level at which galantamine can be used.\n\nReference · Hazzard 8e, Ch. 59, pp. 912–913.",
     "explanationParts": [
       {
-        "text": "**In moderate renal impairment with a creatinine clearance between 9 and 59 mL/min, the galantamine daily dose should not exceed 16 mg.**\n"
+        "text": "**Galantamine should not be used when creatinine clearance is below 9 mL/min. For her mild Alzheimer disease, rivastigmine started at a low dose remains an option despite severe kidney impairment.**\n"
       },
       {
         "options": [
@@ -656149,7 +656167,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increase galantamine to 12 mg twice daily follows standard titration after at least 4 weeks on 8 mg twice daily, but her creatinine clearance of 42 mL/min caps the daily dose at 16 mg.\n\nReference · Hazzard 8e, Ch. 59, p. 912."
+        "text": "\nTrap: Reduce galantamine to 4 mg twice daily looks like prudent kidney dosing, but a creatinine clearance of 7 mL/min is below the level at which galantamine can be used.\n\nReference · Hazzard 8e, Ch. 59, pp. 912–913."
       }
     ],
     "optionRationales": [
@@ -656157,32 +656175,32 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase galantamine to 12 mg twice daily.** Advancing from 8 mg twice daily to 12 mg twice daily after at least 4 weeks applies when hepatic and renal function are unimpaired. At a creatinine clearance of 42 mL/min, 24 mg daily exceeds the renal dosing ceiling."
+          "body": ". Continue galantamine 8 mg twice daily.** Her creatinine clearance of 7 mL/min is below 9 mL/min, so good tolerance does not justify continuing. With a clearance of 9 to 59 mL/min, this dose would be within the limit of 16 mg daily and could continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Maintain galantamine at 8 mg twice daily.** Patients with moderate renal impairment, defined as a creatinine clearance of 9 to 59 mL/min, should not receive more than 16 mg of galantamine daily. Her current regimen of 8 mg twice daily equals 16 mg daily and falls within the effective 16 to 24 mg range."
+          "body": ". Switch to rivastigmine 1.5 mg twice daily.** Rivastigmine capsules suit mild disease, although patients with severe renal impairment may tolerate only lower doses. She can start at this dose with meals, with any increase after at least 2 weeks and as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop galantamine and start oral donepezil.** Galantamine should be avoided in severe renal impairment with a creatinine clearance below 9 mL/min. Because her creatinine clearance is 42 mL/min and she tolerates the drug well, discontinuation is unnecessary."
+          "body": ". Reduce galantamine to 4 mg twice daily.** A smaller dose does not solve the problem, because at her clearance the drug should not be used. A reduction could be considered for poor tolerance when kidney function still permits galantamine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to rivastigmine 4.6 mg daily patch.** Transdermal rivastigmine is an appropriate option for mild-to-moderate Alzheimer disease when patients cannot tolerate oral therapy. This patient is tolerating oral galantamine with meals at an effective daily dose."
+          "body": ". Switch to memantine 5 mg once daily.** Memantine is indicated for moderate-to-severe Alzheimer disease, and hers is mild. If her disease were severe, it would be a suitable choice, with a target of 5 mg twice daily at this clearance."
         }
       ]
     ],
-    "ref": "Hazzard 8e, Ch. 59, p. 912",
+    "ref": "Hazzard 8e, Ch. 59, pp. 912–913",
     "images": [],
     "topic": 6,
     "law": false,
@@ -656191,10 +656209,14 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 59, p. 912",
+      "locator": "Hazzard 8e, Ch. 59, pp. 912–913",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-1951ed81074ca6f0c9426a99",
@@ -657102,7 +657124,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Patients initiating transdermal rivastigmine should remain on the 4.6 mg per 24 hours patch for a minimum of 4 weeks before advancing to 9.5 mg daily.**\n\n**A. Continue rivastigmine 4.6 mg daily patch.** Transdermal rivastigmine begins at 4.6 mg per 24 hours daily for at least 4 weeks before stepping up to the effective 9.5 mg per 24 hours dose. Because she started only 2 weeks ago, continuing the 4.6 mg patch is appropriate.\n**B. Increase to rivastigmine 9.5 mg daily patch.** Advancing to the 9.5 mg per 24 hours patch is indicated once a patient has tolerated the 4.6 mg daily patch for a minimum of 4 weeks. Escalating at 2 weeks is premature.\n**C. Switch to oral rivastigmine 3 mg twice daily.** Oral rivastigmine capsules taken with meals have an effective range of 6 to 12 mg daily, escalated every 2 weeks from 1.5 mg twice daily. Switching routes is unnecessary when she tolerates the patch with intact skin.\n**D. Stop patch and start memantine 5 mg daily.** Memantine begins at 5 mg once daily for moderate-to-severe Alzheimer disease and is an alternative if cholinesterase inhibitors are not tolerated. She is tolerating rivastigmine well with a normal pulse.\n\nTrap: Increase to rivastigmine 9.5 mg daily patch reaches the effective therapeutic dose, but she has used the 4.6 mg patch for only 2 weeks rather than the required minimum of 4 weeks.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
+    "explanation": "**Patients initiating transdermal rivastigmine should remain on the 4.6 mg per 24 hours patch for a minimum of 4 weeks before advancing to 9.5 mg daily.**\n\n**A. Continue rivastigmine 4.6 mg daily patch.** Transdermal rivastigmine begins at 4.6 mg per 24 hours daily for at least 4 weeks before stepping up to the effective 9.5 mg per 24 hours dose. Because she started only 2 weeks ago, continuing the 4.6 mg patch is appropriate.\n**B. Increase to rivastigmine 9.5 mg daily patch.** Advancing to the 9.5 mg per 24 hours patch is indicated once a patient has tolerated the 4.6 mg daily patch for a minimum of 4 weeks. Escalating at 2 weeks is premature, because the 4.6 mg patch is worn daily for at least 4 weeks first.\n**C. Switch to oral rivastigmine 3 mg twice daily.** Oral rivastigmine capsules taken with meals have an effective range of 6 to 12 mg daily, escalated every 2 weeks from 1.5 mg twice daily. Switching routes is unnecessary when she tolerates the patch with intact skin.\n**D. Stop patch and start memantine 5 mg daily.** Memantine begins at 5 mg once daily for moderate-to-severe Alzheimer disease and is an alternative if cholinesterase inhibitors are not tolerated. She is tolerating rivastigmine well with a normal pulse.\n\nTrap: Increase to rivastigmine 9.5 mg daily patch reaches the effective therapeutic dose, but she has used the 4.6 mg patch for only 2 weeks rather than the required minimum of 4 weeks.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
     "explanationParts": [
       {
         "text": "**Patients initiating transdermal rivastigmine should remain on the 4.6 mg per 24 hours patch for a minimum of 4 weeks before advancing to 9.5 mg daily.**\n"
@@ -657143,7 +657165,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase to rivastigmine 9.5 mg daily patch.** Advancing to the 9.5 mg per 24 hours patch is indicated once a patient has tolerated the 4.6 mg daily patch for a minimum of 4 weeks. Escalating at 2 weeks is premature."
+          "body": ". Increase to rivastigmine 9.5 mg daily patch.** Advancing to the 9.5 mg per 24 hours patch is indicated once a patient has tolerated the 4.6 mg daily patch for a minimum of 4 weeks. Escalating at 2 weeks is premature, because the 4.6 mg patch is worn daily for at least 4 weeks first."
         }
       ],
       [
@@ -662264,10 +662286,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Major depression does not require antidepressant medication as initial therapy. Eliciting patient preferences and weighing medication risks such as falls and hyponatremia support starting a nonpharmacologic option when preferred.**\n\n**A. Use watchful waiting for spontaneous improvement.** Watchful waiting can be appropriate for mild subsyndromal depression with scores from 5 to 9. A score of 13 correlates with major depression and warrants active clinical intervention.\n**B. Start a daily antidepressant medication.** Antidepressants are a reasonable option for major depression when they align with patient preference and safety. Here they carry specific risks of falls and syndrome of inappropriate secretion of antidiuretic hormone and conflict with his preference.\n**C. Start a nonpharmacologic depression therapy.** Major depression does not necessarily require medication because effective alternative options exist and clinicians should match treatment to patient preferences and safety. Nonpharmacologic therapy avoids antidepressant-related fall and hyponatremia risks while addressing his score of 13.\n**D. Combine antidepressant and nonpharmacologic therapies.** Combining medication with psychosocial care may help when pharmacotherapy is desired or warranted. Adding an antidepressant here exposes him to fall and hyponatremia hazards against his stated preference.\n\nTrap: Starting a daily antidepressant medication is common in clinic for a score of 13, but his recent falls, chronic hyponatremia, and preference to avoid pills favor a nonpharmacologic approach first.\n\nReference · Hazzard 8e, Ch. 65, p. 1012.",
+    "explanation": "**Major depression does not require antidepressant medication as initial therapy. Antidepressants carry risks such as falls and hyponatremia, so his preference to avoid pills supports a nonpharmacologic start.**\n\n**A. Use watchful waiting for spontaneous improvement.** Watchful waiting can be appropriate for mild subsyndromal depression with scores from 5 to 9. A score of 13 correlates with major depression and warrants active clinical intervention.\n**B. Start a daily antidepressant medication.** Antidepressants are a reasonable option for major depression when they align with patient preference and safety. Here they carry specific risks of falls and syndrome of inappropriate secretion of antidiuretic hormone and conflict with his preference.\n**C. Start a nonpharmacologic depression therapy.** Major depression does not necessarily require medication because effective alternative options exist and clinicians should match treatment to patient preferences and safety. Nonpharmacologic therapy avoids antidepressant-related fall and hyponatremia risks while addressing his score of 13.\n**D. Combine antidepressant and nonpharmacologic therapies.** This plan includes an antidepressant, a class that can cause falls and the inappropriate antidiuretic hormone secretion behind hyponatremia. Adding an antidepressant here exposes him to fall and hyponatremia hazards against his stated preference.\n\nTrap: Starting a daily antidepressant medication is common in clinic for a score of 13, but his recent falls, chronic hyponatremia, and preference to avoid pills favor a nonpharmacologic approach first.\n\nReference · Hazzard 8e, Ch. 65, p. 1012.",
     "explanationParts": [
       {
-        "text": "**Major depression does not require antidepressant medication as initial therapy. Eliciting patient preferences and weighing medication risks such as falls and hyponatremia support starting a nonpharmacologic option when preferred.**\n"
+        "text": "**Major depression does not require antidepressant medication as initial therapy. Antidepressants carry risks such as falls and hyponatremia, so his preference to avoid pills supports a nonpharmacologic start.**\n"
       },
       {
         "options": [
@@ -662319,7 +662341,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Combine antidepressant and nonpharmacologic therapies.** Combining medication with psychosocial care may help when pharmacotherapy is desired or warranted. Adding an antidepressant here exposes him to fall and hyponatremia hazards against his stated preference."
+          "body": ". Combine antidepressant and nonpharmacologic therapies.** This plan includes an antidepressant, a class that can cause falls and the inappropriate antidiuretic hormone secretion behind hyponatremia. Adding an antidepressant here exposes him to fall and hyponatremia hazards against his stated preference."
         }
       ]
     ],
@@ -664032,19 +664054,19 @@
     "id": "mcq-cecb926949a99b7456341c53",
     "sourceIndex": 42733,
     "kind": "practice",
-    "q": "A 74-year-old man has recovered from his second gout flare; serum urate is 9.2 mg/dL. Creatinine is 2.4 mg/dL and estimated glomerular filtration rate is 24 mL/min. Genotyping shows he carries the human leukocyte antigen B*5801 allele. Which urate-lowering drug should be started?",
+    "q": "A 74-year-old man has recovered from a second gout flare and has never taken urate-lowering therapy. Serum urate is 9.2 mg/dL, creatinine 2.1 mg/dL and estimated glomerular filtration rate 32 mL/min. He carries the human leukocyte antigen B*5801 allele. Which urate-lowering drug should be started?",
     "o": [
-      "Allopurinol starting at 50 mg daily",
-      "Febuxostat without dose adjustment",
-      "Probenecid starting at 250 mg twice daily",
-      "Pegloticase combined with methotrexate"
+      "Allopurinol",
+      "Febuxostat",
+      "Probenecid",
+      "Pegloticase"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Harrison",
-    "explanation": "**A patient who carries the human leukocyte antigen B*5801 allele needs an alternative to allopurinol. Febuxostat has been used in carriers and needs no dose adjustment in moderate to severe kidney disease.**\n\n**A. Allopurinol starting at 50 mg daily.** With an estimated glomerular filtration rate below 30 mL/min, a start at 50 mg daily would be the right allopurinol dose. Because he carries the allele, an alternative urate-lowering agent should be given instead.\n**B. Febuxostat without dose adjustment.** Febuxostat is a xanthine oxidase inhibitor considered not to require dose adjustment in moderate to severe chronic kidney disease. It has also been used in patients who carry the allele, which fits this patient.\n**C. Probenecid starting at 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.4 mg/dL. It would be a second-line option in a patient with good renal function.\n**D. Pegloticase combined with methotrexate.** Pegloticase is reserved for patients who do not tolerate or fail full doses of other treatments, and he has not yet received any. It would be considered after such failure.\n\nTrap: Allopurinol starting at 50 mg daily, the low renal dose ... but he carries the allele, so an alternative urate-lowering agent is required.\n\nReference · Harrison 22e, Ch. 384, p. 2960.",
+    "explanation": "**Carriage of the human leukocyte antigen B*5801 allele calls for a urate-lowering drug other than allopurinol, and febuxostat is the fitting alternative for this patient.**\n\n**A. Allopurinol.** He carries the allele, a risk factor for severe cutaneous adverse reactions, so another urate-lowering agent should be given. Without the allele, allopurinol could be started at a dose lowered for his kidney function and titrated up slowly.\n**B. Febuxostat.** His allele rules out allopurinol, and febuxostat is another xanthine oxidase inhibitor that has been used in carriers. It is predominantly metabolized in the liver.\n**C. Probenecid.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.1 mg/dL. It is a second-line option that can be used in patients with good renal function.\n**D. Pegloticase.** Pegloticase is available for patients who do not tolerate or fail full doses of other treatments, and he has never taken urate-lowering therapy. It would be considered after such intolerance or failure.\n\nTrap: Allopurinol started at a low kidney-adjusted dose looks right for his kidney function, but he carries the B*5801 allele.\n\nReference · Harrison 22e, Ch. 384, p. 2960.",
     "ref": "Harrison 22e, Ch. 384, p. 2960",
     "images": [],
     "topic": 77,
@@ -664056,9 +664078,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 384, p. 2960",
       "outcome": "VERIFIED",
-      "release": "gaps1912-6",
-      "route": "gaps1912",
-      "changedAt": "2026-12-20T01:25:34+00:00",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -664066,34 +664088,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Allopurinol starting at 50 mg daily.** With an estimated glomerular filtration rate below 30 mL/min, a start at 50 mg daily would be the right allopurinol dose. Because he carries the allele, an alternative urate-lowering agent should be given instead."
+          "body": ". Allopurinol.** He carries the allele, a risk factor for severe cutaneous adverse reactions, so another urate-lowering agent should be given. Without the allele, allopurinol could be started at a dose lowered for his kidney function and titrated up slowly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Febuxostat without dose adjustment.** Febuxostat is a xanthine oxidase inhibitor considered not to require dose adjustment in moderate to severe chronic kidney disease. It has also been used in patients who carry the allele, which fits this patient."
+          "body": ". Febuxostat.** His allele rules out allopurinol, and febuxostat is another xanthine oxidase inhibitor that has been used in carriers. It is predominantly metabolized in the liver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Probenecid starting at 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.4 mg/dL. It would be a second-line option in a patient with good renal function."
+          "body": ". Probenecid.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.1 mg/dL. It is a second-line option that can be used in patients with good renal function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pegloticase combined with methotrexate.** Pegloticase is reserved for patients who do not tolerate or fail full doses of other treatments, and he has not yet received any. It would be considered after such failure."
+          "body": ". Pegloticase.** Pegloticase is available for patients who do not tolerate or fail full doses of other treatments, and he has never taken urate-lowering therapy. It would be considered after such intolerance or failure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A patient who carries the human leukocyte antigen B*5801 allele needs an alternative to allopurinol. Febuxostat has been used in carriers and needs no dose adjustment in moderate to severe kidney disease.**\n"
+        "text": "**Carriage of the human leukocyte antigen B*5801 allele calls for a urate-lowering drug other than allopurinol, and febuxostat is the fitting alternative for this patient.**\n"
       },
       {
         "options": [
@@ -664116,9 +664138,10 @@
         ]
       },
       {
-        "text": "\nTrap: Allopurinol starting at 50 mg daily, the low renal dose ... but he carries the allele, so an alternative urate-lowering agent is required.\n\nReference · Harrison 22e, Ch. 384, p. 2960."
+        "text": "\nTrap: Allopurinol started at a low kidney-adjusted dose looks right for his kidney function, but he carries the B*5801 allele.\n\nReference · Harrison 22e, Ch. 384, p. 2960."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-a638ac5ac5f5a3a08af32975",
@@ -669135,19 +669158,19 @@
     "id": "mcq-be965697744aaf8473030eec",
     "sourceIndex": 42790,
     "kind": "practice",
-    "q": "A 78-year-old man has native mitral valve endocarditis due to Streptococcus sanguinis, with a penicillin minimum inhibitory concentration of 0.25 micrograms/mL. Creatinine clearance is 72 mL/min, and recent audiometry was normal. Which intravenous regimen is most appropriate?",
+    "q": "A 79-year-old man had his aortic valve replaced with a tissue valve 3 years ago. Blood cultures now grow Streptococcus gallolyticus (penicillin minimum inhibitory concentration 0.06 micrograms/mL), and echocardiography shows a vegetation on that valve. Kidney function and hearing are normal, and he has tolerated amoxicillin. Which intravenous regimen is most appropriate?",
     "o": [
-      "Ceftriaxone alone for 4 weeks",
-      "Ceftriaxone for 6 weeks",
-      "Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks",
-      "Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks"
+      "Ceftriaxone for 4 weeks",
+      "Penicillin G with gentamicin for 2 weeks",
+      "Vancomycin for 6 weeks",
+      "Ceftriaxone for 6 weeks"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Harrison",
-    "explanation": "**A penicillin inhibitory concentration of 0.25 micrograms/mL makes this streptococcus relatively resistant. His native valve needs 4 weeks of ceftriaxone, with gentamicin during the first 2 weeks.**\n\n**A. Ceftriaxone alone for 4 weeks.** Single-drug treatment for this duration suits native-valve infection when the penicillin inhibitory concentration is below 0.12 micrograms/mL. His value of 0.25 is above that limit.\n**B. Ceftriaxone for 6 weeks.** This course is an option for a prosthetic valve infected by a susceptible streptococcus, with a value below 0.12 micrograms/mL. His valve is native and his organism is less susceptible.\n**C. Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks.** This longer combination is for moderately resistant streptococci, with values of at least 0.5 and below 8 micrograms/mL. His value of 0.25 does not reach that group.\n**D. Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks.** His value falls in the range from 0.12 to below 0.5 micrograms/mL, which calls for this combination. His kidney function and hearing test give no specific reason to withhold the short aminoglycoside course.\n\nTrap: Ceftriaxone alone for 4 weeks is tempting at his age because it avoids aminoglycoside toxicity, but this single-drug regimen suits a penicillin inhibitory concentration below 0.12 micrograms/mL, and his value of 0.25 micrograms/mL is too high for it.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043.",
+    "explanation": "**His replaced valve makes this prosthetic-valve endocarditis. For a highly susceptible streptococcus at this site, ceftriaxone for 6 weeks is a preferred regimen, and adding gentamicin is optional.**\n\n**A. Ceftriaxone for 4 weeks.** This course treats native-valve infection by a streptococcus with a penicillin minimum inhibitory concentration below 0.12 micrograms/mL, but his replaced valve calls for 6 weeks. It would fit if the infected valve were his own.\n**B. Penicillin G with gentamicin for 2 weeks.** This short course is to be avoided in prosthetic-valve endocarditis. It can suit uncomplicated native-valve infection when the risk of aminoglycoside toxicity is not increased.\n**C. Vancomycin for 6 weeks.** Vancomycin is for patients with an immediate or severe penicillin allergy, and he has tolerated amoxicillin. An urticarial reaction to penicillin would make it an option.\n**D. Ceftriaxone for 6 weeks.** His organism's value of 0.06 micrograms/mL is below 0.12, so his prosthetic valve can be treated for 6 weeks with this drug, with or without gentamicin during the first 2 weeks.\n\nTrap: Penicillin G with gentamicin for 2 weeks is tempting because his organism is highly susceptible and his kidneys and hearing are normal, but the infected valve is prosthetic, which excludes a 2-week course.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043.",
     "ref": "Harrison 22e, Ch. 133, pp. 1041, 1043",
     "images": [],
     "topic": 27,
@@ -669157,43 +669180,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 133, pp. 1041, 1043",
+      "locator": "Harrison 22e, Ch. 133, pp. 1041, 1043",
       "outcome": "VERIFIED",
-      "release": "v896"
+      "release": "v916",
+      "route": "gapsB",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-20T08:07:57+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ceftriaxone alone for 4 weeks.** Single-drug treatment for this duration suits native-valve infection when the penicillin inhibitory concentration is below 0.12 micrograms/mL. His value of 0.25 is above that limit."
+          "body": ". Ceftriaxone for 4 weeks.** This course treats native-valve infection by a streptococcus with a penicillin minimum inhibitory concentration below 0.12 micrograms/mL, but his replaced valve calls for 6 weeks. It would fit if the infected valve were his own."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ceftriaxone for 6 weeks.** This course is an option for a prosthetic valve infected by a susceptible streptococcus, with a value below 0.12 micrograms/mL. His valve is native and his organism is less susceptible."
+          "body": ". Penicillin G with gentamicin for 2 weeks.** This short course is to be avoided in prosthetic-valve endocarditis. It can suit uncomplicated native-valve infection when the risk of aminoglycoside toxicity is not increased."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ceftriaxone for 6 weeks, adding gentamicin for the same 6 weeks.** This longer combination is for moderately resistant streptococci, with values of at least 0.5 and below 8 micrograms/mL. His value of 0.25 does not reach that group."
+          "body": ". Vancomycin for 6 weeks.** Vancomycin is for patients with an immediate or severe penicillin allergy, and he has tolerated amoxicillin. An urticarial reaction to penicillin would make it an option."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ceftriaxone for 4 weeks, adding gentamicin for the first 2 weeks.** His value falls in the range from 0.12 to below 0.5 micrograms/mL, which calls for this combination. His kidney function and hearing test give no specific reason to withhold the short aminoglycoside course."
+          "body": ". Ceftriaxone for 6 weeks.** His organism's value of 0.06 micrograms/mL is below 0.12, so his prosthetic valve can be treated for 6 weeks with this drug, with or without gentamicin during the first 2 weeks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A penicillin inhibitory concentration of 0.25 micrograms/mL makes this streptococcus relatively resistant. His native valve needs 4 weeks of ceftriaxone, with gentamicin during the first 2 weeks.**\n"
+        "text": "**His replaced valve makes this prosthetic-valve endocarditis. For a highly susceptible streptococcus at this site, ceftriaxone for 6 weeks is a preferred regimen, and adding gentamicin is optional.**\n"
       },
       {
         "options": [
@@ -669216,9 +669242,10 @@
         ]
       },
       {
-        "text": "\nTrap: Ceftriaxone alone for 4 weeks is tempting at his age because it avoids aminoglycoside toxicity, but this single-drug regimen suits a penicillin inhibitory concentration below 0.12 micrograms/mL, and his value of 0.25 micrograms/mL is too high for it.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043."
+        "text": "\nTrap: Penicillin G with gentamicin for 2 weeks is tempting because his organism is highly susceptible and his kidneys and hearing are normal, but the infected valve is prosthetic, which excludes a 2-week course.\n\nReference · Harrison 22e, Ch. 133, pp. 1041, 1043."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9cd07d96747870d78496bc0c",
@@ -669948,7 +669975,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In terminally ill patients with severe agitated delirium refractory to antipsychotics whose goals prioritize comfort over alertness, adding short-acting lorazepam is the recommended sedative option.**\n\n**A. Add short-acting lorazepam for sedation.** In end-of-life care, sedation may be added for severe agitated delirium causing considerable distress after aligning with the family on goals of care and risks such as reduced interaction. A short-acting, easily titrated agent is recommended, with lorazepam at 0.5 to 1.0 mg as the agent of choice.\n**B. Start scheduled haloperidol therapy.** Haloperidol remains first-line pharmacologic therapy for delirium in terminally ill patients. Because antipsychotic therapy has already failed to control his distressing agitation, additional sedation aligned with comfort goals is warranted.\n**C. Lower the standing opioid dose.** Although medication adjustments can reverse some cases of terminal delirium, reducing narcotic analgesia may conflict with comfort-focused goals of care and worsen pain. Here, comfort over alertness is the explicit priority.\n**D. Give supplemental oxygen and fluids.** Treating reversible contributors such as hypoxia or dehydration can improve comfort and quality of life in terminal delirium. With oxygen saturation of 95% and normal glucose of 5.6 mmol/L, oxygen and fluids will not relieve refractory agitation.\n\nTrap: Start scheduled haloperidol therapy is the first-line pharmacologic choice in terminal delirium, but persistent severe distress despite antipsychotic therapy with family prioritizing comfort over alertness favors adding short-acting lorazepam.\n\nReference · Hazzard 8e, Ch. 58, p. 890.",
+    "explanation": "**In terminally ill patients with severe agitated delirium refractory to antipsychotics whose goals prioritize comfort over alertness, adding short-acting lorazepam is the recommended sedative option.**\n\n**A. Add short-acting lorazepam for sedation.** In end-of-life care, sedation may be added for severe agitated delirium causing considerable distress after aligning with the family on goals of care and risks such as reduced interaction. A short-acting, easily titrated agent is recommended, with lorazepam at 0.5 to 1.0 mg as the agent of choice.\n**B. Start scheduled haloperidol therapy.** Haloperidol remains first-line pharmacologic therapy for delirium in terminally ill patients. Because antipsychotic therapy has already failed to control his distressing agitation, additional sedation aligned with comfort goals is warranted.\n**C. Lower the standing opioid dose.** Although medication adjustments can reverse some cases of terminal delirium, reducing narcotic analgesia may conflict with comfort-focused goals of care and worsen pain. Here, comfort over alertness is the explicit priority.\n**D. Give supplemental oxygen and fluids.** Treating reversible contributors such as hypoxia or dehydration can improve comfort and quality of life in terminal delirium. His saturation of 95% shows no hypoxia, and the case gives no sign of dehydration, so neither measure targets a cause of his agitation.\n\nTrap: Start scheduled haloperidol therapy is the first-line pharmacologic choice in terminal delirium, but persistent severe distress despite antipsychotic therapy with family prioritizing comfort over alertness favors adding short-acting lorazepam.\n\nReference · Hazzard 8e, Ch. 58, p. 890.",
     "explanationParts": [
       {
         "text": "**In terminally ill patients with severe agitated delirium refractory to antipsychotics whose goals prioritize comfort over alertness, adding short-acting lorazepam is the recommended sedative option.**\n"
@@ -670003,7 +670030,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give supplemental oxygen and fluids.** Treating reversible contributors such as hypoxia or dehydration can improve comfort and quality of life in terminal delirium. With oxygen saturation of 95% and normal glucose of 5.6 mmol/L, oxygen and fluids will not relieve refractory agitation."
+          "body": ". Give supplemental oxygen and fluids.** Treating reversible contributors such as hypoxia or dehydration can improve comfort and quality of life in terminal delirium. His saturation of 95% shows no hypoxia, and the case gives no sign of dehydration, so neither measure targets a cause of his agitation."
         }
       ]
     ],
@@ -688864,20 +688891,20 @@
     "id": "mcq-2f390799917729735d1af708",
     "sourceIndex": 44348,
     "kind": "practice",
-    "q": "A 79-year-old retired woman has a first unprovoked generalized tonic-clonic seizure while awake in the afternoon. Magnetic resonance imaging is normal and the electroencephalogram shows epileptiform discharges. Which statement best describes her?",
+    "q": "A 79-year-old woman has a first tonic-clonic seizure while awake, with no provoking cause, and recovers fully. Serum sodium, glucose and calcium are normal, and so is magnetic resonance imaging of the brain. Electroencephalography shows epileptiform discharges. What is the best next step?",
     "o": [
-      "Her abnormal tracing favors starting a drug now",
-      "Her nocturnal seizure favors starting a drug now",
-      "Her scan abnormality favors starting a drug now",
-      "Her single seizure favors waiting for a second one"
+      "Start an antiseizure drug now",
+      "Repeat the tracing after sleep deprivation",
+      "Treat once a second seizure occurs",
+      "Examine cerebrospinal fluid first"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Harrison",
-    "explanation": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n\n**A. Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated.\n**B. Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal.\n**C. Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality.\n**D. Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor.\n\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420.",
-    "ref": "Harrison 22e, Ch. 436, p. 3420",
+    "explanation": "**After a single unprovoked seizure, epileptiform abnormalities on the electroencephalogram are an accepted risk factor for recurrence, and most patients with such a risk factor should be treated.**\n\n**A. Start an antiseizure drug now.** Her discharges are one of the generally accepted risk factors for recurrent seizures. Most patients with one or more of these factors should be treated, without waiting for a second seizure.\n**B. Repeat the tracing after sleep deprivation.** Sleep deprivation is used to provoke abnormalities during a recording, and hers already shows epileptiform discharges. It would fit if her first tracing had been normal, which happens 50 to 80% of the time even in known epilepsy.\n**C. Treat once a second seizure occurs.** Whether to treat a single seizure is controversial, but her tracing tips the decision toward treatment. Waiting would fit if the tracing were normal, since her imaging is normal and the seizure happened while she was awake.\n**D. Examine cerebrospinal fluid first.** A lumbar puncture is indicated when meningitis or encephalitis is suspected, and it is mandatory in patients infected with human immunodeficiency virus. Fever with neck stiffness, or that infection, would make it the next step.\n\nTrap: Treat once a second seizure occurs is tempting after one seizure with a normal scan, but her epileptiform discharges are a risk factor for recurrence.\n\nReference · Harrison 22e, Ch. 436, pp. 3417, 3420.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3417, 3420",
     "images": [],
     "topic": 79,
     "law": false,
@@ -688886,11 +688913,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 436, p. 3420",
+      "locator": "Harrison 22e, Ch. 436, pp. 3417, 3420",
       "outcome": "VERIFIED",
-      "release": "gaps1912-9",
-      "route": "gaps1912",
-      "changedAt": "2026-12-20T06:04:13+00:00",
+      "release": "v916",
+      "route": "gapsB",
+      "changedAt": "2026-12-20T08:07:57+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -688898,34 +688925,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated."
+          "body": ". Start an antiseizure drug now.** Her discharges are one of the generally accepted risk factors for recurrent seizures. Most patients with one or more of these factors should be treated, without waiting for a second seizure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal."
+          "body": ". Repeat the tracing after sleep deprivation.** Sleep deprivation is used to provoke abnormalities during a recording, and hers already shows epileptiform discharges. It would fit if her first tracing had been normal, which happens 50 to 80% of the time even in known epilepsy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality."
+          "body": ". Treat once a second seizure occurs.** Whether to treat a single seizure is controversial, but her tracing tips the decision toward treatment. Waiting would fit if the tracing were normal, since her imaging is normal and the seizure happened while she was awake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor."
+          "body": ". Examine cerebrospinal fluid first.** A lumbar puncture is indicated when meningitis or encephalitis is suspected, and it is mandatory in patients infected with human immunodeficiency virus. Fever with neck stiffness, or that infection, would make it the next step."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n"
+        "text": "**After a single unprovoked seizure, epileptiform abnormalities on the electroencephalogram are an accepted risk factor for recurrence, and most patients with such a risk factor should be treated.**\n"
       },
       {
         "options": [
@@ -688948,9 +688975,10 @@
         ]
       },
       {
-        "text": "\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420."
+        "text": "\nTrap: Treat once a second seizure occurs is tempting after one seizure with a normal scan, but her epileptiform discharges are a risk factor for recurrence.\n\nReference · Harrison 22e, Ch. 436, pp. 3417, 3420."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c7b12ce5bf56c825b3907ffb",
@@ -705414,6 +705442,451 @@
       },
       {
         "text": "\nTrap: Her unaided awakening puts this episode within syncope may seem right because she recovered without help, but her double vision and slurred speech are focal neurological abnormalities.\n\nReference · Hazzard 8e, Ch. 45, p. 665."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d2152c47dc2361d59dfaafd4",
+    "sourceIndex": 44409,
+    "kind": "practice",
+    "q": "An 82-year-old woman living at home has 2 days of a hot, swollen knee and temperature 38.6 °C. She has had no recent hospital stay, and her kidney function is normal. Blood cultures are taken. Joint fluid shows 95,000 white cells per microliter and gram-negative rods. Which intravenous antibiotic should start now?",
+    "o": [
+      "Vancomycin",
+      "Ceftriaxone",
+      "Cefepime",
+      "Cefazolin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The Gram stain guides the first antibiotic for an infected joint. Gram-negative rods in a patient without risk factors for Pseudomonas call for a third-generation cephalosporin such as ceftriaxone.**\n\n**A. Vancomycin.** Vancomycin is started when the smear shows gram-positive cocci. Her smear shows gram-negative rods, which it does not cover.\n**B. Ceftriaxone.** She comes from home with no risk factor for Pseudomonas, and ceftriaxone covers most community-acquired gram-negative joint infections. Gram-negative rods cause a share of joint infections in older adults.\n**C. Cefepime.** Cefepime adds cover for Pseudomonas and is given when the risk of that organism is higher. It would fit if she were heavily immunosuppressed or injected drugs.\n**D. Cefazolin.** Cefazolin suits gram-positive cocci when methicillin-resistant Staphylococcus aureus is unlikely. It would fit a smear with gram-positive cocci in clusters.\n\nTrap: Vancomycin is tempting because Staphylococcus aureus is the commonest cause of joint infection, but her smear shows gram-negative rods.\n\nReference · Harrison 22e, Ch. 135, pp. 1056, 1057.",
+    "ref": "Harrison 22e, Ch. 135, pp. 1056, 1057",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch135",
+    "chapterTitle": "Harrison 22e ch. 135 – Infectious Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 135, pp. 1056, 1057",
+      "outcome": "VERIFIED",
+      "release": "v916"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vancomycin.** Vancomycin is started when the smear shows gram-positive cocci. Her smear shows gram-negative rods, which it does not cover."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone.** She comes from home with no risk factor for Pseudomonas, and ceftriaxone covers most community-acquired gram-negative joint infections. Gram-negative rods cause a share of joint infections in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cefepime.** Cefepime adds cover for Pseudomonas and is given when the risk of that organism is higher. It would fit if she were heavily immunosuppressed or injected drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cefazolin.** Cefazolin suits gram-positive cocci when methicillin-resistant Staphylococcus aureus is unlikely. It would fit a smear with gram-positive cocci in clusters."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The Gram stain guides the first antibiotic for an infected joint. Gram-negative rods in a patient without risk factors for Pseudomonas call for a third-generation cephalosporin such as ceftriaxone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Vancomycin is tempting because Staphylococcus aureus is the commonest cause of joint infection, but her smear shows gram-negative rods.\n\nReference · Harrison 22e, Ch. 135, pp. 1056, 1057."
+      }
+    ]
+  },
+  {
+    "id": "mcq-519cdb7ea36c694d53765be7",
+    "sourceIndex": 44410,
+    "kind": "practice",
+    "q": "An 84-year-old woman with lower-risk myelodysplastic syndrome is breathless on stairs. Hemoglobin is 8.4 g/dL; neutrophils and platelets are normal. Chromosome analysis is normal, and serum erythropoietin is 120 mU/mL. Which treatment should be tried first?",
+    "o": [
+      "Azacitidine",
+      "Lenalidomide",
+      "Observation",
+      "Epoetin alfa"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In lower-risk myelodysplastic syndrome with symptoms from anemia, an erythropoietin level below 500 and no deletion of chromosome 5q make an erythropoietin drug the first treatment.**\n\n**A. Azacitidine.** Hypomethylating drugs such as azacitidine are aimed at higher-risk disease, to delay progression. They would fit a higher risk score with more marrow blasts.\n**B. Lenalidomide.** Lenalidomide is the standard treatment for transfusion-dependent patients with deletion of chromosome 5q. Her chromosomes are normal.\n**C. Observation.** Observation suits lower-risk disease without symptoms. Her anemia makes her breathless on stairs.\n**D. Epoetin alfa.** Her own erythropoietin level of 120 is well below 500, so she may respond to the drug. The aim is better quality of life through a higher hemoglobin.\n\nTrap: Lenalidomide is tempting for anemia in lower-risk disease, but it is the standard choice for deletion of chromosome 5q, and her chromosomes are normal.\n\nReference · Hazzard 8e, Ch. 95, p. 1486.",
+    "ref": "Hazzard 8e, Ch. 95, p. 1486",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, p. 1486",
+      "outcome": "VERIFIED",
+      "release": "v916"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Azacitidine.** Hypomethylating drugs such as azacitidine are aimed at higher-risk disease, to delay progression. They would fit a higher risk score with more marrow blasts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lenalidomide.** Lenalidomide is the standard treatment for transfusion-dependent patients with deletion of chromosome 5q. Her chromosomes are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observation.** Observation suits lower-risk disease without symptoms. Her anemia makes her breathless on stairs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Epoetin alfa.** Her own erythropoietin level of 120 is well below 500, so she may respond to the drug. The aim is better quality of life through a higher hemoglobin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In lower-risk myelodysplastic syndrome with symptoms from anemia, an erythropoietin level below 500 and no deletion of chromosome 5q make an erythropoietin drug the first treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lenalidomide is tempting for anemia in lower-risk disease, but it is the standard choice for deletion of chromosome 5q, and her chromosomes are normal.\n\nReference · Hazzard 8e, Ch. 95, p. 1486."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1ee400668901f0db01ec80ae",
+    "sourceIndex": 44411,
+    "kind": "practice",
+    "q": "A housebound 83-year-old woman has tingling lips. Calcium is 7.2 mg/dL, albumin 3.0 g/dL and 25-hydroxyvitamin D far below the reference range. Parathyroid hormone is 38 pg/mL (reference 15 to 65). Which statement best describes her low calcium?",
+    "o": [
+      "Her vitamin D shortage is enough to explain these results",
+      "Her parathyroid glands are secreting less than she needs",
+      "Her bones and kidneys are resisting her parathyroid hormone",
+      "Her reduced albumin makes this calcium result spurious"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A low calcium should raise parathyroid hormone. A level merely within the reference range is inappropriately low and means secretion is impaired, even when vitamin D is clearly lacking.**\n\n**A. Her vitamin D shortage is enough to explain these results.** Lack of vitamin D normally provokes a compensatory rise in parathyroid hormone, which has not occurred here. This would be the answer if her parathyroid hormone were clearly raised.\n**B. Her parathyroid glands are secreting less than she needs.** Her calcium remains low after correction, so a parathyroid hormone level of 38 pg/mL is an inadequate response that shows impaired secretion alongside the vitamin D lack. Magnesium should be measured, since its deficiency is a recognized cause of this.\n**C. Her bones and kidneys are resisting her parathyroid hormone.** Resistance to the hormone goes with a high circulating level, whereas hers is 38 pg/mL. It would fit a raised level despite adequate vitamin D stores.\n**D. Her reduced albumin makes this calcium result spurious.** Adding 0.8 mg/dL for her albumin gives 8.0 mg/dL, still below the usual range of 8.5 to 10.5 mg/dL. This would be right if the corrected value fell within that range.\n\nTrap: Her vitamin D shortage is enough to explain these results is tempting in a housebound woman, but her parathyroid hormone has not risen as it would with that cause alone.\n\nReference · Harrison 22e, Ch. 57, pp. 362–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 362–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 362–365",
+      "outcome": "VERIFIED",
+      "release": "v916"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her vitamin D shortage is enough to explain these results.** Lack of vitamin D normally provokes a compensatory rise in parathyroid hormone, which has not occurred here. This would be the answer if her parathyroid hormone were clearly raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her parathyroid glands are secreting less than she needs.** Her calcium remains low after correction, so a parathyroid hormone level of 38 pg/mL is an inadequate response that shows impaired secretion alongside the vitamin D lack. Magnesium should be measured, since its deficiency is a recognized cause of this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her bones and kidneys are resisting her parathyroid hormone.** Resistance to the hormone goes with a high circulating level, whereas hers is 38 pg/mL. It would fit a raised level despite adequate vitamin D stores."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her reduced albumin makes this calcium result spurious.** Adding 0.8 mg/dL for her albumin gives 8.0 mg/dL, still below the usual range of 8.5 to 10.5 mg/dL. This would be right if the corrected value fell within that range."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A low calcium should raise parathyroid hormone. A level merely within the reference range is inappropriately low and means secretion is impaired, even when vitamin D is clearly lacking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her vitamin D shortage is enough to explain these results is tempting in a housebound woman, but her parathyroid hormone has not risen as it would with that cause alone.\n\nReference · Harrison 22e, Ch. 57, pp. 362–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c51f3594cfbb7a7eb8ed1def",
+    "sourceIndex": 44412,
+    "kind": "practice",
+    "q": "An 86-year-old man with chronic bronchitis needs full help with all daily activities. He had pneumonia a year ago and is now admitted with lobar pneumonia. Urinary pneumococcal antigen is positive, and sputum grows Klebsiella pneumoniae. Which statement best describes these results?",
+    "o": [
+      "The pneumococcal result is easily explained by bronchial carriage",
+      "The pneumococcal result is easily explained by his earlier illness",
+      "The sputum growth is easily explained by throat carriage",
+      "The sputum growth can be trusted as a second lung pathogen"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Significant functional dependence makes throat colonization more frequent, so sputum culture may be less specific. A positive urinary pneumococcal antigen remains highly specific despite chronic bronchitis.**\n\n**A. The pneumococcal result is easily explained by bronchial carriage.** The specificity of the urinary antigen is above 90% in adults, including patients with chronic bronchitis or pneumococcal colonization. Carriage is therefore a poor explanation for his positive result.\n**B. The pneumococcal result is easily explained by his earlier illness.** The antigen test can remain positive until 3 months after pneumonia resolves, but his earlier episode was a year ago. A much more recent episode would make a leftover result a real concern.\n**C. The sputum growth is easily explained by throat carriage.** He needs full help with daily activities, and such impairment brings more frequent throat colonization by Gram-negative bacilli, so this Klebsiella may not be the cause. The isolate still deserves consideration when antibiotics are chosen.\n**D. The sputum growth can be trusted as a second lung pathogen.** His functional dependence may lower the specificity of respiratory cultures, so growth alone is weak support for a second pathogen. The isolate would carry more weight in a patient who was independent.\n\nTrap: The sputum growth can be trusted as a second lung pathogen tempts because finding Klebsiella can change the antibiotic choice, but his full dependence makes colonization of the throat an important alternative source.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1685–1686",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1685–1686",
+      "outcome": "VERIFIED",
+      "release": "v916"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The pneumococcal result is easily explained by bronchial carriage.** The specificity of the urinary antigen is above 90% in adults, including patients with chronic bronchitis or pneumococcal colonization. Carriage is therefore a poor explanation for his positive result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The pneumococcal result is easily explained by his earlier illness.** The antigen test can remain positive until 3 months after pneumonia resolves, but his earlier episode was a year ago. A much more recent episode would make a leftover result a real concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The sputum growth is easily explained by throat carriage.** He needs full help with daily activities, and such impairment brings more frequent throat colonization by Gram-negative bacilli, so this Klebsiella may not be the cause. The isolate still deserves consideration when antibiotics are chosen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The sputum growth can be trusted as a second lung pathogen.** His functional dependence may lower the specificity of respiratory cultures, so growth alone is weak support for a second pathogen. The isolate would carry more weight in a patient who was independent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Significant functional dependence makes throat colonization more frequent, so sputum culture may be less specific. A positive urinary pneumococcal antigen remains highly specific despite chronic bronchitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The sputum growth can be trusted as a second lung pathogen tempts because finding Klebsiella can change the antibiotic choice, but his full dependence makes colonization of the throat an important alternative source.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686."
+      }
+    ]
+  },
+  {
+    "id": "mcq-68c72350284c0496684eeaa6",
+    "sourceIndex": 44413,
+    "kind": "practice",
+    "q": "A 76-year-old woman with localized lung cancer wants active treatment. Catheter occlusion of the feeding vessels controlled her massive hemoptysis, but it recurred today and has stopped again. Severe emphysema leaves her breathless at rest on home oxygen. Platelets are 240,000 per cubic millimeter. What is the most appropriate next step?",
+    "o": [
+      "Surgical removal of the tumor-bearing lobe",
+      "Platelet transfusion to secure hemostasis",
+      "Further observation with supportive care",
+      "Further embolization of the bronchial arteries"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When hemoptysis returns after embolization in a patient whose lungs are unlikely to withstand resection, a second embolization is the next step, because recurrent bleeding usually responds to it.**\n\n**A. Surgical removal of the tumor-bearing lobe.** Surgery can be definitive after embolization when appropriate, but her diseased lungs make it inappropriate; it would suit a patient with adequate lung reserve, ideally as a nonurgent operation.\n**B. Platelet transfusion to secure hemostasis.** Low platelets should be corrected when possible, but her count of 240,000 per cubic millimeter gives no reason to transfuse.\n**C. Further observation with supportive care.** Her problem is renewed bleeding and she wants active treatment; symptomatic care would suit the pleuritic pain, fever, dysphagia and leukocytosis that can follow embolization.\n**D. Further embolization of the bronchial arteries.** Recurrent hemoptysis usually responds to a second procedure, and her severe emphysema with breathlessness at rest makes surgery a poor alternative.\n\nTrap: Surgical removal of the tumor-bearing lobe is tempting because the cancer is localized and bleeding often returns without definitive surgery, but her severe emphysema rules it out.\n\nReference · Harrison 22e, Ch. 80, p. 592.",
+    "ref": "Harrison 22e, Ch. 80, p. 592",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 592",
+      "outcome": "VERIFIED",
+      "release": "v916"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surgical removal of the tumor-bearing lobe.** Surgery can be definitive after embolization when appropriate, but her diseased lungs make it inappropriate; it would suit a patient with adequate lung reserve, ideally as a nonurgent operation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Platelet transfusion to secure hemostasis.** Low platelets should be corrected when possible, but her count of 240,000 per cubic millimeter gives no reason to transfuse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Further observation with supportive care.** Her problem is renewed bleeding and she wants active treatment; symptomatic care would suit the pleuritic pain, fever, dysphagia and leukocytosis that can follow embolization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Further embolization of the bronchial arteries.** Recurrent hemoptysis usually responds to a second procedure, and her severe emphysema with breathlessness at rest makes surgery a poor alternative."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When hemoptysis returns after embolization in a patient whose lungs are unlikely to withstand resection, a second embolization is the next step, because recurrent bleeding usually responds to it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Surgical removal of the tumor-bearing lobe is tempting because the cancer is localized and bleeding often returns without definitive surgery, but her severe emphysema rules it out.\n\nReference · Harrison 22e, Ch. 80, p. 592."
       }
     ]
   }

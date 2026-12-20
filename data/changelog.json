@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v916",
+      "date": "2026-12-20",
+      "changes": [
+        "Twenty questions and explanations corrected after the full audit, two taken off until they are rewritten, and five new infection, cancer and calcium questions"
+      ]
+    },
+    {
       "version": "v915",
       "date": "2026-12-20",
       "changes": [
