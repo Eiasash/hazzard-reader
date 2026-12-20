@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v918",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 40 practice questions on chest pain and infarction, fainting and dizziness, ECG reading, valve disease, rhythm problems, testosterone, iron and diabetes."
+      ]
+    },
+    {
       "version": "v917",
       "date": "2026-12-20",
       "changes": [
