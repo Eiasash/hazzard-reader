@@ -251622,6 +251622,30 @@
       "locator": "p. 1058",
       "firstSix": "A neurologic examination for signs of",
       "sha256": "d4bd2d52511f1a35f7ff561da74c98249ecb05901ff4bf329448a77fface2682"
+    },
+    "flashcard/ch96-thrombolysis-duration@3a3560f8f30910f1745af683e156294aa171058ab2d87da608ccbeef7f4b96e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Particularly patients older than 75 years",
+      "sha256": "3857552a4704f2378a9397fa96420051ea788fc8ed8b994d3e79d9832b498771"
+    },
+    "flashcard/ch96-thrombolysis-duration@afdfc232a70dabd4ff79ccbc743975ba9beacfad46a6066b4f4eb87b7a309dc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "The PEITHO study found a reduction",
+      "sha256": "c8bd90f26aa9f8b164ea3e8fb8678fea1fee14c05f0dad2b83ae7266b2f86a12"
+    },
+    "flashcard/ch96-thrombolysis-duration@e32417600ce48581355c6e1938ee459acf6f05cd4b5a0c1eb7b2986fa9810214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such extended anticoagulant therapy 3",
+      "sha256": "6a0b7e9abb1952e5d37d4ac45505a95922266059a05dab223651ed18663378b7"
+    },
+    "flashcard/ch96-thrombolysis-duration@eef5dd890d322e4cd1a25d29291a6868367e8c5128b8eb6f2040b06b4ee6efa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Thrombolytic therapy Given the high mortality",
+      "sha256": "7cc3d338aa0deddd4ec48686599cf8b1f93c81e609d5b9b337cfcc0b721a68a4"
     }
   },
   "corrections": {
@@ -256686,8 +256710,8 @@
       "change": "9b90476928229b088cdc6fdc8284dccec78bcb0d2e0c3e2c363f10b0e49fda38"
     },
     "flashcard/ch96-thrombolysis-duration": {
-      "issue": "r2-fc#147",
-      "change": "094529230b57f2afd66842943fa90f4ca2f917335f6782c7160b367d4734a061"
+      "issue": "hazzard-study#ch96",
+      "change": "485d761c82a84f391e0c180c09168d76bb5019d7193d762d5b1ac16fda5b451f"
     },
     "flashcard/ch96-wells-cutoffs": {
       "issue": "r2-fc#146",
