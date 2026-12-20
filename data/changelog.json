@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v908",
+      "date": "2026-12-20",
+      "changes": [
+        "4 new practice questions on shoulder, drug-induced joint pain, knee osteoarthritis exercise and a first seizure"
+      ]
+    },
+    {
       "version": "v907",
       "date": "2026-12-20",
       "changes": [

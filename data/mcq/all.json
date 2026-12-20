@@ -688583,5 +688583,373 @@
         "text": "\nTrap: Arrange repeat urinalysis in 3 months ... but red cell casts are a listed trigger for nephrologist referral, so the 3-month duration criterion does not delay it.\n\nReference · Hazzard 8e, Ch. 83, p. 1278."
       }
     ]
+  },
+  {
+    "id": "mcq-ff4b69c0f03db7c64f04a364",
+    "sourceIndex": 44345,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had a dull shoulder ache for 6 months. Yesterday, lifting a heavy bag, she suddenly lost the ability to raise her arm. Ultrasound shows a supraspinatus tendon tear. Which statement applies to her?",
+    "o": [
+      "She should try physical therapy before referral.",
+      "A local glucocorticoid injection is the first step.",
+      "She should be referred for surgery now.",
+      "Nonsteroidal drugs and rest are the first step."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Surgical referral is pursued for acute or acute-on-chronic rotator cuff tears that are moderate to severe with functional loss. Her sudden loss of arm elevation on a chronic ache fits this.**\n\n**A. She should try physical therapy before referral.** Conservative care first suits a tear without acute functional loss, because surgery may also be indicated in patients who fail to respond to conservative measures. Her acute-on-chronic tear with loss of function calls for referral now.\n**B. A local glucocorticoid injection is the first step.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. Her ultrasound shows a tendon tear with functional loss, so injection is not the appropriate response.\n**C. She should be referred for surgery now.** Surgical referral should be pursued in patients with acute or acute-on-chronic tears that are moderate to severe with functional loss. Her sudden inability to raise the arm after lifting, on top of 6 months of ache, meets this.\n**D. Nonsteroidal drugs and rest are the first step.** Nonsteroidal drugs may relieve symptoms of rotator cuff tendinitis, and most calcific tendinitis responds to conservative therapy. They would fit if ultrasound showed tendon inflammation or calcium deposit without a tear and without functional loss.\n\nTrap: Physical therapy before referral ... but her sudden loss of arm elevation on a chronic ache makes this an acute-on-chronic tear with functional loss, for which surgical referral is pursued.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2974",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She should try physical therapy before referral.** Conservative care first suits a tear without acute functional loss, because surgery may also be indicated in patients who fail to respond to conservative measures. Her acute-on-chronic tear with loss of function calls for referral now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A local glucocorticoid injection is the first step.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. Her ultrasound shows a tendon tear with functional loss, so injection is not the appropriate response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She should be referred for surgery now.** Surgical referral should be pursued in patients with acute or acute-on-chronic tears that are moderate to severe with functional loss. Her sudden inability to raise the arm after lifting, on top of 6 months of ache, meets this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nonsteroidal drugs and rest are the first step.** Nonsteroidal drugs may relieve symptoms of rotator cuff tendinitis, and most calcific tendinitis responds to conservative therapy. They would fit if ultrasound showed tendon inflammation or calcium deposit without a tear and without functional loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Surgical referral is pursued for acute or acute-on-chronic rotator cuff tears that are moderate to severe with functional loss. Her sudden loss of arm elevation on a chronic ache fits this.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physical therapy before referral ... but her sudden loss of arm elevation on a chronic ache makes this an acute-on-chronic tear with functional loss, for which surgical referral is pursued.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8b706f195283426b4fcaf967",
+    "sourceIndex": 44346,
+    "kind": "practice",
+    "q": "A 76-year-old woman has had pain in the joints of both hands, knees and shoulders for 6 weeks. In the past 2 months she started atorvastatin, furosemide, alendronate and a dipeptidyl peptidase-4 inhibitor. Which statement best describes the likely cause of her pain?",
+    "o": [
+      "Atorvastatin, a drug that causes myopathy",
+      "Alendronate, a drug that causes osteonecrosis",
+      "Furosemide, a drug that causes gout",
+      "Sitagliptin, a drug that causes arthralgias"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Sitagliptin is listed among drugs that cause arthralgias, so joint pain after starting it fits a drug cause. The other three drugs are listed for muscle, gout or bone problems.**\n\n**A. Atorvastatin, a drug that causes myopathy.** Statins are listed for myalgias and myopathy, so atorvastatin would be the key if her pain were muscle aching rather than joint pain.\n**B. Alendronate, a drug that causes osteonecrosis.** Bisphosphonates are listed for osteonecrosis and atypical fractures, so alendronate would be the key if her pain came from a bone lesion rather than the joints.\n**C. Furosemide, a drug that causes gout.** Diuretics are listed as a cause of gout, so furosemide would be the key if she had a gout flare rather than pain in many joints.\n**D. Sitagliptin, a drug that causes arthralgias.** Dipeptidyl peptidase-4 inhibitors, including sitagliptin, are listed among drugs that cause arthralgias, which matches her joint pain.\n\nTrap: Atorvastatin, a drug that causes myopathy ... but statins are listed for myalgias and myopathy, and her pain is in the joints.\n\nReference · Harrison 22e, Ch. 382, p. 2940.",
+    "ref": "Harrison 22e, Ch. 382, p. 2940",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, p. 2940",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atorvastatin, a drug that causes myopathy.** Statins are listed for myalgias and myopathy, so atorvastatin would be the key if her pain were muscle aching rather than joint pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Alendronate, a drug that causes osteonecrosis.** Bisphosphonates are listed for osteonecrosis and atypical fractures, so alendronate would be the key if her pain came from a bone lesion rather than the joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Furosemide, a drug that causes gout.** Diuretics are listed as a cause of gout, so furosemide would be the key if she had a gout flare rather than pain in many joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sitagliptin, a drug that causes arthralgias.** Dipeptidyl peptidase-4 inhibitors, including sitagliptin, are listed among drugs that cause arthralgias, which matches her joint pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sitagliptin is listed among drugs that cause arthralgias, so joint pain after starting it fits a drug cause. The other three drugs are listed for muscle, gout or bone problems.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atorvastatin, a drug that causes myopathy ... but statins are listed for myalgias and myopathy, and her pain is in the joints.\n\nReference · Harrison 22e, Ch. 382, p. 2940."
+      }
+    ]
+  },
+  {
+    "id": "mcq-efa6898fdcbbb85c6dce9abc",
+    "sourceIndex": 44347,
+    "kind": "practice",
+    "q": "A 78-year-old woman has severe, advanced knee osteoarthritis and marked deconditioning. Her body mass index is 22 and her knee is stable on standing. She is starting rehabilitation. Which statement applies to her?",
+    "o": [
+      "Water-based exercise is particularly suited to her.",
+      "A structured weight management program is advised.",
+      "A tibiofemoral brace would lower her fall risk.",
+      "Her program should begin with isotonic leg presses."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Water-based exercise is particularly beneficial for severe osteoarthritis with marked deconditioning, as in this patient. It is low-impact and takes pressure off joints, muscles and bones.**\n\n**A. Water-based exercise is particularly suited to her.** Water-based exercise is a low-impact activity that takes the pressure off joints, muscles, and bones. It is particularly beneficial for those with severe osteoarthritis and marked deconditioning, as in her.\n**B. A structured weight management program is advised.** Weight loss is highly recommended for overweight and obese individuals with hip or knee osteoarthritis. Her body mass index of 22 gives no sign that she is overweight, so it would apply if she were obese.\n**C. A tibiofemoral brace would lower her fall risk.** A tibiofemoral knee brace lowers the risk of falling in knee osteoarthritis with varus or valgus instability. Her knee is stable on standing, so it would be right if she had varus instability.\n**D. Her program should begin with isotonic leg presses.** For patients with advanced osteoarthritis, stretching and isometric strengthening exercises can initially be prescribed. Isotonic exercises such as leg presses follow later, so they would fit once she tolerates isometric work.\n\nTrap: A tibiofemoral brace lowers fall risk ... but only with varus or valgus instability, and her knee is stable on standing.\n\nReference · Hazzard 8e, Ch. 52, pp. 784–786.",
+    "ref": "Hazzard 8e, Ch. 52, pp. 784–786",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 784–786",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Water-based exercise is particularly suited to her.** Water-based exercise is a low-impact activity that takes the pressure off joints, muscles, and bones. It is particularly beneficial for those with severe osteoarthritis and marked deconditioning, as in her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A structured weight management program is advised.** Weight loss is highly recommended for overweight and obese individuals with hip or knee osteoarthritis. Her body mass index of 22 gives no sign that she is overweight, so it would apply if she were obese."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A tibiofemoral brace would lower her fall risk.** A tibiofemoral knee brace lowers the risk of falling in knee osteoarthritis with varus or valgus instability. Her knee is stable on standing, so it would be right if she had varus instability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her program should begin with isotonic leg presses.** For patients with advanced osteoarthritis, stretching and isometric strengthening exercises can initially be prescribed. Isotonic exercises such as leg presses follow later, so they would fit once she tolerates isometric work."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Water-based exercise is particularly beneficial for severe osteoarthritis with marked deconditioning, as in this patient. It is low-impact and takes pressure off joints, muscles and bones.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A tibiofemoral brace lowers fall risk ... but only with varus or valgus instability, and her knee is stable on standing.\n\nReference · Hazzard 8e, Ch. 52, pp. 784–786."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2f390799917729735d1af708",
+    "sourceIndex": 44348,
+    "kind": "practice",
+    "q": "A 79-year-old retired woman has a first unprovoked generalized tonic-clonic seizure while awake in the afternoon. Magnetic resonance imaging is normal and the electroencephalogram shows epileptiform discharges. Which statement best describes her?",
+    "o": [
+      "Her abnormal tracing favors starting a drug now",
+      "Her nocturnal seizure favors starting a drug now",
+      "Her scan abnormality favors starting a drug now",
+      "Her single seizure favors waiting for a second one"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n\n**A. Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated.\n**B. Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal.\n**C. Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality.\n**D. Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor.\n\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420.",
+    "ref": "Harrison 22e, Ch. 436, p. 3420",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3420",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420."
+      }
+    ]
   }
 ]

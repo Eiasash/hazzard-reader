@@ -221604,6 +221604,270 @@
       "locator": "p. 2837",
       "firstSix": "LA testing includes a three step",
       "sha256": "c323825ec24c341165921906e041a92a75e1ffe924e66e8354a9bb7f280f656b"
+    },
+    "question/mcq-2f390799917729735d1af708/opening@28b1a969f87e8c181e9638e2e001e536c23daf94728b0823e737001f6ffa3983": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/opening@b3045876cd0ef5f8a29575a316cd9c92b46e1429b37a9b9e0531bbc0df560450": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/0@10c0bd092026bf870441c5f908b1fec2927b83f176f4e5b89cb0b6e29138f16b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/0@db0d1d4cc42ae384837df4fbadec40f1e8a6500a1478ac1c0665bb74769eef97": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Most patients with one or more",
+      "sha256": "7161d5b90a263d05d27121dcf145cf751210248d1df1129b461b3127176b1cc7"
+    },
+    "question/mcq-2f390799917729735d1af708/option/1@2c913b409b593106cf9b36913cc45f3e6ba56637404322ea53948668f911dade": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/1@773dac95e0d1a9de2f1a365ce5591508d09c29dc741b1d0d5f58e94fb5ef2b33": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/2@294f962067456df320ab4893c025ef79fcf9687b57ea9714b73eaab760030914": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/2@38f42ac0d271013703ad173319ff296ae4b4c2ae4540380f0fcbb3ac7f3b6be0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/option/3@312dec9f211c305f4dff3bc62becd13ac141765c3f4f09214c791dfab1f91580": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Whether to initiate therapy in a",
+      "sha256": "a27726120fb78360d03b9d04614ee81f6169d21b010025066f80fb65a2b656d8"
+    },
+    "question/mcq-2f390799917729735d1af708/option/3@e73291dbfa05e4a42facfc7a8e677ffcc135f8c0f99993e7f2adcfed66a1e0a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Generally accepted risk factors associated with",
+      "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
+    },
+    "question/mcq-2f390799917729735d1af708/trap@3c49bdef40527a1c37d883bd27435c7340ae1eb5f4393274434ee52344071f84": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Whether to initiate therapy in a",
+      "sha256": "a27726120fb78360d03b9d04614ee81f6169d21b010025066f80fb65a2b656d8"
+    },
+    "question/mcq-2f390799917729735d1af708/trap@cb4dbcd92555f4cfa53260b09207db60b0e8c95cc072ee89f84e341c069c91b7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Most patients with one or more",
+      "sha256": "7161d5b90a263d05d27121dcf145cf751210248d1df1129b461b3127176b1cc7"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/opening@2355339baacc43c394fef540b2af933c9c4ec9563c68a687ff98ea4387c4d500": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/opening@50e3da25fdf9aade9dc1170ea8c4314c3fa39d491a9ff9a30f3f0b73aa516359": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/option/0@d500d788b1b8f2a98a4387d3ae6e912dea0b18c5fa48df99fa13ad7a5ee40594": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/option/1@dd95ece4dbe83d548e364c91720e2b6f17d8d64df6148e3935aa066d089acab0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Drug-induced lupus Hydralazine procainamide quinidine phenytoin",
+      "sha256": "4c820cc4b1e129d5b16db41b95070120365e00a1b7a2c7fbaed56d35b0712cf5"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/option/2@a99ac197b04e275643cd724ca2f44a1a5c55f473409d4b221abc6830d571ba0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/option/3@5b21d895f940a05bee07ec18841053ffe499dbb2f004a7adb069cc5c0992406f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/trap@420ddb6b8eb96122f46d324bb7cc9d57419676cb2d406a02f0acb55020d432c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-8b706f195283426b4fcaf967/trap@fce61a13f8547e039b5b5825e78a17cc735c399091ccb521c620dd22c8aeb20f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "TABLE 382-2 Drug-Induced Musculoskeletal Conditions Arthralgias",
+      "sha256": "5d43a40bf25e998efb7b5c42517e83dcaa2969764ab10ac9e9ae499c24feb63f"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/opening@230131a2ea225745b3896e1f5021ea20c7546f47f41f05a51a805a069e4c8dd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "It is particularly beneficial for those",
+      "sha256": "43671bc6c7a491e15c910d4c12dcbc0e73774952d80e101fc8d7089040e623c1"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/opening@c80d0eb77ce7cc27305c0b6f02aa797f0c6e16b3da2086ac6b441f2bb44705ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Finally water-based exercise is a low-impact",
+      "sha256": "f689ede8e50daee37b5d06831465c8f56087c1264abca309d3ac561cc64abddf"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/0@13dcc952cbc041db410b9e47825cfa2f90c2e9eda6e60582651e951ee28f8c08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Finally water-based exercise is a low-impact",
+      "sha256": "f689ede8e50daee37b5d06831465c8f56087c1264abca309d3ac561cc64abddf"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/0@412aae55727476862e45c8a814398ad230ceb7ff19e798b0c0e009b1b2969bad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "It is particularly beneficial for those",
+      "sha256": "43671bc6c7a491e15c910d4c12dcbc0e73774952d80e101fc8d7089040e623c1"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/1@1b7f39b47ae32b61ae8b1780b7112a6bfaf79bd68272e72ddc4ee5520d628055": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Weight loss All existing guidelines highly",
+      "sha256": "1a99ca2593293f16104a16553f1b98c793772c6b50df2001c3761f450e737ab3"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/1@572d2a2b0142761a34dc546482464987c796b368f8a5730f2c44b3c7ebc8d106": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Weight loss All existing guidelines highly",
+      "sha256": "1a99ca2593293f16104a16553f1b98c793772c6b50df2001c3761f450e737ab3"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/2@a67841e64a7ed55acf2cdd73abe3d3a9483ec1dfc99f577a70926125eb902446": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/2@d4ff3488e884bb3210974af7dadc1645d8b58afe11c71da75738646215ed67c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/3@27df504c742dc19bf368825bd400f5bab0f44a4551b75c8d05053f6928d59d01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "The exercise regimen may then progress",
+      "sha256": "22b43fee91a07d1c7ec378d96f0a6537ffbdee5121a6083a14d8ff5b97cddf66"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/option/3@7811c9d2e374a36ceefdea26ac9ec3bd421be9bd620a5991fd99ffedb8000489": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "For patients with advanced OA mobilization",
+      "sha256": "77f9ee3e1f061c7c3445fcc91e8f2e813ce038bec8f47f7a6b3139b92e274952"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/trap@6789793b331e514148e00648dbe33d01b30a2747cc7e7006920af25faf5b2f9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "question/mcq-efa6898fdcbbb85c6dce9abc/trap@d9c67781fe936e1d062eb13679e865867f0ee3fa82bec8363864b5cc3bdfc19d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "Braces and taping A tibiofemoral knee",
+      "sha256": "efb465c58e767c2382fd16cf08d86bba99ce4eadeda3ab0934454593ae82af8a"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/opening@588ca3ca19d306fa1e8bd8bdb9fa90aa5f496f9a83a46b8febdbad4e097d17db": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/opening@7bc6893261c37423865926dde5e4708386bd52771fea7c4e036014eaa2bc27f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/0@204cf2835ba57473220b89633f843eaf313a8ba873aaef2420854bd382e995f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgery may also be indicated in",
+      "sha256": "ed4b252bed3d30c0e92de577aa46d3357f6c38d176ef495f3bc8edddffbbd007"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/0@b70a03ce966cbd344d84c8f35103ef89586ae44802ab9634804211cfcc047835": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/1@117450b9e43afc0ef749d88128c9459ac3abec8b876e4078f642a34d5f10103f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/1@17069089fed78fa8818b23f403f3023a0614d27066e6903f81667d51e55b8e3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "NSAIDs local glucocorticoid injection and physical",
+      "sha256": "843489703dbb90ac879137490cc42ca9c730b7bd2410349c24f079e13ba011bb"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/2@0d4ed1d7add6d67c45cc008427c659b4eb5d3a24a39182a20abf212dbcd2f965": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/2@4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/3@3440e0a76d921128ab9f372eac3a95c7b8a7c7c98e28aa4521c92b90ca8264bd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Most cases are self-limited and respond",
+      "sha256": "f8854cde13d30d92a88db1fe721beb27db437d69c1f167211d79557567c74a59"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/option/3@a99e6d2a4ce72ca2d3ed8e417b7c153fa65454126944aa4b829663b6f4325417": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "NSAIDs local glucocorticoid injection and physical",
+      "sha256": "843489703dbb90ac879137490cc42ca9c730b7bd2410349c24f079e13ba011bb"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/trap@774d0aa38b4b913bcf023908cb836c401d0dcf2cd30e67923014c279bf5c1280": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "NSAIDs local glucocorticoid injection and physical",
+      "sha256": "843489703dbb90ac879137490cc42ca9c730b7bd2410349c24f079e13ba011bb"
+    },
+    "question/mcq-ff4b69c0f03db7c64f04a364/trap@b81d8a872b68c7742183e50d0f3ce9b7fa376e4236d5a1cda088a4477787df77": {
+      "source": "Harrison 22e",
+      "locator": "p. 2974",
+      "firstSix": "Surgical referral should be pursued in",
+      "sha256": "4e6731d1b2ad2a4e986adb8e619b0b82fab704b5f57fbd8a3e2a4d2add103e15"
     }
   },
   "corrections": {
