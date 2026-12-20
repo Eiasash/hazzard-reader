@@ -129,7 +129,7 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 | Diagnostic standard | Obstruction cutoff | Severity bands and older-adult performance |
 |---|---|---|
 | GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70. | FEV₁ percent predicted ≥80%, 50%–79%, <50% (37.7% labeled). Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). |
-| ATS/ERS LLN | FEV₁/FVC <5th percentile. | Legacy FEV₁ ≥70%, 50%–69%, <50% (19.2% labeled). Reference equations stop at age <80. |
+| ATS/ERS LLN | FEV₁/FVC <5th percentile. | Legacy FEV₁ ≥70%, 50%–69%, <50% (19.2% labeled). The reference equations often used for these calculations are limited to age <80. |
 | GLI Z-score | FEV₁/FVC Z-score <–1.64. | FEV₁ Z-score ≥–1.64 mild, <–1.64 to ≥–2.55 moderate, <–2.55 severe (15.4% labeled). |
 
 **How to read COPD spirometry diagnostic standards (Table 81-5)**
