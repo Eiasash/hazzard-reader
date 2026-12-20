@@ -2,13 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v933",
+      "version": "v934",
       "date": "2026-12-20",
       "changes": [
         "Reading chapters: Sections now fits beside the bottom tabs. Drag the right edge to move quickly through a long chapter.",
         "Book passage checks the cited pages when you open a question or summary. The weight loss question now opens page 231.",
         "Israeli law and Required articles now count the same questions in Chapters and Practice.",
         "Next questions keeps your place when another window is open. Pull down to check for an update before refreshing."
+      ]
+    },
+    {
+      "version": "v933",
+      "date": "2026-12-20",
+      "changes": [
+        "Paget disease, heart failure and blood pressure: new questions on correcting low vitamin D before re-treating Paget disease, lowering a beta-blocker that slowed the heart, and checking standing blood pressure after falls on getting up",
+        "Fecal incontinence: a new question on when biofeedback helps after anal surgery",
+        "Israeli law at the end of life: 12 questions on the Dying Patient Law, advance directives, guardians, temporary decision makers, driving with glaucoma and elder neglect now give every deciding fact in the case",
+        "Three law questions that tested a timetable, national statistics or a disputable reporting rule were taken out",
+        "Summaries made faithful to the book: Biology of Aging and Longevity, Substance Use and Disorders, Surgical Quality and Outcomes, Systems Physiology of Aging and Palliative Care"
       ]
     },
     {
@@ -32,8 +43,7 @@
         "Hypertension, thyroid and diabetes: new questions on renal artery disease, resistant hypertension, confirming hypertension at home, prolactin, starting levothyroxine with angina, iodine-induced hypothyroidism, misleading glycated hemoglobin, and safe diabetes drugs in kidney disease",
         "Liver, gut and rheumatology: new questions on liver transplant referral, primary biliary cholangitis dosing, upper bleeding that looks like lower bleeding, leflunomide toxicity, endocarditis mimicking arthritis and Sjögren liver tests",
         "Israeli care settings and pain: new questions on approval for a geriatric medical center and discharge when no one can care for the patient at home, and on focal weakness in chronic pain",
-        "Summaries made faithful to the book: Demography, Social Determinants of Health, Decisional Capacity, Social Workers, the Patient Perspective, Legal Issues, Nutrition, Oral Health, Gynecologic Disorders, Sexuality, Geroscience, Elder Mistreatment, Mobility, the Aging Brain, Traumatic Brain Injury, Geriatric Psychiatry, Nonpain Symptoms, Palliative Care, Upper Gastrointestinal Disorders, Hepatic and Biliary Diseases, Breast Disease, Prostate Cancer, Skin Cancer, Anemia and Fibromyalgia",
-        "A few questions that repeated others were left out"
+        "Summaries made faithful to the book in 25 chapters, including Demography, Decisional Capacity, Legal Issues, Nutrition, Elder Mistreatment, Palliative Care and Anemia"
       ]
     },
     {
@@ -47,7 +57,7 @@
         "Thyroid, diabetes, iron and continence: new questions on thyroid tests at 80, overactive nodules, high sugar presenting as falls and leakage, restless legs from low iron, and stool impaction causing leakage",
         "Sarcopenia and falls: new questions on protein from ordinary food, measuring muscle in a nursing home, falls after a hospital stay, and exercise for well older adults",
         "Diabetes, heart attack and heart failure: new questions on a spouse's sulfonylurea causing low sugar, angiography at 87, pacing exercise in heart failure, catching atrial fibrillation, and methimazole joint reactions",
-        "Continence, constipation, Parkinson disease, falls and dementia care: 30 practice questions made clearer as bedside decisions",
+        "Continence, constipation, Parkinson disease, falls and dementia care: 24 practice questions made clearer as bedside decisions",
         "Summaries made faithful to the book: Decision Making and Advance Care Planning, Age-Friendly Care, Geriatrics Around the World, Emergency Department Care, Community-Based Long-Term Services, Benign Prostate Disorders, The Aging Cardiovascular System, Cancer and Aging, HIV and Herpes Zoster, and Influenza and COVID-19",
         "Questions that only asked for a mechanism, a label or a score, or repeated others, were taken out"
       ]
@@ -62,8 +72,7 @@
         "Cancer follow-up and comfort care: new questions on bone density after pelvic radiation, hormone treatment alone for breast cancer, and treating painful thrush in comfort care",
         "Heart failure, hypertension, iron and diabetes: new questions on salty food before calling heart failure refractory, choosing a first blood pressure drug, taking iron with tea, and a frail patient asking to diet",
         "Delirium, urinary retention, pressure ulcers and depression: 10 practice questions made clearer as bedside decisions",
-        "Osteoarthritis and Aging of the Kidney summaries: wording made faithful to the book (anti-inflammatory and tramadol cautions, potassium)",
-        "Weak practice questions that repeated others were taken out"
+        "Osteoarthritis and Aging of the Kidney summaries: wording made faithful to the book (anti-inflammatory and tramadol cautions, potassium)"
       ]
     },
     {
@@ -132,7 +141,8 @@
       "version": "v922",
       "date": "2026-12-20",
       "changes": [
-        "33 older practice questions rewritten so one finding in the case decides the answer, and 21 weak ones taken off."
+        "Diabetes, pressure injuries, delirium and rehabilitation: 33 practice questions made clearer so one finding in the case decides the answer",
+        "21 weak questions were taken out"
       ]
     },
     {
@@ -146,7 +156,7 @@
       "version": "v920",
       "date": "2026-12-20",
       "changes": [
-        "Add 7 dementia, depression, movement disorder, and rehabilitation practice questions with verified evidence."
+        "Dementia, depression, movement disorders and rehabilitation: 7 new practice questions"
       ]
     },
     {
@@ -160,21 +170,23 @@
       "version": "v918",
       "date": "2026-12-20",
       "changes": [
-        "Add 21 geriatric neurology, skin, osteoarthritis, hip fracture, and aging physiology practice questions with verified evidence."
+        "Neurology, skin, osteoarthritis, hip fractures and aging physiology: 21 new practice questions"
       ]
     },
     {
       "version": "v917",
       "date": "2026-12-20",
       "changes": [
-        "Add 18 behavioral symptoms, osteoporosis, nutrition, and back pain practice questions with verified evidence."
+        "Behavioral symptoms, osteoporosis, nutrition and back pain: 18 new practice questions"
       ]
     },
     {
       "version": "v916",
       "date": "2026-12-20",
       "changes": [
-        "Twenty questions and explanations corrected after the full audit, two taken off until they are rewritten, and five new infection, cancer and calcium questions"
+        "Delirium, dementia and other topics: 20 practice questions and their explanations corrected",
+        "Infection, cancer and calcium: 5 new practice questions",
+        "Two weak questions were taken out"
       ]
     },
     {
@@ -188,42 +200,42 @@
       "version": "v914",
       "date": "2026-12-20",
       "changes": [
-        "Add 19 community care, COPD, and geriatric sleep practice questions with verified evidence."
+        "Community care, COPD and sleep: 19 new practice questions"
       ]
     },
     {
       "version": "v913",
       "date": "2026-12-20",
       "changes": [
-        "Add 22 late-life depression and cerebrovascular stroke practice questions with verified evidence."
+        "Late-life depression and stroke: 22 new practice questions"
       ]
     },
     {
       "version": "v912",
       "date": "2026-12-20",
       "changes": [
-        "Add 22 rehabilitation, pressure injury, and geriatric neurology practice questions with verified evidence."
+        "Rehabilitation, pressure injuries and neurology: 22 new practice questions"
       ]
     },
     {
       "version": "v911",
       "date": "2026-12-20",
       "changes": [
-        "Add 21 dementia and movement disorder practice questions with verified evidence."
+        "Dementia and movement disorders: 21 new practice questions"
       ]
     },
     {
       "version": "v910",
       "date": "2026-12-20",
       "changes": [
-        "Add 19 dementia and cognitive impairment practice questions with verified evidence."
+        "Dementia and cognitive impairment: 19 new practice questions"
       ]
     },
     {
       "version": "v909",
       "date": "2026-12-20",
       "changes": [
-        "Add 22 reviewed practice questions across chronic kidney disease, prevention, ethics, neurology, renal aging, and interstitial lung disease"
+        "Chronic kidney disease, prevention, ethics, neurology, the aging kidney and interstitial lung disease: 22 new practice questions"
       ]
     },
     {
@@ -259,7 +271,7 @@
       "version": "v902",
       "date": "2026-12-20",
       "changes": [
-        "Add 33 reviewed practice questions across frailty, advance directives, perioperative care, falls, constipation, palliative care, and pain"
+        "Frailty, advance directives, care around surgery, falls, constipation, palliative care and pain: 33 new practice questions"
       ]
     },
     {
@@ -273,7 +285,7 @@
       "version": "v900",
       "date": "2026-12-20",
       "changes": [
-        "gapsB batch 13: 29 new infection, cancer, autoimmune, electrolyte, kidney and gastrointestinal practice questions"
+        "Infection, cancer, autoimmune disease, electrolytes, kidney and digestive disorders: 29 new practice questions"
       ]
     },
     {
@@ -287,7 +299,7 @@
       "version": "v896",
       "date": "2026-12-20",
       "changes": [
-        "gapsB batch 12: 27 new kidney injury, infection, electrolyte and cancer practice questions"
+        "Kidney injury, infection, electrolytes and cancer: 27 new practice questions"
       ]
     },
     {
@@ -308,14 +320,14 @@
       "version": "v892",
       "date": "2026-12-20",
       "changes": [
-        "46 new practice questions (gapsD batch 7)"
+        "Depression, osteoporosis and Israeli care rules: 46 new practice questions"
       ]
     },
     {
       "version": "v891",
       "date": "2026-12-20",
       "changes": [
-        "43 new practice questions (batch 6)"
+        "Dementia, pressure injuries and hip fractures: 43 new practice questions"
       ]
     },
     {
@@ -350,7 +362,7 @@
       "version": "v885",
       "date": "2026-12-20",
       "changes": [
-        "22 new practice questions (batch 5)"
+        "Parkinson disease, endocrine disorders and neuromuscular disease: 22 new practice questions"
       ]
     },
     {
@@ -364,7 +376,7 @@
       "version": "v881",
       "date": "2026-12-20",
       "changes": [
-        "41 new practice questions across five topics"
+        "Pressure injuries, nutrition, rehabilitation, osteoporosis and other topics: 41 new practice questions"
       ]
     },
     {
@@ -385,7 +397,7 @@
       "version": "v877",
       "date": "2026-12-20",
       "changes": [
-        "Update batch 3 to thirty-two read-sound practice questions on COPD stroke and spine care"
+        "COPD, stroke and spinal stenosis: 32 new practice questions"
       ]
     },
     {

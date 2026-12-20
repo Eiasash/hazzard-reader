@@ -8,7 +8,7 @@ Surgical care in older adults requires looking beyond short-term operative survi
 
 Surgery is now not uncommon in adults in their 80s, 90s, and beyond. Procedures range from ambulatory interventions to emergency abdominal surgery. Surgical risk varies widely by setting. Clinicians must match study estimates to the specific operation and patient cohort.
 
-Older adults face substantial risks of prolonged hospitalization, complications, and functional decline after surgery. Many prioritize maintaining independence and quality of life (QOL) over longevity alone when weighing operative decisions.
+Older adults face substantial risks of prolonged hospitalization, complications, and functional decline after surgery. Many value maintaining independence and quality of life (QOL) as much as or even more than longevity when weighing operative decisions.
 
 Traditional metrics include short hospital stay, low complication rates, and avoiding 30-day readmission. These metrics remain important, yet they miss patient-centered goals. A surgeon may focus on tumor resection and survival to discharge.
 

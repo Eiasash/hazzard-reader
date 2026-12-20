@@ -81,7 +81,7 @@ Repeated stress increases **allostatic load** across metabolic, cardiovascular, 
 
 Interpreting age-related changes requires separating the specific **stimulus**, resting baseline, and dynamic response. A hyperosmotic stimulus can trigger greater arginine vasopressin (AVP) release, whereas hypovolemia triggers less. Baseline serum sodium often remains normal despite smaller plasma volume and blunted thirst. Slower renal concentration and sodium retention still cause larger osmotic swings after fluid loss.
 
-Table 39-1 summarizes human findings from usual aging, where disease amplifies vulnerability. Basal sympathetic nervous system (SNS) activity and plasma norepinephrine are elevated at rest. Standing, glucose loads, exercise, or mental stress provoke larger, prolonged norepinephrine and surgical cortisol surges.
+Table 39-1 summarizes human findings from usual aging, where disease amplifies vulnerability. Basal sympathetic nervous system (SNS) activity and plasma norepinephrine are elevated at rest. Standing, glucose loads, isometric exercise, or mental stress provoke larger, prolonged norepinephrine and surgical cortisol surges.
 
 Negative feedback and target sensitivity also weaken across systems. Baroreceptors and clonidine damp SNS tone less effectively with age. Corticosteroids suppress the hypothalamic-pituitary-adrenal (HPA) axis less, and adrenergic receptor responses decline.
 
@@ -125,7 +125,7 @@ Mandatory **thyroid-stimulating hormone (TSH)** testing excludes myxedema coma. 
 | Core temperature | Key clinical and electrocardiogram (ECG) findings | Management notes |
 |---|---|---|
 | 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and warm environment; active external heat risks vasodilation and shock |
-| 28 to <32°C (advanced) | Falling mental status and reflexes, bradypnea, cold diuresis, J (Osborn) waves, prolonged intervals, atrial or ventricular arrhythmias | Intensive support and active core rewarming; interpret the ECG with core temperature in mind |
+| 28 to <32°C (advanced) | Falling mental status and reflexes, hypopnea, bradycardia, cold diuresis, J (Osborn) waves, prolonged intervals, atrial or ventricular arrhythmias | Intensive support and active core rewarming; interpret the ECG with core temperature in mind |
 | <28°C (near death) | Absent reflexes, fixed pupils, apnea mimicking death | Avoid chest compressions or pacing if pulse and breathing persist; avoid central lines due to cardiac irritability |
 
 **How to read hypothermia stages**
@@ -263,7 +263,7 @@ Serum sodium reflects water balance relative to solute, whereas total-body sodiu
 - Thiazolidinediones
 - Direct vasodilators
 - Calcineurin inhibitors
-- Mineralocorticoids
+- Steroid hormones that have mineralocorticoid effects, such as prednisone
 
 A blood urea nitrogen (BUN)-to-creatinine ratio above 20:1 misleads in older adults. Low muscle mass raises it falsely, while poor protein intake masks depletion. A **urine sodium ≤20 mmol/L** or fractional excretion of sodium (FENa) below 1% supports volume depletion. Impaired renal sodium conservation can still mask low values, and natriuretic peptides, cortisol, and aldosterone add little.
 
@@ -284,7 +284,7 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 - On page 580, Hazzard mistakenly refers to Table 39-1 as "Figure 39-1".
 - Table 39-3 (p. 583) prints 32°C in both the early (32–35°C) and advanced (28–32°C) hypothermia bands; interpret advanced hypothermia as 28 to below 32°C.
 - Table 39-4 (p. 583) misspells the J (Osborn) wave as "Osborne".
-- Table 39-5 (p. 585) converts >40°C heatstroke temperature as >105°F, whereas 40°C equals 104°F.
+- In the prose and in its heatstroke table, Hazzard misprints the Fahrenheit equivalent of the >40°C heatstroke cutoff.
 - On page 586, Hazzard groups hyperglycemic hyponatremia under pseudohyponatremia, whereas it is true translocational hyponatremia with elevated effective osmolality.
 - Table 39-7 (p. 587) lists primary adrenal insufficiency under euvolemic hyponatremia, although it causes hypovolemic hyponatremia.
 - On page 587, Hazzard misprints "coma" as "comma" when describing acute hypernatremia symptoms.
