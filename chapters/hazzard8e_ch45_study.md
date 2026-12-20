@@ -196,7 +196,7 @@ Episode duration, head-position triggers, and auditory symptoms narrow the diffe
 
 ### Multisensory, cerebrovascular, and medication causes
 
-Normal **balance** integrates vestibular, proprioceptive, visual, auditory, and central cortical networks. Osteoarthritis, diabetic neuropathy, vitamin B12 deficiency, and cervical spondylosis impair joint mechanoreceptors. Cataracts, macular degeneration, and glaucoma degrade vision, making geriatric dizziness multifactorial as aging reduces synapses.
+Normal **balance** integrates vestibular, proprioceptive, visual, auditory, and central cortical networks. Osteoarthritis disrupts joint mechanoreceptors, while diabetic neuropathy, vitamin B12 deficiency, and cervical spondylosis also impair proprioception. Cataracts, macular degeneration, and glaucoma degrade vision, making geriatric dizziness multifactorial as aging reduces synapses.
 
 **Cerebrovascular** causes include vertebrobasilar, cerebellar, anterior inferior cerebellar artery (AICA), and lacunar strokes. Cervical dizziness reflects vertebral artery compression by osteoarthritic spurs or overstimulated neck facet proprioceptors. Physical deconditioning and anxiety, depression, adjustment, or conversion disorders also contribute frequently.
 
@@ -227,11 +227,11 @@ Obtain a **baseline ECG** in every patient. Order targeted labs for dehydration,
 
 **Postural BP** is the highest-yield test yet is often omitted or spoiled by intravenous (IV) fluids. Hospitalized seniors had orthostatic vitals checked in only 38% of episodes despite top diagnostic impact. Record two supine readings over 5 minutes, then recheck at 1 and 3 minutes standing.
 
-The gold standard for arrhythmic syncope is **symptom-rhythm correlation**, since normal rhythm excludes arrhythmia. Arrhythmias occur in up to 50% of patients with left ventricular ejection fraction (LVEF) <40%. Atrial fibrillation (AF) affects one in five men older than 80 years. A 24-hour Holter yields only 1% to 2%, and resting telemetry misses exertional arrhythmias.
+The gold standard for arrhythmic syncope is **symptom-rhythm correlation**, since normal rhythm during a recorded syncopal event excludes arrhythmia. Arrhythmias occur in up to 50% of patients with left ventricular ejection fraction (LVEF) <40%. Atrial fibrillation (AF) affects one in five men older than 80 years. A 24-hour Holter yields only 1% to 2%, and resting telemetry misses exertional arrhythmias.
 
 Implant a subcutaneous implantable loop recorder (ILR) early for unexplained syncope. Order echocardiography for known heart disease or a suspicious murmur, and stress testing for exertional syncope. Reserve an **electrophysiologic study (EPS)** for suspected uncaptured arrhythmias. EPS suits sinus bradycardia ≤50/min, bifascicular block, inducible monomorphic VT after MI, or hypotensive SVT.
 
-Reserve tilt-table testing for unexplained syncope because false positives are common. Skip routine carotid ultrasound or electroencephalography (EEG) unless seizure clues are present. Skip brain computed tomography (CT) or magnetic resonance imaging (MRI) unless focal deficits appear.
+Reserve tilt-table testing for unexplained syncope because false positives are common. Skip routine carotid ultrasound, and skip electroencephalography (EEG) unless seizure clues are present. Skip brain computed tomography (CT) or magnetic resonance imaging (MRI) unless focal deficits appear.
 
 ### Risk stratification and hospital admission
 
@@ -242,7 +242,7 @@ About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 day
 | Category | High-risk features requiring admission |
 | --- | --- |
 | Clinical and history | Exertional or supine syncope, new dyspnea, heart failure, undiagnosed murmur, family history of sudden cardiac death (SCD) |
-| Vitals and labs | Persistent hypotension, volume depletion, GI bleeding, hematocrit <30%, acute coronary syndrome (ACS) |
+| Vitals and labs | Persistent hypotension, volume depletion, GI bleeding, acute change in hematocrit to <30%, acute coronary syndrome (ACS) |
 | ECG and devices | Prolonged QT interval, bradycardia or slow AF <40 beats/min, sinus pauses, fascicular block, VT, Brugada pattern, device dysfunction |
 
 **How to read high-risk syncope admission criteria**
@@ -318,7 +318,7 @@ Posterior-canal BPPV produces torsional-upbeating nystagmus after a 1 to 5 secon
 
 Order baseline hematocrit, hemoglobin A1c (HbA1c), metabolic panel, thyroid tests, and vitamin B12. Evaluate presyncopal dizziness like syncope with continuous ambulatory ECG monitoring. Obtain **audiometry** whenever hearing loss accompanies dizziness. Low-frequency SNHL suggests Ménière disease, while unilateral high-frequency SNHL suggests acoustic neuroma.
 
-Avoid routine cervical spine radiographs because incidental spondylosis causes frequent false positives. Reserve **brain MRI** and magnetic resonance angiography (MRA) or transcranial Doppler for chronic vertigo or focal neurologic deficits. MRI is preferred over CT because it is more sensitive, particularly for brainstem lesions. Electronystagmography (ENG) with caloric testing, rotational chair, and computerized posturography lack sensitivity and specificity in seniors.
+Avoid routine cervical spine radiographs because incidental spondylosis causes frequent false positives. Reserve **brain MRI** (and magnetic resonance angiography [MRA] or transcranial Doppler for high suspicion of vertebrobasilar insufficiency) for suspected stroke or cerebellopontine tumor, chronic dizziness, vertigo, and/or focal neurologic findings. MRI is preferred over CT because it is more sensitive, particularly for brainstem lesions. Electronystagmography (ENG) with caloric testing, rotational chair, and computerized posturography lack sensitivity and specificity in seniors.
 
 **Dizziness evaluation by timing and signs**
 
@@ -544,7 +544,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="45s:recall-12"><summary>What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?</summary>
 
-<strong>Only 1%–2% yield in unselected patients</strong>; reserve Holter for daily symptoms, and use early implantable loop recorders for infrequent recurrent syncope to capture arrhythmias. (<a href="?chapter=45#p671">p. 671</a>)
+<strong>Only 1%–2% yield in unselected patients</strong>; reserve Holter for daily symptoms, and use early implantable loop recorders for unexplained syncope to capture arrhythmias. (<a href="?chapter=45#p671">p. 671</a>)
 
 </details>
 

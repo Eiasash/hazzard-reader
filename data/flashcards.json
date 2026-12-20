@@ -8480,7 +8480,7 @@
     "page": 1211,
     "anchor": "ch78-pad-medical",
     "front": "Which drug lengthens persistent claudication distance despite exercise, what enzyme does it inhibit, and what excludes it?",
-    "back": "Cilostazol inhibits phosphodiesterase III and is contraindicated in heart failure of any severity; it improves walking distance 40%–60% alongside exercise, antiplatelet, and statin.",
+    "back": "Cilostazol inhibits phosphodiesterase III and is contraindicated in heart failure of any severity (Hazzard advises only caution); it improves walking distance by up to 50% alongside exercise, antiplatelet, and statin.",
     "questionIds": [
       "mcq-d27afce187bf131c421e9848"
     ]
@@ -13161,7 +13161,7 @@
     "id": "ch45-study-recall-12",
     "chapter": "45",
     "front": "What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?",
-    "back": "Only 1%–2% yield in unselected patients; reserve Holter for daily symptoms, and use early implantable loop recorders for infrequent recurrent syncope to capture arrhythmias. (p. 671)",
+    "back": "Only 1%–2% yield in unselected patients; reserve Holter for daily symptoms, and use early implantable loop recorders for unexplained syncope to capture arrhythmias. (p. 671)",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-12"
@@ -20253,7 +20253,7 @@
     "id": "ch22-study-15",
     "chapter": "22",
     "front": "What does the DRUGS acronym stand for, and what HbA1c targets does AGS Choosing Wisely cite for older adults?",
-    "back": "Discuss goals, Review medications, Use tools, Geriatric approach, Stop drugs (with sex/gender considerations) [p. 313]. Avoid drugs to reach HbA1c <7.5% in most older adults [p. 315]. Target 7%–7.5% (healthy), 7.5%–8% (moderate comorbidity, <10 yr), or 8%–9% (multiple comorbidities) [p. 315].",
+    "back": "Discuss goals, Review medications, Use tools, Geriatric approach, Stop drugs (with sex/gender considerations) [p. 313]. Avoid drugs to reach HbA1c <7.5% in most older adults [p. 315]. Target 7%–7.5% (healthy, long life expectancy), 7.5%–8% (moderate comorbidity, <10 yr), or 8%–9% (multiple comorbidities, shorter life expectancy) [p. 315].",
     "questionIds": [],
     "recallKeys": [
       "22s:15"
@@ -21488,7 +21488,7 @@
     "id": "ch78-study-recall-1",
     "chapter": "78",
     "front": "How does neurogenic claudication from spinal stenosis differ from vascular claudication?",
-    "back": "Neurogenic claudication varies in distance and eases sitting or leaning forward (relieves stenosis; takes 15 min to hours to resolve) [p. 1210]. Vascular claudication starts after a fixed distance of two to three blocks [p. 1210]. Pain resolves within 10 min of ceasing activity [p. 1209].",
+    "back": "Neurogenic claudication varies in distance and eases sitting or leaning forward (relieves stenosis; takes 15 min to hours to resolve) [p. 1210]. Vascular claudication starts after a relatively fixed distance (commonly two to three blocks) [p. 1210]. Pain resolves within 10 min of ceasing activity [p. 1209].",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-1"
@@ -21630,7 +21630,7 @@
   {
     "id": "ch78-study-recall-12",
     "chapter": "78",
-    "front": "How does annual AAA rupture risk escalate from <4 cm to ≥7 cm?",
+    "front": "How does annual AAA rupture risk escalate from <4 cm to >7 cm?",
     "back": "Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, >7.0 cm 30%/yr as wall tension escalates exponentially. (p. 1215)",
     "questionIds": [],
     "recallKeys": [

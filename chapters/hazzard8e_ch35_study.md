@@ -225,7 +225,7 @@ no: Continue nonhormonal therapy and regular sexual or pelvic-floor activity to 
 
 ### Interest, arousal, and off-label therapies
 
-Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women; current FDA labeling covers flibanserin for women under 65 regardless of menopausal status (bremelanotide remains premenopausal only).
+Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women.
 
 Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors. A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
 

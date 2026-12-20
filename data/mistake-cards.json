@@ -700,7 +700,7 @@
       "chapter": "22",
       "chapterTitle": "Medication Prescribing and De-Prescribing",
       "title": "Long-term proton-pump inhibitor adverse effects",
-      "concept": "Prolonged proton-pump inhibitor (PPI) acid suppression carries recognized enteric, renal, skeletal, and infectious pulmonary risks, but it does not cause or worsen chronic airflow obstruction.",
+      "concept": "Prolonged proton-pump inhibitor (PPI) acid suppression carries recognized enteric, renal, skeletal, and micronutrient risks (observational studies suggested a pneumonia link, but meta-analyses show no increased risk of hospitalization for community-acquired pneumonia), but it does not cause or worsen chronic airflow obstruction.",
       "ruleType": "table",
       "ruleHeaders": [
         "Outcome",

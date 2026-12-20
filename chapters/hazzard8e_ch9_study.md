@@ -26,7 +26,7 @@ Tandem, heel, and toe walking become harder with age, yet many older adults keep
 
 ### Pathologic signs and testing precautions
 
-An **extensor plantar response** (Babinski sign) is never normal aging and always indicates upper motor neuron pathology. When leg amputation precludes plantar testing, use the Hoffman sign instead. Flicking the middle fingernail downward triggers involuntary thumb flexion and adduction or index flexion. This sign appears in amyotrophic lateral sclerosis (ALS).
+An **extensor plantar response** (Babinski sign) is never normal aging and always indicates upper motor neuron pathology. When leg amputation precludes plantar testing, use the Hoffman sign instead. Flicking the middle fingernail downward triggers involuntary thumb flexion and adduction or index flexion. This sign can also be seen in upper motor neuron disease (ie, amyotrophic lateral sclerosis [ALS]).
 
 Confirm that the patient can see, hear, and understand each task before scoring cognition or language. Allow enough time on speeded tasks so slow processing is not mistaken for inability to learn. New inability to learn, abrupt changes in alertness, focal weakness, or marked sensory loss always require diagnostic evaluation.
 
@@ -377,7 +377,7 @@ A central (supranuclear) lesion flattens the contralateral nasolabial fold while
 
 **Bell palsy** is idiopathic peripheral facial palsy (<a href="?chapter=9#book-table-9-8">Table 9-8</a>). Clinicians must exclude secondary causes, which include:
 
-- Guillain-Barré syndrome, Lyme disease (often bilateral), or herpes zoster (Ramsay Hunt syndrome)
+- Guillain-Barré syndrome, Lyme disease (may present as bifacial weakness), or herpes zoster (Ramsay Hunt syndrome)
 - Sarcoidosis, neoplasms, trauma, or pregnancy
 - Diabetes-related mononeuropathy, acute intermittent porphyria, lead poisoning, or rarely brainstem infarction
 

@@ -293,7 +293,7 @@ Unable to reach | 8.1 | p. 121
 
 ### Financial strain, home safety, driving, and spirituality
 
-**Assess financial strain and refer early to social work.** Fixed incomes and rising care costs cause medication nonadherence, weight loss, or apparent self-neglect. Screen for financial stress and food insecurity. Offer anticipatory guidance on care costs and refer to social work when needed.
+**Assess financial strain and refer early to social work.** Fixed incomes and rising care costs can cause financial hardship that may show as medication nonadherence, weight loss, or apparent self-neglect. Screen for financial stress and food insecurity. Offer anticipatory guidance on care costs and refer to social work when needed.
 
 **Review home safety and driving risk.** Check home fall hazards and service access; recommend adaptive devices like shower bars or raised toilet seats. Therapist and nurse home modifications reduced disability in low-income older adults. Also review driving safety, because functional impairments and medications increase crash risk.
 
@@ -362,7 +362,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | Outpatient CGA | Some gains in care quality and functional decline | No survival, hospitalization, or nursing-home benefit |
 | Preventive home visits (low-risk adults) | Reduced functional decline when clinical exam included; lower mortality at ages 73–78 | Aimed at primary/secondary prevention |
 
-**Specialty adaptations extend CGA beyond geriatric wards.** Nongeriatric ward comanagement shortens hospital stays and improves function. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
+**Specialty adaptations extend CGA beyond geriatric wards.** Geriatric comanagement of frail patients on nongeriatric wards has shown some promise, with shorter stays and improved function in meta-analyses. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
 
 **In oncology, chronological age does not reliably predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
 
