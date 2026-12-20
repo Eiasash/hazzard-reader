@@ -110,7 +110,7 @@ Office vulvar punch biopsies under local anesthesia are simple and rarely become
 
 ### Classifying vulvar dermatoses
 
-Benign vulvar disorders fall into three groups: infections, neoplasms, and dermatoses. Warmth, moisture, and friction alter their appearance. **Estrogen deficiency increases susceptibility to trauma and secondary infection, but it is not a primary cause of vulvar disorders.**
+Benign vulvar disorders fall into three groups: infections, neoplasms, and dermatoses. Warmth, moisture, and friction alter their appearance. **Estrogen deficiency may increase susceptibility to trauma, irritation, and secondary infection, but it is not a primary cause of vulvar disorders.**
 
 <a href="?chapter=36#book-table-36-2">Table 36-2</a> classifies vulvar dermatoses by histologic pattern. This comes from the 2006 International Society for the Study of Vulvovaginal Disease (ISSVD) system. Recognizing its limits, the ISSVD has since built an approach that reaches accurate diagnoses from clinical observation alone.
 
@@ -417,7 +417,7 @@ Most women with ovarian cancer warrant surgery, even at advanced age, for stagin
 
 ### Menopause
 
-Menopause is **12 months** of amenorrhea after ovulation ceases, or after bilateral oophorectomy, chemotherapy, or radiation. Perimenopause begins roughly 4 years earlier with irregular cycles and fluctuating estrogen. Postmenopausal estradiol typically falls below 20 pg/mL (73 pmol/L). Meanwhile, follicle-stimulating hormone (FSH) rises above 70 mU/mL (70 IU/L).
+Menopause is **12 months** of amenorrhea after ovulation ceases, or after bilateral oophorectomy, chemotherapy, or radiation. Perimenopause begins roughly 4 years earlier with irregular cycles and fluctuating estrogen. Postmenopausal estradiol typically falls below 20 pg/mL (73 pmol/L). Meanwhile, follicle-stimulating hormone (FSH) is most often above 70 mU/mL (70 IU/L).
 
 Common menopausal symptoms span vasomotor, genitourinary, and neurocognitive domains. Patients frequently report these symptoms:
 
