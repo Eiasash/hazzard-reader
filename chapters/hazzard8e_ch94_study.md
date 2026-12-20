@@ -72,7 +72,7 @@ Cells rely on the DNA damage response (DDR) for repair, cell-cycle arrest, senes
 
 Aged HSCs upregulate platelet and myeloid genes while repressing lymphopoietic genes. DNA methyltransferases (DNMTs) methylate cytosine at cytosine–phosphate–guanine (CpG) sites to 5-methylcytosine (5mC). Unlike cytosine deamination to uracil, 5mC deamination yields thymine, which can escape repair. This creates **C-to-T transitions**, the commonest single-nucleotide mutation in aging HSCs.
 
-Unlike global hypomethylation in most tissues, aged HSCs show local hyper- and hypomethylation. CpG methylation clocks track chronological age and predict mortality. They also detect accelerated aging in Down syndrome and chronic human immunodeficiency virus (HIV) infection.
+Unlike global hypomethylation in most tissues, aged HSCs show local hyper- and hypomethylation. CpG methylation clocks track chronological age and predicted increased mortality in persons with age-related comorbidities. They also detect accelerated aging in Down syndrome and chronic human immunodeficiency virus (HIV) infection.
 
 Mutations in *DNMT3A*, *TET2*, and *ASXL1* alone do not reproduce full HSC aging. Epigenetic drift therefore likely reflects environmental signaling. Loss of histone methyltransferase SUV39H1 also lowers histone H3 lysine 9 trimethylation (H3K9me3).
 
@@ -192,7 +192,7 @@ During acute infection, low serum iron and high ferritin reflect inflammatory se
 
 **Unexplained anemia of the elderly (UAE)** is strictly a diagnosis of exclusion. Clinicians must first rule out nutritional, inflammatory, renal, and hematologic causes.
 
-Many affected patients have insufficient EPO production despite preserved renal excretory function. The mechanism remains unknown. Clonal hematopoiesis is only slightly more common in anemic older adults and does not explain most UAE. Occult marrow stress on aged HSCs likely contributes.
+In smaller studies with more extensive work-up, a significant portion have insufficient EPO production despite preserved renal excretory function. The mechanism remains unknown. Clonal hematopoiesis is only slightly more common in anemic older adults and does not explain most UAE. Occult marrow stress on aged HSCs likely contributes.
 
 ### Diagnostic evaluation
 
