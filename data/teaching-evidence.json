@@ -204877,42 +204877,6 @@
       "firstSix": "begin at 6.25 mg increasing up",
       "sha256": "a345b5f060d1eb0c06152b2d90b7a26fa351a8415ab226541591713e217e7b67"
     },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/opening@22a03d9c1ce0850a661a4e514b1aa37597ee404b79120bfc31b18756dedaec35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Thus it is safer to utilize",
-      "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100"
-    },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/option/0@c8ebe83917c0f39313ec89ad48ee8be6004ec3620ef225904b4e7f03f3a75bfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 943",
-      "firstSix": "The former allows a more rapid",
-      "sha256": "bbd8ce01f49d987c48e754eaa864dfb5b3b9d9648a841fdc6e981fdb4d8852b2"
-    },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/option/1@e18a5fcd3233cc955c6ff9f94cf3c438d57b94bdcf2378159c921d450b9c8cd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Thus it is safer to utilize",
-      "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100"
-    },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/option/2@fc6faeb7b675951b6e645b470131631ca7ae740fd2bb4dfb8d756405449b6f5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 943",
-      "firstSix": "The combination of the two release",
-      "sha256": "af149848f0f0e18225b6c8819b5003f45b50d9f0d989dca1393c47fb07db8a20"
-    },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/option/3@8cf7762e30375cca9fd8b17c64bfb2212fd6f62b11a30bc9eb5fdbda968b4af1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Thus it is safer to utilize",
-      "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100"
-    },
-    "question/mcq-dc2c0a1b8b0c7c0b07a77aff/trap@0a98e3702759cca730a4eae5bdf21f05caeebf1ae0a0cf2a43389f2a584fc5f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Thus it is safer to utilize",
-      "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100"
-    },
     "question/mcq-ee13d190418352c77ef0e6d3/opening@432d80c65498aaccbe8341eb5644bed4d85307ce476732cad07f0323ade43b39": {
       "source": "Hazzard 8e",
       "locator": "p. 944",
