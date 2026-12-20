@@ -514,7 +514,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-3"><summary>How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?</summary>
 
-<strong>One ADL dependency is associated with 75% greater odds of postoperative death</strong>. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (<a href="?chapter=27#p373">p. 373</a>)
+<strong>One ADL dependency is associated with 75% greater odds of postoperative death</strong>. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. [<a href="?chapter=27#p373">pp. 373–374</a>]
 
 </details>
 
@@ -552,7 +552,7 @@ Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p3
 
 <details class="study-self-check" data-check-key="27s:recall-7"><summary>How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?</summary>
 
-<strong>Major pulmonary complications affect an estimated 14% of older surgical patients</strong>. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (<a href="?chapter=27#p375">p. 375</a>)
+<strong>Major pulmonary complications affect an estimated 14% of older surgical patients</strong>. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. [<a href="?chapter=27#p375">pp. 375–376</a>]
 
 </details>
 
