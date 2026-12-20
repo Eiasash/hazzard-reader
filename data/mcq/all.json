@@ -716827,5 +716827,717 @@
         "text": "\nTrap: Add a daily dose of metolazone looks attractive for persistent congestion, but her serum sodium is already low at 127 mmol/L.\n\nReference · Hazzard 8e, Ch. 76, pp. 1176–1177, 1182."
       }
     ]
+  },
+  {
+    "id": "mcq-317dc58d5836c99bb41439fe",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "A 71-year-old man with moderate obstructive sleep apnea discontinues continuous positive airway pressure because of persistent intolerance. His polysomnogram shows respiratory events occurring predominantly while lying on his back. Which alternative therapy best reduces his apnea-hypopnea index?",
+    "o": [
+      "Vibrotactile positional therapy",
+      "Palatal radiofrequency ablation",
+      "Supplemental nocturnal oxygen",
+      "Orofacial myofunctional therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Vibrotactile positional therapy can reduce the apnea-hypopnea index by as much as 50 percent when obstructive sleep apnea occurs predominantly in the supine position.**\n\n**A. Vibrotactile positional therapy.** Devices emitting incremental vibratory stimuli in response to the supine body position can reduce the apnea-hypopnea index by as much as 50 percent in patients with supine-predominant obstructive sleep apnea. This directly targets his polysomnogram pattern after positive airway pressure intolerance.\n**B. Palatal radiofrequency ablation.** Soft palate procedures such as radiofrequency ablation can decrease snoring, but they have minimal effects on obstructive sleep apnea severity. They are not suitable when the goal is reducing a moderate apnea-hypopnea index.\n**C. Supplemental nocturnal oxygen.** Supplemental oxygen improves oxygen saturation and can reduce central apneas in hypoxemic central sleep apnea, but there is little evidence that it improves symptoms or the apnea-hypopnea index in unselected obstructive sleep apnea.\n**D. Orofacial myofunctional therapy.** Exercises that strengthen and coordinate orofacial muscles have shown only modest improvements in snoring, apnea-hypopnea index, and sleep quality in small studies of mild-to-moderate disease. They offer a smaller expected reduction than positional therapy for supine-predominant apnea.\n\nTrap: Orofacial myofunctional therapy has been studied in mild-to-moderate obstructive sleep apnea with modest gains, but his polysomnogram shows respiratory events occurring predominantly while lying on his back, making vibrotactile positional therapy far more effective.\n\nReference · Harrison 22e, Ch. 308, p. 2282.",
+    "explanationParts": [
+      {
+        "text": "**Vibrotactile positional therapy can reduce the apnea-hypopnea index by as much as 50 percent when obstructive sleep apnea occurs predominantly in the supine position.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Orofacial myofunctional therapy has been studied in mild-to-moderate obstructive sleep apnea with modest gains, but his polysomnogram shows respiratory events occurring predominantly while lying on his back, making vibrotactile positional therapy far more effective.\n\nReference · Harrison 22e, Ch. 308, p. 2282."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vibrotactile positional therapy.** Devices emitting incremental vibratory stimuli in response to the supine body position can reduce the apnea-hypopnea index by as much as 50 percent in patients with supine-predominant obstructive sleep apnea. This directly targets his polysomnogram pattern after positive airway pressure intolerance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Palatal radiofrequency ablation.** Soft palate procedures such as radiofrequency ablation can decrease snoring, but they have minimal effects on obstructive sleep apnea severity. They are not suitable when the goal is reducing a moderate apnea-hypopnea index."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supplemental nocturnal oxygen.** Supplemental oxygen improves oxygen saturation and can reduce central apneas in hypoxemic central sleep apnea, but there is little evidence that it improves symptoms or the apnea-hypopnea index in unselected obstructive sleep apnea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Orofacial myofunctional therapy.** Exercises that strengthen and coordinate orofacial muscles have shown only modest improvements in snoring, apnea-hypopnea index, and sleep quality in small studies of mild-to-moderate disease. They offer a smaller expected reduction than positional therapy for supine-predominant apnea."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 308, p. 2282",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch308",
+    "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 308, p. 2282",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5e042ee5fc22f95c90ace945",
+    "sourceIndex": 42800,
+    "kind": "practice",
+    "q": "A 73-year-old woman has eight months of bilateral lower back pain radiating into both posterior thighs. Lower-limb strength, light touch, and reflexes are symmetric and intact. Pain consistently worsens when sitting or bending forward. Which pain etiology is most likely?",
+    "o": [
+      "Lumbar facet joint pain",
+      "Lumbar discogenic pain",
+      "Sacroiliac joint pain",
+      "Lumbar neuropathic pain"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Bilateral axial low back pain with nondermatomal leg radiation that worsens during sitting and forward flexion is characteristic of lumbar discogenic pain.**\n\n**A. Lumbar facet joint pain.** Facet joint arthritis is more often unilateral early on and may cause morning stiffness. Unlike discogenic pain, sitting typically alleviates facet joint symptoms rather than aggravating them.\n**B. Lumbar discogenic pain.** Clinically, discogenic pain manifests as axial low back pain worsened with sitting or bending forward. It is more likely to be bilateral than facet or sacroiliac pain and frequently radiates into the legs in a nondermatomal pattern.\n**C. Sacroiliac joint pain.** Sacroiliac pain is more likely unilateral than discogenic or facet pain and is most marked below L5. It often refers into the groin and mimics hip pathology rather than worsening bilaterally with forward flexion.\n**D. Lumbar neuropathic pain.** Neuropathic pain arises from somatosensory nervous system injury and typically presents with paresthesias, numbness, paroxysmal fluctuations, or focal neurologic deficits. This patient has symmetric, intact strength, sensation, and reflexes with mechanical positional aggravation.\n\nTrap: Lumbar facet joint pain can also become bilateral in advanced disease, but worsening during sitting and forward flexion favors discogenic pain because sitting often relieves facet joint pain.\n\nReference · Harrison 22e, Ch. 18, pp. 118–119.",
+    "explanationParts": [
+      {
+        "text": "**Bilateral axial low back pain with nondermatomal leg radiation that worsens during sitting and forward flexion is characteristic of lumbar discogenic pain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lumbar facet joint pain can also become bilateral in advanced disease, but worsening during sitting and forward flexion favors discogenic pain because sitting often relieves facet joint pain.\n\nReference · Harrison 22e, Ch. 18, pp. 118–119."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lumbar facet joint pain.** Facet joint arthritis is more often unilateral early on and may cause morning stiffness. Unlike discogenic pain, sitting typically alleviates facet joint symptoms rather than aggravating them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lumbar discogenic pain.** Clinically, discogenic pain manifests as axial low back pain worsened with sitting or bending forward. It is more likely to be bilateral than facet or sacroiliac pain and frequently radiates into the legs in a nondermatomal pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sacroiliac joint pain.** Sacroiliac pain is more likely unilateral than discogenic or facet pain and is most marked below L5. It often refers into the groin and mimics hip pathology rather than worsening bilaterally with forward flexion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lumbar neuropathic pain.** Neuropathic pain arises from somatosensory nervous system injury and typically presents with paresthesias, numbness, paroxysmal fluctuations, or focal neurologic deficits. This patient has symmetric, intact strength, sensation, and reflexes with mechanical positional aggravation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 18, pp. 118–119",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch18",
+    "chapterTitle": "Harrison 22e ch. 18 – Low Back Pain",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 18, pp. 118–119",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-62145f451c81055626e2959c",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "An 83-year-old man with intact skin is hospitalized with an acute medical illness and has severely restricted lower-limb mobility. Severe hemodynamic instability requires keeping him supine with minimal bedside handling. Which preventive bed strategy is most appropriate?",
+    "o": [
+      "Active alternating air mattress system",
+      "Standard viscoelastic foam mattress",
+      "Overhead trapeze bar for self-movement",
+      "High-density foam with three-hour turning"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An active powered alternating air mattress is indicated for high-risk patients when frequent repositioning is not possible.**\n\n**A. Active alternating air mattress system.** Active powered support surfaces periodically shift areas of support across anatomic locations so tissue deformation is not sustained over a specific site. They are recommended for persons at higher risk for pressure injury development when frequent repositioning is not possible.\n**B. Standard viscoelastic foam mattress.** A standard viscoelastic foam mattress is adequate for patients who can turn themselves and move their legs. Higher-risk patients who cannot move independently require reactive or active specialty support surfaces.\n**C. Overhead trapeze bar for self-movement.** Trapeze bars assist self-movement in bed for patients who retain upper-body strength. Severe hemodynamic instability prevents active self-repositioning and instead calls for an active support surface.\n**D. High-density foam with three-hour turning.** Turning every three hours on a high-density foam mattress is effective for moderate-to-high-risk patients who tolerate scheduled repositioning. Because severe hemodynamic instability prevents frequent bedside handling, an active support surface is indicated instead.\n\nTrap: High-density foam with three-hour turning is a standard preventive regimen for immobile patients, but severe hemodynamic instability requiring minimal bedside handling precludes frequent manual repositioning.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684.",
+    "explanationParts": [
+      {
+        "text": "**An active powered alternating air mattress is indicated for high-risk patients when frequent repositioning is not possible.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: High-density foam with three-hour turning is a standard preventive regimen for immobile patients, but severe hemodynamic instability requiring minimal bedside handling precludes frequent manual repositioning.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Active alternating air mattress system.** Active powered support surfaces periodically shift areas of support across anatomic locations so tissue deformation is not sustained over a specific site. They are recommended for persons at higher risk for pressure injury development when frequent repositioning is not possible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Standard viscoelastic foam mattress.** A standard viscoelastic foam mattress is adequate for patients who can turn themselves and move their legs. Higher-risk patients who cannot move independently require reactive or active specialty support surfaces."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Overhead trapeze bar for self-movement.** Trapeze bars assist self-movement in bed for patients who retain upper-body strength. Severe hemodynamic instability prevents active self-repositioning and instead calls for an active support surface."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High-density foam with three-hour turning.** Turning every three hours on a high-density foam mattress is effective for moderate-to-high-risk patients who tolerate scheduled repositioning. Because severe hemodynamic instability prevents frequent bedside handling, an active support surface is indicated instead."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 683–684",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 683–684",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6f77bd6676cba9c546ea44c7",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "בן 84 המתגורר במוסד סיעודי הובא לחדר המיון בשל החמרה נשימתית והתייצב לחלוטין. בבדיקת הגריאטר לקראת השחרור הוגדר כחולה תת־אקוטי, והמוסד המפנה פועל כמסגרת לסיעוד רגיל בלבד. מהי החלטת השחרור המתאימה ביותר כעת?",
+    "o": [
+      "הפניה למחלקה המורשית לטיפול במצבו החדש",
+      "החזרה להמשך השהייה במוסד שממנו הגיע",
+      "אשפוז בבית החולים עד להסדרת סידור דחוף",
+      "העברת נתוני המטופל להכרעת הגריאטר המחוזי"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל המשתחרר מהמיון לאחר שהוגדר כחולה תת־אקוטי מופנה להמשך טיפול במחלקה בעלת רישיון מתאים, ואינו מוחזר למוסד שממנו הגיע כשאין בו מחלקה הולמת למצבו.**\n\n**א. הפניה למחלקה המורשית לטיפול במצבו החדש.** על אף הכלל שמשוחרר מהמחלקה לרפואה דחופה חוזר למסגרת שממנה בא, מטופל שהוגדר כתת־אקוטי, שיקומי, סיעודי מורכב או זקוק להנשמה ממושכת מופנה למחלקה בעלת רישיון לטיפול במצבים אלה. משום שבמוסד המפנה פועלת מסגרת לסיעוד רגיל בלבד, אין להחזירו אליו.\n**ב. החזרה להמשך השהייה במוסד שממנו הגיע.** החזרה למסגרת המקורית היא ברירת המחדל בשחרור מהמחלקה לרפואה דחופה, ומתאפשרת גם למטופל סיעודי הנזקק לטיפול תוך־ורידי במוסד בעל הרשאה מתאימה. כאן חל חריג החוסם החזרה מאחר שהמטופל הוגדר כתת־אקוטי ולמוסד אין מחלקה מתאימה.\n**ג. אשפוז בבית החולים עד להסדרת סידור דחוף.** מהלך זה מיועד למטופל שעלה לגביו חשד להתעללות במסגרת שממנה הגיע, לצד דיווח כחוק. במקרה זה אין חשד להתעללות אלא שינוי במעמד התפקודי המחייב העברה למחלקה מורשית למצבו.\n**ד. העברת נתוני המטופל להכרעת הגריאטר המחוזי.** העברת הנתונים לגריאטר המחוזי נדרשת כשקיימים חילוקי דעות על הגדרת המעמד התפקודי בין נציג הגורם המבטח לבית החולים או למשפחה. כאן אין מחלוקת על ההגדרה אלא החלטת שחרור מהמיון לפי מעמדו התת־אקוטי.\n\nמלכודת: החזרה להמשך השהייה במוסד שממנו הגיע היא הכלל הרגיל בשחרור מהמיון, אך המטופל הוגדר כחולה תת־אקוטי ולמוסד המפנה יש מסגרת לסיעוד רגיל בלבד.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4.",
+    "explanationParts": [
+      {
+        "text": "**מטופל המשתחרר מהמיון לאחר שהוגדר כחולה תת־אקוטי מופנה להמשך טיפול במחלקה בעלת רישיון מתאים, ואינו מוחזר למוסד שממנו הגיע כשאין בו מחלקה הולמת למצבו.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: החזרה להמשך השהייה במוסד שממנו הגיע היא הכלל הרגיל בשחרור מהמיון, אך המטופל הוגדר כחולה תת־אקוטי ולמוסד המפנה יש מסגרת לסיעוד רגיל בלבד.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפניה למחלקה המורשית לטיפול במצבו החדש.** על אף הכלל שמשוחרר מהמחלקה לרפואה דחופה חוזר למסגרת שממנה בא, מטופל שהוגדר כתת־אקוטי, שיקומי, סיעודי מורכב או זקוק להנשמה ממושכת מופנה למחלקה בעלת רישיון לטיפול במצבים אלה. משום שבמוסד המפנה פועלת מסגרת לסיעוד רגיל בלבד, אין להחזירו אליו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". החזרה להמשך השהייה במוסד שממנו הגיע.** החזרה למסגרת המקורית היא ברירת המחדל בשחרור מהמחלקה לרפואה דחופה, ומתאפשרת גם למטופל סיעודי הנזקק לטיפול תוך־ורידי במוסד בעל הרשאה מתאימה. כאן חל חריג החוסם החזרה מאחר שהמטופל הוגדר כתת־אקוטי ולמוסד אין מחלקה מתאימה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". אשפוז בבית החולים עד להסדרת סידור דחוף.** מהלך זה מיועד למטופל שעלה לגביו חשד להתעללות במסגרת שממנה הגיע, לצד דיווח כחוק. במקרה זה אין חשד להתעללות אלא שינוי במעמד התפקודי המחייב העברה למחלקה מורשית למצבו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברת נתוני המטופל להכרעת הגריאטר המחוזי.** העברת הנתונים לגריאטר המחוזי נדרשת כשקיימים חילוקי דעות על הגדרת המעמד התפקודי בין נציג הגורם המבטח לבית החולים או למשפחה. כאן אין מחלוקת על ההגדרה אלא החלטת שחרור מהמיון לפי מעמדו התת־אקוטי."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 3–4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-903556706471b53d9ce6af6a",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "An 82-year-old resident with adequate arterial perfusion has a sacral pressure injury containing adherent slough, with healing as the goal. Today, advancing surrounding cellulitis develops, and deep undermining with a sinus tract of uncertain extent is found. Which debridement approach is most appropriate?",
+    "o": [
+      "Autolytic debridement with occlusive dressings",
+      "Enzymatic debridement with proteolytic ointment",
+      "Conservative sharp debridement at the bedside",
+      "Wide surgical debridement of the wound"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Advancing cellulitis and indeterminate undermining with a sinus tract require wide surgical debridement rather than conservative methods.**\n\n**A. Autolytic debridement with occlusive dressings.** Occlusive dressings maintain a moist wound environment so enzymes within wound fluid digest necrotic tissue. Autolytic debridement is contraindicated when untreated infection or large wounds with undermining and sinus tracts are present.\n**B. Enzymatic debridement with proteolytic ointment.** Enzymatic ointments debride necrotic tissue faster than autolysis and more conservatively than sharp debridement. Conservative enzymatic methods are recommended for stagnant wounds that are not acutely infected rather than wounds with advancing cellulitis.\n**C. Conservative sharp debridement at the bedside.** Conservative sharp debridement outside the operating room is generally used for ongoing maintenance debridement. Advancing cellulitis and indeterminate undermining with a sinus tract instead require formal surgical debridement.\n**D. Wide surgical debridement of the wound.** Surgical debridement uses sharp instruments to widely excise nonviable tissue. It is indicated when advancing cellulitis is present or when the degree of undermining and sinus tracts cannot be determined.\n\nTrap: Enzymatic debridement with proteolytic ointment is tempting for a nursing home resident with adherent slough, but advancing cellulitis and indeterminate undermining with a sinus tract require surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, p. 696.",
+    "explanationParts": [
+      {
+        "text": "**Advancing cellulitis and indeterminate undermining with a sinus tract require wide surgical debridement rather than conservative methods.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enzymatic debridement with proteolytic ointment is tempting for a nursing home resident with adherent slough, but advancing cellulitis and indeterminate undermining with a sinus tract require surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, p. 696."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Autolytic debridement with occlusive dressings.** Occlusive dressings maintain a moist wound environment so enzymes within wound fluid digest necrotic tissue. Autolytic debridement is contraindicated when untreated infection or large wounds with undermining and sinus tracts are present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Enzymatic debridement with proteolytic ointment.** Enzymatic ointments debride necrotic tissue faster than autolysis and more conservatively than sharp debridement. Conservative enzymatic methods are recommended for stagnant wounds that are not acutely infected rather than wounds with advancing cellulitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Conservative sharp debridement at the bedside.** Conservative sharp debridement outside the operating room is generally used for ongoing maintenance debridement. Advancing cellulitis and indeterminate undermining with a sinus tract instead require formal surgical debridement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Wide surgical debridement of the wound.** Surgical debridement uses sharp instruments to widely excise nonviable tissue. It is indicated when advancing cellulitis is present or when the degree of undermining and sinus tracts cannot be determined."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 696",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 696",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b2d81896e3db9f5fc06b5711",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "בת 83 עם מחלות כרוניות וירידה קוגניטיבית קשה בזיכרון, בהתמצאות ובאינטלקט מוערכת לקראת השמה במוסד גריאטרי. היא זקוקה לעזרה מלאה ברחצה, בהלבשה ובאכילה, סובלת מאי־שליטה בסוגרים, ונדרשת למעקב רפואי מיומן ממושך. עורה שלם, נשימתה סדירה, והיא מרותקת לכיסא גלגלים. מהו הסיווג המתאים להשמתה?",
+    "o": [
+      "מטופל תשוש",
+      "מטופל תשוש נפש",
+      "מטופל סיעודי",
+      "מטופל סיעודי מורכב"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**ריתוק לכיסא גלגלים לצד ירידה תפקודית כרונית וצורך במעקב רפואי מיומן ממושך מגדיר את המטופלת כמטופלת סיעודית. סיווג לתשושי נפש שמור למטופלים מתהלכים, ולכן הריתוק לכיסא גלגלים מכריע את ההשמה למחלקה סיעודית.**\n\n**א. מטופל תשוש.** הגדרה זו חלה על אדם שבעקבות תפקוד ירוד זקוק לעזרה חלקית בפעולות היומיום. המטופלת זקוקה לעזרה מלאה ברחצה, בהלבשה ובאכילה וסובלת מאי־שליטה בסוגרים, ולכן תפקודה חורג מסיווג זה.\n**ב. מטופל תשוש נפש.** סיווג זה לצורך השמה במחלקת תשושי נפש מיועד למטופל מתהלך עם ירידה קוגניטיבית משמעותית בזיכרון, בהתמצאות ובאינטלקט הזקוק לעזרה מלאה בפעולות היומיום, להכוונה בניידות ולהשגחה מתמדת. אף שפרופיל התלות והירידה הקוגניטיבית של המטופלת דומה, היא מרותקת לכיסא גלגלים ואינה מתהלכת.\n**ג. מטופל סיעודי.** הגדרה זו מתקיימת כאשר יש תפקוד ובריאות ירודים ממחלה כרונית או מליקוי קבוע גופני או מנטלי עם צורך במעקב רפואי מיומן ממושך, לצד ריתוק למיטה או לעגלת נכים, אי־שליטה בסוגרים או קושי ניכר בהליכה. המטופלת עומדת בתנאים אלו מכוח מחלותיה הכרוניות, הצורך במעקב ממושך והריתוק לכיסא גלגלים.\n**ד. מטופל סיעודי מורכב.** סיווג זה נדרש במטופל סיעודי או תשוש נפש קבוע הזקוק בנוסף לטיפול והשגחה של צוות בעל מיומנויות גבוהות, כגון עקב פצע לחץ עמוק, עירוי תוך־ורידי ממושך, טיפול נשימתי צמוד או דיאליזה קבועה. למטופלת עור שלם ונשימה סדירה ללא דרישות טיפוליות מורכבות אלו.\n\nמלכודת: מטופל תשוש נפש מפתה בשל הירידה הקוגניטיבית הקשה בזיכרון, בהתמצאות ובאינטלקט לצד התלות המלאה ואי־השליטה בסוגרים, אך הריתוק לכיסא גלגלים שולל סיווג זה השמור למטופלים מתהלכים.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**ריתוק לכיסא גלגלים לצד ירידה תפקודית כרונית וצורך במעקב רפואי מיומן ממושך מגדיר את המטופלת כמטופלת סיעודית. סיווג לתשושי נפש שמור למטופלים מתהלכים, ולכן הריתוק לכיסא גלגלים מכריע את ההשמה למחלקה סיעודית.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מטופל תשוש נפש מפתה בשל הירידה הקוגניטיבית הקשה בזיכרון, בהתמצאות ובאינטלקט לצד התלות המלאה ואי־השליטה בסוגרים, אך הריתוק לכיסא גלגלים שולל סיווג זה השמור למטופלים מתהלכים.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". מטופל תשוש.** הגדרה זו חלה על אדם שבעקבות תפקוד ירוד זקוק לעזרה חלקית בפעולות היומיום. המטופלת זקוקה לעזרה מלאה ברחצה, בהלבשה ובאכילה וסובלת מאי־שליטה בסוגרים, ולכן תפקודה חורג מסיווג זה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מטופל תשוש נפש.** סיווג זה לצורך השמה במחלקת תשושי נפש מיועד למטופל מתהלך עם ירידה קוגניטיבית משמעותית בזיכרון, בהתמצאות ובאינטלקט הזקוק לעזרה מלאה בפעולות היומיום, להכוונה בניידות ולהשגחה מתמדת. אף שפרופיל התלות והירידה הקוגניטיבית של המטופלת דומה, היא מרותקת לכיסא גלגלים ואינה מתהלכת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מטופל סיעודי.** הגדרה זו מתקיימת כאשר יש תפקוד ובריאות ירודים ממחלה כרונית או מליקוי קבוע גופני או מנטלי עם צורך במעקב רפואי מיומן ממושך, לצד ריתוק למיטה או לעגלת נכים, אי־שליטה בסוגרים או קושי ניכר בהליכה. המטופלת עומדת בתנאים אלו מכוח מחלותיה הכרוניות, הצורך במעקב ממושך והריתוק לכיסא גלגלים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מטופל סיעודי מורכב.** סיווג זה נדרש במטופל סיעודי או תשוש נפש קבוע הזקוק בנוסף לטיפול והשגחה של צוות בעל מיומנויות גבוהות, כגון עקב פצע לחץ עמוק, עירוי תוך־ורידי ממושך, טיפול נשימתי צמוד או דיאליזה קבועה. למטופלת עור שלם ונשימה סדירה ללא דרישות טיפוליות מורכבות אלו."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bfd83ec38ddd69fe0a224cbc",
+    "sourceIndex": 42807,
+    "kind": "practice",
+    "q": "An 85-year-old nursing home resident with Alzheimer dementia using a walker develops cough and worsening confusion. Her record shows active care goals and a proxy. Temperature is 37.8°C, blood pressure 128/76 mm Hg, oxygen saturation 95%, and she follows simple directions. Which action is most appropriate?",
+    "o": [
+      "Transfer to the emergency department for admission",
+      "Shift to comfort-focused care with her proxy",
+      "Verify decision-making status and proxy authority first",
+      "Pursue targeted onsite diagnostics and early therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In a stable nursing home resident with dementia and active care goals, early onsite diagnostic evaluation and therapy avoid the substantial iatrogenic hazards of acute hospital transfer.**\n\n**A. Transfer to the emergency department for admission.** Acute hospital transfer is reserved for residents who need hospital-level care and is especially hazardous in dementia because of delirium, immobility-related deconditioning, hospital-acquired infections, catheterization, and pressure ulcers. Her temperature of 37.8°C, blood pressure of 128/76 mm Hg, and oxygen saturation of 95% support initial onsite management rather than immediate hospitalization.\n**B. Shift to comfort-focused care with her proxy.** Limiting management to palliative comfort measures applies when a resident has a do-not-hospitalize order or comfort-focused advance directive. Because her medical record documents active care goals, withholding diagnostic testing and therapy is inappropriate.\n**C. Verify decision-making status and proxy authority first.** Clarifying whether a resident can make decisions or requires surrogate input is required when decision-making status or a proxy health care decision maker is undocumented. Her medical record already identifies her proxy and documents active care goals.\n**D. Pursue targeted onsite diagnostics and early therapy.** Focused onsite assessment and appropriate diagnostic studies enable early detection and treatment of acute changes while reducing avoidable emergency department transfers. Because she has stable vital signs and still follows simple directions, facility-based care protects her walking ability and cognition from hospital-induced harms.\n\nTrap: Transfer to the emergency department for admission is tempting for an older adult with dementia, cough, and worsening confusion, but her blood pressure of 128/76 mm Hg, oxygen saturation of 95%, and preserved ability to follow simple directions support initial onsite evaluation to avoid hospital-induced delirium and deconditioning.\n\nReference · Hazzard 8e, Ch. 16, pp. 229–230.",
+    "explanationParts": [
+      {
+        "text": "**In a stable nursing home resident with dementia and active care goals, early onsite diagnostic evaluation and therapy avoid the substantial iatrogenic hazards of acute hospital transfer.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transfer to the emergency department for admission is tempting for an older adult with dementia, cough, and worsening confusion, but her blood pressure of 128/76 mm Hg, oxygen saturation of 95%, and preserved ability to follow simple directions support initial onsite evaluation to avoid hospital-induced delirium and deconditioning.\n\nReference · Hazzard 8e, Ch. 16, pp. 229–230."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Transfer to the emergency department for admission.** Acute hospital transfer is reserved for residents who need hospital-level care and is especially hazardous in dementia because of delirium, immobility-related deconditioning, hospital-acquired infections, catheterization, and pressure ulcers. Her temperature of 37.8°C, blood pressure of 128/76 mm Hg, and oxygen saturation of 95% support initial onsite management rather than immediate hospitalization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shift to comfort-focused care with her proxy.** Limiting management to palliative comfort measures applies when a resident has a do-not-hospitalize order or comfort-focused advance directive. Because her medical record documents active care goals, withholding diagnostic testing and therapy is inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Verify decision-making status and proxy authority first.** Clarifying whether a resident can make decisions or requires surrogate input is required when decision-making status or a proxy health care decision maker is undocumented. Her medical record already identifies her proxy and documents active care goals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pursue targeted onsite diagnostics and early therapy.** Focused onsite assessment and appropriate diagnostic studies enable early detection and treatment of acute changes while reducing avoidable emergency department transfers. Because she has stable vital signs and still follows simple directions, facility-based care protects her walking ability and cognition from hospital-induced harms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 16, pp. 229–230",
+    "images": [],
+    "topic": 35,
+    "law": false,
+    "chapter": "16",
+    "chapterTitle": "Institutional Long-Term and Post-Acute Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 16, pp. 229–230",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e97870cba9cf243bb175d2cc",
+    "sourceIndex": 42808,
+    "kind": "practice",
+    "q": "A 78-year-old woman with osteoporosis has severe mid-lumbar back pain despite oral analgesics, with intact lower-limb strength and reflexes. Plain lumbar radiographs show an L3 compression fracture. Prior films are unavailable to determine whether the fracture is acute. Which imaging step is most appropriate next?",
+    "o": [
+      "Flexion-extension lumbar radiographs",
+      "Lumbar computed tomography",
+      "Defer further lumbar imaging",
+      "Lumbar magnetic resonance imaging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When plain radiographs detect a vertebral compression fracture of uncertain age, lumbar magnetic resonance imaging is required to assess marrow edema and distinguish acute from chronic injury.**\n\n**A. Flexion-extension lumbar radiographs.** Plain radiographs evaluate scoliosis and spondylolisthesis and detect vertebral fractures. They cannot demonstrate bone marrow edema to determine whether a detected fracture is acute or chronic.\n**B. Lumbar computed tomography.** Computed tomography offers superior spatial contrast and sensitivity for certain bone abnormalities, with sensitivity above 90% for most lumbar pathology. However, magnetic resonance imaging is needed to evaluate edema and establish fracture acuity versus chronicity.\n**C. Defer further lumbar imaging.** Deferring advanced imaging is reasonable in uncomplicated acute low back pain lacking red flags or before epidural steroid injection when imaging will not change management. Here, establishing fracture acuity directly guides clinical management when prior films are unavailable.\n**D. Lumbar magnetic resonance imaging.** Although plain films detect vertebral fractures, magnetic resonance imaging is needed to determine acuity and chronicity by identifying the presence or absence of marrow edema. It is also the gold standard for evaluating adjacent soft tissue abnormalities.\n\nTrap: Lumbar computed tomography provides excellent bone detail for spinal fractures, but prior films are unavailable and magnetic resonance imaging is required to detect edema and confirm whether the fracture is acute.\n\nReference · Harrison 22e, Ch. 18, p. 122.",
+    "explanationParts": [
+      {
+        "text": "**When plain radiographs detect a vertebral compression fracture of uncertain age, lumbar magnetic resonance imaging is required to assess marrow edema and distinguish acute from chronic injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lumbar computed tomography provides excellent bone detail for spinal fractures, but prior films are unavailable and magnetic resonance imaging is required to detect edema and confirm whether the fracture is acute.\n\nReference · Harrison 22e, Ch. 18, p. 122."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Flexion-extension lumbar radiographs.** Plain radiographs evaluate scoliosis and spondylolisthesis and detect vertebral fractures. They cannot demonstrate bone marrow edema to determine whether a detected fracture is acute or chronic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lumbar computed tomography.** Computed tomography offers superior spatial contrast and sensitivity for certain bone abnormalities, with sensitivity above 90% for most lumbar pathology. However, magnetic resonance imaging is needed to evaluate edema and establish fracture acuity versus chronicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defer further lumbar imaging.** Deferring advanced imaging is reasonable in uncomplicated acute low back pain lacking red flags or before epidural steroid injection when imaging will not change management. Here, establishing fracture acuity directly guides clinical management when prior films are unavailable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lumbar magnetic resonance imaging.** Although plain films detect vertebral fractures, magnetic resonance imaging is needed to determine acuity and chronicity by identifying the presence or absence of marrow edema. It is also the gold standard for evaluating adjacent soft tissue abnormalities."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 18, p. 122",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch18",
+    "chapterTitle": "Harrison 22e ch. 18 – Low Back Pain",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 18, p. 122",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]

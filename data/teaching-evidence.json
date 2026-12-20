@@ -238878,6 +238878,486 @@
       "locator": "p. 686",
       "firstSix": "A study of nursing home residents",
       "sha256": "60689a1b0a549de1871a22f8b462a057c1f22b0c42e87cb3326eb5c79efe3a74"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/opening@c849ccc736d41c36258de5df1dbbcd5f2ba91365377b87a52f0dfefbd9ac5808": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/0@3b6800b53e4e3022f57b77c224f22d247ab9fbab0ed3c42bd805484d2115c546": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/0@5446fee5f1d5d0cf5b29ba2cdada65381c160f6480ced04c0a3e74f133e563a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Upper airway neurostimulation is a recently",
+      "sha256": "9cece7a24ce21571ede10a4d80ba4cc305985fb2bdbd5bc5f63de20c2ca9fb40"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/1@ee668cbc75f9b6696868d05739dedaa6929f73dadbd8d59035a8b49e4647c613": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Other procedures that can decrease snoring",
+      "sha256": "eda740a2ed3e7b87d6cd288235ef7075f2e14dd73edb6a79e9edc35aae1ffe15"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/1@f49ccea10d79696a2b9b49411764bc73c875660276953d469bf11d6c1aaf6357": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Current inclusion criteria are moderate to",
+      "sha256": "318cf83d4c393363b672d1bd8744607784c5092370df9e34fa419edc0612447d"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/2@c55ae77fa1dc57573b55edff1564eb7538498ef73681276b5cb2a71720896861": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Supplemental oxygen can improve oxygen saturation",
+      "sha256": "101312b9fbba6d253bc2bbb4b266aa9ef3b87c4e1be1d4e4cbf31412213c8f51"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/3@2b62acd18e631e71403b127fce503b7b9fc834083568d015a419e654d69180d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "These studies predominantly focused on individuals",
+      "sha256": "72079acc4991a8dda9c20d6499ec672a5c54f62d92e6ffa3f22a1576924e25a4"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/3@75eac1c3d88cf6c55cebb8bb360bbf2695b9df2f075fb6c4c66b8289d045c753": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/trap@9e0b856c44eb0d10ec14a7135e7f9be4484f7a40787e45d30861b30a0e96fe58": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/opening@1af5228004002ec45bff217f76a87a069ec6c3151501719768c9315954398e65": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/0@e76d1532b90d1ff3f04cdd6adc468d7ccf3bc6e455b07e5f1be9ba0e80d0737c": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint arthritis may",
+      "sha256": "d36391e86edf58cf092eec7f2404e5527daf907867a844e0a3e00e8ad0127847"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/0@edf639603c93a57f7aab8c2cba3ab9fdb71a4cd7d92c57655542c22e1cb9c660": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint arthritis may",
+      "sha256": "d36391e86edf58cf092eec7f2404e5527daf907867a844e0a3e00e8ad0127847"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/1@7271c6d7b7f7dd2724d6b568bdf573227627dfe3da52497318350dbcc2b7249e": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Clinically discogenic pain manifests as pain",
+      "sha256": "298c774ba78876db5f34d28b0fc431f113a1f63f7752ec042805b0d887c620ce"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/1@eacc8c1a67e28218ccbef98978bc7d80bca88d326880c1d9e00c89a38137db2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "It is more likely to be",
+      "sha256": "5d8c2791c2873a2985ec9b31819d29214d4eefb0fba7e36905cb6513030c0e5d"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/2@3027cfb74fcff11134bff0e019bd273946fb42ab3b322abb078a44ce08d6c260": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/2@c967e181898a54ee19d8b6e7397dc09891c9d4187b90c7c7bbbaf526b310efd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Pain from the SI joint is",
+      "sha256": "bf11d1a59813722f2becc13226392223225fcfa40f914b11593e1271f2c52e74"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/3@22b20d9fd781564fde22a2fafc53993529496c54b81ff2b06bee7a07120286ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/3@c1cd12550a4f0831e1d0148ba76a78bce60ccf5145d738ce9835ed631c3f215f": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "In contrast to nociceptive pain neuropathic",
+      "sha256": "44c581dfc929ac15b1c0b5a75a9232c4d546b9e0a686bed8236c1ff5de1dec38"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/trap@0549f640583b6a2ef0615f680cdcd165ed5c246a22270852adcf87147789c32d": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint pain are",
+      "sha256": "b74970152401f1b5da7212625d203264f81fe704e4d547533d3812e7608882e9"
+    },
+    "question/mcq-62145f451c81055626e2959c/opening@b9e110325b1f2ba1551b320a2723322722ec774de3c33da049af97fd6af66da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/0@536b58410fb7fd0bc61b40297628da7e21d44b0d1cbab53860f8f3f027ac1bdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Active surfaces reduce pressure by periodically",
+      "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/0@7192167722133ba7d61ea65235ad132c4b8d4539335c4c24cf74f544a6b4a48f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/1@a65cffd2ea791023326ee0a1651429bf6e993bdf299a81dbb74d099ab55a6a25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "This mattress is adequate for the",
+      "sha256": "fdca72abaf2edd03f42d404588dee5c541b639101c6eee7ac32d5fee60fe02e1"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/1@acbef5c254a5ffd3c6316fd81d67ad0f3c2426cc366022c57fe0f0873b648ac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "For patients at higher risk reactive",
+      "sha256": "ab8c6b879fc7381c070ec987e3683b926a7c5f4c1462b1f4141f211ea654137f"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/2@3611fe714fdc2e4cf39b52bf2b2c78a7f91c78d67f65df6167370612292b2351": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Friction and shearing Use of trapeze",
+      "sha256": "e2eef3a2a834e9dc5979a50727ce9ccd29de084103e7f2849affd79842b4be10"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/2@41e8f5fccb8c225954f9cd411144fde9d3b6fe7065468288b662732ddb5aeb8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Turning sheets and overlays are useful",
+      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/3@2b9783860783ac330e59178b4895814f38ea3b8fc594afe67c9f40ae79881151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/3@ede504f3ae2303a962af8289e3557d7adea9b2c76528f3824822b6053d342801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Turning and Repositioning Patients at risk",
+      "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
+    },
+    "question/mcq-62145f451c81055626e2959c/trap@3c0fb11fd188f759835552f9f27ce330f82847709f7364244ee196e2cfac145c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Turning and Repositioning Patients at risk",
+      "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/opening@e8fa19d4e91d87209c3b5f62d46d6cf6109f270cb72784624ff798a48e4250aa": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ J J4.4 J J J",
+      "sha256": "ef24c60bf973238b707228dbbdaa8fda19e1066acf4d1e943908113c4ee04bc9"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/0@3a3fa1cb1e0f35aec7a6f0db203e4e8abd9c7680b55850c91891d5e582e3b88c": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/0@e20932d5703d1a7d26cb8688c82e263bd556f15c845f5bd8774b748f3d97224c": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ J J4.10 J J J",
+      "sha256": "9e6daf350b41f6cbd793e797cc0306d325390291d55f1eb7c1e0d17147af5445"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/1@987a773f7afe31d58db04023388ca4251122025a281bc4d0ae0ec55e23fedb57": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/1@e7df2215a43ea0ba39c3e5da447993e3e2f7cd9957d972204015ed06d1bf2691": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/2@7562f4f2ff77810fd86d3f9ed9d6661843cdcd375f1801e5df2fda8f967ef18e": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/2@e07c9fea8ab7cced9d6bf89c1c9c9446ebe53e4734b35e638dc8ea7437ed7054": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/3@7e73d7c9140ccf502fb728b26e9a0f1e51b531e96a4a6b7ee51db49a7171edb5": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/3@ec10ef5a697c6d637eaec138540e273388605681430423f23185afac085c2862": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/trap@867cd7acc59632d750b450e8bab5768f5551efe048bb67b4daea028a0c522418": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/opening@7dfbaea9bd171034c00776a484b1a6f6efc6b6310f3c13ba90c14abac72bfac1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/0@99f9d27028ad360fd7d13bd246cdf42462c24f8c15d461f91e5801443abb9044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Use of occlusive dressings maintains a",
+      "sha256": "793147c1fc4c3da067575f796ddb2bddc364f469141508f6c1a91e920f2d2f17"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/0@a8964e0ad8fe4c27a8158a69270e2f6aed915f88c2ecbd60baf149016d829474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Autolytic debridement is contraindicated in the",
+      "sha256": "c9a3b5ffaecbad4128a1703e8e5da9d691d7a53cefea8503e30d281dd57b887f"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/1@c383c97e5122a4f12db7deab4cdc4346111919e55157cb07822d771225aee064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "bed quickly is important and more",
+      "sha256": "aa67ed0f8c5ef259f89804afac59cd4571a8a8254a18d17baa954fa577dc4424"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/1@f0c1c21efd7fbd93231cacbb88f4d4cb7ab7dcce0158b794c0be29b2faee4ae4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Debridement with enzymatic ointments is faster",
+      "sha256": "8550a541d590bcff7bab250e0694c8e27296515b75c06270a4a80d57d47b4087"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/2@722068e4fff60f2f991cbf877ce85b07606fc411a12862c346e4bd6f70938374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "This form of debridement is done",
+      "sha256": "e6c77074035da7565a1c806e0bb518768c349b1c14af7078e3fd446446c7da2c"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/2@b99f4b56e4a892b10d66a55eddfe5e6ab9617b2c5391ba81a61898e1e40895b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/3@3bbe37f022e46de218791af9d1ea65442b82618358226cf83e42bd228a7ed048": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/3@8482639efca84b15fdc80ad19b6cb009c92bd67ba08b85ab6cf62be2d4e5846f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Surgical debridement involves use of a",
+      "sha256": "f72f5a83523c1c6d0c53b39669447bb9950bfaad4153a443c81c9dd5c8ef84f1"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/trap@5b2a6356801be1f4a100f6ef053ca8a743b4616429db282d664805513c062774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/opening@5ba5021429ab7744487c6eed5b66c91166225472818c651b4fbbc9933748a9ab": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/opening@7bf8436097ae155b382d4f29548c08ddc958af7486dc21ffde0ae0290bc9775d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 מטופל חדש מי שמגיע בפעם",
+      "sha256": "fb530e3f35e83150cb19fe34f4407eeef6ecee43e7f4a278af6e410390b6e72c"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/0@23e5ad5e5b903237e981a32d4b65ecc730acca093d9b5df1fff02ab5012c0be9": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/0@c2a38d9272426657e4b6f8a299169a6bcde0998d754f351102b5017794cb52d2": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/1@31bb573b77366f3b7907df67ae482094ea4b51241d0eb60f35c2b03497b66f6c": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/1@3820e576ee685340cc517a33cb2eea6888bbec18031c2a7fd1c2958b6881552f": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "99c1d8a0f14b2c6353b8cce6ec69bba2fc1fe0d66172c2886e95086b132f1152"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/2@9668e1cb22bd9440cadaf98d7b2cd5fdd48d15aed468fe4bd426c2b0e4a40563": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/2@c97f0b94a123498ee4bb0f54ce54faa8cd20bab6e9dd2b26f991513eb9be7f5a": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 צורך במתן עירוי נוזלים ו/או",
+      "sha256": "9deaa4d9fd41d137034029ed57c7bb352affd895bff328918e6e0ffd3628a9e0"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/3@09601c166156c5fc3e653f8424350186c4c41e1adf820194523baa1fd76c078b": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/3@5bb17fa0e48e023eae3cc40bbd296b2d774c9403cc38d5e0afae5a6ce591466d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/trap@ee5bcdc28df3775ac43f07feddb42e0dd9f3f1afb3dc7698e13fecee9cdcb483": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "99c1d8a0f14b2c6353b8cce6ec69bba2fc1fe0d66172c2886e95086b132f1152"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/opening@4455f4942fbb7c20e148122dc8c8722a7c3f1cdd936cb6a3c709dd9716df0ea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "POSTACUTE CARE AND THE NURSING HOME",
+      "sha256": "d681625f2c891bdc4c8fc28c9b5ead80f0ab4a6199b9634d815d17a72da92f19"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/0@2f04ebc3cf5f5f6cdf30f0149287e73b824e5e689644bc4b2e20b84bc9899917": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "The most prevalent of these iatrogenic",
+      "sha256": "fc1385b5835937103552b2fba11c8df35d6aa0fe665a26918cf1d9e77da1255c"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/0@c6ebde869fa50a0b10f5c6807668ac44409a688657b7109eaa6db566eb8a95d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "While these guidelines and quality indicators",
+      "sha256": "78e875cca6eb20461af385a67ed9965ccdc01f67f8c1d4a10cb65fc7924a1c59"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/1@1fe98b7ba6da25c6fb5686e5085f5f151bc802016e15f207bdaa1ccda90d5c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 229",
+      "firstSix": "Specific orders DNR Do not hospitalize",
+      "sha256": "58d398691c616d9a3e45d819c9d18b1fe9e99bc5ef6a8f8d6c01b8566b3b2c4a"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/1@99250ec54d949f859b23ced94d22bc2d9d58bcfef3380858bbac71af31bd3c7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/2@8214f88821ac2808cce41a26daa5f843abea04c3f6206199d497ae41b7a2829b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/2@dc1c61644239146dc414ac75fac6663354c341e92cc6109fc23885b2a06e6dcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 229",
+      "firstSix": "Decision Making Status Capable of making",
+      "sha256": "4422ac97c4bf3b66bd9ea8f5a90ecdb4bed1fd2d4cfe5e33385b09a51b14c6ca"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/3@ad1bd522d5e708a27282afad101331819f6483fcdd5e247672d111be71ea33e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/3@d117921a1b0b5f40965357fedb455d7fa5023eee8c2546027021c6cc227589e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "Use of such care paths and",
+      "sha256": "28d337148f774b9e18091bf0300bc39bc98998b6a518f845d1a3d8c5dca1361e"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/trap@65b69c520b90bc8a79b11e61cebe75789b276be447f21faf31b39176765c7c56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "The most prevalent of these iatrogenic",
+      "sha256": "fc1385b5835937103552b2fba11c8df35d6aa0fe665a26918cf1d9e77da1255c"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/opening@bfd05cbc5ea34a5a9bfd3afebbf629b173d83300db10cef0031039d863b9ac39": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/0@adf7b79a026015446782603f71e9c4054bef5c665682abe1e025737932208129": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/0@be49d7ebfd6ac25d9992ad22a8bbbdf3f97c103a726e22e2f3e1341619cb7000": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/1@5a75d587f79aae35f59a7c778952aabb9af4030d389345fd4aeb46baa5f42833": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Although MRI is superior for contrast",
+      "sha256": "b533cbc3ee67bff6f26e65ea825c7b917952869eb9e88f4a6729af2eab24c687"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/1@7997121596fa5b3907caf63960567f5c78cf66b14609fe904f14e331552e6e36": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/2@52e40ec78207b36ed2a55041a8f0fe7d682996fb68952750591e4fa3b9b89ffe": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/2@6355bc61770758ef23dd786ed5ee2700b05b447cc250a6c0833a496e11c4758b": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "In one review of 9940 patients",
+      "sha256": "7359c3cf94b9293533bd363710e7046925980761ca786bf808bfecb2f6dccd19"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/3@386389463f92dec96c8c87bf7d93b357406486ff1e56aa3a5a8974454e6997d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/3@f6cd82bbb6ed025bb1f689521aa1364ecf02e52c51a32f7bcf259929573e3d10": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "MRI is considered the gold standard",
+      "sha256": "cbdf2a9ccfc9aa7bf2f92ad05300fafb038e0f2c8a9236237125fbdeb5b9fb6d"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/trap@f4fba57169628d332716a23e9d7e4d14b6ac59da7f3eba8c33400f7cb1f5242e": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Although MRI is superior for contrast",
+      "sha256": "b533cbc3ee67bff6f26e65ea825c7b917952869eb9e88f4a6729af2eab24c687"
     }
   },
   "corrections": {
