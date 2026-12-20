@@ -15199,6 +15199,72 @@
       "firstSix": "They can effectively relieve painful OA",
       "sha256": "1040d27b5a0de21eb4716c125d2b43e5fda787a7d8845021fdd087390b4f4ea8"
     },
+    "question/mcq-0c9477b8d57b230b398494f9/opening@72365f5885ebe220533aa80fed163d657b7b3e742b95bd807e270615099dab0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When both CRP and ESR are",
+      "sha256": "bf60dc27843d74e8cb88414a7bf909c1a22d9f0d6b817e07dbb2ab8d3fcec8a6"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/opening@f38fd4c7200ece689956e98b885089f1433c5af3d5a7f2ccdaae78bc5e0fda8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/0@06ae8b20386e7ea9daed6ddf5e9b6a6a5f1e1df9077d943cb675ea80a63d7e73": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/0@b8db6e7be1508e851e7f636ed4d98af10cf1ace92167d35de7b13eea66b9de6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "Further diagnostic tests should be performed",
+      "sha256": "8ce8fddddb7a2e1f49f33e919fbc179144d0b88170d39ff093127d55ed6cadad"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/1@1247de6b4ea5319783cabc43139b4cfab2efdbbc5fb3b9e392eea82c2abf0974": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "ALTERNATIVES TO POSITRON EMISSION TOMOGRAPHY COMPUTED",
+      "sha256": "fd4364e47aaccdaa38a43c60123174b6b65c5a18a729c8671ca27e1bf8947de8"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/1@60709e9c5c436aa889607fa450b7676f96e622b986478f83606487ecd69f6897": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "The diagnostic yields of these conventional",
+      "sha256": "bf2e5d3a66c3989f6b4d6aa62fa1690d112865c671cfb49af3b3eb831251d9e6"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/2@622b64005af19a5772aeb641917728a4defcb77ff963670728ac53a09d668378": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "When F-FDG-PET/CT has been made under",
+      "sha256": "eb50ba2191372e21adc44774ee7394ad47f89f13c9fd6505f02ba49cbacd8294"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/2@d4430a6883c7eff40156ab345d6eae958aec03eaa43fc1913a50384a04e2dede": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When both CRP and ESR are",
+      "sha256": "bf60dc27843d74e8cb88414a7bf909c1a22d9f0d6b817e07dbb2ab8d3fcec8a6"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/3@40ab9e79ed1b6bf801a2a52e5f65e41efba80b88666483132418bc1695056dea": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "The diagnostic yield of echocardiography sinus",
+      "sha256": "9a457aede45b4993697683912358d5a83e3e939b08a0b9773299496864182075"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/option/3@6ce5af42d732a681e3a274434bbdcdebe324528c42dfc1539d97d703c5cecaa8": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "The diagnostic yield of echocardiography sinus",
+      "sha256": "9a457aede45b4993697683912358d5a83e3e939b08a0b9773299496864182075"
+    },
+    "question/mcq-0c9477b8d57b230b398494f9/trap@b66d79040a250b2eae548f2b77708348a6688eeb38f6b892ae3e5013c65331f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "When F-FDG-PET/CT has been made under",
+      "sha256": "eb50ba2191372e21adc44774ee7394ad47f89f13c9fd6505f02ba49cbacd8294"
+    },
     "question/mcq-0cd20cd280f46d0acf25449c/option/0@985dda8e36dcb983b9daa2016be91dabda035c88cc82a983818ef364d7b4a938": {
       "firstSix": "Apixaban reduced the rate of stroke",
       "locator": "p. 1205",
@@ -51403,6 +51469,60 @@
       "firstSix": "The clinician must be aware that",
       "sha256": "e877d01dcefcabec6345c575bf7fef38c1c1591a4cebe6b54c9a8ae4b1c44d0b"
     },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/opening@62d2d37390c4d6787984a7b02c9887fbbead09d2706d0fbf4b1ddc74a9e1434e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1594",
+      "firstSix": "Patients with anti-SRP-positive IMNM must be",
+      "sha256": "8649840539261f25f8c9a71eb5a44dfd589ed764546c016f24f08ef577ddec86"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/0@9c0ea74ad7d82de89f42eb788b748fd94c6276a812dcf6d4bce98784fcc41b9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "d2df2d67ed45db10da737d31a0f02d51028a3c9c7d1ed003bd6820c83f397f45"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/0@fcd8cf952c24ff50adfb44aa53cb67445403eef7709504bf31e41e62acc4c4ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "cellular differentiation 15 25 adult DM",
+      "sha256": "e97aa40be25248cc9cc573cff2c64b5e9540343f1911abbdb9e4ef5b42c2ae82"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/1@428b442aca20edfd1ebe425aaa704275300199d225ba696bfed6c1d6856a4b62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1594",
+      "firstSix": "Patients with anti-SRP-positive IMNM must be",
+      "sha256": "8649840539261f25f8c9a71eb5a44dfd589ed764546c016f24f08ef577ddec86"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/2@17f0613ba65dac9ad8f7b9a0698bd0306a74640879d48962a1ea727cd05ccc51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "coenzyme A reductase 40 of necrotizing",
+      "sha256": "6afc5417d3eea6411dd086278252265d83c52bc413c3cb10e6d480af7886c4d9"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/2@6ad8341f6277d00889cadfdccb0cd339883d9f728ebe09dc86d7b437b5527873": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "complex 7.5 Rare DM and PM",
+      "sha256": "2a8100045a68806ce32d71230eb63b211eab4460110c75049cbcade0b66c09b7"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/3@39f3c2730cf9e1c2f74a0d4fcce932702334e7224ffb7b39b261bb65bf688873": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "d2df2d67ed45db10da737d31a0f02d51028a3c9c7d1ed003bd6820c83f397f45"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/option/3@b91d15be7906681b3a9b25e93b7d4fe4211f6e51499a5c49f1a3bd34e1be9bea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "8364799691f024f6b7d910f68b14f879ac10ddd2c53719741cb02eb00a388ce1"
+    },
+    "question/mcq-4438626e0fe8bdfe3ebbfc02/trap@179259039e78196da8c07d82cc05d05fa89176a0c9e037e1f4723a874ed066fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1594",
+      "firstSix": "Patients with anti-SRP-positive IMNM must be",
+      "sha256": "8649840539261f25f8c9a71eb5a44dfd589ed764546c016f24f08ef577ddec86"
+    },
     "question/mcq-444068f692157f21db1974eb/opening@aff106f7a97bd50ca6bb806c6fa9b7ccde35423499e06a762bb631762950e6e5": {
       "source": "Harrison 22e",
       "locator": "p. 2381",
@@ -53491,6 +53611,72 @@
       "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
+    "question/mcq-4698b9059adfd46dcf54bd26/opening@5f4d8682ce0d8e22796f0471413be1f1784cfc1e778555d9464287686cbddeb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "An initial negative biopsy occurs in",
+      "sha256": "1900ff5e441b9c6d6f29708ee539dbe3b03f985a0647bd61960f044145a75663"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/opening@858386d0f7964f6c1e824d74abc1db58ff6d7ea7d026bbe7df3e0f2e8334408f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "As the pathologic changes in an",
+      "sha256": "fdb785fe535711a65c7c7c8c96c290c61df064578bce5890fa45a0d55b66cf55"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/0@0493e082ec248d1f181717ca0226a76d078314170266c8d47cef70f35e8fc6e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Biopsy of the contralateral artery infrequently",
+      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/0@e7dd6e31d9882ec5c71cd62a44585840f784374adde002de3967a8a60fc72bef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Biopsy of the contralateral artery infrequently",
+      "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/1@a517ea623c7203a677fca9c0821118b2575d9947b2201668fc96a767f11e5c17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "The artery should be sectioned at",
+      "sha256": "8eda69885a931efbf26529361cf08af1ebba83f64136813484aa86321b54305d"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/1@d0ce593d51284fe4e1bbfed3f0689a1dac41ac6f14cbe2d9af914539d340dda3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Therefore PET/CT is most useful in",
+      "sha256": "6894cde5e829bab3121ee40f13905588a7178de8c5c4384b08d429571aa179a4"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/2@97b45fb9cb64e6f8d5a26cc0b588204fdb50d2ca8fa08637b22f1eaa717c862b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "The artery should be sectioned at",
+      "sha256": "8eda69885a931efbf26529361cf08af1ebba83f64136813484aa86321b54305d"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/2@a1fef3d487ed8710558376f7a760a35f6d97c93a44cc3f5582f006d3d8e3a94a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "The artery should be sectioned at",
+      "sha256": "8eda69885a931efbf26529361cf08af1ebba83f64136813484aa86321b54305d"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/3@4592838098cbeb3d5a59e7e345d5f65414bb1a62f3d33ca25cc79bdf2ace8b74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "A negative biopsy does not preclude",
+      "sha256": "cbe9fbd91ab9be2b27a3cf473441cdadbfef9acdc73dd7ddd1b10b45155f81b1"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/option/3@f22f84ce0265f0c03a5feb323d45aad1c69f4278a10d6807b5a7885ddcd7e655": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "New headache jaw claudication 8.7 5.8",
+      "sha256": "727fe18b334fd6de8504b2583590ebc3598918077f4156ccb64f231f6345fcfc"
+    },
+    "question/mcq-4698b9059adfd46dcf54bd26/trap@20e19483165d1e80b499850a1330fa02a520370493c01ce8b69e7f653a1cd37d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "An initial negative biopsy occurs in",
+      "sha256": "1900ff5e441b9c6d6f29708ee539dbe3b03f985a0647bd61960f044145a75663"
+    },
     "question/mcq-46adf59b2d4bb0b09587a2b3/option/0@79d2f0ce4437543fbcd3aad0c50061bc28036400816aba8b403249fdff3c4588": {
       "firstSix": "In most cases patients with an",
       "locator": "p. 114",
@@ -54636,6 +54822,66 @@
       "locator": "p. 1184",
       "firstSix": "In the COAPT trial among patients",
       "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/opening@6a1d4a05acd0cf06551610d766072f4ef8896d9469d7d6f56fc56dbd52560843": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Other imaging should be pursued when",
+      "sha256": "0100f06d5652dbf48704833c6c7bfe945c4995c04d05c00e1cbc38583253999b"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/0@7f9be1581dd9919476b272ab54ae829dd97b26a3b6ce6c4f31b8718eebe205c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/0@bb4b0e5a8210aeb185fe9c263050b5f36649edd44f7ce140c292892f6fb4ce2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "However FDG-PET/CT is costly requires preprocedure",
+      "sha256": "bc203bb383e935f0b0391908ef502a023f82148071c37a901d6f99b0613ce6f9"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/1@9b81c87178e055682db1d54b7baddfacbdcf994d616f91310ee7eabcad764a44": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Other imaging should be pursued when",
+      "sha256": "0100f06d5652dbf48704833c6c7bfe945c4995c04d05c00e1cbc38583253999b"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/1@abf474116cda39e1032854d3f2a233069627ba4490e2fac69198b4e6dbd07e4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "A negative TEE when IE is",
+      "sha256": "a82aa987724e6eed760c199b093b160b6ba0c2315b522d5fa6eb01a2bbf54262"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/2@5c1243f02f80227ec365ed8d39115c18f4596e0a619bff0e705ff66e1ec0619d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Electrocardiographic-gated multislice cardiac CT angiogram CTA",
+      "sha256": "38af9adcd2b246b8d33a9f83fdde841df79b3d57fe376256a782b564cbd0a6e6"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/2@bae2a3eeddc3f05155d919724df60bf8ae4f58808e0ddb4e9561eb88b1f27980": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Electrocardiographic-gated multislice cardiac CT angiogram CTA",
+      "sha256": "38af9adcd2b246b8d33a9f83fdde841df79b3d57fe376256a782b564cbd0a6e6"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/3@1eaadbf88dec93aafda28dbf7f50cd06d995d107479267d45915de14b3db7c70": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "resonance angiography MRA should be obtained",
+      "sha256": "3c84f7ef92230d62bcdbea050d815c6fc58fdf1db6b68870cbbdef8ecf0d65c8"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/option/3@ed4e43d67e9593581b50e903aee1b33673236a3cf0f9d7d0b621811bd80e9f14": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "resonance angiography MRA should be obtained",
+      "sha256": "3c84f7ef92230d62bcdbea050d815c6fc58fdf1db6b68870cbbdef8ecf0d65c8"
+    },
+    "question/mcq-4864d6d5c61675df1def1c2a/trap@4c81f6e0c8d95feeacd5852eb52d2fb27c94db4162e7c85907d86fe07f79f170": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "A negative TEE when IE is",
+      "sha256": "a82aa987724e6eed760c199b093b160b6ba0c2315b522d5fa6eb01a2bbf54262"
     },
     "question/mcq-48909d6538d7c07e1094fcc0/opening@460d01cb060ad57c8128113f0a431137d9eadad676fcfde1e2e1fc97fd5ccdae": {
       "source": "guidelines/PubMed-15683725-Nichols-2005-arterial-stiffness-waveforms-abstract.xml",
@@ -57984,6 +58230,72 @@
       "locator": "p. 776",
       "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/opening@88e846c4f34ed1e27501af51e66853004e28ca441fc90a9e23866c160b0abea5": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/opening@a97f54ce8a44f28a3e435a8669b4c793f6356805958be583dd666d2ed465c5c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/0@4c4b0a636a6ada6190651a2d2297e746af428cfa23cec3bd26fe747faaef386f": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/0@aa52ec0a2ea9847bc0e73f4df7eecbe7c48cc36bcf97b98f719943309849ec77": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/1@1556c4513348e68e145ec93426e3484777239e9f3b86633ebdad4b22d35fa1dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/1@33478db948517a7ec98bfa5fb60f8dfb932fdfde3a065b44b6510ffb7833265e": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/2@74fdf0dc83aaba123998c7e13c1739bf44dc9ff4f54d85fef2856171ead6eb4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/2@8c5777b1475e7507e390184a7afac04f8bcef30c86e41d1e115c4a97af122ae0": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "The vaccine to Neisseria meningitidis should",
+      "sha256": "4573d65b0fd4b5f627ee9bfb8736f5a96e9d937c199d14e238ae6550ad403cd4"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/3@3c1d7355d6f1d354bb8eb7583e57984d1fe569c485ccb14a352cbf18fff60e01": {
+      "source": "Harrison 22e",
+      "locator": "p. 481",
+      "firstSix": "In the majority of such cases",
+      "sha256": "2b89df923e5b7f2ba5f0fa519554f11150ca660e7ea105cbb22aa2e81ab9bd9c"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/option/3@775d31de0f728366a221221af128732c3e434c987f36fb1c2a568288e5b64702": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
+    },
+    "question/mcq-4f771c712d5502efb792c2cb/trap@2adb2090d6aa364d8a7102146cccbf8fde11e735d211a17763f58802e1fae450": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc"
     },
     "question/mcq-4f79446ef4862cbe3286b78c/opening@606d8f5defe2bbbe04d20478b77e966d9c3a1b0badfaae61196acdc4047ddff0": {
       "source": "Hazzard 8e",
@@ -62887,6 +63199,72 @@
       "firstSix": "Of the above different Aβ species",
       "sha256": "f6f62f514353feb3d050acd27b0a0e80f9fe24799529149069e9239b0aa28d24"
     },
+    "question/mcq-566c3c34332f57aed387b696/opening@056fddab5ea1bdd6b76dc7bc03a50bd3aded5bc46d467ae9873f3e7539fa83ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Treatment should be discontinued in patients",
+      "sha256": "d6e35ffe03043cfdfe804eda573197a6fa54cc1e05322d13e8afd1ae09b43316"
+    },
+    "question/mcq-566c3c34332f57aed387b696/opening@af721341ed2ff1166acc0576a5674ebe626192a833867c8ebc2d74df1a7113d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "VZV CSF IgM antibodies may be",
+      "sha256": "6201ac8e5df16b8061ae1a8295c528a1072abee50c13557cec666f6a61461108"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/0@39c282d16e3e50105cc79fec4ef837ac299aae3ddd9e677bbdb88c2d4d136c55": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Treatment should be discontinued in patients",
+      "sha256": "d6e35ffe03043cfdfe804eda573197a6fa54cc1e05322d13e8afd1ae09b43316"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/0@5e6e82331a9f0853dca5918c0d05cd16c80937fac55577d1b1743072379779a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Treatment should be discontinued in patients",
+      "sha256": "d6e35ffe03043cfdfe804eda573197a6fa54cc1e05322d13e8afd1ae09b43316"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/1@0dd9613f1556579d2380b20ba694d4028aaaba317471097f47de4c27527f0550": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Ganciclovir and foscarnet as combination therapy",
+      "sha256": "56a75aebb726ede5491c00872c5861e5e12901538518351770c35d545e47e522"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/1@7ef521d2fe2fb3e73fd6addd0936683b71234ffce23086c4b47a16b46fff795d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Ganciclovir and foscarnet as combination therapy",
+      "sha256": "56a75aebb726ede5491c00872c5861e5e12901538518351770c35d545e47e522"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/2@f17a6a8492fa42473a66d1039f45d3585df9a0dc391b9a6dda3b6bab93e3e16b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "It is now appreciated that some",
+      "sha256": "0a1e7b09861cbe6ab9eb03058f643a0ac01676efef3cd473e71719ac5d49a56a"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/2@fa7ad518e1fbf8becfc6723f5f4ff1ae7086a142f371b85bdbfdc524fe4d7914": {
+      "source": "Harrison 22e",
+      "locator": "p. 1113",
+      "firstSix": "For viruses with high seroprevalence such",
+      "sha256": "cdcee9e7a9fbc80c7edefd888337603f918ac87d48c8524743fcf6a46e1bba4a"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/3@2862283724f46835159d5e49d4f7d1b4f4d4a63783fc91baffd2ede9945c4f9a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1113",
+      "firstSix": "In the case of VZV infection",
+      "sha256": "7b088800d64b10498d698ff47dffdc52c634ca442e5f12f2c136a522d3203f18"
+    },
+    "question/mcq-566c3c34332f57aed387b696/option/3@bd32a7abc8b28b9153058b84222ff93baf9ded189571325127ea8abfe4e6696f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Treatment should be discontinued in patients",
+      "sha256": "d6e35ffe03043cfdfe804eda573197a6fa54cc1e05322d13e8afd1ae09b43316"
+    },
+    "question/mcq-566c3c34332f57aed387b696/trap@a6d39662b49f344b98fe1b6feb1c9daaf815d2333fa59e29c20ae144b01370ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Treatment should be discontinued in patients",
+      "sha256": "d6e35ffe03043cfdfe804eda573197a6fa54cc1e05322d13e8afd1ae09b43316"
+    },
     "question/mcq-56773e414e88f3e9f98cd327/opening@3776596300f02c20bb087c5e4945e1566fb8c17467616d52dc21a25799339f28": {
       "source": "Hazzard 8e",
       "locator": "p. 888",
@@ -63187,6 +63565,42 @@
       "locator": "p. 1702",
       "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
       "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/opening@d86c6244bbc5707e1825dc798bb056aa53c47ee71f65f41e6d798c8262b95867": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "When branches of the trigeminal nerve",
+      "sha256": "c572286ebe60603295b5b22255180aababd06b12553a31cbb62c8c0fed59dd67"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/option/0@9d6710c40b7fba7880e8d7c809911878787d8c9147d3468df0aacd8d7c0075db": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "In addition to the judicious use",
+      "sha256": "e2ffabda66965c3f03bce2e2ed1ca3614c907e2d40a5c7cce7d0f89a0d9e3c5a"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/option/1@ed9b4854d36f161236c82d4ab42d0957a9909648ab4aafffb93cde7b90dfce98": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "Indications for administration of VZIG appear",
+      "sha256": "2e6b984ae8477eee8c926ccc6d3b41baaa7cd005a8311e7b4e52b4cede466252"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/option/2@deabc5cdf56dfbc41ab5f8d49b2589c181923958c9525cadc0f7de962c8d243b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "Zoster ophthalmicus is usually a debilitating",
+      "sha256": "29d9c309b0a842085c516e793fc80c66c8aa64db6945184d2b470430560a2873"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/option/3@b4bffbdd2dab580db238823994b58e833f568b74febc81801d22e1e6a6a47eb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1506",
+      "firstSix": "Symptomatic meningoencepha litis is characterized by",
+      "sha256": "112df5e66c20734ff253e8068d6fc5ea0a812aa5014077fb45b87103d1171175"
+    },
+    "question/mcq-56bf5abff0bfb5d7edb41218/trap@1365ffae1568ed596a61e2d727b377473dab126005c5c9f0331992d6c53c8b5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1507",
+      "firstSix": "Indications for administration of VZIG appear",
+      "sha256": "2e6b984ae8477eee8c926ccc6d3b41baaa7cd005a8311e7b4e52b4cede466252"
     },
     "question/mcq-56d38475d68f403bcc1a94a3/opening@8338c816c70d6dfbb31b5c11907e758e5dbec08ece3223e1625ebc062f136f05": {
       "source": "guidelines/PMC8754510-Katz-2022-ACG-GERD-guideline-fulltext.xml",
@@ -84353,6 +84767,66 @@
       "sha256": "a8d0fb0f4f2ee8abe5c33f453f1d7f16ce63331f4f50dcb0a74998a6d2d67988",
       "source": "Hazzard 8e"
     },
+    "question/mcq-7573d4599996ba42b47a7386/opening@656697b7453b4d007f20ead1a9d3a89c99628ae3d471e350fb3e073799d9c589": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "The presence of ILD confers a",
+      "sha256": "32800f14d6d77637fe849853f622f1a7122204f8f0626a584504b5b50b035105"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/opening@a6c844beff3410d1b8b6dd6f01cfb16aa861c97f96b8ad72aa855a61bcaccfce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In contrast the most common radiographic",
+      "sha256": "62bc36eabed847e4c942cc20b3448e1ef2d04ff5d27d42d18d0cc2755a22c6ac"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/0@3ef43ddd5caa537ee41a3033ca74598528fd3450a8ba2f8fd96282b6b032e5d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "UIP causes progressive scarring of the",
+      "sha256": "8488c0654c92b7cdce6b93f29b2214f0cca11af7da46aef82df7c661f4994ff8"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/0@946606b93b2e510f4b5e14dea100d980fb0bc3a0984fccc72bddc1b448f73f05": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "UIP causes progressive scarring of the",
+      "sha256": "8488c0654c92b7cdce6b93f29b2214f0cca11af7da46aef82df7c661f4994ff8"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/1@2fdbeab5a2c2e862827fa575e75b55840197077e15721744b5e0f3bd075dbf34": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "The prog nosis of ILD in",
+      "sha256": "6e473c432fe7bee0443b1ff879183e20a65fffce6261c54a5f71fcce307c6b68"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/1@700f05357829d8a01160950696c3e5db47c31c6092645c09e13be4a0b59907c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "The prog nosis of ILD in",
+      "sha256": "6e473c432fe7bee0443b1ff879183e20a65fffce6261c54a5f71fcce307c6b68"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/2@0983ec855d6e1aac150609f694d44f39f628ff0d2ce9fa3d9d9de7af0482223a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In contrast the most common radiographic",
+      "sha256": "62bc36eabed847e4c942cc20b3448e1ef2d04ff5d27d42d18d0cc2755a22c6ac"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/3@301330eef29940268b7e3babff6d32a6bead104026623b644bf6b8f04949b512": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "The presence of ILD confers a",
+      "sha256": "32800f14d6d77637fe849853f622f1a7122204f8f0626a584504b5b50b035105"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/option/3@81073c6939353baa3e62211624d5bbd566b6b6e6349467460cb029e7893cbc99": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "The presence of ILD confers a",
+      "sha256": "32800f14d6d77637fe849853f622f1a7122204f8f0626a584504b5b50b035105"
+    },
+    "question/mcq-7573d4599996ba42b47a7386/trap@df62f7b29d57d5a33fdaa76e0ed9d0542b26d6e7d8e3dd505433f5fa4be042ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "In contrast the most common radiographic",
+      "sha256": "62bc36eabed847e4c942cc20b3448e1ef2d04ff5d27d42d18d0cc2755a22c6ac"
+    },
     "question/mcq-757eda5993f1c185ec226e12/opening@64f60be45f23464e732d19b43c0810a3d05340639bb043c1ac35942629ea7c8b": {
       "source": "guidelines/PMC8802736-CCCDTD5-deprescribing-2022-fulltext.xml",
       "locator": "section: RESULTS",
@@ -93913,6 +94387,66 @@
       "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
+    "question/mcq-8390d4c280d09dd507fb9a5e/opening@afb294087ad29a046dbef9bf8a3bcf6f788b23edc07312a625c43cf962a6f495": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Infections in the first category often",
+      "sha256": "c6a32a77038640bb58cfc891e8110a5b5e69159f65521a648f8feb387977951f"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/0@3fa314a4c69960ebf29efb5a39a623c4d101f7eed1aa73aa3345f44fac8dc1a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Infection remains localized and shock does",
+      "sha256": "3567d2cccdfced19826b6f53f52aecd9a676df57ac61e39dd50898312b1c5d24"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/0@407e94d4f7c057fa4146b40d4bc32917ce158359aac5d84a9359a45ae90b0f06": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Infection remains localized and shock does",
+      "sha256": "3567d2cccdfced19826b6f53f52aecd9a676df57ac61e39dd50898312b1c5d24"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/1@65c581d44b6340023f5c2f957dc46dab10f66ddc57febeeab3291c257d2256a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Affected patients present with only severe",
+      "sha256": "f6872e9e8bd8464f9d086d76ec0ce2ae966ae3876087362a41c6817a28d2daff"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/1@cd2b5606491226fbb22950f3e539758242436bf5d21df6e0446e96a58d3f050b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Affected patients present with only severe",
+      "sha256": "f6872e9e8bd8464f9d086d76ec0ce2ae966ae3876087362a41c6817a28d2daff"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/2@beb3c98ccd8fa4aa11faa9906e5baf01cffa62b5eeff0148364f0321cd18896d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
+      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/2@e749a32e2ac56665e94724ae70a165c6ae5f799b2194091f56244e5a91bfb0e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Gas gangrene usually follows severe penetrating",
+      "sha256": "131ac46db02d99c00d66ea9af6a548d52e4a99ad367462bc3473624681092344"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/3@927751c974435d1e3221b93fa643a75eef52c0660c221ace56ad04d40c901c16": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Unfortunately they may reveal only soft",
+      "sha256": "93e5a25664c02e137075bf6f2afed8b206f11996fd02def317b44314b33108ad"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/option/3@d25f9bace4e04cc74412b4b94581638720fbe9c44e73afd2c003605d4beca0ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "In either setting toxicity is severe",
+      "sha256": "b1c55a197188cbc69c89ae98d714989c1690c0cd0713c02708856df9a25dbe64"
+    },
+    "question/mcq-8390d4c280d09dd507fb9a5e/trap@4f1f4581f6d6d80d95e2c3e59e508116d18ab5814e943d1f11325b668764e8b4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Infection remains localized and shock does",
+      "sha256": "3567d2cccdfced19826b6f53f52aecd9a676df57ac61e39dd50898312b1c5d24"
+    },
     "question/mcq-83997f722dc1b9394be0face/opening@0c4ed36c1c0c94b602a2d9768cc1b8cddfb714bb8dd084d4634a2004a49de358": {
       "firstSix": "PRESENTATION Cardinal Features Acute onset and",
       "locator": "p. 883",
@@ -94170,6 +94704,54 @@
       "locator": "p. 2379",
       "firstSix": "eS AN 2379 Low FeNa high",
       "sha256": "7921f26ea74e3dea479e3690d6809d7f0e5a4f5b182846e7943466d73adfcbce"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/opening@6220c82aabcb8b843d5725163649e73be5d6c95e588e2f26c4ccb7979de862c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1606",
+      "firstSix": "As aortic aneurysms occur more frequently",
+      "sha256": "cb761be8e7ee5fbd2502b4db1a58360ef8e0f5f9b9daf2989eccd9c9c1a8fb98"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/0@79f204276d8d71ad82a51de8a2bf898240238583731583d88204b53b251aff6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1606",
+      "firstSix": "As aortic aneurysms occur more frequently",
+      "sha256": "cb761be8e7ee5fbd2502b4db1a58360ef8e0f5f9b9daf2989eccd9c9c1a8fb98"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/1@5b3251e613764625241bef4426e33be4d8aa78ded4de0ca956269af5c468d16f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Doppler ultrasonography US of the temporal",
+      "sha256": "e9e5b5d7e95d62756808b0ece1ab8af6d869b44398afbf9eea73788b1f5dc6d4"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/1@d6c686c3832628a871ac38ee983d4bac8c5c1edf9a582fced1a590798e3e5290": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Doppler ultrasonography US of the temporal",
+      "sha256": "e9e5b5d7e95d62756808b0ece1ab8af6d869b44398afbf9eea73788b1f5dc6d4"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/2@56aeb03817e2389450a6fba7b871150404ccc3488639e2a3ed585f574f87611b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "The combination of positron emission tomography",
+      "sha256": "ce7107288dc9f6fa933889aaa718b21c71422a1420ec607e4b80517c2d7ead65"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/2@89faf70103384cf6e10b42d0343669cce7522267de49a42bdc5f8f655a82974f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Therefore PET/CT is most useful in",
+      "sha256": "6894cde5e829bab3121ee40f13905588a7178de8c5c4384b08d429571aa179a4"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/option/3@afc08d8b2e8070b5729f11196d4b910f8053440e32c4965e372e0a8c5ab17d4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Involvement of the thoracic or abdominal",
+      "sha256": "1cd2520a017786e17f55544e1beb0f9a9f37b230d766894ae7eb718132888774"
+    },
+    "question/mcq-83dc14ca6696c05c660b3572/trap@b98ca0bc00d3f8106be1774bbd6d27987f0deb46fc2e80f003f70590ac2d6213": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1606",
+      "firstSix": "As aortic aneurysms occur more frequently",
+      "sha256": "cb761be8e7ee5fbd2502b4db1a58360ef8e0f5f9b9daf2989eccd9c9c1a8fb98"
     },
     "question/mcq-83e959b9abab81aafbe1a48d/opening@3a06958a7dabf66d7ae9ca440a3af893944d0fe275ee1fb14ee1919675bcfd2a": {
       "firstSix": "Because older people tend to awaken",
@@ -105844,6 +106426,72 @@
       "firstSix": "It involves coordination between the patient",
       "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
     },
+    "question/mcq-94146950ad8c67f238c4c0ba/opening@0ef19b05891afeb311312632ca4bc9d34b2b8be09e478698dc77616444da51fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "For meningitis due to pneumococci with",
+      "sha256": "2bb4e19bb1634e6389ed16642da176fad62ef40c9811ccd588c63cb23500d4ec"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/opening@20f006ff518e650e6b21f8578aeb8c2a8de17e3ecb8f600e27839e3b59f9cab7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "Isolates of S pneumoniae that have",
+      "sha256": "4b7e7d3977fc2ef4eb9befa1374f9835c7d21c78daff55f07ee0c57846159e4a"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/0@1fa50708b63c11cd7fd85b630ffb756a20c0a43f1e999e77816b39424fd33199": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "For meningitis due to pneumococci with",
+      "sha256": "2bb4e19bb1634e6389ed16642da176fad62ef40c9811ccd588c63cb23500d4ec"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/0@8b153d8983a0ced7dcd662f0db1d529546f52d57c4c4986dff21c0beee9bbdcb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1123",
+      "firstSix": "Patients with S pneumoniae meningitis should",
+      "sha256": "48595760939a0e74c482fbaf46b580ab4533203034457971f17460d2ec59d3dd"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/1@3242fb434116dc1d059027896c9f93fdd509ada9a26630d4d9269ab26eae245a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "All CSF isolates of S pneumoniae",
+      "sha256": "f3b495e70a8dfb565fcfe2ae130422fa6492f76a975caed6aa112e8fb43a9ffb"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/1@e906ed9e6efde118b219e638aca56c21b0283b3f40c052596f1e678863322c93": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "For S pneumoniae meningitis an isolate",
+      "sha256": "3eed59a3b5e24f92bfde4c5ff8e3dc8db3ca896576ab9243316c8dc2855e1c8b"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/2@988cbed3e5c4640320f689d35ce0d5cf20b85e42b627dfd2ad85d5b69e85d382": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "Those with MICs of 1 g/mL",
+      "sha256": "5cbfb13d2fd0af572b0abbfd029e77aaf0a80c165bc341bc558ba41bc515adf3"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/2@c306e05e4f6b0a4d7e10e31a40416230ddcbb8d56b666a2720a6e5e776ea5e7e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "For meningitis due to pneumococci with",
+      "sha256": "2bb4e19bb1634e6389ed16642da176fad62ef40c9811ccd588c63cb23500d4ec"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/3@83a6be4db773aef413baf64129b8acafd73bf4631fba793c0ce828c7bc639f3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1123",
+      "firstSix": "A 2-week course of intravenous antimicrobial",
+      "sha256": "bae6bd8f26a06e3d8132cebda4cd219ba476dc7b0d0b1e12a5c204fb1dca7d25"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/option/3@fe69a5b7c05dd3dea75734503b7badf3dce302fe6b1342dfed310cc6dcba1c02": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "A 7-day course of intravenous antibiotic",
+      "sha256": "c17a840429e4ddaaf89aeb4964b3dc6e8a68191a6137b835944be2edbb985491"
+    },
+    "question/mcq-94146950ad8c67f238c4c0ba/trap@666dbc63f0e1d478afe304e1d47af135001810d71ef79d683b9a4271b3332e57": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "For meningitis due to pneumococci with",
+      "sha256": "2bb4e19bb1634e6389ed16642da176fad62ef40c9811ccd588c63cb23500d4ec"
+    },
     "question/mcq-9429aa2262c51cff40966775/opening@1d9af1b1b88025e1aa33b279c8c41326ca8527e54a1b1fbc923dd9ae72249da0": {
       "source": "Hazzard 8e",
       "locator": "p. 1415",
@@ -112062,6 +112710,66 @@
       "firstSix": "Clumps of crystals may appear as",
       "sha256": "f3f021a2564d190ae32fff55d11a08b4eb2ec9373ba457a94c0e022a947f843f"
     },
+    "question/mcq-9d950da52fb944fd0c582587/opening@5b4870bb8e6f3194c24a68820cc72ef5b771def7858dbc3accfc010e784df4db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
+      "sha256": "bb8a0c4a9c7188cb3f6780c2ff1baac655bb01d95dd89d80261b1d4d542e86e1"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/0@337e7571f740ad5b1fff36f05b92b7a1d181ce7272e47b09c36383b59805835d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
+      "sha256": "bb8a0c4a9c7188cb3f6780c2ff1baac655bb01d95dd89d80261b1d4d542e86e1"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/0@89c735e120cfd4730e8b5912851038198f9c51fdf6af3bcc8d8b2433cd9ac08e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Combination therapy is indicated in patients",
+      "sha256": "4f8bd41ae4fde0cbd43b3dc393a3c284622a4b1c12624a8c8b5af5495361f5e0"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/1@208fa10bebed54ab0b174cf89eb0f58fb52a5cbd487ce69a0f02f883ce7566a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "bIf there are risk factors for",
+      "sha256": "52c3a306cd88d46b1a1673a99b5fb200b3eeb034599c04fd5ad6123ccffeb04e"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/1@a1aac44019a50e3b77e4281bedfb5045e7da60b13b9056c8e6741eefaac9fa4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "bIf there are risk factors for",
+      "sha256": "52c3a306cd88d46b1a1673a99b5fb200b3eeb034599c04fd5ad6123ccffeb04e"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/2@025a4b93f33deceac9d0135b2e46a1702bb5d362456f1839ac3c96f7e0474506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "In patients with risk factors empiric",
+      "sha256": "ef6891f8e10c210db228db5ba8979852f6b06c9be5a5eb09eade91def61461b7"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/2@da13b1b4fc1a294eab34544d114f5377779cf5e7ed3dc9c164021417f53c592b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "In addition there may be important",
+      "sha256": "b9ec5e87fd1e536862e0cdde07a1db67e80f959c4d39b94d76c7c3082f410616"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/3@7a97a4bfed147c4074a29efb8f72b198ed30f70d05ca57356bc532269e4e60c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1687",
+      "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
+      "sha256": "bb8a0c4a9c7188cb3f6780c2ff1baac655bb01d95dd89d80261b1d4d542e86e1"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/option/3@d54d49fe0ed98c6ca15c2f072d0ed7f5fc99d14041b14e22232cd3e3236c8e7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "d6cffd7ef28b577a9d4fec293407e6527e647c01071ffc40d074fdd0a05c66d4"
+    },
+    "question/mcq-9d950da52fb944fd0c582587/trap@869602744eb88d20658cc0053764207cc62cf5369dc877345350b4256fb9ff1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Combination therapy is indicated in patients",
+      "sha256": "4f8bd41ae4fde0cbd43b3dc393a3c284622a4b1c12624a8c8b5af5495361f5e0"
+    },
     "question/mcq-9d9d7f8a0956c47eb1fefc54/opening@b596905cbb8db7f0e850730b6ad0bfede81dc630c21fae8cccc1b7c6568f46e5": {
       "source": "guidelines/PMC7669601-psychosis-neurocognitive-criteria-fulltext.html",
       "locator": "section: Table 3.",
@@ -115439,6 +116147,72 @@
       "locator": "p. 896",
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-a19f75710632112556aa1de3/opening@e27e6883a9ddffc808bf14f953d30a07dd604f4b68059476178924ddb71182db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/opening@e79f6cf1419ba5b8ac6f99e1b6fdfeedc3ee38bcca5aaba96e05726f05ca5bf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/0@b1769028937efc51be6b71053e42c20e35dabda1eea8736a0de61dc76c1af052": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/0@cb652808da002036791d1c9bc31f60fb0317a44d534a81daf51cb0659b42b57c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "Unlike classical RF the incidence of",
+      "sha256": "5b5d220e8f88dbcc3c2d3a56af55388b521c53f494d919c20069173baac21364"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/1@96e2bf85b50a5455d00092b72afe7cc185cd87dee0c8f40635a4829882383839": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/1@c8bec395f1f8e7b384ea788f87372d285a20e981576a31127e76a2027207af75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/2@9ad13ea6ec354317c7a0f1842384dbeefd9b7b236b67d9d9b3f90a00aa6259f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/2@f55b50cfedbcad10c8a3abf36105eeb3768a37722470bac5619077f9c2853963": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1607",
+      "firstSix": "It should be noted that the",
+      "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/3@5aeb6e75be0f8d0255f7d3c23743db1451d1829b4a28ce9f6f08986f537314d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "Acute and chronic reactive arthritis can",
+      "sha256": "53597edf4f3beeae98c0d3c683ef4d81f25a8bebe6f5a0ef6bff25f295be156e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/option/3@98f01cda34b368f06b26f3dadc4a4affc382ace19dde2b688bd2c72cbd928f8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1609",
+      "firstSix": "Acute and chronic reactive arthritis can",
+      "sha256": "53597edf4f3beeae98c0d3c683ef4d81f25a8bebe6f5a0ef6bff25f295be156e"
+    },
+    "question/mcq-a19f75710632112556aa1de3/trap@0c439254cf15ce205ef343e6642d9d90e67c9795781ce9baca542d7ac7d8b555": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "TABLE 101-1 THE 2010 AMERICAN COLLEGE",
+      "sha256": "71fa195fdabf78e5ed9efa90b438518fc6416be1f0f411a7436e3c0b1ea7548f"
     },
     "question/mcq-a1aa8dc766d2c3afb2e30713/option/0@a2f86fa7939b8fb3b0809b42fe3eaf6b9948a265cf6aacd950876dfc8eccf845": {
       "firstSix": "Although many individuals with hypokalemia are",
@@ -133192,6 +133966,72 @@
       "sha256": "776e208487f16eeab807a9c437c8de9d74973ebaf3784b5cdc73a1b7f09dcb15",
       "source": "Hazzard 8e"
     },
+    "question/mcq-bdca1474d24ca4adadbc58e2/opening@017ea3acace49d25a9be58bf9bd989b7288aa7ab82cd5fd5c21ef966c461bc97": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/opening@78624edd67f66e5ebad65f763eac3e7efd29c97c98c333702137d53ad7de080e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Mus culoskeletal disorders are typically classified",
+      "sha256": "b5a659a7532d2069a26e84bf0dac4c7a4f5abf5f44fc792fc9b5844b05144510"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/0@ccce7b9fc5c9e0bcb9b315a0bb7fc552159d6e3b0a2d95122da4667858b33952": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Mus culoskeletal disorders are typically classified",
+      "sha256": "b5a659a7532d2069a26e84bf0dac4c7a4f5abf5f44fc792fc9b5844b05144510"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/0@d7f7b834c6dfb58d9887463348a431c35610c91ee3fec740055ec071b4d2a1c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Mus culoskeletal disorders are typically classified",
+      "sha256": "b5a659a7532d2069a26e84bf0dac4c7a4f5abf5f44fc792fc9b5844b05144510"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/1@446897575fa6f8518d54cfbcfbc374b185c7f9444dfed4384fb9e4aa186dcccd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "Mus culoskeletal disorders are typically classified",
+      "sha256": "b5a659a7532d2069a26e84bf0dac4c7a4f5abf5f44fc792fc9b5844b05144510"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/1@a1999596cf5a5dc9e42c8fd666d53f3ae96044cf1be8520e912ed675ca773909": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Unlikely to be osteoarthritis Consider e",
+      "sha256": "8e596d2960b9dac3be81138a76ad72f55f4d65daac272713ae4aa523999d9dfa"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/2@6dd0f4e75b627aa2ab609502465eb940693fd1053a536fbb751ac584e3fb7979": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "The number of joints involved defines",
+      "sha256": "6eabd66549480a2b205d433c9dfe3edbbc9e1484b25ef435d725aa416713d545"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/2@ca9cf65848f0df72356c154632bdd6684fc87b5f7e4f4a408030ba1ccf6a4772": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "The number of joints involved defines",
+      "sha256": "6eabd66549480a2b205d433c9dfe3edbbc9e1484b25ef435d725aa416713d545"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/3@801f7867e4edb2a1eb084ef197fa5a6cc2abf2b7f88a4d6f1ef2a60d3ca28a37": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "Is there prolonged morning stiffness",
+      "sha256": "8e0d2c6b71a2f97eb7ede38f23dfc57619a07400dc9b0840ac9e1ded577805ec"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/option/3@85de4ae0ec5d608f695dd835cf03aadb4b28764ce4cf49ed9cee998663601d03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2939",
+      "firstSix": "of chronic arthritis Chronic noninflammatory arthritis",
+      "sha256": "33892a09f5c69485bf143b2a10325677803b259f76240977da203e4b24a5b109"
+    },
+    "question/mcq-bdca1474d24ca4adadbc58e2/trap@143169defb0da2dd4a3deddf13c6e6d167d6ae833e363cdaa1476f3ed9bc7742": {
+      "source": "Harrison 22e",
+      "locator": "p. 2940",
+      "firstSix": "The number of joints involved defines",
+      "sha256": "6eabd66549480a2b205d433c9dfe3edbbc9e1484b25ef435d725aa416713d545"
+    },
     "question/mcq-bdcfe717c0233a880243cb6a/opening@357aa5aa6fb92c993de2e7218895b8bad896ba7aecaadef10f125042604317a5": {
       "source": "Harrison 22e",
       "locator": "p. 1113",
@@ -142782,6 +143622,60 @@
       "locator": "section: Table 2.",
       "firstSix": "Although dependent on the necessary operator",
       "sha256": "d6629ae5649168bec2980d93bd03b1050d7187223d366c3e3a1c3cfd170c2e83"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/opening@69a2db9389ce75c8d26b3bd00d260fe4e843ebcf5fe03042d86a93f2fa25e5cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/opening@a47827e38e41650963a1d619d22be61485a7ca923849e6c2f979c050734c83b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "The signs and symptoms that usually",
+      "sha256": "03c1236e0108d18d96be09e20784a421cefb67ce442521fd9c91b683bfe654ad"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/0@1a1f8ee48b964afcefcd9da092bcfc6bf0674950742e44cd3497242aafa0c5a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/1@44f6be52bb95de9beffc5179b127e273f38105654bd920d45490978f1b06220a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/2@5f539bc83ca15462f344069ced9499b4887e116fa190763f49e1fa57c2c2c7f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/2@e3f90cf57b7fc76436461a08710cc252e46b5f622809285dcbec2a878ab13f22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "creatinine 20 First-line treatment for acute",
+      "sha256": "13f9bc2d641cd9ddf6fbc3406160ae8507ec7d189e9f84264bd55d48f562247a"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/3@65ad15f8fa5b75f5b5ac41344afdbcf7749e2b8f9847892f3bb611e576c6cbf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "It is important to consider prior",
+      "sha256": "7e2f6ba361deb2c64c9818ac5cdc288643b7508c5ed61e11cc95c6bded8d28f7"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/option/3@a4263b369dcfffb3219ead7ebe4f0cb20c636eb71d363ec6c742d7091ce35af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "creatinine 20 First-line treatment for acute",
+      "sha256": "13f9bc2d641cd9ddf6fbc3406160ae8507ec7d189e9f84264bd55d48f562247a"
+    },
+    "question/mcq-ce1b0633bdb437d28c6ad522/trap@5e564e8b30af6c3d56eb0e35abddd4d76d1f3ee24000ffeaeee77dc6d538b1ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
     },
     "question/mcq-ce23df97d229793809472d41/opening@1dc39ee4e6a8a70c79ee38ede2b82f8f5bbb604a4381746f245e46353345d43b": {
       "source": "Hazzard 8e",
@@ -158612,6 +159506,72 @@
       "locator": "p. 1871",
       "firstSix": "Left ventricular hypertrophy may increase limb",
       "sha256": "a7705b54152c11bea0c0718fa6e1a5e7e569083210e3407372c719bce046dc7d"
+    },
+    "question/mcq-e62d41220c052feecac98650/opening@2b897cfb63b81954948ac0752e5dc7c58c9e9f7fa53879e21f8fa351867f16c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/opening@60443b008a162f3140bf5ac046f93b3185ed2079f60bde402deb96ec46994b16": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/0@6a231263e9ab1e952f3ce4981ff7d55a4226d195f8cfaff27617583832b6eb71": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/0@f3295097a2674d7b9123d44d7919346d27ae651b514849eb501cb1c3c8ffcc60": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/1@7c2a3f59300840e3bb9f33a0761063e6c3a0c617a728ffeeb5ed5a2fca3e4502": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Uncontrolled Infection Continued positive blood cultures",
+      "sha256": "12ca14285c08d2498a810e429db805df2cc9da16e53eabdfb9c27ceda8c7ddee"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/1@e94fd381365a9f6ca2a452189489866cd026fd80d415c33d6e32ba3c26152ca6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Delay is justified when infection and",
+      "sha256": "26ee890df057704303ec5be70881ed826b65e21f30a19e9488aafaed78b1043a"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/2@469dedc7efd8b57e8904d414e2a1dd62fb564d9a9cab78b7edf9136df97be09d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/2@937e8f1cc4e226d860a479efd3ef5bf852dcd3c1706fd3c8df047b7b9eda33f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/3@1a33139a73b960a9afa6f3297c38f465cd811661d2b09625befe2081b9f75786": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Cerebral aneurysms should be monitored by",
+      "sha256": "c7c7fd11647326ae7b97c6d2081bf5d51a1602bb6daed4dfa9e781e303f80df5"
+    },
+    "question/mcq-e62d41220c052feecac98650/option/3@9429fddd8ce8be559fbc680b992587f92fbf16f41a1eea334ea23e41ed4366f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "question/mcq-e62d41220c052feecac98650/trap@3fe06da56003f35e69a94f59cbe3a8c17377bdd8cf5c09bf0e20c583650dd472": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
     },
     "question/mcq-e64696eeed5950bde1b8a46c/opening@0dc8928e22681fc644abf046910e1032d755751a20082a99dea03d544ad52cb9": {
       "source": "Harrison 22e",

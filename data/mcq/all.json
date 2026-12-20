@@ -648867,6 +648867,1430 @@
     }
   },
   {
+    "id": "mcq-e62d41220c052feecac98650",
+    "sourceIndex": 41209,
+    "kind": "practice",
+    "q": "An independent 81-year-old man is receiving antibiotics for streptococcal mitral endocarditis. Transient hand weakness led to discovery of a cerebral mycotic aneurysm. Two weeks later, he is afebrile, blood cultures are sterile, mitral regurgitation is mild, and repeat angiography shows enlargement. Which statement best describes his management now?",
+    "o": [
+      "His aneurysm's course supports antibiotics with further angiographic surveillance",
+      "His valve findings support referral for early surgery on the mitral valve",
+      "His aneurysm's course supports referral for surgical treatment of the lesion",
+      "His clinical recovery supports ending angiographic surveillance of the aneurysm"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A cerebral mycotic aneurysm that enlarges despite antimicrobial therapy should be treated surgically if possible. His enlarging lesion meets this rule although the infection appears controlled.**\n\n**A. His aneurysm's course supports antibiotics with further angiographic surveillance.** Continued antibiotics with monitoring would suit an aneurysm that was resolving on repeat angiography. His has enlarged, so observation is no longer enough.\n**B. His valve findings support referral for early surgery on the mitral valve.** Mild regurgitation, sterile cultures and absence of fever give no reason here for early valve surgery. Deteriorating hemodynamics or uncontrolled infection with persistently positive cultures would change that assessment.\n**C. His aneurysm's course supports referral for surgical treatment of the lesion.** Growth on repeat angiography is the deciding finding, even though he is afebrile with sterile blood cultures. Referral allows the team to establish whether the aneurysm can be treated surgically.\n**D. His clinical recovery supports ending angiographic surveillance of the aneurysm.** Feeling better and clearing the bloodstream do not show that the aneurysm has resolved. Angiography instead shows that it has grown.\n\nTrap: His aneurysm's course supports antibiotics with further angiographic surveillance is tempting because the infection appears controlled, but the aneurysm has enlarged during treatment.\n\nReference · Harrison 22e, Ch. 133, p. 1047.",
+    "ref": "Harrison 22e, Ch. 133, p. 1047",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, p. 1047",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His aneurysm's course supports antibiotics with further angiographic surveillance.** Continued antibiotics with monitoring would suit an aneurysm that was resolving on repeat angiography. His has enlarged, so observation is no longer enough."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His valve findings support referral for early surgery on the mitral valve.** Mild regurgitation, sterile cultures and absence of fever give no reason here for early valve surgery. Deteriorating hemodynamics or uncontrolled infection with persistently positive cultures would change that assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His aneurysm's course supports referral for surgical treatment of the lesion.** Growth on repeat angiography is the deciding finding, even though he is afebrile with sterile blood cultures. Referral allows the team to establish whether the aneurysm can be treated surgically."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His clinical recovery supports ending angiographic surveillance of the aneurysm.** Feeling better and clearing the bloodstream do not show that the aneurysm has resolved. Angiography instead shows that it has grown."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A cerebral mycotic aneurysm that enlarges despite antimicrobial therapy should be treated surgically if possible. His enlarging lesion meets this rule although the infection appears controlled.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His aneurysm's course supports antibiotics with further angiographic surveillance is tempting because the infection appears controlled, but the aneurysm has enlarged during treatment.\n\nReference · Harrison 22e, Ch. 133, p. 1047."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4864d6d5c61675df1def1c2a",
+    "sourceIndex": 41210,
+    "kind": "practice",
+    "q": "An 81-year-old woman who received a prosthetic aortic valve 4 years ago has had fever for ten days. Temperature is 38.4 °C. Two blood culture sets grow Enterococcus faecalis. Transesophageal echocardiography shows no vegetation or abscess. Which imaging study is most useful next?",
+    "o": [
+      "Fluorodeoxyglucose positron emission tomography",
+      "Repeat transesophageal echocardiography in 7 to 10 days",
+      "Electrocardiography-gated cardiac computed tomography",
+      "Magnetic resonance imaging of the brain and its arteries"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Suspected prosthetic valve endocarditis with an unrevealing transesophageal study calls for another imaging method, and metabolic imaging adds sensitivity when the valve operation was not recent.**\n\n**A. Fluorodeoxyglucose positron emission tomography.** Combined with computed tomography, it adds sensitivity in suspected prosthetic valve infection, and her operation 4 years ago is well beyond the 3 months in which recent surgery can cause false-positive results. Abnormal uptake at the valve would add a second major criterion to her positive cultures and make the diagnosis definite.\n**B. Repeat transesophageal echocardiography in 7 to 10 days.** A repeat study is warranted when endocarditis remains likely after a negative one, and it would be a sound choice for a native valve. Suspected infection of her prosthesis is itself a reason to pursue a different imaging method.\n**C. Electrocardiography-gated cardiac computed tomography.** It is less sensitive than transesophageal echocardiography for vegetations and paravalvular leakage, so it is a weaker way to find infection that the esophageal study did not show. It has the advantage when a suspected abscess or pseudoaneurysm needs to be defined.\n**D. Magnetic resonance imaging of the brain and its arteries.** This is indicated for neurologic signs or symptoms, such as an unusual headache. Her presentation gives none, and the open question is whether the prosthesis is infected.\n\nTrap: Repeat transesophageal echocardiography in 7 to 10 days is a familiar response to a negative study, but her valve is prosthetic, which calls for other imaging.\n\nReference · Harrison 22e, Ch. 133, pp. 1040–1041.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1040–1041",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1040–1041",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fluorodeoxyglucose positron emission tomography.** Combined with computed tomography, it adds sensitivity in suspected prosthetic valve infection, and her operation 4 years ago is well beyond the 3 months in which recent surgery can cause false-positive results. Abnormal uptake at the valve would add a second major criterion to her positive cultures and make the diagnosis definite."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat transesophageal echocardiography in 7 to 10 days.** A repeat study is warranted when endocarditis remains likely after a negative one, and it would be a sound choice for a native valve. Suspected infection of her prosthesis is itself a reason to pursue a different imaging method."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Electrocardiography-gated cardiac computed tomography.** It is less sensitive than transesophageal echocardiography for vegetations and paravalvular leakage, so it is a weaker way to find infection that the esophageal study did not show. It has the advantage when a suspected abscess or pseudoaneurysm needs to be defined."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance imaging of the brain and its arteries.** This is indicated for neurologic signs or symptoms, such as an unusual headache. Her presentation gives none, and the open question is whether the prosthesis is infected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Suspected prosthetic valve endocarditis with an unrevealing transesophageal study calls for another imaging method, and metabolic imaging adds sensitivity when the valve operation was not recent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat transesophageal echocardiography in 7 to 10 days is a familiar response to a negative study, but her valve is prosthetic, which calls for other imaging.\n\nReference · Harrison 22e, Ch. 133, pp. 1040–1041."
+      }
+    ]
+  },
+  {
+    "id": "mcq-94146950ad8c67f238c4c0ba",
+    "sourceIndex": 41211,
+    "kind": "practice",
+    "q": "A 79-year-old woman with pneumococcal meningitis is improving on dexamethasone, ceftriaxone and vancomycin. Repeat cerebrospinal fluid culture is sterile. The isolate's ceftriaxone minimal inhibitory concentration is 0.25 micrograms/mL. Which statement best describes her further antibiotic treatment?",
+    "o": [
+      "Her susceptibility result supports stopping the glycopeptide.",
+      "Her susceptibility result supports a change to penicillin G.",
+      "Her susceptibility result supports keeping both antibiotics.",
+      "Her clinical response supports a 7-day antibiotic course."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A ceftriaxone minimal inhibitory concentration below 0.5 micrograms/mL marks her pneumococcus as cephalosporin-sensitive. Ceftriaxone is usually adequate, so vancomycin can be stopped.**\n\n**A. Her susceptibility result supports stopping the glycopeptide.** Her value of 0.25 micrograms/mL is below 0.5, so ceftriaxone is usually adequate treatment. The sterile repeat culture also documents that the cerebrospinal fluid has been cleared.\n**B. Her susceptibility result supports a change to penicillin G.** The reported concentration is for ceftriaxone and does not show that penicillin will work. This change would fit a penicillin minimal inhibitory concentration below 0.06 micrograms/mL.\n**C. Her susceptibility result supports keeping both antibiotics.** Her isolate does not need the added vancomycin. Vancomycin would be the drug of choice for a resistant isolate, such as one with a ceftriaxone concentration of 2 micrograms/mL or higher.\n**D. Her clinical response supports a 7-day antibiotic course.** Pneumococcal meningitis calls for 2 weeks of intravenous therapy despite early improvement. A 7-day course is adequate for uncomplicated meningococcal meningitis.\n\nTrap: Her susceptibility result supports keeping both antibiotics may seem safe because both drugs were started to cover resistant pneumococci, but a concentration of 0.25 micrograms/mL shows that ceftriaxone covers this isolate.\n\nReference · Harrison 22e, Ch. 143, pp. 1122–1123.",
+    "ref": "Harrison 22e, Ch. 143, pp. 1122–1123",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch143",
+    "chapterTitle": "Harrison 22e ch. 143 – Acute Meningitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 143, pp. 1122–1123",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her susceptibility result supports stopping the glycopeptide.** Her value of 0.25 micrograms/mL is below 0.5, so ceftriaxone is usually adequate treatment. The sterile repeat culture also documents that the cerebrospinal fluid has been cleared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her susceptibility result supports a change to penicillin G.** The reported concentration is for ceftriaxone and does not show that penicillin will work. This change would fit a penicillin minimal inhibitory concentration below 0.06 micrograms/mL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her susceptibility result supports keeping both antibiotics.** Her isolate does not need the added vancomycin. Vancomycin would be the drug of choice for a resistant isolate, such as one with a ceftriaxone concentration of 2 micrograms/mL or higher."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her clinical response supports a 7-day antibiotic course.** Pneumococcal meningitis calls for 2 weeks of intravenous therapy despite early improvement. A 7-day course is adequate for uncomplicated meningococcal meningitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A ceftriaxone minimal inhibitory concentration below 0.5 micrograms/mL marks her pneumococcus as cephalosporin-sensitive. Ceftriaxone is usually adequate, so vancomycin can be stopped.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her susceptibility result supports keeping both antibiotics may seem safe because both drugs were started to cover resistant pneumococci, but a concentration of 0.25 micrograms/mL shows that ceftriaxone covers this isolate.\n\nReference · Harrison 22e, Ch. 143, pp. 1122–1123."
+      }
+    ]
+  },
+  {
+    "id": "mcq-566c3c34332f57aed387b696",
+    "sourceIndex": 41212,
+    "kind": "practice",
+    "q": "An 80-year-old man remains stuporous after 5 days of intravenous acyclovir for encephalitis. Cerebrospinal fluid from days 1 and 4 tests negative for herpes simplex genetic material. Varicella-zoster genetic material is also undetectable, but the fluid contains varicella-zoster immunoglobulin M. What is the most appropriate treatment plan?",
+    "o": [
+      "Stop acyclovir and provide supportive care",
+      "Replace acyclovir with ganciclovir and foscarnet",
+      "Replace acyclovir with immunosuppressive therapy",
+      "Continue acyclovir to complete the course"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Antibody in spinal fluid can reveal varicella-zoster infection when genetic testing is negative. Severe encephalitis from this virus is a reason to keep acyclovir despite negative herpes simplex results.**\n\n**A. Stop acyclovir and provide supportive care.** Stopping is usual when herpes simplex encephalitis is not the diagnosis, with a possible exception for severe varicella-zoster or Epstein-Barr encephalitis. His antibody result and stupor place him in that exception.\n**B. Replace acyclovir with ganciclovir and foscarnet.** This combination is used for cytomegalovirus infection of the central nervous system. It would fit if testing identified that virus instead of varicella-zoster.\n**C. Replace acyclovir with immunosuppressive therapy.** His antibody is directed against a virus and points to infection. Immunosuppression would fit new worsening in the weeks after recovery from herpes simplex encephalitis, caused by antibodies against the N-methyl-D-aspartate receptor.\n**D. Continue acyclovir to complete the course.** His spinal fluid antibody supports varicella-zoster encephalitis despite the negative polymerase chain reaction (PCR), and his stupor indicates severe disease. This supports continuing the drug although herpes simplex results are negative.\n\nTrap: Stop acyclovir and provide supportive care is tempting when both viral genetic tests are negative, but the varicella-zoster antibody in the fluid identifies a likely cause of his severe illness that can justify continued treatment.\n\nReference · Harrison 22e, Ch. 142, pp. 1113–1115.",
+    "ref": "Harrison 22e, Ch. 142, pp. 1113–1115",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch142",
+    "chapterTitle": "Harrison 22e ch. 142 – Encephalitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 142, pp. 1113–1115",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop acyclovir and provide supportive care.** Stopping is usual when herpes simplex encephalitis is not the diagnosis, with a possible exception for severe varicella-zoster or Epstein-Barr encephalitis. His antibody result and stupor place him in that exception."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replace acyclovir with ganciclovir and foscarnet.** This combination is used for cytomegalovirus infection of the central nervous system. It would fit if testing identified that virus instead of varicella-zoster."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace acyclovir with immunosuppressive therapy.** His antibody is directed against a virus and points to infection. Immunosuppression would fit new worsening in the weeks after recovery from herpes simplex encephalitis, caused by antibodies against the N-methyl-D-aspartate receptor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue acyclovir to complete the course.** His spinal fluid antibody supports varicella-zoster encephalitis despite the negative polymerase chain reaction (PCR), and his stupor indicates severe disease. This supports continuing the drug although herpes simplex results are negative."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Antibody in spinal fluid can reveal varicella-zoster infection when genetic testing is negative. Severe encephalitis from this virus is a reason to keep acyclovir despite negative herpes simplex results.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop acyclovir and provide supportive care is tempting when both viral genetic tests are negative, but the varicella-zoster antibody in the fluid identifies a likely cause of his severe illness that can justify continued treatment.\n\nReference · Harrison 22e, Ch. 142, pp. 1113–1115."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0c9477b8d57b230b398494f9",
+    "sourceIndex": 41213,
+    "kind": "practice",
+    "q": "A 79-year-old man has had bouts of fever up to 38.7°C for 4 months. Examination, routine investigations and temporal artery biopsy are unrevealing, as was positron emission tomography with computed tomography performed between bouts, when inflammatory markers were normal. He remains stable. What is the best plan?",
+    "o": [
+      "Repeat the same scan during his next flare",
+      "Arrange gallium scintigraphy during his next flare",
+      "Await new localizing signs before repeating imaging",
+      "Obtain a bone marrow biopsy to look for lymphoma"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A scan taken while his illness was quiet leaves the question open. Repeat it during active inflammation, when an abnormality is more likely to be seen.**\n\n**A. Repeat the same scan during his next flare.** His first scan was taken when abnormalities may have been absent. Scanning while he has fever or raised inflammatory markers increases the chance of a useful finding.\n**B. Arrange gallium scintigraphy during his next flare.** The timing is right, but this method has a lower diagnostic yield than positron emission tomography with computed tomography. It would be a reasonable alternative if the latter were unavailable.\n**C. Await new localizing signs before repeating imaging.** This suits a patient whose scan was done during active inflammation and did not help. His was done between bouts with normal inflammatory markers, so it was not a fair test.\n**D. Obtain a bone marrow biopsy to look for lymphoma.** Lymphoma is the most common tumour behind unexplained fever, but marrow biopsy has a very low yield without a diagnostic clue. A finding that pointed to the marrow would justify it.\n\nTrap: Await new localizing signs before repeating imaging sounds right after an unrevealing scan, but that reasoning applies when the scan was performed during active inflammation.\n\nReference · Harrison 22e, Ch. 22, pp. 150, 153, 154.",
+    "ref": "Harrison 22e, Ch. 22, pp. 150, 153, 154",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 22, pp. 150, 153, 154",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat the same scan during his next flare.** His first scan was taken when abnormalities may have been absent. Scanning while he has fever or raised inflammatory markers increases the chance of a useful finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange gallium scintigraphy during his next flare.** The timing is right, but this method has a lower diagnostic yield than positron emission tomography with computed tomography. It would be a reasonable alternative if the latter were unavailable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Await new localizing signs before repeating imaging.** This suits a patient whose scan was done during active inflammation and did not help. His was done between bouts with normal inflammatory markers, so it was not a fair test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain a bone marrow biopsy to look for lymphoma.** Lymphoma is the most common tumour behind unexplained fever, but marrow biopsy has a very low yield without a diagnostic clue. A finding that pointed to the marrow would justify it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A scan taken while his illness was quiet leaves the question open. Repeat it during active inflammation, when an abnormality is more likely to be seen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Await new localizing signs before repeating imaging sounds right after an unrevealing scan, but that reasoning applies when the scan was performed during active inflammation.\n\nReference · Harrison 22e, Ch. 22, pp. 150, 153, 154."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8390d4c280d09dd507fb9a5e",
+    "sourceIndex": 41214,
+    "kind": "practice",
+    "q": "A 78-year-old woman bruised her thigh three days ago. Since yesterday she has had fever and thigh pain, although the overlying skin looks normal. Serum creatinine has doubled from baseline. Computed tomography shows only soft-tissue swelling. What is the most likely diagnosis?",
+    "o": [
+      "Primary staphylococcal pyomyositis",
+      "Thrombophlebitis of the deep veins",
+      "Clostridial gas gangrene of muscle",
+      "Streptococcal necrotizing fasciitis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Fever and pain at a minor bruise with new kidney impairment suggest streptococcal necrotizing fasciitis, even while the skin looks normal and imaging shows only swelling.**\n\n**A. Primary staphylococcal pyomyositis.** It can also begin at the exact site of blunt trauma, but it usually stays localized without shock. It would fit better if her kidney function were unchanged and she had no sign of systemic toxicity.\n**B. Thrombophlebitis of the deep veins.** This is a recognized mistaken diagnosis in this presentation and does not account for her new kidney impairment. It would be the answer if imaging showed a clot in a deep vein and her creatinine were at baseline.\n**C. Clostridial gas gangrene of muscle.** Traumatic cases usually follow severe penetrating wounds with soil, and spontaneous cases are linked to neutropenia, gastrointestinal cancer, diverticulosis or abdominal radiation. It would be favoured by gas in the tissues after a deep, soiled wound.\n**D. Streptococcal necrotizing fasciitis.** Her minor blunt injury, fever, pain and doubled creatinine fit this infection, in which kidney impairment may precede shock and prompt surgical exploration is essential. Gas is usually absent with this organism, so swelling alone on imaging does not argue against it.\n\nTrap: Primary staphylococcal pyomyositis is tempting because it also begins where muscle was injured, but it usually remains localized and is a poor explanation for her doubled creatinine.\n\nReference · Harrison 22e, Ch. 134, p. 1053.",
+    "ref": "Harrison 22e, Ch. 134, p. 1053",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch134",
+    "chapterTitle": "Harrison 22e ch. 134 – Infections of the Skin, Muscles, and Soft Tissues",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 134, p. 1053",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Primary staphylococcal pyomyositis.** It can also begin at the exact site of blunt trauma, but it usually stays localized without shock. It would fit better if her kidney function were unchanged and she had no sign of systemic toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Thrombophlebitis of the deep veins.** This is a recognized mistaken diagnosis in this presentation and does not account for her new kidney impairment. It would be the answer if imaging showed a clot in a deep vein and her creatinine were at baseline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clostridial gas gangrene of muscle.** Traumatic cases usually follow severe penetrating wounds with soil, and spontaneous cases are linked to neutropenia, gastrointestinal cancer, diverticulosis or abdominal radiation. It would be favoured by gas in the tissues after a deep, soiled wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Streptococcal necrotizing fasciitis.** Her minor blunt injury, fever, pain and doubled creatinine fit this infection, in which kidney impairment may precede shock and prompt surgical exploration is essential. Gas is usually absent with this organism, so swelling alone on imaging does not argue against it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever and pain at a minor bruise with new kidney impairment suggest streptococcal necrotizing fasciitis, even while the skin looks normal and imaging shows only swelling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Primary staphylococcal pyomyositis is tempting because it also begins where muscle was injured, but it usually remains localized and is a poor explanation for her doubled creatinine.\n\nReference · Harrison 22e, Ch. 134, p. 1053."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ce1b0633bdb437d28c6ad522",
+    "sourceIndex": 41215,
+    "kind": "practice",
+    "q": "A 76-year-old woman at home has a temperature of 38.4 °C and right flank pain. She is alert, drinking well and hemodynamically stable. Last spring her Escherichia coli was resistant to trimethoprim–sulfamethoxazole. Local fluoroquinolone resistance among urinary pathogens is 15%. A culture is sent. What is the most appropriate initial treatment for this patient?",
+    "o": [
+      "Long-acting parenteral dose, then oral ciprofloxacin",
+      "Oral ciprofloxacin starting with the first dose",
+      "Oral trimethoprim–sulfamethoxazole starting with the first dose",
+      "Long-acting parenteral dose, then oral trimethoprim–sulfamethoxazole"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fever with flank pain indicates complicated infection. Where local fluoroquinolone resistance exceeds 10%, ciprofloxacin should follow an initial dose of a long-acting parenteral agent.**\n\n**A. Long-acting parenteral dose, then oral ciprofloxacin.** Her infection extends beyond the bladder, and the 15% resistance rate calls for parenteral cover before the oral fluoroquinolone.\n**B. Oral ciprofloxacin starting with the first dose.** Local resistance of 15% is too high to begin with the oral drug alone, although this plan could fit if the rate were below 10%.\n**C. Oral trimethoprim–sulfamethoxazole starting with the first dose.** Her earlier isolate resisted this drug, and its empirical use in complicated infection also calls for an initial parenteral dose. It could be considered if a result for the present organism already showed susceptibility.\n**D. Long-acting parenteral dose, then oral trimethoprim–sulfamethoxazole.** The initial injection is appropriate, but previous resistance makes this a poor oral follow-on before new results return. It would fit better if her earlier isolate had been susceptible to this drug and resistant to fluoroquinolones.\n\nTrap: Oral ciprofloxacin starting with the first dose is tempting because 15% is below the 20% limit used for empirical trimethoprim–sulfamethoxazole in simple cystitis, but the limit for ciprofloxacin in complicated infection is 10%.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1700, 1708–1709",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1700, 1708–1709",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Long-acting parenteral dose, then oral ciprofloxacin.** Her infection extends beyond the bladder, and the 15% resistance rate calls for parenteral cover before the oral fluoroquinolone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral ciprofloxacin starting with the first dose.** Local resistance of 15% is too high to begin with the oral drug alone, although this plan could fit if the rate were below 10%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral trimethoprim–sulfamethoxazole starting with the first dose.** Her earlier isolate resisted this drug, and its empirical use in complicated infection also calls for an initial parenteral dose. It could be considered if a result for the present organism already showed susceptibility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long-acting parenteral dose, then oral trimethoprim–sulfamethoxazole.** The initial injection is appropriate, but previous resistance makes this a poor oral follow-on before new results return. It would fit better if her earlier isolate had been susceptible to this drug and resistant to fluoroquinolones."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever with flank pain indicates complicated infection. Where local fluoroquinolone resistance exceeds 10%, ciprofloxacin should follow an initial dose of a long-acting parenteral agent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral ciprofloxacin starting with the first dose is tempting because 15% is below the 20% limit used for empirical trimethoprim–sulfamethoxazole in simple cystitis, but the limit for ciprofloxacin in complicated infection is 10%.\n\nReference · Hazzard 8e, Ch. 106, pp. 1700, 1708–1709."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9d950da52fb944fd0c582587",
+    "sourceIndex": 41216,
+    "kind": "practice",
+    "q": "An independent 82-year-old woman is admitted with community-acquired pneumonia and started on levofloxacin. She is newly confused. Respiratory rate is 31/min, blood pressure 112/68 mm Hg, room-air saturation 93% and urea 52 mg/dL. She wants full treatment. Which antibiotic step is best?",
+    "o": [
+      "Continue levofloxacin unchanged",
+      "Add intravenous cefepime",
+      "Add intravenous vancomycin",
+      "Add intravenous ceftriaxone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**New confusion, a respiratory rate of at least 30 per minute and urea of at least 45 mg/dL make this pneumonia severe, so a beta-lactam should join the fluoroquinolone.**\n\n**A. Continue levofloxacin unchanged.** She meets the severity level for intensive care admission, where combination therapy is indicated and is superior to a fluoroquinolone by itself. With urea below 45 mg/dL she would have two minor criteria, short of the three needed for that indication.\n**B. Add intravenous cefepime.** An antipseudomonal beta-lactam is added when there are risk factors for Pseudomonas aeruginosa. Her history supplies no such factor to justify this broader choice.\n**C. Add intravenous vancomycin.** This addition addresses risk of resistant Staphylococcus aureus, which severity alone does not show here. Known colonization with that organism would be a reason to add it.\n**D. Add intravenous ceftriaxone.** Urea of 52 mg/dL completes three minor criteria alongside confusion and a respiratory rate of 31 per minute. Ceftriaxone supplies the beta-lactam that should accompany levofloxacin at this severity.\n\nTrap: Continue levofloxacin unchanged may seem enough because her blood pressure and saturation look reassuring, but three minor severity criteria call for a beta-lactam alongside it.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1689, Tables 105-7 and 105-8.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1687–1689, Tables 105-7 and 105-8",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1687–1689, Tables 105-7 and 105-8",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue levofloxacin unchanged.** She meets the severity level for intensive care admission, where combination therapy is indicated and is superior to a fluoroquinolone by itself. With urea below 45 mg/dL she would have two minor criteria, short of the three needed for that indication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add intravenous cefepime.** An antipseudomonal beta-lactam is added when there are risk factors for Pseudomonas aeruginosa. Her history supplies no such factor to justify this broader choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add intravenous vancomycin.** This addition addresses risk of resistant Staphylococcus aureus, which severity alone does not show here. Known colonization with that organism would be a reason to add it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add intravenous ceftriaxone.** Urea of 52 mg/dL completes three minor criteria alongside confusion and a respiratory rate of 31 per minute. Ceftriaxone supplies the beta-lactam that should accompany levofloxacin at this severity."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New confusion, a respiratory rate of at least 30 per minute and urea of at least 45 mg/dL make this pneumonia severe, so a beta-lactam should join the fluoroquinolone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue levofloxacin unchanged may seem enough because her blood pressure and saturation look reassuring, but three minor severity criteria call for a beta-lactam alongside it.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1689, Tables 105-7 and 105-8."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bdca1474d24ca4adadbc58e2",
+    "sourceIndex": 41217,
+    "kind": "practice",
+    "q": "A 74-year-old man has had painless bony knobs on several fingers for years. For 10 weeks his right knee and left ankle have been swollen, with an hour of morning stiffness and raised C-reactive protein. Which statement best describes the new problem?",
+    "o": [
+      "This is an acute arthropathy, where a crystal cause belongs on the list",
+      "This is a chronic oligoarthritis, where a fungal infection belongs on the list",
+      "This is a chronic polyarthritis, where rheumatoid disease belongs on the list",
+      "This is a chronic noninflammatory arthritis, where osteoarthritis belongs on the list"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Two inflamed joints for more than 6 weeks make a chronic inflammatory oligoarthritis. Its differential includes fungal or tuberculous infection, psoriatic arthritis and reactive arthritis.**\n\n**A. This is an acute arthropathy, where a crystal cause belongs on the list.** His 10 weeks of swelling exceed the 6-week boundary for acute disease. A history of a few days would make this description fit.\n**B. This is a chronic oligoarthritis, where a fungal infection belongs on the list.** His right knee and left ankle have been inflamed for 10 weeks. This pattern calls for considering indolent infection alongside psoriatic and reactive arthritis.\n**C. This is a chronic polyarthritis, where rheumatoid disease belongs on the list.** Polyarthritis involves at least four joints, whereas his new inflammation involves two. Inflammation of four or more joints, particularly symmetric hand and foot joints, would point this way.\n**D. This is a chronic noninflammatory arthritis, where osteoarthritis belongs on the list.** An hour of morning stiffness and a raised C-reactive protein indicate inflammation. Brief stiffness, normal markers and no soft tissue swelling would fit this description.\n\nTrap: This is a chronic polyarthritis, where rheumatoid disease belongs on the list may appeal if the old finger changes are counted with the knee and ankle, but those painless bony knobs are not part of the new inflammatory process.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2940.",
+    "ref": "Harrison 22e, Ch. 382, pp. 2939, 2940",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 382, pp. 2939, 2940",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". This is an acute arthropathy, where a crystal cause belongs on the list.** His 10 weeks of swelling exceed the 6-week boundary for acute disease. A history of a few days would make this description fit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". This is a chronic oligoarthritis, where a fungal infection belongs on the list.** His right knee and left ankle have been inflamed for 10 weeks. This pattern calls for considering indolent infection alongside psoriatic and reactive arthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". This is a chronic polyarthritis, where rheumatoid disease belongs on the list.** Polyarthritis involves at least four joints, whereas his new inflammation involves two. Inflammation of four or more joints, particularly symmetric hand and foot joints, would point this way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". This is a chronic noninflammatory arthritis, where osteoarthritis belongs on the list.** An hour of morning stiffness and a raised C-reactive protein indicate inflammation. Brief stiffness, normal markers and no soft tissue swelling would fit this description."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Two inflamed joints for more than 6 weeks make a chronic inflammatory oligoarthritis. Its differential includes fungal or tuberculous infection, psoriatic arthritis and reactive arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: This is a chronic polyarthritis, where rheumatoid disease belongs on the list may appeal if the old finger changes are counted with the knee and ankle, but those painless bony knobs are not part of the new inflammatory process.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2940."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7573d4599996ba42b47a7386",
+    "sourceIndex": 41218,
+    "kind": "practice",
+    "q": "A 76-year-old man with seropositive rheumatoid arthritis has had a dry cough and worsening breathlessness for 8 months. High-resolution chest computed tomography shows symmetric ground-glass opacities with fine reticulation and traction bronchiectasis in both lungs. Which statement best describes his situation?",
+    "o": [
+      "His scan favors usual interstitial pneumonia",
+      "His outlook matches idiopathic pulmonary fibrosis",
+      "His scan favors nonspecific interstitial pneumonia",
+      "His outlook matches arthritis with healthy lungs"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Symmetric ground-glass opacities with fine reticulation and traction bronchiectasis indicate the nonspecific pattern. This lung involvement still worsens the outlook in rheumatoid arthritis.**\n\n**A. His scan favors usual interstitial pneumonia.** This pattern causes progressive scarring with honeycomb change in the peripheral and lower lung zones. It would be the answer if the scan showed such honeycombing instead of symmetric ground-glass opacities.\n**B. His outlook matches idiopathic pulmonary fibrosis.** Lung disease in rheumatoid arthritis has a prognosis that is not quite as poor and responds better to immunosuppression. The comparison would fit if his fibrosis were idiopathic, without rheumatoid arthritis.\n**C. His scan favors nonspecific interstitial pneumonia.** Relatively symmetric, bilateral ground-glass opacities with fine reticulation and traction bronchiectasis are the most common changes of this pattern, and they match his scan.\n**D. His outlook matches arthritis with healthy lungs.** Interstitial lung disease confers a poor prognosis in rheumatoid arthritis. This would fit if his scan showed no interstitial disease.\n\nTrap: His scan favors usual interstitial pneumonia is tempting when traction bronchiectasis draws the eye, but the symmetric ground-glass opacities are typical of the nonspecific pattern.\n\nReference · Harrison 22e, Ch. 370, p. 2840.",
+    "ref": "Harrison 22e, Ch. 370, p. 2840",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, p. 2840",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His scan favors usual interstitial pneumonia.** This pattern causes progressive scarring with honeycomb change in the peripheral and lower lung zones. It would be the answer if the scan showed such honeycombing instead of symmetric ground-glass opacities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His outlook matches idiopathic pulmonary fibrosis.** Lung disease in rheumatoid arthritis has a prognosis that is not quite as poor and responds better to immunosuppression. The comparison would fit if his fibrosis were idiopathic, without rheumatoid arthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His scan favors nonspecific interstitial pneumonia.** Relatively symmetric, bilateral ground-glass opacities with fine reticulation and traction bronchiectasis are the most common changes of this pattern, and they match his scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His outlook matches arthritis with healthy lungs.** Interstitial lung disease confers a poor prognosis in rheumatoid arthritis. This would fit if his scan showed no interstitial disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symmetric ground-glass opacities with fine reticulation and traction bronchiectasis indicate the nonspecific pattern. This lung involvement still worsens the outlook in rheumatoid arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His scan favors usual interstitial pneumonia is tempting when traction bronchiectasis draws the eye, but the symmetric ground-glass opacities are typical of the nonspecific pattern.\n\nReference · Harrison 22e, Ch. 370, p. 2840."
+      }
+    ]
+  },
+  {
+    "id": "mcq-83dc14ca6696c05c660b3572",
+    "sourceIndex": 41219,
+    "kind": "practice",
+    "q": "A 76-year-old woman was treated for giant cell arteritis 4 years ago and stopped prednisone last year. She feels well, and her sedimentation rate is normal. Her yearly chest radiograph shows possible widening of the aorta, reported as equivocal. What is the most appropriate next step?",
+    "o": [
+      "Another chest radiograph in 12 months",
+      "Doppler ultrasonography of the temporal arteries",
+      "Positron emission tomography of the aorta",
+      "Computed tomography of the chest"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**After giant cell arteritis, yearly chest radiography watches for aortic aneurysm, and an equivocal film calls for a more sensitive study such as chest computed tomography.**\n\n**A. Another chest radiograph in 12 months.** Yearly radiography would suit a clear film, but hers is equivocal, so waiting a year leaves a possible aneurysm unresolved.\n**B. Doppler ultrasonography of the temporal arteries.** This looks for wall edema and altered flow in the temporal arteries and does not answer whether the aorta is dilated. It could help if new cranial symptoms suggested active disease.\n**C. Positron emission tomography of the aorta.** This test shows metabolic activity in vessel walls but cannot reliably separate vasculitis from atherosclerosis. It would fit better if active aortic inflammation were suspected, for example with a persistently raised sedimentation rate.\n**D. Computed tomography of the chest.** Aortic aneurysm can develop years after onset, when the disease seems inactive, and her equivocal film is the reason to move to this more sensitive study.\n\nTrap: Another chest radiograph in 12 months is tempting because she is well and off treatment, but an equivocal film has not excluded an aneurysm.\n\nReference · Hazzard 8e, Ch. 100, pp. 1603–1606.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1603–1606",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1603–1606",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Another chest radiograph in 12 months.** Yearly radiography would suit a clear film, but hers is equivocal, so waiting a year leaves a possible aneurysm unresolved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Doppler ultrasonography of the temporal arteries.** This looks for wall edema and altered flow in the temporal arteries and does not answer whether the aorta is dilated. It could help if new cranial symptoms suggested active disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Positron emission tomography of the aorta.** This test shows metabolic activity in vessel walls but cannot reliably separate vasculitis from atherosclerosis. It would fit better if active aortic inflammation were suspected, for example with a persistently raised sedimentation rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Computed tomography of the chest.** Aortic aneurysm can develop years after onset, when the disease seems inactive, and her equivocal film is the reason to move to this more sensitive study."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After giant cell arteritis, yearly chest radiography watches for aortic aneurysm, and an equivocal film calls for a more sensitive study such as chest computed tomography.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Another chest radiograph in 12 months is tempting because she is well and off treatment, but an equivocal film has not excluded an aneurysm.\n\nReference · Hazzard 8e, Ch. 100, pp. 1603–1606."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4698b9059adfd46dcf54bd26",
+    "sourceIndex": 41220,
+    "kind": "practice",
+    "q": "A 78-year-old man with new headache, jaw claudication and sedimentation rate 92 mm per hour began prednisone 4 days ago. The pathologist reports a normal arterial wall in a single slice from his 2.2-cm temporal artery biopsy. What is the most appropriate next step?",
+    "o": [
+      "Biopsy of the temporal artery on the other side",
+      "Positron emission tomography of the great vessels",
+      "Further sectioning of the excised artery",
+      "Prednisone taper and a search for another cause"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When the first temporal artery biopsy is negative despite a suggestive picture, the specimen is carefully reexamined first. Arteritis skips along the vessel, so one slice can miss it.**\n\n**A. Biopsy of the temporal artery on the other side.** This infrequently confirms the diagnosis after a negative first biopsy, and his first specimen has not yet been fully examined. It may be pursued if doubt remains after that review and clinical suspicion is very high.\n**B. Positron emission tomography of the great vessels.** This is most useful when involvement of the aorta and its major branches is suspected or mimicking diseases need exclusion. His cranial presentation comes with an adequate artery segment that still awaits proper examination.\n**C. Further sectioning of the excised artery.** His 2.2-cm segment is long enough, but it should be sectioned at 3 to 5 mm intervals because lesions are patchy. A single slice leaves most of the specimen unassessed.\n**D. Prednisone taper and a search for another cause.** A negative biopsy does not exclude giant cell arteritis when other findings support it, and 4 days of prednisone leaves diagnostic sensitivity high. His headache, jaw claudication and marked sedimentation rate keep the diagnosis likely.\n\nTrap: Biopsy of the temporal artery on the other side is tempting after a negative report, but the specimen already removed has had just one slice examined.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1604–1605",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1604–1605",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Biopsy of the temporal artery on the other side.** This infrequently confirms the diagnosis after a negative first biopsy, and his first specimen has not yet been fully examined. It may be pursued if doubt remains after that review and clinical suspicion is very high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Positron emission tomography of the great vessels.** This is most useful when involvement of the aorta and its major branches is suspected or mimicking diseases need exclusion. His cranial presentation comes with an adequate artery segment that still awaits proper examination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Further sectioning of the excised artery.** His 2.2-cm segment is long enough, but it should be sectioned at 3 to 5 mm intervals because lesions are patchy. A single slice leaves most of the specimen unassessed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prednisone taper and a search for another cause.** A negative biopsy does not exclude giant cell arteritis when other findings support it, and 4 days of prednisone leaves diagnostic sensitivity high. His headache, jaw claudication and marked sedimentation rate keep the diagnosis likely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When the first temporal artery biopsy is negative despite a suggestive picture, the specimen is carefully reexamined first. Arteritis skips along the vessel, so one slice can miss it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Biopsy of the temporal artery on the other side is tempting after a negative report, but the specimen already removed has had just one slice examined.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604–1605."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4438626e0fe8bdfe3ebbfc02",
+    "sourceIndex": 41221,
+    "kind": "practice",
+    "q": "A 74-year-old man has had hip and shoulder weakness for 2 months. Creatine kinase is raised, muscle biopsy shows necrotic fibers with scant inflammation, and antibodies to signal recognition particle are detected. Which statement best describes his condition?",
+    "o": [
+      "His antibody points to a strong link with occult cancer",
+      "His antibody points to frequent involvement of the heart",
+      "His antibody points to the enzyme that statins inhibit",
+      "His antibody points to ready control with glucocorticoids"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Necrotizing myopathy with antibodies to signal recognition particle often involves the myocardium, so he should be screened for myocarditis.**\n\n**A. His antibody points to a strong link with occult cancer.** A strong cancer link belongs to antibodies against transcriptional intermediary factor 1-gamma, found in 40% to 75% of cancer-associated dermatomyositis. Among necrotizing myopathies, cancer screening is specified for the seronegative type and the type with antibodies against 3-hydroxy-3-methylglutaryl-coenzyme A reductase.\n**B. His antibody points to frequent involvement of the heart.** His antibody marks a necrotizing myopathy with frequent myocardial involvement, which has been associated with reduced survival and calls for myocarditis screening.\n**C. His antibody points to the enzyme that statins inhibit.** The statin target is 3-hydroxy-3-methylglutaryl-coenzyme A reductase, not the signal recognition particle. This statement would fit if antibodies against that enzyme had been found, a type often preceded by statin exposure.\n**D. His antibody points to ready control with glucocorticoids.** Disease with this antibody may be refractory to treatment. A good response is described for classic dermatomyositis with anti-Mi-2 antibodies.\n\nTrap: His antibody points to a strong link with occult cancer may tempt because some necrotizing myopathies require cancer screening, but his antibody is the type that calls for myocarditis screening.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1594.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1592–1594",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1592–1594",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His antibody points to a strong link with occult cancer.** A strong cancer link belongs to antibodies against transcriptional intermediary factor 1-gamma, found in 40% to 75% of cancer-associated dermatomyositis. Among necrotizing myopathies, cancer screening is specified for the seronegative type and the type with antibodies against 3-hydroxy-3-methylglutaryl-coenzyme A reductase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His antibody points to frequent involvement of the heart.** His antibody marks a necrotizing myopathy with frequent myocardial involvement, which has been associated with reduced survival and calls for myocarditis screening."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His antibody points to the enzyme that statins inhibit.** The statin target is 3-hydroxy-3-methylglutaryl-coenzyme A reductase, not the signal recognition particle. This statement would fit if antibodies against that enzyme had been found, a type often preceded by statin exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His antibody points to ready control with glucocorticoids.** Disease with this antibody may be refractory to treatment. A good response is described for classic dermatomyositis with anti-Mi-2 antibodies."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Necrotizing myopathy with antibodies to signal recognition particle often involves the myocardium, so he should be screened for myocarditis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His antibody points to a strong link with occult cancer may tempt because some necrotizing myopathies require cancer screening, but his antibody is the type that calls for myocarditis screening.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1594."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a19f75710632112556aa1de3",
+    "sourceIndex": 41222,
+    "kind": "practice",
+    "q": "A 76-year-old man has 4 months of swelling in five knuckles and a knee. Rheumatoid factor is low-positive, cyclic citrullinated peptide antibodies are negative and sedimentation rate is raised. His fingernails are pitted, and his natal cleft has a scaly plaque. What is the most likely diagnosis?",
+    "o": [
+      "Psoriatic arthritis",
+      "Crystal-associated arthritis",
+      "Late-onset rheumatoid arthritis",
+      "Reactive arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rheumatoid arthritis classification applies when another disease does not better explain the synovitis. His pitted nails and natal cleft plaque point to psoriasis, making psoriatic arthritis the better explanation.**\n\n**A. Psoriatic arthritis.** The pitted nails and scaly plaque indicate psoriasis, which links his synovitis to this diagnosis. His low-positive rheumatoid factor is less persuasive because this antibody, unlike antibodies to citrullinated proteins, becomes more frequent with normal aging.\n**B. Crystal-associated arthritis.** This is a recognized alternative explanation for synovitis, but his case supplies no evidence of crystals. It would fit if fluid from the swollen knee showed disease-causing crystals.\n**C. Late-onset rheumatoid arthritis.** His joint count, serology, sedimentation rate and duration would total 7 points, but the score is not applied when another disease better explains the synovitis. This would be the leading diagnosis if his nails and skin were normal.\n**D. Reactive arthritis.** This can follow specific gastrointestinal or genitourinary infections, but no preceding infection is described. It would fit if the swelling had started after such an infection.\n\nTrap: Late-onset rheumatoid arthritis is tempting because the points add up to 7, but his nail and skin findings give a better explanation for the synovitis.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607–1609.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1607–1609",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1607–1609",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Psoriatic arthritis.** The pitted nails and scaly plaque indicate psoriasis, which links his synovitis to this diagnosis. His low-positive rheumatoid factor is less persuasive because this antibody, unlike antibodies to citrullinated proteins, becomes more frequent with normal aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Crystal-associated arthritis.** This is a recognized alternative explanation for synovitis, but his case supplies no evidence of crystals. It would fit if fluid from the swollen knee showed disease-causing crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Late-onset rheumatoid arthritis.** His joint count, serology, sedimentation rate and duration would total 7 points, but the score is not applied when another disease better explains the synovitis. This would be the leading diagnosis if his nails and skin were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reactive arthritis.** This can follow specific gastrointestinal or genitourinary infections, but no preceding infection is described. It would fit if the swelling had started after such an infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rheumatoid arthritis classification applies when another disease does not better explain the synovitis. His pitted nails and natal cleft plaque point to psoriasis, making psoriatic arthritis the better explanation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Late-onset rheumatoid arthritis is tempting because the points add up to 7, but his nail and skin findings give a better explanation for the synovitis.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607–1609."
+      }
+    ]
+  },
+  {
+    "id": "mcq-56bf5abff0bfb5d7edb41218",
+    "sourceIndex": 41223,
+    "kind": "practice",
+    "q": "A previously healthy 76-year-old woman has had painful blisters on her right cheek for two days. Pain is 8 out of 10 despite acetaminophen. She started valacyclovir this morning. Today a new blister appeared on the tip of her nose. Which step takes priority now?",
+    "o": [
+      "Arrange a pain clinic review today for stronger analgesia",
+      "Arrange a hospital admission today for intravenous acyclovir",
+      "Arrange an ophthalmology review today for an eye examination",
+      "Arrange a neurology review today for a lumbar puncture"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In zoster, a blister on the tip of the nose warns of possible eye involvement, so she needs an ophthalmologist without delay.**\n\n**A. Arrange a pain clinic review today for stronger analgesia.** Her severe pain needs treatment, but this step leaves the threat to her sight unassessed; a pain review would lead if the skin had healed and burning pain persisted despite several drugs.\n**B. Arrange a hospital admission today for intravenous acyclovir.** Initial intravenous treatment is meant for severely immunocompromised hosts, and she was previously healthy; it would lead if, instead of the nasal lesion, she were receiving chemotherapy for lymphoma.\n**C. Arrange an ophthalmology review today for an eye examination.** Her new nasal-tip lesion is Hutchinson sign of trigeminal involvement, and zoster ophthalmicus calls for immediate referral because it can cause blindness in the absence of antiviral therapy.\n**D. Arrange a neurology review today for a lumbar puncture.** A nasal lesion points to the eye rather than to central nervous system infection; this step would fit headache, fever, photophobia and vomiting suggesting meningoencephalitis.\n\nTrap: Arrange a hospital admission today for intravenous acyclovir is tempting when a new lesion appears in an older patient, but she was previously healthy rather than severely immunocompromised.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507.",
+    "ref": "Harrison 22e, Ch. 198, pp. 1506–1507",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch198",
+    "chapterTitle": "Harrison 22e ch. 198 – Varicella-Zoster Virus Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 198, pp. 1506–1507",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange a pain clinic review today for stronger analgesia.** Her severe pain needs treatment, but this step leaves the threat to her sight unassessed; a pain review would lead if the skin had healed and burning pain persisted despite several drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange a hospital admission today for intravenous acyclovir.** Initial intravenous treatment is meant for severely immunocompromised hosts, and she was previously healthy; it would lead if, instead of the nasal lesion, she were receiving chemotherapy for lymphoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange an ophthalmology review today for an eye examination.** Her new nasal-tip lesion is Hutchinson sign of trigeminal involvement, and zoster ophthalmicus calls for immediate referral because it can cause blindness in the absence of antiviral therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a neurology review today for a lumbar puncture.** A nasal lesion points to the eye rather than to central nervous system infection; this step would fit headache, fever, photophobia and vomiting suggesting meningoencephalitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In zoster, a blister on the tip of the nose warns of possible eye involvement, so she needs an ophthalmologist without delay.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange a hospital admission today for intravenous acyclovir is tempting when a new lesion appears in an older patient, but she was previously healthy rather than severely immunocompromised.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4f771c712d5502efb792c2cb",
+    "sourceIndex": 41224,
+    "kind": "practice",
+    "q": "A 76-year-old man with immune thrombocytopenia has relapsed despite drugs and chosen elective splenectomy, booked in 3 weeks. His platelet count is currently at a safe level. His pneumococcal and meningococcal vaccination records are blank. What is the best plan?",
+    "o": [
+      "Vaccinate today and move the operation to a later date",
+      "Keep the booked date and vaccinate after recovery",
+      "Vaccinate today and keep the booked date",
+      "Postpone the operation and try another course of drugs"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Pneumococcal vaccine is given 2 weeks before elective splenectomy. His operation is 3 weeks away, so vaccinating today leaves enough time and the date can stand.**\n\n**A. Vaccinate today and move the operation to a later date.** A delay is unnecessary here, because the booked date already allows the 2-week interval. Moving it would be right if the operation were due in less than 2 weeks.\n**B. Keep the booked date and vaccinate after recovery.** This reverses the order, although there is time to give both vaccines before the planned operation. Later vaccination would be considered if the spleen had to be removed before any vaccine could be given.\n**C. Vaccinate today and keep the booked date.** His surgery is 3 weeks away, which covers the interval needed for pneumococcal vaccine. Meningococcal vaccine is also indicated before this planned splenectomy and can be arranged now.\n**D. Postpone the operation and try another course of drugs.** His disease has relapsed despite drugs and he has chosen splenectomy, which can correct thrombocytopenia caused by immune destruction. Blank vaccination records can be dealt with without giving up the booked date.\n\nTrap: Vaccinate today and move the operation to a later date sounds safest, but his 3 weeks of notice already exceeds the 2 weeks needed between pneumococcal vaccine and surgery.\n\nReference · Harrison 22e, Ch. 70, pp. 481, 482.",
+    "ref": "Harrison 22e, Ch. 70, pp. 481, 482",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch70",
+    "chapterTitle": "Harrison 22e ch. 70 – Enlargement of Lymph Nodes and Spleen",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 70, pp. 481, 482",
+      "outcome": "VERIFIED",
+      "release": "v886"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vaccinate today and move the operation to a later date.** A delay is unnecessary here, because the booked date already allows the 2-week interval. Moving it would be right if the operation were due in less than 2 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep the booked date and vaccinate after recovery.** This reverses the order, although there is time to give both vaccines before the planned operation. Later vaccination would be considered if the spleen had to be removed before any vaccine could be given."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vaccinate today and keep the booked date.** His surgery is 3 weeks away, which covers the interval needed for pneumococcal vaccine. Meningococcal vaccine is also indicated before this planned splenectomy and can be arranged now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Postpone the operation and try another course of drugs.** His disease has relapsed despite drugs and he has chosen splenectomy, which can correct thrombocytopenia caused by immune destruction. Blank vaccination records can be dealt with without giving up the booked date."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pneumococcal vaccine is given 2 weeks before elective splenectomy. His operation is 3 weeks away, so vaccinating today leaves enough time and the date can stand.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Vaccinate today and move the operation to a later date sounds safest, but his 3 weeks of notice already exceeds the 2 weeks needed between pneumococcal vaccine and surgery.\n\nReference · Harrison 22e, Ch. 70, pp. 481, 482."
+      }
+    ]
+  },
+  {
     "id": "mcq-9fa25df44286f494eef4b26d",
     "sourceIndex": 41671,
     "kind": "practice",
