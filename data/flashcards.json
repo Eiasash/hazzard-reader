@@ -5442,8 +5442,8 @@
   {
     "id": "ch72-surrogate-standards",
     "chapter": "72",
-    "front": "How do substituted judgment and best interests differ?",
-    "back": "Known wishes guide substituted judgment; unknown wishes require best interests. Weigh benefits and burdens against patient values, offering the surrogate an individualized recommendation.",
+    "front": "When the patient’s wishes are unknown, what should a surrogate weigh in a best-interest decision?",
+    "back": "Weigh the risks, potential benefits and treatment burdens for this patient with guidance from the clinical team.",
     "page": 1102,
     "anchor": "p1102",
     "questionIds": [
@@ -9780,8 +9780,8 @@
   {
     "id": "ch73-study-recall-2",
     "chapter": "73",
-    "front": "Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?",
-    "back": "Sinoatrial (SA) node (75%–90% loss by age 70, fat-replaced). AV nodal fibrosis is much milder, so never apply SA figures to AV.",
+    "front": "Which conduction structures develop fibrosis alongside sinoatrial pacemaker cell loss?",
+    "back": "The atrioventricular node and the left anterior fascicle develop fibrosis.",
     "questionIds": [
       "mcq-9cd512aa5d4da9861ca5104a",
       "mcq-5eb797ed9d3cec22b634c30d"
@@ -10610,7 +10610,7 @@
     "id": "ch42-study-recall-10",
     "chapter": "42",
     "front": "What share of daily energy expenditure is resting metabolic rate (RMR), and how does RMR change as frailty develops?",
-    "back": "60%–70% of daily expenditure; initially rises then falls as costly homeostatic compensation gives way to limiting energy production, predicting multimorbidity and mortality. (p. 626)",
+    "back": "Resting metabolic rate accounts for 60%–70% of daily energy expenditure. It may rise early to support compensation, then falls as frailty limits energy production. (p. 626)",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-10"
@@ -11351,7 +11351,7 @@
     "id": "ch47-study-recall-7",
     "chapter": "47",
     "front": "How is the cough stress test performed, and what does delayed leakage indicate?",
-    "back": "Stand comfortably full (~200 mL); cough once (+3 if negative). Delayed leakage (after 3 s) indicates cough-induced detrusor contraction; simultaneous leakage confirms stress UI. (p. 705)",
+    "back": "Stand comfortably full (~200 mL); cough once (+3 if negative). Leakage with the cough confirms stress UI. Delayed leakage, for example after 3 seconds, usually reflects a cough-induced bladder contraction. (p. 705)",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-7"
@@ -12406,7 +12406,7 @@
     "id": "ch61-study-recall-13",
     "chapter": "61",
     "front": "What is the stepwise management of Parkinson disease psychosis, including the safe drug-withdrawal rule and antipsychotic selection?",
-    "back": "Reduce dopaminergic/encephalopathic drugs, tapering over 3 days to prevent neuroleptic-malignant-like syndrome; use quetiapine 25 mg, pimavanserin, or clozapine (1%–2% agranulocytosis; weekly CBC). (p. 946)",
+    "back": "Reduce dopaminergic therapy as tolerated. If severe psychosis requires temporary withdrawal, taper over 3 days to avoid a neuroleptic malignant-like syndrome. Consider quetiapine 25 mg at bedtime or pimavanserin. Consider clozapine if these fail or hallucinations are frightening. Clozapine carries a 1%–2% risk of agranulocytosis. Monitor blood counts weekly. (p. 946)",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-13"
