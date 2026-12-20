@@ -223255,24 +223255,6 @@
       "firstSix": "Yields a COPD prevalence rate of",
       "sha256": "d9131e8dd807551c17f0da3802fce176333b919e68e4213b651d2fb4d69d9027"
     },
-    "study/81s/row/fabe8a3fb28b180384fb@74b3d90d2b1630f660877d37f4e291f4990b1e0566d21c2a72f22aa25f85d913": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1244",
-      "firstSix": "TABLE 81-5 SPIROMETRIC CRITERIA FOR ESTABLISHING",
-      "sha256": "f0e2c194250426bc06cfc47da2c7a722dfa72919608e5b4388ed8c67803f6af1"
-    },
-    "study/81s/row/fabe8a3fb28b180384fb@a9ae219eeacc2a8ba959cc7f162926194a2537997ea68a4aa63725fb8d664370": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1244",
-      "firstSix": "LLN and Pred calculations are often",
-      "sha256": "a1ef0a6fc53c0858cd7a239f71fed8db397ad8ab21219ba2a4359fd1d177c2ea"
-    },
-    "study/81s/row/fabe8a3fb28b180384fb@c4b3ac6906d9bc858bc0c5d99c650fcc94448b79624e333a0a606b47e4001d59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1244",
-      "firstSix": "Yields a COPD prevalence rate of",
-      "sha256": "b1d8ec9ef820fbbf518b84c02e777c3c041b17ac9c70f2a9e3fc8213689cb914"
-    },
     "study/81s/sentence/142a84d9822fcd9db3d8@142a84d9822fcd9db3d88f56cb800e978f7da32e6b50a31b4296a842f4a5e661": {
       "source": "Hazzard 8e",
       "locator": "p. 1237",
@@ -252540,6 +252522,24 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/81s/row/8b40d6d88d67b6b0dc96@74b3d90d2b1630f660877d37f4e291f4990b1e0566d21c2a72f22aa25f85d913": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "TABLE 81-5 SPIROMETRIC CRITERIA FOR ESTABLISHING",
+      "sha256": "f0e2c194250426bc06cfc47da2c7a722dfa72919608e5b4388ed8c67803f6af1"
+    },
+    "study/81s/row/8b40d6d88d67b6b0dc96@8b7b79832001eab99b13a5a4ffb4c2ea7ef984046496a459f3307870eff9ba09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "LLN and Pred calculations are often",
+      "sha256": "a1ef0a6fc53c0858cd7a239f71fed8db397ad8ab21219ba2a4359fd1d177c2ea"
+    },
+    "study/81s/row/8b40d6d88d67b6b0dc96@c4b3ac6906d9bc858bc0c5d99c650fcc94448b79624e333a0a606b47e4001d59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1244",
+      "firstSix": "Yields a COPD prevalence rate of",
+      "sha256": "b1d8ec9ef820fbbf518b84c02e777c3c041b17ac9c70f2a9e3fc8213689cb914"
     }
   },
   "corrections": {
@@ -256956,8 +256956,8 @@
       "change": "1901b790ad9016e75acf87361015edad18b50da4e45068bce848007f075525bd"
     },
     "study/81s": {
-      "issue": "agystudy-b1-study-81s",
-      "change": "bf6abbf656e5ee246c787671aa462d7b1fca1dfacf86b59f9d480755280f723a"
+      "issue": "hazzard-study#ch81",
+      "change": "fa6919e4ed3a9563af9302f916ccb263b52c9716321d1e3779a158979a5a4991"
     },
     "study/84s": {
       "issue": "agy-area6#2",
