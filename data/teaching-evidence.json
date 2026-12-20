@@ -201505,12 +201505,6 @@
       "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13",
       "source": "Hazzard 8e"
     },
-    "study/61s/row/96d676b2655122cf454e@96d676b2655122cf454ee82dc55d6df7b477c75d62ef7cd67c39e1a9e3740fc4": {
-      "firstSix": "These medications could even be withdrawn",
-      "locator": "p. 946",
-      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch61-study-recall-13@77b48fd02d8c13210d070ca52168b942358dcf0d4aeddf88ad19db4e4165bdb8": {
       "firstSix": "As mentioned previously the reason clozapine",
       "locator": "p. 946",
@@ -252540,6 +252534,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/61s/row/5e57227b22c5c7407510@5e57227b22c5c7407510544b7c1bd99b3040927ebf2d1fb3191d0c778c2f18e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "These medications could even be withdrawn",
+      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
     }
   },
   "corrections": {
@@ -256212,8 +256212,8 @@
       "issue": "r2-pg2#56/57/58/59/60/61"
     },
     "study/61s": {
-      "change": "dc3f0849a97c219cec8acba7663b1277270c70808dd8f1e097d6e2abcedfe297",
-      "issue": "audit-az-61s"
+      "issue": "hazzard-study#ch61",
+      "change": "c8a2fd824f473efcbc5ac97de3349e61302fe9369512a2f1086e80a43e999c11"
     },
     "study/67s": {
       "change": "ddec1ba83b75e4c6b3e4b2a6c015bb20366dde95cb3dc20ec1dcdf1e7adacea3",
