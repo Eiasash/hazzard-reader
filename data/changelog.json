@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v920",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 10 dementia, depression, movement disorder, and rehabilitation practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v919",
       "date": "2026-12-20",
       "changes": [
