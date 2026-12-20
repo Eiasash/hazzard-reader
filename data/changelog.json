@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v934",
+      "date": "2026-12-20",
+      "changes": [
+        "New practice questions and clearer delirium questions."
+      ]
+    },
+    {
       "version": "v933",
       "date": "2026-12-20",
       "changes": [
