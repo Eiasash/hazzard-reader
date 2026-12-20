@@ -212035,66 +212035,6 @@
       "firstSix": "Using these methods one can calculate",
       "sha256": "d39831157404cba9a232b8329f08798b7fb9773e910ffbbc5c5cf335043017a4"
     },
-    "question/mcq-0a6126332a2a03a5504f3c93/opening@bdfc4f78dbf2e404c0117828f1cb7334d9a2e211b1b6170523e268a3b213c564": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Prevention should still consist of use",
-      "sha256": "4cb93008379d27900f24d19ff3bb3108bd7d510842b7f2098b43119c2cf3525f"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/0@0be2ee6616cf55f41d0d5402b3b4506f1e6ef3aad642513c15c0f695d72d5bb9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "It has its greatest efficacy in",
-      "sha256": "192177332d80d3bd3e6db96ea906f0b2c11ee6e085ce7131a9a906ae32e2f11c"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/0@8c67a97fa49737379bdf96e9c107959b0b89c347fec9f2b888e98c9773b59617": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Prevention should still consist of use",
-      "sha256": "4cb93008379d27900f24d19ff3bb3108bd7d510842b7f2098b43119c2cf3525f"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/1@57f373acdd964f905c9dd7b4dd1406834bfba7f373d37f42b9e092843059ee03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "PI should be dressed with highly",
-      "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/1@79d284b553c4d6ed88e978847d8d470d33d32289ef25261e132a231596ffce96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
-      "sha256": "c8ddeb781cafea25f7ae8e238bf3419c5df4a47f7afad51ef314bdea32dd2467"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/2@93444aa8bf98100a2d33f1a44319d4c7ec5d8bd0b1e2b5f007ed337ed1a1e089": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "These fairly novel approaches to PI",
-      "sha256": "b56a3329a04cfdfdfe0e235d59108618afac74e45dab381d0a9c21e0328be9bd"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/2@a3dbfd16520d4b323b3f988f59836cd6c1f6d28c9cea7e51727b28142d09907f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI with odorous drainage in patients",
-      "sha256": "faeab49099a5d1b6656fabe6cf561262fd9ae0e7f37f511c1bd7996ed7025c87"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/3@3842cde975ddb61710d078cc7355b4cfccbf4a35eb9b2a111bd2063a483b3a98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI-related pain can be minimized by",
-      "sha256": "bd58f38cca63bd827983b0a3a5154e1a08ba835e4d2dbd5040cc2e330a868a6e"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/option/3@6718a31f52357785e446d50a1026afc0c244f0f1997845fd546050310002fba7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Low-dose topical morphine diamorphine has been",
-      "sha256": "7b357fc0e081d0d6f186ab35c7b4665e1de4ae0a40872c0032efd46474c2ecc4"
-    },
-    "question/mcq-0a6126332a2a03a5504f3c93/trap@042e95589028c1f0e520d60df8735a77ed90b7d2812b9375117db144919ddaff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Palliative PI care means that the",
-      "sha256": "701df10c565527121c3e87a8f97d66560183fce610d8fdb05d90770c902a5ea3"
-    },
     "question/mcq-22855e762c62b5cc33914aaa/opening@78b0e52100712c7782dd2cf5ea1ad8700fb705582c09650d881e11c7ca3f56e0": {
       "source": "Hazzard 8e",
       "locator": "p. 782",
@@ -212682,72 +212622,6 @@
       "locator": "p. 788",
       "firstSix": "Patients with cardiovascular disease are also",
       "sha256": "b7a26303fde90e561da2335c7c4928c24e724a55d6a72cc866dfe5bc8c6e42dc"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/opening@85e7e6029d374d3a6fa23aee42fde034a58685c9a6876d69b38c6b699c484ae9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
-      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/opening@f8ad6840d0b42f05124078ab3c8c3036fcde9c16fca9e5387cd79191e415e61e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Of note transplant patients with skin",
-      "sha256": "d65bcc382feb69832d2d847696574940bc6a8855910758ae4fbf0020d164b87c"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/0@5fbb161a0b5a591968fb4cda09895243c83b3033c9eb8997637538f0a1db811f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "Course and complications Although the majority",
-      "sha256": "12457f7a49ca91ea840d816ed9c86f598d116abdf81e3002a95530e96cf999ae"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/0@73fd8c0e1a54be16e80636d75e1cd3178d984bb17a970ad6615107a86ea5d7a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
-      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/1@384061d17e5ec5bd6733565b981253acfa020bf072ae7660a3ce0b379fc5766e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "They present as a flesh-colored nodule",
-      "sha256": "fd283f1635a00ae67a17e86d6c9b571a73627ab4fd537d8d252011758e6ba5ca"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/1@d3e710f5e13ecc193319a8f58fb150004fc51ad4fdc89994342793e59600f06d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Although they may spontaneously involute excision",
-      "sha256": "a9998ec84ee03c15d5287306fb85ef3165f0f751224bf5390aac3bb336110704"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/2@71e99cfeefa66ea1f7e5d3ba088f6ae93ad9876818a81a5f13b18f048d49c547": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Of note transplant patients with skin",
-      "sha256": "d65bcc382feb69832d2d847696574940bc6a8855910758ae4fbf0020d164b87c"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/2@cfb52c8f6d0c711675eb5ffca18eb3d7864199b9ca01dde901831c8fcb8b1df3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1459",
-      "firstSix": "Although HPV is classically associated with",
-      "sha256": "e3b1329e1a4525b527a8ac2a52ca8d9e0a7be2114f4fd7a9f248762bef9f880f"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/3@9b67407ac97a21bb96d9a3769d33679b5a89e6e96e589d35b2dec03cd831e906": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "The regional lymph nodes are often",
-      "sha256": "f21c1f4f6aeefa9404bd17acb6b39ef5ef12cfeea80ef62d5a66f6f659a9b3ea"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/option/3@c5716d9a6ed8f7469238b025090f03cebb8f4ccbb963eddd8239716808ae743e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "Lesions that are more likely to",
-      "sha256": "8cb3910c59a32b2eb47b9a60b1f31b6603b00b93620dcced5b40d34d728176f7"
-    },
-    "question/mcq-f4b9fa33efe9fea4806f6c26/trap@2f2adf1452504f31aa67f5c748e10a4d1bb9bfbecf966cf1e6570f1e7285b5e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1460",
-      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
-      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
     },
     "question/mcq-f7e8b978f7c03c690603dcff/opening@10f29eefe6e8e9270d6e440e820348da228bd5915d5396743712b78819a8f0d0": {
       "source": "Hazzard 8e",
