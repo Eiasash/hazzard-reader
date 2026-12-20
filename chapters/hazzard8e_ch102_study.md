@@ -102,7 +102,7 @@ Lumbar spinal stenosis (LSS) narrows the central canal, lateral recesses, or neu
 
 ### Lumbar spinal stenosis and claudication
 
-Patients most often present with **leg pain**, usually neurogenic claudication or radicular pain. Claudication causes bilateral, asymmetric heaviness, numbness, cramping, or burning during standing and walking. Neurogenic bladder dysfunction is rare and accompanies perianal sensory loss, longer duration, and elevated postvoid residuals. Segmental instability, neuroinflammation, and vascular changes also contribute to leg symptoms.
+Patients most often present with **leg pain**, usually neurogenic claudication or radicular pain. Claudication causes bilateral, asymmetric heaviness, numbness, cramping, or burning during standing and walking. Neurogenic bladder dysfunction is rare and usually accompanies perianal sensory loss, longer duration, and elevated postvoid residuals. Segmental instability, neuroinflammation, and vascular changes also contribute to leg symptoms.
 
 ![Table 102-3: Characteristics of lumbar spinal stenosis relieved by flexion and worsened by extension (p. 1632)](hazzard8e_ch102_table102-3_p1632.webp)
 
@@ -132,7 +132,7 @@ Most older adults have mechanical back pain of uncertain cause rather than syste
 
 > Current practice (not the book): Healthy discs contain nociceptive nerve fibers in the outer annulus fibrosus. Degenerated discs develop nerve ingrowth into the inner annulus and nucleus pulposus (Harrison [p. 119]).
 
-Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pain** that fades fast yet recurs. Moving supine to sitting or bending triggers pain, with asymmetric range of motion (ROM) loss and paraspinal spasm. Exam shows subtle L4–S1 weakness, and radiographs often show one narrowed sclerotic disc with anterior slippage (spondylolisthesis). Always distinguish movement-triggered mechanical pain from extension-triggered stenosis before major interventions.
+Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pain** that fades fast yet recurs. Moving supine to sitting or bending triggers pain, often with asymmetric range of motion (ROM) loss and paraspinal spasm. Exam often shows subtle L4–S1 weakness, and radiographs often show one narrowed sclerotic disc with anterior slippage (spondylolisthesis). Always distinguish movement-triggered mechanical pain from extension-triggered stenosis before major interventions.
 
 **Diffuse idiopathic skeletal hyperostosis (DISH)** causes ligamentous calcification often mistaken for osteophytes or osteoarthritis. Diagnosis requires flowing anterolateral ossification along at least 4 contiguous vertebral bodies. Disc height remains preserved, without apophyseal ankylosis or ankylosing spondylitis features.
 
@@ -279,7 +279,7 @@ Physical therapy (PT) and occupational therapy (OT) can help maintain function a
 
 Traditional acute fracture care pairs activity modification with individualized analgesics. Options include acetaminophen, nonsteroidal anti-inflammatory drugs (NSAIDs), mild opioids, tramadol, or serotonin-norepinephrine reuptake inhibitors (SNRIs). Add optional **2- to 4-week calcitonin**, and use skeletal muscle relaxants cautiously, if at all. Monitor opioids closely for sedation, confusion, nausea, and constipation, hospitalizing for severe pain if needed.
 
-**Avoid complete bed rest** and resume gait, core, and aquatic therapy, warning recovery takes months. Bracing is rarely needed, and prolonged bracing weakens core muscles and worsens disuse osteoporosis. Start antiresorptive therapy and treat secondary causes: hyperthyroidism, granulomatous disease, or infection. Counsel smoking cessation, limit alcohol intake, and implement fall prevention.
+**Avoid complete bed rest** and resume gait, core, and aquatic therapy, warning recovery can take several months. Bracing is rarely needed for osteoporotic fractures (though helpful in acute traumatic fractures), and prolonged bracing weakens core muscles and worsens disuse osteoporosis. Start antiresorptive therapy and treat secondary causes: hyperthyroidism, granulomatous disease, or infection. Counsel smoking cessation, limit alcohol intake, and implement fall prevention.
 
 Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics should suffice, with antiresorptive therapy to prevent future fractures. Vertebroplasty injects bone cement into a cleft, whereas kyphoplasty inflates a balloon before cementing. Nonrandomized vertebroplasty data showed brief relief with no 6-week or 12-month gain. One small nonrandomized kyphoplasty study for pain over 1 year showed 1-year benefit, reserving augmentation for refractory pain.
 
@@ -289,7 +289,7 @@ Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics shou
 
 Begin stenosis management with PT targeting **abdominal stabilization** and posture correction to reduce lumbar lordosis. Pair physical therapy with stretching, strengthening, aerobic exercise, and cautious analgesics. Epidural steroid injections (ESIs) have been used over 50 years, yet stenosis trial results vary. In 400 older adults, epidural steroid plus lidocaine gave minimal or no short-term gain over lidocaine alone.
 
-Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care. In the Spine Patient Outcomes Research Trial (SPORT), surgery beat nonoperative care from 3 months to 2 years. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
+Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care. In the Spine Patient Outcomes Research Trial (SPORT; younger patients, average age in the 40s), surgery beat nonoperative care from 3 months to 2 years, and it is unclear how this applies to older adults. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
 
 > Current practice (not the book): In SPORT, randomized surgical and nonoperative stenosis outcomes converged by years 6 to 8 (Lurie et al., Spine). Adding fusion without instability raises complications without extra benefit (Harrison [p. 128]).
 
