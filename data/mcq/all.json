@@ -757735,5 +757735,540 @@
         "text": "\nTrap: empirical immunotherapy for autoimmune encephalitis, ruled out here because there is no serologic evidence of autoimmune disease.\n\nReference · Harrison 22e, Ch. 142, pp. 1112–1115."
       }
     ]
+  },
+  {
+    "id": "mcq-019f932c85263fddb002a241",
+    "sourceIndex": 45111,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had fever up to 38.5°C and raised CRP for 4 weeks. Two weeks ago another physician started prednisone 20 mg daily without a diagnosis, and her temperature has fallen. Obligatory tests are otherwise unrevealing and she is stable. What is the best next step?",
+    "o": [
+      "Stop prednisone before further testing",
+      "Perform 18F-FDG-PET/CT now",
+      "Halve the prednisone dose and repeat tests",
+      "Increase the prednisone dose"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Glucocorticoids should be stopped or postponed until after positron emission tomography combined with CT (PET/CT), because they quickly eradicate pathologic fluorodeoxyglucose (FDG) uptake in many diseases.**\n\n**A. Stop prednisone before further testing.** Glucocorticoid treatment, which can mask many diseases, should be stopped before further diagnostic tests are initiated, and this patient is taking prednisone.\n**B. Perform 18F-FDG-PET/CT now.** Pathologic FDG uptake is quickly eradicated by treatment with glucocorticoids in many diseases, including vasculitis and lymphoma. The scan would be right once prednisone is stopped, preferably at a time point with elevated erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP).\n**C. Halve the prednisone dose and repeat tests.** Early empirical trials with glucocorticoids decrease the chances of reaching a diagnosis. Tapering fits after a diagnosis is made, as when the prednisone dose was slowly tapered after 1 month in a patient with large-vessel vasculitis.\n**D. Increase the prednisone dose.** Glucocorticoids should be avoided unless infectious diseases and malignant lymphoma have been sufficiently ruled out and inflammatory disease is probable and likely to be debilitating or threatening; neither is established here.\n\nTrap: Perform 18F-FDG-PET/CT now is tempting, but pathologic FDG uptake is quickly eradicated by treatment with glucocorticoids in many diseases, including vasculitis and lymphoma.\n\nReference · Harrison 22e, Ch. 22, pp. 152–155.",
+    "ref": "Harrison 22e, Ch. 22, pp. 152–155",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 22, pp. 152–155",
+      "outcome": "VERIFIED",
+      "release": "v940",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop prednisone before further testing.** Glucocorticoid treatment, which can mask many diseases, should be stopped before further diagnostic tests are initiated, and this patient is taking prednisone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform 18F-FDG-PET/CT now.** Pathologic FDG uptake is quickly eradicated by treatment with glucocorticoids in many diseases, including vasculitis and lymphoma. The scan would be right once prednisone is stopped, preferably at a time point with elevated erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP)."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Halve the prednisone dose and repeat tests.** Early empirical trials with glucocorticoids decrease the chances of reaching a diagnosis. Tapering fits after a diagnosis is made, as when the prednisone dose was slowly tapered after 1 month in a patient with large-vessel vasculitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase the prednisone dose.** Glucocorticoids should be avoided unless infectious diseases and malignant lymphoma have been sufficiently ruled out and inflammatory disease is probable and likely to be debilitating or threatening; neither is established here."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Glucocorticoids should be stopped or postponed until after positron emission tomography combined with CT (PET/CT), because they quickly eradicate pathologic fluorodeoxyglucose (FDG) uptake in many diseases.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Perform 18F-FDG-PET/CT now is tempting, but pathologic FDG uptake is quickly eradicated by treatment with glucocorticoids in many diseases, including vasculitis and lymphoma.\n\nReference · Harrison 22e, Ch. 22, pp. 152–155."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3896238071927297f7f92ad0",
+    "sourceIndex": 45112,
+    "kind": "practice",
+    "q": "A 76-year-old man has had 6 weeks of low back pain and temperature 37.8°C. MRI shows L1–L2 vertebral osteomyelitis. A guided biopsy grows viridans streptococci. Which search for the primary focus is most useful next?",
+    "o": [
+      "Urine culture",
+      "Skin and soft tissue examination",
+      "Intravascular catheter site examination",
+      "Echocardiography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In osteomyelitis caused by viridans streptococci, endocarditis is the origin in about half of patients, so the endocardium is the focus to search for in this patient.**\n\n**A. Urine culture.** The urinary tract is among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a urinary source.\n**B. Skin and soft tissue examination.** Skin and soft tissue is among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a skin source.\n**C. Intravascular catheter site examination.** Intravascular catheterization sites are among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a catheter source.\n**D. Echocardiography.** Osteomyelitis due to viridans streptococci has a subacute presentation and most often occurs as a secondary focus in patients with endocarditis. A primary focus should always be sought.\n\nTrap: Urine culture is the nearest miss because the urinary tract is among the most common primary foci, but with viridans streptococci endocarditis is the origin in about half of patients.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062.",
+    "ref": "Harrison 22e, Ch. 136, pp. 1061–1062",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, pp. 1061–1062",
+      "outcome": "VERIFIED",
+      "release": "v940"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urine culture.** The urinary tract is among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a urinary source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Skin and soft tissue examination.** Skin and soft tissue is among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a skin source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravascular catheter site examination.** Intravascular catheterization sites are among the most common primary foci, but with viridans streptococci the endocardium is the origin in about half of patients. It would be right if the findings pointed to a catheter source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Echocardiography.** Osteomyelitis due to viridans streptococci has a subacute presentation and most often occurs as a secondary focus in patients with endocarditis. A primary focus should always be sought."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In osteomyelitis caused by viridans streptococci, endocarditis is the origin in about half of patients, so the endocardium is the focus to search for in this patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urine culture is the nearest miss because the urinary tract is among the most common primary foci, but with viridans streptococci endocarditis is the origin in about half of patients.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4c24bc96ff78353538cd6a04",
+    "sourceIndex": 45113,
+    "kind": "practice",
+    "q": "An 82-year-old woman is being treated for septic shock from pneumonia and has been confused since admission. Today she is drowsier, with new right arm weakness and right facial droop. She has no jerking movements or neck stiffness. Which test is needed next?",
+    "o": [
+      "Electroencephalogram",
+      "Lumbar puncture",
+      "No further testing",
+      "Brain imaging"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Septic patients with clinical findings indicative of stroke need brain imaging to identify and treat that complication.**\n\n**A. Electroencephalogram.** Electroencephalogram is the test for clinical findings indicative of seizures, and she has no jerking movements.\n**B. Lumbar puncture.** Lumbar puncture is the test for clinical findings indicative of meningoencephalitis, and she has no neck stiffness.\n**C. No further testing.** Encephalopathy not attributable to an alternative etiology is the most common neurologic complication of sepsis, so it fits only when no finding points to another cause.\n**D. Brain imaging.** New weakness with facial droop is a clinical finding indicative of stroke, so brain imaging is needed to identify and treat it.\n\nTrap: The nearest miss is no further testing, attributing everything to sepsis-associated encephalopathy; her new right arm weakness and facial droop point to stroke, which septic patients may also experience.\n\nReference · Harrison 22e, Ch. 315, p. 2321.",
+    "ref": "Harrison 22e, Ch. 315, p. 2321",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch315",
+    "chapterTitle": "Harrison 22e ch. 315 – Sepsis and Septic Shock",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 315, p. 2321",
+      "outcome": "VERIFIED",
+      "release": "v940"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Electroencephalogram.** Electroencephalogram is the test for clinical findings indicative of seizures, and she has no jerking movements."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lumbar puncture.** Lumbar puncture is the test for clinical findings indicative of meningoencephalitis, and she has no neck stiffness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". No further testing.** Encephalopathy not attributable to an alternative etiology is the most common neurologic complication of sepsis, so it fits only when no finding points to another cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brain imaging.** New weakness with facial droop is a clinical finding indicative of stroke, so brain imaging is needed to identify and treat it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Septic patients with clinical findings indicative of stroke need brain imaging to identify and treat that complication.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The nearest miss is no further testing, attributing everything to sepsis-associated encephalopathy; her new right arm weakness and facial droop point to stroke, which septic patients may also experience.\n\nReference · Harrison 22e, Ch. 315, p. 2321."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4ca8757426e0f445b1b3a4fe",
+    "sourceIndex": 45115,
+    "kind": "practice",
+    "q": "A 71-year-old man receiving chemotherapy for lymphoma has had a painful unilateral buttock rash for 9 days. He has had herpes simplex lesions before. All lesions have now dried into crusts. Which test should be sent?",
+    "o": [
+      "PCR of vesicle fluid",
+      "Clinical diagnosis without testing",
+      "PCR of lesion crusts",
+      "PCR of cerebrospinal fluid"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Laboratory testing is indicated when herpes zoster must be differentiated from herpes simplex, particularly in an immunocompromised host; polymerase chain reaction (PCR) is preferred, and crusts are acceptable when vesicle fluid is lacking.**\n\n**A. PCR of vesicle fluid.** Vesicle fluid is the best specimen, but no vesicles remain on this patient. It would be right if intact vesicles were still present.\n**B. Clinical diagnosis without testing.** Zoster is easily diagnosed when an older adult has a typical dermatomal vesicular rash and pain. Here a previous herpes simplex history and chemotherapy make differentiation necessary, so testing is needed.\n**C. PCR of lesion crusts.** Lacking vesicle fluid, crusts are an acceptable specimen, and PCR is preferred because it is highly sensitive and specific.\n**D. PCR of cerebrospinal fluid.** Testing may be needed for suspected organ involvement, but this patient has no such sign and crusts can be sampled. It would be right if organ involvement were suspected.\n\nTrap: PCR of vesicle fluid is tempting, but vesicle fluid is the best specimen only while vesicles remain, and every lesion here has crusted.\n\nReference · Hazzard 8e, Ch. 107, p. 1727.",
+    "ref": "Hazzard 8e, Ch. 107, p. 1727",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "107",
+    "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 107, p. 1727",
+      "outcome": "VERIFIED",
+      "release": "v940"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". PCR of vesicle fluid.** Vesicle fluid is the best specimen, but no vesicles remain on this patient. It would be right if intact vesicles were still present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clinical diagnosis without testing.** Zoster is easily diagnosed when an older adult has a typical dermatomal vesicular rash and pain. Here a previous herpes simplex history and chemotherapy make differentiation necessary, so testing is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". PCR of lesion crusts.** Lacking vesicle fluid, crusts are an acceptable specimen, and PCR is preferred because it is highly sensitive and specific."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". PCR of cerebrospinal fluid.** Testing may be needed for suspected organ involvement, but this patient has no such sign and crusts can be sampled. It would be right if organ involvement were suspected."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Laboratory testing is indicated when herpes zoster must be differentiated from herpes simplex, particularly in an immunocompromised host; polymerase chain reaction (PCR) is preferred, and crusts are acceptable when vesicle fluid is lacking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: PCR of vesicle fluid is tempting, but vesicle fluid is the best specimen only while vesicles remain, and every lesion here has crusted.\n\nReference · Hazzard 8e, Ch. 107, p. 1727."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3feac1973af52539c898abb3",
+    "sourceIndex": 45116,
+    "kind": "practice",
+    "q": "A 74-year-old woman has seropositive rheumatoid arthritis, quiet for 2 years on methotrexate and etanercept. Right knee pain has limited her walking for a year. No joint is swollen and C-reactive protein is normal. A knee radiograph shows severe destruction with joint collapse. What is the best next step?",
+    "o": [
+      "Switch etanercept to abatacept",
+      "Refer for dynamic strength training",
+      "Inject the knee with triamcinolone",
+      "Refer for total knee arthroplasty"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**For a large joint with advanced disease, total joint arthroplasty may be the preferred option. In later stages of rheumatoid arthritis (RA), the amount of joint damage is the dominant contributor to disability.**\n\n**A. Switch etanercept to abatacept.** An initial responder who later worsens may benefit from switching to an alternative biological such as abatacept, but her disease has been quiet and no joint is swollen.\n**B. Refer for dynamic strength training.** Dynamic strength training improves muscle strength and perceived health status, but her limitation is joint damage, the dominant contributor in later stages.\n**C. Inject the knee with triamcinolone.** Intraarticular injection may be considered for one or a few actively inflamed joints; her knee is not swollen and her C-reactive protein is normal.\n**D. Refer for total knee arthroplasty.** Radiographs of advanced RA may reveal severe destruction, including joint subluxation and collapse. For a large joint such as the knee, total joint arthroplasty may be the preferred option for advanced joint disease.\n\nTrap: Switch etanercept to abatacept is tempting because her walking is limited, but her disease is quiet, and in later stages joint damage rather than inflammation dominates disability.\n\nReference · Harrison 22e, Ch. 370, pp. 2848–2853.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2848–2853",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2848–2853",
+      "outcome": "VERIFIED",
+      "release": "v940"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch etanercept to abatacept.** An initial responder who later worsens may benefit from switching to an alternative biological such as abatacept, but her disease has been quiet and no joint is swollen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for dynamic strength training.** Dynamic strength training improves muscle strength and perceived health status, but her limitation is joint damage, the dominant contributor in later stages."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inject the knee with triamcinolone.** Intraarticular injection may be considered for one or a few actively inflamed joints; her knee is not swollen and her C-reactive protein is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for total knee arthroplasty.** Radiographs of advanced RA may reveal severe destruction, including joint subluxation and collapse. For a large joint such as the knee, total joint arthroplasty may be the preferred option for advanced joint disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For a large joint with advanced disease, total joint arthroplasty may be the preferred option. In later stages of rheumatoid arthritis (RA), the amount of joint damage is the dominant contributor to disability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switch etanercept to abatacept is tempting because her walking is limited, but her disease is quiet, and in later stages joint damage rather than inflammation dominates disability.\n\nReference · Harrison 22e, Ch. 370, pp. 2848–2853."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1e893ca9cafc19e3704d095d",
+    "sourceIndex": 45117,
+    "kind": "practice",
+    "q": "A fit, independent 71-year-old woman has newly diagnosed metastatic pancreatic adenocarcinoma and wants active treatment. She has had watery diarrhea daily for 2 years from microscopic colitis. She has had no chemotherapy so far. Which first-line regimen is best?",
+    "o": [
+      "Gemcitabine alone",
+      "FOLFIRINOX",
+      "Gemcitabine with nab-paclitaxel",
+      "Gemcitabine with capecitabine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Gemcitabine with nanoparticle albumin-bound (nab) paclitaxel is an alternative to FOLFIRINOX (fluorouracil, leucovorin, irinotecan, oxaliplatin) for metastatic pancreatic cancer. FOLFIRINOX side effects include diarrhea, which she already has.**\n\n**A. Gemcitabine alone.** Gemcitabine has typically been the standard initial therapy for adults with metastatic pancreas cancer who are not candidates for a more intensive first-line regimen, which does not describe this fit woman.\n**B. FOLFIRINOX.** Median progression-free survival and overall survival were both better with FOLFIRINOX than with gemcitabine alone. It would suit her only without her baseline diarrhea, a listed side effect.\n**C. Gemcitabine with nab-paclitaxel.** A large randomized trial showed significant improvements with gemcitabine plus nab-paclitaxel compared with gemcitabine alone, and its added toxicity includes peripheral neuropathy, nausea, and cytopenias.\n**D. Gemcitabine with capecitabine.** This combination was compared with gemcitabine alone as adjuvant therapy, so it fits a woman who has had a resection, not one with metastatic disease.\n\nTrap: FOLFIRINOX is the nearest miss, since it was better than gemcitabine alone, but diarrhea is among its side effects and she has daily watery diarrhea.\n\nReference · Hazzard 8e, Ch. 92, pp. 1445–1446.",
+    "ref": "Hazzard 8e, Ch. 92, pp. 1445–1446",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "92",
+    "chapterTitle": "GASTROINTESTINAL MALIGNANCIES",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 92, pp. 1445–1446",
+      "outcome": "VERIFIED",
+      "release": "v940"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gemcitabine alone.** Gemcitabine has typically been the standard initial therapy for adults with metastatic pancreas cancer who are not candidates for a more intensive first-line regimen, which does not describe this fit woman."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". FOLFIRINOX.** Median progression-free survival and overall survival were both better with FOLFIRINOX than with gemcitabine alone. It would suit her only without her baseline diarrhea, a listed side effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Gemcitabine with nab-paclitaxel.** A large randomized trial showed significant improvements with gemcitabine plus nab-paclitaxel compared with gemcitabine alone, and its added toxicity includes peripheral neuropathy, nausea, and cytopenias."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Gemcitabine with capecitabine.** This combination was compared with gemcitabine alone as adjuvant therapy, so it fits a woman who has had a resection, not one with metastatic disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Gemcitabine with nanoparticle albumin-bound (nab) paclitaxel is an alternative to FOLFIRINOX (fluorouracil, leucovorin, irinotecan, oxaliplatin) for metastatic pancreatic cancer. FOLFIRINOX side effects include diarrhea, which she already has.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: FOLFIRINOX is the nearest miss, since it was better than gemcitabine alone, but diarrhea is among its side effects and she has daily watery diarrhea.\n\nReference · Hazzard 8e, Ch. 92, pp. 1445–1446."
+      }
+    ]
   }
 ]
