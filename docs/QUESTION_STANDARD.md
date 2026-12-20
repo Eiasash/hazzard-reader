@@ -49,9 +49,9 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 
 ## Choices and balanced keys
 
-**Read. What gives the answer away (Eias, 19.12.2026).** A form feature is a giveaway only when it singles out one choice and a solver who lacks the deciding fact would pick the key because of it. A feature that singles out a distractor every time is a giveaway in reverse: a test-wise solver learns to eliminate it. The blind test decides, not the feature's presence. The screens and tables below say where to look. Keep the mechanical length limit below.
+**Read. What gives the answer away (Eias, 19.12.2026).** A form feature is a giveaway only when it singles out one choice and a solver who lacks the deciding fact would pick the key because of it. A feature that singles out a distractor every time is a giveaway in reverse: a test-wise solver learns to eliminate it. The blind test decides, not the feature's presence. The screens and tables below say where to look. Length, numbers and words shared with the stem never fail an item on their own: in the 2023–26 papers about 1 key in 8 is more than 20% longer than every other choice and about 1 in 10 shares a stem word no other choice has (Eias, 20.12.2026).
 
-**Read.** Supply one best answer and four or five comparable choices. Every distractor must be a plausible alternative until a specific fact rules it out. Ask a second reader to guess the key from wording alone. Redraft if length, grammar, certainty, numbers or repeated clauses give it away.
+**Read.** Supply one best answer and four or five comparable choices. Every distractor must be a plausible alternative until a specific fact rules it out. Ask a second reader to guess the key from wording alone. Redraft when the blind test picks the key from length, grammar, certainty, numbers or repeated clauses.
 
 **Check.** Compare the parallel schedules on `mcq-4a11d13f17c9ea44607c6c01` with the following defects.
 
@@ -60,7 +60,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 | Duplicate, absurd or giveaway choices, including near-identical severity or timing opposites | `mcq-0e29c83fa4e034cec7a58761` differs only by before or after breakfast. `mcq-03cdb2c0087e37ebed0c89f4` repeats “before assessing suitability”. |
 | Absolutes, a hedge only in the key, or unique grammatical fit | `mcq-03e28da92e27e549e85f18d3` uses “at all”. `mcq-3f99c17a0288f5635d22445f` singles out the key with a hedge. |
 | Commitment parity (Eias, 19.12.2026). A key that is appropriately qualified for this patient is correct medicine. The giveaway is distractors that are all absolute or overreaching. Fix by giving at least two distractors the same level of certainty as the key, each wrong on its named fact, never by making the key overclaim. A follow-up such as "and reassess" that only the key carries still fails. | Compare “merits assessment” with “establishes”, “cancels” and “confirms by itself”. In Hebrew look for רשאים, מותר, ניתן or יוכל against חובה or נדרש. |
-| Length (Eias, 19.12.2026). The key fails only when conspicuous: more than 20% longer than the next longest choice, or the only choice carrying numbers or a qualifying clause. The key may be the longest or the shortest choice. Across a batch it is the longest about as often as any other choice and never systematically the shortest. Equalize by adding detail to distractors, never by stripping a fact the key needs. | In `mcq-db0d77e3eba4ee45af9ed027` each serving gives volume, energy density and protein. Removing numbers from the distractors would single out the key. |
+| Length and numbers (Eias, 20.12.2026). Never a reject on their own: in the official papers the key is the longest choice in 30% of items and more than 20% longer than every other choice in about 1 in 8. The blind test decides. Across a batch the key is the longest and the shortest choice about as often as any other; never shorten a key or strip a fact it needs to even out lengths. | In `mcq-db0d77e3eba4ee45af9ed027` each serving gives volume, energy density and protein. Removing numbers from the distractors would single out the key. |
 | Reject a key that alone combines the most common values in two or more varying parts of parallel choices. | **Bad** — “Clinical 2, biological B” among “Clinical 3, biological B”, “Clinical 2, biological C” and “Clinical 1, biological B”. **Good** — `mcq-1fb3a71cd2f59f040167dcde` pairs each percentage with a different examination. |
 | Only the key explains itself | `mcq-0af80d9e5951ed14752b3789` gives its own reason after “as”. `mcq-52919ee9b949f047034c8ca0` uses “since”. Compare `mcq-a9b5a2e89f069fcb6e72a8ee`, where every choice gives a reason. |
 | Only distractors use absolutes | In official `mcq-fd265aa00a76f0d393b73d2a`, “תמיד” (always) singles out wrong choice A. The parallel schedules above avoid this cue. |
@@ -71,7 +71,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 2. **Stem without its deciding fact.** Remove the one fact the key turns on. If the key is still the only sensible answer, that fact is not doing the work and the item fails.
 3. **Near-miss.** For each distractor, write the single change to the stem that would make it the key. A distractor with no such change is dead and is replaced. That change is what its option block teaches.
 
-**Read. Form giveaways found in release reads (16.12.2026).** Read each hit. Apply the same `"blindTest": "two-step decision"` record to a cleared echo, odd-one-out, middle-ground or cautious-key flag. The 20% length check remains mechanical.
+**Read. Form giveaways found in release reads (16.12.2026).** Read each hit. Apply the same `"blindTest": "two-step decision"` record to a cleared echo, odd-one-out, middle-ground or cautious-key flag.
 
 | Giveaway | Bad | Good |
 |---|---|---|
