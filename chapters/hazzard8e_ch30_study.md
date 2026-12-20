@@ -63,7 +63,7 @@ After age 65, overweight or mild obesity may lower fracture risk and improve sur
 
 **Prescribe weight loss selectively.** First verify that excess weight limits function and that the patient can exercise and eat adequate nutrients. Diet-only weight loss depletes muscle and bone. Calorie restriction also worsens nitrogen balance in frail patients already losing weight.
 
-Use moderate energy restriction (1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week or less, targeting a modest 10% reduction.
+Use moderate energy restriction (e.g., 1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week or less, targeting a modest 10% reduction.
 
 Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined.
 
@@ -290,7 +290,7 @@ Monitor daily weights, glucose, potassium, phosphorus, and GI tolerance until st
 
 **Select tubes and formulas carefully.** Use small-bore soft nasogastric or nasointestinal tubes for short-term access (< 30 days). Place tubes beyond the ligament of Treitz for delayed gastric emptying or high aspiration risk. Always confirm tube placement radiologically before feeding.
 
-Avoid nasal tubes beyond 4 to 6 weeks. For feeding beyond 4 weeks, consider percutaneous gastrostomy, gastrojejunostomy, or jejunostomy. Each procedure carries a 1%–3% risk of infection, hemorrhage, or peritonitis. Even postpyloric feeding cannot prevent secretion aspiration, so elevate the head 30° to 45° and keep oral hygiene.
+Avoid nasal tubes beyond 4 to 6 weeks. For feeding beyond 4 weeks, consider percutaneous gastrostomy, gastrojejunostomy, or jejunostomy. Endoscopic or radiologic gastrostomy placement carries a 1%–3% risk each for infection, hemorrhage, and peritonitis. Even postpyloric feeding cannot prevent secretion aspiration, so elevate the head 30° to 45° and keep oral hygiene.
 
 Standard isotonic formulas (1.0–1.2 kcal/mL) suit most patients, including many with diabetes. Concentrated formulas (1.5–2.0 kcal/mL) help volume restriction, such as renal failure, though they clog more easily. Routine fiber does not prevent diarrhea, but fiber feeds can help diarrhea or constipation; predigested formulas are rarely needed.
 

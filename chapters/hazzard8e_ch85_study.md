@@ -62,7 +62,7 @@ Older patients with reflux esophagitis report fewer typical symptoms. One cohort
 - **Otorhinolaryngeal:** hoarseness, chronic laryngitis, and odynophagia.
 - **Chest:** noncardiac chest pain.
 
-**Declining frequency of reflux symptoms with advancing age**
+**Typical and nonspecific reflux symptoms by advancing age**
 
 | Symptom | Mean age 37 → 59 → 77 → 88 | p value |
 |---|---|---|
@@ -139,7 +139,7 @@ Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PP
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 
-> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis. The US label's 12-week cap for reflux is more permissive.
+> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis.
 
 **Across 34 trials (1314 participants), PPIs relieved heartburn better than H2-blockers (H2RAs) and prokinetics in empiric GERD and endoscopy-negative disease.** Against placebo, PPIs improved empiric heartburn across 2 trials (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo across 10 trials in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
@@ -398,7 +398,7 @@ Document prior UGIB, abdominal surgery, and signs of chronic liver disease. Reco
 
 Life-threatening peptic ulcer bleeding on NOACs carries all-cause mortality up to **12%**, particularly with cardiovascular disease or heart failure. Higher UGIB risk than warfarin occurs with dabigatran 150 mg twice daily, rivaroxaban, and edoxaban 60 mg daily. Risk increases further with ulcerogenic co-medications, older age, renal impairment, *H. pylori*, and prior UGIB.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1331–1332</a> (Key Clinical Point 3, Table 85-7).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1331–1332</a> (Key Clinical Point 3, Table 85-7).</p>
 
 ## Managing a bleeding ulcer
 
@@ -486,11 +486,11 @@ no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 13
 
 For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban).
 
-> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (PCC; 25–50 units/kg) — Harrison 22e, p. 954. The FDA judged andexanet alfa's thromboembolic risks to outweigh its benefits and AstraZeneca requested withdrawal of US approval. <span class="study-source-link">— FDA safety communication, December 2025</span>
+> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (PCC; 25–50 units/kg) — Harrison 22e, p. 954.
 
 > Current practice (not the book): Do not routinely give PCC, idarucizumab, or andexanet alfa for GI bleeding on direct oral anticoagulants. Reserve reversal for life-threatening bleeding within 24 hours of the last dose — American College of Gastroenterology–Canadian Association of Gastroenterology guideline, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954; andexanet alfa safety communication, December 2025.</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954.</p>
 
 ## Variceal bleeding
 
@@ -723,7 +723,7 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 
 <details class="study-self-check" data-check-key="85s:20"><summary>What is the current first-line H. pylori regimen when susceptibility is unknown?</summary>
 
-<strong>14-day bismuth quadruple therapy</strong> (alternatives: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p. 1328)
+<strong>14-day bismuth quadruple therapy</strong> (alternatives if no penicillin allergy: 14-day rifabutin triple or vonoprazan dual), replacing the book's outdated 7-day PPI–clarithromycin–amoxicillin triple therapy. (p. 1328)
 
 </details>
 

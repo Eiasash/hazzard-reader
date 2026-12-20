@@ -231,7 +231,7 @@ Aging commands major commercial attention. Early geroscience candidates include 
 - Mechanistic plausibility is not proof: linking an agent to an aging hallmark does not establish clinical benefit or safety.
 - Unregulated clinics are not controlled trials. Commercial anti-aging packages and testimonials lack randomization, comparators, and systematic safety monitoring.
 - Do not blindly reverse age-related changes. Some physiologic changes with aging may be adaptive or represent consequences rather than causes.
-- Protect older adults from disproportionate harm. Most investigational therapies fail. Older adults also face heightened risk of adverse drug reactions and misuse.
+- Protect older adults from disproportionate harm. Most investigational therapies fail. Older adults also typically face greater risk of harm from adverse drug reactions and the misuse of medications.
 
 **Algorithm — counseling older patients about anti-aging therapies (p. 593, 602–603)**
 

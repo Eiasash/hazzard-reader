@@ -482,7 +482,7 @@ Past-exam questions linked to this chapter (1): [2020 Q53](?chapter=bank&q=mcq-b
 
 <details class="study-self-check" data-check-key="56s:7"><summary>Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?</summary>
 
-<strong>Hyperphosphorylated tau</strong> forms tangles, predicting memory loss better than plaques because tangle burden and hippocampal synaptic loss closely track clinical decline. (pp. 839–840)
+<strong>Hyperphosphorylated tau</strong> forms tangles, and tangle burden and synaptic loss appear to be better predictors of memory deficits than plaques. (pp. 839–840)
 
 </details>
 

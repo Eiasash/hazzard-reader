@@ -38,7 +38,7 @@ Measure function at the exact level where difficulty occurs. Impaired balance or
 
 Begin with the denominator when interpreting demographic change. An older population can grow in absolute numbers without increasing its share of the total population. **Population aging** means the age distribution itself shifts upward as fertility falls and survival improves.
 
-In Israel, people aged 65+ were about 4% of residents at the state's founding, and their share has since more than tripled (Central Bureau of Statistics (CBS) 2026; current figures in the Israel section). Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within a few generations. This leaves less time to build long-term care (LTC) services.
+In Israel, people aged 65+ were about 4% of residents at the state's founding, and their share has since more than tripled (Central Bureau of Statistics (CBS) 2026; current figures in the Israel section). Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within one or two generations. This leaves less time to build long-term care (LTC) services.
 
 Global aging varies widely by region (Figure 2-1). Europe holds 9 of the 10 oldest countries, while Japan ranks first. Europe's share aged 65+ will rise from 16.3% in 2010 to 27.9% in 2050. Europe also has the lowest fertility at 1.6 children per woman.
 

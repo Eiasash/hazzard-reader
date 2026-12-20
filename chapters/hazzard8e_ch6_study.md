@@ -8,7 +8,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 
 ### Separate the concepts
 
-- Social determinants of health (SDOH) are daily life conditions across five domains. They contribute to about 80% of health outcomes.
+- Social determinants of health (SDOH) are daily life conditions across five domains. They play a role in an estimated 80% of health outcomes.
 - The five domains are economic stability, education, and health-care access and quality. They also cover neighborhood and built environment plus social and community context.
 - Health disparities are outcome differences driven by unjust or inequitable conditions. Health equity pursues optimal health for all by centering historically disenfranchised people.
 - Race is a social construct, not a biological category. Structural forces and discrimination shape exposure and opportunity.
