@@ -245461,6 +245461,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/94s/sentence/60942020b873a715e10c@60942020b873a715e10c20e1af0d28f06bde28f4bc464713f886d5dffa53eddd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1480",
+      "firstSix": "Indeed smaller studies with more extensive",
+      "sha256": "bb02fffd03a84729345d838c5c56bac1afb6c43c09237c751868293a3d5b6996"
+    },
+    "study/94s/sentence/dccfc9be0a0b0c6a4a3f@dccfc9be0a0b0c6a4a3fdfadf0c8d575cc04088a122a6ec049a2efb11ec6bf5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1477",
+      "firstSix": "Furthermore such modeling also predicted increased",
+      "sha256": "cc2d3e3c0b829b35ff8025221268c90f5cee898c05df0af87dea9c50b37088a1"
+    },
     "flashcard/ch85-study-20@7e11e6d4e79133d9dba16e876d7a8ef7a89e5c3361822fe9a57c04998a57c950": {
       "source": "Hazzard 8e",
       "locator": "p. 1328",
@@ -252894,8 +252906,8 @@
       "change": "848c120b96310c6381c1e26efdbb69c15acff7a56ef70c5352a333545a4f4060"
     },
     "study/94s": {
-      "issue": "r3-cram#4/r3-cram#5",
-      "change": "9bd2ad28901373b775e8f87619bac6d281016a3ebf61d025be115c596d599505"
+      "issue": "hazzard-study#ch94",
+      "change": "ac7cd3b7a8d85342184a2fc109ed4d3ca62f589219437dd3fb97fa3f9335f245"
     },
     "study/97s": {
       "issue": "agystudy-b1-study-97s",
