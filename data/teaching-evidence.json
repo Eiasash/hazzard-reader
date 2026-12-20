@@ -233641,12 +233641,6 @@
       "firstSix": "CRT is indicated in patients with",
       "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
     },
-    "question/mcq-5ca7c1b21ebdab91a9ead1aa/trap@629de8c10c5d92fd989b98c4526ff436127d2fb00d2112b446e15ac7290b3e13": {
-      "source": "Hazzard 8e",
-      "locator": "p. 949",
-      "firstSix": "Patients with significant speech gait depression",
-      "sha256": "f78f715391397f89429a11528ca0f887b4e0b073c9ebfaed8a75795046196a2d"
-    },
     "question/mcq-87f57599f7920ba9e683651a/option/2@1b80db308e73c166cf7bfe2da2fed08754c9c4f0661d81f131f43c679d6b4d04": {
       "source": "Hazzard 8e",
       "locator": "p. 1179",
@@ -233911,18 +233905,6 @@
       "firstSix": "Should be taken with meals",
       "sha256": "8055e3e8fbfd9d7c239e70e3ea5db5ca0d3aa7df5c22b2b03c9ed84648aa4c05"
     },
-    "question/mcq-61805219d02938029927a162/option/1@3416618c657c24a679a4d09435065b3bf7971580362b4a895e8d348bda724c9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Nausea vomiting anorexia dyspepsia weakness Rivastigmine",
-      "sha256": "5335d60b51511639b5761cb558a6eebbd9f9f5e9c8fa6c12b9c2aeb3e48c76bc"
-    },
-    "question/mcq-61805219d02938029927a162/option/1@513b101a2683547f3e4ebf65a43715c17820f3f7bbcc28610b9d127f334482e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Nausea vomiting anorexia dyspepsia weakness Rivastigmine",
-      "sha256": "5335d60b51511639b5761cb558a6eebbd9f9f5e9c8fa6c12b9c2aeb3e48c76bc"
-    },
     "question/mcq-61805219d02938029927a162/option/2@44c223daf05a41a71a41a76d25bc647423221ba1343dcc5b82dc5310acaa3e46": {
       "source": "Hazzard 8e",
       "locator": "p. 913",
@@ -234072,12 +234054,6 @@
       "locator": "p. 883",
       "firstSix": "Another key feature is the fluctuating",
       "sha256": "49ff13e1b2ac478971d5edc1a26a8138f6052981d67982a34d18dabac75ea480"
-    },
-    "question/mcq-cd3ae50636da0e5443e49921/trap@466efdbb5d5ecee7c9c9f71deb9a7788d2b3c1708eb49be707c6acfbeafe60f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 829",
-      "firstSix": "Many older adults have difficulty rising",
-      "sha256": "c335199a6c0c63855c13e0f0c13f1cfe096a469539372da7a809cb12c5ce656c"
     },
     "question/mcq-ce02f1933ac5a32f38083672/trap@d457f791965bbbe1340837eb61da643c30f8ab587d0320105cb7b1935d0cae76": {
       "source": "guidelines/PMC10980662-2024-drug-induced-movement-disorders-fulltext.xml",
@@ -234361,12 +234337,6 @@
       "firstSix": "GAM includes using GA findings to",
       "sha256": "0368cdb84254613fa14f92b128014142b6b571a73923c9a4d6acdfdf08a45195"
     },
-    "question/mcq-b04539f909c763ab6b570e67/option/2@85e4f563459820fe8bff170d7e94bfbbdf4ec39d9e224a75296838a2072eab34": {
-      "source": "Hazzard 8e",
-      "locator": "p. 424",
-      "firstSix": "Weight loss of 5 or more",
-      "sha256": "fe10780934a219e13c9b56a8a6e1dde75d3ea6abc36e303ebf246dfc0718f26d"
-    },
     "question/mcq-b04539f909c763ab6b570e67/option/2@e66d98b833bfedabfbea9719b252492d755c8d5f86cfa733f91cbdaec64f879f": {
       "source": "Hazzard 8e",
       "locator": "p. 424",
@@ -234433,18 +234403,6 @@
       "firstSix": "The evidence that treating hearing loss",
       "sha256": "a2f2a8636cb5a3352b0251f18f55ff04d8205e73716cf45f9fbc55970ce2a3ad"
     },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@0ba906caa5015fd44df53966268b004ccd58092cbccd12cf72a79c17a4fef846": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "There is growing and stronger evidence",
-      "sha256": "dd939c7c9af0071ae7c820d7773d693cbceb1a798d75d5202423bbd701ba57c1"
-    },
-    "question/mcq-c26e8b54a7e95e8eee3e43f6/option/1@45806a96ffd7cb4faf5f8d7301eec571fa9953035b17b71459d932b33139e9b9": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Excessive alcohol consumption In the previous",
-      "sha256": "91cff8270e604b93732f5d6e1f260c8253b5f6038f2ddcc9ceafde91f620816e"
-    },
     "question/mcq-c26e8b54a7e95e8eee3e43f6/option/2@5b09e08a7caaa1ead4d988dfcd3b6123337d380498995912adfc5975de955efb": {
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
       "locator": "PDF p. 22",
@@ -234468,12 +234426,6 @@
       "locator": "p. 831",
       "firstSix": "Dysphagia places patients at risk of",
       "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
-    },
-    "question/mcq-cd96f9e234e81cf6b90a0ca6/trap@1b9d3288a3d2a3edac14efc820a5c93500fef3d1437d38b02cb5da60708c3d58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "The clinical course is relentlessly progressive",
-      "sha256": "b590a7d997ec9a9869ca844d5ecf0a14e58df9edf866542067098f7a7fdc984d"
     },
     "question/mcq-def61e8caade30d13b59cd2e/option/0@4c785b6b686265d65334e43eede9d33a44482279135ba9b2b84999dfff885d66": {
       "source": "Hazzard 8e",
@@ -236106,18 +236058,6 @@
       "locator": "section: TABLE 5",
       "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
       "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab"
-    },
-    "question/mcq-3b7a57035f29f2d6cd61c69a/option/0@225e90609c83b2a48b1eaf9d3e5d41576c46a6303e3974dafe10372ca3a8e0bb": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "TABLE 2 Continued Organ system therapeutic",
-      "sha256": "950f1ac6e3f72dd2c98a17fb491f2b63b23c9e9a625f3b30ad56e47ed9a5aa69"
-    },
-    "question/mcq-3b7a57035f29f2d6cd61c69a/option/0@2419531146c77bed51551ea9253008639187588769b4bd46730420ca2fab3e84": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Avoid except in FDA-approved indications such",
-      "sha256": "0454dce909e341631627743a56672f02332e31c08f1e0e47925abe5908fa2fc5"
     },
     "question/mcq-3b7a57035f29f2d6cd61c69a/trap@b7eea827ae84575de306ea72114189b1eeaa88851db32b5821abeb5008adc0bd": {
       "source": "articles/1_AGS-Beers-2023.pdf",
@@ -242587,12 +242527,6 @@
       "firstSix": "These crystals are strongly negative birefringent",
       "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
     },
-    "question/mcq-a56890221e24a265894c37bd/option/2@bca01eac01726b1cc1f9613a0aa8f080ea7de80dddf40be4a4591a1c9daf66af": {
-      "source": "Harrison 22e",
-      "locator": "p. 2959",
-      "firstSix": "See S x Ka fof i",
-      "sha256": "210bb646c0884972aad5da12e6e5beccdc52bd62c4aef6a596c4f739e9cc5fe8"
-    },
     "question/mcq-b03d60d7a1398c68dbe6d75e/option/0@3616618ed6a213057b68a51bf2f17742098b8071c2d1748363ddd4aadcc09d2b": {
       "source": "Harrison 22e",
       "locator": "p. 1057",
@@ -242682,18 +242616,6 @@
       "locator": "p. 3417",
       "firstSix": "E LABORATORY STUDIES Routine blood studies",
       "sha256": "c191db7d6dc904c23b21e11d64baef3807b1c277399d966dd177640312989b7f"
-    },
-    "question/mcq-c8dc930798804242f62f28ae/option/0@fb57a56f0dc4f92c791e092d1bd2aff53167be5154d62a14b638af6abf0a0e2e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2970",
-      "firstSix": "Other causes of club bing include",
-      "sha256": "3bc89951bc63bb83e6564eaf258a8e72b1549ad3714398250442b76f5fdfbb3e"
-    },
-    "question/mcq-c8dc930798804242f62f28ae/option/2@dc4cf0113ffd5fdc33e82b5bc54cfdf35396949157db3e3bec4f2f123eb58cf3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2970",
-      "firstSix": "Other causes of club bing include",
-      "sha256": "3bc89951bc63bb83e6564eaf258a8e72b1549ad3714398250442b76f5fdfbb3e"
     },
     "question/mcq-ca112b41bf6d64331ba4750e/option/3@0c792e019125c2973879acd45bac56d4b9c6248905e73bae86e58c46982221ab": {
       "source": "Harrison 22e",

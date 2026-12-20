@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v938",
+      "date": "2026-12-20",
+      "changes": [
+        "Clearer practice questions and new infection and cancer questions."
+      ]
+    },
+    {
       "version": "v937",
       "date": "2026-12-20",
       "changes": [
