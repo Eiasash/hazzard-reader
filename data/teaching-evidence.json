@@ -224533,66 +224533,6 @@
       "firstSix": "For example depression in dementia is",
       "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
     },
-    "question/mcq-61d999b282ecc73d10b6f05d/opening@11eef1784af5e8dc37b0f8691c25fcbead1fde697d3c89dadf7f3c1486fed559": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/0@517e77d0c0ce2c31ee9d0df64f4911816aa30717b9a2c013842504e5adbb0505": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/0@b2289015674b7edf27348a982dbe63460d979d4ce6711403c708921fe2050429": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
-      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/1@91931ef8894659a077341054f2afb5edffbdd17d802916d3ae52b12f4b76e0c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Subsequent subgroup analysis found that mirtazapine",
-      "sha256": "2fa3acf534141157f89137eafc1ea379af12d4bf7864fe72cd8267e5723516d6"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/1@a4f5d1152973938c2c81568d23ff099dc9c1c4fe5f00f55fca5a24b2d5638b9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Fluoxetine has not been associated with",
-      "sha256": "859167523198f7d1977a80101b4c1eb87c87402e7d9032f2a80cd2f2aec1fb5f"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/2@d9becba3d8795c30246226f825e674a29330dd16471e3adceb0e22c8abe705a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "The Citalopram for Agitation in Alzheimer's",
-      "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/2@f9ff8c23f9d6c71e14e3ac9db6fa247c49fb4ddd7f85cbefbb1a4a971460aa6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "The Citalopram for Agitation in Alzheimer's",
-      "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/3@39b6a73a37dc97d46448021210fa18dc5c4a7baf1791b4635bf36a4c63e8831a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Further analysis found that cognitive and",
-      "sha256": "752521b98cd206d811c6450e8c3831ece5cacdbb84a6acc33e2392eb9e577e93"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/option/3@a9d4de8c43c6a00919678733ce73730d50cf975f95affc89517cb70dbb67c29e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "However citalopram was associated with side",
-      "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
-    },
-    "question/mcq-61d999b282ecc73d10b6f05d/trap@f8b4e913d184a2b5bfc02da433ac0cc094103d991921320c40e2ab2285b1bb84": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
     "question/mcq-6f682861103f0399368bf3db/opening@ce1fea1a8fe73294fc5804963cb287dd9ede884a3167b4606ed14940f3c8c1b8": {
       "source": "Hazzard 8e",
       "locator": "p. 869",
@@ -224928,66 +224868,6 @@
       "locator": "p. 3479",
       "firstSix": "However clinical Apo 4 testing is",
       "sha256": "b937c7947e43472e452ad6e77f49f9e884e42edfce1e641bfbd17d3a82cbd08a"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/opening@84ac2c16bf367bd061377f26e2168aa6cce7501b442daf7a104eb80786101445": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/0@7a0a06ed1e799db55629cacde052f14b1f57404dd2a675bef0890b6929d72844": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Although a slow titration schedule is",
-      "sha256": "0de944e66f702d92bb4763265f799360ae1405dfe95457025af60acbe3db94a9"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/0@f4f9c91d6dde40b0d51fca385c3d49dcc5b65f20f593ea93216d9e0f30a038ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Clinicians should obtain informed consent for",
-      "sha256": "77aa17d4254b9bc5a432024793e3b648ca893fb9b5957e9dd11187e6b0a5be18"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/1@a75d13647d57c45baf1171e7c6c8d686494abfc007fe7b15ac308b35c4bc69ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Behavior logs kept by the caregiver",
-      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/1@b0dbabecd414caced37afc825e2cdb0d01615a22de348073a8a3821f8eb19bd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/2@8ab8fdaf407cfe8c2887642b4087e77d2897af58a53bafe0b78e8bac92531c0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "For example antipsychotic medications may contribute",
-      "sha256": "dde09a480411d36bb2c50b1213b7cced052242d1b6eb05f6b946766f82a6bed7"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/2@f0784b3e338b33725fd4576628a21d6976811d661b16c204bdd53c9cfd238a73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "If a risk/benefit assessment favors the",
-      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/3@42ef282369b49a194179957815016367f1ce3c7d7c713b65e2264c11c1d8de72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/option/3@bd89fadca5f82bef94234cc2c19a28cad560eb4d5c91a77fcbe7dfbf7fb4e806": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "In patients whose antipsychotic medications are",
-      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
-    },
-    "question/mcq-e83ddd2afdbc23bbc1757d98/trap@339915e6545629ccf45a4cf06fde4243240775a20440c015820e9ad75d011696": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "In patients whose antipsychotic medications are",
-      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
     },
     "question/mcq-ed2e9c0c28ef7d36e99d0fe1/opening@9edca37df743435f9120d09fc71f419293273e9853c23d7539324f5cc82995ac": {
       "source": "Harrison 22e",
