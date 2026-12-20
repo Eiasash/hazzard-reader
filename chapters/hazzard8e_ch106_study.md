@@ -210,8 +210,8 @@ Original and revised McGeer criteria track facility surveillance. SHEA expanded 
 | Loeb (clinical) | Acute dysuria, or fever plus ≥1 new urinary sign | Fever, rigors, new delirium, or costovertebral tenderness |
 | AHRQ (clinical) | Loeb criteria, or ≥2 new urinary signs without fever | Fever, flank/acute pain, rigors, dramatic mental change, or hypotension |
 | IOU (clinical) | Dysuria plus hematuria, suprapubic pain, or urgency/frequency; or hematuria plus suprapubic pain | Catheter counts as a warning sign of complicated UTI |
-| International Delphi | Localizing sign plus systemic signs or CVA/suprapubic pain, ≥2 signs (or 1 very bothersome), or CVA pain plus systemic signs. | Fever ≥24 hours, rigors, or clear delirium without retention. |
-| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs. Requires voided culture ≥10⁵ cfu/mL or in-and-out ≥10² cfu/mL. | Surveillance only; requires catheter culture ≥10⁵ cfu/mL. |
+| International Delphi | Localizing sign plus systemic signs or CVA/suprapubic pain, ≥2 signs (or 1 very bothersome sign with no other cause), or CVA pain plus systemic signs; not if urinalysis shows negative nitrite and leukocyte esterase. | Fever ≥24 hours, rigors, or clear delirium without retention. |
+| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs. Requires voided culture ≥10⁵ cfu/mL of ≤2 species or in-and-out ≥10² cfu/mL of any number of organisms. | Surveillance only; requires catheter culture ≥10⁵ cfu/mL. |
 
 **How to read long-term care UTI criteria (Loeb, AHRQ, IOU, Delphi, McGeer)**
 
