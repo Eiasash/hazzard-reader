@@ -209347,66 +209347,6 @@
       "firstSix": "One small randomized controlled trial in",
       "sha256": "7a30a2820fed1d0d9aa191d0dbda86a90e4a727f6fb1272d42c3dc31d5dc98db"
     },
-    "question/mcq-9e4964ffb4c593ea34babf71/opening@ab4e67d662393e5ab9f498dc4c5984d400a4174cbaac75d3086b86cca85d236d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "maximum of 24 months Men and",
-      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/0@022d441e973f6b69dbbe8e08b8114742c007e8524659bfe930ad89c056658de3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/0@37efeb28cc2b35afc7dc68ad13afb0c7256c14dd3159875817d4828899661a86": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/1@0475221d3973b8f03d3b1f0c6ade5c3cdecea854d5502009de4f7dff2fd20a42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "activity 70 mg weekly orally Men",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/1@5d216e28e9162179c79a697185d3c9f3889d716fea9d38abff1d5f31350e2be0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "Zoledronic acid In postmenopausal women mean",
-      "sha256": "d6711a385b34a1c758c88f7ca547fb1dbe481c9e60e82dc71cb595d2a494832a"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/2@ae89dcfc3061b9e8bbe40dd84fb9e99e8701a738f365cf9e8fdef50eeb4451ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "resorption 60 mg daily orally Postmenopausal",
-      "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/2@f89e5c43ce5a1279178f6684ccb5a779a2669a2d70bdc55deb4b8d3a9e4a0890": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "maximum of 24 months Men and",
-      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/3@80afa69c61e1569399e14a066c592193d445d378875caf02aae958389576ab2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "maximum of 24 months Men and",
-      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/option/3@de010e54dd0224ce6d848ed642a4139df8bfcb6ecfed975e028b53cfbb1ee30f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "maximum of 24 months Men and",
-      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
-    },
-    "question/mcq-9e4964ffb4c593ea34babf71/trap@bf9e6fc91b6299cb7b43754805d7036c28a69a113a95d7c2970092c95af16b37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "In postmenopausal women with a previous",
-      "sha256": "f36187b6b03cab819b5577882e395955585d8bea62046d7234296af9b6d4e603"
-    },
     "question/mcq-a0b3a4c15c0261f15900c0db/opening@9e5f0a7234c330ca6436610cfc77ac03b56ac90ed0aa6f49cec3dcc28cf310ec": {
       "source": "Hazzard 8e",
       "locator": "p. 923",
