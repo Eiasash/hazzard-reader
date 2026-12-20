@@ -22958,8 +22958,8 @@
       1
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**כשאדם חתם פעמיים על הנחיות מקדימות, המאוחרות גוברות. זה נכון גם אם המסמך הראשון מפורט יותר ועדיין בתוקף.**\n\n**א. יימנע מהנשמה.** המסמך המפורט מסרב להנשמה. ההימנעות הייתה נכונה אילו היה זה המסמך היחיד שעליו חתם.\n**ב. ינשים אותו.** המסמך המאוחר מתייחס למצבו הנוכחי, ולכן הוא מבטא את רצונו האחרון. אין צורך בביטול נפרד של הקודם.\n**ג. יפנה לוועדה המוסדית.** הוועדה מכריעה כשיש ספק ממשי. הפנייה אליה הייתה מתאימה אילו שני המסמכים נחתמו באותו יום.\n**ד. יפעל לפי דעת אשתו.** עדות של אדם קרוב מנחה כשאין מסמך. היא הייתה קובעת אילו לא חתם מעולם על הנחיות.\n\nמלכודת: יימנע מהנשמה מפתה כי המסמך הראשון מפורט, אך המסמך המאוחר גובר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21.",
-    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21",
+    "explanation": "**כשאדם חתם פעמיים על הנחיות מקדימות, המאוחרות גוברות. זה נכון גם אם המסמך הראשון מפורט יותר ועדיין בתוקף.**\n\n**א. יימנע מהנשמה.** המסמך המפורט מסרב להנשמה. ההימנעות הייתה נכונה אילו היה זה המסמך היחיד שעליו חתם.\n**ב. ינשים אותו.** המסמך המאוחר מתייחס למצבו הנוכחי, ולכן הוא מבטא את רצונו האחרון. אין צורך בביטול נפרד של הקודם.\n**ג. יפנה לוועדה המוסדית.** הוועדה מכריעה כשיש ספק ממשי. הפנייה אליה הייתה מתאימה אילו שני המסמכים נחתמו באותו יום.\n**ד. יפעל לפי דעת אשתו.** בהעדר הנחיות תקפות פועלים לפי הצהרה מפורשת של אדם קרוב על רצונו של החולה עצמו, ולא לפי העדפתה האישית של אשתו. הצהרתה הייתה קובעת רק אילו לא חתם על הנחיות והיא העידה מה הוא עצמו רצה.\n\nמלכודת: יימנע מהנשמה מפתה כי המסמך הראשון מפורט, אך המסמך המאוחר גובר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב)–(ג), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21.",
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב)–(ג), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21",
     "images": [],
     "topic": 34,
     "law": true,
@@ -23001,7 +23001,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". יפעל לפי דעת אשתו.** עדות של אדם קרוב מנחה כשאין מסמך. היא הייתה קובעת אילו לא חתם מעולם על הנחיות."
+          "body": ". יפעל לפי דעת אשתו.** בהעדר הנחיות תקפות פועלים לפי הצהרה מפורשת של אדם קרוב על רצונו של החולה עצמו, ולא לפי העדפתה האישית של אשתו. הצהרתה הייתה קובעת רק אילו לא חתם על הנחיות והיא העידה מה הוא עצמו רצה."
         }
       ]
     ],
@@ -23030,7 +23030,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: יימנע מהנשמה מפתה כי המסמך הראשון מפורט, אך המסמך המאוחר גובר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21."
+        "text": "\nמלכודת: יימנע מהנשמה מפתה כי המסמך הראשון מפורט, אך המסמך המאוחר גובר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 14(ב)–(ג), 34(א) ו־43(א)(1)–(2), עמ׳ 9, 17 ו־20–21."
       }
     ],
     "content_changed": true
@@ -71010,8 +71010,8 @@
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**הנחיות רפואיות מקדימות תקפות חמש שנים אם לא נקבע אחרת. הן קודמות לעדות של אדם קרוב על רצון החולה.**\n\n**א. לפי הכרעת הוועדה המוסדית.** הוועדה מכריעה כשיש ספק או מחלוקת. הפנייה אליה הייתה מתאימה אילו הייתה סתירה בין שני מסמכים.\n**ב. לפי עדות אשתו.** הצהרת אדם קרוב מנחה את הצוות כשאין הנחיות. היא הייתה קובעת אילו לא חתם על מסמך.\n**ג. לפי החלטת הרופא האחראי.** הרופא האחראי מחליט כשרצון החולה אינו ידוע. כך היה אילו לא היו מסמך, מיופה כוח או אדם קרוב.\n**ד. לפי ההנחיות שחתם.** הן בתוקף, והן עוסקות במצבו הנוכחי. הצוות יסביר לאשתו שהוא פועל לפי רצונו הכתוב.\n\nמלכודת: לפי עדות אשתו מפתה כי דבריו מאוחרים יותר, אך ההנחיות הכתובות עדיין בתוקף.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג) ו־34(א), עמ׳ 8–9 ו־17.",
-    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג) ו־34(א), עמ׳ 8–9 ו־17",
+    "explanation": "**הנחיות רפואיות מקדימות תקפות חמש שנים אם לא נקבע אחרת. הן קודמות לעדות של אדם קרוב על רצון החולה.**\n\n**א. לפי הכרעת הוועדה המוסדית.** הוועדה מכריעה כשאי אפשר לקבוע בבירור את רצונו מההנחיות שנתן, או כשההנחיות אינן מתאימות לנסיבות המקרה. כאן ההנחיות בתוקף ועוסקות בהנשמה במצבו, ולכן אין צורך בהכרעתה.\n**ב. לפי עדות אשתו.** הצהרת אדם קרוב מנחה את הצוות כשאין הנחיות. היא הייתה קובעת אילו לא חתם על מסמך.\n**ג. לפי החלטת הרופא האחראי.** הרופא האחראי מחליט כשרצון החולה אינו ידוע. כך היה אילו לא היו מסמך, מיופה כוח או אדם קרוב.\n**ד. לפי ההנחיות שחתם.** הן בתוקף, והן עוסקות במצבו הנוכחי. הצוות יסביר לאשתו שהוא פועל לפי רצונו הכתוב.\n\nמלכודת: לפי עדות אשתו מפתה כי דבריו מאוחרים יותר, אך ההנחיות הכתובות עדיין בתוקף.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג), 34(א) ו־35, עמ׳ 8–9 ו־17–18.",
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג), 34(א) ו־35, עמ׳ 8–9 ו־17–18",
     "images": [],
     "topic": 34,
     "law": true,
@@ -71032,7 +71032,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לפי הכרעת הוועדה המוסדית.** הוועדה מכריעה כשיש ספק או מחלוקת. הפנייה אליה הייתה מתאימה אילו הייתה סתירה בין שני מסמכים."
+          "body": ". לפי הכרעת הוועדה המוסדית.** הוועדה מכריעה כשאי אפשר לקבוע בבירור את רצונו מההנחיות שנתן, או כשההנחיות אינן מתאימות לנסיבות המקרה. כאן ההנחיות בתוקף ועוסקות בהנשמה במצבו, ולכן אין צורך בהכרעתה."
         }
       ],
       [
@@ -71082,7 +71082,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: לפי עדות אשתו מפתה כי דבריו מאוחרים יותר, אך ההנחיות הכתובות עדיין בתוקף.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג) ו־34(א), עמ׳ 8–9 ו־17."
+        "text": "\nמלכודת: לפי עדות אשתו מפתה כי דבריו מאוחרים יותר, אך ההנחיות הכתובות עדיין בתוקף.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 13, 14(ב)–(ג), 34(א) ו־35, עמ׳ 8–9 ו־17–18."
       }
     ],
     "sourceOptionOrder": true,
@@ -124497,7 +124497,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Discharge depends on whether the help a patient still needs is available at home. She needs physical help to stand, is still improving, and nobody at home can give it.**\n\n**A. Home, with her husband's reminders.** Simple cues from a caregiver suit a patient with cognitive impairment. This would be right if she could rise from a chair by herself.\n**B. Inpatient rehabilitation for longer.** She still needs physical help to stand, and only the ward can give it. She improves each week, so a longer stay can make a safe return home possible.\n**C. Home, with clinic visits for exercise.** Clinic exercise suits a patient who manages between visits. It would fit if she could stand up alone and lived near the clinic.\n**D. A long-term nursing home place.** Extremely severe disability may have very limited potential for benefit. This would fit if she had stopped improving and needed two people at all hours.\n\nTrap: Home, with her husband's reminders is tempting because she walks well, but she cannot rise without arms that he is unable to offer.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821, 822, Table 55-3.",
+    "explanation": "**Discharge depends on whether the help a patient still needs is available at home. She needs physical help to stand, is still improving, and nobody at home can give it.**\n\n**A. Home, with her husband's reminders.** Simple cues from a caregiver suit a patient with cognitive impairment. This would be right if she could rise from a chair by herself.\n**B. Inpatient rehabilitation for longer.** She still needs physical help to stand, and only the ward can give it. She improves each week, so a longer stay can make a safe return home possible.\n**C. Home, with clinic visits for exercise.** Clinic exercise suits a patient who manages between visits. It would fit if she could stand up alone and lived near the clinic.\n**D. A long-term nursing home place.** Extremely severe disability may have very limited potential for benefit. This would fit if she had stopped improving and needed two people at all hours.\n\nTrap: Home, with her husband's reminders is tempting because she walks well, but she cannot rise without hands-on help that he is unable to give.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821, 822, Table 55-3.",
     "ref": "Hazzard 8e, Ch. 55, pp. 820, 821, 822, Table 55-3",
     "images": [],
     "topic": 36,
@@ -124569,7 +124569,7 @@
         ]
       },
       {
-        "text": "\nTrap: Home, with her husband's reminders is tempting because she walks well, but she cannot rise without arms that he is unable to offer.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821, 822, Table 55-3."
+        "text": "\nTrap: Home, with her husband's reminders is tempting because she walks well, but she cannot rise without hands-on help that he is unable to give.\n\nReference · Hazzard 8e, Ch. 55, pp. 820, 821, 822, Table 55-3."
       }
     ],
     "content_changed": true
@@ -509957,8 +509957,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Months of prednisone can suppress the adrenal glands long after treatment ends. Without a test that shows recovery, give hydrocortisone to cover surgery under regional or general anesthesia.**\n\n**A. Hydrocortisone if hypotension develops.** This would be right if she had not taken steroids in the past year.\n**B. Intravenous hydrocortisone at induction.** Her adrenal glands may not respond to the stress of surgery. An intravenous dose at induction prevents a crisis.\n**C. Oral prednisone 5 mg that morning.** A small tablet replaces a daily need and not the need during surgery. Oral cover fits a minor procedure under local anesthesia.\n**D. Surgery after adrenal testing.** Testing shows whether the adrenal glands have recovered. It would fit a planned operation that can wait.\n\nTrap: Hydrocortisone if hypotension develops is tempting because she feels well, but she stopped prednisone only last week.\n\nReference · Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations.",
-    "ref": "Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations",
+    "explanation": "**Months of prednisone can suppress the adrenal glands long after treatment ends. Without a test that shows recovery, give hydrocortisone to cover surgery under regional or general anesthesia.**\n\n**A. Hydrocortisone if hypotension develops.** This would be right if she had not taken steroids in the past year.\n**B. Intravenous hydrocortisone at induction.** Her adrenal glands may not respond to the stress of surgery under spinal anesthesia, so give hydrocortisone 100 mg intravenously at induction, followed by an infusion of 200 mg over 24 hours. Cover then continues with an increased oral dose for 48 hours once she can eat.\n**C. Oral prednisone 5 mg that morning.** A small tablet replaces a daily need and not the need during surgery. Oral cover fits a minor procedure under local anesthesia.\n**D. Surgery after adrenal testing.** Testing shows whether the adrenal glands have recovered. It would fit a planned operation that can wait.\n\nTrap: Hydrocortisone if hypotension develops is tempting because she feels well, but she stopped prednisone only last week.\n\nReference · Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations, Table 8.",
+    "ref": "Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations, Table 8",
     "images": [],
     "topic": 71,
     "law": false,
@@ -509986,7 +509986,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous hydrocortisone at induction.** Her adrenal glands may not respond to the stress of surgery. An intravenous dose at induction prevents a crisis."
+          "body": ". Intravenous hydrocortisone at induction.** Her adrenal glands may not respond to the stress of surgery under spinal anesthesia, so give hydrocortisone 100 mg intravenously at induction, followed by an infusion of 200 mg over 24 hours. Cover then continues with an increased oral dose for 48 hours once she can eat."
         }
       ],
       [
@@ -510029,7 +510029,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrocortisone if hypotension develops is tempting because she feels well, but she stopped prednisone only last week.\n\nReference · Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations."
+        "text": "\nTrap: Hydrocortisone if hypotension develops is tempting because she feels well, but she stopped prednisone only last week.\n\nReference · Hazzard 8e, Ch. 97, p. 1532. European Society of Endocrinology and Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024, Recommendations, Table 8."
       }
     ],
     "content_changed": true
@@ -517903,7 +517903,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**At age 65 or older, any loss of consciousness after a head injury calls for head computed tomography within 8 hours, even when the patient now looks well.**\n\n**A. Magnetic resonance imaging within 5 hours.** Computed tomography is the first scan after a head injury with loss of consciousness at her age. Magnetic resonance imaging would be added later if symptoms were not explained.\n**B. Head computed tomography within 5 hours.** Loss of consciousness together with an age of 65 or over calls for a scan within 8 hours of the injury. Three of those hours have passed.\n**C. Head computed tomography tomorrow morning.** Loss of consciousness at her age calls for a scan within 8 hours of the injury. Tomorrow morning is too late for that.\n**D. Discharge with written advice.** Written advice is given after a minor head injury without a reason for imaging, or after a normal scan. Her loss of consciousness at 70 is such a reason.\n\nTrap: Discharge with written advice and a companion is tempting because she looks well, but she lost consciousness and is over 65.\n\nReference · Hazzard 8e, Ch. 63, pp. 994, 995. NICE NG232, Head injury, recommendations 1.5.9 and 1.10.2.",
+    "explanation": "**At age 65 or older, any loss of consciousness after a head injury calls for head computed tomography within 8 hours, even when the patient now looks well.**\n\n**A. Magnetic resonance imaging within 5 hours.** Computed tomography is the first scan after a head injury with loss of consciousness at her age. Magnetic resonance imaging would be added later if symptoms were not explained.\n**B. Head computed tomography within 5 hours.** Loss of consciousness together with an age of 65 or over calls for a scan within 8 hours of the injury. Three of those hours have passed.\n**C. Head computed tomography tomorrow morning.** Loss of consciousness at her age calls for a scan within 8 hours of the injury. Tomorrow morning is too late for that.\n**D. Discharge with written advice.** Written advice is given after a minor head injury without a reason for imaging, or after a normal scan. Her loss of consciousness at 70 is such a reason.\n\nTrap: Discharge with written advice is tempting because she looks well, but she lost consciousness and is 65 or older.\n\nReference · Hazzard 8e, Ch. 63, pp. 994, 995. NICE NG232, Head injury, recommendations 1.5.9 and 1.10.2.",
     "ref": "Hazzard 8e, Ch. 63, pp. 994, 995. NICE NG232, Head injury, recommendations 1.5.9 and 1.10.2",
     "images": [],
     "topic": 39,
@@ -517975,7 +517975,7 @@
         ]
       },
       {
-        "text": "\nTrap: Discharge with written advice and a companion is tempting because she looks well, but she lost consciousness and is over 65.\n\nReference · Hazzard 8e, Ch. 63, pp. 994, 995. NICE NG232, Head injury, recommendations 1.5.9 and 1.10.2."
+        "text": "\nTrap: Discharge with written advice is tempting because she looks well, but she lost consciousness and is 65 or older.\n\nReference · Hazzard 8e, Ch. 63, pp. 994, 995. NICE NG232, Head injury, recommendations 1.5.9 and 1.10.2."
       }
     ],
     "content_changed": true
@@ -643093,7 +643093,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Patients on supplemental feeding need added free water. More fluid may be needed when fever or a heavily draining wound increases losses.**\n\n**A. Add arginine- and zinc-enriched supplements.** High-energy, high-protein oral supplements containing arginine, zinc, antioxidants, and micronutrients for more than 4 weeks aid healing when intake is inadequate. This resident already achieves the 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein targets.\n**B. Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, with extra fluids needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses.\n**C. Add a daily multivitamin-mineral tablet.** A daily multivitamin and mineral supplement providing recommended daily allowances is advised when general nutritional deficiencies are suspected, but there is no evidence for extra vitamins or minerals without deficiency.\n**D. Consult a nutritionist for anorexia care.** Nutritionist consultation helps investigate elders who refuse to eat or report lack of hunger. This resident is already meeting daily energy and protein goals.\n\nTrap: Adding arginine- and zinc-enriched supplements is tempting for a stage 3 pressure injury, but this resident already meets 32 kcal/kg and 1.4 g/kg protein daily while losing extra fluid from heavy exudate and fever.\n\nReference · Hazzard 8e, Ch. 46, p. 692.",
+    "explanation": "**Patients on supplemental feeding need added free water. More fluid may be needed when fever or a heavily draining wound increases losses.**\n\n**A. Add arginine- and zinc-enriched supplements.** High-energy, high-protein oral supplements containing arginine, zinc, antioxidants, and micronutrients for more than 4 weeks aid healing when intake is inadequate. This resident already achieves the 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein targets.\n**B. Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, and extra fluids may be needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses. Her heavy exudate and intermittent fever are such losses.\n**C. Add a daily multivitamin-mineral tablet.** A daily multivitamin and mineral supplement providing recommended daily allowances is advised when general nutritional deficiencies are suspected, but there is no evidence for extra vitamins or minerals without deficiency.\n**D. Consult a nutritionist for anorexia care.** Nutritionist consultation helps investigate elders who refuse to eat or report lack of hunger. This resident is already meeting daily energy and protein goals.\n\nTrap: Adding arginine- and zinc-enriched supplements is tempting for a stage 3 pressure injury, but this resident already meets 32 kcal/kg and 1.4 g/kg protein daily while losing extra fluid from heavy exudate and fever.\n\nReference · Hazzard 8e, Ch. 46, p. 692.",
     "explanationParts": [
       {
         "text": "**Patients on supplemental feeding need added free water. More fluid may be needed when fever or a heavily draining wound increases losses.**\n"
@@ -643134,7 +643134,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, with extra fluids needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses."
+          "body": ". Increase free-water fluid intake.** Free water must be added for patients on supplemental feeding, and extra fluids may be needed when fever, vomiting, profuse sweating, diarrhea, or heavily exuding wounds increase fluid losses. Her heavy exudate and intermittent fever are such losses."
         }
       ],
       [
@@ -672308,10 +672308,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Despite a calm lucid interval, abrupt fluctuating confusion and failed brief attention screening indicate delirium, warranting withdrawal of culprit histamine-2 receptor antagonists such as famotidine.**\n\n**A. Continue current drugs and monitor symptoms.** Lucid intervals are characteristic of delirium and can deceive clinicians, while untreated delirium accelerates cognitive and functional decline in underlying dementia.\n**B. Increase the memory medication dose.** Dementia progresses insidiously over weeks to months, whereas mental status changes developing over hours to days indicate superimposed delirium requiring removal of precipitants.\n**C. Discontinue the reflux medication.** Missing the day of the week and months backward is a positive brief screen, so complete a diagnostic assessment for delirium. Famotidine is associated with delirium and was added four days ago, so stop it now.\n**D. Hold the oral diabetes medication.** Metformin is not among the psychoactive or histamine-2 receptor antagonist medications implicated in delirium, whereas newly added famotidine is a recognized culprit.\n\nTrap: Continue current drugs and monitor symptoms appears reasonable during his calm conversation, but the abrupt fluctuating change and the positive screen make delirium likely during a lucid interval.\n\nReference · Hazzard 8e, Ch. 58, pp. 883–884.",
+    "explanation": "**Despite a calm lucid interval, abrupt fluctuating confusion with a failed brief attention screen points to delirium, which a diagnostic interview then confirms. Famotidine, a histamine-2 receptor antagonist added four days ago, should be withdrawn.**\n\n**A. Continue current drugs and monitor symptoms.** Lucid intervals are characteristic of delirium and can deceive clinicians, while untreated delirium accelerates cognitive and functional decline in underlying dementia.\n**B. Increase the memory medication dose.** Dementia progresses insidiously over weeks to months, whereas mental status changes developing over hours to days indicate superimposed delirium requiring removal of precipitants.\n**C. Discontinue the reflux medication.** Missing the day of the week and months backward is a positive brief screen, so complete a diagnostic assessment for delirium. Famotidine is associated with delirium and was added four days ago, so stop it now.\n**D. Hold the oral diabetes medication.** Metformin is not among the psychoactive or histamine-2 receptor antagonist medications implicated in delirium, whereas newly added famotidine is a recognized culprit.\n\nTrap: Continue current drugs and monitor symptoms appears reasonable during his calm conversation, but the abrupt fluctuating change and the positive screen make delirium likely during a lucid interval.\n\nReference · Hazzard 8e, Ch. 58, pp. 883–884.",
     "explanationParts": [
       {
-        "text": "**Despite a calm lucid interval, abrupt fluctuating confusion and failed brief attention screening indicate delirium, warranting withdrawal of culprit histamine-2 receptor antagonists such as famotidine.**\n"
+        "text": "**Despite a calm lucid interval, abrupt fluctuating confusion with a failed brief attention screen points to delirium, which a diagnostic interview then confirms. Famotidine, a histamine-2 receptor antagonist added four days ago, should be withdrawn.**\n"
       },
       {
         "options": [
@@ -676945,7 +676945,9 @@
         "text": "\nTrap: Radiation therapy to the mediastinum is tempting as a familiar treatment for malignant caval obstruction, but his tumor is lymphoma, in which chemotherapy is effective.\n\nReference · Harrison 22e, Ch. 80, p. 586."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "live mcq-3733c04c has the same mild superior vena cava syndrome from a chemotherapy-sensitive tumor, the same chemotherapy key and the same radiation near-miss; swapping small-cell carcinoma for lymphoma did not change the decision. Harrison Ch. 80 topic 26 keeps four other practice items (stenting, radiation, chemotherapy, brain imaging)."
   },
   {
     "id": "mcq-f29b903fff4aac6dfaebb157",
@@ -685045,7 +685047,9 @@
       {
         "text": "\nTrap: Type 2 myocardial infarction is suggested by the pneumonia, low oxygen saturation and rapid atrial fibrillation, but the fresh coronary thrombus shows acute atherothrombosis.\n\nReference · Harrison 22e, Ch. 286, pp. 2114, 2118"
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "live mcq-7dd9867c asks the same type 1 versus type 2 infarction label, decided in both by a thrombus on a disrupted plaque after a dynamic troponin rise, and neither label leads to a different decision here; Harrison Ch. 286 topic 17 keeps 16 other active practice items."
   },
   {
     "id": "mcq-8ea67a30a9f8ab42afa8c0d3",
@@ -716093,7 +716097,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the ventricular complex is too narrow for resynchronization.**\n\n**A. Cardiac resynchronization therapy.** Resynchronization is for a ventricular complex of at least 150 milliseconds, above all with left bundle branch block. Hers lasts 118 milliseconds.\n**B. Ivabradine.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration.\n**C. Implantable defibrillator.** A defibrillator reduces sudden death but does not improve quality of life, so it does not address her priority of easier breathing. It would be central after resuscitation from a cardiac arrest due to a ventricular tachyarrhythmia.\n**D. Transcatheter edge-to-edge mitral repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully.\n\nTrap: Cardiac resynchronization therapy is tempting because her ejection fraction is low and symptoms are disabling, but her ventricular complex is too narrow.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "explanation": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the duration of the ventricular complex (QRS) is too short for resynchronization.**\n\n**A. Cardiac resynchronization therapy.** Resynchronization is for a QRS duration of at least 150 milliseconds, above all with left bundle branch block. Hers lasts 118 milliseconds.\n**B. Ivabradine.** The benefit of ivabradine was shown in sinus rhythm with a resting rate of at least 70 beats/min, whereas her rate is 64. A faster rate despite beta blockade at target or maximally tolerated dose would make it a consideration.\n**C. Implantable defibrillator.** A defibrillator reduces sudden death but does not improve quality of life, so it does not address her priority of easier breathing. It would be central after resuscitation from a cardiac arrest due to a ventricular tachyarrhythmia.\n**D. Transcatheter edge-to-edge mitral repair.** Her severe regurgitation and symptoms persist despite maximally tolerated therapy and euvolemia, a setting in which repair reduced heart failure admissions and mortality. A multidisciplinary heart team including a geriatrician should evaluate her carefully.\n\nTrap: Cardiac resynchronization therapy is tempting because her ejection fraction is low and symptoms are disabling, but her QRS duration of 118 milliseconds is too short.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
     "images": [],
     "topic": 18,
@@ -716115,7 +716119,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiac resynchronization therapy.** Resynchronization is for a ventricular complex of at least 150 milliseconds, above all with left bundle branch block. Hers lasts 118 milliseconds."
+          "body": ". Cardiac resynchronization therapy.** Resynchronization is for a QRS duration of at least 150 milliseconds, above all with left bundle branch block. Hers lasts 118 milliseconds."
         }
       ],
       [
@@ -716142,7 +716146,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the ventricular complex is too narrow for resynchronization.**\n"
+        "text": "**Severe secondary mitral regurgitation with persistent symptoms despite optimized therapy and euvolemia supports assessment for transcatheter repair, particularly when the duration of the ventricular complex (QRS) is too short for resynchronization.**\n"
       },
       {
         "options": [
@@ -716165,7 +716169,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cardiac resynchronization therapy is tempting because her ejection fraction is low and symptoms are disabling, but her ventricular complex is too narrow.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184."
+        "text": "\nTrap: Cardiac resynchronization therapy is tempting because her ejection fraction is low and symptoms are disabling, but her QRS duration of 118 milliseconds is too short.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184."
       }
     ],
     "content_changed": true
@@ -727412,7 +727416,9 @@
         "text": "\nTrap: Bladder outlet obstruction from the anticholinergic has raised the pressure in the kidneys is tempting in an older woman taking an anticholinergic, but her bladder scan shows little residual urine and creatinine recovered with fluids and stopping the angiotensin-converting enzyme inhibitor.\n\nReference · Harrison 22e, Ch. 321, p. 2373."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "live mcq-7fba125f asks the same mechanism of a quickly reversible creatinine rise with the same four choices (efferent loss from a renin-angiotensin inhibitor, afferent loss from an anti-inflammatory drug, tubular necrosis, outlet obstruction), only with the key flipped; Harrison Ch. 321 topic 83 keeps 47 other active practice items."
   },
   {
     "id": "mcq-d6ccdff1291d8f4ca0a34279",
@@ -738638,8 +738644,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**After stomach bleeding on full-dose rivaroxaban despite stomach protection, an older patient is better served by apixaban, at the standard dose while kidney function is normal.**\n\n**A. Apixaban at the standard dose.** At 75 or older, apixaban carries a lower risk of major bleeding, which matters after his bleed. His normal kidney function gives no reason to reduce the dose.\n**B. Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 50 mL/min or below, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed.\n**C. Rivaroxaban at the standard dose.** Full-dose rivaroxaban raises the risk of gastrointestinal bleeding, and he bled despite a proton pump inhibitor. Without that bleed, continuing it with stomach protection would be reasonable for someone who likes one daily tablet.\n**D. Apixaban at a reduced dose.** The reduced dose needs two of three features: age 80 or over, weight 60 kg or less and creatinine 1.5 mg/dL or more. He has only his age, so a lower dose would protect him less against stroke.\n\nTrap: Apixaban at a reduced dose is tempting after a bleed at 82, but he meets only one of the three criteria.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1203.",
-    "ref": "Hazzard 8e, Ch. 77, pp. 1202–1203",
+    "explanation": "**After stomach bleeding on full-dose rivaroxaban despite stomach protection, an older patient is better served by apixaban, at the standard dose while kidney function is normal.**\n\n**A. Apixaban at the standard dose.** At 75 or older, apixaban carries a lower risk of major bleeding, which matters after his bleed. His normal kidney function gives no reason to reduce the dose.\n**B. Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 50 mL/min or below, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed.\n**C. Rivaroxaban at the standard dose.** Full-dose rivaroxaban raises the risk of gastrointestinal bleeding, and he bled despite a proton pump inhibitor. Without that bleed, continuing it with stomach protection would be reasonable for someone who likes one daily tablet.\n**D. Apixaban at a reduced dose.** The reduced dose needs two of three features: age 80 or over, weight 60 kg or less and creatinine 1.5 mg/dL or more. He has only his age, so a lower dose would protect him less against stroke.\n\nTrap: Apixaban at a reduced dose is tempting after a bleed at 82, but he meets only one of the three criteria.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205.",
+    "ref": "Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205",
     "images": [],
     "topic": 41,
     "law": false,
@@ -738710,7 +738716,7 @@
         ]
       },
       {
-        "text": "\nTrap: Apixaban at a reduced dose is tempting after a bleed at 82, but he meets only one of the three criteria.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1203."
+        "text": "\nTrap: Apixaban at a reduced dose is tempting after a bleed at 82, but he meets only one of the three criteria.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205."
       }
     ],
     "content_changed": true

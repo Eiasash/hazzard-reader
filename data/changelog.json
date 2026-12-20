@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v945",
+      "date": "2026-12-20",
+      "changes": [
+        "Advance directives and the dying patient: explanations now say when a relative's statement of the patient's wishes counts and when the institutional committee decides",
+        "Delirium, heart failure, pressure injuries and rehabilitation after hip fracture: explanations corrected to match the book (the delirium screen needs a diagnostic interview, resynchronization needs a QRS of at least 150 ms)",
+        "Head injury, apixaban dosing in atrial fibrillation and steroid cover for surgery: explanations now give the full rule, including the two-of-three apixaban dose criteria and the hydrocortisone regimen before and after surgery",
+        "Kidney injury, heart attack types and superior vena cava obstruction: three repeated questions taken out"
+      ]
+    },
+    {
       "version": "v944",
       "date": "2026-12-20",
       "changes": [

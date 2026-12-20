@@ -8923,12 +8923,6 @@
       "firstSix": "High energy high protein supplements are",
       "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
     },
-    "question/mcq-04417c208d04f29d98f77b77/option/1@1b7fb7024524e6cb5f2a917e057f8357ca92796d028442a6d50b2e4ea15f15f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Additional fluids may be needed for",
-      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
-    },
     "question/mcq-04417c208d04f29d98f77b77/option/2@7d7fbccc591658fcd5560ec7793b30a21acc93188b8b8c3acdedfa88f03716ac": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -177835,12 +177829,6 @@
       "firstSix": "Delirium an acute disorder of attention",
       "sha256": "ad1cb1d3b9dd8a402f6b25c40093c9cb9fac4b69d03fc9227cdfdd647a11d428"
     },
-    "question/mcq-38556424a17cd8a0c0e2ae5e/opening@8d1871b86904fb2d33ddc7bcdb80adee6a32a34b82389a782dfc2c155175a62e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 883",
-      "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
-      "sha256": "02da3851af7ec63df422baaad27b0ce5b8060b890c6c061f28dd26d1d9430630"
-    },
     "question/mcq-38556424a17cd8a0c0e2ae5e/option/0@794b1441e4c1acede545824a2d041e291ba3ea3405fb8cefa1b4846d7a80bb0a": {
       "source": "Hazzard 8e",
       "locator": "p. 883",
@@ -179340,36 +179328,6 @@
       "locator": "p. 1619",
       "firstSix": "Intramuscular or subcutaneous methotrexate can be",
       "sha256": "728bf66491fa786d458ece8baa632e046375d4db42d4062798f17f4c90a0a5b4"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/0@020f57c9ff1fffb5bd7d72ac79d7efd1a8c766721d50392ae0f3f4e72d0d170e": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Radiation therapy is the primary treatment",
-      "sha256": "462b5df56d1dc505cbcc014db7e0d16e3bc946f1946c1511dc3c42c776b116a3"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/1@8c5aacc7d427b14d5c40f49797724ff7aef38e9848a130c0b3ef46158e732b38": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Early stenting may be necessary in",
-      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/2@f27814ed2e2d5ffd86c2c45b9b35c3b4cf97730504912665077a99e1c53cf46c": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Che motherapy is effective when the",
-      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/3@27df70b5757bbaf296e4e15627113a30d95cbfb7c3ffbc8e3b9ca49c7128b6f6": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "In these cases catheter removal should",
-      "sha256": "b72fe4d7fae7a7b0303bd9f7c9c894a8e5cf006133c697ccb76f85ba81b70c28"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/3@6d085569c8e10ee3e25c39dcdbceac6e8dde425bb592e6cd230a70b1ed8e45b3": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "In these cases catheter removal should",
-      "sha256": "b72fe4d7fae7a7b0303bd9f7c9c894a8e5cf006133c697ccb76f85ba81b70c28"
     },
     "question/mcq-073bdc4b1dcb77b830e53676/opening@5ba98e175024fcf31115cecabbd4f0540e61d1a2976b3aab1274d6dcc42fdf4c": {
       "source": "Hazzard 8e",
@@ -186804,72 +186762,6 @@
       "locator": "p. 2124",
       "firstSix": "If the rate remains Primary prevention",
       "sha256": "3fe2e77e11abfd68ff9d1d064506f7c08d1e99c94277dee19af11bf387312855"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/opening@0ba6c058762b36defb88a3de75df75c659fbdd7aa67868d94eacbde107a9fa07": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Evidence of an imbalance between myocardial",
-      "sha256": "10f0ede6ceb7d8dcc9c66e0ada95821dce1e30ef0b6054ed4bdc989d309f40a1"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/opening@8deb8068dbfb748731b281a51e99f02056efc1011bcbdbe2adce5dc3bc08f201": {
-      "source": "Harrison 22e",
-      "locator": "p. 2114",
-      "firstSix": "2114 is d a a a",
-      "sha256": "daf19d58205a9b60bccd45bfe0a25c5523f0445891fbcf0474e965c40ccba465"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/0@2e1918c07b33e332e09779bf66710bcff0da9b61be6f89bb6f7f99bae8add0de": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Evidence of an imbalance between myocardial",
-      "sha256": "10f0ede6ceb7d8dcc9c66e0ada95821dce1e30ef0b6054ed4bdc989d309f40a1"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/0@80735eaee0ef33f3cbbb65b21617907893352971664f1e72a5090d0c693d6dad": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Evidence of an imbalance between myocardial",
-      "sha256": "10f0ede6ceb7d8dcc9c66e0ada95821dce1e30ef0b6054ed4bdc989d309f40a1"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/1@7c9509a62a09e545a43e05e5bdfef40e8d576f270b9ee315ee8a125f1244208f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2114",
-      "firstSix": "2114 is d a a a",
-      "sha256": "daf19d58205a9b60bccd45bfe0a25c5523f0445891fbcf0474e965c40ccba465"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/1@e785638e6231192b7fcd6727bbdc5b87a218db54c7d179ebd0bdbeec156602e9": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Criteria for Acute Myocardial Infarction types",
-      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/2@0863e2546cef66a1c6586fc8c8dc67d5856c7b28ee8ca0752a43e9f1f898085c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "TABLE 286-1 Definitions of Myocardial Injury",
-      "sha256": "e9dae3e1e5d7954e02941495585b61cc9cfd2c879017aa194228bc2f236e1e2b"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/2@218a0f09ae15f7179d002790382d92066978b0df37a78df2e61c1a5a44c3eb62": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Criteria for Acute Myocardial Infarction types",
-      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/3@2a11a6c6b9548c66011127d06d375b41385be0ad35045dda94001dbefe6d1fb3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "TABLE 286-1 Definitions of Myocardial Injury",
-      "sha256": "e9dae3e1e5d7954e02941495585b61cc9cfd2c879017aa194228bc2f236e1e2b"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/option/3@489b99457ff159abd8b29435a00e1d0fb777a7a438b1a21fb97bb9d46ad4f53d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2114",
-      "firstSix": "Patients who present without ST-segment elevation",
-      "sha256": "b48dda9b7697e46728bc27db7020cab292876cf30b65515668416bbad1a0a16f"
-    },
-    "question/mcq-e5e7997b7d4c88362701d121/trap@d1ca2ea8eb0ade3b79a342210cd52efe5cabdf6bd3640e1f92623f7efd2b7519": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Evidence of an imbalance between myocardial",
-      "sha256": "10f0ede6ceb7d8dcc9c66e0ada95821dce1e30ef0b6054ed4bdc989d309f40a1"
     },
     "question/mcq-ea7d684a79ddfa6a8b554b5e/opening@113638257cdcd79a1541259387b293406d4ebf96586d71a751b993115de35688": {
       "source": "Hazzard 8e",
@@ -203101,12 +202993,6 @@
       "firstSix": "It should also be considered in",
       "sha256": "b6bfa22a6f5adda50d29a35fa80fed50dc20c299c41384692809b3e510be3028"
     },
-    "question/mcq-cbb1b4b0f5f7bc542908e061/opening@2530b5487a50fa5dec313eecc996e62ea11d1d72ccc3238d8cd816c12fa3a251": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In the COAPT trial among patients",
-      "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
-    },
     "question/mcq-cbb1b4b0f5f7bc542908e061/option/1@8b9d49002832b37017955b056769e2c00634a25e91c75350a63e3c97a647b1a3": {
       "source": "Hazzard 8e",
       "locator": "p. 1183",
@@ -204110,12 +203996,6 @@
       "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41"
     },
     "question/mcq-44bb36bce555c870dfffd878/option/1@3cc9b327bbd380f8abb63a0042cee4f7a5a36665962ea3ee1df53aa8d76251df": {
-      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
-      "locator": "section: 1.5.9",
-      "firstSix": "For people 16 and over who",
-      "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41"
-    },
-    "question/mcq-44bb36bce555c870dfffd878/trap@37f0ea313c62f8bfc21433803a1778d8e772b1b6992e55029182bb5671eb8b59": {
       "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
       "locator": "section: 1.5.9",
       "firstSix": "For people 16 and over who",
@@ -210013,18 +209893,6 @@
       "firstSix": "Recommendations on diagnosis and therapy of",
       "sha256": "4b5f0ce8cd5ea394ec3f11da5c8100697392e70c2b775da33301ba918e67ffe9"
     },
-    "question/mcq-72e57bfdf225764c5f926837/option/1@7a40a3c7ba65c79a2a903f6b8ae4ead9e3c18bbba0b303f899af720670bcb561": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "In case of post-operative complications eg",
-      "sha256": "45a3e405f7f7c8d6622b3bb0262bc2c0d7a35da263e42bc738fb1a39c88d9ce6"
-    },
-    "question/mcq-72e57bfdf225764c5f926837/option/1@fc33607c8aa10906be680aa5b4028fe8ebab314b605b3852901da26e08bb75a5": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Adrenal crisis is characterized by the",
-      "sha256": "def5f45b408d83305f88b5f0a34ed0297fce9745773ba2904f6600ea02034f15"
-    },
     "question/mcq-72e57bfdf225764c5f926837/option/2@e0a760a51e827df222f47920c5ee303068102356ba05085713e8b5537a91b993": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
       "locator": "section: Recommendations",
@@ -215437,12 +215305,6 @@
       "firstSix": "Patients must demonstrate that they are",
       "sha256": "027756888876d5f4d37a17a79609b1a12d3da033ed1e593f9d260727fe3f7073"
     },
-    "question/mcq-1c685beb5a151f2a77188d3d/trap@1c4ef472d9e08d970f976c628cc90272f50e3f1b18584dacac7a019c01751259": {
-      "source": "Hazzard 8e",
-      "locator": "p. 822",
-      "firstSix": "If the patient has the necessary",
-      "sha256": "e2c3deb8fa024f400500f0900a0272fa7bc265ce8f7e6416fa25531c237f7051"
-    },
     "question/mcq-37ef91fd69035d54488aac20/opening@23e20d9a33ae61e09aec25d1b4c3b79c3f26a8a0cbd9a1815cf05cc3a45c00ed": {
       "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf",
       "locator": "PDF p. 11",
@@ -216229,18 +216091,6 @@
       "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
       "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
     },
-    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/0@796dcc17a138f47a1b2a85fd6266b3dd2da29b353956c57c922ba07e1eedeac9": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
-      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
-    },
-    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/0@f059a0629340ad5177e0ff2aa491b59c123b6c1a07cd6a2b4c32ed7ee5f1a581": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
-      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
-    },
     "question/mcq-c1ccbb8fa3fae19de6db05d3/option/1@2dabd6c38e9ea1e4960886c5f29c98c480ab8f7be91ea22a5eeca3a389fd6ea8": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 9",
@@ -216540,18 +216390,6 @@
       "locator": "PDF p. 20",
       "firstSix": "א42 מקדימות לפי הוראות סימן ב",
       "sha256": "06efec92e1a6ce9b1fa0b78b0fd35b6f704eab45b0e7d086c3c8a3daaadb7047"
-    },
-    "question/mcq-52800532ecec81ea317c0bbf/option/3@c14c5ba3f14a0923eacc429b8d6b48d823bb559eae9edb289d9c27a6cab7a24c": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
-      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
-    },
-    "question/mcq-52800532ecec81ea317c0bbf/option/3@efa49792606ac2aedada5180be6bcea1025ac6d12c6f0a7069244a8c6030f3bf": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
-      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
     },
     "question/mcq-52800532ecec81ea317c0bbf/trap@40c29af07efe3f265d0ce8f21d7372f030d110fe3c7d59f28dbe3c784fc49193": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -245683,36 +245521,6 @@
       "firstSix": "A cerebrospinal fluid CSF pattern that",
       "sha256": "0a21ebcedc8102b17c1cfa9ea96a5b88448d86ae54abb7271dab5675284ed841"
     },
-    "question/mcq-06a132f4aaf636f8950b1a1f/opening@d22b30faad3055fda31362705bb681fb96ec0368ac55b4c06262e4546ab2d007": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Che motherapy is effective when the",
-      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/0@f0062d42be883764ba3e83dc81b5a18d0405c6a9d5ef940cd6b99129101750f7": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Che motherapy is effective when the",
-      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/1@d8dff476eb05af679b6eda8b1152bb59b5b8d8488a2b37ba9dae7e5ac508f807": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Early stenting may be necessary in",
-      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/option/2@17f0df43e9bf276e7265a9f8339355e3a9f64fc7dcce0ee7f862bc5d9aec3a68": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Che motherapy is effective when the",
-      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
-    },
-    "question/mcq-06a132f4aaf636f8950b1a1f/trap@c8eba9bc5fc3420e887eeba54573b41325c02e105b100cf22dcb1d7fcb11ee60": {
-      "source": "Harrison 22e",
-      "locator": "p. 586",
-      "firstSix": "Che motherapy is effective when the",
-      "sha256": "f0ed06db7750d010d9207081f991d4eeb323b52500790042e598f3b484cf7767"
-    },
     "question/mcq-10d50c61bfdfc4dc0f8f1b98/opening@c52f8486a13bdb83044e3eaf8275293243be62ec903d149b353259f6125d96f2": {
       "source": "Harrison 22e",
       "locator": "p. 2205",
@@ -246402,66 +246210,6 @@
       "locator": "p. 2959",
       "firstSix": "These crystals are strongly negative birefringent",
       "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
-    },
-    "question/mcq-6f4a335784db22081022b29c/opening@85804828613e8cad197623923cd31a7d56160f214d6e017d1032971a7784c848": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Glomerular filtration can be maintained despite",
-      "sha256": "3fa90ff389ea0721620dd4adfaf7505c0ab24eda4b60ad4a6b56ce6bcb816e83"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/0@3ba0b436314a00c89a998ea712d12b227e698ccc01cd356d4bd493d3dff9699d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Intrarenal biosynthesis of vasodilator prostaglandins pros",
-      "sha256": "5f4c5b82931fc37a57e1f7ad6339274dd77accd5417e99a444dd6e783ebe8373"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/0@409b40fec69f2f8c5dec0c4164d94c5ad3c8118b9c0fcfeec94577f3606c3a87": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "The most common clinical conditions associated",
-      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/1@66eb007d3deaf3bbb06fba9c49fa9201f982ff27880b612894b6143e6ecd3879": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "By definition prerenal azotemia involves no",
-      "sha256": "5dee625e505880f2caf9619b6aaf9e383e05e23ad622f72d86345a90bb1c2c5e"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/1@c0366b6c02896a8d62d75662e88b13337baae60af524c5bed4a58ca05da2aac6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Glomerular filtration can be maintained despite",
-      "sha256": "3fa90ff389ea0721620dd4adfaf7505c0ab24eda4b60ad4a6b56ce6bcb816e83"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/2@273b18921429afcf44284ade1d68e2c5eb168a0661418f0867e04024e41d797d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "By definition prerenal azotemia involves no",
-      "sha256": "5dee625e505880f2caf9619b6aaf9e383e05e23ad622f72d86345a90bb1c2c5e"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/2@cfcc70d64e4330c4123b0ec6dba494009728595805c16ded6054ce6d3f15fb46": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Pro longed periods of prerenal azotemia",
-      "sha256": "bb99eab897ff0612d21d9b20cba92ced78ba359fa04564e43619b021061b2927"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/3@105fdfd174ee6eb56afa13b8366c917bb2efc8524649ebeb9f9c1f9b0bd0da97": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Common causes of community-acquired AKI include",
-      "sha256": "413732293ceaf8dabd5f6bbc3449563f3ddb21927d2e91a618d34f325fee42c7"
-    },
-    "question/mcq-6f4a335784db22081022b29c/option/3@b928f29eec530a8e3201b65e478ef3562cf6cf8a1a02f35fb65bfa9c3b80667d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "ETIOLOGY AND PATHOPHYSIOLOGY The causes of",
-      "sha256": "b95e7dbb7800ef569fff5e00ec5a4a2d58e34841be3e2adbcd2b4bf48aa31f51"
-    },
-    "question/mcq-6f4a335784db22081022b29c/trap@04850e75f8cb2d2def949e6a5ebcc51d4dda383dcd405a97f98f40933e7d1a97": {
-      "source": "Harrison 22e",
-      "locator": "p. 2373",
-      "firstSix": "Common causes of community-acquired AKI include",
-      "sha256": "413732293ceaf8dabd5f6bbc3449563f3ddb21927d2e91a618d34f325fee42c7"
     },
     "question/mcq-8473866b513f8b2d7907457b/opening@20bf9670acebcabe8e374a5d3aaff6c2af044f0f290fdcba8819e58cdf68c0d8": {
       "source": "Harrison 22e",
@@ -250579,19 +250327,7 @@
       "firstSix": "SDB can be diagnosed when the",
       "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
     },
-    "question/mcq-cbb1b4b0f5f7bc542908e061/option/0@21535a2eafb1a73859e303f45567ed701314b5c16882b7b9b2a1b0de5748ea8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "CRT is indicated in patients with",
-      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
-    },
     "question/mcq-cbb1b4b0f5f7bc542908e061/option/0@73783728c538fb9ae50334ea613517cad2a83b124292cd6ecdae6ee7a08d747a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "CRT is indicated in patients with",
-      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
-    },
-    "question/mcq-cbb1b4b0f5f7bc542908e061/trap@5dad40ccbea30a2f157acb697cba605c2ae5e63513df998f36c50cc91b28d5e6": {
       "source": "Hazzard 8e",
       "locator": "p. 1184",
       "firstSix": "CRT is indicated in patients with",
@@ -258226,6 +257962,96 @@
       "locator": "section: Table 8.1.",
       "firstSix": "Cognitive effects experienced immediately following an",
       "sha256": "e0f50f96f1eb4a5cc934542e27a5f8db238b7f7db93890d600e970360d6be03c"
+    },
+    "question/mcq-04417c208d04f29d98f77b77/option/1@170c23a240ee8b447a7088eed2004580324521b8e7cc1b5f9ccae179decfbcbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-04417c208d04f29d98f77b77/option/1@584a1cf0b948ad8609641c87fc378ee4e66f4b13c4591b810e47968f721a9a79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Additional fluids may be needed for",
+      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
+    },
+    "question/mcq-38556424a17cd8a0c0e2ae5e/opening@041750d488a0d4af91890dad3390ef29e2d14db2964dba1f47eb41182a5e9b32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "H2-receptor antagonists cimetidine famotidine nizatidine and",
+      "sha256": "b6de8b1e43e01890068426864c715e5581e5bbd2883686e88f63b42766853f9a"
+    },
+    "question/mcq-38556424a17cd8a0c0e2ae5e/opening@d49c938a887419bd7a6d69f2a7a410125d14d0d6ea2cf7a727201da7798f98d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Confusion Assessment Method ICU version CAM-ICU",
+      "sha256": "051b84cdeaaf7704f7ab8f387db0de4b92ea83f9f9f64193bbfc410835eaa6e0"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/3@0e8cf68a47ad3e21a7c7279a1d9e874dc092b7be766720b314fe853dbbe0cdeb": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf/option/3@4e5dc5639e05eae742071f952d043c11fa662d5f1da220d37b6e5415dc133eb8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/0@88fb755d8381923cd6d7d3f446bd0ca97d70a26f2de05722a80d1d3e98285d09": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "שההנחיות הרפואיות אינן מתאימות לנסיבות המקרה",
+      "sha256": "6493b541053d09a472fc161090f64a18e27d2264b58b9589e83201ad126a8877"
+    },
+    "question/mcq-c1ccbb8fa3fae19de6db05d3/option/0@e8a4264332b8c4666512b4824da39fffd4579a02f54c42c3e0fec911277f4df5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-cbb1b4b0f5f7bc542908e061/opening@59f87e92c715cbc6531d955139ccd6d08d3b6fa57dc30267c3b4240c41fc48d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In the COAPT trial among patients",
+      "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
+    },
+    "question/mcq-cbb1b4b0f5f7bc542908e061/option/0@cc7631ab29b92f9caf6ef132ae63728d5e36c5bb78c7b236d7598be174c9b3b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
+    },
+    "question/mcq-cbb1b4b0f5f7bc542908e061/trap@7dd539efe5b62442af0861007ba1af80d155ec2f86808d4f4a80d79c862e7f26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
+    },
+    "question/mcq-1c685beb5a151f2a77188d3d/trap@5c5cd1cf5f82ea66786fdcdc1ce87397044bcf3d3f84649ff5705a4c1db52f4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 820",
+      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
+      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
+    },
+    "question/mcq-44bb36bce555c870dfffd878/trap@97c2a8f993898667ee915c88c0d2143b30054318c60416af4650fc0e91a07e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Suitable agents for treatment of epilepsy",
+      "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
+    },
+    "question/mcq-72e57bfdf225764c5f926837/option/1@3886d733bbf40b52d0d6f72b4071e0b0128dd8af675dc0173d4fb6a04e5f55d1": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The duration and dose of the",
+      "sha256": "7251e58b07acc0e1cf7c8279890094d935b33908a4a98955f190273640c03a6e"
+    },
+    "question/mcq-72e57bfdf225764c5f926837/option/1@6cae95585dc565f4256e1cae4295a5227055170cb776aed5c2074d63b3f2817e": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "If the post-operative period is uncomplicated",
+      "sha256": "485c22de9a4609401955d7563aaa3894d3682cbc214ac511b3d765fae324cbf6"
     }
   },
   "corrections": {
@@ -260466,8 +260292,8 @@
       "change": "8d2ce37136714352e179440c7eab5d5a7083c2655949c92fe6ac27965192d4bb"
     },
     "question/mcq-52800532ecec81ea317c0bbf": {
-      "issue": "meaning-meaning-b04-mcq-52800532ecec81ea317c0bbf",
-      "change": "213e9ae38302801bf8cb587bc650602c4ea7f0ed40477068fd1505153a12cd59"
+      "issue": "fixleft-fixleft-b01-rows001-100-mcq-52800532ecec81ea317c0bbf",
+      "change": "3e89c2132c62ec3886d23df2a64b896b082a578a4716063205a3f989e0a251f0"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
       "issue": "meaning-meaning-b24-mcq-53d73bf4c0a4e3dc615c8cd4",
@@ -268850,8 +268676,8 @@
       "change": "5767c49598fbf018494816f94a668a4710395fd7fc4a2992bf0c178f3e98e1d4"
     },
     "question/mcq-1c685beb5a151f2a77188d3d": {
-      "issue": "meaning-meaning-b09-mcq-1c685beb5a151f2a77188d3d",
-      "change": "4dbaded8a5e5fcf074e9c460890e6929a3b01f4819245deda2719459ab1ae3bf"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-1c685beb5a151f2a77188d3d",
+      "change": "0a9ca0150437cc552e0c54a6c9207eecc84bbea9a05548a1500038f1925d896d"
     },
     "question/mcq-5684ea1bfb71d3cca1c89328": {
       "issue": "meaning-meaning-b09-mcq-5684ea1bfb71d3cca1c89328",
@@ -269742,8 +269568,8 @@
       "change": "9788f0485c2df11254bbb64b64f7fd51292ca323970e29d8f15d0afc7f2232de"
     },
     "question/mcq-c1ccbb8fa3fae19de6db05d3": {
-      "issue": "meaning-meaning-b04-mcq-c1ccbb8fa3fae19de6db05d3",
-      "change": "6cd60672af0c12df0d68fa7eebf1820151a1fe64730889d5359367133c9bf240"
+      "issue": "fixleft-fixleft-b01-rows001-100-mcq-c1ccbb8fa3fae19de6db05d3",
+      "change": "a43ae55ddef41a6b8ebe07b95bde4002a012808447792dc534b519588bd6cb08"
     },
     "question/mcq-ccdea202780e9e5c713a30fa": {
       "issue": "cover-16/clinical-decision-mcq-ccdea202780e9e5c713a30fa",
@@ -274786,8 +274612,8 @@
       "change": "8c36b6fcac0f7843520e3784cefccad06aa4a0b7c710d0a7f06d11722f23af78"
     },
     "question/mcq-44bb36bce555c870dfffd878": {
-      "issue": "meaning-meaning-b14-mcq-44bb36bce555c870dfffd878",
-      "change": "8be4d67d16de5ca71f287991bd81976f6a2eece6756a9b012bf792c00fa78bd5"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-44bb36bce555c870dfffd878",
+      "change": "d6452609bd01d0da04ca1e42b65976cddb44590806ddb57445ea25282c49e58f"
     },
     "question/mcq-4c18a1afb10f38950e8cbc03": {
       "issue": "rewrite-39/distribution-of-malignancy-arthropathy",
@@ -274814,8 +274640,8 @@
       "change": "57e518b69f87a5b8adfc29899d17bb9ac1ca0bd992103d13c3d15a0871f1cccc"
     },
     "question/mcq-72e57bfdf225764c5f926837": {
-      "issue": "meaning-meaning-b16-mcq-72e57bfdf225764c5f926837",
-      "change": "5ec338b0b0f14cadab5fa1852886ee901ecc1e80c05ddacf21f34d3494c40e22"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-72e57bfdf225764c5f926837",
+      "change": "c3256be45caf64acc183c1e01ce0ed598c00b50e77dc9b88acc5ec4858ab5c1f"
     },
     "question/mcq-7c9f2acf34dd73d71de69a94": {
       "issue": "meaning-meaning-b20-mcq-7c9f2acf34dd73d71de69a94",
@@ -284798,8 +284624,8 @@
       "change": "238aefe0bd7aa66b45de7ab03ab051c28bc168452db661720fb0ce118c6f410d"
     },
     "question/mcq-64a8d9b321a30a6784ee53ea": {
-      "issue": "meaning-meaning-b14-mcq-64a8d9b321a30a6784ee53ea",
-      "change": "b83fa8675bdce2fd1a89b522449d778929d15914d4042174b3fb99b54695a7d8"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-64a8d9b321a30a6784ee53ea",
+      "change": "7b98204bfb1d882f90636d05d53383ba3852a10a58f40a1121d7c91635b70b4d"
     },
     "question/mcq-67088690f11bae0070a29f5f": {
       "issue": "meaning-meaning-b14-mcq-67088690f11bae0070a29f5f",
@@ -284878,8 +284704,8 @@
       "change": "c7465fb2237fcbc8d7d3357f34768707fe115b2f11f6b049ffcb0d1711309b88"
     },
     "question/mcq-04417c208d04f29d98f77b77": {
-      "issue": "meaning-meaning-b15-mcq-04417c208d04f29d98f77b77",
-      "change": "c978114ac15c4971be141fc0b7fca15dce7fe10b7fbdbd867e5522423d2f383d"
+      "issue": "fixleft-fixleft-b01-rows001-100-mcq-04417c208d04f29d98f77b77",
+      "change": "c6687b5a3fea922adcc2cd5dc82ba18d03cdce9b040f6d183800c63655961265"
     },
     "question/mcq-05e6f6a793a25081a4d1802a": {
       "issue": "meaning-meaning-b15-mcq-05e6f6a793a25081a4d1802a",
@@ -284922,8 +284748,8 @@
       "change": "d381f7ff3ffcf2fcfb3820f1da2eacf845a65dcdf62d211bdbbb103827c386f8"
     },
     "question/mcq-38556424a17cd8a0c0e2ae5e": {
-      "issue": "meaning-meaning-b15-mcq-38556424a17cd8a0c0e2ae5e",
-      "change": "5be8cd6205d91e359c8d7dcb971e7cd62f1f2396e5822d052ae30ed6b2aeba49"
+      "issue": "fixleft-fixleft-b01-rows001-100-mcq-38556424a17cd8a0c0e2ae5e",
+      "change": "0ac7faa450824bce513aeb5617d712cae6f39b0639ddb1967ff31b7964c241d7"
     },
     "question/mcq-39b3fff0a833e204fc4cf061": {
       "issue": "meaning-meaning-b15-mcq-39b3fff0a833e204fc4cf061",
@@ -285050,8 +284876,8 @@
       "change": "25e46f867980ca0fff6aa56eb3f576efd1b6b0078c4b139922f9a76bed20e6d5"
     },
     "question/mcq-06a132f4aaf636f8950b1a1f": {
-      "issue": "meaning2-meaning2-b08-mcq-06a132f4aaf636f8950b1a1f",
-      "change": "3339b00e4bc684679841f85d9bd8341b86109ea2c18f1ee033f798e07af42456"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-06a132f4aaf636f8950b1a1f",
+      "change": "d91238801f800d929b5a7c6a2a6d83dd19b3de835d7313176cf8b6f6586865a7"
     },
     "question/mcq-10d50c61bfdfc4dc0f8f1b98": {
       "issue": "meaning2-meaning2-b08-mcq-10d50c61bfdfc4dc0f8f1b98",
@@ -285106,8 +284932,8 @@
       "change": "b95ca821566f78f713ea45f5e64fe2b2b532fad4dbb3fe496fd5fb1f6da9dead"
     },
     "question/mcq-6f4a335784db22081022b29c": {
-      "issue": "meaning2-meaning2-b08-mcq-6f4a335784db22081022b29c",
-      "change": "3d39b1a375dfcd8d89042c9dadd9ce7fd26d30c5c5214e9f1516866b6e77697e"
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-6f4a335784db22081022b29c",
+      "change": "45e7fabc3299c6d5faf174dfd75e6ec9d0d57f4b1929a968c360c753da20302f"
     },
     "question/mcq-8473866b513f8b2d7907457b": {
       "issue": "meaning2-meaning2-b08-mcq-8473866b513f8b2d7907457b",
@@ -285530,8 +285356,8 @@
       "change": "1b1d5a5d77c21867cce01b225df6c69d97aeafd606573e49696250232001a8a2"
     },
     "question/mcq-cbb1b4b0f5f7bc542908e061": {
-      "issue": "meaning-meaning-b18-mcq-cbb1b4b0f5f7bc542908e061",
-      "change": "b7bbac7bf7e1d04d569307d56b99935331d30f334c00ff2f979c2e119249ea0f"
+      "issue": "fixleft-fixleft-b01-rows001-100-mcq-cbb1b4b0f5f7bc542908e061",
+      "change": "e41c5913a4540a24c8303dc8f3ea5a1b99ff505125a702686f5f456ed28bae0b"
     },
     "question/mcq-cbff21d2939dce61849cef5d": {
       "issue": "meaning-meaning-b18-mcq-cbff21d2939dce61849cef5d",
@@ -285976,6 +285802,10 @@
     "question/mcq-eb3aaa728019d2361b8cbc63": {
       "issue": "final-az-98",
       "change": "dd8300d43d9969a244efa9fc8f73613874aabd1228d21b5d6bf45f571ab9065b"
+    },
+    "question/mcq-e5e7997b7d4c88362701d121": {
+      "issue": "fixleft-fixleft-b02-rows101-200-mcq-e5e7997b7d4c88362701d121",
+      "change": "d47f61b8a635d2e6535803f436ae271b730793f428a69411a9a2f692bab0bfb4"
     }
   }
 }
