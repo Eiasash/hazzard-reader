@@ -669575,5 +669575,2230 @@
         "text": "\nTrap: West Nile virus is tempting with summer onset, tremor and brainstem disease, but low spinal fluid glucose is distinctly unusual in viral encephalitis.\n\nReference · Harrison 22e, Ch. 142, pp. 1112, 1114."
       }
     ]
+  },
+  {
+    "id": "mcq-005672e3540ae987934cb10e",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "A 74-year-old woman with chronic inflammatory arthritis visits clinic for preventive bone-health planning as she starts oral prednisone 15 mg daily for 6 months. She walks independently with an unremarkable skeletal history and normal renal function. Which management plan is most appropriate now?",
+    "o": [
+      "Order bone density testing before drug therapy",
+      "Start bisphosphonate with calcium and vitamin D",
+      "Begin calcium, vitamin D, and exercise counseling",
+      "Screen for thyroid and parathyroid disorders first"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Systemic glucocorticoids at or above 7.5 mg daily for longer than 3 months cause rapid bone loss within 6 months and warrant preventive bisphosphonate therapy with calcium and vitamin D at initiation.**\n\n**A. Order bone density testing before drug therapy.** Bone mineral density (BMD) testing helps identify osteoporosis before fracture in older adults with general risk factors. However, glucocorticoid-induced osteoporosis is preventable when pharmacologic therapy is initiated alongside corticosteroids rather than deferred.\n**B. Start bisphosphonate with calcium and vitamin D.** Bone loss typically occurs during the first 6 months of glucocorticoid therapy at doses of 7.5 mg daily or higher for longer than 3 months. Initiating an antiresorptive such as a bisphosphonate together with calcium and vitamin D when corticosteroids begin prevents glucocorticoid-induced bone loss.\n**C. Begin calcium, vitamin D, and exercise counseling.** Calcium, vitamin D, and physical activity support general bone health and reduce modifiable fracture risk factors. Alone, however, they are insufficient when starting 15 mg daily of prednisone for 6 months, where antiresorptive therapy prevents bone loss.\n**D. Screen for thyroid and parathyroid disorders first.** Laboratory screening for secondary endocrine disorders such as hyperthyroidism or primary hyperparathyroidism is indicated after an acute compression fracture or established osteoporosis diagnosis. Here, the immediate priority is preventing imminent steroid-induced bone loss.\n\nTrap: Ordering bone density testing before drug therapy is tempting in an older adult with an unremarkable skeletal history, but starting prednisone 15 mg daily for 6 months crosses the threshold for rapid glucocorticoid-induced bone loss requiring immediate preventive antiresorptive therapy.\n\nReference · Hazzard 8e, Ch. 51, pp. 768–769.",
+    "explanationParts": [
+      {
+        "text": "**Systemic glucocorticoids at or above 7.5 mg daily for longer than 3 months cause rapid bone loss within 6 months and warrant preventive bisphosphonate therapy with calcium and vitamin D at initiation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering bone density testing before drug therapy is tempting in an older adult with an unremarkable skeletal history, but starting prednisone 15 mg daily for 6 months crosses the threshold for rapid glucocorticoid-induced bone loss requiring immediate preventive antiresorptive therapy.\n\nReference · Hazzard 8e, Ch. 51, pp. 768–769."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order bone density testing before drug therapy.** Bone mineral density (BMD) testing helps identify osteoporosis before fracture in older adults with general risk factors. However, glucocorticoid-induced osteoporosis is preventable when pharmacologic therapy is initiated alongside corticosteroids rather than deferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start bisphosphonate with calcium and vitamin D.** Bone loss typically occurs during the first 6 months of glucocorticoid therapy at doses of 7.5 mg daily or higher for longer than 3 months. Initiating an antiresorptive such as a bisphosphonate together with calcium and vitamin D when corticosteroids begin prevents glucocorticoid-induced bone loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin calcium, vitamin D, and exercise counseling.** Calcium, vitamin D, and physical activity support general bone health and reduce modifiable fracture risk factors. Alone, however, they are insufficient when starting 15 mg daily of prednisone for 6 months, where antiresorptive therapy prevents bone loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen for thyroid and parathyroid disorders first.** Laboratory screening for secondary endocrine disorders such as hyperthyroidism or primary hyperparathyroidism is indicated after an acute compression fracture or established osteoporosis diagnosis. Here, the immediate priority is preventing imminent steroid-induced bone loss."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 768–769",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 768–769",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-12da98455a9e0fb8e5558604",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "An 80-year-old man with moderate Alzheimer disease develops two days of acute agitation and fluctuating confusion. Complete blood count, metabolic panel, liver function tests, and urinalysis are ordered. His wife witnessed brief episodes of staring and rhythmic limb jerking. Which additional test is most indicated?",
+    "o": [
+      "Chest radiography",
+      "Thyroid function testing",
+      "Electroencephalography",
+      "Cerebrospinal fluid analysis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When acute behavioral changes in dementia are accompanied by suspected seizure activity, electroencephalography is the indicated additional diagnostic test alongside routine medical evaluation.**\n\n**A. Chest radiography.** Chest radiography is indicated when signs and symptoms of a respiratory infection are present during the evaluation of acute neuropsychiatric symptoms. This patient presents with episodes of staring and rhythmic limb jerking rather than respiratory signs.\n**B. Thyroid function testing.** Thyroid function tests may be considered as additional testing when indicated by history and physical examination. Here, witnessed staring and rhythmic limb jerking point directly to suspected seizures rather than thyroid disease.\n**C. Electroencephalography.** An electroencephalogram is indicated in the diagnostic workup of acute new-onset neuropsychiatric symptoms in dementia when seizures are suspected. Brief episodes of staring and rhythmic limb jerking raise strong suspicion for seizures alongside the baseline laboratory evaluation.\n**D. Cerebrospinal fluid analysis.** Cerebrospinal fluid analysis is rarely needed in acute neuropsychiatric presentations and is indicated when meningitis or encephalitis is suspected. Staring and rhythmic limb jerking without features of central nervous system infection favor electroencephalography instead.\n\nTrap: Chest radiography is a common test in acute behavioral decline because infection frequently triggers delirium, but his witnessed staring and rhythmic limb jerking indicate suspected seizures requiring electroencephalography.\n\nReference · Hazzard 8e, Ch. 60, p. 922.",
+    "explanationParts": [
+      {
+        "text": "**When acute behavioral changes in dementia are accompanied by suspected seizure activity, electroencephalography is the indicated additional diagnostic test alongside routine medical evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chest radiography is a common test in acute behavioral decline because infection frequently triggers delirium, but his witnessed staring and rhythmic limb jerking indicate suspected seizures requiring electroencephalography.\n\nReference · Hazzard 8e, Ch. 60, p. 922."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest radiography.** Chest radiography is indicated when signs and symptoms of a respiratory infection are present during the evaluation of acute neuropsychiatric symptoms. This patient presents with episodes of staring and rhythmic limb jerking rather than respiratory signs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Thyroid function testing.** Thyroid function tests may be considered as additional testing when indicated by history and physical examination. Here, witnessed staring and rhythmic limb jerking point directly to suspected seizures rather than thyroid disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Electroencephalography.** An electroencephalogram is indicated in the diagnostic workup of acute new-onset neuropsychiatric symptoms in dementia when seizures are suspected. Brief episodes of staring and rhythmic limb jerking raise strong suspicion for seizures alongside the baseline laboratory evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cerebrospinal fluid analysis.** Cerebrospinal fluid analysis is rarely needed in acute neuropsychiatric presentations and is indicated when meningitis or encephalitis is suspected. Staring and rhythmic limb jerking without features of central nervous system infection favor electroencephalography instead."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 922",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 922",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3250fb29aa354afe8da672ef",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "A 78-year-old man visits clinic for bone health evaluation after sustaining a hip fracture from standing height. Dual-energy x-ray absorptiometry shows a femoral neck T-score of -2.1, and endocrine and renal blood tests are normal. His sole medication is amlodipine. Which management approach is most appropriate?",
+    "o": [
+      "Start antiresorptive therapy with calcium and vitamin D",
+      "Promote nonpharmacologic measures and follow bone density",
+      "Complete clinical fracture risk scoring before drug therapy",
+      "Treat underlying secondary disorders and follow bone density"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A fragility fracture from a standing-height fall defines osteoporosis regardless of T-score and warrants pharmacologic osteoporosis therapy with calcium and vitamin D.**\n\n**A. Start antiresorptive therapy with calcium and vitamin D.** Osteoporosis is defined either by bone mineral density (BMD) or by a fragility fracture from a fall from standing height or less, and greater than 50% of hip fractures occur with T-scores better than -2.5. Antiresorptives are effective and safe osteoporosis treatments in older persons, with calcium and vitamin D as essential components.\n**B. Promote nonpharmacologic measures and follow bone density.** Careful follow-up for further bone loss alongside nonpharmacologic bone-health measures applies to patients with osteopenia rather than established osteoporosis. This man already meets clinical osteoporosis criteria because his hip fracture resulted from a standing-height fall.\n**C. Complete clinical fracture risk scoring before drug therapy.** Clinical fracture risk assessment should be performed in every adult older than 65 years to identify at-risk individuals prior to fracture. Once a standing-height hip fracture occurs, osteoporosis is already established and pharmacologic treatment is warranted.\n**D. Treat underlying secondary disorders and follow bone density.** Secondary osteoporosis results from underlying conditions or medications that adversely affect bone. Here, normal endocrine and renal blood tests and the absence of bone-depleting medications point to primary age-related osteoporosis requiring direct antiresorptive therapy.\n\nTrap: Promoting nonpharmacologic measures and following bone density is tempting because a T-score of -2.1 falls in the osteopenia range, but a hip fracture from standing height independently defines osteoporosis and calls for pharmacologic treatment.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760.",
+    "explanationParts": [
+      {
+        "text": "**A fragility fracture from a standing-height fall defines osteoporosis regardless of T-score and warrants pharmacologic osteoporosis therapy with calcium and vitamin D.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Promoting nonpharmacologic measures and following bone density is tempting because a T-score of -2.1 falls in the osteopenia range, but a hip fracture from standing height independently defines osteoporosis and calls for pharmacologic treatment.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start antiresorptive therapy with calcium and vitamin D.** Osteoporosis is defined either by bone mineral density (BMD) or by a fragility fracture from a fall from standing height or less, and greater than 50% of hip fractures occur with T-scores better than -2.5. Antiresorptives are effective and safe osteoporosis treatments in older persons, with calcium and vitamin D as essential components."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Promote nonpharmacologic measures and follow bone density.** Careful follow-up for further bone loss alongside nonpharmacologic bone-health measures applies to patients with osteopenia rather than established osteoporosis. This man already meets clinical osteoporosis criteria because his hip fracture resulted from a standing-height fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Complete clinical fracture risk scoring before drug therapy.** Clinical fracture risk assessment should be performed in every adult older than 65 years to identify at-risk individuals prior to fracture. Once a standing-height hip fracture occurs, osteoporosis is already established and pharmacologic treatment is warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treat underlying secondary disorders and follow bone density.** Secondary osteoporosis results from underlying conditions or medications that adversely affect bone. Here, normal endocrine and renal blood tests and the absence of bone-depleting medications point to primary age-related osteoporosis requiring direct antiresorptive therapy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 759–760",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 759–760",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-359e62a0b389246ed1bf80b9",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "A 76-year-old woman with osteoporosis visits clinic for nonpharmacologic management counseling with thoracolumbar pain from an acute vertebral compression fracture. She takes alendronate, calcium, and vitamin D and remains mobile and cognitively intact. Which program is most appropriate to initiate now?",
+    "o": [
+      "Progressive lower-limb resistance strength training",
+      "Postural exercises and body mechanics therapy",
+      "Supervised gait and balance training program",
+      "Brisk walking and stationary cycling program"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**After an acute vertebral compression fracture, physical therapy focused on postural exercises, pain reduction, and body mechanics is an integral component of osteoporosis management.**\n\n**A. Progressive lower-limb resistance strength training.** Progressive lower-limb resistance strength training improves femoral neck bone mineral density (BMD) and reduces fall risk in postmenopausal women. It fits routine bone maintenance rather than initial rehabilitation immediately following an acute painful vertebral compression fracture.\n**B. Postural exercises and body mechanics therapy.** Physical therapy is an integral component of osteoporosis management, especially after an acute vertebral compression or hip fracture. A physical therapist provides postural exercises, alternative modalities for pain reduction, and body mechanics adjustments that help prevent future falls and fractures.\n**C. Supervised gait and balance training program.** Gait training, balance training, and muscle strengthening help prevent falls, even in relatively frail older adults. This woman remains mobile and specifically needs postural rehabilitation and body mechanics support for an acute painful vertebral fracture.\n**D. Brisk walking and stationary cycling program.** Low-impact aerobic activities such as brisk walking and cycling contribute to general endurance and flexibility but fail to increase BMD at any site. They also do not provide targeted postural or pain-reducing rehabilitation after an acute vertebral fracture.\n\nTrap: Progressive lower-limb resistance strength training is tempting because it effectively improves femoral neck BMD in mobile postmenopausal women with osteoporosis, but an acute painful vertebral compression fracture first calls for physical therapy targeting posture, pain reduction, and body mechanics.\n\nReference · Hazzard 8e, Ch. 51, p. 772.",
+    "explanationParts": [
+      {
+        "text": "**After an acute vertebral compression fracture, physical therapy focused on postural exercises, pain reduction, and body mechanics is an integral component of osteoporosis management.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Progressive lower-limb resistance strength training is tempting because it effectively improves femoral neck BMD in mobile postmenopausal women with osteoporosis, but an acute painful vertebral compression fracture first calls for physical therapy targeting posture, pain reduction, and body mechanics.\n\nReference · Hazzard 8e, Ch. 51, p. 772."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Progressive lower-limb resistance strength training.** Progressive lower-limb resistance strength training improves femoral neck bone mineral density (BMD) and reduces fall risk in postmenopausal women. It fits routine bone maintenance rather than initial rehabilitation immediately following an acute painful vertebral compression fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Postural exercises and body mechanics therapy.** Physical therapy is an integral component of osteoporosis management, especially after an acute vertebral compression or hip fracture. A physical therapist provides postural exercises, alternative modalities for pain reduction, and body mechanics adjustments that help prevent future falls and fractures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supervised gait and balance training program.** Gait training, balance training, and muscle strengthening help prevent falls, even in relatively frail older adults. This woman remains mobile and specifically needs postural rehabilitation and body mechanics support for an acute painful vertebral fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brisk walking and stationary cycling program.** Low-impact aerobic activities such as brisk walking and cycling contribute to general endurance and flexibility but fail to increase BMD at any site. They also do not provide targeted postural or pain-reducing rehabilitation after an acute vertebral fracture."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, p. 772",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, p. 772",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6224822e54786d492e70ce3f",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "A 75-year-old man reports ten weeks of low back pain that started after carrying a light bag. His pain is nonpositional, worsens at night, and lumbar and hip examinations are normal. He has full lower-extremity strength and takes occasional acetaminophen. Which step is most appropriate next?",
+    "o": [
+      "Begin multimodal conservative therapy",
+      "Investigate for visceral or spinal tumor",
+      "Refer for surgical spine consultation",
+      "Treat comorbid depression and fear avoidance"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nonpositional back pain that worsens at night with normal lumbar and hip examinations warrants evaluation for a spinal or visceral malignancy despite a history of minor trauma.**\n\n**A. Begin multimodal conservative therapy.** Combining pharmacologic, nonpharmacologic, and rehabilitative approaches is essential for nonspecific mechanical back pain tailored to the patient's abilities. Malignancy, infection, and compression fractures must be ruled out first when systemic red flags are present.\n**B. Investigate for visceral or spinal tumor.** Spinal tumors typically cause progressive nonpositional pain worse at night, and patients often attribute symptom onset to recent minor trauma causing a pathological fracture. Visceral causes such as pancreatic cancer or abdominal aortic aneurysm similarly cause progressive nonpositional pain with normal lumbar and hip examinations.\n**C. Refer for surgical spine consultation.** Surgery may be indicated for symptomatic neural compression, progressive spinal deformity, or mechanical low back pain that fails conservative measures. This patient has intact lower-extremity strength and requires exclusion of malignancy before considering operative care.\n**D. Treat comorbid depression and fear avoidance.** Psychosocial factors including depression, anxiety, pain-related fear avoidance, and catastrophizing influence back pain experience and mediate disability. Addressing mental health comorbidities complements care but cannot replace urgent investigation of nonpositional nocturnal pain.\n\nTrap: Multimodal conservative therapy is appropriate for nonspecific mechanical low back pain after minor strain, but nonpositional nocturnal pain with normal lumbar and hip examinations points to possible visceral or spinal malignancy.\n\nReference · Hazzard 8e, Ch. 102, pp. 1629–1630.",
+    "explanationParts": [
+      {
+        "text": "**Nonpositional back pain that worsens at night with normal lumbar and hip examinations warrants evaluation for a spinal or visceral malignancy despite a history of minor trauma.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Multimodal conservative therapy is appropriate for nonspecific mechanical low back pain after minor strain, but nonpositional nocturnal pain with normal lumbar and hip examinations points to possible visceral or spinal malignancy.\n\nReference · Hazzard 8e, Ch. 102, pp. 1629–1630."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin multimodal conservative therapy.** Combining pharmacologic, nonpharmacologic, and rehabilitative approaches is essential for nonspecific mechanical back pain tailored to the patient's abilities. Malignancy, infection, and compression fractures must be ruled out first when systemic red flags are present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Investigate for visceral or spinal tumor.** Spinal tumors typically cause progressive nonpositional pain worse at night, and patients often attribute symptom onset to recent minor trauma causing a pathological fracture. Visceral causes such as pancreatic cancer or abdominal aortic aneurysm similarly cause progressive nonpositional pain with normal lumbar and hip examinations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for surgical spine consultation.** Surgery may be indicated for symptomatic neural compression, progressive spinal deformity, or mechanical low back pain that fails conservative measures. This patient has intact lower-extremity strength and requires exclusion of malignancy before considering operative care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treat comorbid depression and fear avoidance.** Psychosocial factors including depression, anxiety, pain-related fear avoidance, and catastrophizing influence back pain experience and mediate disability. Addressing mental health comorbidities complements care but cannot replace urgent investigation of nonpositional nocturnal pain."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 102, pp. 1629–1630",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "102",
+    "chapterTitle": "Back Pain and Spinal Stenosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1629–1630",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-655f609d730d27eadb70d4c2",
+    "sourceIndex": 42800,
+    "kind": "practice",
+    "q": "A 76-year-old man with lumbar spinal stenosis has bilateral leg pain, numbness, and paresthesias with prolonged walking. He reports good overall health with low cardiovascular comorbidity, and flexion-extension radiographs show stable alignment. His symptoms remain disabling despite full nonsurgical care. What is the most appropriate next step?",
+    "o": [
+      "Referral for surgical canal decompression",
+      "Supervised physical therapy program",
+      "Lumbar epidural glucocorticoid injection",
+      "Referral for lumbar spinal fusion"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Surgical decompression of the stenotic canal is warranted for symptomatic neurogenic claudication that persists despite nonsurgical care, especially in patients with good self-reported health and low cardiovascular comorbidity.**\n\n**A. Referral for surgical canal decompression.** Patients with symptomatic neurogenic claudication featuring leg pain, numbness, and paresthesias during prolonged ambulation who fail maximum nonsurgical management are ideal surgical candidates. Good preoperative self-reported health and low cardiovascular comorbidity predict superior walking capacity and satisfaction after decompression.\n**B. Supervised physical therapy program.** Conservative therapy including physical therapy, analgesics, and activity modification is the initial approach for lumbar spinal stenosis. Because this patient remains disabled after completing full nonsurgical care, surgical decompression is now warranted.\n**C. Lumbar epidural glucocorticoid injection.** A randomized trial in older adults with lumbar spinal stenosis and moderate-to-severe leg pain showed minimal or no short-term benefit from epidural glucocorticoids plus lidocaine versus lidocaine alone. Injection is therefore unlikely to resolve symptoms refractory to nonsurgical therapy.\n**D. Referral for lumbar spinal fusion.** Spinal fusion is reserved for intractable severe low back pain accompanied by radiographic progressive deformity, dynamic instability, or pars interarticularis defects. Flexion-extension radiographs here confirm stable spinal alignment, so fusion is unnecessary.\n\nTrap: Supervised physical therapy program is the appropriate initial strategy for lumbar spinal stenosis, but this patient has already completed full nonsurgical care with persistent disabling neurogenic claudication.\n\nReference · Hazzard 8e, Ch. 102, p. 1639.",
+    "explanationParts": [
+      {
+        "text": "**Surgical decompression of the stenotic canal is warranted for symptomatic neurogenic claudication that persists despite nonsurgical care, especially in patients with good self-reported health and low cardiovascular comorbidity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supervised physical therapy program is the appropriate initial strategy for lumbar spinal stenosis, but this patient has already completed full nonsurgical care with persistent disabling neurogenic claudication.\n\nReference · Hazzard 8e, Ch. 102, p. 1639."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Referral for surgical canal decompression.** Patients with symptomatic neurogenic claudication featuring leg pain, numbness, and paresthesias during prolonged ambulation who fail maximum nonsurgical management are ideal surgical candidates. Good preoperative self-reported health and low cardiovascular comorbidity predict superior walking capacity and satisfaction after decompression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Supervised physical therapy program.** Conservative therapy including physical therapy, analgesics, and activity modification is the initial approach for lumbar spinal stenosis. Because this patient remains disabled after completing full nonsurgical care, surgical decompression is now warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lumbar epidural glucocorticoid injection.** A randomized trial in older adults with lumbar spinal stenosis and moderate-to-severe leg pain showed minimal or no short-term benefit from epidural glucocorticoids plus lidocaine versus lidocaine alone. Injection is therefore unlikely to resolve symptoms refractory to nonsurgical therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Referral for lumbar spinal fusion.** Spinal fusion is reserved for intractable severe low back pain accompanied by radiographic progressive deformity, dynamic instability, or pars interarticularis defects. Flexion-extension radiographs here confirm stable spinal alignment, so fusion is unnecessary."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 102, p. 1639",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "102",
+    "chapterTitle": "Back Pain and Spinal Stenosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 102, p. 1639",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6e7571e224e7074b8a7523b6",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "A 74-year-old man with newly diagnosed osteoporosis presents to evaluate secondary causes of bone loss. His only daily medication is low-dose aspirin. He reports diminished libido and reduced facial hair growth over the past year. Which laboratory evaluation is most appropriate next?",
+    "o": [
+      "Serum bioavailable testosterone and prolactin",
+      "Serum thyroid-stimulating hormone and thyroxine",
+      "Urinary free cortisol measurement",
+      "Serum ionized calcium and parathyroid hormone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older man with newly diagnosed osteoporosis and clinical signs of hypogonadism, measuring serum bioavailable testosterone and prolactin is the recommended targeted evaluation.**\n\n**A. Serum bioavailable testosterone and prolactin.** Evaluation of hypogonadism as a secondary cause of osteoporosis in men specifically includes serum bioavailable testosterone and prolactin. His diminished libido and reduced facial hair growth point directly to male hypogonadism.\n**B. Serum thyroid-stimulating hormone and thyroxine.** Thyroxine and thyroid-stimulating hormone evaluate hyperthyroidism or excess thyroid hormone replacement as secondary causes of osteoporosis. This patient has neither hyperthyroid symptoms nor thyroid hormone exposure.\n**C. Urinary free cortisol measurement.** Urinary free cortisol is recommended when evaluating Cushing syndrome as a secondary cause of osteoporosis. His clinical features indicate androgen deficiency rather than cortisol excess.\n**D. Serum ionized calcium and parathyroid hormone.** Ionized calcium and parathyroid hormone are recommended to evaluate primary hyperparathyroidism as a secondary cause of osteoporosis. Although commonly checked in bone loss workups, these tests do not address his hypogonadal presentation.\n\nTrap: Serum ionized calcium and parathyroid hormone evaluates primary hyperparathyroidism as a secondary cause of osteoporosis, but his diminished libido and reduced facial hair growth specifically indicate evaluation for male hypogonadism.\n\nReference · Hazzard 8e, Ch. 51, p. 769.",
+    "explanationParts": [
+      {
+        "text": "**In an older man with newly diagnosed osteoporosis and clinical signs of hypogonadism, measuring serum bioavailable testosterone and prolactin is the recommended targeted evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum ionized calcium and parathyroid hormone evaluates primary hyperparathyroidism as a secondary cause of osteoporosis, but his diminished libido and reduced facial hair growth specifically indicate evaluation for male hypogonadism.\n\nReference · Hazzard 8e, Ch. 51, p. 769."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum bioavailable testosterone and prolactin.** Evaluation of hypogonadism as a secondary cause of osteoporosis in men specifically includes serum bioavailable testosterone and prolactin. His diminished libido and reduced facial hair growth point directly to male hypogonadism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum thyroid-stimulating hormone and thyroxine.** Thyroxine and thyroid-stimulating hormone evaluate hyperthyroidism or excess thyroid hormone replacement as secondary causes of osteoporosis. This patient has neither hyperthyroid symptoms nor thyroid hormone exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urinary free cortisol measurement.** Urinary free cortisol is recommended when evaluating Cushing syndrome as a secondary cause of osteoporosis. His clinical features indicate androgen deficiency rather than cortisol excess."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum ionized calcium and parathyroid hormone.** Ionized calcium and parathyroid hormone are recommended to evaluate primary hyperparathyroidism as a secondary cause of osteoporosis. Although commonly checked in bone loss workups, these tests do not address his hypogonadal presentation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, p. 769",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, p. 769",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7044c8777596d1a4f88cca19",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "An 81-year-old man taking a proton pump inhibitor visits the clinic for follow-up. Serum vitamin B12 is 145 pg/mL, hemoglobin is 13.6 g/dL, and mean corpuscular volume is 90 fL. He reports progressive foot paresthesias, unsteady gait, and reduced vibration sense. Which management step is most appropriate?",
+    "o": [
+      "Prescribe oral crystalline vitamin B12 1 mg daily",
+      "Measure serum methylmalonic acid concentration",
+      "Give intramuscular vitamin B12 1000 micrograms",
+      "Measure serum folate and homocysteine levels"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symptomatic vitamin B12 deficiency warrants parenteral intramuscular replacement of 1000 micrograms, even when macrocytosis and anemia are absent.**\n\n**A. Prescribe oral crystalline vitamin B12 1 mg daily.** A trial of oral supplementation with 1 mg daily is appropriate for an otherwise healthy, asymptomatic older patient whose deficiency is discovered incidentally. Because this patient has neuropathy, gait instability, and reduced vibration sense, parenteral replacement is indicated.\n**B. Measure serum methylmalonic acid concentration.** Elevated methylmalonic acid (MMA) levels can reflect early preclinical deficiency in patients with borderline low-normal vitamin B12 levels below 350 pg/mL. With a serum vitamin B12 of 145 pg/mL already below the 200 pg/mL deficiency threshold, replacement should begin without further testing.\n**C. Give intramuscular vitamin B12 1000 micrograms.** Patients with possible symptoms of vitamin B12 deficiency should receive intramuscular injections of 1000 micrograms several times within days to weeks, followed by monthly injections indefinitely. Neurologic manifestations such as peripheral neuropathy and sensory ataxia frequently occur even when macrocytosis and anemia are absent.\n**D. Measure serum folate and homocysteine levels.** Homocysteine levels can be elevated in folic acid deficiency, but they are nonspecific because levels also rise with renal insufficiency or vitamin B12 or B6 deficiency. With normal mean corpuscular volume and confirmed vitamin B12 deficiency causing neurologic symptoms, parenteral replacement should not be delayed.\n\nTrap: Prescribing oral crystalline vitamin B12 1 mg daily is suitable for incidental asymptomatic deficiency, but his progressive paresthesias, unsteady gait, and reduced vibration sense reflect symptomatic neurologic disease requiring intramuscular injections.\n\nReference · Hazzard 8e, Ch. 30, pp. 419–420.",
+    "explanationParts": [
+      {
+        "text": "**Symptomatic vitamin B12 deficiency warrants parenteral intramuscular replacement of 1000 micrograms, even when macrocytosis and anemia are absent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prescribing oral crystalline vitamin B12 1 mg daily is suitable for incidental asymptomatic deficiency, but his progressive paresthesias, unsteady gait, and reduced vibration sense reflect symptomatic neurologic disease requiring intramuscular injections.\n\nReference · Hazzard 8e, Ch. 30, pp. 419–420."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prescribe oral crystalline vitamin B12 1 mg daily.** A trial of oral supplementation with 1 mg daily is appropriate for an otherwise healthy, asymptomatic older patient whose deficiency is discovered incidentally. Because this patient has neuropathy, gait instability, and reduced vibration sense, parenteral replacement is indicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure serum methylmalonic acid concentration.** Elevated methylmalonic acid (MMA) levels can reflect early preclinical deficiency in patients with borderline low-normal vitamin B12 levels below 350 pg/mL. With a serum vitamin B12 of 145 pg/mL already below the 200 pg/mL deficiency threshold, replacement should begin without further testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give intramuscular vitamin B12 1000 micrograms.** Patients with possible symptoms of vitamin B12 deficiency should receive intramuscular injections of 1000 micrograms several times within days to weeks, followed by monthly injections indefinitely. Neurologic manifestations such as peripheral neuropathy and sensory ataxia frequently occur even when macrocytosis and anemia are absent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure serum folate and homocysteine levels.** Homocysteine levels can be elevated in folic acid deficiency, but they are nonspecific because levels also rise with renal insufficiency or vitamin B12 or B6 deficiency. With normal mean corpuscular volume and confirmed vitamin B12 deficiency causing neurologic symptoms, parenteral replacement should not be delayed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 419–420",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 419–420",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-70a80891b1b4e71be9df11c0",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "A 76-year-old man with diabetes, hyperlipidemia, and chronic constipation visits the clinic after starting a concentrated fiber supplement. Over four days he raised total fiber from 12 g to 32 g daily and developed bloating, gas, and diarrhea. Which dietary adjustment is most appropriate?",
+    "o": [
+      "Increase daily fluid intake alongside the supplement",
+      "Reintroduce fiber gradually over several weeks",
+      "Focus on water-insoluble whole-grain fiber foods",
+      "Emphasize water-soluble fiber from oats and beans"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A large, rapid increase in dietary fiber causes bloating, gas, diarrhea, and abdominal discomfort, so fiber should be added gradually over several weeks.**\n\n**A. Increase daily fluid intake alongside the supplement.** Fiber supplements should always be taken with adequate fluid to prevent worsening constipation. This patient developed bloating, gas, and diarrhea from an abrupt increase in total fiber rather than worsening constipation from inadequate hydration.\n**B. Reintroduce fiber gradually over several weeks.** A large increase in fiber over a short period can result in bloating, diarrhea, gas, and general abdominal discomfort. Adding fiber gradually over several weeks avoids these gastrointestinal problems.\n**C. Focus on water-insoluble whole-grain fiber foods.** Water-insoluble fiber holds water in intestinal contents, increases fecal bulk, shortens gut transit time, and relieves constipation. Switching to whole-grain food sources without slowing the rate of fiber increase does not prevent abdominal symptoms from rapid escalation.\n**D. Emphasize water-soluble fiber from oats and beans.** Water-soluble fiber increases luminal viscosity and slows small-intestinal carbohydrate absorption, which can blunt postprandial glucose surges in diabetes. Changing fiber subtype does not resolve bloating, gas, and diarrhea caused by abruptly raising total fiber intake.\n\nTrap: Increasing daily fluid intake alongside the supplement is essential to avoid worsening constipation with concentrated fiber, but his bloating, gas, and diarrhea stem from an abrupt fiber increase requiring gradual titration over several weeks.\n\nReference · Hazzard 8e, Ch. 30, pp. 417–418.",
+    "explanationParts": [
+      {
+        "text": "**A large, rapid increase in dietary fiber causes bloating, gas, diarrhea, and abdominal discomfort, so fiber should be added gradually over several weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing daily fluid intake alongside the supplement is essential to avoid worsening constipation with concentrated fiber, but his bloating, gas, and diarrhea stem from an abrupt fiber increase requiring gradual titration over several weeks.\n\nReference · Hazzard 8e, Ch. 30, pp. 417–418."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase daily fluid intake alongside the supplement.** Fiber supplements should always be taken with adequate fluid to prevent worsening constipation. This patient developed bloating, gas, and diarrhea from an abrupt increase in total fiber rather than worsening constipation from inadequate hydration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reintroduce fiber gradually over several weeks.** A large increase in fiber over a short period can result in bloating, diarrhea, gas, and general abdominal discomfort. Adding fiber gradually over several weeks avoids these gastrointestinal problems."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Focus on water-insoluble whole-grain fiber foods.** Water-insoluble fiber holds water in intestinal contents, increases fecal bulk, shortens gut transit time, and relieves constipation. Switching to whole-grain food sources without slowing the rate of fiber increase does not prevent abdominal symptoms from rapid escalation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Emphasize water-soluble fiber from oats and beans.** Water-soluble fiber increases luminal viscosity and slows small-intestinal carbohydrate absorption, which can blunt postprandial glucose surges in diabetes. Changing fiber subtype does not resolve bloating, gas, and diarrhea caused by abruptly raising total fiber intake."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 417–418",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 417–418",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-739a5c00e29d51fdeb5e6d2c",
+    "sourceIndex": 42804,
+    "kind": "practice",
+    "q": "An 82-year-old frail woman with heart failure visits the clinic for routine follow-up, noting she intentionally trimmed her portions. She is clinically euvolemic on an unchanged diuretic dose, and recorded weight fell from 60 kg 3 months ago to 56.4 kg today. Which next step is most appropriate?",
+    "o": [
+      "Obtain prior weights from the medical record",
+      "Attribute the loss to heart failure fluid shifts",
+      "Continue routine annual nutritional screening",
+      "Initiate a thorough nutritional investigation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Weight loss of 5% or more within 3 months signals a potentially serious nutritional problem requiring an in-depth assessment. In frail older adults, reported voluntary weight loss carries the same adverse risk as involuntary weight loss.**\n\n**A. Obtain prior weights from the medical record.** Because older patients frequently give inaccurate accounts of their weight history, checking prior weights in the medical record is useful during initial screening. Here, documented clinic weights already confirm a 3.6 kg loss from 60 kg to 56.4 kg over 3 months, exceeding the 5% cutoff of 3 kg.\n**B. Attribute the loss to heart failure fluid shifts.** Significant weight loss is exempted from nutritional concern only when the fluctuation can be ascribed with certainty to fluid-balance changes, such as in heart failure or hemodialysis. Because she is clinically euvolemic on an unchanged diuretic dose, fluid shifts do not explain her weight decline.\n**C. Continue routine annual nutritional screening.** Routine nutritional screening is recommended at least annually and whenever a patient experiences a change in health status. Because her 3.6 kg decline exceeds 5% of body weight over 3 months, she has screened positive for nutritional risk and requires further evaluation.\n**D. Initiate a thorough nutritional investigation.** Weight loss of 5% or more within the prior 3 months indicates a potentially serious nutritional problem and should prompt a more in-depth assessment. Voluntary weight loss in frail older adults carries the same adverse mortality implications as involuntary weight loss and often reflects underlying pathology.\n\nTrap: Attributing the loss to heart failure fluid shifts is tempting given her diagnosis and reported portion reduction, but euvolemia on an unchanged diuretic dose with a documented 3.6 kg drop over 3 months crosses the 5% nutritional risk threshold.\n\nReference · Hazzard 8e, Ch. 30, pp. 421–422.",
+    "explanationParts": [
+      {
+        "text": "**Weight loss of 5% or more within 3 months signals a potentially serious nutritional problem requiring an in-depth assessment. In frail older adults, reported voluntary weight loss carries the same adverse risk as involuntary weight loss.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Attributing the loss to heart failure fluid shifts is tempting given her diagnosis and reported portion reduction, but euvolemia on an unchanged diuretic dose with a documented 3.6 kg drop over 3 months crosses the 5% nutritional risk threshold.\n\nReference · Hazzard 8e, Ch. 30, pp. 421–422."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obtain prior weights from the medical record.** Because older patients frequently give inaccurate accounts of their weight history, checking prior weights in the medical record is useful during initial screening. Here, documented clinic weights already confirm a 3.6 kg loss from 60 kg to 56.4 kg over 3 months, exceeding the 5% cutoff of 3 kg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Attribute the loss to heart failure fluid shifts.** Significant weight loss is exempted from nutritional concern only when the fluctuation can be ascribed with certainty to fluid-balance changes, such as in heart failure or hemodialysis. Because she is clinically euvolemic on an unchanged diuretic dose, fluid shifts do not explain her weight decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue routine annual nutritional screening.** Routine nutritional screening is recommended at least annually and whenever a patient experiences a change in health status. Because her 3.6 kg decline exceeds 5% of body weight over 3 months, she has screened positive for nutritional risk and requires further evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate a thorough nutritional investigation.** Weight loss of 5% or more within the prior 3 months indicates a potentially serious nutritional problem and should prompt a more in-depth assessment. Voluntary weight loss in frail older adults carries the same adverse mortality implications as involuntary weight loss and often reflects underlying pathology."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 421–422",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 421–422",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-80153e5e6cc7ef75c490ba90",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "A 76-year-old woman with osteoporosis and recurrent falls undergoes evaluation for bone loss. Her serum calcium is low-normal, and her 25-hydroxyvitamin D is low. Her serum parathyroid hormone exceeds the upper reference limit. Which diagnosis best characterizes this laboratory profile?",
+    "o": [
+      "Early menopausal bone loss",
+      "Age-related generalized bone loss",
+      "Isolated hypovitaminosis D",
+      "Secondary hyperparathyroidism"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low 25-hydroxyvitamin D accompanied by elevated serum parathyroid hormone in an older adult with osteoporosis and recurrent falls establishes secondary hyperparathyroidism.**\n\n**A. Early menopausal bone loss.** Rapid trabecular bone loss of 3 percent per year occurs primarily in the spine for approximately 5 years after menopause. That early phase does not explain low vitamin D with elevated parathyroid hormone at age 76.\n**B. Age-related generalized bone loss.** Beyond the early menopausal years, generalized bone mineral density declines slowly at above 0.5 percent per year. Uncomplicated age-related loss does not account for low 25-hydroxyvitamin D and elevated parathyroid hormone.\n**C. Isolated hypovitaminosis D.** Hypovitaminosis D is associated with lower bone mineral density, frequent falls, and osteoporotic fractures, and is not always accompanied by elevated parathyroid hormone. Here, however, parathyroid hormone exceeds the upper reference limit.\n**D. Secondary hyperparathyroidism.** When calcium levels decrease in hypovitaminosis D, parathyroid hormone is released to increase renal vitamin D activation and osteoclast-induced bone resorption. Elevated parathyroid hormone alongside low 25-hydroxyvitamin D defines secondary hyperparathyroidism.\n\nTrap: Isolated hypovitaminosis D can occur without parathyroid hormone elevation, but her serum parathyroid hormone exceeding the upper reference limit confirms secondary hyperparathyroidism.\n\nReference · Hazzard 8e, Ch. 51, p. 765.",
+    "explanationParts": [
+      {
+        "text": "**Low 25-hydroxyvitamin D accompanied by elevated serum parathyroid hormone in an older adult with osteoporosis and recurrent falls establishes secondary hyperparathyroidism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isolated hypovitaminosis D can occur without parathyroid hormone elevation, but her serum parathyroid hormone exceeding the upper reference limit confirms secondary hyperparathyroidism.\n\nReference · Hazzard 8e, Ch. 51, p. 765."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early menopausal bone loss.** Rapid trabecular bone loss of 3 percent per year occurs primarily in the spine for approximately 5 years after menopause. That early phase does not explain low vitamin D with elevated parathyroid hormone at age 76."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Age-related generalized bone loss.** Beyond the early menopausal years, generalized bone mineral density declines slowly at above 0.5 percent per year. Uncomplicated age-related loss does not account for low 25-hydroxyvitamin D and elevated parathyroid hormone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Isolated hypovitaminosis D.** Hypovitaminosis D is associated with lower bone mineral density, frequent falls, and osteoporotic fractures, and is not always accompanied by elevated parathyroid hormone. Here, however, parathyroid hormone exceeds the upper reference limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Secondary hyperparathyroidism.** When calcium levels decrease in hypovitaminosis D, parathyroid hormone is released to increase renal vitamin D activation and osteoclast-induced bone resorption. Elevated parathyroid hormone alongside low 25-hydroxyvitamin D defines secondary hyperparathyroidism."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, p. 765",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, p. 765",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8c634d791bfa8fb79fa28c25",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "A 75-year-old man with mild Alzheimer dementia has persistent neuropsychiatric symptoms unresponsive to caregiver behavioral strategies. His predominant problem is severe, disabling apathy with markedly diminished motivation and initiative. He has normal cardiovascular findings and lifelong stable mood. Which medication is most appropriate?",
+    "o": [
+      "Oral methylphenidate",
+      "Oral modafinil",
+      "Oral dextromethorphan-quinidine",
+      "Oral melatonin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Methylphenidate has randomized controlled trial evidence demonstrating significant reduction of apathy symptoms in Alzheimer dementia.**\n\n**A. Oral methylphenidate.** Methylphenidate significantly reduced apathy symptoms in Alzheimer dementia in 6-week and 12-week randomized, double-blind, placebo-controlled trials. With normal cardiovascular findings and lifelong stable mood, this man lacks contraindications such as schizophrenia, bipolar disease, or impulse control disorders.\n**B. Oral modafinil.** Modafinil is approved for narcolepsy, shift work sleep disorder, and obstructive sleep apnea. In a small randomized controlled trial of mild to moderate Alzheimer dementia with apathy, modafinil showed no statistically significant benefit over placebo.\n**C. Oral dextromethorphan-quinidine.** Dextromethorphan-quinidine is approved for pseudobulbar affect rather than dementia apathy. Off-label phase 2 trial data in Alzheimer dementia targeted agitation rather than apathy and reported increased falls, diarrhea, and urinary tract infections.\n**D. Oral melatonin.** Melatonin 3 mg daily showed benefit over placebo for agitation or sundowning in a 4-week randomized trial of 20 patients. It targets circadian rhythm disturbances rather than disabling daytime apathy.\n\nTrap: Oral modafinil has also been evaluated for apathy in Alzheimer dementia, but randomized trial data showed no statistically significant benefit over placebo for his severe apathy.\n\nReference · Hazzard 8e, Ch. 60, pp. 931–932.",
+    "explanationParts": [
+      {
+        "text": "**Methylphenidate has randomized controlled trial evidence demonstrating significant reduction of apathy symptoms in Alzheimer dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral modafinil has also been evaluated for apathy in Alzheimer dementia, but randomized trial data showed no statistically significant benefit over placebo for his severe apathy.\n\nReference · Hazzard 8e, Ch. 60, pp. 931–932."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral methylphenidate.** Methylphenidate significantly reduced apathy symptoms in Alzheimer dementia in 6-week and 12-week randomized, double-blind, placebo-controlled trials. With normal cardiovascular findings and lifelong stable mood, this man lacks contraindications such as schizophrenia, bipolar disease, or impulse control disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral modafinil.** Modafinil is approved for narcolepsy, shift work sleep disorder, and obstructive sleep apnea. In a small randomized controlled trial of mild to moderate Alzheimer dementia with apathy, modafinil showed no statistically significant benefit over placebo."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral dextromethorphan-quinidine.** Dextromethorphan-quinidine is approved for pseudobulbar affect rather than dementia apathy. Off-label phase 2 trial data in Alzheimer dementia targeted agitation rather than apathy and reported increased falls, diarrhea, and urinary tract infections."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral melatonin.** Melatonin 3 mg daily showed benefit over placebo for agitation or sundowning in a 4-week randomized trial of 20 patients. It targets circadian rhythm disturbances rather than disabling daytime apathy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 931–932",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 931–932",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9e4964ffb4c593ea34babf71",
+    "sourceIndex": 42807,
+    "kind": "practice",
+    "q": "An 81-year-old woman with osteoporosis, a prior hip fracture, and past pelvic radiation therapy takes calcium and vitamin D with normal serum calcium. Her estimated glomerular filtration rate is 28 mL/min. Which osteoporosis medication is most appropriate to initiate?",
+    "o": [
+      "Weekly oral alendronate",
+      "Yearly intravenous zoledronic acid",
+      "Semiannual subcutaneous denosumab",
+      "Daily subcutaneous teriparatide"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When estimated glomerular filtration rate (eGFR) is below 35 mL/min and previous radiation therapy precludes teriparatide, semiannual subcutaneous denosumab is the appropriate antifracture agent.**\n\n**A. Weekly oral alendronate.** Alendronate reduces hip and vertebral fractures in older adults with osteoporosis, but bisphosphonates are contraindicated when eGFR is below 35 mL/min. Because this patient has an eGFR of 28 mL/min, oral alendronate cannot be initiated.\n**B. Yearly intravenous zoledronic acid.** Yearly intravenous zoledronic acid reduces vertebral, hip, and new clinical fractures after a prior hip fracture. Like other bisphosphonates, however, it is contraindicated when eGFR is below 35 mL/min.\n**C. Semiannual subcutaneous denosumab.** Denosumab 60 mg subcutaneously every 6 months inhibits osteoclast coupling and reduces vertebral, hip, and nonvertebral fractures without a renal contraindication. With normal serum calcium and ongoing calcium and vitamin D supplementation, it avoids both bisphosphonate renal restriction and teriparatide radiation precautions.\n**D. Daily subcutaneous teriparatide.** Teriparatide stimulates new bone formation and reduces vertebral and nonvertebral fractures after 18 months. However, it should be avoided in patients with previous radiation therapy because of increased osteosarcoma risk.\n\nTrap: Yearly intravenous zoledronic acid is tempting after a prior hip fracture because it reduces new clinical fractures, but an eGFR of 28 mL/min falls below the 35 mL/min bisphosphonate contraindication threshold.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–775.",
+    "explanationParts": [
+      {
+        "text": "**When estimated glomerular filtration rate (eGFR) is below 35 mL/min and previous radiation therapy precludes teriparatide, semiannual subcutaneous denosumab is the appropriate antifracture agent.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Yearly intravenous zoledronic acid is tempting after a prior hip fracture because it reduces new clinical fractures, but an eGFR of 28 mL/min falls below the 35 mL/min bisphosphonate contraindication threshold.\n\nReference · Hazzard 8e, Ch. 51, pp. 774–775."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weekly oral alendronate.** Alendronate reduces hip and vertebral fractures in older adults with osteoporosis, but bisphosphonates are contraindicated when eGFR is below 35 mL/min. Because this patient has an eGFR of 28 mL/min, oral alendronate cannot be initiated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Yearly intravenous zoledronic acid.** Yearly intravenous zoledronic acid reduces vertebral, hip, and new clinical fractures after a prior hip fracture. Like other bisphosphonates, however, it is contraindicated when eGFR is below 35 mL/min."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Semiannual subcutaneous denosumab.** Denosumab 60 mg subcutaneously every 6 months inhibits osteoclast coupling and reduces vertebral, hip, and nonvertebral fractures without a renal contraindication. With normal serum calcium and ongoing calcium and vitamin D supplementation, it avoids both bisphosphonate renal restriction and teriparatide radiation precautions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily subcutaneous teriparatide.** Teriparatide stimulates new bone formation and reduces vertebral and nonvertebral fractures after 18 months. However, it should be avoided in patients with previous radiation therapy because of increased osteosarcoma risk."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 774–775",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 774–775",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a0b3a4c15c0261f15900c0db",
+    "sourceIndex": 42808,
+    "kind": "practice",
+    "q": "An 82-year-old man with mild dementia is brought to clinic for new agitation, suspicious beliefs, and visual hallucinations. His wife reports abrupt onset over two days with fluctuating severity and inattention. Which of the following is the most likely diagnosis?",
+    "o": [
+      "Major depressive disorder",
+      "Dementia with Lewy bodies",
+      "Posttraumatic stress disorder",
+      "Hyperactive delirium"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Abrupt onset of agitation and psychotic symptoms over two days with a fluctuating course and inattention indicates hyperactive delirium, which should be ruled out first in acute cognitive changes.**\n\n**A. Major depressive disorder.** Depression in dementia often presents with agitation, irritability, and anxiety and may include delusions and hallucinations. However, an abrupt two-day onset with fluctuating severity and inattention points to delirium rather than a depressive syndrome.\n**B. Dementia with Lewy bodies.** Well-formed visual hallucinations occur in over 50 percent of patients with dementia with Lewy bodies and help distinguish it from Alzheimer disease. Nonetheless, sudden behavioral change over two days with fluctuating inattention indicates superimposed delirium.\n**C. Posttraumatic stress disorder.** Patients with posttraumatic stress disorder and dementia can become agitated when reexperiencing traumatic memories that are hard to separate from reality. This patient presents with acute fluctuating inattention over two days rather than trauma-related flashbacks.\n**D. Hyperactive delirium.** Delirium is characterized by acute onset over hours or days with a fluctuating course and cognitive deficits including inattention, disorganized thinking, or altered consciousness. Hyperactive delirium commonly presents with agitation and psychosis and should be ruled out first in any acute cognitive change.\n\nTrap: Dementia with Lewy bodies is strongly associated with visual hallucinations in mild dementia, but the abrupt two-day onset with fluctuating severity and inattention indicates hyperactive delirium.\n\nReference · Hazzard 8e, Ch. 60, pp. 923–924.",
+    "explanationParts": [
+      {
+        "text": "**Abrupt onset of agitation and psychotic symptoms over two days with a fluctuating course and inattention indicates hyperactive delirium, which should be ruled out first in acute cognitive changes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dementia with Lewy bodies is strongly associated with visual hallucinations in mild dementia, but the abrupt two-day onset with fluctuating severity and inattention indicates hyperactive delirium.\n\nReference · Hazzard 8e, Ch. 60, pp. 923–924."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Major depressive disorder.** Depression in dementia often presents with agitation, irritability, and anxiety and may include delusions and hallucinations. However, an abrupt two-day onset with fluctuating severity and inattention points to delirium rather than a depressive syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dementia with Lewy bodies.** Well-formed visual hallucinations occur in over 50 percent of patients with dementia with Lewy bodies and help distinguish it from Alzheimer disease. Nonetheless, sudden behavioral change over two days with fluctuating inattention indicates superimposed delirium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Posttraumatic stress disorder.** Patients with posttraumatic stress disorder and dementia can become agitated when reexperiencing traumatic memories that are hard to separate from reality. This patient presents with acute fluctuating inattention over two days rather than trauma-related flashbacks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hyperactive delirium.** Delirium is characterized by acute onset over hours or days with a fluctuating course and cognitive deficits including inattention, disorganized thinking, or altered consciousness. Hyperactive delirium commonly presents with agitation and psychosis and should be ruled out first in any acute cognitive change."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 923–924",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 923–924",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-aa712d0cdf694f12b22ee8c2",
+    "sourceIndex": 42809,
+    "kind": "practice",
+    "q": "A 75-year-old woman who lives independently has taken oral alendronate with good adherence, calcium, and vitamin D for 4 years. Repeat bone density shows progressive loss to a T-score of -3.6. Routine blood tests are normal. Which management step is most appropriate?",
+    "o": [
+      "Begin a temporary bisphosphonate drug holiday",
+      "Continue oral alendronate for additional years",
+      "Transition to yearly intravenous zoledronic acid",
+      "Switch from alendronate to daily teriparatide"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Progressive bone loss during adherent bisphosphonate therapy to a T-score worse than -3.5 warrants switching from alendronate to daily subcutaneous teriparatide.**\n\n**A. Begin a temporary bisphosphonate drug holiday.** A drug holiday may be considered after 3 to 5 years of antiresorptive therapy in patients with moderate or low fracture risk. Progressive bone loss to a T-score of -3.6 reflects very high fracture risk and makes stopping therapy inappropriate.\n**B. Continue oral alendronate for additional years.** High-risk patients who respond well to bisphosphonates may derive benefit from continuing treatment beyond 5 years. Here, however, adherent alendronate failed to halt bone loss after 4 years, warranting a switch to anabolic therapy.\n**C. Transition to yearly intravenous zoledronic acid.** Yearly intravenous zoledronic acid improves adherence and avoids gastrointestinal side effects in older adults who struggle with oral bisphosphonates. Because this patient is already adherent yet continues losing bone mineral density (BMD), changing to anabolic therapy is preferred.\n**D. Switch from alendronate to daily teriparatide.** Teriparatide is indicated when the T-score is worse than -3.5 and when BMD continues to decline despite prolonged adherent bisphosphonate therapy. Stopping alendronate when starting teriparatide is essential because concurrent bisphosphonate treatment blunts the BMD response to teriparatide.\n\nTrap: Transitioning to yearly intravenous zoledronic acid is tempting when oral bisphosphonate treatment seems unsuccessful, but this patient has confirmed adherence and progressive bone loss to a T-score of -3.6, meeting criteria to switch to anabolic therapy rather than another bisphosphonate.\n\nReference · Hazzard 8e, Ch. 51, pp. 776–777.",
+    "explanationParts": [
+      {
+        "text": "**Progressive bone loss during adherent bisphosphonate therapy to a T-score worse than -3.5 warrants switching from alendronate to daily subcutaneous teriparatide.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transitioning to yearly intravenous zoledronic acid is tempting when oral bisphosphonate treatment seems unsuccessful, but this patient has confirmed adherence and progressive bone loss to a T-score of -3.6, meeting criteria to switch to anabolic therapy rather than another bisphosphonate.\n\nReference · Hazzard 8e, Ch. 51, pp. 776–777."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin a temporary bisphosphonate drug holiday.** A drug holiday may be considered after 3 to 5 years of antiresorptive therapy in patients with moderate or low fracture risk. Progressive bone loss to a T-score of -3.6 reflects very high fracture risk and makes stopping therapy inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue oral alendronate for additional years.** High-risk patients who respond well to bisphosphonates may derive benefit from continuing treatment beyond 5 years. Here, however, adherent alendronate failed to halt bone loss after 4 years, warranting a switch to anabolic therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to yearly intravenous zoledronic acid.** Yearly intravenous zoledronic acid improves adherence and avoids gastrointestinal side effects in older adults who struggle with oral bisphosphonates. Because this patient is already adherent yet continues losing bone mineral density (BMD), changing to anabolic therapy is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch from alendronate to daily teriparatide.** Teriparatide is indicated when the T-score is worse than -3.5 and when BMD continues to decline despite prolonged adherent bisphosphonate therapy. Stopping alendronate when starting teriparatide is essential because concurrent bisphosphonate treatment blunts the BMD response to teriparatide."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 51, pp. 776–777",
+    "images": [],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 51, pp. 776–777",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ac6f340e26d40427fbd78468",
+    "sourceIndex": 42810,
+    "kind": "practice",
+    "q": "An 80-year-old man with moderate Alzheimer dementia takes citalopram for severe agitation refractory to behavioral measures. Last week, another clinician increased his daily dose to 30 mg. He feels well with normal vital signs. Which diagnostic test is most appropriate?",
+    "o": [
+      "Measure serum sodium level",
+      "Check serum liver enzymes",
+      "Obtain an electrocardiogram",
+      "Obtain a complete blood count"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Citalopram doses above 20 mg daily in older adults increase the risk of QT interval prolongation and warrant prompt cardiac conduction evaluation.**\n\n**A. Measure serum sodium level.** Hyponatremia may occur with selective serotonin reuptake inhibitor therapy and warrants assessment in older adults. However, recent dose escalation above 20 mg daily creates an immediate cardiac conduction hazard requiring priority evaluation.\n**B. Check serum liver enzymes.** Hepatitis is a recognized adverse effect of duloxetine rather than a primary risk of supratherapeutic citalopram dosing. Liver enzyme monitoring does not detect citalopram-associated cardiac conduction changes.\n**C. Obtain an electrocardiogram.** Citalopram carries a risk of QT interval prolongation at doses above 20 mg daily, which is the maximum recommended daily dosage for older adults. Increasing this man's daily dose to 30 mg makes cardiac conduction evaluation the urgent test.\n**D. Obtain a complete blood count.** Blood count monitoring is relevant for anticonvulsants such as carbamazepine, which causes bone marrow toxicity, or valproic acid, which causes thrombocytopenia. Exceeding 20 mg daily of citalopram threatens cardiac conduction rather than blood cell counts.\n\nTrap: Measure serum sodium level addresses hyponatremia from selective serotonin reuptake inhibitors, but the dose escalation to 30 mg daily exceeds the 20 mg ceiling and makes cardiac conduction evaluation urgent.\n\nReference · Hazzard 8e, Ch. 60, pp. 929–930.",
+    "explanationParts": [
+      {
+        "text": "**Citalopram doses above 20 mg daily in older adults increase the risk of QT interval prolongation and warrant prompt cardiac conduction evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Measure serum sodium level addresses hyponatremia from selective serotonin reuptake inhibitors, but the dose escalation to 30 mg daily exceeds the 20 mg ceiling and makes cardiac conduction evaluation urgent.\n\nReference · Hazzard 8e, Ch. 60, pp. 929–930."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure serum sodium level.** Hyponatremia may occur with selective serotonin reuptake inhibitor therapy and warrants assessment in older adults. However, recent dose escalation above 20 mg daily creates an immediate cardiac conduction hazard requiring priority evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Check serum liver enzymes.** Hepatitis is a recognized adverse effect of duloxetine rather than a primary risk of supratherapeutic citalopram dosing. Liver enzyme monitoring does not detect citalopram-associated cardiac conduction changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain an electrocardiogram.** Citalopram carries a risk of QT interval prolongation at doses above 20 mg daily, which is the maximum recommended daily dosage for older adults. Increasing this man's daily dose to 30 mg makes cardiac conduction evaluation the urgent test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain a complete blood count.** Blood count monitoring is relevant for anticonvulsants such as carbamazepine, which causes bone marrow toxicity, or valproic acid, which causes thrombocytopenia. Exceeding 20 mg daily of citalopram threatens cardiac conduction rather than blood cell counts."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 929–930",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 929–930",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-afd34de32aa89edbadfb014c",
+    "sourceIndex": 42811,
+    "kind": "practice",
+    "q": "An 84-year-old nursing home resident with stable hypertension and dyslipidemia has lost 4 kg over 4 months from declining food intake. Her facility meals follow a strict low-salt, low-cholesterol regimen, though she finishes regular snacks brought by family. Which intervention is most appropriate?",
+    "o": [
+      "Screen for unrecognized late-life depression",
+      "Liberalize the restricted therapeutic diet",
+      "Adjust antihypertensive and lipid drugs",
+      "Relocate meals to communal dining"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Eliminating restricted therapeutic diets such as low-salt or low-cholesterol regimens improves meal palatability and intake in nursing home residents losing weight while adding little risk to disease control.**\n\n**A. Screen for unrecognized late-life depression.** Depression is a highly prevalent and treatable cause of poor appetite and weight loss in older adults. However, finishing regular snacks brought by family points toward unappetizing restricted meals rather than generalized anorexia from depression.\n**B. Liberalize the restricted therapeutic diet.** Restricted therapeutic diets such as low-salt or low-cholesterol regimens make nursing home meals much less appetizing while contributing little to chronic disease management. Removing these restrictions helps restore oral intake when a resident readily eats regular foods.\n**C. Adjust antihypertensive and lipid drugs.** Antihypertensive and lipid-lowering agents can suppress appetite or alter smell and taste sensation in older adults. Preserved enjoyment of regular family snacks makes drug-induced taste loss less likely than an unappealing restricted meal regimen.\n**D. Relocate meals to communal dining.** Eating alone lowers energy intake, and improving dining room ambience or adding company from family and friends increases nutrient consumption in nursing homes. Here, the specific barrier is her unpalatable low-salt, low-cholesterol regimen.\n\nTrap: Adjusting antihypertensive and lipid drugs targets medication-induced taste loss in patients with hypertension and dyslipidemia, but her readiness to finish regular family snacks indicates restricted meal palatability is the primary barrier.\n\nReference · Hazzard 8e, Ch. 30, p. 410.",
+    "explanationParts": [
+      {
+        "text": "**Eliminating restricted therapeutic diets such as low-salt or low-cholesterol regimens improves meal palatability and intake in nursing home residents losing weight while adding little risk to disease control.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adjusting antihypertensive and lipid drugs targets medication-induced taste loss in patients with hypertension and dyslipidemia, but her readiness to finish regular family snacks indicates restricted meal palatability is the primary barrier.\n\nReference · Hazzard 8e, Ch. 30, p. 410."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Screen for unrecognized late-life depression.** Depression is a highly prevalent and treatable cause of poor appetite and weight loss in older adults. However, finishing regular snacks brought by family points toward unappetizing restricted meals rather than generalized anorexia from depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Liberalize the restricted therapeutic diet.** Restricted therapeutic diets such as low-salt or low-cholesterol regimens make nursing home meals much less appetizing while contributing little to chronic disease management. Removing these restrictions helps restore oral intake when a resident readily eats regular foods."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adjust antihypertensive and lipid drugs.** Antihypertensive and lipid-lowering agents can suppress appetite or alter smell and taste sensation in older adults. Preserved enjoyment of regular family snacks makes drug-induced taste loss less likely than an unappealing restricted meal regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Relocate meals to communal dining.** Eating alone lowers energy intake, and improving dining room ambience or adding company from family and friends increases nutrient consumption in nursing homes. Here, the specific barrier is her unpalatable low-salt, low-cholesterol regimen."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, p. 410",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 410",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b1ccf1a62d92466fde968093",
+    "sourceIndex": 42812,
+    "kind": "practice",
+    "q": "An 81-year-old man with moderate Alzheimer dementia lives with his daughter and has had worsening paranoid beliefs for two weeks. Yesterday he struck her while accusing her of poisoning his meals. Physical examination and laboratory testing are unremarkable. What is the most appropriate initial management?",
+    "o": [
+      "Start targeted psychotropic medication",
+      "Begin individual supportive psychotherapy",
+      "Trial caregiver behavioral strategies",
+      "Arrange in-home occupational therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Psychotropic medication may be started before nonpharmacologic trials when dementia-related psychosis or aggression causes harm to others.**\n\n**A. Start targeted psychotropic medication.** Psychosis or aggression causing harm to others is an exception permitting psychotropic medication before nonpharmacologic trials. In this man, striking his daughter during paranoid accusations creates immediate safety risk requiring targeted pharmacotherapy.\n**B. Begin individual supportive psychotherapy.** Psychotherapy is particularly useful for patients in early stages of dementia who are demoralized, depressed, or anxious. This patient has moderate dementia with physically aggressive psychosis rather than early-stage mood distress.\n**C. Trial caregiver behavioral strategies.** Nonpharmacologic interventions are first-line for neuropsychiatric symptoms in dementia when safety is preserved. Relying solely on behavioral trials is insufficient once paranoid aggression causes physical harm to a caregiver.\n**D. Arrange in-home occupational therapy.** In-home occupational therapy assessments provide useful data regarding functional care needs and home environmental safety. They do not address acute physical aggression driven by paranoid accusations.\n\nTrap: Trial caregiver behavioral strategies is standard first-line care for non-dangerous dementia behaviors, but striking his daughter during paranoid accusations establishes harm to others and warrants immediate pharmacotherapy.\n\nReference · Hazzard 8e, Ch. 60, p. 925.",
+    "explanationParts": [
+      {
+        "text": "**Psychotropic medication may be started before nonpharmacologic trials when dementia-related psychosis or aggression causes harm to others.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Trial caregiver behavioral strategies is standard first-line care for non-dangerous dementia behaviors, but striking his daughter during paranoid accusations establishes harm to others and warrants immediate pharmacotherapy.\n\nReference · Hazzard 8e, Ch. 60, p. 925."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start targeted psychotropic medication.** Psychosis or aggression causing harm to others is an exception permitting psychotropic medication before nonpharmacologic trials. In this man, striking his daughter during paranoid accusations creates immediate safety risk requiring targeted pharmacotherapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin individual supportive psychotherapy.** Psychotherapy is particularly useful for patients in early stages of dementia who are demoralized, depressed, or anxious. This patient has moderate dementia with physically aggressive psychosis rather than early-stage mood distress."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Trial caregiver behavioral strategies.** Nonpharmacologic interventions are first-line for neuropsychiatric symptoms in dementia when safety is preserved. Relying solely on behavioral trials is insufficient once paranoid aggression causes physical harm to a caregiver."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange in-home occupational therapy.** In-home occupational therapy assessments provide useful data regarding functional care needs and home environmental safety. They do not address acute physical aggression driven by paranoid accusations."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 925",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 925",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b8557c3b82f593ced9c73108",
+    "sourceIndex": 42813,
+    "kind": "practice",
+    "q": "A 78-year-old man with Parkinson disease dementia presents with distressing visual hallucinations and paranoid delusions. Physical examination, laboratory testing, and medication review are unremarkable. Consistent caregiver redirection and environmental adjustments have failed to relieve these symptoms. What is the most appropriate next step?",
+    "o": [
+      "Investigate underlying medical triggers",
+      "Implement structured nonpharmacologic therapy",
+      "Initiate oral pimavanserin therapy",
+      "Initiate oral dextromethorphan-quinidine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When nonpharmacologic measures fail to relieve distressing psychosis in Parkinson disease dementia after medical causes are excluded, pimavanserin is an appropriate targeted pharmacotherapy with low extrapyramidal risk.**\n\n**A. Investigate underlying medical triggers.** Underlying medical causes, delirium, and medication effects should be evaluated before initiating a behavioral treatment plan. In this patient, physical examination, laboratory studies, and medication review have already been completed and are unremarkable.\n**B. Implement structured nonpharmacologic therapy.** Nonpharmacologic interventions are the first-line approach prior to starting psychotropic medications. Because consistent behavioral redirection and environmental adjustments have already failed while psychotic symptoms remain distressing, pharmacotherapy is now appropriate.\n**C. Initiate oral pimavanserin therapy.** Pimavanserin is an atypical antipsychotic approved for Parkinson disease psychosis with low risk of extrapyramidal symptoms because it lacks dopamine blockade. Clinicians should monitor for QT prolongation, counsel on the increased mortality risk in dementia, and regularly reassess risk versus benefit.\n**D. Initiate oral dextromethorphan-quinidine.** Dextromethorphan-quinidine is approved for pseudobulbar affect and has been studied off-label for agitation in Alzheimer disease, where adverse events included falls, diarrhea, and urinary tract infection. It is not indicated for Parkinson disease psychosis.\n\nTrap: Implementing structured nonpharmacologic therapy is first-line before starting any psychotropic drug, but caregiver redirection and environmental adjustments have already failed to relieve his distressing hallucinations and delusions.\n\nReference · Hazzard 8e, Ch. 60, p. 932.",
+    "explanationParts": [
+      {
+        "text": "**When nonpharmacologic measures fail to relieve distressing psychosis in Parkinson disease dementia after medical causes are excluded, pimavanserin is an appropriate targeted pharmacotherapy with low extrapyramidal risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Implementing structured nonpharmacologic therapy is first-line before starting any psychotropic drug, but caregiver redirection and environmental adjustments have already failed to relieve his distressing hallucinations and delusions.\n\nReference · Hazzard 8e, Ch. 60, p. 932."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Investigate underlying medical triggers.** Underlying medical causes, delirium, and medication effects should be evaluated before initiating a behavioral treatment plan. In this patient, physical examination, laboratory studies, and medication review have already been completed and are unremarkable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Implement structured nonpharmacologic therapy.** Nonpharmacologic interventions are the first-line approach prior to starting psychotropic medications. Because consistent behavioral redirection and environmental adjustments have already failed while psychotic symptoms remain distressing, pharmacotherapy is now appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate oral pimavanserin therapy.** Pimavanserin is an atypical antipsychotic approved for Parkinson disease psychosis with low risk of extrapyramidal symptoms because it lacks dopamine blockade. Clinicians should monitor for QT prolongation, counsel on the increased mortality risk in dementia, and regularly reassess risk versus benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate oral dextromethorphan-quinidine.** Dextromethorphan-quinidine is approved for pseudobulbar affect and has been studied off-label for agitation in Alzheimer disease, where adverse events included falls, diarrhea, and urinary tract infection. It is not indicated for Parkinson disease psychosis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 932",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 932",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c5fee57692902268bf63cfe4",
+    "sourceIndex": 42814,
+    "kind": "practice",
+    "q": "A 76-year-old woman with moderate Alzheimer disease is brought by her live-in husband for two months of worsening agitation. Physical and neurological examinations are normal. Caregiver and environmental strategies have failed, and agitation severely impairs her function and quality of life. What is the most appropriate next step?",
+    "o": [
+      "Initiate low-dose psychoactive pharmacotherapy",
+      "Implement structured nonpharmacologic interventions",
+      "Pursue urgent evaluation for delirium",
+      "Interview a reliable collateral informant"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pharmacotherapy is indicated when nonpharmacologic interventions fail and neuropsychiatric symptoms severely interfere with overall quality of life and function, using slow titration and the lowest effective dose.**\n\n**A. Initiate low-dose psychoactive pharmacotherapy.** Appropriate indications for medication include failure of nonpharmacologic therapies and symptoms severe enough to interfere with overall quality of life and function. When started, medication should be titrated slowly at the lowest effective dose with regular risk-benefit reassessment.\n**B. Implement structured nonpharmacologic interventions.** Nonpharmacologic interventions are the first-line treatment for behavioral symptoms in dementia and should precede medication whenever feasible. Because caregiver and environmental strategies have already failed here, pharmacotherapy is now warranted.\n**C. Pursue urgent evaluation for delirium.** Excluding delirium is paramount when behavioral changes arise acutely or physical examination shows infection, dyspnea, pain, fluid overload, or new neurological deficits. This patient has a gradual two-month course and normal physical and neurological examinations.\n**D. Interview a reliable collateral informant.** Involving a knowledgeable informant is critical when a patient with dementia cannot provide an accurate history because of memory loss, language difficulty, or poor insight. Her live-in husband is already present and has provided the symptom timeline and treatment response.\n\nTrap: Implementing structured nonpharmacologic interventions is the standard first-line measure in dementia, but those strategies have already failed while severe agitation impairs her function and quality of life.\n\nReference · Hazzard 8e, Ch. 60, pp. 919–920.",
+    "explanationParts": [
+      {
+        "text": "**Pharmacotherapy is indicated when nonpharmacologic interventions fail and neuropsychiatric symptoms severely interfere with overall quality of life and function, using slow titration and the lowest effective dose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Implementing structured nonpharmacologic interventions is the standard first-line measure in dementia, but those strategies have already failed while severe agitation impairs her function and quality of life.\n\nReference · Hazzard 8e, Ch. 60, pp. 919–920."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate low-dose psychoactive pharmacotherapy.** Appropriate indications for medication include failure of nonpharmacologic therapies and symptoms severe enough to interfere with overall quality of life and function. When started, medication should be titrated slowly at the lowest effective dose with regular risk-benefit reassessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Implement structured nonpharmacologic interventions.** Nonpharmacologic interventions are the first-line treatment for behavioral symptoms in dementia and should precede medication whenever feasible. Because caregiver and environmental strategies have already failed here, pharmacotherapy is now warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pursue urgent evaluation for delirium.** Excluding delirium is paramount when behavioral changes arise acutely or physical examination shows infection, dyspnea, pain, fluid overload, or new neurological deficits. This patient has a gradual two-month course and normal physical and neurological examinations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Interview a reliable collateral informant.** Involving a knowledgeable informant is critical when a patient with dementia cannot provide an accurate history because of memory loss, language difficulty, or poor insight. Her live-in husband is already present and has provided the symptom timeline and treatment response."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 919–920",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 919–920",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e55e604dd09fada0ebc47f88",
+    "sourceIndex": 42815,
+    "kind": "practice",
+    "q": "A 78-year-old man has worsening bilateral leg cramping and heaviness when walking that improve with leaning forward and sitting. He has severe claustrophobia and previously abandoned an enclosed-bore scan despite oral anxiolysis. Which imaging study is most appropriate to characterize his suspected central canal narrowing?",
+    "o": [
+      "Static and dynamic lumbar radiographs",
+      "Standard lumbar magnetic resonance imaging",
+      "Lumbar computed tomography with myelography",
+      "Noncontrast lumbar computed tomography"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Computed tomography myelography is useful for defining central and foraminal lumbar stenosis in patients who cannot tolerate magnetic resonance imaging.**\n\n**A. Static and dynamic lumbar radiographs.** Anteroposterior, lateral, and flexion-extension plain films help identify vertebral compression fractures, diffuse idiopathic skeletal hyperostosis, or spondylolisthesis. Plain radiographs cannot adequately visualize the soft-tissue structures compressing the spinal canal.\n**B. Standard lumbar magnetic resonance imaging.** Magnetic resonance imaging (MRI) is the standard imaging modality for lumbar spinal stenosis because it provides excellent contrast between fat, neural tissue, and epineural vessels. His severe claustrophobia with prior inability to complete an enclosed scan precludes this option.\n**C. Lumbar computed tomography with myelography.** Although infrequently used routinely because of invasiveness and radiation, computed tomography (CT) myelography is useful for evaluating central and foraminal stenosis in patients with lumbar deformity or inability to tolerate magnetic resonance imaging. Combining myelography overcomes the poor soft-tissue detail of standard CT.\n**D. Noncontrast lumbar computed tomography.** Standard computed tomography provides multiplanar bony detail for pars interarticularis defects and spondylosis. Because much of spinal stenosis arises from soft-tissue pathology, noncontrast computed tomography alone is a poor modality for detailed soft-tissue analysis.\n\nTrap: Standard lumbar magnetic resonance imaging is the first-line imaging modality for lumbar spinal stenosis, but severe claustrophobia preventing completion of an enclosed scan requires computed tomography myelography instead.\n\nReference · Hazzard 8e, Ch. 102, p. 1636.",
+    "explanationParts": [
+      {
+        "text": "**Computed tomography myelography is useful for defining central and foraminal lumbar stenosis in patients who cannot tolerate magnetic resonance imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Standard lumbar magnetic resonance imaging is the first-line imaging modality for lumbar spinal stenosis, but severe claustrophobia preventing completion of an enclosed scan requires computed tomography myelography instead.\n\nReference · Hazzard 8e, Ch. 102, p. 1636."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Static and dynamic lumbar radiographs.** Anteroposterior, lateral, and flexion-extension plain films help identify vertebral compression fractures, diffuse idiopathic skeletal hyperostosis, or spondylolisthesis. Plain radiographs cannot adequately visualize the soft-tissue structures compressing the spinal canal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Standard lumbar magnetic resonance imaging.** Magnetic resonance imaging (MRI) is the standard imaging modality for lumbar spinal stenosis because it provides excellent contrast between fat, neural tissue, and epineural vessels. His severe claustrophobia with prior inability to complete an enclosed scan precludes this option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lumbar computed tomography with myelography.** Although infrequently used routinely because of invasiveness and radiation, computed tomography (CT) myelography is useful for evaluating central and foraminal stenosis in patients with lumbar deformity or inability to tolerate magnetic resonance imaging. Combining myelography overcomes the poor soft-tissue detail of standard CT."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Noncontrast lumbar computed tomography.** Standard computed tomography provides multiplanar bony detail for pars interarticularis defects and spondylosis. Because much of spinal stenosis arises from soft-tissue pathology, noncontrast computed tomography alone is a poor modality for detailed soft-tissue analysis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 102, p. 1636",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "102",
+    "chapterTitle": "Back Pain and Spinal Stenosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 102, p. 1636",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e80779da818e40ed4a09edc5",
+    "sourceIndex": 42816,
+    "kind": "practice",
+    "q": "A 77-year-old woman with moderate Alzheimer disease develops daytime irritability and resistance during dressing. Physical and neurological examinations are normal. Her son insists she dress independently and frequently scolds her when she forgets steps. What is the most appropriate initial step?",
+    "o": [
+      "Investigate acute medical triggers",
+      "Coach caregiver communication strategies",
+      "Initiate low-dose pharmacologic therapy",
+      "Adjust environmental sensory stimulation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Interpersonal stressors such as unrealistic caregiver expectations and negative communication frequently trigger behavioral symptoms in dementia and should be addressed directly before starting medication.**\n\n**A. Investigate acute medical triggers.** Physical and neurological examination helps identify acute medical conditions or physical discomfort contributing to delirium and behavioral changes. This patient has normal physical and neurological examinations, and her irritability is directly provoked during dressing interactions.\n**B. Coach caregiver communication strategies.** Interpersonal stressors, including unrealistic caregiver expectations and negative communications, are key precipitating triggers for behavioral symptoms in dementia. Addressing how the caregiver manages dressing and responds to memory lapses directly targets the trigger of her irritability.\n**C. Initiate low-dose pharmacologic therapy.** Pharmacologic therapy is appropriate only after nonpharmacologic therapies have failed and when symptoms severely interfere with overall quality of life and function. Nonpharmacologic caregiver coaching has not yet been tried for this situational irritability.\n**D. Adjust environmental sensory stimulation.** Environmental stressors such as overstimulation or understimulation can precipitate behavioral symptoms in patients with dementia. Here, however, the history identifies unrealistic caregiver expectations and scolding rather than an environmental sensory trigger.\n\nTrap: Investigating acute medical triggers is important when delirium or physical discomfort is suspected, but her examinations are normal and the history clearly identifies negative caregiver communication and unrealistic expectations.\n\nReference · Hazzard 8e, Ch. 60, p. 920.",
+    "explanationParts": [
+      {
+        "text": "**Interpersonal stressors such as unrealistic caregiver expectations and negative communication frequently trigger behavioral symptoms in dementia and should be addressed directly before starting medication.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Investigating acute medical triggers is important when delirium or physical discomfort is suspected, but her examinations are normal and the history clearly identifies negative caregiver communication and unrealistic expectations.\n\nReference · Hazzard 8e, Ch. 60, p. 920."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Investigate acute medical triggers.** Physical and neurological examination helps identify acute medical conditions or physical discomfort contributing to delirium and behavioral changes. This patient has normal physical and neurological examinations, and her irritability is directly provoked during dressing interactions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Coach caregiver communication strategies.** Interpersonal stressors, including unrealistic caregiver expectations and negative communications, are key precipitating triggers for behavioral symptoms in dementia. Addressing how the caregiver manages dressing and responds to memory lapses directly targets the trigger of her irritability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate low-dose pharmacologic therapy.** Pharmacologic therapy is appropriate only after nonpharmacologic therapies have failed and when symptoms severely interfere with overall quality of life and function. Nonpharmacologic caregiver coaching has not yet been tried for this situational irritability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adjust environmental sensory stimulation.** Environmental stressors such as overstimulation or understimulation can precipitate behavioral symptoms in patients with dementia. Here, however, the history identifies unrealistic caregiver expectations and scolding rather than an environmental sensory trigger."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 920",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 920",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f14f6a000a3c4985edd57f68",
+    "sourceIndex": 42817,
+    "kind": "practice",
+    "q": "A 78-year-old woman visits the clinic for a documented 8% involuntary weight loss over 6 months. She lives independently, eats adequate calories daily, and reports normal mood. Comprehensive history, physical examination, and baseline laboratory studies are entirely unremarkable. Which management step is most appropriate?",
+    "o": [
+      "Begin a period of active surveillance",
+      "Await serial clinic weights to verify loss",
+      "Perform upper and lower gastrointestinal endoscopy",
+      "Obtain chest and abdominal computed tomography"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When a standard history, physical examination, and basic screening tests for involuntary weight loss are unrevealing, entering a period of active surveillance is preferred over extensive undirected testing.**\n\n**A. Begin a period of active surveillance.** When the initial basic evaluation for involuntary weight loss is unrevealing, which occurs in roughly 25% of cases, entering a period of active surveillance is preferred over pursuing more extensive undirected testing. Most diagnoses are readily made during standard clinical and baseline evaluations, with further tests directed by specific signs and symptoms.\n**B. Await serial clinic weights to verify loss.** Verifying actual weight loss is the initial step in the diagnostic algorithm because patients may inaccurately report weight loss. Here, her 8% loss over 6 months is already documented, so verification is complete.\n**C. Perform upper and lower gastrointestinal endoscopy.** Gastrointestinal disorders such as peptic ulcer, motility disorders, or malabsorption are common causes of involuntary weight loss. However, additional diagnostic procedures should be pursued only as directed by clinical signs or symptoms rather than routinely after an unremarkable workup.\n**D. Obtain chest and abdominal computed tomography.** Although cancer is among the leading causes of involuntary weight loss, malignancy is rarely obscure once careful history, physical examination, and basic screening tests are completed. Extensive undirected imaging is not recommended when initial evaluation is unrevealing.\n\nTrap: Obtaining chest and abdominal computed tomography is tempting to search for occult malignancy, but cancer is rarely obscure after an unremarkable history, physical examination, and baseline laboratory evaluation, favoring active surveillance.\n\nReference · Hazzard 8e, Ch. 30, p. 425.",
+    "explanationParts": [
+      {
+        "text": "**When a standard history, physical examination, and basic screening tests for involuntary weight loss are unrevealing, entering a period of active surveillance is preferred over extensive undirected testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Obtaining chest and abdominal computed tomography is tempting to search for occult malignancy, but cancer is rarely obscure after an unremarkable history, physical examination, and baseline laboratory evaluation, favoring active surveillance.\n\nReference · Hazzard 8e, Ch. 30, p. 425."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin a period of active surveillance.** When the initial basic evaluation for involuntary weight loss is unrevealing, which occurs in roughly 25% of cases, entering a period of active surveillance is preferred over pursuing more extensive undirected testing. Most diagnoses are readily made during standard clinical and baseline evaluations, with further tests directed by specific signs and symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Await serial clinic weights to verify loss.** Verifying actual weight loss is the initial step in the diagnostic algorithm because patients may inaccurately report weight loss. Here, her 8% loss over 6 months is already documented, so verification is complete."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform upper and lower gastrointestinal endoscopy.** Gastrointestinal disorders such as peptic ulcer, motility disorders, or malabsorption are common causes of involuntary weight loss. However, additional diagnostic procedures should be pursued only as directed by clinical signs or symptoms rather than routinely after an unremarkable workup."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain chest and abdominal computed tomography.** Although cancer is among the leading causes of involuntary weight loss, malignancy is rarely obscure once careful history, physical examination, and basic screening tests are completed. Extensive undirected imaging is not recommended when initial evaluation is unrevealing."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, p. 425",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 425",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f94d3802bb4c044c7bc91c4d",
+    "sourceIndex": 42818,
+    "kind": "practice",
+    "q": "An 84-year-old man with severe Alzheimer dementia started oral risperidone for dangerous psychotic agitation unresponsive to behavioral strategies. After four weeks of regular adherence at a tolerated dose, his target symptoms show minimal improvement. Physical examination is unremarkable. What is the most appropriate next step?",
+    "o": [
+      "Switch to a dissolving formulation",
+      "Taper off the antipsychotic",
+      "Transition to a long-acting injection",
+      "Observe on the current dose"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Antipsychotics prescribed for dementia-related behavioral symptoms should be tapered and withdrawn if there is no significant response after 4 weeks.**\n\n**A. Switch to a dissolving formulation.** Solution or dissolving formulations help guide antipsychotic selection when swallowing difficulty or tablet refusal interferes with treatment. This man takes oral tablets reliably, so changing formulation does not solve nonresponse.\n**B. Taper off the antipsychotic.** Practice recommendations advise tapering and withdrawing an antipsychotic when no significant response occurs after a 4-week trial. During tapering, symptoms should be assessed at least monthly and for at least 4 months after discontinuation.\n**C. Transition to a long-acting injection.** Long-acting injectable antipsychotics should not be used in dementia unless administered for a co-occurring chronic psychotic disorder. This man's psychotic agitation stems from Alzheimer dementia without a separate chronic psychotic illness.\n**D. Observe on the current dose.** Continuing ineffective antipsychotic therapy unnecessarily prolongs exposure to adverse effects including parkinsonism, rapid cognitive decline, cerebrovascular events, and mortality. Minimal improvement after 4 weeks warrants tapering rather than observation.\n\nTrap: Observe on the current dose avoids changing a tolerated regimen, but minimal improvement after four weeks of regular adherence mandates tapering off the antipsychotic rather than prolonging exposure.\n\nReference · Hazzard 8e, Ch. 60, p. 927.",
+    "explanationParts": [
+      {
+        "text": "**Antipsychotics prescribed for dementia-related behavioral symptoms should be tapered and withdrawn if there is no significant response after 4 weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Observe on the current dose avoids changing a tolerated regimen, but minimal improvement after four weeks of regular adherence mandates tapering off the antipsychotic rather than prolonging exposure.\n\nReference · Hazzard 8e, Ch. 60, p. 927."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to a dissolving formulation.** Solution or dissolving formulations help guide antipsychotic selection when swallowing difficulty or tablet refusal interferes with treatment. This man takes oral tablets reliably, so changing formulation does not solve nonresponse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Taper off the antipsychotic.** Practice recommendations advise tapering and withdrawing an antipsychotic when no significant response occurs after a 4-week trial. During tapering, symptoms should be assessed at least monthly and for at least 4 months after discontinuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to a long-acting injection.** Long-acting injectable antipsychotics should not be used in dementia unless administered for a co-occurring chronic psychotic disorder. This man's psychotic agitation stems from Alzheimer dementia without a separate chronic psychotic illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Observe on the current dose.** Continuing ineffective antipsychotic therapy unnecessarily prolongs exposure to adverse effects including parkinsonism, rapid cognitive decline, cerebrovascular events, and mortality. Minimal improvement after 4 weeks warrants tapering rather than observation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 927",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 927",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-fb4a9ab1908e640ab2987c4a",
+    "sourceIndex": 42819,
+    "kind": "practice",
+    "q": "A 76-year-old lifelong nonsmoker visits the geriatric clinic for a preventive health evaluation. He walks daily and maintains stable weight. His body mass index is 24 kg/m2, and his standing end-expiratory waist circumference measures 108 cm. Which clinical classification is most appropriate?",
+    "o": [
+      "Normal body weight with standard risk",
+      "Overweight reserve with reduced fracture risk",
+      "Abdominal obesity with higher cardiometabolic risk",
+      "Low body mass with depleted protein reserves"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A standing end-expiratory waist circumference of 102 cm or more defines abdominal obesity in men and identifies higher cardiometabolic risk even when body mass index falls within the normal range.**\n\n**A. Normal body weight with standard risk.** Although a body mass index between 19 and 25 kg/m2 defines normal weight, waist circumference further categorizes individuals by cardiometabolic risk. His waist circumference of 108 cm crosses the threshold for central adiposity.\n**B. Overweight reserve with reduced fracture risk.** Overweight is defined as a body mass index from 25 to below 30 kg/m2 and can protect against fractures via greater bone mineral density and fat cushioning during falls. His body mass index is 24 kg/m2.\n**C. Abdominal obesity with higher cardiometabolic risk.** Waist circumference measures central adiposity, with abdominal obesity traditionally defined as 102 cm or more in men and 89 cm or more in women. At 108 cm, his central adiposity places him at higher cardiometabolic risk despite a normal body mass index.\n**D. Low body mass with depleted protein reserves.** Consistent higher mortality occurs when body mass index is below 19 kg/m2. In older adults with low body mass index, low protein reserves or recent disease-related weight loss contribute to mortality, whereas this man has stable weight at 24 kg/m2.\n\nTrap: Normal body weight with standard risk matches his body mass index of 24 kg/m2, but his waist circumference of 108 cm exceeds the 102 cm male cutoff for abdominal obesity.\n\nReference · Hazzard 8e, Ch. 30, pp. 411–412.",
+    "explanationParts": [
+      {
+        "text": "**A standing end-expiratory waist circumference of 102 cm or more defines abdominal obesity in men and identifies higher cardiometabolic risk even when body mass index falls within the normal range.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal body weight with standard risk matches his body mass index of 24 kg/m2, but his waist circumference of 108 cm exceeds the 102 cm male cutoff for abdominal obesity.\n\nReference · Hazzard 8e, Ch. 30, pp. 411–412."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal body weight with standard risk.** Although a body mass index between 19 and 25 kg/m2 defines normal weight, waist circumference further categorizes individuals by cardiometabolic risk. His waist circumference of 108 cm crosses the threshold for central adiposity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Overweight reserve with reduced fracture risk.** Overweight is defined as a body mass index from 25 to below 30 kg/m2 and can protect against fractures via greater bone mineral density and fat cushioning during falls. His body mass index is 24 kg/m2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abdominal obesity with higher cardiometabolic risk.** Waist circumference measures central adiposity, with abdominal obesity traditionally defined as 102 cm or more in men and 89 cm or more in women. At 108 cm, his central adiposity places him at higher cardiometabolic risk despite a normal body mass index."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low body mass with depleted protein reserves.** Consistent higher mortality occurs when body mass index is below 19 kg/m2. In older adults with low body mass index, low protein reserves or recent disease-related weight loss contribute to mortality, whereas this man has stable weight at 24 kg/m2."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, pp. 411–412",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, pp. 411–412",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
