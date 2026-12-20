@@ -64,7 +64,7 @@ Jameton coined the term **moral distress** in 1984. It occurs when external or i
 | **Internal constraints** | Perceived powerlessness, self-doubt, low assertiveness, missed ethical alternatives, heightened moral sensitivity, and socialization to defer |
 | **External constraints** | Poor team communication, interprofessional (registered nurse to physician) or intraprofessional hierarchies, understaffing, conflicting policies, litigation pressure, and tolerated disruptive behavior |
 
-Distress may not fully return to baseline after a difficult episode. Instead, repeated events accumulate **moral residue** in a crescendo effect. Over time, this buildup drives burnout, job resignation, or leaving practice.
+Distress may not fully return to baseline after a difficult episode. Instead, repeated events accumulate **moral residue** in a crescendo effect. Over time, this buildup can lead to burnout, leaving a position, or even leaving the profession.
 
 **Consequences of moral distress across patients, clinicians, and organizations**
 
@@ -102,7 +102,7 @@ A second study showed no increase in depression or anxiety after dementia disclo
 
 When a relative asks you to hide a diagnosis, explore their concerns first. Ask about fear of causing distress or prior patient statements. Next, speak privately with the patient, using a professional interpreter if needed. Learn what the patient understands and how much they wish to know.
 
-Disclosure is appropriate in mild dementia when the patient retains capacity. By contrast, patients with advanced dementia often cannot retain the diagnosis. Repeatedly re-disclosing it causes **recurring distress without benefit**.
+Disclosure is appropriate in mild dementia when the patient retains capacity. By contrast, repeating the diagnosis over and over may not be appropriate in more advanced dementia, because the patient might experience **the distress of receiving it multiple times**.
 
 ### Breaking bad news with SPIKES
 
@@ -199,7 +199,7 @@ The ethical line between palliative sedation and euthanasia rests on **intention
 
 ### Comfort feeding and aid in dying
 
-In nursing homes, SED by AD is difficult to implement. The Society for Post-Acute and Long-Term Care Medicine favors **comfort feeding** instead. Clinicians offer assisted oral food and fluids as tolerated, stopping upon refusal or distress. This approach rests on justice, beneficence, and nonmaleficence.
+In nursing homes and inpatient hospices, some of the more detailed SED by AD directives are difficult to implement. The Society for Post-Acute and Long-Term Care Medicine favors **comfort feeding** instead. Clinicians offer assisted oral food and fluids as tolerated, stopping upon refusal or distress. This approach rests on justice, beneficence, and nonmaleficence.
 
 A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases.
 

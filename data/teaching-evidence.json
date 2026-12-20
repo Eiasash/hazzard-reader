@@ -248881,6 +248881,24 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/72s/sentence/ed274b2b7a2fddcfc760@ed274b2b7a2fddcfc7609f27529abaf5b97aae5ace669d24dd1d0449e66d2382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1102",
+      "firstSix": "dementia who might experience the emotional",
+      "sha256": "96b062a32d3a680673f1f641573373c73996b7370d582121d25168b8b3e2fa54"
+    },
+    "study/72s/sentence/f10788b080be08aa408b@f10788b080be08aa408bc96d5935f2921797ab1b4b78952fd6c369aa00343f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1100",
+      "firstSix": "This crescendo of moral residue and",
+      "sha256": "8cdbcc4df7ca16720c91763eb2ad30dd3506b4115a09facad3e95c6782cb55fa"
+    },
+    "study/72s/sentence/fb397cfaf6c80e4aac47@fb397cfaf6c80e4aac47cab3525ce1975e67dcba7018e514394bff260e191a85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1105",
+      "firstSix": "Some of the more detailed directives",
+      "sha256": "7410b0a3cf7f4fb97dbc273adfbe6a3e7f6f8cdd59467db48afd1a5185e14010"
+    },
     "study/35s/sentence/6b534cf485546301d4d0@6b534cf485546301d4d0e6619f0009e9fb7860da0af2acbeb41b1310a68fff08": {
       "source": "Hazzard 8e",
       "locator": "p. 523",
@@ -258202,8 +258220,8 @@
       "change": "52647bb659fde8db143c9ae88b59401cb18ada9c19bd07a8191f83fbfb2e338b"
     },
     "study/72s": {
-      "issue": "r4-guide#64",
-      "change": "ef8d2f8b538d29d88e69192f8fc1eed21370458deb977b6ad2da53f256245763"
+      "issue": "hazzard-study#ch72",
+      "change": "eb383a4e02086a85540cc315e34ee827390605689e264e8ac0d93f13a5e9f0d3"
     },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a": {
       "issue": "weakfix-batch02-mcq-0798a3cfc1e1166c2c6e7d8a",
