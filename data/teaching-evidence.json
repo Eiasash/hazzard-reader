@@ -1646,12 +1646,6 @@
       "sha256": "b16aab5aa13bb16d78c0c5d50cb7d41ac72978ca61ad0c2f82a1d921a797a94a",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch22-study-15@c91d1e551f91f447678d7b5dba9464afd34f90ddf6b75b9e1edf863cc2dd7f37": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch26-urgent-poa@7b5209d29664aa461fa58e32232f20c65371ac925b4103ca4a5966fe45d7f1cb": {
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
       "locator": "PDF p. 13",
@@ -247080,6 +247074,42 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "concept/long-term-ppi-adverse-effects@fe820e69de6d68225f1cbc8670b413468d47433bbc2a5695e3ba7e9de853be94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "A series of observational studies have",
+      "sha256": "21ba87ad9279027db2ef44bcc57c8a3fe421861836afed4cd779a86d9ba8216e"
+    },
+    "flashcard/ch22-study-15@89ffcbae4d457b907ea4494c31382e0b822d6c7204c5cc0978a7c4331f412f33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 315",
+      "firstSix": "The AGS suggests that reasonable glycemic",
+      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac"
+    },
+    "study/22s/row/4ef9f215273cff020fd7@4ef9f215273cff020fd71ded31516f74c351743d8ab06afb26dce0a87b86524f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
+      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787"
+    },
+    "study/22s/row/cbbe2c32fcfec4660912@cbbe2c32fcfec4660912e4312ef7fe14b5a3c5c8ecb8d353a3fbfd32b9c25673": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid routinely using 2 or more",
+      "sha256": "728ce4ce6d7207d20fc7cd186178b3666113e2f5e23412306dfcd145d3fcf1b1"
+    },
+    "study/22s/sentence/e50293845d32b6749ac2@e50293845d32b6749ac2748632b2b80021f1fd6994b7caaf11823c4b28507d20": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
+      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787"
+    },
+    "study/22s/sentence/e9dffa1aa7af4045b3ba@e9dffa1aa7af4045b3ba31ceba509a6367ce2e6fa65b72d1a5b37568b5949d3f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid routinely using 2 or more",
+      "sha256": "728ce4ce6d7207d20fc7cd186178b3666113e2f5e23412306dfcd145d3fcf1b1"
     }
   },
   "corrections": {
@@ -250024,8 +250054,8 @@
       "issue": "check-concepts#32"
     },
     "concept/long-term-ppi-adverse-effects": {
-      "change": "63fb59edbb59a54d9a161781d24047366ba750df63e5f5fd5b9e4755ae1d299b",
-      "issue": "check-concepts#13"
+      "issue": "hazzard-study#ch22",
+      "change": "4629ee8f68fa754bd92be60de4ef5687a612c0e7bb9db050b71eb36651374668"
     },
     "concept/lower-hba1c-floor-with-insulin-therapy": {
       "change": "c9a586050adc7ae6efde753c30912d02389d1a25046d389392a94b26b55cb5ac",
@@ -250508,8 +250538,8 @@
       "issue": "numbers-n1#22"
     },
     "flashcard/ch22-study-15": {
-      "change": "75bb066641e2bbdd0b372d9043dc88fc2edaa5fb3fe64d71117f5d42ff9af83f",
-      "issue": "numbers-n1#21"
+      "issue": "hazzard-study#ch22",
+      "change": "393b5ae129734ebb16479d52fa2ffa8b03ad2cfce19693da0c63fc69230fd655"
     },
     "flashcard/ch28-study-7": {
       "change": "733f3987408d72869be5c4fa184748a3792ff30a41e38dbd1091cbf43e78f794",
@@ -250720,8 +250750,8 @@
       "change": "ae41dd2ca4dfb9ecc94a540759887a97da03884e9400ba99582c70bdf39e32d5"
     },
     "study/22s": {
-      "change": "98f33f29d5349d26ce6ead50dd869f562f410d0acdf54dd4e7cfb1be69d75f39",
-      "issue": "r2-pg2#70"
+      "issue": "hazzard-study#ch22",
+      "change": "afc6d70342f0354062aaa8ceab3ebd5ff1a4acdca1b31414fa797afa5283ac0d"
     },
     "study/28s": {
       "change": "4cacc2396ed1f7c98ea4ec45932db48d006745230e59d4b8c467e92f9eeb28d5",
