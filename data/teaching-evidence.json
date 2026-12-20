@@ -247080,6 +247080,18 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/66s/row/c183ef47ad1e947f0427@c183ef47ad1e947f042753880244a6854235d03ea684b01cc614171b00a2ff06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "For example it is estimated that",
+      "sha256": "ffa6c4ea417f875b188162f8d780b25c56a29bc88840824fd4f68de15e542ada"
+    },
+    "study/66s/row/c7919abffffacf701811@c7919abffffacf7018113926683993cf7e2aab4c8fc680ec62aaf1fa80eb363c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1033",
+      "firstSix": "If an individual does develop panic",
+      "sha256": "84488d4b73c0362eef48a2fe000c37f1f0bd74eb52710af504b099921a8a8677"
     }
   },
   "corrections": {
@@ -251480,8 +251492,8 @@
       "issue": "audit-az-57s"
     },
     "study/66s": {
-      "issue": "r5-held/A6",
-      "change": "080c8757c8d7e751a4d17a8b075cc4b1ff1ee2d27e0efc4862fcfb02beb8c838"
+      "issue": "hazzard-study#ch66",
+      "change": "5508921c2160d8198e5dbba67d8270a12b43badecb26218d56531c05b4648a93"
     },
     "study/69s": {
       "change": "92b9ab4d816a0f5b89fbe5ac7cbb9b72140acb098dbe8d0d032f05a9fb131c22",
