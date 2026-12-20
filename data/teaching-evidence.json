@@ -5281,18 +5281,6 @@
       "sha256": "2371eebcb3f2437ab09a267ba4686fef252c3f9890fb93aeead04f302edc39b8",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch82-study-recall-14@ad777d98fd5591ce76895c227412426fcdb0f718e6db59918213df9de1fa62aa": {
-      "firstSix": "Much of this disparity can now",
-      "locator": "p. 1273",
-      "sha256": "dcc385092e722543437289f676a316bd113adf124712cc9fdb0d87e3c412fad3",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch82-study-recall-14@c6719528809fdfcbc2b6ec95cd9a9ce111cc1db637db6a2fc0b0b2fee883db68": {
-      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
-      "locator": "PDF p. 93",
-      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81",
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
-    },
     "flashcard/ch82-study-recall-15@13c980245f9ed4b101afb8b40d4a620d309c92195def12b347904a8cc4db6bd8": {
       "firstSix": "RCT data support the use of",
       "locator": "PDF p. 6",
@@ -243120,6 +243108,42 @@
       "locator": "p. 768",
       "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
       "source": "Hazzard 8e"
+    },
+    "flashcard/ch82-study-recall-10@1eef988823dd1ccc97064f61b8c56c596389a1ed735967b43c7f1bf59c845f2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Determining the amount of potassium needed",
+      "sha256": "f5767822233756d572beeee439eb31d47bb36ecb5a2d953de14e48b81f00c163"
+    },
+    "flashcard/ch82-study-recall-10@f1487ea7c005fca627041a70b3c4d3c5fb1ad45b9ec80a3611aa62c84e0990ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Avoidance of dextrosecontaining parenteral fluids should",
+      "sha256": "5f832766d0e201d3ce417abc6c8d9e91da2654cec32cd1480be1f99e3827e40d"
+    },
+    "flashcard/ch82-study-recall-11@fa82191565f9fe1278e89c5e98592be59515c71da30b64734a8d4864db518cd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Spurious hyperkalemia where the measured potassium",
+      "sha256": "eefc5dff22e8be6cdea085e9b330d0c821fac7293c75538bee0656daee3b2709"
+    },
+    "flashcard/ch82-study-recall-14@218a2ac5b3be8f7507fb15915baee2e783cb35bb4efe91bbc2b5394dc6244514": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1273",
+      "firstSix": "Much of this disparity can now",
+      "sha256": "dcc385092e722543437289f676a316bd113adf124712cc9fdb0d87e3c412fad3"
+    },
+    "study/82s/sentence/3e8b59fe37f4ad67501a@3e8b59fe37f4ad67501a51e076333839e244221eceac3da75bf4477968803949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "However because older individuals frequently are",
+      "sha256": "c6a4173d95f8df36aca7ea8befab5bd90ff2dca55549f1fdd139f407bfa0a821"
+    },
+    "study/82s/sentence/d789d1d571c7c52ac516@d789d1d571c7c52ac516a2b00df8045fb6222a300279a2b698c4fc94e01d02c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Glomerulus The young healthy human kidney",
+      "sha256": "80ff7443c5f592cb31b34cc2f2fe858553f36967d9d01e51b5d35d218664d12d"
     }
   },
   "corrections": {
@@ -246680,8 +246704,8 @@
       "issue": "numbers-n1#66"
     },
     "flashcard/ch82-study-recall-14": {
-      "change": "193446151107587c1f4bf730672b600cd08877ba8500bfb1d7a6f45c61f31b94",
-      "issue": "numbers-n1#70"
+      "issue": "hazzard-study#ch82",
+      "change": "cd36bc06ab062df169ac8ff3eb1c717c9f3c8b6a1d61345f5a7a0676108556b6"
     },
     "flashcard/ch82-study-recall-7": {
       "change": "86611da8df0e48d46014b5d862ce786ebfb9baf95ed080fd7018dc07b27df992",
@@ -268738,6 +268762,18 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "flashcard/ch82-study-recall-10": {
+      "issue": "hazzard-study#ch82",
+      "change": "9fdb302bb71459bd89f387c33d8a1ea235a2c9f75d09ce28a6a0ba85866b66e2"
+    },
+    "flashcard/ch82-study-recall-11": {
+      "issue": "hazzard-study#ch82",
+      "change": "88e97287ae58c5383d4d83b707bd9fe7fa16b70cdde5fe9b1ddbb81ace682068"
+    },
+    "study/82s": {
+      "issue": "hazzard-study#ch82",
+      "change": "df601f13f3c87adb8f7ef905e8bfa34705a865ea61fd91f7fe7a8ef38fa6c149"
     }
   }
 }
