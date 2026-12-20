@@ -237721,6 +237721,54 @@
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
     },
+    "flashcard/ch83-study-recall-13@0a823c1e2ad70fb908e9e681319401839beb05cfa2d4801c41d4973f64485783": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "The current conservative target is a",
+      "sha256": "26c4080a086541789db9234ce39a63a5338d6f4f858b11a39ab063c237f4c416"
+    },
+    "flashcard/ch83-study-recall-13@25937e5844fcff953c049dd03df951f4c4680e375bd234d18e139a1aacbc3153": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "In general anemia develops when the",
+      "sha256": "ee158a635636e7f6c195e0950d9fa9c28a869323d49249da08e8e1fe164f2b05"
+    },
+    "flashcard/ch83-study-recall-13@bd541d9ecf576ca398055130940864e8cd0d354e8c7ba34cf2e057ba57104eec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "Because they absorb oral iron poorly",
+      "sha256": "e09974ba1547b0987c8b5c91ba4a730dc7773c1c96ebe751fca528f5d95a4239"
+    },
+    "flashcard/ch83-study-recall-5@2b2c80345cfafa3893549329f4e3a18b0059b8995304bf5cebd864f9b287b4c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "AKI is further classified as nonoliguric",
+      "sha256": "40e633d6d1c005427aee3adfe388880ea9a51c8d086e8d0bae7e8e8d0aeaa950"
+    },
+    "study/83s/row/9f460bdb82a33a7bc669@9f460bdb82a33a7bc66919a6575dd20df60ccf617fe81989c58d861a16d4b765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "AKI is further classified as nonoliguric",
+      "sha256": "40e633d6d1c005427aee3adfe388880ea9a51c8d086e8d0bae7e8e8d0aeaa950"
+    },
+    "study/83s/row/a47f6321681b8543b141@a47f6321681b8543b141297c30b226ec35d689b4da8fc39c6cbb1f0a462d6674": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "AKI is further classified as nonoliguric",
+      "sha256": "40e633d6d1c005427aee3adfe388880ea9a51c8d086e8d0bae7e8e8d0aeaa950"
+    },
+    "study/83s/sentence/7a2541faab081563c005@7a2541faab081563c0051d0f25a9c0cccb0fa94f97f61909c3454ed49d596cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "AKI is further classified as nonoliguric",
+      "sha256": "40e633d6d1c005427aee3adfe388880ea9a51c8d086e8d0bae7e8e8d0aeaa950"
+    },
+    "study/83s/sentence/e48197dbafbb8c07d241@e48197dbafbb8c07d241b5688f22a1065cc800f99e7be5b0ed8e2855a6d4eeca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "AKI is further classified as nonoliguric",
+      "sha256": "40e633d6d1c005427aee3adfe388880ea9a51c8d086e8d0bae7e8e8d0aeaa950"
+    },
     "study/62s/sentence/b3e0050264fbd2c3ff0a@b3e0050264fbd2c3ff0ae6d89739130af483221c2a206a6730ec2a4d30250d2d": {
       "source": "Hazzard 8e",
       "locator": "p. 974",
@@ -247276,8 +247324,8 @@
       "issue": "numbers-n2#57/125/126"
     },
     "study/83s": {
-      "issue": "r2-pg8#56/57/58/59",
-      "change": "46ae1f18b7628c47cdcfbffcd89832e8ba3021c62876f3ece8b2b94d3ffb8d46"
+      "issue": "hazzard-study#ch83",
+      "change": "aa0b1d448c68a1464cdb15d6b2092c307aee423659286beb7da989e8424a3feb"
     },
     "study/86s": {
       "issue": "r2-pg5#46/47/48/49/50/51/52/53",
@@ -268838,6 +268886,14 @@
     "flashcard/ch95-study-recall-10": {
       "issue": "agystudy-b4-flashcard-ch95-study-recall-10",
       "change": "5ea3a198182c79215765204930852cbd06eb5ac2662798ed7259f4192275c048"
+    },
+    "flashcard/ch83-study-recall-13": {
+      "issue": "hazzard-study#ch83",
+      "change": "071b206660da43b296104d9109737e8bf4a1d5c1e62b944a51c594d638a15465"
+    },
+    "flashcard/ch83-study-recall-5": {
+      "issue": "hazzard-study#ch83",
+      "change": "5690169535765b097c82a496404568297cc30a8a64ede769d303a4f0aaa2d648"
     },
     "flashcard/ch27-study-recall-3": {
       "issue": "hazzard-study#ch27",

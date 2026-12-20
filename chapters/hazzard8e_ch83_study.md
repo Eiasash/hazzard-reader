@@ -131,13 +131,13 @@ Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days
 
 | Urine category | Daily volume | Clinical meaning |
 | :--- | :--- | :--- |
-| Nonoliguric | 400 mL/day or more | Best prognosis |
-| Oliguric | 100 to below 400 mL/day | Intermediate severity |
+| Nonoliguric | Above 400 mL/day | Best prognosis |
+| Oliguric | 100 to 400 mL/day | Intermediate severity |
 | Anuric | Below 100 mL/day | Severe injury or complete obstruction |
 
 **How to read AKI urine output categories**
 
-- **Prognostic ladder:** **nonoliguric (≥400 mL/day)** carries the best prognosis; **oliguric (100 to <400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
+- **Prognostic ladder:** **nonoliguric (>400 mL/day)** carries the best prognosis; **oliguric (100–400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
 - **Trap:** a rising creatinine is not very sensitive to early injury, so a small rise already matters.
 
 > Current practice (not the book): KDIGO defines AKI as creatinine rising ≥ 0.3 mg/dL (26.5 µmol/L) in 48 hours. Baseline rises ≥1.5x in 7 days or urine < 0.5 mL/kg/h for 6 hours also qualify — KDIGO AKI guideline, 2012.
@@ -490,7 +490,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 ## Book quirks
 
 - The prose defines albuminuria as > 30 mg/g, whereas the accompanying staging grid and current guidelines begin at 30 mg/g or more (p. 1278–1279).
-- The text defines nonoliguric acute kidney injury as > 400 mL/day and oliguric as 100 to 400 mL/day, leaving 400 mL/day overlapping (p. 1280).
+- The text defines nonoliguric acute kidney injury as > 400 mL/day and oliguric as 100 to 400 mL/day, which places exactly 400 mL/day in the oliguric range rather than the common < 400 mL/day convention.
 - Both the text and Table 83-3 misprint fibromuscular dysplasia as "fibrous dysplasia" (p. 1287–1288).
 - When summarizing DOPPS quality-of-life scores, the text prints "physical" twice where the second clause refers to mental summary scores (p. 1291).
 - Peritoneal dialysis is misprinted as "PPD" in the discussion of nursing-home dialysis care (p. 1292).
@@ -591,7 +591,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-5"><summary>How is AKI classified by urine output, and which category has the best prognosis?</summary>
 
-<strong>Nonoliguric (≥400 mL/day), oliguric (100 to <400), anuric (<100)</strong>; nonoliguric carries the better prognosis because preserved output reflects milder injury. (<a href="?chapter=83#p1280">p. 1280</a>)
+<strong>Nonoliguric (>400 mL/day), oliguric (100–400), anuric (<100)</strong>; nonoliguric carries the better prognosis because preserved output reflects milder injury. (<a href="?chapter=83#p1280">p. 1280</a>)
 
 </details>
 
@@ -649,7 +649,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-13"><summary>Around what GFR does renal anemia typically develop, what type of anemia is it, and what hemoglobin and iron targets apply on hemodialysis?</summary>
 
-<strong>Normochromic, normocytic, hypoproliferative anemia develops ~GFR 35 mL/min</strong> from low erythropoietin; target Hb <11.5 g/dL; give HD IV iron if ferritin ≤500, TSAT ≤30%. (<a href="?chapter=83#p1294">p. 1294</a>)
+<strong>Normochromic, normocytic, hypoproliferative anemia develops around GFR 35 mL/min</strong> from low erythropoietin. The conservative hemoglobin target is near 11.5 (g/dL; printed as mg/dL). End-stage kidney disease (ESKD) patients have functional iron deficiency when ferritin is below 500 ng/mL or iron saturation is below 30%. (<a href="?chapter=83#p1294">p. 1294</a>)
 
 </details>
 
