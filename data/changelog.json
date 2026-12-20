@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v907",
+      "date": "2026-12-20",
+      "changes": [
+        "5 new practice questions on ventilator weaning, antiphospholipid testing, aging biology and kidney disease"
+      ]
+    },
+    {
       "version": "v906",
       "date": "2026-12-20",
       "changes": [
