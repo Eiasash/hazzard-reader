@@ -500,12 +500,12 @@ window.HazzardStorage = (() => {
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
   const archivedValues=()=>({...archived});
-  const archiveId='retired-notebook-values',screenId='installed-launch';
+  const archiveId='retired-notebook-values',screenId='installed-launch',gradeId='installed-grade';
   // Android can discard a recent localStorage write on a process kill. Keep a
   // separate device-only launch record using the existing durable transaction.
   // It never occupies one of the five snapshots or enters a notebook export.
   const installed=window.matchMedia?.('(display-mode: standalone)').matches;
-  const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId;
+  const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId&&row.id!==gradeId;
   let launchValue=null;
   function saveLaunch(value){
     if(!installed||!snapshotsAvailable||value===launchValue)return;
@@ -516,7 +516,8 @@ window.HazzardStorage = (() => {
   }
   // Chrome can lose an entire grade turn on process death while retaining
   // three well-formed older stores. Only a published grade may authorize
-  // recovery. Keep hashes of the exact pre-grade bytes, never a second log.
+  // recovery. Checkpoint the three stores together without waiting behind
+  // a whole-notebook snapshot. Only the latest checkpoint is retained.
   const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
   const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
   const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
@@ -533,15 +534,24 @@ window.HazzardStorage = (() => {
     const prior=matchesGrades(graded,beforeGrade)?gradeBases:[];
     gradeBases=[...prior,hash(beforeGrade).catch(()=>null)].slice(-KEEP);
     graded=after;
+    checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
   });
-  async function recoverInterruptedGrades(row){
-    if(!installed||!Array.isArray(row?.gradeBases)||!row.gradeBases.length)return;
-    const after=gradeKeys.map(key=>row.storage[key]),local=gradeBytes();
+  async function checkpointGrade(after,bases){
+    const previous=(await Promise.all(bases)).filter(Boolean);
+    const digest=await hash([after,previous]);
+    if(graded!==after||!matchesGrades(after,gradeBytes()))return;
+    await transaction('readwrite',store=>store.put({id:gradeId,after,previous,digest}));
+  }
+  async function recoverInterruptedGrades(){
+    if(!installed)return;
+    const row=await transaction('readonly',store=>store.get(gradeId));
+    if(!row||!Array.isArray(row.previous)||!Array.isArray(row.after)||row.after.length!==gradeKeys.length)return;
+    const {after,previous}=row,local=gradeBytes();
     if(matchesGrades(after,local)||!local.every((raw,i)=>validRaw(gradeKeys[i],raw)&&validRaw(gradeKeys[i],after[i])))return;
     // A clear, restore or newer grade must win. Recheck after the async hash
     // so a concurrent tab cannot be overwritten during startup.
-    if(!Object.keys(JSON.parse(local[0]).answers).length||!row.gradeBases.includes(await hash(local))||
-       !matchesGrades(local,gradeBytes()))return;
+    if(!Object.keys(JSON.parse(local[0]).answers).length||!previous.includes(await hash(local))||
+       row.digest!==await hash([after,previous])||!matchesGrades(local,gradeBytes()))return;
     const written=[];
     try{
       for(const [i,key] of gradeKeys.entries()){
@@ -555,7 +565,7 @@ window.HazzardStorage = (() => {
     // A second kill can precede Chrome's flush of this recovery itself.
     // Carry the verified chain until the browser starts with the same bytes.
     graded=after;
-    gradeBases=row.gradeBases.slice(-KEEP);
+    gradeBases=previous.slice(-KEEP);
     invalidateStudyValues();
     status.restored+=written.length;
   }
@@ -671,20 +681,19 @@ window.HazzardStorage = (() => {
     // The database retains the newest KEEP copies. Bound the unwritten backlog the
     // same way. Existing promises consume the newer rows in order, so a caller
     // awaiting a superseded capture still waits for its replacement to commit.
-    const bases=installed&&matchesGrades(graded,gradeKeys.map(key=>storage[key]))?gradeBases:[];
-    pendingSnapshots.push({storage,at,bases});
+    pendingSnapshots.push({storage,at});
     if(pendingSnapshots.length>KEEP){pendingSnapshots.shift();return tail;}
     return scheduleSnapshot(pendingSnapshots);
   }
   function scheduleSnapshot(batch){
     return tail=tail.then(()=>commitSnapshot(batch.shift()));
   }
-  async function commitSnapshot({storage,at,bases=[]}){
+  async function commitSnapshot({storage,at}){
     const writeRow=async()=>{
       if(!snapshotsAvailable)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
-      const digest=await hash(storage),gradeBases=(await Promise.all(bases)).filter(Boolean);
+      const digest=await hash(storage);
       await transaction('readwrite',store=>{
-        store.add({version:1,at,storage,hash:digest,...(gradeBases.length?{gradeBases}:{})});
+        store.add({version:1,at,storage,hash:digest});
         const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(snapshotRow).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
       });
       await indexSnapshots();
@@ -717,7 +726,7 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
-      await recoverInterruptedGrades(latest);
+      await recoverInterruptedGrades();
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
