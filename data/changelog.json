@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v921",
+      "version": "v922",
       "date": "2026-12-20",
       "changes": [
         "Correct study pages, tables, key numbers, memory aids, and flashcards across Chapters 77, 81, 87, 97, and 106 against Hazzard 8e and current guidelines."
+      ]
+    },
+    {
+      "version": "v921",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 36 practice questions on heart failure, diabetes, adrenal and calcium problems, dizziness, blood pressure, clotting tests and blood counts."
       ]
     },
     {
