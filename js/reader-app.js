@@ -22,8 +22,7 @@ const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill',
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
-  try{launchScreen=JSON.parse(HazzardScreenResume.lastScreen()||'null');}catch{launchScreen=null;}
-  if(!(launchScreen&&typeof launchScreen.url==='string'&&/^\?[^#]*[a-z]/i.test(launchScreen.url)&&!/[?&]panel=/.test(launchScreen.url)))launchScreen=null;
+  try{launchScreen=readerLaunchRecord(JSON.parse(HazzardScreenResume.lastScreen()||'null'));}catch{launchScreen=null;}
   if(launchScreen){const next=new URL(launchScreen.url,url);url.search=next.search;url.hash=next.hash;}
   else if(initialLast&&manifestData.chapters.some(c=>String(c.number)===initialLast)){
     url.searchParams.set('chapter',initialLast);
