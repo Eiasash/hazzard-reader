@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v946",
+      "date": "2026-12-21",
+      "changes": [
+        "Cancer emergencies and cardio-oncology: better choices in the questions on blocked spinal fluid flow before intrathecal chemotherapy and on trastuzumab heart injury",
+        "Kidneys, edema, arthritis and vasculitis: new tempting wrong answers in the questions on drowsiness after insulin for high potassium, swelling of one leg after a stroke, new swelling of many joints and polyarteritis nodosa after a normal CT angiogram",
+        "Venous leg ulcers, parenteral nutrition and upper gastrointestinal bleeding: corrected explanations (no swab cultures of stasis ulcers, glucose overfeeding, who can go home after a small bleed)",
+        "Arthritis, Parkinson disease, myocardial infarction types and aging biology: five weak or repeated questions taken out"
+      ]
+    },
+    {
       "version": "v945",
       "date": "2026-12-20",
       "changes": [
