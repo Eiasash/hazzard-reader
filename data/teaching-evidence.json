@@ -264963,7 +264963,7 @@
     },
     "question/mcq-7771823681e97f4145063540": {
       "issue": "meaning-meaning-b29-mcq-7771823681e97f4145063540",
-      "change": "4b963485790aca93c822c214fec5b1dacd0c67ab46f7cfca27fcc5419b5be301"
+      "change": "b34b84667e7fe912d7e42df805b4ebeb79ffa5e4a01a8a18ffee52e520eca901"
     },
     "question/mcq-9060bbec0619867e96a863b5": {
       "issue": "parked-unchecked-16.12.2026",
@@ -266223,7 +266223,7 @@
     },
     "question/mcq-b476cea9057460b2d0c4589d": {
       "issue": "meaning-meaning-b29-mcq-b476cea9057460b2d0c4589d",
-      "change": "61546d2cb5a029b7d18672a2572bf3e8df31538d2db7a883c6eb4c4834b61a9e"
+      "change": "81bed3a6f00e01f0274200d3de95958891c5f972605cd51a2677c765c4d68aec"
     },
     "question/mcq-bab3f8613fd50257cd211d2c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -266623,7 +266623,7 @@
     },
     "question/mcq-61805219d02938029927a162": {
       "issue": "meaning-meaning-b28-mcq-61805219d02938029927a162",
-      "change": "fb3b7f08c70896f2bf5af2c588a57b3def3894ca91b04db136962c358d7f57b0"
+      "change": "335398c44533f37d97899bae1754ebbdc946cec0550982ea463973affbe74e0e"
     },
     "question/mcq-644f0e046a4e607e878ab117": {
       "issue": "weakfix-r1",
@@ -267275,7 +267275,7 @@
     },
     "question/mcq-cd3ae50636da0e5443e49921": {
       "issue": "meaning-meaning-b28-mcq-cd3ae50636da0e5443e49921",
-      "change": "8e16736556c4d6d1756d4abd938cdc9e044e321619d471aed6310ed1b2508524"
+      "change": "b2ca2d0b0b838ea0cfc9c121f1081f2b23ca1976b9796e6afbed218aaec2324a"
     },
     "question/mcq-e897c4712f9454ffa55cc38f": {
       "issue": "agy-live-delirium-rehab-mcq-e897c4712f9454ffa55cc38f",
@@ -267747,7 +267747,7 @@
     },
     "question/mcq-b04539f909c763ab6b570e67": {
       "issue": "meaning-meaning-b28-mcq-b04539f909c763ab6b570e67",
-      "change": "a18571dfda6f1c31f53de68a951b55f9db5e0570d53a4ce9318db42d08474b54"
+      "change": "cd8bc394a4ebb5fefab79ce3d35744e77b8351c1f3ed2e63007a380991f500e2"
     },
     "question/mcq-b2952aa21770b352a5cbc44b": {
       "issue": "meaning-meaning-b10-mcq-b2952aa21770b352a5cbc44b",
@@ -268087,7 +268087,7 @@
     },
     "question/mcq-3c3d1e09c1e9b32d1f73f820": {
       "issue": "meaning-meaning-b28-mcq-3c3d1e09c1e9b32d1f73f820",
-      "change": "87e22dc36d7e4ac8f59b2494149ad9f7819fdb1d86c2a71b37780cdcf4069362"
+      "change": "294d07ac27459bceb84ea37b1436e79d7a3b1344834b8d7170b8493b893775fd"
     },
     "question/mcq-a38a0960ff44d5f32d5124d7": {
       "issue": "cover-14/clinical-decision-mcq-a38a0960ff44d5f32d5124d7",
@@ -268435,7 +268435,7 @@
     },
     "question/mcq-3b7a57035f29f2d6cd61c69a": {
       "issue": "meaning-meaning-b28-mcq-3b7a57035f29f2d6cd61c69a",
-      "change": "64bc0107af2cf75b4a48379c0a31ea9a95f58b23ff42149ad2bb59a7e623c93d"
+      "change": "be9d4d891c17394620d7d35ff915aca00fe5f47572e63050ac27bed9a8176b34"
     },
     "question/mcq-418181d0d42e11ba5022305b": {
       "issue": "coordinator-final-B-mcq-418181d0d42e11ba5022305b",
@@ -269339,7 +269339,7 @@
     },
     "question/mcq-5ca7c1b21ebdab91a9ead1aa": {
       "issue": "meaning-meaning-b28-mcq-5ca7c1b21ebdab91a9ead1aa",
-      "change": "ff555dacbe3c23bad3a5df9a0e38fb2f6a178d186c1c774971f1eaddbad294cb"
+      "change": "c7d9583a038d03ba04518ac64be2854523965de853b03529a9a2d9e837c62694"
     },
     "question/mcq-5dfe3338ff7a2bb0d5ebb8c6": {
       "issue": "rewrite-21/apnea-and-analgesia",
@@ -270023,7 +270023,7 @@
     },
     "question/mcq-9a219f5ebe95797d50aa6763": {
       "issue": "meaning-meaning-b29-mcq-9a219f5ebe95797d50aa6763",
-      "change": "f24456da889920b8b6d43909154427ea8b9a5aca4ea2d279b08b58f2543f8378"
+      "change": "692a91dd65b719e8aa7f7a33f593b9f715ebbed2f199c5ac47fb40fbddddce04"
     },
     "question/mcq-9ae82351350592586955185b": {
       "issue": "coordinator-28/normalize-law-chapter-title",
@@ -272755,7 +272755,7 @@
     },
     "question/mcq-0a30b10c2c93b11198f6a67e": {
       "issue": "meaning-meaning-b28-mcq-0a30b10c2c93b11198f6a67e",
-      "change": "126fc0730e6252c7e56f1d3cf015e88388bd1c21cb70fd16f7e4984e0fea4b4e"
+      "change": "e9b1015e8b2b4ab1299dcc60e4123a6dcdfd13842a15b3345cec35765cd7190c"
     },
     "question/mcq-68f203733ca2d4261622e4c6": {
       "issue": "B8-mcq-68f203733ca2d4261622e4c6",
@@ -273315,7 +273315,7 @@
     },
     "question/mcq-cd96f9e234e81cf6b90a0ca6": {
       "issue": "meaning-meaning-b28-mcq-cd96f9e234e81cf6b90a0ca6",
-      "change": "b22af24ed15c3b785844f872ce6085bc50604f99afda49a4ae910d59da3f1d75"
+      "change": "63d66da22fc2e6f8e13f72874f00da629399e7479419a1e3087d5d704616354d"
     },
     "question/mcq-d8bfb063cb8a2495e22f1f85": {
       "issue": "read-rw36/refractory-breathlessness-in-hospice",
@@ -275171,7 +275171,7 @@
     },
     "question/mcq-3ce0907aae9ca1d614528b1c": {
       "issue": "meaning-meaning-b29-mcq-3ce0907aae9ca1d614528b1c",
-      "change": "93a33671be23b6b6b7c1d45f1e635a4574670b917b40396f74931f9c77ffb7c4"
+      "change": "6010ba9715174c0be592b00d8bc0a2bd5a56bbf8a8b21636d84ec441e525c826"
     },
     "question/pq-9fdf65491b061ab1": {
       "issue": "parked-unchecked-16.12.2026",
@@ -281887,7 +281887,7 @@
     },
     "question/mcq-c26e8b54a7e95e8eee3e43f6": {
       "issue": "meaning-meaning-b28-mcq-c26e8b54a7e95e8eee3e43f6",
-      "change": "3db872190b980c8478e29793647fe8f92bfe9187d24e7a9c332232eb63e175d1"
+      "change": "0a2be54c6920d42653ad79f0f63cc8877c82696bc42d817757e061b18d865ab5"
     },
     "question/mcq-67c458af53bc98c9fc6c684e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -281979,7 +281979,7 @@
     },
     "question/mcq-c463ba6a4bb04dafdc57c2b1": {
       "issue": "meaning-meaning-b28-mcq-c463ba6a4bb04dafdc57c2b1",
-      "change": "a5678378a07097e93e4ab8545fcf8de8533536756bf889c7f717af57c390d0dc"
+      "change": "a94af4b82be146476c9a8c8c78825a2f9b08a71384bddb27305fdd862336c754"
     },
     "question/mcq-cecb926949a99b7456341c53": {
       "issue": "gapsB-r14",
@@ -282667,7 +282667,7 @@
     },
     "question/mcq-5d50606b012d98d1c799e76a": {
       "issue": "meaning-meaning-b28-mcq-5d50606b012d98d1c799e76a",
-      "change": "4ac5d67fe5dcc819289e04d41862f35eb41760914908105b4a71b4ee73f38454"
+      "change": "0b986be95366051a90b357dcdd4c9ee6eb931cfa205c5b98589ae595ada4458a"
     },
     "question/mcq-64e5e3434c29eae1e58d2b54": {
       "issue": "meaning2-meaning2-b06-mcq-64e5e3434c29eae1e58d2b54",
@@ -283035,7 +283035,7 @@
     },
     "question/mcq-10347b1b1c1b6a19575c4a15": {
       "issue": "meaning-meaning-b28-mcq-10347b1b1c1b6a19575c4a15",
-      "change": "c247c906d7c0660c89b1620909165e00a9be0255e504dad6dcbe9afc6cf7cd77"
+      "change": "a3299d0a23aadf01e31ec83347a2744ff349168e9a88c4280e349d9d57de6699"
     },
     "question/mcq-12a52ab810aa34ac594283be": {
       "issue": "meaning2-meaning2-b05-mcq-12a52ab810aa34ac594283be",
@@ -283051,7 +283051,7 @@
     },
     "question/mcq-28622235db55b8748e16f165": {
       "issue": "meaning-meaning-b28-mcq-28622235db55b8748e16f165",
-      "change": "2d6c573491fcbcded4d0aa6b212a526267c576873812dd5bd1176957e60a244b"
+      "change": "bd2224eeec0f8b4532b247af02648959e67056eb11553af8f738eadc20817b19"
     },
     "question/mcq-2ae1b9033df5e71f7b00fb24": {
       "issue": "meaning2-meaning2-b05-mcq-2ae1b9033df5e71f7b00fb24",
@@ -283059,7 +283059,7 @@
     },
     "question/mcq-2c429fd083dca575b93067f9": {
       "issue": "meaning-meaning-b30-mcq-2c429fd083dca575b93067f9",
-      "change": "672283adf711645919ea56d24278d51c88f1b4b347700cd12d59ca6123680dbd"
+      "change": "9e6ceeb506a607d17870d54fefa9f07916d80def91e9b935bd2fdaf6c8dd7356"
     },
     "question/mcq-43b7fdc01482991f860afcd1": {
       "issue": "meaning2-meaning2-b05-mcq-43b7fdc01482991f860afcd1",
@@ -283095,7 +283095,7 @@
     },
     "question/mcq-a56890221e24a265894c37bd": {
       "issue": "meaning-meaning-b28-mcq-a56890221e24a265894c37bd",
-      "change": "5c585c21ece484be3095c867d8c914cbd4543a423c90a76485f33edd1b6461f2"
+      "change": "3ee1df5a1cf787006e5cdf16f4359b8e15d6f92955810763fbd69b0bb178aa24"
     },
     "question/mcq-b7c54db2cd90f0d55e1824fd": {
       "issue": "meaning2-meaning2-b05-mcq-b7c54db2cd90f0d55e1824fd",
@@ -283111,7 +283111,7 @@
     },
     "question/mcq-c8dc930798804242f62f28ae": {
       "issue": "meaning-meaning-b28-mcq-c8dc930798804242f62f28ae",
-      "change": "dc220a37331fdb71fc93990e194729ef7b431816ae84be7fa8ff80cbf25c7a35"
+      "change": "20c0aa989056699da56fee8a3f95db1cfea5fd91cbcf7d2a2a8a433191180564"
     },
     "question/mcq-ca112b41bf6d64331ba4750e": {
       "issue": "meaning2-meaning2-b05-mcq-ca112b41bf6d64331ba4750e",
@@ -283835,7 +283835,7 @@
     },
     "question/mcq-e32693157e7baf12d8597d3d": {
       "issue": "meaning-meaning-b28-mcq-e32693157e7baf12d8597d3d",
-      "change": "f1157ff4ef6124ae41c955060b9d39dcb0eac338a72ad0d5cdbe40d91bb27fef"
+      "change": "56a08376aa51ff52da3ade3944e476ecb6ae6bb456671cc9d84f7dab2af5b13b"
     },
     "question/mcq-e55e604dd09fada0ebc47f88": {
       "issue": "meaning-meaning-b17-mcq-e55e604dd09fada0ebc47f88",
