@@ -645661,5 +645661,1251 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-cbfa12281a246d6ddef2a48d",
+    "sourceIndex": 41195,
+    "kind": "practice",
+    "q": "An 81-year-old man with acute tubular injury after sepsis passes 150 mL of urine daily. He has pulmonary edema, and his oxygen requirement keeps rising despite repeated high-dose intravenous furosemide. He is alert; potassium is 5.2 mmol/L. What is the most appropriate next step?",
+    "o": [
+      "Start temporary dialysis",
+      "Infuse intravenous isotonic saline",
+      "Give a larger furosemide dose",
+      "Restrict dietary potassium"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Life-threatening fluid overload that medical treatment cannot control is an indication for dialysis. His rising oxygen need despite high-dose furosemide meets it, although he remains alert.**\n\n**A. Start temporary dialysis.** His fluid overload threatens his breathing and has not yielded to diuretics. This indication applies even with potassium of 5.2 mmol/L and no change in alertness.\n**B. Infuse intravenous isotonic saline.** Isotonic fluid corrects volume depletion, but he has pulmonary edema that more fluid would aggravate. It would fit low blood pressure, a fast pulse and a dry mouth after fluid loss.\n**C. Give a larger furosemide dose.** Repeated high-dose treatment has already failed while his breathing worsens. A diuretic would be the step if his overload were still untreated or were responding.\n**D. Restrict dietary potassium.** Diet with diuretics can often manage raised potassium without urgency, but it does not relieve pulmonary edema. It would suit a raised potassium level in a patient who was breathing comfortably.\n\nTrap: Give a larger furosemide dose is tempting because diuretics treat overload, but repeated high doses have already failed as his oxygen need rose.\n\nReference · Hazzard 8e, Ch. 83, p. 1283.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1283",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, p. 1283",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start temporary dialysis.** His fluid overload threatens his breathing and has not yielded to diuretics. This indication applies even with potassium of 5.2 mmol/L and no change in alertness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Infuse intravenous isotonic saline.** Isotonic fluid corrects volume depletion, but he has pulmonary edema that more fluid would aggravate. It would fit low blood pressure, a fast pulse and a dry mouth after fluid loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give a larger furosemide dose.** Repeated high-dose treatment has already failed while his breathing worsens. A diuretic would be the step if his overload were still untreated or were responding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Restrict dietary potassium.** Diet with diuretics can often manage raised potassium without urgency, but it does not relieve pulmonary edema. It would suit a raised potassium level in a patient who was breathing comfortably."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Life-threatening fluid overload that medical treatment cannot control is an indication for dialysis. His rising oxygen need despite high-dose furosemide meets it, although he remains alert.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give a larger furosemide dose is tempting because diuretics treat overload, but repeated high doses have already failed as his oxygen need rose.\n\nReference · Hazzard 8e, Ch. 83, p. 1283."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9bd5d216484c8a2874b0b428",
+    "sourceIndex": 41196,
+    "kind": "practice",
+    "q": "An 81-year-old woman with chronic kidney disease is admitted with pneumonia. Her previously stable creatinine of 1.8 mg/dL has reached 4.4 mg/dL over 5 days. Urine output is 0.7 mL/kg per hour. How should her kidney status be classified?",
+    "o": [
+      "Stage 1 acute injury",
+      "Stage 2 acute injury",
+      "Stage 3 acute injury",
+      "Chronic progression alone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In acute kidney injury, a creatinine that climbs above 4.0 mg/dL meets stage 3, even when the rise from baseline is less than threefold.**\n\n**A. Stage 1 acute injury.** This would fit a rise that met the diagnostic definition but stayed below twice baseline and below 4.0 mg/dL, whereas hers has gone well beyond that.\n**B. Stage 2 acute injury.** Her level is about 2.4 times baseline, within the 2.0 to 2.9 range, but it has also crossed 4.0 mg/dL, which assigns the higher stage.\n**C. Stage 3 acute injury.** Her creatinine rose within 7 days to 4.4 mg/dL, above the 4.0 mg/dL criterion, so the preserved urine output does not lower the stage.\n**D. Chronic progression alone.** A rise of this size over 5 days meets the definition of acute injury, and existing chronic kidney disease does not exclude it.\n\nTrap: Stage 2 acute injury is tempting because her creatinine is between two and three times baseline, but the level above 4.0 mg/dL meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372.",
+    "ref": "Harrison 22e, Ch. 321, p. 2372",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2372",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 1 acute injury.** This would fit a rise that met the diagnostic definition but stayed below twice baseline and below 4.0 mg/dL, whereas hers has gone well beyond that."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 2 acute injury.** Her level is about 2.4 times baseline, within the 2.0 to 2.9 range, but it has also crossed 4.0 mg/dL, which assigns the higher stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 3 acute injury.** Her creatinine rose within 7 days to 4.4 mg/dL, above the 4.0 mg/dL criterion, so the preserved urine output does not lower the stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic progression alone.** A rise of this size over 5 days meets the definition of acute injury, and existing chronic kidney disease does not exclude it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In acute kidney injury, a creatinine that climbs above 4.0 mg/dL meets stage 3, even when the rise from baseline is less than threefold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 2 acute injury is tempting because her creatinine is between two and three times baseline, but the level above 4.0 mg/dL meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e64696eeed5950bde1b8a46c",
+    "sourceIndex": 41197,
+    "kind": "practice",
+    "q": "A 74-year-old man has 2 weeks of fatigue and poor oral intake. He takes no diuretic. Creatinine has risen from 1.0 to 2.7 mg/dL, and fractional sodium excretion is 0.6%. Urine microscopy shows dysmorphic red cells and red-cell casts. What is the most appropriate next step?",
+    "o": [
+      "Give isotonic saline and recheck creatinine",
+      "Measure complement levels and autoantibodies",
+      "Measure serum free light chain levels",
+      "Give intravenous furosemide and chart urine output"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Red-cell casts with dysmorphic red cells point to glomerulonephritis, so immune blood tests come next. A low fractional sodium excretion does not establish prerenal injury.**\n\n**A. Give isotonic saline and recheck creatinine.** Poor intake and sodium excretion of 0.6% invite a fluid trial, but low values are often seen early in glomerulonephritis. Saline would fit intravascular volume depletion without evidence of glomerular disease.\n**B. Measure complement levels and autoantibodies.** Depressed complement and high autoantibody titers help diagnose glomerulonephritis and vasculitis, which his sediment suggests. Early diagnosis matters because therapy is generally less effective once injury is severe.\n**C. Measure serum free light chain levels.** This assay helps diagnose myeloma, but his urine findings point to a glomerular process. It would lead if a low blood anion gap suggested unmeasured cationic proteins.\n**D. Give intravenous furosemide and chart urine output.** The urine flow response can help predict progression in oliguric kidney injury. It does not explain why his urine contains red-cell casts.\n\nTrap: Give isotonic saline and recheck creatinine is tempting with poor intake and sodium excretion below 1%, but red-cell casts indicate glomerular disease.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383",
+    "ref": "Harrison 22e, Ch. 321, pp. 2381–2383",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2381–2383",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give isotonic saline and recheck creatinine.** Poor intake and sodium excretion of 0.6% invite a fluid trial, but low values are often seen early in glomerulonephritis. Saline would fit intravascular volume depletion without evidence of glomerular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure complement levels and autoantibodies.** Depressed complement and high autoantibody titers help diagnose glomerulonephritis and vasculitis, which his sediment suggests. Early diagnosis matters because therapy is generally less effective once injury is severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure serum free light chain levels.** This assay helps diagnose myeloma, but his urine findings point to a glomerular process. It would lead if a low blood anion gap suggested unmeasured cationic proteins."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give intravenous furosemide and chart urine output.** The urine flow response can help predict progression in oliguric kidney injury. It does not explain why his urine contains red-cell casts."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Red-cell casts with dysmorphic red cells point to glomerulonephritis, so immune blood tests come next. A low fractional sodium excretion does not establish prerenal injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give isotonic saline and recheck creatinine is tempting with poor intake and sodium excretion below 1%, but red-cell casts indicate glomerular disease.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b224f713b46ae9b13684b76b",
+    "sourceIndex": 41198,
+    "kind": "practice",
+    "q": "An 84-year-old woman was admitted with acute kidney injury. Her usual creatinine is 0.9 mg/dL. The last three daily values were 3.8, 2.9 and 2.1 mg/dL. Today's result gives an estimated filtration rate of 22 mL/min for antibiotic dosing. Which statement best describes her kidney function?",
+    "o": [
+      "Her current filtration is probably above the calculated value",
+      "Her current filtration is probably close to the calculated value",
+      "Her current filtration is probably below the calculated value",
+      "Her current filtration has probably regained its pre-admission level"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Serum creatinine lags behind changes in filtration. While hers is still falling, her true filtration is probably higher than an equation using today's value suggests.**\n\n**A. Her current filtration is probably above the calculated value.** Her creatinine has dropped from 3.8 to 2.1 mg/dL, and the blood level trails the recovery in filtration. The antibiotic dose therefore needs review as her function changes.\n**B. Her current filtration is probably close to the calculated value.** Estimating equations assume a steady state, and a fall from 2.9 to 2.1 mg/dL in a day shows she is not in one. This would fit if her creatinine had stayed level.\n**C. Her current filtration is probably below the calculated value.** This is the expected error while creatinine is still climbing and has not yet caught up with lost function. Her values have instead fallen across the last three days.\n**D. Her current filtration has probably regained its pre-admission level.** Today's 2.1 mg/dL remains well above her usual 0.9 mg/dL, so full recovery has not been shown. This would fit once creatinine had settled back to that level.\n\nTrap: Her current filtration is probably below the calculated value is a familiar warning in acute kidney injury, but it applies to a rising creatinine and hers is falling.\n\nReference · Harrison 22e, Ch. 321, p. 2380.",
+    "ref": "Harrison 22e, Ch. 321, p. 2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her current filtration is probably above the calculated value.** Her creatinine has dropped from 3.8 to 2.1 mg/dL, and the blood level trails the recovery in filtration. The antibiotic dose therefore needs review as her function changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her current filtration is probably close to the calculated value.** Estimating equations assume a steady state, and a fall from 2.9 to 2.1 mg/dL in a day shows she is not in one. This would fit if her creatinine had stayed level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her current filtration is probably below the calculated value.** This is the expected error while creatinine is still climbing and has not yet caught up with lost function. Her values have instead fallen across the last three days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her current filtration has probably regained its pre-admission level.** Today's 2.1 mg/dL remains well above her usual 0.9 mg/dL, so full recovery has not been shown. This would fit once creatinine had settled back to that level."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Serum creatinine lags behind changes in filtration. While hers is still falling, her true filtration is probably higher than an equation using today's value suggests.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her current filtration is probably below the calculated value is a familiar warning in acute kidney injury, but it applies to a rising creatinine and hers is falling.\n\nReference · Harrison 22e, Ch. 321, p. 2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-64995856ccb576c340cdfb27",
+    "sourceIndex": 41199,
+    "kind": "practice",
+    "q": "An 83-year-old woman takes warfarin for atrial fibrillation. After a course of antibiotics, her international normalized ratio has risen from 2.4 to 8.6. Creatinine has climbed from 1.0 to 2.3 mg/dL. Urine microscopy shows numerous red cells and red cell casts. What is the most likely cause?",
+    "o": [
+      "Small-vessel vasculitis that inflames the glomeruli",
+      "Glomerular bleeding that plugs the renal tubules",
+      "Antibiotic allergy that inflames the renal interstitium",
+      "Cholesterol crystals that block small renal arteries"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Excessive anticoagulation can cause glomerular bleeding, with red cell casts that obstruct and injure the tubules. Her sharp rise in anticoagulant effect points to this cause.**\n\n**A. Small-vessel vasculitis that inflames the glomeruli.** Vasculitis also produces red cell casts, but it does not account for the abrupt over-anticoagulation. It would lead if palpable purpura or sinusitis accompanied the injury while her ratio stayed in its usual range.\n**B. Glomerular bleeding that plugs the renal tubules.** Her ratio rose from 2.4 to 8.6 and the urine shows red cells in casts, indicating bleeding within the nephron. Obstructing casts and tubular injury then raise creatinine.\n**C. Antibiotic allergy that inflames the renal interstitium.** Antibiotics can cause acute interstitial nephritis, but red cell casts point to glomerular bleeding. Eosinophilia, sterile pyuria and white cell casts after the course would favor this diagnosis.\n**D. Cholesterol crystals that block small renal arteries.** Atheroembolism can follow anticoagulation, but her findings indicate bleeding through the glomeruli. Livedo reticularis or retinal plaques, particularly after manipulation of the aorta, would support it.\n\nTrap: Small-vessel vasculitis that inflames the glomeruli is suggested by the red cell casts, but her ratio has climbed to 8.6, which offers a direct cause of glomerular bleeding.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Small-vessel vasculitis that inflames the glomeruli.** Vasculitis also produces red cell casts, but it does not account for the abrupt over-anticoagulation. It would lead if palpable purpura or sinusitis accompanied the injury while her ratio stayed in its usual range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glomerular bleeding that plugs the renal tubules.** Her ratio rose from 2.4 to 8.6 and the urine shows red cells in casts, indicating bleeding within the nephron. Obstructing casts and tubular injury then raise creatinine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antibiotic allergy that inflames the renal interstitium.** Antibiotics can cause acute interstitial nephritis, but red cell casts point to glomerular bleeding. Eosinophilia, sterile pyuria and white cell casts after the course would favor this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cholesterol crystals that block small renal arteries.** Atheroembolism can follow anticoagulation, but her findings indicate bleeding through the glomeruli. Livedo reticularis or retinal plaques, particularly after manipulation of the aorta, would support it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Excessive anticoagulation can cause glomerular bleeding, with red cell casts that obstruct and injure the tubules. Her sharp rise in anticoagulant effect points to this cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Small-vessel vasculitis that inflames the glomeruli is suggested by the red cell casts, but her ratio has climbed to 8.6, which offers a direct cause of glomerular bleeding.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2ecfc38db30e0e51531e741d",
+    "sourceIndex": 41200,
+    "kind": "practice",
+    "q": "An 83-year-old woman taking furosemide for ankle swelling has eaten and drunk little for several days. Her blood pressure falls on standing. Creatinine has risen from 1.0 to 1.8 mg/dL. Fractional sodium excretion is 2.4%, and urine sediment shows hyaline casts. What is the most likely diagnosis?",
+    "o": [
+      "Urinary tract obstruction",
+      "Ischemic tubular necrosis",
+      "Acute interstitial nephritis",
+      "Prerenal azotemia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Diuretic treatment can keep fractional sodium excretion above 1% despite volume depletion. Her postural pressure fall and hyaline casts point to prerenal azotemia.**\n\n**A. Urinary tract obstruction.** Her history supplies reduced intake and signs of volume depletion rather than a setting for blockage. A pelvic tumor with a dilated collecting system on imaging would favor obstruction.\n**B. Ischemic tubular necrosis.** This often raises fractional sodium excretion above 1%, but its characteristic sediment has granular or tubular epithelial cell casts. Such casts in her urine would favor it.\n**C. Acute interstitial nephritis.** White blood cell casts would point toward this diagnosis, particularly after exposure to a culprit drug such as an antibiotic. Her sediment instead shows hyaline casts.\n**D. Prerenal azotemia.** Poor intake, a postural fall in blood pressure and hyaline casts fit reduced kidney perfusion, and furosemide explains the sodium result. Her response to restoring circulating volume would be the most diagnostic confirmation.\n\nTrap: Ischemic tubular necrosis is tempting because fractional sodium excretion exceeds 1%, but furosemide can produce that result in a volume-depleted patient.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2379–2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2379–2381",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urinary tract obstruction.** Her history supplies reduced intake and signs of volume depletion rather than a setting for blockage. A pelvic tumor with a dilated collecting system on imaging would favor obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ischemic tubular necrosis.** This often raises fractional sodium excretion above 1%, but its characteristic sediment has granular or tubular epithelial cell casts. Such casts in her urine would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute interstitial nephritis.** White blood cell casts would point toward this diagnosis, particularly after exposure to a culprit drug such as an antibiotic. Her sediment instead shows hyaline casts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prerenal azotemia.** Poor intake, a postural fall in blood pressure and hyaline casts fit reduced kidney perfusion, and furosemide explains the sodium result. Her response to restoring circulating volume would be the most diagnostic confirmation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diuretic treatment can keep fractional sodium excretion above 1% despite volume depletion. Her postural pressure fall and hyaline casts point to prerenal azotemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ischemic tubular necrosis is tempting because fractional sodium excretion exceeds 1%, but furosemide can produce that result in a volume-depleted patient.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-83d020f96e192ab4ba794074",
+    "sourceIndex": 41201,
+    "kind": "practice",
+    "q": "An 81-year-old woman has had diarrhea for 5 days, with dry mucous membranes and postural hypotension. Creatinine has risen from 0.9 to 2.8 mg/dL. Platelets have fallen from 240,000 to 58,000 per microliter. Which test should come next?",
+    "o": [
+      "Fractional sodium excretion",
+      "Kidney and bladder ultrasound",
+      "Peripheral blood smear",
+      "Serum creatine kinase"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute kidney injury with a falling platelet count after diarrhea raises thrombotic microangiopathy. A smear for fragmented red cells comes next, even when volume depletion is also present.**\n\n**A. Fractional sodium excretion.** Her diarrhea, dry mucosa and postural hypotension make prerenal azotemia plausible, and this would be a reasonable test if her platelets had stayed normal. Volume depletion alone does not explain the new thrombocytopenia.\n**B. Kidney and bladder ultrasound.** Imaging would lead if she had clues to obstruction, such as kidney stones or a pelvic tumor. Her presentation is a diarrheal illness with a sharp fall in platelets.\n**C. Peripheral blood smear.** Her diarrheal illness, kidney injury and new thrombocytopenia suggest hemolytic-uremic syndrome. Schistocytes on the smear would support it, along with anemia and a raised lactate dehydrogenase.\n**D. Serum creatine kinase.** This would be the next test after immobilization, seizures or crush injury, especially with heme-positive urine containing few red cells. Her history gives no such route to muscle injury.\n\nTrap: Fractional sodium excretion is tempting with such clear signs of fluid loss, but volume depletion does not account for platelets falling from 240,000 to 58,000 per microliter.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fractional sodium excretion.** Her diarrhea, dry mucosa and postural hypotension make prerenal azotemia plausible, and this would be a reasonable test if her platelets had stayed normal. Volume depletion alone does not explain the new thrombocytopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney and bladder ultrasound.** Imaging would lead if she had clues to obstruction, such as kidney stones or a pelvic tumor. Her presentation is a diarrheal illness with a sharp fall in platelets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peripheral blood smear.** Her diarrheal illness, kidney injury and new thrombocytopenia suggest hemolytic-uremic syndrome. Schistocytes on the smear would support it, along with anemia and a raised lactate dehydrogenase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum creatine kinase.** This would be the next test after immobilization, seizures or crush injury, especially with heme-positive urine containing few red cells. Her history gives no such route to muscle injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute kidney injury with a falling platelet count after diarrhea raises thrombotic microangiopathy. A smear for fragmented red cells comes next, even when volume depletion is also present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fractional sodium excretion is tempting with such clear signs of fluid loss, but volume depletion does not account for platelets falling from 240,000 to 58,000 per microliter.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5eeb6d81c3deb30e27068493",
+    "sourceIndex": 41202,
+    "kind": "practice",
+    "q": "An 81-year-old nursing home resident began prednisone 5 days ago. Blood urea nitrogen has risen from 18 to 44 mg/dL, while creatinine remains 0.9 mg/dL and hemoglobin is unchanged. Which statement best describes her urea rise?",
+    "o": [
+      "Her urea rise reflects reduced blood flow to the kidneys",
+      "Her urea rise reflects bleeding in the upper digestive tract",
+      "Her urea rise reflects an effect of glucocorticoid treatment",
+      "Her urea rise reflects a new acute injury to the kidneys"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Glucocorticoids can raise blood urea nitrogen out of proportion to creatinine. Her newly started treatment is the best explanation for this isolated urea rise.**\n\n**A. Her urea rise reflects reduced blood flow to the kidneys.** A urea nitrogen to creatinine ratio above 20 can indicate prerenal azotemia, but her new prednisone is another cause of this pattern. Reduced flow would be the leading explanation if, without that drug, she had diarrhea, dry mucous membranes and a postural fall in blood pressure.\n**B. Her urea rise reflects bleeding in the upper digestive tract.** Upper gastrointestinal bleeding can raise urea disproportionately, but her unchanged hemoglobin gives no support for blood loss. Black stools with a falling hemoglobin would make bleeding the leading concern.\n**C. Her urea rise reflects an effect of glucocorticoid treatment.** Prednisone is a glucocorticoid, a recognized cause of urea rising out of proportion to creatinine. Her ratio is now about 49 while creatinine remains 0.9 mg/dL.\n**D. Her urea rise reflects a new acute injury to the kidneys.** Acute kidney injury is defined by a rise in creatinine or a fall in urine output, and her creatinine has not changed. A creatinine rise of at least 0.3 mg/dL within 48 hours would meet the definition.\n\nTrap: Her urea rise reflects reduced blood flow to the kidneys is the tempting reading of a ratio above 20, but her newly started glucocorticoid can produce that ratio through another route.\n\nReference · Harrison 22e, Ch. 321, pp. 2372, 2379, 2381",
+    "ref": "Harrison 22e, Ch. 321, pp. 2372, 2379, 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2372, 2379, 2381",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her urea rise reflects reduced blood flow to the kidneys.** A urea nitrogen to creatinine ratio above 20 can indicate prerenal azotemia, but her new prednisone is another cause of this pattern. Reduced flow would be the leading explanation if, without that drug, she had diarrhea, dry mucous membranes and a postural fall in blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her urea rise reflects bleeding in the upper digestive tract.** Upper gastrointestinal bleeding can raise urea disproportionately, but her unchanged hemoglobin gives no support for blood loss. Black stools with a falling hemoglobin would make bleeding the leading concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her urea rise reflects an effect of glucocorticoid treatment.** Prednisone is a glucocorticoid, a recognized cause of urea rising out of proportion to creatinine. Her ratio is now about 49 while creatinine remains 0.9 mg/dL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her urea rise reflects a new acute injury to the kidneys.** Acute kidney injury is defined by a rise in creatinine or a fall in urine output, and her creatinine has not changed. A creatinine rise of at least 0.3 mg/dL within 48 hours would meet the definition."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Glucocorticoids can raise blood urea nitrogen out of proportion to creatinine. Her newly started treatment is the best explanation for this isolated urea rise.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her urea rise reflects reduced blood flow to the kidneys is the tempting reading of a ratio above 20, but her newly started glucocorticoid can produce that ratio through another route.\n\nReference · Harrison 22e, Ch. 321, pp. 2372, 2379, 2381"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1a0e0d8b044d36a3797f2f70",
+    "sourceIndex": 41203,
+    "kind": "practice",
+    "q": "An 84-year-old man began an anticholinergic agent for urinary urgency 10 days ago. His creatinine has since risen from 1.1 to 2.4 mg/dL. He still passes about 1.5 liters of urine daily, and blood pressure is at his usual level. What is the most likely cause?",
+    "o": [
+      "Obstructed outflow at the bladder neck",
+      "Allergic inflammation of the renal interstitium",
+      "Inadequate blood flow reaching the glomeruli",
+      "Ischemic necrosis of the renal tubules"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**When creatinine rises soon after an anticholinergic drug is started, suspect obstruction at the bladder neck. A preserved daily urine volume does not exclude a partial blockage.**\n\n**A. Obstructed outflow at the bladder neck.** His new anticholinergic agent is a known cause of this obstruction. Passing 1.5 liters daily can hide a partial blockage, because the filtration rate is normally far higher than the urine flow rate.\n**B. Allergic inflammation of the renal interstitium.** Recognized triggers include proton pump inhibitors, nonsteroidal anti-inflammatory drugs and several antibiotics, rather than the agent he started. It would be favored after a proton pump inhibitor, particularly with eosinophils in the blood or urine.\n**C. Inadequate blood flow reaching the glomeruli.** This prerenal state is suggested by losses such as vomiting or diarrhea, whereas his history supplies a new drug and his usual blood pressure. It would lead if he had several days of diarrhea with falling blood pressure.\n**D. Ischemic necrosis of the renal tubules.** This injury can follow prolonged underperfusion, which his history does not show. It would be a stronger choice after a long spell of hypotension, with kidney function failing to recover once circulation was restored.\n\nTrap: Inadequate blood flow reaching the glomeruli is tempting because prerenal azotemia is the most common form of acute kidney injury, but the newly started anticholinergic agent points to obstruction despite his urine volume.\n\nReference · Harrison 22e, Ch. 321, pp. 2373, 2377, 2378",
+    "ref": "Harrison 22e, Ch. 321, pp. 2373, 2377, 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2373, 2377, 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obstructed outflow at the bladder neck.** His new anticholinergic agent is a known cause of this obstruction. Passing 1.5 liters daily can hide a partial blockage, because the filtration rate is normally far higher than the urine flow rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allergic inflammation of the renal interstitium.** Recognized triggers include proton pump inhibitors, nonsteroidal anti-inflammatory drugs and several antibiotics, rather than the agent he started. It would be favored after a proton pump inhibitor, particularly with eosinophils in the blood or urine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inadequate blood flow reaching the glomeruli.** This prerenal state is suggested by losses such as vomiting or diarrhea, whereas his history supplies a new drug and his usual blood pressure. It would lead if he had several days of diarrhea with falling blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ischemic necrosis of the renal tubules.** This injury can follow prolonged underperfusion, which his history does not show. It would be a stronger choice after a long spell of hypotension, with kidney function failing to recover once circulation was restored."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When creatinine rises soon after an anticholinergic drug is started, suspect obstruction at the bladder neck. A preserved daily urine volume does not exclude a partial blockage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inadequate blood flow reaching the glomeruli is tempting because prerenal azotemia is the most common form of acute kidney injury, but the newly started anticholinergic agent points to obstruction despite his urine volume.\n\nReference · Harrison 22e, Ch. 321, pp. 2373, 2377, 2378"
+      }
+    ]
+  },
+  {
+    "id": "mcq-83aaadb86aad04b33709ec8e",
+    "sourceIndex": 41204,
+    "kind": "practice",
+    "q": "A 79-year-old woman had creatinine 0.9 mg/dL and urine albumin-to-creatinine ratio 10 mg/g just before septic shock 7 weeks ago. Creatinine peaked at 3.4 and now stays near 1.9. Estimated filtration rate is 26 mL/min/1.73 m², and the ratio is 90 mg/g. Which statement best describes her kidney condition?",
+    "o": [
+      "She now has chronic kidney disease from this episode",
+      "She already had chronic kidney disease before this episode",
+      "She still has acute kidney injury from this episode",
+      "She now has acute kidney disease from this episode"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Kidney dysfunction that follows acute injury and lasts more than a week, but not yet 3 months, can be termed acute kidney disease. At 7 weeks she falls within this interval.**\n\n**A. She now has chronic kidney disease from this episode.** Her filtration rate is below 60 and her ratio above 30 mg/g, but chronic kidney disease requires such an abnormality for at least 3 months. This would fit if these results persisted to that point.\n**B. She already had chronic kidney disease before this episode.** Just before the shock her creatinine was 0.9 mg/dL and her ratio of 10 mg/g was below the 30 mg/g threshold. This would fit if a raised ratio or a filtration rate below 60 had been present for at least 3 months beforehand.\n**C. She still has acute kidney injury from this episode.** Her creatinine has fallen from its peak and now holds steady weeks after the insult, which places her beyond the initial injury phase. A continued substantial rise in serial results would instead show acute injury.\n**D. She now has acute kidney disease from this episode.** Her dysfunction began with acute kidney injury during septic shock and has persisted for 7 weeks, which is longer than a week and short of 3 months.\n\nTrap: She now has chronic kidney disease from this episode is tempting because both current results cross the chronic thresholds, but the dysfunction has not yet lasted 3 months.\n\nReference · Harrison 22e, Ch. 321, p. 2378.",
+    "ref": "Harrison 22e, Ch. 321, p. 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She now has chronic kidney disease from this episode.** Her filtration rate is below 60 and her ratio above 30 mg/g, but chronic kidney disease requires such an abnormality for at least 3 months. This would fit if these results persisted to that point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She already had chronic kidney disease before this episode.** Just before the shock her creatinine was 0.9 mg/dL and her ratio of 10 mg/g was below the 30 mg/g threshold. This would fit if a raised ratio or a filtration rate below 60 had been present for at least 3 months beforehand."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She still has acute kidney injury from this episode.** Her creatinine has fallen from its peak and now holds steady weeks after the insult, which places her beyond the initial injury phase. A continued substantial rise in serial results would instead show acute injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She now has acute kidney disease from this episode.** Her dysfunction began with acute kidney injury during septic shock and has persisted for 7 weeks, which is longer than a week and short of 3 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Kidney dysfunction that follows acute injury and lasts more than a week, but not yet 3 months, can be termed acute kidney disease. At 7 weeks she falls within this interval.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: She now has chronic kidney disease from this episode is tempting because both current results cross the chronic thresholds, but the dysfunction has not yet lasted 3 months.\n\nReference · Harrison 22e, Ch. 321, p. 2378."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cbff21d2939dce61849cef5d",
+    "sourceIndex": 41205,
+    "kind": "practice",
+    "q": "A 78-year-old woman on lisinopril has used ibuprofen for 5 days of right flank pain. Creatinine has risen from 0.9 to 2.8 mg/dL in a month. Blood pressure is her usual 134/78 mm Hg and her mouth is moist. Ultrasound shows a dilated right renal pelvis and a normal left kidney. Which statement best describes her kidney injury?",
+    "o": [
+      "The blocked right ureter is the main reason for the rise",
+      "Her anti-inflammatory drug is the main reason for the rise",
+      "Urine held in her bladder is the main reason for the rise",
+      "Loss of fluid from her body is the main reason for the rise"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Blocking one ureter usually does not raise creatinine markedly when the other kidney works normally. Her marked rise therefore points to ibuprofen taken with lisinopril.**\n\n**A. The blocked right ureter is the main reason for the rise.** With a normal left kidney and a recent creatinine of 0.9 mg/dL, obstruction on one side is unlikely to explain this rise. It could do so if her right kidney were her only functioning one.\n**B. Her anti-inflammatory drug is the main reason for the rise.** A nonsteroidal anti-inflammatory drug taken with an angiotensin-converting enzyme inhibitor lowers glomerular perfusion and filtration. Such drugs also double the risk of acute kidney injury after age 65.\n**C. Urine held in her bladder is the main reason for the rise.** Only her right renal pelvis is dilated, which does not suggest a block at the bladder outlet. This would fit dilatation on both sides with a bladder that fails to empty.\n**D. Loss of fluid from her body is the main reason for the rise.** Her usual blood pressure and moist mouth do not support volume depletion. This would fit after vomiting or diarrhea with low blood pressure, a fast pulse and a dry mouth.\n\nTrap: The blocked right ureter is the main reason for the rise looks convincing with flank pain and a dilated pelvis, but her normal left kidney makes a marked creatinine rise unlikely from that block alone.\n\nReference · Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1279, 1280, 1282, 1283",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The blocked right ureter is the main reason for the rise.** With a normal left kidney and a recent creatinine of 0.9 mg/dL, obstruction on one side is unlikely to explain this rise. It could do so if her right kidney were her only functioning one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her anti-inflammatory drug is the main reason for the rise.** A nonsteroidal anti-inflammatory drug taken with an angiotensin-converting enzyme inhibitor lowers glomerular perfusion and filtration. Such drugs also double the risk of acute kidney injury after age 65."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urine held in her bladder is the main reason for the rise.** Only her right renal pelvis is dilated, which does not suggest a block at the bladder outlet. This would fit dilatation on both sides with a bladder that fails to empty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of fluid from her body is the main reason for the rise.** Her usual blood pressure and moist mouth do not support volume depletion. This would fit after vomiting or diarrhea with low blood pressure, a fast pulse and a dry mouth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Blocking one ureter usually does not raise creatinine markedly when the other kidney works normally. Her marked rise therefore points to ibuprofen taken with lisinopril.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The blocked right ureter is the main reason for the rise looks convincing with flank pain and a dilated pelvis, but her normal left kidney makes a marked creatinine rise unlikely from that block alone.\n\nReference · Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7fba125ffa075fbb88559d08",
+    "sourceIndex": 41206,
+    "kind": "practice",
+    "q": "An 82-year-old woman with heart failure takes ramipril. Six days after naproxen is added, creatinine rises from 1.0 to 1.6 mg/dL. It returns to 1.0 soon after the change is reversed. Which process best explains this episode?",
+    "o": [
+      "Loss of angiotensin-driven efferent constriction",
+      "Blockage of urine flow at the bladder outlet",
+      "Ischemic necrosis of renal tubular cells",
+      "Loss of prostaglandin-driven renal vasodilation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In a patient with heart failure, a rapidly reversible creatinine rise after adding a nonsteroidal anti-inflammatory drug reflects disrupted prostaglandin support of kidney perfusion.**\n\n**A. Loss of angiotensin-driven efferent constriction.** Inhibitors of the renin-angiotensin system can impair this response, but the change before her rise was the addition of naproxen. This would be the answer if ramipril had been started or increased instead.\n**B. Blockage of urine flow at the bladder outlet.** This is a postrenal cause, whereas her rise followed a drug that disturbs blood flow regulation within the kidney. It would fit if a catheter released a large volume of retained urine and kidney function then recovered.\n**C. Ischemic necrosis of renal tubular cells.** Prolonged underperfusion can cause this injury, but her prompt return to baseline fits a reversible change without parenchymal damage. Necrosis would be considered if creatinine stayed raised after perfusion was restored.\n**D. Loss of prostaglandin-driven renal vasodilation.** Heart failure can lower kidney perfusion, which increases production of vasodilator prostaglandins to protect filtration. Naproxen, a nonsteroidal anti-inflammatory drug, interferes with this autoregulatory response.\n\nTrap: Loss of angiotensin-driven efferent constriction is tempting because she takes ramipril, but the drug added before the rise was naproxen.\n\nReference · Harrison 22e, Ch. 321, p. 2373",
+    "ref": "Harrison 22e, Ch. 321, p. 2373",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2373",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loss of angiotensin-driven efferent constriction.** Inhibitors of the renin-angiotensin system can impair this response, but the change before her rise was the addition of naproxen. This would be the answer if ramipril had been started or increased instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Blockage of urine flow at the bladder outlet.** This is a postrenal cause, whereas her rise followed a drug that disturbs blood flow regulation within the kidney. It would fit if a catheter released a large volume of retained urine and kidney function then recovered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ischemic necrosis of renal tubular cells.** Prolonged underperfusion can cause this injury, but her prompt return to baseline fits a reversible change without parenchymal damage. Necrosis would be considered if creatinine stayed raised after perfusion was restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of prostaglandin-driven renal vasodilation.** Heart failure can lower kidney perfusion, which increases production of vasodilator prostaglandins to protect filtration. Naproxen, a nonsteroidal anti-inflammatory drug, interferes with this autoregulatory response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a patient with heart failure, a rapidly reversible creatinine rise after adding a nonsteroidal anti-inflammatory drug reflects disrupted prostaglandin support of kidney perfusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Loss of angiotensin-driven efferent constriction is tempting because she takes ramipril, but the drug added before the rise was naproxen.\n\nReference · Harrison 22e, Ch. 321, p. 2373"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d84056e9fca51db891462fef",
+    "sourceIndex": 41207,
+    "kind": "practice",
+    "q": "An 84-year-old woman is admitted after 4 days of diarrhea. No earlier blood results exist. Creatinine is 3.1 mg/dL on admission and 4.2 mg/dL two days later. Which investigation will now add most to defining her kidney disorder?",
+    "o": [
+      "Measure renal size and cortex by ultrasound",
+      "Measure the serum cystatin C concentration",
+      "Track serum creatinine over the following days",
+      "Measure the urine albumin-to-creatinine ratio"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Her rising creatinine already establishes acute injury, so the open question is whether chronic disease lies beneath it. Small kidneys with a thin cortex on ultrasound would point to chronic disease.**\n\n**A. Measure renal size and cortex by ultrasound.** Her rise from 3.1 to 4.2 mg/dL has settled that there is acute injury, but no baseline shows what came before. Small, shrunken kidneys with cortical thinning would be a clue to underlying chronic kidney disease.\n**B. Measure the serum cystatin C concentration.** A current value is another measure of filtration and, without an earlier one, does not show how long impairment has been present. With a recent earlier cystatin C result and no earlier creatinine, it could demonstrate an acute change.\n**C. Track serum creatinine over the following days.** Monitoring remains part of her care, but the rise of 1.1 mg/dL within 48 hours already shows acute injury, as it exceeds the threshold of 0.3 mg/dL. This would be the informative step for showing acute injury if only the admission value existed.\n**D. Measure the urine albumin-to-creatinine ratio.** A ratio above 30 mg/g defines chronic kidney disease when it persists for at least 3 months, which one result during this admission cannot show. It would help when follow-up over that period can establish persistent kidney damage.\n\nTrap: Track serum creatinine over the following days is tempting when no baseline exists, but the rise already seen within 48 hours has established acute injury.\n\nReference · Harrison 22e, Ch. 321, p. 2378.",
+    "ref": "Harrison 22e, Ch. 321, p. 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure renal size and cortex by ultrasound.** Her rise from 3.1 to 4.2 mg/dL has settled that there is acute injury, but no baseline shows what came before. Small, shrunken kidneys with cortical thinning would be a clue to underlying chronic kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure the serum cystatin C concentration.** A current value is another measure of filtration and, without an earlier one, does not show how long impairment has been present. With a recent earlier cystatin C result and no earlier creatinine, it could demonstrate an acute change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Track serum creatinine over the following days.** Monitoring remains part of her care, but the rise of 1.1 mg/dL within 48 hours already shows acute injury, as it exceeds the threshold of 0.3 mg/dL. This would be the informative step for showing acute injury if only the admission value existed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure the urine albumin-to-creatinine ratio.** A ratio above 30 mg/g defines chronic kidney disease when it persists for at least 3 months, which one result during this admission cannot show. It would help when follow-up over that period can establish persistent kidney damage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her rising creatinine already establishes acute injury, so the open question is whether chronic disease lies beneath it. Small kidneys with a thin cortex on ultrasound would point to chronic disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Track serum creatinine over the following days is tempting when no baseline exists, but the rise already seen within 48 hours has established acute injury.\n\nReference · Harrison 22e, Ch. 321, p. 2378."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b170c7c985a2833835e9fa7c",
+    "sourceIndex": 41208,
+    "kind": "practice",
+    "q": "An 82-year-old man with a permanent pacemaker has 5 weeks of low back pain. Magnetic resonance imaging shows L2–L3 vertebral osteomyelitis in his native spine. Blood cultures drawn on three separate days each grew the same coagulase-negative staphylococcus. Which statement best describes this isolate?",
+    "o": [
+      "It is likely the cause, carried to the vertebra by persisting bacteremia",
+      "It is likely the cause, introduced into the vertebra by direct inoculation",
+      "It is likely a contaminant, because the affected spine holds no implant",
+      "It is likely a contaminant, and erosive osteochondrosis explains the scan"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Coagulase-negative staphylococci are generally contaminants when no spinal implant is present, but prolonged bacteremia is the exception that lets them infect a native spine.**\n\n**A. It is likely the cause, carried to the vertebra by persisting bacteremia.** The same organism on three separate days shows bacteremia that has lasted, the setting in which it can cause native spinal osteomyelitis. Infected pacemaker electrodes are a recognized source, so his device needs assessment as the primary focus.\n**B. It is likely the cause, introduced into the vertebra by direct inoculation.** Direct inoculation follows events such as spinal surgery, epidural infiltration or trauma, whereas his findings point to spread through the blood. This route would fit if his pain had begun after an epidural infiltration.\n**C. It is likely a contaminant, because the affected spine holds no implant.** His repeated growth over three separate days indicates persisting bacteremia, so the lack of a spinal implant does not dismiss the organism. Contamination would be the likelier reading if a single sample had grown it and the others had stayed sterile.\n**D. It is likely a contaminant, and erosive osteochondrosis explains the scan.** Erosive osteochondrosis is the most common mimic and deserves particular thought when blood cultures are negative. His cultures repeatedly grow one organism, which supports infection.\n\nTrap: It is likely a contaminant, because the affected spine holds no implant, follows the usual reading of this organism, but its growth on three separate days points to prolonged bacteremia.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062.",
+    "ref": "Harrison 22e, Ch. 136, pp. 1061–1062",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, pp. 1061–1062",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is likely the cause, carried to the vertebra by persisting bacteremia.** The same organism on three separate days shows bacteremia that has lasted, the setting in which it can cause native spinal osteomyelitis. Infected pacemaker electrodes are a recognized source, so his device needs assessment as the primary focus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It is likely the cause, introduced into the vertebra by direct inoculation.** Direct inoculation follows events such as spinal surgery, epidural infiltration or trauma, whereas his findings point to spread through the blood. This route would fit if his pain had begun after an epidural infiltration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It is likely a contaminant, because the affected spine holds no implant.** His repeated growth over three separate days indicates persisting bacteremia, so the lack of a spinal implant does not dismiss the organism. Contamination would be the likelier reading if a single sample had grown it and the others had stayed sterile."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It is likely a contaminant, and erosive osteochondrosis explains the scan.** Erosive osteochondrosis is the most common mimic and deserves particular thought when blood cultures are negative. His cultures repeatedly grow one organism, which supports infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Coagulase-negative staphylococci are generally contaminants when no spinal implant is present, but prolonged bacteremia is the exception that lets them infect a native spine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It is likely a contaminant, because the affected spine holds no implant, follows the usual reading of this organism, but its growth on three separate days points to prolonged bacteremia.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062."
+      }
+    ]
   }
 ]
