@@ -15449,7 +15449,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
-    "back": "It predicted disease outcome (7-day mortality); postacute and long-term care had >25% of deaths despite only 2% of confirmed cases. (p. 1739)",
+    "back": "It predicted disease outcome (7-day mortality in hospitalized adults). Postacute and long-term care had over a quarter of deaths despite only 2% of confirmed cases as of November 2020. (p. 1739)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"

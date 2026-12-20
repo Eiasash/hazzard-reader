@@ -218,7 +218,7 @@ SARS-CoV-2 incubation averages **5 days**, with most people symptomatic within 1
 
 Symptomatic cases require respiratory support more often than in 2009 pandemic influenza. A proinflammatory **"cytokine storm"** may drive severe cases, and the sheer number of infections strained hospital and intensive care unit (ICU) capacity. Severe illness is most frequent above 70 years; fatal illness occurs mainly above 50 years, and up to 80% of deaths have been in adults 65 years or older.
 
-In one observational cohort, frailty on the **Clinical Frailty Scale (CFS)** was associated with 7-day mortality and predicted outcome better than age or comorbidity alone. Several chronic conditions also raise the risk of severe disease:
+In one observational cohort of hospitalized adults, frailty on the **Clinical Frailty Scale (CFS)** was associated with 7-day mortality and predicted outcome better than age or comorbidity alone. Several chronic conditions also raise the risk of severe disease:
 
 - Type 2 diabetes and obesity
 - COPD and heart failure
@@ -411,7 +411,7 @@ SARS-CoV-2 enters via <strong>ACE2</strong>; high upper-respiratory viral loads 
 
 <details class="study-self-check" data-check-key="108s:recall-15"><summary>What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?</summary>
 
-It predicted <strong>disease outcome (7-day mortality)</strong>; postacute and long-term care had >25% of deaths despite only 2% of confirmed cases. (<a href="?chapter=108#p1739">p. 1739</a>)
+It predicted <strong>disease outcome (7-day mortality in hospitalized adults)</strong>. Postacute and long-term care had over a quarter of deaths despite only 2% of confirmed cases as of November 2020. (<a href="?chapter=108#p1739">p. 1739</a>)
 
 </details>
 
