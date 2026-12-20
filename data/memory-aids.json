@@ -16336,7 +16336,7 @@
       },
       {
         "title": "AF stroke and bleeding",
-        "mnemonic": "Mitral or Mechanical Mandates Warfarin; High Bleed Score: Fix Risks, Never Freeze.",
+        "mnemonic": "Mitral Stenosis or Mechanical Mandates Warfarin; High Bleed Score: Fix Risks, Never Freeze.",
         "page": "1202–1203",
         "groups": [
           {
@@ -17512,7 +17512,7 @@
       {
         "title": "COPD exacerbation diagnosis",
         "mnemonic": "Skip routine sputum and procalcitonin; positive viral swabs lie unless it's flu or coronavirus.",
-        "page": "1259–1260",
+        "page": "1259–1261",
         "groups": [
           {
             "title": "",
@@ -17521,7 +17521,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1259–1260",
+        "source": "Hazzard 8e, pp1259–1261",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -18986,7 +18986,7 @@
           {
             "title": "",
             "items": [
-              "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine unless a relative contraindication (recent myocardial infarction, asthma, bradycardia, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
+              "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine after excluding mechanical obstruction if no relative contraindication (recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
               "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension."
             ]
           }
@@ -21261,7 +21261,7 @@
       },
       {
         "title": "Hyperparathyroidism treatment",
-        "mnemonic": "Operate for symptoms, bone loss, stones, high urine calcium, or clearance under 60.",
+        "mnemonic": "Operate for symptoms, osteoporosis (not osteopenia) or vertebral fracture, stones, high urine calcium, or clearance under 60.",
         "page": "1526, 1538–1539",
         "groups": [
           {
@@ -23203,7 +23203,7 @@
     "106s": [
       {
         "title": "UTI syndrome definitions",
-        "mnemonic": "Simple stays, Complicated climbs — Voided 10⁵, Catheter 10².",
+        "mnemonic": "Simple stays, Complicated climbs — ASB: Voided 10⁵, Catheter 10².",
         "page": "1699–1701, 1707",
         "groups": [
           {

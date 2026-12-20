@@ -161,7 +161,7 @@ The incidence of adrenal insufficiency is about 100 per 100,000 adults aged 65 y
 
 **Primary adrenal insufficiency** destroys the adrenal cortex, removing both cortisol and aldosterone. It causes dizziness, postural hypotension, hyponatremia, and hyperkalemia. Long-standing primary disease can also darken palmar creases, buccal mucosa, gingivae, and nipples. Secondary disease removes cortisol but spares aldosterone because the renin-angiotensin system stays intact.
 
-Prolonged corticosteroids cause **hypothalamic-pituitary-adrenal (HPA) axis suppression**, the commonest etiology, typically unmasked by abrupt withdrawal. Autoimmune adrenalitis and tuberculosis rarely present de novo in late life. Bilateral adrenal hemorrhage may be more common in older adults on systemic anticoagulants. Always ask about any steroid stopped within the past year and unexplained hypotension while anticoagulated.
+Prolonged corticosteroids cause **hypothalamic-pituitary-adrenal (HPA) axis suppression**, the commonest etiology, typically unmasked by abrupt withdrawal. Autoimmune adrenalitis rarely occurs in older adults, and tuberculosis is very rare in industrialized countries though it remains common worldwide. Bilateral adrenal hemorrhage may be more common in older adults on systemic anticoagulants. Always ask about any steroid stopped within the past year and unexplained hypotension while anticoagulated.
 
 Definitive testing uses intramuscular (IM) or intravenous (IV) corticotropin (cosyntropin) stimulation. Peak serum cortisol at 30 to 60 minutes should exceed **18 µg/dL** (about 500 nmol/L). Remember the exam trap: urinary cortisol and dexamethasone test for excess, whereas only ACTH stimulation confirms deficiency.
 
@@ -214,7 +214,7 @@ Pheochromocytoma and adrenocortical carcinoma can be fatal. Therefore, **every a
 | Finding on CT or exam | Hazzard interpretation | Next step |
 |---|---|---|
 | Attenuation below 10 Hounsfield units (HU) | Lipid-rich; excludes malignancy and pheochromocytoma | Follow stability unless functioning |
-| Size over 4 cm or above 10 HU | Higher malignancy or pheochromocytoma risk | Urine catecholamine metabolites or plasma metanephrines |
+| Higher density (≥10 HU). Size over 4 cm. | Higher pheochromocytoma risk (≥10 HU). Higher malignancy risk (>4 cm). | Assess higher-density masses with urine catecholamine metabolites or plasma metanephrines. Collaborate with an endocrinologist. |
 | Hypertension or spontaneous hypokalemia | Possible primary aldosteronism | Screen aldosterone and renin |
 | Stability (under 5 mm growth in 12 months) | Malignancy very unlikely | Avoid unnecessary resection |
 
@@ -419,7 +419,7 @@ Reduced skin synthesis, malabsorption, and altered metabolism drive late-life de
 - **Impaired intake or activation:** Obesity, malabsorption, cirrhosis, and advanced CKD.
 - **Loss or drugs:** Nephrotic syndrome, anticonvulsants, and glucocorticoids.
 
-Mild-to-moderate deficiency (15 to 20 ng/mL) is usually asymptomatic. Yet secondary hyperparathyroidism occurs in 40% at 20 ng/mL and 50% at 10 ng/mL. Chronic severe deficiency below 15 ng/mL with secondary hyperparathyroidism may cause hypocalcemic cramps, bone pain, osteomalacia with pseudofractures, muscle weakness, and falls.
+Mild-to-moderate deficiency (25-hydroxyvitamin D as low as 15 to 20 ng/mL) is usually asymptomatic. Yet secondary hyperparathyroidism occurs in 40% at 20 ng/mL and 50% at 10 ng/mL. Chronic severe deficiency below 15 ng/mL with secondary hyperparathyroidism may cause hypocalcemic cramps, bone pain, osteomalacia with pseudofractures, muscle weakness, and falls.
 
 When levels are below 20 ng/mL and the patient has, or is at risk for, osteoporosis or falls, order a targeted workup. Check all of the following:
 
@@ -584,7 +584,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-3"><summary>What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?</summary>
 
-<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at ≥38.6°C (double &gt;38°C, triple &gt;39°C) or 100 mg IM if unable orally, preventing adrenal crisis. [<a href="?chapter=97#p1531">pp. 1531–1532</a>]
+<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at fever of 101.5°F or higher [<a href="?chapter=97#p1531">pp. 1531–1532</a>]. Give 100 mg IM hydrocortisone if unable to take oral doses, to prevent adrenal crisis [<a href="?chapter=97#p1532">p. 1532</a>]. (Current Endocrine Society guidelines use a graded fever rule rather than a single threshold.)
 
 </details>
 
@@ -638,7 +638,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-18"><summary>Why are older adults simultaneously vulnerable to both hyponatremia and dehydration/hypernatremia?</summary>
 
-<strong>Relative ADH excess, low GFR, and SIADH drugs</strong> cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. (<a href="?chapter=97#p1529">p. 1529</a>)
+<strong>Relative ADH excess, low GFR, and SIADH drugs</strong> cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. [<a href="?chapter=97#p1529">pp. 1529–1530</a>] [<a href="?chapter=39#p586">p. 586</a>] [<a href="?chapter=82#p1270">p. 1270</a>]
 
 </details>
 
@@ -650,7 +650,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-20"><summary>How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?</summary>
 
-<strong>Hazzard:</strong> lipid-rich attenuation &lt;10 HU excludes malignancy and pheochromocytoma [<a href="?chapter=97#p1532">p. 1532</a>]. Masses &gt;4 cm are more likely to be malignant [<a href="?chapter=97#p1532">p. 1532</a>]. <strong>ESE/ENSAT guideline:</strong> homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm with &gt;20 HU warrant multidisciplinary review for immediate surgery or staging (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol &gt;1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).
+<strong>Hazzard:</strong> lipid-rich attenuation &lt;10 HU excludes malignancy and pheochromocytoma [<a href="?chapter=97#p1532">p. 1532</a>]. Masses &gt;4 cm are more likely to be malignant [<a href="?chapter=97#p1532">p. 1532</a>]. <strong>ESE/ENSAT guideline:</strong> homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses &gt;4 cm that are inhomogeneous or &gt;20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol &gt;1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).
 
 </details>
 
@@ -668,7 +668,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-23"><summary>Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?</summary>
 
-<strong>Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%)</strong>; nocturnal/weight-bearing aching pain (40%); check bone-specific ALP or P1NP because monostotic disease spares total ALP. (<a href="?chapter=97#p1541">p. 1541</a>)
+<strong>Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%)</strong> [<a href="?chapter=97#p1541">p. 1541</a>]. Nocturnal or weight-bearing aching bone pain occurs in about 40% [<a href="?chapter=97#p1541">p. 1541</a>]. Check bone-specific ALP or P1NP when total ALP is normal or liver disease coexists, because monostotic disease may leave total ALP normal or slightly elevated [<a href="?chapter=97#p1542">p. 1542</a>].
 
 </details>
 
