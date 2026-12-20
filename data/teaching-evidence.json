@@ -211609,66 +211609,6 @@
       "firstSix": "Turning and Repositioning Patients at risk",
       "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
     },
-    "question/mcq-66464211f2e151599cb8ec84/opening@fed1709881cee2c3f207c0f9111b32f14fd0e9cb4697c583b9d85a1276c2a618": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/0@d41480e8d4d573c50e9026b5ad4e7b50050f43c1d53fc4781273fdf1e32212b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Most studies have not found any",
-      "sha256": "06e8342d2269f571eea8e3920bb3bbdbb9f908205790f1d78dcf12d3b3c6d509"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/0@fb7d00c39dc2f3e41105a85ccbcbf1aa52011d154c22b82c12088659151113c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/1@8ae322d6c54ce2517b6863bbb4eefe16d185c8291671b654a0240d6a19dae2ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Ossification of spinal ligaments is often",
-      "sha256": "f3e871553898c8c4979159ff4248d94bd25a48a7d507948321bc63f25adf172a"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/1@9893ce57a84a95714f639f093b29ce9a1734b63f2624eb118213f0c05bb23a1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "The condition should be distinguished from",
-      "sha256": "3436c75de48aa7f25400b1c0b94c434db226ba50ea3c7524e5d9ef2735755b21"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/2@03e083a7f62b835c4894d9ad79c0a676775056632104d8db4730573757ab42d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/2@3270c690090f9b89e7e80c4c5f344fe003646202b0dde1d6ac6cbab9dd9548b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/3@167278001b71a60d4dc8f1771a2efe415395718b4c5b8badd59e347be3268cf3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1632",
-      "firstSix": "The anterior border of the spinal",
-      "sha256": "9b8383f2bb8a71f4f3824bb3ee5cff36681d1fe73fe40e52ef8ab89973757ab4"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/option/3@5c2d888763b6b88ea3ea2e91e8b23dff242a9807996930396cf528083514ea08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Patients with this condition often have",
-      "sha256": "0ac4e26ff30e9c89b886e33b4015125fb0c2a70778ab00270c0cbdc303544f64"
-    },
-    "question/mcq-66464211f2e151599cb8ec84/trap@8eaad8b510c3bff2b8b66d1114431506f5d1343545de5974fd0b8b21ca3db3a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1633",
-      "firstSix": "Spinal involvement is characterized by the",
-      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
     "question/mcq-6f77bd6676cba9c546ea44c7/opening@e8fa19d4e91d87209c3b5f62d46d6cf6109f270cb72784624ff798a48e4250aa": {
       "source": "required-reading/2MedicalDirectorCircular.pdf",
       "locator": "PDF p. 3",
