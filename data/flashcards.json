@@ -16294,7 +16294,7 @@
     "id": "ch83-study-recall-5",
     "chapter": "83",
     "front": "How is AKI classified by urine output, and which category has the best prognosis?",
-    "back": "Nonoliguric (≥400 mL/day), oliguric (100 to <400), anuric (<100); nonoliguric carries the better prognosis because preserved output reflects milder injury. (p. 1280)",
+    "back": "Nonoliguric (>400 mL/day), oliguric (100–400), anuric (<100); nonoliguric carries the better prognosis because preserved output reflects milder injury. (p. 1280)",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-5"
@@ -16398,7 +16398,7 @@
     "id": "ch83-study-recall-13",
     "chapter": "83",
     "front": "Around what GFR does renal anemia typically develop, what type of anemia is it, and what hemoglobin and iron targets apply on hemodialysis?",
-    "back": "Normochromic, normocytic, hypoproliferative anemia develops ~GFR 35 mL/min from low erythropoietin; target Hb <11.5 g/dL; give HD IV iron if ferritin ≤500, TSAT ≤30%. (p. 1294)",
+    "back": "Normochromic, normocytic, hypoproliferative anemia develops around GFR 35 mL/min from low erythropoietin. The conservative hemoglobin target is near 11.5 (g/dL; printed as mg/dL). End-stage kidney disease (ESKD) patients have functional iron deficiency when ferritin is below 500 ng/mL or iron saturation is below 30%. (p. 1294)",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-13"
