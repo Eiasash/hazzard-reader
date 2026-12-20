@@ -237697,66 +237697,6 @@
       "firstSix": "Buproprion should be avoided in individuals",
       "sha256": "5471fe8c1a43ed81b2311236750562f2584784eb855fa10004053061ac48062c"
     },
-    "question/mcq-1b069d783a774d96945db6b6/opening@e5c28a02f01dc443a7b467d5a0429c0ab91a5784ae412605084fb3a40eebaf49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/0@73538be3d2c6aa68f4524d8d74ef38a60352e5b8c701180e19075d01358bad31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/0@dd3ec2c2c4df9707d2dbdad721aef6def4b5da38e385e75281812af77399e03a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Therefore if not performed recently a",
-      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/1@bb408e8764bd11925987453b5295d2f06d58e858eeedea433bbe35758f92e14b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "bring together and coordinate a multidisciplinary",
-      "sha256": "615ad52dbdefe68074e0cd965dad238db8704c5ac27b21cf69009f3f995a1d4a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/1@c31cf07827a2b52820bec0863b0190e71f859bf3f68d2c14b0a28e0123229d10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/2@7c2eeb7c9b267b8c2ef359bb47cc06e6d782645e9a9eeee1184f383e344eb0a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "A detailed consultation note immediately prior",
-      "sha256": "95a6ce658f7c0014045805f1534e4fb60dcd78af5d8497bbb07ef5640c9c8e8a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/2@d140ce7187513d291342690b5251e3b81121f86e96af7970d2129f2bb8872dcb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/3@c27d562c5bcb88cc550acbbf654d07b4bc8d7601c8f1fdf3261b872b5e3eda87": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Therefore if not performed recently a",
-      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/option/3@f77b7566ff1ded02c02f196a9e846936fc30f6c381dbb904a1f004f33ad3349d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "question/mcq-1b069d783a774d96945db6b6/trap@a6309556cc5cb64793f1c85335c61e744299a89f796a2182914bacf52c497b08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
     "question/mcq-317dc58d5836c99bb41439fe/opening@c849ccc736d41c36258de5df1dbbcd5f2ba91365377b87a52f0dfefbd9ac5808": {
       "source": "Harrison 22e",
       "locator": "p. 2282",
