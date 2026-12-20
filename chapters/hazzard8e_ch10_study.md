@@ -64,7 +64,7 @@ Inconsistency with prior choices is a **red flag** for cognitive illness, psychi
 
 ## Guardianship, informal management, and scope of protection
 
-Formal **guardianship** divides into guardianship of finance and guardianship of person. Guardianship of finance covers money and property. Guardianship of person covers safety, medical care, living arrangements, and support services. Modern practice favors limited guardianship restricted to domains of demonstrated incapacity.
+Formal **guardianship** divides into guardianship of finance and guardianship of person. Guardianship of finance covers money and property. Guardianship of person covers safety, medical care, living arrangements, and support services. There are movements toward limited guardianship restricted to domains of demonstrated incapacity.
 
 Not every incapacitated adult requires judicial action. Informal family care management is common, though no statistics exist. Formal adjudication is often unnecessary when a financial **power of attorney (POA)** or health care POA exists. Concerned parties must also agree on the plan.
 
@@ -186,7 +186,7 @@ Six First-Schedule procedures require **written consent** under Israeli law. If 
 
 ### Self-care, home safety, and finances
 
-Self-care and home safety evaluations must distinguish eccentricity or denial from dangerous cognitive impairment. Gross short-term memory loss impairs daily life. Subtle **frontal lobe dysfunction** impairs the ability to plan, initiate, monitor, and self-correct. This deficit poses a high safety risk.
+Self-care and home safety evaluations must distinguish eccentricity or denial from dangerous cognitive impairment. Gross short-term memory loss can pose problems for day-to-day function. Subtle **frontal lobe dysfunction** impairs the ability to plan, initiate, monitor, and self-correct. This deficit poses a high safety risk.
 
 Combining frontal findings with collateral evidence, such as spoiled food or missed medications, reveals real-world risk. Inability to accept safe support alongside these findings often justifies intervention. Conversely, some patients cannot perform instrumental activities of daily living (IADLs). Those who recognize the risk and accept workable help, like home care or meal delivery, may retain capacity.
 
@@ -209,7 +209,7 @@ Clinicians can evaluate problem-solving systematically at the bedside. A **struc
 
 ### Financial capacity
 
-**Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
+**Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money are usually sufficient to warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
 
 With adequate insight and a reliable helper, a financial POA suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
 
@@ -219,7 +219,7 @@ With adequate insight and a reliable helper, a financial POA suffices. If the pa
 
 Capacity thresholds vary across legal instruments. Clinicians should document the specific instrument evaluated rather than giving a blanket judgment. **Testamentary capacity**, or making or revising a will, is often retained after ongoing financial management is lost.
 
-For a will, recalling what one is doing with the estate and expressing some distribution logic suffices. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold. The patient only needs to identify who is best suited and why.
+For a will, recalling what the person is doing with the estate and expressing some distribution logic is usually sufficient. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold. The patient only needs to identify who is best suited and why.
 
 **Capacity thresholds and Israeli rules for legal documents**
 

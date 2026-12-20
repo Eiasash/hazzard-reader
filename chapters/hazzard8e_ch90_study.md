@@ -146,7 +146,7 @@ Risk stratification combines clinical T stage, grade group, PSA, and biopsy core
 
 > Current practice (not the book): Omit staging CT and bone scans in low-risk and favorable intermediate-risk disease. For unfavorable intermediate- and high-risk disease use PSMA PET/CT if available, otherwise abdominopelvic imaging plus a bone scan — EAU prostate cancer guideline, 2026. PSMA PET is state-of-the-art staging for grade group 3 or higher (Harrison 22e, p. 698).
 
-**Treatment selection balances disease risk against life expectancy, comorbidities, baseline quality of life, and patient preferences.** Online nomograms outperform broad risk categories when findings conflict, like high PSA with low Gleason score. They estimate the probability of organ-confined disease, untreated progression, and post-treatment recurrence.
+**Treatment selection balances disease risk against life expectancy, comorbidities, baseline quality of life, and patient preferences.** Online nomograms can sometimes be more helpful than broad risk categories when findings conflict, like high PSA with low Gleason score. They estimate the probability of organ-confined disease, untreated progression, and post-treatment recurrence.
 
 <a href="?chapter=90#book-figure-90-1">Figure 90-1</a>
 
@@ -180,7 +180,7 @@ Earlier AUA guidance used a 5-year life expectancy threshold for watchful waitin
 
 > Current practice (not the book): Watchful waiting is the standard of care when life expectancy is under 10 years, judged by comorbidity as much as by age. Follow the patient until symptoms appear or are imminent, then treat to palliate — EAU prostate cancer guideline, 2026.
 
-For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 6 months, and repeat biopsy as PSA and DRE warrant, as often as yearly. Progression is signaled by PSA doubling time under 3 years, primary Gleason 4 or 5, or more positive cores. Careful monitoring carries a small risk of missing cure, yet remains a practical compromise for low-risk disease.
+For active surveillance, Hazzard describes PSA checks every 3 months, DRE every 6 months, and repeat biopsy as PSA and DRE warrant, as often as yearly. Progression is signaled by PSA doubling time under 3 years, primary Gleason 4 or 5, or more positive cores. Even the most careful monitoring may miss the window for curative therapy, yet remains a practical compromise for low-risk disease.
 
 > Current practice (not the book): Active surveillance is the standard of care for low-risk disease when life expectancy exceeds 10 years. Check PSA at least every 6 months and DRE at least yearly, and repeat biopsies (commonly at years 1, 4, and 7). MRI refines risk but does not replace biopsy, and progression on MRI calls for a repeat biopsy — EAU prostate cancer guideline, 2026.
 
@@ -339,7 +339,7 @@ ADT causes vasomotor, sexual, metabolic, musculoskeletal, and neurocognitive adv
 
 Antiandrogens require liver function monitoring at 1 month and every 3 months thereafter. Estrogens fell out of favor due to thromboembolism and myocardial infarction.
 
-ADT accelerates bone loss by 2% to 3% yearly at the hip and spine and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. Hazzard advises daily calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also advises considering oral bisphosphonates for osteopenia or osteoporosis.
+ADT accelerates bone loss by 2% to 3% yearly at the hip and spine during initial therapy and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. Hazzard advises daily calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also advises considering oral bisphosphonates for osteopenia or osteoporosis.
 
 > Current practice (not the book): Assess BMD and Fracture Risk Assessment Tool (FRAX). Give 1000–1200 mg/day calcium (1200 mg at 71+) and 800–1000 IU/day vitamin D. Add a bisphosphonate or denosumab 60 mg 6-monthly for high risk — Harrison 22e, p. 701, 2025; BHOF Clinician’s Guide, 2022; Prolia label.
 
@@ -402,7 +402,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 
 Refer men with one or two severely painful sites, poorly controlled by opioids or needing unacceptably high doses, for palliative EBRT, which also helps prevent impending pathologic fracture. Courses of 1 to 10 fractions give durable pain relief in 80% to 90% of patients. Relief can start within 48 hours, while maximal benefit takes up to 2 weeks after treatment ends.
 
-Systemic radioisotopes palliate widespread painful bone metastases refractory to opioids or chemotherapy. The beta emitters strontium-89 and samarium-153 relieve pain without extending survival, causing significant myelosuppression and thrombocytopenia. In contrast, the alpha emitter radium-223 delivers higher energy over a shorter range. It improves pain and prolongs survival in mCRPC with fewer hematologic side effects.
+Systemic radioisotopes palliate widespread painful bone metastases refractory to opioids or chemotherapy. The beta emitters strontium-89 and samarium-153 relieve pain without extending survival, with the potential to cause significant myelosuppression and thrombocytopenia. In contrast, the alpha emitter radium-223 delivers higher energy over a shorter range. It improves pain and prolongs survival in mCRPC with fewer hematologic side effects.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1418">Hazzard p. 1418–1419</a></p>
 

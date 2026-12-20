@@ -5622,7 +5622,7 @@
             "title": "",
             "items": [
               "Vitamin B12 below 200 pg/mL (200–350 borderline) usually reflects food-cobalamin malabsorption; neuropathy can occur without anemia, so check before folate.",
-              "Asymptomatic: oral 1 mg daily; symptomatic: intramuscular 1000 µg, then monthly.",
+              "Asymptomatic: oral 1 mg daily; symptomatic: intramuscular 1000 µg several times within days to weeks, then monthly.",
               "Prefer food calcium (~300 mg per cup of milk); dietary calcium also lowers oxalate stone risk."
             ]
           }
@@ -5711,11 +5711,11 @@
             "items": [
               "Avoid megestrol and cyproheptadine: gain is mostly fat, and megestrol adds clots, fluid retention, and deaths.",
               "Stop megestrol by week 8 if no effect (adrenal suppression beyond 8–12 weeks); mirtazapine lacks evidence without depression.",
-              "Growth hormone raised intensive care and heart failure deaths; oxandrolone can cause hepatitis (US approval withdrawn 2023)."
+              "Growth hormone raised intensive care and heart failure deaths; oxandrolone risks hepatitis and fluid retention and is contraindicated in breast or prostate cancer."
             ]
           }
         ],
-        "source": "Hazzard 8e, p428–429; FDA 2023",
+        "source": "Hazzard 8e, p428–429",
         "tested": [
           {
             "sitting": "2020",
@@ -7853,7 +7853,7 @@
             "title": "",
             "items": [
               "Trap: low-density lipoprotein cholesterol can stand in for heart disease because it is causal; aging has no single causal pathway, so no single biomarker can stand in for it.",
-              "Anti-cytokine drugs (anakinra, canakinumab, tocilizumab) treat inflammatory disease but show little evidence of slowing aging itself; inflammation still works as a response marker.",
+              "Anti-cytokine drugs (anakinra, canakinumab, tocilizumab) treat inflammatory disease but show little evidence of slowing aging itself in the absence of underlying disease; inflammation still works as a response marker.",
               "Classes: blood index, physiologic composites (Klemera-Doubal age slowed by 2 years of CALERIE restriction), telomere length (too variable), deoxyribonucleic acid (DNA) methylation clocks (each tied to its calibration)."
             ]
           }
@@ -14784,7 +14784,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p1074; ch. 28, p386, Table 28-1; ch. 81, p1264; Harrison 22e, pp. 83, 271; FDA MS Contin label, 2026; BEAMS (Ekström et al., JAMA), 2022; AGS Beers Criteria, 2023",
+        "source": "Hazzard 8e, p1074; ch. 28, p386, Table 28-1; ch. 81, p1264; Harrison 22e, pp. 83, 271; BEAMS (Ekström et al., JAMA), 2022; AGS Beers Criteria, 2023",
         "tested": [],
         "revisionGroup": "Breathlessness treatment"
       },
@@ -14867,7 +14867,7 @@
       },
       {
         "title": "Inpatient palliative teams and age-group patterns",
-        "mnemonic": "Up to half die in hospital; consults cut ICU use and tests, yet the 80+ get goals talk over symptom relief.",
+        "mnemonic": "Up to half die in hospital; consults cut ICU use and tests, yet older adults are referred for goals talk over symptom relief.",
         "page": "1080–1081",
         "groups": [
           {
@@ -18583,7 +18583,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Key Clinical Point 3, Table 85-7, p1315, 1331–1332",
+        "source": "Hazzard 8e, Key Clinical Point 3, Table 85-7, p1316, 1331–1332",
         "revisionGroup": "Upper GI bleeding"
       },
       {
@@ -18600,7 +18600,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Figure 85-20, Table 85-8, Figure 85-19A, p1331, 1333–1334; ACG upper GI bleeding guideline 2021; ACG/CAG antithrombotic guideline 2022; FDA Andexxa safety communication 2025; Harrison 22e, pp. 317–319",
+        "source": "Hazzard 8e, Figure 85-20, Table 85-8, Figure 85-19A, p1331, 1333–1334; ACG upper GI bleeding guideline 2021; ACG/CAG antithrombotic guideline 2022; Harrison 22e, pp. 317–319",
         "revisionGroup": "Upper GI bleeding"
       },
       {
@@ -19250,7 +19250,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 89, p1395–1396; Harrison 22e, pp633–634; NCI reproductive history fact sheet, 2016; FDA press release on menopausal hormone therapy, 10.11.2025",
+        "source": "Hazzard 8e, Chapter 89, p1395–1396; Harrison 22e, pp633–634; NCI reproductive history fact sheet, 2016",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -19289,7 +19289,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 89, Table 89-1, p1396–1398; Hazzard ch11, p161; Harrison 22e, p634; Walter and Schonberg, JAMA 2014; Lee, BMJ 2013; USPSTF breast cancer screening, 2016 and 2024",
+        "source": "Hazzard 8e, Chapter 89, Table 89-1, p1396–1398; Hazzard ch11, p161; Harrison 22e, p634; Walter and Schonberg, JAMA 2014; Lee, BMJ 2013",
         "tested": [
           {
             "sitting": "2020",
@@ -19691,7 +19691,7 @@
             "title": "",
             "items": [
               "Do not use 0.2 ng/mL after radiation: the irradiated gland still makes PSA, so use nadir plus 2.",
-              "Relapse within 6 months means hidden metastases, not local failure — unlikely to respond to local salvage."
+              "Relapse within 6 months more likely means hidden metastases than local failure — unlikely to respond to local salvage."
             ]
           }
         ],

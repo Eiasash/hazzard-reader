@@ -90,7 +90,7 @@ Psychosis impairs reality testing through positive and negative symptoms. Positi
 | :--- | :--- | :--- |
 | Schizophrenia | ≥2 characteristic symptoms (one must be delusions, hallucinations, or disorganized speech) persisting **≥6 months** after excluding other explanations such as delirium or mood disorders | Prevalence **0.6%** (ages 45–64) and **0.1%–0.5%** (older adults); ~20% onset >40 years; late-onset schizophrenia (LOS, ages 40–60; not a separate Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) diagnosis) is predominantly female with milder positive symptoms, better prognosis, and lower dose needs |
 | Delusional disorder | Persistent delusions **≥1 month** without other primary schizophrenia symptoms (diagnosis of exclusion) | Lifetime prevalence **0.2%**; average onset 40–49 years in men and 60–69 years in women; antipsychotics are primary pharmacotherapy |
-| Neurocognitive psychosis | Occurs in **41%** of Alzheimer disease (AD) patients; visual hallucinations predominate in Lewy body disease | AD favors delusions (misidentification, suspiciousness, theft); Lewy body disease carries severe antipsychotic sensitivity even with very low-potency agents such as quetiapine |
+| Neurocognitive psychosis | Occurs in **41%** of Alzheimer disease (AD) patients at some point in the illness; visual hallucinations predominate in Lewy body disease | AD favors delusions (misidentification, suspiciousness, theft); Lewy body disease carries severe antipsychotic sensitivity even with very low-potency agents such as quetiapine |
 
 ### Pharmacokinetics, risks, and prescribing rules
 
@@ -213,7 +213,7 @@ Psychiatric comorbidity is strongly bidirectional in late life. About **25%** of
 | Anxiety disorder | Key geriatric features |
 | :--- | :--- |
 | Generalized anxiety disorder (GAD) | Uncontrollable worry **≥6 months** with **≥3 of 6** symptoms (restlessness, fatigue, poor concentration, irritability, muscle tension, sleep disturbance); centers on health, memory, falls, death, finances, and independence; screen new-onset cases for MDD |
-| Panic disorder (PD) | Rarely begins after age 65; new late-life panic attacks strongly suggest medical illness (Parkinson disease, COPD/asthma flare, angina) |
+| Panic disorder (PD) | Rarely begins after age 65; panic attacks that begin after 65 carry a substantial chance of a medical cause (Parkinson disease, COPD/asthma flare, angina) |
 | Agoraphobia | Distinct from PD in DSM-5; often follows myocardial infarction, fall injury, or stroke |
 | PTSD, OCD, social anxiety disorder (SAD), illness anxiety | Losses or chronic pain can trigger quiescent PTSD ("delayed PTSD"); late-onset OCD links to **basal ganglia** lesions; SAD declines slightly with age; illness anxiety affected ~3% of primary care visitors in one study |
 

@@ -739914,5 +739914,3565 @@
         "text": "\nTrap: Continue methimazole and add an anti-inflammatory drug seems to respect her choice of tablets while treating the pain, but severe polyarthritis is a recognized adverse effect of methimazole itself.\n\nReference · Hazzard 8e, Ch. 98, p. 1550."
       }
     ]
+  },
+  {
+    "id": "mcq-b11d068495c23dfb9f9ff913",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "An 81-year-old man has a 2 cm lung cancer in the right upper lobe, proven by biopsy. Staging shows no spread. He lives alone, walks to the shops and wants a chance of cure. His forced expiratory volume in one second is 31% of predicted, and he uses oxygen at night. Which treatment suits him best?",
+    "o": [
+      "Removal of the lobe",
+      "Stereotactic radiotherapy",
+      "Conventional radiotherapy",
+      "Pembrolizumab infusions"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Surgery is the first choice for early lung cancer in a fit patient. When lung disease makes an operation unsafe, a few focused high-dose treatments control the tumor in more than nine of ten patients.**\n\n**A. Removal of the lobe.** Removal of the lobe gives a good chance of cure when lung function allows it. His reserve is too low for a safe operation.\n**B. Stereotactic radiotherapy.** Focused high doses in a few visits reach good local control with little toxicity. This option has reduced the number of older people left untreated.\n**C. Conventional radiotherapy.** Conventional radiotherapy needs many visits and controls early tumors less well. It is used for larger tumors with lymph node involvement.\n**D. Pembrolizumab infusions.** Immunotherapy belongs to advanced disease or follows combined treatment of locally advanced disease. His cancer has not spread.\n\nTrap: Removal of the lobe is tempting because it is the standard for early cancer, but his lung function makes surgery unsafe.\n\nReference · Hazzard 8e, Ch. 91, p. 1425.",
+    "ref": "Hazzard 8e, Ch. 91, p. 1425",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "91",
+    "chapterTitle": "LUNG CANCER",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 91, p. 1425",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Removal of the lobe.** Removal of the lobe gives a good chance of cure when lung function allows it. His reserve is too low for a safe operation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stereotactic radiotherapy.** Focused high doses in a few visits reach good local control with little toxicity. This option has reduced the number of older people left untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Conventional radiotherapy.** Conventional radiotherapy needs many visits and controls early tumors less well. It is used for larger tumors with lymph node involvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pembrolizumab infusions.** Immunotherapy belongs to advanced disease or follows combined treatment of locally advanced disease. His cancer has not spread."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Surgery is the first choice for early lung cancer in a fit patient. When lung disease makes an operation unsafe, a few focused high-dose treatments control the tumor in more than nine of ten patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Removal of the lobe is tempting because it is the standard for early cancer, but his lung function makes surgery unsafe.\n\nReference · Hazzard 8e, Ch. 91, p. 1425."
+      }
+    ]
+  },
+  {
+    "id": "mcq-672563abea575b93c6226c13",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 78-year-old man developed acute interstitial nephritis, proven by biopsy, while taking omeprazole. The drug was stopped and he eats and drinks well. Creatinine was 2.6 mg/dL then. Ten days later it is 3.8 mg/dL. Urine output and potassium are normal. What is the most reasonable next step?",
+    "o": [
+      "Famotidine in place of omeprazole, with no other change",
+      "A course of oral prednisone",
+      "Hemodialysis three times a week",
+      "Intravenous saline for two days"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Drug-induced interstitial nephritis should start to improve once the drug is gone. If kidney function keeps getting worse, a course of glucocorticoids is reasonable.**\n\n**A. Famotidine in place of omeprazole, with no other change.** Replacing the drug is enough when creatinine falls after it is stopped. His creatinine has kept rising for ten days.\n**B. A course of oral prednisone.** Glucocorticoids are used when injury persists or worsens after the drug is withdrawn, although no randomized trial has tested them. Biopsy has already settled the diagnosis.\n**C. Hemodialysis three times a week.** Dialysis is for high potassium, severe acidosis, fluid overload or symptoms of uremia. He has none of these.\n**D. Intravenous saline for two days.** Saline treats kidney injury from loss of fluid. He drinks well, and the injury is inflammation.\n\nTrap: Famotidine in place of omeprazole, with no other change is tempting because the cause has been removed, but his creatinine is still climbing ten days later.\n\nReference · Harrison 22e, Ch. 321, p. 2384.",
+    "ref": "Harrison 22e, Ch. 321, p. 2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2384",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Famotidine in place of omeprazole, with no other change.** Replacing the drug is enough when creatinine falls after it is stopped. His creatinine has kept rising for ten days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A course of oral prednisone.** Glucocorticoids are used when injury persists or worsens after the drug is withdrawn, although no randomized trial has tested them. Biopsy has already settled the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hemodialysis three times a week.** Dialysis is for high potassium, severe acidosis, fluid overload or symptoms of uremia. He has none of these."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous saline for two days.** Saline treats kidney injury from loss of fluid. He drinks well, and the injury is inflammation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Drug-induced interstitial nephritis should start to improve once the drug is gone. If kidney function keeps getting worse, a course of glucocorticoids is reasonable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Famotidine in place of omeprazole, with no other change is tempting because the cause has been removed, but his creatinine is still climbing ten days later.\n\nReference · Harrison 22e, Ch. 321, p. 2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-986cd9b4b9aaf9abb70e29e8",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "A 68-year-old woman has newly found cirrhosis with ascites. Hepatitis C antibody is positive, but viral ribonucleic acid is undetectable. Hepatitis B surface antigen is positive with a high viral load. Which treatment should be started?",
+    "o": [
+      "A direct-acting antiviral combination",
+      "Entecavir",
+      "Interferon alfa",
+      "A glucocorticoid with azathioprine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Her active infection is hepatitis B, and cirrhosis rules out interferon. Entecavir is a preferred antiviral, and such therapy can return decompensated liver disease to a compensated state.**\n\n**A. A direct-acting antiviral combination.** These regimens cure hepatitis C in cirrhosis, but her undetectable ribonucleic acid shows no current viremia; they would fit a detectable level.\n**B. Entecavir.** Her surface antigen and high viral load indicate active hepatitis B, for which entecavir is strongly preferred because viral resistance is less likely.\n**C. Interferon alfa.** Interferon can treat hepatitis B, but it should not be used once cirrhosis is present.\n**D. A glucocorticoid with azathioprine.** Immunosuppression can help autoimmune hepatitis with active inflammation, whereas her results point to a viral cause.\n\nTrap: A direct-acting antiviral combination is tempting because the hepatitis C antibody is positive, but exposure does not equal chronic infection and her viral ribonucleic acid is undetectable.\n\nReference · Harrison 22e, Ch. 355, p. 2710.",
+    "ref": "Harrison 22e, Ch. 355, p. 2710",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2710",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A direct-acting antiviral combination.** These regimens cure hepatitis C in cirrhosis, but her undetectable ribonucleic acid shows no current viremia; they would fit a detectable level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Entecavir.** Her surface antigen and high viral load indicate active hepatitis B, for which entecavir is strongly preferred because viral resistance is less likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Interferon alfa.** Interferon can treat hepatitis B, but it should not be used once cirrhosis is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A glucocorticoid with azathioprine.** Immunosuppression can help autoimmune hepatitis with active inflammation, whereas her results point to a viral cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her active infection is hepatitis B, and cirrhosis rules out interferon. Entecavir is a preferred antiviral, and such therapy can return decompensated liver disease to a compensated state.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A direct-acting antiviral combination is tempting because the hepatitis C antibody is positive, but exposure does not equal chronic infection and her viral ribonucleic acid is undetectable.\n\nReference · Harrison 22e, Ch. 355, p. 2710."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e4d0af11f6ae8c1bc7f9e5a7",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "An independent 77-year-old woman with a cough wants treatment. Computed tomography shows a right lung mass, enlarged mediastinal nodes and several liver metastases. Bronchoscopic biopsy shows adenocarcinoma. Which test is needed before treatment is chosen?",
+    "o": [
+      "Positron emission tomography with computed tomography",
+      "Endobronchial ultrasound sampling of mediastinal nodes",
+      "Multigene sequencing for targetable mutations",
+      "Formal pulmonary function testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Liver metastases make her lung adenocarcinoma advanced. Advanced non-small-cell cancer needs tumor mutation testing to guide the choice of treatment.**\n\n**A. Positron emission tomography with computed tomography.** Initial computed tomography already shows metastases, so this scan is unlikely to change management. It is mostly used when a non-small-cell tumor looks early and potentially resectable.\n**B. Endobronchial ultrasound sampling of mediastinal nodes.** Sampling enlarged nodes helps plan treatment, but her liver metastases already establish distant disease. It would matter if the disease looked early and the nodes could change the plan.\n**C. Multigene sequencing for targetable mutations.** Molecular testing is an important first step in choosing therapy for her advanced adenocarcinoma. A multigene panel is cost-effective compared with testing the recommended genes one at a time.\n**D. Formal pulmonary function testing.** Lung function helps decide between surgery and radiation for early-stage cancer. That choice does not arise once computed tomography shows metastases.\n\nTrap: Positron emission tomography with computed tomography is a familiar staging step, but it is unlikely to change management when initial imaging already shows metastases.\n\nReference · Hazzard 8e, Ch. 91, p. 1425.",
+    "ref": "Hazzard 8e, Ch. 91, p. 1425",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "91",
+    "chapterTitle": "LUNG CANCER",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 91, p. 1425",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Positron emission tomography with computed tomography.** Initial computed tomography already shows metastases, so this scan is unlikely to change management. It is mostly used when a non-small-cell tumor looks early and potentially resectable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Endobronchial ultrasound sampling of mediastinal nodes.** Sampling enlarged nodes helps plan treatment, but her liver metastases already establish distant disease. It would matter if the disease looked early and the nodes could change the plan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Multigene sequencing for targetable mutations.** Molecular testing is an important first step in choosing therapy for her advanced adenocarcinoma. A multigene panel is cost-effective compared with testing the recommended genes one at a time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Formal pulmonary function testing.** Lung function helps decide between surgery and radiation for early-stage cancer. That choice does not arise once computed tomography shows metastases."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Liver metastases make her lung adenocarcinoma advanced. Advanced non-small-cell cancer needs tumor mutation testing to guide the choice of treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Positron emission tomography with computed tomography is a familiar staging step, but it is unlikely to change management when initial imaging already shows metastases.\n\nReference · Hazzard 8e, Ch. 91, p. 1425."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3cae9f37d3cdde2d0b2121bc",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "A 76-year-old woman taking daily naproxen is tired. Platelets are 690,000 per microliter on two counts a month apart; they were 310,000 two years ago. Hemoglobin is 10.4 g/dL and serum ferritin 6 mcg/L. Endoscopy has been requested. What should be done about the platelet count?",
+    "o": [
+      "Replace iron and repeat the count",
+      "Test for a Janus kinase 2 mutation",
+      "Start low-dose aspirin for protection",
+      "Arrange a bone marrow biopsy now"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A high platelet count is often a response to iron deficiency, inflammation or cancer. With ferritin this low, restore her iron and recheck before looking for a marrow disease.**\n\n**A. Replace iron and repeat the count.** Iron deficiency is one of the usual causes of a high platelet count. Her ferritin of 6 mcg/L shows it, so correct it first.\n**B. Test for a Janus kinase 2 mutation.** This looks for a myeloproliferative disease. It would come next if the count stayed high once her iron was restored.\n**C. Start low-dose aspirin for protection.** A reactive rise has not been clearly linked to clots. Aspirin would add bleeding risk while a gut source is being sought.\n**D. Arrange a bone marrow biopsy now.** Marrow examination would fit an unexplained count with a large spleen or abnormal cells. Hers already has an explanation.\n\nTrap: Test for a Janus kinase 2 mutation is tempting because the count is high on two occasions, but her empty iron stores explain it.\n\nReference · Harrison 22e, Ch. 120, pp. 925-926.",
+    "ref": "Harrison 22e, Ch. 120, pp. 925-926",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch120",
+    "chapterTitle": "Harrison 22e ch. 120 – Disorders of Platelets and Vessel Wall",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 120, pp. 925-926",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace iron and repeat the count.** Iron deficiency is one of the usual causes of a high platelet count. Her ferritin of 6 mcg/L shows it, so correct it first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Test for a Janus kinase 2 mutation.** This looks for a myeloproliferative disease. It would come next if the count stayed high once her iron was restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start low-dose aspirin for protection.** A reactive rise has not been clearly linked to clots. Aspirin would add bleeding risk while a gut source is being sought."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a bone marrow biopsy now.** Marrow examination would fit an unexplained count with a large spleen or abnormal cells. Hers already has an explanation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high platelet count is often a response to iron deficiency, inflammation or cancer. With ferritin this low, restore her iron and recheck before looking for a marrow disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Test for a Janus kinase 2 mutation is tempting because the count is high on two occasions, but her empty iron stores explain it.\n\nReference · Harrison 22e, Ch. 120, pp. 925-926."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e730a75437c9411562ba98b7",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 78-year-old man with heart failure and ejection fraction 30% takes full doses of four recommended drugs and has no congestion. He still tires after one block. Hemoglobin is 13.4 g/dL, serum ferritin 18 mcg/L and transferrin saturation 12%. Gastroscopy and colonoscopy were normal. Which treatment should be added?",
+    "o": [
+      "Intravenous iron infusions",
+      "Iron tablets once daily",
+      "Vitamin B12 injections monthly",
+      "Erythropoietin injections weekly"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Iron deficiency worsens symptoms in chronic heart failure even without anemia. Infused iron helps, whereas tablets do not, because the failing heart's gut absorbs iron poorly.**\n\n**A. Intravenous iron infusions.** Iron lack matters in chronic heart failure even when hemoglobin is normal. Infusions improve symptoms and exercise capacity.\n**B. Iron tablets once daily.** Tablets suit most people with low stores. In chronic heart failure the gut absorbs iron poorly, and tablets have not improved symptoms.\n**C. Vitamin B12 injections monthly.** These treat a vitamin shortage. His results show a shortage of iron.\n**D. Erythropoietin injections weekly.** These raise hemoglobin, and his is normal. His problem is the supply of iron.\n\nTrap: Iron tablets once daily is tempting because tablets are the usual first treatment, but in chronic heart failure they do not improve symptoms.\n\nReference · Harrison 22e, Ch. 264, p. 1985.",
+    "ref": "Harrison 22e, Ch. 264, p. 1985",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch264",
+    "chapterTitle": "Harrison 22e ch. 264 – Heart Failure: Pathophysiology and Diagnosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 264, p. 1985",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous iron infusions.** Iron lack matters in chronic heart failure even when hemoglobin is normal. Infusions improve symptoms and exercise capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Iron tablets once daily.** Tablets suit most people with low stores. In chronic heart failure the gut absorbs iron poorly, and tablets have not improved symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin B12 injections monthly.** These treat a vitamin shortage. His results show a shortage of iron."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Erythropoietin injections weekly.** These raise hemoglobin, and his is normal. His problem is the supply of iron."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Iron deficiency worsens symptoms in chronic heart failure even without anemia. Infused iron helps, whereas tablets do not, because the failing heart's gut absorbs iron poorly.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Iron tablets once daily is tempting because tablets are the usual first treatment, but in chronic heart failure they do not improve symptoms.\n\nReference · Harrison 22e, Ch. 264, p. 1985."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6d548d4761aa1cdb6c26d498",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "A 76-year-old man with claudication had an average blood pressure of 128/72 mm Hg on one drug for years. Over two months it has climbed to 164/112 mm Hg at home and in clinic. He takes his tablets reliably and uses no painkillers. Potassium is 3.4 mmol/L. Which investigation should come next?",
+    "o": [
+      "Duplex ultrasound of the renal arteries",
+      "Round-the-clock pressure recording",
+      "Overnight study of his breathing",
+      "Serum thyrotropin measurement"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hypertension in old age is nearly always systolic. An abrupt rise in diastolic pressure, above all with arterial disease elsewhere, calls for a look at the renal arteries.**\n\n**A. Duplex ultrasound of the renal arteries.** Hypertension that is mainly diastolic is uncommon at his age and merits a search for a renovascular cause. The abrupt onset makes that more likely.\n**B. Round-the-clock pressure recording.** This separates true hypertension from a white coat effect. His home and clinic readings already agree.\n**C. Overnight study of his breathing.** Sleep apnea is common in older people with hypertension and would fit snoring and daytime sleepiness. His rise was abrupt and largely diastolic.\n**D. Serum thyrotropin measurement.** Thyroid disease can raise pressure and is simple to test. It does not explain an abrupt diastolic rise in a man with arterial disease.\n\nTrap: Round-the-clock pressure recording is tempting as the usual way to confirm a high reading, but his home readings already confirm it.\n\nReference · Hazzard 8e, Ch. 79, p. 1222.",
+    "ref": "Hazzard 8e, Ch. 79, p. 1222",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "HYPERTENSION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, p. 1222",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Duplex ultrasound of the renal arteries.** Hypertension that is mainly diastolic is uncommon at his age and merits a search for a renovascular cause. The abrupt onset makes that more likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Round-the-clock pressure recording.** This separates true hypertension from a white coat effect. His home and clinic readings already agree."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Overnight study of his breathing.** Sleep apnea is common in older people with hypertension and would fit snoring and daytime sleepiness. His rise was abrupt and largely diastolic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum thyrotropin measurement.** Thyroid disease can raise pressure and is simple to test. It does not explain an abrupt diastolic rise in a man with arterial disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hypertension in old age is nearly always systolic. An abrupt rise in diastolic pressure, above all with arterial disease elsewhere, calls for a look at the renal arteries.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Round-the-clock pressure recording is tempting as the usual way to confirm a high reading, but his home readings already confirm it.\n\nReference · Hazzard 8e, Ch. 79, p. 1222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9b77be71c9c5455d2a2be4e4",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "A 74-year-old woman takes full doses of valsartan and amlodipine, with hydrochlorothiazide 12.5 mg. Her daughter fills the pill box and no dose is missed. Home pressure still averages 154/88 mm Hg. Potassium is 4.2 mmol/L, kidney function is normal and secondary causes have been excluded. Which change comes first?",
+    "o": [
+      "Change the diuretic to chlorthalidone",
+      "Add spironolactone to her three drugs",
+      "Add doxazosin to her three drugs",
+      "Replace amlodipine with lercanidipine"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Before adding a fourth drug for resistant hypertension, make the three count. A low dose of hydrochlorothiazide is replaced by a long-acting diuretic such as chlorthalidone.**\n\n**A. Change the diuretic to chlorthalidone.** Her diuretic is short-acting and given at a low dose. A long-acting diuretic at full dose comes before a fourth drug.\n**B. Add spironolactone to her three drugs.** This is the usual fourth drug. It comes after the diuretic has been changed to a long-acting one at an effective dose.\n**C. Add doxazosin to her three drugs.** This adds a fourth drug while the third is still a weak one. Her short-acting diuretic is corrected first.\n**D. Replace amlodipine with lercanidipine.** Her amlodipine is already a long-acting drug at full dose. The weak part of her treatment is the diuretic.\n\nTrap: Add spironolactone to her three drugs is tempting because she already takes three drugs, but the diuretic among them is not yet an effective one.\n\nReference · Harrison 22e, Ch. 288, pp. 2146-2147.",
+    "ref": "Harrison 22e, Ch. 288, pp. 2146-2147",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch288",
+    "chapterTitle": "Harrison 22e ch. 288 – Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 288, pp. 2146-2147",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Change the diuretic to chlorthalidone.** Her diuretic is short-acting and given at a low dose. A long-acting diuretic at full dose comes before a fourth drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add spironolactone to her three drugs.** This is the usual fourth drug. It comes after the diuretic has been changed to a long-acting one at an effective dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add doxazosin to her three drugs.** This adds a fourth drug while the third is still a weak one. Her short-acting diuretic is corrected first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace amlodipine with lercanidipine.** Her amlodipine is already a long-acting drug at full dose. The weak part of her treatment is the diuretic."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Before adding a fourth drug for resistant hypertension, make the three count. A low dose of hydrochlorothiazide is replaced by a long-acting diuretic such as chlorthalidone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add spironolactone to her three drugs is tempting because she already takes three drugs, but the diuretic among them is not yet an effective one.\n\nReference · Harrison 22e, Ch. 288, pp. 2146-2147."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2b6b550c0a3690fbb8fed417",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "An 81-year-old woman has 4 months of headache and keeps bumping into door frames. Both temporal visual fields are impaired. Magnetic resonance imaging shows a 3 cm sellar mass compressing the optic chiasm. Serum prolactin is 920 ng/mL. What is the best initial treatment?",
+    "o": [
+      "Surgery to remove the tumor",
+      "Thyroid hormone replacement",
+      "Surveillance with repeat imaging",
+      "A dopamine agonist drug"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A prolactin far above 250 ng/mL with a large sellar mass points to a prolactinoma, so shrinking it with a dopamine agonist comes first.**\n\n**A. Surgery to remove the tumor.** Her prolactin level identifies a tumor that is generally treated with drugs; surgery would be a leading option for a compressing mass with only a mildly raised prolactin, which suggests another kind of lesion.\n**B. Thyroid hormone replacement.** Moderate to severe primary hypothyroidism can raise prolactin, but a level above 250 ng/mL virtually always reflects a large prolactinoma; replacement would fit if testing showed such hypothyroidism with a lesser rise.\n**C. Surveillance with repeat imaging.** A large mass pressing on the visual pathway needs active treatment; watching would suit a lesion that threatens no important structure.\n**D. A dopamine agonist drug.** Her level of 920 ng/mL indicates a large prolactinoma, and shrinking it is clearly worthwhile because it is compressing the optic chiasm and affecting her vision.\n\nTrap: Surgery to remove the tumor is tempting because the chiasm is compressed, but a prolactin of this height marks a prolactinoma, for which medical therapy is generally used to shrink the mass.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1527, 1528",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1527, 1528",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surgery to remove the tumor.** Her prolactin level identifies a tumor that is generally treated with drugs; surgery would be a leading option for a compressing mass with only a mildly raised prolactin, which suggests another kind of lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Thyroid hormone replacement.** Moderate to severe primary hypothyroidism can raise prolactin, but a level above 250 ng/mL virtually always reflects a large prolactinoma; replacement would fit if testing showed such hypothyroidism with a lesser rise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Surveillance with repeat imaging.** A large mass pressing on the visual pathway needs active treatment; watching would suit a lesion that threatens no important structure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A dopamine agonist drug.** Her level of 920 ng/mL indicates a large prolactinoma, and shrinking it is clearly worthwhile because it is compressing the optic chiasm and affecting her vision."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A prolactin far above 250 ng/mL with a large sellar mass points to a prolactinoma, so shrinking it with a dopamine agonist comes first.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Surgery to remove the tumor is tempting because the chiasm is compressed, but a prolactin of this height marks a prolactinoma, for which medical therapy is generally used to shrink the mass.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2cf222f861a418e2598df22f",
+    "sourceIndex": 45076,
+    "kind": "practice",
+    "q": "A 79-year-old woman with longstanding schizophrenia, stable for years on risperidone, had prolactin measured on a routine panel. It is 34 ng/mL, and 32 ng/mL after quiet rest. Thyrotropin and kidney function are normal, and visual fields are full. Which statement best describes her care?",
+    "o": [
+      "Her current antipsychotic can reasonably be continued",
+      "Her pituitary region can reasonably be imaged at this stage",
+      "Her sample can usefully be tested for antibody-bound prolactin",
+      "Her bones can be expected to benefit from lowering prolactin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older woman, mild hyperprolactinemia of 20 to 50 ng/mL seldom needs treatment, and a suspected causative medicine need not be stopped once hypothyroidism has been excluded.**\n\n**A. Her current antipsychotic can reasonably be continued.** Risperidone can raise prolactin, but her repeat level is only mildly raised, so stopping a drug that keeps her stable is not necessary.\n**B. Her pituitary region can reasonably be imaged at this stage.** Her mild rise has a likely drug cause and a normal thyrotropin; imaging is considered when the level is in the 50 to 250 ng/mL range or higher.\n**C. Her sample can usefully be tested for antibody-bound prolactin.** This form, called macroprolactin, becomes more common with age, but measuring it does not alter management in most older patients and is not useful routinely.\n**D. Her bones can be expected to benefit from lowering prolactin.** Mild hyperprolactinemia has no known adverse effect of its own after menopause, so women do not benefit from correcting it.\n\nTrap: Her pituitary region can reasonably be imaged at this stage may seem a safe step, but her level is only mildly raised and her medicine offers a likely explanation.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1527, 1528",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1527, 1528",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her current antipsychotic can reasonably be continued.** Risperidone can raise prolactin, but her repeat level is only mildly raised, so stopping a drug that keeps her stable is not necessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her pituitary region can reasonably be imaged at this stage.** Her mild rise has a likely drug cause and a normal thyrotropin; imaging is considered when the level is in the 50 to 250 ng/mL range or higher."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her sample can usefully be tested for antibody-bound prolactin.** This form, called macroprolactin, becomes more common with age, but measuring it does not alter management in most older patients and is not useful routinely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her bones can be expected to benefit from lowering prolactin.** Mild hyperprolactinemia has no known adverse effect of its own after menopause, so women do not benefit from correcting it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older woman, mild hyperprolactinemia of 20 to 50 ng/mL seldom needs treatment, and a suspected causative medicine need not be stopped once hypothyroidism has been excluded.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her pituitary region can reasonably be imaged at this stage may seem a safe step, but her level is only mildly raised and her medicine offers a likely explanation.\n\nReference · Hazzard 8e, Ch. 97, pp. 1527, 1528."
+      }
+    ]
+  },
+  {
+    "id": "mcq-be95dfee622dacbd9d0513f5",
+    "sourceIndex": 45077,
+    "kind": "practice",
+    "q": "An 81-year-old man had one clinic visit at which seated pressure averaged 172/86 mm Hg. He then took seated readings at home for two weeks with a validated cuff; they average 148/76 mm Hg. Which statement best describes his situation?",
+    "o": [
+      "His clinic average is enough to confirm hypertension",
+      "His raised pressure is confined to the clinic setting",
+      "His diagnosis awaits two further clinic visits",
+      "His home record is enough to confirm hypertension"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Home monitoring is an accepted basis for diagnosing hypertension. His home average of 148/76 mm Hg is still raised, so further clinic visits are not needed to confirm it.**\n\n**A. His clinic average is enough to confirm hypertension.** One visit cannot establish the diagnosis, however high its readings, because the office route calls for at least nine readings across three separate visits.\n**B. His raised pressure is confined to the clinic setting.** His home systolic pressure of 148 mm Hg is itself in the stage 2 range of at least 140 mm Hg. This description would fit if his home readings were in the normal range.\n**C. His diagnosis awaits two further clinic visits.** Home or 24-hour ambulatory monitoring can be used in place of the three-visit route. Further visits would be a way forward if he had no readings from outside the clinic.\n**D. His home record is enough to confirm hypertension.** Two weeks of readings with a validated cuff show that the raised pressure persists outside the clinic. Systolic pressure classifies almost all older patients, so the diastolic value of 76 mm Hg does not reverse this.\n\nTrap: His diagnosis awaits two further clinic visits is tempting because the three-visit rule is familiar, but a home record is an accepted alternative and his is already raised.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1221–1222",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1221–1222",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His clinic average is enough to confirm hypertension.** One visit cannot establish the diagnosis, however high its readings, because the office route calls for at least nine readings across three separate visits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His raised pressure is confined to the clinic setting.** His home systolic pressure of 148 mm Hg is itself in the stage 2 range of at least 140 mm Hg. This description would fit if his home readings were in the normal range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His diagnosis awaits two further clinic visits.** Home or 24-hour ambulatory monitoring can be used in place of the three-visit route. Further visits would be a way forward if he had no readings from outside the clinic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His home record is enough to confirm hypertension.** Two weeks of readings with a validated cuff show that the raised pressure persists outside the clinic. Systolic pressure classifies almost all older patients, so the diastolic value of 76 mm Hg does not reverse this."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Home monitoring is an accepted basis for diagnosing hypertension. His home average of 148/76 mm Hg is still raised, so further clinic visits are not needed to confirm it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His diagnosis awaits two further clinic visits is tempting because the three-visit rule is familiar, but a home record is an accepted alternative and his is already raised.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-eff012b14ad71cf5ab449416",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "An 84-year-old shopkeeper has a rapidly enlarging neck mass. Biopsy shows diffuse large B-cell lymphoma, with disease on both sides of the diaphragm. She is fully independent and wants a chance of cure. Since a myocardial infarction, her ejection fraction has been 30%. Which treatment is most appropriate?",
+    "o": [
+      "Rituximab with combination chemotherapy lacking an anthracycline",
+      "Rituximab with anthracycline-based chemotherapy at reduced doses",
+      "Rituximab with low-intensity chemotherapy aimed at palliation",
+      "Corticosteroid treatment with care directed at comfort"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When an older patient is fit for curative treatment but has a badly weakened heart, leave out the anthracycline and keep the aim of cure.**\n\n**A. Rituximab with combination chemotherapy lacking an anthracycline.** Her independence supports treatment for cure, while her ejection fraction of 30% makes an anthracycline unsafe. Regimens without one can preserve the chance of cure, generally trading some efficacy for less toxicity.\n**B. Rituximab with anthracycline-based chemotherapy at reduced doses.** Anthracyclines can damage the heart, and her ejection fraction of 30% argues against one even at a lower dose. With preserved heart function this would suit her age, since trials of such treatment at age 80 or older left about half of patients alive without progression at 2 years.\n**C. Rituximab with low-intensity chemotherapy aimed at palliation.** This gives up the aim of cure although she is independent and wants it. Palliative treatment would suit a frail patient, for example one who is exhausted and dependent in daily activities.\n**D. Corticosteroid treatment with care directed at comfort.** Without effective treatment this aggressive lymphoma progresses and causes death within weeks to months. Comfort care would fit if she declined chemotherapy.\n\nTrap: Rituximab with anthracycline-based chemotherapy at reduced doses is the familiar choice after age 80, but her ejection fraction of 30% rules against the anthracycline.\n\nReference · Hazzard 8e, Ch. 95, pp. 1496–1498.",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1496–1498",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, pp. 1496–1498",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rituximab with combination chemotherapy lacking an anthracycline.** Her independence supports treatment for cure, while her ejection fraction of 30% makes an anthracycline unsafe. Regimens without one can preserve the chance of cure, generally trading some efficacy for less toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rituximab with anthracycline-based chemotherapy at reduced doses.** Anthracyclines can damage the heart, and her ejection fraction of 30% argues against one even at a lower dose. With preserved heart function this would suit her age, since trials of such treatment at age 80 or older left about half of patients alive without progression at 2 years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rituximab with low-intensity chemotherapy aimed at palliation.** This gives up the aim of cure although she is independent and wants it. Palliative treatment would suit a frail patient, for example one who is exhausted and dependent in daily activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Corticosteroid treatment with care directed at comfort.** Without effective treatment this aggressive lymphoma progresses and causes death within weeks to months. Comfort care would fit if she declined chemotherapy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When an older patient is fit for curative treatment but has a badly weakened heart, leave out the anthracycline and keep the aim of cure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rituximab with anthracycline-based chemotherapy at reduced doses is the familiar choice after age 80, but her ejection fraction of 30% rules against the anthracycline.\n\nReference · Hazzard 8e, Ch. 95, pp. 1496–1498."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c39b97bace28039578d71ec1",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 79-year-old man with tiredness has hemoglobin 10.8 g/dL, ferritin 8 ng/mL and an immunoglobulin G monoclonal protein of 9 g/L. Calcium, creatinine and free light chain ratio are normal. What is the most appropriate plan?",
+    "o": [
+      "Biopsy the marrow now, without a search for bleeding",
+      "Search for bleeding, and repeat the protein in 6 months",
+      "Repeat the protein in 6 months, without a search for bleeding",
+      "Search for bleeding, and biopsy the marrow now"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Anemia explained by iron deficiency does not count as organ damage from a monoclonal protein. His small protein needs follow-up, and the iron deficiency needs its own explanation.**\n\n**A. Biopsy the marrow now, without a search for bleeding.** His low ferritin offers another explanation for the anemia, which would be left uninvestigated. Marrow biopsy would gain force if the anemia had no other explanation.\n**B. Search for bleeding, and repeat the protein in 6 months.** Iron deficiency accounts for his anemia, so his findings fit monoclonal gammopathy of undetermined significance, which is followed every 6 to 12 months without treatment.\n**C. Repeat the protein in 6 months, without a search for bleeding.** The follow-up interval suits his protein, but a ferritin of 8 ng/mL with low hemoglobin should not be left unexplained. This plan would fit if his hemoglobin and iron stores were normal.\n**D. Search for bleeding, and biopsy the marrow now.** A marrow biopsy is required when the protein reaches 30 g/L, the range of smoldering myeloma. His is 9 g/L, with no organ damage attributable to it.\n\nTrap: Search for bleeding, and biopsy the marrow now is tempting because anemia with a monoclonal protein suggests myeloma, but his low ferritin gives the anemia another explanation.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1503",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1502-1503",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, pp. 1502-1503",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Biopsy the marrow now, without a search for bleeding.** His low ferritin offers another explanation for the anemia, which would be left uninvestigated. Marrow biopsy would gain force if the anemia had no other explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Search for bleeding, and repeat the protein in 6 months.** Iron deficiency accounts for his anemia, so his findings fit monoclonal gammopathy of undetermined significance, which is followed every 6 to 12 months without treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the protein in 6 months, without a search for bleeding.** The follow-up interval suits his protein, but a ferritin of 8 ng/mL with low hemoglobin should not be left unexplained. This plan would fit if his hemoglobin and iron stores were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Search for bleeding, and biopsy the marrow now.** A marrow biopsy is required when the protein reaches 30 g/L, the range of smoldering myeloma. His is 9 g/L, with no organ damage attributable to it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anemia explained by iron deficiency does not count as organ damage from a monoclonal protein. His small protein needs follow-up, and the iron deficiency needs its own explanation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Search for bleeding, and biopsy the marrow now is tempting because anemia with a monoclonal protein suggests myeloma, but his low ferritin gives the anemia another explanation.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1503"
+      }
+    ]
+  },
+  {
+    "id": "mcq-29f0ca534c32a43798c49ab5",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "An 82-year-old woman's inner ankle ulcer persists after 3 months of compression bandaging. The ankle-brachial index is normal. Over 6 weeks, that whole leg has swollen up to the groin. Duplex ultrasound shows great saphenous vein reflux and open femoral veins. What is the best next step?",
+    "o": [
+      "Refer her for ablation of the saphenous vein",
+      "Image the pelvic venous system by computed tomography",
+      "Change the bandages to an Unna boot",
+      "Image the leg arteries by computed tomography"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**New swelling of the whole leg raises concern for venous obstruction above the groin. Look for it in the pelvis before treating the superficial reflux.**\n\n**A. Refer her for ablation of the saphenous vein.** Early ablation speeds healing of venous ulcers with superficial reflux and would be the choice if swelling had stayed in the lower leg. It does not explain or relieve a possible blockage higher up.\n**B. Image the pelvic venous system by computed tomography.** A computed tomography venogram is used when proximal obstruction is suspected, which in older adults is more commonly due to a tumor pressing on the vein than to May-Thurner compression. Her open femoral veins and reflux do not exclude a blockage above them.\n**C. Change the bandages to an Unna boot.** This is another form of compression and could help if she were not keeping the bandages on. It does not look for the cause of her new swelling up to the groin.\n**D. Image the leg arteries by computed tomography.** Her ankle-brachial index is normal. Arterial imaging would follow an abnormal index, particularly when an intervention is planned.\n\nTrap: Refer her for ablation of the saphenous vein is tempting because the ulcer has not healed and duplex shows reflux, but the new swelling up to the groin calls for a search for proximal obstruction first.\n\nReference · Hazzard 8e, Ch. 78, pp. 1211, 1216, 1217.",
+    "ref": "Hazzard 8e, Ch. 78, pp. 1211, 1216, 1217",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "78",
+    "chapterTitle": "PERIPHERAL VASCULAR DISEASE",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 78, pp. 1211, 1216, 1217",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer her for ablation of the saphenous vein.** Early ablation speeds healing of venous ulcers with superficial reflux and would be the choice if swelling had stayed in the lower leg. It does not explain or relieve a possible blockage higher up."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Image the pelvic venous system by computed tomography.** A computed tomography venogram is used when proximal obstruction is suspected, which in older adults is more commonly due to a tumor pressing on the vein than to May-Thurner compression. Her open femoral veins and reflux do not exclude a blockage above them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Change the bandages to an Unna boot.** This is another form of compression and could help if she were not keeping the bandages on. It does not look for the cause of her new swelling up to the groin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Image the leg arteries by computed tomography.** Her ankle-brachial index is normal. Arterial imaging would follow an abnormal index, particularly when an intervention is planned."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New swelling of the whole leg raises concern for venous obstruction above the groin. Look for it in the pelvis before treating the superficial reflux.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer her for ablation of the saphenous vein is tempting because the ulcer has not healed and duplex shows reflux, but the new swelling up to the groin calls for a search for proximal obstruction first.\n\nReference · Hazzard 8e, Ch. 78, pp. 1211, 1216, 1217."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5bcd9f97fa14269050153c29",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "An 84-year-old man with stable angina has been slow and constipated for months. Thyrotropin is 46 mIU/L (reference 0.4–4.5) and free thyroxine is well below range. He is alert, with a pulse of 56 and temperature of 36.6 °C. What is the most appropriate management?",
+    "o": [
+      "Levothyroxine 100 micrograms daily, starting today",
+      "Repeat thyroid tests before starting levothyroxine",
+      "Levothyroxine 25 micrograms daily, starting today",
+      "Intravenous hydrocortisone, then intravenous levothyroxine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Overt hypothyroidism calls for replacement now. In an older man with angina, levothyroxine starts at a small oral dose and is increased gradually.**\n\n**A. Levothyroxine 100 micrograms daily, starting today.** At 84 with angina, a large first dose risks adverse cardiac effects. A higher starting dose would suit a young person with a healthy heart.\n**B. Repeat thyroid tests before starting levothyroxine.** His low free thyroxine already shows overt disease, so treatment need not wait. Repeat testing in 1 to 2 weeks suits a thyrotropin this high when free thyroxine is normal.\n**C. Levothyroxine 25 micrograms daily, starting today.** His age and angina call for one of the smallest tablets. Thyrotropin can be checked after 7 to 8 weeks to guide gradual increases.\n**D. Intravenous hydrocortisone, then intravenous levothyroxine.** This is for myxedema coma, with altered mental status, low temperature and slow breathing. He is alert, with a temperature of 36.6 °C.\n\nTrap: Levothyroxine 100 micrograms daily, starting today is tempting because his thyrotropin is very high, but his age and angina call for a small first dose.\n\nReference · Hazzard 8e, Ch. 98, pp. 1551–1553.",
+    "ref": "Hazzard 8e, Ch. 98, pp. 1551–1553",
+    "images": [],
+    "topic": 23,
+    "law": false,
+    "chapter": "98",
+    "chapterTitle": "Thyroid Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 98, pp. 1551–1553",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Levothyroxine 100 micrograms daily, starting today.** At 84 with angina, a large first dose risks adverse cardiac effects. A higher starting dose would suit a young person with a healthy heart."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat thyroid tests before starting levothyroxine.** His low free thyroxine already shows overt disease, so treatment need not wait. Repeat testing in 1 to 2 weeks suits a thyrotropin this high when free thyroxine is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levothyroxine 25 micrograms daily, starting today.** His age and angina call for one of the smallest tablets. Thyrotropin can be checked after 7 to 8 weeks to guide gradual increases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous hydrocortisone, then intravenous levothyroxine.** This is for myxedema coma, with altered mental status, low temperature and slow breathing. He is alert, with a temperature of 36.6 °C."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Overt hypothyroidism calls for replacement now. In an older man with angina, levothyroxine starts at a small oral dose and is increased gradually.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Levothyroxine 100 micrograms daily, starting today is tempting because his thyrotropin is very high, but his age and angina call for a small first dose.\n\nReference · Hazzard 8e, Ch. 98, pp. 1551–1553."
+      }
+    ]
+  },
+  {
+    "id": "mcq-48e4e75a837fb15f4238b500",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "A 79-year-old woman, breathless for ten days and still unanticoagulated, worsened this morning. She is drowsy and clammy, with blood pressure 78/50 mm Hg and crackles to both mid-zones. Electrocardiography shows atrial fibrillation at 168 per minute. What is the best next step?",
+    "o": [
+      "Restore rhythm at once with a synchronised shock",
+      "Slow the ventricular rate with intravenous diltiazem",
+      "Image the atrial appendage before any cardioversion",
+      "Anticoagulate for three weeks before any cardioversion"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**When fast atrial fibrillation causes serious circulatory compromise or pulmonary edema, cardioversion is an emergency, even after ten days without anticoagulation.**\n\n**A. Restore rhythm at once with a synchronised shock.** Her low pressure, drowsiness and lung crackles show significant compromise, so emergency cardioversion comes first, preferably under sedation. The clot risk remains, so anticoagulation should accompany it and continue afterwards.\n**B. Slow the ventricular rate with intravenous diltiazem.** Diltiazem can weaken cardiac contraction, and she is already hypotensive with congested lungs. Rate control would be the first focus if she were hemodynamically stable.\n**C. Image the atrial appendage before any cardioversion.** Excluding a clot suits a stable patient with an episode beyond 48 hours who wants sinus rhythm soon. Her circulation is failing now, so treatment should not wait for this.\n**D. Anticoagulate for three weeks before any cardioversion.** This suits a stable patient with a long or undated episode, for instance when appendage imaging is not used. She cannot tolerate the arrhythmia for that long.\n\nTrap: Image the atrial appendage before any cardioversion is tempting because ten days of unprotected arrhythmia allows a clot to form, but her hemodynamic compromise makes cardioversion urgent.\n\nReference · Harrison 22e, Ch. 258, p. 1949.",
+    "ref": "Harrison 22e, Ch. 258, p. 1949",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch258",
+    "chapterTitle": "Harrison 22e ch. 258 – Atrial Fibrillation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 258, p. 1949",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Restore rhythm at once with a synchronised shock.** Her low pressure, drowsiness and lung crackles show significant compromise, so emergency cardioversion comes first, preferably under sedation. The clot risk remains, so anticoagulation should accompany it and continue afterwards."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Slow the ventricular rate with intravenous diltiazem.** Diltiazem can weaken cardiac contraction, and she is already hypotensive with congested lungs. Rate control would be the first focus if she were hemodynamically stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Image the atrial appendage before any cardioversion.** Excluding a clot suits a stable patient with an episode beyond 48 hours who wants sinus rhythm soon. Her circulation is failing now, so treatment should not wait for this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anticoagulate for three weeks before any cardioversion.** This suits a stable patient with a long or undated episode, for instance when appendage imaging is not used. She cannot tolerate the arrhythmia for that long."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When fast atrial fibrillation causes serious circulatory compromise or pulmonary edema, cardioversion is an emergency, even after ten days without anticoagulation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Image the atrial appendage before any cardioversion is tempting because ten days of unprotected arrhythmia allows a clot to form, but her hemodynamic compromise makes cardioversion urgent.\n\nReference · Harrison 22e, Ch. 258, p. 1949."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4b66d302c0336e378fe6eac0",
+    "sourceIndex": 45076,
+    "kind": "practice",
+    "q": "An active 80-year-old woman takes low-dose chlorthalidone reliably. Nine seated readings over three visits average 162/82 mm Hg. She reports unsteadiness on rising. Pressure is 164/82 mm Hg lying and 158/80 mm Hg after 1 and 3 minutes standing. Blood tests are normal. What is the best plan?",
+    "o": [
+      "Add a second antihypertensive drug at a low dose",
+      "Continue her present antihypertensive drug unchanged",
+      "Lower the dose of her present antihypertensive drug",
+      "Replace her present drug with another antihypertensive"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Unsteadiness on rising calls for lying and standing readings. When these show no postural hypotension and pressure stays high, add a low dose of a second drug.**\n\n**A. Add a second antihypertensive drug at a low dose.** Her pressure remains high despite reliable treatment, including on standing, so low-dose combination therapy is the way toward her target. Standing readings should continue, because almost all antihypertensive classes can worsen a postural fall.\n**B. Continue her present antihypertensive drug unchanged.** Her seated systolic average of 162 mm Hg is far above the goal of below 130 mm Hg favoured for most older adults at high cardiovascular or cognitive risk. Keeping the same treatment would suit pressure already at her goal.\n**C. Lower the dose of her present antihypertensive drug.** Her systolic pressure falls by only 6 mm Hg from lying to standing, short of the 20 mm Hg that defines postural hypotension. A lower dose would merit consideration if standing produced a large fall with symptoms.\n**D. Replace her present drug with another antihypertensive.** Her blood tests are normal and her standing readings do not implicate chlorthalidone, a preferred thiazide-type drug. Replacement would suit a drug that was causing a demonstrated adverse effect.\n\nTrap: Lower the dose of her present antihypertensive drug is tempting because she feels unsteady on rising, but her systolic pressure falls by only 6 mm Hg from lying to standing.\n\nReference · Hazzard 8e, Ch. 79, pp. 1220, 1222.",
+    "ref": "Hazzard 8e, Ch. 79, pp. 1220, 1222",
+    "images": [],
+    "topic": 19,
+    "law": false,
+    "chapter": "79",
+    "chapterTitle": "Hypertension",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 79, pp. 1220, 1222",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add a second antihypertensive drug at a low dose.** Her pressure remains high despite reliable treatment, including on standing, so low-dose combination therapy is the way toward her target. Standing readings should continue, because almost all antihypertensive classes can worsen a postural fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue her present antihypertensive drug unchanged.** Her seated systolic average of 162 mm Hg is far above the goal of below 130 mm Hg favoured for most older adults at high cardiovascular or cognitive risk. Keeping the same treatment would suit pressure already at her goal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lower the dose of her present antihypertensive drug.** Her systolic pressure falls by only 6 mm Hg from lying to standing, short of the 20 mm Hg that defines postural hypotension. A lower dose would merit consideration if standing produced a large fall with symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Replace her present drug with another antihypertensive.** Her blood tests are normal and her standing readings do not implicate chlorthalidone, a preferred thiazide-type drug. Replacement would suit a drug that was causing a demonstrated adverse effect."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Unsteadiness on rising calls for lying and standing readings. When these show no postural hypotension and pressure stays high, add a low dose of a second drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lower the dose of her present antihypertensive drug is tempting because she feels unsteady on rising, but her systolic pressure falls by only 6 mm Hg from lying to standing.\n\nReference · Hazzard 8e, Ch. 79, pp. 1220, 1222."
+      }
+    ]
+  },
+  {
+    "id": "mcq-24c295c4297414f101f0dbe1",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had 6 weeks of tiredness and painful, swollen wrists and finger joints. A heart murmur, absent at last year's examination, is now audible. Rheumatoid factor is positive. Which investigation is most important next?",
+    "o": [
+      "Bacterial culture of blood samples",
+      "Antibodies to cyclic citrullinated peptide",
+      "Analysis of fluid from a wrist joint",
+      "Plain radiographs of hands and feet"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Rheumatoid factor also occurs in subacute bacterial endocarditis. With a new murmur, her positive result should not be read as rheumatoid arthritis until that infection is sought.**\n\n**A. Bacterial culture of blood samples.** Endocarditis can produce a positive rheumatoid factor, so her new murmur makes a search for bacteria in the blood the pressing step.\n**B. Antibodies to cyclic citrullinated peptide.** This test helps separate rheumatoid arthritis from other early arthritis and would come next without the murmur, but it does not look for infection.\n**C. Analysis of fluid from a wrist joint.** Joint fluid helps confirm inflammatory arthritis and exclude infection or crystals in a joint of unclear cause, but it does not address her new murmur.\n**D. Plain radiographs of hands and feet.** Radiographs help diagnose and follow affected joints and would suit tracking damage in known rheumatoid arthritis, but they cannot explain her new murmur.\n\nTrap: Antibodies to cyclic citrullinated peptide are a natural next test after a positive rheumatoid factor, but her new murmur puts endocarditis first.\n\nReference · Harrison 22e, Ch. 370, pp. 2847, 2848.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2847, 2848",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2847, 2848",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bacterial culture of blood samples.** Endocarditis can produce a positive rheumatoid factor, so her new murmur makes a search for bacteria in the blood the pressing step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Antibodies to cyclic citrullinated peptide.** This test helps separate rheumatoid arthritis from other early arthritis and would come next without the murmur, but it does not look for infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Analysis of fluid from a wrist joint.** Joint fluid helps confirm inflammatory arthritis and exclude infection or crystals in a joint of unclear cause, but it does not address her new murmur."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plain radiographs of hands and feet.** Radiographs help diagnose and follow affected joints and would suit tracking damage in known rheumatoid arthritis, but they cannot explain her new murmur."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rheumatoid factor also occurs in subacute bacterial endocarditis. With a new murmur, her positive result should not be read as rheumatoid arthritis until that infection is sought.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Antibodies to cyclic citrullinated peptide are a natural next test after a positive rheumatoid factor, but her new murmur puts endocarditis first.\n\nReference · Harrison 22e, Ch. 370, pp. 2847, 2848."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2109ef04b1be6b76ba5e3ed0",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 74-year-old woman with Sjögren syndrome has felt increasingly tired for six months. Her skin is dry despite moisturizers. Alkaline phosphatase is three times the upper limit of normal on two tests. Which blood test is most likely to uncover the cause?",
+    "o": [
+      "Thyroid-stimulating hormone level",
+      "Serum vitamin B12 concentration",
+      "Antimitochondrial antibody titer",
+      "Serum cryoglobulin concentration"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In Sjögren syndrome, raised liver enzymes call for antimitochondrial antibody testing. Her alkaline phosphatase result points the search to the liver.**\n\n**A. Thyroid-stimulating hormone level.** Autoimmune thyroid disease is common in Sjögren syndrome and would be the lead if her liver enzymes were normal, but a threefold alkaline phosphatase points elsewhere.\n**B. Serum vitamin B12 concentration.** Vitamin B12 deficiency is described in this disease, together with atrophic gastritis. It would lead if her problem were anemia with gastritis, but the abnormal result here is a liver enzyme.\n**C. Antimitochondrial antibody titer.** Raised liver enzymes in Sjögren syndrome are especially linked with these antibodies, and dryness is frequent in primary biliary cholangitis. Her alkaline phosphatase, three times the upper limit on two tests, makes this the test to send.\n**D. Serum cryoglobulin concentration.** Cryoglobulinemia is reported in Sjögren syndrome. It would be pursued for kidney findings or vasculitis, rather than for a raised alkaline phosphatase.\n\nTrap: Thyroid-stimulating hormone level is tempting in a tired woman with dry skin and Sjögren syndrome, but her raised alkaline phosphatase directs testing to the liver.\n\nReference · Hazzard 8e, Ch. 101, p. 1623.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1623",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1623",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thyroid-stimulating hormone level.** Autoimmune thyroid disease is common in Sjögren syndrome and would be the lead if her liver enzymes were normal, but a threefold alkaline phosphatase points elsewhere."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum vitamin B12 concentration.** Vitamin B12 deficiency is described in this disease, together with atrophic gastritis. It would lead if her problem were anemia with gastritis, but the abnormal result here is a liver enzyme."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antimitochondrial antibody titer.** Raised liver enzymes in Sjögren syndrome are especially linked with these antibodies, and dryness is frequent in primary biliary cholangitis. Her alkaline phosphatase, three times the upper limit on two tests, makes this the test to send."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum cryoglobulin concentration.** Cryoglobulinemia is reported in Sjögren syndrome. It would be pursued for kidney findings or vasculitis, rather than for a raised alkaline phosphatase."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In Sjögren syndrome, raised liver enzymes call for antimitochondrial antibody testing. Her alkaline phosphatase result points the search to the liver.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Thyroid-stimulating hormone level is tempting in a tired woman with dry skin and Sjögren syndrome, but her raised alkaline phosphatase directs testing to the liver.\n\nReference · Hazzard 8e, Ch. 101, p. 1623."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e7b6216d6e19d3db870dc833",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "An 80-year-old man with metastatic prostate cancer on hormone injections began a new oral cancer treatment six weeks ago. He now has tiredness, new ankle swelling, blood pressure of 172/96 mmHg (previously normal) and serum potassium of 2.9 mmol/L. Which drug most likely explains these findings?",
+    "o": [
+      "Enzalutamide",
+      "Olaparib",
+      "Abiraterone",
+      "Flutamide"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Abiraterone blocks androgen synthesis and can cause mineralocorticoid excess. New swelling, raised blood pressure and low potassium after starting it point to this effect.**\n\n**A. Enzalutamide.** It is given without prednisone, and mineralocorticoid excess is not seen with it. A new seizure would point towards this drug.\n**B. Olaparib.** Its common adverse effects are anemia, nausea, poor appetite and fatigue, which leave the swelling and low potassium unexplained. It would fit tiredness with a new anemia.\n**C. Abiraterone.** His swelling, high blood pressure and low potassium are the pattern of mineralocorticoid excess that this drug can produce. It is taken with prednisone, a combination that increases overall survival.\n**D. Flutamide.** As an antiandrogen, its characteristic risk is liver dysfunction, which calls for regular liver tests. It would be suspected if his liver tests had become abnormal.\n\nTrap: Enzalutamide is tempting because it also targets androgen signaling and often causes tiredness, but mineralocorticoid excess is not seen with it.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418",
+    "ref": "Hazzard 8e, Ch. 90, pp. 1417, 1418",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "90",
+    "chapterTitle": "PROSTATE CANCER",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 90, pp. 1417, 1418",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Enzalutamide.** It is given without prednisone, and mineralocorticoid excess is not seen with it. A new seizure would point towards this drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Olaparib.** Its common adverse effects are anemia, nausea, poor appetite and fatigue, which leave the swelling and low potassium unexplained. It would fit tiredness with a new anemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abiraterone.** His swelling, high blood pressure and low potassium are the pattern of mineralocorticoid excess that this drug can produce. It is taken with prednisone, a combination that increases overall survival."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Flutamide.** As an antiandrogen, its characteristic risk is liver dysfunction, which calls for regular liver tests. It would be suspected if his liver tests had become abnormal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Abiraterone blocks androgen synthesis and can cause mineralocorticoid excess. New swelling, raised blood pressure and low potassium after starting it point to this effect.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enzalutamide is tempting because it also targets androgen signaling and often causes tiredness, but mineralocorticoid excess is not seen with it.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b612eae4644525da0c60efed",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "An 81-year-old woman with chronic lymphocytic leukemia has had three bacterial pneumonias in ten months despite pneumococcal and influenza vaccination. Neck nodes are small and unchanged. Hemoglobin is 12.4 g/dL and platelets 160,000 per microliter, both stable. Which treatment fits her best now?",
+    "o": [
+      "Oral ibrutinib treatment",
+      "Intravenous immunoglobulin treatment",
+      "Oral corticosteroid treatment",
+      "Intravenous obinutuzumab treatment"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recurrent bacterial infections in chronic lymphocytic leukemia may be helped by intravenous immunoglobulin. Stable blood counts and small unchanged nodes give no separate reason to treat the leukemia itself.**\n\n**A. Oral ibrutinib treatment.** Treatment against this leukemia is reserved for symptoms or developing cytopenias, and her counts and nodes are stable. A drug of this kind would be a first-line choice if her disease progressed and needed therapy.\n**B. Intravenous immunoglobulin treatment.** Three bacterial pneumonias despite vaccination place her among patients with recurrent bacterial infections, who may benefit from this. Immune function becomes progressively weaker as the disease advances.\n**C. Oral corticosteroid treatment.** Corticosteroids treat the autoimmune complications of this leukemia, and her stable hemoglobin and platelets give no sign of one. A new fall in counts from antibodies against her blood cells would make this the choice.\n**D. Intravenous obinutuzumab treatment.** This antibody is directed against the leukemia, which her stable findings do not call for. Antibody therapy of this kind is a reasonable choice for a frail patient whose disease does need treatment.\n\nTrap: Oral ibrutinib treatment is tempting as a common first choice for older adults, but her counts are stable and her nodes unchanged.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492.",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1491, 1492",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, pp. 1491, 1492",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral ibrutinib treatment.** Treatment against this leukemia is reserved for symptoms or developing cytopenias, and her counts and nodes are stable. A drug of this kind would be a first-line choice if her disease progressed and needed therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous immunoglobulin treatment.** Three bacterial pneumonias despite vaccination place her among patients with recurrent bacterial infections, who may benefit from this. Immune function becomes progressively weaker as the disease advances."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral corticosteroid treatment.** Corticosteroids treat the autoimmune complications of this leukemia, and her stable hemoglobin and platelets give no sign of one. A new fall in counts from antibodies against her blood cells would make this the choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous obinutuzumab treatment.** This antibody is directed against the leukemia, which her stable findings do not call for. Antibody therapy of this kind is a reasonable choice for a frail patient whose disease does need treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Recurrent bacterial infections in chronic lymphocytic leukemia may be helped by intravenous immunoglobulin. Stable blood counts and small unchanged nodes give no separate reason to treat the leukemia itself.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral ibrutinib treatment is tempting as a common first choice for older adults, but her counts are stable and her nodes unchanged.\n\nReference · Hazzard 8e, Ch. 95, pp. 1491, 1492."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bbdc8f23deb593ec06197157",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "An independent 81-year-old woman receiving treatment for multiple myeloma develops an aching thigh. Imaging shows a lytic lesion that has destroyed most of the cortex of her femoral shaft. What is the best next step for this lesion?",
+    "o": [
+      "Arrange radiotherapy to the painful femur",
+      "Arrange surgical stabilization of the femur",
+      "Arrange a change in her antimyeloma drugs",
+      "Arrange physiotherapy with a walking frame"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A myeloma lesion that puts a long bone at risk of fracture favors surgical stabilization to preserve function. Radiotherapy generally follows the operation to help healing and ease pain.**\n\n**A. Arrange radiotherapy to the painful femur.** Irradiation for pain relief suits other painful bone lesions, such as one that does not threaten a long bone. Her shaft is at risk of fracture, so irradiation generally follows its surgical stabilization.\n**B. Arrange surgical stabilization of the femur.** Her shaft has lost most of its cortex, which places it at risk of pathologic fracture. Stabilization can preserve her function and independence, and the site is generally irradiated afterwards.\n**C. Arrange a change in her antimyeloma drugs.** Myeloma requires systemic therapy, but surgery or radiation may also have a role for a skeletal lesion. A drug change alone leaves this weakened shaft unsupported, although it could suit progressing disease without a threatened bone.\n**D. Arrange physiotherapy with a walking frame.** A walking frame and exercise leave a shaft at risk of fracture without surgical support. This plan could suit a femur already made stable in a patient who remains weak, with the aim of restoring function.\n\nTrap: Arrange radiotherapy to the painful femur is tempting because irradiation relieves bone pain, but her shaft is already at risk of fracture.\n\nReference · Hazzard 8e, Ch. 95, p. 1504",
+    "ref": "Hazzard 8e, Ch. 95, p. 1504",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, p. 1504",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange radiotherapy to the painful femur.** Irradiation for pain relief suits other painful bone lesions, such as one that does not threaten a long bone. Her shaft is at risk of fracture, so irradiation generally follows its surgical stabilization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange surgical stabilization of the femur.** Her shaft has lost most of its cortex, which places it at risk of pathologic fracture. Stabilization can preserve her function and independence, and the site is generally irradiated afterwards."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange a change in her antimyeloma drugs.** Myeloma requires systemic therapy, but surgery or radiation may also have a role for a skeletal lesion. A drug change alone leaves this weakened shaft unsupported, although it could suit progressing disease without a threatened bone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange physiotherapy with a walking frame.** A walking frame and exercise leave a shaft at risk of fracture without surgical support. This plan could suit a femur already made stable in a patient who remains weak, with the aim of restoring function."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A myeloma lesion that puts a long bone at risk of fracture favors surgical stabilization to preserve function. Radiotherapy generally follows the operation to help healing and ease pain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange radiotherapy to the painful femur is tempting because irradiation relieves bone pain, but her shaft is already at risk of fracture.\n\nReference · Hazzard 8e, Ch. 95, p. 1504"
+      }
+    ]
+  },
+  {
+    "id": "mcq-3734a9e40ca085971b8089e3",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "A 77-year-old woman with rheumatoid arthritis has mouth sores and fever. White cells are 1,600 per microliter, and alanine aminotransferase is eight times normal. She has taken leflunomide for five months; the last tablet was three days ago. Kidney function is normal. Which treatment should be added now?",
+    "o": [
+      "Intravenous leucovorin",
+      "Intravenous acetylcysteine",
+      "Cholestyramine powder",
+      "Oral prednisone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Leflunomide has a half-life of about two weeks, so serious toxicity persists after the last tablet. Cholestyramine binds the drug and speeds its elimination.**\n\n**A. Intravenous leucovorin.** Leucovorin is the rescue drug for methotrexate, which also causes mouth ulcers, cytopenia and liver injury. It does not act on leflunomide.\n**B. Intravenous acetylcysteine.** Acetylcysteine protects the liver after an acetaminophen overdose. It does not remove leflunomide.\n**C. Cholestyramine powder.** Cholestyramine binds leflunomide in the bowel and interrupts its enterohepatic circulation. Without it, a half-life of two weeks would prolong her low white count.\n**D. Oral prednisone.** Prednisone controls a flare of her arthritis. Glucocorticoids raise the risk of serious infection, and she already has fever with leukopenia.\n\nTrap: Intravenous leucovorin is tempting because mouth sores with low white cells suggest methotrexate toxicity, but the drug she took is leflunomide.\n\nReference · Hazzard 8e, Ch. 101, p. 1614.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1614",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1614",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous leucovorin.** Leucovorin is the rescue drug for methotrexate, which also causes mouth ulcers, cytopenia and liver injury. It does not act on leflunomide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous acetylcysteine.** Acetylcysteine protects the liver after an acetaminophen overdose. It does not remove leflunomide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cholestyramine powder.** Cholestyramine binds leflunomide in the bowel and interrupts its enterohepatic circulation. Without it, a half-life of two weeks would prolong her low white count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral prednisone.** Prednisone controls a flare of her arthritis. Glucocorticoids raise the risk of serious infection, and she already has fever with leukopenia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Leflunomide has a half-life of about two weeks, so serious toxicity persists after the last tablet. Cholestyramine binds the drug and speeds its elimination.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous leucovorin is tempting because mouth sores with low white cells suggest methotrexate toxicity, but the drug she took is leflunomide.\n\nReference · Hazzard 8e, Ch. 101, p. 1614."
+      }
+    ]
+  },
+  {
+    "id": "mcq-33611575b2e4c11f6300316d",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 79-year-old man passes red blood and clots from the rectum three times within two hours. Blood pressure is 88/54 mm Hg and pulse 118 per minute; both improve with fluids. He takes aspirin and has diverticula on an old scan. Blood urea nitrogen is 64 mg/dL, and creatinine is 1.1 mg/dL. Which examination should come first?",
+    "o": [
+      "Colonoscopy after rapid bowel cleansing",
+      "Radionuclide scan with labeled red cells",
+      "Computed tomography angiography",
+      "Upper gastrointestinal endoscopy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**About 12% of patients who seem to have lower gastrointestinal bleeding are bleeding from above. Shock with a high ratio of urea to creatinine points to the stomach or duodenum.**\n\n**A. Colonoscopy after rapid bowel cleansing.** Colonoscopy is the first choice when bleeding comes from the colon. Here it would delay treatment of a bleeding ulcer.\n**B. Radionuclide scan with labeled red cells.** A labeled red cell scan finds slow bleeding but cannot treat it. It helps when endoscopy has shown no bleeding point.\n**C. Computed tomography angiography.** Angiography by computed tomography suits continued brisk bleeding from the bowel. It is chosen when upper endoscopy is normal or he cannot be stabilized.\n**D. Upper gastrointestinal endoscopy.** Blood digested in the upper bowel raises urea far more than creatinine. Upper endoscopy can find a bleeding ulcer and treat it in the same session.\n\nTrap: Colonoscopy after rapid bowel cleansing is tempting because he has red blood and known diverticula, but his urea is very high for his creatinine.\n\nReference · Hazzard 8e, Ch. 84, pp. 1312, 1313.",
+    "ref": "Hazzard 8e, Ch. 84, pp. 1312, 1313",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "84",
+    "chapterTitle": "Aging of the Gastrointestinal System and Selected Lower GI Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 84, pp. 1312, 1313",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Colonoscopy after rapid bowel cleansing.** Colonoscopy is the first choice when bleeding comes from the colon. Here it would delay treatment of a bleeding ulcer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radionuclide scan with labeled red cells.** A labeled red cell scan finds slow bleeding but cannot treat it. It helps when endoscopy has shown no bleeding point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Computed tomography angiography.** Angiography by computed tomography suits continued brisk bleeding from the bowel. It is chosen when upper endoscopy is normal or he cannot be stabilized."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Upper gastrointestinal endoscopy.** Blood digested in the upper bowel raises urea far more than creatinine. Upper endoscopy can find a bleeding ulcer and treat it in the same session."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**About 12% of patients who seem to have lower gastrointestinal bleeding are bleeding from above. Shock with a high ratio of urea to creatinine points to the stomach or duodenum.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Colonoscopy after rapid bowel cleansing is tempting because he has red blood and known diverticula, but his urea is very high for his creatinine.\n\nReference · Hazzard 8e, Ch. 84, pp. 1312, 1313."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c084b2bb3482abe494178116",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "An independent 68-year-old woman with primary sclerosing cholangitis has her fourth bout of fever and jaundice this year; antibiotics again settle it. Magnetic resonance cholangiography shows short strictures spread evenly through her bile ducts, unchanged since last year. What is the best next step?",
+    "o": [
+      "Refer for endoscopic dilatation of her ducts",
+      "Refer for palliative care of her disease",
+      "Refer for liver transplant assessment",
+      "Treat further bouts with antibiotics as before"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Recurrent cholangitis can justify liver transplant assessment in primary sclerosing cholangitis. Her diffuse, unchanged strictures offer no dominant target for dilatation.**\n\n**A. Refer for endoscopic dilatation of her ducts.** Dilatation can help a dominant stricture, whereas her short narrowings are spread evenly and have not changed. It would be the choice if one tight stricture stood out on imaging.\n**B. Refer for palliative care of her disease.** Transplantation is a definitive treatment still open to this independent woman, so a turn to comfort care is premature. Bile duct cancer (cholangiocarcinoma), a relative contraindication to transplantation, could change that balance.\n**C. Refer for liver transplant assessment.** Her fourth bout this year warrants assessment even though antibiotics settle each one, because episodes of cholangitis can be an indication for transplantation.\n**D. Treat further bouts with antibiotics as before.** Antibiotics are right for each episode, but relying on them passes over a recurrence pattern that can justify transplantation. This approach would suit a first, isolated bout.\n\nTrap: Refer for endoscopic dilatation of her ducts is tempting after repeated cholangitis, but her strictures are diffuse and unchanged, with no dominant one to dilate.\n\nReference · Harrison 22e, Ch. 355, p. 2712.",
+    "ref": "Harrison 22e, Ch. 355, p. 2712",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2712",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer for endoscopic dilatation of her ducts.** Dilatation can help a dominant stricture, whereas her short narrowings are spread evenly and have not changed. It would be the choice if one tight stricture stood out on imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for palliative care of her disease.** Transplantation is a definitive treatment still open to this independent woman, so a turn to comfort care is premature. Bile duct cancer (cholangiocarcinoma), a relative contraindication to transplantation, could change that balance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for liver transplant assessment.** Her fourth bout this year warrants assessment even though antibiotics settle each one, because episodes of cholangitis can be an indication for transplantation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Treat further bouts with antibiotics as before.** Antibiotics are right for each episode, but relying on them passes over a recurrence pattern that can justify transplantation. This approach would suit a first, isolated bout."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Recurrent cholangitis can justify liver transplant assessment in primary sclerosing cholangitis. Her diffuse, unchanged strictures offer no dominant target for dilatation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer for endoscopic dilatation of her ducts is tempting after repeated cholangitis, but her strictures are diffuse and unchanged, with no dominant one to dilate.\n\nReference · Harrison 22e, Ch. 355, p. 2712."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b0d7f30d2a46b49284e2dc48",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "A 68-year-old woman with primary biliary cholangitis has taken ursodeoxycholic acid 500 mg daily for a year. She weighs 70 kg. Alkaline phosphatase remains three times normal and alanine aminotransferase is slightly raised. Biopsy at diagnosis showed mild fibrosis. What is the best next step?",
+    "o": [
+      "Keep the ursodeoxycholic acid dose unchanged",
+      "Add seladelpar at the present dose",
+      "Add prednisolone at the present dose",
+      "Increase the ursodeoxycholic acid dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Judge the response to ursodeoxycholic acid at an adequate dose. She takes about 7 mg per kg daily, below the usual 13 to 15 mg per kg.**\n\n**A. Keep the ursodeoxycholic acid dose unchanged.** Her alkaline phosphatase remains high on a dose below the usual range, so keeping it forgoes possible benefit. An unchanged dose would fit a patient already taking a full weight-based amount with a satisfactory response.\n**B. Add seladelpar at the present dose.** Seladelpar is used when the response to ursodeoxycholic acid is unsatisfactory, which is not yet established on this low dose. It could be added if tests stayed high on a full dose, as long as she lacked cirrhosis with portal hypertension or decompensation.\n**C. Add prednisolone at the present dose.** Some patients with overlapping autoimmune hepatitis, marked by alanine aminotransferase above 5 times normal, raised immunoglobulin G and interface hepatitis, need immunosuppression. A slight enzyme rise is the usual pattern of primary biliary cholangitis itself.\n**D. Increase the ursodeoxycholic acid dose.** At 500 mg daily for 70 kg she is underdosed, so the dose should rise into the range of 13 to 15 mg per kg. Benefit is greatest with early treatment, which suits her mild fibrosis.\n\nTrap: Add seladelpar at the present dose is tempting for a high alkaline phosphatase after a year, but her ursodeoxycholic acid dose is too low to declare treatment failure.\n\nReference · Harrison 22e, Ch. 355, p. 2711.",
+    "ref": "Harrison 22e, Ch. 355, p. 2711",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, p. 2711",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep the ursodeoxycholic acid dose unchanged.** Her alkaline phosphatase remains high on a dose below the usual range, so keeping it forgoes possible benefit. An unchanged dose would fit a patient already taking a full weight-based amount with a satisfactory response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add seladelpar at the present dose.** Seladelpar is used when the response to ursodeoxycholic acid is unsatisfactory, which is not yet established on this low dose. It could be added if tests stayed high on a full dose, as long as she lacked cirrhosis with portal hypertension or decompensation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add prednisolone at the present dose.** Some patients with overlapping autoimmune hepatitis, marked by alanine aminotransferase above 5 times normal, raised immunoglobulin G and interface hepatitis, need immunosuppression. A slight enzyme rise is the usual pattern of primary biliary cholangitis itself."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Increase the ursodeoxycholic acid dose.** At 500 mg daily for 70 kg she is underdosed, so the dose should rise into the range of 13 to 15 mg per kg. Benefit is greatest with early treatment, which suits her mild fibrosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Judge the response to ursodeoxycholic acid at an adequate dose. She takes about 7 mg per kg daily, below the usual 13 to 15 mg per kg.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add seladelpar at the present dose is tempting for a high alkaline phosphatase after a year, but her ursodeoxycholic acid dose is too low to declare treatment failure.\n\nReference · Harrison 22e, Ch. 355, p. 2711."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3fa1deb35ad69192fccb1def",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "An independent 79-year-old man is on day 4 of antibiotics for pneumonia. Axillary temperature is 36.8°C, pulse 84/min, respiratory rate 20/min, blood pressure 128/72 mm Hg and room-air saturation 95%. He takes tablets and asks to leave. His son says he still loses track of conversations, unlike before. What is the best plan today?",
+    "o": [
+      "Continue current treatment on the medical ward",
+      "Discharge home today with daily nursing visits",
+      "Discharge home today on oral antibiotics",
+      "Broaden antibiotic cover on the medical ward"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Discharge after pneumonia requires a return to baseline mental status as well as settled vital signs. His thinking has not yet returned to baseline.**\n\n**A. Continue current treatment on the medical ward.** His son describes a change from his usual mental state, so clinical stability is not yet present despite normal vital signs. Staying on the ward allows treatment to continue until his awareness recovers.\n**B. Discharge home today with daily nursing visits.** Visits add supervision but do not make him clinically stable. This plan would fit if his mental state were back to baseline and he had a new need for help at home.\n**C. Discharge home today on oral antibiotics.** His vital signs and ability to take tablets meet the discharge criteria, but good awareness is also required. This plan would fit once his son found him back to his usual mental state.\n**D. Broaden antibiotic cover on the medical ward.** His temperature, breathing and oxygenation are settled on the present treatment. Broader cover would be considered for severe pneumonia or risk factors for less common or resistant organisms.\n\nTrap: Discharge home today on oral antibiotics tempts because his vital signs meet the thresholds and he takes tablets, but his mental state is not back to baseline.\n\nReference · Hazzard 8e, Ch. 105, p. 1687.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1687",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, p. 1687",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue current treatment on the medical ward.** His son describes a change from his usual mental state, so clinical stability is not yet present despite normal vital signs. Staying on the ward allows treatment to continue until his awareness recovers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discharge home today with daily nursing visits.** Visits add supervision but do not make him clinically stable. This plan would fit if his mental state were back to baseline and he had a new need for help at home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discharge home today on oral antibiotics.** His vital signs and ability to take tablets meet the discharge criteria, but good awareness is also required. This plan would fit once his son found him back to his usual mental state."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Broaden antibiotic cover on the medical ward.** His temperature, breathing and oxygenation are settled on the present treatment. Broader cover would be considered for severe pneumonia or risk factors for less common or resistant organisms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Discharge after pneumonia requires a return to baseline mental status as well as settled vital signs. His thinking has not yet returned to baseline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharge home today on oral antibiotics tempts because his vital signs meet the thresholds and he takes tablets, but his mental state is not back to baseline.\n\nReference · Hazzard 8e, Ch. 105, p. 1687."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0bdc1d9e219e3805202b2e05",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "A 78-year-old man with type 2 diabetes takes metformin, glipizide, saxagliptin and empagliflozin. Two months ago he was hospitalized with new-onset heart failure and has been stable since discharge. Estimated glomerular filtration rate is 54 mL/min/1.73 m²; home glucose ranges from 112 to 188 mg/dL. Which medication change is most appropriate?",
+    "o": [
+      "Discontinue metformin",
+      "Discontinue glipizide",
+      "Discontinue saxagliptin",
+      "Discontinue empagliflozin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**New heart failure in a patient taking saxagliptin is a reason to stop it. His stable condition, kidney function and glucose readings give less cause to stop the other drugs.**\n\n**A. Discontinue metformin.** Metformin should be avoided in unstable heart failure or when the estimated glomerular filtration rate (eGFR) is below 30 mL/min/1.73 m². He has been stable since discharge and his eGFR is 54.\n**B. Discontinue glipizide.** Hypoglycemia is the main harm of a sulfonylurea, but his lowest home reading is 112 mg/dL. Repeated low readings would make it the drug to stop.\n**C. Discontinue saxagliptin.** Saxagliptin and its drug class are listed with an increase in hospitalization for heart failure. His new admission makes it the drug to discontinue.\n**D. Discontinue empagliflozin.** This sodium-glucose cotransporter 2 inhibitor is listed as reducing cardiovascular events. Orthostatic hypotension or genital infections would be reasons to reconsider it.\n\nTrap: Discontinue metformin is tempting because heart failure calls for caution with it, but that caution applies to unstable heart failure, and he has been stable since discharge.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1579",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1576–1579",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1576–1579",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discontinue metformin.** Metformin should be avoided in unstable heart failure or when the estimated glomerular filtration rate (eGFR) is below 30 mL/min/1.73 m². He has been stable since discharge and his eGFR is 54."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discontinue glipizide.** Hypoglycemia is the main harm of a sulfonylurea, but his lowest home reading is 112 mg/dL. Repeated low readings would make it the drug to stop."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue saxagliptin.** Saxagliptin and its drug class are listed with an increase in hospitalization for heart failure. His new admission makes it the drug to discontinue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Discontinue empagliflozin.** This sodium-glucose cotransporter 2 inhibitor is listed as reducing cardiovascular events. Orthostatic hypotension or genital infections would be reasons to reconsider it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New heart failure in a patient taking saxagliptin is a reason to stop it. His stable condition, kidney function and glucose readings give less cause to stop the other drugs.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discontinue metformin is tempting because heart failure calls for caution with it, but that caution applies to unstable heart failure, and he has been stable since discharge.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1579"
+      }
+    ]
+  },
+  {
+    "id": "mcq-8ff23fd9de0806798080e181",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "An 84-year-old man's cardiac resynchronization therapy defibrillator has reached the end of its battery life. His dyspnea improved markedly after it was implanted. He now has metastatic cancer with a life expectancy of about 6 months and has chosen comfort-focused care. What is the most appropriate plan for the device?",
+    "o": [
+      "Replace it with a new resynchronization defibrillator",
+      "Replace it with a resynchronization pacemaker",
+      "Replace it with a single-chamber defibrillator",
+      "Leave it in place without a generator replacement"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**With short life expectancy and comfort-focused goals, keep the resynchronization that relieves dyspnea. A defibrillator prevents sudden death but does not improve quality of life.**\n\n**A. Replace it with a new resynchronization defibrillator.** His 6 months fall short of the 12 to 18 months of life expectancy below which a defibrillator is unlikely to help, and painful shocks work against comfort. It would suit a man with longer life expectancy who wanted protection from sudden death.\n**B. Replace it with a resynchronization pacemaker.** His dyspnea improved markedly with resynchronization, which can improve symptoms and quality of life even in octogenarians. A pacemaker without a defibrillator keeps that benefit.\n**C. Replace it with a single-chamber defibrillator.** This keeps the part unlikely to help him and drops the resynchronization that relieved his dyspnea. It would suit a person with long life expectancy, a need to prevent sudden death and no indication for resynchronization.\n**D. Leave it in place without a generator replacement.** Forgoing a generator replacement is a legitimate option to discuss, but here it would also end pacing that relieved his dyspnea. It would fit if resynchronization had brought him no benefit.\n\nTrap: Leave it in place without a generator replacement is tempting once care turns to comfort, but his marked improvement in dyspnea is a reason to keep resynchronization.\n\nReference · Hazzard 8e, Ch. 76, p. 1184",
+    "ref": "Hazzard 8e, Ch. 76, p. 1184",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, p. 1184",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace it with a new resynchronization defibrillator.** His 6 months fall short of the 12 to 18 months of life expectancy below which a defibrillator is unlikely to help, and painful shocks work against comfort. It would suit a man with longer life expectancy who wanted protection from sudden death."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replace it with a resynchronization pacemaker.** His dyspnea improved markedly with resynchronization, which can improve symptoms and quality of life even in octogenarians. A pacemaker without a defibrillator keeps that benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace it with a single-chamber defibrillator.** This keeps the part unlikely to help him and drops the resynchronization that relieved his dyspnea. It would suit a person with long life expectancy, a need to prevent sudden death and no indication for resynchronization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Leave it in place without a generator replacement.** Forgoing a generator replacement is a legitimate option to discuss, but here it would also end pacing that relieved his dyspnea. It would fit if resynchronization had brought him no benefit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With short life expectancy and comfort-focused goals, keep the resynchronization that relieves dyspnea. A defibrillator prevents sudden death but does not improve quality of life.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Leave it in place without a generator replacement is tempting once care turns to comfort, but his marked improvement in dyspnea is a reason to keep resynchronization.\n\nReference · Hazzard 8e, Ch. 76, p. 1184"
+      }
+    ]
+  },
+  {
+    "id": "mcq-a94aa262d73193c80ea52b60",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "An 82-year-old woman with heart failure, whose echocardiogram was unchanged last year, has had increasing dyspnea over 2 months and gained 2 kg after salty holiday meals. She received an aortic valve bioprosthesis 9 years ago. Which investigation is most important now?",
+    "o": [
+      "B-type natriuretic peptide measurement",
+      "Transthoracic echocardiography with Doppler",
+      "Chest radiography",
+      "Pharmacological stress testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**After valve replacement, worsening heart failure calls for evaluation of the prosthesis, even when a dietary trigger seems to explain the change.**\n\n**A. B-type natriuretic peptide measurement.** This is the most useful test for separating heart failure from other causes of dyspnea, but her heart failure is already known and a level cannot show prosthetic function. It would help if the cause of her dyspnea were in doubt, as with coexisting lung disease.\n**B. Transthoracic echocardiography with Doppler.** Prosthetic valve dysfunction should be considered in anyone with a previous valve replacement, and echocardiography with Doppler assesses both ventricle and prosthesis. Routine repeat imaging is not indicated in stable patients, but she is no longer stable.\n**C. Chest radiography.** A chest radiograph helps establish pulmonary congestion, but it does not show whether the bioprosthesis has begun to fail. It would be useful if the open question were whether her lungs are congested.\n**D. Pharmacological stress testing.** Stress testing looks for ischemia in unexplained heart failure when revascularization is possible, and it does not assess the prosthesis. It would fit if ischemia were the open question and no other cause were apparent.\n\nTrap: B-type natriuretic peptide measurement is tempting as a way to confirm fluid overload from salty meals, but a level cannot tell whether her bioprosthesis is failing.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171, 1172, 1174",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1171, 1172, 1174",
+    "images": [],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 76, pp. 1171, 1172, 1174",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". B-type natriuretic peptide measurement.** This is the most useful test for separating heart failure from other causes of dyspnea, but her heart failure is already known and a level cannot show prosthetic function. It would help if the cause of her dyspnea were in doubt, as with coexisting lung disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transthoracic echocardiography with Doppler.** Prosthetic valve dysfunction should be considered in anyone with a previous valve replacement, and echocardiography with Doppler assesses both ventricle and prosthesis. Routine repeat imaging is not indicated in stable patients, but she is no longer stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chest radiography.** A chest radiograph helps establish pulmonary congestion, but it does not show whether the bioprosthesis has begun to fail. It would be useful if the open question were whether her lungs are congested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pharmacological stress testing.** Stress testing looks for ischemia in unexplained heart failure when revascularization is possible, and it does not assess the prosthesis. It would fit if ischemia were the open question and no other cause were apparent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After valve replacement, worsening heart failure calls for evaluation of the prosthesis, even when a dietary trigger seems to explain the change.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: B-type natriuretic peptide measurement is tempting as a way to confirm fluid overload from salty meals, but a level cannot tell whether her bioprosthesis is failing.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171, 1172, 1174"
+      }
+    ]
+  },
+  {
+    "id": "mcq-acd47d887b2ee69c8af727de",
+    "sourceIndex": 45074,
+    "kind": "practice",
+    "q": "An 80-year-old woman with high thyroid peroxidase antibodies and previously normal thyrotropin received iodinated contrast for computed tomography. Six weeks later she has fatigue and constipation. Thyrotropin is 22 mIU/L (reference 0.4–4.5) and free thyroxine 8 pmol/L (reference 10–20). Which is the most likely diagnosis?",
+    "o": [
+      "Iodine-induced overt hypothyroidism requiring levothyroxine",
+      "Transient Wolff–Chaikoff effect requiring observation",
+      "Destructive thyroiditis requiring a beta-blocker",
+      "Recovery from nonthyroidal illness requiring repeat tests"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An iodine load can precipitate hypothyroidism when the thyroid is already abnormal. Her antibodies point to autoimmune disease, and her low free thyroxine shows overt hypothyroidism.**\n\n**A. Iodine-induced overt hypothyroidism requiring levothyroxine.** Her high antibody level indicates underlying autoimmune thyroid disease, and the contrast was followed by high thyrotropin with low free thyroxine. Overt hypothyroidism is treated.\n**B. Transient Wolff–Chaikoff effect requiring observation.** A normal gland escapes this temporary inhibition of hormone synthesis, usually without clinical effect. Her antibodies suggest an abnormal gland, and overt hypothyroidism requires treatment.\n**C. Destructive thyroiditis requiring a beta-blocker.** Release of stored hormone presents as thyrotoxicosis, with thyrotropin expected to be low. Her results show too little hormone.\n**D. Recovery from nonthyroidal illness requiring repeat tests.** A transient thyrotropin rise follows severe nonthyroidal illness in a patient who is improving. Her history instead gives an iodine exposure in an autoimmune gland.\n\nTrap: Transient Wolff–Chaikoff effect requiring observation is tempting because the effect of contrast is usually insignificant, but her antibodies and low free thyroxine show an abnormal gland that has failed.\n\nReference · Hazzard 8e, Ch. 98, pp. 1545–1548",
+    "ref": "Hazzard 8e, Ch. 98, pp. 1545–1548",
+    "images": [],
+    "topic": 23,
+    "law": false,
+    "chapter": "98",
+    "chapterTitle": "Thyroid Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 98, pp. 1545–1548",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Iodine-induced overt hypothyroidism requiring levothyroxine.** Her high antibody level indicates underlying autoimmune thyroid disease, and the contrast was followed by high thyrotropin with low free thyroxine. Overt hypothyroidism is treated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transient Wolff–Chaikoff effect requiring observation.** A normal gland escapes this temporary inhibition of hormone synthesis, usually without clinical effect. Her antibodies suggest an abnormal gland, and overt hypothyroidism requires treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Destructive thyroiditis requiring a beta-blocker.** Release of stored hormone presents as thyrotoxicosis, with thyrotropin expected to be low. Her results show too little hormone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recovery from nonthyroidal illness requiring repeat tests.** A transient thyrotropin rise follows severe nonthyroidal illness in a patient who is improving. Her history instead gives an iodine exposure in an autoimmune gland."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An iodine load can precipitate hypothyroidism when the thyroid is already abnormal. Her antibodies point to autoimmune disease, and her low free thyroxine shows overt hypothyroidism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transient Wolff–Chaikoff effect requiring observation is tempting because the effect of contrast is usually insignificant, but her antibodies and low free thyroxine show an abnormal gland that has failed.\n\nReference · Hazzard 8e, Ch. 98, pp. 1545–1548"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b31e127c805d6ecf0a4eff18",
+    "sourceIndex": 45075,
+    "kind": "practice",
+    "q": "A 74-year-old man with a year of intermittent claudication takes clopidogrel and atorvastatin, has stopped smoking and walks daily. His ankle-brachial index is 0.5. A painful ulcer at the tip of his left great toe has not healed in 6 weeks. What is the best next step?",
+    "o": [
+      "Endovascular revascularization of the leg",
+      "Supervised exercise therapy three times a week",
+      "Cilostazol in addition to his current treatment",
+      "Local wound care with offloading footwear"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A painful toe ulcer that does not heal, with a low ankle-brachial index, is tissue loss from peripheral artery disease. Perfusion should now be restored, preferably by an endovascular approach.**\n\n**A. Endovascular revascularization of the leg.** His nonhealing ulcer is tissue loss, for which an endovascular procedure is the preferred initial treatment, with fewer major complications than open surgery.\n**B. Supervised exercise therapy three times a week.** This is first-line treatment for claudication and lengthens walking distance, but it is not enough once tissue loss has appeared. It would be the choice for claudication with intact skin.\n**C. Cilostazol in addition to his current treatment.** It can improve walking distance in claudication, but walking distance is not what now threatens his toe. It could be considered for claudication with intact skin, with caution in heart failure.\n**D. Local wound care with offloading footwear.** Local care treats the ulcer but leaves the arterial insufficiency unchanged. It could be the main treatment for a pressure ulcer on a foot with a normal ankle-brachial index.\n\nTrap: Supervised exercise therapy three times a week is tempting because he has claudication and exercise comes first, but the nonhealing ulcer means he no longer has claudication alone.\n\nReference · Hazzard 8e, Ch. 78, pp. 1210–1212",
+    "ref": "Hazzard 8e, Ch. 78, pp. 1210–1212",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "78",
+    "chapterTitle": "PERIPHERAL VASCULAR DISEASE",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 78, pp. 1210–1212",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Endovascular revascularization of the leg.** His nonhealing ulcer is tissue loss, for which an endovascular procedure is the preferred initial treatment, with fewer major complications than open surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Supervised exercise therapy three times a week.** This is first-line treatment for claudication and lengthens walking distance, but it is not enough once tissue loss has appeared. It would be the choice for claudication with intact skin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cilostazol in addition to his current treatment.** It can improve walking distance in claudication, but walking distance is not what now threatens his toe. It could be considered for claudication with intact skin, with caution in heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Local wound care with offloading footwear.** Local care treats the ulcer but leaves the arterial insufficiency unchanged. It could be the main treatment for a pressure ulcer on a foot with a normal ankle-brachial index."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A painful toe ulcer that does not heal, with a low ankle-brachial index, is tissue loss from peripheral artery disease. Perfusion should now be restored, preferably by an endovascular approach.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supervised exercise therapy three times a week is tempting because he has claudication and exercise comes first, but the nonhealing ulcer means he no longer has claudication alone.\n\nReference · Hazzard 8e, Ch. 78, pp. 1210–1212"
+      }
+    ]
+  },
+  {
+    "id": "mcq-0334f1a4800ec34125380d3e",
+    "sourceIndex": 45076,
+    "kind": "practice",
+    "q": "An 81-year-old man was admitted four days ago with acute dissection of the descending thoracic aorta. On a beta-blocker, his pulse is 74/min and blood pressure 126/72 mm Hg. Today his left leg is cold and pale, and its femoral pulse has disappeared. Which treatment is most appropriate?",
+    "o": [
+      "Thoracic endovascular aortic repair",
+      "Intensified antihypertensive therapy alone",
+      "Open surgical repair of the ascending aorta",
+      "Current therapy with repeat imaging in one month"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A descending aortic dissection that compromises flow to a major branch is complicated, so it calls for endovascular stent graft repair as well as medical therapy.**\n\n**A. Thoracic endovascular aortic repair.** His cold leg and newly absent femoral pulse show that a major branch is compromised, which is an indication for a stent graft. Open surgery is an alternative, particularly when endovascular repair is not feasible.\n**B. Intensified antihypertensive therapy alone.** Lowering systolic pressure to below 120 mm Hg remains part of his care, but medical therapy alone is not enough once perfusion of a leg is compromised. It is the preferred treatment for an uncomplicated, stable descending dissection.\n**C. Open surgical repair of the ascending aorta.** Emergency or urgent surgery is preferred when a dissection involves the ascending aorta. His dissection is in the descending thoracic aorta.\n**D. Current therapy with repeat imaging in one month.** Imaging at one month belongs to outpatient follow-up of a chronic descending dissection. His newly ischemic leg is an acute complication that needs treatment now.\n\nTrap: Intensified antihypertensive therapy alone is tempting because descending dissections are often managed medically, but acute limb ischemia makes this one complicated.\n\nReference · Harrison 22e, Ch. 291, pp. 2169–2170",
+    "ref": "Harrison 22e, Ch. 291, pp. 2169–2170",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch291",
+    "chapterTitle": "Harrison 22e ch. 291 – Diseases of the Aorta",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 291, pp. 2169–2170",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thoracic endovascular aortic repair.** His cold leg and newly absent femoral pulse show that a major branch is compromised, which is an indication for a stent graft. Open surgery is an alternative, particularly when endovascular repair is not feasible."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intensified antihypertensive therapy alone.** Lowering systolic pressure to below 120 mm Hg remains part of his care, but medical therapy alone is not enough once perfusion of a leg is compromised. It is the preferred treatment for an uncomplicated, stable descending dissection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Open surgical repair of the ascending aorta.** Emergency or urgent surgery is preferred when a dissection involves the ascending aorta. His dissection is in the descending thoracic aorta."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Current therapy with repeat imaging in one month.** Imaging at one month belongs to outpatient follow-up of a chronic descending dissection. His newly ischemic leg is an acute complication that needs treatment now."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A descending aortic dissection that compromises flow to a major branch is complicated, so it calls for endovascular stent graft repair as well as medical therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intensified antihypertensive therapy alone is tempting because descending dissections are often managed medically, but acute limb ischemia makes this one complicated.\n\nReference · Harrison 22e, Ch. 291, pp. 2169–2170"
+      }
+    ]
+  },
+  {
+    "id": "mcq-2ebb28b0bc7afba02788ec7a",
+    "sourceIndex": 45077,
+    "kind": "practice",
+    "q": "An 83-year-old woman has had epigastric discomfort for six months. It comes on as she carries shopping upstairs and resolves after five minutes of rest. Omeprazole has not helped, and gastroscopy was normal. Physical examination and resting electrocardiogram are normal. Which investigation is most appropriate next?",
+    "o": [
+      "Cardiac stress testing",
+      "Ambulatory electrocardiographic monitoring",
+      "Abdominal ultrasonography",
+      "Computed tomography of the abdomen"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In old age angina may be felt in the epigastrium. Discomfort that comes with exertion and resolves with rest calls for testing for ischemia, even when the resting electrocardiogram is normal.**\n\n**A. Cardiac stress testing.** Epigastric pain can be an anginal equivalent at her age, and hers starts with exertion and stops with rest. Stress testing looks for ischemia; with a normal resting electrocardiogram, exercise electrocardiography is a usual first form, using a gentler protocol if needed.\n**B. Ambulatory electrocardiographic monitoring.** Ambulatory monitoring would suit unpredictable episodes with palpitations or presyncope. Her discomfort is provoked by exertion, so the test should apply exertion.\n**C. Abdominal ultrasonography.** A normal gastroscopy leaves other abdominal causes open, but discomfort tied to exertion and relieved by rest points to the heart. Ultrasonography would be reasonable if attacks followed meals and had no link to exertion.\n**D. Computed tomography of the abdomen.** Abdominal imaging would suit constant pain with weight loss or a palpable mass. Her discomfort is brief and exertional, so ischemia is examined first.\n\nTrap: Abdominal ultrasonography is tempting after a normal gastroscopy, but the link with exertion and relief by rest makes angina the explanation to test first.\n\nReference · Hazzard 8e, Ch. 74, pp. 1136–1138",
+    "ref": "Hazzard 8e, Ch. 74, pp. 1136–1138",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "74",
+    "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 74, pp. 1136–1138",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cardiac stress testing.** Epigastric pain can be an anginal equivalent at her age, and hers starts with exertion and stops with rest. Stress testing looks for ischemia; with a normal resting electrocardiogram, exercise electrocardiography is a usual first form, using a gentler protocol if needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ambulatory electrocardiographic monitoring.** Ambulatory monitoring would suit unpredictable episodes with palpitations or presyncope. Her discomfort is provoked by exertion, so the test should apply exertion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abdominal ultrasonography.** A normal gastroscopy leaves other abdominal causes open, but discomfort tied to exertion and relieved by rest points to the heart. Ultrasonography would be reasonable if attacks followed meals and had no link to exertion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Computed tomography of the abdomen.** Abdominal imaging would suit constant pain with weight loss or a palpable mass. Her discomfort is brief and exertional, so ischemia is examined first."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In old age angina may be felt in the epigastrium. Discomfort that comes with exertion and resolves with rest calls for testing for ischemia, even when the resting electrocardiogram is normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Abdominal ultrasonography is tempting after a normal gastroscopy, but the link with exertion and relief by rest makes angina the explanation to test first.\n\nReference · Hazzard 8e, Ch. 74, pp. 1136–1138"
+      }
+    ]
+  },
+  {
+    "id": "mcq-33622e2328709e72547c7e01",
+    "sourceIndex": 45078,
+    "kind": "practice",
+    "q": "A 76-year-old overweight man with hereditary spherocytosis and mild anemia feels well at a routine visit. Glycated hemoglobin is 6.1%. What is the best next step?",
+    "o": [
+      "Begin a structured weight-loss program",
+      "Schedule rescreening in three years",
+      "Repeat the glycated hemoglobin test",
+      "Measure his fasting plasma glucose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When red cells survive for a shorter time, glycated hemoglobin reads falsely low. His value cannot establish his glycemic stage, so fasting plasma glucose is needed.**\n\n**A. Begin a structured weight-loss program.** Lifestyle intervention helps prevent progression from prediabetes and would fit a reliable result in that range, but his true glycemia may already be in the diabetes range.\n**B. Schedule rescreening in three years.** A delay of this length relies on a trustworthy reassuring result, and his excess weight also places him in a high-risk group for which yearly testing should be considered.\n**C. Repeat the glycated hemoglobin test.** A second sample carries the same downward bias, although repeating it would suit a man with normal red cell survival whose first value was at least 6.5%.\n**D. Measure his fasting plasma glucose.** Spherocytosis shortens red cell survival, so a direct glucose measurement is needed, and a value of at least 126 mg/dL would meet a diabetes criterion that requires confirmation.\n\nTrap: Begin a structured weight-loss program is tempting because 6.1% looks like prediabetes in an overweight man, but his spherocytosis means this value may understate his glycemia.\n\nReference · Hazzard 8e, Ch. 99, pp. 1559–1561.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1559–1561",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1559–1561",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin a structured weight-loss program.** Lifestyle intervention helps prevent progression from prediabetes and would fit a reliable result in that range, but his true glycemia may already be in the diabetes range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Schedule rescreening in three years.** A delay of this length relies on a trustworthy reassuring result, and his excess weight also places him in a high-risk group for which yearly testing should be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the glycated hemoglobin test.** A second sample carries the same downward bias, although repeating it would suit a man with normal red cell survival whose first value was at least 6.5%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure his fasting plasma glucose.** Spherocytosis shortens red cell survival, so a direct glucose measurement is needed, and a value of at least 126 mg/dL would meet a diabetes criterion that requires confirmation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When red cells survive for a shorter time, glycated hemoglobin reads falsely low. His value cannot establish his glycemic stage, so fasting plasma glucose is needed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Begin a structured weight-loss program is tempting because 6.1% looks like prediabetes in an overweight man, but his spherocytosis means this value may understate his glycemia.\n\nReference · Hazzard 8e, Ch. 99, pp. 1559–1561."
+      }
+    ]
+  },
+  {
+    "id": "mcq-38c727f43a13c7d5a930d502",
+    "sourceIndex": 45079,
+    "kind": "practice",
+    "q": "A 73-year-old man was admitted with diabetic ketoacidosis two months ago without an evident trigger. Islet autoantibodies are negative. Home glucose is now near target on insulin, and stimulated C-peptide remains very low. He asks to stop injections. What is the best plan?",
+    "o": [
+      "Continue insulin as a permanent part of his treatment",
+      "Continue insulin for six months, then withdraw it",
+      "Change to metformin with home glucose checks",
+      "Taper insulin while adding a sulfonylurea"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ketoacidosis with persisting severe insulin deficiency indicates a type 1 pattern even without detectable autoimmunity. He needs ongoing insulin.**\n\n**A. Continue insulin as a permanent part of his treatment.** His ketoacidosis and very low C-peptide show severe insulin deficiency, which is called idiopathic type 1 diabetes when no autoimmunity is detected.\n**B. Continue insulin for six months, then withdraw it.** A preset stopping date ignores his very low insulin secretion, and withdrawal would need evidence that secretion had recovered.\n**C. Change to metformin with home glucose checks.** This would suit type 2 diabetes with preserved secretion, whereas severe absolute deficiency is usually absent in that disorder and ketoacidosis is not part of it.\n**D. Taper insulin while adding a sulfonylurea.** Reducing insulin would leave his deficiency uncovered, although a supervised taper could be considered if repeat testing showed recovered secretion.\n\nTrap: Change to metformin with home glucose checks is tempting because he is older and antibody negative, but his very low C-peptide shows that severe insulin deficiency persists.\n\nReference · Hazzard 8e, Ch. 99, pp. 1559–1560.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1559–1560",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1559–1560",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue insulin as a permanent part of his treatment.** His ketoacidosis and very low C-peptide show severe insulin deficiency, which is called idiopathic type 1 diabetes when no autoimmunity is detected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue insulin for six months, then withdraw it.** A preset stopping date ignores his very low insulin secretion, and withdrawal would need evidence that secretion had recovered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Change to metformin with home glucose checks.** This would suit type 2 diabetes with preserved secretion, whereas severe absolute deficiency is usually absent in that disorder and ketoacidosis is not part of it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Taper insulin while adding a sulfonylurea.** Reducing insulin would leave his deficiency uncovered, although a supervised taper could be considered if repeat testing showed recovered secretion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ketoacidosis with persisting severe insulin deficiency indicates a type 1 pattern even without detectable autoimmunity. He needs ongoing insulin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Change to metformin with home glucose checks is tempting because he is older and antibody negative, but his very low C-peptide shows that severe insulin deficiency persists.\n\nReference · Hazzard 8e, Ch. 99, pp. 1559–1560."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cb776c27783aeeca963cad68",
+    "sourceIndex": 45080,
+    "kind": "practice",
+    "q": "A 76-year-old woman with type 2 diabetes and a body mass index of 34 takes metformin. Glycated hemoglobin is above her goal. Estimated glomerular filtration rate was 28 in June and 26 mL/min/1.73 m² in October. Which statement best describes her drug options?",
+    "o": [
+      "Her metformin can continue at a reduced daily dose",
+      "Sitagliptin can be added at its usual daily dose",
+      "Exenatide can be added at its usual twice-daily dose",
+      "Dulaglutide can be added at its usual weekly dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An estimated glomerular filtration rate (eGFR) persistently below 30 mL/min/1.73 m² rules out metformin and exenatide and requires adjusting sitagliptin. Dulaglutide needs no renal dose adjustment.**\n\n**A. Her metformin can continue at a reduced daily dose.** Metformin is contraindicated when the eGFR is below 30 mL/min/1.73 m², and both her results are lower. Dose adjustment with monitoring applies to kidney disease above that limit.\n**B. Sitagliptin can be added at its usual daily dose.** Sitagliptin requires a renal dose adjustment, so the usual dose does not fit her kidney function. It would fit a patient with a preserved eGFR.\n**C. Exenatide can be added at its usual twice-daily dose.** Exenatide should be avoided when the eGFR is below 30 mL/min/1.73 m². It could be considered at a higher eGFR.\n**D. Dulaglutide can be added at its usual weekly dose.** Dulaglutide needs no renal adjustment, and its weight-lowering effect suits her body mass index of 34. Nausea and vomiting should be watched for.\n\nTrap: Sitagliptin can be added at its usual daily dose is tempting because its drug class is usable in renal impairment, but sitagliptin itself needs a dose adjustment.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1578.",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1576–1578",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1576–1578",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her metformin can continue at a reduced daily dose.** Metformin is contraindicated when the eGFR is below 30 mL/min/1.73 m², and both her results are lower. Dose adjustment with monitoring applies to kidney disease above that limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sitagliptin can be added at its usual daily dose.** Sitagliptin requires a renal dose adjustment, so the usual dose does not fit her kidney function. It would fit a patient with a preserved eGFR."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exenatide can be added at its usual twice-daily dose.** Exenatide should be avoided when the eGFR is below 30 mL/min/1.73 m². It could be considered at a higher eGFR."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dulaglutide can be added at its usual weekly dose.** Dulaglutide needs no renal adjustment, and its weight-lowering effect suits her body mass index of 34. Nausea and vomiting should be watched for."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An estimated glomerular filtration rate (eGFR) persistently below 30 mL/min/1.73 m² rules out metformin and exenatide and requires adjusting sitagliptin. Dulaglutide needs no renal dose adjustment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sitagliptin can be added at its usual daily dose is tempting because its drug class is usable in renal impairment, but sitagliptin itself needs a dose adjustment.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1578."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9faf4cff94d85c19fd6d485e",
+    "sourceIndex": 45071,
+    "kind": "practice",
+    "q": "בן 84 מאושפז במחלקה פנימית בשל החמרה של אי־ספיקת לב. השלב החריף חלף, אך הוא זקוק עוד לשבוע לטיפול תרופתי בעירוי ולניטור רפואי וסיעודי צמוד, ואינו יכול לחזור לביתו. הרופא המטפל מבקש להעבירו למרכז רפואי גריאטרי. מה נדרש לפני ההעברה?",
+    "o": [
+      "קבלת אישור מראש מהגריאטר המחוזי של משרד הבריאות",
+      "קבלת אישור מראש מלשכת הבריאות המחוזית באזור מגוריו",
+      "קבלת אישור מראש מקופת החולים שבה מבוטח המטופל",
+      "קבלת אישור מראש מראש האגף לגריאטריה במשרד הבריאות"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל שהשלב החריף חלף אצלו וזקוק עוד לזמן קצר לניטור וטיפול רפואי וסיעודי הוא תת־אקוטי. הפנייתו למרכז רפואי גריאטרי טעונה אישור מראש של קופת החולים.**\n\n**א. קבלת אישור מראש מהגריאטר המחוזי של משרד הבריאות.** הגריאטר המחוזי מקבל את נתוני המטופל כשמוגדר סיעודי או תשוש נפש ונזקק לקוד של משרד הבריאות, וכן כשיש חילוקי דעות על הגדרת מצבו. כאן המטופל תת־אקוטי ולא נדרש קוד, ולכן הוא אינו הגורם המאשר.\n**ב. קבלת אישור מראש מלשכת הבריאות המחוזית באזור מגוריו.** פונים ללשכת הבריאות המחוזית כשמטופל הוגדר סיעודי או תשוש נפש ואינו יכול לחזור לקהילה, כדי לקבל מימון בקוד של משרד הבריאות. מטופל תת־אקוטי אינו מוגדר כך, ולכן אין בפנייה זו צורך.\n**ג. קבלת אישור מראש מקופת החולים שבה מבוטח המטופל.** לאחר השלב החריף הוא עדיין זקוק לעירוי ולניטור צמוד לזמן קצר, ולכן הוא תת־אקוטי. הפניית מטופל כזה טעונה אישור מראש של קופת החולים, והיא תודיע לנציג בית החולים לאיזה מרכז רפואי גריאטרי ניתן להעבירו.\n**ד. קבלת אישור מראש מראש האגף לגריאטריה במשרד הבריאות.** העניין מועבר להכרעת ראש האגף רק כשחילוקי הדעות בין נציג הגורם המבטח לבית החולים לא נפתרו אצל הגריאטר המחוזי. כאן אין חילוקי דעות על הגדרת המצב.\n\nמלכודת: קבלת אישור מראש מהגריאטר המחוזי של משרד הבריאות מפתה מפני שהוא הגורם שאליו מועברים נתוני מטופל לקביעת מצבו ולקבלת קוד, אך מטופל תת־אקוטי אינו זקוק לקוד, והפנייתו למרכז רפואי גריאטרי טעונה אישור מראש של קופת החולים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 4.1, 4.8, 4.10 ו־5.2, עמ׳ 2–4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרה 9, עמ׳ 4",
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 4.1, 4.8, 4.10 ו־5.2, עמ׳ 2–4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרה 9, עמ׳ 4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 4.1, 4.8, 4.10 ו־5.2, עמ׳ 2–4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרה 9, עמ׳ 4",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". קבלת אישור מראש מהגריאטר המחוזי של משרד הבריאות.** הגריאטר המחוזי מקבל את נתוני המטופל כשמוגדר סיעודי או תשוש נפש ונזקק לקוד של משרד הבריאות, וכן כשיש חילוקי דעות על הגדרת מצבו. כאן המטופל תת־אקוטי ולא נדרש קוד, ולכן הוא אינו הגורם המאשר."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". קבלת אישור מראש מלשכת הבריאות המחוזית באזור מגוריו.** פונים ללשכת הבריאות המחוזית כשמטופל הוגדר סיעודי או תשוש נפש ואינו יכול לחזור לקהילה, כדי לקבל מימון בקוד של משרד הבריאות. מטופל תת־אקוטי אינו מוגדר כך, ולכן אין בפנייה זו צורך."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". קבלת אישור מראש מקופת החולים שבה מבוטח המטופל.** לאחר השלב החריף הוא עדיין זקוק לעירוי ולניטור צמוד לזמן קצר, ולכן הוא תת־אקוטי. הפניית מטופל כזה טעונה אישור מראש של קופת החולים, והיא תודיע לנציג בית החולים לאיזה מרכז רפואי גריאטרי ניתן להעבירו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". קבלת אישור מראש מראש האגף לגריאטריה במשרד הבריאות.** העניין מועבר להכרעת ראש האגף רק כשחילוקי הדעות בין נציג הגורם המבטח לבית החולים לא נפתרו אצל הגריאטר המחוזי. כאן אין חילוקי דעות על הגדרת המצב."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**מטופל שהשלב החריף חלף אצלו וזקוק עוד לזמן קצר לניטור וטיפול רפואי וסיעודי הוא תת־אקוטי. הפנייתו למרכז רפואי גריאטרי טעונה אישור מראש של קופת החולים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: קבלת אישור מראש מהגריאטר המחוזי של משרד הבריאות מפתה מפני שהוא הגורם שאליו מועברים נתוני מטופל לקביעת מצבו ולקבלת קוד, אך מטופל תת־אקוטי אינו זקוק לקוד, והפנייתו למרכז רפואי גריאטרי טעונה אישור מראש של קופת החולים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 4.1, 4.8, 4.10 ו־5.2, עמ׳ 2–4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרה 9, עמ׳ 4"
+      }
+    ]
+  },
+  {
+    "id": "mcq-debe08fc8098ed2678f6a8dc",
+    "sourceIndex": 45072,
+    "kind": "practice",
+    "q": "A 76-year-old woman with four years of multisite pain and an anxiety disorder avoids walking for fear of worsening pain. Knee radiographs last year showed mild changes, and her joints are cool and of normal contour. Examination today shows new weakness of ankle dorsiflexion with wasting of the calf in one leg. Which referral is best?",
+    "o": [
+      "Orthopedic surgeon to assess the knees for surgery",
+      "Rheumatologist to look for an inflammatory arthritis",
+      "Pain psychologist as part of an interdisciplinary team",
+      "Neurologist for a peripheral or central neuropathic condition"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Focal muscle weakness or atrophy on examination calls for evaluation of a peripheral or central neuropathic condition. That takes priority over attributing her pain to anxiety and fear avoidance.**\n\n**A. Orthopedic surgeon to assess the knees for surgery.** Her knee radiographs show only mild changes and her joints are of normal contour, and the new weakness and wasting are in the ankle and calf, so the knees do not explain the picture. It would fit a new or progressive structural finding at the knees.\n**B. Rheumatologist to look for an inflammatory arthritis.** Erythema or edema marks inflammation on examination, and her joints are cool and of normal contour. Warm, red or swollen joints would make this the right referral.\n**C. Pain psychologist as part of an interdisciplinary team.** Anxiety and fear avoidance can sustain chronic pain, and psychiatric conditions may indicate a need for interdisciplinary treatment with a pain psychologist. It would be the right referral if the examination showed no focal weakness, atrophy or sensory loss.\n**D. Neurologist for a peripheral or central neuropathic condition.** The neurologic examination looks for focal muscle weakness, atrophy or sensory impairment to rule out a peripheral or central neuropathic condition, and she now has weakness of ankle dorsiflexion with calf wasting in one leg. This finding needs explaining before her pain is attributed to psychological factors.\n\nTrap: Pain psychologist as part of an interdisciplinary team is tempting because her anxiety and fear of movement are real contributors to her pain, but new focal weakness with muscle wasting requires a neuropathic condition to be ruled out first.\n\nReference · Hazzard 8e, Ch. 68, p. 1058",
+    "ref": "Hazzard 8e, Ch. 68, p. 1058",
+    "images": [],
+    "topic": 14,
+    "law": false,
+    "chapter": "68",
+    "chapterTitle": "Pain Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 68, p. 1058",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Orthopedic surgeon to assess the knees for surgery.** Her knee radiographs show only mild changes and her joints are of normal contour, and the new weakness and wasting are in the ankle and calf, so the knees do not explain the picture. It would fit a new or progressive structural finding at the knees."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rheumatologist to look for an inflammatory arthritis.** Erythema or edema marks inflammation on examination, and her joints are cool and of normal contour. Warm, red or swollen joints would make this the right referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pain psychologist as part of an interdisciplinary team.** Anxiety and fear avoidance can sustain chronic pain, and psychiatric conditions may indicate a need for interdisciplinary treatment with a pain psychologist. It would be the right referral if the examination showed no focal weakness, atrophy or sensory loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neurologist for a peripheral or central neuropathic condition.** The neurologic examination looks for focal muscle weakness, atrophy or sensory impairment to rule out a peripheral or central neuropathic condition, and she now has weakness of ankle dorsiflexion with calf wasting in one leg. This finding needs explaining before her pain is attributed to psychological factors."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Focal muscle weakness or atrophy on examination calls for evaluation of a peripheral or central neuropathic condition. That takes priority over attributing her pain to anxiety and fear avoidance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pain psychologist as part of an interdisciplinary team is tempting because her anxiety and fear of movement are real contributors to her pain, but new focal weakness with muscle wasting requires a neuropathic condition to be ruled out first.\n\nReference · Hazzard 8e, Ch. 68, p. 1058"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b31f74bd706d5a94f93a8823",
+    "sourceIndex": 45073,
+    "kind": "practice",
+    "q": "בן 86 הובא למחלקה לרפואה דחופה לאחר נפילה קלה. הבדיקה והדימות תקינים, והוא מתהלך במקל ללא קושי, שולט בסוגרים ומסתייע בעזרה חלקית בלבוש וברחצה, כבעבר. הוא גר לבדו, ללא קרובים, והשכנה היחידה שסייעה לו עברה דירה. איזו אמירה מתארת בצורה הטובה ביותר את החלטת השחרור?",
+    "o": [
+      "הוא יאושפז במסגרת חוץ־ביתית מתאימה, כי אין מי שימשיך לטפל בו בביתו",
+      "הוא יופנה לשיקום באשפוז, כי הנפילה מצדיקה טיפול שיקומי לשיפור ההליכה",
+      "הוא ישתחרר לביתו, כי שחרור ממחלקה לרפואה דחופה נעשה למסגרת שממנה הגיע",
+      "הוא יופנה למחלקה סיעודית, כי הוא זקוק לעזרה בפעולות היומיום"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל עריר שלא ניתן להמשיך לטפל בו בביתו אינו חוזר לביתו עם שחרורו ממחלקה לרפואה דחופה אלא מאושפז במסגרת חוץ־ביתית מתאימה, אף שהכלל הרגיל הוא חזרה למסגרת שממנה בא.**\n\n**א. הוא יאושפז במסגרת חוץ־ביתית מתאימה, כי אין מי שימשיך לטפל בו בביתו.** הוא זקוק לעזרה חלקית בלבוש וברחצה, והשכנה היחידה שסייעה לו עברה דירה, והוא גר לבדו וללא קרובים. לכן הוא מטופל עריר שלא ניתן להמשיך לטפל בו בביתו.\n**ב. הוא יופנה לשיקום באשפוז, כי הנפילה מצדיקה טיפול שיקומי לשיפור ההליכה.** מטופל שיקומי הוא מי שזקוק לטיפול שיקומי לחזרה לתפקוד בעקבות מחלה המלווה בירידה תפקודית, ואילו כאן הוא מתהלך במקל ללא קושי ותפקודו כבעבר. אילו הנפילה הותירה אותו עם ירידה בהליכה הדורשת חזרה לתפקוד, היה מוגדר שיקומי ומופנה לשיקום.\n**ג. הוא ישתחרר לביתו, כי שחרור ממחלקה לרפואה דחופה נעשה למסגרת שממנה הגיע.** זהו הכלל הרגיל, אך הוא אינו חל על מטופל עריר שלא ניתן להמשיך לטפל בו בביתו. אילו השכנה עדיין סייעה לו או היה בן משפחה מטפל בביתו, היה חוזר לביתו.\n**ד. הוא יופנה למחלקה סיעודית, כי הוא זקוק לעזרה בפעולות היומיום.** מטופל סיעודי זקוק למעקב רפואי מיומן ממושך ובנוסף מרותק למיטה או לכיסא גלגלים, חסר שליטה בסוגרים או מתהלך בקושי, ואילו מי שזקוק לעזרה חלקית בלבד הוא תשוש. אילו היה מרותק לכיסא גלגלים או חסר שליטה בסוגרים וזקוק למעקב רפואי מיומן ממושך, היה מוגדר סיעודי.\n\nמלכודת: הוא ישתחרר לביתו, כי שחרור ממחלקה לרפואה דחופה נעשה למסגרת שממנה הגיע, אך השכנה היחידה שסייעה לו עברה דירה ואין מי שיטפל בו בביתו, ולכן הוא מטופל עריר שיאושפז במסגרת חוץ־ביתית מתאימה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 5.1 ו־5.1.2, עמ׳ 3, 4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרות 4, 5 ו־8, עמ׳ 2, 3",
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 5.1 ו־5.1.2, עמ׳ 3, 4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרות 4, 5 ו־8, עמ׳ 2, 3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 5.1 ו־5.1.2, עמ׳ 3, 4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרות 4, 5 ו־8, עמ׳ 2, 3",
+      "outcome": "VERIFIED",
+      "release": "v931"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הוא יאושפז במסגרת חוץ־ביתית מתאימה, כי אין מי שימשיך לטפל בו בביתו.** הוא זקוק לעזרה חלקית בלבוש וברחצה, והשכנה היחידה שסייעה לו עברה דירה, והוא גר לבדו וללא קרובים. לכן הוא מטופל עריר שלא ניתן להמשיך לטפל בו בביתו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הוא יופנה לשיקום באשפוז, כי הנפילה מצדיקה טיפול שיקומי לשיפור ההליכה.** מטופל שיקומי הוא מי שזקוק לטיפול שיקומי לחזרה לתפקוד בעקבות מחלה המלווה בירידה תפקודית, ואילו כאן הוא מתהלך במקל ללא קושי ותפקודו כבעבר. אילו הנפילה הותירה אותו עם ירידה בהליכה הדורשת חזרה לתפקוד, היה מוגדר שיקומי ומופנה לשיקום."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הוא ישתחרר לביתו, כי שחרור ממחלקה לרפואה דחופה נעשה למסגרת שממנה הגיע.** זהו הכלל הרגיל, אך הוא אינו חל על מטופל עריר שלא ניתן להמשיך לטפל בו בביתו. אילו השכנה עדיין סייעה לו או היה בן משפחה מטפל בביתו, היה חוזר לביתו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הוא יופנה למחלקה סיעודית, כי הוא זקוק לעזרה בפעולות היומיום.** מטופל סיעודי זקוק למעקב רפואי מיומן ממושך ובנוסף מרותק למיטה או לכיסא גלגלים, חסר שליטה בסוגרים או מתהלך בקושי, ואילו מי שזקוק לעזרה חלקית בלבד הוא תשוש. אילו היה מרותק לכיסא גלגלים או חסר שליטה בסוגרים וזקוק למעקב רפואי מיומן ממושך, היה מוגדר סיעודי."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**מטופל עריר שלא ניתן להמשיך לטפל בו בביתו אינו חוזר לביתו עם שחרורו ממחלקה לרפואה דחופה אלא מאושפז במסגרת חוץ־ביתית מתאימה, אף שהכלל הרגיל הוא חזרה למסגרת שממנה בא.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הוא ישתחרר לביתו, כי שחרור ממחלקה לרפואה דחופה נעשה למסגרת שממנה הגיע, אך השכנה היחידה שסייעה לו עברה דירה ואין מי שיטפל בו בביתו, ולכן הוא מטופל עריר שיאושפז במסגרת חוץ־ביתית מתאימה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, סעיפים 5.1 ו־5.1.2, עמ׳ 3, 4; משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, הגדרות 4, 5 ו־8, עמ׳ 2, 3"
+      }
+    ]
   }
 ]
