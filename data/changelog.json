@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v894",
+      "date": "2026-12-20",
+      "changes": [
+        "25 new practice questions on pneumonia, prosthetic joint and Clostridioides difficile infection, oncologic emergencies, calcium and acid-base disorders in older adults."
+      ]
+    },
+    {
       "version": "v893",
       "date": "2026-12-20",
       "changes": [
