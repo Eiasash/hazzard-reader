@@ -92,7 +92,7 @@ Painful diverticular disease causes crampy left lower quadrant pain relieved by 
 
 ### Diverticulitis and segmental colitis
 
-Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease (Harrison [p. 2578]). **Reduced visceral sensation** blunts rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
+Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease (Harrison [p. 2578]). **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
 
 **Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis (Harrison [p. 2579]). Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
 
@@ -137,7 +137,7 @@ Postinfectious urgency resembling diarrhea-predominant IBS can persist for weeks
 
 *Clostridioides (Clostridium) difficile* is an anaerobic, spore-forming, gram-positive bacillus and the leading cause of nosocomial infectious diarrhea. Frequent hospitalizations, antibiotic exposure, and institutional care drive high rates in older adults. **Two of three infections** occur at age 65 or older.
 
-Antibiotics disrupt normal colonic flora. Ampicillin, amoxicillin, cephalosporins, and clindamycin are the commonest triggers, though any antibiotic can cause disease. Patients who mount a rapid antitoxin antibody response remain asymptomatic carriers, whereas others develop colitis. Risk factors include (<a href="?chapter=84#book-table-84-5">Table 84-5</a>):
+Antibiotics disrupt normal colonic flora. Ampicillin, amoxicillin, cephalosporins, and clindamycin are the commonest triggers, though any antibiotic can cause disease. Patients with intact immune systems who mount an early antitoxin antibody response usually become asymptomatic carriers, whereas others develop colitis. Risk factors include (<a href="?chapter=84#book-table-84-5">Table 84-5</a>):
 - Antimicrobials and older age.
 - Nasogastric tubes and GI procedures.
 - Acid suppression.
@@ -173,7 +173,7 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 - Three or more mild-to-moderate episodes after failed tapering.
 - Two or more hospitalizations.
 - Moderate disease unresponsive after 1 week.
-- Severe, or even fulminant, disease that has not responded to 48 hours of standard therapy.
+- Possibly severe, or even fulminant, disease that has not responded to 48 hours of standard therapy.
 
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
@@ -286,7 +286,7 @@ Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 
 
 Small bowel ischemia is uncommon and typically results from superior mesenteric artery (SMA) occlusion. Acute thromboembolic occlusion causes catastrophic pan-intestinal ischemia with hemodynamic instability and a very poor prognosis in older adults.
 
-Progressive atherosclerotic narrowing produces **intestinal angina** (postprandial cramping pain), postprandial diarrhea, and weight loss from food fear. Early symptoms are nonspecific and this condition is often overlooked. CT angiography has largely replaced conventional angiography as a safer diagnostic test. Endovascular angioplasty is safer than open vascular surgery in older patients.
+Progressive atherosclerotic narrowing produces **intestinal angina** (postprandial cramping pain), postprandial diarrhea, and weight loss from food fear. Early symptoms are nonspecific and this condition is often overlooked. CT angiography is increasingly used instead of conventional angiography as it is safer and less invasive. Endovascular angioplasty is safer than open vascular surgery in older patients.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309</a>.</p>
 
@@ -301,7 +301,7 @@ About **90%** exceed age 60 with atherosclerosis; up to 10% have colon cancer, s
 - Vasculitis, hypercoagulability, and volvulus.
 - Drugs: digitalis, estrogens, vasopressin, pseudoephedrine, cocaine, NSAIDs, saline laxatives, and psychotropic agents.
 
-Patients typically develop mild crampy left lower quadrant pain. Bloody diarrhea or hematochezia with minimal blood loss follows within 24 hours. Severe pain suggests transmural necrosis, whereas major bleeding points to another source.
+Patients typically develop mild crampy left lower quadrant pain. Bloody diarrhea or hematochezia with minimal blood loss follows within 24 hours. Severe pain is unusual and may indicate transmural necrosis, whereas major bleeding points to another source.
 
 The sigmoid colon is affected in 50% to 60% of cases and the rectum in under 10%. Exclude *Salmonella*, *Shigella*, *Campylobacter*, and *Escherichia coli* O157:H7 in every case. Unlike small bowel ischemia, flow usually normalizes before presentation, making angiography unnecessary and prognosis favorable.
 

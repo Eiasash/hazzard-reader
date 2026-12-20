@@ -248910,6 +248910,36 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/84s/sentence/2ad87fb2514876be9e3f@2ad87fb2514876be9e3f5a118cc94a1fd80163b4c573fcff32eeda1efa510ab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "Severe pain is unusual and may",
+      "sha256": "7c61f4174fe22b8e7bef4454c7bd0856382bd06eceb1d690e841b45a311fdf14"
+    },
+    "study/84s/sentence/3f9a085b1e49f74b99db@3f9a085b1e49f74b99dbf3363e1224168f24350359228acfd64f21b2e9b66193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1309",
+      "firstSix": "Angiography is needed however CT angiography",
+      "sha256": "97295196a99a842813dfe0e6f8ebc330ff396a96ed3b51e41c4abda8d39bac48"
+    },
+    "study/84s/sentence/605b1349152131343d51@605b1349152131343d51078faa539e77fe0cca3dc030a149aa5dfb81c5763959": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1303",
+      "firstSix": "Due to decreased visceral sensation older",
+      "sha256": "4d94904df200cd46369ba0ddec9bf99128932dc6d841cc6535c8e4c67d765ce9"
+    },
+    "study/84s/sentence/97cbb961d2b5a04faa43@97cbb961d2b5a04faa43acd444fd4edddb4cd6a8b4b87ae25817c649854949e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Possibly severe even fulminant CDI with",
+      "sha256": "47fbdc390e1be5031c98705f8848421f9d6d28d37c186f54507739c0b79d975c"
+    },
+    "study/84s/sentence/c6dcbaeb345c1ee2c032@c6dcbaeb345c1ee2c032fa8ebbd574df1aaf61a4419daf9b16cb356e5aea7e8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1304",
+      "firstSix": "Patients with intact immune systems and",
+      "sha256": "0f9e1aa8e3bfb495921cbabebcc9b150fa8c5e1d45aba27775ea1605bd76e9bb"
     }
   },
   "corrections": {
@@ -253330,8 +253360,8 @@
       "change": "bf6abbf656e5ee246c787671aa462d7b1fca1dfacf86b59f9d480755280f723a"
     },
     "study/84s": {
-      "issue": "agy-area6#2",
-      "change": "d1899db1d4c42bc7237b630c1a07c6b3b6f8d38a8d344817ab28a8fd622c65b2"
+      "issue": "hazzard-study#ch84",
+      "change": "5cbdbcf58da7ca1823605a95412bfcbddf7ecc5d61955f76e1598ea48c8fcc23"
     },
     "study/87s": {
       "issue": "agystudy-b1-study-87s",
