@@ -210067,66 +210067,6 @@
       "firstSix": "Most diagnoses are readily made after",
       "sha256": "705fb3907cd199ca5f825ad02c5968baa6fd001ee097b899382a74e979a24d17"
     },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/opening@0cb8d883de0503e37c2e46ef0f710f1df0319474d59eb877b5bd1a64363f988e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/0@b16dba83f6a21c5b05cd9154d32721f7294c0727c9c4e450f4b24fd1c491f9d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Avoid arguing or trying to reason",
-      "sha256": "49e7bf438f0adc47db71c7036b43f6249f31a2c211406d62abf9a9955438c6cb"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/0@e2c8cae4d09018948480952107548a9a1c68b754d580df792608bd878227764c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "If a risk/benefit assessment favors the",
-      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/1@bd89fadca5f82bef94234cc2c19a28cad560eb4d5c91a77fcbe7dfbf7fb4e806": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "In patients whose antipsychotic medications are",
-      "sha256": "1e919fc9cbe1d4c54a348499d02e6937660addcbc47a6d6660765fdeac8fd6b8"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/1@d7494496a65034b34573ab30026f35c594c33694b40f0e506032d42382beb243": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/2@4f9349b873f9182a8105aabf9bf538af579ad0b4b8e74df48bfb220f51603aa6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Antipsychotics Antipsychotics provide at times considerable",
-      "sha256": "73eca86d6ce609160fda422a8d9d6ba4347feaebc188c09bd386b0b32ffd87c3"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/2@a900334985776b86c10e383a0137bff6c871bd8b23487d89060981fc916ab4ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Long-acting injectable antipsychotics should not be",
-      "sha256": "b45b22aa466e9b74f47451f8f4f071fc6baf266991a43f05596448eab710e733"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/3@13bd4630eddef7168425d6858d307d65fc801c420e4510da955205a101793ab3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "The use of antipsychotics in patients",
-      "sha256": "995a08ac940a14e590847208378936179b786db147de7b991ca260632034ae6f"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/option/3@d61a151b3938b15e08e124dd5810d31c728b1e715f7c87fc9d25b7c48324a758": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Avoid arguing or trying to reason",
-      "sha256": "49e7bf438f0adc47db71c7036b43f6249f31a2c211406d62abf9a9955438c6cb"
-    },
-    "question/mcq-f94d3802bb4c044c7bc91c4d/trap@b8d44840475dbc95e8c777000148cb7ec66ad678eac73fba8528a31f2eed5c91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "Avoid arguing or trying to reason",
-      "sha256": "49e7bf438f0adc47db71c7036b43f6249f31a2c211406d62abf9a9955438c6cb"
-    },
     "question/mcq-fb4a9ab1908e640ab2987c4a/opening@1bbd1836c57660959fa61b12a7f27d18fcf3a993b31afbf11cc5250a12e3342f": {
       "source": "Hazzard 8e",
       "locator": "p. 411",
