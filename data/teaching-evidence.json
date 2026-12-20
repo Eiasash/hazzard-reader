@@ -252540,6 +252540,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch85-study-20@5a181d07a1d8c9818f5ce011cee951ef4a3649c2c637396a4c13536df80c3082": {
+      "source": "guidelines/ACG-2024-H-pylori-treatment-guideline-Chey-AmJGastroenterol.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "For treatment-naive patients with H pylori",
+      "sha256": "af31daf1ce5766906b09efe77b03a65e3d6ce02d623d39ee4c87f8f490e3751e"
     }
   },
   "corrections": {
@@ -278253,7 +278259,7 @@
     },
     "flashcard/ch85-study-20": {
       "issue": "hazzard-study#ch85",
-      "change": "49519b2b46176670cba6b79d16430c04b18be79daf7d5bbd1bac9a31486cf28f"
+      "change": "c707e1099b60c56737b9b7c951d9de7ad98caf747842e9d0415a6fc44faec3c9"
     },
     "flashcard/ch56-study-7": {
       "issue": "hazzard-study#ch56",
