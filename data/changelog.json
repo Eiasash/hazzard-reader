@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v932",
+      "date": "2026-12-20",
+      "changes": [
+        "New practice questions and clearer wording across many topics."
+      ]
+    },
+    {
       "version": "v931",
       "date": "2026-12-20",
       "changes": [
