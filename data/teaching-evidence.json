@@ -246685,6 +246685,18 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/25s/row/e77fa28fc597563976a8@e77fa28fc597563976a8751ea7140ac69438f2f65120ea6462a3647564bc36fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 347",
+      "firstSix": "The social cognitive theory is probably",
+      "sha256": "af376471a223ca3819a6b4e80d98981d6d65e90a66287e64bafc672dd5071fc4"
+    },
+    "study/25s/sentence/96b8f8ad035e6bda28fb@96b8f8ad035e6bda28fb4463fef052e095a548bb055014e40c74d3d81f95bb14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 350",
+      "firstSix": "Some older people have severe illness",
+      "sha256": "1366e4a2c965f78b9fa13e346485665b5a53e6e37836ce87bef7cf1c902692fe"
+    },
     "flashcard/ch67-concurrent-oncology@d1bf414fdcd007e7385320f59aa9256b61596d5306925273481ac460c80142bf": {
       "source": "Hazzard 8e",
       "locator": "p. 1047",
@@ -258218,8 +258230,8 @@
       "change": "cd971e7f7729a6cb0361567374979fc20e1b3c16a0065b22d1f5fc88d4680d8d"
     },
     "study/25s": {
-      "issue": "r2-pg8#90/91",
-      "change": "661aa713ca7e66e4cbc7d95b460bcf8d6c218d37ce8ed967940731ad8edb558f"
+      "issue": "hazzard-study#ch25",
+      "change": "509b3c51d9b902f6427c8f3bc929b238b5e88312c5500840a7ba21d64da57af8"
     },
     "study/H375s": {
       "issue": "r2-pg8#81",
