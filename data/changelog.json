@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v912",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 27 rehabilitation, pressure injury, and geriatric neurology practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v911",
       "date": "2026-12-20",
       "changes": [
