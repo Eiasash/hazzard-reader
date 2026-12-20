@@ -2,13 +2,6 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v889",
-      "date": "2026-12-20",
-      "changes": [
-        "43 new practice questions (batch 6)"
-      ]
-    },
-    {
       "version": "v888",
       "date": "2026-12-20",
       "changes": [
