@@ -4033,12 +4033,6 @@
       "sha256": "520136c69a82b5eb8daf26cfa41e32a7560f6dd117f35c01d1d2b482a1ce7721",
       "source": "Harrison 22e"
     },
-    "flashcard/ch67-concurrent-oncology@2dd7d98468858bb35cede6472c97417f457f7c7996e482dfa3f3dca2b3deebe7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1047",
-      "firstSix": "Notably the statistical significance in many",
-      "sha256": "678f3728370aa36ef98bc857362aabb73880991357ed14b99df21bd9be661a66"
-    },
     "flashcard/ch67-dementia-burden@b1e24264c3872610317bfd2c47d6181798ad5ae316ac9515b2fbf07fed03d786": {
       "source": "guidelines/PubMed-9152728-McCarthy-1997-IJGP-experience-of-dying-with-dementia-abstract.txt",
       "locator": "section: CONCLUSION",
@@ -246943,6 +246937,18 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "flashcard/ch67-concurrent-oncology@d1bf414fdcd007e7385320f59aa9256b61596d5306925273481ac460c80142bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1047",
+      "firstSix": "Notably the statistical significance in many",
+      "sha256": "678f3728370aa36ef98bc857362aabb73880991357ed14b99df21bd9be661a66"
+    },
+    "study/67s/sentence/9515dd002de2e33cf721@9515dd002de2e33cf72177e0c6e4bddd70c8a2ff9a1e2ac86aa24394741de820": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+      "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
+    },
     "study/39s/row/e947dc8302a826b5d035@e947dc8302a826b5d035a2f7ad44fcb6f462b3368c05bf187cda17348575ab4a": {
       "source": "Hazzard 8e",
       "locator": "p. 583",
@@ -256276,8 +256282,8 @@
       "issue": "audit-az-61s"
     },
     "study/67s": {
-      "change": "ddec1ba83b75e4c6b3e4b2a6c015bb20366dde95cb3dc20ec1dcdf1e7adacea3",
-      "issue": "numbers-n1#53/118/119/120/121"
+      "issue": "hazzard-study#ch67",
+      "change": "1bca4bc5e2c42d47c5aaaf0687130d1352f9529840dcb6f96c2219b62e7f2c3f"
     },
     "study/70s": {
       "issue": "hazzard-study#ch70",
@@ -257444,8 +257450,8 @@
       "change": "f48b29987879e22df1446431eb15eb3b2c81ffd096574fa00dd0a9f329ebd0a9"
     },
     "flashcard/ch67-concurrent-oncology": {
-      "issue": "r2-fc#0",
-      "change": "56ef3b21bbe05936685743076d2dae5e091f5871818798140753f408f4ba4065"
+      "issue": "hazzard-study#ch67",
+      "change": "2c6f86c1cc4f9863b7da9961e5e67261419ec7282c536ca7bcd4c1a3f8983d1d"
     },
     "flashcard/ch67-dementia-burden": {
       "issue": "r2-fc#82",
