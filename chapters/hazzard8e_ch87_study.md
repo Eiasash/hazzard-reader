@@ -477,7 +477,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Naldemedine / naloxegol | PAMORAs for opioid constipation | RR 1.51 (52% vs 35%) / RR 1.43 (42% vs 29%) |
 | Methylnaltrexone | PAMORA for opioid constipation | Option for refractory opioid-induced constipation |
 
-> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline. Reserve alvimopan for postoperative ileus — FDA alvimopan label.
+> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline.
 
 ### Stepwise treatment regimens
 
@@ -522,7 +522,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 *[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution.]* [p. 1373]
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019); FDA alvimopan label</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
 
 ## Book quirks
