@@ -251622,6 +251622,24 @@
       "locator": "p. 1058",
       "firstSix": "A neurologic examination for signs of",
       "sha256": "d4bd2d52511f1a35f7ff561da74c98249ecb05901ff4bf329448a77fface2682"
+    },
+    "study/19s/sentence/3a21bc71ae435e1132ca@3a21bc71ae435e1132ca24de8d3c9f6804a4208f49da9ad43d29f7576a0e17a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 263",
+      "firstSix": "Efforts devoted to improving quality metrics",
+      "sha256": "317ef624ff240c44ba0be1b94f4059a12f1512bd8f180fe619f8415811ae159a"
+    },
+    "study/19s/sentence/d063afc3a6d646123b02@d063afc3a6d646123b02dfe23a137e5bc3cd52f08821e01e976924d4353f5c81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 266",
+      "firstSix": "A provider who successfully coordinates a",
+      "sha256": "4c615a4a56a0612adab2665e70de2d1b69c8db78698fe2aa0958d724fd69e1b6"
+    },
+    "study/19s/sentence/eddb7b52806809e93588@eddb7b52806809e935880d8afb447bf3fd28c0c2a6b5d64e6251f3eae1c35828": {
+      "source": "Hazzard 8e",
+      "locator": "p. 263",
+      "firstSix": "Costcontainment efforts without a focus on",
+      "sha256": "c4ca559a55b84d7003c195639a046cedd291aea0e4bac174f5a426d958629104"
     }
   },
   "corrections": {
@@ -256942,8 +256960,8 @@
       "issue": "r2-pg4#64"
     },
     "study/19s": {
-      "change": "3330cbc8bf25ea80bcafc20250e265ced41b6528a108e68f3551d822bf24e810",
-      "issue": "r2-pg4#88"
+      "issue": "hazzard-study#ch19",
+      "change": "4f0d16f664fbe3c58bea1878ffcd009586ed9ddab4b783a958fe9e327fa39148"
     },
     "study/64s": {
       "issue": "hazzard-study#ch64",
