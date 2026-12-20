@@ -162,8 +162,9 @@ paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
 # Check the generated bank in Chrome before publishing packs. Push and vet
 # independently run the trusted checks on the exact release commit.
-# The joined stylesheet replaces its sources on the site, except those the separate guide page links.
-paths -= core_sources - set(re.findall(r'href="(css/[^"?#]+\.css)"', (ROOT / 'guide.html').read_text(encoding='utf-8')))
+# The joined stylesheet replaces its sources on the site. The separate guide page links its own styles.
+paths -= core_sources
+paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', (ROOT / 'guide.html').read_text(encoding='utf-8')))
 from site_rules_check import check as check_site, check_rendered_headings
 faults = check_site(ROOT, browser=False) or check_rendered_headings(ROOT)
 if faults:
