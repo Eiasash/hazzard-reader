@@ -25017,7 +25017,7 @@
       "past": 1,
       "resolved": 1,
       "fallback": 0,
-      "practice": 8,
+      "practice": 10,
       "chapterLinked": 0
     },
     "17": {
@@ -25026,7 +25026,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 4,
+      "practice": 5,
       "chapterLinked": 0
     },
     "18": {
@@ -25367,7 +25367,7 @@
       "past": 11,
       "resolved": 7,
       "fallback": 1,
-      "practice": 45,
+      "practice": 49,
       "chapterLinked": 3
     },
     "45": {
@@ -26157,7 +26157,7 @@
       "past": 9,
       "resolved": 6,
       "fallback": 1,
-      "practice": 40,
+      "practice": 42,
       "chapterLinked": 2
     },
     "81": {
@@ -26181,7 +26181,7 @@
       "past": 14,
       "resolved": 11,
       "fallback": 0,
-      "practice": 39,
+      "practice": 41,
       "chapterLinked": 3
     },
     "82": {
