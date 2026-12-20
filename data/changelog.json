@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v941",
+      "date": "2026-12-20",
+      "changes": [
+        "New practice questions on cancer treatment and rheumatology."
+      ]
+    },
+    {
       "version": "v940",
       "date": "2026-12-20",
       "changes": [
