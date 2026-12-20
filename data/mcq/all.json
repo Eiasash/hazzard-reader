@@ -87021,19 +87021,19 @@
     "id": "mcq-cd3ae50636da0e5443e49921",
     "sourceIndex": 1081,
     "kind": "practice",
-    "q": "A 77-year-old recovering from prolonged illness walks independently along the ward but needs one person to rise from a low toilet. His apartment has a similar toilet. His wife can supervise but cannot lift. Which step best establishes readiness for discharge home?",
+    "q": "A 77-year-old man recovering from a long illness walks 60 meters along the ward alone and climbs six steps with a rail. He needs one person to pull him up from a low toilet, and the toilet at home has the same height. His wife can stand beside him and remind him, but she has a spinal fracture. Which step best shows whether he can go home now?",
     "o": [
-      "Test a longer walk alone",
+      "Test a longer walk with stairs",
       "Test transfers on a raised toilet seat",
-      "Train his wife in assisted transfers",
-      "Practice transfers from a high bed"
+      "Train his wife with a transfer belt",
+      "Test transfers from an armchair"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Corridor independence does not establish safe toileting. Test a transfer using equipment suitable for the home and the amount of help his wife can provide.**\n\n**A. Test a longer walk alone.** Walking endurance matters for community mobility but leaves the need for physical help on a low seat untested.\n**B. Test transfers on a raised toilet seat.** An adapted bathroom setup can reduce the task demand. Testing the transfer with his wife's available help checks the actual discharge barrier.\n**C. Train his wife in assisted transfers.** Caregiver training matters, but a plan dependent on physical lifting exceeds the assistance she can provide.\n**D. Practice transfers from a high bed.** Success from the bed would not establish that he can manage the actual toilet arrangement with supervision.\n\nTrap: Practice transfers from a high bed is easier, but the discharge decision requires a transfer feasible with the equipment and help available at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829.",
+    "explanation": "**Corridor independence does not establish safe toileting. Test a transfer using equipment suitable for the home and the amount of help his wife can provide.**\n\n**A. Test a longer walk with stairs.** Endurance matters for going out. He already walks and climbs enough to enter his home.\n**B. Test transfers on a raised toilet seat.** A raised seat lowers the demand of the one task that he cannot do alone. If he rises from it with reminders only, he can go home with that seat.\n**C. Train his wife with a transfer belt.** A belt helps a caregiver to guide and steady a patient. She would still have to take part of his weight, which is unsafe with a spinal fracture.\n**D. Test transfers from an armchair.** Armrests and a higher seat make rising easier, so success there is a good sign. It does not show that he can rise from the toilet that he will use at home.\n\nTrap: Test transfers from an armchair is tempting because it is the usual test of rising, but his difficulty is with the low toilet at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829.",
     "ref": "Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829",
     "images": [],
     "topic": 36,
@@ -87045,9 +87045,9 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
-      "changedAt": "2026-12-20T13:15:22+00:00",
+      "changedAt": "2026-12-20T16:25:18+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -87055,28 +87055,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Test a longer walk alone.** Walking endurance matters for community mobility but leaves the need for physical help on a low seat untested."
+          "body": ". Test a longer walk with stairs.** Endurance matters for going out. He already walks and climbs enough to enter his home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Test transfers on a raised toilet seat.** An adapted bathroom setup can reduce the task demand. Testing the transfer with his wife's available help checks the actual discharge barrier."
+          "body": ". Test transfers on a raised toilet seat.** A raised seat lowers the demand of the one task that he cannot do alone. If he rises from it with reminders only, he can go home with that seat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Train his wife in assisted transfers.** Caregiver training matters, but a plan dependent on physical lifting exceeds the assistance she can provide."
+          "body": ". Train his wife with a transfer belt.** A belt helps a caregiver to guide and steady a patient. She would still have to take part of his weight, which is unsafe with a spinal fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Practice transfers from a high bed.** Success from the bed would not establish that he can manage the actual toilet arrangement with supervision."
+          "body": ". Test transfers from an armchair.** Armrests and a higher seat make rising easier, so success there is a good sign. It does not show that he can rise from the toilet that he will use at home."
         }
       ]
     ],
@@ -87105,7 +87105,7 @@
         ]
       },
       {
-        "text": "\nTrap: Practice transfers from a high bed is easier, but the discharge decision requires a transfer feasible with the equipment and help available at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829."
+        "text": "\nTrap: Test transfers from an armchair is tempting because it is the usual test of rising, but his difficulty is with the low toilet at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829."
       }
     ],
     "content_changed": true
@@ -89037,19 +89037,19 @@
     "id": "mcq-7771823681e97f4145063540",
     "sourceIndex": 1103,
     "kind": "practice",
-    "q": "A 77-year-old man takes repaglinide before meals and glargine at bedtime. This month he started gemfibrozil, eats smaller breakfasts and walks longer. His diary shows lows after full evening meals, including on rest days, while overnight readings are stable. Which regimen change is best?",
+    "q": "A 77-year-old man takes repaglinide before meals and glargine at bedtime. This month he started gemfibrozil and ramipril, eats smaller breakfasts and walks longer. His glucose diary shows hypoglycemia after full evening meals, including on rest days, while overnight readings are stable. Which change is best?",
     "o": [
       "Reduce the bedtime glargine",
       "Omit repaglinide at small meals",
-      "Withdraw the new fibrate",
-      "Eat a snack before walks"
+      "Stop gemfibrozil",
+      "Stop ramipril"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Gemfibrozil inhibits repaglinide metabolism and greatly raises its exposure, causing lows after meals. The combination is contraindicated, so the new fibrate is withdrawn.**\n\n**A. Reduce the bedtime glargine.** Lowering basal insulin is the step when lows occur overnight or before breakfast. His overnight readings are stable.\n**B. Omit repaglinide at small meals.** Skipping the premeal dose fits lows after reduced or missed meals. His lows follow full evening meals, so meal size is not the cause.\n**C. Withdraw the new fibrate.** Gemfibrozil started this month raises repaglinide levels, explaining lows after full meals even on rest days. Stopping it removes the interaction.\n**D. Eat a snack before walks.** A snack before activity fits lows during or after exercise. His lows also occur on rest days and follow meals.\n\nTrap: Reducing the bedtime glargine is tempting in an older insulin user, but stable overnight readings and lows after full evening meals point to the gemfibrozil interaction.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3.",
+    "explanation": "**Gemfibrozil inhibits repaglinide metabolism and greatly raises its exposure, causing hypoglycemia after meals. The combination is contraindicated.**\n\n**A. Reduce the bedtime glargine.** Lowering basal insulin is the step when hypoglycemia occurs overnight or before breakfast. His overnight readings are stable.\n**B. Omit repaglinide at small meals.** Skipping the premeal dose fits hypoglycemia after reduced or missed meals. His episodes follow full evening meals, so meal size is not the cause.\n**C. Stop gemfibrozil.** Gemfibrozil raises repaglinide levels, which explains hypoglycemia after full meals even on rest days. The combination is contraindicated, so stop it and choose another lipid drug if he needs one.\n**D. Stop ramipril.** Angiotensin-converting enzyme inhibitors can slightly increase the effect of glucose-lowering drugs. The link to meals points to repaglinide and to the drug that blocks its metabolism.\n\nTrap: Stop ramipril is tempting because it was started in the same month, but its effect on glucose is small and is not tied to meals.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3.",
     "ref": "Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3",
     "images": [],
     "topic": 8,
@@ -89061,43 +89061,44 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B7",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T05:09:46+00:00"
+      "release": "v938",
+      "route": "meaning",
+      "changedAt": "2026-12-20T16:28:30+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduce the bedtime glargine.** Lowering basal insulin is the step when lows occur overnight or before breakfast. His overnight readings are stable."
+          "body": ". Reduce the bedtime glargine.** Lowering basal insulin is the step when hypoglycemia occurs overnight or before breakfast. His overnight readings are stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Omit repaglinide at small meals.** Skipping the premeal dose fits lows after reduced or missed meals. His lows follow full evening meals, so meal size is not the cause."
+          "body": ". Omit repaglinide at small meals.** Skipping the premeal dose fits hypoglycemia after reduced or missed meals. His episodes follow full evening meals, so meal size is not the cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdraw the new fibrate.** Gemfibrozil started this month raises repaglinide levels, explaining lows after full meals even on rest days. Stopping it removes the interaction."
+          "body": ". Stop gemfibrozil.** Gemfibrozil raises repaglinide levels, which explains hypoglycemia after full meals even on rest days. The combination is contraindicated, so stop it and choose another lipid drug if he needs one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Eat a snack before walks.** A snack before activity fits lows during or after exercise. His lows also occur on rest days and follow meals."
+          "body": ". Stop ramipril.** Angiotensin-converting enzyme inhibitors can slightly increase the effect of glucose-lowering drugs. The link to meals points to repaglinide and to the drug that blocks its metabolism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gemfibrozil inhibits repaglinide metabolism and greatly raises its exposure, causing lows after meals. The combination is contraindicated, so the new fibrate is withdrawn.**\n"
+        "text": "**Gemfibrozil inhibits repaglinide metabolism and greatly raises its exposure, causing hypoglycemia after meals. The combination is contraindicated.**\n"
       },
       {
         "options": [
@@ -89120,7 +89121,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing the bedtime glargine is tempting in an older insulin user, but stable overnight readings and lows after full evening meals point to the gemfibrozil interaction.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3."
+        "text": "\nTrap: Stop ramipril is tempting because it was started in the same month, but its effect on glucose is small and is not tied to meals.\n\nReference · Hazzard 8e, Ch. 99, pp. 1579, 1580, 1581 and Repaglinide prescribing information, sections 4, 5.1 and 7, and insulin glargine prescribing information, section 5.3."
       }
     ],
     "content_changed": true
@@ -108141,7 +108142,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Taking three drugs that act on the central nervous system raises the risk of falls. Reduce the one with the weakest indication first.**\n\n**A. Antipsychotic.** An antipsychotic given for behavior in dementia is often the first to stop, because its harm outweighs a weak indication. Hers treats schizophrenia that relapsed at each reduction.\n**B. Hypnotic.** Her falls began after it was added. Teach her and the staff other ways to help her sleep.\n**C. Antidepressant.** Sertraline also raises the risk of falls. It would be reduced if her depression had been silent for years and nothing new had been added.\n**D. Beta-blocker.** Bisoprolol can lower standing pressure. It would come first if she were dizzy on standing.\n\nTrap: Antipsychotic is tempting because such drugs cause falls, but she has schizophrenia that relapses without it.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 2, 3 and 5, and NICE NG249, recommendation 1.3.22.",
+    "explanation": "**Taking three drugs that act on the central nervous system raises the risk of falls. Reduce the one with the weakest indication first.**\n\n**A. Antipsychotic.** Risperidone is often the first to be reduced when it was started for behavior in dementia. Hers treats schizophrenia that relapsed at each reduction, so the likely harm of stopping is greater than the gain.\n**B. Hypnotic.** Her falls began after it was added. Teach her and the staff other ways to help her sleep.\n**C. Antidepressant.** Sertraline also raises the risk of falls. It would be reduced if her depression had been silent for years and nothing new had been added.\n**D. Beta-blocker.** Bisoprolol can lower standing pressure. It would come first if she were dizzy on standing.\n\nTrap: Antipsychotic is tempting because such drugs cause falls, but she has schizophrenia that relapses without it.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 2, 3 and 5, and NICE NG249, recommendation 1.3.22.",
     "ref": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 2, 3 and 5, and NICE NG249, recommendation 1.3.22",
     "images": [],
     "topic": 4,
@@ -108153,7 +108154,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 2, 3 and 5, and NICE NG249, recommendation 1.3.22",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "changedAt": "2026-12-20T13:38:20+00:00",
       "blindTest": "two-step decision"
@@ -108163,7 +108164,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Antipsychotic.** An antipsychotic given for behavior in dementia is often the first to stop, because its harm outweighs a weak indication. Hers treats schizophrenia that relapsed at each reduction."
+          "body": ". Antipsychotic.** Risperidone is often the first to be reduced when it was started for behavior in dementia. Hers treats schizophrenia that relapsed at each reduction, so the likely harm of stopping is greater than the gain."
         }
       ],
       [
@@ -111397,7 +111398,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Balance exercise prevents falls only if it goes on for months. It can be built into daily tasks at home.**\n\n**A. Home-based resistance exercises.** Resistance exercises build strength, but strength alone does not train the control needed for turning. They would fit if weakness were her main problem.\n**B. Evening walking program.** Walking alone trains balance too little. It would fit a steady person who wished to keep fit.\n**C. Home-based balance exercises.** Balance exercise works only while it continues. She can stand on one leg at the sink or turn slowly with a cup, and the therapist makes the tasks harder over time.\n**D. Twice-weekly group balance class.** A class is effective and cheerful. It would be right if she were free at fixed hours.\n\nTrap: Twice-weekly group balance class is tempting because classes work, but she cannot keep fixed hours.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 640 and NICE NG249, recommendations 1.3.10 and 1.4.1, and World Falls Guidelines 2022, Exercise and physical activity interventions.",
+    "explanation": "**Programs that prevent falls last at least 12 weeks, and longer training gives a greater effect. Balance exercise can be built into daily tasks at home.**\n\n**A. Home-based resistance exercises.** Resistance exercises build strength, but strength alone does not train the control needed for turning. They would fit if weakness were her main problem.\n**B. Evening walking program.** Walking alone trains balance too little. It would fit a steady person who wished to keep fit.\n**C. Home-based balance exercises.** Balance exercise works only while it continues. She can stand on one leg at the sink or turn slowly with a cup, and the therapist makes the tasks harder over time.\n**D. Twice-weekly group balance class.** A class is effective and cheerful. It would be right if she were free at fixed hours.\n\nTrap: Twice-weekly group balance class is tempting because classes work, but she cannot keep fixed hours.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 640 and NICE NG249, recommendations 1.3.10 and 1.4.1, and World Falls Guidelines 2022, Exercise and physical activity interventions.",
     "ref": "Hazzard 8e, Ch. 43, pp. 638, 640 and NICE NG249, recommendations 1.3.10 and 1.4.1, and World Falls Guidelines 2022, Exercise and physical activity interventions",
     "images": [],
     "topic": 4,
@@ -111410,7 +111411,7 @@
       "source": "Hazzard 8e and NICE NG249",
       "locator": "Hazzard 8e, Ch. 43, pp. 638, 640 and NICE NG249, recommendations 1.3.10 and 1.4.1, and World Falls Guidelines 2022, Exercise and physical activity interventions",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "changedAt": "2026-12-20T13:38:20+00:00",
       "blindTest": "two-step decision"
@@ -111447,7 +111448,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Balance exercise prevents falls only if it goes on for months. It can be built into daily tasks at home.**\n"
+        "text": "**Programs that prevent falls last at least 12 weeks, and longer training gives a greater effect. Balance exercise can be built into daily tasks at home.**\n"
       },
       {
         "options": [
@@ -129048,19 +129049,19 @@
     "id": "mcq-b476cea9057460b2d0c4589d",
     "sourceIndex": 1533,
     "kind": "practice",
-    "q": "A 75-year-old starts basal insulin after months of hyperglycemia with glycated hemoglobin of 11.5%. He reports sweating and tremor before lunch. Two readings during symptoms are 96 and 94 mg/dL. He remains alert and needs no assistance. Which interpretation fits?",
+    "q": "A 75-year-old starts basal insulin after months of hyperglycemia with glycated hemoglobin of 11.5%. He reports sweating and tremor before lunch. Two readings during symptoms are 96 and 94 mg/dL. He remains alert and needs no assistance. What best explains the episodes?",
     "o": [
-      "His warning threshold has risen",
-      "He has severe hypoglycemia",
-      "He has level 1 hypoglycemia",
-      "His glucose awareness is impaired"
+      "Raised glucose threshold for symptoms",
+      "Level 2 hypoglycemia",
+      "Level 1 hypoglycemia",
+      "Lowered glucose threshold for symptoms"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic hyperglycemia can shift the warning threshold upward. Autonomic symptoms can appear at 80 to 100 mg/dL before biochemical hypoglycemia develops.**\n\n**A. His warning threshold has risen.** Both readings lie in the 80 to 100 mg/dL range where prior hyperglycemia can permit symptoms.\n**B. He has severe hypoglycemia.** A severe episode requires impaired function necessitating help from another person, regardless of the measured glucose.\n**C. He has level 1 hypoglycemia.** Level 1 requires glucose below 70 mg/dL but at least 54 mg/dL, well below both readings.\n**D. His glucose awareness is impaired.** Impaired awareness is suggested by absent warnings during significant hypoglycemia, the reverse of this presentation.\n\nTrap: Sweating suggests level 1 hypoglycemia, but both measurements remain above its upper boundary of 70 mg/dL.\n\nReference · Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4.",
+    "explanation": "**Chronic hyperglycemia can shift the warning threshold upward. Autonomic symptoms can appear at 80 to 100 mg/dL before biochemical hypoglycemia develops.**\n\n**A. Raised glucose threshold for symptoms.** Both readings lie between 80 and 100 mg/dL, where symptoms can appear after long hyperglycemia. Reassure him, keep checking glucose during symptoms, and lower it gradually.\n**B. Level 2 hypoglycemia.** Level 2 requires glucose below 54 mg/dL. His readings are far above it.\n**C. Level 1 hypoglycemia.** Level 1 requires glucose below 70 mg/dL but at least 54 mg/dL, well below both readings.\n**D. Lowered glucose threshold for symptoms.** A lowered threshold means few or no warnings during true hypoglycemia. He has clear warnings at a normal glucose.\n\nTrap: Level 1 hypoglycemia is tempting because he sweats, but both measurements remain above its upper boundary of 70 mg/dL.\n\nReference · Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4.",
     "ref": "Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4",
     "images": [],
     "topic": 22,
@@ -129070,39 +129071,40 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4",
+      "locator": "Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4",
       "outcome": "VERIFIED",
-      "release": "practice-cover-10",
-      "route": "practice-cover",
-      "changedAt": "2026-12-15T22:52:28+00:00"
+      "release": "v938",
+      "route": "meaning",
+      "changedAt": "2026-12-20T16:28:30+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His warning threshold has risen.** Both readings lie in the 80 to 100 mg/dL range where prior hyperglycemia can permit symptoms."
+          "body": ". Raised glucose threshold for symptoms.** Both readings lie between 80 and 100 mg/dL, where symptoms can appear after long hyperglycemia. Reassure him, keep checking glucose during symptoms, and lower it gradually."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". He has severe hypoglycemia.** A severe episode requires impaired function necessitating help from another person, regardless of the measured glucose."
+          "body": ". Level 2 hypoglycemia.** Level 2 requires glucose below 54 mg/dL. His readings are far above it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He has level 1 hypoglycemia.** Level 1 requires glucose below 70 mg/dL but at least 54 mg/dL, well below both readings."
+          "body": ". Level 1 hypoglycemia.** Level 1 requires glucose below 70 mg/dL but at least 54 mg/dL, well below both readings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His glucose awareness is impaired.** Impaired awareness is suggested by absent warnings during significant hypoglycemia, the reverse of this presentation."
+          "body": ". Lowered glucose threshold for symptoms.** A lowered threshold means few or no warnings during true hypoglycemia. He has clear warnings at a normal glucose."
         }
       ]
     ],
@@ -129131,7 +129133,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sweating suggests level 1 hypoglycemia, but both measurements remain above its upper boundary of 70 mg/dL.\n\nReference · Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4."
+        "text": "\nTrap: Level 1 hypoglycemia is tempting because he sweats, but both measurements remain above its upper boundary of 70 mg/dL.\n\nReference · Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4."
       }
     ],
     "content_changed": true
@@ -132794,7 +132796,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Rivastigmine capsules are raised in steps of at least 2 weeks. Faster steps cause nausea, vomiting and weight loss.**\n\n**A. Dosing without food.** Food slows absorption and lessens nausea. This would fit if he took the capsules before breakfast at a steady dose.\n**B. Peptic ulcer disease.** An ulcer causes epigastric pain and bleeding. It would fit if he took naproxen and had melena.\n**C. Dose above the maximum.** The maximum is 6 mg twice daily, and he takes 3 mg. This would fit if his dose had been raised beyond that.\n**D. Rapid dose titration.** He reached the second step after five days, although each step should last at least 2 weeks. Return to the lower dose and titrate slowly.\n\nTrap: Dosing without food is tempting because it often causes nausea, but he takes the capsules with meals.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
+    "explanation": "**Rivastigmine capsules are raised in steps of at least 2 weeks. Faster steps cause nausea, vomiting and weight loss.**\n\n**A. Dosing without food.** Food slows absorption and lessens nausea. This would fit if he took the capsules before breakfast at a steady dose.\n**B. Peptic ulcer disease.** Vomiting may indicate a complication of an ulcer. Tarry stools would point to a bleeding ulcer, and he has no pain.\n**C. Dose above the maximum.** The maximum is 6 mg twice daily, and he takes 3 mg. This would fit if his dose had been raised beyond that.\n**D. Rapid dose titration.** He reached the second step after five days, although each step should last at least 2 weeks. Return to the lower dose and titrate slowly.\n\nTrap: Dosing without food is tempting because it often causes nausea, but he takes the capsules with meals.\n\nReference · Hazzard 8e, Ch. 59, p. 913.",
     "ref": "Hazzard 8e, Ch. 59, p. 913",
     "images": [],
     "topic": 40,
@@ -132803,7 +132805,7 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, Ch. 59, p. 913",
@@ -132823,7 +132825,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peptic ulcer disease.** An ulcer causes epigastric pain and bleeding. It would fit if he took naproxen and had melena."
+          "body": ". Peptic ulcer disease.** Vomiting may indicate a complication of an ulcer. Tarry stools would point to a bleeding ulcer, and he has no pain."
         }
       ],
       [
@@ -133898,7 +133900,7 @@
     "id": "mcq-cd96f9e234e81cf6b90a0ca6",
     "sourceIndex": 1585,
     "kind": "practice",
-    "q": "A 74-year-old woman with amyotrophic lateral sclerosis takes riluzole and walks with a cane. She sleeps flat, wakes refreshed and is cheerful. She coughs at most meals and has lost 3 kg in two months. Which assessment should be arranged first?",
+    "q": "A 74-year-old woman with amyotrophic lateral sclerosis takes riluzole. She walks with a cane and has tripped once. She is short of breath on stairs, but she sleeps flat and wakes rested. She cries easily since the diagnosis. She coughs at most meals and has lost 3 kg in two months. Which assessment should be arranged first?",
     "o": [
       "Swallowing assessment",
       "Gait and mobility assessment",
@@ -133910,7 +133912,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Coughing at meals with weight loss in amyotrophic lateral sclerosis means bulbar weakness. Aspiration is a leading cause of death, so assess swallowing first.**\n\n**A. Swallowing assessment.** Difficulty swallowing occurs in many patients, and aspiration is one of the most common causes of death. Her cough at meals and weight loss point to it.\n**B. Gait and mobility assessment.** Mild weakness progresses to inability to walk. It would come first if she had begun to fall or could no longer cross a room.\n**C. Pulmonary function testing.** Respiratory failure is another common cause of death. It would come first if she woke with headaches and slept propped on pillows.\n**D. Mood and behavior assessment.** Behavioral change with apathy and loss of empathy is common in this disease. It would come first if she had withdrawn from her family.\n\nTrap: Pulmonary function testing is tempting because respiratory failure is the feared complication, but she sleeps flat and wakes refreshed.\n\nReference · Hazzard 8e, Ch. 63, p. 991.",
+    "explanation": "**Coughing at meals with weight loss in amyotrophic lateral sclerosis means bulbar weakness. Aspiration is a leading cause of death, so assess swallowing first.**\n\n**A. Swallowing assessment.** Cough at meals with weight loss points to bulbar weakness and aspiration, a common cause of death in this disease. Arrange it this week, with a dietitian, and raise the question of a gastrostomy early.\n**B. Gait and mobility assessment.** Weakness will progress, and one trip calls for a review of her cane and home. It would come first if she had begun to fall often.\n**C. Pulmonary function testing.** Respiratory failure is another common cause of death, so testing is due and repeated regularly. Morning headache or sleep propped on pillows would make it the first step.\n**D. Mood and behavior assessment.** Emotional lability and depression are common and treatable. It would come first if she had lost interest or spoken of death.\n\nTrap: Pulmonary function testing is tempting because respiratory failure is the feared complication, but coughing at meals with weight loss is the active danger.\n\nReference · Hazzard 8e, Ch. 63, p. 991.",
     "ref": "Hazzard 8e, Ch. 63, p. 991",
     "images": [],
     "topic": 42,
@@ -133922,12 +133924,12 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, Ch. 63, p. 991",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T13:16:22+00:00",
+      "changedAt": "2026-12-20T16:25:18+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -133935,28 +133937,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Swallowing assessment.** Difficulty swallowing occurs in many patients, and aspiration is one of the most common causes of death. Her cough at meals and weight loss point to it."
+          "body": ". Swallowing assessment.** Cough at meals with weight loss points to bulbar weakness and aspiration, a common cause of death in this disease. Arrange it this week, with a dietitian, and raise the question of a gastrostomy early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gait and mobility assessment.** Mild weakness progresses to inability to walk. It would come first if she had begun to fall or could no longer cross a room."
+          "body": ". Gait and mobility assessment.** Weakness will progress, and one trip calls for a review of her cane and home. It would come first if she had begun to fall often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pulmonary function testing.** Respiratory failure is another common cause of death. It would come first if she woke with headaches and slept propped on pillows."
+          "body": ". Pulmonary function testing.** Respiratory failure is another common cause of death, so testing is due and repeated regularly. Morning headache or sleep propped on pillows would make it the first step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mood and behavior assessment.** Behavioral change with apathy and loss of empathy is common in this disease. It would come first if she had withdrawn from her family."
+          "body": ". Mood and behavior assessment.** Emotional lability and depression are common and treatable. It would come first if she had lost interest or spoken of death."
         }
       ]
     ],
@@ -133985,7 +133987,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pulmonary function testing is tempting because respiratory failure is the feared complication, but she sleeps flat and wakes refreshed.\n\nReference · Hazzard 8e, Ch. 63, p. 991."
+        "text": "\nTrap: Pulmonary function testing is tempting because respiratory failure is the feared complication, but coughing at meals with weight loss is the active danger.\n\nReference · Hazzard 8e, Ch. 63, p. 991."
       }
     ],
     "content_changed": true
@@ -143207,8 +143209,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A primary-prevention defibrillator is offered at least 40 days after infarction when the ejection fraction stays at 35% or less on established treatment and survival beyond a year is expected.**\n\n**A. Repeat echocardiography in two months.** A later measurement suits a recent infarction or treatment still being built up. It would be right if the infarction had been three weeks ago.\n**B. Cardiac resynchronization therapy.** Resynchronization is indicated when the ventricular complex (QRS) is at least 150 milliseconds wide, and his is narrow.\n**C. Higher diuretic dose.** Diuretics relieve congestion. It would fit if he had gained weight with swollen ankles.\n**D. Implantable cardioverter-defibrillator.** Defibrillators reduce sudden cardiac death in patients like him, with symptoms and an ejection fraction of 35% or less on long-term treatment.\n\nTrap: Repeat echocardiography in two months is tempting as the cautious step, but he has already completed months of full treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1184, 1186 and AHA/ACC/HFSA Heart Failure Guideline 2022, PDF p. 47.",
-    "ref": "Hazzard 8e, Ch. 76, pp. 1184, 1186 and AHA/ACC/HFSA Heart Failure Guideline 2022, PDF p. 47",
+    "explanation": "**A primary-prevention defibrillator is offered at least 40 days after infarction when the ejection fraction stays at 35% or less and exertion still causes symptoms on established treatment. Survival beyond a year should be expected.**\n\n**A. Repeat echocardiography in two months.** A later measurement suits a recent infarction or treatment still being built up. It would be right if the infarction had been three weeks ago.\n**B. Cardiac resynchronization therapy.** Resynchronization is indicated when the ventricular complex (QRS) is at least 150 milliseconds wide, and his is narrow.\n**C. Higher diuretic dose.** Diuretics relieve congestion. It would fit if he had gained weight with swollen ankles.\n**D. Implantable cardioverter-defibrillator.** Defibrillators reduce sudden cardiac death in patients like him, with symptoms and an ejection fraction of 35% or less on long-term treatment.\n\nTrap: Repeat echocardiography in two months is tempting as the cautious step, but he has already completed months of full treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1184, 1186 and American Heart Association heart failure guideline 2022, PDF p. 47.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1184, 1186 and American Heart Association heart failure guideline 2022, PDF p. 47",
     "images": [],
     "topic": 29,
     "law": false,
@@ -143219,7 +143221,7 @@
       "source": "Hazzard 8e and AHA/ACC/HFSA Heart Failure Guideline 2022",
       "locator": "Hazzard 8e, Ch. 76, pp. 1184, 1186 and AHA/ACC/HFSA Heart Failure Guideline 2022, PDF p. 47",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "changedAt": "2026-12-20T13:18:18+00:00",
       "blindTest": "two-step decision"
@@ -143256,7 +143258,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A primary-prevention defibrillator is offered at least 40 days after infarction when the ejection fraction stays at 35% or less on established treatment and survival beyond a year is expected.**\n"
+        "text": "**A primary-prevention defibrillator is offered at least 40 days after infarction when the ejection fraction stays at 35% or less and exertion still causes symptoms on established treatment. Survival beyond a year should be expected.**\n"
       },
       {
         "options": [
@@ -143279,7 +143281,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat echocardiography in two months is tempting as the cautious step, but he has already completed months of full treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1184, 1186 and AHA/ACC/HFSA Heart Failure Guideline 2022, PDF p. 47."
+        "text": "\nTrap: Repeat echocardiography in two months is tempting as the cautious step, but he has already completed months of full treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1184, 1186 and American Heart Association heart failure guideline 2022, PDF p. 47."
       }
     ],
     "content_changed": true
@@ -261271,7 +261273,7 @@
     "id": "mcq-9a219f5ebe95797d50aa6763",
     "sourceIndex": 4805,
     "kind": "practice",
-    "q": "An independent 84-year-old has average clinic pressure 168/62 mm Hg and validated home readings of 164/64 mm Hg. Supine pressure is 166/64 mm Hg and standing pressure 153/62 mm Hg without symptoms. Pulse wave velocity is high. Which statement best guides treatment?",
+    "q": "An independent 84-year-old woman has an average clinic blood pressure of 168/62 mm Hg and validated home readings of 164/64 mm Hg. Supine pressure is 166/64 mm Hg and standing pressure 153/62 mm Hg without symptoms. Pulse wave velocity is high. Which statement best guides treatment?",
     "o": [
       "A white coat effect predominates",
       "She has orthostatic hypotension",
@@ -261352,12 +261354,13 @@
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-26",
-      "route": "practice-rewrite",
+      "release": "v938",
+      "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 73",
       "locator": "Hazzard 8e, ch. 73, p. 1131, ch. 79, p. 1222. Giacona and Vongpatanasin, Current Cardiology Reports 2026, BP Classification, Confirmation, and Measurement, When to Start Medication and How Low to Aim, and Older Adults and Cognitive Health",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:00:13+00:00"
+      "changedAt": "2026-12-20T16:28:30+00:00",
+      "blindTest": "two-step decision"
     },
     "content_changed": true
   },
@@ -264167,7 +264170,7 @@
     "id": "mcq-3ce0907aae9ca1d614528b1c",
     "sourceIndex": 4836,
     "kind": "practice",
-    "q": "An 84-year-old with bladder cancer has marked muscle wasting and receives high-dose glucocorticoids. Creatinine and cystatin C give widely different filtration estimates. Their combined estimate lies at the threshold that determines whether she can receive cisplatin. Which statement best guides dosing?",
+    "q": "An 84-year-old with bladder cancer has marked muscle wasting and receives high-dose glucocorticoids. Creatinine and cystatin C give widely different values of estimated glomerular filtration rate (eGFR). The combined eGFR lies at the threshold that determines whether she can receive cisplatin. Which statement best guides dosing?",
     "o": [
       "Cystatin C can resolve the discrepancy",
       "Creatinine alone is reliable here",
@@ -264249,12 +264252,13 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "practice-rewrite-41",
-      "route": "practice-rewrite",
+      "release": "v938",
+      "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
       "locator": "Hazzard 8e, ch. 88, p. 1390 and ch. 82, p. 1268. Kidney Disease Improving Global Outcomes, chronic kidney disease guideline 2024, Figure 11 and Tables 9–10, PDF pp. 36, 63, 66 and 68",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T09:46:53+00:00"
+      "changedAt": "2026-12-20T16:28:30+00:00",
+      "blindTest": "two-step decision"
     }
   },
   {
@@ -498723,7 +498727,7 @@
       1
     ],
     "t": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
-    "explanation": "**Heavy drinking in midlife is a risk for dementia that can be changed. The risk climbs above about 168 g of alcohol a week.**\n\n**A. Hearing aids.** Hearing loss is also a treatable risk factor. It would fit if audiometry showed hearing loss.\n**B. Alcohol reduction.** His intake of about 300 g a week is well above the level linked with higher dementia risk. Offer brief advice and a stepwise reduction.\n**C. Statin therapy.** High low-density lipoprotein cholesterol in midlife is also a risk factor. It would fit if his level were raised.\n**D. Weight reduction.** Obesity in midlife is also a risk. It would fit if he were obese.\n\nTrap: Statin therapy is tempting because high cholesterol is also a midlife risk, but his alcohol intake is the risk that is present.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, The Lancet Commission 2024, Excessive alcohol consumption, PDF p. 26.",
+    "explanation": "**Heavy alcohol use in midlife is a risk for dementia that can be changed. In cohort studies, people who drank more than 168 g a week had a higher risk than light drinkers.**\n\n**A. Hearing aids.** Hearing loss is also a treatable risk factor. It would fit if audiometry showed hearing loss.\n**B. Alcohol reduction.** His 300 g a week is well inside the group with the higher risk. Offer brief advice and a stepwise reduction, and ask about withdrawal symptoms first.\n**C. Statin therapy.** High low-density lipoprotein cholesterol in midlife is also a risk factor. It would fit if his level were raised.\n**D. Weight reduction.** Obesity in midlife is also a risk. It would fit if he were obese.\n\nTrap: Statin therapy is tempting because high cholesterol is also a midlife risk, but his alcohol intake is the risk that is present.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, The Lancet Commission 2024, Excessive alcohol consumption, PDF p. 26.",
     "ref": "Livingston et al., Dementia prevention, intervention, and care, The Lancet Commission 2024, Excessive alcohol consumption, PDF p. 26",
     "images": [],
     "topic": 44,
@@ -498737,7 +498741,7 @@
       "source": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
       "locator": "Livingston et al., Dementia prevention, intervention, and care, The Lancet Commission 2024, Excessive alcohol consumption, PDF p. 26",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "changedAt": "2026-12-20T13:16:22+00:00",
       "blindTest": "two-step decision"
@@ -498754,7 +498758,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Alcohol reduction.** His intake of about 300 g a week is well above the level linked with higher dementia risk. Offer brief advice and a stepwise reduction."
+          "body": ". Alcohol reduction.** His 300 g a week is well inside the group with the higher risk. Offer brief advice and a stepwise reduction, and ask about withdrawal symptoms first."
         }
       ],
       [
@@ -498774,7 +498778,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Heavy drinking in midlife is a risk for dementia that can be changed. The risk climbs above about 168 g of alcohol a week.**\n"
+        "text": "**Heavy alcohol use in midlife is a risk for dementia that can be changed. In cohort studies, people who drank more than 168 g a week had a higher risk than light drinkers.**\n"
       },
       {
         "options": [
@@ -513376,7 +513380,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Unintentional loss of more than 5% of body weight within 6 to 12 months signals malnutrition even in a robust patient. Such weight loss is associated with higher morbidity and mortality, so assess nutrition before chemotherapy.**\n\n**A. Formal cognitive testing.** Cognitive impairment affects consent and safety with oral drugs. Testing would fit if he had missed appointments or repeated questions.\n**B. Supervised resistance training.** Resistance training treats weakness. It would fit if his grip were weak and he rose slowly from a chair.\n**C. Full nutritional assessment.** He looks robust, but he has lost more than 5% of his weight. Find the cause of the low intake and correct it before and during treatment.\n**D. Multifactorial falls assessment.** Risk of falls is part of the geriatric assessment in older patients with cancer. This assessment would fit if he had fallen in the past six months.\n\nTrap: Supervised resistance training is tempting before chemotherapy, but his strength is normal and his weight is falling.\n\nReference · Hazzard 8e, Ch. 42, pp. 620, 627, Ch. 30, p. 424 and Ch. 88, p. 1388, and Dale et al., Journal of Clinical Oncology 2023, Recommendations.",
+    "explanation": "**Unintentional loss of more than 5% of body weight within 6 to 12 months signals malnutrition even in a robust patient. Such weight loss is associated with higher morbidity and mortality, so assess nutrition before chemotherapy.**\n\n**A. Formal cognitive testing.** Cognitive impairment affects consent and safety with oral drugs. Testing would fit if he had missed appointments or repeated questions.\n**B. Supervised resistance training.** Resistance training treats weakness. It would fit if his grip were weak and he rose slowly from a chair.\n**C. Full nutritional assessment.** He looks robust, but he has lost more than 5% of his weight. Ask about intake, taste, swallowing and bowel symptoms, then correct what is found before and during treatment.\n**D. Multifactorial falls assessment.** Risk of falls is part of the geriatric assessment in older patients with cancer. This assessment would fit if he had fallen in the past six months.\n\nTrap: Supervised resistance training is tempting before chemotherapy, but his strength is normal and his weight is falling.\n\nReference · Hazzard 8e, Ch. 42, pp. 620, 627, Ch. 30, p. 424 and Ch. 88, p. 1388, and Dale et al., Journal of Clinical Oncology 2023, Recommendations.",
     "ref": "Hazzard 8e, Ch. 42, pp. 620, 627, Ch. 30, p. 424 and Ch. 88, p. 1388, and Dale et al., Journal of Clinical Oncology 2023, Recommendations",
     "images": [],
     "topic": 3,
@@ -513385,7 +513389,7 @@
     "chapterTitle": "Frailty",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 42",
       "locator": "Hazzard 8e, Ch. 42, pp. 620, 627, Ch. 30, p. 424 and Ch. 88, p. 1388, and Dale et al., Journal of Clinical Oncology 2023, Recommendations",
@@ -513412,7 +513416,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full nutritional assessment.** He looks robust, but he has lost more than 5% of his weight. Find the cause of the low intake and correct it before and during treatment."
+          "body": ". Full nutritional assessment.** He looks robust, but he has lost more than 5% of his weight. Ask about intake, taste, swallowing and bowel symptoms, then correct what is found before and during treatment."
         }
       ],
       [
@@ -542820,7 +542824,7 @@
     "id": "mcq-5ca7c1b21ebdab91a9ead1aa",
     "sourceIndex": 12100,
     "kind": "practice",
-    "q": "A 75-year-old man with Parkinson disease asks about deep brain stimulation for disabling dyskinesia after each dose. He manages his own pills and accounts, speaks clearly, and any freezing clears with levodopa. He has told his wife twice this month that he would rather be dead. Which concern must be assessed first?",
+    "q": "A 75-year-old man with Parkinson disease asks about deep brain stimulation for disabling dyskinesia. He speaks softly but is understood, checks his accounts twice, and freezes for a moment at doorways when a dose wears off. His wife says that he has stopped seeing friends, and twice this month he told her that he would rather be dead. Which problem must be assessed first?",
     "o": [
       "Mood disorder",
       "Speech disorder",
@@ -542832,7 +542836,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Depression with suicidal thoughts must be assessed before deep brain stimulation, because these features may worsen after surgery, including the risk of suicide.**\n\n**A. Mood disorder.** Patients with depression and suicidal ideation are usually not good candidates, and the risk of suicide may rise after surgery.\n**B. Speech disorder.** Significant speech difficulty also counts against surgery. It would come first if his voice had become hard to understand.\n**C. Cognitive disorder.** Significant cognitive difficulty counts against surgery. It would come first if his wife had taken over his pills and accounts.\n**D. Gait disorder.** Gait trouble that does not improve with medication also fails to improve with stimulation. It would come first if he still froze at his best.\n\nTrap: Cognitive disorder is tempting because it is often what rules out surgery, but he manages his own affairs and has spoken of wishing to be dead.\n\nReference · Hazzard 8e, Ch. 61, p. 949.",
+    "explanation": "**Depression with suicidal thoughts must be assessed before deep brain stimulation, because these features may worsen after surgery, including the risk of suicide.**\n\n**A. Mood disorder.** Suicidal thoughts need assessment today, whether or not he has surgery. Depression can worsen after stimulation, and the risk of suicide may rise, so it must be treated before a decision.\n**B. Speech disorder.** Speech can worsen after stimulation. His is soft but understood, so a baseline assessment can follow.\n**C. Cognitive disorder.** Significant cognitive impairment is a reason not to operate, and formal testing is part of the evaluation. He still manages his accounts, so this is not urgent.\n**D. Gait disorder.** Gait problems that resist levodopa also resist stimulation. His freezing comes when a dose wears off, which favors a response.\n\nTrap: Cognitive disorder is tempting because it often rules out surgery and he checks his accounts twice, but the wish to be dead is an immediate risk.\n\nReference · Hazzard 8e, Ch. 61, p. 949.",
     "ref": "Hazzard 8e, Ch. 61, p. 949",
     "images": [],
     "topic": 40,
@@ -542845,28 +542849,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mood disorder.** Patients with depression and suicidal ideation are usually not good candidates, and the risk of suicide may rise after surgery."
+          "body": ". Mood disorder.** Suicidal thoughts need assessment today, whether or not he has surgery. Depression can worsen after stimulation, and the risk of suicide may rise, so it must be treated before a decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Speech disorder.** Significant speech difficulty also counts against surgery. It would come first if his voice had become hard to understand."
+          "body": ". Speech disorder.** Speech can worsen after stimulation. His is soft but understood, so a baseline assessment can follow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cognitive disorder.** Significant cognitive difficulty counts against surgery. It would come first if his wife had taken over his pills and accounts."
+          "body": ". Cognitive disorder.** Significant cognitive impairment is a reason not to operate, and formal testing is part of the evaluation. He still manages his accounts, so this is not urgent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gait disorder.** Gait trouble that does not improve with medication also fails to improve with stimulation. It would come first if he still froze at his best."
+          "body": ". Gait disorder.** Gait problems that resist levodopa also resist stimulation. His freezing comes when a dose wears off, which favors a response."
         }
       ]
     ],
@@ -542895,16 +542899,16 @@
         ]
       },
       {
-        "text": "\nTrap: Cognitive disorder is tempting because it is often what rules out surgery, but he manages his own affairs and has spoken of wishing to be dead.\n\nReference · Hazzard 8e, Ch. 61, p. 949."
+        "text": "\nTrap: Cognitive disorder is tempting because it often rules out surgery and he checks his accounts twice, but the wish to be dead is an immediate risk.\n\nReference · Hazzard 8e, Ch. 61, p. 949."
       }
     ],
     "sourceChecked": {
-      "release": "v937",
+      "release": "v938",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, Ch. 61, p. 949",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T13:18:18+00:00",
+      "changedAt": "2026-12-20T16:25:18+00:00",
       "blindTest": "two-step decision"
     },
     "content_changed": true
@@ -634027,7 +634031,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Baclofen is listed among the drugs whose withdrawal can precipitate seizures, so omitting her long-term daily dose on admission best explains this first seizure.**\n\n**A. Drug withdrawal.** Baclofen is listed among the substances whose withdrawal can cause seizures, and her daily baclofen was omitted on admission. This accounts for a first seizure with normal sodium and glucose.\n**B. Subdural hematoma.** Trauma, including subdural hematoma, is a cause of seizures in older adults, but the stem gives no head injury. A fall with head strike on admission would make it the answer.\n**C. Cerebrovascular disease.** It may account for about 50% of new epilepsy in patients over 65 years, but the stem gives no stroke event for this woman. A recent stroke with a new deficit would make it the answer.\n**D. Electrolyte imbalance.** Electrolyte imbalance can cause seizures at any age, and her sodium of 139 mmol/L excludes a sodium disturbance and her glucose of 6 mmol/L excludes a glucose disturbance, but her calcium and magnesium are not reported. It would be the answer if her sodium were abnormal or a measured calcium or magnesium were disturbed.\n\nTrap: Cerebrovascular disease, but the stem gives no stroke event for this woman, while her daily baclofen was omitted on admission and baclofen is a listed withdrawal cause of seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414.",
+    "explanation": "**Baclofen is listed among the drugs whose withdrawal can precipitate seizures, so omitting her long-term daily dose on admission best explains this first seizure.**\n\n**A. Drug withdrawal.** Baclofen is listed among the substances whose withdrawal can cause seizures, and her daily baclofen was omitted on admission. This accounts for a first seizure with normal sodium and glucose.\n**B. Subdural hematoma.** Trauma, including subdural hematoma, is a cause of seizures in older adults, but the stem gives no head injury. A fall with head strike on admission would make it the answer.\n**C. Cerebrovascular disease.** It may account for about 50% of new epilepsy in patients over 65 years, but the stem gives no stroke event for this woman. A recent stroke with a new deficit would make it the answer.\n**D. Electrolyte imbalance.** Electrolyte imbalance can cause seizures at any age, and her sodium of 139 mmol/L excludes a sodium disturbance and her glucose of 6 mmol/L excludes a glucose disturbance, but her calcium and magnesium are not reported. It would be the answer if her sodium were abnormal or a measured calcium or magnesium were disturbed.\n\nTrap: Cerebrovascular disease is tempting because it is a common cause of new seizures in old age, but her baclofen was omitted on admission, and baclofen withdrawal causes seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414.",
     "ref": "Harrison 22e, Ch. 436, p. 3414",
     "images": [],
     "topic": 79,
@@ -634099,7 +634103,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cerebrovascular disease, but the stem gives no stroke event for this woman, while her daily baclofen was omitted on admission and baclofen is a listed withdrawal cause of seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414."
+        "text": "\nTrap: Cerebrovascular disease is tempting because it is a common cause of new seizures in old age, but her baclofen was omitted on admission, and baclofen withdrawal causes seizures.\n\nReference · Harrison 22e, Ch. 436, p. 3414."
       }
     ]
   },
@@ -652731,7 +652735,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Clubbing with periostitis confined to the metacarpal and phalangeal bones, with the long bones spared, is thyroid acropachy, so Graves hyperthyroidism is the condition to search for.**\n\n**A. Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing, but it would fit if he had fever with a new or worsened regurgitant murmur or arterial emboli, whereas hand-bone periostitis with normal long bones is the pattern of thyroid acropachy.\n**B. Graves hyperthyroidism.** Hyperthyroidism (Graves' disease), treated or untreated, is occasionally associated with clubbing and periostitis of the bones of the hands and feet. This is called thyroid acropachy, and the long bones of the extremities are seldom affected.\n**C. Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing, but it would fit if he had chronic diarrhea with rectal bleeding or recurrent right lower quadrant pain with weight loss, whereas hand-bone periostitis with spared long bones is the thyroid pattern.\n**D. Bronchogenic carcinoma.** Bronchogenic carcinoma is the most common intrathoracic malignancy causing hypertrophic osteoarthropathy (HOA). It would be right if periostitis involved the tibia, fibula, radius and ulna, which is where periosteal new-bone formation begins in HOA.\n\nTrap: Bronchogenic carcinoma ... but periostitis confined to the hand bones with normal long bones is the thyroid pattern, whereas HOA begins in the long bones.\n\nReference · Harrison 22e, Ch. 386, pp. 2970, 2971; Ch. 133, p. 1038 and Ch. 337, pp. 2556, 2557.",
+    "explanation": "**Clubbing with periostitis confined to the metacarpal and phalangeal bones, with the long bones spared, is thyroid acropachy, so Graves hyperthyroidism is the condition to search for.**\n\n**A. Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing, but it would fit if she had fever with a new or worsened regurgitant murmur or arterial emboli, whereas hand-bone periostitis with normal long bones is the pattern of thyroid acropachy.\n**B. Graves hyperthyroidism.** Hyperthyroidism (Graves' disease), treated or untreated, is occasionally associated with clubbing and periostitis of the bones of the hands and feet. This is called thyroid acropachy, and the long bones of the extremities are seldom affected.\n**C. Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing, but it would fit if she had chronic diarrhea with rectal bleeding or recurrent right lower quadrant pain with weight loss, whereas hand-bone periostitis with spared long bones is the thyroid pattern.\n**D. Bronchogenic carcinoma.** Bronchogenic carcinoma is the most common intrathoracic malignancy causing hypertrophic osteoarthropathy (HOA). It would be right if periostitis involved the tibia, fibula, radius and ulna, which is where periosteal new-bone formation begins in HOA.\n\nTrap: Bronchogenic carcinoma is tempting because lung cancer causes clubbing with periostitis, but that begins in the long bones, and hers are normal.\n\nReference · Harrison 22e, Ch. 386, pp. 2970, 2971; Ch. 133, p. 1038 and Ch. 337, pp. 2556, 2557.",
     "ref": "Harrison 22e, Ch. 386, pp. 2970, 2971; Ch. 133, p. 1038 and Ch. 337, pp. 2556, 2557",
     "images": [],
     "topic": 77,
@@ -652753,7 +652757,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing, but it would fit if he had fever with a new or worsened regurgitant murmur or arterial emboli, whereas hand-bone periostitis with normal long bones is the pattern of thyroid acropachy."
+          "body": ". Bacterial endocarditis.** Subacute bacterial endocarditis is a listed cause of clubbing, but it would fit if she had fever with a new or worsened regurgitant murmur or arterial emboli, whereas hand-bone periostitis with normal long bones is the pattern of thyroid acropachy."
         }
       ],
       [
@@ -652767,7 +652771,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing, but it would fit if he had chronic diarrhea with rectal bleeding or recurrent right lower quadrant pain with weight loss, whereas hand-bone periostitis with spared long bones is the thyroid pattern."
+          "body": ". Inflammatory bowel disease.** Inflammatory bowel disease is a listed cause of clubbing, but it would fit if she had chronic diarrhea with rectal bleeding or recurrent right lower quadrant pain with weight loss, whereas hand-bone periostitis with spared long bones is the thyroid pattern."
         }
       ],
       [
@@ -652803,7 +652807,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bronchogenic carcinoma ... but periostitis confined to the hand bones with normal long bones is the thyroid pattern, whereas HOA begins in the long bones.\n\nReference · Harrison 22e, Ch. 386, pp. 2970, 2971; Ch. 133, p. 1038 and Ch. 337, pp. 2556, 2557."
+        "text": "\nTrap: Bronchogenic carcinoma is tempting because lung cancer causes clubbing with periostitis, but that begins in the long bones, and hers are normal.\n\nReference · Harrison 22e, Ch. 386, pp. 2970, 2971; Ch. 133, p. 1038 and Ch. 337, pp. 2556, 2557."
       }
     ]
   },
@@ -653930,7 +653934,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Shiny nonbirefringent globules that stain bright red with alizarin red S are clumps of apatite crystals. They fit a chronic destructive knee arthropathy of an older woman.**\n\n**A. Calcium apatite.** Clumps of crystals may appear as 1- to 20-micrometer shiny nonbirefringent globules that stain bright red with alizarin red S. This woman's 10-micrometer globules fit, and apatite aggregates are often present in an extremely destructive chronic arthropathy of the elderly.\n**B. Calcium pyrophosphate.** Definitive diagnosis of calcium pyrophosphate disease requires rhomboid or rodlike crystals, not shiny globules. It would be right if the fluid showed such crystals.\n**C. Monosodium urate.** Monosodium urate crystals are needle- or rod-shaped and strongly negatively birefringent under compensated polarized light microscopy, unlike his shiny nonbirefringent globules. It would be right if the fluid showed needle-shaped crystals that were strongly negatively birefringent.\n**D. Calcium oxalate.** The most easily recognized calcium oxalate crystals are bipyramidal, strongly birefringent and stain with alizarin red S. It would be right in a patient on long-term dialysis whose fluid showed such crystals.\n\nTrap: Calcium oxalate, because it also stains with alizarin red S ... but its recognizable crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2959, 2961, 2962.",
+    "explanation": "**Shiny nonbirefringent globules that stain bright red with alizarin red S are clumps of apatite crystals. They fit a chronic destructive knee arthropathy of an older woman.**\n\n**A. Calcium apatite.** Clumps of crystals may appear as 1- to 20-micrometer shiny nonbirefringent globules that stain bright red with alizarin red S. This woman's 10-micrometer globules fit, and apatite aggregates are often present in an extremely destructive chronic arthropathy of the elderly.\n**B. Calcium pyrophosphate.** Definitive diagnosis of calcium pyrophosphate disease requires rhomboid or rodlike crystals, not shiny globules. It would be right if the fluid showed such crystals.\n**C. Monosodium urate.** Monosodium urate crystals are needle- or rod-shaped and strongly negatively birefringent under compensated polarized light microscopy, unlike her shiny nonbirefringent globules. It would be right if the fluid showed needle-shaped crystals that were strongly negatively birefringent.\n**D. Calcium oxalate.** The most easily recognized calcium oxalate crystals are bipyramidal, strongly birefringent and stain with alizarin red S. It would be right in a patient on long-term dialysis whose fluid showed such crystals.\n\nTrap: Calcium oxalate is tempting because it also stains with alizarin red S, but its crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2959, 2961, 2962.",
     "ref": "Harrison 22e, Ch. 384, pp. 2959, 2961, 2962",
     "images": [],
     "topic": 77,
@@ -653966,7 +653970,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monosodium urate.** Monosodium urate crystals are needle- or rod-shaped and strongly negatively birefringent under compensated polarized light microscopy, unlike his shiny nonbirefringent globules. It would be right if the fluid showed needle-shaped crystals that were strongly negatively birefringent."
+          "body": ". Monosodium urate.** Monosodium urate crystals are needle- or rod-shaped and strongly negatively birefringent under compensated polarized light microscopy, unlike her shiny nonbirefringent globules. It would be right if the fluid showed needle-shaped crystals that were strongly negatively birefringent."
         }
       ],
       [
@@ -654002,7 +654006,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calcium oxalate, because it also stains with alizarin red S ... but its recognizable crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2959, 2961, 2962."
+        "text": "\nTrap: Calcium oxalate is tempting because it also stains with alizarin red S, but its crystals are bipyramidal and strongly birefringent, while these globules show no birefringence.\n\nReference · Harrison 22e, Ch. 384, pp. 2959, 2961, 2962."
       }
     ]
   },
@@ -654022,7 +654026,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Pleural plaques alone imply only past exposure, but reduced lung volumes with reduced diffusing capacity show the restrictive pattern of asbestosis, a diffuse interstitial fibrosis.**\n\n**A. Asbestos-related pulmonary fibrosis.** Pulmonary function testing in asbestosis shows a restrictive pattern with decreased lung volumes and diffusing capacity. This patient has that pattern, so the plaques accompany fibrosis and not exposure alone.\n**B. Asbestos-related lung cancer.** Lung cancer is the most common cancer associated with asbestos exposure, but this patient has plaques with a restrictive pattern and no mass. It would be right if he had cough with hemoptysis and a noncalcified nodule or mass on chest imaging.\n**C. Asbestos exposure without impairment.** Without additional manifestations, pleural plaques imply only exposure, not pulmonary impairment. It would be right if his lung volumes and diffusing capacity were normal.\n**D. Asbestos-related pleural mesothelioma.** Mesothelioma is associated with asbestos exposure, even after exposures of 1 to 2 years or less up to 40 years earlier, but he has no pleural effusion or chest pain. It would be right if he had chest pain and shortness of breath with a pleural effusion, generalized pleural thickening and a shrunken hemithorax on the chest radiograph.\n\nTrap: Asbestos exposure without impairment ... but the reduced lung volumes and diffusing capacity show impairment beyond the plaques.\n\nReference · Harrison 22e, Ch. 300, p. 2236; Ch. 83, p. 618 and Ch. 305, p. 2270.",
+    "explanation": "**Pleural plaques alone imply only past exposure, but reduced lung volumes with reduced diffusing capacity show the restrictive pattern of asbestosis, a diffuse interstitial fibrosis.**\n\n**A. Asbestos-related pulmonary fibrosis.** Pulmonary function testing in asbestosis shows a restrictive pattern with decreased lung volumes and diffusing capacity. This patient has that pattern, so the plaques accompany fibrosis and not exposure alone.\n**B. Asbestos-related lung cancer.** Lung cancer is the most common cancer associated with asbestos exposure, but this patient has plaques with a restrictive pattern and no mass. It would be right if he had cough with hemoptysis and a noncalcified nodule or mass on chest imaging.\n**C. Asbestos exposure without impairment.** Without additional manifestations, pleural plaques imply only exposure, not pulmonary impairment. It would be right if his lung volumes and diffusing capacity were normal.\n**D. Asbestos-related pleural mesothelioma.** Mesothelioma is associated with asbestos exposure, even after exposures of 1 to 2 years or less up to 40 years earlier, but he has no pleural effusion or chest pain. It would be right if he had chest pain and shortness of breath with a pleural effusion, generalized pleural thickening and a shrunken hemithorax on the chest radiograph.\n\nTrap: Asbestos exposure without impairment is tempting because pleural plaques are often harmless, but his reduced lung volumes and diffusing capacity show impairment.\n\nReference · Harrison 22e, Ch. 300, p. 2236; Ch. 83, p. 618 and Ch. 305, p. 2270.",
     "ref": "Harrison 22e, Ch. 300, p. 2236; Ch. 83, p. 618 and Ch. 305, p. 2270",
     "images": [],
     "topic": 63,
@@ -654094,7 +654098,7 @@
         ]
       },
       {
-        "text": "\nTrap: Asbestos exposure without impairment ... but the reduced lung volumes and diffusing capacity show impairment beyond the plaques.\n\nReference · Harrison 22e, Ch. 300, p. 2236; Ch. 83, p. 618 and Ch. 305, p. 2270."
+        "text": "\nTrap: Asbestos exposure without impairment is tempting because pleural plaques are often harmless, but his reduced lung volumes and diffusing capacity show impairment.\n\nReference · Harrison 22e, Ch. 300, p. 2236; Ch. 83, p. 618 and Ch. 305, p. 2270."
       }
     ]
   },
@@ -654759,7 +654763,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**In the workup of a first seizure, a lumbar puncture is mandatory in a patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This man has had a first seizure, so cerebrospinal fluid is examined.**\n\n**A. Cerebrospinal fluid examination.** When a first seizure is evaluated, a lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection makes it mandatory in this workup.\n**B. Serum calcium and magnesium levels.** Calcium and magnesium belong to the routine blood studies indicated in every first seizure to find metabolic causes, and he should have them, but only the lumbar puncture is mandatory, and only in a man infected with human immunodeficiency virus. It would be the answer if the question asked for routine metabolic testing in a patient not infected with the virus.\n**C. Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor.\n**D. Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset.\n\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas in a first-seizure workup infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417.",
+    "explanation": "**In the workup of a first seizure, a lumbar puncture is mandatory in a patient infected with human immunodeficiency virus (HIV), even without symptoms or signs suggesting infection. This man has had a first seizure, so cerebrospinal fluid is examined.**\n\n**A. Cerebrospinal fluid examination.** When a first seizure is evaluated, a lumbar puncture is mandatory in all patients infected with HIV, even in the absence of symptoms or signs suggesting infection. This man is afebrile and alert with a supple neck, yet his infection makes it mandatory in this workup.\n**B. Serum calcium and magnesium levels.** Calcium and magnesium belong to the routine blood studies indicated in every first seizure to find metabolic causes, and he should have them, but only the lumbar puncture is mandatory, and only in a man infected with human immunodeficiency virus. It would be the answer if the question asked for routine metabolic testing in a patient not infected with the virus.\n**C. Blood and urine toxin screen.** A toxin screen is obtained from patients in appropriate risk groups, especially when no clear precipitating factor has been identified. The stem gives no such risk group, and it would be right for a patient in a risk group with no clear precipitating factor.\n**D. Serum and cerebrospinal fluid autoantibodies.** Autoantibody testing is considered in fulminant onset of epilepsy with other abnormalities such as psychiatric symptoms or cognitive disturbances. This patient is alert and has a first seizure only, so it would be right if psychiatric symptoms or cognitive disturbance accompanied a fulminant onset.\n\nTrap: Blood and urine toxin screen is tempting because drugs are a common cause of a first seizure, but infection with the virus makes lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417.",
     "ref": "Harrison 22e, Ch. 436, p. 3417",
     "images": [],
     "topic": 79,
@@ -654831,7 +654835,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blood and urine toxin screen ... but the stem gives no risk group, whereas in a first-seizure workup infection with the virus makes the lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417."
+        "text": "\nTrap: Blood and urine toxin screen is tempting because drugs are a common cause of a first seizure, but infection with the virus makes lumbar puncture mandatory even without symptoms.\n\nReference · Harrison 22e, Ch. 436, p. 3417."
       }
     ]
   },
@@ -679369,7 +679373,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cells that lack checkpoint proteins such as p53 keep dividing with critically short telomeres. Genomic instability follows and can lead to neoplastic transformation.**\n\n**A. Permanent cell cycle arrest.** Senescence with permanent arrest is the first pathway for critically short telomeres, and it can promote bone marrow failure. It would be right here if these cells kept p53 checkpoint control.\n**B. Mitochondrial dysfunction with impaired metabolism.** Critically shortened telomeres can cause mitochondrial dysfunction in vulnerable tissue such as the liver. His affected cells are marrow stem cells, and this would be right for a liver tissue case.\n**C. Telomere stabilization by telomerase.** Telomerase is expressed in stem cells and opposes telomere shortening by adding repeats back to chromosome ends. His telomeres are already critically shortened, so this would be right only if telomerase were holding length in these cells.\n**D. Genomic instability and neoplastic transformation.** Without p53 his stem cells do not stop dividing when their telomeres become critically short. Their chromosomes become unstable, which raises the risk of neoplastic transformation.\n\nTrap: Permanent cell cycle arrest ... but lack of p53 checkpoint control sends shortened telomeres down the neoplastic pathway instead of senescence.\n\nReference · Hazzard 8e, Ch. 1, p. 14.",
+    "explanation": "**Cells that lack checkpoint proteins such as p53 keep dividing with critically short telomeres. Genomic instability follows and can lead to neoplastic transformation.**\n\n**A. Permanent cell cycle arrest.** Senescence with permanent arrest is the first pathway for critically short telomeres, and it can promote bone marrow failure. It would be right here if these cells kept p53 checkpoint control.\n**B. Mitochondrial dysfunction with impaired metabolism.** Critically shortened telomeres can cause mitochondrial dysfunction in vulnerable tissue such as the liver. His affected cells are marrow stem cells, and this would be right for a liver tissue case.\n**C. Telomere stabilization by telomerase.** Telomerase is expressed in stem cells and opposes telomere shortening by adding repeats back to chromosome ends. His telomeres are already critically shortened, so this would be right only if telomerase were holding length in these cells.\n**D. Genomic instability and neoplastic transformation.** Without p53 his stem cells do not stop dividing when their telomeres become critically short. Their chromosomes become unstable, which raises the risk of neoplastic transformation.\n\nTrap: Permanent cell cycle arrest is tempting because short telomeres usually stop division, but without the p53 checkpoint the cells keep dividing and can become malignant.\n\nReference · Hazzard 8e, Ch. 1, p. 14.",
     "ref": "Hazzard 8e, Ch. 1, p. 14",
     "images": [],
     "topic": 0,
@@ -679441,7 +679445,7 @@
         ]
       },
       {
-        "text": "\nTrap: Permanent cell cycle arrest ... but lack of p53 checkpoint control sends shortened telomeres down the neoplastic pathway instead of senescence.\n\nReference · Hazzard 8e, Ch. 1, p. 14."
+        "text": "\nTrap: Permanent cell cycle arrest is tempting because short telomeres usually stop division, but without the p53 checkpoint the cells keep dividing and can become malignant.\n\nReference · Hazzard 8e, Ch. 1, p. 14."
       }
     ]
   },
@@ -680027,7 +680031,7 @@
       2
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**שיעור הביקורים במיון לאלף נפש עולה עם הגיל. מטופלת שנולדה ב־1938 הייתה בת 84 לכל היותר ב־2022, ולכן שייכת לבני 75 עד 84, ושיעורם 712.3.**\n\n**א. כ־1,047 ביקורים לאלף נפש.** זהו שיעור הביקורים של בני 85 ומעלה (1,046.8), וב־2022 המטופלת עדיין לא הגיעה לגיל זה. הוא היה נכון אילו הייתה בקבוצת הגיל המבוגרת ביותר.\n**ב. כ־419 ביקורים לאלף נפש.** זהו שיעור הביקורים של בני 65 עד 74 (419.0), קבוצה צעירה ממנה. הוא היה נכון אילו הייתה צעירה ממנה בכעשור.\n**ג. כ־712 ביקורים לאלף נפש.** שיעור הביקורים של בני 75 עד 84 הוא 712.3 לאלף נפש, והמטופלת שנולדה ב־1938 הייתה בגיל זה ב־2022.\n**ד. כ־588 ביקורים לאלף נפש.** 588 הוא שיעור האשפוז במחלקות הכלליות לאלף בני 85 ומעלה בשנת 2023, ולא שיעור ביקורי מיון בשנת 2022. הוא היה נכון אילו נשאלה השאלה על שיעור האשפוז של בני 85 ומעלה ב־2023.\n\nמלכודת: כ־1,047 ביקורים לאלף נפש ... אך זהו שיעור בני 85 ומעלה, ומי שנולדה ב־1938 הייתה בת 84 לכל היותר ב־2022.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 133.",
+    "explanation": "**שיעור הביקורים במיון לאלף נפש עולה עם הגיל. מטופלת שנולדה ב־1938 הייתה בת 84 לכל היותר ב־2022, ולכן שייכת לבני 75 עד 84, ושיעורם 712.3.**\n\n**א. כ־1,047 ביקורים לאלף נפש.** זהו שיעור הביקורים של בני 85 ומעלה (1,046.8), וב־2022 המטופלת עדיין לא הגיעה לגיל זה. הוא היה נכון אילו הייתה בקבוצת הגיל המבוגרת ביותר.\n**ב. כ־419 ביקורים לאלף נפש.** זהו שיעור הביקורים של בני 65 עד 74 (419.0), קבוצה צעירה ממנה. הוא היה נכון אילו הייתה צעירה ממנה בכעשור.\n**ג. כ־712 ביקורים לאלף נפש.** שיעור הביקורים של בני 75 עד 84 הוא 712.3 לאלף נפש, והמטופלת שנולדה ב־1938 הייתה בגיל זה ב־2022.\n**ד. כ־588 ביקורים לאלף נפש.** 588 הוא שיעור האשפוז במחלקות הכלליות לאלף בני 85 ומעלה בשנת 2023, ולא שיעור ביקורי מיון בשנת 2022. הוא היה נכון אילו נשאלה השאלה על שיעור האשפוז של בני 85 ומעלה ב־2023.\n\nמלכודת: כ־1,047 ביקורים לאלף נפש מפתה, כי המטופלת קרובה לגיל 85, אך זהו שיעור בני 85 ומעלה, והיא הייתה בת 84 לכל היותר.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 133.",
     "ref": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 133",
     "images": [],
     "topic": 1,
@@ -680099,7 +680103,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: כ־1,047 ביקורים לאלף נפש ... אך זהו שיעור בני 85 ומעלה, ומי שנולדה ב־1938 הייתה בת 84 לכל היותר ב־2022.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 133."
+        "text": "\nמלכודת: כ־1,047 ביקורים לאלף נפש מפתה, כי המטופלת קרובה לגיל 85, אך זהו שיעור בני 85 ומעלה, והיא הייתה בת 84 לכל היותר.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 133."
       }
     ],
     "studyChapter": "13"
@@ -728704,7 +728708,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**In stable chronic hypercapnic chronic obstructive pulmonary disease, carbon dioxide tension that stays above 52 mmHg after the exacerbation resolves, with normal pH, supports home high-intensity bilevel ventilation.**\n\n**A. Start high-intensity bilevel ventilation.** His carbon dioxide tension of 58 mmHg is above 52 mmHg and persists after the exacerbation has resolved, with a normal pH. In severe stable hypercapnic disease, high-intensity bilevel ventilation with a backup rate was associated with improved 1-year mortality.\n**B. Continue long-term home oxygen therapy.** Home oxygen was the standard-of-care comparison in the trial where high-intensity bilevel ventilation improved 1-year mortality, and oxygen is chosen by oxygenation, not by carbon dioxide tension. It would be right if his resting oxygen saturation were below 88 percent, or below 89 percent with pulmonary arterial hypertension, right heart failure or erythrocytosis.\n**C. Start continuous positive airway pressure.** Continuous positive airway pressure improves daytime hypercapnia in obesity hypoventilation syndrome with concomitant severe obstructive sleep apnea. It would be right if he had that syndrome with an apnea-hypopnea index above 30 events per hour.\n**D. Repeat arterial blood gas in two weeks.** Retesting is advised 2 to 4 weeks after discharge, and this measurement at 3 weeks is that retest. A further blood gas would be right if he had been discharged only one week ago.\n\nTrap: Continue long-term home oxygen therapy ... but his carbon dioxide tension remains 58 mmHg, above 52 mmHg, after the exacerbation resolved.\n\nReference · Harrison 22e, Ch. 307, p. 2276 and Ch. 303, p. 2256.",
+    "explanation": "**In stable chronic hypercapnic chronic obstructive pulmonary disease, carbon dioxide tension that stays above 52 mmHg after the exacerbation resolves, with normal pH, supports home high-intensity bilevel ventilation.**\n\n**A. Start high-intensity bilevel ventilation.** His carbon dioxide tension of 58 mmHg is above 52 mmHg and persists after the exacerbation has resolved, with a normal pH. In severe stable hypercapnic disease, high-intensity bilevel ventilation with a backup rate was associated with improved 1-year mortality.\n**B. Continue long-term home oxygen therapy.** Home oxygen was the standard-of-care comparison in the trial where high-intensity bilevel ventilation improved 1-year mortality, and oxygen is chosen by oxygenation, not by carbon dioxide tension. It would be right if his resting oxygen saturation were below 88 percent, or below 89 percent with pulmonary arterial hypertension, right heart failure or erythrocytosis.\n**C. Start continuous positive airway pressure.** Continuous positive airway pressure improves daytime hypercapnia in obesity hypoventilation syndrome with concomitant severe obstructive sleep apnea. It would be right if he had that syndrome with an apnea-hypopnea index above 30 events per hour.\n**D. Repeat arterial blood gas in two weeks.** Retesting is advised 2 to 4 weeks after discharge, and this measurement at 3 weeks is that retest. A further blood gas would be right if he had been discharged only one week ago.\n\nTrap: Continue long-term home oxygen therapy is tempting because oxygen helped him during the exacerbation, but his carbon dioxide tension remains 58 mmHg, above 52 mmHg, after recovery.\n\nReference · Harrison 22e, Ch. 307, p. 2276 and Ch. 303, p. 2256.",
     "ref": "Harrison 22e, Ch. 307, p. 2276 and Ch. 303, p. 2256",
     "images": [],
     "topic": 63,
@@ -728776,7 +728780,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continue long-term home oxygen therapy ... but his carbon dioxide tension remains 58 mmHg, above 52 mmHg, after the exacerbation resolved.\n\nReference · Harrison 22e, Ch. 307, p. 2276 and Ch. 303, p. 2256."
+        "text": "\nTrap: Continue long-term home oxygen therapy is tempting because oxygen helped him during the exacerbation, but his carbon dioxide tension remains 58 mmHg, above 52 mmHg, after recovery.\n\nReference · Harrison 22e, Ch. 307, p. 2276 and Ch. 303, p. 2256."
       }
     ]
   },
@@ -755415,6 +755419,629 @@
       },
       {
         "text": "\nTrap: Give a 500 mL bolus and continue the saline is tempting because urine output has fallen and creatinine has risen, but her new orthopnea shows that added volume is already poorly tolerated.\n\nReference · Hazzard 8e, Ch. 76, pp. 1170, 1172, 1173"
+      }
+    ]
+  },
+  {
+    "id": "mcq-cb1c1c26207df92b6f706ac1",
+    "sourceIndex": 45086,
+    "kind": "practice",
+    "q": "A 79-year-old man with vertebral osteomyelitis is afebrile and stable after 1 week of intravenous antibiotics but needs 5 more weeks. His organism is susceptible only to intravenous drugs. He now needs help with bathing. He lives with his wife, and daily home nursing visits and weekly blood tests can be arranged. Where should he complete treatment?",
+    "o": [
+      "In hospital, until the course ends",
+      "In a nursing home, for the infusions",
+      "At home, on an oral antibiotic",
+      "At home, on intravenous therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Outpatient parenteral antibiotic therapy is safe and effective in older adults who have adequate support and monitoring, and it can often avoid admission to long-term care.**\n\n**A. In hospital, until the course ends.** Osteomyelitis is one of the infections commonly treated with outpatient parenteral antibiotic therapy. He is afebrile and stable, so the remaining weeks do not need a hospital bed.\n**B. In a nursing home, for the infusions.** Admission to long-term care is what outpatient parenteral therapy can often avoid in seniors with adequate support and monitoring. It would fit a man without that support at home.\n**C. At home, on an oral antibiotic.** Oral regimens with high bioavailability and reliable pharmacokinetics can be used only in specific situations. His organism is susceptible only to intravenous drugs, so an oral switch is not an option.\n**D. At home, on intravenous therapy.** His wife, daily nursing visits and weekly blood tests provide the adequate support and monitoring that make outpatient parenteral therapy safe and effective. It also spares him a long-term care admission.\n\nTrap: Admission to a nursing home for the infusions is tempting, but with adequate support and monitoring he can receive outpatient parenteral therapy at home.\n\nReference · Hazzard 8e, Ch. 104, p. 1670.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1670",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 104, p. 1670",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". In hospital, until the course ends.** Osteomyelitis is one of the infections commonly treated with outpatient parenteral antibiotic therapy. He is afebrile and stable, so the remaining weeks do not need a hospital bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". In a nursing home, for the infusions.** Admission to long-term care is what outpatient parenteral therapy can often avoid in seniors with adequate support and monitoring. It would fit a man without that support at home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". At home, on an oral antibiotic.** Oral regimens with high bioavailability and reliable pharmacokinetics can be used only in specific situations. His organism is susceptible only to intravenous drugs, so an oral switch is not an option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". At home, on intravenous therapy.** His wife, daily nursing visits and weekly blood tests provide the adequate support and monitoring that make outpatient parenteral therapy safe and effective. It also spares him a long-term care admission."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Outpatient parenteral antibiotic therapy is safe and effective in older adults who have adequate support and monitoring, and it can often avoid admission to long-term care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Admission to a nursing home for the infusions is tempting, but with adequate support and monitoring he can receive outpatient parenteral therapy at home.\n\nReference · Hazzard 8e, Ch. 104, p. 1670."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d4f7cc9dd956731cb69e7033",
+    "sourceIndex": 45087,
+    "kind": "practice",
+    "q": "A 77-year-old man had Streptococcus mitis endocarditis of his native mitral valve 4 years ago, cured with antibiotics alone. He now needs subgingival scaling for periodontitis. He takes tablets easily and has no drug allergies. Which plan is most appropriate?",
+    "o": [
+      "Azithromycin 500 mg orally 1 hour before",
+      "Amoxicillin 2 g orally 1 hour before",
+      "Clindamycin 600 mg orally 1 hour before",
+      "No antibiotic prophylaxis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Prior endocarditis is a high-risk condition, and a dental procedure that manipulates gingival tissue warrants prophylaxis; without allergy, the standard oral regimen is amoxicillin 2 g 1 hour before.**\n\n**A. Azithromycin 500 mg orally 1 hour before.** Azithromycin 500 mg orally 1 hour before is a regimen for penicillin allergy. He has no drug allergies, so the standard amoxicillin regimen applies.\n**B. Amoxicillin 2 g orally 1 hour before.** His previous endocarditis places him in the high-risk group, and subgingival scaling manipulates gingival tissue. Amoxicillin 2 g orally 1 hour before the procedure is the standard oral regimen.\n**C. Clindamycin 600 mg orally 1 hour before.** Clindamycin prophylaxis has been associated with fatal and nonfatal adverse reactions with Clostridioides difficile infection. It is now recommended against for prophylaxis.\n**D. No antibiotic prophylaxis.** Prior endocarditis remains a high-risk condition for which prophylaxis is advised before dental procedures, even after cure. Prophylaxis is not advised for other lesions, so withholding it would fit valve disease without previous endocarditis.\n\nTrap: No antibiotic prophylaxis is tempting because the endocarditis was cured, but prior endocarditis stays a high-risk condition for which prophylaxis is advised.\n\nReference · Harrison 22e, Ch. 133, p. 1048.",
+    "ref": "Harrison 22e, Ch. 133, p. 1048",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, p. 1048",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Azithromycin 500 mg orally 1 hour before.** Azithromycin 500 mg orally 1 hour before is a regimen for penicillin allergy. He has no drug allergies, so the standard amoxicillin regimen applies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amoxicillin 2 g orally 1 hour before.** His previous endocarditis places him in the high-risk group, and subgingival scaling manipulates gingival tissue. Amoxicillin 2 g orally 1 hour before the procedure is the standard oral regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clindamycin 600 mg orally 1 hour before.** Clindamycin prophylaxis has been associated with fatal and nonfatal adverse reactions with Clostridioides difficile infection. It is now recommended against for prophylaxis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No antibiotic prophylaxis.** Prior endocarditis remains a high-risk condition for which prophylaxis is advised before dental procedures, even after cure. Prophylaxis is not advised for other lesions, so withholding it would fit valve disease without previous endocarditis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prior endocarditis is a high-risk condition, and a dental procedure that manipulates gingival tissue warrants prophylaxis; without allergy, the standard oral regimen is amoxicillin 2 g 1 hour before.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: No antibiotic prophylaxis is tempting because the endocarditis was cured, but prior endocarditis stays a high-risk condition for which prophylaxis is advised.\n\nReference · Harrison 22e, Ch. 133, p. 1048."
+      }
+    ]
+  },
+  {
+    "id": "mcq-42cd98cdff246f6b95b7a3ee",
+    "sourceIndex": 45088,
+    "kind": "practice",
+    "q": "A 78-year-old woman with metastatic squamous cell lung cancer is drowsy. Calcium is 15.1 mg/dL with normal albumin, parathyroid hormone is suppressed and eGFR is 62 mL/min/1.73 m². Saline is running, and zoledronic acid was given this morning. Which drug should be added now?",
+    "o": [
+      "Calcitonin every 6 hours",
+      "Denosumab",
+      "Prednisone",
+      "Cinacalcet"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Intravenous aminobisphosphonates act within 1 to 2 days, so calcitonin is added during the first 48 hours for a more rapid, though transient, fall in bone resorption.**\n\n**A. Calcitonin every 6 hours.** Saline and zoledronic acid are under way, and zoledronic acid takes 1 to 2 days to act. Calcitonin every 6 hours during the first 48 hours gives a more rapid, though transient, reduction in bone resorption.\n**B. Denosumab.** Denosumab treats hypercalcemia of malignancy refractory to aminobisphosphonates, and in lower doses it is used when advanced kidney disease rules them out. Her estimated glomerular filtration rate (eGFR) is 62 and zoledronic acid has only just been given.\n**C. Prednisone.** Glucocorticoids are foundational therapy in vitamin D- or 1,25-dihydroxyvitamin D-mediated hypercalcemia. Solid tumors such as hers produce parathyroid hormone-related peptide instead.\n**D. Cinacalcet.** Cinacalcet is used for primary hyperparathyroidism in patients who are not candidates for parathyroid surgery. Her parathyroid hormone is suppressed, so she does not have hyperparathyroidism.\n\nTrap: Denosumab is a potent inhibitor of bone resorption, but it is kept for hypercalcemia refractory to aminobisphosphonates or for advanced kidney disease, and she has neither.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365.",
+    "ref": "Harrison 22e, Ch. 57, pp. 363–365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 363–365",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Calcitonin every 6 hours.** Saline and zoledronic acid are under way, and zoledronic acid takes 1 to 2 days to act. Calcitonin every 6 hours during the first 48 hours gives a more rapid, though transient, reduction in bone resorption."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Denosumab.** Denosumab treats hypercalcemia of malignancy refractory to aminobisphosphonates, and in lower doses it is used when advanced kidney disease rules them out. Her estimated glomerular filtration rate (eGFR) is 62 and zoledronic acid has only just been given."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prednisone.** Glucocorticoids are foundational therapy in vitamin D- or 1,25-dihydroxyvitamin D-mediated hypercalcemia. Solid tumors such as hers produce parathyroid hormone-related peptide instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cinacalcet.** Cinacalcet is used for primary hyperparathyroidism in patients who are not candidates for parathyroid surgery. Her parathyroid hormone is suppressed, so she does not have hyperparathyroidism."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Intravenous aminobisphosphonates act within 1 to 2 days, so calcitonin is added during the first 48 hours for a more rapid, though transient, fall in bone resorption.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Denosumab is a potent inhibitor of bone resorption, but it is kept for hypercalcemia refractory to aminobisphosphonates or for advanced kidney disease, and she has neither.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-38c369c2e9e8079048362d3d",
+    "sourceIndex": 45090,
+    "kind": "practice",
+    "q": "A 72-year-old man with melanoma receives immunotherapy for brain metastases. Symptomatic brain edema improved on dexamethasone, but each attempt to wean it brings back headache and drowsiness. Imaging shows no hydrocephalus. Which treatment should be added?",
+    "o": [
+      "Bevacizumab",
+      "Higher-dose dexamethasone",
+      "Ventriculoperitoneal shunt",
+      "Stopping the immunotherapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Bevacizumab should be considered when a patient cannot be weaned off glucocorticoids or has symptomatic brain edema while on immunotherapy, because glucocorticoids may decrease the antitumor response.**\n\n**A. Bevacizumab.** He has symptomatic brain edema on immunotherapy and cannot be weaned off dexamethasone, exactly the situations in which bevacizumab should be considered.\n**B. Higher-dose dexamethasone.** Glucocorticoids may decrease the antitumor response to immunotherapy, so their use may be limited in patients receiving it. A higher dose would suit edema in a patient not on immunotherapy.\n**C. Ventriculoperitoneal shunt.** Shunt placement may benefit patients with increased intracranial pressure from hydrocephalus. His imaging shows no hydrocephalus.\n**D. Stopping the immunotherapy.** Checkpoint inhibitors have significant activity in brain metastases from melanoma. Stopping his immunotherapy would give up active treatment of the metastases.\n\nTrap: Higher-dose dexamethasone is the nearest miss, but glucocorticoids may decrease the antitumor response to his immunotherapy.\n\nReference · Harrison 22e, Ch. 80, p. 590.",
+    "ref": "Harrison 22e, Ch. 80, p. 590",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 590",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bevacizumab.** He has symptomatic brain edema on immunotherapy and cannot be weaned off dexamethasone, exactly the situations in which bevacizumab should be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Higher-dose dexamethasone.** Glucocorticoids may decrease the antitumor response to immunotherapy, so their use may be limited in patients receiving it. A higher dose would suit edema in a patient not on immunotherapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventriculoperitoneal shunt.** Shunt placement may benefit patients with increased intracranial pressure from hydrocephalus. His imaging shows no hydrocephalus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stopping the immunotherapy.** Checkpoint inhibitors have significant activity in brain metastases from melanoma. Stopping his immunotherapy would give up active treatment of the metastases."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bevacizumab should be considered when a patient cannot be weaned off glucocorticoids or has symptomatic brain edema while on immunotherapy, because glucocorticoids may decrease the antitumor response.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Higher-dose dexamethasone is the nearest miss, but glucocorticoids may decrease the antitumor response to his immunotherapy.\n\nReference · Harrison 22e, Ch. 80, p. 590."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a2272f0ff26e46722a7d3c9c",
+    "sourceIndex": 45091,
+    "kind": "practice",
+    "q": "An 80-year-old man has severe acute kidney injury after septic shock, with blood urea nitrogen 140 mg/dL. He now oozes from venipuncture sites and has nosebleeds. Platelet count and international normalized ratio are normal. Dialysis is planned for tomorrow. What should be given now?",
+    "o": [
+      "Platelet transfusion",
+      "Fresh frozen plasma",
+      "Vitamin K",
+      "Desmopressin"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Bleeding in severe uremia comes from platelet dysfunction despite a normal platelet count, and it may respond to desmopressin while dialysis is awaited.**\n\n**A. Platelet transfusion.** Uremia causes platelet dysfunction, and his platelet count is normal. Transfusion would suit bleeding with a low platelet count.\n**B. Fresh frozen plasma.** Bleeding in acute kidney injury is worsened by coexisting processes such as liver disease and disseminated intravascular coagulation. His normal international normalized ratio gives no sign of such a clotting disorder.\n**C. Vitamin K.** His international normalized ratio is normal, so there is no clotting deficit for vitamin K to correct. His bleeding reflects severe uremia.\n**D. Desmopressin.** Oozing and nosebleeds with severe uremia and a normal platelet count and international normalized ratio point to uremic platelet dysfunction. Desmopressin may control it now, and dialysis treats severe uremia.\n\nTrap: Platelet transfusion is the nearest miss, but uremia impairs platelet function and his platelet count is normal.\n\nReference · Harrison 22e, Ch. 321, pp. 2382, 2384.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2382, 2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2382, 2384",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Platelet transfusion.** Uremia causes platelet dysfunction, and his platelet count is normal. Transfusion would suit bleeding with a low platelet count."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fresh frozen plasma.** Bleeding in acute kidney injury is worsened by coexisting processes such as liver disease and disseminated intravascular coagulation. His normal international normalized ratio gives no sign of such a clotting disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vitamin K.** His international normalized ratio is normal, so there is no clotting deficit for vitamin K to correct. His bleeding reflects severe uremia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Desmopressin.** Oozing and nosebleeds with severe uremia and a normal platelet count and international normalized ratio point to uremic platelet dysfunction. Desmopressin may control it now, and dialysis treats severe uremia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bleeding in severe uremia comes from platelet dysfunction despite a normal platelet count, and it may respond to desmopressin while dialysis is awaited.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Platelet transfusion is the nearest miss, but uremia impairs platelet function and his platelet count is normal.\n\nReference · Harrison 22e, Ch. 321, pp. 2382, 2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-238b03b09b10d79ebd87db86",
+    "sourceIndex": 45092,
+    "kind": "practice",
+    "q": "A 78-year-old man with Child-Pugh class A cirrhosis has a single 2.5-cm hepatocellular carcinoma confined to the liver. He is frail, uses a walker, and his G8 geriatric screening score is abnormal. He wants treatment. What is the best approach?",
+    "o": [
+      "Liver resection",
+      "Local tumor ablation",
+      "Sorafenib",
+      "Supportive care alone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**For an older adult with hepatocellular carcinoma confined to the liver, an ablative or embolization approach is a reasonable alternative to resection, given life expectancy and the morbidity of surgery.**\n\n**A. Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient whose geriatric assessment supports surgery.\n**B. Local tumor ablation.** His single small tumor is confined to the liver, and his frailty raises the risk of surgical morbidity. Local ablation treats it with curative intent without a resection.\n**C. Sorafenib.** Options for hepatocellular carcinoma restricted to the liver are local: resection, transplant, ablation, embolization or radiotherapy. A systemic drug is not among them for his confined tumor.\n**D. Supportive care alone.** Only about a third of older adults with solitary or small lesions received curative-intent therapy, suggesting such treatment is underused. He wants treatment, and his small tumor suits it.\n\nTrap: Liver resection is the nearest miss, but his abnormal G8 score predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448.",
+    "ref": "Hazzard 8e, Ch. 92, p. 1448",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "92",
+    "chapterTitle": "Gastrointestinal Malignancies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 92, p. 1448",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Liver resection.** An abnormal G8 frailty screen independently predicted postoperative complications in older adults. Resection would suit a fit patient whose geriatric assessment supports surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Local tumor ablation.** His single small tumor is confined to the liver, and his frailty raises the risk of surgical morbidity. Local ablation treats it with curative intent without a resection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sorafenib.** Options for hepatocellular carcinoma restricted to the liver are local: resection, transplant, ablation, embolization or radiotherapy. A systemic drug is not among them for his confined tumor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Supportive care alone.** Only about a third of older adults with solitary or small lesions received curative-intent therapy, suggesting such treatment is underused. He wants treatment, and his small tumor suits it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For an older adult with hepatocellular carcinoma confined to the liver, an ablative or embolization approach is a reasonable alternative to resection, given life expectancy and the morbidity of surgery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Liver resection is the nearest miss, but his abnormal G8 score predicts postoperative complications.\n\nReference · Hazzard 8e, Ch. 92, p. 1448."
+      }
+    ]
+  },
+  {
+    "id": "mcq-32f5dacde74711ec816255b7",
+    "sourceIndex": 45093,
+    "kind": "practice",
+    "q": "A 77-year-old man with unresectable pancreatic head adenocarcinoma has lost 7 kg in 3 months. His stools are bulky and oily. He has no jaundice or pain, and says his mood is good. Which treatment should be added?",
+    "o": [
+      "Endoscopic biliary stenting",
+      "Celiac plexus neurolysis",
+      "Mirtazapine at night",
+      "Pancreatic enzyme capsules with meals"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Weight loss with bulky, oily stools in pancreatic cancer points to pancreatic insufficiency, which microencapsulated lipase supplements can alleviate.**\n\n**A. Endoscopic biliary stenting.** Stents or biliary drainage relieve the symptoms of biliary obstruction, so they would suit a patient with jaundice. He has no jaundice, so obstruction does not explain his weight loss.\n**B. Celiac plexus neurolysis.** Celiac plexus neurolysis may help pain management, so it would suit a patient with abdominal pain. He has no pain, so it would not address his oily stools.\n**C. Mirtazapine at night.** Depression is among the problems patients with pancreatic cancer may need treated, but his mood is good. His weight loss comes with oily stools, which point to pancreatic insufficiency.\n**D. Pancreatic enzyme capsules with meals.** Cachexia and weight loss affect up to 80% of patients with pancreatic cancer, and pancreatic insufficiency can contribute. His bulky, oily stools point to it, and microencapsulated lipase supplements can alleviate the symptoms.\n\nTrap: Endoscopic biliary stenting is the nearest miss for a pancreatic head tumor, but stents relieve biliary obstruction and he has no jaundice.\n\nReference · Hazzard 8e, Ch. 92, p. 1446.",
+    "ref": "Hazzard 8e, Ch. 92, p. 1446",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "92",
+    "chapterTitle": "Gastrointestinal Malignancies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 92, p. 1446",
+      "outcome": "VERIFIED",
+      "release": "v938"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Endoscopic biliary stenting.** Stents or biliary drainage relieve the symptoms of biliary obstruction, so they would suit a patient with jaundice. He has no jaundice, so obstruction does not explain his weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Celiac plexus neurolysis.** Celiac plexus neurolysis may help pain management, so it would suit a patient with abdominal pain. He has no pain, so it would not address his oily stools."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mirtazapine at night.** Depression is among the problems patients with pancreatic cancer may need treated, but his mood is good. His weight loss comes with oily stools, which point to pancreatic insufficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pancreatic enzyme capsules with meals.** Cachexia and weight loss affect up to 80% of patients with pancreatic cancer, and pancreatic insufficiency can contribute. His bulky, oily stools point to it, and microencapsulated lipase supplements can alleviate the symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weight loss with bulky, oily stools in pancreatic cancer points to pancreatic insufficiency, which microencapsulated lipase supplements can alleviate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Endoscopic biliary stenting is the nearest miss for a pancreatic head tumor, but stents relieve biliary obstruction and he has no jaundice.\n\nReference · Hazzard 8e, Ch. 92, p. 1446."
       }
     ]
   }
