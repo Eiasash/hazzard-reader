@@ -212976,6 +212976,2052 @@
       "locator": "p. 594",
       "firstSix": "per day Monitor serum chemistry If",
       "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/opening@582c79704c9950f8ea89e469ed74122a797cb0a42ba508c064ea7b9b5656a46a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/opening@c2a610fc6276650b3d1e3891526820c5c3e211e97ca946158fb1d2cd720717b8": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/0@357d6b13a7fa3898d0d37abcdf92707983859ca760e93ecd249cfa5eb2c14338": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/0@7c840006ba173887590282b9a9542cdacaed5695bf976b4baf4ed5280f533f71": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/1@3b1d83026eacfa16fbe7d94d88c309e22608ea8138cc4799cfe93e5a1e51ea40": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "אי ציות לרמזור 19.6 מהנהגים בגיל",
+      "sha256": "b9427ed073ba4de41ac8d28de907fe8f3049e075a033505b4a9699b84c023cbd"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/1@9efe7bb2a6c7ce140d9d30c68cc383de8f4ce21360e01802c67d416324f7ba5a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "אי מתן זכות קדימה להולך רגל",
+      "sha256": "da0f0417a74e8f147ddb3d274109eb124b9f5210e3d57eb01fec1bc696e9ac3b"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/2@2683d50171a22c434eadc943855e9da66fa907df53583c4d23396cea0336560a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/2@838605ee26493db515ef4ff34081a28a368a493e2847a1dec12e91a988ebb832": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/3@32685f9b08e5c860c0a34905902f2b34ceb001358969caf61988b496f4ec3b0e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/option/3@a64b3f8ddab1a840427f714c73a51386c62b04d5f207f3aeba56c5a5c6a42859": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-011d04ff834d9c53a2d8009f/trap@68c52132f7ab9c06f24ecb413f7fddd391e20c1655876b6ec46cc996bed9f00b": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "21 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "fdd06ff2dcf2d34ba299e3f265df78a7ec3ef3774c52f980143bebd87507ed02"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/opening@bc612e130acaf629c5dc6a8dd937d5f07d5d900ba3999142b39310204f189a87": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות גריאטריה שיקום",
+      "sha256": "74a21bf5dbc30aeb7ba9e7abeaf82a5fa6cffb5d094d299fff0e9608485dc676"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/0@8406559eb002b283435eec145b351a144e690b268a56ed61f595b497b987000e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות גריאטריה שיקום",
+      "sha256": "74a21bf5dbc30aeb7ba9e7abeaf82a5fa6cffb5d094d299fff0e9608485dc676"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/1@2e451edeed2e2d45004a184743e31b59684d49d88fbdf609a0bdd9cefdf697c1": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות להנשמה ממושכת",
+      "sha256": "1a7f42e5b62d821951798d462de25b770b0d370ea7f6675d3ec03c722e85760c"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/1@455db3d6d7d20fa49256353d58c87617f1d2a31430cee750d171484dc140d796": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות להנשמה ממושכת",
+      "sha256": "1a7f42e5b62d821951798d462de25b770b0d370ea7f6675d3ec03c722e85760c"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/2@61e9c4bde076d8f52a2bef336ceee6ba81fe31a81879a8561951e207dbfd2e24": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "קיימים הבדלים בהיצע ה מיטות ל",
+      "sha256": "be5cf604ccc5e3a9afa52382d059c3944954d1028fe9f6bcce2105718015a721"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/2@9d69d8bd2e00b2b95a29d8da85ff65e524c37ab15ed5a6af3669a83da9a083c0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "במחוזות חיפה ו הצפון נמצאו שיעורים",
+      "sha256": "552594c6835311825da96c28c5962767cb5dff6aa6537361b5cd3e446d5fa7da"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/3@83f2cb9ebec2841ecd25d47be2d6513e9abe0e7db131754141fdda59ddd7154d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות גריאטריה שיקום",
+      "sha256": "74a21bf5dbc30aeb7ba9e7abeaf82a5fa6cffb5d094d299fff0e9608485dc676"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/option/3@b59e6506f4fa355066d6f544e061f1ec781c8eb2d66c1abea94615d38b7acad7": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות גריאטריה שיקום",
+      "sha256": "74a21bf5dbc30aeb7ba9e7abeaf82a5fa6cffb5d094d299fff0e9608485dc676"
+    },
+    "question/mcq-06c24c69668746d83783b5f8/trap@f38e5e0ab5584d6b64210c1d7f1c959c9b2effd4da47b2e239796b44cfdfc168": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 267",
+      "firstSix": "השיעור הארצי של מיטות גריאטריה שיקום",
+      "sha256": "74a21bf5dbc30aeb7ba9e7abeaf82a5fa6cffb5d094d299fff0e9608485dc676"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/opening@6fcb135c22472e4119044a7d008dda25f6febe6cde50e45a13663378a4de573a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/opening@fdff7fe6928565e9502438f27f9d288a2af2886f61a248e97d70ef7b526ce444": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/0@3c06baf491cc465ba525160f2ecb919908b7454d85131fd095824e6bf4a3989a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מהם כ 292 אלף בני65 ומעלה",
+      "sha256": "ea86555a20323e3df37c31fcbf90cf8b0f7c95d9b967def7e5c508c607eb042c"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/0@bcd61c36bb8d4a868f653f8fdab269786ed7706e8dd4f9c58e1f1c8a674b49b0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מהם כ 292 אלף בני65 ומעלה",
+      "sha256": "ea86555a20323e3df37c31fcbf90cf8b0f7c95d9b967def7e5c508c607eb042c"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/1@90395e824c38a97b7cc9d602bb8f74e31358b247e355bae5887ae7656260ab1e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/2@927183a42bffccf40ae04304e51304617de3eba189a85db4ca9cb1500e12f774": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/2@bbfeda33d4a0f81f55927d32a1d46a118842897755ead646f706be02b2042d55": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/3@699f1fb295f234cdad1eda514b7b838d9f6c9c34e73fd41c02c572900af4308a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מהם כ 292 אלף בני65 ומעלה",
+      "sha256": "ea86555a20323e3df37c31fcbf90cf8b0f7c95d9b967def7e5c508c607eb042c"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/option/3@d832572e9912293eeb826fa850c5295dc0f29e351f7be59e4481faffc1dc7699": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מהם כ 292 אלף בני65 ומעלה",
+      "sha256": "ea86555a20323e3df37c31fcbf90cf8b0f7c95d9b967def7e5c508c607eb042c"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/trap@80673cfb08af24b2218bb41be1f4ff35b8fe6b43cb3d85edbc9995141b71000e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-07c204768b00cf7a219f0b26/trap@f1402d080e2330908e35ebb6894fd9897bd98b3f73aa9f4c6d3930d0cf18f4c0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/opening@8ec11cb5f38ce0940c32d14b0b23f97003cddd83ab34df45cc909308887378cd": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "אחוז המבוטחים בשירותי בריאות כללית גבוה",
+      "sha256": "3404639d20a04e3b0ffe6e7af9952e76168a1031d66a6fe43ff8273313b42520"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/opening@d92e41ab348d4da0989af79ee95d839044d3a5059cc9c58307d9f4cc07372895": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "אחוז המבוטחים בשירותי בריאות כללית גבוה",
+      "sha256": "3404639d20a04e3b0ffe6e7af9952e76168a1031d66a6fe43ff8273313b42520"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/0@5a8fb512345022929967bbb22c95f252fbe66d3688bf15ccee9ff8300446f6fa": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "מאפיינים בריאות יים של בני65 135",
+      "sha256": "833287726929aeb4aa8cfc312d7de08e71d71d4a7b0bbc229dd12633c6ec781d"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/0@b100f0b3071d58d57f3865b6c9d208dc0d95b87ccde52241f9d2a15bb6625777": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "מאפיינים בריאות יים של בני65 135",
+      "sha256": "833287726929aeb4aa8cfc312d7de08e71d71d4a7b0bbc229dd12633c6ec781d"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/1@dcbe1741723b5037c6ad65ed91da4bb59ee94fd587b56c50885b955da5eef0da": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "14.4 מכלל החברים ב שירותי בריאות",
+      "sha256": "d0ff69385f5b48b2a350693b6c173395dcbd6ba330429e3bcdb3bd427e7660b2"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/1@ed360094f40e97a72f85e2742f136314f0356ddd45ca3f288e1d83b121a79aec": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "14.4 מכלל החברים ב שירותי בריאות",
+      "sha256": "d0ff69385f5b48b2a350693b6c173395dcbd6ba330429e3bcdb3bd427e7660b2"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/2@def7a68f5794def2d402cc062b0c4a9ba547cc90ebe65e2a0596d139065228c8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "מאפיינים בריאות יים של בני65 135",
+      "sha256": "833287726929aeb4aa8cfc312d7de08e71d71d4a7b0bbc229dd12633c6ec781d"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/2@e6a7f0cc89a2f586b46985f137c66ddad30c8022d539c025bc8a6967de6416dc": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "מאפיינים בריאות יים של בני65 135",
+      "sha256": "833287726929aeb4aa8cfc312d7de08e71d71d4a7b0bbc229dd12633c6ec781d"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/option/3@a75117d5ec63dcd073aab0f54de4ae7fb78e9174896048b5d15f74357a6671ca": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "אחוז המבוטחים בשירותי בריאות כללית גבוה",
+      "sha256": "3404639d20a04e3b0ffe6e7af9952e76168a1031d66a6fe43ff8273313b42520"
+    },
+    "question/mcq-1d59c2d12c713365c92a971a/trap@516099aca75971c51ea70424180044cf41cf7177c296f4e6bdca220170e1faff": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 135",
+      "firstSix": "אחוז המבוטחים בשירותי בריאות כללית גבוה",
+      "sha256": "3404639d20a04e3b0ffe6e7af9952e76168a1031d66a6fe43ff8273313b42520"
+    },
+    "question/mcq-239a460498209d02ac9a39da/opening@22dac924de06c2e96521e9a4f08296b47d2842a7625b7828bce8ceeb359831f7": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/0@103bedb7e6780f772a36db7b1422ae6c6fba790dec5779bef56f2decdb8f5505": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/0@a71688c30715d32854dd3687d4079c881eb6ce61280d451643131f5ad569c4d0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/1@899f49a1290e4b89c7511e464945f4f07e0c38f4155bc1f99035a75cce0c959d": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/1@ad588f63ec37d383b6ea162139a8e3f29a48de0ab7bcf35301bcceb597cd847a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/2@97afa90e76c52a4b51479449e29ed5cf156e0ebdf883be85ec3bb42223c38599": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/2@c0cd6c28b645edf9b6c8571fdc336069b543af3c5adc75f6bc7382a0393533d0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-239a460498209d02ac9a39da/option/3@aaf46d67bb17ce55382bf7cc3aaee5cc00d58b50fc47f37d3060b3ced3fb0fca": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-239a460498209d02ac9a39da/trap@0ff98ec9f2c26101f0a1424fbe91b1382a71c1651c1fb9f0674cb0632204a7da": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה כ 80 מהגברים בני65",
+      "sha256": "5796be21a7265a0721002c2fb5f5011e8d6fe5f6982d3ff2f006dd4b638a1c66"
+    },
+    "question/mcq-3077505b1934e8445748ff68/opening@29a66a737d8938aa91df8f81d12bf2eedb16484402efeda3146bfd965050b8c2": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/opening@73d9e1c50c3c8d6dc4f8ad17befc3100ffccdb7d90f02c68b91c3479af52402b": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/0@8ec694be8a4bd11fbdb769fc1395f220538d3a7e80a81828ff306f2898cd3200": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/0@a805cf7314adb75e03c6bcc60a917cd3be20e9f791094479c2b4c49ee92eff96": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/1@cbe7e0f7be7b1b8b3846169e6a2abf148aff73ad55ff1301156c01859e52d1b9": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/2@34c1facb4b70c1c315de182babb3966b457490484a658dc7282356a46f8b78d6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "לשם השוואה ב דירות שבהן המחזיקים",
+      "sha256": "bc2b19218346c9f9f75672d6efa62784cf2530b6f048ff754f358bb4cb4e8040"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/2@c38fd46f5bccab7294bcc8901bad1c64da2fd3d6fe9ca28bd0da30e5af61fed5": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "לשם השוואה ב דירות שבהן המחזיקים",
+      "sha256": "bc2b19218346c9f9f75672d6efa62784cf2530b6f048ff754f358bb4cb4e8040"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/3@ac226e1197c3457bcea57a9a46efc0abb73dbd04f7315ff47072bef3be1eed9b": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "לשם השוואה ב דירות שבהן המחזיקים",
+      "sha256": "bc2b19218346c9f9f75672d6efa62784cf2530b6f048ff754f358bb4cb4e8040"
+    },
+    "question/mcq-3077505b1934e8445748ff68/option/3@dff5aee1d5360ae255a7fb42dfbb45dcaf585c4a2e9ccfd15090a8a6a46be1e0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "לשם השוואה ב דירות שבהן המחזיקים",
+      "sha256": "bc2b19218346c9f9f75672d6efa62784cf2530b6f048ff754f358bb4cb4e8040"
+    },
+    "question/mcq-3077505b1934e8445748ff68/trap@7055daa29a386e660ad007a7f0e00affbfd23bf9d9719fbd3227fc68386c167f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "מתוכן 80.0 הן בבעלות הדיירים18.3 הן",
+      "sha256": "160be1716a2377c8ca7263bdff261f5a4cafb877c108c6bec76c296c2158c8b8"
+    },
+    "question/mcq-3077505b1934e8445748ff68/trap@da36736aa3b537f61ac8f87aaf773c23766036efcdbd6c9bf42967d5f96d9794": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "לשם השוואה ב דירות שבהן המחזיקים",
+      "sha256": "bc2b19218346c9f9f75672d6efa62784cf2530b6f048ff754f358bb4cb4e8040"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/opening@3ffe37c2d7dbdc328699214e03ffd0bddd3bf6343f86dbb933bdec4094eac1d7": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+      "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/opening@fca13552f4ee05cc02eff9f76805cc77a80b6985903ad508f08a9433004f35cd": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+      "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/0@196ca30505ba96492a67c799111d7ca58d45511a1d64cb5499b3b4be91802f41": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+      "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/0@4911ffea8bd0b73dfec677222bf38e228c5fab4c1808df5a09f8746d2d16648a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+      "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/1@f95c4a5156471ff5f21749a353347d4d012708d2321f9d9df1e2ac13ef53fee5": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "בגיל75 תוחלת החיים לנשים היא13.7 שנים",
+      "sha256": "a90818131a95df2cbd94cbbb904225982632d7d74a5f8b02e31db0edc8e84a8f"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/2@4a67323c819ed052f0e995117cf865b66d305a88bb4da3d7d8647f044047168d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/2@b68107f785212a2f85d9904e6f39cc53402fcebe2eed0b17241d1ef3134bffd0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/3@2588d72be87da872f5db9e4cfbff5805ae01b7ea5b4ec92a561223b4a80f3069": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/option/3@a623a64a6d067c6c65518b29e6735f166d5b977b5e6ea9cb66567d8fa2092c1a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "question/mcq-363b32ce6e90f9331f871f69/trap@29be1b1b1fcb9ed99bb7b6dcd012ca535950c4e951abf1dcdc60cebc53f2b89a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 130",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/opening@015c6567c005534ce374e9022a1bf0bbb4465a9706f3053cedb769a3771a340e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/opening@c3cd3a18c9f4f23327bfd443bc5100ef81b5c322e37712852a2b1a9e645e5dd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/0@3998001778ee699b4b3e07d427b6c6bf0a6cc71edc6c7380d29e13e59982a6f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/0@d15e96c105f64bf3727715430ff4cc4f91f2fb6792eb5ad8a94412e76a6117d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/1@74ff799c2641b28c1559e6dbd85b99be08929dcc6af285db0c5e003230efd61e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/2@328ae76304a65814f57b51c5cd140a795d9851d0bba3b3b53636ea02e597ca43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Although one study showed a significant",
+      "sha256": "9962ee8314dcfe552643ab360bdc551c103c229634e99a27df1fa62d8d7c15fd"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/2@6d140efd8e3339543bd81f5040dd4482a681db5da5a690aed24ca76a444efa24": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Although one study showed a significant",
+      "sha256": "9962ee8314dcfe552643ab360bdc551c103c229634e99a27df1fa62d8d7c15fd"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/3@a1ea4aaf4ee12a021fbb97df86c2b2a3245b6461bf867eb6739a28a90727d0c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Although one study showed a significant",
+      "sha256": "9962ee8314dcfe552643ab360bdc551c103c229634e99a27df1fa62d8d7c15fd"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/option/3@cd546021acff55898a316dcdbb55a76142892a9054b9fb7e9f3bcdc0099410b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/trap@68f674039db1104a9f7b56342203d38e74d03d5c406782d4d64cca5e6754c847": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-50998f1f66c5e27f732657cd/trap@b3dc34d441ace6d759e89ddd8ef8bedb05f343e39c92c550524408aee4a39a46": {
+      "source": "Harrison 22e",
+      "locator": "p. 2298",
+      "firstSix": "Thus current guidelines suggest targeting glucose",
+      "sha256": "fca726950c14a37f498729795575f9474736711d6804551a5253c1615bf6bdef"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/opening@03395b27d6086a33131d5ce2be0e510e3552dff0a7e4dc88558da88b2d5aa819": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "שיעור ההשתתפות בכוח העבודה בגיל65 עולה",
+      "sha256": "0749439c16788ffa6eebb28f9829f93014aa1533a7af92d31a144471300c627e"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/opening@cc2189b1e55ee64fe2a3568a22317b6e7980e50d2c6ce773841c264b4f3e0456": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "כך למשל בשנת2023 11.1 מבני65 בעלי",
+      "sha256": "0567d9fb8a4c69e295086194bd74d40b532523d7610816d43aa9d1f757e18087"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/0@9ab5820da9983201b31cbbf7f258399952f02e2c4b93dc4b3678a4721e03ecba": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "בסך הכול בשנת2023 היו שייכים לכוח",
+      "sha256": "8878076a97c678d5da2e96d15fa9578b7c027d216708c884eb425bc4e264a223"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/0@e514b9e72c445f762b1275891802a580d71db774a3f5bdddc612a4b1e80fdabe": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "בסך הכול בשנת2023 היו שייכים לכוח",
+      "sha256": "8878076a97c678d5da2e96d15fa9578b7c027d216708c884eb425bc4e264a223"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/1@569f06e7dcf1a0c3e737b5a412332e848bdcf848b9697088f196f651aae3e379": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "כך למשל בשנת2023 11.1 מבני65 בעלי",
+      "sha256": "0567d9fb8a4c69e295086194bd74d40b532523d7610816d43aa9d1f757e18087"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/1@f7fc81a709296533c2cfe935faef923d8db845a75bd3ea6a130b4360e66a4a44": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "כך למשל בשנת2023 11.1 מבני65 בעלי",
+      "sha256": "0567d9fb8a4c69e295086194bd74d40b532523d7610816d43aa9d1f757e18087"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/2@424a7a95f6effb4ef43f66206848dca3a8d59330df4645760b751143767dbdde": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "כך למשל בשנת2023 11.1 מבני65 בעלי",
+      "sha256": "0567d9fb8a4c69e295086194bd74d40b532523d7610816d43aa9d1f757e18087"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/2@d38c2bea0a568286f5118d779c845decda30cbd63236166a9f9f6508401f45fe": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "כך למשל בשנת2023 11.1 מבני65 בעלי",
+      "sha256": "0567d9fb8a4c69e295086194bd74d40b532523d7610816d43aa9d1f757e18087"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/3@41ee715855b546add68edc8c6dd2671a988bc8b68280bc65b3f2e1515c447c3f": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "בשנת2023 שיעור ההשתתפות של בני65 בכוח",
+      "sha256": "fd37090e286a24aec3b7aac913dfbb05e0c2dc5be023a1ea455b94cdff665a6b"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/option/3@9fe220d296c48bb5f60c0475b80c64c2302325d8d34596a165d6ba92e1bec675": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "בשנת2023 שיעור ההשתתפות של בני65 בכוח",
+      "sha256": "fd37090e286a24aec3b7aac913dfbb05e0c2dc5be023a1ea455b94cdff665a6b"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/trap@45c402af4d35ca22bf6707155570c962544d37cb2a85d34a74db30d4079c5207": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "שיעור ההשתתפות בכוח העבודה בגיל65 עולה",
+      "sha256": "0749439c16788ffa6eebb28f9829f93014aa1533a7af92d31a144471300c627e"
+    },
+    "question/mcq-53812c51f9d0abb59e878e76/trap@e501c962fead5c8ce9ae1a9b0e696d033ebf00da2d9e2af9bdd51141026a123d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 182",
+      "firstSix": "בסך הכול בשנת2023 היו שייכים לכוח",
+      "sha256": "8878076a97c678d5da2e96d15fa9578b7c027d216708c884eb425bc4e264a223"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/opening@07c92d4b11308c452042a503ba3701f34dfb3553746ef227a4486e322fd999c2": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/opening@f8f748507ef30b19fc405535cfa5b80dbc02bd92fadbca8bbb7da979864560da": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/0@cd2608963f6e53c04f5e4851c1460347bab5195c53b9a7d8918180c7e56a0a78": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/0@f737c7f5b9d309f4b665fce5ac67c7eef9423eac9ec2b5b181c09cdeccbd71a4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/1@503e56c5ccad4bff528923391ee0af1c3e22b286612c84deec0e4e73604ffd81": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/1@8c1d5278dd016884caaece15b1b2954c55ab6fb8bf6f317a6864ccb4b4aa2f36": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/2@9985f44363c7267f332b92f8632205e45ee269206343473fbaa8c34f7b6daf1e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/3@9f65fbab72d179755c9f9c225d2e747593d776a591f87318afcc1f8079341870": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
+      "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/option/3@eeeb5441b6a4fec6355fd5d560977dc692068de33d204bf5f06ee33cb1c0c4b6": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור האשפוז עולה עם הגיל מ",
+      "sha256": "d63c1f28c61ab0eda5785a50f20dcf247b9d08b82e060ddc9de7ea415a121335"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/trap@0e3e25171b550dafe51fab1f3d589f630d599e3f98af5ce95fadd34bfc7e823a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-5d50606b012d98d1c799e76a/trap@bb244fd3edb32fbacc0fd3329973e646020a49cd82e0af9acb668d86c0d46a32": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 133",
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/opening@204fee9becff3f2d911f9c6d904f3cf4d417e27c749909defbdc45029994ee54": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/opening@7d95af387557d82a654242266854685d373d39f0ff09fa70e4368508153b1ad5": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/0@38d9c109d59c161c6a70b2e95a634c7ca813f447f1b4d642c9d26ba7b826ce48": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/0@4effd6fbcf58cb8e224fc1f7ed615b280ce7c50c1420b1d62db8751465978621": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/1@19ebafdca2be1dcf8e7d7445fd2275c4f58831b453a7a2cc5840edda400e206a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/1@a15d238edb503318a009cbbec289da92d3495e47c673b499ee6e0859ffb37cfd": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/2@12fe08ebbab0a8eaba212064adb150017c72b7e6720036a015315397466d4834": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/3@6c6ac5efddfd1bb242a26e84600385ad8b38a18542623b64174dbf8a3df6b66c": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/option/3@a6e1c5f3bf21d6225530857b6b292a7988e2b8a6921fd911b999aa4116c483f8": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-64e5e3434c29eae1e58d2b54/trap@40d020d553764901b585b052c4eb4f95d60cb69b74e5839acc75263b23cff4c4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-71353dab8bc904319be1554f/opening@0a35bdc3245d117ea8434c69322a1cfe377273b60672bde8b3457de98199468c": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקה היחסי של דמנציה בסיבות הפטירה",
+      "sha256": "5f0ff0e66c2b0f1cb9c30f1adebc9d3c11f22f15671dcfb95ef2a11d5d5ed7a9"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/0@b0c767eb4d7d1517187909b8e973f5d114612afdb4b9879c48166be17d6a97f6": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "בקרב גברים בני85 עמד שיעור הפטירות",
+      "sha256": "ec69b1ec523f160d29798712f1213d69731f19143d0442f74eb56844b6dad3f7"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/0@c8eb44f8ea7c8516ce98a4bff21d9420343363d2164a6f777b415c0add04f584": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "בקרב גברים בני85 עמד שיעור הפטירות",
+      "sha256": "ec69b1ec523f160d29798712f1213d69731f19143d0442f74eb56844b6dad3f7"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/1@603b6c2362e71e433c988a45aace0751f508378fb10324250a88cb2705b2920d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקן היחסי של השאתות הממאירות יורד",
+      "sha256": "aae6cac1cb83350c1a327b3947a9036ac28d05525bc0c31da0a812b6b6496352"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/1@98da6091c32a97333eb9f4ef47020c7d5a793fb5f3adcffcba10484d974ba0f9": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקן היחסי של השאתות הממאירות יורד",
+      "sha256": "aae6cac1cb83350c1a327b3947a9036ac28d05525bc0c31da0a812b6b6496352"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/2@20ee3b88620dcb8a50ce563a99ef434f4842a81304d8335cef814caf6a488c71": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקה היחסי של דמנציה בסיבות הפטירה",
+      "sha256": "5f0ff0e66c2b0f1cb9c30f1adebc9d3c11f22f15671dcfb95ef2a11d5d5ed7a9"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/3@659236661c41d5d212afbf676e050a49bd3019e32586afe9aa50e0a6fde9b044": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקה היחסי של דמנציה בסיבות הפטירה",
+      "sha256": "5f0ff0e66c2b0f1cb9c30f1adebc9d3c11f22f15671dcfb95ef2a11d5d5ed7a9"
+    },
+    "question/mcq-71353dab8bc904319be1554f/option/3@ae77d3183cc7f1fed802d90c7af4d6308138bc93e0c392d7934d5d6801263fbd": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקה היחסי של דמנציה בסיבות הפטירה",
+      "sha256": "5f0ff0e66c2b0f1cb9c30f1adebc9d3c11f22f15671dcfb95ef2a11d5d5ed7a9"
+    },
+    "question/mcq-71353dab8bc904319be1554f/trap@538ea0dd2b856082826ebcb91c3d7b5c53ca5c19c69b51cf852b8d35bad4f989": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 131",
+      "firstSix": "חלקן היחסי של השאתות הממאירות יורד",
+      "sha256": "aae6cac1cb83350c1a327b3947a9036ac28d05525bc0c31da0a812b6b6496352"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/opening@09021d069ff5918f9d41f52b61cae4997018d238a02902eb7d9d4603e4f49fa9": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/opening@a91739634ea72e1d1656a54f4e808e856c015793d87d60369256be4b7e157d61": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/0@17428220cd6ca8e6982c127e42add0fcf2d89e028950b1cc33b32102b382317f": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בסוף שנת2023 היו362 119 זכאים לגמלת",
+      "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/0@d79cfa62afd016a9466db20a7d5511d178eef138adcedb4e19310ebec11532e9": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בסוף שנת2023 היו362 119 זכאים לגמלת",
+      "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/1@06808cfb44a11ebaab2cfdb280a72ca248fee1e18afd5477552aae2a413ced1b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "אחוז הזכאים עולה עם הגיל ומגיע",
+      "sha256": "f13946df726c8bf302bdbd45655f6d9d77d9d60b5f063ccdd29ac377b63f5676"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/1@852cb4bea616eef4ec018795ecbc5dfeffe74a887cacdabbedd1b7bc90eaef30": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "אחוז הזכאים עולה עם הגיל ומגיע",
+      "sha256": "f13946df726c8bf302bdbd45655f6d9d77d9d60b5f063ccdd29ac377b63f5676"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/2@2d14c04931412c9ce514daf5fcf6a447fb3d2de4a67d095d369968fbe85afa1d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בחינת תכנית הטיפול שניתנת לזכאים לגמלת",
+      "sha256": "638ac224a66d584a7dbcbada8b0672f73190e57eea1bdd3f48c4f40079a9bebf"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/2@cc1f802ba55dfba20b01672f32baf5e386ad39ce475df38127684a28cf1ebd15": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בחינת תכנית הטיפול שניתנת לזכאים לגמלת",
+      "sha256": "638ac224a66d584a7dbcbada8b0672f73190e57eea1bdd3f48c4f40079a9bebf"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/3@47c8a3de4dabc10765a772b86d6f8d242cb2861adca45fc24bf9e2ffde82c9ca": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/option/3@d9fa83199f01ede9f528756a7cc4be0162f0dff413ad726b39575a83b0cb2e72": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-735b59a0841c68ef280c16c8/trap@dbf9d54e2c55d441cf04f1f8099cf5ea9585e1100565818c13e2c5bc33b1f68e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "אחוז הזכאים עולה עם הגיל ומגיע",
+      "sha256": "f13946df726c8bf302bdbd45655f6d9d77d9d60b5f063ccdd29ac377b63f5676"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/opening@2e1834b84e98c988c6f667bf86ea6e0701280e5ed1440c28efb8edab85340c2d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/opening@df0c6ec12ec1d65bf86a043e16b853847a6c4875fcac504fbf13ba7f88a8e5a0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/0@15fc65a58616b1f172b512f6d53b71696f8b6e4ad106cbdd7bcc97c02fa03302": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/0@6132a852abd9e32720354470690448fea1dc627c27bb25882b64ebae7ad5d312": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/1@50c089b8567d6b7cf283588c1697328151071e6ae013f05b19a77fecd369b1ac": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/1@541ca17e6ae10b1bab4870b473b351537c6165b2e801e2eb1b96bb1a78e77197": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/2@45ae26ad473ee3a47a399511a561b52787f156f34e91dc4b66ad5a0d35301d82": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/2@f23f2c60516379eeee8d9c4d4bc03da2c7d5ac4c40247257825c07fc203d3ca8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/3@2e3fa39cbc236c5cdbc8eb1cf055cfd6ba4200f68b0fe124fddbdfcc0b02c432": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/option/3@4ed668e28baa1fad1dbf01c76f9e2011883160a84cc2601edef7c65d6b22fe80": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/trap@a814b11c096f19a994b8e1d6e4d162447691a30c0f2325472920c842ef6cf84a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
+      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
+    },
+    "question/mcq-76d0b2e44bed0a46571a0d1c/trap@ab6da1a67080fd167f6e244f41c560f1bfa7e9b3995ecf42dbe95fbec2d06daf": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 187",
+      "firstSix": "עם העלייה בגיל עולה תחושת הבדידות23.1",
+      "sha256": "16f71795d4fc8d4e542dabdbfc2763596ad6b094be03b5a9e8d7bcfea32e15bb"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/opening@4d162baeb2c713b84ca0aa561c53630c34a1ee6fe51e25a81526fd7c82a67b34": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/opening@f1138ff8821b58bf0b6da48148529900df90cc2ab47c10ec2554d433c778d77c": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/0@6d5d64d224fad8bac773a63a8282e41d8c82b9ee8493813d13e5c30abc56edcc": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/1@56ae48755f940354f4f7669fa1af0128a75421768cc31f93721f15af4c1a936b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "הרכיב העיקרי ב הוצאה החודשית הממוצעת",
+      "sha256": "2e47f04d0ae5c15f8023de323bbfd86438d0ff41c5652e0ec65a05516a479802"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/1@6158ab1b7a583fa86cc06a23d67cf7f7606ff3211bc2296f0015ba10d8121a45": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "הרכיב העיקרי ב הוצאה החודשית הממוצעת",
+      "sha256": "2e47f04d0ae5c15f8023de323bbfd86438d0ff41c5652e0ec65a05516a479802"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/2@a4721a58b458e7439d7b8886c6195539d611f9a8e5ec0c622b4d7ca9c19d77e2": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/2@ecf2f11ff92e76cdc2a48287cfaf20a9fd58fc92b7ec71103f899a75e25a4e70": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/3@aba30c54d81b7ab07f75b717f1b7ccbe27dba8b0337fb31f7b3b62e5a648d063": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "הרכיבים העיקריים בהוצאה החודשית במשקי בית",
+      "sha256": "9a084d04854bb6c046a471a506806e17b9e9c0cd9f62ba1502f3254b00390ed2"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/option/3@e08221175ef9d6c25fa96eded8729a0b4709a79f7fc9f4cca406b39e7d8671ed": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "הרכיבים העיקריים בהוצאה החודשית במשקי בית",
+      "sha256": "9a084d04854bb6c046a471a506806e17b9e9c0cd9f62ba1502f3254b00390ed2"
+    },
+    "question/mcq-782b1cd4321417375c1e6758/trap@cc2f259d3af14270fa15101fa2d1e0251a07b62a46964f96d4afd95c3e897173": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "במשקי בית שבהם גר זקן לבדו",
+      "sha256": "994dd3cca487e4ae17e3e9f1d50636adf7358f7d90e2c368c4936ef3210d681e"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/opening@bed6efc64062ad526bd6e5568b3799027cc7daa41726ccd6905e924cd73b9fc6": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/0@2a1a4d41eee6aa6632dc2dd1d6da68c72815517bd54abddd048f029f3f65dba5": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/0@a97e4aead652ada393ac728bc23a7776dd98c8d5768f48698067fca47399913b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/1@40a7299191a8d7e93280f415e097233ad0629476d9f4f099c6e3cf504e64e52d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "בהתאם לכך ההערכה של משרד הבריאות",
+      "sha256": "d651f9e2cef663cd27b24386782e22a62bc4b2304ce191e769bdbcd78b28c0d2"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/1@755cc93a87a54210ec2ce4b25a6696c188ffd5be9c8724c8e6c728026117fc6b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/2@32189f4a8d8dbff4465052ad8d97cc19dd0c25aee6d4e1c5050ec9af5d8a410c": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/2@4c33882b18aa8d41075f74b536869c9bb2d08f1602240a141390e9a497002edc": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/3@59dc8bf85d9e682fd33347a3116c33abb90f4c61af7d4b901195a64efac650ee": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/option/3@f99dc8744bd57bfdde375112116801b7aa9b6fe72a16fe2dca10de116cd0df89": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-7e193fa6b3d84b6384befdd3/trap@76bc1c628c9f06f0d77b826411791bb9d58fdd50f6a435f04ab8c1667290fa95": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 155",
+      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
+      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/opening@343d2ce1448b91c8faae5645630b142fd9430afe1386fbbf07b84f2a6e6475bb": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "במשקי בית של יחיד ים בגיל",
+      "sha256": "079d8bce422eaaba3002f34445fe4e753a4b75b478a3faa4f29640e35eb67f71"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/opening@63f07b1d245cad9e389ffc9f48cf9cf955daa3152f4e55599e45e1db028b06d6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "לוח ה מדדי הכנסה והוצאה נבחרים",
+      "sha256": "b9ca0f4ee7914b6aca706eec86f66960737423197a8ea71f2c2aa96152dfa090"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/0@315485828f199f1e8ef83125f1da56eb025a71a0a0fc2e5e599832bf254f7957": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "18 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "70da208f9dbe7438b869b1397eb6750304cdf5617d3c5205c0a5d634b240fdf5"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/0@c6ea6151fc0941ba21cbdd52c8b6e4a2e807e603484b60c16a83b638798a575e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "18 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "70da208f9dbe7438b869b1397eb6750304cdf5617d3c5205c0a5d634b240fdf5"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/1@9d0ff18e49a268639d9cf51ff13239c5c1f96964a3c9db81fa56391b872b7922": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "לוח ה מדדי הכנסה והוצאה נבחרים",
+      "sha256": "b9ca0f4ee7914b6aca706eec86f66960737423197a8ea71f2c2aa96152dfa090"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/1@b6b3b33983e2e37a0bd213d92c66e0deaf6dd701d957e203b42b2ec723068421": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "28 משקי בית של בני65 ומעלה",
+      "sha256": "4ad823db74f48882d8675d058dc11085d5c97cbb23e5d4f24a9ca20f638fcbad"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/2@7b959422af02fd4ff4a3a79d00bca03e868fe0cf48130c1aa61279f44d1dc4ad": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "לוח ה מדדי הכנסה והוצאה נבחרים",
+      "sha256": "b9ca0f4ee7914b6aca706eec86f66960737423197a8ea71f2c2aa96152dfa090"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/3@4e6c4695147e801567f15042021aa781097c00351d6de934bfe4dd098bc55dd5": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "לוח ה מדדי הכנסה והוצאה נבחרים",
+      "sha256": "b9ca0f4ee7914b6aca706eec86f66960737423197a8ea71f2c2aa96152dfa090"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/option/3@ebba5c9bebf7e03d3b54addc9948c22c0eb015380250a358c83a2eba70702920": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "לוח ה מדדי הכנסה והוצאה נבחרים",
+      "sha256": "b9ca0f4ee7914b6aca706eec86f66960737423197a8ea71f2c2aa96152dfa090"
+    },
+    "question/mcq-908bd92ab570ab2e8422ac6f/trap@6f0a1a3c3b1d7d89704595c7e743d0a1584f650ef5af980c0a1ab14cede39be1": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "במשקי בית של יחיד ים בגיל",
+      "sha256": "079d8bce422eaaba3002f34445fe4e753a4b75b478a3faa4f29640e35eb67f71"
+    },
+    "question/mcq-970b362c386272a2268b3002/opening@306988f68ea9325550a91b1fde5ed22f91d4ef2d9cbb573743b7923afd533f51": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "Patients with progressive destructive large-joint arthropa",
+      "sha256": "a90bfdcd39191774c5dd7ca340b53538f452b10e3bf514ff83098574acb1595e"
+    },
+    "question/mcq-970b362c386272a2268b3002/opening@5797f4941ea234344bff54a584e64af65e9abd45d4684e25e871a374364e9db3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "Patients with progressive destructive large-joint arthropa",
+      "sha256": "a90bfdcd39191774c5dd7ca340b53538f452b10e3bf514ff83098574acb1595e"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/0@1694650d6913a6931a55f6b364e214dded93558463d4036ac8bf87053ae11968": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For patients with frequent recurrent attacks",
+      "sha256": "327ee30b00988af5d112d8fa5ec6048013305293cacc957a938a6b4908b4f413"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/0@a4b07f81e4db376aea734a238d714de083a301338486782b666e510d1ef5d7bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For patients with frequent recurrent attacks",
+      "sha256": "327ee30b00988af5d112d8fa5ec6048013305293cacc957a938a6b4908b4f413"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/1@bc406e17884e05b74dd7b5700daba8f7b7fdcfdfce5c15000841973b8e2ebe9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "Patients with progressive destructive large-joint arthropa",
+      "sha256": "a90bfdcd39191774c5dd7ca340b53538f452b10e3bf514ff83098574acb1595e"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/1@c964820b979e0e2a84cd02327c00d6355003584807b00ed3c5f9a678c9ad6b23": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "Patients with progressive destructive large-joint arthropa",
+      "sha256": "a90bfdcd39191774c5dd7ca340b53538f452b10e3bf514ff83098574acb1595e"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/2@135fe043c83b7a47049b1588d184d0aa510884d601e5e59dadb0f743fcaec265": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For chronic CPP crystal arthritis there",
+      "sha256": "6f4763c646f4c51f46fa7cfe8feaac68c95bca86284f3c78b8ab180ca926e81f"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/2@41aacfd69702d2b831f5bf6c9ac782dfe0fd2e252a077057f17355482a10b473": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For chronic CPP crystal arthritis there",
+      "sha256": "6f4763c646f4c51f46fa7cfe8feaac68c95bca86284f3c78b8ab180ca926e81f"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/3@92eefaa37078033aab074ce15b9b8b5f3d9cd414662e458917f5f6c626167243": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "TREATMENT CPPD Disease Anti-inflammatory treatment for",
+      "sha256": "24216221be60b16285c7fc05f11ecc4a3ae050cf379fd680036788711bc0e04b"
+    },
+    "question/mcq-970b362c386272a2268b3002/option/3@e0a80adbab12b449d8bd90f3d42bda30b5ab204419b6da4ce75b1cfc0cb3ea50": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "TREATMENT CPPD Disease Anti-inflammatory treatment for",
+      "sha256": "24216221be60b16285c7fc05f11ecc4a3ae050cf379fd680036788711bc0e04b"
+    },
+    "question/mcq-970b362c386272a2268b3002/trap@1c7fe3f5afa49dc024b61191503a76367cf337801fbb7165551cef08b95c6af0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For patients with frequent recurrent attacks",
+      "sha256": "327ee30b00988af5d112d8fa5ec6048013305293cacc957a938a6b4908b4f413"
+    },
+    "question/mcq-970b362c386272a2268b3002/trap@458c274b44a278896eb4490def1e49dd1cd90166d9de59850ce8b6bb345dc458": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For patients with frequent recurrent attacks",
+      "sha256": "327ee30b00988af5d112d8fa5ec6048013305293cacc957a938a6b4908b4f413"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/opening@14b7b426496e9ff52025cb4911436d79176a1f078d1be1190a4655fd7311d15a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/opening@82b3c4331301508657f6fad82f65868e81c487c90b5043df9a1b84121f367ca0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/0@3437e7ee96a4240db2243d39431ecd09bda6f21461af332bac97d32d1c300120": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/0@536920de7a378a95d9f432f6186a538bef867763aadf3aa2ba457fbda2ac53fe": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/1@54f2f92ade0ac80bcfb5f8f6503a2e52cd5d5d80394144e92fa1315168e8416e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/1@607c85ebf5b712d4a3bc73b025c8f052b8fd1c015ef8023055ed9b2a877a8f5a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/2@7df6d3475e9ff9e5d778f61d7c9bda88699624d347abd435ea92cbfcf3d1b0cd": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/3@1c372b3de97072b93d1988f1e9db163a709800fb68f1cceb529aefb496ec7667": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "67.3 מבני65 שמשתמשים באינטרנט עשו זאת",
+      "sha256": "17bdded3236732e97620776ecb08d467fdfa41e76c283f966a68f29fb9792eb3"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/option/3@ab9ff399c49927a8a9787cb5a810cf31ecb14e2107e61658a1ba16dec22fefac": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "67.3 מבני65 שמשתמשים באינטרנט עשו זאת",
+      "sha256": "17bdded3236732e97620776ecb08d467fdfa41e76c283f966a68f29fb9792eb3"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/trap@6ce1739ddc1522b72281225450be5d90d7bd02648e6319170b7ca0bb11e23921": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-a658dec1db95ecdc928b9bd5/trap@9af316360019397c9991c55a70271898e77332caf9bb665e3c3ac398ddc637a9": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 189",
+      "firstSix": "מאפיינים חברתיים וכלכליים של בני65 189",
+      "sha256": "ce6be8a8c30eeff2b88f32ec1676a2c0a1bd6fb97644a6eaf1095cd77707c362"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/opening@6f07da95bc1832e8e3a8d6262e7a8d09bf1d7ecbfefd4a060c368e29e3171ac9": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/opening@872fc912f257bf8a3912f3ae5d1fe87d55bf5892457da05e54900f46c4b04aa4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/0@5d978bdcc0b5a3874f5f40da767273a0c91320952d4146457f91a8d814561f70": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/0@843c6d52d584dee3846a60908cd0a9ce23c44913e7c36363b517ea52e4cfdfa6": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/1@c8eb44f8ea7c8516ce98a4bff21d9420343363d2164a6f777b415c0add04f584": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/1@d464f2d5953c75c7a9c4f79badf7d1c4147c1c8331c57460986faeebb16430b8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/2@e872b94e71afbeb90a159f88f5f1466774081424c69e0c2e4ca19079e9420db0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/3@2fbdff437d0282ab57dc611338f4053cb9d9ede6477e8c7ddd2d72fc8fe3ad4a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/option/3@9530254a650dcbea30763bd2b31c25fc8dfe77cb638ba8d66c9c90bbcfbc9e2f": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "266 בני65 בישראל 2025 בשנת2023 43.1",
+      "sha256": "a99789aa55c0896e6dccfba168accbb6191cd9c49b2bd23c188e9933ae2c527a"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/trap@81c439e93f705ac43c0520d89fd36fc0149fa6a0700d6a0d54eb0d882c02fd8a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-beef3e5e654f64b7fe53e64a/trap@ec36b2c4442f7050c62bba0fa60d65fd41bc63893f2dc61c3eac6b345a1c3b9b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 266",
+      "firstSix": "44.1 אחוזים מן הזכאים לגמלת סיעוד",
+      "sha256": "b97a0444e0b1843ec4f18efd715a8cab9906d2387c1ede52b9f39ddde8d54cd8"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/opening@1887cc5b40e3c2ec909a46f9b98bf71165289d91e6aa2613c689c698ba677f74": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "This drug should generally be avoided",
+      "sha256": "d56ca1a074c02af4669a3ba92826c4bdc8f581dafa476be7d7888dff95e22e9c"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/opening@73bc5561e68308ce86230a26da091037eadd98570f7abed8cd6fc24ba181c029": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Irreversible fatal hepatic failure appearing as",
+      "sha256": "c1955b1c2910acdc2d13b94decf94cc6f32794e154c55c61d923ef2063aafba5"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/0@a3b24d21536b427c753eef120c5927ef4afda9fe921e5bd3df434197c92dde2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Levetiracetam has the advantage of having",
+      "sha256": "a7d2ccb9f0e99c58a0717d329b7fb9aa8a53999eb61bba543637e20b93d32ab7"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/0@d9b243b018b7cf43e89e24978740311552244a9d74186b313b3bd6c246dd6c05": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Laboratory testing is required to monitor",
+      "sha256": "196e0985d6fd5eade07db1675688de4af6bf76be3ae33fe7771cfa2e20b24fd3"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/1@22e452fc87d270d2dbd82ec9dc980bca988fdde0a5e8a4ce08c216a6acdd4cbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "antiepileptic drug 7-9 h without Spression",
+      "sha256": "c71f3d6f7922a4031275d918fb9a7cbebd0aab0d1a8b85a1a49f7e1b648e5533"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/1@cc5950aa5dd9681c6688042a390f54fcfb2c9b811d93bdec20d0b1be3a4fd3e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Irreversible fatal hepatic failure appearing as",
+      "sha256": "c1955b1c2910acdc2d13b94decf94cc6f32794e154c55c61d923ef2063aafba5"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/2@41054c03062ccdf6b0c20ce5da13ced9356fb3140c1107861b74f58975434819": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Gastro intestinal side effects are fewer",
+      "sha256": "8dfc47c69a57dc11b0febf49171fed2e0f8917462a1bd7a0f2bc598a5f27bc83"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/2@48c2ab13a56fe42a9686b65ee33be05b4f38404f7056956740e5b2a2150dc06a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Gastro intestinal side effects are fewer",
+      "sha256": "8dfc47c69a57dc11b0febf49171fed2e0f8917462a1bd7a0f2bc598a5f27bc83"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/3@5984ee80fba957dc43694880425d222d3d18da7a0aeb0d1d9a82884173bc6eea": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Long-term use of phe nytoin is",
+      "sha256": "c8a58d5510fee855a92f074831c14fc42154f2c5f026e2929b7fb93d2833673b"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/option/3@616b95427771f8eebebfbcd2dce9d99c86c1f77478d0173a50481c75f470c15c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "However a significant number of patients",
+      "sha256": "e02f99c2e8f8b251aa20d906db712bfec588b7d0cbaf56e70594a8907b2e2bb2"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/trap@1c3241bd70dcd619365e8e5dd51eb7728c4ba0846d235a82c8a0f398cc38ac98": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "Irreversible fatal hepatic failure appearing as",
+      "sha256": "c1955b1c2910acdc2d13b94decf94cc6f32794e154c55c61d923ef2063aafba5"
+    },
+    "question/mcq-bf5d6e13228d1d2a64f248a2/trap@3a243ed90d5844bbd783be5927a5a688d779c7cd73947242737a282c1cd54612": {
+      "source": "Harrison 22e",
+      "locator": "p. 3423",
+      "firstSix": "antiepileptic drug 7-9 h without Spression",
+      "sha256": "c71f3d6f7922a4031275d918fb9a7cbebd0aab0d1a8b85a1a49f7e1b648e5533"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/opening@3d8f30ed1356f19747773c5fc9a49bf0839a1e1dbb45c8dfd1acaf36bcc6b746": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/opening@a988dafae7ae415d1f8edae3e1f87d65e0e960cb3c9af9d353db13a1f1d1dee4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/0@4b842e0d1855d9d16ea0113f76d33f9cdbc34489d39f6faf0abbf3684e159165": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/0@a63c763a6c51ef551a14e9e17f47676bad1c8cd57d90828604e2df8b4cfecc13": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/1@91742820e3cc698df129a6dbebb13c4871cc980fdf102944e95c6cbcedda67e0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/2@4a690c4e0f4bcca37fadb2b2a337ab09d57eb4b0fa7ea226a7e392263b742827": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/2@c8f23adeec552c117a5060954a10ea96a12ca18315d6c55055b4f44579c20a14": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/3@6f1a50bb8bab6f48993dca003e8756bf1cd84a6722744ae78ef99c9e86838615": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/option/3@f812081be0b68b884877cc1b166d478247b2768e292ae076c1575a4d0675461b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 183",
+      "firstSix": "הכנסתם הממוצעת של גברים בני65 הייתה",
+      "sha256": "69459ab629be8e472e285f16cfa2147d0f7c86ba74c1fc71c7948e99ce0b651a"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/trap@1bc067101e435c8634aa288922245a939ea5561035c4b7c3f93cb15703e82388": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c36ad2d38f4594802dbcb60f/trap@fb1011768d78f403990ee0b288a45ad65d858de9539c7424626c1313de8dedb4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 184",
+      "firstSix": "184 בני65 בישראל 2025 הממוצעת מפנסיה",
+      "sha256": "0d012d9d7ea5076b2b81c63addd04390a54c8ba8df16815d97a4b3b1e825ccc2"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/opening@2912e8a0451d63efce06f09ce27585b8576a7dfef895d56eac24c62ced0b0a7e": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/opening@36afb54a8128f469722149894cf1fa3e20c59ef82d0f97b2b132350cdcbf729c": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/0@2037fdc39a66794a3632f518aac37707c99c3a2af882017ad800bb563af41576": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/0@970bdd2ab21cb570b930ac37e3a74c9778df25df91d84f40313aeda13dad28b2": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/1@8e0d318453c5b8663e5e7efb7e03636f60e2b73f3c2d2fce46527bc3e5d3d92b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "22.9 מבני65 הגרים בקהילה גרים לבד",
+      "sha256": "9b23e40c2d3df2dea1220d50ae1986dcbca7d2e706dbe5360f2992b8d821fb20"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/1@d9d43ff03b78016ad1bee0cd1f213079bb8429bb2d038ed7980a6fce4a080c2c": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/2@8f249509df48e9fb61ec59be0e4da67f6956694d55d0e2dfd398ada19c0bcb63": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/2@9fb38ba41d42840d5b26d996f095f1bacbd7ffebc51c103d9cd6cdbb47ef1aa8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "22.9 מבני65 הגרים בקהילה גרים לבד",
+      "sha256": "9b23e40c2d3df2dea1220d50ae1986dcbca7d2e706dbe5360f2992b8d821fb20"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/3@616dc4a03b5d778d30f17a37d5b03da826e0893f3698127d479b071c670fe4c1": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/option/3@bad578ec04c8124ab1ca0502f64f6d97982241e9eae9f42c1a07923f4f6d69f0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/trap@0a165b59f883a66d694d311e80f0ab1a378b710fae93393049a69f7f4a971cea": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-c3e8ce5ce669f0bc8e008946/trap@f1c6368592a0f30b0473fe636d8de6af35c1b84e7c57ca137feedef96cdb02d8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 54",
+      "firstSix": "לעתים קרובות הנתונים המופיעים בשנתון מתייחסים",
+      "sha256": "a2e9c5cb4c26c7b05a16f7aca7cb1485c9a7e4ca623dc894aa99d6e504246f81"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/opening@30acb7ed020abaf9335ea638036cb3948bca0e845476a3405422e52f7d16c239": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/0@0df8cfb0468955a7f0675fdd9f98d1d3fa9900eca6aca84211d0cccae2e046cc": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/0@7b6059ba28463d022eb5086296e1c8a668550e71bc113cef1c8095287e2e8511": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/1@22dae164bb7187d8e73d2f08ef5ec366324d3c881f7eba3d12dcfc313fcb7332": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/1@3a84d29201753dc8ae0d424fbd5eb7297a936b48914075560ee9981ba1782a34": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/2@4bc040451108fdbebd0e054653f75957c55321f43bc44de2a4864cbbf19e62c3": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/3@64955c255858767f09268b17633342a007dfed5aa7838da27c865057db774404": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקן של הנשים בנות65 ומעלה המורשות",
+      "sha256": "9e6264380b00e75251a2d1e7b87938eab684a13facfc7f7a76eb67a6f8a9dfad"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/option/3@b9b2cebbcd90124cf0ca962afcaf4da40bc08d809564cc2b8e8099e6445513f1": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקן של הנשים בנות65 ומעלה המורשות",
+      "sha256": "9e6264380b00e75251a2d1e7b87938eab684a13facfc7f7a76eb67a6f8a9dfad"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/trap@5d3e4686b6a748fe7050c414501ab365f4dc1c2c5472f41a49f952c223b36856": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-d0ec2986a6c72162cedb1abf/trap@a92da70fa5e1a4b0d3e455893beef48c446aa3a890d9383a71f3c713bc69bcb7": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "חלקם של הגברים בני 65 ומעלה",
+      "sha256": "df1b32ed4a96a09c81c235d5b90ebc2b6cb73acfd211e6daf03d2a73c4acc4ce"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/opening@95fddfc340511c36e22a2e5857cccf2ff88e929f658f8da6558422da6c805767": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/0@0d98306fba0a95111ea959c669c977e53b81b63235e33b3ab3a8d5f151835404": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני 75 ומעלה כ 57.6",
+      "sha256": "60c8ebfac5539ac13d4dac53f74aa6265b2ae4800c40f762da5f42837c9e7813"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/0@eec574b4e3c67984e37ac87924438759bf67543b09374b1d31ab7adccd617c47": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני 75 ומעלה כ 57.6",
+      "sha256": "60c8ebfac5539ac13d4dac53f74aa6265b2ae4800c40f762da5f42837c9e7813"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/1@73a0a494b5ea707df8f4e7d14591b7704dd6525f3a80e35fa5d9d3c88c8539c4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/2@0f91ddcfc3f2070f57d48ba4b0a4cb5b2f96a2d93cf22455ac1c89daac87ad66": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/2@3f2ea69f3318b0757d9550bf20882668f89ddd21bbd4eddc850095f10535cc50": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/3@3228cc8e871216a51d54abf4f1d90c790c09550f3d3716ff3a4039eb9ab3c8d3": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "2caf9dea7e58688d07eb5094e6b0c666d7187731b07f9106ed32b96ef0c903f6"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/option/3@c1a5a1aff6b2043189d6d79d11c9aeb16a59950901510d304b45d7f5efddc00f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "2caf9dea7e58688d07eb5094e6b0c666d7187731b07f9106ed32b96ef0c903f6"
+    },
+    "question/mcq-dbaa87694904184546aa1ed6/trap@8b8884a471620ef6db4d8a02b385cd8a2cbc6673df240529ec14459938125b94": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/opening@05ef064cc6926f46119b12d1da7c3f3cadd51a1b5a3a6bed5637f9ee00a6ef98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/opening@3398d5c44656baf79a525ec9ad9420856d1b6cb82d19faa22ea3504fc9620da5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/0@9c504a17c4fa4915ebd91923de935b2e310492e2ae4ec0e519c22655a6bc8d1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "When they reach a critical threshold",
+      "sha256": "4fa7d98f875570d50862a7d6ac0da13aff052ac1d544851e13054ed1b859ec1e"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/0@c2052bb1ea8744c7d58719e2b734e27a0824dee87c2fd25fc3e894cec5b44d49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "Telomere uncapping and senescence can promote",
+      "sha256": "f29b2c09f236824bfb41f097574273b90dc3871d3a0c79d72aacf7d9fca1f24c"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/1@26edef1edd45816abd350cf27ef08c9e93998e23bbcedcf9ff48a26e160d98e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "Critically shortened telomeres can also cause",
+      "sha256": "a04f062813daaa05f845dcb75cc5bcf5f6f1017673ee4b22fef20cb4538bd0d9"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/1@8316adda986cb3c9a9477df9084ffb9b8b6476b766f8513593096075f4d0116a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "Critically shortened telomeres can also cause",
+      "sha256": "a04f062813daaa05f845dcb75cc5bcf5f6f1017673ee4b22fef20cb4538bd0d9"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/2@6310711ae93c4aafe779c2890c01ea671e0b174d6914f30c56e22c799bdec753": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In stem cells and most cancer",
+      "sha256": "23004e2770b89ecf02b634953edd9876ff6aaf4d6cfd1f542a3c453822912789"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/2@9cfbb8050f3fff1fbf917d1074aee69bd618d776da4074a379c74bfe99da5d53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In stem cells and most cancer",
+      "sha256": "23004e2770b89ecf02b634953edd9876ff6aaf4d6cfd1f542a3c453822912789"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/3@41c0ea72390532acfb074e951bf61507e70b12e4b1e5110c6ae2fbd233b50c9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/option/3@a89abacb5c4a300b523c542774ca5a2aceaf330d7a9f5b82cbdd91d9e8306da5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/trap@a11acf3d6bae0c8d557c87e71b66a4706ee66df618b5e601b9a17a667daeecd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "When they reach a critical threshold",
+      "sha256": "4fa7d98f875570d50862a7d6ac0da13aff052ac1d544851e13054ed1b859ec1e"
+    },
+    "question/mcq-e32693157e7baf12d8597d3d/trap@f1b957ecaa43bdf1a2682219a6ed1abf8a37c417ad8c65b675f51aa9eb4fff0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 14",
+      "firstSix": "In contrast in cells that lack",
+      "sha256": "051a920d18c9ccc7eb934ba1ee9a94d6c39ea6fa32838af893ccfd927ebd1d67"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/opening@ff9f37cbb24e060db1d13886874cadaa8361c83b2b0210ef3edfe71a413baa16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "TORC1 inhibits autophagy and promotes protein",
+      "sha256": "c61a64baa3c5d3a9f95ac20900ea4aba41fb8d03bc3c4be4ac0f35e8bfc2ece8"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/0@3b62b8336340e5d7ddf4319cac346315750f47da5710d4edd1995ea18bfd200c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "TORC1 inhibits autophagy and promotes protein",
+      "sha256": "c61a64baa3c5d3a9f95ac20900ea4aba41fb8d03bc3c4be4ac0f35e8bfc2ece8"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/0@f5a58d466b41c7c491b3ddb7b7889d9fc755b44f39986c0e6e241b8fbd6a4d2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "TORC1 inhibits autophagy and promotes protein",
+      "sha256": "c61a64baa3c5d3a9f95ac20900ea4aba41fb8d03bc3c4be4ac0f35e8bfc2ece8"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/1@28e01c6765f75abaad08a03e8ed4aeea442fbbebf81819e2278f6835ac54670e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 9",
+      "firstSix": "Rapamycin which extends lifespan in many",
+      "sha256": "54d546dbba08e2303d19246731de74fa1d0554cc1d4386872f2d1fd792ea146d"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/1@dc6c09772b935eaffe268b9ab4cc3a22b593e9431fb7ad647d9175bf3ca7ec5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "TORC1 inhibits autophagy and promotes protein",
+      "sha256": "c61a64baa3c5d3a9f95ac20900ea4aba41fb8d03bc3c4be4ac0f35e8bfc2ece8"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/2@0e4f9d17e9cf72f232c907226fa5fc2b2af3a41b914062daea9673b6d2d1dfcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "AKT in turn phosphorylates a large",
+      "sha256": "7bcabda1cb7a287e62a286d0f2f3203188c6148b257a692964ce5af4f46232fe"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/2@e2645bc77de5fd558548cbc0011aa4f5c5d942d19efff7ebec3fce87fcccb464": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "Insulin and IGF binding to their",
+      "sha256": "04c9ed23bdcb661a3ced33e92e1d6201363e9199c006e5c0b1ce45b71e5c77f4"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/3@49aaf6580e6a7d9c6cf0e2e7fc257706cde012a9651fcc3e9208ae66a0de6123": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "Insulin and IGF binding to their",
+      "sha256": "04c9ed23bdcb661a3ced33e92e1d6201363e9199c006e5c0b1ce45b71e5c77f4"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/option/3@60379055d709ed6e31c334886492353a4ad21543a61b2467c10cbcf6e7a2a076": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "Nuclear FoxO family members regulate stress",
+      "sha256": "ab06219c58aa268ec66a2498c241e563dd08b9c9c482610e216a1f27d57c0f15"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/trap@2f16f3b2a48ceede1acd1a93f3a2059418e093f77e200783a40701348968a0ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "TORC1 inhibits autophagy and promotes protein",
+      "sha256": "c61a64baa3c5d3a9f95ac20900ea4aba41fb8d03bc3c4be4ac0f35e8bfc2ece8"
+    },
+    "question/mcq-e5274b73bc20758a83c7a16d/trap@40c0bc5ccee41435676e968576d32152c7ef6008f7e1de19823d55db7d9b69bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "AKT in turn phosphorylates a large",
+      "sha256": "7bcabda1cb7a287e62a286d0f2f3203188c6148b257a692964ce5af4f46232fe"
+    },
+    "question/mcq-ed05c356047a002a35345669/opening@55f86da9a31567c287c8abde74151dd43c77574ec9a524331ca432106e65bc23": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/opening@d7db0f79e7c9edd4b44024d394644e7193b33731c777dffc28cc51c543f16210": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/0@c8f23adeec552c117a5060954a10ea96a12ca18315d6c55055b4f44579c20a14": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/0@c95c9a9c3750902de2632f2554ec1e6d7015860ec2b46540ca3100290b4b51ce": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/1@5879d075f8ba34dcc67e40feb4ac25cd5cd63dc786e301fe02bb1e73092fc0ec": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "על פי הסקר החברתי57.7 מבני 65",
+      "sha256": "1255b853af1f82f1e5466309fcf9cd42d630146dcdc1dc45e7f9de62ef79b1d8"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/1@b56fc721f5d664b2c85871c312d0d0427004ab371e9f303490644b5b45b090b8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "על פי הסקר החברתי57.7 מבני 65",
+      "sha256": "1255b853af1f82f1e5466309fcf9cd42d630146dcdc1dc45e7f9de62ef79b1d8"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/2@fd79c8966d581896fb63424677c117b0a3801263517de04f7354b3d35610fdc5": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/3@13693e3a94fcb5c50b8dfb4991b317d9fd3b8cb351502f965438a5d3377c68fc": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/option/3@2c29ad1608b54801e543baec22c85827f966e041faed9889efa818bb45a222e1": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/trap@6dd8b445214c30793bbe88c651ef8bbfe9ce55cc582844f45822fdb8038849a4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "בקרב בני 65 62.8 מהגברים ו",
+      "sha256": "2e83f9dc0d01725d369642c6f02f3997e5e63152e66a8f4410f0ba89a1e4ab0a"
+    },
+    "question/mcq-ed05c356047a002a35345669/trap@76548d21793d3eb971a882197049151e1a423e9335f080445daa1737241b3d03": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 132",
+      "firstSix": "על פי הסקר החברתי57.7 מבני 65",
+      "sha256": "1255b853af1f82f1e5466309fcf9cd42d630146dcdc1dc45e7f9de62ef79b1d8"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/opening@45a7201b8eda81b1706fe68a126054aded0863ddd03c783678854df1d7988c7f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/opening@dab709aadfd5d798b937fa6f26cd55886a432d928019fd0e0be30721a2e87151": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/0@45a7201b8eda81b1706fe68a126054aded0863ddd03c783678854df1d7988c7f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/0@f198681518cee9ce6002d0e9dd3689193848a4b14abe3f30ba2131cedaa9ea6f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/1@12dc302b84db0bbd9177169582557bbaebf904ebfe0fa8b9a62ac4885ede9ad2": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/1@5a4360421529f92534cf442ef78d8d451a32808683093701c46f9a124a3fb37d": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/2@381a8cd4cc641964c201669a773dd9fa78b82882cb700f4a8d70eef811a87bb2": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/2@7c480eaccdb61647a20b4365caa1e077992eaaf17a447049fbde10704e4a5b9a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/3@09e563030d90c1ebae968b062a8d598ed5510306f317618b1eb014d48f2fbef6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/option/3@df9f64c42e97d2affa887bdb4cd74df0135862b3025c6d8ab0ac1950e3c69970": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/trap@11b349e2718f69c89d92fe9589e7bb28b8f67f8a9f4d599010e0bc8fc7435d63": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f5983ec8de9e59b625670363/trap@e2d20b26df8d32bbcc86acc401e1f09e28045cd94547d692d50acd183f6c8892": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/opening@378836eae9d6fca8293c594f43ff89b01a490e4e743184018ecb03a620e9c9d8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "במחוז הצפון הם מהווים34.3 מכלל בני65",
+      "sha256": "1a8f97cd3a97bab3f03ca96ef7c3b6082a03c89a1e5047eb399b264cac8ba6f9"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/0@3529d29584b6cf7a013b249426c2309e6d3ed027568079b110067c47446fc946": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "במחוז הצפון הם מהווים34.3 מכלל בני65",
+      "sha256": "1a8f97cd3a97bab3f03ca96ef7c3b6082a03c89a1e5047eb399b264cac8ba6f9"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/1@b72bcc715688c0419d7c2f7eff3d3c9c52b41cb919063b7f5e0da043ace08ba4": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "חלקם של העולים בקרב כלל בני65",
+      "sha256": "30dd56cb5bd631b1bce75d3154851f81687fc65782a5b9a165f2d48ef1f6193b"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/1@d55ea9bba347262d765be1155955e27df80f06c072601ac43cb62828e8e891e5": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "חלקם של העולים בקרב כלל בני65",
+      "sha256": "30dd56cb5bd631b1bce75d3154851f81687fc65782a5b9a165f2d48ef1f6193b"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/2@22d3237728106be9b3b490cd88bcdc394b9036c8da7986ea6c4fa1d1e92c1f19": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "במחוז הצפון הם מהווים34.3 מכלל בני65",
+      "sha256": "1a8f97cd3a97bab3f03ca96ef7c3b6082a03c89a1e5047eb399b264cac8ba6f9"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/2@46bb63c71a01567ea100143dfa9487c91ca7b526f64e092e74c568af48cc6513": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "במחוז הצפון הם מהווים34.3 מכלל בני65",
+      "sha256": "1a8f97cd3a97bab3f03ca96ef7c3b6082a03c89a1e5047eb399b264cac8ba6f9"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/3@05c1cfeb40f282c63b965c75bd683688a058128a0b7a8c1838ab093e2d65e506": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "50.5 מבני 65 הערבים גרים במחוז",
+      "sha256": "1b93ce90a41b19e6fd940767854424d06bd5c3000fa0c0251813a184d75fc50e"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/option/3@6ed4f79b42a85408e1eb1c179b354d98ac9917ad67f96d9569bbc75a0537dc54": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "50.5 מבני 65 הערבים גרים במחוז",
+      "sha256": "1b93ce90a41b19e6fd940767854424d06bd5c3000fa0c0251813a184d75fc50e"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/trap@46b1eb9e86ff860f6c4cbdc87baa3b1c9a840642205b39a98fb960caae30686d": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "50.5 מבני 65 הערבים גרים במחוז",
+      "sha256": "1b93ce90a41b19e6fd940767854424d06bd5c3000fa0c0251813a184d75fc50e"
+    },
+    "question/mcq-f79335aadbc9d0896c606a05/trap@a2f9330d1b1a1a40bbebd54c921cc97931d9045fc75f48b264740a8ec76a5cd3": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 52",
+      "firstSix": "50.5 מבני 65 הערבים גרים במחוז",
+      "sha256": "1b93ce90a41b19e6fd940767854424d06bd5c3000fa0c0251813a184d75fc50e"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/opening@97e9880b95972e484325844e4b35934654fe3e19ced83620a9ea2d252b15f6f0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/0@6a3f9756f6b1e0e5fc6d3c2981b363b80812a82e31e02ae0390eb2286b58a9f6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/0@843e502ea9522dfb3a0cd20653cb787052a210691f79c7d83468663873f4d6b2": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/1@afca34b6f55ead455882a71d670190a56cc009f3a03f0e36142fb841586d437d": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/2@6be39054c56a3b3ffb7fcaadf4e24f8a35c48caf25c68778189ae8979217b532": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/2@bd394b153493e1cf8d6d5a61f2bf765e68d975a3e0b7ac0fb442580b5b40f9de": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/3@443a14bffd0d0ab1fd38e61011cadec31f854344bd12484c48080a2edcba27b6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/option/3@6770df0966dae568a47c5aaabb2902ee7976509aff4db99f14dc0377b83c9757": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fca30a0ebbdf4fed0dbd4ccc/trap@35a796504601d4b1e3d3d4d8ce3f591d2959d4bd46a4ff179d6db6ee96257708": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "16 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "9cddd43ed5e2d14985b8c09b5339ce6e9cf10a75f0159a5666902617594fa138"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/opening@0eec5ccc40d1c421f113552faab72bbe415c1400514f0f0f0ef968679a8c0e55": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/opening@eaed088183f5c963755e7162aabb4b2354103a2b5e95fcd2db271862f5efc72b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/0@57e9ce66ae1507b2a3d8b748679bbf4561caec866cd6ab54fc66847099b1262a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/0@dd2de003b0332b489310526b98ed1e9c4fda33dc6d9604c29cbdba667966223b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/1@80a963f78886daf38e537f18214a2933c9cc33c0e00dee3f7c6c903ac84c1ca0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/1@b912ba566762f15bd5721c1d49a08551f4b19f7708ff9bfc7cc281be865d115a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/2@69fb1a66194b3da0d68c2495927f62dd793bbd66c595d86abe0d9c536f10ab94": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/2@fdac3ec4ae6437bc2c847ca6d4f19130bc75c3527d672db376d154d2bab3929a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/3@1ed516f1841222987c63f646c510818da7bb4b0012e699ac100461fe531dbec0": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/option/3@91a51d7272003cbe3dd73a9d1a1a938c5e3bd41d64eda398d9cfc13e1d365145": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
+    },
+    "question/mcq-fe32f21495393ea50a1daffa/trap@3301eb56bc8b9074b8bdb054dd7f28bd7fba0ed204000f2a0e41cd4b0134d34f": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 134",
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9"
     }
   },
   "corrections": {
