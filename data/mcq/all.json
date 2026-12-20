@@ -653417,5 +653417,2497 @@
         "text": "\nTrap: Symptomatic clinical knee osteoarthritis ... but she walks and climbs stairs without knee pain, so the x-ray changes alone give no symptom to treat.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–783"
       }
     ]
+  },
+  {
+    "id": "mcq-c7b12ce5bf56c825b3907ffb",
+    "sourceIndex": 41705,
+    "kind": "practice",
+    "q": "בן 82 הגיע לחדר מיון עקב כאב חד וחיוורון בכף רגל ימין. הרופא הבודק אבחן חסימה עורקית חריפה הדורשת טיפול מיידי. היכולת לבצע את ההתערבות קיימת במרכז רפואי סמוך שמחוץ לבית חולים זה. מה נדרש מרופא המיון?",
+    "o": [
+      "הפניה למוסד מתאים והבטחת העברתו",
+      "מתן הטיפול הדחוף וביצועו במקום",
+      "שיתוף פעולה ותיאום ההמשך לבקשתו",
+      "פירוט הסיכויים והסיכונים לקבלת הסכמה"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**כאשר רופא חדר מיון מוצא שהמטופל זקוק לטיפול שאינו סובל דיחוי ואין אפשרות לתתו במקום, עליו להפנותו למוסד רפואי מתאים ולהבטיח במידת יכולתו את העברתו.**\n\n**א. הפניה למוסד מתאים והבטחת העברתו.** בחדר מיון, כאשר המטופל זקוק לטיפול שאינו סובל דיחוי ואין אפשרות לתתו באותו מקום, מוטלת חובה להפנותו למוסד רפואי מתאים ולהבטיח במידת היכולת את העברתו לשם.\n**ב. מתן הטיפול הדחוף וביצועו במקום.** חובה לתת את הטיפול הרפואי במקום חלה כאשר בית החולים מסוגל לספק את ההתערבות הדחופה, אך כאן היכולת לבצעה קיימת במרכז רפואי אחר.\n**ג. שיתוף פעולה ותיאום ההמשך לבקשתו.** זכות זו חלה כאשר מטופל עובר ממטפל או ממוסד לאחר לפי בקשתו להבטחת המשך טיפול נאות, ולא במצב חירום במיון שבו חסרה יכולת לבצע את הטיפול.\n**ד. פירוט הסיכויים והסיכונים לקבלת הסכמה.** מסירת מידע על אבחנה, פרוגנוזה, תועלת וסיכונים נועדה לאפשר הסכמה מדעת לטיפול המוצע, אך כאן בית החולים כלל אינו מסוגל לבצע את ההתערבות.\n\nמלכודת: מתן הטיפול הדחוף וביצועו במקום הוא ברירת המחדל לטיפול שאינו סובל דיחוי בחדר מיון, אך היכולת לבצע את ההתערבות קיימת במרכז רפואי סמוך שמחוץ לבית חולים זה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, עמ׳ 6–8.",
+    "explanationParts": [
+      {
+        "text": "**כאשר רופא חדר מיון מוצא שהמטופל זקוק לטיפול שאינו סובל דיחוי ואין אפשרות לתתו במקום, עליו להפנותו למוסד רפואי מתאים ולהבטיח במידת יכולתו את העברתו.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מתן הטיפול הדחוף וביצועו במקום הוא ברירת המחדל לטיפול שאינו סובל דיחוי בחדר מיון, אך היכולת לבצע את ההתערבות קיימת במרכז רפואי סמוך שמחוץ לבית חולים זה.\n\nאסמכתא · חוק זכויות החולה, התשנ״ו–1996, עמ׳ 6–8."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפניה למוסד מתאים והבטחת העברתו.** בחדר מיון, כאשר המטופל זקוק לטיפול שאינו סובל דיחוי ואין אפשרות לתתו באותו מקום, מוטלת חובה להפנותו למוסד רפואי מתאים ולהבטיח במידת היכולת את העברתו לשם."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מתן הטיפול הדחוף וביצועו במקום.** חובה לתת את הטיפול הרפואי במקום חלה כאשר בית החולים מסוגל לספק את ההתערבות הדחופה, אך כאן היכולת לבצעה קיימת במרכז רפואי אחר."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". שיתוף פעולה ותיאום ההמשך לבקשתו.** זכות זו חלה כאשר מטופל עובר ממטפל או ממוסד לאחר לפי בקשתו להבטחת המשך טיפול נאות, ולא במצב חירום במיון שבו חסרה יכולת לבצע את הטיפול."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". פירוט הסיכויים והסיכונים לקבלת הסכמה.** מסירת מידע על אבחנה, פרוגנוזה, תועלת וסיכונים נועדה לאפשר הסכמה מדעת לטיפול המוצע, אך כאן בית החולים כלל אינו מסוגל לבצע את ההתערבות."
+        }
+      ]
+    ],
+    "ref": "חוק זכויות החולה, התשנ״ו–1996, עמ׳ 6–8",
+    "images": [],
+    "topic": 29,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק זכויות החולה, התשנ״ו–1996",
+      "locator": "חוק זכויות החולה, התשנ״ו–1996, עמ׳ 6–8",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b86f079ee3d8171ba49a9a0f",
+    "sourceIndex": 41706,
+    "kind": "practice",
+    "q": "בן 82 מהעדה הדרוזית, תושב חיפה, מאושפז בבית חולים בירושלים במצב של חוסר הכרה. משפחתו מגישה בקשה למינוי אפוטרופוס לעניינים רפואיים. הבקשה מוגשת למינוי זמני לתקופת האשפוז. מהי סמכות השיפוט לדון בבקשה זו?",
+    "o": [
+      "בית המשפט למשפחה באזור המגורים בחיפה",
+      "בית המשפט למשפחה או בית הדין הדרוזי",
+      "בית המשפט למשפחה באזור האשפוז בירושלים",
+      "בית המשפט למשפחה בחיפה או בירושלים"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**במינוי זמני נתונה הסמכות לבית המשפט לענייני משפחה באזור מגורי המטופל או באזור בית החולים שבו הוא מאושפז, ואילו בית הדין הדרוזי מוסמך רק בהסכמת כל הצדדים לרבות המטופל.**\n\n**א. בית המשפט למשפחה באזור המגורים בחיפה.** באזור מגורי המטופל קיימת סמכות לכל בקשת מינוי, אך במינוי זמני במהלך אשפוז נתונה סמכות גם לבית המשפט באזור בית החולים.\n**ב. בית המשפט למשפחה או בית הדין הדרוזי.** סמכות בית הדין הדרוזי מותנית בהסכמת כל הצדדים לרבות המטופל, ומכיוון שהוא מחוסר הכרה אינו יכול להסכים לפנייה אליו.\n**ג. בית המשפט למשפחה באזור האשפוז בירושלים.** בית המשפט באזור בית החולים מוסמך לדון במינוי זמני, אך אינו שולל את סמכות בית המשפט לענייני משפחה באזור מגורי המטופל.\n**ד. בית המשפט למשפחה בחיפה או בירושלים.** מאחר שהבקשה היא למינוי זמני בזמן אשפוז והמטופל מחוסר הכרה, הסמכות נתונה לבית המשפט לענייני משפחה באזור מגוריו בחיפה או באזור בית החולים בירושלים.\n\nמלכודת: בית המשפט למשפחה באזור המגורים בחיפה הוא הערכאה היחידה במינוי קבוע ללא הסכמת המטופל לבית דין דתי, אך הבקשה כאן מוגשת למינוי זמני לתקופת האשפוז.\n\nאסמכתא · חוזר מנהל הרפואה 10/2006, מינוי אפוטרופוס לעניינים רפואיים, עמ׳ 6.",
+    "explanationParts": [
+      {
+        "text": "**במינוי זמני נתונה הסמכות לבית המשפט לענייני משפחה באזור מגורי המטופל או באזור בית החולים שבו הוא מאושפז, ואילו בית הדין הדרוזי מוסמך רק בהסכמת כל הצדדים לרבות המטופל.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: בית המשפט למשפחה באזור המגורים בחיפה הוא הערכאה היחידה במינוי קבוע ללא הסכמת המטופל לבית דין דתי, אך הבקשה כאן מוגשת למינוי זמני לתקופת האשפוז.\n\nאסמכתא · חוזר מנהל הרפואה 10/2006, מינוי אפוטרופוס לעניינים רפואיים, עמ׳ 6."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". בית המשפט למשפחה באזור המגורים בחיפה.** באזור מגורי המטופל קיימת סמכות לכל בקשת מינוי, אך במינוי זמני במהלך אשפוז נתונה סמכות גם לבית המשפט באזור בית החולים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". בית המשפט למשפחה או בית הדין הדרוזי.** סמכות בית הדין הדרוזי מותנית בהסכמת כל הצדדים לרבות המטופל, ומכיוון שהוא מחוסר הכרה אינו יכול להסכים לפנייה אליו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". בית המשפט למשפחה באזור האשפוז בירושלים.** בית המשפט באזור בית החולים מוסמך לדון במינוי זמני, אך אינו שולל את סמכות בית המשפט לענייני משפחה באזור מגורי המטופל."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". בית המשפט למשפחה בחיפה או בירושלים.** מאחר שהבקשה היא למינוי זמני בזמן אשפוז והמטופל מחוסר הכרה, הסמכות נתונה לבית המשפט לענייני משפחה באזור מגוריו בחיפה או באזור בית החולים בירושלים."
+        }
+      ]
+    ],
+    "ref": "חוזר מנהל הרפואה 10/2006, מינוי אפוטרופוס לעניינים רפואיים, עמ׳ 6",
+    "images": [],
+    "topic": 29,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק זכויות החולה, התשנ״ו–1996",
+      "locator": "חוזר מנהל הרפואה 10/2006, מינוי אפוטרופוס לעניינים רפואיים, עמ׳ 6",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bd7fcb21f32c8ae3389c00a0",
+    "sourceIndex": 41707,
+    "kind": "practice",
+    "q": "An 89-year-old man with advanced dementia develops fever, dyspnea, and right lower lobe pneumonia. His daughter asks whether treatment will relieve his breathing discomfort. His documented goal of care is comfort near the end of life. What is the most appropriate management?",
+    "o": [
+      "Start antimicrobial therapy for the infection",
+      "Give antimicrobials and antipyretics together",
+      "Give opioids and antipyretics for symptoms",
+      "Consult palliative care to clarify goals"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**For patients receiving comfort-focused care near the end of life, opioids and antipyretics effectively relieve pain, fever, and dyspnea, whereas antimicrobials in advanced dementia carry risks and may increase discomfort.**\n\n**A. Start antimicrobial therapy for the infection.** Although antibiotics are standard for pneumonia in older adults generally, in advanced dementia near the end of life evidence of symptomatic benefit is conflicting and antimicrobials have been associated with increased discomfort and resistant infections.\n**B. Give antimicrobials and antipyretics together.** Adding antimicrobials introduces treatment burdens, C. difficile risk, and potential discomfort without aligning with comfort-focused care, even when paired with fever control.\n**C. Give opioids and antipyretics for symptoms.** For patients receiving comfort-focused care near the end of life, treating pain, fever, and dyspnea with opioids and antipyretics provides effective symptomatic benefit consistent with goals of care.\n**D. Consult palliative care to clarify goals.** Palliative care consultation helps explore values when care goals are uncertain or surrogates feel overwhelmed, whereas this patient's comfort goal is already documented.\n\nTrap: Give antimicrobials and antipyretics together seems to address both infection and fever, but his documented goal of care is comfort near the end of life and antimicrobials may increase discomfort in advanced dementia.\n\nReference · Hazzard 8e, Ch. 72, p. 1103.",
+    "explanationParts": [
+      {
+        "text": "**For patients receiving comfort-focused care near the end of life, opioids and antipyretics effectively relieve pain, fever, and dyspnea, whereas antimicrobials in advanced dementia carry risks and may increase discomfort.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give antimicrobials and antipyretics together seems to address both infection and fever, but his documented goal of care is comfort near the end of life and antimicrobials may increase discomfort in advanced dementia.\n\nReference · Hazzard 8e, Ch. 72, p. 1103."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start antimicrobial therapy for the infection.** Although antibiotics are standard for pneumonia in older adults generally, in advanced dementia near the end of life evidence of symptomatic benefit is conflicting and antimicrobials have been associated with increased discomfort and resistant infections."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give antimicrobials and antipyretics together.** Adding antimicrobials introduces treatment burdens, C. difficile risk, and potential discomfort without aligning with comfort-focused care, even when paired with fever control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give opioids and antipyretics for symptoms.** For patients receiving comfort-focused care near the end of life, treating pain, fever, and dyspnea with opioids and antipyretics provides effective symptomatic benefit consistent with goals of care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Consult palliative care to clarify goals.** Palliative care consultation helps explore values when care goals are uncertain or surrogates feel overwhelmed, whereas this patient's comfort goal is already documented."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 72, p. 1103",
+    "images": [],
+    "topic": 29,
+    "law": false,
+    "chapter": "72",
+    "chapterTitle": "Ethical Issues",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 72, p. 1103",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1b83a0c9b7ce1b5d18228dd1",
+    "sourceIndex": 41708,
+    "kind": "practice",
+    "q": "A 77-year-old man with controlled hypertension has stable estimated glomerular filtration rate of 52 mL/min per 1.73 m², normal serum potassium, and normal kidney ultrasound findings. Urine microscopy today reveals red blood cell casts. What is the best next step?",
+    "o": [
+      "Refer to a nephrology specialist",
+      "Measure serum cystatin C level",
+      "Start angiotensin receptor blocker therapy",
+      "Continue primary care clinic follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Urinary red cell casts in a patient with chronic kidney disease warrant referral to a nephrology specialist even when filtration is stable.**\n\n**A. Refer to a nephrology specialist.** Nephrology referral is indicated for urinary red cell casts, acute kidney injury, refractory hypertension, persistent potassium abnormalities, hereditary kidney disease, severely increased albuminuria, or stages 4 and 5 disease. Detecting red cell casts on urine microscopy prompts specialist evaluation despite stable filtration.\n**B. Measure serum cystatin C level.** Serum cystatin C provides an alternative filtration estimate when clinical factors limit the accuracy of serum creatinine. His filtration rate is already stable without suspected creatinine inaccuracy, and urinary red cell casts require specialist investigation.\n**C. Start angiotensin receptor blocker therapy.** Angiotensin receptor blockers help control blood pressure and reduce progression in diabetic nephropathy when tolerated. His hypertension is already controlled without diabetes, and urinary red cell casts point to glomerular pathology needing nephrology referral.\n**D. Continue primary care clinic follow-up.** Early uncomplicated chronic kidney disease is commonly managed in general practice when kidney function and blood pressure are stable. The finding of urinary red blood cell casts moves him beyond routine primary follow-up into specialist referral.\n\nTrap: Continue primary care clinic follow-up looks reasonable with controlled hypertension and a stable filtration rate of 52 mL/min per 1.73 m², but urinary red blood cell casts mandate nephrology referral.\n\nReference · Hazzard 8e, Ch. 83, pp. 1277–1278.",
+    "explanationParts": [
+      {
+        "text": "**Urinary red cell casts in a patient with chronic kidney disease warrant referral to a nephrology specialist even when filtration is stable.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue primary care clinic follow-up looks reasonable with controlled hypertension and a stable filtration rate of 52 mL/min per 1.73 m², but urinary red blood cell casts mandate nephrology referral.\n\nReference · Hazzard 8e, Ch. 83, pp. 1277–1278."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer to a nephrology specialist.** Nephrology referral is indicated for urinary red cell casts, acute kidney injury, refractory hypertension, persistent potassium abnormalities, hereditary kidney disease, severely increased albuminuria, or stages 4 and 5 disease. Detecting red cell casts on urine microscopy prompts specialist evaluation despite stable filtration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure serum cystatin C level.** Serum cystatin C provides an alternative filtration estimate when clinical factors limit the accuracy of serum creatinine. His filtration rate is already stable without suspected creatinine inaccuracy, and urinary red cell casts require specialist investigation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start angiotensin receptor blocker therapy.** Angiotensin receptor blockers help control blood pressure and reduce progression in diabetic nephropathy when tolerated. His hypertension is already controlled without diabetes, and urinary red cell casts point to glomerular pathology needing nephrology referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue primary care clinic follow-up.** Early uncomplicated chronic kidney disease is commonly managed in general practice when kidney function and blood pressure are stable. The finding of urinary red blood cell casts moves him beyond routine primary follow-up into specialist referral."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 83, pp. 1277–1278",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1277–1278",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1eef66b124baf4af8ed6d115",
+    "sourceIndex": 41709,
+    "kind": "practice",
+    "q": "A 79-year-old man with stable stage 4 chronic kidney disease and normal liver function needs a new oral antiarrhythmic medication. Pharmacologic data show that 80% of this drug is excreted by hepatic elimination. Which renal dosing modification is indicated?",
+    "o": [
+      "Withhold due to kidney failure",
+      "Reduce the individual drug dose",
+      "Lengthen the drug dosing interval",
+      "Maintain the usual geriatric dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Medications with above 70% non-renal excretion, such as hepatic elimination, generally do not require renal dose adjustment even in stage 4 chronic kidney disease.**\n\n**A. Withhold due to kidney failure.** Complete avoidance in advanced chronic kidney disease applies to drugs such as metformin, meperidine, renally cleared oral antihyperglycemics, and nonsteroidal anti-inflammatory agents. An antiarrhythmic eliminated predominantly by the liver does not require avoidance for kidney function.\n**B. Reduce the individual drug dose.** Dosage reduction is often required for renally cleared antibiotics, antihypertensives, and antiarrhythmics in chronic kidney disease. Because 80% of this medication undergoes hepatic elimination, exceeding the 70% non-renal threshold, renal dose reduction is not needed.\n**C. Lengthen the drug dosing interval.** Extending the interval between doses is an alternative adjustment for medications that depend significantly on kidney excretion. With 80% hepatic elimination and normal liver function, extending the dosing interval for kidney disease is not needed.\n**D. Maintain the usual geriatric dose.** For agents in which above 70% of excretion occurs through a non-renal route such as hepatic elimination, renal dose adjustment may not be needed. With 80% hepatic elimination and normal liver function, the usual geriatric dose can be maintained.\n\nTrap: Reduce the individual drug dose is often needed for antiarrhythmics in stage 4 chronic kidney disease, but 80% hepatic elimination exceeds the 70% non-renal cutoff where renal dose adjustment is not needed.\n\nReference · Harrison 22e, Ch. 322, p. 2397.",
+    "explanationParts": [
+      {
+        "text": "**Medications with above 70% non-renal excretion, such as hepatic elimination, generally do not require renal dose adjustment even in stage 4 chronic kidney disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduce the individual drug dose is often needed for antiarrhythmics in stage 4 chronic kidney disease, but 80% hepatic elimination exceeds the 70% non-renal cutoff where renal dose adjustment is not needed.\n\nReference · Harrison 22e, Ch. 322, p. 2397."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Withhold due to kidney failure.** Complete avoidance in advanced chronic kidney disease applies to drugs such as metformin, meperidine, renally cleared oral antihyperglycemics, and nonsteroidal anti-inflammatory agents. An antiarrhythmic eliminated predominantly by the liver does not require avoidance for kidney function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduce the individual drug dose.** Dosage reduction is often required for renally cleared antibiotics, antihypertensives, and antiarrhythmics in chronic kidney disease. Because 80% of this medication undergoes hepatic elimination, exceeding the 70% non-renal threshold, renal dose reduction is not needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lengthen the drug dosing interval.** Extending the interval between doses is an alternative adjustment for medications that depend significantly on kidney excretion. With 80% hepatic elimination and normal liver function, extending the dosing interval for kidney disease is not needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Maintain the usual geriatric dose.** For agents in which above 70% of excretion occurs through a non-renal route such as hepatic elimination, renal dose adjustment may not be needed. With 80% hepatic elimination and normal liver function, the usual geriatric dose can be maintained."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 322, p. 2397",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch322",
+    "chapterTitle": "Harrison 22e ch. 322 – Chronic Kidney Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 322, p. 2397",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-23c387ee7bebbc528cb12a62",
+    "sourceIndex": 41710,
+    "kind": "practice",
+    "q": "A 78-year-old man with stage 4 chronic kidney disease has persistent leg edema and blood pressure 154/86 mm Hg despite salt restriction and furosemide. Sodium is 139, potassium 4.6, and bicarbonate 24 mmol/L. His furosemide dose is already high. What is the best next step?",
+    "o": [
+      "Restrict daily free water intake",
+      "Add metolazone to loop diuretic",
+      "Increase daily oral furosemide dose",
+      "Start maintenance hemodialysis treatment"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**When extracellular fluid overload persists despite dietary salt restriction and high-dose loop diuretic therapy in stage 4 chronic kidney disease, adding metolazone helps overcome diuretic resistance.**\n\n**A. Restrict daily free water intake.** Water restriction in chronic kidney disease is indicated only when hyponatremia is present. His serum sodium is normal at 139 mmol/L, indicating isonatric volume expansion rather than excess free water.\n**B. Add metolazone to loop diuretic.** Loop diuretic resistance in chronic kidney disease often requires higher loop doses and can respond to combining the loop diuretic with metolazone. Because his furosemide dose is already high, adding metolazone is the appropriate next step to restore euvolemia.\n**C. Increase daily oral furosemide dose.** Higher loop diuretic doses than those used with normal filtration are often required initially to treat sodium retention in chronic kidney disease. Because his furosemide dose is already high, sequential blockade with metolazone is now needed.\n**D. Start maintenance hemodialysis treatment.** Diuretic resistance causing truly intractable edema and hypertension in advanced chronic kidney disease can serve as an indication to initiate dialysis. Before starting dialysis, combining metolazone with his loop diuretic should be tried.\n\nTrap: Increase daily oral furosemide dose is the usual initial adjustment for edema in chronic kidney disease, but his furosemide dose is already high, favoring addition of metolazone.\n\nReference · Harrison 22e, Ch. 322, pp. 2389–2390.",
+    "explanationParts": [
+      {
+        "text": "**When extracellular fluid overload persists despite dietary salt restriction and high-dose loop diuretic therapy in stage 4 chronic kidney disease, adding metolazone helps overcome diuretic resistance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increase daily oral furosemide dose is the usual initial adjustment for edema in chronic kidney disease, but his furosemide dose is already high, favoring addition of metolazone.\n\nReference · Harrison 22e, Ch. 322, pp. 2389–2390."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Restrict daily free water intake.** Water restriction in chronic kidney disease is indicated only when hyponatremia is present. His serum sodium is normal at 139 mmol/L, indicating isonatric volume expansion rather than excess free water."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add metolazone to loop diuretic.** Loop diuretic resistance in chronic kidney disease often requires higher loop doses and can respond to combining the loop diuretic with metolazone. Because his furosemide dose is already high, adding metolazone is the appropriate next step to restore euvolemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase daily oral furosemide dose.** Higher loop diuretic doses than those used with normal filtration are often required initially to treat sodium retention in chronic kidney disease. Because his furosemide dose is already high, sequential blockade with metolazone is now needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start maintenance hemodialysis treatment.** Diuretic resistance causing truly intractable edema and hypertension in advanced chronic kidney disease can serve as an indication to initiate dialysis. Before starting dialysis, combining metolazone with his loop diuretic should be tried."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 322, pp. 2389–2390",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch322",
+    "chapterTitle": "Harrison 22e ch. 322 – Chronic Kidney Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 322, pp. 2389–2390",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8c1e41ea57be71fad0f36b75",
+    "sourceIndex": 41711,
+    "kind": "practice",
+    "q": "A 78-year-old man with diabetes and stage 3a chronic kidney disease develops malaise, nausea, and rising creatinine over three weeks. Potassium is 4.4 mmol/L. He has taken unchanged lisinopril and omeprazole for two years. Urine microscopy shows white cell casts. What is the best next step?",
+    "o": [
+      "Stop the proton pump inhibitor",
+      "Stop the renin-angiotensin system blocker",
+      "Start oral corticosteroid drug therapy",
+      "Order a kidney tissue biopsy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Stopping the offending agent is the most important step in drug-induced acute interstitial nephritis, and proton pump inhibitors are frequent long-term culprits even without new prescriptions.**\n\n**A. Stop the proton pump inhibitor.** In older adults, most acute interstitial nephritis is drug-induced, and stopping the offending agent is the most important intervention. Without recent exposure to a new drug, long-standing proton pump inhibitors are prime culprits when malaise, rising creatinine, and white cell casts appear.\n**B. Stop the renin-angiotensin system blocker.** Angiotensin-converting enzyme inhibitors delay progression of diabetic chronic kidney disease when tolerated, and his potassium is normal at 4.4 mmol/L. Unlike proton pump inhibitors, lisinopril is not among the typical long-term drug culprits for acute interstitial nephritis.\n**C. Start oral corticosteroid drug therapy.** Corticosteroid therapy improves outcomes in acute interstitial nephritis when started within 14 days after first symptoms. His symptoms began three weeks ago, and stopping the offending medication remains the most important initial intervention.\n**D. Order a kidney tissue biopsy.** A kidney biopsy is considered in suspected acute interstitial nephritis when establishing the diagnosis would alter management. Stopping a high-risk long-term proton pump inhibitor is immediately warranted without delaying for biopsy.\n\nTrap: Stop the renin-angiotensin system blocker is a common instinct during rising creatinine, but urine white cell casts point to acute interstitial nephritis where long-term omeprazole is the likely culprit.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1287.",
+    "explanationParts": [
+      {
+        "text": "**Stopping the offending agent is the most important step in drug-induced acute interstitial nephritis, and proton pump inhibitors are frequent long-term culprits even without new prescriptions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop the renin-angiotensin system blocker is a common instinct during rising creatinine, but urine white cell casts point to acute interstitial nephritis where long-term omeprazole is the likely culprit.\n\nReference · Hazzard 8e, Ch. 83, pp. 1286–1287."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop the proton pump inhibitor.** In older adults, most acute interstitial nephritis is drug-induced, and stopping the offending agent is the most important intervention. Without recent exposure to a new drug, long-standing proton pump inhibitors are prime culprits when malaise, rising creatinine, and white cell casts appear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the renin-angiotensin system blocker.** Angiotensin-converting enzyme inhibitors delay progression of diabetic chronic kidney disease when tolerated, and his potassium is normal at 4.4 mmol/L. Unlike proton pump inhibitors, lisinopril is not among the typical long-term drug culprits for acute interstitial nephritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral corticosteroid drug therapy.** Corticosteroid therapy improves outcomes in acute interstitial nephritis when started within 14 days after first symptoms. His symptoms began three weeks ago, and stopping the offending medication remains the most important initial intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order a kidney tissue biopsy.** A kidney biopsy is considered in suspected acute interstitial nephritis when establishing the diagnosis would alter management. Stopping a high-risk long-term proton pump inhibitor is immediately warranted without delaying for biopsy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 83, pp. 1286–1287",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1286–1287",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-af8940879ae514b542bf358e",
+    "sourceIndex": 41712,
+    "kind": "practice",
+    "q": "A 78-year-old man on thrice-weekly hemodialysis has worsening bone pain and persistently elevated parathyroid hormone levels. Serum phosphate has remained normal on his current regimen while parathyroid hormone continues rising. What is the most appropriate next management step?",
+    "o": [
+      "Start a calcimimetic therapy trial",
+      "Start an oral phosphate binder",
+      "Begin a low-phosphate dietary plan",
+      "Begin a resistance exercise program"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Refractory secondary hyperparathyroidism in older dialysis patients is treated similarly to younger patients, using a trial of a calcimimetic or parathyroidectomy when phosphate is already controlled.**\n\n**A. Start a calcimimetic therapy trial.** Secondary hyperparathyroidism that remains refractory despite controlled serum phosphate can be managed with a trial of a calcimimetic or parathyroidectomy, following treatment principles similar to younger dialysis patients.\n**B. Start an oral phosphate binder.** Phosphate binders are used to treat hyperphosphatemia, whereas this patient's serum phosphate has remained normal on his current regimen.\n**C. Begin a low-phosphate dietary plan.** Dietary phosphate restriction treats elevated serum phosphate, rather than refractory hyperparathyroidism with normal serum phosphate.\n**D. Begin a resistance exercise program.** Resistance exercise training is suggested to address physical frailty in older patients with kidney failure, rather than directly treating refractory hyperparathyroidism.\n\nTrap: Start an oral phosphate binder is standard for hyperphosphatemia-driven bone disease, but serum phosphate has remained normal on his current regimen while parathyroid hormone continues rising.\n\nReference · Hazzard 8e, Ch. 83, pp. 1295–1296.",
+    "explanationParts": [
+      {
+        "text": "**Refractory secondary hyperparathyroidism in older dialysis patients is treated similarly to younger patients, using a trial of a calcimimetic or parathyroidectomy when phosphate is already controlled.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start an oral phosphate binder is standard for hyperphosphatemia-driven bone disease, but serum phosphate has remained normal on his current regimen while parathyroid hormone continues rising.\n\nReference · Hazzard 8e, Ch. 83, pp. 1295–1296."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a calcimimetic therapy trial.** Secondary hyperparathyroidism that remains refractory despite controlled serum phosphate can be managed with a trial of a calcimimetic or parathyroidectomy, following treatment principles similar to younger dialysis patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start an oral phosphate binder.** Phosphate binders are used to treat hyperphosphatemia, whereas this patient's serum phosphate has remained normal on his current regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin a low-phosphate dietary plan.** Dietary phosphate restriction treats elevated serum phosphate, rather than refractory hyperparathyroidism with normal serum phosphate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin a resistance exercise program.** Resistance exercise training is suggested to address physical frailty in older patients with kidney failure, rather than directly treating refractory hyperparathyroidism."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 83, pp. 1295–1296",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1295–1296",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-befef708d8c4356415d878a5",
+    "sourceIndex": 41713,
+    "kind": "practice",
+    "q": "An 81-year-old man with hypertensive chronic kidney disease and coronary artery disease visits clinic feeling well, with stable weight and hemoglobin. Repeat testing confirms progression from stage 3 to stage 4 disease. Which clinical step is now indicated?",
+    "o": [
+      "Begin kidney transplant workup",
+      "Arrange outpatient hospice care",
+      "Maintain current kidney therapy",
+      "Begin advance care planning"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reaching stage 4 chronic kidney disease triggers advance care planning that reviews treatment options, prognosis, and quality of life before dialysis begins.**\n\n**A. Begin kidney transplant workup.** Kidney transplantation is among the choices for older adults approaching kidney failure, alongside dialysis and conservative medical management. Selecting a specific replacement pathway should follow shared decision-making within advance care planning rather than preceding it.\n**B. Arrange outpatient hospice care.** Awareness of hospice services helps overcome barriers to end-of-life care in terminal kidney failure. This patient feels well with stable weight and hemoglobin in stage 4 disease rather than nearing end of life.\n**C. Maintain current kidney therapy.** Medical management of chronic kidney disease serves to delay kidney failure and avoid dialysis in earlier stages. Crossing from stage 3 to stage 4 disease calls for initiating advance directives rather than continuing routine therapy alone.\n**D. Begin advance care planning.** Advance directives for patients with chronic kidney disease stages 4 and 5 should include a complete review of treatment options, prognosis, and quality of life. Expressing wishes and involving family or surrogates prior to dialysis eases future critical-illness decisions.\n\nTrap: Maintain current kidney therapy is appealing because he feels well with stable hemoglobin and weight, but progression from stage 3 to stage 4 disease triggers advance care planning.\n\nReference · Hazzard 8e, Ch. 83, p. 1297.",
+    "explanationParts": [
+      {
+        "text": "**Reaching stage 4 chronic kidney disease triggers advance care planning that reviews treatment options, prognosis, and quality of life before dialysis begins.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maintain current kidney therapy is appealing because he feels well with stable hemoglobin and weight, but progression from stage 3 to stage 4 disease triggers advance care planning.\n\nReference · Hazzard 8e, Ch. 83, p. 1297."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin kidney transplant workup.** Kidney transplantation is among the choices for older adults approaching kidney failure, alongside dialysis and conservative medical management. Selecting a specific replacement pathway should follow shared decision-making within advance care planning rather than preceding it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange outpatient hospice care.** Awareness of hospice services helps overcome barriers to end-of-life care in terminal kidney failure. This patient feels well with stable weight and hemoglobin in stage 4 disease rather than nearing end of life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Maintain current kidney therapy.** Medical management of chronic kidney disease serves to delay kidney failure and avoid dialysis in earlier stages. Crossing from stage 3 to stage 4 disease calls for initiating advance directives rather than continuing routine therapy alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin advance care planning.** Advance directives for patients with chronic kidney disease stages 4 and 5 should include a complete review of treatment options, prognosis, and quality of life. Expressing wishes and involving family or surrogates prior to dialysis eases future critical-illness decisions."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 83, p. 1297",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, p. 1297",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3fcd39e1c9112d4363b6a786",
+    "sourceIndex": 41714,
+    "kind": "practice",
+    "q": "A 76-year-old man visits clinic after discharge. Filtration rate is 78 mL/min per 1.73 m², blood pressure is 124/76 mm Hg, and body mass index is 24 kg/m². He walks daily with unremarkable family history. During admission, acute kidney injury required temporary dialysis. Which follow-up plan is best?",
+    "o": [
+      "Counsel weight control and increase exercise",
+      "Order genetic testing and family screening",
+      "Check urinary albumin and consult nephrology",
+      "Reassess serum creatinine and blood pressure"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Survivors of dialysis-requiring acute kidney injury carry high risk for progressive chronic kidney disease, warranting urinary albumin risk stratification and postdischarge nephrology supervision.**\n\n**A. Counsel weight control and increase exercise.** Elevated body mass index and sedentary lifestyle are recognized risk factors for chronic kidney disease. Because his body mass index is 24 kg/m² and he walks daily, lifestyle counseling does not address his post-injury kidney risk.\n**B. Order genetic testing and family screening.** Genetic risk factors contribute to adult-onset chronic kidney disease depending on clinical phenotype, family background, and ancestry. With an unremarkable family history and a clear acute injury episode, genetic testing is not the priority.\n**C. Check urinary albumin and consult nephrology.** Survivors of acute kidney injury requiring temporary dialysis face extremely high risk for progressive chronic kidney disease, with up to 10% developing end-stage kidney disease. Measuring albuminuria stratifies progression risk, and postdischarge nephrology care supports aggressive secondary prevention.\n**D. Reassess serum creatinine and blood pressure.** Yearly monitoring of adults with kidney risk factors should track estimated filtration decline and blood pressure alongside urinary albumin excretion. Omitting albuminuria measurement and nephrology oversight misses key secondary prevention after dialysis-requiring injury.\n\nTrap: Reassessing serum creatinine and blood pressure alone seems adequate given his recovered filtration rate of 78 mL/min per 1.73 m², but his dialysis-requiring acute kidney injury warrants albuminuria testing and nephrology supervision.\n\nReference · Harrison 22e, Ch. 322, pp. 2385–2386.",
+    "explanationParts": [
+      {
+        "text": "**Survivors of dialysis-requiring acute kidney injury carry high risk for progressive chronic kidney disease, warranting urinary albumin risk stratification and postdischarge nephrology supervision.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassessing serum creatinine and blood pressure alone seems adequate given his recovered filtration rate of 78 mL/min per 1.73 m², but his dialysis-requiring acute kidney injury warrants albuminuria testing and nephrology supervision.\n\nReference · Harrison 22e, Ch. 322, pp. 2385–2386."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Counsel weight control and increase exercise.** Elevated body mass index and sedentary lifestyle are recognized risk factors for chronic kidney disease. Because his body mass index is 24 kg/m² and he walks daily, lifestyle counseling does not address his post-injury kidney risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order genetic testing and family screening.** Genetic risk factors contribute to adult-onset chronic kidney disease depending on clinical phenotype, family background, and ancestry. With an unremarkable family history and a clear acute injury episode, genetic testing is not the priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Check urinary albumin and consult nephrology.** Survivors of acute kidney injury requiring temporary dialysis face extremely high risk for progressive chronic kidney disease, with up to 10% developing end-stage kidney disease. Measuring albuminuria stratifies progression risk, and postdischarge nephrology care supports aggressive secondary prevention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reassess serum creatinine and blood pressure.** Yearly monitoring of adults with kidney risk factors should track estimated filtration decline and blood pressure alongside urinary albumin excretion. Omitting albuminuria measurement and nephrology oversight misses key secondary prevention after dialysis-requiring injury."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 322, pp. 2385–2386",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch322",
+    "chapterTitle": "Harrison 22e ch. 322 – Chronic Kidney Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 322, pp. 2385–2386",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-42ca88ba25928adb8ef5f8e8",
+    "sourceIndex": 41715,
+    "kind": "practice",
+    "q": "A 69-year-old man requests human immunodeficiency virus screening after an unprotected encounter with a new partner of unknown status. He tested negative 3 years ago. The encounter occurred 10 days ago, and he now has fever, malaise, and lymphadenopathy. Which next step is most appropriate?",
+    "o": [
+      "Order a fourth-generation combination immunoassay",
+      "Order combination immunoassay and viral load",
+      "Order a confirmatory type-specific immunoassay",
+      "Start pre-exposure prophylaxis and annual screening"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When recent exposure or fever, malaise, and lymphadenopathy suggest newly acquired human immunodeficiency virus infection, combine the fourth-generation immunoassay with viral load testing.**\n\n**A. Order a fourth-generation combination immunoassay.** A fourth-generation combination immunoassay detects antibodies and p24 antigen with extremely rare false-negative or false-positive results in routine screening. However, p24 antigen does not turn positive until approximately 5 to 7 days after viral load is detectable, risking missed recent infection.\n**B. Order combination immunoassay and viral load.** When recent exposure or acute symptoms such as fever, malaise, and lymphadenopathy raise concern for recently acquired infection, the immunoassay should be combined with a polymerase chain reaction test for viral load. Viral load becomes detectable roughly 5 to 7 days before p24 antigen turns positive.\n**C. Order a confirmatory type-specific immunoassay.** A confirmatory immunoassay distinguishing viral types is performed after an initial fourth-generation combination immunoassay returns positive. This patient has not yet undergone initial diagnostic testing after his recent exposure.\n**D. Start pre-exposure prophylaxis and annual screening.** Pre-exposure prophylaxis and annual testing help prevent acquisition and detect infection in uninfected older adults at ongoing risk, including partners of unknown status. Here, recent exposure with fever, malaise, and lymphadenopathy warrants diagnostic evaluation for newly acquired infection first.\n\nTrap: Ordering a fourth-generation combination immunoassay alone is tempting for routine screening after an unprotected encounter, but his 10-day exposure window with fever, malaise, and lymphadenopathy raises concern for recently acquired infection before p24 antigen turns positive.\n\nReference · Hazzard 8e, Ch. 107, p. 1720.",
+    "explanationParts": [
+      {
+        "text": "**When recent exposure or fever, malaise, and lymphadenopathy suggest newly acquired human immunodeficiency virus infection, combine the fourth-generation immunoassay with viral load testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering a fourth-generation combination immunoassay alone is tempting for routine screening after an unprotected encounter, but his 10-day exposure window with fever, malaise, and lymphadenopathy raises concern for recently acquired infection before p24 antigen turns positive.\n\nReference · Hazzard 8e, Ch. 107, p. 1720."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order a fourth-generation combination immunoassay.** A fourth-generation combination immunoassay detects antibodies and p24 antigen with extremely rare false-negative or false-positive results in routine screening. However, p24 antigen does not turn positive until approximately 5 to 7 days after viral load is detectable, risking missed recent infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order combination immunoassay and viral load.** When recent exposure or acute symptoms such as fever, malaise, and lymphadenopathy raise concern for recently acquired infection, the immunoassay should be combined with a polymerase chain reaction test for viral load. Viral load becomes detectable roughly 5 to 7 days before p24 antigen turns positive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order a confirmatory type-specific immunoassay.** A confirmatory immunoassay distinguishing viral types is performed after an initial fourth-generation combination immunoassay returns positive. This patient has not yet undergone initial diagnostic testing after his recent exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start pre-exposure prophylaxis and annual screening.** Pre-exposure prophylaxis and annual testing help prevent acquisition and detect infection in uninfected older adults at ongoing risk, including partners of unknown status. Here, recent exposure with fever, malaise, and lymphadenopathy warrants diagnostic evaluation for newly acquired infection first."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 107, p. 1720",
+    "images": [],
+    "topic": 44,
+    "law": false,
+    "chapter": "107",
+    "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 107, p. 1720",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5bba28414844f47225d05781",
+    "sourceIndex": 41716,
+    "kind": "practice",
+    "q": "A 75-year-old woman with intact cognition asks about routine screening mammography and states she would accept biopsy and surgery if needed. Severe heart failure and functional dependence place her in the lowest quartile of life expectancy for her age. Which clinical judgment is most appropriate?",
+    "o": [
+      "Survival exceeds time to benefit; encourage screening",
+      "Survival matches time to benefit; prioritize preferences",
+      "Treatment refusal precludes screening despite favorable survival",
+      "Survival trails time to benefit; withhold screening"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A 75-year-old woman in the lowest health quartile has a 7.8-year life expectancy. Because this trails the 11-year time-to-benefit of screening mammography, screening should be withheld.**\n\n**A. Survival exceeds time to benefit; encourage screening.** At age 75, women in the middle quartile live 13.1 years and those in the top quartile live 18.0 years, whereas the lowest quartile lives 7.8 years. Encouraging screening applies when expected survival exceeds the 11-year time-to-benefit of mammography.\n**B. Survival matches time to benefit; prioritize preferences.** Patient values and preferences play the dominant role when life expectancy approximates the intervention time-to-benefit, which is 11 years for mammography. Her lowest-quartile survival of 7.8 years at age 75 is substantially shorter rather than closely matched.\n**C. Treatment refusal precludes screening despite favorable survival.** Persons who would decline further workup or treatment of an abnormal result should not be screened even with favorable survival. This patient would accept biopsy and surgery, and her expected survival is limited.\n**D. Survival trails time to benefit; withhold screening.** Screening mammography takes 11 years to prevent 1 breast cancer death after screening 1000 women. At age 75 in the lowest quartile, her 7.8-year life expectancy makes harm more likely than benefit, so screening should not be offered.\n\nTrap: Concluding that survival exceeds time to benefit is tempting at age 75, where median female survival is 13.1 years, but her lowest-quartile health status lowers expected survival to 7.8 years below the 11-year threshold.\n\nReference · Hazzard 8e, Ch. 11, pp. 159–160.",
+    "explanationParts": [
+      {
+        "text": "**A 75-year-old woman in the lowest health quartile has a 7.8-year life expectancy. Because this trails the 11-year time-to-benefit of screening mammography, screening should be withheld.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Concluding that survival exceeds time to benefit is tempting at age 75, where median female survival is 13.1 years, but her lowest-quartile health status lowers expected survival to 7.8 years below the 11-year threshold.\n\nReference · Hazzard 8e, Ch. 11, pp. 159–160."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Survival exceeds time to benefit; encourage screening.** At age 75, women in the middle quartile live 13.1 years and those in the top quartile live 18.0 years, whereas the lowest quartile lives 7.8 years. Encouraging screening applies when expected survival exceeds the 11-year time-to-benefit of mammography."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Survival matches time to benefit; prioritize preferences.** Patient values and preferences play the dominant role when life expectancy approximates the intervention time-to-benefit, which is 11 years for mammography. Her lowest-quartile survival of 7.8 years at age 75 is substantially shorter rather than closely matched."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Treatment refusal precludes screening despite favorable survival.** Persons who would decline further workup or treatment of an abnormal result should not be screened even with favorable survival. This patient would accept biopsy and surgery, and her expected survival is limited."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Survival trails time to benefit; withhold screening.** Screening mammography takes 11 years to prevent 1 breast cancer death after screening 1000 women. At age 75 in the lowest quartile, her 7.8-year life expectancy makes harm more likely than benefit, so screening should not be offered."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 11, pp. 159–160",
+    "images": [],
+    "topic": 44,
+    "law": false,
+    "chapter": "11",
+    "chapterTitle": "Prevention and Screening",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 11, pp. 159–160",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7f37692252b5d21a25a72812",
+    "sourceIndex": 41717,
+    "kind": "practice",
+    "q": "A 74-year-old former heavy smoker who quit five years ago has blood pressure 162/92 mm Hg, elevated glycated hemoglobin, and overdue colorectal screening. He accepts curative treatment if needed. Advanced heart failure limits his life expectancy to 4 years. Which preventive measure will likely benefit him?",
+    "o": [
+      "Initiate antihypertensive drug therapy",
+      "Intensify glycemic control therapy",
+      "Order low-dose chest tomography",
+      "Schedule routine screening colonoscopy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Blood pressure control produces clinical benefits within 1 to 3 years, making it the intervention whose time-to-benefit fits within his 4-year life expectancy.**\n\n**A. Initiate antihypertensive drug therapy.** Studies of more intensive blood pressure control show clinical benefits in 1 to 3 years, well within his 4-year life expectancy. Improved blood pressure control reduces the risk of heart failure and stroke.\n**B. Intensify glycemic control therapy.** Long-term studies indicate that intensive glycemic control takes 8 to 15 years for clinical benefits to appear while immediately increasing serious hypoglycemia risk. With a 4-year life expectancy, immediate harm outweighs delayed benefit.\n**C. Order low-dose chest tomography.** Large trials of low-dose lung computed tomography show reductions in lung cancer mortality after 6 years. Screening should be avoided in older adults with a life expectancy below 10 years, including this patient with a 4-year prognosis.\n**D. Schedule routine screening colonoscopy.** Colorectal cancer screening is recommended against when estimated life expectancy is below 10 years, even in previously unscreened older adults. His 4-year life expectancy falls well short of the threshold for benefit.\n\nTrap: Ordering low-dose chest tomography is tempting for a 74-year-old former heavy smoker who quit five years ago, but its 6-year time-to-benefit exceeds his 4-year life expectancy.\n\nReference · Hazzard 8e, Ch. 11, pp. 163–164.",
+    "explanationParts": [
+      {
+        "text": "**Blood pressure control produces clinical benefits within 1 to 3 years, making it the intervention whose time-to-benefit fits within his 4-year life expectancy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering low-dose chest tomography is tempting for a 74-year-old former heavy smoker who quit five years ago, but its 6-year time-to-benefit exceeds his 4-year life expectancy.\n\nReference · Hazzard 8e, Ch. 11, pp. 163–164."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate antihypertensive drug therapy.** Studies of more intensive blood pressure control show clinical benefits in 1 to 3 years, well within his 4-year life expectancy. Improved blood pressure control reduces the risk of heart failure and stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intensify glycemic control therapy.** Long-term studies indicate that intensive glycemic control takes 8 to 15 years for clinical benefits to appear while immediately increasing serious hypoglycemia risk. With a 4-year life expectancy, immediate harm outweighs delayed benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order low-dose chest tomography.** Large trials of low-dose lung computed tomography show reductions in lung cancer mortality after 6 years. Screening should be avoided in older adults with a life expectancy below 10 years, including this patient with a 4-year prognosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Schedule routine screening colonoscopy.** Colorectal cancer screening is recommended against when estimated life expectancy is below 10 years, even in previously unscreened older adults. His 4-year life expectancy falls well short of the threshold for benefit."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 11, pp. 163–164",
+    "images": [],
+    "topic": 44,
+    "law": false,
+    "chapter": "11",
+    "chapterTitle": "Prevention and Screening",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 11, pp. 163–164",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-de0ad6768e54c3a2b5d3d66f",
+    "sourceIndex": 41718,
+    "kind": "practice",
+    "q": "An 81-year-old woman with type 2 diabetes undergoes preventive review. Her family asks about breast cancer screening, tighter glycemic control, and seasonal immunization. She resides in a skilled nursing facility with advanced dementia and a 3-year life expectancy. Which preventive plan is most appropriate?",
+    "o": [
+      "Offer mammography and intensify diabetes treatment",
+      "Offer mammography and give influenza vaccine",
+      "Forgo mammography and give influenza vaccine",
+      "Forgo diabetes intensification and discuss mammography"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When life expectancy is far shorter than time-to-benefit, burdensome cancer screening and intensive chronic disease treatment cause net harm, whereas minimal-risk immunizations remain beneficial for nearly all older adults.**\n\n**A. Offer mammography and intensify diabetes treatment.** Cancer screening is primarily considered when life expectancy exceeds 10 years, and treating asymptomatic chronic conditions like diabetes imposes immediate burdens for delayed benefits. Neither is appropriate with her 3-year life expectancy.\n**B. Offer mammography and give influenza vaccine.** Mammography has an expected time-to-benefit of 10 years, so performing it in a skilled nursing facility resident with advanced dementia and a 3-year life expectancy risks harm without benefit. The low-risk immunization remains appropriate.\n**C. Forgo mammography and give influenza vaccine.** When life expectancy is much shorter than the 10-year time-to-benefit of mammography, screening is not recommended because patients are more likely to be harmed than helped. In contrast, influenza vaccination carries minimal risk and clear benefit, so nearly all older adults should receive it.\n**D. Forgo diabetes intensification and discuss mammography.** Preference-driven discussion applies when life expectancy approximates the 10-year time-to-benefit of mammography, where benefits and harms are similar in magnitude. With advanced dementia and a 3-year life expectancy, mammography should be forgone.\n\nTrap: Forgoing diabetes intensification and discussing mammography applies when life expectancy approximates 10 years, but her advanced dementia and 3-year life expectancy fall well short of screening benefit while still favoring influenza vaccination.\n\nReference · Hazzard 8e, Ch. 11, pp. 157–158.",
+    "explanationParts": [
+      {
+        "text": "**When life expectancy is far shorter than time-to-benefit, burdensome cancer screening and intensive chronic disease treatment cause net harm, whereas minimal-risk immunizations remain beneficial for nearly all older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Forgoing diabetes intensification and discussing mammography applies when life expectancy approximates 10 years, but her advanced dementia and 3-year life expectancy fall well short of screening benefit while still favoring influenza vaccination.\n\nReference · Hazzard 8e, Ch. 11, pp. 157–158."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Offer mammography and intensify diabetes treatment.** Cancer screening is primarily considered when life expectancy exceeds 10 years, and treating asymptomatic chronic conditions like diabetes imposes immediate burdens for delayed benefits. Neither is appropriate with her 3-year life expectancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Offer mammography and give influenza vaccine.** Mammography has an expected time-to-benefit of 10 years, so performing it in a skilled nursing facility resident with advanced dementia and a 3-year life expectancy risks harm without benefit. The low-risk immunization remains appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Forgo mammography and give influenza vaccine.** When life expectancy is much shorter than the 10-year time-to-benefit of mammography, screening is not recommended because patients are more likely to be harmed than helped. In contrast, influenza vaccination carries minimal risk and clear benefit, so nearly all older adults should receive it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Forgo diabetes intensification and discuss mammography.** Preference-driven discussion applies when life expectancy approximates the 10-year time-to-benefit of mammography, where benefits and harms are similar in magnitude. With advanced dementia and a 3-year life expectancy, mammography should be forgone."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 11, pp. 157–158",
+    "images": [],
+    "topic": 44,
+    "law": false,
+    "chapter": "11",
+    "chapterTitle": "Prevention and Screening",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 11, pp. 157–158",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f7145372731dbf636a0ad4d7",
+    "sourceIndex": 41719,
+    "kind": "practice",
+    "q": "A 73-year-old man with mild hypertension reports drinking 14 alcoholic drinks weekly. He lives with his spouse, drives locally, and maintains a bright mood. Repeated efforts to cut down have failed, and assessment confirms alcohol dependence. Which management step is most appropriate?",
+    "o": [
+      "Deliver brief primary care reduction counseling",
+      "Refer for formal treatment and naltrexone",
+      "Counsel on injury risk and moderation",
+      "Screen for depression and social isolation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults with alcohol dependence should be referred to formal alcohol treatment programs and considered for a trial of naltrexone to reduce relapse to heavy drinking.**\n\n**A. Deliver brief primary care reduction counseling.** Brief primary care counseling significantly reduces alcohol intake in nondependent heavy drinkers exceeding 7 drinks per week. Once alcohol dependence is established after failed reduction efforts, brief office counseling alone is insufficient.\n**B. Refer for formal treatment and naltrexone.** Dependent drinkers should be referred to formal alcohol treatment programs and considered for naltrexone, an opioid antagonist that reduces the pleasurable effects of alcohol and may reduce relapse to heavy drinking. His failed cutback attempts and confirmed dependence require this escalated approach.\n**C. Counsel on injury risk and moderation.** Counseling about health risks and motor vehicle crash injury applies to all adults who drink alcohol. General risk counseling alone does not adequately address confirmed alcohol dependence.\n**D. Screen for depression and social isolation.** Asking about loneliness and screening for depression are recommended when mood or social barriers are suspected. Because he lives with his spouse and maintains a bright mood, treating alcohol dependence takes priority.\n\nTrap: Delivering brief primary care reduction counseling is effective for nondependent older adults drinking above 7 drinks weekly, but his failed attempts to cut down and confirmed alcohol dependence require formal treatment and naltrexone.\n\nReference · Hazzard 8e, Ch. 11, pp. 167–168.",
+    "explanationParts": [
+      {
+        "text": "**Older adults with alcohol dependence should be referred to formal alcohol treatment programs and considered for a trial of naltrexone to reduce relapse to heavy drinking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Delivering brief primary care reduction counseling is effective for nondependent older adults drinking above 7 drinks weekly, but his failed attempts to cut down and confirmed alcohol dependence require formal treatment and naltrexone.\n\nReference · Hazzard 8e, Ch. 11, pp. 167–168."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Deliver brief primary care reduction counseling.** Brief primary care counseling significantly reduces alcohol intake in nondependent heavy drinkers exceeding 7 drinks per week. Once alcohol dependence is established after failed reduction efforts, brief office counseling alone is insufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for formal treatment and naltrexone.** Dependent drinkers should be referred to formal alcohol treatment programs and considered for naltrexone, an opioid antagonist that reduces the pleasurable effects of alcohol and may reduce relapse to heavy drinking. His failed cutback attempts and confirmed dependence require this escalated approach."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Counsel on injury risk and moderation.** Counseling about health risks and motor vehicle crash injury applies to all adults who drink alcohol. General risk counseling alone does not adequately address confirmed alcohol dependence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen for depression and social isolation.** Asking about loneliness and screening for depression are recommended when mood or social barriers are suspected. Because he lives with his spouse and maintains a bright mood, treating alcohol dependence takes priority."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 11, pp. 167–168",
+    "images": [],
+    "topic": 44,
+    "law": false,
+    "chapter": "11",
+    "chapterTitle": "Prevention and Screening",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 11, pp. 167–168",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-00bc38097e8f5c52e8737c18",
+    "sourceIndex": 41720,
+    "kind": "practice",
+    "q": "A 78-year-old man had two brief episodes lasting 2 minutes with full recovery. Neurologic examination is now normal. Each episode began with tingling in his right hand that spread over seconds up his arm to his face. Which diagnosis is most likely?",
+    "o": [
+      "Focal seizure",
+      "Transient ischemic attack",
+      "Migraine with aura",
+      "Intracerebral hemorrhage"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Positive sensory symptoms such as tingling that spread across contiguous body regions over a few seconds point to a focal seizure.**\n\n**A. Focal seizure.** Positive sensory symptoms such as tingling that begin in a limb and spread over seconds to adjacent areas and other body regions characteristically suggest a seizure.\n**B. Transient ischemic attack.** Ischemic episodes typically present with negative symptoms representing transient loss of function that are maximal at onset rather than marching positive sensations.\n**C. Migraine with aura.** Migrainous sensory symptoms march more slowly than seizures and are typically accompanied by headache, nausea, or visual disturbance.\n**D. Intracerebral hemorrhage.** Cerebrovascular events with transient remission or regression are more likely to be ischemic than hemorrhagic, and hemorrhage does not cause brief resolved episodes of marching tingling.\n\nTrap: Transient ischemic attack is tempting in an older adult with brief resolved neurologic episodes and a normal examination, but positive tingling symptoms spreading over seconds from the hand to the arm and face indicate a focal seizure.\n\nReference · Harrison 22e, Ch. 433, p. 3378.",
+    "explanationParts": [
+      {
+        "text": "**Positive sensory symptoms such as tingling that spread across contiguous body regions over a few seconds point to a focal seizure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transient ischemic attack is tempting in an older adult with brief resolved neurologic episodes and a normal examination, but positive tingling symptoms spreading over seconds from the hand to the arm and face indicate a focal seizure.\n\nReference · Harrison 22e, Ch. 433, p. 3378."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Focal seizure.** Positive sensory symptoms such as tingling that begin in a limb and spread over seconds to adjacent areas and other body regions characteristically suggest a seizure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transient ischemic attack.** Ischemic episodes typically present with negative symptoms representing transient loss of function that are maximal at onset rather than marching positive sensations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Migraine with aura.** Migrainous sensory symptoms march more slowly than seizures and are typically accompanied by headache, nausea, or visual disturbance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intracerebral hemorrhage.** Cerebrovascular events with transient remission or regression are more likely to be ischemic than hemorrhagic, and hemorrhage does not cause brief resolved episodes of marching tingling."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 433, p. 3378",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch433",
+    "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 433, p. 3378",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-581409cd4ae0e2b23e476d23",
+    "sourceIndex": 41721,
+    "kind": "practice",
+    "q": "A 75-year-old man has 2 months of progressive bilateral leg weakness and gait unsteadiness. Patellar reflexes are brisk with extensor plantar responses. Diagonal stroking near the umbilicus elicits upper abdominal contraction with absent lower abdominal responses. Which level best localizes the lesion?",
+    "o": [
+      "Lower cervical spinal cord",
+      "Lower thoracic spinal cord",
+      "Upper lumbar spinal cord",
+      "Lower sacral spinal cord"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Preservation of upper abdominal reflexes with loss of lower abdominal reflexes localizes an upper motor neuron lesion to the lower thoracic spinal cord between T9 and T12.**\n\n**A. Lower cervical spinal cord.** An upper motor neuron lesion above the T9 spinal level abolishes both upper and lower superficial abdominal reflexes.\n**B. Lower thoracic spinal cord.** Superficial abdominal reflexes are mediated at T9 above and T12 below, so preserved upper responses with absent lower responses localize the lesion between T9 and T12.\n**C. Upper lumbar spinal cord.** A lesion at L1 and L2 impairs the cremasteric reflex while sparing superficial abdominal reflexes mediated higher in the thoracic cord.\n**D. Lower sacral spinal cord.** A lesion at S2 through S4 impairs the anal reflex and lies below the spinal levels mediating abdominal reflexes, patellar reflexes, and extensor plantar responses.\n\nTrap: Lower cervical spinal cord is tempting because it also produces bilateral leg weakness, brisk patellar reflexes, and extensor plantar responses, but preserved upper abdominal contraction places the lesion below T9.\n\nReference · Harrison 22e, Ch. 433, p. 3381.",
+    "explanationParts": [
+      {
+        "text": "**Preservation of upper abdominal reflexes with loss of lower abdominal reflexes localizes an upper motor neuron lesion to the lower thoracic spinal cord between T9 and T12.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lower cervical spinal cord is tempting because it also produces bilateral leg weakness, brisk patellar reflexes, and extensor plantar responses, but preserved upper abdominal contraction places the lesion below T9.\n\nReference · Harrison 22e, Ch. 433, p. 3381."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower cervical spinal cord.** An upper motor neuron lesion above the T9 spinal level abolishes both upper and lower superficial abdominal reflexes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower thoracic spinal cord.** Superficial abdominal reflexes are mediated at T9 above and T12 below, so preserved upper responses with absent lower responses localize the lesion between T9 and T12."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Upper lumbar spinal cord.** A lesion at L1 and L2 impairs the cremasteric reflex while sparing superficial abdominal reflexes mediated higher in the thoracic cord."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower sacral spinal cord.** A lesion at S2 through S4 impairs the anal reflex and lies below the spinal levels mediating abdominal reflexes, patellar reflexes, and extensor plantar responses."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 433, p. 3381",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch433",
+    "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 433, p. 3381",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-65ffe6e0e3057344cfd0c145",
+    "sourceIndex": 41722,
+    "kind": "practice",
+    "q": "A 76-year-old man reports 4 months of progressive difficulty climbing stairs and lifting objects overhead. Examination shows symmetric proximal limb weakness and intact sensation in all limbs. Eyelid elevation and shoulder strength decline markedly with repeated exertion. Which anatomic site best localizes this disorder?",
+    "o": [
+      "Brainstem motor nuclei",
+      "Skeletal muscle tissue",
+      "Neuromuscular junction",
+      "Peripheral motor nerves"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Bilateral proximal limb and eyelid weakness that worsens with exertion while sparing sensation localizes to the neuromuscular junction.**\n\n**A. Brainstem motor nuclei.** Brainstem lesions typically produce isolated cranial nerve deficits or crossed weakness and sensory abnormalities involving the face and contralateral limbs.\n**B. Skeletal muscle tissue.** Primary muscle disease causes bilateral proximal or distal weakness with preserved sensation, without the exertional fatigability and eyelid ptosis typical of neuromuscular transmission disorders.\n**C. Neuromuscular junction.** Disorders of neuromuscular transmission characteristically cause bilateral weakness affecting facial muscles such as ptosis and proximal limbs, worsen with exertion, and spare sensation.\n**D. Peripheral motor nerves.** Peripheral nerve disorders typically present with distal pain, reflex loss, and nerve-distribution or stocking-glove sensory loss.\n\nTrap: Skeletal muscle tissue is tempting because symmetric proximal limb weakness with intact sensation is classic for myopathy, but eyelid involvement and worsening weakness with repeated exertion point to the neuromuscular junction.\n\nReference · Harrison 22e, Ch. 433, p. 3382.",
+    "explanationParts": [
+      {
+        "text": "**Bilateral proximal limb and eyelid weakness that worsens with exertion while sparing sensation localizes to the neuromuscular junction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Skeletal muscle tissue is tempting because symmetric proximal limb weakness with intact sensation is classic for myopathy, but eyelid involvement and worsening weakness with repeated exertion point to the neuromuscular junction.\n\nReference · Harrison 22e, Ch. 433, p. 3382."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brainstem motor nuclei.** Brainstem lesions typically produce isolated cranial nerve deficits or crossed weakness and sensory abnormalities involving the face and contralateral limbs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Skeletal muscle tissue.** Primary muscle disease causes bilateral proximal or distal weakness with preserved sensation, without the exertional fatigability and eyelid ptosis typical of neuromuscular transmission disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neuromuscular junction.** Disorders of neuromuscular transmission characteristically cause bilateral weakness affecting facial muscles such as ptosis and proximal limbs, worsen with exertion, and spare sensation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Peripheral motor nerves.** Peripheral nerve disorders typically present with distal pain, reflex loss, and nerve-distribution or stocking-glove sensory loss."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 433, p. 3382",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch433",
+    "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 433, p. 3382",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-09886a43017d5796064860e1",
+    "sourceIndex": 41723,
+    "kind": "practice",
+    "q": "An 80-year-old hospitalized man undergoes bedside mental status testing for subtle behavioral change. Away from any clock, he estimates the time 40 minutes early. After a delay, he recalls six of ten words. On forward digit span, he repeats four digits. Which action is most appropriate?",
+    "o": [
+      "Pursue workup for temporal disorientation",
+      "Provide category clues for recall",
+      "Document intact cognitive test screening",
+      "Pursue workup for acute delirium"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A forward digit span below five digits indicates impaired attention, which characterizes confusional states such as delirium.**\n\n**A. Pursue workup for temporal disorientation.** When estimating the time of day away from a clock, a patient should be within 1 hour of the correct time. An estimate 40 minutes early remains within that 1-hour limit.\n**B. Provide category clues for recall.** On a 10-word list, delayed recall below five words is abnormal and prompts clues to separate storage from retrieval deficits. Recalling six of ten words remains above this threshold.\n**C. Document intact cognitive test screening.** Normal forward digit span is seven digits, and repeating fewer than five digits is abnormal. Because he repeats only four digits, bedside cognitive screening is abnormal.\n**D. Pursue workup for acute delirium.** Forward digit span evaluates attention, and repeating fewer than five digits signifies impaired attention. Confusional states such as delirium are characterized by impaired attention, warranting evaluation for an acute cause.\n\nTrap: Providing category clues for recall is tempting when a patient misses four of ten words, but delayed recall of six words stays above the threshold below five words whereas a forward digit span of four digits crosses the attention cutoff.\n\nReference · Hazzard 8e, Ch. 9, pp. 139–140.",
+    "explanationParts": [
+      {
+        "text": "**A forward digit span below five digits indicates impaired attention, which characterizes confusional states such as delirium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Providing category clues for recall is tempting when a patient misses four of ten words, but delayed recall of six words stays above the threshold below five words whereas a forward digit span of four digits crosses the attention cutoff.\n\nReference · Hazzard 8e, Ch. 9, pp. 139–140."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pursue workup for temporal disorientation.** When estimating the time of day away from a clock, a patient should be within 1 hour of the correct time. An estimate 40 minutes early remains within that 1-hour limit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Provide category clues for recall.** On a 10-word list, delayed recall below five words is abnormal and prompts clues to separate storage from retrieval deficits. Recalling six of ten words remains above this threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Document intact cognitive test screening.** Normal forward digit span is seven digits, and repeating fewer than five digits is abnormal. Because he repeats only four digits, bedside cognitive screening is abnormal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pursue workup for acute delirium.** Forward digit span evaluates attention, and repeating fewer than five digits signifies impaired attention. Confusional states such as delirium are characterized by impaired attention, warranting evaluation for an acute cause."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 9, pp. 139–140",
+    "images": [],
+    "topic": 78,
+    "law": false,
+    "chapter": "9",
+    "chapterTitle": "Mental Status and Neurologic Examination",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 9, pp. 139–140",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-08a345b951688b4d0c0e443c",
+    "sourceIndex": 41724,
+    "kind": "practice",
+    "q": "An 83-year-old man attends a routine clinic visit. Over a decade, his glomerular filtration rate gradually declined from 74 to 65 mL/min per 1.73 square meters with stable serum creatinine of 0.9 mg/dL. Repeat urine testing confirms new protein excretion. Which action is most appropriate?",
+    "o": [
+      "Continue routine annual clinic monitoring",
+      "Measure a serum cystatin C level",
+      "Perform a complete renal workup",
+      "Adjust renally cleared medication doses"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Proteinuria is not a feature of normal human kidney aging and requires a full diagnostic workup rather than attribution to age.**\n\n**A. Continue routine annual clinic monitoring.** Most adults lose about 10% of glomerular filtration rate per decade after the fourth decade while serum creatinine stays constant due to declining muscle mass. However, new protein excretion exceeds normal aging and requires diagnostic investigation.\n**B. Measure a serum cystatin C level.** Cystatin C helps estimate glomerular filtration when age-related declines in creatinine production make creatinine-based formulas unreliable. Here, the key abnormality is confirmed urinary protein excretion rather than uncertain filtration estimation.\n**C. Perform a complete renal workup.** Despite age-related declines in glomerular filtration rate, proteinuria is not a normal feature of the human aging process. Proteinuria is a pathological finding that requires a full diagnostic workup.\n**D. Adjust renally cleared medication doses.** Careful renal medication dosing is critical when serum creatinine approaches the upper limit of normal and reflects substantial loss of kidney function. Here, creatinine is 0.9 mg/dL with preserved filtration, whereas new proteinuria demands evaluation for underlying pathology.\n\nTrap: Continuing routine annual clinic monitoring is tempting given the modest decade-long drop in filtration rate and stable creatinine, but new urinary protein excretion is not a feature of normal human aging and warrants a complete workup.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269.",
+    "explanationParts": [
+      {
+        "text": "**Proteinuria is not a feature of normal human kidney aging and requires a full diagnostic workup rather than attribution to age.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing routine annual clinic monitoring is tempting given the modest decade-long drop in filtration rate and stable creatinine, but new urinary protein excretion is not a feature of normal human aging and warrants a complete workup.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268–1269."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue routine annual clinic monitoring.** Most adults lose about 10% of glomerular filtration rate per decade after the fourth decade while serum creatinine stays constant due to declining muscle mass. However, new protein excretion exceeds normal aging and requires diagnostic investigation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure a serum cystatin C level.** Cystatin C helps estimate glomerular filtration when age-related declines in creatinine production make creatinine-based formulas unreliable. Here, the key abnormality is confirmed urinary protein excretion rather than uncertain filtration estimation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform a complete renal workup.** Despite age-related declines in glomerular filtration rate, proteinuria is not a normal feature of the human aging process. Proteinuria is a pathological finding that requires a full diagnostic workup."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adjust renally cleared medication doses.** Careful renal medication dosing is critical when serum creatinine approaches the upper limit of normal and reflects substantial loss of kidney function. Here, creatinine is 0.9 mg/dL with preserved filtration, whereas new proteinuria demands evaluation for underlying pathology."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 82, pp. 1268–1269",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, pp. 1268–1269",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-4d64a9635b7f73540456f382",
+    "sourceIndex": 41725,
+    "kind": "practice",
+    "q": "A 75-year-old woman with chronic kidney disease and albuminuria attends clinic. She feels well taking an angiotensin-converting enzyme inhibitor and a lipid agent, with lipids and glucose at goal. Her home and clinic systolic readings average 146 mm Hg. Which management step is most appropriate?",
+    "o": [
+      "Maintain current regimen with routine visits",
+      "Start a dietary protein restriction plan",
+      "Intensify blood pressure lowering drug therapy",
+      "Switch to an angiotensin receptor blocker"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Renal protection in chronic kidney disease requires aggressive blood pressure control below 120 mm Hg systolic, even when an angiotensin-converting enzyme (ACE) inhibitor is already prescribed.**\n\n**A. Maintain current regimen with routine visits.** Patients with diminished kidney function should be managed aggressively regardless of age to prevent progression to end-stage disease. Leaving systolic blood pressure at 146 mm Hg forfeits significant renal protection.\n**B. Start a dietary protein restriction plan.** Dietary protein restriction is supported in established renal disease to reduce symptoms of uremia rather than to prevent age-related kidney changes. Because this patient feels well, achieving blood pressure control is the priority.\n**C. Intensify blood pressure lowering drug therapy.** Aggressive measures are recommended to lower systolic blood pressure below 120 mm Hg in impaired kidney function. Neither an ACE inhibitor nor an angiotensin receptor blocker confers significant renal protection without good blood pressure control.\n**D. Switch to an angiotensin receptor blocker.** Regimens for albuminuric kidney disease should include an ACE inhibitor or an angiotensin receptor blocker. Switching between these classes will not provide significant renal protection while blood pressure remains elevated.\n\nTrap: Maintaining the current regimen with routine visits is tempting because she already takes an ACE inhibitor with controlled lipids and glucose, but an ACE inhibitor does not confer significant renal protection when systolic blood pressure averages 146 mm Hg.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275.",
+    "explanationParts": [
+      {
+        "text": "**Renal protection in chronic kidney disease requires aggressive blood pressure control below 120 mm Hg systolic, even when an angiotensin-converting enzyme (ACE) inhibitor is already prescribed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maintaining the current regimen with routine visits is tempting because she already takes an ACE inhibitor with controlled lipids and glucose, but an ACE inhibitor does not confer significant renal protection when systolic blood pressure averages 146 mm Hg.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maintain current regimen with routine visits.** Patients with diminished kidney function should be managed aggressively regardless of age to prevent progression to end-stage disease. Leaving systolic blood pressure at 146 mm Hg forfeits significant renal protection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start a dietary protein restriction plan.** Dietary protein restriction is supported in established renal disease to reduce symptoms of uremia rather than to prevent age-related kidney changes. Because this patient feels well, achieving blood pressure control is the priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intensify blood pressure lowering drug therapy.** Aggressive measures are recommended to lower systolic blood pressure below 120 mm Hg in impaired kidney function. Neither an ACE inhibitor nor an angiotensin receptor blocker confers significant renal protection without good blood pressure control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to an angiotensin receptor blocker.** Regimens for albuminuric kidney disease should include an ACE inhibitor or an angiotensin receptor blocker. Switching between these classes will not provide significant renal protection while blood pressure remains elevated."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 82, pp. 1274–1275",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, pp. 1274–1275",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-79485a6d81efc2a5629dd977",
+    "sourceIndex": 41726,
+    "kind": "practice",
+    "q": "A 77-year-old man with ischemic heart disease and chronic alcohol use is hospitalized for community-acquired pneumonia. His serum potassium is 3.6 mEq/L with preserved kidney function. Because of severe malnutrition, the team plans to begin nutritional refeeding today. Which next step is most appropriate?",
+    "o": [
+      "Check daily serum potassium levels",
+      "Start immediate potassium replacement",
+      "Measure spot urine potassium excretion",
+      "Add a low-dose potassium-sparing diuretic"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severely malnourished patients with alcohol use can present with normal serum potassium despite marked deficiency, requiring immediate potassium replacement when refeeding is anticipated.**\n\n**A. Check daily serum potassium levels.** Serum potassium reflects total body stores imperfectly, and poorly nourished individuals with alcoholism may present with normal serum potassium that belies deep deficiency. Waiting for levels to fall during refeeding risks catastrophic cardiac events in underlying organic heart disease.\n**B. Start immediate potassium replacement.** Refeeding in severely malnourished patients can cause serum potassium to plummet and precipitate catastrophic cardiac events, especially with organic heart disease. Immediate parenteral, enteral, or combined potassium replacement is recommended whenever refeeding is anticipated.\n**C. Measure spot urine potassium excretion.** Urine potassium measurement helps evaluate established hypokalemia by identifying excessive renal loss when an isolated urine potassium exceeds 40 mEq/L. Here, serum potassium is 3.6 mEq/L and preventing refeeding depletion takes priority.\n**D. Add a low-dose potassium-sparing diuretic.** A low-dose potassium-sparing diuretic helps blunt urinary losses in patients requiring continuous diuretic therapy. It does not replenish depleted intracellular potassium stores during acute refeeding.\n\nTrap: Checking daily serum potassium levels is tempting because 3.6 mEq/L sits above the 3.5 mEq/L hypokalemia threshold, but severe malnutrition with alcohol use masks deep potassium depletion that can plummet catastrophically during refeeding.\n\nReference · Hazzard 8e, Ch. 82, p. 1270.",
+    "explanationParts": [
+      {
+        "text": "**Severely malnourished patients with alcohol use can present with normal serum potassium despite marked deficiency, requiring immediate potassium replacement when refeeding is anticipated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Checking daily serum potassium levels is tempting because 3.6 mEq/L sits above the 3.5 mEq/L hypokalemia threshold, but severe malnutrition with alcohol use masks deep potassium depletion that can plummet catastrophically during refeeding.\n\nReference · Hazzard 8e, Ch. 82, p. 1270."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Check daily serum potassium levels.** Serum potassium reflects total body stores imperfectly, and poorly nourished individuals with alcoholism may present with normal serum potassium that belies deep deficiency. Waiting for levels to fall during refeeding risks catastrophic cardiac events in underlying organic heart disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start immediate potassium replacement.** Refeeding in severely malnourished patients can cause serum potassium to plummet and precipitate catastrophic cardiac events, especially with organic heart disease. Immediate parenteral, enteral, or combined potassium replacement is recommended whenever refeeding is anticipated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure spot urine potassium excretion.** Urine potassium measurement helps evaluate established hypokalemia by identifying excessive renal loss when an isolated urine potassium exceeds 40 mEq/L. Here, serum potassium is 3.6 mEq/L and preventing refeeding depletion takes priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add a low-dose potassium-sparing diuretic.** A low-dose potassium-sparing diuretic helps blunt urinary losses in patients requiring continuous diuretic therapy. It does not replenish depleted intracellular potassium stores during acute refeeding."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 82, p. 1270",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, p. 1270",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-cb5489937b9927b4d2292bf6",
+    "sourceIndex": 41727,
+    "kind": "practice",
+    "q": "A 78-year-old woman with long-standing hypertensive kidney disease visits the clinic for routine follow-up. Six months ago, her estimated glomerular filtration rate was 35 mL/min per 1.73 square meters. Today, her repeated filtration rate is 26 mL/min per 1.73 square meters. Which clinical step is most appropriate?",
+    "o": [
+      "Repeat filtration testing to establish chronicity",
+      "Continue primary care chronic disease monitoring",
+      "Initiate maintenance dialysis for kidney failure",
+      "Refer to nephrology for complication management"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reaching stage 4 chronic kidney disease, defined by filtration between 15 and 29 mL/min per 1.73 square meters, warrants nephrology referral.**\n\n**A. Repeat filtration testing to establish chronicity.** Chronic kidney disease is defined as kidney damage or decreased kidney function lasting 3 or more months. Because reduced filtration has persisted for six months, chronicity is already established.\n**B. Continue primary care chronic disease monitoring.** Moderate reduction in filtration between 30 and 44 mL/min per 1.73 square meters corresponds to stage 3B disease. Falling to 26 mL/min per 1.73 square meters crosses into stage 4 and warrants specialist referral.\n**C. Initiate maintenance dialysis for kidney failure.** Kidney failure is defined as a filtration rate below 15 mL/min or a need to begin kidney replacement therapy. At 26 mL/min per 1.73 square meters, informed discussion of replacement options begins rather than immediate dialysis.\n**D. Refer to nephrology for complication management.** Reaching stage 4 chronic kidney disease (filtration 15 to 29 mL/min per 1.73 square meters) warrants referral to a nephrologist to manage complications such as acidosis, phosphorus retention, and anemia. An informed discussion regarding kidney replacement therapy should also begin during stage 4.\n\nTrap: Continuing primary care chronic disease monitoring applies to stage 3B filtration between 30 and 44 mL/min per 1.73 square meters, but declining to 26 mL/min per 1.73 square meters crosses into stage 4 and requires nephrology referral.\n\nReference · Hazzard 8e, Ch. 82, p. 1269.",
+    "explanationParts": [
+      {
+        "text": "**Reaching stage 4 chronic kidney disease, defined by filtration between 15 and 29 mL/min per 1.73 square meters, warrants nephrology referral.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing primary care chronic disease monitoring applies to stage 3B filtration between 30 and 44 mL/min per 1.73 square meters, but declining to 26 mL/min per 1.73 square meters crosses into stage 4 and requires nephrology referral.\n\nReference · Hazzard 8e, Ch. 82, p. 1269."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat filtration testing to establish chronicity.** Chronic kidney disease is defined as kidney damage or decreased kidney function lasting 3 or more months. Because reduced filtration has persisted for six months, chronicity is already established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue primary care chronic disease monitoring.** Moderate reduction in filtration between 30 and 44 mL/min per 1.73 square meters corresponds to stage 3B disease. Falling to 26 mL/min per 1.73 square meters crosses into stage 4 and warrants specialist referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate maintenance dialysis for kidney failure.** Kidney failure is defined as a filtration rate below 15 mL/min or a need to begin kidney replacement therapy. At 26 mL/min per 1.73 square meters, informed discussion of replacement options begins rather than immediate dialysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer to nephrology for complication management.** Reaching stage 4 chronic kidney disease (filtration 15 to 29 mL/min per 1.73 square meters) warrants referral to a nephrologist to manage complications such as acidosis, phosphorus retention, and anemia. An informed discussion regarding kidney replacement therapy should also begin during stage 4."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 82, p. 1269",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, p. 1269",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-41302b4ca2244a964bddbf39",
+    "sourceIndex": 41728,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with progressive exertional dyspnea and a persistent dry cough. Examination shows bilateral basilar crackles and ulnar deviation of the fingers. Chest computed tomography demonstrates bilateral posterior basilar subpleural reticulation with honeycombing. Which condition best explains these lung findings?",
+    "o": [
+      "Idiopathic pulmonary fibrosis",
+      "Systemic sclerosis",
+      "Rheumatoid arthritis",
+      "Occupational asbestosis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A usual interstitial pneumonia imaging pattern is not specific for idiopathic disease and in a man with ulnar finger deviation indicates rheumatoid arthritis.**\n\n**A. Idiopathic pulmonary fibrosis.** Although posterior basilar subpleural reticulation with honeycombing is its classic imaging pattern and it is more common in men, no single finding establishes the diagnosis without excluding systemic disease.\n**B. Systemic sclerosis.** Pulmonary involvement in this disorder is typically accompanied by skin thickening, exaggerated cold response, reflux, dysphagia, and telangiectasias rather than ulnar finger deviation.\n**C. Rheumatoid arthritis.** Interstitial lung disease can be identified through physical findings such as ulnar deviation of the fingers in rheumatoid arthritis. A usual interstitial pneumonia pattern occurs in rheumatoid arthritis, which is more common among men unlike most other connective tissue lung disorders.\n**D. Occupational asbestosis.** Asbestos exposure is a known occupational cause of pulmonary fibrosis that is more common in men, yet it does not account for ulnar deviation of the fingers.\n\nTrap: Idiopathic pulmonary fibrosis is tempting because posterior basilar reticulation with honeycombing in an older man is its classic imaging pattern, but ulnar deviation of the fingers points to rheumatoid arthritis.\n\nReference · Harrison 22e, Ch. 304, pp. 2259–2260.",
+    "explanationParts": [
+      {
+        "text": "**A usual interstitial pneumonia imaging pattern is not specific for idiopathic disease and in a man with ulnar finger deviation indicates rheumatoid arthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Idiopathic pulmonary fibrosis is tempting because posterior basilar reticulation with honeycombing in an older man is its classic imaging pattern, but ulnar deviation of the fingers points to rheumatoid arthritis.\n\nReference · Harrison 22e, Ch. 304, pp. 2259–2260."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic pulmonary fibrosis.** Although posterior basilar subpleural reticulation with honeycombing is its classic imaging pattern and it is more common in men, no single finding establishes the diagnosis without excluding systemic disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic sclerosis.** Pulmonary involvement in this disorder is typically accompanied by skin thickening, exaggerated cold response, reflux, dysphagia, and telangiectasias rather than ulnar finger deviation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rheumatoid arthritis.** Interstitial lung disease can be identified through physical findings such as ulnar deviation of the fingers in rheumatoid arthritis. A usual interstitial pneumonia pattern occurs in rheumatoid arthritis, which is more common among men unlike most other connective tissue lung disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Occupational asbestosis.** Asbestos exposure is a known occupational cause of pulmonary fibrosis that is more common in men, yet it does not account for ulnar deviation of the fingers."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 304, pp. 2259–2260",
+    "images": [],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2259–2260",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ca29f35d4d7e31804bfc7837",
+    "sourceIndex": 41729,
+    "kind": "practice",
+    "q": "A 67-year-old woman reports 2 months of exertional dyspnea, dry cough, and fatigue. Examination reveals bilateral inspiratory crackles, and pulmonary function testing shows a restrictive deficit. Chest computed tomography shows patchy, migratory subpleural consolidations with surrounding ground-glass opacities. Which diagnosis is most likely?",
+    "o": [
+      "Idiopathic pulmonary fibrosis",
+      "Cryptogenic organizing pneumonia",
+      "Nonspecific interstitial pneumonia",
+      "Pulmonary sarcoidosis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Patchy, migratory subpleural consolidations with surrounding ground-glass opacities on chest computed tomography characterize cryptogenic organizing pneumonia.**\n\n**A. Idiopathic pulmonary fibrosis.** Classic imaging shows a posterior, basilar predominance of subpleural reticular markings with traction bronchiectasis and honeycombing rather than migratory consolidations.\n**B. Cryptogenic organizing pneumonia.** This disorder often presents subacutely with cough, dyspnea, fatigue, inspiratory crackles, and restrictive lung deficits. Chest computed tomography shows patchy, sometimes migratory subpleural consolidative opacities often accompanied by ground-glass opacities.\n**C. Nonspecific interstitial pneumonia.** Chest imaging typically shows diffuse bilateral symmetric ground-glass opacities with bronchovascular bundle thickening and subpleural sparing rather than migratory subpleural consolidations.\n**D. Pulmonary sarcoidosis.** Common imaging features include mediastinal and hilar lymphadenopathy with reticular-nodular opacities involving the bronchovascular bundles.\n\nTrap: Nonspecific interstitial pneumonia is tempting because it also presents with ground-glass opacities, but patchy, migratory subpleural consolidations point to cryptogenic organizing pneumonia.\n\nReference · Harrison 22e, Ch. 304, pp. 2263–2264.",
+    "explanationParts": [
+      {
+        "text": "**Patchy, migratory subpleural consolidations with surrounding ground-glass opacities on chest computed tomography characterize cryptogenic organizing pneumonia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nonspecific interstitial pneumonia is tempting because it also presents with ground-glass opacities, but patchy, migratory subpleural consolidations point to cryptogenic organizing pneumonia.\n\nReference · Harrison 22e, Ch. 304, pp. 2263–2264."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic pulmonary fibrosis.** Classic imaging shows a posterior, basilar predominance of subpleural reticular markings with traction bronchiectasis and honeycombing rather than migratory consolidations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cryptogenic organizing pneumonia.** This disorder often presents subacutely with cough, dyspnea, fatigue, inspiratory crackles, and restrictive lung deficits. Chest computed tomography shows patchy, sometimes migratory subpleural consolidative opacities often accompanied by ground-glass opacities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nonspecific interstitial pneumonia.** Chest imaging typically shows diffuse bilateral symmetric ground-glass opacities with bronchovascular bundle thickening and subpleural sparing rather than migratory subpleural consolidations."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pulmonary sarcoidosis.** Common imaging features include mediastinal and hilar lymphadenopathy with reticular-nodular opacities involving the bronchovascular bundles."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 304, pp. 2263–2264",
+    "images": [],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2263–2264",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ee25f27dccba5ab1539ff290",
+    "sourceIndex": 41730,
+    "kind": "practice",
+    "q": "A 72-year-old former smoker has ten months of progressive exertional breathlessness, dry cough, and bilateral basal crackles. Pulmonary testing shows restriction with normal autoimmune serologies. Chest computed tomography reveals posterior basilar subpleural reticulation, traction bronchiectasis, and honeycombing. Which step is most appropriate next?",
+    "o": [
+      "Initiate oral antifibrotic therapy",
+      "Schedule surgical lung biopsy",
+      "Perform transbronchial lung biopsy",
+      "Initiate oral corticosteroid therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A classic usual interstitial pneumonia pattern on high-resolution chest computed tomography diagnoses idiopathic pulmonary fibrosis, spares the risk of surgical lung biopsy, and supports starting antifibrotic therapy.**\n\n**A. Initiate oral antifibrotic therapy.** Posterior basilar subpleural reticulation, traction bronchiectasis, and honeycombing define a diagnostic usual interstitial pneumonia pattern in this clinical context, where pirfenidone or nintedanib slows decline in lung function.\n**B. Schedule surgical lung biopsy.** Diagnostic chest computed tomography precludes the need for surgical lung biopsy, which carries a short-term mortality rate as high as 5 percent and even higher risk in idiopathic pulmonary fibrosis.\n**C. Perform transbronchial lung biopsy.** Bronchoscopic biopsies can help diagnose granulomatous diseases such as sarcoidosis or hypersensitivity pneumonitis, but tissue samples are generally insufficient for idiopathic interstitial pneumonias.\n**D. Initiate oral corticosteroid therapy.** Oral steroids are used in conditions such as idiopathic nonspecific interstitial pneumonia, whereas immunosuppressive treatment in idiopathic pulmonary fibrosis increases morbidity and mortality.\n\nTrap: Scheduling a surgical lung biopsy can confirm an interstitial lung disease when imaging is nondiagnostic, but classic posterior basilar subpleural reticulation, traction bronchiectasis, and honeycombing are already diagnostic and spare biopsy mortality risks up to 5 percent.\n\nReference · Harrison 22e, Ch. 304, pp. 2262–2263.",
+    "explanationParts": [
+      {
+        "text": "**A classic usual interstitial pneumonia pattern on high-resolution chest computed tomography diagnoses idiopathic pulmonary fibrosis, spares the risk of surgical lung biopsy, and supports starting antifibrotic therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Scheduling a surgical lung biopsy can confirm an interstitial lung disease when imaging is nondiagnostic, but classic posterior basilar subpleural reticulation, traction bronchiectasis, and honeycombing are already diagnostic and spare biopsy mortality risks up to 5 percent.\n\nReference · Harrison 22e, Ch. 304, pp. 2262–2263."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate oral antifibrotic therapy.** Posterior basilar subpleural reticulation, traction bronchiectasis, and honeycombing define a diagnostic usual interstitial pneumonia pattern in this clinical context, where pirfenidone or nintedanib slows decline in lung function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Schedule surgical lung biopsy.** Diagnostic chest computed tomography precludes the need for surgical lung biopsy, which carries a short-term mortality rate as high as 5 percent and even higher risk in idiopathic pulmonary fibrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform transbronchial lung biopsy.** Bronchoscopic biopsies can help diagnose granulomatous diseases such as sarcoidosis or hypersensitivity pneumonitis, but tissue samples are generally insufficient for idiopathic interstitial pneumonias."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate oral corticosteroid therapy.** Oral steroids are used in conditions such as idiopathic nonspecific interstitial pneumonia, whereas immunosuppressive treatment in idiopathic pulmonary fibrosis increases morbidity and mortality."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 304, pp. 2262–2263",
+    "images": [],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2262–2263",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5e319ca215992ae707a614dd",
+    "sourceIndex": 41731,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents with two months of progressive exertional dyspnea, dry cough, and fatigue. She has taken daily nitrofurantoin for recurrent urinary tract infections. Auscultation reveals bilateral basal fine crackles, and pulmonary function testing shows restriction with reduced diffusing capacity. Which diagnosis is most likely?",
+    "o": [
+      "Drug-induced interstitial lung disease",
+      "Connective tissue-associated lung disease",
+      "Cryptogenic organizing pneumonia",
+      "Idiopathic pulmonary fibrosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic nitrofurantoin exposure in an older woman with a subacute restrictive lung disorder points directly to drug-induced interstitial lung disease.**\n\n**A. Drug-induced interstitial lung disease.** Subacute presentations lasting weeks to months suggest drug-induced interstitial lung disease in the appropriate clinical context. Nitrofurantoin is an antibiotic specifically recognized as a cause of medication-induced interstitial lung disease.\n**B. Connective tissue-associated lung disease.** Connective tissue-associated interstitial lung disease can present subacutely over weeks to months and may precede extrapulmonary manifestations. Without features such as Raynaud phenomenon or autoimmune serologies, established nitrofurantoin exposure makes a medication-induced cause more likely.\n**C. Cryptogenic organizing pneumonia.** Cryptogenic organizing pneumonia also presents subacutely over weeks to months and can accompany systemic disease or malignancy. It is less likely than medication toxicity when chronic nitrofurantoin exposure is documented without systemic or malignant features.\n**D. Idiopathic pulmonary fibrosis.** Idiopathic pulmonary fibrosis typically follows a chronic indolent course over months to years and is more common in men and smokers. Its chronic timeline and idiopathic nature fit less well than medication toxicity given two months of symptoms during chronic nitrofurantoin use.\n\nTrap: Idiopathic pulmonary fibrosis also causes exertional dyspnea, dry cough, basal fine crackles, and restriction in older adults, but the subacute two-month course with daily nitrofurantoin exposure points to drug-induced interstitial lung disease.\n\nReference · Harrison 22e, Ch. 304, pp. 2261–2262.",
+    "explanationParts": [
+      {
+        "text": "**Chronic nitrofurantoin exposure in an older woman with a subacute restrictive lung disorder points directly to drug-induced interstitial lung disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Idiopathic pulmonary fibrosis also causes exertional dyspnea, dry cough, basal fine crackles, and restriction in older adults, but the subacute two-month course with daily nitrofurantoin exposure points to drug-induced interstitial lung disease.\n\nReference · Harrison 22e, Ch. 304, pp. 2261–2262."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Drug-induced interstitial lung disease.** Subacute presentations lasting weeks to months suggest drug-induced interstitial lung disease in the appropriate clinical context. Nitrofurantoin is an antibiotic specifically recognized as a cause of medication-induced interstitial lung disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Connective tissue-associated lung disease.** Connective tissue-associated interstitial lung disease can present subacutely over weeks to months and may precede extrapulmonary manifestations. Without features such as Raynaud phenomenon or autoimmune serologies, established nitrofurantoin exposure makes a medication-induced cause more likely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cryptogenic organizing pneumonia.** Cryptogenic organizing pneumonia also presents subacutely over weeks to months and can accompany systemic disease or malignancy. It is less likely than medication toxicity when chronic nitrofurantoin exposure is documented without systemic or malignant features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Idiopathic pulmonary fibrosis.** Idiopathic pulmonary fibrosis typically follows a chronic indolent course over months to years and is more common in men and smokers. Its chronic timeline and idiopathic nature fit less well than medication toxicity given two months of symptoms during chronic nitrofurantoin use."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 304, pp. 2261–2262",
+    "images": [],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2261–2262",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a132e786c1d5efe13894d10c",
+    "sourceIndex": 41732,
+    "kind": "practice",
+    "q": "A 68-year-old woman who formerly smoked has six months of exertional dyspnea and dry cough. Lung function testing shows restriction, and chest computed tomography reveals extensive ground-glass infiltrates, reticular-nodular opacities along the bronchovascular bundles, and mediastinal and hilar lymphadenopathy. Which diagnosis is most likely?",
+    "o": [
+      "Idiopathic pulmonary fibrosis",
+      "Desquamative interstitial pneumonia",
+      "Pulmonary sarcoidosis",
+      "Nonspecific interstitial pneumonia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Mediastinal and hilar lymphadenopathy with reticular-nodular opacities along the bronchovascular bundles is a common chest computed tomography pattern of pulmonary sarcoidosis. Extensive ground-glass infiltrates can also occur in sarcoidosis.**\n\n**A. Idiopathic pulmonary fibrosis.** Classic chest computed tomography findings include posterior, basilar subpleural reticular markings with traction bronchiectasis and honeycombing. A greater predominance of ground-glass opacities is less characteristic of a usual interstitial pneumonia pattern.\n**B. Desquamative interstitial pneumonia.** This smoking-related disorder occurs predominantly in active, heavy smokers typically aged 40 to 50 years. Chest computed tomography features prominent diffuse or patchy bilateral symmetric ground-glass opacities without the lymphadenopathy seen in this patient.\n**C. Pulmonary sarcoidosis.** Mediastinal and hilar lymphadenopathy paired with reticular-nodular opacities involving the bronchovascular bundles is a common imaging presentation. Additional chest computed tomography findings can include extensive ground-glass infiltrates and small nodules.\n**D. Nonspecific interstitial pneumonia.** High-resolution imaging commonly shows diffuse subpleural, symmetric ground-glass and reticular opacities. It is commonly diagnosed in nonsmoking women in their fifth decade and does not account for this patient's mediastinal and hilar lymphadenopathy.\n\nTrap: Nonspecific interstitial pneumonia and desquamative interstitial pneumonia both produce extensive ground-glass opacities, but the reticular-nodular opacities along the bronchovascular bundles with mediastinal and hilar lymphadenopathy identify pulmonary sarcoidosis.\n\nReference · Harrison 22e, Ch. 304, pp. 2263–2264.",
+    "explanationParts": [
+      {
+        "text": "**Mediastinal and hilar lymphadenopathy with reticular-nodular opacities along the bronchovascular bundles is a common chest computed tomography pattern of pulmonary sarcoidosis. Extensive ground-glass infiltrates can also occur in sarcoidosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nonspecific interstitial pneumonia and desquamative interstitial pneumonia both produce extensive ground-glass opacities, but the reticular-nodular opacities along the bronchovascular bundles with mediastinal and hilar lymphadenopathy identify pulmonary sarcoidosis.\n\nReference · Harrison 22e, Ch. 304, pp. 2263–2264."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic pulmonary fibrosis.** Classic chest computed tomography findings include posterior, basilar subpleural reticular markings with traction bronchiectasis and honeycombing. A greater predominance of ground-glass opacities is less characteristic of a usual interstitial pneumonia pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Desquamative interstitial pneumonia.** This smoking-related disorder occurs predominantly in active, heavy smokers typically aged 40 to 50 years. Chest computed tomography features prominent diffuse or patchy bilateral symmetric ground-glass opacities without the lymphadenopathy seen in this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pulmonary sarcoidosis.** Mediastinal and hilar lymphadenopathy paired with reticular-nodular opacities involving the bronchovascular bundles is a common imaging presentation. Additional chest computed tomography findings can include extensive ground-glass infiltrates and small nodules."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nonspecific interstitial pneumonia.** High-resolution imaging commonly shows diffuse subpleural, symmetric ground-glass and reticular opacities. It is commonly diagnosed in nonsmoking women in their fifth decade and does not account for this patient's mediastinal and hilar lymphadenopathy."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 304, pp. 2263–2264",
+    "images": [],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 304, pp. 2263–2264",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
