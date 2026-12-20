@@ -653971,6 +653971,2143 @@
     ]
   },
   {
+    "id": "mcq-d2821e597d6e6d078b9980fb",
+    "sourceIndex": 42210,
+    "kind": "practice",
+    "q": "An 81-year-old woman has had 3 weeks of intravenous therapy for methicillin-susceptible Staphylococcus aureus mitral endocarditis. She is afebrile with sterile blood cultures. Echocardiography shows that her vegetation has grown from 6 to 9 mm. She has good venous access and family support, and wants to go home. What is the best plan?",
+    "o": [
+      "Further infusions as a hospital inpatient",
+      "Outpatient infusions of her present antibiotic",
+      "Oral antibiotic therapy for the remaining weeks",
+      "Long-acting dalbavancin doses after discharge"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Completing intravenous therapy at home requires freedom from echocardiographic signs of an impending complication. Her vegetation has grown during treatment, so she should remain in hospital for now.**\n\n**A. Further infusions as a hospital inpatient.** Vegetations are expected to become smaller with effective therapy, whereas hers has grown from 6 to 9 mm. Left-sided staphylococcal infection needs at least 6 weeks of treatment, and she needs close observation and reassessment during this time.\n**B. Outpatient infusions of her present antibiotic.** Her apyrexia, sterile cultures, venous access and support favor home treatment, but the enlarging vegetation is a warning on echocardiography. This would suit her if the findings did not suggest an impending complication.\n**C. Oral antibiotic therapy for the remaining weeks.** Partial oral treatment was studied in clinically stable, selected patients, including some with this organism, but her enlarging vegetation argues against an early switch. It may be considered with infectious disease advice for a stable patient who meets the studied criteria.\n**D. Long-acting dalbavancin doses after discharge.** Evidence for this drug in endocarditis is limited, and she can continue treatment in hospital. It may be considered, with infectious disease advice, for a patient with complicated infection who cannot stay in hospital or receive outpatient infusions.\n\nTrap: Outpatient infusions of her present antibiotic is tempting in an afebrile patient with sterile cultures and support at home, but her vegetation has enlarged during treatment.\n\nReference · Harrison 22e, Ch. 133, pp. 1044–1045.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1044–1045",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1044–1045",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Further infusions as a hospital inpatient.** Vegetations are expected to become smaller with effective therapy, whereas hers has grown from 6 to 9 mm. Left-sided staphylococcal infection needs at least 6 weeks of treatment, and she needs close observation and reassessment during this time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Outpatient infusions of her present antibiotic.** Her apyrexia, sterile cultures, venous access and support favor home treatment, but the enlarging vegetation is a warning on echocardiography. This would suit her if the findings did not suggest an impending complication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral antibiotic therapy for the remaining weeks.** Partial oral treatment was studied in clinically stable, selected patients, including some with this organism, but her enlarging vegetation argues against an early switch. It may be considered with infectious disease advice for a stable patient who meets the studied criteria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long-acting dalbavancin doses after discharge.** Evidence for this drug in endocarditis is limited, and she can continue treatment in hospital. It may be considered, with infectious disease advice, for a patient with complicated infection who cannot stay in hospital or receive outpatient infusions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Completing intravenous therapy at home requires freedom from echocardiographic signs of an impending complication. Her vegetation has grown during treatment, so she should remain in hospital for now.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Outpatient infusions of her present antibiotic is tempting in an afebrile patient with sterile cultures and support at home, but her vegetation has enlarged during treatment.\n\nReference · Harrison 22e, Ch. 133, pp. 1044–1045."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d8ca3737627f30f28ef9585e",
+    "sourceIndex": 42211,
+    "kind": "practice",
+    "q": "An 81-year-old man with five weeks of low-grade fever has a mitral vegetation. Blood cultures grow Streptococcus bovis biotype 1. He has several carious molars, a weak urinary stream and cracked, scaling skin on both shins. Which search for the portal of entry takes priority?",
+    "o": [
+      "Evaluation of the teeth and gums",
+      "Evaluation of the skin of the legs",
+      "Evaluation of the bladder and prostate",
+      "Evaluation of the colon and rectum"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Streptococcus bovis biotype 1, now called Streptococcus gallolyticus subspecies gallolyticus, comes from the gut and is linked to colonic polyps and tumors, so this man's large bowel needs evaluation first.**\n\n**A. Evaluation of the teeth and gums.** The oral cavity is the primary portal for viridans streptococci, so this search would lead if one of those had grown. His carious molars do not change where the species in his blood usually comes from.\n**B. Evaluation of the skin of the legs.** The skin is the primary portal for staphylococci. His cracked shins would become the leading suspect if cultures had grown Staphylococcus aureus.\n**C. Evaluation of the bladder and prostate.** Enterococci enter the bloodstream primarily from the genitourinary tract, so his weak stream would direct the search if Enterococcus faecalis had grown. His isolate is a streptococcus of gut origin.\n**D. Evaluation of the colon and rectum.** His isolate is the organism formerly known as Streptococcus bovis biotype 1, which originates from the gastrointestinal tract. Its association with colonic polyps and tumors makes this search the priority over the findings in his mouth, urinary stream and skin.\n\nTrap: Evaluation of the teeth and gums is tempting when a streptococcus grows in a man with carious molars, but this particular species originates from the gastrointestinal tract.\n\nReference · Harrison 22e, Ch. 133, p. 1037.",
+    "ref": "Harrison 22e, Ch. 133, p. 1037",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, p. 1037",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Evaluation of the teeth and gums.** The oral cavity is the primary portal for viridans streptococci, so this search would lead if one of those had grown. His carious molars do not change where the species in his blood usually comes from."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluation of the skin of the legs.** The skin is the primary portal for staphylococci. His cracked shins would become the leading suspect if cultures had grown Staphylococcus aureus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Evaluation of the bladder and prostate.** Enterococci enter the bloodstream primarily from the genitourinary tract, so his weak stream would direct the search if Enterococcus faecalis had grown. His isolate is a streptococcus of gut origin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluation of the colon and rectum.** His isolate is the organism formerly known as Streptococcus bovis biotype 1, which originates from the gastrointestinal tract. Its association with colonic polyps and tumors makes this search the priority over the findings in his mouth, urinary stream and skin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Streptococcus bovis biotype 1, now called Streptococcus gallolyticus subspecies gallolyticus, comes from the gut and is linked to colonic polyps and tumors, so this man's large bowel needs evaluation first.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Evaluation of the teeth and gums is tempting when a streptococcus grows in a man with carious molars, but this particular species originates from the gastrointestinal tract.\n\nReference · Harrison 22e, Ch. 133, p. 1037."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3fbdcfe0f292f0257c57ebb4",
+    "sourceIndex": 42212,
+    "kind": "practice",
+    "q": "An 85-year-old nursing home resident with severe dementia walks to the toilet with help. She is eating less. Temperature is 38.3 °C, with new suprapubic tenderness. Repeated assisted attempts to catch a voided specimen have failed. What is the best next step?",
+    "o": [
+      "Monitor with extra fluids before any urine testing",
+      "Start empirical antibiotics without a urine specimen",
+      "Obtain a urine specimen by in-and-out catheterization",
+      "Collect a clean-catch specimen during assisted toileting"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fever with new suprapubic tenderness makes urinary infection highly probable. With severe dementia and no obtainable voided specimen, urine is collected by in-and-out catheterization.**\n\n**A. Monitor with extra fluids before any urine testing.** Her temperature of 38.3 °C is a warning sign, so urine testing should not wait. Monitoring first suits a resident without warning signs who does not meet criteria for cystitis, for example with this tenderness at her usual temperature.\n**B. Start empirical antibiotics without a urine specimen.** Treating older adults without checking for bacteriuria and pyuria often leads to antimicrobial overtreatment. Diagnosis from symptoms without testing is the usual approach for a younger woman with a reliable history.\n**C. Obtain a urine specimen by in-and-out catheterization.** Her fever and new tenderness make infection highly probable, and repeated assisted attempts at a voided sample have failed. With her severe dementia, this is the situation for catheterizing briefly to obtain urine.\n**D. Collect a clean-catch specimen during assisted toileting.** Every attempt at a clean-catch specimen is recommended, and this would be the step if collection had not yet been tried. Here repeated assisted attempts have already failed.\n\nTrap: Collect a clean-catch specimen during assisted toileting is tempting because a voided sample is preferred and she walks to the toilet with help, but repeated assisted attempts have already failed.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1706, 1707.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1703, 1706, 1707",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1703, 1706, 1707",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Monitor with extra fluids before any urine testing.** Her temperature of 38.3 °C is a warning sign, so urine testing should not wait. Monitoring first suits a resident without warning signs who does not meet criteria for cystitis, for example with this tenderness at her usual temperature."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start empirical antibiotics without a urine specimen.** Treating older adults without checking for bacteriuria and pyuria often leads to antimicrobial overtreatment. Diagnosis from symptoms without testing is the usual approach for a younger woman with a reliable history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain a urine specimen by in-and-out catheterization.** Her fever and new tenderness make infection highly probable, and repeated assisted attempts at a voided sample have failed. With her severe dementia, this is the situation for catheterizing briefly to obtain urine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Collect a clean-catch specimen during assisted toileting.** Every attempt at a clean-catch specimen is recommended, and this would be the step if collection had not yet been tried. Here repeated assisted attempts have already failed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever with new suprapubic tenderness makes urinary infection highly probable. With severe dementia and no obtainable voided specimen, urine is collected by in-and-out catheterization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Collect a clean-catch specimen during assisted toileting is tempting because a voided sample is preferred and she walks to the toilet with help, but repeated assisted attempts have already failed.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703, 1706, 1707."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d48593c1ea725f3f0d6debad",
+    "sourceIndex": 42213,
+    "kind": "practice",
+    "q": "A 72-year-old woman with newly diagnosed eosinophilic granulomatosis with polyangiitis presented with myocarditis. After 4 months of prednisone and a daily alkylating agent, her vasculitis is in remission. Which drug should she now take with prednisone?",
+    "o": [
+      "Azathioprine",
+      "Cyclophosphamide",
+      "Mepolizumab",
+      "Mycophenolate mofetil"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**When daily cyclophosphamide has brought eosinophilic granulomatosis with polyangiitis with heart involvement into remission, azathioprine or methotrexate takes over as maintenance.**\n\n**A. Azathioprine.** Her cardiac disease has responded to daily cyclophosphamide and prednisone, so azathioprine is an appropriate next agent to maintain remission. Methotrexate is the other drug used at this step.\n**B. Cyclophosphamide.** Her vasculitis is in remission after 4 months, and cyclophosphamide given for induction should be stopped after 3 to 6 months and replaced. It would be the choice with prednisone if her myocarditis were newly found and still untreated.\n**C. Mepolizumab.** She presented with myocarditis, and this antibody against interleukin-5 should not be used to treat severe disease. It would suit non-life-threatening disease with relapsing asthma that requires glucocorticoids.\n**D. Mycophenolate mofetil.** In the related vasculitis granulomatosis with polyangiitis, it may maintain remission when methotrexate or azathioprine cannot be taken or has failed, but relapses are more frequent than with azathioprine. It would fit if she could take neither of those drugs.\n\nTrap: Cyclophosphamide looks attractive because it controlled her heart disease, but she has reached remission after 4 months and should now switch to a maintenance agent.\n\nReference · Harrison 22e, Ch. 375, pp. 2899–2901.",
+    "ref": "Harrison 22e, Ch. 375, pp. 2899–2901",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch375",
+    "chapterTitle": "Harrison 22e ch. 375 – The Vasculitis Syndromes",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 375, pp. 2899–2901",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Azathioprine.** Her cardiac disease has responded to daily cyclophosphamide and prednisone, so azathioprine is an appropriate next agent to maintain remission. Methotrexate is the other drug used at this step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cyclophosphamide.** Her vasculitis is in remission after 4 months, and cyclophosphamide given for induction should be stopped after 3 to 6 months and replaced. It would be the choice with prednisone if her myocarditis were newly found and still untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mepolizumab.** She presented with myocarditis, and this antibody against interleukin-5 should not be used to treat severe disease. It would suit non-life-threatening disease with relapsing asthma that requires glucocorticoids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mycophenolate mofetil.** In the related vasculitis granulomatosis with polyangiitis, it may maintain remission when methotrexate or azathioprine cannot be taken or has failed, but relapses are more frequent than with azathioprine. It would fit if she could take neither of those drugs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When daily cyclophosphamide has brought eosinophilic granulomatosis with polyangiitis with heart involvement into remission, azathioprine or methotrexate takes over as maintenance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cyclophosphamide looks attractive because it controlled her heart disease, but she has reached remission after 4 months and should now switch to a maintenance agent.\n\nReference · Harrison 22e, Ch. 375, pp. 2899–2901."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c446135241037365dce14a4a",
+    "sourceIndex": 42214,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had aching hands for 4 months. Several finger joints are tender, but osteoarthritic thickening makes swelling uncertain. Antibodies to cyclic citrullinated peptide are high-positive and C-reactive protein is raised. What is the most appropriate next step?",
+    "o": [
+      "Start disease-modifying therapy for her arthritis",
+      "Obtain plain radiographs of both hands and wrists",
+      "Examine her hands with power Doppler ultrasound",
+      "Aspirate joint fluid for cell count and crystals"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The diagnosis of rheumatoid arthritis rests on recognizing inflamed joints, supported by blood tests. When bony thickening leaves swelling uncertain, as in her fingers, ultrasound can look for synovitis.**\n\n**A. Start disease-modifying therapy for her arthritis.** Treatment decisions rest mainly on the burden of joint inflammation, which has not yet been shown in her. It would be the step if several of these finger joints were unequivocally swollen with synovitis.\n**B. Obtain plain radiographs of both hands and wrists.** Inflammatory soft-tissue changes often occur before bone changes appear on plain films, so these are not the best way to settle her uncertain swelling. They would be the choice for a baseline assessment of erosions once inflammatory arthritis was established.\n**C. Examine her hands with power Doppler ultrasound.** Ultrasound reliably detects synovitis, including increased joint blood flow, and so can show what osteoarthritic thickening hides on examination of her fingers.\n**D. Aspirate joint fluid for cell count and crystals.** Fluid analysis can separate inflammatory arthritis from osteoarthritis, but her doubt concerns small finger joints in which no fluid collection has been shown. It would be the step if a knee became hot and swollen and infection or crystals needed to be excluded.\n\nTrap: Start disease-modifying therapy for her arthritis looks justified by the high-positive antibodies and raised protein, but no joint has yet been shown to have synovitis.\n\nReference · Harrison 22e, Ch. 370, pp. 2846–2848.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2846–2848",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2846–2848",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start disease-modifying therapy for her arthritis.** Treatment decisions rest mainly on the burden of joint inflammation, which has not yet been shown in her. It would be the step if several of these finger joints were unequivocally swollen with synovitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain plain radiographs of both hands and wrists.** Inflammatory soft-tissue changes often occur before bone changes appear on plain films, so these are not the best way to settle her uncertain swelling. They would be the choice for a baseline assessment of erosions once inflammatory arthritis was established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Examine her hands with power Doppler ultrasound.** Ultrasound reliably detects synovitis, including increased joint blood flow, and so can show what osteoarthritic thickening hides on examination of her fingers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Aspirate joint fluid for cell count and crystals.** Fluid analysis can separate inflammatory arthritis from osteoarthritis, but her doubt concerns small finger joints in which no fluid collection has been shown. It would be the step if a knee became hot and swollen and infection or crystals needed to be excluded."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The diagnosis of rheumatoid arthritis rests on recognizing inflamed joints, supported by blood tests. When bony thickening leaves swelling uncertain, as in her fingers, ultrasound can look for synovitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start disease-modifying therapy for her arthritis looks justified by the high-positive antibodies and raised protein, but no joint has yet been shown to have synovitis.\n\nReference · Harrison 22e, Ch. 370, pp. 2846–2848."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d4f2dd7d6d2709b8fce7f523",
+    "sourceIndex": 42215,
+    "kind": "practice",
+    "q": "A 74-year-old woman with seropositive rheumatoid arthritis has taken methotrexate for 4 years. Over 3 months, six joints have become swollen, C-reactive protein has risen, and firm nodules have appeared on her fingers and forearms. Blood counts are normal. What best explains the nodules?",
+    "o": [
+      "An unwanted effect of her current medicine",
+      "Failing disease control on her current medicine",
+      "Rheumatoid vasculitis affecting her skin vessels",
+      "Felty syndrome presenting with new nodules"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**New nodules that arrive together with swollen joints and a rising inflammatory marker in seropositive rheumatoid arthritis point to active disease that her present treatment is not controlling.**\n\n**A. An unwanted effect of her current medicine.** Accelerated growth of smaller nodules may occur in up to 10% of patients taking long-term methotrexate, but her nodules came with a flare of arthritis. This would be the better explanation if small nodules had grown quickly while her joints and inflammatory markers stayed normal.\n**B. Failing disease control on her current medicine.** Nodules are more common in patients with the highest levels of disease activity. Her six swollen joints and rising C-reactive protein developed over the same 3 months as the nodules, despite methotrexate.\n**C. Rheumatoid vasculitis affecting her skin vessels.** Skin vasculitis shows as petechiae, purpura, digital infarcts, livedo reticularis or ulcers rather than firm nodules. It would be the answer if she had developed purpura or digital infarcts.\n**D. Felty syndrome presenting with new nodules.** Felty syndrome is the triad of neutropenia, an enlarged spleen and nodular rheumatoid arthritis, and her blood counts are normal. It would fit if she had a low neutrophil count and splenomegaly.\n\nTrap: An unwanted effect of her current medicine is tempting because new nodules during long-term methotrexate are a recognized pattern, but her six swollen joints and rising C-reactive protein show active arthritis.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2841.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2840–2841",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2840–2841",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". An unwanted effect of her current medicine.** Accelerated growth of smaller nodules may occur in up to 10% of patients taking long-term methotrexate, but her nodules came with a flare of arthritis. This would be the better explanation if small nodules had grown quickly while her joints and inflammatory markers stayed normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Failing disease control on her current medicine.** Nodules are more common in patients with the highest levels of disease activity. Her six swollen joints and rising C-reactive protein developed over the same 3 months as the nodules, despite methotrexate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rheumatoid vasculitis affecting her skin vessels.** Skin vasculitis shows as petechiae, purpura, digital infarcts, livedo reticularis or ulcers rather than firm nodules. It would be the answer if she had developed purpura or digital infarcts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Felty syndrome presenting with new nodules.** Felty syndrome is the triad of neutropenia, an enlarged spleen and nodular rheumatoid arthritis, and her blood counts are normal. It would fit if she had a low neutrophil count and splenomegaly."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New nodules that arrive together with swollen joints and a rising inflammatory marker in seropositive rheumatoid arthritis point to active disease that her present treatment is not controlling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An unwanted effect of her current medicine is tempting because new nodules during long-term methotrexate are a recognized pattern, but her six swollen joints and rising C-reactive protein show active arthritis.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2841."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8526e55308f14f25347a602d",
+    "sourceIndex": 42216,
+    "kind": "practice",
+    "q": "Three weeks after starting prednisone for dermatomyositis, a 76-year-old woman wakes at night breathless. Her cough has become feeble. Echocardiography shows normal ventricular size and function. Which test is most appropriate next?",
+    "o": [
+      "Magnetic resonance imaging of the myocardium",
+      "Ambulatory monitoring of the heart rhythm",
+      "Maximal inspiratory and expiratory pressures",
+      "Videofluoroscopic assessment of swallowing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In dermatomyositis, breathlessness with a newly feeble cough suggests weak respiratory muscles, even when echocardiography is normal. Measure maximal inspiratory and expiratory pressures.**\n\n**A. Magnetic resonance imaging of the myocardium.** This can detect early myocardial involvement despite a normal echocardiogram. It would lead if night breathlessness came with a cardiac complaint such as new angina, rather than with a weakening cough.\n**B. Ambulatory monitoring of the heart rhythm.** Inflammatory myopathy can cause arrhythmia, so monitoring would suit night breathlessness with new palpitations. A rhythm disturbance is a poor explanation for her feeble cough.\n**C. Maximal inspiratory and expiratory pressures.** Dermatomyositis can involve the diaphragm and other respiratory muscles and so produce or worsen dyspnea. Her feeble cough makes this the leading concern, and these pressures assess that weakness.\n**D. Videofluoroscopic assessment of swallowing.** Dysphagia occurs in inflammatory myopathy, and this study would be appropriate if she coughed or choked during meals. It does not measure the strength of her breathing muscles.\n\nTrap: Magnetic resonance imaging of the myocardium is tempting because a normal echocardiogram does not exclude early cardiac involvement, but her feeble cough points to weak respiratory muscles.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1592–1593",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1592–1593",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Magnetic resonance imaging of the myocardium.** This can detect early myocardial involvement despite a normal echocardiogram. It would lead if night breathlessness came with a cardiac complaint such as new angina, rather than with a weakening cough."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ambulatory monitoring of the heart rhythm.** Inflammatory myopathy can cause arrhythmia, so monitoring would suit night breathlessness with new palpitations. A rhythm disturbance is a poor explanation for her feeble cough."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Maximal inspiratory and expiratory pressures.** Dermatomyositis can involve the diaphragm and other respiratory muscles and so produce or worsen dyspnea. Her feeble cough makes this the leading concern, and these pressures assess that weakness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Videofluoroscopic assessment of swallowing.** Dysphagia occurs in inflammatory myopathy, and this study would be appropriate if she coughed or choked during meals. It does not measure the strength of her breathing muscles."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In dermatomyositis, breathlessness with a newly feeble cough suggests weak respiratory muscles, even when echocardiography is normal. Measure maximal inspiratory and expiratory pressures.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Magnetic resonance imaging of the myocardium is tempting because a normal echocardiogram does not exclude early cardiac involvement, but her feeble cough points to weak respiratory muscles.\n\nReference · Hazzard 8e, Ch. 100, pp. 1592–1593."
+      }
+    ]
+  },
+  {
+    "id": "mcq-862c68200e590f0e00fe347c",
+    "sourceIndex": 42217,
+    "kind": "practice",
+    "q": "An 81-year-old woman has taken prednisone for polymyalgia rheumatica for 26 months. Twice, reducing below 4 mg daily brought back shoulder aching, which settled on returning to 4 mg. Sedimentation rate has remained normal. Which statement best describes her situation?",
+    "o": [
+      "Her course supports continuing a small maintenance dose of prednisone",
+      "Her need for treatment past two years points to a different illness",
+      "Her returning aching suggests arteritis and favors temporal artery biopsy",
+      "Her normal sedimentation rate supports withdrawing prednisone now"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aching that returns below 4 mg and settles again shows she still needs treatment. Some patients require a prolonged low dose for symptom control, with its harms weighed.**\n\n**A. Her course supports continuing a small maintenance dose of prednisone.** Her symptoms have twice returned below 4 mg and then settled, and some patients need prednisone at 5 mg or less per day to stay controlled. This benefit is weighed against serious steroid side effects, with bone protection and metabolic monitoring.\n**B. Her need for treatment past two years points to a different illness.** Three-quarters of patients are off steroids by 2 years, but 10% to 30% may need longer courses or continuing daily doses. A different illness should be sought when symptoms fail to respond to initial treatment.\n**C. Her returning aching suggests arteritis and favors temporal artery biopsy.** Her aching settles on 4 mg and her sedimentation rate stays normal, which gives no pointer to arteritis. Biopsy would be considered for symptoms of arteritis, a sedimentation rate that stayed high or rose again, or failure to improve on a low dose.\n**D. Her normal sedimentation rate supports withdrawing prednisone now.** Symptoms, rather than the sedimentation rate alone, are the main guide to dosing. Continuing the gradual taper to discontinuation would fit if she had remained free of aching at lower doses.\n\nTrap: Her normal sedimentation rate supports withdrawing prednisone now sounds reassuring, but her aching returned both times the dose fell below 4 mg.\n\nReference · Hazzard 8e, Ch. 100, p. 1602.",
+    "ref": "Hazzard 8e, Ch. 100, p. 1602",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, p. 1602",
+      "outcome": "VERIFIED",
+      "release": "v890",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her course supports continuing a small maintenance dose of prednisone.** Her symptoms have twice returned below 4 mg and then settled, and some patients need prednisone at 5 mg or less per day to stay controlled. This benefit is weighed against serious steroid side effects, with bone protection and metabolic monitoring."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her need for treatment past two years points to a different illness.** Three-quarters of patients are off steroids by 2 years, but 10% to 30% may need longer courses or continuing daily doses. A different illness should be sought when symptoms fail to respond to initial treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her returning aching suggests arteritis and favors temporal artery biopsy.** Her aching settles on 4 mg and her sedimentation rate stays normal, which gives no pointer to arteritis. Biopsy would be considered for symptoms of arteritis, a sedimentation rate that stayed high or rose again, or failure to improve on a low dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her normal sedimentation rate supports withdrawing prednisone now.** Symptoms, rather than the sedimentation rate alone, are the main guide to dosing. Continuing the gradual taper to discontinuation would fit if she had remained free of aching at lower doses."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aching that returns below 4 mg and settles again shows she still needs treatment. Some patients require a prolonged low dose for symptom control, with its harms weighed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her normal sedimentation rate supports withdrawing prednisone now sounds reassuring, but her aching returned both times the dose fell below 4 mg.\n\nReference · Hazzard 8e, Ch. 100, p. 1602."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2bd576a6059459128ad1e87f",
+    "sourceIndex": 42218,
+    "kind": "practice",
+    "q": "A 79-year-old woman with rheumatoid arthritis worked and dressed without help until a stroke weakened her right side four months ago. She now needs help dressing and has left her job and choir. Which statement best describes this patient?",
+    "o": [
+      "Her new dependence is a reason to intensify her antirheumatic drugs.",
+      "Her functional class overstates the disability due to her arthritis.",
+      "Her functional class gives her the outlook of multivessel coronary disease.",
+      "Her new disability reflects joint damage built up by her arthritis."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When another illness causes disability, a rheumatoid arthritis functional class can overstate what the arthritis has taken. Her losses began with a stroke.**\n\n**A. Her new dependence is a reason to intensify her antirheumatic drugs.** Declining function can signal a need for stronger therapy, but her decline is explained by the stroke. This would fit if she had lost function alongside evidence of active joint inflammation and without another cause.\n**B. Her functional class overstates the disability due to her arthritis.** Needing help with dressing and giving up her job and choir place her in the worst functional class on paper. These losses began with her stroke, and coexisting disease makes this classification difficult to interpret in older patients.\n**C. Her functional class gives her the outlook of multivessel coronary disease.** That survival comparison was reported for people with rheumatoid arthritis in the worst functional class, and her present disability stems from a stroke. It would be relevant if her arthritis had taken away her self-care, work and leisure activities.\n**D. Her new disability reflects joint damage built up by her arthritis.** She worked and dressed unaided until the stroke weakened her right side four months ago. Accumulated damage would be a better explanation for a gradual loss of function with damaged joints and no other disabling illness.\n\nTrap: Her new dependence is a reason to intensify her antirheumatic drugs, since falling function can signal active arthritis, but this fall in function began with a stroke.\n\nReference · Hazzard 8e, Ch. 101, p. 1611.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1611",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her new dependence is a reason to intensify her antirheumatic drugs.** Declining function can signal a need for stronger therapy, but her decline is explained by the stroke. This would fit if she had lost function alongside evidence of active joint inflammation and without another cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her functional class overstates the disability due to her arthritis.** Needing help with dressing and giving up her job and choir place her in the worst functional class on paper. These losses began with her stroke, and coexisting disease makes this classification difficult to interpret in older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her functional class gives her the outlook of multivessel coronary disease.** That survival comparison was reported for people with rheumatoid arthritis in the worst functional class, and her present disability stems from a stroke. It would be relevant if her arthritis had taken away her self-care, work and leisure activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her new disability reflects joint damage built up by her arthritis.** She worked and dressed unaided until the stroke weakened her right side four months ago. Accumulated damage would be a better explanation for a gradual loss of function with damaged joints and no other disabling illness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When another illness causes disability, a rheumatoid arthritis functional class can overstate what the arthritis has taken. Her losses began with a stroke.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her new dependence is a reason to intensify her antirheumatic drugs, since falling function can signal active arthritis, but this fall in function began with a stroke.\n\nReference · Hazzard 8e, Ch. 101, p. 1611."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e4a4dd9660e8aa3cd623b420",
+    "sourceIndex": 42219,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had slowly developing swelling of a wrist and two knuckles for 5 weeks, with no other cause found. Sedimentation rate is raised, rheumatoid factor negative, and antibodies to cyclic citrullinated peptide low-positive. Hand radiographs are normal. Which statement best describes this patient?",
+    "o": [
+      "Her pattern of onset makes remission within a year more likely.",
+      "Her negative rheumatoid factor makes erosive disease less likely.",
+      "Her present findings are enough to classify rheumatoid arthritis.",
+      "Her serology makes later rheumatoid arthritis more likely."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In arthritis not yet classifiable as rheumatoid, antibodies to cyclic citrullinated peptide may predict later rheumatoid arthritis. Her positive result counts although rheumatoid factor is negative.**\n\n**A. Her pattern of onset makes remission within a year more likely.** Her arthritis developed slowly, whereas the benign form with this outlook starts explosively with systemic features. This would fit an abrupt onset with fever and night sweats.\n**B. Her negative rheumatoid factor makes erosive disease less likely.** Her antibodies to cyclic citrullinated peptide are a marker for erosive disease, and erosions are a late sequel that normal early radiographs do not exclude. This reassurance would be more reasonable if both antibody tests were negative.\n**C. Her present findings are enough to classify rheumatoid arthritis.** Her small-joint involvement and low-positive antibody earn 2 points each, the raised sedimentation rate 1 and 5 weeks of symptoms none, which falls short of definite disease. Synovitis in more than 10 joints, including small joints, would change this.\n**D. Her serology makes later rheumatoid arthritis more likely.** Her unexplained arthritis is still short of classification, the setting in which this antibody may predict eventual disease. Unlike rheumatoid factor, it does not appear to become more frequent with normal aging.\n\nTrap: Her negative rheumatoid factor makes erosive disease less likely is tempting beside normal hand radiographs, but her positive antibodies to cyclic citrullinated peptide are a marker for erosive disease.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607, 1608, 1610",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1607, 1608, 1610",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1607, 1608, 1610",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her pattern of onset makes remission within a year more likely.** Her arthritis developed slowly, whereas the benign form with this outlook starts explosively with systemic features. This would fit an abrupt onset with fever and night sweats."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her negative rheumatoid factor makes erosive disease less likely.** Her antibodies to cyclic citrullinated peptide are a marker for erosive disease, and erosions are a late sequel that normal early radiographs do not exclude. This reassurance would be more reasonable if both antibody tests were negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her present findings are enough to classify rheumatoid arthritis.** Her small-joint involvement and low-positive antibody earn 2 points each, the raised sedimentation rate 1 and 5 weeks of symptoms none, which falls short of definite disease. Synovitis in more than 10 joints, including small joints, would change this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her serology makes later rheumatoid arthritis more likely.** Her unexplained arthritis is still short of classification, the setting in which this antibody may predict eventual disease. Unlike rheumatoid factor, it does not appear to become more frequent with normal aging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In arthritis not yet classifiable as rheumatoid, antibodies to cyclic citrullinated peptide may predict later rheumatoid arthritis. Her positive result counts although rheumatoid factor is negative.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her negative rheumatoid factor makes erosive disease less likely is tempting beside normal hand radiographs, but her positive antibodies to cyclic citrullinated peptide are a marker for erosive disease.\n\nReference · Hazzard 8e, Ch. 101, pp. 1607, 1608, 1610"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b154efde34ff35b6e3098dbd",
+    "sourceIndex": 42220,
+    "kind": "practice",
+    "q": "A 79-year-old woman's rheumatoid arthritis was quiet for a year on methotrexate. For ten days, both knees and one wrist have been swollen, as in past flares. She takes insulin, and her glycated hemoglobin is 10.2%. What is the most appropriate treatment now?",
+    "o": [
+      "Take low-dose prednisone daily for six weeks",
+      "Start supervised exercise with a physiotherapist",
+      "Inject glucocorticoid into the affected joints",
+      "Add a biologic injection to her methotrexate"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**For this flare in a few joints with poorly controlled diabetes, glucocorticoid injected into those joints can relieve symptoms and may be safer than oral glucocorticoid.**\n\n**A. Take low-dose prednisone daily for six weeks.** Short-term low-dose treatment is an option for active rheumatoid arthritis, but her glycated hemoglobin of 10.2% favors a local route. It would be more reasonable without such a comorbidity, particularly if synovitis were too widespread to inject.\n**B. Start supervised exercise with a physiotherapist.** Exercise helps maintain joint and muscle function, but it does not replace treatment of newly active synovitis. It would be the next step if the swelling had settled and weakness remained.\n**C. Inject glucocorticoid into the affected joints.** She has poorly controlled diabetes despite insulin, and her flare involves three joints. Injecting them can give symptom relief and may be safer for her than oral treatment.\n**D. Add a biologic injection to her methotrexate.** A ten-day flare after a quiet year calls first for symptom control rather than added long-term immunosuppression. Escalation would fit disease that stayed active for months despite methotrexate.\n\nTrap: Take low-dose prednisone daily for six weeks is tempting as a short bridge through a flare, but her poorly controlled diabetes makes joint injection the safer route.\n\nReference · Hazzard 8e, Ch. 101, pp. 1618, 1619",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1618, 1619",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1618, 1619",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Take low-dose prednisone daily for six weeks.** Short-term low-dose treatment is an option for active rheumatoid arthritis, but her glycated hemoglobin of 10.2% favors a local route. It would be more reasonable without such a comorbidity, particularly if synovitis were too widespread to inject."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start supervised exercise with a physiotherapist.** Exercise helps maintain joint and muscle function, but it does not replace treatment of newly active synovitis. It would be the next step if the swelling had settled and weakness remained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inject glucocorticoid into the affected joints.** She has poorly controlled diabetes despite insulin, and her flare involves three joints. Injecting them can give symptom relief and may be safer for her than oral treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add a biologic injection to her methotrexate.** A ten-day flare after a quiet year calls first for symptom control rather than added long-term immunosuppression. Escalation would fit disease that stayed active for months despite methotrexate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For this flare in a few joints with poorly controlled diabetes, glucocorticoid injected into those joints can relieve symptoms and may be safer than oral glucocorticoid.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Take low-dose prednisone daily for six weeks is tempting as a short bridge through a flare, but her poorly controlled diabetes makes joint injection the safer route.\n\nReference · Hazzard 8e, Ch. 101, pp. 1618, 1619"
+      }
+    ]
+  },
+  {
+    "id": "mcq-cfe01ba290518f68475f0111",
+    "sourceIndex": 42221,
+    "kind": "practice",
+    "q": "A 78-year-old woman with new headache, jaw claudication, a tender temporal artery and sedimentation rate 86 mm per hour starts prednisone 60 mg daily. A 2.4-cm temporal artery biopsy 3 days later, serially sectioned and re-examined, shows no vascular inflammation. Which management is most appropriate?",
+    "o": [
+      "Keep this dose and biopsy the opposite temporal artery",
+      "Keep this dose until symptoms and blood markers settle",
+      "Stop prednisone and investigate for a different illness",
+      "Start tapering the dose now and monitor blood markers"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A negative temporal artery biopsy does not exclude giant cell arteritis when other clinical findings are sufficient. Her diagnosis is well supported, so the initial glucocorticoid dose is maintained.**\n\n**A. Keep this dose and biopsy the opposite temporal artery.** The opposite artery infrequently provides confirmation after a negative first biopsy. It may be pursued when the diagnosis remains in doubt, especially if systemic symptoms predominate despite very high suspicion, whereas her picture is chiefly cranial and well supported.\n**B. Keep this dose until symptoms and blood markers settle.** Her age, new headache, tender artery and sedimentation rate of 86 mm per hour meet four classification criteria, and three are enough despite the negative biopsy. The initial dose is maintained for 4 to 8 weeks to suppress symptoms and normalize inflammatory markers, then tapered slowly.\n**C. Stop prednisone and investigate for a different illness.** A negative result does not outweigh her clinical findings, and stopping would leave her exposed to sudden visual loss. This course would suit a patient with too few other findings to support the diagnosis.\n**D. Start tapering the dose now and monitor blood markers.** She is only a few days into treatment, while the initial dose is maintained for 4 to 8 weeks. Tapering would suit a later visit, after that period, with symptoms suppressed and inflammatory markers normal.\n\nTrap: Keep this dose and biopsy the opposite temporal artery is tempting after a negative result, but her diagnosis is not in enough doubt to depend on a second sample that infrequently adds confirmation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604, 1605.",
+    "ref": "Hazzard 8e, Ch. 100, pp. 1604, 1605",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 100, pp. 1604, 1605",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep this dose and biopsy the opposite temporal artery.** The opposite artery infrequently provides confirmation after a negative first biopsy. It may be pursued when the diagnosis remains in doubt, especially if systemic symptoms predominate despite very high suspicion, whereas her picture is chiefly cranial and well supported."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep this dose until symptoms and blood markers settle.** Her age, new headache, tender artery and sedimentation rate of 86 mm per hour meet four classification criteria, and three are enough despite the negative biopsy. The initial dose is maintained for 4 to 8 weeks to suppress symptoms and normalize inflammatory markers, then tapered slowly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop prednisone and investigate for a different illness.** A negative result does not outweigh her clinical findings, and stopping would leave her exposed to sudden visual loss. This course would suit a patient with too few other findings to support the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start tapering the dose now and monitor blood markers.** She is only a few days into treatment, while the initial dose is maintained for 4 to 8 weeks. Tapering would suit a later visit, after that period, with symptoms suppressed and inflammatory markers normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A negative temporal artery biopsy does not exclude giant cell arteritis when other clinical findings are sufficient. Her diagnosis is well supported, so the initial glucocorticoid dose is maintained.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Keep this dose and biopsy the opposite temporal artery is tempting after a negative result, but her diagnosis is not in enough doubt to depend on a second sample that infrequently adds confirmation.\n\nReference · Hazzard 8e, Ch. 100, pp. 1604, 1605."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c522f709edf66982ad24910b",
+    "sourceIndex": 42222,
+    "kind": "practice",
+    "q": "A 74-year-old man has abrupt symmetric swelling of wrists, knuckles and ankles, with pitting edema of hands and feet. Rheumatoid factor and antinuclear antibodies are negative, and sedimentation rate is high. Four weeks of low-dose prednisone have brought almost no relief. What is the most appropriate next step?",
+    "o": [
+      "Raise the daily prednisone dose",
+      "Add weekly oral methotrexate",
+      "Test his blood for cryoglobulins",
+      "Test him for an occult cancer"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Seronegative symmetric synovitis with pitting edema often responds to low-dose prednisone. Failure to respond should prompt a search for an underlying cancer, a rare association of this syndrome.**\n\n**A. Raise the daily prednisone dose.** A higher dose assumes that the cause is settled and merely undertreated. Adjusting it would be more reasonable after a partial response, whereas he has had almost none.\n**B. Add weekly oral methotrexate.** Longer-term antirheumatic treatment would fit established, persistent rheumatoid arthritis. His failed response leaves the cause open, and arthritis due to cancer can be mistaken for rheumatoid arthritis for months or years.\n**C. Test his blood for cryoglobulins.** An extremely high rheumatoid factor should raise the possibility of cryoglobulinemia, but his rheumatoid factor is negative.\n**D. Test him for an occult cancer.** His picture matches remitting seronegative symmetric synovitis with pitting edema, which can rarely accompany malignancy. Almost no relief after four weeks departs from its frequent response, so a hidden tumor should be sought.\n\nTrap: Raise the daily prednisone dose is tempting because this syndrome is steroid responsive, but almost no relief after four weeks calls for reconsidering the underlying cause.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1610–1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1610–1611",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Raise the daily prednisone dose.** A higher dose assumes that the cause is settled and merely undertreated. Adjusting it would be more reasonable after a partial response, whereas he has had almost none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add weekly oral methotrexate.** Longer-term antirheumatic treatment would fit established, persistent rheumatoid arthritis. His failed response leaves the cause open, and arthritis due to cancer can be mistaken for rheumatoid arthritis for months or years."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test his blood for cryoglobulins.** An extremely high rheumatoid factor should raise the possibility of cryoglobulinemia, but his rheumatoid factor is negative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Test him for an occult cancer.** His picture matches remitting seronegative symmetric synovitis with pitting edema, which can rarely accompany malignancy. Almost no relief after four weeks departs from its frequent response, so a hidden tumor should be sought."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Seronegative symmetric synovitis with pitting edema often responds to low-dose prednisone. Failure to respond should prompt a search for an underlying cancer, a rare association of this syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raise the daily prednisone dose is tempting because this syndrome is steroid responsive, but almost no relief after four weeks calls for reconsidering the underlying cause.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611."
+      }
+    ]
+  },
+  {
+    "id": "mcq-dd0cebabd81e736d526ac76d",
+    "sourceIndex": 42223,
+    "kind": "practice",
+    "q": "An 83-year-old man has had brown liquid stools and cramping pain for 3 days. His temperature is 37.2 °C and he is drinking adequately. A plain radiograph shows air-fluid levels in several bowel loops. What is the most appropriate next step?",
+    "o": [
+      "Computed tomography of the abdomen",
+      "Loperamide with oral rehydration",
+      "Molecular testing of a stool sample",
+      "Flexible sigmoidoscopy with biopsies"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Air-fluid levels during an acute diarrheal illness call for computed tomography to exclude organic obstruction, because a partial blockage can itself increase fecal output.**\n\n**A. Computed tomography of the abdomen.** His air-fluid levels raise the possibility that liquid stool reflects fluid hypersecretion behind a partial obstruction. Cross-sectional imaging addresses this before the illness is managed as simple gastroenteritis.\n**B. Loperamide with oral rehydration.** Loperamide can ease moderately severe diarrhea without fever or blood, and could suit him if obstruction and infection had been excluded. Here it would treat the symptom while the radiographic finding remains unexplained.\n**C. Molecular testing of a stool sample.** His age and 3 days of symptoms justify looking for infection, but a stool test cannot show an obstruction. It would be the leading step if the radiographic finding were replaced by a cluster of similar illness on his ward.\n**D. Flexible sigmoidoscopy with biopsies.** This may be indicated when stool studies are unrevealing and diarrhea persists beyond 30 days. At 3 days it is premature, and biopsies during acute enteritis risk false-positive results.\n\nTrap: Molecular testing of a stool sample is tempting in an older man whose diarrhea has lasted 3 days, but the air-fluid levels make obstruction the question to settle first.\n\nReference · Harrison 22e, Ch. 49, pp. 307–308.",
+    "ref": "Harrison 22e, Ch. 49, pp. 307–308",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307–308",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography of the abdomen.** His air-fluid levels raise the possibility that liquid stool reflects fluid hypersecretion behind a partial obstruction. Cross-sectional imaging addresses this before the illness is managed as simple gastroenteritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Loperamide with oral rehydration.** Loperamide can ease moderately severe diarrhea without fever or blood, and could suit him if obstruction and infection had been excluded. Here it would treat the symptom while the radiographic finding remains unexplained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Molecular testing of a stool sample.** His age and 3 days of symptoms justify looking for infection, but a stool test cannot show an obstruction. It would be the leading step if the radiographic finding were replaced by a cluster of similar illness on his ward."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Flexible sigmoidoscopy with biopsies.** This may be indicated when stool studies are unrevealing and diarrhea persists beyond 30 days. At 3 days it is premature, and biopsies during acute enteritis risk false-positive results."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Air-fluid levels during an acute diarrheal illness call for computed tomography to exclude organic obstruction, because a partial blockage can itself increase fecal output.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Molecular testing of a stool sample is tempting in an older man whose diarrhea has lasted 3 days, but the air-fluid levels make obstruction the question to settle first.\n\nReference · Harrison 22e, Ch. 49, pp. 307–308."
+      }
+    ]
+  },
+  {
+    "id": "mcq-554527a401cada3a0763e21f",
+    "sourceIndex": 42224,
+    "kind": "practice",
+    "q": "An 81-year-old woman with previous breast cancer and longstanding heart failure has 3 weeks of abdominal swelling and hepatomegaly. Serum albumin is 2.9 g/dL, ascitic albumin 0.8 g/dL and ascitic total protein 1.6 g/dL. What is the most likely cause of the ascites?",
+    "o": [
+      "Congestive heart failure",
+      "Massive liver metastases",
+      "Peritoneal carcinomatosis",
+      "Early Budd-Chiari syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A serum-ascites albumin gradient of 2.1 g/dL indicates portal hypertension, and ascitic protein below 2.5 g/dL indicates scarred or damaged hepatic sinusoids. Massive liver metastases fit both findings.**\n\n**A. Congestive heart failure.** Cardiac ascites shares the high gradient, but its normal sinusoids let protein through, giving at least 2.5 g/dL, whereas hers is 1.6 g/dL. It would be the likely cause with protein at that higher level.\n**B. Massive liver metastases.** Her gradient of 2.1 g/dL with ascitic protein of 1.6 g/dL matches this cause, and she has a previous cancer as a possible source.\n**C. Peritoneal carcinomatosis.** It produces protein-rich fluid without portal hypertension, with a gradient below 1.1 g/dL. It would fit her cancer history if the fluid showed that pattern.\n**D. Early Budd-Chiari syndrome.** The early stage gives a high gradient but still lets protein into the fluid, at 2.5 g/dL or more. The late stage, with scarred sinusoids, would share her low-protein pattern.\n\nTrap: Peritoneal carcinomatosis is tempting after breast cancer, but her gradient of 2.1 g/dL indicates portal hypertension, which points away from peritoneal tumor as the cause.\n\nReference · Harrison 22e, Ch. 53, p. 328.",
+    "ref": "Harrison 22e, Ch. 53, p. 328",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch53",
+    "chapterTitle": "Harrison 22e ch. 53 – Abdominal Swelling and Ascites",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 53, p. 328",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Congestive heart failure.** Cardiac ascites shares the high gradient, but its normal sinusoids let protein through, giving at least 2.5 g/dL, whereas hers is 1.6 g/dL. It would be the likely cause with protein at that higher level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Massive liver metastases.** Her gradient of 2.1 g/dL with ascitic protein of 1.6 g/dL matches this cause, and she has a previous cancer as a possible source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peritoneal carcinomatosis.** It produces protein-rich fluid without portal hypertension, with a gradient below 1.1 g/dL. It would fit her cancer history if the fluid showed that pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Early Budd-Chiari syndrome.** The early stage gives a high gradient but still lets protein into the fluid, at 2.5 g/dL or more. The late stage, with scarred sinusoids, would share her low-protein pattern."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A serum-ascites albumin gradient of 2.1 g/dL indicates portal hypertension, and ascitic protein below 2.5 g/dL indicates scarred or damaged hepatic sinusoids. Massive liver metastases fit both findings.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Peritoneal carcinomatosis is tempting after breast cancer, but her gradient of 2.1 g/dL indicates portal hypertension, which points away from peritoneal tumor as the cause.\n\nReference · Harrison 22e, Ch. 53, p. 328."
+      }
+    ]
+  },
+  {
+    "id": "mcq-063d0efe9801b696a57205d7",
+    "sourceIndex": 42225,
+    "kind": "practice",
+    "q": "A 77-year-old man with previously compensated alcohol-related cirrhosis develops moderate ascites and ankle edema. Diagnostic paracentesis shows 90 neutrophils per microliter and albumin 2.2 g/dL. Serum albumin is 3.0 g/dL. What is the most appropriate next step?",
+    "o": [
+      "Spironolactone together with furosemide",
+      "Upper endoscopy to look for varices",
+      "An intravenous third-generation cephalosporin",
+      "Cytological examination of the peritoneal fluid"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A serum-to-ascites albumin gradient below 1.1 g/dL calls for a search for infection or cancer, even in a patient known to have cirrhosis. His gradient is 0.8 g/dL.**\n\n**A. Spironolactone together with furosemide.** This pair suits moderate ascites with edema due to cirrhosis, but his low gradient argues against assuming that cause. It would be the choice if the gradient pointed to portal hypertension.\n**B. Upper endoscopy to look for varices.** Endoscopy is recommended at hepatic decompensation, but his low gradient does not show that this fluid results from portal hypertension. The cause of the ascites needs to be established first.\n**C. An intravenous third-generation cephalosporin.** This treats spontaneous bacterial peritonitis, which is diagnosed when the ascitic neutrophil count is above 250 per microliter. His count is 90.\n**D. Cytological examination of the peritoneal fluid.** Subtracting the ascitic albumin of 2.2 g/dL from the serum value of 3.0 g/dL gives 0.8 g/dL. Cancer therefore needs to be considered, and cytology tests the fluid for it.\n\nTrap: Spironolactone together with furosemide is the familiar response to cirrhosis with new ascites and edema, but a gradient of 0.8 g/dL points away from portal hypertension as the cause.\n\nReference · Harrison 22e, Ch. 355, pp. 2714–2716.",
+    "ref": "Harrison 22e, Ch. 355, pp. 2714–2716",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch355",
+    "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 355, pp. 2714–2716",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Spironolactone together with furosemide.** This pair suits moderate ascites with edema due to cirrhosis, but his low gradient argues against assuming that cause. It would be the choice if the gradient pointed to portal hypertension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Upper endoscopy to look for varices.** Endoscopy is recommended at hepatic decompensation, but his low gradient does not show that this fluid results from portal hypertension. The cause of the ascites needs to be established first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". An intravenous third-generation cephalosporin.** This treats spontaneous bacterial peritonitis, which is diagnosed when the ascitic neutrophil count is above 250 per microliter. His count is 90."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cytological examination of the peritoneal fluid.** Subtracting the ascitic albumin of 2.2 g/dL from the serum value of 3.0 g/dL gives 0.8 g/dL. Cancer therefore needs to be considered, and cytology tests the fluid for it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A serum-to-ascites albumin gradient below 1.1 g/dL calls for a search for infection or cancer, even in a patient known to have cirrhosis. His gradient is 0.8 g/dL.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Spironolactone together with furosemide is the familiar response to cirrhosis with new ascites and edema, but a gradient of 0.8 g/dL points away from portal hypertension as the cause.\n\nReference · Harrison 22e, Ch. 355, pp. 2714–2716."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b7141624e3b966c7ebc580f2",
+    "sourceIndex": 42226,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had painless watery stools for 2 months. She takes a sorbitol-sweetened liquid medicine several times daily. In hospital, stool output is unchanged during a 48-hour fast with oral medicines held and intravenous hydration. Which statement best describes her diarrhea?",
+    "o": [
+      "Unabsorbed sorbitol is driving her diarrhea",
+      "Intestinal fluid secretion is driving her diarrhea",
+      "Irritable bowel syndrome is driving her diarrhea",
+      "Dietary fat malabsorption is driving her diarrhea"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Painless watery diarrhea that persists during fasting points to a secretory mechanism. Her unchanged output argues against sorbitol, despite her daily exposure to it.**\n\n**A. Unabsorbed sorbitol is driving her diarrhea.** Sorbitol can be incompletely absorbed and cause osmotic diarrhea, which characteristically stops with fasting or withdrawal of the agent. It would be the likely cause if her stools had ceased while the medicine was held.\n**B. Intestinal fluid secretion is driving her diarrhea.** Her output continues although food and oral medicines are stopped, so an ingested solute does not explain it. Painless watery stools that persist with fasting are typical of secretory diarrhea.\n**C. Irritable bowel syndrome is driving her diarrhea.** This syndrome is accompanied by abdominal pain relieved with defecation, whereas her stools are painless. It would be considered with such pain, especially if frequent stools alternated with constipation and ceased at night.\n**D. Dietary fat malabsorption is driving her diarrhea.** Diarrhea from fat malabsorption is largely due to the osmotic effect of fatty acids, but hers continues without food. Greasy, difficult-to-flush stools with raised stool fat would point to this cause.\n\nTrap: Unabsorbed sorbitol is driving her diarrhea is tempting because she takes it several times daily, but her stool output stays unchanged after it is stopped during the fast.\n\nReference · Harrison 22e, Ch. 49, pp. 307–310",
+    "ref": "Harrison 22e, Ch. 49, pp. 307–310",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch49",
+    "chapterTitle": "Harrison 22e ch. 49 – Diarrhea and Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 49, pp. 307–310",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Unabsorbed sorbitol is driving her diarrhea.** Sorbitol can be incompletely absorbed and cause osmotic diarrhea, which characteristically stops with fasting or withdrawal of the agent. It would be the likely cause if her stools had ceased while the medicine was held."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intestinal fluid secretion is driving her diarrhea.** Her output continues although food and oral medicines are stopped, so an ingested solute does not explain it. Painless watery stools that persist with fasting are typical of secretory diarrhea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Irritable bowel syndrome is driving her diarrhea.** This syndrome is accompanied by abdominal pain relieved with defecation, whereas her stools are painless. It would be considered with such pain, especially if frequent stools alternated with constipation and ceased at night."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dietary fat malabsorption is driving her diarrhea.** Diarrhea from fat malabsorption is largely due to the osmotic effect of fatty acids, but hers continues without food. Greasy, difficult-to-flush stools with raised stool fat would point to this cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Painless watery diarrhea that persists during fasting points to a secretory mechanism. Her unchanged output argues against sorbitol, despite her daily exposure to it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Unabsorbed sorbitol is driving her diarrhea is tempting because she takes it several times daily, but her stool output stays unchanged after it is stopped during the fast.\n\nReference · Harrison 22e, Ch. 49, pp. 307–310"
+      }
+    ]
+  },
+  {
+    "id": "mcq-241c1cb19b4b6b6c654dd8ed",
+    "sourceIndex": 42227,
+    "kind": "practice",
+    "q": "A 76-year-old man at a geriatric clinic reports 4 months of greasy diarrhea and weight loss. Endoscopy shows several duodenal ulcers that have returned after treatment. What best explains the greasy diarrhea?",
+    "o": [
+      "Poor activation of enzymes from excess acid",
+      "Blocked flow of bile into the small bowel",
+      "Reduced release of enzymes by the pancreas",
+      "Overgrowth of bacteria in the small bowel"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Duodenal ulcers that keep returning, together with greasy diarrhea, point to gastric acid hypersecretion. The excess acid impairs activation of pancreatic enzymes, so digestion fails.**\n\n**A. Poor activation of enzymes from excess acid.** His recurrent ulcers suggest a high-acid state such as a gastrin-secreting tumor (gastrinoma). Excess acid impairs pancreatic enzyme activation, damages the intestinal lining and speeds transit.\n**B. Blocked flow of bile into the small bowel.** Benign or malignant biliary obstruction impairs fat digestion and would be the better answer if he had jaundice and a narrowed bile duct. It does not account for the ulcer pattern in this man.\n**C. Reduced release of enzymes by the pancreas.** Chronic pancreatitis or pancreatic cancer can cause this and lead to malnutrition, and it would fit a known history of chronic pancreatitis. His returning ulcers point instead to a problem with excess acid.\n**D. Overgrowth of bacteria in the small bowel.** Overgrowth can disturb absorption and cause diarrhea, and it would be favored if testing showed excess bacteria there. The finding that needs explaining here is ulcer disease that keeps returning.\n\nTrap: Reduced release of enzymes by the pancreas is tempting with greasy stools and weight loss at 76, but the recurrent duodenal ulcers point to excess acid impairing enzyme activation.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460.",
+    "ref": "Harrison 22e, Ch. 332, pp. 2459–2460",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch332",
+    "chapterTitle": "Harrison 22e ch. 332 – Approach to the Patient with Gastrointestinal Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 332, pp. 2459–2460",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Poor activation of enzymes from excess acid.** His recurrent ulcers suggest a high-acid state such as a gastrin-secreting tumor (gastrinoma). Excess acid impairs pancreatic enzyme activation, damages the intestinal lining and speeds transit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Blocked flow of bile into the small bowel.** Benign or malignant biliary obstruction impairs fat digestion and would be the better answer if he had jaundice and a narrowed bile duct. It does not account for the ulcer pattern in this man."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced release of enzymes by the pancreas.** Chronic pancreatitis or pancreatic cancer can cause this and lead to malnutrition, and it would fit a known history of chronic pancreatitis. His returning ulcers point instead to a problem with excess acid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Overgrowth of bacteria in the small bowel.** Overgrowth can disturb absorption and cause diarrhea, and it would be favored if testing showed excess bacteria there. The finding that needs explaining here is ulcer disease that keeps returning."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Duodenal ulcers that keep returning, together with greasy diarrhea, point to gastric acid hypersecretion. The excess acid impairs activation of pancreatic enzymes, so digestion fails.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced release of enzymes by the pancreas is tempting with greasy stools and weight loss at 76, but the recurrent duodenal ulcers point to excess acid impairing enzyme activation.\n\nReference · Harrison 22e, Ch. 332, pp. 2459–2460."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6c1cd2dd860fc2678f715511",
+    "sourceIndex": 42228,
+    "kind": "practice",
+    "q": "A 76-year-old woman with fatty liver disease drinks wine on Friday evenings. Three years ago, alanine aminotransferase was 84 units/L and aspartate aminotransferase 56 units/L. Today the values are 42 and 58 units/L, respectively. What do these results most likely indicate?",
+    "o": [
+      "Recovery from inflammation of the liver",
+      "Added injury from acute viral hepatitis",
+      "Added injury from unreported drinking",
+      "Progression of fibrosis to cirrhosis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In fatty liver disease, aspartate aminotransferase is typically lower than alanine aminotransferase. A reversal of this pattern points to developing cirrhosis, even when alanine aminotransferase has fallen.**\n\n**A. Recovery from inflammation of the liver.** A lower alanine aminotransferase does not by itself show recovery, because enzyme levels correlate poorly with the degree of liver cell damage. This reading would be more plausible if aspartate aminotransferase had also fallen and remained the lower value.\n**B. Added injury from acute viral hepatitis.** In most acute liver cell disorders, alanine aminotransferase is at least as high as aspartate aminotransferase, whereas hers is now lower. A striking rise above 1000 units/L would raise this possibility.\n**C. Added injury from unreported drinking.** A ratio above 2 suggests alcohol-related liver disease, and a ratio above 3 does so strongly. Hers is about 1.4.\n**D. Progression of fibrosis to cirrhosis.** Her ratio of aspartate to alanine aminotransferase has risen from about 0.7 to about 1.4. A rise above 1 in fatty liver disease is the change described as cirrhosis develops.\n\nTrap: Recovery from inflammation of the liver is tempting because alanine aminotransferase has halved to just above the usual range of 10 to 40 units/L, but aspartate aminotransferase has not fallen and now exceeds it.\n\nReference · Harrison 22e, Ch. 348, p. 2635.",
+    "ref": "Harrison 22e, Ch. 348, p. 2635",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch348",
+    "chapterTitle": "Harrison 22e ch. 348 – Evaluation of Liver Function",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 348, p. 2635",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Recovery from inflammation of the liver.** A lower alanine aminotransferase does not by itself show recovery, because enzyme levels correlate poorly with the degree of liver cell damage. This reading would be more plausible if aspartate aminotransferase had also fallen and remained the lower value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Added injury from acute viral hepatitis.** In most acute liver cell disorders, alanine aminotransferase is at least as high as aspartate aminotransferase, whereas hers is now lower. A striking rise above 1000 units/L would raise this possibility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Added injury from unreported drinking.** A ratio above 2 suggests alcohol-related liver disease, and a ratio above 3 does so strongly. Hers is about 1.4."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Progression of fibrosis to cirrhosis.** Her ratio of aspartate to alanine aminotransferase has risen from about 0.7 to about 1.4. A rise above 1 in fatty liver disease is the change described as cirrhosis develops."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In fatty liver disease, aspartate aminotransferase is typically lower than alanine aminotransferase. A reversal of this pattern points to developing cirrhosis, even when alanine aminotransferase has fallen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recovery from inflammation of the liver is tempting because alanine aminotransferase has halved to just above the usual range of 10 to 40 units/L, but aspartate aminotransferase has not fallen and now exceeds it.\n\nReference · Harrison 22e, Ch. 348, p. 2635."
+      }
+    ]
+  },
+  {
+    "id": "mcq-48cc7be1e594c67bb492df47",
+    "sourceIndex": 42229,
+    "kind": "practice",
+    "q": "A 78-year-old man who drinks wine every evening became jaundiced this week. He has been taking paracetamol for back pain. Aspartate aminotransferase is 1,650 U/L, alanine aminotransferase 1,900 U/L and alkaline phosphatase 170 U/L (upper limit 116). What is the most likely cause?",
+    "o": [
+      "Acetaminophen liver toxicity",
+      "Common bile duct stone",
+      "Acute alcoholic hepatitis",
+      "Alcohol-related cirrhosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In this drinker, very high aminotransferases with the alanine level above the aspartate level point to toxic injury from acetaminophen (paracetamol) rather than to alcohol.**\n\n**A. Acetaminophen liver toxicity.** Toxin-related injury severe enough to cause jaundice typically raises the aminotransferases above 500 U/L, with alanine aminotransferase (ALT) at least equal to aspartate aminotransferase (AST), as here. Acetaminophen injury depends on the dose, so his intake should be established and a serum level measured.\n**B. Common bile duct stone.** A stone causes a cholestatic pattern, in which alkaline phosphatase rises out of proportion to the aminotransferases. His alkaline phosphatase is less than twice the upper limit while both aminotransferases are far higher, which is a hepatocellular pattern.\n**C. Acute alcoholic hepatitis.** This typically gives an AST to ALT ratio of at least 2:1, with AST rarely above 300 U/L. His AST is 1,650 U/L and lower than his ALT.\n**D. Alcohol-related cirrhosis.** Jaundice from cirrhosis can come with normal or only slightly raised aminotransferases. Values as high as his indicate an acute hepatocellular injury.\n\nTrap: Acute alcoholic hepatitis is tempting in a man who drinks every evening, but it typically makes AST at least twice ALT, and here ALT is the higher value.\n\nReference · Harrison 22e, Ch. 52, pp. 322, 324.",
+    "ref": "Harrison 22e, Ch. 52, pp. 322, 324",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch52",
+    "chapterTitle": "Harrison 22e ch. 52 – Jaundice",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 52, pp. 322, 324",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acetaminophen liver toxicity.** Toxin-related injury severe enough to cause jaundice typically raises the aminotransferases above 500 U/L, with alanine aminotransferase (ALT) at least equal to aspartate aminotransferase (AST), as here. Acetaminophen injury depends on the dose, so his intake should be established and a serum level measured."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Common bile duct stone.** A stone causes a cholestatic pattern, in which alkaline phosphatase rises out of proportion to the aminotransferases. His alkaline phosphatase is less than twice the upper limit while both aminotransferases are far higher, which is a hepatocellular pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute alcoholic hepatitis.** This typically gives an AST to ALT ratio of at least 2:1, with AST rarely above 300 U/L. His AST is 1,650 U/L and lower than his ALT."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alcohol-related cirrhosis.** Jaundice from cirrhosis can come with normal or only slightly raised aminotransferases. Values as high as his indicate an acute hepatocellular injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In this drinker, very high aminotransferases with the alanine level above the aspartate level point to toxic injury from acetaminophen (paracetamol) rather than to alcohol.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute alcoholic hepatitis is tempting in a man who drinks every evening, but it typically makes AST at least twice ALT, and here ALT is the higher value.\n\nReference · Harrison 22e, Ch. 52, pp. 322, 324."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a7dc9838a3eddee2e96663bc",
+    "sourceIndex": 42230,
+    "kind": "practice",
+    "q": "An 81-year-old woman had a partial gastrectomy with gastrojejunostomy. About 40 minutes after meals she has abdominal pain and nausea, then vomits bile, which relieves the pain. Endoscopy shows only a reddened gastric remnant. Which statement best describes her problem?",
+    "o": [
+      "Bile washing back into her stomach remnant is injuring its mucosal lining",
+      "Bacteria multiplying in a stagnant loop of bowel are disturbing digestion",
+      "Rapid emptying of concentrated food is drawing fluid into her small bowel",
+      "A partly blocked intestinal limb is holding back bile and pancreatic juice"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Pain after meals that eases once bile is vomited points to an afferent intestinal limb that drains incompletely. A red gastric remnant does not by itself establish bile reflux gastropathy.**\n\n**A. Bile washing back into her stomach remnant is injuring its mucosal lining.** Bile reflux gastropathy can cause pain, nausea, vomiting and redness of the remnant. Her pain clears once she vomits bile, which favors a limb that is emptying; without that relief, this would be the leading explanation.\n**B. Bacteria multiplying in a stagnant loop of bowel are disturbing digestion.** Bacterial overgrowth in the afferent limb causes pain after meals, bloating and diarrhea, but her pain is relieved by vomiting bile. Poor fat absorption and a low vitamin B12 level would favor this explanation.\n**C. Rapid emptying of concentrated food is drawing fluid into her small bowel.** This describes early dumping, which occurs 15 to 30 minutes after meals, whereas her symptoms start later. Crampy discomfort, diarrhea, palpitations and sweating soon after eating would make it the better answer.\n**D. A partly blocked intestinal limb is holding back bile and pancreatic juice.** Partial obstruction of the afferent limb can cause pain 20 to 60 minutes after meals, followed by bilious vomiting. Her timing and her relief after vomiting fit incomplete drainage of these secretions.\n\nTrap: Bile washing back into her stomach remnant is injuring its mucosal lining looks right with bilious vomiting and a red remnant, but relief of pain after vomiting favors a partly obstructed afferent limb.\n\nReference · Harrison 22e, Ch. 335, pp. 2533–2534.",
+    "ref": "Harrison 22e, Ch. 335, pp. 2533–2534",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch335",
+    "chapterTitle": "Harrison 22e ch. 335 – Peptic Ulcer Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 335, pp. 2533–2534",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bile washing back into her stomach remnant is injuring its mucosal lining.** Bile reflux gastropathy can cause pain, nausea, vomiting and redness of the remnant. Her pain clears once she vomits bile, which favors a limb that is emptying; without that relief, this would be the leading explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bacteria multiplying in a stagnant loop of bowel are disturbing digestion.** Bacterial overgrowth in the afferent limb causes pain after meals, bloating and diarrhea, but her pain is relieved by vomiting bile. Poor fat absorption and a low vitamin B12 level would favor this explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rapid emptying of concentrated food is drawing fluid into her small bowel.** This describes early dumping, which occurs 15 to 30 minutes after meals, whereas her symptoms start later. Crampy discomfort, diarrhea, palpitations and sweating soon after eating would make it the better answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A partly blocked intestinal limb is holding back bile and pancreatic juice.** Partial obstruction of the afferent limb can cause pain 20 to 60 minutes after meals, followed by bilious vomiting. Her timing and her relief after vomiting fit incomplete drainage of these secretions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pain after meals that eases once bile is vomited points to an afferent intestinal limb that drains incompletely. A red gastric remnant does not by itself establish bile reflux gastropathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bile washing back into her stomach remnant is injuring its mucosal lining looks right with bilious vomiting and a red remnant, but relief of pain after vomiting favors a partly obstructed afferent limb.\n\nReference · Harrison 22e, Ch. 335, pp. 2533–2534."
+      }
+    ]
+  },
+  {
+    "id": "mcq-369819468376d54d967816ed",
+    "sourceIndex": 42231,
+    "kind": "practice",
+    "q": "An 81-year-old woman is jaundiced. Aminotransferases are ten times the upper limit, alkaline phosphatase is slightly raised and prothrombin time is prolonged. Blood tests last month were normal. Since yesterday she has been irritable and sleeping by day. Sodium and creatinine are normal. What is the most likely diagnosis?",
+    "o": [
+      "Decompensated cirrhosis",
+      "Severe acute hepatitis",
+      "Acute liver failure",
+      "Bile duct obstruction"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In a patient with acute hepatitis, new irritability and daytime sleeping can be the first signs of hepatic encephalopathy. Encephalopathy is the major criterion for acute liver failure and indicates a poor prognosis.**\n\n**A. Decompensated cirrhosis.** Her normal blood tests last month and new marked enzyme rise point to an acute injury rather than chronic liver disease. This would fit known cirrhosis with encephalopathy set off by a complication such as infection or dehydration.\n**B. Severe acute hepatitis.** Her enzyme rise and prolonged prothrombin time fit a severe hepatitis, but her new behaviour and sleep change indicate that it has progressed to liver failure. This would be the answer if she were alert and behaving as usual.\n**C. Acute liver failure.** Her acute liver cell injury now comes with irritability and altered sleep, early signs of encephalopathy that can precede confusion. Other causes such as sedative use or respiratory failure still need to be excluded.\n**D. Bile duct obstruction.** A tenfold aminotransferase rise with only slightly raised alkaline phosphatase indicates mainly liver cell injury. A cholestatic pattern would make obstruction more likely, with ultrasound or computed tomography as first-line imaging.\n\nTrap: Severe acute hepatitis sounds reasonable while she is neither confused nor comatose, but new irritability and daytime sleeping can already signal encephalopathy.\n\nReference · Harrison 22e, Ch. 347, pp. 2630–2631",
+    "ref": "Harrison 22e, Ch. 347, pp. 2630–2631",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch347",
+    "chapterTitle": "Harrison 22e ch. 347 – Approach to the Patient with Liver Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 347, pp. 2630–2631",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Decompensated cirrhosis.** Her normal blood tests last month and new marked enzyme rise point to an acute injury rather than chronic liver disease. This would fit known cirrhosis with encephalopathy set off by a complication such as infection or dehydration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Severe acute hepatitis.** Her enzyme rise and prolonged prothrombin time fit a severe hepatitis, but her new behaviour and sleep change indicate that it has progressed to liver failure. This would be the answer if she were alert and behaving as usual."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute liver failure.** Her acute liver cell injury now comes with irritability and altered sleep, early signs of encephalopathy that can precede confusion. Other causes such as sedative use or respiratory failure still need to be excluded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bile duct obstruction.** A tenfold aminotransferase rise with only slightly raised alkaline phosphatase indicates mainly liver cell injury. A cholestatic pattern would make obstruction more likely, with ultrasound or computed tomography as first-line imaging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a patient with acute hepatitis, new irritability and daytime sleeping can be the first signs of hepatic encephalopathy. Encephalopathy is the major criterion for acute liver failure and indicates a poor prognosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Severe acute hepatitis sounds reasonable while she is neither confused nor comatose, but new irritability and daytime sleeping can already signal encephalopathy.\n\nReference · Harrison 22e, Ch. 347, pp. 2630–2631"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b210ecfc5e9c4175c28aecaf",
+    "sourceIndex": 42232,
+    "kind": "practice",
+    "q": "An 80-year-old woman taking naproxen for knee pain has melena, a pulse of 124 per minute and supine blood pressure of 82/48 mm Hg. After resuscitation, upper endoscopy shows several small breaks confined to the antral mucosa. What is the best plan?",
+    "o": [
+      "Stop naproxen, treat the breaks with oral acid suppression and plan discharge",
+      "Stop naproxen, treat the breaks with infused acid suppression for three days",
+      "Stop naproxen and examine the small intestine for another source of the bleeding",
+      "Stop naproxen and examine the colon for another source of the bleeding"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Breaks confined to the mucosa do not cause major bleeding. Her tachycardia and recumbent hypotension call for another source, and the colon is examined before the small intestine is pursued.**\n\n**A. Stop naproxen, treat the breaks with oral acid suppression and plan discharge.** Her rapid pulse and low supine pressure show a clinically significant bleed that these superficial breaks do not explain. This plan would suit mild melena with a stable pulse and blood pressure.\n**B. Stop naproxen, treat the breaks with infused acid suppression for three days.** High-dose proton pump inhibitor treatment reduces further bleeding in high-risk ulcers after endoscopic therapy, but these breaks are not ulcers. It would fit an antral ulcer with a visible vessel that had been treated endoscopically.\n**C. Stop naproxen and examine the small intestine for another source of the bleeding.** The small intestine becomes the main suspect when upper endoscopy and colonoscopy identify no source, and her colon has not yet been examined. This would be the next step after a colonoscopy without a source.\n**D. Stop naproxen and examine the colon for another source of the bleeding.** Her major bleed is still unexplained after upper endoscopy, so the colon is examined next. Diverticular bleeding can be massive and often arises in the right colon, and vascular ectasias in the proximal colon are a cause in people of her age.\n\nTrap: Stop naproxen, treat the breaks with oral acid suppression and plan discharge is tempting because anti-inflammatory drugs commonly cause gastric erosions, but erosions do not cause a major bleed with recumbent hypotension.\n\nReference · Harrison 22e, Ch. 51, pp. 317–318.",
+    "ref": "Harrison 22e, Ch. 51, pp. 317–318",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch51",
+    "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 51, pp. 317–318",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop naproxen, treat the breaks with oral acid suppression and plan discharge.** Her rapid pulse and low supine pressure show a clinically significant bleed that these superficial breaks do not explain. This plan would suit mild melena with a stable pulse and blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop naproxen, treat the breaks with infused acid suppression for three days.** High-dose proton pump inhibitor treatment reduces further bleeding in high-risk ulcers after endoscopic therapy, but these breaks are not ulcers. It would fit an antral ulcer with a visible vessel that had been treated endoscopically."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop naproxen and examine the small intestine for another source of the bleeding.** The small intestine becomes the main suspect when upper endoscopy and colonoscopy identify no source, and her colon has not yet been examined. This would be the next step after a colonoscopy without a source."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop naproxen and examine the colon for another source of the bleeding.** Her major bleed is still unexplained after upper endoscopy, so the colon is examined next. Diverticular bleeding can be massive and often arises in the right colon, and vascular ectasias in the proximal colon are a cause in people of her age."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Breaks confined to the mucosa do not cause major bleeding. Her tachycardia and recumbent hypotension call for another source, and the colon is examined before the small intestine is pursued.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop naproxen, treat the breaks with oral acid suppression and plan discharge is tempting because anti-inflammatory drugs commonly cause gastric erosions, but erosions do not cause a major bleed with recumbent hypotension.\n\nReference · Harrison 22e, Ch. 51, pp. 317–318."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1de7bdbbb61d06a9b662fb18",
+    "sourceIndex": 42233,
+    "kind": "practice",
+    "q": "A 78-year-old heavy drinker has new jaundice. Bilirubin is 12 mg/dL, aspartate aminotransferase 170 units/L, alanine aminotransferase 70 units/L, prothrombin time 18 seconds (control 12), creatinine at baseline. Her admission pneumonia has resolved with antibiotics. She cannot swallow tablets safely. What is the best treatment now?",
+    "o": [
+      "Start oral prednisolone 40 mg daily from today",
+      "Delay corticosteroids until her pneumonia is controlled",
+      "Start intravenous methylprednisolone 32 mg daily",
+      "Provide enteral nutrition and withhold corticosteroids"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Severe alcohol-associated hepatitis with controlled infection warrants glucocorticoids, and a patient unable to take oral medication receives intravenous methylprednisolone.**\n\n**A. Start oral prednisolone 40 mg daily from today.** She cannot swallow tablets safely, so the oral route is unsuitable. This would be the choice if she could take oral medication.\n**B. Delay corticosteroids until her pneumonia is controlled.** Her pneumonia has already resolved with antibiotics, so it no longer bars treatment. Delay would be right if the infection remained uncontrolled.\n**C. Start intravenous methylprednisolone 32 mg daily.** Her discriminant function, 4.6 times the 6-second prothrombin prolongation plus bilirubin of 12 mg/dL, exceeds 32. Her infection is controlled and she cannot take tablets, which makes the intravenous substitute appropriate.\n**D. Provide enteral nutrition and withhold corticosteroids.** Nutrition is part of care, but withholding corticosteroids forgoes a survival benefit in severe disease. This approach would fit a prothrombin time close to control, such as 13 seconds, giving a discriminant function below 32.\n\nTrap: Start oral prednisolone 40 mg daily from today is tempting because it is the usual regimen for severe disease, but she cannot swallow tablets safely.\n\nReference · Harrison 22e, Ch. 353, p. 2699",
+    "ref": "Harrison 22e, Ch. 353, p. 2699",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch353",
+    "chapterTitle": "Harrison 22e ch. 353 – Alcohol-Associated Liver Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 353, p. 2699",
+      "outcome": "VERIFIED",
+      "release": "v890"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral prednisolone 40 mg daily from today.** She cannot swallow tablets safely, so the oral route is unsuitable. This would be the choice if she could take oral medication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Delay corticosteroids until her pneumonia is controlled.** Her pneumonia has already resolved with antibiotics, so it no longer bars treatment. Delay would be right if the infection remained uncontrolled."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start intravenous methylprednisolone 32 mg daily.** Her discriminant function, 4.6 times the 6-second prothrombin prolongation plus bilirubin of 12 mg/dL, exceeds 32. Her infection is controlled and she cannot take tablets, which makes the intravenous substitute appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Provide enteral nutrition and withhold corticosteroids.** Nutrition is part of care, but withholding corticosteroids forgoes a survival benefit in severe disease. This approach would fit a prothrombin time close to control, such as 13 seconds, giving a discriminant function below 32."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Severe alcohol-associated hepatitis with controlled infection warrants glucocorticoids, and a patient unable to take oral medication receives intravenous methylprednisolone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start oral prednisolone 40 mg daily from today is tempting because it is the usual regimen for severe disease, but she cannot swallow tablets safely.\n\nReference · Harrison 22e, Ch. 353, p. 2699"
+      }
+    ]
+  },
+  {
     "id": "mcq-01ea8599b4c05fa2012a4d6e",
     "sourceIndex": 41159,
     "kind": "practice",
