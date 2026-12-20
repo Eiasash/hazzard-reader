@@ -239899,66 +239899,6 @@
       "firstSix": "Vibrotactile positional therapy devices that emit",
       "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
     },
-    "question/mcq-577bf23ff0404bcfb40fc836/opening@8363b215ef30f7b0175d873ecf19bae062365b1f2b4fef9e78e0deeffa01d728": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "5.3 במקרים של אי הסכמה בין",
-      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/0@0c32a847bec941be61fd46686408c676cdc96f487022cc1613eef8438ff26bea": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/0@dfc1403c53f5243d71c366015775b1ecd20b319b5c39902362c72010100c2319": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "אין חובה לקבל מראש אישור מוקד/רופא",
-      "sha256": "8e9103a6d90c3f804476788962e9eedfdf637b0224cb4ed991a54ceebe489453"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/1@a783b9d006cd58096b7328730d7c4f9c9ffb9a79c16cfcb9bd9468b64fdb7e15": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "sha256": "597ac12d11edd24a544dca83327178f8c4eea3016ed3361355891da079508ae3"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/1@d3fed93c4a84c7578a29783e61be051beacbf225182a05cbd1d71161f29f3d92": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "5.3 במקרים של אי הסכמה בין",
-      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/2@c7770ae38b5016c0d904d7ec999893f3f8a25518b1f0bc86f7283dc806390e56": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/2@f3a24e161411af407e63cb0502560b53d0c3cdc1176deb99fd5a7d7ebe917d14": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "שירותים אלו כוללים פ על י",
-      "sha256": "dbf7e3ea91949dda7da941b37c74d3adb3c2bf0a412e99f9336e31d3212f97b3"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/3@690b5d07f3b15637c1bf368cd806486370fd30377da63b1aa9e7f35ffb8ab4e6": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "שירותים אלו כוללים פ על י",
-      "sha256": "dbf7e3ea91949dda7da941b37c74d3adb3c2bf0a412e99f9336e31d3212f97b3"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/option/3@ce5bde0963c511410d36ae58bd6dfdec58fc4e8d464f936d7a1bfd49a1c34c62": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "5.3 במקרים של אי הסכמה בין",
-      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
-    },
-    "question/mcq-577bf23ff0404bcfb40fc836/trap@254a934ded2919b89e42ae3802f563572263edaafb24f6ef776ebba6b4ad650f": {
-      "source": "law/ng-0-4-4.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
-    },
     "question/mcq-5e042ee5fc22f95c90ace945/opening@1af5228004002ec45bff217f76a87a069ec6c3151501719768c9315954398e65": {
       "source": "Harrison 22e",
       "locator": "p. 118",
@@ -240138,66 +240078,6 @@
       "locator": "PDF p. 3",
       "firstSix": "זה J JJ J J4.7 J",
       "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/opening@c2c7ee0013db2b2560303d8362f91c90afff4fcaa82535eda5f7913e15e171ff": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/0@27e648f5cbdf2199daee80b8b7383b9457fdd6720d05245722476f3380e4248f": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "2 JJ JJ JJ JJ JJ",
-      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/0@3ffb5fb7eff8b6fba0964e35a0a8f03a99d8c09af8016d38eb37872cf7830954": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "2 JJ JJ JJ JJ JJ",
-      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/1@3b3c4f52bfb7244daf41a994ec7884a20748278f6badcac48f4fe8112ae76b46": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/1@ab4d2fa06b615fdce4a953fb557f0a3b36167a7e6189468ed8b7b04d6c8e847f": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "זה J JJ J J4.7 J",
-      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/2@1cf57042f585951361d18f13f6d61922bba5b2ff390f8937a088a486ef85f695": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "2 JJ JJ JJ JJ JJ",
-      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/2@379a0bae48bc79e912c2a97e58e6d304d82f3a7bd96c759b4858a06037bd898c": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/3@0aab8bf9ef65b0c7b852f35811e6164086b885a1b2498da26f094a9dd0ed53fd": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "J Jסמכויות J JJ ה סמכוי",
-      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/option/3@168937de0ce566d1ea05ba1e83e7babec30ba396505cbc7f606b4bb4cba67fa1": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "במקרים Jבהם Jיוגדר Jמטופל J J",
-      "sha256": "9e9c89e04962516b558916256b1f7b0f6b650614a554a9a6aab48f711701272f"
-    },
-    "question/mcq-8b014b2a570b0be32be99689/trap@9cd62d6e2658741e6551f7003b400a8b7f64ef0dc7fc97fe56c68cb691bf6d70": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "3 JJ JJ JJ J J",
-      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
     },
     "question/mcq-903556706471b53d9ce6af6a/opening@7dfbaea9bd171034c00776a484b1a6f6efc6b6310f3c13ba90c14abac72bfac1": {
       "source": "Hazzard 8e",
