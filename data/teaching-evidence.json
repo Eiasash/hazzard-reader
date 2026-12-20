@@ -192906,6 +192906,882 @@
       "locator": "p. 660",
       "firstSix": "Mirtazapine 7.5 7.5 45 31 39",
       "sha256": "d033b5e585c45286e4e163af02da32e05b06e2396e488c3b1f78ecfc3a619f2b"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/opening@556f62bca609d514bf2112e1962dc3d229ce072befb4dcb2c1476d822ae23e33": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Normal urinary flow rate does not",
+      "sha256": "95852c8c70cd2154aed64ecdb25d9db7597618248c83ba6c76bbba01424d0921"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/opening@a2484cd38afb26ffd2296eba3bcfc7daf0eb0a73a75bf4c7aacb5866ed34ab44": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "This can be due to prostate",
+      "sha256": "4f468fa9b470ad26f216ca456f4f521fb021b66c460e1aa1f9bdd9225f798458"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/0@3e9dcb6492f1ed354965dabdd4c4f0b8275462c3d9fbb8a1a4c66b1c084f1f47": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "This can be due to prostate",
+      "sha256": "4f468fa9b470ad26f216ca456f4f521fb021b66c460e1aa1f9bdd9225f798458"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/0@d2ca62fde1566434cdf5f063c555b9654f2674f89a8a00451f5abfcd018b4e6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Normal urinary flow rate does not",
+      "sha256": "95852c8c70cd2154aed64ecdb25d9db7597618248c83ba6c76bbba01424d0921"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/1@b514c8e28b2f905790433f5146611d9b2e12f753fa4a2d3c91764b4e1cc273a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Proton pump inhibi tors and NSAIDs",
+      "sha256": "a04d403547deafdaaee2c8b38ee2cdbb9e3ba66d5c25f1643b1c3f49d23ad29f"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/1@e4b4899d638b5c0244815cc858cfce9124a2379c92f99ba6082d178006ce71ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Proton pump inhibi tors and NSAIDs",
+      "sha256": "a04d403547deafdaaee2c8b38ee2cdbb9e3ba66d5c25f1643b1c3f49d23ad29f"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/2@ae7bfd0d81e0f1ee43be7df2cbd3b52f33805f840d798fd66102be958213dc5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Prerenal azotemia should be suspected in",
+      "sha256": "a84ad47b5d4b8f5d211afecdc26df5bcc28d2830152d9aa11eeaebc8d33c54d3"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/2@ea124203292fc7b1a9a9810c590aff6e59618f97e1c76051e586f697014d8b68": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Prerenal azotemia should be suspected in",
+      "sha256": "a84ad47b5d4b8f5d211afecdc26df5bcc28d2830152d9aa11eeaebc8d33c54d3"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/3@7b092bcbe98504128cbf0b71051f2a3ab2c0f43d66e974fa43c41c234bf5b313": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "Pro longed periods of prerenal azotemia",
+      "sha256": "bb99eab897ff0612d21d9b20cba92ced78ba359fa04564e43619b021061b2927"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/option/3@7d8c24f3e558dc500864523cb075a1fda61f75a259022eaf9410e01ac7bfc3ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "Pro longed periods of prerenal azotemia",
+      "sha256": "bb99eab897ff0612d21d9b20cba92ced78ba359fa04564e43619b021061b2927"
+    },
+    "question/mcq-1a0e0d8b044d36a3797f2f70/trap@f5996bd466b4888aedfcca08ce6f92ee895023ae5409cee35d24b917b2f31b06": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "E PRERENAL AZOTEMIA Prerenal azotemia from",
+      "sha256": "dd728517aae011729cc56c874945b82243067b29e8b0e21aca6c15ca76b664db"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/opening@3570cddc0469b48d8df9a915aa26fd93f5dcab89f72233f3e8447b8d06bf2597": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "The FeNa may also be 1",
+      "sha256": "ddb6a4bb6e2a1478271bd4e5005b72c3037c4f2fb0bfb5cf5cab095a5a06a1be"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/opening@88fb0b40aa34e7f6c85013fd59193ac37c5fb1251b9255793939ce882bd122b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "Prerenal azotemia may present with hyaline",
+      "sha256": "136aa324f35bbc119a578b72fa1a3276ccbbbf86a1960a02460cc29888ff0b9b"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/0@270ac61c1eb1336197a1e2065b4d13e94deff38c44d26d792f1d53bfaba0eb22": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Findings of obstruction include dilation of",
+      "sha256": "cd5f4edf1ce432b22d1aa67c8f172c3b9f03f6e41a0db71babc0164c40179f02"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/0@64c2d713b2d169530086a7b2f6dee033c4f35f2fa9a2f721322412298d2e9190": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/1@13813d0ff26234a7eae4c8b06d9a9b11339fc32b809066c9bbcaaf184f1cf5f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "In ischemic AKI the FeNa is",
+      "sha256": "9641133457d5f9bca030bf04146f1b766893cfced3aec867f9049cb8651cd0eb"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/1@f0bcb33847eef9d3da55e3a52068ebff569c3ff266af47fe21723cbcaaa67981": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "findings pigmented muddy brown granular casts",
+      "sha256": "9ffc9696fac42235f9599147a241354ecd778ed7f3a5da0fd597cfc28d0e1a5e"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/2@4a0620cddd8f01d8cb91f9ad948650896990c90495075d8d286320873f1ed413": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Interstitial nephritis may lead to white",
+      "sha256": "93afa00353b0c8c04b369b26696ca63ad3a4e9b77cd7a4c753a8a2ca977b4dda"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/2@657492974b773ea2f1765f786682478dcffa83e168643d1aec466626d456f868": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "Prerenal azotemia may present with hyaline",
+      "sha256": "136aa324f35bbc119a578b72fa1a3276ccbbbf86a1960a02460cc29888ff0b9b"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/3@01a77ad8438ef2770306037128af9d95046f425d347837d371c9803d4b8df089": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/option/3@a2b22c5fd0d5ab4af91706fb279380dd1e2b6ccf3e9d3289d19a931f9740ed8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Response to restoration of hemodynamics is",
+      "sha256": "82efd62b2203f6926e9f4fc96b9c38061fec1aecc5c2d89528be34d742e29369"
+    },
+    "question/mcq-2ecfc38db30e0e51531e741d/trap@cf274370be3b677002bf450436a192f7b7cacbeefbbcbf0bf042c1e2e7b14b62": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "The FeNa may also be 1",
+      "sha256": "ddb6a4bb6e2a1478271bd4e5005b72c3037c4f2fb0bfb5cf5cab095a5a06a1be"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/opening@7fc920c586c1e79226fd02acddf7c4241d09ef6ae78f3a9273db4b692a19b1e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/opening@b0dd4246aac6b35bc1eccbb1acb891307a5f42d3941274ed1f118ac94fe09723": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/0@114858b3f98e2988053e361a4695e91d38902dd1f18a26e6e035287ddf3127bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/0@80449f8097baf5ffc30f40f10473b96a4858e3c9290666eeef853191b775323a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/1@0139fed79841b5fbcbdc1ad7b6716dbb5ae0ef777704689b1470fac6b38cbc50": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/1@c60a580755e9dfb30249dd5f0b7f501dc817f64a5a2846850a29a608e1266869": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "eS AN 2379 Low FeNa high",
+      "sha256": "7921f26ea74e3dea479e3690d6809d7f0e5a4f5b182846e7943466d73adfcbce"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/2@14dfc9319267ee1052aaa31bf1b28788c325c5c975f9d8e986be9d7056e0ca5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "The low tubular flow rate and",
+      "sha256": "9f970ddc0b9147957218f7db90c49f71daf24c530d3718235336769beb218b56"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/2@b2b7bf673f1f1b538b82825d5b9a5a13a89156ebe55b3e93c295072949fb0834": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/3@3dbb2a169140eacf259164d5c80cbe895f6b35a82502cb7a6003e37f7aea1122": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "The generally accepted Kidney Disease Improving",
+      "sha256": "c3fc35418913e1f8ecacc9fecf1d24e853030fb9233f01b33f443f05ab6e094a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/option/3@def20ec7107c215d4165b1ed608c2b7e94b6131f9d104b7c5f48c419d8be9cfc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "The generally accepted Kidney Disease Improving",
+      "sha256": "c3fc35418913e1f8ecacc9fecf1d24e853030fb9233f01b33f443f05ab6e094a"
+    },
+    "question/mcq-5eeb6d81c3deb30e27068493/trap@3bca5d77b90f32939ee7cbbfcb050061b8492d1e8a64870ad72503230fffcaba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Other causes 2381 of disproportionate BUN",
+      "sha256": "0d138499d730a8780bb7396da6b70e2c86efd63e329c65190a469b53a739174a"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/opening@14409a7ac1de4da7e51926482e520672a9fd26f2af4ff6ed9016000ffb7a7f96": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Anticoagulant-Related Nephropathy Excessive anticoagula tion with",
+      "sha256": "95736410864b0a31e79d0560fbe93674f676dcb81189c3d3eba8cf51e1a94357"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/opening@c4c71131145135fa6d22c7f722262b2aaa7a482b3275ca33017570f821e2e67d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Anticoagulant-Related Nephropathy Excessive anticoagula tion with",
+      "sha256": "95736410864b0a31e79d0560fbe93674f676dcb81189c3d3eba8cf51e1a94357"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/0@3f201fe93224552f01ad0df248a26cebec51bf67df74c7a363ef21008ad597ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "AKI from ATN due to ischemic",
+      "sha256": "ad84d999e5688cf36b77afce67e9c01dee1b8bef6463ef2ec351c8fb322f17bf"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/0@fbaf94e4339cf6cd685e4d72d4e4067079dbd190e459fba9a7c437e37bcc1684": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "AKI accompanied by palpable purpura pulmonary",
+      "sha256": "1a2cd67482f9fcdc5df58335b62ca41740e255969bc4105c79e715c1a5103bf6"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/1@50efcab88273e18ac37c48b8f2887168dfbc57cf2cc8f60841b183f34a16ed69": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Anticoagulant-Related Nephropathy Excessive anticoagula tion with",
+      "sha256": "95736410864b0a31e79d0560fbe93674f676dcb81189c3d3eba8cf51e1a94357"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/1@987df3b64e43c0d774862a2c2e1318be7fd5ca7e35239c34e0eeb778d42e5316": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Anticoagulant-Related Nephropathy Excessive anticoagula tion with",
+      "sha256": "95736410864b0a31e79d0560fbe93674f676dcb81189c3d3eba8cf51e1a94357"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/2@358f4e63906a93f276df7fe97d19d4d1ee42d367909b7ce896603a0751c88f09": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Examples of causes include antibiotics PPIs",
+      "sha256": "1f4a5e68e1aab896372a542d8bd8c54962260f7fb4530e7165be02f3fd0dfd77"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/2@5e325707960149262c26da5a4d41e24f923ae027ac626e7d52b43689f9b7fbb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/3@64a65d04459a879a04ec509e7dc4f7c96517b25d9457a0a5ba1b25240e6b35ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Atheroembolic disease Recent manipulation of the",
+      "sha256": "cf757b9d8bb3d4e66dc0829d74b23f3d6baeff0dd72aa72f0348a846219f31ad"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/option/3@838827b04797ce401fe18262ff2d4c6edf380cd75f481db2949cf6035b76bda9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Atheroembolic disease Recent manipulation of the",
+      "sha256": "cf757b9d8bb3d4e66dc0829d74b23f3d6baeff0dd72aa72f0348a846219f31ad"
+    },
+    "question/mcq-64995856ccb576c340cdfb27/trap@01c5f5ce28d1a2cbe0c60d9b2681aa80fc5748218b1b3f9dcf419aff62180113": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Anticoagulant-Related Nephropathy Excessive anticoagula tion with",
+      "sha256": "95736410864b0a31e79d0560fbe93674f676dcb81189c3d3eba8cf51e1a94357"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/opening@95006078fce9b4a25352378a7370edc48f79ec691fe1c699fba70bb35cee7282": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "The most common clinical conditions associated",
+      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/0@665877d91874684d3d89311926a731205e5b7d531d868b277486be67c84229c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "The most common clinical conditions associated",
+      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/0@bd9a1d1d7838c83bf793dafe376da3e5e4bdb2818de00b54f16d29a1c10e5479": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "The most common clinical conditions associated",
+      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/1@0282be59c9d097ff928eb7c4e600e56df36740e1246e5bbb9c579fbcbcb10403": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "ETIOLOGY AND PATHOPHYSIOLOGY The causes of",
+      "sha256": "b95e7dbb7800ef569fff5e00ec5a4a2d58e34841be3e2adbcd2b4bf48aa31f51"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/1@933aac06c29ec1082bd7ceb0f0388c524317fff3bf1a4b44b3357433a7becc03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "ETIOLOGY AND PATHOPHYSIOLOGY The causes of",
+      "sha256": "b95e7dbb7800ef569fff5e00ec5a4a2d58e34841be3e2adbcd2b4bf48aa31f51"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/2@b442ce3acf5c17b7a89e2172373faf40f7a04849451b8c84e733d8c6f27b744c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "Pro longed periods of prerenal azotemia",
+      "sha256": "bb99eab897ff0612d21d9b20cba92ced78ba359fa04564e43619b021061b2927"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/2@c566376396a3c2a571e11276de5dc181841e9f26ba880cfa4ad62c6ddf37f866": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "By definition prerenal azotemia involves no",
+      "sha256": "5dee625e505880f2caf9619b6aaf9e383e05e23ad622f72d86345a90bb1c2c5e"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/3@044d5a42871c0d8b95b171d3030f81070e95d6146b612380a4ed8ea33c386fab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "The most common clinical conditions associated",
+      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/option/3@74e9bb0f42212ed48cf35de333d9fadc8188f722da10bc7e54548dc860699bd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "Intrarenal biosynthesis of vasodilator prostaglandins pros",
+      "sha256": "5f4c5b82931fc37a57e1f7ad6339274dd77accd5417e99a444dd6e783ebe8373"
+    },
+    "question/mcq-7fba125ffa075fbb88559d08/trap@87e778031f61c8e29cbd883e942ee1528d954261e4d9125be69816147767fd87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2373",
+      "firstSix": "Glomerular filtration can be maintained despite",
+      "sha256": "3fa90ff389ea0721620dd4adfaf7505c0ab24eda4b60ad4a6b56ce6bcb816e83"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/opening@8c19c4c774eb1db1732f99b292ef402639e47012dca63e23bfff9ae3b67010ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "If the diagnosis of AKI is",
+      "sha256": "afc658ac2893ba19f004ae85630c7d4923862a05116a247c28cd1dbd24089437"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/opening@b049c9472d8a0dde7043d890ed903107d308a541e2c8bbdafcf79cab0b994bee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "If the diagnosis of AKI is",
+      "sha256": "afc658ac2893ba19f004ae85630c7d4923862a05116a247c28cd1dbd24089437"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/0@88642506a5b64d13c852c1095b04728fd863a5cf21d500e3738a539d00066c05": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/0@e7440969ba8e4b7afeb068115e3066b874bc4b430433462c842a280eebb33517": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/1@32127ef41782218ffb6c3169530f1c5d946f9757499fadda5981a146b921b1a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/1@bef2f771c9ac0262f3ccda4816fe2c85bf0c7ad2008013dd77951c4353c86497": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/2@a3d77fbc280bce579da3923047f699aed33bd33d1196fb947b1bf361d1e5bf94": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "If the diagnosis of AKI is",
+      "sha256": "afc658ac2893ba19f004ae85630c7d4923862a05116a247c28cd1dbd24089437"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/2@e7687bdbb4105aac0c3748fc13af473fa7d8bae32de617180edb679987252396": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serial blood tests showing a con",
+      "sha256": "4621eefbbb7c1fe8851732b367bdca6ccb9fc9cc4d05b92b654594e66342d7cd"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/option/3@fcf1463acd5102c1cb9eb147ad1141ec455890c81ec37a3d7434bdd6ea360419": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "If the diagnosis of AKI is",
+      "sha256": "afc658ac2893ba19f004ae85630c7d4923862a05116a247c28cd1dbd24089437"
+    },
+    "question/mcq-83aaadb86aad04b33709ec8e/trap@b9865206b22ebbad45282b9ac7b733739395b03c5895c7be6f7bc0548a7f3e8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/opening@6c7173a1da47d5a0cbe31854fd5115a41123c5fc7baf30245749798c77f0ebd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/opening@7bd0198725abd8f25ed3a5fda729bd976b839bfd902c5e468ca17366126fe7bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/0@6196c9c545e85036d64b32c01b9e609931b2d25bdf0b8432e16725860ac90248": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/0@6e78e4412638a6da115afb61d7c87cfbf1f8fe139ac780850f1c183923c8aa29": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/1@0d17e65c142d5581f9591d7ced13c53f865c89edf98cbc4b6c2bfdfb8616619a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "A history of prostatic disease nephrolithiasis",
+      "sha256": "29e12a14d95716672eb7026717140d8fc309887faf736b2f8fe3cb4dc4e16548"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/1@ba1e406f14975149023e02327a86001e1488e62f9e2f0982e4f2ba004295deaf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/2@b75fac61faf8ae6184a3f3ce0a4eb0fbebe964a63e00bc306f053eac1df12cd8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/2@d83b39637f43e651198b1648cbf03279f7c6f093eea838b0c59cd680ef5ce7d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "Eosinophilia sterile pyuria often nonoliguric Urine",
+      "sha256": "c912f60694832e95529b9100a6adefcef1a900c6efecbc87acf9003cb20ebc27"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/3@55e3c0b26c4a1d02f875577aaeb1004576cf1d13d7b9dc72b36e819269a5f018": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "Red or brown urine may be",
+      "sha256": "48b17e94293f650970ce40219b944493131d74a24acbbb22fe8962d06d1845b5"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/option/3@5cde5d9f9d870c9bfb79e26607c06dee63d45907addc3ed4923ab283db8508dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "Signs and/or symptoms of limb ischemia",
+      "sha256": "687de86ce21caf56cbb7a2d90c88e880b3b04ebc21d72d03a10102517a78d16e"
+    },
+    "question/mcq-83d020f96e192ab4ba794074/trap@5a51b66c707b526b1aba51cdb5f8a834b01e225871903c15344d2ac7729d4c3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "eS AN 2379 Low FeNa high",
+      "sha256": "7921f26ea74e3dea479e3690d6809d7f0e5a4f5b182846e7943466d73adfcbce"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/opening@f9b69df5e0eb115145ca9c52c2c249b170827b471b95c42dd8edbe38f04ff759": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "AKI increases the risk 0.5 mL/kg",
+      "sha256": "38f5847128ce20d4f6a9a249ca260f1e079ba9361c2c27a8d61e8f142b1ff91b"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/option/0@f5a97753942e519e1dcb7ce1d65aa95f390dccbc5bbc4be45611b985f1f91f47": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "AKI increases the risk 0.5 mL/kg",
+      "sha256": "38f5847128ce20d4f6a9a249ca260f1e079ba9361c2c27a8d61e8f142b1ff91b"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/option/1@9940f979654ab8e9fb40dfa54a6f9638f239eb3ddcc842d16cdf189997a23b40": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "AKI increases the risk 0.5 mL/kg",
+      "sha256": "38f5847128ce20d4f6a9a249ca260f1e079ba9361c2c27a8d61e8f142b1ff91b"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/option/2@745810a8a72705556e83a78af946e1768fb3310e5e2f0dd2b0e9c05fa7577223": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "AKI increases the risk 0.5 mL/kg",
+      "sha256": "38f5847128ce20d4f6a9a249ca260f1e079ba9361c2c27a8d61e8f142b1ff91b"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/option/3@d46e1dd2d5a4775d0a9d47a66dfae1f5c18cb0b2ec907b9bf3d04666e6db222e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "The generally accepted Kidney Disease Improving",
+      "sha256": "c3fc35418913e1f8ecacc9fecf1d24e853030fb9233f01b33f443f05ab6e094a"
+    },
+    "question/mcq-9bd5d216484c8a2874b0b428/trap@6cf1833bc4bad3534a3d3fc977de0488f3a70e5c95c15133d46c528a4d08d658": {
+      "source": "Harrison 22e",
+      "locator": "p. 2372",
+      "firstSix": "AKI increases the risk 0.5 mL/kg",
+      "sha256": "38f5847128ce20d4f6a9a249ca260f1e079ba9361c2c27a8d61e8f142b1ff91b"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/opening@3c0225e468cd97c6f1ba9eb049dcab6bf13755cebf8dcbfca493011de470fd93": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/0@1927d67104a91ef32b4881941472d343b2bd38cb8089dc01eb1f07b70f888424": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/0@ad062ea503425451fc6605903177f8ffb5227543dee4a501be28ee25cd83d3cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/1@9aa13878c3b95451f10d322e12baba9558780b823faa9299c42eb022e8426b03": {
+      "source": "Harrison 22e",
+      "locator": "p. 1061",
+      "firstSix": "Alterna tive routes of infection are",
+      "sha256": "579fb08d9fe90077e748c1ab6b0bf3b93e8c54fd6f9486e88128c101a0504b03"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/1@f5acb0b1878308f396a68ad94206c22492a3b8b9c8526bb54b73049cfa22af7e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1061",
+      "firstSix": "Alterna tive routes of infection are",
+      "sha256": "579fb08d9fe90077e748c1ab6b0bf3b93e8c54fd6f9486e88128c101a0504b03"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/2@4f3080eab87204895489a11573048d65d1224337432a9137175ef2951977607e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In implant-associated spinal osteomyelitis coagulase-negative staphylococci",
+      "sha256": "669f1ab85c2d0669d4594a46ed5eb818db9be4e638c25aaf0732c14fd5677c0b"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/2@b0c83aa975e4578a14ef05651e20ad5fb00ee8be2ddb7d0f0bc88d81aacadf75": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/3@946555fdce3e318471c28b92b366fc5b0bcb41743458e7cb1500f3cab8cc33d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/option/3@b53d99431623df0787c62bbcd6aaea432c999cabf996ce15ff59306c63132526": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "The most common alternative diagnosis is",
+      "sha256": "4053956fda11c5b08e3883e30ac151a525eb6fc2c69ddfc195363903a0bafc11"
+    },
+    "question/mcq-b170c7c985a2833835e9fa7c/trap@5dfc4d8652143fa85af48e5a8b58f70814592acfa6f5e146e5a19d6f272c9256": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "As an exception coagulase-negative staphylococci can",
+      "sha256": "aa2f701cf4f0d325952226624381d41ab429f1234f118a3672785b18f6c5f80f"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/opening@516e54b719ee381c0a1286f48d12504b1feef7cb1982f3776395942a659ee6bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/opening@b2c76b5cda1e25e6c60fa1eabca699b444ec06438d3a4b6c4f071c061cf57b51": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "With AKI changes in SCr will",
+      "sha256": "6067cf2c34687df10e9dde79bd051ac54e2555f451ec6bd6c6199898f0a934fb"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/0@48179a1f71f06c2c576be73b1d6939c71d0516f97482c6f28838b87ab55b7171": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "Not only are medications frequently a",
+      "sha256": "3a194c7b45f7d7f09597b7ce01efcdae0764b7552758f6558fde9e2200dc2620"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/0@c908dcee46bc24268081421f3b72065455525ec0f84742cf57a78a09962ca62d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "With AKI changes in SCr will",
+      "sha256": "6067cf2c34687df10e9dde79bd051ac54e2555f451ec6bd6c6199898f0a934fb"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/1@82f2d0acb71bd9fd173cc435f36f59623ac4e099f49fbfb0f0d438eb880399de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/1@d243ce6e36e59fe81f08acf4e63e438d5a53dfd94069f571ffba14e669577ab4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/2@15564e86d9ded137573e941859d416f2feea5542a59f29bec2054b279ffa1416": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/2@c7038f58094441a5f33effcfba3f797b8411e50b825dea5c0ca548156ac513a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "With AKI changes in SCr will",
+      "sha256": "6067cf2c34687df10e9dde79bd051ac54e2555f451ec6bd6c6199898f0a934fb"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/3@4494327fdc3779bee033b63318a4a7cb67b7c4f11e5f185aade829ae8227013d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/option/3@bffa708417c73a974ea89185ad4b7c91122925807a8add5c63f16b51a22e0356": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "In this regard it is important",
+      "sha256": "6973f70b02cd18a67bb196f7de9acdff3e9712289640300f3dcd0e5226258ec1"
+    },
+    "question/mcq-b224f713b46ae9b13684b76b/trap@924d048818ce0f5cf084e54102737269e0667c49742159b797a06aadf6633a71": {
+      "source": "Harrison 22e",
+      "locator": "p. 2380",
+      "firstSix": "With AKI changes in SCr will",
+      "sha256": "6067cf2c34687df10e9dde79bd051ac54e2555f451ec6bd6c6199898f0a934fb"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/opening@274480b73ee9e759c0442760cdda3fc31c6419cf250e21b84e9b4e65d3dbead7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/opening@ae01dc0aad9572a0d2e3f910519d5bb0827933a67577564a8b188ed712646b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/0@12175893a6e3c003266f610bb35453e4205d45691be7e9eb4f7ac4178b8f3738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/0@21a8b56c7798b1c42dabf0c6f3122e1a6a6b202ec259345dd4ca8c005e93e5a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/1@7ac996426fb533f282d373fa2c93b0f131bf765d9a42def71970adc8594553e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is treated with",
+      "sha256": "e4509d2bf8a9379a85822eabf014a4363da7a946af93cca050da1d98bace41ce"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/1@9cb4ea4a282ddada6b221504169ba3fbd329caf6ebd6f695663e84f0fb591190": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is supported by",
+      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/2@11b0fa22bdf7ee06bb29a52d72f271b00cb83c4e7a01f489d6df4c805a9f76e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Thus diuretics should be used to",
+      "sha256": "a9084867987f4cc7933f6f49185d80e1992e2364834973a1d377abbfbed0e37b"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/2@2798f69765ced679c108dc5ded0b104f1f60f255156a5d84372bfc3b2c289b5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/3@1d1e3aedb1f8357b528c18e9f2893769099e592bd88d227204f4cc75b53614ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Hyperkalemia can often be managed nonacutely",
+      "sha256": "5d7d1af137207d15edcefcda9294d21e540e26fdf3a4f37376c26e6ba87748f4"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/option/3@757d96613af83a1893acc4e47110eb924d8cb367956ed265ce57a80cfae33ca0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Hyperkalemia can often be managed nonacutely",
+      "sha256": "5d7d1af137207d15edcefcda9294d21e540e26fdf3a4f37376c26e6ba87748f4"
+    },
+    "question/mcq-cbfa12281a246d6ddef2a48d/trap@50e3292a97677ecc03b36fb50fa8f0d5f3f4adcb5849e9f68b382ec7301d6d67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Dialysis initiation is determined by the",
+      "sha256": "5e6802c35cff1b42bf54dd6a0659b13fbf9f68fbf08de114fd1e1a662cf66067"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/opening@8b193f10d51aab38883f1b0f1f87ee67d8cda547aefbdf009021d9b5a7b78acd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/opening@8f604d8c5529875d71111ca0fe6d1eee9bef1850baad05d3a341025d5ac6c25b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/0@16b4820f3af417569c1e5988fa6e8a5ade409b4ed35a56c33f68aa6b48acc7ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/0@eb880d939262ff502558256e91450ac4c63f394c724c283f9edb2ae1363e5af9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/1@3ce0c53267b67356411a0ba53ed3bc0a0dd598fd6c6a1128c0fd5423c14d5a25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "In particular nonsteroidal anti-inflammatory drugs NSAIDs",
+      "sha256": "6ae0b71d9ce3fb52e214942e49189fd06d314c490f9d1a51f5883dee87e5c3a2"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/1@4b3bf613d49974e405ce52112daa0bc6d949b35bd732d711ec99dea46f8d1c6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Moreover NSAID use doubles the risk",
+      "sha256": "e4e17c01880b37c1f9b6ebc9bcb36277b5fea06e8b55843124ae23803062be4c"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/2@5a6e2f53623798bd052e2acb451d9be7a337dbdea86c864c365eb586a3de51cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "including after renal infarct and renal",
+      "sha256": "36170339a101c3b073984102d2bd624c672753dc9a1ce8faf061ead22da488eb"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/2@abcf20b2cf02b9fbffdd47ed68a72db9c18a202b417e0f3c545f9779476cf45a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "including after renal infarct and renal",
+      "sha256": "36170339a101c3b073984102d2bd624c672753dc9a1ce8faf061ead22da488eb"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/3@5fc8d7f5119717457b2c22ac1d814202a9184287b85ee6459bb4cc434737a31b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is supported by",
+      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/option/3@8b2bb664ca52c307d3859b22f3ea5607aff803cf1e8dfec13b678f94073cdb01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1283",
+      "firstSix": "Prerenal volume depletion is supported by",
+      "sha256": "e1ce5c6bafe7d67d4f828c76fa1998f8da7baf0a9fc6fae6f690fe678ecc5e22"
+    },
+    "question/mcq-cbff21d2939dce61849cef5d/trap@9f1c85b90ca8cc66e6bd9d273a7ed1ca25caf9734dd8a1864ea1feddde6a2828": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1282",
+      "firstSix": "Obstruction of one ureter usually does",
+      "sha256": "2507bc8e662d6fb46b21f2c87c6072a19307b0e4435a0cdfbc0cec0ca295c4e0"
+    },
+    "question/mcq-d84056e9fca51db891462fef/opening@92a08964bd7a4dd0b727ea86e94c9b96353c4c9165db80c14d58933205388431": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serial blood tests showing a con",
+      "sha256": "4621eefbbb7c1fe8851732b367bdca6ccb9fc9cc4d05b92b654594e66342d7cd"
+    },
+    "question/mcq-d84056e9fca51db891462fef/opening@af417131a1ce536484d59b86ac06e3ea861ad404a1edc1fcfd63c235772609df": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "In such cases clues sug gestive",
+      "sha256": "171107b6275251b7e3bd22716056efb3f74159f437db4aa47ae2f0b2105578a7"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/0@b78a4ada6d02c756ec6ccf6b48bf8719d802ed4db7742a7342155fc2d055b20d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serial blood tests showing a con",
+      "sha256": "4621eefbbb7c1fe8851732b367bdca6ccb9fc9cc4d05b92b654594e66342d7cd"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/0@ee09b6f4f8ddcacdb544e5f58978869672c42d6a57fa7969555aa76e7c65d5e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "In such cases clues sug gestive",
+      "sha256": "171107b6275251b7e3bd22716056efb3f74159f437db4aa47ae2f0b2105578a7"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/1@050b3bd948c4ac2a004b5ca11dd43ba5192564785528f2642a051d13f95efc1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serum cystatin C is increasingly being",
+      "sha256": "dbeb45d134e57c218c3d565421ff3e421ac917675f3e9467aeb2b61d6ae8d593"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/1@0bd3795531983591ed2bbdde9d188a76669d407512513fdc9f250304b924a73e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serum cystatin C is increasingly being",
+      "sha256": "dbeb45d134e57c218c3d565421ff3e421ac917675f3e9467aeb2b61d6ae8d593"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/2@266804e788e3d936c958a37c93923d65b34a8f52f53cb5216b48ee75b45fd830": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "DIAGNOSTIC EVALUATION TABLE 321-2 As described",
+      "sha256": "d259e83649f034b166717e8c6ea7b30f1eda7cafb70e1c6c488d017cc5e6c76c"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/2@704a37a3f809640b7b8587f49a3e43d8115806c6fdbdec95973c42ee60040942": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "Serial blood tests showing a con",
+      "sha256": "4621eefbbb7c1fe8851732b367bdca6ccb9fc9cc4d05b92b654594e66342d7cd"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/3@2d4add324384c939a2f9425a786b05ea895a7c56835224b5f50d3ed107dd7e75": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-d84056e9fca51db891462fef/option/3@b853fabef2cf566b9ac40933771078cd776aa5c88e15f72af8efe75631e9a147": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "CKD is defined by an estimated",
+      "sha256": "eab1c93273536aab453da2fba935636a27e42d3d78beb5b2171b9762e61b6747"
+    },
+    "question/mcq-d84056e9fca51db891462fef/trap@9254d960e234d55ec4658e750e7d4377546c5c7f7d5cb58d41fae34b0a5fe1fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2378",
+      "firstSix": "DIAGNOSTIC EVALUATION TABLE 321-2 As described",
+      "sha256": "d259e83649f034b166717e8c6ea7b30f1eda7cafb70e1c6c488d017cc5e6c76c"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/opening@0dc8928e22681fc644abf046910e1032d755751a20082a99dea03d544ad52cb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Glomerulonephritis may lead to dysmorphic red",
+      "sha256": "b376557f27d895582c56b3e6fe9014a2168174d84b77dbbb22c09251b61f24f4"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/opening@66c1a782a0bf040fed3b473262ba1fc4ec01a7d5a82effbbb6c6084d40dc6f03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Low FeNa is often seen early",
+      "sha256": "78494dd5978a18003c10fe2cd2348751dd9035f4de454750468017c86b8d4052"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/0@3bd6c8f2ae58817185ac42bde58fdbeade7432da84d160a955bc56b0134bf1de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2383",
+      "firstSix": "Intravascular hypovole mia should be the",
+      "sha256": "221179d1aa4b0d248fda852f3f0b040dd47ca92d0805b2f082214de1daa47e8e"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/0@6134063f1a109ceb2adf5d8eac761a9224052f1062ca15e5e5c33984cd9c50da": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Low FeNa is often seen early",
+      "sha256": "78494dd5978a18003c10fe2cd2348751dd9035f4de454750468017c86b8d4052"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/1@14d666c9117f491b82295cfd6f4f4e002f570a2425881bc20fd27b71f5f79bc3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Laboratory blood tests helpful for the",
+      "sha256": "d0f52966db3d1dcd31fa849dcd2943e85173bb28a27eb4879073037897693791"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/1@8ba87719052c707d9d32c9fc14089f4382ac33fcc96edd56b1683e119873c639": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "In general however the therapies are",
+      "sha256": "aaca5672e938dc8d1b47133ec482f149567696fd27522a4baee77a8187f7ef6d"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/2@086e1ce109462f3a17cd1b9f7a94f006f7dedd755785ac9620a9190ee9b01a1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "As discussed previously low anion gap",
+      "sha256": "9f1cad25f00d70297b1676b2eb9616de9478ab07745662faf35391ac5f293a63"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/2@89c9f879bd7417c808562a50cf9f988578ecbdb89dd0b871d49f6d029686c4fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Myeloma can be diagnosed with serum",
+      "sha256": "f15a81ce50b608292dbc1782b179b05c320fcb7164668bd79ea200ad1ba7760c"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/3@305b183f9d3cc59d4b22a89e10b381112ca19b42c8309488fb8c4bee996c9776": {
+      "source": "Harrison 22e",
+      "locator": "p. 2382",
+      "firstSix": "In cases of oliguric AKI the",
+      "sha256": "d34e7dd33e6e5d3fedaf21f6cbb5de0f8c3a01bec29f9b65e402d70ad747b284"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/option/3@a8c363e3947895ead837585e5fffa8624974f3d0b1b4e61027c59efdd1622f1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "Glomerulonephritis may lead to dysmorphic red",
+      "sha256": "b376557f27d895582c56b3e6fe9014a2168174d84b77dbbb22c09251b61f24f4"
+    },
+    "question/mcq-e64696eeed5950bde1b8a46c/trap@04a9dac70da6b19e5e07fd48b2806cd06530ed7209e3cf6d0b3f069f9519a9d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2381",
+      "firstSix": "With prerenal azotemia the FeNa may",
+      "sha256": "6d7c069830919889c7b4fd3ea141b2f5e6a681d0d042826e79ea33ccf98392a5"
     }
   },
   "corrections": {
