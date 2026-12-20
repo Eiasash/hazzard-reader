@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v918",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 21 geriatric neurology, skin, osteoarthritis, hip fracture, and aging physiology practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v917",
       "date": "2026-12-20",
       "changes": [
