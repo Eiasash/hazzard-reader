@@ -354,7 +354,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary>
 
-<strong>About 70%</strong> lack capacity, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>; Silveira et al., 2010)
+<strong>Up to 70%</strong> lose decision-making capacity before death, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>; Silveira et al., 2010)
 
 </details>
 
@@ -366,7 +366,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:5"><summary>An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?</summary>
 
-<strong>Ask if the patient would consider carotid endarterectomy</strong>; if not, or given advanced dementia or poor function, further imaging is unwarranted. (<a href="?chapter=7#p112">p. 112</a>)
+<strong>Ask if the patient would consider carotid endarterectomy</strong>; if not, further imaging is unwarranted; advanced dementia and poor functional status also make the benefit of surgery questionable. (<a href="?chapter=7#p112">p. 112</a>)
 
 </details>
 

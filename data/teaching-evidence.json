@@ -242605,6 +242605,18 @@
       "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
       "source": "Hazzard 8e"
     },
+    "flashcard/ch7-study-3@61e9b7bfa32bfed8c67006c3179b762cb7a27f2538fdf9ec86cc39bb382f1652": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "Up to 70 of older adults",
+      "sha256": "52e7c0512c6e6646cfae458451ea9073c5d4fb18158b278d6a1d5aba233f06e0"
+    },
+    "flashcard/ch7-study-5@6a32de63c3afbde3edcb4419f97e40e9ffef46635af0b89e269bdc2896ed3b56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "If the answer is no further",
+      "sha256": "28a4860bb6e1d8972329786a33ecccb22b625f5671feec10ded2a64dc0ceca3b"
+    },
     "study/38s/sentence/3e0f21c9d3034a6119df@3e0f21c9d3034a6119df877cdd8a5e09eca4c0f463c26235085ca154fe6f5dec": {
       "source": "Hazzard 8e",
       "locator": "p. 570",
@@ -272704,6 +272716,14 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "flashcard/ch7-study-3": {
+      "issue": "hazzard-study#ch7",
+      "change": "44e18bcd7690e2ae23f5e132461e4a03cf96da81004b027e224b0ae1a54c7fe9"
+    },
+    "flashcard/ch7-study-5": {
+      "issue": "hazzard-study#ch7",
+      "change": "e1fe50dbba43126cb71e437c8ec559ed0989cb513ca2918bb7cec1e9a88fd855"
     },
     "flashcard/ch82-study-recall-10": {
       "issue": "hazzard-study#ch82",
