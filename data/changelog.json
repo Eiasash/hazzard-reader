@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v895",
+      "date": "2026-12-20",
+      "changes": [
+        "lane gapsD batch 8 (AGY SHARE): 45 new practice questions (T5, T8, T11)"
+      ]
+    },
+    {
       "version": "v894",
       "date": "2026-12-20",
       "changes": [
