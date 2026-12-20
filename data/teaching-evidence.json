@@ -245467,6 +245467,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/40s/sentence/0be5a0e5ab5e6d9251f0@0be5a0e5ab5e6d9251f035734c4f91b7a775bc22858abc2d735788c00e000752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 601",
+      "firstSix": "Yet there is little evidence that",
+      "sha256": "3b85bb87b9d26428b9fa7f85bd191b649abe3e448fc963b036954ad7b7bec0c3"
+    },
+    "study/40s/sentence/a521acd9de75d0dd8924@a521acd9de75d0dd8924e7cf12e887995035ab35722d7ed2174bd068ef8317a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 594",
+      "firstSix": "Providers and consumers should remember that",
+      "sha256": "a87f2a99e450f82458ca66ab49847c578b7a2a85b807e1faea96a4b1a88a1048"
+    },
     "study/37s/sentence/75389f7362258c08ae9d@75389f7362258c08ae9d75c66841b75e8657bab2cad43911cddd7697e3fce329": {
       "source": "Hazzard 8e",
       "locator": "p. 552",
@@ -255466,8 +255478,8 @@
       "change": "dcc795407ff87febee5e569108f1a1b3199c1eb3d65fe293771bd1455253da7e"
     },
     "study/40s": {
-      "issue": "r4-minor#87",
-      "change": "04932cfa9c4401618408dd92bc5acb1ea008c359c3e10ece8990074c109604b3"
+      "issue": "hazzard-study#ch40",
+      "change": "92bc5e325e0b04db9484ce7f521532dec92fff5b69a9b96da36fc2aa2728b177"
     },
     "flashcard/ch15-study-recall-10": {
       "issue": "r4-held#16",
