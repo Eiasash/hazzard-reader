@@ -211194,6 +211194,906 @@
       "locator": "p. 883",
       "firstSix": "Dementia is the leading risk factor",
       "sha256": "13348ab3243d1113409bb9307da7f33d7a8ed3d8f35f51dd7f516db4f688c2cc"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/opening@ec583c4c33c6126245b94fd053f1775214ab8ecad35cf0ddd5cb7dd22e6aad45": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Evidence of cor pulmonale suggests a",
+      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/0@18f87d9513e16e3a67632abfe3b72629d395911c4a32d2350fae21c010ff3ae3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2278",
+      "firstSix": "APPROACH TO THE PATIENT Obstructive Sleep",
+      "sha256": "66bb699d060987da67913cc41b376f80f33912dbe38a23f21654257722c228a5"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/0@adffa2eb9a1dfca56a80540f0bc748873ca2498fd1de9550599d328254e4dbd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Evidence of cor pulmonale suggests a",
+      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/1@173719b7a500017060f746a54717ea3300af02b351b263a5166ea318128346b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Because patients with heart failure are",
+      "sha256": "cc2b2202f3837fa9c1312b750037371388851d5a2553f4b2c6e0fe19b49a1fa4"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/1@87b6a0647397cfbeed349a3f3bc68be87741d4cc4c6982e3295133944aebe67b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "A multiple sleep latency test or",
+      "sha256": "f191d27eb2df9eef4beaf697bbea329bad2e07ec2e320ef479296f821d8e979c"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/2@2e1b59a3bdd22c0e6473d72b97c71e24a7320caf3a1e883a1e5bcebc5b4dc997": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Evidence of cor pulmonale suggests a",
+      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/2@3b47574c643809878f5506ba2c554ac09f3dfb302ae562558983ab5dcdb2faa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Evidence of cor pulmonale suggests a",
+      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/3@dfe6bdfa865094ae67e262212fd36234e1e9b9c9c1a93c8896418f844f1e8bd8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "In-laboratory PSG also quantifies sleep latency",
+      "sha256": "13229bab2e0e2f2f2cc547b9168171d4ca6fa233b4e73ceee1cce5e3b6edc7fb"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/option/3@f8584c0edd715a562523cafe24823609b1379f5fcdef43418586ba3b47caa65a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2279",
+      "firstSix": "Evidence of cor pulmonale suggests a",
+      "sha256": "372664848e57d5783dbfcf879e35fa33d32e4a8451ec9ea8133c0841a440dce7"
+    },
+    "question/mcq-1abfee151e595e98f33fbcb0/trap@0952a84832558c4ca501fb4011ad10326069b84ad32c4ead916b2a34c65d7eb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2278",
+      "firstSix": "APPROACH TO THE PATIENT Obstructive Sleep",
+      "sha256": "66bb699d060987da67913cc41b376f80f33912dbe38a23f21654257722c228a5"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/opening@e5c28a02f01dc443a7b467d5a0429c0ab91a5784ae412605084fb3a40eebaf49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/0@73538be3d2c6aa68f4524d8d74ef38a60352e5b8c701180e19075d01358bad31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/0@dd3ec2c2c4df9707d2dbdad721aef6def4b5da38e385e75281812af77399e03a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Therefore if not performed recently a",
+      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/1@bb408e8764bd11925987453b5295d2f06d58e858eeedea433bbe35758f92e14b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "bring together and coordinate a multidisciplinary",
+      "sha256": "615ad52dbdefe68074e0cd965dad238db8704c5ac27b21cf69009f3f995a1d4a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/1@c31cf07827a2b52820bec0863b0190e71f859bf3f68d2c14b0a28e0123229d10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/2@7c2eeb7c9b267b8c2ef359bb47cc06e6d782645e9a9eeee1184f383e344eb0a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "A detailed consultation note immediately prior",
+      "sha256": "95a6ce658f7c0014045805f1534e4fb60dcd78af5d8497bbb07ef5640c9c8e8a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/2@d140ce7187513d291342690b5251e3b81121f86e96af7970d2129f2bb8872dcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/3@c27d562c5bcb88cc550acbbf654d07b4bc8d7601c8f1fdf3261b872b5e3eda87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Therefore if not performed recently a",
+      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/option/3@f77b7566ff1ded02c02f196a9e846936fc30f6c381dbb904a1f004f33ad3349d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-1b069d783a774d96945db6b6/trap@a6309556cc5cb64793f1c85335c61e744299a89f796a2182914bacf52c497b08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/opening@a4d23fd7d0578f4809e945bcc8fdd5e5ca5847f68319205401785770acf2dd39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/0@38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/0@d177a96470fe32a6dda2a60ea6dffc20e1de3a98573832c05fffb8fb993265e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Palliative PI care means that the",
+      "sha256": "701df10c565527121c3e87a8f97d66560183fce610d8fdb05d90770c902a5ea3"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/1@1a989f3e12990b6fdeecb494ed57847f25d1d403bcaff0f5c2a0cd864a7ef024": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/1@84e7c5a3b15092584e50c4a57b4766cf1b51f5479623d2088c0c84f9f82b8aba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "PI should be dressed with highly",
+      "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/2@50945940428cb8545f9ceaca04af5b601b5f056a9d6b201f9e34f0fdcf04ae26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/2@8fe4b510ab79cfdb6b65645972aa5abfdd01ba50601bd79f5c70a108495210c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Providing pain medication 30 to 40",
+      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/3@9e43f0a4e547aac2ad56ee8a10e699e6fb7c1704205d892adb481378d42c5bab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/option/3@bab90c61c720ba3de96d5f8412d04e0176afd44aa1c74a04e8b85994e327d70e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Low-dose topical morphine diamorphine has been",
+      "sha256": "7b357fc0e081d0d6f186ab35c7b4665e1de4ae0a40872c0032efd46474c2ecc4"
+    },
+    "question/mcq-23d635465ca08848a7ca722f/trap@8be83e4334d4d255616d628ccb1efe00f1a006b752a28bb1dae7243d2fe7bb9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "PI should be dressed with highly",
+      "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/opening@c849ccc736d41c36258de5df1dbbcd5f2ba91365377b87a52f0dfefbd9ac5808": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/0@3b6800b53e4e3022f57b77c224f22d247ab9fbab0ed3c42bd805484d2115c546": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/0@5446fee5f1d5d0cf5b29ba2cdada65381c160f6480ced04c0a3e74f133e563a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Upper airway neurostimulation is a recently",
+      "sha256": "9cece7a24ce21571ede10a4d80ba4cc305985fb2bdbd5bc5f63de20c2ca9fb40"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/1@ee668cbc75f9b6696868d05739dedaa6929f73dadbd8d59035a8b49e4647c613": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Other procedures that can decrease snoring",
+      "sha256": "eda740a2ed3e7b87d6cd288235ef7075f2e14dd73edb6a79e9edc35aae1ffe15"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/1@f49ccea10d79696a2b9b49411764bc73c875660276953d469bf11d6c1aaf6357": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Current inclusion criteria are moderate to",
+      "sha256": "318cf83d4c393363b672d1bd8744607784c5092370df9e34fa419edc0612447d"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/2@c55ae77fa1dc57573b55edff1564eb7538498ef73681276b5cb2a71720896861": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Supplemental oxygen can improve oxygen saturation",
+      "sha256": "101312b9fbba6d253bc2bbb4b266aa9ef3b87c4e1be1d4e4cbf31412213c8f51"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/3@2b62acd18e631e71403b127fce503b7b9fc834083568d015a419e654d69180d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "These studies predominantly focused on individuals",
+      "sha256": "72079acc4991a8dda9c20d6499ec672a5c54f62d92e6ffa3f22a1576924e25a4"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/option/3@75eac1c3d88cf6c55cebb8bb360bbf2695b9df2f075fb6c4c66b8289d045c753": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-317dc58d5836c99bb41439fe/trap@9e0b856c44eb0d10ec14a7135e7f9be4484f7a40787e45d30861b30a0e96fe58": {
+      "source": "Harrison 22e",
+      "locator": "p. 2282",
+      "firstSix": "Vibrotactile positional therapy devices that emit",
+      "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/opening@8363b215ef30f7b0175d873ecf19bae062365b1f2b4fef9e78e0deeffa01d728": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "5.3 במקרים של אי הסכמה בין",
+      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/0@0c32a847bec941be61fd46686408c676cdc96f487022cc1613eef8438ff26bea": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/0@dfc1403c53f5243d71c366015775b1ecd20b319b5c39902362c72010100c2319": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "אין חובה לקבל מראש אישור מוקד/רופא",
+      "sha256": "8e9103a6d90c3f804476788962e9eedfdf637b0224cb4ed991a54ceebe489453"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/1@a783b9d006cd58096b7328730d7c4f9c9ffb9a79c16cfcb9bd9468b64fdb7e15": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "597ac12d11edd24a544dca83327178f8c4eea3016ed3361355891da079508ae3"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/1@d3fed93c4a84c7578a29783e61be051beacbf225182a05cbd1d71161f29f3d92": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "5.3 במקרים של אי הסכמה בין",
+      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/2@c7770ae38b5016c0d904d7ec999893f3f8a25518b1f0bc86f7283dc806390e56": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/2@f3a24e161411af407e63cb0502560b53d0c3cdc1176deb99fd5a7d7ebe917d14": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "שירותים אלו כוללים פ על י",
+      "sha256": "dbf7e3ea91949dda7da941b37c74d3adb3c2bf0a412e99f9336e31d3212f97b3"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/3@690b5d07f3b15637c1bf368cd806486370fd30377da63b1aa9e7f35ffb8ab4e6": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "שירותים אלו כוללים פ על י",
+      "sha256": "dbf7e3ea91949dda7da941b37c74d3adb3c2bf0a412e99f9336e31d3212f97b3"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/option/3@ce5bde0963c511410d36ae58bd6dfdec58fc4e8d464f936d7a1bfd49a1c34c62": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "5.3 במקרים של אי הסכמה בין",
+      "sha256": "111fe8bce2f56f9dd67da5c87d7644f1b19b9d000350fd3059d41e0d289eb615"
+    },
+    "question/mcq-577bf23ff0404bcfb40fc836/trap@254a934ded2919b89e42ae3802f563572263edaafb24f6ef776ebba6b4ad650f": {
+      "source": "law/ng-0-4-4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "8e37f920361b363d2f4432e91b06e448fa69f151e14ab83d2688e6ac4d54b5cb"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/opening@1af5228004002ec45bff217f76a87a069ec6c3151501719768c9315954398e65": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/0@e76d1532b90d1ff3f04cdd6adc468d7ccf3bc6e455b07e5f1be9ba0e80d0737c": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint arthritis may",
+      "sha256": "d36391e86edf58cf092eec7f2404e5527daf907867a844e0a3e00e8ad0127847"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/0@edf639603c93a57f7aab8c2cba3ab9fdb71a4cd7d92c57655542c22e1cb9c660": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint arthritis may",
+      "sha256": "d36391e86edf58cf092eec7f2404e5527daf907867a844e0a3e00e8ad0127847"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/1@7271c6d7b7f7dd2724d6b568bdf573227627dfe3da52497318350dbcc2b7249e": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Clinically discogenic pain manifests as pain",
+      "sha256": "298c774ba78876db5f34d28b0fc431f113a1f63f7752ec042805b0d887c620ce"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/1@eacc8c1a67e28218ccbef98978bc7d80bca88d326880c1d9e00c89a38137db2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "It is more likely to be",
+      "sha256": "5d8c2791c2873a2985ec9b31819d29214d4eefb0fba7e36905cb6513030c0e5d"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/2@3027cfb74fcff11134bff0e019bd273946fb42ab3b322abb078a44ce08d6c260": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/2@c967e181898a54ee19d8b6e7397dc09891c9d4187b90c7c7bbbaf526b310efd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Pain from the SI joint is",
+      "sha256": "bf11d1a59813722f2becc13226392223225fcfa40f914b11593e1271f2c52e74"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/3@22b20d9fd781564fde22a2fafc53993529496c54b81ff2b06bee7a07120286ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "TABLE 18-1 Distinguishing Characteristics of Nociceptive",
+      "sha256": "1fcf26362f04516a696f7fa156266ee2b16fa6c09619a35c75908d6bceceec19"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/option/3@c1cd12550a4f0831e1d0148ba76a78bce60ccf5145d738ce9835ed631c3f215f": {
+      "source": "Harrison 22e",
+      "locator": "p. 118",
+      "firstSix": "In contrast to nociceptive pain neuropathic",
+      "sha256": "44c581dfc929ac15b1c0b5a75a9232c4d546b9e0a686bed8236c1ff5de1dec38"
+    },
+    "question/mcq-5e042ee5fc22f95c90ace945/trap@0549f640583b6a2ef0615f680cdcd165ed5c246a22270852adcf87147789c32d": {
+      "source": "Harrison 22e",
+      "locator": "p. 119",
+      "firstSix": "Individuals with facet joint pain are",
+      "sha256": "b74970152401f1b5da7212625d203264f81fe704e4d547533d3812e7608882e9"
+    },
+    "question/mcq-62145f451c81055626e2959c/opening@b9e110325b1f2ba1551b320a2723322722ec774de3c33da049af97fd6af66da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/0@536b58410fb7fd0bc61b40297628da7e21d44b0d1cbab53860f8f3f027ac1bdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Active surfaces reduce pressure by periodically",
+      "sha256": "096e8132d58da3d6d9ad4e9db4477ef358176142a9d9b533046f0874ed13110b"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/0@7192167722133ba7d61ea65235ad132c4b8d4539335c4c24cf74f544a6b4a48f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/1@a65cffd2ea791023326ee0a1651429bf6e993bdf299a81dbb74d099ab55a6a25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "This mattress is adequate for the",
+      "sha256": "fdca72abaf2edd03f42d404588dee5c541b639101c6eee7ac32d5fee60fe02e1"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/1@acbef5c254a5ffd3c6316fd81d67ad0f3c2426cc366022c57fe0f0873b648ac7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "For patients at higher risk reactive",
+      "sha256": "ab8c6b879fc7381c070ec987e3683b926a7c5f4c1462b1f4141f211ea654137f"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/2@3611fe714fdc2e4cf39b52bf2b2c78a7f91c78d67f65df6167370612292b2351": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Friction and shearing Use of trapeze",
+      "sha256": "e2eef3a2a834e9dc5979a50727ce9ccd29de084103e7f2849affd79842b4be10"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/2@41e8f5fccb8c225954f9cd411144fde9d3b6fe7065468288b662732ddb5aeb8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Turning sheets and overlays are useful",
+      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/3@2b9783860783ac330e59178b4895814f38ea3b8fc594afe67c9f40ae79881151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "In general active support surfaces are",
+      "sha256": "35340d6d663b24a5714381b78b2445101bb30030bc485d2ca6b0a211a5a1e537"
+    },
+    "question/mcq-62145f451c81055626e2959c/option/3@ede504f3ae2303a962af8289e3557d7adea9b2c76528f3824822b6053d342801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Turning and Repositioning Patients at risk",
+      "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
+    },
+    "question/mcq-62145f451c81055626e2959c/trap@3c0fb11fd188f759835552f9f27ce330f82847709f7364244ee196e2cfac145c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Turning and Repositioning Patients at risk",
+      "sha256": "580f5d7649ff06dc778dc9650579dcf471808602466b414fc4996bead3ae3d32"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/opening@fed1709881cee2c3f207c0f9111b32f14fd0e9cb4697c583b9d85a1276c2a618": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/0@d41480e8d4d573c50e9026b5ad4e7b50050f43c1d53fc4781273fdf1e32212b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Most studies have not found any",
+      "sha256": "06e8342d2269f571eea8e3920bb3bbdbb9f908205790f1d78dcf12d3b3c6d509"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/0@fb7d00c39dc2f3e41105a85ccbcbf1aa52011d154c22b82c12088659151113c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/1@8ae322d6c54ce2517b6863bbb4eefe16d185c8291671b654a0240d6a19dae2ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Ossification of spinal ligaments is often",
+      "sha256": "f3e871553898c8c4979159ff4248d94bd25a48a7d507948321bc63f25adf172a"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/1@9893ce57a84a95714f639f093b29ce9a1734b63f2624eb118213f0c05bb23a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "The condition should be distinguished from",
+      "sha256": "3436c75de48aa7f25400b1c0b94c434db226ba50ea3c7524e5d9ef2735755b21"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/2@03e083a7f62b835c4894d9ad79c0a676775056632104d8db4730573757ab42d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/2@3270c690090f9b89e7e80c4c5f344fe003646202b0dde1d6ac6cbab9dd9548b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/3@167278001b71a60d4dc8f1771a2efe415395718b4c5b8badd59e347be3268cf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "The anterior border of the spinal",
+      "sha256": "9b8383f2bb8a71f4f3824bb3ee5cff36681d1fe73fe40e52ef8ab89973757ab4"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/option/3@5c2d888763b6b88ea3ea2e91e8b23dff242a9807996930396cf528083514ea08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Patients with this condition often have",
+      "sha256": "0ac4e26ff30e9c89b886e33b4015125fb0c2a70778ab00270c0cbdc303544f64"
+    },
+    "question/mcq-66464211f2e151599cb8ec84/trap@8eaad8b510c3bff2b8b66d1114431506f5d1343545de5974fd0b8b21ca3db3a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/opening@e8fa19d4e91d87209c3b5f62d46d6cf6109f270cb72784624ff798a48e4250aa": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ J J4.4 J J J",
+      "sha256": "ef24c60bf973238b707228dbbdaa8fda19e1066acf4d1e943908113c4ee04bc9"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/0@3a3fa1cb1e0f35aec7a6f0db203e4e8abd9c7680b55850c91891d5e582e3b88c": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/0@e20932d5703d1a7d26cb8688c82e263bd556f15c845f5bd8774b748f3d97224c": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JJ J J4.10 J J J",
+      "sha256": "9e6daf350b41f6cbd793e797cc0306d325390291d55f1eb7c1e0d17147af5445"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/1@987a773f7afe31d58db04023388ca4251122025a281bc4d0ae0ec55e23fedb57": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/1@e7df2215a43ea0ba39c3e5da447993e3e2f7cd9957d972204015ed06d1bf2691": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J ח קופ ח Jתודיע JלנציגJ",
+      "sha256": "d4e3675e8c6b38decf69fb3960855207be0948c59e8a04b725e5fff9493788fc"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/2@7562f4f2ff77810fd86d3f9ed9d6661843cdcd375f1801e5df2fda8f967ef18e": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/2@e07c9fea8ab7cced9d6bf89c1c9c9446ebe53e4734b35e638dc8ea7437ed7054": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/3@7e73d7c9140ccf502fb728b26e9a0f1e51b531e96a4a6b7ee51db49a7171edb5": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/option/3@ec10ef5a697c6d637eaec138540e273388605681430423f23185afac085c2862": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-6f77bd6676cba9c546ea44c7/trap@867cd7acc59632d750b450e8bab5768f5551efe048bb67b4daea028a0c522418": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/opening@c2c7ee0013db2b2560303d8362f91c90afff4fcaa82535eda5f7913e15e171ff": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/0@27e648f5cbdf2199daee80b8b7383b9457fdd6720d05245722476f3380e4248f": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 JJ JJ JJ JJ JJ",
+      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/0@3ffb5fb7eff8b6fba0964e35a0a8f03a99d8c09af8016d38eb37872cf7830954": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 JJ JJ JJ JJ JJ",
+      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/1@3b3c4f52bfb7244daf41a994ec7884a20748278f6badcac48f4fe8112ae76b46": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/1@ab4d2fa06b615fdce4a953fb557f0a3b36167a7e6189468ed8b7b04d6c8e847f": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/2@1cf57042f585951361d18f13f6d61922bba5b2ff390f8937a088a486ef85f695": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 JJ JJ JJ JJ JJ",
+      "sha256": "824b2acf3e94d96e46db90442cd7629bd523dcc477ab3d26ca6c9edd83528437"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/2@379a0bae48bc79e912c2a97e58e6d304d82f3a7bd96c759b4858a06037bd898c": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/3@0aab8bf9ef65b0c7b852f35811e6164086b885a1b2498da26f094a9dd0ed53fd": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/option/3@168937de0ce566d1ea05ba1e83e7babec30ba396505cbc7f606b4bb4cba67fa1": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "במקרים Jבהם Jיוגדר Jמטופל J J",
+      "sha256": "9e9c89e04962516b558916256b1f7b0f6b650614a554a9a6aab48f711701272f"
+    },
+    "question/mcq-8b014b2a570b0be32be99689/trap@9cd62d6e2658741e6551f7003b400a8b7f64ef0dc7fc97fe56c68cb691bf6d70": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 JJ JJ JJ J J",
+      "sha256": "821deaaa6f381f25080a013b0489167a7f4af9e21b89c716ace1e4bceeb97502"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/opening@7dfbaea9bd171034c00776a484b1a6f6efc6b6310f3c13ba90c14abac72bfac1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/0@99f9d27028ad360fd7d13bd246cdf42462c24f8c15d461f91e5801443abb9044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Use of occlusive dressings maintains a",
+      "sha256": "793147c1fc4c3da067575f796ddb2bddc364f469141508f6c1a91e920f2d2f17"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/0@a8964e0ad8fe4c27a8158a69270e2f6aed915f88c2ecbd60baf149016d829474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Autolytic debridement is contraindicated in the",
+      "sha256": "c9a3b5ffaecbad4128a1703e8e5da9d691d7a53cefea8503e30d281dd57b887f"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/1@c383c97e5122a4f12db7deab4cdc4346111919e55157cb07822d771225aee064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "bed quickly is important and more",
+      "sha256": "aa67ed0f8c5ef259f89804afac59cd4571a8a8254a18d17baa954fa577dc4424"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/1@f0c1c21efd7fbd93231cacbb88f4d4cb7ab7dcce0158b794c0be29b2faee4ae4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Debridement with enzymatic ointments is faster",
+      "sha256": "8550a541d590bcff7bab250e0694c8e27296515b75c06270a4a80d57d47b4087"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/2@722068e4fff60f2f991cbf877ce85b07606fc411a12862c346e4bd6f70938374": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "This form of debridement is done",
+      "sha256": "e6c77074035da7565a1c806e0bb518768c349b1c14af7078e3fd446446c7da2c"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/2@b99f4b56e4a892b10d66a55eddfe5e6ab9617b2c5391ba81a61898e1e40895b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/3@3bbe37f022e46de218791af9d1ea65442b82618358226cf83e42bd228a7ed048": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/option/3@8482639efca84b15fdc80ad19b6cb009c92bd67ba08b85ab6cf62be2d4e5846f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Surgical debridement involves use of a",
+      "sha256": "f72f5a83523c1c6d0c53b39669447bb9950bfaad4153a443c81c9dd5c8ef84f1"
+    },
+    "question/mcq-903556706471b53d9ce6af6a/trap@5b2a6356801be1f4a100f6ef053ca8a743b4616429db282d664805513c062774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/opening@5ba5021429ab7744487c6eed5b66c91166225472818c651b4fbbc9933748a9ab": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/opening@7bf8436097ae155b382d4f29548c08ddc958af7486dc21ffde0ae0290bc9775d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 מטופל חדש מי שמגיע בפעם",
+      "sha256": "fb530e3f35e83150cb19fe34f4407eeef6ecee43e7f4a278af6e410390b6e72c"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/0@23e5ad5e5b903237e981a32d4b65ecc730acca093d9b5df1fff02ab5012c0be9": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/0@c2a38d9272426657e4b6f8a299169a6bcde0998d754f351102b5017794cb52d2": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/1@31bb573b77366f3b7907df67ae482094ea4b51241d0eb60f35c2b03497b66f6c": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/1@3820e576ee685340cc517a33cb2eea6888bbec18031c2a7fd1c2958b6881552f": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "99c1d8a0f14b2c6353b8cce6ec69bba2fc1fe0d66172c2886e95086b132f1152"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/2@9668e1cb22bd9440cadaf98d7b2cd5fdd48d15aed468fe4bd426c2b0e4a40563": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/2@c97f0b94a123498ee4bb0f54ce54faa8cd20bab6e9dd2b26f991513eb9be7f5a": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 צורך במתן עירוי נוזלים ו/או",
+      "sha256": "9deaa4d9fd41d137034029ed57c7bb352affd895bff328918e6e0ffd3628a9e0"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/3@09601c166156c5fc3e653f8424350186c4c41e1adf820194523baa1fd76c078b": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/option/3@5bb17fa0e48e023eae3cc40bbd296b2d774c9403cc38d5e0afae5a6ce591466d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-b2d81896e3db9f5fc06b5711/trap@ee5bcdc28df3775ac43f07feddb42e0dd9f3f1afb3dc7698e13fecee9cdcb483": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "99c1d8a0f14b2c6353b8cce6ec69bba2fc1fe0d66172c2886e95086b132f1152"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/opening@4455f4942fbb7c20e148122dc8c8722a7c3f1cdd936cb6a3c709dd9716df0ea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "POSTACUTE CARE AND THE NURSING HOME",
+      "sha256": "d681625f2c891bdc4c8fc28c9b5ead80f0ab4a6199b9634d815d17a72da92f19"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/0@2f04ebc3cf5f5f6cdf30f0149287e73b824e5e689644bc4b2e20b84bc9899917": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "The most prevalent of these iatrogenic",
+      "sha256": "fc1385b5835937103552b2fba11c8df35d6aa0fe665a26918cf1d9e77da1255c"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/0@c6ebde869fa50a0b10f5c6807668ac44409a688657b7109eaa6db566eb8a95d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "While these guidelines and quality indicators",
+      "sha256": "78e875cca6eb20461af385a67ed9965ccdc01f67f8c1d4a10cb65fc7924a1c59"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/1@1fe98b7ba6da25c6fb5686e5085f5f151bc802016e15f207bdaa1ccda90d5c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 229",
+      "firstSix": "Specific orders DNR Do not hospitalize",
+      "sha256": "58d398691c616d9a3e45d819c9d18b1fe9e99bc5ef6a8f8d6c01b8566b3b2c4a"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/1@99250ec54d949f859b23ced94d22bc2d9d58bcfef3380858bbac71af31bd3c7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/2@8214f88821ac2808cce41a26daa5f843abea04c3f6206199d497ae41b7a2829b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/2@dc1c61644239146dc414ac75fac6663354c341e92cc6109fc23885b2a06e6dcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 229",
+      "firstSix": "Decision Making Status Capable of making",
+      "sha256": "4422ac97c4bf3b66bd9ea8f5a90ecdb4bed1fd2d4cfe5e33385b09a51b14c6ca"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/3@ad1bd522d5e708a27282afad101331819f6483fcdd5e247672d111be71ea33e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "TABLE 16-5 SOAP FORMAT FOR PROGRESS",
+      "sha256": "4d7e26a16eb7b81e0cc3256fca9bdfa920a03ab07bde8c0d0d6601f090d02104"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/option/3@d117921a1b0b5f40965357fedb455d7fa5023eee8c2546027021c6cc227589e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "Use of such care paths and",
+      "sha256": "28d337148f774b9e18091bf0300bc39bc98998b6a518f845d1a3d8c5dca1361e"
+    },
+    "question/mcq-bfd83ec38ddd69fe0a224cbc/trap@65b69c520b90bc8a79b11e61cebe75789b276be447f21faf31b39176765c7c56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 230",
+      "firstSix": "The most prevalent of these iatrogenic",
+      "sha256": "fc1385b5835937103552b2fba11c8df35d6aa0fe665a26918cf1d9e77da1255c"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/opening@bfd05cbc5ea34a5a9bfd3afebbf629b173d83300db10cef0031039d863b9ac39": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/0@adf7b79a026015446782603f71e9c4054bef5c665682abe1e025737932208129": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/0@be49d7ebfd6ac25d9992ad22a8bbbdf3f97c103a726e22e2f3e1341619cb7000": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/1@5a75d587f79aae35f59a7c778952aabb9af4030d389345fd4aeb46baa5f42833": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Although MRI is superior for contrast",
+      "sha256": "b533cbc3ee67bff6f26e65ea825c7b917952869eb9e88f4a6729af2eab24c687"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/1@7997121596fa5b3907caf63960567f5c78cf66b14609fe904f14e331552e6e36": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/2@52e40ec78207b36ed2a55041a8f0fe7d682996fb68952750591e4fa3b9b89ffe": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/2@6355bc61770758ef23dd786ed5ee2700b05b447cc250a6c0833a496e11c4758b": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "In one review of 9940 patients",
+      "sha256": "7359c3cf94b9293533bd363710e7046925980761ca786bf808bfecb2f6dccd19"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/3@386389463f92dec96c8c87bf7d93b357406486ff1e56aa3a5a8974454e6997d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/option/3@f6cd82bbb6ed025bb1f689521aa1364ecf02e52c51a32f7bcf259929573e3d10": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "MRI is considered the gold standard",
+      "sha256": "cbdf2a9ccfc9aa7bf2f92ad05300fafb038e0f2c8a9236237125fbdeb5b9fb6d"
+    },
+    "question/mcq-e97870cba9cf243bb175d2cc/trap@f4fba57169628d332716a23e9d7e4d14b6ac59da7f3eba8c33400f7cb1f5242e": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Although MRI is superior for contrast",
+      "sha256": "b533cbc3ee67bff6f26e65ea825c7b917952869eb9e88f4a6729af2eab24c687"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/opening@e8efab4c885e80a92b7f6cfd6b4d52c7d4cc8467e230b2cd3ec9de305af15c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/0@7278a9621b37014c250f51ddd3f599e15cb0c26180efd2a78a419cdaba9a13d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Chronic friction injuries can develop and",
+      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/0@e3f38b5080eaa6129dcd1552e89a708ddebf1bdff942f828d7307fafe3ba813a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Stroke degenerative neurologic disease and spinal",
+      "sha256": "1f509a9513e5f9ed55fb66ffb958b4c4704bc2bc6bbebb3c2d4cd6bd6c0a9e71"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/1@7eb328d109f4f9b74ec754b70ed2f814bc1ee042705ac3a5f15f57b530416ebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "The tissue becomes hyperkeratotic and often",
+      "sha256": "8eb217befa1d14399cbb43f9ed2d34543dd6b266afea23388529f407321f1ea8"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/1@a0b8b635e16dac46435b3cabe5331834b080d9115f1d6adb1d147e6df0f1ab2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Chronic friction injuries can develop and",
+      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/2@568b614d27561177ad8900454dfa154e4fdb7c39e8dc30ab2f348439fc894466": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Chronic friction injuries can develop and",
+      "sha256": "32efbdf1c15e46fda2884deca2b4f0400b2a14dc4a26f470a40b5cfa05854d32"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/2@7440327818cc83777d757a657665c4da61ef52d3704b22fc614ce5f036675d49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/3@0d9ec606d473b724b88ae858888c46fca6efe150a7e760996a6982265e533f01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Friction Friction is a superficial force",
+      "sha256": "5c9ae997d917af0d728640f3ba984f16d7bace66557aadd5c2d0c67c31074418"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/option/3@b3e2d81b93b5dcfb501d83bc675f5a1bd07b208179e6e87f3a3881cc4e2426ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 681",
+      "firstSix": "Muscle tissue is metabolically active and",
+      "sha256": "2fd9690475af7dc8b2e27c0ba9ca4383b0f4f264961a0cc7cccce439003fb2e1"
+    },
+    "question/mcq-f0d4fb6a51714fc84a9e00f2/trap@da21becbb857c9afd798a8b213206992cdb85db7280b4935da9f8ff2a029d9db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Stroke degenerative neurologic disease and spinal",
+      "sha256": "1f509a9513e5f9ed55fb66ffb958b4c4704bc2bc6bbebb3c2d4cd6bd6c0a9e71"
     }
   },
   "corrections": {
