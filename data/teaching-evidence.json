@@ -209521,66 +209521,6 @@
       "firstSix": "One of the major limiting factors",
       "sha256": "f6b9a85198c2c0758a7036c07df5dc258d94b9413b281024bf94727cdc476398"
     },
-    "question/mcq-c05729938f09b43f26c4c306/opening@adc61f78e7ebc38ec8aa316f812c18d5e953b11f7fe2d1f3b29ec9c0c62209ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "RESTLESS LEGS SYNDROME AND PERIODIC LIMB",
-      "sha256": "3a797f8b1ed9908ebc0192dbee74dea4ea38587b189effeee9a689f58997c335"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/0@948205f8e4dae898a3db35eb7688c10e011815c4d39265bafc654d339088a01e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "Since PLMS are often seen in",
-      "sha256": "ef317237e77475f70cf6761044741c1de0cddd179852b8dae426de01116ac157"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/0@b9c7f62d815b012fa03ae5fe99c57f943be7d0d0f78df038afba4c16e32c85c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "Periodic limb movement disorder PLMD can",
-      "sha256": "d0e68c0e26bc0d8e1e65c43a6588473a6f3db16658c8ccb50c587433a962af11"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/1@8d6ad0e6ac66ddfbdd2b847ec5194078a1a5556b96e1b2e944d62b07cee137f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "The prevalence of RLS is two",
-      "sha256": "6b95f5ad4735616f63420733afa9809c6e5149ba5d7c81f6195c496b7b8b1b9e"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/1@b6feb2bff5c40d18025fdec972a468ff1c492a36807cea8320a1629410681bb4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "The other defining features of RLS",
-      "sha256": "bd08e702c78c1fad5f75933da00978080aaa4484dbbca990ebf2d4ae45b46de5"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/2@6fdf12ee6a367e06cc5e5a93aa16c54027c30bbd213e5f6f68cf8787fa7b971e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "Since PLMS are often seen in",
-      "sha256": "ef317237e77475f70cf6761044741c1de0cddd179852b8dae426de01116ac157"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/2@91ab2e393052c4362a3bcf7a4414f2f58cee6a6c2e92f45386204a9249743358": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "RESTLESS LEGS SYNDROME AND PERIODIC LIMB",
-      "sha256": "3a797f8b1ed9908ebc0192dbee74dea4ea38587b189effeee9a689f58997c335"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/3@0b98151fb553d5d2500c8ba477962d61b144728eb4343cebcacc2d39b345915e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "This causes pressure build up that",
-      "sha256": "01bc822b65c6f939454905dfd8546804857d6b8c848618ef07c0720c96c393e1"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/option/3@4ce2e897d75baf842f72b2c2ac2d6030907ce2c5e324f0b59d9867cdf17fe7cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "In fact SDB itself may contribute",
-      "sha256": "41a971cd7355c02891f11d2cfe676823b71f4d50d6296a4a4a2e6502c02b452d"
-    },
-    "question/mcq-c05729938f09b43f26c4c306/trap@a1256d12128e57bedadfdec31446e48f4379539b36f1d305057f6253ae6821c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 651",
-      "firstSix": "Periodic limb movement disorder PLMD can",
-      "sha256": "d0e68c0e26bc0d8e1e65c43a6588473a6f3db16658c8ccb50c587433a962af11"
-    },
     "question/mcq-d0731c955c195a0214498bb7/opening@dba67c3127afdbc23d2d7cad64a4c80d43d8abdf56e0d44519e6006a5db00a4c": {
       "source": "Hazzard 8e",
       "locator": "p. 1229",
