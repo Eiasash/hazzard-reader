@@ -240819,15 +240819,15 @@
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/2@6f23473cc06310ee2ced5533e29ed0b97092b6ce35126f1a3b5d1968a1ae84e3": {
       "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "Modafinil and armodafinil central nervous system",
-      "sha256": "141dccc48017f4679ab645638ad055e821097e1850300980ec3eaf20855cd744"
+      "locator": "p. 645",
+      "firstSix": "SDB can be diagnosed when the",
+      "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/2@8cd1df8015a3a70f173fcc2a93c1a44bf1bb6154c518093772ed3759d27d3b5e": {
       "source": "Hazzard 8e",
-      "locator": "p. 650",
-      "firstSix": "Modafinil and armodafinil central nervous system",
-      "sha256": "141dccc48017f4679ab645638ad055e821097e1850300980ec3eaf20855cd744"
+      "locator": "p. 649",
+      "firstSix": "APAP can be used to determine",
+      "sha256": "2a90fb7e86fead2bd35439b025333ac228b8ef8d59069bb43c7717cdeae56128"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6/option/3@435c7166f3c801c3eab49cef433e15a597d0522cd6d78abb1d7c51fcc6deaa2f": {
       "source": "Hazzard 8e",
@@ -241155,9 +241155,9 @@
     },
     "question/mcq-fc59e1c845ad86538bd2a048/option/3@38873710acb48bfbc28f4db78e1b7c151f5c29a078b21c87fc5dd54a2f9df578": {
       "source": "Hazzard 8e",
-      "locator": "p. 818",
-      "firstSix": "Categories of adaptive aids include mobility",
-      "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+      "locator": "p. 949",
+      "firstSix": "FUS does not involve anesthesia and",
+      "sha256": "e295cfc621d4dfcc5d1b039493196aa0a33c80c32949aa1526890482a76f49ee"
     },
     "question/mcq-fc59e1c845ad86538bd2a048/option/3@810bb66d5165dbfc75022046816986e82d1975c52f05697d2f82c8f64e7dd933": {
       "source": "Hazzard 8e",
