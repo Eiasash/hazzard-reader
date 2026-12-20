@@ -244620,6 +244620,24 @@
       "locator": "p. 1127",
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
+    },
+    "flashcard/ch108-study-recall-15@6d2d39d0e65eee87a62dd72a5f094f8d98841e0d1ba81e5e05f2ecfbcc596813": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "Over a quarter of deaths have",
+      "sha256": "3d1f42880f4f4e1c747b01b978aa63a6fd9fe76a700883e418de44c8698affe5"
+    },
+    "flashcard/ch108-study-recall-15@7951fc0d2345d2bae979150836ad6d63ee3553f305f4a6562d09b7d190f455ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "association between frailty measured using the",
+      "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
+    },
+    "study/108s/sentence/7ad5dc203b30d4148957@7ad5dc203b30d4148957ac59ce4e29f7778904b14e05c518b6bc9cadc078d920": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1739",
+      "firstSix": "association between frailty measured using the",
+      "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
     }
   },
   "corrections": {
@@ -248964,8 +248982,8 @@
       "issue": "audit-az-105s"
     },
     "study/108s": {
-      "issue": "r2-pg8#67/69/r2fix/r2fix",
-      "change": "6c9f0c7bce9010f1400a2b3d9526b54eb105974be3b0e73c092a1a87efdc7cd3"
+      "issue": "hazzard-study#ch108",
+      "change": "7cda1367fde13ab670f572758bfbbf5b736d3651b9be19a2261bae9cf475a39a"
     },
     "study/12s": {
       "change": "2c6c6a0180c6efb6142d9d124177018c9b2a0646bd94a772532e44f91c192232",
@@ -270258,6 +270276,10 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "flashcard/ch108-study-recall-15": {
+      "issue": "hazzard-study#ch108",
+      "change": "25a35e6fd29bef7f3db91e4e64bd9b1bd39bd0ffa0f0f63927dfebedf9b233f8"
     }
   }
 }
