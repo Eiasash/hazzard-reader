@@ -248910,6 +248910,36 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/24s/row/9e51830bcabe65a492ba@9e51830bcabe65a492ba0440c58d112f1611c1c547d9903f273f3c772b85ae5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 334",
+      "firstSix": "There is no convincing evidence for",
+      "sha256": "960f7682a80394b539348974ee7dfa5d9d255371712c4395f43e770879825ee2"
+    },
+    "study/24s/sentence/54965a2df3dc58e32643@54965a2df3dc58e326435eff61ad668068298676958555711de349a88961ef90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 334",
+      "firstSix": "This was supported by a 2018",
+      "sha256": "ecf36f69ec4fcb5023e6d4ed620d8f65c4b0d6fa1a8d0a0fa387b1e964fbce61"
+    },
+    "study/24s/sentence/a28c6e0b13f1751cd63a@a28c6e0b13f1751cd63a284d9fcfa8d69fe1ed61815f98955a703b1ee58f8c75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 334",
+      "firstSix": "This was supported by a 2018",
+      "sha256": "ecf36f69ec4fcb5023e6d4ed620d8f65c4b0d6fa1a8d0a0fa387b1e964fbce61"
+    },
+    "study/24s/sentence/aab5e83bdce6fd58ab78@aab5e83bdce6fd58ab78e6c4db75038049e3cabac4a0aaed3aa6fe4f68cd09b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 336",
+      "firstSix": "One reported but uncommon adverse effect",
+      "sha256": "9871e2942b06345558a83fb5a3d46e70692af7348e528ea0cf4e878a493a715f"
+    },
+    "study/24s/sentence/b765b933bbc01efb89bc@b765b933bbc01efb89bcffecabfbf67bee5179653acfc8fd5080f801c3db827e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 338",
+      "firstSix": "There have been case reports of",
+      "sha256": "a1c2d327041d3cbfa1a48defff61cb17120f9a582bade38bd3ab022b49e239a6"
     }
   },
   "corrections": {
@@ -253270,8 +253300,8 @@
       "issue": "numbers-n3#9/10/11/12"
     },
     "study/24s": {
-      "issue": "r4-guide#91",
-      "change": "b42b7752d17643967a627dceef523f4002d64abf2ff5cd354e0fc5d6d3d148c9"
+      "issue": "hazzard-study#ch24",
+      "change": "986a53df7799bc78fc1405a41c0e10b01de9accc14904236d693c4e645532fd5"
     },
     "study/27s": {
       "issue": "hazzard-study#ch27",
