@@ -207139,66 +207139,6 @@
       "firstSix": "There is no standard dosage for",
       "sha256": "380fd6eda26aed0fd7ef50f9a1dd26b6e92472093add0210110b61c10c778e69"
     },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/opening@3894b601489e7e6fe74f6d14c4b09b2943fbff044807b3c2257e946c026069ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Medically complex or cognitively impaired patients",
-      "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/0@a15d08ad2658ffe76b2f23b7a8284000bdeabb3f7f3cca9a72b8f8465bcd8f4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Medically complex or cognitively impaired patients",
-      "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/0@d6c624d816eaf4f24df9e14ae55814884043f46e39480d20a88909db55218198": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "If a patient with major depression",
-      "sha256": "2d873142c7c508740b1e7c1c790f552883b9ba9bcb73c0c3f9822bfc72153697"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/1@2f12f2135d916286c248684e70fb907a4b0f0bc574a41430ebe446e10c7fd159": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Medically complex or cognitively impaired patients",
-      "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/1@522360e6b094b8960402820879ae2744d94c83c716cfbc16da4550a1aab96dff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Kobak KA Taylor L Katzelnick DJ",
-      "sha256": "1ae1687c34de38b5d4fe2801f93cd59eb751ed4fa15397f048e8a4f8dd8d6cfe"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/2@16fb0befa5220079faf680545827f00ade51b2442d192cf57e954c5831592166": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Primary care and specialty providers will",
-      "sha256": "e82c424d631da249c3a558725de73deb0b522387ab38155c002a6b988fcae7d3"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/2@25c8431431fe7c09aeab3fd7e165a4b47ddd7b596c4f0101346f8e4b15f166f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "One of the benefits of the",
-      "sha256": "43458240b3d78a6a4efa64ae59fe0af301745f3270e20f126c456dc6697ce292"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/3@637d402dda4294226262fe64850dde560c5ffd6961bdb4b5b4903f055ac1c2e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "One of the benefits of the",
-      "sha256": "43458240b3d78a6a4efa64ae59fe0af301745f3270e20f126c456dc6697ce292"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/option/3@de0d42c4fb32ea1bfa5c62db82efabdffff4121b96135bf86caf4795d4e20e71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Alleviating suffering including relieving pain supporting",
-      "sha256": "fd9a5031507284f5e59a761780812168b0694cbff68adf5b33072b7bc5328f31"
-    },
-    "question/mcq-25efd4ad5eaccecd9d2c0667/trap@bf202b3e567260b60638d45d497286909641dd3ef81652fd6d0a119de6b56328": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Medically complex or cognitively impaired patients",
-      "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
     "question/mcq-34ff75f3517ac7ad1aa32443/opening@4d4c1b84e7301ae315e7ea2bb25871028d4f492d595b6bfc77598e124da24491": {
       "source": "Harrison 22e",
       "locator": "p. 3459",
@@ -207486,66 +207426,6 @@
       "locator": "p. 1026",
       "firstSix": "The clinical hallmark of delirium is",
       "sha256": "879d6059c8a1879c94614d64edc67ac18a2f760e179d3e922e3b1fe6fbe20f45"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/opening@77277bf237050c59d1701fbb8493744f695931af8354540de377f58f78c043fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "It is difficult to say how",
-      "sha256": "b19f9c7d5255ae604200d94cd905a3acb016452b77c7b6d0c52b5ee437422cc6"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/0@2ebeee033e1e5adca8adb52ad4ccf31c7d6c6bccbf160484a68da91d9680ee89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "If someone has had a single",
-      "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/0@535f041131a7576fcfdcfe3e80cb02b63e4da4f95b277788c610fd762a0479f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "The time frames are not exact",
-      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/1@8662e65175ba3320a082157c1746a2cb783cca61ea2f9e44f9aea000f8daa5fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "In an effort to improve adherence",
-      "sha256": "25a0c37bca7f5dec08abc68dd5f73d9eaf657a53811ac93b1166557212d5e9be"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/1@d9900cc84506eccd876c60123bf0885288a0d636360c17b334abedda456d25b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "The time frames are not exact",
-      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/2@2f289265083981a593312615bb7fb666dec92ee37d5823160cedf49f5cbb9b7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "As a review by Shelton succinctly",
-      "sha256": "e0d9ed0904f5b8d70aa190b049660566c44f37dae428110e849d8700c48b5da8"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/2@8089f33a626539dad44e10e074f723916873c2213f4db25cadc20c1973d98d79": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "If side effects are concerning enough",
-      "sha256": "bb3276447f654c91e8f1813a629eb7b0b3f86adc07776a4a13116004f5d61b1f"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/3@4559c06baa82e19d4b6b999207a06e86af29f7c2d701642eafe3cec5065571c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "If someone has had a single",
-      "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/option/3@58bd21d22af874353ed1cc68541674fe55792c9c76f3c5433af407756ae8c2b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "In this background the only settings",
-      "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
-    },
-    "question/mcq-7b3203f9ed43499a266eccb9/trap@761e0cd5447555207de16738ee5faf2f9b19e2606985e6e7d04d121e2204c833": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "If someone has had a single",
-      "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33"
     },
     "question/mcq-8d68857112a4db68a34a3fe7/opening@d6a4e803c326a44cd5346868d9ff6fe2e273248cad2ce39976da38347dd3780e": {
       "source": "Hazzard 8e",
@@ -208285,66 +208165,6 @@
       "firstSix": "Many patients continue to experience a",
       "sha256": "422344e6e38e1891c5f08e918b6a496e5a24152a6bf497e0f8265d7e3aaf781d"
     },
-    "question/mcq-e259c47619d09992e761ba5a/opening@1365aa820aa66c341a2498b3cc65ec31d0bc2facbac98a587d74da0bed307e5d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/0@4e8f720b32e51658eeb7348fad573d08987ae17eb19a9d3d42179efde7531884": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "or hypertonic saline may be used",
-      "sha256": "0bc3a3a42c746f3ed86c55e6afc7f2c9645bdebdd2a0f17baeebb27f84041c83"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/0@4fc9b506bfa6408b7c9e92c86e5bd62f0e63eb6140e25457da58df170d4dc1e2": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "Two large trials the International Stroke",
-      "sha256": "c4f46c2fd95f298a676515eb51d066439dc4a01955755a69e56107881eb7e1be"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/1@256e8284ca94d3df991e611121e3ad28e2918148803bf8bde33276a80138488e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/1@a55413284d1cb5bf1571bec6e56bc4916b26d5832dcffcfd3a3483207339ccad": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "437 may help to select patients",
-      "sha256": "1a27f1a809ed0b7995c2a953dc769776a0b7219f599e95bef68681e7aa7b041b"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/2@527a3e0dd1f9702297a6f7e6fb1b03eb1242485cb755885701b25d285213abf4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "3442 sIopsOsiq 2130JoInəN FIGURE 438-3 A",
-      "sha256": "4c5df136f54175c9141bc7476af8010faca646fa2333406274fbdf0179687b1d"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/2@f79568b7ee446c699d15c56628e3e961c6649156f2183eb2419bebde9e07dbb8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Patients with minor stroke nondisabling deficit",
-      "sha256": "5b6147215de5bd3119987496cd5f8b60d4d36928b64af6fb953cb340b45d3c04"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/3@7325315de5636c1c090c952caf923e822aefee801957fe55f4070c741718b27f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/option/3@ccedc0bae3799185cddef9146363ba818fa42e629690db9cd2d8642aa4571427": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
-    "question/mcq-e259c47619d09992e761ba5a/trap@796b4b3cd7abbf4ccad13077dac6eece60e613a57d1ec76ff47291cd1f39c5b3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
     "question/mcq-e5af08b2b6e688438dff073e/opening@ffb039f00ce99804c834ad608e61907814e990d9061abf5ae2e61c0091801f50": {
       "source": "Harrison 22e",
       "locator": "p. 3429",
@@ -208506,66 +208326,6 @@
       "locator": "p. 3448",
       "firstSix": "A closely related reversible cerebral vasoconstriction",
       "sha256": "31ddd61f89e39b15011e409443c939bd9965c944789857833ef01ee3a37bfb07"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/opening@b4427c773a3b7cd6e2f3a7b9d98e856608ed090c8c52a8f0ffa7eebc08ee040c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Edema peaks on the second or",
-      "sha256": "53193a5f62c5e0236540b52fe59341dcdbd35edeae12ab85c914293a4b9f0c0e"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/0@08044d76a67e522a156af5f845f1c6384a189d3c5664a3c8df297539f25d4a3d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Fever is detrimental and should be",
-      "sha256": "110ce13ed7d17939f741cfd9611d2c12cc151d85e71bd84484ecd653857c240a"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/0@722f6151d5987a1d1de5e626bbba66e05b76d186f8325132551ecfcf3da80051": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "For patients with onset 6 h",
-      "sha256": "4855705a854276d2f27156485182f109eca46f29a96ab0340d28c6dd14d41408"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/1@188206467b959af08d5ec9ac6417cdf4b5704c002f566ae2b28d0769c2382156": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "288 or concomitant myocardial ischemia or",
-      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/1@993935b18a084a5cd0b83e122c9884a34e08629fee739df38447d9dada06dcbf": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "288 or concomitant myocardial ischemia or",
-      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/2@1050ff389e9c0536a17dbe1fc4c6f275bd060c6378044fd4e4c4a0cb4ba293d4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Edema peaks on the second or",
-      "sha256": "53193a5f62c5e0236540b52fe59341dcdbd35edeae12ab85c914293a4b9f0c0e"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/2@f2363ac5ea73e23c242ada3ed85b3d2b7ba0ffb58091d6c4b086f477d2f646f9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "or hypertonic saline may be used",
-      "sha256": "0bc3a3a42c746f3ed86c55e6afc7f2c9645bdebdd2a0f17baeebb27f84041c83"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/3@25e2a97db1897be33b6b3d3c29c8632006b3a7a81923290538f8746569a2861a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Serum glucose should be monitored and",
-      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/option/3@a5a46f4c6fe079713b01ee8572098a9fa7d3545a2c112d6c74aa0c71c0da42dc": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Serum glucose should be monitored and",
-      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
-    },
-    "question/mcq-f2b5b4529cd265e066bbf4b8/trap@30eafafb2fe7ee02f43f9ede58797aecf5358b093ec582ffa26262dd4eb5b51c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
     }
   },
   "corrections": {
