@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v932",
+      "date": "2026-12-20",
+      "changes": [
+        "86 practice questions now read the way the board writes them: eGFR instead of 'filtration rate', named tests such as ambulatory blood pressure monitoring and head-up tilt testing, and named treatments instead of lay descriptions; explanations corrected where they did not teach",
+        "Myeloma, ulcerative colitis and pneumonia: new questions on choosing myeloma treatment with neuropathy, bone protection when the kidneys are weak, rectal mesalamine, hospital care when medicines are not taken, and a sudden setback that is a pulmonary embolism",
+        "Heart failure and heart rhythm: new questions on chronic thromboembolic disease, simplifying a five-times-a-day regimen, dizziness not caused by slow heart rate, checking a pacemaker after a fall, and anticoagulation in mitral stenosis",
+        "Paget disease and thyroid: new questions on treating Paget disease before knee replacement and a rapidly growing thyroid mass",
+        "Summaries made faithful to the book: Principles of Geriatric Assessment, Mental Status and Neurologic Examination, Long-Term and Post-Acute Care, Medication Prescribing and De-Prescribing, Low Vision, Sexuality in the Aging Woman, Multiple Chronic Conditions, Syncope and Dizziness, Ethical Issues and Peripheral Vascular Disease"
+      ]
+    },
+    {
       "version": "v931",
       "date": "2026-12-20",
       "changes": [

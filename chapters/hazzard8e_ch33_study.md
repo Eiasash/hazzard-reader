@@ -103,7 +103,7 @@ AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas
 
 With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation. They may not be aware that a scotoma is present.
 
-In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment causes large field losses, and progression can cause total blindness.
+In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment can cause larger areas of field loss if not reattached, and diabetic retinopathy can progress to total blindness.
 
 Clinical hallmarks include **fluctuating vision** and sudden hemorrhage. Patients describe sudden bleeding as smoky vision, a dropped veil, or black and red strings.
 
@@ -119,7 +119,7 @@ Cataract is a gradual opacity of the crystalline lens. It reduces acuity and con
 
 Consider surgery when vision loss interferes with lifestyle rather than at a fixed acuity cutoff. Replacing the cloudy lens with an **intraocular lens (IOL)** implant restores normal acuity in most cases. Rarely, clinicians use glasses or contact lenses instead of an implant.
 
-Glaucoma causes optic disc degeneration and progressive peripheral visual field loss. Untreated disease leads to blindness. Restricted peripheral vision impairs reading, writing, and safe ambulation. Patients risk collisions and a **"jack-in-the-box" startle** when passersby appear suddenly.
+Glaucoma causes optic disc degeneration and progressive peripheral visual field loss. Untreated or unsuccessfully treated disease causes peripheral field loss and can lead to blindness. Restricted peripheral vision impairs reading, writing, and safe ambulation. Patients risk collisions and a **"jack-in-the-box" startle** when passersby appear suddenly.
 
 ### Stroke and traumatic brain injury
 
@@ -314,7 +314,7 @@ Never rush orientation in an unfamiliar room, and repeat instructions as needed.
 
 Two adaptation theories guide the timing of vision rehabilitation. **Loss theory** states that patients must first grieve their sighted identity before rehabilitation succeeds. In contrast, stereotype or confidence theory holds that rehabilitation itself reduces stigma-driven anxiety and depression. Attempting to "pass" as sighted can cause social friction (missing familiar faces) and hazards like falls or burns.
 
-Supportive family or caregivers are the **single strongest predictor** of continued device use 1 to 2 years after prescription. This finding comes from a veteran cohort of older men with AMD.
+Supportive family or caregivers are the **single strongest predictor** of continued device use 1 to 2 years after prescription. This finding comes from a study of veterans, most of whom were older men with AMD.
 
 Educating relatives explains confusing behaviors, such as spotting a coin on the floor yet hitting a half-open door. That mismatch reflects peripheral field loss. Support groups and short-term counseling help coping, and assertiveness training reduces depression and improves life satisfaction.
 
