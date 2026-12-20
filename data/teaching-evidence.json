@@ -240378,6 +240378,42 @@
       "locator": "p. 1489",
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
+    },
+    "flashcard/ch51-study-recall-6@da3b61d3e82da61544b506dd349bb9c19f0126f1db9095e7ca76310a6be41b98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "These laboratory tests should be considered",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516"
+    },
+    "flashcard/ch51-study-recall-9@0d805307eae36b567267f3b39ce515b34dfdaf927adf3b56f5917c098d2007d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "flashcard/ch51-study-recall-9@68d23ece9f5a9dac0eebd9bba2f686cc58bfd212c2c3b750a2989ed6c18ec25e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "In osteoporotic patients who require pharmacologic",
+      "sha256": "082fa5e4a6bb725836260f43c5a1b3e1a02406389a5bb5d427827a3e31de8114"
+    },
+    "flashcard/ch51-study-recall-9@97b217cfde9598e956fcebd462e385c6e102c1903be382adb2e577ab2e5a338f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "The amount of vitamin D required",
+      "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7"
+    },
+    "flashcard/ch51-study-recall-9@e4f5c8596dccaed21e04dceb9c7bb8cc33a25a44b65271fc25b3274b19b0f08e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/sentence/58c8d8e0b97a2f41f616@58c8d8e0b97a2f41f616e4b6215197311719f70a42ef2d7c25c9e356fb59f63e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "As many as a third or",
+      "sha256": "b09fb3da1e22d2fc40f08f422761b33d81f07760117f2e28f96d0542a790db82"
     }
   },
   "corrections": {
@@ -244766,8 +244802,8 @@
       "issue": "numbers-n3#38/39/40/41/42/43/44/45/46/47/48/49/50"
     },
     "study/51s": {
-      "issue": "r4-guide.169",
-      "change": "4b6e459d5aaf77d532b0d9d15d4ce3a64d6ba2c106320a7c2b5d35144cdf6319"
+      "issue": "hazzard-study#ch51",
+      "change": "a88d9a9fc56b8350b8a07394ce016ae9f1c9cf4c88ba55e65c8bf2fa3c39dbe2"
     },
     "study/54s": {
       "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
@@ -265976,6 +266012,14 @@
     "flashcard/ch95-study-recall-10": {
       "issue": "agystudy-b4-flashcard-ch95-study-recall-10",
       "change": "5ea3a198182c79215765204930852cbd06eb5ac2662798ed7259f4192275c048"
+    },
+    "flashcard/ch51-study-recall-6": {
+      "issue": "hazzard-study#ch51",
+      "change": "dc3b274ca615ab168544d5663f3a6d5f14adabaf92c70d0ce29200d3e3e430e8"
+    },
+    "flashcard/ch51-study-recall-9": {
+      "issue": "hazzard-study#ch51",
+      "change": "0dcf72bf6247e20966a224e45a8ba9623ebf6c52a3ac027272ec1f9022f94390"
     }
   }
 }

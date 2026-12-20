@@ -13278,7 +13278,7 @@
     "id": "ch51-study-recall-6",
     "chapter": "51",
     "front": "When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?",
-    "back": "Evaluate acute compression fracture, Z-score ≤−2.0, or men to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (p. 768)",
+    "back": "Evaluate acute compression fracture, osteoporosis on DXA (particularly a Z-score below 2 SD), or men to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (p. 768)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-6"
@@ -13317,7 +13317,7 @@
     "id": "ch51-study-recall-9",
     "chapter": "51",
     "front": "What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?",
-    "back": "Calcium 1,200–1,500 mg/day (now 1,000–1,200), vitamin D ≥800–1,000 IU/day are drug adjuncts only; bolus dosing (500,000 IU/year, 60,000 IU/month) increases falls and fractures. (p. 772)",
+    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-9"
