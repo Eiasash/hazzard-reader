@@ -340,14 +340,9 @@ def choice_rules(q):
         faults.add("choices.single-best")
     if len(set(t.strip().casefold() for t in opts)) != len(opts):
         faults.add("choices.duplicate")
-    length = [len(t.strip()) for t in opts]
-    numbers = [len(NUMBER.findall(t)) for t in opts]
     others = [i for i in range(len(opts)) if i != key]
-    # Only a key that stands out as clearly longest fails. Equal or near-equal lengths pass.
-    if length[key] > 1.2 * max(length[i] for i in others):
-        faults.add("choices.longest-key")
-    if numbers[key] > max(numbers[i] for i in others):
-        faults.add("choices.numeric-key")
+    # Length, numbers and words shared with the stem never fail an item on their own: the
+    # 2023-26 papers have them (Eias, 20.12.2026). The blind test decides.
     if hedge_cue(opts, key):
         faults.add("choices.hedge")
     if any(GIVEAWAY.search(t) for t in opts):
@@ -375,9 +370,6 @@ def choice_rules(q):
                  "speci", "clear", "known", "their", "there", "prima"}
     if any(negative & opt_terms[i] for i in others):
         faults.add("stem.rules-out-choice")
-    shared = terms(stem) & opt_terms[key] - set().union(*(opt_terms[i] for i in others))
-    if any(not w.isnumeric() and len(w) >= 5 for w in shared):
-        faults.add("stem.echo")
     return faults
 
 
@@ -714,7 +706,7 @@ def item_rules(q, reference=None, *, revision=True):
 
 
 BLIND_TEST_SCREENS = frozenset({
-    "stem.case", "stem.decision", "stem.recall", "stem.echo", "choices.hedge",
+    "stem.case", "stem.decision", "stem.recall", "choices.hedge",
 })
 
 
