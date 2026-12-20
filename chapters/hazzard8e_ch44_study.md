@@ -335,7 +335,7 @@ All benzodiazepines are **avoid** on American Geriatrics Society (AGS) Beers Cri
 
 Nonbenzodiazepine benzodiazepine receptor agonists ("Z-drugs": zolpidem, zaleplon, eszopiclone) selectively target gamma-aminobutyric acid type A (GABA-A) receptors. Per Beers Criteria, they **slightly shorten sleep onset** with minimal duration gain. They share benzodiazepine harms including delirium, falls, fractures, crashes, and rare complex sleep behaviors. Therefore, Beers strongly advises avoiding them.
 
-> Current practice (not the book): Zolpidem has a boxed warning for complex sleep behaviors. Stop permanently after any episode. Extended-release dosing is 6.25 mg in women and older adults.
+> Current practice (not the book): Zolpidem can cause complex sleep behaviors, such as sleep-walking and sleep-driving. Stop permanently after any episode. Extended-release dosing is 6.25 mg in women and older adults.
 
 ### Melatonin agonists, doxepin, and orexin antagonists
 
@@ -587,7 +587,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-13"><summary>What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?</summary>
 
-<strong>CBT-I is first-line</strong> since sleep hygiene fails [<a href="?chapter=44#p659">p. 659</a>]. <strong>Exit bed at ~20 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. <strong>Set time in bed to sleep +15 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. Advance 15 min earlier at 80%–85% sleep efficiency [<a href="?chapter=44#p662">p. 662</a>].
+<strong>CBT-I is first-line</strong> [<a href="?chapter=44#p661">p. 661</a>]. Sleep hygiene alone is not generally effective for chronic insomnia [<a href="?chapter=44#p661">p. 661</a>]. <strong>Exit bed at ~20 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. <strong>Set time in bed to sleep +15 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. Advance 15 min earlier at 80%–85% sleep efficiency [<a href="?chapter=44#p662">p. 662</a>].
 
 </details>
 
