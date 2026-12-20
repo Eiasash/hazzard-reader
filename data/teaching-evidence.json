@@ -202921,66 +202921,6 @@
       "firstSix": "Caregiver involvement in Alzheimer support groups",
       "sha256": "b52708db7e312281a7e153dc1aea60cf9a726484fb58923a074e96a87e514112"
     },
-    "question/mcq-f43384d1aa36e6e811aab152/opening@54f1c86eb458cc0803cdd3a9f964acfb2dcdeea24b0c3539d39df6eaf8682c39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Within this edition the term dementia",
-      "sha256": "a4c596815fcf8f9dbbe34e5fbb5d3ef8e8fe998065c6fd2762f0f55ed8d04773"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/0@671744edf82582c083e92d2e1b8c7a6d899e1741fe335dcbdbdd3ad4dd895047": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Within this edition the term dementia",
-      "sha256": "a4c596815fcf8f9dbbe34e5fbb5d3ef8e8fe998065c6fd2762f0f55ed8d04773"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/0@d2399bacbb6ae46ec789faad6be4ab65eac5cf89d20bc18fb5995479590beed7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "Changes in personality behavior or comportment",
-      "sha256": "bb64f8921dc160c64053e308aa9447911fa786968b56c9067187fedbfda6f0ec"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/1@135fa0ce11bb6e6ac627104ead532755166f7eadd539ea5aa545813badc21fc2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "Prominent features of behavioral variant frontotemporal",
-      "sha256": "ed405653d6dd25cd66ff960314d07b295340d00f69e2db2f5cb1f5d760306407"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/1@508c36a437c46b3af5642be7515a09aff47cffa64214de6f20e9bc158011ecd0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "Changes in personality behavior or comportment",
-      "sha256": "bb64f8921dc160c64053e308aa9447911fa786968b56c9067187fedbfda6f0ec"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/2@42e35535435f3d8f36174774e5543ca09676f99da169d6906ecfd7fa578f1b61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "Core features of dementia with Lewy",
-      "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/2@f43d8977e336014aa83d2fc84f62a7a2597a1714b058e2c47f0740dbe7103f15": {
-      "source": "Hazzard 8e",
-      "locator": "p. 895",
-      "firstSix": "Active neurologic disease or a medical",
-      "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/3@4e10e8f8de22595171de6258f9051a961dc28898adff6d12f0f54fc5e9365ed7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Within this edition the term dementia",
-      "sha256": "a4c596815fcf8f9dbbe34e5fbb5d3ef8e8fe998065c6fd2762f0f55ed8d04773"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/option/3@660ad21142cb8562f45b57b84e26610a1f2ad9a2eb7d835eedd29755e0d54eaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "In the United States this is",
-      "sha256": "e541b9cd90e646d9243e2b3e31e46e660566d491d6169d81ba1d720d708b6ae7"
-    },
-    "question/mcq-f43384d1aa36e6e811aab152/trap@1142672495fdd5d6a3bb8bb63b978e1e5f42f5d3498e0e7f8e039f6f26ec87d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Within this edition the term dementia",
-      "sha256": "a4c596815fcf8f9dbbe34e5fbb5d3ef8e8fe998065c6fd2762f0f55ed8d04773"
-    },
     "question/mcq-13067389ef3eb120c42f0602/opening@9a49b4c5a879f21213b0966380bd58aeda7959799335833de15850e33a38c88f": {
       "source": "Hazzard 8e",
       "locator": "p. 894",
@@ -203221,66 +203161,6 @@
       "firstSix": "When a cognitive concern is identified",
       "sha256": "4badc017ff1a2ec5bf28736dcbdddf9695b86421a7ce39fd3847f7da7aba3f55"
     },
-    "question/mcq-84e7b2c3001afdbf87f3e552/opening@e2bd100b4b11e5091946ac0dad834e6df7a304be9b6b60067ec48482358dd880": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/0@17b1bce0edab05c72da275665dfa89af819384a6cf1fc0e55bd08e44236dde4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Sporadic cases are the most common",
-      "sha256": "0b70aab9ecdbc576928103aa5bdc1c143306927f6169dff8e22d1301c34e4c19"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/0@5dfc76aa5a2f5c6d7d3c430784cc0192157b5e1f16a47683b753fa0b52ed8dde": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/1@d68f150aa5941fe743151f6e9e2df0719e25992f9c5fe7d88ce1a316bd566e5e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/1@f0e602890160193f27f8f5350e830c67cb9a4731acc0a1f719a2fafd4e6a71ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Patients may present with a triad",
-      "sha256": "f0f168c1084e5230e98c03170e4378107e57e08bbb34d5f06eedc143ffe13533"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/2@305f13e723b560c130cfaa392b6500b733701d0a4527385a4a494f826305e4f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/2@ebf2361f2450677959b75122e67486196107c533c9d91014010fdf3e0c27ab67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Initially there are also often psychiatric",
-      "sha256": "04656ec7cbec5154b717a7711f3a59c8fd7b400fa928ca8517fe5b3652b76c07"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/3@25472423cd7917cfbe152c440bd1ea923aca7aefd94ba075a81a9f9860cea3e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 877",
-      "firstSix": "Albert MS DeKosky ST Dickson D",
-      "sha256": "4635c74f5aa4c451c4e4b16d568eb42b40cb93e72395802334d8e8b0a50308f5"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/option/3@58d9a9cc7aeb1f579a258146d0c3f35cc87c2cd223dc7dcf471c6ba96668cbea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
-    "question/mcq-84e7b2c3001afdbf87f3e552/trap@43292281637d51622212959ad3e20a6adfa2ccbc91da78cff4f55c83c00e2f0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 876",
-      "firstSix": "Early frank neurologic symptoms are not",
-      "sha256": "2dea6bbb775229321f2110530f417498c80f2e9b0ccbfec30a54bb9f0ca0fdf9"
-    },
     "question/mcq-91d58ea10ca0d01cc47987d4/opening@ea8552b8b0b5207503722cc4f5190b2e826dac324fd10f167f2c42e180bc1874": {
       "source": "Hazzard 8e",
       "locator": "p. 900",
@@ -203340,66 +203220,6 @@
       "locator": "p. 900",
       "firstSix": "The memory deficits of AD are",
       "sha256": "22180edce307f5d76ee58d8d3b3c65c11f21a8ecf41ffa8b7dcad12100cba776"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/opening@09b8f27541e8f8379e38beb4eec50fa5d8a49d4315df086784bf315a7ed057d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Close evaluation of eye movements will",
-      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/0@026256d7ed78a7f770f04e544111f04e8ced2835b3a9ecb9467d04a177bca6a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "TABLE 63-5 NEURODEGENERATIVE DISORDERS SYNDROME HISTORY",
-      "sha256": "a39ed338a5e32d5603114459809a2f9529069676fab7e7be4c1aa78b77ebca96"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/0@ee4dd8423b2cda93ec44101d322e71ba8a958dc2916c54741bbf1d6c61ff150f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/1@b0107cc20727c80a9739d73b6b3e314179f47027c24a7bf2f5edc6988b5b8af7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/1@f9d284e3d5c95837bac131bfb791553f8a527d776cdde010b543ab85453c780a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/2@bf42bec83a01e305a94a9e779532631f4939f9297ecb6dbe9d3f95c89aafb475": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Close evaluation of eye movements will",
-      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/2@d8bc233a1ae366a1ee0bf85329fbd3735cc3795c23c6afd58d17cde10eadebb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/3@4ee1ef87881b8e754ece83d38c4c9158eb654b6d0afc3ea1604134d679533986": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "There is no theoretical basis for",
-      "sha256": "a2901246743a4db28449f323543c0a8704cb4c94d7a04bd9943ce1e7369f37ce"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/option/3@57c7f82bfac02b0872960473f775e5ecf48a15352f7806f93ceced70772db451": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Concurrent cortical sensory loss is seen",
-      "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-    },
-    "question/mcq-95125f199b53f6b47a81ef7b/trap@f065428518a68e2acfc5c86b442915a86a4d06482de7d0ce30349bdaab3ce212": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
     },
     "question/mcq-a1f67cc915e84de47a4dc33a/opening@d3ad84f9b30d9ecde8544e474a613953eb7541fcac81c8d7c23634bf5df21b59": {
       "source": "Hazzard 8e",
@@ -203760,66 +203580,6 @@
       "locator": "p. 989",
       "firstSix": "TABLE 63-4 SYMPTOMS IN BEHAVIORAL VARIANT",
       "sha256": "bf170792fa162987be7a414ccc7cf1ad8b17392a981f9711d5c0a6bbc7a4ae92"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/opening@3ed91dcd00c6613bd82ff303bd1bdb42e31b94d218f05de80b07e8a0480ed0c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "SCD is currently defined as a",
-      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/0@7684f4f7ca6ff710258fa053c23a12246b5a55e0e3d38fe36dbde6a10c0b2573": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "SCD is currently defined as a",
-      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/0@bb488683072aad1aa449892ec8504b984509a76d7194bdde7c5cd390f5752750": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Identification of patients with SCD allows",
-      "sha256": "de6bbc5029a3f289e1c386f8931430049a16d31e617e45dc86d22b097ddbc24f"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/1@8914936dbb078c200850a7679def6ba283248bb13b396f1e9d94a331a9f4313d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "For example a healthy older adult",
-      "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/1@ba56a86a4ba8e1a5fc6a37dd8a743d769314d2469d410f6f78c40e26bad350ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "An example would be a business",
-      "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/2@45cddd1f12841c9562194d22b97b60ae6372c301281e543bcdf05879fe95da45": {
-      "source": "Hazzard 8e",
-      "locator": "p. 908",
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/2@8fa5d23dddea10fe72926a5f07a901d1a3db1df82226992cb2290ae977304110": {
-      "source": "Hazzard 8e",
-      "locator": "p. 908",
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/3@750146f188dd69523e35b58798814c4b171d28602d8907ff84669871b4c01782": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Once an individual's cognitive impairment progresses",
-      "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/option/3@e937b0c00f23c12d77a01daec767ceb3f9dc25668f2195d08de9687fc1f4235e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "For example a healthy older adult",
-      "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7"
-    },
-    "question/mcq-db4263f55aae9e7c2530e081/trap@c640482ce8f25ec831a408e9d6d8cebe842241cc2be89f7fcdc35a203f0f3e60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 908",
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
     },
     "question/mcq-e1ef150c3c9a95e91a842c93/opening@aca65b484a753ae22b068455b36e723fe3b05299507a37c180b0a6b72d6261b0": {
       "source": "Hazzard 8e",
