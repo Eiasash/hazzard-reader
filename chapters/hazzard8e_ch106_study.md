@@ -124,7 +124,7 @@ Diabetes mellitus has the strongest comorbid association across all ages. It inc
 
 ### Do not screen or treat
 
-Clinicians should **never screen older adults for ASB** or treat it with antibiotics. Four randomized trials showed treatment does not alter morbidity or mortality. Persistent colonization does not cause renal failure or hypertension. IDSA, SHEA, AMDA, and American Geriatrics Society (AGS) Choosing Wisely all advise against treatment without urinary symptoms.
+Clinicians should **not screen older adults for ASB** or treat it with antibiotics outside a single urologic exception. Four randomized trials showed treatment does not alter morbidity or mortality. Persistent colonization does not cause renal failure or hypertension. IDSA, SHEA, AMDA, and American Geriatrics Society (AGS) Choosing Wisely all advise against treatment without urinary symptoms.
 
 **Whether to screen or treat asymptomatic bacteriuria by group**
 
@@ -201,7 +201,7 @@ UTI is elusive in PALTC residents because baseline urinary symptoms and advanced
 
 ### Surveillance versus clinical criteria
 
-Original and revised McGeer criteria track facility surveillance. SHEA expanded them in 2012 with culture confirmation, yet neither should guide bedside prescribing. Clinical tools require localizing signs and incorporate active monitoring. These include Loeb, Agency for Healthcare Research and Quality (AHRQ), Improving Outcomes of UTI (IOU), and International Delphi.
+Original and revised McGeer criteria track facility surveillance. SHEA expanded them in 2012 with culture confirmation, yet neither should guide bedside prescribing. Loeb minimum criteria guide bedside prescribing using localizing signs, whereas newer tools also incorporate active monitoring. These newer tools include the Agency for Healthcare Research and Quality (AHRQ), Improving Outcomes of UTI (IOU), and International Delphi criteria.
 
 **Long-term care UTI criteria with and without catheters**
 
@@ -210,12 +210,12 @@ Original and revised McGeer criteria track facility surveillance. SHEA expanded 
 | Loeb (clinical) | Acute dysuria, or fever plus ≥1 new urinary sign | Fever, rigors, new delirium, or costovertebral tenderness |
 | AHRQ (clinical) | Loeb criteria, or ≥2 new urinary signs without fever | Fever, flank/acute pain, rigors, dramatic mental change, or hypotension |
 | IOU (clinical) | Dysuria plus hematuria, suprapubic pain, or urgency/frequency; or hematuria plus suprapubic pain | Catheter counts as a warning sign of complicated UTI |
-| International Delphi | Localizing sign plus systemic signs, ≥2 signs, or flank/suprapubic pain | Fever ≥24 hours, rigors, or clear delirium without retention |
-| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs | Surveillance only, requires catheter culture ≥10⁵ cfu/mL |
+| International Delphi | Localizing sign plus systemic signs or CVA/suprapubic pain, ≥2 signs (or 1 very bothersome), or CVA pain plus systemic signs. | Fever ≥24 hours, rigors, or clear delirium without retention. |
+| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs. Requires voided culture ≥10⁵ cfu/mL or in-and-out ≥10² cfu/mL. | Surveillance only; requires catheter culture ≥10⁵ cfu/mL. |
 
 **How to read long-term care UTI criteria (Loeb, AHRQ, IOU, Delphi, McGeer)**
 
-- **Bedside clinical tools (Loeb, AHRQ, IOU, Delphi):** without a catheter, require **acute dysuria** or **fever/systemic signs + new localizing urinary signs**; with a catheter, look for fever, rigors, flank or costovertebral angle tenderness, or new delirium without another cause.
+- **Bedside clinical tools (Loeb, AHRQ, IOU, Delphi):** without a catheter, require new localizing urinary signs (acute dysuria alone in Loeb/AHRQ, multiple localizing signs in AHRQ/IOU/Delphi, or fever/systemic signs with a localizing sign); with a catheter, look for fever, rigors, flank or costovertebral angle tenderness, or new delirium without another cause (IOU flags any catheter as complicated UTI).
 - **Surveillance trap (Revised McGeer):** McGeer/SHEA 2012 criteria exist for **facility surveillance** (and require culture ≥10⁵ cfu/mL with a catheter) — **never** use surveillance definitions to trigger bedside antibiotic prescribing, and investigate non-UTI causes first for isolated delirium or falls.
 
 ![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
@@ -418,11 +418,11 @@ Drug selection in PALTC follows community guidelines with four key adjustments. 
 - Consult facility antibiograms for higher local resistance and narrow therapy to cultures.
 - Dose by glomerular filtration rate (GFR) for altered body composition and clearance.
 - Check polypharmacy interactions, such as cutting warfarin by at least 50% when starting TMP-SMX.
-- Use the AHRQ Situation-Background-Assessment-Recommendation (SBAR) pathway, since no tool proved superior.
+- Adopt a consensus-based clinical algorithm (such as Loeb, AHRQ Situation-Background-Assessment-Recommendation [SBAR], IOU, or International Delphi) that fits facility workflows, since no tool proved superior.
 
 ### Warning signs, pathway, and duration
 
-Evaluate residents with **fever, hypothermia, hypotension, hyperglycemia, or unequivocal delirium** for infection. Also assess noninfectious triggers, and use the Confusion Assessment Method (CAM) to identify delirium. Once delirium is excluded, skip further infection testing unless localizing urinary signs exist. Do not evaluate isolated falls, functional decline, or anorexia for infection.
+Evaluate residents with **fever, hypothermia, hypotension, hyperglycemia, or unequivocal delirium** for infection. Also assess noninfectious triggers, and use the Confusion Assessment Method (CAM) to identify delirium. Once delirium is excluded, skip further infection testing unless additional, more specific signs of infection exist. Do not evaluate isolated falls, functional decline, or anorexia for infection.
 
 When warning signs match UTI, send urinalysis and cultures and start broad-spectrum empiric therapy. If clinical criteria are met without warning signs, guide treatment by prior cultures or antibiograms. When neither applies, start **active monitoring** and hydrate.
 
@@ -611,7 +611,7 @@ If preferences remain unclear, review infection severity and life expectancy wit
 | Non-triggers for UTI testing | Isolated behavioral change (except delirium), falls, anorexia, or cloudy/odorous urine | [p. 1705](?chapter=106#p1705) |
 | Vague symptoms & negative dipstick | Defer antibiotics up to 1 week if stable; stop work-up if leukocyte esterase and nitrite negative | [p. 1704](?chapter=106#p1704), [p. 1707](?chapter=106#p1707) |
 | Treating ASB in delirium | Linked to poor functional recovery (relative risk 1.30 in one study) | [p. 1703](?chapter=106#p1703) |
-| Postvoid residual & catheter swap | Postvoid residual >200 mL (women) or ≥100 mL (LTC) not consistently linked; replace/remove catheter >2 weeks before culture | [p. 1702](?chapter=106#p1702), [p. 1704](?chapter=106#p1704) |
+| Postvoid residual & catheter swap | Postvoid residual >200 mL (women) or ≥100 mL (LTC) not consistently linked. Replace or remove catheters in place >2 weeks before culture. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1704">p. 1704</a></span> |
 | Surveillance fever & leukocytosis | Oral >37.8 °C, repeated >37.2 °C, rectal >37.5 °C, or >1.1 °C above baseline; >14,000 leukocytes/mm³, >6% or ≥1,500 bands/mm³ | [p. 1705](?chapter=106#p1705) |
 | Noncatheter surveillance cutoff | ≥10⁵ cfu/mL (≤2 species voided) or ≥10² cfu/mL (in-and-out catheter) | [p. 1705](?chapter=106#p1705) |
 | Microbiology & LTC resistance | Ambulatory women: 75%–95% *E. coli* (>95% single organism); LTC/catheter: 10%–25% polymicrobial; LTC surveillance UTIs (243 homes): 36% resistant (*E. coli* 50% fluoroquinolone-resistant) | [p. 1707](?chapter=106#p1707) |
@@ -718,7 +718,7 @@ Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated
 
 <details class="study-self-check" data-check-key="106s:recall-11"><summary>Which important TMP/SMX interactions should be recognized?</summary>
 
-<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> raises INR (cut warfarin at least 50% and monitor), worsens hypoglycemia, and risks hyperkalemia in reduced CrCl. (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p. 1711)
+<strong>Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs:</strong> TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [<a href="?chapter=106#p1709">p. 1709</a>]. Monitor INR closely and in most cases cut warfarin by at least 50% for the entire course [<a href="?chapter=106#p1711">p. 1711</a>]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).
 
 </details>
 

@@ -8019,7 +8019,7 @@
     "page": 1529,
     "anchor": "ch97-sellar-mass",
     "front": "A new 1.2-cm sellar lesion appears cystic. Is a hormone-deficiency assessment still needed?",
-    "back": "Yes; large cystic or solid lesions can compress functional pituitary tissue. Assess for hypersecretion plus prolactin, gonadal and thyroid axes, and morning cortisol.",
+    "back": "Yes; large cystic or solid macroincidentalomas (≥1 cm) can compress functional pituitary tissue and need evaluation for hormone deficiency (gonadal and thyroid axes plus morning cortisol). Add clinical hypersecretion screening and prolactin for solid lesions. Refer to endocrinology and follow with sellar MRI every 1–2 years.",
     "questionIds": [
       "mcq-45004e2ebed41355e20fe3ae"
     ]
@@ -12692,7 +12692,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). [pp. 1358–1360]",
+    "back": "Anticholinergics have sole Level 1 evidence [p. 1358]. Black coffee boosts motility within 4 minutes unlike hot water [p. 1360] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [p. 1359]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and increases GI side effects [p. 1359].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -12809,7 +12809,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, and methylnaltrexone) [p. 1378].",
+    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [p. 1378]. Alvimopan is not a treatment for chronic opioid-induced constipation.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -14292,7 +14292,7 @@
     "id": "ch97-study-recall-18",
     "chapter": "97",
     "front": "Why are older adults simultaneously vulnerable to both hyponatremia and dehydration/hypernatremia?",
-    "back": "Relative ADH excess, low GFR, and SIADH drugs cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. (p. 1529)",
+    "back": "Relative ADH excess, low GFR, and SIADH drugs cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. [pp. 1529–1530] [p. 586] [p. 1270]",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-18"
@@ -14318,7 +14318,7 @@
     "id": "ch97-study-recall-20",
     "chapter": "97",
     "front": "How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?",
-    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm with >20 HU warrant multidisciplinary review for immediate surgery or staging (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
+    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses >4 cm that are inhomogeneous or >20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-20"
@@ -14357,7 +14357,7 @@
     "id": "ch97-study-recall-23",
     "chapter": "97",
     "front": "Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?",
-    "back": "Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%); nocturnal/weight-bearing aching pain (40%); check bone-specific ALP or P1NP because monostotic disease spares total ALP. (p. 1541)",
+    "back": "Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%) [p. 1541]. Nocturnal or weight-bearing aching bone pain occurs in about 40% [p. 1541]. Check bone-specific ALP or P1NP when total ALP is normal or liver disease coexists, because monostotic disease may leave total ALP normal or slightly elevated [p. 1542].",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-23"
@@ -18536,14 +18536,14 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: raises INR (cut warfarin at least 50% and monitor), worsens hypoglycemia, and risks hyperkalemia in reduced CrCl. (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p. 1711)",
+    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [p. 1709]. Monitor INR closely and in most cases cut warfarin by at least 50% for the entire course [p. 1711]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1711",
-    "page": 1711
+    "anchor": "p1709",
+    "page": 1709
   },
   {
     "id": "ch106-study-recall-12",

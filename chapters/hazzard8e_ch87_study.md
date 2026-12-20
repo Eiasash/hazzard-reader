@@ -24,7 +24,7 @@ Constipation is difficult or infrequent stool passage, hard stool, or incomplete
 
 ### Diagnostic criteria and subtypes
 
-Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and Level 3 (poor). Hazzard's table requires two of six features on over 25% of occasions for 12 weeks in 12 months. This definition excludes irritable bowel syndrome (IBS) and requires these features:
+Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and Level 3 (poor). Hazzard's table requires two or more features on over 25% of occasions for at least 12 weeks in 12 months. This definition excludes irritable bowel syndrome (IBS), notes loose stools are rarely present without laxatives, and draws from the following features:
 
 - Two or fewer stools weekly
 - Straining
@@ -37,7 +37,7 @@ Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and
 
 **Clinical constipation** captures noncommunicative patients. It means a large hard or soft rectal fecal mass on exam, or colonic loading on radiograph.
 
-Constipation-predominant irritable bowel syndrome (IBS-C) requires pain at least 1 day weekly for 3 months. It also needs over 25% Bristol types 1–2 and under 25% types 6–7. In older adults, IBS-C is a diagnosis of exclusion needing a many-year history.
+Constipation-predominant irritable bowel syndrome (IBS-C) requires recurrent abdominal pain at least 1 day weekly for 3 months, associated with two or more of pain related to defecation, frequency change, or form change. It also needs over 25% Bristol types 1–2 and under 25% types 6–7. In older adults, IBS-C is a diagnosis of exclusion needing a many-year history.
 
 ### Epidemiology and screening triggers
 
@@ -151,7 +151,7 @@ In a 6-month study of nursing-home residents with persistent nonmalignant pain, 
 
 > Current practice (not the book): Avoid strongly anticholinergic drugs in older adults. Avoid antipsychotics for dementia behaviors unless nonpharmacologic measures fail and substantial harm threatens — AGS Beers Criteria.
 
-Oral iron salts constipate in proportion to absorbed elemental iron. Slow-release forms bypass duodenal absorption and irritate the colon less. Intravenous (IV) iron avoids constipation entirely.
+Oral iron salts constipate in proportion to absorbed elemental iron. Slow-release forms have less impact on the large bowel only because they carry iron past the proximal duodenum where absorption is poorer. Intravenous (IV) iron avoids constipation entirely.
 
 ### Diet, fluids, and black coffee
 
@@ -173,7 +173,7 @@ Spinal cord injury causes acquired megacolon in over half of cases. Degenerative
 
 In one study, 56% of outpatients with type 2 diabetes reported constipation versus 30% of controls, and one-third of constipated diabetic patients lack neuropathic symptoms. Acute hyperglycemia blunts the gastrocolic reflex, and immobile diabetic transit reaches 200 ± 144 hours (shortened by acarbose). Glycemic control may matter. Hazzard limits continuous **metoclopramide** to 12 weeks with a 2-week holiday to curb tardive dyskinesia.
 
-> Current practice (not the book): Consult the Israeli metoclopramide (Pramin) prescribing label, which gives separate instructions for diabetic gastroparesis.
+> Current practice (not the book): Avoid metoclopramide in older adults except for gastroparesis and limit the course to 12 weeks for tardive dyskinesia risk (check the Israeli Pramin label) — AGS Beers Criteria.
 
 **Hypokalemia** blunts neuronal acetylcholine stimulation of smooth muscle. Exclude hypokalemia in pseudo-obstruction or volvulus. Hypercalcemia slows neural conduction, myxedema causes gut-wall edema, and 63% of hemodialysis patients reported constipation in one survey. Posterior vaginal wall prolapse (rectocele), not anterior prolapse, raises outlet-delay risk, presumably by mechanical obstruction.
 
@@ -312,7 +312,7 @@ Rectal pain during defecation should raise rectal ischemia as well as commoner a
 
 Check external sphincter squeeze tone. Look for easy entry or anal gaping, which marks low internal tone. An absent cutaneous-anal reflex with perianal anesthesia signals sacral cord dysfunction. Inspect prolapse seated on a toilet if needed.
 
-Perform proctoscopy for internal hemorrhoids or mucosal lesions. Measure lateral perineal descent, which is normally under 4 cm. Examine women for posterior vaginal wall prolapse (rectocele).
+Perform proctoscopy for internal hemorrhoids or mucosal lesions. Assess perineal descent in the lateral position on bearing down, which is normally under 4 cm. Examine women for posterior vaginal wall prolapse (rectocele).
 
 ### Abdominal radiography and specialized testing
 
@@ -378,7 +378,7 @@ Brisk daily 30-minute walking plus 11-minute exercises speed transit in middle-a
 
 ### Biofeedback and toileting dignity
 
-**Biofeedback** retrains pelvic coordination in dyssynergic defecation, with home training matching office care. A Cochrane review of 17 mostly low-quality studies could not pool results; in its largest, biofeedback improved 70% versus 23% with diazepam at 3 months. Its relative risk (RR) was 3.00 with a 95% confidence interval (CI) of 1.51 to 5.98. In a 52-patient study, manometric biofeedback gave 4.6 complete spontaneous bowel movements (CSBMs) weekly versus 2.8 with sham or standard therapy at 3 months.
+**Biofeedback** retrains pelvic coordination in dyssynergic defecation, with home training matching office care. A Cochrane review of 17 mostly low-quality studies could not pool results. In a larger trial, biofeedback improved 70% versus 23% with diazepam at 3 months (RR 3.00, 95% CI 1.51 to 5.98). In a 52-patient study, manometric biofeedback gave 4.6 complete spontaneous bowel movements (CSBMs) weekly versus 2.8 with sham or standard therapy at 3 months.
 
 Electromyography (EMG) biofeedback beat laxatives 80% versus 22% at 6 and 12 months. Its RR was 3.65 with a 95% CI of 2.17 to 6.13. Pelvic strengthening helps outlet delay with descent, though greater perineal descent predicts poorer response.
 
@@ -392,7 +392,7 @@ Electromyography (EMG) biofeedback beat laxatives 80% versus 22% at 6 and 12 mon
 | Timed toileting | All older adults | Post-breakfast gastrocolic reflex plus footstool |
 | Accessible seating | Frail and institutionalized adults | Real toilet or sani-chair, never bedpan |
 
-Osteopathic visceral manipulation may follow failed biofeedback, improving frequency and emptying in stroke survivors. For soiling, teach sphincter exercises: ≥5-second squeezes, half-holds, and quick pull-ups 5 times daily.
+Osteopathic visceral manipulation may follow failed biofeedback, improving frequency and emptying in stroke survivors. For soiling, teach sphincter exercises: ≥5-second squeezes and half-holds at least 5 times daily, plus quick pull-ups at least 10 times daily.
 
 Schedule post-breakfast toileting with a footstool. Provide supported seating on a real toilet or sani-chair, or a chemical toilet when commodes sit unemptied. Always **avoid bedpans**.
 
@@ -435,7 +435,7 @@ In adult meta-analyses, **polyethylene glycol (PEG)** holds Level 1 (good) evide
 
 **Senna** increases luminal fluid and stimulates the myenteric plexus; mouse studies show no myenteric nerve damage. It proved safe at 20 mg daily for 6 months over age 80. Senna works well alone in weak sphincters and causes melanosis coli, while cascara adds 2.6 stools weekly.
 
-Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation) share the same active metabolite. Avoid phenolphthalein and castor oil. Bulk laxatives (psyllium, less-bloating methylcellulose, calcium polycarbophil) help irritable bowel syndrome, diverticulitis, and hemorrhoids. Bran tablets risk iron and calcium malabsorption, and all bulk agents risk impaction when fluids are low.
+Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation) share the same active metabolite. Avoid phenolphthalein and castor oil. Bulk laxatives (psyllium, less-bloating methylcellulose, calcium polycarbophil) ease irritable bowel syndrome abdominal pain, limit diverticulitis flare-ups, and ease painful defecation with hemorrhoids. Bran tablets risk iron and calcium malabsorption, and all bulk agents risk impaction when fluids are low.
 
 **Discourage docusate sodium**, which lacks colonic motility effects even at 300 mg daily. Combined with danthron, it also increased incontinence.
 
@@ -447,7 +447,7 @@ Polyethylene glycol needs no bacterial activation. It resolved impaction in 89% 
 
 Oral mineral oil lubricates stool. However, it risks **lipoid pneumonia** on aspiration and fat-soluble vitamin loss.
 
-> Current practice (not the book): Use polyethylene glycol early with or after fiber. Reserve bisacodyl or sodium picosulfate for rescue under 4 weeks — AGA/ACG chronic idiopathic constipation guideline. Avoid oral mineral oil in older adults — AGS Beers Criteria.
+> Current practice (not the book): Use polyethylene glycol early with or after fiber. Use bisacodyl or sodium picosulfate short term (≤4 weeks) or as rescue therapy — AGA/ACG chronic idiopathic constipation guideline. Avoid oral mineral oil in older adults — AGS Beers Criteria.
 
 ### Rectal disimpaction and enemas
 
@@ -465,7 +465,7 @@ Tenapanor inhibits sodium/hydrogen exchanger isoform 3 (NHE3) in younger adults 
 
 Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs 29%, RR 1.43), and methylnaltrexone. Transanal irrigation (50.4% response), colectomy, and bilateral transcutaneous tibial nerve stimulation (44 adults ≥65) lack broad geriatric trial evidence.
 
-**Prescription secretagogues for constipation: mechanisms and geriatric evidence**
+**Newer prescription agents for constipation: mechanisms and geriatric evidence**
 
 | Drug or class | Mechanism | Geriatric dose and evidence |
 | --- | --- | --- |
@@ -477,7 +477,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Naldemedine / naloxegol | PAMORAs for opioid constipation | RR 1.51 (52% vs 35%) / RR 1.43 (42% vs 29%) |
 | Methylnaltrexone | PAMORA for opioid constipation | Option for refractory opioid-induced constipation |
 
-> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline. Reserve alvimopan for postoperative ileus — FDA alvimopan label.
+> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline.
 
 ### Stepwise treatment regimens
 
@@ -490,7 +490,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Ambulant chronic constipation | Psyllium 1–3×/d with fluids, or bedtime senna 1–2 tabs | Step to senna 1–3 tabs, then sorbitol or lactulose 15 mL/d (≥3/wk) |
 | High-risk patients | Bedtime senna 2–3 tabs plus sorbitol or lactulose 30 mL/d | Add polyethylene glycol 0.5–2 sachets/d if persistent |
 | Colonic impaction with obstruction | Daily arachis oil retention enemas until clear | Give oral laxatives only after obstruction resolves |
-| Colonic impaction without obstruction | Daily tap-water enemas plus PEG 0.5–2 L/d (2–3 sachets) | Clear slowly with senna plus sorbitol/lactulose if stairs limit access |
+| Colonic impaction without obstruction | Daily tap-water enemas plus PEG 0.5–2 L/d or 2–3 sachets | Clear slowly with senna plus sorbitol/lactulose if stairs limit access |
 | Outlet delay | Manual clearance plus phosphate or tap-water enemas | Glycerin then bisacodyl suppositories; oral agents only for hard or infrequent stool |
 
 Pair every regimen with unhurried post-breakfast toileting. For **ambulant chronic constipation**, start psyllium 1–3 times daily with fluids. Use bedtime senna (1–2 tablets) when fluid intake is poor. Step up to senna (1–3 tablets) then sorbitol or lactulose 15 mL daily, targeting ≥3 comfortable stools weekly.
@@ -499,7 +499,7 @@ High-risk patients need bedtime senna (2–3 tablets) paired with sorbitol or la
 
 ### Disimpaction nuances and algorithm differences
 
-Without obstruction, combine daily tap-water enemas with polyethylene glycol 0.5–2 L daily (2–3 Movicol sachets). Use this regimen only when toilet access is easy. When stairs limit toilet access, clear gradually with higher-dose senna plus sorbitol or lactulose before high-risk maintenance.
+Without obstruction, combine daily tap-water enemas with polyethylene glycol 0.5–2 L daily or 2–3 Movicol sachets. Use this regimen only when toilet access is easy. When stairs limit toilet access, clear gradually with higher-dose senna plus sorbitol or lactulose before high-risk maintenance.
 
 For outlet delay, clear manually plus phosphate (or tap-water) enemas, then step glycerin through bisacodyl suppositories. Save oral agents in outlet delay for hard or infrequent stool.
 
@@ -522,7 +522,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 *[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution.]* [p. 1373]
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019); FDA alvimopan label</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
 
 ## Book quirks
@@ -647,7 +647,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
 
-<strong>Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes</strong> (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). [<a href="?chapter=87#p1358">pp. 1358</a>–<a href="?chapter=87#p1360">1360</a>]
+<strong>Anticholinergics have sole Level 1 evidence [<a href="?chapter=87#p1358">p. 1358</a>].</strong> Black coffee boosts motility within 4 minutes unlike hot water [<a href="?chapter=87#p1360">p. 1360</a>] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [<a href="?chapter=87#p1359">p. 1359</a>]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and increases GI side effects [<a href="?chapter=87#p1359">p. 1359</a>].
 
 </details>
 
@@ -701,7 +701,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
 
-<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>].
+<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>]. Alvimopan is not a treatment for chronic opioid-induced constipation.
 
 </details>
 

@@ -50,8 +50,8 @@ Include CSM in routine syncope evaluation unless a **carotid bruit** is present.
 | --- | --- | --- |
 | Initial / classic / delayed OH | Fall within 15 seconds (initial), ≤3 minutes (classic), or >3 minutes (delayed) | Stop offending drugs, salt/fluids, compression, midodrine or fludrocortisone |
 | Cardioinhibitory VVS | Pause ≥3 seconds or heart rate <40 beats per minute (bpm) for >10 seconds | Counterpressure, consider dual-chamber pacing if >40 years |
-| Vasodepressor / mixed VVS | Systolic blood pressure (BP) drop ≥50 mm Hg (or 30–50 with symptoms), heart rate ≤10% drop | Counterpressure maneuvers, orthostatic training, fluids |
-| Carotid sinus syndrome | Pause ≥3 seconds or systolic BP drop ≥50 mm Hg on CSM with syncope | Dual-chamber permanent pacing |
+| Vasodepressor / mixed VVS | Vasodepressor: systolic BP drop ≥50 mm Hg (or 30–50 with symptoms) and HR drop ≤10%. Mixed: HR falls without dropping below 40 bpm for >10 s or pausing >3 s, and BP usually falls before HR. | Counterpressure maneuvers, orthostatic training, fluids |
+| Carotid sinus syndrome | Pause ≥3 seconds or systolic BP drop ≥50 mm Hg on CSM with syncope or presyncope | Dual-chamber permanent pacing |
 
 **How to read syncope subtype cutoffs**
 
@@ -145,7 +145,7 @@ no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for i
 | CRT dyssynchrony tier | LVEF and ECG criteria | New York Heart Association (NYHA) class and clinical setting |
 | --- | --- | --- |
 | Highest likelihood | LVEF ≤35%, sinus rhythm, left bundle branch block (LBBB), QRS ≥150 ms | NYHA class II, III, or ambulatory IV |
-| Moderate likelihood | LVEF ≤35%, LBBB QRS 120–149 ms or non-LBBB ≥120 ms | Sinus rhythm NYHA II–IV (non-LBBB <150: III–IV), AF pacing, RV upgrade >40% |
+| Moderate likelihood | LVEF ≤35%, LBBB QRS 120–149 ms or non-LBBB ≥120 ms. | Sinus rhythm NYHA II–ambulatory IV (non-LBBB <150 ms: III–ambulatory IV). Also AF pacing or RV upgrade >40%. |
 | Moderate (ischemic) | LVEF <30%, sinus rhythm, LBBB, QRS ≥150 ms | Ischemic cardiomyopathy with NYHA class I |
 | No benefit | Non-LBBB with QRS <150 ms | NYHA class I–II, or frailty limiting survival <1 year |
 
@@ -157,7 +157,7 @@ no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for i
 
 ### TAVR conduction injury and end-of-life care
 
-Transcatheter aortic valve replacement (TAVR) causes new LBBB in 19% to 55% and high-degree AVB in 10%. Half of these may resolve before discharge. Pace new symptomatic AVB with hemodynamic instability before discharge. Pace persistent post-TAVR AVB before discharge. Monitor prolonged PR or new block because up to **30% with new LBBB** develop delayed high-degree AVB.
+Transcatheter aortic valve replacement (TAVR) causes new LBBB in 19% to 55% and high-degree AVB in 10%. Half of these may resolve before discharge. Pace new symptomatic AVB with hemodynamic instability before discharge. Indications for pacing persistent asymptomatic LBBB are evolving. Monitor prolonged PR or new block because up to **30% with new LBBB** develop delayed high-degree AVB.
 
 > Current practice (not the book): Implant a permanent pacemaker when complete or high-degree AVB **persists for 24–48 hours** after TAVR, whatever the symptoms. — European Society of Cardiology (ESC) cardiac pacing guideline, 2021.
 
@@ -329,7 +329,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 
 | Anticoagulant | Standard and reduced AF dosing | Renal and clinical notes |
 | --- | --- | --- |
-| Warfarin | Target INR 2–3 for mitral stenosis [[p. 1203](?chapter=77#p1203)]. Target INR 2.5–3.5 for a mechanical mitral valve or a mechanical aortic valve with AF [[p. 1161](?chapter=75#p1161)]. | Required for valvular AF; switch to DOAC if INR unstable [[p. 1203](?chapter=77#p1203)] |
+| Warfarin | Target INR 2–3 for mitral stenosis [[p. 1203](?chapter=77#p1203)]. Target INR 2.5–3.5 for a mechanical mitral valve or a mechanical aortic valve with AF [[p. 1161](?chapter=75#p1161)]. | Required for valvular AF. Switch to a DOAC in nonvalvular AF if INR is unstable [[p. 1203](?chapter=77#p1203)]. |
 | Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 years, ≤60 kg, creatinine ≥1.5 mg/dL (133 µmol/L) | Usable in dialysis per ACC, preferred by Beers in NVAF |
 | Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
 | Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
@@ -392,7 +392,7 @@ Incidental asymptomatic nonsustained ventricular tachycardia (NSVT) warrants che
 | Primary (ischemic) | >40 days post-MI or >90 days post-revascularization on GDMT | LVEF ≤35% (NYHA II–III) or LVEF <30% (NYHA I) |
 | Primary (post-MI NSVT) | Prior MI with NSVT and inducible sustained monomorphic ventricular tachycardia (VT) at EPS | LVEF ≤40% |
 | Primary (nonischemic) | Nonischemic cardiomyopathy on GDMT | LVEF ≤35% (NYHA II–III) |
-| Secondary | Nonreversible VT or ventricular fibrillation (VF) arrest, structural sustained VT, or inducible syncope | No LVEF cutoff |
+| Secondary | Nonreversible VT or ventricular fibrillation (VF) arrest, structural sustained VT, or unexplained syncope with EPS-inducible sustained VT/VF | No LVEF cutoff |
 
 > Current practice (not the book): Primary ICD timing requires ≥40 days after MI and ≥90 days after revascularization. The 2017 AHA/ACC/HRS guideline uses LVEF ≤30% for NYHA I and meaningful survival >1 year — AHA/ACC/HRS ventricular arrhythmia guideline, 2017.
 
@@ -422,7 +422,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | CHA₂DS₂-VASc stroke risk (0–9) | 0: 0%, 1: 1.3%, 2: 2.2%, 3: 3.2%, **4: 4.0%/yr**, 5: 6.7%, 6: 9.8%, 7: 9.6%, 8: 6.7%, 9: 15.2% | [p. 1202](?chapter=77#p1202) · 2024 |
-| CHA₂DS₂-VASc cut-off | **≥2 men, ≥3 women** (max 9); 2 pts: age ≥75 or stroke/transient ischemic attack (TIA)/embolism; 1 pt: heart failure (HF), hypertension, age ≥65, diabetes, female, vascular | [p. 1202](?chapter=77#p1202), [p. 1203](?chapter=77#p1203) · 2025, 2020 |
+| CHA₂DS₂-VASc cut-off | **≥2 men, ≥3 women** (max 9). Two points: age ≥75 or stroke/transient ischemic attack (TIA)/embolism. One point: heart failure (HF), hypertension, age 65–74, diabetes, female, vascular. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2020</span> |
 | HAS-BLED score | 0–2 low, **3–9** high; 1 pt each: **hypertension**, liver/kidney disease, stroke, bleed, labile international normalized ratio (INR), >65 yr, antiplatelets/anti-inflammatories, alcohol | [p. 1202](?chapter=77#p1202) · 2025 |
 | Apixaban (nonvalvular atrial fibrillation [AF]) | **5 mg** twice daily (21% lower stroke, 31% lower major bleed) [[p. 1205](?chapter=77#p1205)]. Reduce to **2.5 mg** twice daily if ≥2: age ≥80 yr, weight ≤60 kg, or creatinine ≥1.5 mg/dL (Eliquis FDA label). Hazzard prints weight <60 kg [[p. 1205](?chapter=77#p1205)]. Usable at creatinine clearance (CrCl) <15 mL/min [[p. 1203](?chapter=77#p1203)] | [[p. 1203](?chapter=77#p1203)], [[p. 1205](?chapter=77#p1205)] · <span class="exam-chip">2025</span>, <span class="exam-chip">2023</span>, <span class="exam-chip">2020</span> |
 | Warfarin INR (valvular AF) | Target **INR 2–3** regardless of CHA₂DS₂-VASc for moderate-to-severe mitral stenosis (Table 77-8 prints 2–3 for all valvular AF) [[p. 1203](?chapter=77#p1203)]. Target **INR 2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)] | [[p. 1203](?chapter=77#p1203)], [[p. 1161](?chapter=75#p1161)] · <span class="exam-chip">2024</span>, <span class="exam-chip">2023</span> |

@@ -64,15 +64,15 @@ Maximum breathing capacity (MBC) falls with FEV₁. Resting arterial oxygen (PaO
 
 In COPD, closing volume exceeds FRC and air trapping can persist at rest. Tachypnea from exertion, pain, anxiety, hypoxemia, or heart failure prevents full emptying. This triggers **dynamic hyperinflation**, raising intrinsic positive end-expiratory pressure (PEEPi). The flattened diaphragm then worsens breathing work and drives dyspnea.
 
-Reduced hemoglobin-adjusted diffusing capacity (DLCO) is the earliest gas-exchange clue to emphysema. Advanced disease progresses to hypoxemia, hypercapnia, pulmonary hypertension, and cor pulmonale. Healthy aging also slows mucociliary clearance and cerebrovascular carbon dioxide (CO₂) responsiveness. This raises dead space and work of breathing during exercise.
+Reduced hemoglobin-adjusted diffusing capacity (DLCO) is the earliest gas-exchange clue to emphysema. Advanced disease progresses to hypoxemia, hypercapnia, pulmonary hypertension, and cor pulmonale. Healthy aging also slows mucociliary clearance and cerebrovascular carbon dioxide (CO₂) responsiveness. Together, these age-related respiratory changes raise dead space and work of breathing during exercise.
 
 ### Histopathology and biologic aging
 
 Three structural lesions coexist across COPD phenotypes in varying proportions. Each lesion contributes to airflow limitation and chronic symptoms:
 
-- **Large-airway mucus hypersecretion:** Goblet cell hyperplasia and neutrophilic inflammation define chronic bronchitis. Patients have cough and sputum ≥3 months/year for 2 consecutive years, with bronchiectasis in up to 30%.
+- **Large-airway mucus hypersecretion:** Goblet cell hyperplasia and neutrophilic inflammation define chronic bronchitis (cough and sputum ≥3 months/year for 2 consecutive years). Bronchiectasis occurs in up to 30% of patients with COPD as an additional cause of chronic cough and sputum.
 - **Small-airway remodeling:** Inflammation, mucus exudates, and peribronchiolar fibrosis affect bronchioles 2 mm or smaller. These airways are the major site of airflow obstruction.
-- **Emphysema:** Alveolar destruction removes small-airway tethering, lowers recoil, and forms bullae larger than 1 to 2 cm. Patterns are centrilobular (smoking), panacinar (AAT deficiency), and paraseptal; bronchoconstriction worsens flares.
+- **Emphysema:** Alveolar destruction removes small-airway tethering, lowers recoil, and may form bullae larger than 1 to 2 cm. Patterns are centrilobular (smoking), panacinar (AAT deficiency), and paraseptal; bronchoconstriction worsens flares.
 
 ![Figure 81-1: Cellular processes determining chronic bronchitis and emphysema (p. 1240)](hazzard8e_ch81_figure81-1.webp)
 
@@ -128,9 +128,9 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 
 | Diagnostic standard | Obstruction cutoff | Severity bands and older-adult performance |
 |---|---|---|
-| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70. | Percent predicted ≥80%, 50%–79%, <50% (37.7% labeled). Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). |
-| ATS/ERS LLN | FEV₁/FVC <5th percentile | Legacy ≥70%, 50%–69%, <50% (stops at age 80, 19.2% labeled) |
-| GLI Z-score | FEV₁/FVC Z-score <−1.64 | Z ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe (15.4% labeled) |
+| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70. | FEV₁ percent predicted ≥80%, 50%–79%, <50% (37.7% labeled). Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). |
+| ATS/ERS LLN | FEV₁/FVC <5th percentile. | Legacy FEV₁ ≥70%, 50%–69%, <50% (19.2% labeled). Reference equations stop at age <80. |
+| GLI Z-score | FEV₁/FVC Z-score <–1.64. | FEV₁ Z-score ≥–1.64 mild, <–1.64 to ≥–2.55 moderate, <–2.55 severe (15.4% labeled). |
 
 **How to read COPD spirometry diagnostic standards (Table 81-5)**
 
@@ -171,7 +171,7 @@ Tailor maintenance and add-on therapy by predominant clinical phenotype. Key phe
 
 ### Medical burden and polypharmacy hazards
 
-Patients average 3.7 chronic conditions and 35 filled prescriptions yearly. Cognitive impairment tracks oxygen dependence and physical limitation. Avoid high-risk polypharmacy hazards in older adults:
+Patients average 3.7 chronic conditions and 35 filled prescriptions yearly. Cognitive impairment tracks oxygen dependence and physical limitation. Watch for high-risk polypharmacy effects in older adults:
 
 - **Opiates and benzodiazepines:** Depress ventilation and raise aspiration risk.
 - **Statins and β-blockers:** Statins risk muscle myopathy, while β-blockers can worsen heart failure or bradycardia.
@@ -209,7 +209,7 @@ Physical barriers also disrupt delivery. Weak grip impairs pressurized metered-d
 
 ### Device selection algorithm
 
-Device choice depends on cognition, caregiver support, command-following, and PIF. Dry powder inhalers (DPIs) require PIF above 45 L/min, whereas soft-mist inhalers (SMIs) need a gentle breath. If an impaired patient lacks caregiver help, weigh nonuse risk against benefit.
+Device choice depends on cognition, caregiver support, command-following, and PIF. Dry powder inhalers (DPIs) require PIF above 45 L/min, whereas soft-mist inhalers (SMIs) need a gentle breath. If an impaired patient lacks caregiver help, weigh improper medication use risk against benefit.
 
 ![Figure 81-2: Algorithm for inhaler selection by cognition, teach-back, caregiver support, and PIF (p. 1248)](hazzard8e_ch81_figure81-2.webp)
 
@@ -229,7 +229,7 @@ Stable COPD is treated stepwise up to triple therapy plus a rescue inhaler. **In
 - **Short-acting β₂-agonists (SABAs):** Use albuterol or levalbuterol as needed for rescue. Watch for tremor, reflex tachycardia, arrhythmia, hypokalemia, and hyperglycemia in heart disease or asthma.
 - **Ipratropium:** Systemic absorption is low, though four-times-daily dosing hurts adherence. Cautions include dry mouth, bradyarrhythmia, narrow-angle glaucoma, urinary retention from prostatic hyperplasia, and severe constipation.
 - **Long-acting β₂-agonists (LABAs):** Maintenance agents include formoterol, arformoterol, indacaterol, salmeterol, olodaterol, and vilanterol.
-- **Long-acting muscarinic antagonists (LAMAs):** Options include tiotropium, umeclidinium, aclidinium, glycopyrrolate, and revefenacin. Prefer a LAMA first, stop ipratropium, keep a rescue SABA, and monitor heart risk for 30 days.
+- **Long-acting muscarinic antagonists (LAMAs):** Options include tiotropium, umeclidinium, aclidinium, glycopyrrolate, and revefenacin. Prefer a LAMA first, stop ipratropium, keep a rescue SABA, and monitor heart risk for 30 days after starting a LABA or LAMA.
 
 > Current practice (not the book): GOLD 2027 starts a LAMA in Group A. Use LABA+LAMA in Groups B and E, avoiding LABA+ICS. Consider triple therapy in Group E at ≥300 cells/µL.
 
@@ -369,7 +369,7 @@ Selected severe emphysema patients may receive lung volume reduction surgery (LV
 
 | Intervention | Ideal or referral criteria | Contraindications and risks |
 |---|---|---|
-| Surgical LVRS | Heterogeneous upper-lobe emphysema, FEV₁ <50%, RV >150%–200%, abstinent, post-PR | Avoid if FEV₁/DLCO <20% + homogeneous, chronic bronchitis, regular steroids, weight extremes |
+| Surgical LVRS | Heterogeneous upper-lobe emphysema, FEV₁ <50%, RV >150%–200%, abstinent, post-PR. | Avoid if FEV₁ or DLCO <20% predicted with homogeneous emphysema. Also avoid with chronic bronchitis, regular steroids, or weight extremes. |
 | Bronchoscopic LVRS | Severe emphysema, complete fissures, no collateral ventilation | Option for homogeneous emphysema; up to 30% pneumothorax, infection |
 | Lung transplantation | FEV₁ and DLCO <25%, PaCO₂ >50 or PaO₂ <60, BODE >5, pulmonary hypertension, ≥1 hypercapnic or ≥3 severe flares/yr | BMI >35 kg/m², recent cancer, active tuberculosis, >65 relative, >70 higher 30-day/1-year death |
 
