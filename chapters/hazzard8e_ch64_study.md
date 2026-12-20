@@ -14,7 +14,7 @@ Harrison's textbook uses GCS scores to classify TBI as mild (13–15), moderate 
 
 A useful history records age at injury, mechanism, acute imaging, and cumulative exposure. Ask specifically about contact sports, military service, and physical abuse. Repeated subconcussive blows matter even without diagnosed concussions.
 
-Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later. Outcome depends on injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
+Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later. Outcome may be substantially influenced by injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
 
 ### All-cause dementia versus Alzheimer disease
 
@@ -91,7 +91,7 @@ Behavioral and mood symptoms are more common in younger patients. Motor and cogn
 
 Examination screens for LBD, parkinsonism, and language deficits. Clinicians also check for fasciculations or motor neuron disease to identify alternative or coexisting causes.
 
-Every patient needs neuropsychological testing of memory, attention, language, and visuospatial function. Routine laboratory tests and brain magnetic resonance imaging (MRI) are also standard.
+Every patient needs neuropsychological testing of memory, attention, language, and visuospatial function. Routine laboratory tests and brain magnetic resonance imaging (MRI) could also be considered.
 
 Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
 

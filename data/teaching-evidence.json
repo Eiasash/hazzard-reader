@@ -245467,6 +245467,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/64s/sentence/13b10d3209ff59cb3e85@13b10d3209ff59cb3e857a59501c68f9327ad59e51a4436c10cfa1a324e015bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1000",
+      "firstSix": "Routine labs and an MRI brain",
+      "sha256": "4a43b08d63d360dc3848844e02eeb3504a9ecdcc87df730cdb47f79243b44a09"
+    },
+    "study/64s/sentence/1e51b0ab6a2ad97b136f@1e51b0ab6a2ad97b136f4eaa5be6bacf3fefb5d16bfd416f2d35404fcc160aa7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 999",
+      "firstSix": "Other factors that may exert substantial",
+      "sha256": "7cbdfe53225bc9a592cad2b17960f8a605385e84fc2d62584728079fd62434cf"
+    },
     "flashcard/ch56-study-7@a6ab278e6e1f17987b65fdeb6577e349bc8929bb064b2da0e3973bcc54e87a32": {
       "source": "Hazzard 8e",
       "locator": "p. 840",
@@ -254480,8 +254492,8 @@
       "issue": "r2-pg4#88"
     },
     "study/64s": {
-      "change": "8f4bed26f0117e7279fc4bc94c8c71c3b57a48f6313cfb5bf591883c704840c7",
-      "issue": "r2-pg4#67/r2-pg4#68/r2-pg4#70"
+      "issue": "hazzard-study#ch64",
+      "change": "c8ad52fb5476f896c444e4acf30d5478f5b6352bd8b2924662b315a66d3be82b"
     },
     "study/H55s": {
       "change": "d615cfbdc054e23508a664ee3b33ff4b1e4fe28e5481f0b503f50940231c1c7f",
