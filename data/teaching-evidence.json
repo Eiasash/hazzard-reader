@@ -207985,66 +207985,6 @@
       "firstSix": "A third cranial nerve palsy particularly",
       "sha256": "ef00812486a3d55722774c69238186126c73a62031d438a336fab451bbdb3ebe"
     },
-    "question/mcq-cef12bdaaa2ef338c82416f7/opening@cbaf1fb2a80e66d066616c98990a8f824fa854f6f5e1a9cb3a20317124570c58": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "If the patient is alert it",
-      "sha256": "95bd8f6a7da3409f503fedb6bc4703454eb8eabcb076fa033e303751760ac678"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/0@69508d79d20d424cc469f46e7596bbdaa54fa252607c3958104f2c010a49e4a2": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "Prior to definitive treatment of the",
-      "sha256": "50d18fe0fa9db1b9079b70bbeda31a0e2e044668de0fca98f1b86f37223643bc"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/0@ce8d465d4583ba051a6407ad654fde8d685d7f26f28878261c5cbcba4a10c767": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "Goal-directed therapy to target euvolemia is",
-      "sha256": "081bd94be1eb57d1690fb6aa888bd34ef07c64276cf0df5edf09e0c541555929"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/1@3708297741854f5e3f0e28b5b2db91bcca6e52136cfb404cdb0a6b86638bab74": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "TREATMENT Subarachnoid Hemorrhage Early aneurysm repair",
-      "sha256": "059f54553bf1f7461a9d8b6842db4da5a9d81b26bd3fd8108048b42499a9b112"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/1@a36f13c0fd17a4808e9130ac3f119aa07eeec284e56e571d4325aef7924f7c61": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "The early medical management of SAH",
-      "sha256": "169db08fc36d4b6a6787d30a987e5316e119bde90d6e2180c20a3329c4fef5c6"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/2@5990d030e8cdd202b616f13b656e89ca223102293300ac061aef4277ffa0415c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "If the patient is alert it",
-      "sha256": "95bd8f6a7da3409f503fedb6bc4703454eb8eabcb076fa033e303751760ac678"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/2@8b3afa2742a3a02258cea2919f529bc333bbccb5460bda5aa14f84a44a928bae": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "If the patient has a depressed",
-      "sha256": "f8e151bf6002ea7b4940d5fe60233d4ae30d75d4d37e094d06852cd72129aaa3"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/3@111158588b9367c9c300d7ed60a5c124bbbd4f3d81296f53329ae07df318cbd6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "Prior to definitive treatment of the",
-      "sha256": "50d18fe0fa9db1b9079b70bbeda31a0e2e044668de0fca98f1b86f37223643bc"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/option/3@bdd4c6692fd5d59e7342161b6f1bfc232c8a1e989b5ec9efcbb3453778e58172": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "If the patient is alert it",
-      "sha256": "95bd8f6a7da3409f503fedb6bc4703454eb8eabcb076fa033e303751760ac678"
-    },
-    "question/mcq-cef12bdaaa2ef338c82416f7/trap@96563a534da1138c55d16bdf531e0540b1e8b310eab3d9aebea45529794a5322": {
-      "source": "Harrison 22e",
-      "locator": "p. 3460",
-      "firstSix": "The early medical management of SAH",
-      "sha256": "169db08fc36d4b6a6787d30a987e5316e119bde90d6e2180c20a3329c4fef5c6"
-    },
     "question/mcq-db0a388e9e21a81d861b5752/opening@4cde10652ad13b2626b9dd308076f06ba065221ed3ef2542e82468cffccaa336": {
       "source": "Hazzard 8e",
       "locator": "p. 961",
