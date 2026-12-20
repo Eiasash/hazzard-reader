@@ -246943,6 +246943,42 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/39s/row/e947dc8302a826b5d035@e947dc8302a826b5d035a2f7ad44fcb6f462b3368c05bf187cda17348575ab4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "study/39s/sentence/19e78e1164f83b25a41b@19e78e1164f83b25a41b9f518285c510922706df7d00fa2d103780fbe344ce03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "Under basal conditions overall SNS activity",
+      "sha256": "94e0910cb4c1daa76649c200d46a274d56ad57b3c18a175a44240509499f8511"
+    },
+    "study/39s/sentence/2852ee22e88f0242af23@2852ee22e88f0242af23d82d0b663c931404cc943d9472aac94dbffee9c9e514": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Frank heatstroke is defined clinically as",
+      "sha256": "b80833f7317bfd47b087fbc7ea7538c7135a2e5700251eaf0586509a1bb28943"
+    },
+    "study/39s/sentence/489f87cdd5a468bc7b85@489f87cdd5a468bc7b858b6ec83692fa576de8f62cb3594e3ec61bd0d42bca5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 582",
+      "firstSix": "For example assuming the upright posture",
+      "sha256": "85f4119905ea43e11ce61e12a521d4262e743989ae4807ebaa7fdbe73b206e8e"
+    },
+    "study/39s/sentence/89b5145608920062e2e6@89b5145608920062e2e69e7265d8a1492d59571f3e5a503b1499ce04a1f4a5ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "While ECG monitoring is necessary central",
+      "sha256": "b7cd36248f2727d422ab85ee08a01c83732e62d16a6ff1d020a22d248c323498"
+    },
+    "study/39s/sentence/b9549df9005199f85f0f@b9549df9005199f85f0f8883cfe8f5d6efac2b6c9936574af60a39d5634813b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "Medications that may contribute to volume",
+      "sha256": "0225ecef98cc001997d1037946f1f22c3861ab6d1d227a0156ec257c4dd16885"
+    },
     "study/29s/sentence/7582ce25a1b33cb2a403@7582ce25a1b33cb2a4039a3ce62557f1beab06e3b922078380fcfe1375d2629c": {
       "source": "Hazzard 8e",
       "locator": "p. 399",
@@ -258224,8 +258260,8 @@
       "change": "6eaf95c9629036eecad4534a262bc336c096a2c0321e2900571a0b8d032717ff"
     },
     "study/39s": {
-      "issue": "r2-pg1#97",
-      "change": "6c56de1a7922a37ba5cbb3fcf830234d56e57692b31e5d29de9a572ea0860b93"
+      "issue": "hazzard-study#ch39",
+      "change": "1a2a50d9f9e93e40054e1bf0211021df07bae3dc6e21f10d79b87f38701af5b1"
     },
     "study/89s": {
       "issue": "hazzard-study#ch89",
