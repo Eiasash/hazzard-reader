@@ -182392,12 +182392,6 @@
       "firstSix": "Medical Therapy for Female Sexual Dysfunction",
       "sha256": "3d5cfce2e927b6a60541e1e6291266b710d2acb0242faf5aa2fadb8cec3bf888"
     },
-    "study/35s/sentence/d75978bec2be47505cc2@d75978bec2be47505cc2f348a29353671a890f0b7e259152fdbb20ca71c4c2b1": {
-      "firstSix": "1 INDICATIONS AND USAGE ADDYI is",
-      "locator": "section: results[0].indications_and_usage",
-      "sha256": "a38fa9fea26434e8062ee1d8b4d0e69f5f08d347a1d06f83bf9a31fb281218ff",
-      "source": "guidelines/FDA-label-Addyi-flibanserin-Sprout-2025-openFDA.json"
-    },
     "study/36s/row/ae6b2e79aa7e69a998b0@ae6b2e79aa7e69a998b0a50eb9c4bf7eb5f2f67942be4362e4eb9bf3b2e9b461": {
       "firstSix": "Before starting pessary treatment consider vaginal",
       "locator": "section: 1.7.8",
@@ -248910,6 +248904,12 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/35s/sentence/6b534cf485546301d4d0@6b534cf485546301d4d0e6619f0009e9fb7860da0af2acbeb41b1310a68fff08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 523",
+      "firstSix": "Neither drug has been approved for",
+      "sha256": "f1d34385b1e63a9bfd2b46c3462dbe738e003368b7f928bef5e34833da65335b"
     }
   },
   "corrections": {
@@ -252886,8 +252886,8 @@
       "issue": "r2-pg4#74/r2-pg4#75"
     },
     "study/35s": {
-      "issue": "r4-minor#86",
-      "change": "05de55e7180a26f0497218c212d7a8cf2044e9baa0a137f99a54a1a0a6d4caf3"
+      "issue": "hazzard-study#ch35",
+      "change": "f1cc4de9625002a2d60bd6ea1c3edbb5ed2754e334b75ddf3a6f3ca25845a589"
     },
     "study/38s": {
       "issue": "hazzard-study#ch38",
