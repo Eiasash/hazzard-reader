@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v915",
+      "version": "v914",
       "date": "2026-12-20",
       "changes": [
-        "Add 60 practice questions on ECG reading, arrhythmia, blood counts, anemia, endocrine, valve disease, heart failure, thyroid, blood pressure and fainting."
+        "Add 19 community care, COPD, and geriatric sleep practice questions with verified evidence."
       ]
     },
     {
