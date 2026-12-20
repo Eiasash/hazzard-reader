@@ -9896,7 +9896,7 @@
     "id": "ch73-study-recall-14",
     "chapter": "73",
     "front": "Can a restrictive/pseudonormal filling pattern or a regional wall-motion abnormality be dismissed as normal aging?",
-    "back": "No; pseudonormal/restrictive filling means HF and wall-motion abnormalities (0.4% F, 0.5% M) are abnormal. Delayed relaxation (S4 >75 y) is expected; e' is load-independent.",
+    "back": "No; pseudonormal/restrictive filling is more specific for disease (pseudonormalization marks the tip into HF) and wall-motion abnormalities (0.4% F, 0.5% M) are abnormal. Delayed relaxation (S4 >75 y) is expected; e' is load-independent.",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-14"
@@ -9930,7 +9930,7 @@
     "id": "ch73-valves-sclerosis-regurg-septum",
     "chapter": "73",
     "front": "What separates normal aging from disease in valvular regurgitation, aortic sclerosis, and the atrial septum?",
-    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. Disease: aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a hypermobile septum is linked to PFO or ASD.",
+    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. May simulate disease (questioned as normal): aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Likely disease: gross mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a thin, hypermobile atrial septum is linked to atrial septal aneurysm, PFO, or ASD.",
     "questionIds": [
       "mcq-e5cc2cb095584f3c6b127a3d",
       "mcq-383b8e2c7d2822050725e688",
@@ -17456,7 +17456,7 @@
     "id": "ch73-study-recall-8",
     "chapter": "73",
     "front": "How do cardiomyocyte number, stem-cell repopulation, cell size, and lipofuscin change across the lifespan?",
-    "back": "Cardiomyocytes fall 50% as loss exceeds stem-cell repopulation; surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of cell volume. (p. 1116)",
+    "back": "Cardiomyocytes may fall 50% as loss exceeds stem-cell repopulation. Surviving cells enlarge heterogeneously (largest stress-vulnerable), and lipofuscin reaches up to 10% of myocyte volume in very old hearts. (p. 1116)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-8"

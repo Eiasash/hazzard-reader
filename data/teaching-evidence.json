@@ -4495,18 +4495,6 @@
       "firstSix": "Aortic valve sclerosis conversely is accompanied",
       "sha256": "0e53fca9b631349ea44713b5814e2fb890a882a022064bc0c2eca51960cb24ee"
     },
-    "flashcard/ch73-valves-sclerosis-regurg-septum@a04e3931eb70a36247c349f8f5fe0f10ccdab60f7a726a352d276a66375544c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1119",
-      "firstSix": "It is present in up to",
-      "sha256": "a42737af804c17693b8b4249487743692d9bcb8403317386a6b4afb18292de04"
-    },
-    "flashcard/ch73-valves-sclerosis-regurg-septum@d3925e53408a7df1ae16dbbe8aa7b152699dd26823e6e1c0556ab93487d71fe8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1119",
-      "firstSix": "The relationship between age-related degenerative changes",
-      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
-    },
     "flashcard/ch74-age-and-bleeding@0ffbc11a65a637cee40a05fe33d023e69a52d81b82f8d064be5fb433976c19aa": {
       "source": "guidelines/FDA-label-Effient-prasugrel-openFDA.json",
       "locator": "section: geriatric_use",
@@ -186368,18 +186356,6 @@
       "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
       "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
     },
-    "study/73s/row/927f6b0caf9a98687970@3b996ed484b4f3af2e695c24d673f276767d50b18e161ce5937fb79926c8c9a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1122",
-      "firstSix": "In highly screened older adults to",
-      "sha256": "a5c727b54fe2a1426a5b55182fc1e37fab63da03606a063d843c31711e190902"
-    },
-    "study/73s/row/927f6b0caf9a98687970@b7fd0976183272b0ec856c82731e8baf0f041005a1b684102177e1063dec3f05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1122",
-      "firstSix": "At exercise testing isolated ventricular ectopic",
-      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
-    },
     "study/73s/row/a43cb586c3eb631c0e8a@a43cb586c3eb631c0e8aeaba183a04f15fc2233cead5c27c8990d5b0096b97fe": {
       "firstSix": "In human cohort studies cross-sectional comparison",
       "locator": "p. 1124",
@@ -244123,6 +244099,54 @@
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
     },
+    "concept/aging-heart-fibrosis-and-sinoatrial-pacemaker-loss@9aa561cbf8e8f517b79c24e7189958f6f1ecb5f80dd9101b3cb647d62c2ce5c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Calcium reuptake into the SR is",
+      "sha256": "3faf242c1bcbcfca4e97393529ff44987ebde692f5f84bdc625115b9e137d14a"
+    },
+    "flashcard/ch73-study-recall-14@2043a59564d730bd5ecdbf4fa527a39d403aa5b776bc139337c5614f0b9c921a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1124",
+      "firstSix": "In the CHS the prevalence of",
+      "sha256": "b839b7119a6dffb47f357b522a5b65926decf389188ab58123e396c7f3b6a8fc"
+    },
+    "flashcard/ch73-study-recall-8@8d219c056893f85712c9318c687cd8b65646e80ec83b8888770a1a42e26cd6fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Lipofuscin occupies up to 10 of",
+      "sha256": "b6743ae855089472699a9725f5f7e2c5f141a2c2ee9f6965a683cd25dd6149ce"
+    },
+    "flashcard/ch73-study-recall-8@c24dea1949b8ece22417ddb8519d76573d6cd0ab845ef7e147dc27343ef285df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "The total number of cardiomyocytes may",
+      "sha256": "2b6884fdf215e911404ed9cb94c5e87965a8f9f94242553e52a9636bdd43e366"
+    },
+    "flashcard/ch73-valves-sclerosis-regurg-septum@222506e5efbdb02140f3f83ac0391075ebf7d483a299525a77e12bb2d41bf499": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
+    },
+    "flashcard/ch73-valves-sclerosis-regurg-septum@9b6fe7a0d55e94b6517b7e24879024fcf71e5018d945e643ddb693e27ded41db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "It is present in up to",
+      "sha256": "a42737af804c17693b8b4249487743692d9bcb8403317386a6b4afb18292de04"
+    },
+    "study/73s/row/adc681e6938d8d39ecfa@86c358dcbcf805296cbbb41f1186a3d44892e006525c18383acb288a2c3a1263": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "In highly screened older adults to",
+      "sha256": "a5c727b54fe2a1426a5b55182fc1e37fab63da03606a063d843c31711e190902"
+    },
+    "study/73s/row/adc681e6938d8d39ecfa@b7fd0976183272b0ec856c82731e8baf0f041005a1b684102177e1063dec3f05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1122",
+      "firstSix": "At exercise testing isolated ventricular ectopic",
+      "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
+    },
     "study/107s/row/3973ae45845b4148f2d7@3973ae45845b4148f2d7862528b7c04b4ee6153a0c625878f78d30fa7cd034e3": {
       "source": "Hazzard 8e",
       "locator": "p. 1722",
@@ -250812,8 +250836,8 @@
       "issue": "numbers-n1#4/54/122/123"
     },
     "study/73s": {
-      "issue": "r5-follow.4",
-      "change": "4f37e7683179d322f28f1db1361483f543cea50536397bcc0d5e3c3d6106a700"
+      "issue": "hazzard-study#ch73",
+      "change": "05db26de64210e3902f3e17cc1ea82940cf7f537b5bb89dff9d07ad15eb015e8"
     },
     "study/76s": {
       "issue": "r4-guide#53",
@@ -252008,8 +252032,8 @@
       "issue": "audit-az-ch72-surrogate-standards"
     },
     "flashcard/ch73-valves-sclerosis-regurg-septum": {
-      "issue": "r4-minor#24",
-      "change": "f646546f40c04dbc1ce384687b1861a091d32e4a5ffc496df064ba63b0a75dfe"
+      "issue": "hazzard-study#ch73",
+      "change": "176548732fc2e5eb92b5d81c51b2fb410370ae7acebd25e186c6bab631df357f"
     },
     "flashcard/ch74-age-and-bleeding": {
       "issue": "r2-fc#56",
@@ -272766,6 +272790,18 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "concept/aging-heart-fibrosis-and-sinoatrial-pacemaker-loss": {
+      "issue": "hazzard-study#ch73",
+      "change": "5a1eabda568a2a353543957e13bca8611ffb4cae8e64c3d042480b4dc84039fa"
+    },
+    "flashcard/ch73-study-recall-14": {
+      "issue": "hazzard-study#ch73",
+      "change": "7b0fafdbac24d38ad74c97efa511251128e7d8e39c6217b993c1fdf10456a7e2"
+    },
+    "flashcard/ch73-study-recall-8": {
+      "issue": "hazzard-study#ch73",
+      "change": "5c83af29c8c9b4e02394d8bfc6fe6f01381e1a689947e3df7674be1578e4f965"
     },
     "flashcard/ch7-study-3": {
       "issue": "hazzard-study#ch7",
