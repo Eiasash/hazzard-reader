@@ -70,7 +70,7 @@ Self-management is a health behavior that succeeds more often when linked to per
 | :--- | :--- | :--- |
 | **Health Belief Model** (**1950s**) | Perceived susceptibility and severity; perceived benefits and barriers; cues to action; self-efficacy | Several components are validated, though it does not capture every aspect of behavior |
 | **Transtheoretical Model** (**1982**) | **5 stages**: precontemplation, contemplation, preparation, action, maintenance (people cycle back and forth) | Most cited in smoking cessation and exercise; matches counseling to readiness |
-| **Social Cognitive Theory** | Observational learning, reinforcement, self-control, self-efficacy, reciprocal determinism | **Most widely used theoretical basis** for current self-management support interventions |
+| **Social Cognitive Theory** | Observational learning, reinforcement, self-control, self-efficacy, reciprocal determinism | **Probably the most widely used theoretical basis** for current self-management support interventions |
 | **Social Ecological Model** | **5 levels**: individual, interpersonal, organization, community, public policy | Conducive environments (affordable food, safe walking, transport) enable lasting change |
 
 ### Three chronic disease management frameworks
@@ -101,7 +101,7 @@ Older adults vary widely in health and function. <a href="?chapter=25#book-figur
 
 1. **Younger or fit, functional older adults with few chronic conditions**: these patients closely resemble single-disease randomized controlled trial (RCT) participants. Disease-based guidelines apply as consistent with care preferences, aiming to prolong life with few trade-offs.
 2. **Older adults with rising conditions, impaired function, and high treatment burden**: this middle group has no imminent life-limiting illness. Neither single-disease nor palliative guidelines fit well. Diverse short- and intermediate-term goals require Patient Priorities Care (PPC) and Current Care Planning to weigh trade-offs.
-3. **Advanced disease (last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief. Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
+3. **Advanced disease (may be in the last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief. Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
 
 ### Why single-disease trials do not generalize to multimorbidity
 

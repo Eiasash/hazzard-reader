@@ -213,7 +213,7 @@ In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median
 
 ## Hepatocellular carcinoma: local and systemic therapy
 
-Primary liver cancer is the second leading cause of cancer death worldwide. Curative-intent therapy for hepatocellular carcinoma (HCC) is often underused in older adults, even for solitary <3 cm lesions. **Barcelona Clinic Liver Cancer (BCLC)** staging guides therapy:
+Primary liver cancer is the second leading cause of cancer death worldwide. Curative-intent therapy for hepatocellular carcinoma (HCC) is often underused in older adults, even for solitary or <3 cm lesions. **Barcelona Clinic Liver Cancer (BCLC)** staging guides therapy:
 
 - early tumors (stages 0–A): resection, transplantation, or ablation
 - intermediate multinodular tumors (stage B): transarterial chemoembolization (TACE)

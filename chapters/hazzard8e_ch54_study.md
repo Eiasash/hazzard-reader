@@ -114,7 +114,7 @@ Animal studies suggest bone cells desensitize quickly during repetitive loading 
 
 Four sets of 90 loads outperform 360 continuous loads. Eight-hour rest intervals outperform 0.5-hour rests. Cycling single sets across exercises before repeating sets may further boost osteogenesis.
 
-Youth exercise may raise peak bone mass (~30% thicker dominant-arm humeral cortex in tennis players). In older adults, the main benefit may be **preserving bone mass**. Postmenopausal BMD gains average 1%–3% (up to 5% versus controls) and require vigorous weight-bearing or resistance loading.
+Youth exercise may raise peak bone mass (~30% thicker dominant-arm humeral cortex in tennis players). In older adults, the main benefit may be **preserving bone mass**. Postmenopausal BMD gains average 1%–3% (up to 5% versus controls) and appear to require vigorous weight-bearing or resistance loading.
 
 ### Fracture risk reduction
 
@@ -172,7 +172,7 @@ Vigorous exertion transiently increases sudden cardiac death during exercise, es
 
 ### Diabetes precautions
 
-In diabetes, post-exercise insulin sensitivity lasts **24–48 hours**, causing delayed hypoglycemia risk (mainly with insulin or secretagogues).
+In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues).
 
 > Current practice (not the book): In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones. Take carbohydrate before exercising if glucose is below 5.0 mmol/L (90 mg/dL). [Harrison 22e, p. 3206]
 
