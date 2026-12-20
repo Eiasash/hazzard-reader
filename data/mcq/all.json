@@ -673580,5 +673580,2587 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-498650d6154e42e18e6a7f21",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "An 82-year-old woman with hypertension had a painful blistering rash on her right forehead and upper eyelid 6 weeks ago. Today she developed weakness of her left face, arm and leg. She is alert, with a regular pulse and temperature 36.7 °C. What is the most likely cause?",
+    "o": [
+      "Inflammation within the walls of cerebral arteries",
+      "Hypertensive thickening of small penetrating artery walls",
+      "Embolism from unrecognized paroxysmal atrial fibrillation",
+      "Meningoencephalitis with focal involvement of the brain"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Weakness on the side opposite a recent zoster of the forehead and eyelid points to granulomatous angiitis of the cerebral arteries, a rare complication that cerebral arteriography can diagnose.**\n\n**A. Inflammation within the walls of cerebral arteries.** This is granulomatous angiitis: her right forehead and eyelid zoster was followed by left-sided weakness, and hemiplegia on the opposite side is how this complication presents.\n**B. Hypertensive thickening of small penetrating artery walls.** Her hypertension makes this reasonable, but it does not account for the recent zoster on the side opposite her weakness. It would be a leading explanation if that rash had not occurred.\n**C. Embolism from unrecognized paroxysmal atrial fibrillation.** A regular pulse today does not settle the rhythm, but the right facial zoster followed by left-sided weakness offers a more specific cause. A documented history of this arrhythmia without the rash would favor it.\n**D. Meningoencephalitis with focal involvement of the brain.** Symptomatic zoster meningoencephalitis is characterized by headache, fever, photophobia and vomiting, whereas she is alert with one-sided weakness and a temperature of 36.7 °C. It would fit a febrile illness with headache and light intolerance.\n\nTrap: Hypertensive thickening of small penetrating artery walls is tempting in an older woman with new hemiplegia, but her weakness is opposite a recent zoster of the forehead and eyelid.\n\nReference · Harrison 22e, Ch. 198, p. 1506.",
+    "ref": "Harrison 22e, Ch. 198, p. 1506",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch198",
+    "chapterTitle": "Harrison 22e ch. 198 – Varicella-Zoster Virus Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 198, p. 1506",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inflammation within the walls of cerebral arteries.** This is granulomatous angiitis: her right forehead and eyelid zoster was followed by left-sided weakness, and hemiplegia on the opposite side is how this complication presents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypertensive thickening of small penetrating artery walls.** Her hypertension makes this reasonable, but it does not account for the recent zoster on the side opposite her weakness. It would be a leading explanation if that rash had not occurred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Embolism from unrecognized paroxysmal atrial fibrillation.** A regular pulse today does not settle the rhythm, but the right facial zoster followed by left-sided weakness offers a more specific cause. A documented history of this arrhythmia without the rash would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Meningoencephalitis with focal involvement of the brain.** Symptomatic zoster meningoencephalitis is characterized by headache, fever, photophobia and vomiting, whereas she is alert with one-sided weakness and a temperature of 36.7 °C. It would fit a febrile illness with headache and light intolerance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weakness on the side opposite a recent zoster of the forehead and eyelid points to granulomatous angiitis of the cerebral arteries, a rare complication that cerebral arteriography can diagnose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hypertensive thickening of small penetrating artery walls is tempting in an older woman with new hemiplegia, but her weakness is opposite a recent zoster of the forehead and eyelid.\n\nReference · Harrison 22e, Ch. 198, p. 1506."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a07831110830fee4e0665b1c",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "An 81-year-old woman taking warfarin for mitral stenosis with atrial fibrillation has streptococcal native mitral valve endocarditis and headache. She is alert with no weakness. Brain computed tomography is normal; cerebral angiography shows a small distal middle cerebral artery aneurysm. What is the best anticoagulation plan?",
+    "o": [
+      "Substitute low-molecular-weight heparin for warfarin",
+      "Reverse the warfarin effect urgently",
+      "Stop warfarin without a heparin substitute",
+      "Continue warfarin at the present target"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In endocarditis, a mycotic aneurysm contraindicates anticoagulation even when mitral stenosis with atrial fibrillation would otherwise call for it.**\n\n**A. Substitute low-molecular-weight heparin for warfarin.** Heparin is commonly chosen for its ease of reversal when anticoagulation is indicated in endocarditis, and it would suit her if cerebral angiography were normal. Her aneurysm contraindicates anticoagulation with this agent too.\n**B. Reverse the warfarin effect urgently.** Reversal, at least temporary, applies to most patients with an acute ischemic stroke or intracerebral hemorrhage, and would be right if her tomography showed such bleeding. Her tomography is normal and she has no weakness.\n**C. Stop warfarin without a heparin substitute.** An aneurysm found during endocarditis is treated as mycotic, and anticoagulation could make bleeding from it catastrophic. This contraindication outweighs her usual indication, even with normal tomography.\n**D. Continue warfarin at the present target.** Mitral stenosis with atrial fibrillation supports anticoagulation when no contraindication exists, so her established drug could continue after cured infection with normal cerebral vessels. She now has active endocarditis and an aneurysm.\n\nTrap: Substitute low-molecular-weight heparin for warfarin is tempting because heparin is easier to reverse and her tomography is normal, but the mycotic aneurysm contraindicates anticoagulation itself.\n\nReference · Harrison 22e, Ch. 133, pp. 1045–1046.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1045–1046",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1045–1046",
+      "outcome": "VERIFIED",
+      "release": "v900",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Substitute low-molecular-weight heparin for warfarin.** Heparin is commonly chosen for its ease of reversal when anticoagulation is indicated in endocarditis, and it would suit her if cerebral angiography were normal. Her aneurysm contraindicates anticoagulation with this agent too."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reverse the warfarin effect urgently.** Reversal, at least temporary, applies to most patients with an acute ischemic stroke or intracerebral hemorrhage, and would be right if her tomography showed such bleeding. Her tomography is normal and she has no weakness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop warfarin without a heparin substitute.** An aneurysm found during endocarditis is treated as mycotic, and anticoagulation could make bleeding from it catastrophic. This contraindication outweighs her usual indication, even with normal tomography."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue warfarin at the present target.** Mitral stenosis with atrial fibrillation supports anticoagulation when no contraindication exists, so her established drug could continue after cured infection with normal cerebral vessels. She now has active endocarditis and an aneurysm."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In endocarditis, a mycotic aneurysm contraindicates anticoagulation even when mitral stenosis with atrial fibrillation would otherwise call for it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Substitute low-molecular-weight heparin for warfarin is tempting because heparin is easier to reverse and her tomography is normal, but the mycotic aneurysm contraindicates anticoagulation itself.\n\nReference · Harrison 22e, Ch. 133, pp. 1045–1046."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f0a6f2a8abdfcffa2381248f",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "An 81-year-old woman with left shoulder osteoarthritis is receiving antibiotics for streptococcal mitral valve endocarditis. She develops new pain in that shoulder. Active and passive shoulder movements are full and painless, and neck movements are comfortable. Which investigation is most appropriate next?",
+    "o": [
+      "Magnetic resonance imaging of the neck",
+      "Computed tomography of the lungs",
+      "Computed tomography of the abdomen",
+      "Magnetic resonance imaging of the shoulder"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**New left shoulder pain in a joint that moves normally suggests referred pain, so endocarditis calls for a search for splenic infarct or abscess.**\n\n**A. Magnetic resonance imaging of the neck.** Her neck moves comfortably, and nothing else localizes the pain to the spine. Spinal imaging would suit persistent pain with focal tenderness over the cervical vertebrae.\n**B. Computed tomography of the lungs.** Septic pulmonary emboli are common with tricuspid infection, but hers involves the mitral valve. Tricuspid endocarditis with cough and pain on breathing would favor chest imaging.\n**C. Computed tomography of the abdomen.** Splenic infarct or abscess can present as left shoulder pain. Her full, painless shoulder movement makes the spleen the site to examine, despite the known osteoarthritis.\n**D. Magnetic resonance imaging of the shoulder.** Bloodstream infection can seed the skeletal system, but her joint moves fully without pain. Painful, restricted movement would make imaging of the joint appropriate.\n\nTrap: Magnetic resonance imaging of the shoulder is tempting for new pain in an arthritic joint during a bloodstream infection, but full and painless active and passive movement points away from the joint.\n\nReference · Harrison 22e, Ch. 133, pp. 1039, 1041.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1039, 1041",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1039, 1041",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Magnetic resonance imaging of the neck.** Her neck moves comfortably, and nothing else localizes the pain to the spine. Spinal imaging would suit persistent pain with focal tenderness over the cervical vertebrae."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Computed tomography of the lungs.** Septic pulmonary emboli are common with tricuspid infection, but hers involves the mitral valve. Tricuspid endocarditis with cough and pain on breathing would favor chest imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Computed tomography of the abdomen.** Splenic infarct or abscess can present as left shoulder pain. Her full, painless shoulder movement makes the spleen the site to examine, despite the known osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance imaging of the shoulder.** Bloodstream infection can seed the skeletal system, but her joint moves fully without pain. Painful, restricted movement would make imaging of the joint appropriate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New left shoulder pain in a joint that moves normally suggests referred pain, so endocarditis calls for a search for splenic infarct or abscess.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Magnetic resonance imaging of the shoulder is tempting for new pain in an arthritic joint during a bloodstream infection, but full and painless active and passive movement points away from the joint.\n\nReference · Harrison 22e, Ch. 133, pp. 1039, 1041."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2bad7b94d6bb8736b008eece",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "An 81-year-old woman on a medical ward received a femoral central venous catheter yesterday, under full sterile precautions, because no arm vein could be found. She needs six more days of intravenous treatment. Today her forearm veins are good and suit all remaining drugs. Which catheter plan is most appropriate?",
+    "o": [
+      "Remove it and insert a peripheral cannula",
+      "Retain it and apply a chlorhexidine-impregnated dressing",
+      "Remove it and insert a subclavian central catheter",
+      "Retain it and start daily chlorhexidine body washes"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The need for a central line is reviewed daily. Once her arm veins can take the remaining drugs, remove it and use a peripheral route.**\n\n**A. Remove it and insert a peripheral cannula.** The problem that led to the femoral line has passed, because her forearm veins now suit all remaining drugs. Removal takes away a foreign object lying in direct contact with her bloodstream.\n**B. Retain it and apply a chlorhexidine-impregnated dressing.** This dressing helps maintain a central line that has to stay, whereas hers can now be replaced by a peripheral one. It would suit her if the drugs required central access and no other central site could be used.\n**C. Remove it and insert a subclavian central catheter.** The subclavian vein is less prone to infection than the femoral vein in intensive care, but this still leaves her with a central line she does not need. It would fit if her remaining treatment required central access.\n**D. Retain it and start daily chlorhexidine body washes.** Daily washes prevent bloodstream infections in intensive care, while results elsewhere are mixed and her line can come out. They would fit an intensive care patient whose central catheter was still required.\n\nTrap: Remove it and insert a subclavian central catheter is tempting because it leaves the femoral site, but her forearm veins now suit the remaining drugs, so a new central line is unnecessary.\n\nReference · Harrison 22e, Ch. 147, p. 1148",
+    "ref": "Harrison 22e, Ch. 147, p. 1148",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch147",
+    "chapterTitle": "Harrison 22e ch. 147 – Infections Acquired in Health Care Facilities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 147, p. 1148",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Remove it and insert a peripheral cannula.** The problem that led to the femoral line has passed, because her forearm veins now suit all remaining drugs. Removal takes away a foreign object lying in direct contact with her bloodstream."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Retain it and apply a chlorhexidine-impregnated dressing.** This dressing helps maintain a central line that has to stay, whereas hers can now be replaced by a peripheral one. It would suit her if the drugs required central access and no other central site could be used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Remove it and insert a subclavian central catheter.** The subclavian vein is less prone to infection than the femoral vein in intensive care, but this still leaves her with a central line she does not need. It would fit if her remaining treatment required central access."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Retain it and start daily chlorhexidine body washes.** Daily washes prevent bloodstream infections in intensive care, while results elsewhere are mixed and her line can come out. They would fit an intensive care patient whose central catheter was still required."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The need for a central line is reviewed daily. Once her arm veins can take the remaining drugs, remove it and use a peripheral route.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Remove it and insert a subclavian central catheter is tempting because it leaves the femoral site, but her forearm veins now suit the remaining drugs, so a new central line is unnecessary.\n\nReference · Harrison 22e, Ch. 147, p. 1148"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1af0dc5945e6342779a8a3c8",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "A 74-year-old man has had recurring fever and weight loss for 6 months, and recently a deep vein thrombosis. The cartilage of one ear is red, swollen and tender. Which statement best describes what further testing is likely to show?",
+    "o": [
+      "His serum is likely to show the monoclonal protein of Schnitzler's syndrome.",
+      "His stool is likely to carry the genetic material of Tropheryma whipplei.",
+      "His heart valves are likely to carry the sterile thrombi of marantic endocarditis.",
+      "His bone marrow is likely to show vacuoles in its myeloid precursor cells."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In an older man with recurring inflammation, inflamed cartilage points to vacuoles, E1 enzyme, X-linked autoinflammatory syndrome (VEXAS), where vacuoles in marrow myeloid precursors are very suspicious.**\n\n**A. His serum is likely to show the monoclonal protein of Schnitzler's syndrome.** The pointers to this syndrome are urticaria, bone pain and a monoclonal gammopathy. His inflamed ear cartilage and venous thrombosis lead elsewhere.\n**B. His stool is likely to carry the genetic material of Tropheryma whipplei.** This testing belongs early when unexplained symptoms are localized to the central nervous system, gastrointestinal tract or joints. His localizing findings are in ear cartilage and a deep vein.\n**C. His heart valves are likely to carry the sterile thrombi of marantic endocarditis.** This sterile thrombotic disease accompanies cancer, especially adenocarcinoma, but it leaves his inflamed ear cartilage unexplained. With a newly found adenocarcinoma in place of the ear finding, it would be the better answer.\n**D. His bone marrow is likely to show vacuoles in its myeloid precursor cells.** His recurring fever, inflamed ear cartilage and venous thrombosis at 74 years fit this syndrome, which predominates in middle-aged to elderly males. Such vacuoles on bone marrow biopsy are very suspicious for it in a patient with inflammatory symptoms.\n\nTrap: His heart valves are likely to carry the sterile thrombi of marantic endocarditis is tempting because of weight loss with thrombosis, but that process does not account for inflamed cartilage.\n\nReference · Harrison 22e, Ch. 22, p. 150.",
+    "ref": "Harrison 22e, Ch. 22, p. 150",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 22, p. 150",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His serum is likely to show the monoclonal protein of Schnitzler's syndrome.** The pointers to this syndrome are urticaria, bone pain and a monoclonal gammopathy. His inflamed ear cartilage and venous thrombosis lead elsewhere."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His stool is likely to carry the genetic material of Tropheryma whipplei.** This testing belongs early when unexplained symptoms are localized to the central nervous system, gastrointestinal tract or joints. His localizing findings are in ear cartilage and a deep vein."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His heart valves are likely to carry the sterile thrombi of marantic endocarditis.** This sterile thrombotic disease accompanies cancer, especially adenocarcinoma, but it leaves his inflamed ear cartilage unexplained. With a newly found adenocarcinoma in place of the ear finding, it would be the better answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His bone marrow is likely to show vacuoles in its myeloid precursor cells.** His recurring fever, inflamed ear cartilage and venous thrombosis at 74 years fit this syndrome, which predominates in middle-aged to elderly males. Such vacuoles on bone marrow biopsy are very suspicious for it in a patient with inflammatory symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older man with recurring inflammation, inflamed cartilage points to vacuoles, E1 enzyme, X-linked autoinflammatory syndrome (VEXAS), where vacuoles in marrow myeloid precursors are very suspicious.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His heart valves are likely to carry the sterile thrombi of marantic endocarditis is tempting because of weight loss with thrombosis, but that process does not account for inflamed cartilage.\n\nReference · Harrison 22e, Ch. 22, p. 150."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a431beb692c7a7920da315ae",
+    "sourceIndex": 42800,
+    "kind": "practice",
+    "q": "After a morning clearing thorny bushes, an 82-year-old woman develops severe right forearm pain. Careful examination shows the forearm skin is intact. Within hours, the muscles are swollen and crepitant, and she is hypotensive. Which organism is most likely responsible?",
+    "o": [
+      "Clostridium perfringens",
+      "Clostridium septicum",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Gas gangrene arising beneath intact skin is spontaneous rather than traumatic, and Clostridium septicum is the species most commonly involved.**\n\n**A. Clostridium perfringens.** This species is a cause of traumatic gas gangrene, which usually follows severe penetrating injury that interrupts the blood supply and introduces soil. Her skin is intact, whereas a deep, soil-contaminated wound of the forearm would make this a leading answer.\n**B. Clostridium septicum.** Her forearm gangrene began without a break in the skin, and this is the species most commonly involved in spontaneous gas gangrene. Its tolerance of oxygen probably explains how it can start infection in normal tissue.\n**C. Staphylococcus aureus.** This is the usual cause of pyomyositis, in which muscle infection typically remains localized and shock develops only under particular toxin-related conditions. A localized infection beginning at a site of muscle strain would favor it over her rapidly crepitant, hypotensive presentation.\n**D. Streptococcus pyogenes.** It can cause primary muscle infection with severe systemic toxicity, but gas usually is not present with this organism. It would be a stronger answer if her painful, swollen forearm were not crepitant.\n\nTrap: Clostridium perfringens is tempting because work among thorny bushes suggests a contaminated injury, but her forearm skin is intact.\n\nReference · Harrison 22e, Ch. 134, p. 1053.",
+    "ref": "Harrison 22e, Ch. 134, p. 1053",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch134",
+    "chapterTitle": "Harrison 22e ch. 134 – Infections of the Skin, Muscles, and Soft Tissues",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 134, p. 1053",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clostridium perfringens.** This species is a cause of traumatic gas gangrene, which usually follows severe penetrating injury that interrupts the blood supply and introduces soil. Her skin is intact, whereas a deep, soil-contaminated wound of the forearm would make this a leading answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clostridium septicum.** Her forearm gangrene began without a break in the skin, and this is the species most commonly involved in spontaneous gas gangrene. Its tolerance of oxygen probably explains how it can start infection in normal tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Staphylococcus aureus.** This is the usual cause of pyomyositis, in which muscle infection typically remains localized and shock develops only under particular toxin-related conditions. A localized infection beginning at a site of muscle strain would favor it over her rapidly crepitant, hypotensive presentation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Streptococcus pyogenes.** It can cause primary muscle infection with severe systemic toxicity, but gas usually is not present with this organism. It would be a stronger answer if her painful, swollen forearm were not crepitant."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Gas gangrene arising beneath intact skin is spontaneous rather than traumatic, and Clostridium septicum is the species most commonly involved.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Clostridium perfringens is tempting because work among thorny bushes suggests a contaminated injury, but her forearm skin is intact.\n\nReference · Harrison 22e, Ch. 134, p. 1053."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ee14c2f3ea08767bd504318c",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "An 86-year-old nursing home resident with mild dementia has new urinary frequency and suprapubic pain. Temperature is 36.8 °C. Urine obtained by in-and-out catheterization shows 30 white cells per high-power field and Escherichia coli, 1,000 colony-forming units/mL. Which statement best describes her situation?",
+    "o": [
+      "She has acute simple bacterial cystitis",
+      "She has infection extending beyond the bladder",
+      "She has asymptomatic bacterial colonization",
+      "She has pyuria without significant bacteriuria"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**New bladder symptoms with pyuria and significant bacteriuria indicate cystitis. In urine obtained by in-and-out catheterization, growth of at least 100 colony-forming units/mL is significant, so her count qualifies.**\n\n**A. She has acute simple bacterial cystitis.** Her new frequency and suprapubic pain are bladder symptoms, accompanied by 30 white cells per high-power field. Her 1,000 colony-forming units/mL of Escherichia coli exceeds the minimum of 100 for an in-and-out catheter specimen.\n**B. She has infection extending beyond the bladder.** Her symptoms point to the bladder, and her temperature is 36.8 °C. Fever, flank pain or costovertebral angle tenderness would instead suggest spread beyond it.\n**C. She has asymptomatic bacterial colonization.** Asymptomatic bacteriuria requires the absence of genitourinary signs or symptoms, and she has two new ones. This label would fit the same laboratory results in a resident without them.\n**D. She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. This statement would fit the same count in a voided specimen, which needs at least 100,000 colony-forming units/mL.\n\nTrap: She has pyuria without significant bacteriuria is tempting because 1,000 is well short of 100,000, but that higher level applies to voided urine and her specimen came from an in-and-out catheter.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1699, 1700, 1704",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She has acute simple bacterial cystitis.** Her new frequency and suprapubic pain are bladder symptoms, accompanied by 30 white cells per high-power field. Her 1,000 colony-forming units/mL of Escherichia coli exceeds the minimum of 100 for an in-and-out catheter specimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She has infection extending beyond the bladder.** Her symptoms point to the bladder, and her temperature is 36.8 °C. Fever, flank pain or costovertebral angle tenderness would instead suggest spread beyond it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She has asymptomatic bacterial colonization.** Asymptomatic bacteriuria requires the absence of genitourinary signs or symptoms, and she has two new ones. This label would fit the same laboratory results in a resident without them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She has pyuria without significant bacteriuria.** Her growth is significant for the way this specimen was collected. This statement would fit the same count in a voided specimen, which needs at least 100,000 colony-forming units/mL."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New bladder symptoms with pyuria and significant bacteriuria indicate cystitis. In urine obtained by in-and-out catheterization, growth of at least 100 colony-forming units/mL is significant, so her count qualifies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: She has pyuria without significant bacteriuria is tempting because 1,000 is well short of 100,000, but that higher level applies to voided urine and her specimen came from an in-and-out catheter.\n\nReference · Hazzard 8e, Ch. 106, pp. 1699, 1700, 1704."
+      }
+    ]
+  },
+  {
+    "id": "mcq-33b5e0f88b8162c449fe9c75",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "An 84-year-old man in a nursing home has a long-term urethral catheter. Since this morning he has had a temperature of 38.4 °C, a new productive cough and crackles at the right lung base. Urine from a freshly replaced catheter shows pyuria and Proteus mirabilis at 100,000 organisms per mL. What does his urine culture most likely represent?",
+    "o": [
+      "Catheter-associated urinary infection",
+      "Bladder colonization",
+      "Seeding of the urine from the bloodstream",
+      "Contamination during sample collection"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In a catheterized man, new fever supports urinary infection when no other cause is identified; his new cough and crackles explain it, so this growth is best read as colonization.**\n\n**A. Catheter-associated urinary infection.** His count of 100,000 organisms per mL is high enough, but the diagnosis also needs compatible signs, and his fever has another identifiable cause. Without the cough and crackles, this would be the better reading.\n**B. Bladder colonization.** His new cough and right basal crackles account for the fever. Almost all adults with a chronic catheter have bacteriuria and pyuria, so these urine findings alone do not show infection.\n**C. Seeding of the urine from the bloodstream.** Spread from the blood is particularly a concern with Staphylococcus aureus, whereas his culture grows Proteus mirabilis. With methicillin-resistant Staphylococcus aureus in the urine, this source would need to be considered.\n**D. Contamination during sample collection.** Proteus mirabilis is a frequent urinary isolate in long-term care residents, and his sample came from a freshly replaced catheter. Common skin flora, especially several organisms, would instead suggest contamination.\n\nTrap: Catheter-associated urinary infection may seem right because he is febrile with a high count, but his cough and crackles give the fever another cause.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702, 1707",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1702, 1707",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1702, 1707",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Catheter-associated urinary infection.** His count of 100,000 organisms per mL is high enough, but the diagnosis also needs compatible signs, and his fever has another identifiable cause. Without the cough and crackles, this would be the better reading."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bladder colonization.** His new cough and right basal crackles account for the fever. Almost all adults with a chronic catheter have bacteriuria and pyuria, so these urine findings alone do not show infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Seeding of the urine from the bloodstream.** Spread from the blood is particularly a concern with Staphylococcus aureus, whereas his culture grows Proteus mirabilis. With methicillin-resistant Staphylococcus aureus in the urine, this source would need to be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Contamination during sample collection.** Proteus mirabilis is a frequent urinary isolate in long-term care residents, and his sample came from a freshly replaced catheter. Common skin flora, especially several organisms, would instead suggest contamination."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a catheterized man, new fever supports urinary infection when no other cause is identified; his new cough and crackles explain it, so this growth is best read as colonization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Catheter-associated urinary infection may seem right because he is febrile with a high count, but his cough and crackles give the fever another cause.\n\nReference · Hazzard 8e, Ch. 106, pp. 1702, 1707"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d0afeac53f98c7ae868a1713",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "An 81-year-old woman finished antibiotics for cystitis 2 weeks ago. At review she reports urgency with wet pads, just as for the past 5 years. A repeat clean-catch culture grows Escherichia coli, 100,000 colony-forming units per mL, with pyuria. What is the most likely diagnosis now?",
+    "o": [
+      "Asymptomatic bacteriuria",
+      "Acute simple cystitis",
+      "Specimen contamination",
+      "Acute pyelonephritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Urgency and leakage that match her usual pattern do not signal a new bladder infection. Bacteria and white cells in her urine then represent asymptomatic bacteriuria, which needs no antibiotic.**\n\n**A. Asymptomatic bacteriuria.** Her urgency with wet pads has followed the same pattern for 5 years, so it is not a new symptom of infection despite the growth and pyuria. Older adults with this finding should not be treated with antibiotics, and further screening is not advised.\n**B. Acute simple cystitis.** This needs urinary symptoms confined to the bladder, and incontinence or urgency counts when it is new or worsening. It would be the diagnosis if her urgency and leakage had begun or worsened this week.\n**C. Specimen contamination.** Her culture grew Escherichia coli, the most frequent urinary organism in ambulatory older women. Contamination would be likely if it had grown common skin flora, especially several organisms together.\n**D. Acute pyelonephritis.** Infection of the upper tract typically adds symptoms such as fever, chills, nausea, vomiting or flank pain. It would be suspected if she had fever and flank pain with this culture.\n\nTrap: Acute simple cystitis looks reasonable because urgency, leakage, bacterial growth and pyuria follow a recent cystitis, but her urgency and leakage are unchanged from the past 5 years.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1702, 1703, 1707",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1701, 1702, 1703, 1707",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1701, 1702, 1703, 1707",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Asymptomatic bacteriuria.** Her urgency with wet pads has followed the same pattern for 5 years, so it is not a new symptom of infection despite the growth and pyuria. Older adults with this finding should not be treated with antibiotics, and further screening is not advised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute simple cystitis.** This needs urinary symptoms confined to the bladder, and incontinence or urgency counts when it is new or worsening. It would be the diagnosis if her urgency and leakage had begun or worsened this week."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Specimen contamination.** Her culture grew Escherichia coli, the most frequent urinary organism in ambulatory older women. Contamination would be likely if it had grown common skin flora, especially several organisms together."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute pyelonephritis.** Infection of the upper tract typically adds symptoms such as fever, chills, nausea, vomiting or flank pain. It would be suspected if she had fever and flank pain with this culture."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Urgency and leakage that match her usual pattern do not signal a new bladder infection. Bacteria and white cells in her urine then represent asymptomatic bacteriuria, which needs no antibiotic.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute simple cystitis looks reasonable because urgency, leakage, bacterial growth and pyuria follow a recent cystitis, but her urgency and leakage are unchanged from the past 5 years.\n\nReference · Hazzard 8e, Ch. 106, pp. 1701, 1702, 1703, 1707"
+      }
+    ]
+  },
+  {
+    "id": "mcq-e3f9164482d4def47f14fda1",
+    "sourceIndex": 42804,
+    "kind": "practice",
+    "q": "An 83-year-old woman in a nursing home developed dysuria and frequency. Temperature is 36.8 °C. A clean-catch specimen was collected before nitrofurantoin was started. Two days later she feels better. Urinalysis showed 25 white cells per high-power field, and the culture shows no growth. What is the best plan?",
+    "o": [
+      "Complete the five-day nitrofurantoin course",
+      "Stop the antibiotic and collect a fresh specimen",
+      "Replace nitrofurantoin with a dose of fosfomycin",
+      "Stop the antibiotic without replacing it"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treatment started for suspected urinary infection continues when pyuria comes with significant bacteriuria. Her specimen taken before treatment shows no growth, so the antibiotic should stop.**\n\n**A. Complete the five-day nitrofurantoin course.** Finishing would suit pyuria with significant bacteriuria, such as a significant count of Escherichia coli in this voided specimen. Her improvement and white cells do not supply the missing bacterial growth.\n**B. Stop the antibiotic and collect a fresh specimen.** A new sample would address a result that suggests contamination, such as several species of skin flora. Her culture shows no growth, so there is no contaminant to sort out.\n**C. Replace nitrofurantoin with a dose of fosfomycin.** Fosfomycin is generally reserved for highly resistant pathogens or for when other first-line drugs cannot be used. It would fit a multidrug-resistant organism that remained susceptible to it, whereas her culture grew nothing.\n**D. Stop the antibiotic without replacing it.** Her specimen was collected before the first dose and grew no organism, so pyuria alone does not justify continued treatment. She already feels better, and her symptoms can be followed clinically.\n\nTrap: Complete the five-day nitrofurantoin course is tempting because she feels better and has pyuria, but her pretreatment culture shows no bacterial growth.\n\nReference · Hazzard 8e, Ch. 106, pp. 1704, 1707–1709.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1704, 1707–1709",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1704, 1707–1709",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Complete the five-day nitrofurantoin course.** Finishing would suit pyuria with significant bacteriuria, such as a significant count of Escherichia coli in this voided specimen. Her improvement and white cells do not supply the missing bacterial growth."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the antibiotic and collect a fresh specimen.** A new sample would address a result that suggests contamination, such as several species of skin flora. Her culture shows no growth, so there is no contaminant to sort out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace nitrofurantoin with a dose of fosfomycin.** Fosfomycin is generally reserved for highly resistant pathogens or for when other first-line drugs cannot be used. It would fit a multidrug-resistant organism that remained susceptible to it, whereas her culture grew nothing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop the antibiotic without replacing it.** Her specimen was collected before the first dose and grew no organism, so pyuria alone does not justify continued treatment. She already feels better, and her symptoms can be followed clinically."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Treatment started for suspected urinary infection continues when pyuria comes with significant bacteriuria. Her specimen taken before treatment shows no growth, so the antibiotic should stop.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Complete the five-day nitrofurantoin course is tempting because she feels better and has pyuria, but her pretreatment culture shows no bacterial growth.\n\nReference · Hazzard 8e, Ch. 106, pp. 1704, 1707–1709."
+      }
+    ]
+  },
+  {
+    "id": "mcq-15bfbb62b6181ba7e77d54e6",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "A 73-year-old woman with primary Sjögren syndrome has dry mouth and gritty eyes. Despite eight months of hydroxychloroquine, painful, swollen wrists and finger joints now stop her buttoning clothes. Which drug is most appropriate to prescribe now?",
+    "o": [
+      "Leflunomide",
+      "Rituximab",
+      "Pilocarpine",
+      "Cyclosporine eye drops"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her limiting problem is joint disease that the first-line drug, hydroxychloroquine, has not controlled. Leflunomide is one of the next options for musculoskeletal symptoms in Sjögren syndrome.**\n\n**A. Leflunomide.** Her wrists and fingers remain swollen after eight months of hydroxychloroquine, so first-line treatment has been ineffective. Leflunomide is among the drugs that can then be prescribed for musculoskeletal symptoms.\n**B. Rituximab.** Rituximab may be considered for severe systemic disease such as interstitial pneumonitis, interstitial nephritis or vasculitis. Her uncontrolled problem is in the joints, whereas organ involvement of that kind would favor this drug.\n**C. Pilocarpine.** Oral pilocarpine may help dry mouth, but it does not target the joint swelling that now limits her. It would fit if a dry mouth were her troubling complaint.\n**D. Cyclosporine eye drops.** Topical low-dose cyclosporine is used for Sjögren eye disease and is not aimed at her joints. It would suit a patient whose main remaining complaint was in the eyes.\n\nTrap: Rituximab is tempting as a stronger agent after a failed drug, but her failure concerns joint symptoms rather than a severe systemic manifestation.\n\nReference · Hazzard 8e, Ch. 101, pp. 1623–1624.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1623–1624",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1623–1624",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Leflunomide.** Her wrists and fingers remain swollen after eight months of hydroxychloroquine, so first-line treatment has been ineffective. Leflunomide is among the drugs that can then be prescribed for musculoskeletal symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rituximab.** Rituximab may be considered for severe systemic disease such as interstitial pneumonitis, interstitial nephritis or vasculitis. Her uncontrolled problem is in the joints, whereas organ involvement of that kind would favor this drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pilocarpine.** Oral pilocarpine may help dry mouth, but it does not target the joint swelling that now limits her. It would fit if a dry mouth were her troubling complaint."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cyclosporine eye drops.** Topical low-dose cyclosporine is used for Sjögren eye disease and is not aimed at her joints. It would suit a patient whose main remaining complaint was in the eyes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her limiting problem is joint disease that the first-line drug, hydroxychloroquine, has not controlled. Leflunomide is one of the next options for musculoskeletal symptoms in Sjögren syndrome.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rituximab is tempting as a stronger agent after a failed drug, but her failure concerns joint symptoms rather than a severe systemic manifestation.\n\nReference · Hazzard 8e, Ch. 101, pp. 1623–1624."
+      }
+    ]
+  },
+  {
+    "id": "mcq-073bdc4b1dcb77b830e53676",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "An 80-year-old man has a month of thirst, weight loss and new confusion. Albumin-corrected calcium is raised at 12.4 mg/dL and intact parathyroid hormone is low. Examination shows painless enlarged lymph nodes in the neck, axillae and groins. Which blood test is most likely to explain his hypercalcemia?",
+    "o": [
+      "1,25-dihydroxyvitamin D",
+      "Parathyroid hormone-related peptide",
+      "25-hydroxyvitamin D",
+      "Serum protein electrophoresis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Widespread lymph node enlargement with low parathyroid hormone points to lymphoma, which can raise calcium through 1,25-dihydroxyvitamin D.**\n\n**A. 1,25-dihydroxyvitamin D.** His low parathyroid hormone (PTH) indicates a PTH-independent process, and nodes in three regions suggest lymphoma, whose hypercalcemia depends on this vitamin D metabolite.\n**B. Parathyroid hormone-related peptide.** This peptide mediates humoral hypercalcemia in tumors such as squamous cell lung, renal or breast cancer. It would be the leading test if he had a lung or kidney mass in place of the widespread nodes.\n**C. 25-hydroxyvitamin D.** This level would help reveal vitamin D intoxication if he had been taking large supplement doses. His nodes instead point to a process driven by the 1,25-dihydroxy form.\n**D. Serum protein electrophoresis.** This test would pursue multiple myeloma, a cause of local osteolytic hypercalcemia. It would fit if he had destructive bone lesions rather than enlarged nodes.\n\nTrap: Parathyroid hormone-related peptide is tempting in an older adult with weight loss and suspected cancer, but the generalized lymph node enlargement points to lymphoma and its vitamin D-dependent mechanism.\n\nReference · Hazzard 8e, Ch. 97, p. 1538",
+    "ref": "Hazzard 8e, Ch. 97, p. 1538",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, p. 1538",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 1,25-dihydroxyvitamin D.** His low parathyroid hormone (PTH) indicates a PTH-independent process, and nodes in three regions suggest lymphoma, whose hypercalcemia depends on this vitamin D metabolite."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Parathyroid hormone-related peptide.** This peptide mediates humoral hypercalcemia in tumors such as squamous cell lung, renal or breast cancer. It would be the leading test if he had a lung or kidney mass in place of the widespread nodes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 25-hydroxyvitamin D.** This level would help reveal vitamin D intoxication if he had been taking large supplement doses. His nodes instead point to a process driven by the 1,25-dihydroxy form."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum protein electrophoresis.** This test would pursue multiple myeloma, a cause of local osteolytic hypercalcemia. It would fit if he had destructive bone lesions rather than enlarged nodes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Widespread lymph node enlargement with low parathyroid hormone points to lymphoma, which can raise calcium through 1,25-dihydroxyvitamin D.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Parathyroid hormone-related peptide is tempting in an older adult with weight loss and suspected cancer, but the generalized lymph node enlargement points to lymphoma and its vitamin D-dependent mechanism.\n\nReference · Hazzard 8e, Ch. 97, p. 1538"
+      }
+    ]
+  },
+  {
+    "id": "mcq-4ba249ae8d74136c905cb3b2",
+    "sourceIndex": 42807,
+    "kind": "practice",
+    "q": "A 76-year-old man is brought in after vomiting blood. Pulse is 108 per minute and blood pressure 104/66 mm Hg. Ultrasound last month showed a nodular liver and an enlarged spleen. Endoscopy is being arranged. Which drug, started now, lowers his risk of death?",
+    "o": [
+      "Pantoprazole",
+      "Ceftriaxone",
+      "Erythromycin",
+      "Propranolol"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A nodular liver with an enlarged spleen points to cirrhosis, so his upper gastrointestinal bleed calls for an antibiotic on arrival. This reduces infection, rebleeding and death.**\n\n**A. Pantoprazole.** An infusion before endoscopy modestly reduces the need for endoscopic therapy but does not improve further bleeding or death. High-dose treatment does lower mortality after endoscopic therapy of a high-risk ulcer, and no such ulcer has been found in him.\n**B. Ceftriaxone.** His ultrasound findings indicate cirrhosis, so this antibiotic is started at presentation, alongside an intravenous vasoactive drug, without waiting for endoscopy. Antibiotics in this setting decrease bacterial infections, rebleeding and mortality.\n**C. Erythromycin.** Given intravenously before endoscopy, it improves the view and reduces the need for repeat endoscopy and the length of stay. It would be the choice if the aim were better visualization rather than survival.\n**D. Propranolol.** A nonselective beta blocker combined with band ligation is used over the long term to prevent recurrent variceal bleeding. It would fit once this episode is controlled and esophageal varices are confirmed as its source.\n\nTrap: Pantoprazole is the reflex choice for vomited blood, but starting it before endoscopy does not reduce deaths, whereas his liver findings give an antibiotic a survival benefit.\n\nReference · Harrison 22e, Ch. 51, pp. 317, 319",
+    "ref": "Harrison 22e, Ch. 51, pp. 317, 319",
+    "images": [],
+    "topic": 57,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch51",
+    "chapterTitle": "Harrison 22e ch. 51 – Gastrointestinal Bleeding",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 51, pp. 317, 319",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pantoprazole.** An infusion before endoscopy modestly reduces the need for endoscopic therapy but does not improve further bleeding or death. High-dose treatment does lower mortality after endoscopic therapy of a high-risk ulcer, and no such ulcer has been found in him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ceftriaxone.** His ultrasound findings indicate cirrhosis, so this antibiotic is started at presentation, alongside an intravenous vasoactive drug, without waiting for endoscopy. Antibiotics in this setting decrease bacterial infections, rebleeding and mortality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Erythromycin.** Given intravenously before endoscopy, it improves the view and reduces the need for repeat endoscopy and the length of stay. It would be the choice if the aim were better visualization rather than survival."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Propranolol.** A nonselective beta blocker combined with band ligation is used over the long term to prevent recurrent variceal bleeding. It would fit once this episode is controlled and esophageal varices are confirmed as its source."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A nodular liver with an enlarged spleen points to cirrhosis, so his upper gastrointestinal bleed calls for an antibiotic on arrival. This reduces infection, rebleeding and death.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pantoprazole is the reflex choice for vomited blood, but starting it before endoscopy does not reduce deaths, whereas his liver findings give an antibiotic a survival benefit.\n\nReference · Harrison 22e, Ch. 51, pp. 317, 319"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1c8246c567d5d3e5df583fdb",
+    "sourceIndex": 42808,
+    "kind": "practice",
+    "q": "An 83-year-old woman is admitted a third time with fatigue and hypotension, again relieved by saline. Potassium is 5.6 mmol/L and urine sodium before fluids 55 mmol/L. Fasting morning cortisol is 540 nmol/L (reference 140 to 690); aldosterone is low. Which long-term treatment is indicated?",
+    "o": [
+      "Glucocorticoid and fludrocortisone daily",
+      "Sodium chloride tablets taken each day",
+      "Fludrocortisone taken once each day",
+      "Isotonic saline infused at each episode"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Recurrent saline-responsive hypotension with low aldosterone and preserved morning cortisol points to isolated mineralocorticoid deficiency. Replace the mineralocorticoid with fludrocortisone.**\n\n**A. Glucocorticoid and fludrocortisone daily.** Replacing both hormones is the treatment for frank adrenal insufficiency, which a low morning cortisol would support. Her value of 540 nmol/L lies within the reference range, so a glucocorticoid is not indicated.\n**B. Sodium chloride tablets taken each day.** Sodium replenishes a volume deficit but leaves her low aldosterone uncorrected. It would be a reasonable treatment for depletion from poor intake during illness with normal aldosterone.\n**C. Fludrocortisone taken once each day.** Her aldosterone is low while cortisol is preserved, and urine sodium stays relatively high despite hypotension. This calls for mineralocorticoid-specific replacement, such as fludrocortisone 0.1 mg daily.\n**D. Isotonic saline infused at each episode.** Saline restores her volume during an attack but does not replace the missing hormone that lets attacks recur. It would be enough for a single depletion from a passing cause such as diarrhea.\n\nTrap: Glucocorticoid and fludrocortisone daily is tempting because hypotension with a raised potassium suggests adrenal failure, but her preserved morning cortisol argues against a glucocorticoid deficit.\n\nReference · Hazzard 8e, Ch. 39, p. 589.",
+    "ref": "Hazzard 8e, Ch. 39, p. 589",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 39, p. 589",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid and fludrocortisone daily.** Replacing both hormones is the treatment for frank adrenal insufficiency, which a low morning cortisol would support. Her value of 540 nmol/L lies within the reference range, so a glucocorticoid is not indicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sodium chloride tablets taken each day.** Sodium replenishes a volume deficit but leaves her low aldosterone uncorrected. It would be a reasonable treatment for depletion from poor intake during illness with normal aldosterone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fludrocortisone taken once each day.** Her aldosterone is low while cortisol is preserved, and urine sodium stays relatively high despite hypotension. This calls for mineralocorticoid-specific replacement, such as fludrocortisone 0.1 mg daily."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Isotonic saline infused at each episode.** Saline restores her volume during an attack but does not replace the missing hormone that lets attacks recur. It would be enough for a single depletion from a passing cause such as diarrhea."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Recurrent saline-responsive hypotension with low aldosterone and preserved morning cortisol points to isolated mineralocorticoid deficiency. Replace the mineralocorticoid with fludrocortisone.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Glucocorticoid and fludrocortisone daily is tempting because hypotension with a raised potassium suggests adrenal failure, but her preserved morning cortisol argues against a glucocorticoid deficit.\n\nReference · Hazzard 8e, Ch. 39, p. 589."
+      }
+    ]
+  },
+  {
+    "id": "mcq-830ffe2c01d845909749374a",
+    "sourceIndex": 42809,
+    "kind": "practice",
+    "q": "A 79-year-old man with Waldenström macroglobulinemia feels well at a routine review. Total serum calcium is 12.4 mg/dL (reference 8.5 to 10.5), albumin is 4.0 g/dL and creatinine is at his usual value. Which test should be ordered next?",
+    "o": [
+      "Directly measured ionized calcium",
+      "Intact parathyroid hormone concentration",
+      "Urinary calcium-to-creatinine clearance ratio",
+      "Serum 1,25-dihydroxyvitamin D concentration"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**In Waldenström macroglobulinemia, an antibody that binds calcium can falsely raise the total value. Confirm true hypercalcemia before investigating its cause.**\n\n**A. Directly measured ionized calcium.** His immunoglobulin M (IgM) protein may bind calcium and cause pseudohypercalcemia, which a normal albumin does not exclude. Measuring ionized calcium tests this directly, using a sample drawn without prolonged tourniquet application.\n**B. Intact parathyroid hormone concentration.** This is a central test once hypercalcemia is known to be real. It would be the next step if his ionized calcium proved high, or if he had no protein capable of distorting the total value.\n**C. Urinary calcium-to-creatinine clearance ratio.** A ratio below 0.01 suggests familial hypocalciuric hypercalcemia, particularly with a family history of mild symptomless hypercalcemia. It does not show whether his raised total reflects binding by the antibody.\n**D. Serum 1,25-dihydroxyvitamin D concentration.** This helps when true hypercalcemia with a low parathyroid hormone level suggests lymphoma or granulomatous disease. Neither true hypercalcemia nor hormone suppression has yet been established.\n\nTrap: Intact parathyroid hormone concentration is the usual second investigation, but it follows confirmation of true hypercalcemia, which his total value cannot provide in the presence of this antibody.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364.",
+    "ref": "Harrison 22e, Ch. 57, pp. 362–364",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 362–364",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Directly measured ionized calcium.** His immunoglobulin M (IgM) protein may bind calcium and cause pseudohypercalcemia, which a normal albumin does not exclude. Measuring ionized calcium tests this directly, using a sample drawn without prolonged tourniquet application."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intact parathyroid hormone concentration.** This is a central test once hypercalcemia is known to be real. It would be the next step if his ionized calcium proved high, or if he had no protein capable of distorting the total value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urinary calcium-to-creatinine clearance ratio.** A ratio below 0.01 suggests familial hypocalciuric hypercalcemia, particularly with a family history of mild symptomless hypercalcemia. It does not show whether his raised total reflects binding by the antibody."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum 1,25-dihydroxyvitamin D concentration.** This helps when true hypercalcemia with a low parathyroid hormone level suggests lymphoma or granulomatous disease. Neither true hypercalcemia nor hormone suppression has yet been established."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In Waldenström macroglobulinemia, an antibody that binds calcium can falsely raise the total value. Confirm true hypercalcemia before investigating its cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intact parathyroid hormone concentration is the usual second investigation, but it follows confirmation of true hypercalcemia, which his total value cannot provide in the presence of this antibody.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d093701b50288f277340d15f",
+    "sourceIndex": 42810,
+    "kind": "practice",
+    "q": "An 85-year-old nursing home resident develops fever and cough. She is alert, drinks well and wants active treatment; staff can monitor her. Respiratory rate is 22/min, blood pressure 128/72 mm Hg and saturation 94%. Chest radiography shows basal consolidation with a moderate pleural effusion. Where should she be treated?",
+    "o": [
+      "In the nursing home with oral antibiotics",
+      "In a hospital short stay unit",
+      "In a medical intensive care unit",
+      "On a general medical ward"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A nursing home resident with pneumonia can stay there when care is adequate, but a complication visible on the chest film calls for transfer to hospital.**\n\n**A. In the nursing home with oral antibiotics.** Her alertness, drinking and available monitoring would support this plan for consolidation alone, but the pleural effusion is a radiographic complication that warrants transfer.\n**B. In a hospital short stay unit.** This alternative suits pneumonia severity index class 3, but the points for her age and sex, nursing home residence and effusion together exceed the class 3 range of 71 to 90.\n**C. In a medical intensive care unit.** This level of care is weighed when one major or three minor severity criteria are met, such as septic shock or a need for mechanical ventilation, and her reported findings do not reach that threshold.\n**D. On a general medical ward.** The effusion moves her from care in the nursing home to hospital care despite stable vital signs, in keeping with her wish for active treatment.\n\nTrap: In the nursing home with oral antibiotics is tempting because she is stable, drinking and monitored, but the pleural effusion is a complication that calls for hospital transfer.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1686–1687",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "105",
+    "chapterTitle": "Bacterial Pneumonia and Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 105, pp. 1686–1687",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". In the nursing home with oral antibiotics.** Her alertness, drinking and available monitoring would support this plan for consolidation alone, but the pleural effusion is a radiographic complication that warrants transfer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". In a hospital short stay unit.** This alternative suits pneumonia severity index class 3, but the points for her age and sex, nursing home residence and effusion together exceed the class 3 range of 71 to 90."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". In a medical intensive care unit.** This level of care is weighed when one major or three minor severity criteria are met, such as septic shock or a need for mechanical ventilation, and her reported findings do not reach that threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". On a general medical ward.** The effusion moves her from care in the nursing home to hospital care despite stable vital signs, in keeping with her wish for active treatment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A nursing home resident with pneumonia can stay there when care is adequate, but a complication visible on the chest film calls for transfer to hospital.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: In the nursing home with oral antibiotics is tempting because she is stable, drinking and monitored, but the pleural effusion is a complication that calls for hospital transfer.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687."
+      }
+    ]
+  },
+  {
+    "id": "mcq-13c2d4e8947ee3319a13aad7",
+    "sourceIndex": 42811,
+    "kind": "practice",
+    "q": "An 81-year-old woman with heart failure and swollen ankles takes furosemide and hydralazine. She has eaten little since a contrast coronary study 3 weeks ago. Creatinine has risen from 1.1 to 3.0 mg/dL. Urine shows blood, protein and red cell casts. Which statement best describes her kidney injury?",
+    "o": [
+      "Volume depletion from furosemide best explains the injury",
+      "Tubular damage from contrast dye best explains the injury",
+      "Glomerular disease from her vasodilator best explains the injury",
+      "Low cardiac output from heart failure best explains the injury"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Blood and protein in the urine with rising creatinine raise concern for rapidly progressive glomerulonephritis. Among her exposures, hydralazine is the one associated with this disorder.**\n\n**A. Volume depletion from furosemide best explains the injury.** Poor intake and a diuretic could underperfuse her kidneys, but this would not account for the urinary findings. It would fit if the urine were unremarkable and she had a fast pulse and dry oral mucosa.\n**B. Tubular damage from contrast dye best explains the injury.** Old age and heart failure raise her risk of contrast injury, but her urine suggests glomerular disease. Tubular damage would fit better if the urine instead showed tubular cells and features of tubular necrosis.\n**C. Glomerular disease from her vasodilator best explains the injury.** Her blood, protein and red cell casts point to a glomerular process as creatinine climbs from 1.1 to 3.0 mg/dL. Hydralazine is linked to rapidly progressive glomerulonephritis, so prompt nephrology consultation is warranted.\n**D. Low cardiac output from heart failure best explains the injury.** Reduced output can impair kidney perfusion even with edema, so swollen ankles do not exclude it. It would be a leading explanation with unremarkable urine and worsening cardiac function, but it does not explain these findings.\n\nTrap: Tubular damage from contrast dye best explains the injury is tempting after a contrast study in an older woman with heart failure, but blood and protein with red cell casts point to the glomeruli.\n\nReference · Hazzard 8e, Ch. 83, pp. 1282–1284.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1282–1284",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1282–1284",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Volume depletion from furosemide best explains the injury.** Poor intake and a diuretic could underperfuse her kidneys, but this would not account for the urinary findings. It would fit if the urine were unremarkable and she had a fast pulse and dry oral mucosa."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tubular damage from contrast dye best explains the injury.** Old age and heart failure raise her risk of contrast injury, but her urine suggests glomerular disease. Tubular damage would fit better if the urine instead showed tubular cells and features of tubular necrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Glomerular disease from her vasodilator best explains the injury.** Her blood, protein and red cell casts point to a glomerular process as creatinine climbs from 1.1 to 3.0 mg/dL. Hydralazine is linked to rapidly progressive glomerulonephritis, so prompt nephrology consultation is warranted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low cardiac output from heart failure best explains the injury.** Reduced output can impair kidney perfusion even with edema, so swollen ankles do not exclude it. It would be a leading explanation with unremarkable urine and worsening cardiac function, but it does not explain these findings."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Blood and protein in the urine with rising creatinine raise concern for rapidly progressive glomerulonephritis. Among her exposures, hydralazine is the one associated with this disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tubular damage from contrast dye best explains the injury is tempting after a contrast study in an older woman with heart failure, but blood and protein with red cell casts point to the glomeruli.\n\nReference · Hazzard 8e, Ch. 83, pp. 1282–1284."
+      }
+    ]
+  },
+  {
+    "id": "mcq-95cc0beea79684134d22ab22",
+    "sourceIndex": 42812,
+    "kind": "practice",
+    "q": "An 83-year-old woman struck her head in a fall six days ago. She is drowsy and needs help to drink. Serum sodium is 157 mEq/L and glucose 130 mg/dL. Urine output is 180 mL per hour, with osmolality 150 mOsm/kg. What is the most likely cause of her hypernatremia?",
+    "o": [
+      "Glucose-driven osmotic diuresis",
+      "Inability to obtain enough water",
+      "Central diabetes insipidus",
+      "Intestinal fluid loss from diarrhea"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Abundant dilute urine during hypernatremia indicates water loss through the kidneys. After a head injury, without marked hyperglycemia, central diabetes insipidus is the likely cause.**\n\n**A. Glucose-driven osmotic diuresis.** Uncontrolled diabetes can cause renal water loss with severe polyuria, but her glucose of 130 mg/dL does not support this mechanism. It would be the leading explanation with marked hyperglycemia.\n**B. Inability to obtain enough water.** Her need for help with drinking can worsen the deficit, but lack of water alone generally leads to urine output below 20 mL/h and osmolality above 600 mOsm/kg. That concentrated, low-volume response would make this the answer.\n**C. Central diabetes insipidus.** She has polyuria with a urine output greater than 50 to 100 mL/h and a urine osmolality of 300 mOsm/kg or less, so the cause is likely renal loss of water. Her fall with head trauma fits central diabetes insipidus, which can develop in that setting.\n**D. Intestinal fluid loss from diarrhea.** Severe diarrhea can cause profound water loss outside the kidneys, and the kidneys then conserve water. Her brisk, dilute urine is the opposite response; scant concentrated urine during severe diarrhea would make this the answer.\n\nTrap: Inability to obtain enough water is tempting in a drowsy patient who depends on others to drink, but a kidney responding to water lack alone would not pass 180 mL/h of dilute urine.\n\nReference · Hazzard 8e, Ch. 39, pp. 587–588.",
+    "ref": "Hazzard 8e, Ch. 39, pp. 587–588",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 39, pp. 587–588",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucose-driven osmotic diuresis.** Uncontrolled diabetes can cause renal water loss with severe polyuria, but her glucose of 130 mg/dL does not support this mechanism. It would be the leading explanation with marked hyperglycemia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Inability to obtain enough water.** Her need for help with drinking can worsen the deficit, but lack of water alone generally leads to urine output below 20 mL/h and osmolality above 600 mOsm/kg. That concentrated, low-volume response would make this the answer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Central diabetes insipidus.** She has polyuria with a urine output greater than 50 to 100 mL/h and a urine osmolality of 300 mOsm/kg or less, so the cause is likely renal loss of water. Her fall with head trauma fits central diabetes insipidus, which can develop in that setting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intestinal fluid loss from diarrhea.** Severe diarrhea can cause profound water loss outside the kidneys, and the kidneys then conserve water. Her brisk, dilute urine is the opposite response; scant concentrated urine during severe diarrhea would make this the answer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Abundant dilute urine during hypernatremia indicates water loss through the kidneys. After a head injury, without marked hyperglycemia, central diabetes insipidus is the likely cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inability to obtain enough water is tempting in a drowsy patient who depends on others to drink, but a kidney responding to water lack alone would not pass 180 mL/h of dilute urine.\n\nReference · Hazzard 8e, Ch. 39, pp. 587–588."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e4a4b6407de706a0dfbc91fa",
+    "sourceIndex": 42813,
+    "kind": "practice",
+    "q": "An 84-year-old man on daily ibuprofen for a year falls at home. A toppled wardrobe pins his thigh for 18 hours. Creatinine, 1.1 mg/dL last week, is 2.4 on arrival. Contrast computed tomography follows. Fluids restore blood pressure, but creatinine reaches 3.4. What most likely started his kidney injury?",
+    "o": [
+      "Reduced kidney perfusion from fluid depletion",
+      "Kidney injury from his anti-inflammatory drug",
+      "Kidney injury from the intravenous contrast dye",
+      "Kidney injury from damaged muscle tissue"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Trauma can free myoglobin from muscle and cause acute tubular injury. His pinned thigh, with creatinine already raised on arrival, points to this cause.**\n\n**A. Reduced kidney perfusion from fluid depletion.** Prerenal injury is a reversible state of low kidney perfusion, but his creatinine rose further after blood pressure was restored. A return to his earlier value with fluids would favor this cause.\n**B. Kidney injury from his anti-inflammatory drug.** These drugs can reduce glomerular perfusion and raise the risk of acute injury, but his creatinine was 1.1 mg/dL last week during long-term daily use. A newly started course after that test, without muscle trauma, would favor this cause.\n**C. Kidney injury from the intravenous contrast dye.** Iodinated contrast can damage tubular cells, but his creatinine was already 2.4 mg/dL before the scan. A rise that began only after the scan would make the dye a likely cause.\n**D. Kidney injury from damaged muscle tissue.** A thigh pinned for 18 hours is muscle trauma, and the myoglobin it frees can cause acute tubular necrosis (pigment nephropathy).\n\nTrap: Kidney injury from the intravenous contrast dye is tempting because creatinine climbed after the scan, but it was already 2.4 mg/dL before the dye was given.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280–1282.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1280–1282",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1280–1282",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced kidney perfusion from fluid depletion.** Prerenal injury is a reversible state of low kidney perfusion, but his creatinine rose further after blood pressure was restored. A return to his earlier value with fluids would favor this cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney injury from his anti-inflammatory drug.** These drugs can reduce glomerular perfusion and raise the risk of acute injury, but his creatinine was 1.1 mg/dL last week during long-term daily use. A newly started course after that test, without muscle trauma, would favor this cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Kidney injury from the intravenous contrast dye.** Iodinated contrast can damage tubular cells, but his creatinine was already 2.4 mg/dL before the scan. A rise that began only after the scan would make the dye a likely cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Kidney injury from damaged muscle tissue.** A thigh pinned for 18 hours is muscle trauma, and the myoglobin it frees can cause acute tubular necrosis (pigment nephropathy)."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Trauma can free myoglobin from muscle and cause acute tubular injury. His pinned thigh, with creatinine already raised on arrival, points to this cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Kidney injury from the intravenous contrast dye is tempting because creatinine climbed after the scan, but it was already 2.4 mg/dL before the dye was given.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280–1282."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0bd942603a4753f851e6aede",
+    "sourceIndex": 42814,
+    "kind": "practice",
+    "q": "An 83-year-old man has had a swollen right knee and left wrist for 10 days. His daughter recalls that three weeks ago he spent several days in bed with fever and diarrhea. Rheumatoid factor is low-positive and sedimentation rate is high. What is the most likely diagnosis?",
+    "o": [
+      "Reactive arthritis",
+      "Viral arthritis",
+      "Late-onset rheumatoid arthritis",
+      "Cancer-associated arthritis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Joint swelling soon after a gastrointestinal infection points to reactive arthritis. In an older man, a low-positive rheumatoid factor and a high sedimentation rate do not outweigh that sequence.**\n\n**A. Reactive arthritis.** His fever and diarrhea three weeks ago suggest a gastrointestinal infection, and this form of arthritis can follow specific infections of that kind.\n**B. Viral arthritis.** Viral infections such as parvovirus B19 can cause a transient illness resembling rheumatoid arthritis, but his history of diarrhea does not identify such an infection. Confirmed recent parvovirus infection would favor this choice.\n**C. Late-onset rheumatoid arthritis.** Involvement of few joints, including large ones, and a high sedimentation rate fit this disease, but his swelling came soon after a febrile diarrheal illness. It would lead without that illness and with positive antibodies to cyclic citrullinated peptide.\n**D. Cancer-associated arthritis.** Arthritis linked to a malignancy can be mistaken for rheumatoid arthritis for months or years, but his history offers a recent infectious trigger. A newly discovered tumor without that trigger would bring this choice forward.\n\nTrap: Late-onset rheumatoid arthritis is tempting at his age with a positive rheumatoid factor, which becomes more prevalent after age 60 years, but the recent diarrheal illness points to a different cause.\n\nReference · Hazzard 8e, Ch. 101, pp. 1609–1611.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1609–1611",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1609–1611",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reactive arthritis.** His fever and diarrhea three weeks ago suggest a gastrointestinal infection, and this form of arthritis can follow specific infections of that kind."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Viral arthritis.** Viral infections such as parvovirus B19 can cause a transient illness resembling rheumatoid arthritis, but his history of diarrhea does not identify such an infection. Confirmed recent parvovirus infection would favor this choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Late-onset rheumatoid arthritis.** Involvement of few joints, including large ones, and a high sedimentation rate fit this disease, but his swelling came soon after a febrile diarrheal illness. It would lead without that illness and with positive antibodies to cyclic citrullinated peptide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cancer-associated arthritis.** Arthritis linked to a malignancy can be mistaken for rheumatoid arthritis for months or years, but his history offers a recent infectious trigger. A newly discovered tumor without that trigger would bring this choice forward."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Joint swelling soon after a gastrointestinal infection points to reactive arthritis. In an older man, a low-positive rheumatoid factor and a high sedimentation rate do not outweigh that sequence.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Late-onset rheumatoid arthritis is tempting at his age with a positive rheumatoid factor, which becomes more prevalent after age 60 years, but the recent diarrheal illness points to a different cause.\n\nReference · Hazzard 8e, Ch. 101, pp. 1609–1611."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2ddf244121a0e429e52030d9",
+    "sourceIndex": 42815,
+    "kind": "practice",
+    "q": "An 81-year-old woman with ovarian cancer and peritoneal spread has exhausted her anticancer options. Imaging shows a single narrowing in the duodenum. Despite 3 weeks of nasogastric suction, antiemetics and octreotide, vomiting returns whenever suction stops. She wants to go home. Which statement best describes her management?",
+    "o": [
+      "Her tumor spread favors a venting gastrostomy",
+      "Her level of blockage favors a self-expanding stent",
+      "Her ongoing symptoms favor an abdominal operation",
+      "Her wish for home favors further drug treatment"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**When conservative care fails in advanced cancer, the site of obstruction guides palliation. A single duodenal narrowing may be palliated with a self-expanding metal stent without major surgery.**\n\n**A. Her tumor spread favors a venting gastrostomy.** A venting gastrostomy can palliate nausea and vomiting, but it does not open her single duodenal narrowing. It would be a strong choice if peritoneal disease had blocked the bowel at several points in the ileum.\n**B. Her level of blockage favors a self-expanding stent.** Her narrowing is in the duodenum, where a self-expanding metal stent may relieve obstructive symptoms without major surgery. Conservative care for 3 weeks has not controlled her vomiting, and she wants to go home.\n**C. Her ongoing symptoms favor an abdominal operation.** Operation is not always successful and may lead to further complications with a mortality of 10 to 20%, while a less invasive option suits her duodenal narrowing. Acute dilation of the cecum beyond 12 to 14 cm would instead be a surgical emergency.\n**D. Her wish for home favors further drug treatment.** Vomiting still returns after 3 weeks of suction, antiemetics and octreotide. Drug treatment at home would suit her if it kept her symptoms controlled without suction.\n\nTrap: Her tumor spread favors a venting gastrostomy sounds right because peritoneal spread typically blocks the bowel at multiple sites, but her imaging shows a single narrowing in the duodenum, which a stent can palliate.\n\nReference · Harrison 22e, Ch. 80, p. 587.",
+    "ref": "Harrison 22e, Ch. 80, p. 587",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 587",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her tumor spread favors a venting gastrostomy.** A venting gastrostomy can palliate nausea and vomiting, but it does not open her single duodenal narrowing. It would be a strong choice if peritoneal disease had blocked the bowel at several points in the ileum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her level of blockage favors a self-expanding stent.** Her narrowing is in the duodenum, where a self-expanding metal stent may relieve obstructive symptoms without major surgery. Conservative care for 3 weeks has not controlled her vomiting, and she wants to go home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her ongoing symptoms favor an abdominal operation.** Operation is not always successful and may lead to further complications with a mortality of 10 to 20%, while a less invasive option suits her duodenal narrowing. Acute dilation of the cecum beyond 12 to 14 cm would instead be a surgical emergency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her wish for home favors further drug treatment.** Vomiting still returns after 3 weeks of suction, antiemetics and octreotide. Drug treatment at home would suit her if it kept her symptoms controlled without suction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When conservative care fails in advanced cancer, the site of obstruction guides palliation. A single duodenal narrowing may be palliated with a self-expanding metal stent without major surgery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her tumor spread favors a venting gastrostomy sounds right because peritoneal spread typically blocks the bowel at multiple sites, but her imaging shows a single narrowing in the duodenum, which a stent can palliate.\n\nReference · Harrison 22e, Ch. 80, p. 587."
+      }
+    ]
+  },
+  {
+    "id": "mcq-05c727253f09a315e317a630",
+    "sourceIndex": 42816,
+    "kind": "practice",
+    "q": "A 76-year-old woman's rheumatoid arthritis has improved on weekly oral methotrexate, although two knuckles remain swollen. For two months, each dose has brought a day of epigastric burning and nausea. Blood counts and liver tests are normal. What is the most appropriate next step?",
+    "o": [
+      "Lower her weekly dose of oral methotrexate",
+      "Replace her methotrexate with daily hydroxychloroquine",
+      "Add a biologic agent to her weekly oral methotrexate",
+      "Give her weekly methotrexate by subcutaneous injection"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When methotrexate is helping but taking it by mouth causes dyspepsia, change the route and keep the drug.**\n\n**A. Lower her weekly dose of oral methotrexate.** Two knuckles are still swollen, so cutting the dose risks losing some of the benefit already gained. A reduction would be a reasonable response if the drug were lowering her blood counts.\n**B. Replace her methotrexate with daily hydroxychloroquine.** Her arthritis is responding to methotrexate, and her complaint can be addressed without giving it up. Another drug would be considered if she declined methotrexate, for instance because she did not want to give up alcohol.\n**C. Add a biologic agent to her weekly oral methotrexate.** This adds immunosuppression and leaves the oral dose that upsets her unchanged. It would be a consideration if synovitis persisted while she tolerated methotrexate well.\n**D. Give her weekly methotrexate by subcutaneous injection.** Injected methotrexate can be used in older patients with dyspepsia, which is what her burning and nausea after each dose represent.\n\nTrap: Lower her weekly dose of oral methotrexate is tempting as a remedy for a side effect, but her arthritis is still active and dyspepsia can be addressed by injecting the drug.\n\nReference · Hazzard 8e, Ch. 101, p. 1619.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1619",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1619",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower her weekly dose of oral methotrexate.** Two knuckles are still swollen, so cutting the dose risks losing some of the benefit already gained. A reduction would be a reasonable response if the drug were lowering her blood counts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replace her methotrexate with daily hydroxychloroquine.** Her arthritis is responding to methotrexate, and her complaint can be addressed without giving it up. Another drug would be considered if she declined methotrexate, for instance because she did not want to give up alcohol."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add a biologic agent to her weekly oral methotrexate.** This adds immunosuppression and leaves the oral dose that upsets her unchanged. It would be a consideration if synovitis persisted while she tolerated methotrexate well."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give her weekly methotrexate by subcutaneous injection.** Injected methotrexate can be used in older patients with dyspepsia, which is what her burning and nausea after each dose represent."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When methotrexate is helping but taking it by mouth causes dyspepsia, change the route and keep the drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lower her weekly dose of oral methotrexate is tempting as a remedy for a side effect, but her arthritis is still active and dyspepsia can be addressed by injecting the drug.\n\nReference · Hazzard 8e, Ch. 101, p. 1619."
+      }
+    ]
+  },
+  {
+    "id": "mcq-06a132f4aaf636f8950b1a1f",
+    "sourceIndex": 42817,
+    "kind": "practice",
+    "q": "A 79-year-old man has 3 weeks of mild facial swelling and distended neck veins. He lies flat comfortably, and standing blood pressure is 134/76 mmHg. Biopsy shows small-cell lung cancer. Computed tomography shows tumor compressing the superior vena cava. What is the most appropriate initial treatment?",
+    "o": [
+      "Radiation therapy to the mediastinum",
+      "Stent placement in the narrowed vein",
+      "A course of systemic chemotherapy",
+      "Anticoagulation at therapeutic dose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When small-cell lung cancer causes mild superior vena cava obstruction, chemotherapy is the appropriate first treatment. Severe symptoms would strengthen the case for early stenting.**\n\n**A. Radiation therapy to the mediastinum.** Radiation is the primary treatment when the syndrome is caused by non-small-cell lung cancer or other metastatic solid tumors. His biopsy shows small-cell carcinoma, for which chemotherapy is effective.\n**B. Stent placement in the narrowed vein.** Stenting gives rapid relief and is often used first, but his symptoms are mild and he is stable, while the sudden rise in venous return can precipitate heart failure and pulmonary edema. Early stenting may be needed for severe features such as laryngeal edema, cerebral edema or postural hypotension.\n**C. A course of systemic chemotherapy.** His obstruction comes from small-cell lung cancer, in which chemotherapy is effective. His mild symptoms and stable state allow treatment to be directed at the tumor itself.\n**D. Anticoagulation at therapeutic dose.** His scan shows compression by tumor, which an anticoagulant would not relieve. Anticoagulation has a role in thrombosis, for example when it is combined with removal of a long-term central venous catheter.\n\nTrap: Radiation therapy to the mediastinum is tempting as a familiar treatment for malignant caval obstruction, but his small-cell histology makes chemotherapy the appropriate choice.\n\nReference · Harrison 22e, Ch. 80, p. 586.",
+    "ref": "Harrison 22e, Ch. 80, p. 586",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 586",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Radiation therapy to the mediastinum.** Radiation is the primary treatment when the syndrome is caused by non-small-cell lung cancer or other metastatic solid tumors. His biopsy shows small-cell carcinoma, for which chemotherapy is effective."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stent placement in the narrowed vein.** Stenting gives rapid relief and is often used first, but his symptoms are mild and he is stable, while the sudden rise in venous return can precipitate heart failure and pulmonary edema. Early stenting may be needed for severe features such as laryngeal edema, cerebral edema or postural hypotension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A course of systemic chemotherapy.** His obstruction comes from small-cell lung cancer, in which chemotherapy is effective. His mild symptoms and stable state allow treatment to be directed at the tumor itself."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anticoagulation at therapeutic dose.** His scan shows compression by tumor, which an anticoagulant would not relieve. Anticoagulation has a role in thrombosis, for example when it is combined with removal of a long-term central venous catheter."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When small-cell lung cancer causes mild superior vena cava obstruction, chemotherapy is the appropriate first treatment. Severe symptoms would strengthen the case for early stenting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Radiation therapy to the mediastinum is tempting as a familiar treatment for malignant caval obstruction, but his small-cell histology makes chemotherapy the appropriate choice.\n\nReference · Harrison 22e, Ch. 80, p. 586."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f29b903fff4aac6dfaebb157",
+    "sourceIndex": 42818,
+    "kind": "practice",
+    "q": "A 77-year-old woman with acute lymphoblastic leukemia has received intravenous saline and oral allopurinol for 48 hours before planned chemotherapy. Uric acid is 8.9 mg/dL, creatinine 1.3 mg/dL and potassium 4.6 mmol/L. What is the most appropriate next step?",
+    "o": [
+      "Start chemotherapy today and repeat blood tests afterwards",
+      "Begin hemodialysis and repeat blood tests before chemotherapy",
+      "Replace allopurinol with febuxostat and repeat blood tests",
+      "Add rasburicase and repeat blood tests before chemotherapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When uric acid stays above 8.0 mg/dL after 24 to 48 hours of hydration and allopurinol, add rasburicase before chemotherapy, even if creatinine and potassium are reassuring.**\n\n**A. Start chemotherapy today and repeat blood tests afterwards.** Her creatinine is below 1.6 mg/dL, but uric acid of 8.9 mg/dL remains above the 8.0 mg/dL limit for proceeding. This plan fits once uric acid is below that level, with blood tests every 6 to 12 hours.\n**B. Begin hemodialysis and repeat blood tests before chemotherapy.** Her potassium of 4.6 mmol/L and uric acid of 8.9 mg/dL are below the dialysis thresholds of 6.0 mmol/L and 10 mg/dL. Dialysis would be indicated if her potassium were above 6.0 mmol/L.\n**C. Replace allopurinol with febuxostat and repeat blood tests.** Febuxostat is a substitute in allopurinol allergy or renal failure, whereas her problem is an insufficient fall in uric acid with creatinine of 1.3 mg/dL. It would be the route if glucose-6-phosphate dehydrogenase deficiency ruled out rasburicase.\n**D. Add rasburicase and repeat blood tests before chemotherapy.** Standard prevention has not lowered her uric acid enough, and rasburicase acts within hours by converting it to readily soluble allantoin. Samples must be cooled immediately, because the drug otherwise keeps breaking down uric acid in the tube and gives a falsely low result.\n\nTrap: Start chemotherapy today and repeat blood tests afterwards is tempting because potassium is unremarkable and creatinine is below 1.6 mg/dL, but uric acid above 8.0 mg/dL rules it out.\n\nReference · Harrison 22e, Ch. 80, p. 594.",
+    "ref": "Harrison 22e, Ch. 80, p. 594",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 594",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start chemotherapy today and repeat blood tests afterwards.** Her creatinine is below 1.6 mg/dL, but uric acid of 8.9 mg/dL remains above the 8.0 mg/dL limit for proceeding. This plan fits once uric acid is below that level, with blood tests every 6 to 12 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin hemodialysis and repeat blood tests before chemotherapy.** Her potassium of 4.6 mmol/L and uric acid of 8.9 mg/dL are below the dialysis thresholds of 6.0 mmol/L and 10 mg/dL. Dialysis would be indicated if her potassium were above 6.0 mmol/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace allopurinol with febuxostat and repeat blood tests.** Febuxostat is a substitute in allopurinol allergy or renal failure, whereas her problem is an insufficient fall in uric acid with creatinine of 1.3 mg/dL. It would be the route if glucose-6-phosphate dehydrogenase deficiency ruled out rasburicase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add rasburicase and repeat blood tests before chemotherapy.** Standard prevention has not lowered her uric acid enough, and rasburicase acts within hours by converting it to readily soluble allantoin. Samples must be cooled immediately, because the drug otherwise keeps breaking down uric acid in the tube and gives a falsely low result."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When uric acid stays above 8.0 mg/dL after 24 to 48 hours of hydration and allopurinol, add rasburicase before chemotherapy, even if creatinine and potassium are reassuring.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start chemotherapy today and repeat blood tests afterwards is tempting because potassium is unremarkable and creatinine is below 1.6 mg/dL, but uric acid above 8.0 mg/dL rules it out.\n\nReference · Harrison 22e, Ch. 80, p. 594."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0d9a9da0c69afa22a479aba4",
+    "sourceIndex": 42819,
+    "kind": "practice",
+    "q": "A 77-year-old woman with seropositive rheumatoid arthritis has had 2 weeks of fatigue, weight loss and more swollen joints. Her temperature is 38.7°C and C-reactive protein is high. What is the most appropriate next step?",
+    "o": [
+      "Step up antirheumatic drugs and add a short glucocorticoid course",
+      "Image her chest for interstitial lung disease and pleural effusion",
+      "Test her for an infection and for systemic vasculitis",
+      "Scan for enlarged nodes and spleen to investigate lymphoma"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A temperature above 38.3°C during rheumatoid arthritis should raise suspicion of infection or systemic vasculitis. Her 38.7°C calls for that evaluation before her symptoms are put down to active joint disease.**\n\n**A. Step up antirheumatic drugs and add a short glucocorticoid course.** Fatigue, weight loss and swollen joints can reflect marked inflammation, but her fever is high enough to require a search for another cause first. Treating a flare would be the stronger choice with a temperature below 38.3°C.\n**B. Image her chest for interstitial lung disease and pleural effusion.** Interstitial lung disease is heralded by dry cough and progressive breathlessness, while pleuritis may cause pleuritic pain and breathlessness. Her complaints are constitutional and articular, so chest imaging for these disorders would lead if respiratory symptoms appeared.\n**C. Test her for an infection and for systemic vasculitis.** Her temperature of 38.7°C is above 38.3°C, which raises concern for these two causes. Rheumatoid vasculitis has become uncommon but remains relevant, particularly in long-standing seropositive disease.\n**D. Scan for enlarged nodes and spleen to investigate lymphoma.** Rheumatoid arthritis raises lymphoma risk, especially with high disease activity, but her fever directs the first search to infection or vasculitis. This investigation would move forward if she developed persistently enlarged lymph nodes.\n\nTrap: Step up antirheumatic drugs and add a short glucocorticoid course is tempting because constitutional symptoms and a high C-reactive protein suggest a flare, but a temperature above 38.3°C raises suspicion of infection or vasculitis.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2841.",
+    "ref": "Harrison 22e, Ch. 370, pp. 2840–2841",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, pp. 2840–2841",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Step up antirheumatic drugs and add a short glucocorticoid course.** Fatigue, weight loss and swollen joints can reflect marked inflammation, but her fever is high enough to require a search for another cause first. Treating a flare would be the stronger choice with a temperature below 38.3°C."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Image her chest for interstitial lung disease and pleural effusion.** Interstitial lung disease is heralded by dry cough and progressive breathlessness, while pleuritis may cause pleuritic pain and breathlessness. Her complaints are constitutional and articular, so chest imaging for these disorders would lead if respiratory symptoms appeared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test her for an infection and for systemic vasculitis.** Her temperature of 38.7°C is above 38.3°C, which raises concern for these two causes. Rheumatoid vasculitis has become uncommon but remains relevant, particularly in long-standing seropositive disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Scan for enlarged nodes and spleen to investigate lymphoma.** Rheumatoid arthritis raises lymphoma risk, especially with high disease activity, but her fever directs the first search to infection or vasculitis. This investigation would move forward if she developed persistently enlarged lymph nodes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A temperature above 38.3°C during rheumatoid arthritis should raise suspicion of infection or systemic vasculitis. Her 38.7°C calls for that evaluation before her symptoms are put down to active joint disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Step up antirheumatic drugs and add a short glucocorticoid course is tempting because constitutional symptoms and a high C-reactive protein suggest a flare, but a temperature above 38.3°C raises suspicion of infection or vasculitis.\n\nReference · Harrison 22e, Ch. 370, pp. 2840–2841."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5004b5fadc93e5b16a80c6a5",
+    "sourceIndex": 42820,
+    "kind": "practice",
+    "q": "A 74-year-old man has fever, weight loss, abdominal pain and new hypertension. Creatinine has risen, urine sediment is bland, and hepatitis B surface antigen is positive. Computed tomography angiography of the abdominal arteries is normal. Which statement best describes his evaluation?",
+    "o": [
+      "His clinical picture already establishes polyarteritis nodosa",
+      "His urine findings favor microscopic polyangiitis instead",
+      "His suspected vasculitis still calls for a catheter dye study",
+      "His imaging result argues against polyarteritis nodosa"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When polyarteritis nodosa is suspected and no easily biopsied site is evident, a normal computed tomography angiogram does not settle the question. Catheter dye arteriography is needed to visualize the affected vessels.**\n\n**A. His clinical picture already establishes polyarteritis nodosa.** Diagnosis requires vasculitis on biopsy or, without accessible tissue, characteristic arteriographic changes, and his illness and hepatitis B result raise suspicion without showing either. This would fit if a catheter arteriogram had shown aneurysms in his renal or visceral arteries.\n**B. His urine findings favor microscopic polyangiitis instead.** Glomerulonephritis occurs in at least 79% of patients with microscopic polyangiitis, whereas polyarteritis nodosa causes kidney arteritis without it, so his bland sediment does not favor the former. A sediment indicating glomerulonephritis would shift the diagnosis that way.\n**C. His suspected vasculitis still calls for a catheter dye study.** His study used computed tomography, which currently lacks the resolution to show the affected vessels. A catheter-directed dye study can look for aneurysms or narrowed segments in his renal and visceral arteries.\n**D. His imaging result argues against polyarteritis nodosa.** A normal computed tomography study cannot resolve the vessels in question. This reading would carry weight if the normal study had been a catheter-directed arteriogram.\n\nTrap: His imaging result argues against polyarteritis nodosa if a normal angiogram of any type is trusted, but computed tomography lacks the resolution needed for these arteries.\n\nReference · Harrison 22e, Ch. 375, pp. 2900–2901.",
+    "ref": "Harrison 22e, Ch. 375, pp. 2900–2901",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch375",
+    "chapterTitle": "Harrison 22e ch. 375 – The Vasculitis Syndromes",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 375, pp. 2900–2901",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His clinical picture already establishes polyarteritis nodosa.** Diagnosis requires vasculitis on biopsy or, without accessible tissue, characteristic arteriographic changes, and his illness and hepatitis B result raise suspicion without showing either. This would fit if a catheter arteriogram had shown aneurysms in his renal or visceral arteries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His urine findings favor microscopic polyangiitis instead.** Glomerulonephritis occurs in at least 79% of patients with microscopic polyangiitis, whereas polyarteritis nodosa causes kidney arteritis without it, so his bland sediment does not favor the former. A sediment indicating glomerulonephritis would shift the diagnosis that way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His suspected vasculitis still calls for a catheter dye study.** His study used computed tomography, which currently lacks the resolution to show the affected vessels. A catheter-directed dye study can look for aneurysms or narrowed segments in his renal and visceral arteries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His imaging result argues against polyarteritis nodosa.** A normal computed tomography study cannot resolve the vessels in question. This reading would carry weight if the normal study had been a catheter-directed arteriogram."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When polyarteritis nodosa is suspected and no easily biopsied site is evident, a normal computed tomography angiogram does not settle the question. Catheter dye arteriography is needed to visualize the affected vessels.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His imaging result argues against polyarteritis nodosa if a normal angiogram of any type is trusted, but computed tomography lacks the resolution needed for these arteries.\n\nReference · Harrison 22e, Ch. 375, pp. 2900–2901."
+      }
+    ]
+  },
+  {
+    "id": "mcq-45fe41142507d198b2caa64b",
+    "sourceIndex": 42821,
+    "kind": "practice",
+    "q": "A 79-year-old man with lung cancer had bronchial artery embolization for hemoptysis 2 days ago, and bleeding stopped. He now has pleuritic pain, difficulty swallowing and temperature 38.2°C. Leukocytes are 14,000 per cubic millimeter. Chest radiography shows no change. What is the most appropriate management?",
+    "o": [
+      "Begin antibiotics for aspiration pneumonia",
+      "Treat the pain and fever and observe him",
+      "Thicken fluids until swallowing is assessed",
+      "Obtain computed tomography angiography"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Pleuritic pain, fever, difficulty swallowing and a raised leukocyte count soon after bronchial artery embolization fit postembolization syndrome, which resolves with symptomatic treatment.**\n\n**A. Begin antibiotics for aspiration pneumonia.** Fever and a raised leukocyte count belong to the reaction to embolization, and his chest radiograph shows no change. A new area of consolidation would favor treating pneumonia.\n**B. Treat the pain and fever and observe him.** His complaints began within days of embolization, while the bleeding remains controlled. This syndrome lasts 5 to 7 days and settles with symptomatic care.\n**C. Thicken fluids until swallowing is assessed.** Difficulty swallowing is a recognized part of this syndrome after embolization. Choking on drinks that began before the procedure would justify this step.\n**D. Obtain computed tomography angiography.** This test can identify a bleeding source and the underlying lesion in a stable patient with hemoptysis, but his bleeding has stopped with treatment. Renewed hemoptysis would make it useful.\n\nTrap: Begin antibiotics for aspiration pneumonia is tempting with fever and trouble swallowing, but onset 2 days after embolization accounts for these findings when the radiograph is unchanged.\n\nReference · Harrison 22e, Ch. 80, p. 592.",
+    "ref": "Harrison 22e, Ch. 80, p. 592",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 592",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin antibiotics for aspiration pneumonia.** Fever and a raised leukocyte count belong to the reaction to embolization, and his chest radiograph shows no change. A new area of consolidation would favor treating pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat the pain and fever and observe him.** His complaints began within days of embolization, while the bleeding remains controlled. This syndrome lasts 5 to 7 days and settles with symptomatic care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thicken fluids until swallowing is assessed.** Difficulty swallowing is a recognized part of this syndrome after embolization. Choking on drinks that began before the procedure would justify this step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain computed tomography angiography.** This test can identify a bleeding source and the underlying lesion in a stable patient with hemoptysis, but his bleeding has stopped with treatment. Renewed hemoptysis would make it useful."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pleuritic pain, fever, difficulty swallowing and a raised leukocyte count soon after bronchial artery embolization fit postembolization syndrome, which resolves with symptomatic treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Begin antibiotics for aspiration pneumonia is tempting with fever and trouble swallowing, but onset 2 days after embolization accounts for these findings when the radiograph is unchanged.\n\nReference · Harrison 22e, Ch. 80, p. 592."
+      }
+    ]
+  },
+  {
+    "id": "mcq-aa007512674b5d36138e86cf",
+    "sourceIndex": 42822,
+    "kind": "practice",
+    "q": "A 77-year-old man who gardens every morning has metastatic stomach cancer. Tumor testing shows overexpression of human epidermal growth factor receptor 2, and a matching antibody will join his chemotherapy. Which step is most appropriate before the first dose?",
+    "o": [
+      "Serologic screening for hepatitis B and C",
+      "Measurement of left ventricular function",
+      "Daily sun protection for face and hands",
+      "Preventive treatment for tumor lysis syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**His tumor result points to an antibody against human epidermal growth factor receptor 2 (HER2), which can damage the heart. Left ventricular function is checked before treatment and followed during it.**\n\n**A. Serologic screening for hepatitis B and C.** This screening is customary before antibodies directed at B cells, which can reactivate latent infection. It would be the step to choose if he were starting rituximab for a B-cell lymphoma.\n**B. Measurement of left ventricular function.** HER2 overexpression in his stomach cancer points to trastuzumab, which can impair cardiac function, especially after earlier anthracycline exposure. He needs a baseline measurement and further monitoring during treatment.\n**C. Daily sun protection for face and hands.** Photosensitivity occurs with antibodies against the epidermal growth factor receptor, such as cetuximab. This would matter for a gardener receiving that drug for metastatic colorectal cancer.\n**D. Preventive treatment for tumor lysis syndrome.** Such prophylaxis may be warranted with alemtuzumab, which targets a different antigen. It would fit if he were starting that drug for chronic lymphoid leukemia or a T-cell malignancy.\n\nTrap: Daily sun protection for face and hands is tempting because he gardens and the two receptor names look alike, but his antibody targets HER2 rather than the epidermal growth factor receptor.\n\nReference · Harrison 22e, Ch. 78, p. 558.",
+    "ref": "Harrison 22e, Ch. 78, p. 558",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch78",
+    "chapterTitle": "Harrison 22e ch. 78 – Principles of Cancer Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 78, p. 558",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serologic screening for hepatitis B and C.** This screening is customary before antibodies directed at B cells, which can reactivate latent infection. It would be the step to choose if he were starting rituximab for a B-cell lymphoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measurement of left ventricular function.** HER2 overexpression in his stomach cancer points to trastuzumab, which can impair cardiac function, especially after earlier anthracycline exposure. He needs a baseline measurement and further monitoring during treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Daily sun protection for face and hands.** Photosensitivity occurs with antibodies against the epidermal growth factor receptor, such as cetuximab. This would matter for a gardener receiving that drug for metastatic colorectal cancer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Preventive treatment for tumor lysis syndrome.** Such prophylaxis may be warranted with alemtuzumab, which targets a different antigen. It would fit if he were starting that drug for chronic lymphoid leukemia or a T-cell malignancy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His tumor result points to an antibody against human epidermal growth factor receptor 2 (HER2), which can damage the heart. Left ventricular function is checked before treatment and followed during it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily sun protection for face and hands is tempting because he gardens and the two receptor names look alike, but his antibody targets HER2 rather than the epidermal growth factor receptor.\n\nReference · Harrison 22e, Ch. 78, p. 558."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5876086c6dfe623b1ee957af",
+    "sourceIndex": 42823,
+    "kind": "practice",
+    "q": "A 76-year-old man with acute lymphoblastic leukemia has had stable blood counts for eight months on unchanged doses of oral mercaptopurine and methotrexate. Allopurinol was started for gout four weeks ago. His neutrophils and platelets have now fallen sharply. Which statement best describes this fall?",
+    "o": [
+      "His leukemia has escaped mercaptopurine and is crowding out normal marrow",
+      "Slow kidney clearance of methotrexate is prolonging its toxicity to marrow",
+      "An inherited lack of thiopurine methyltransferase is causing drug toxicity",
+      "Blocked xanthine oxidase is leaving an excess of mercaptopurine in his body"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Mercaptopurine is metabolized by xanthine oxidase, so adding allopurinol calls for a lower dose. His counts fell after allopurinol joined a previously tolerated regimen, which points to this interaction.**\n\n**A. His leukemia has escaped mercaptopurine and is crowding out normal marrow.** Tumor in the marrow can account for low counts, but a newly added interacting drug offers a direct cause here. Relapse would lead if leukemic cells appeared in his blood and no medicine had been added.\n**B. Slow kidney clearance of methotrexate is prolonging its toxicity to marrow.** Kidney dysfunction and nonsteroidal anti-inflammatory drugs increase methotrexate toxicity, but the drug added here was allopurinol. This would fit if such an anti-inflammatory drug had been started for his gout instead.\n**C. An inherited lack of thiopurine methyltransferase is causing drug toxicity.** This genetic deficiency does cause excess toxicity from mercaptopurine, but he had tolerated his dose for eight months. It would fit a severe fall in counts soon after first exposure, without an interacting drug.\n**D. Blocked xanthine oxidase is leaving an excess of mercaptopurine in his body.** Allopurinol, started four weeks ago, affects the enzyme pathway that metabolizes mercaptopurine. His previously tolerated dose is now too high and needs to be reduced.\n\nTrap: An inherited lack of thiopurine methyltransferase is causing drug toxicity is tempting because this deficiency increases the toxicity of mercaptopurine, but his eight stable months on an unchanged dose point to the newly added allopurinol.\n\nReference · Harrison 22e, Ch. 78, pp. 562–565.",
+    "ref": "Harrison 22e, Ch. 78, pp. 562–565",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch78",
+    "chapterTitle": "Harrison 22e ch. 78 – Principles of Cancer Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 78, pp. 562–565",
+      "outcome": "VERIFIED",
+      "release": "v900"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His leukemia has escaped mercaptopurine and is crowding out normal marrow.** Tumor in the marrow can account for low counts, but a newly added interacting drug offers a direct cause here. Relapse would lead if leukemic cells appeared in his blood and no medicine had been added."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Slow kidney clearance of methotrexate is prolonging its toxicity to marrow.** Kidney dysfunction and nonsteroidal anti-inflammatory drugs increase methotrexate toxicity, but the drug added here was allopurinol. This would fit if such an anti-inflammatory drug had been started for his gout instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". An inherited lack of thiopurine methyltransferase is causing drug toxicity.** This genetic deficiency does cause excess toxicity from mercaptopurine, but he had tolerated his dose for eight months. It would fit a severe fall in counts soon after first exposure, without an interacting drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Blocked xanthine oxidase is leaving an excess of mercaptopurine in his body.** Allopurinol, started four weeks ago, affects the enzyme pathway that metabolizes mercaptopurine. His previously tolerated dose is now too high and needs to be reduced."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mercaptopurine is metabolized by xanthine oxidase, so adding allopurinol calls for a lower dose. His counts fell after allopurinol joined a previously tolerated regimen, which points to this interaction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An inherited lack of thiopurine methyltransferase is causing drug toxicity is tempting because this deficiency increases the toxicity of mercaptopurine, but his eight stable months on an unchanged dose point to the newly added allopurinol.\n\nReference · Harrison 22e, Ch. 78, pp. 562–565."
+      }
+    ]
   }
 ]
