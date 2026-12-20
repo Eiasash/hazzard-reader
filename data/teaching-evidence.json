@@ -182038,18 +182038,6 @@
       "sha256": "232db6d32c1eb2d8fba1a0ffa036207c9aa51b36bf40726de1c0bce1d925250b",
       "source": "Harrison 22e"
     },
-    "study/28s/row/741fc06106a8289228fb@26619fd8838c514f51f0f8fcab5fb1c4d5e07b184d35795b27ed3d322ec0c970": {
-      "firstSix": "Avoid unless for gastroparesis with a",
-      "locator": "PDF p. 11",
-      "sha256": "1c2d0d2113c7175cc8641d11e84b40e6092776452a8834c4263ce99ea00a2ec7",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
-    "study/28s/row/741fc06106a8289228fb@5744127b6183774bac163ac5d475d84b19edc79309849ff518a0f8f06c1a9917": {
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "locator": "p. 392",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e",
-      "source": "Hazzard 8e"
-    },
     "study/28s/row/94a97bf73a556e377090@94a97bf73a556e3770900b99ae2e893fb9b8751b19eba034d0f3dddc3b463425": {
       "firstSix": "Society 2015 Recommended Recommended Consider N/A",
       "locator": "p. 391",
@@ -251622,6 +251610,48 @@
       "locator": "p. 1058",
       "firstSix": "A neurologic examination for signs of",
       "sha256": "d4bd2d52511f1a35f7ff561da74c98249ecb05901ff4bf329448a77fface2682"
+    },
+    "study/28s/row/cc713634dfb3914a7d15@26619fd8838c514f51f0f8fcab5fb1c4d5e07b184d35795b27ed3d322ec0c970": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/row/cc713634dfb3914a7d15@a9f9ce01e9af999b177ac14734d4722bdc2543262b9beb546bc0a710fc9c79c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/sentence/06a6c955faea1eea1b18@06a6c955faea1eea1b18a501fd7a3ff63b453b2978715a08dbbc1a08334cb534": {
+      "source": "Hazzard 8e",
+      "locator": "p. 390",
+      "firstSix": "Even so favorable findings for brain",
+      "sha256": "7df60a2063e205152a77172b296920b38ef1bac5f4926f3556b833feb87fae97"
+    },
+    "study/28s/sentence/53eeef61aa406b976714@53eeef61aa406b9767140931f7e687afc770ffdf8c669886ad9044e54b6a5068": {
+      "source": "Hazzard 8e",
+      "locator": "p. 394",
+      "firstSix": "Patients who cannot tolerate the flat",
+      "sha256": "1eed96c2b53bfa92f12fcd0e9e455a1b5a70b4f2d4723ffdcf3c58bdc8780ddb"
+    },
+    "study/28s/sentence/8c125e01a98adf03611e@8c125e01a98adf03611e9162a9aeaef5d1e25eb75cb88bc9fea887ed2833b1f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 393",
+      "firstSix": "An estimated 30 of patients over",
+      "sha256": "dd43704f53d5e2c94ce0b4ff8a67896b1f4735704ad051494b11d2549cf32e0b"
+    },
+    "study/28s/sentence/8c7d37dd7506b75c8991@8c7d37dd7506b75c8991f664aa5cc672ea5f94b50e2dd15fe20ed75832e5f9da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 393",
+      "firstSix": "This approach may not be appropriate",
+      "sha256": "b0d2b8759ce6cdbbbbb63dd5fbbe218e8d380d6fd9eabbbfb79a481fb43b4c52"
+    },
+    "study/28s/sentence/dc1e7b5321d242d0e9f2@dc1e7b5321d242d0e9f270a99e40a4beca06544afff8701b47ceebe615025d8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "Regional anesthesia RA provides excellent muscle",
+      "sha256": "bd70fea22c2e866d8372d7200642cd191123d9017dc7c4ce14ad1c6ea63848ea"
     }
   },
   "corrections": {
@@ -255266,8 +255296,8 @@
       "issue": "r2-pg2#70"
     },
     "study/28s": {
-      "change": "4cacc2396ed1f7c98ea4ec45932db48d006745230e59d4b8c467e92f9eeb28d5",
-      "issue": "r2-pg6#83/84"
+      "issue": "hazzard-study#ch28",
+      "change": "10bde012998752cb9ea4a955ef0522af301afd9626ea89a86b95bcf684081df5"
     },
     "study/43s": {
       "change": "ab918f30dfff5fa4cdefb48af9f3f5baeb2e7760c7a428a478951cd39a631e52",
