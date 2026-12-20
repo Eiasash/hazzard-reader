@@ -2,6 +2,69 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v894",
+      "date": "2026-12-20",
+      "changes": [
+        "25 new practice questions on pneumonia, prosthetic joint and Clostridioides difficile infection, oncologic emergencies, calcium and acid-base disorders in older adults."
+      ]
+    },
+    {
+      "version": "v893",
+      "date": "2026-12-20",
+      "changes": [
+        "10 new practice questions on joint disorders, anticoagulation, hemoptysis, hypothermia and kidney disease"
+      ]
+    },
+    {
+      "version": "v892",
+      "date": "2026-12-20",
+      "changes": [
+        "46 new practice questions (gapsD batch 7)"
+      ]
+    },
+    {
+      "version": "v891",
+      "date": "2026-12-20",
+      "changes": [
+        "43 new practice questions (batch 6)"
+      ]
+    },
+    {
+      "version": "v890",
+      "date": "2026-12-20",
+      "changes": [
+        "24 new practice questions on liver disease, ascites, diarrhea and bleeding, arthritis and vasculitis, and endocarditis in older adults."
+      ]
+    },
+    {
+      "version": "v888",
+      "date": "2026-12-20",
+      "changes": [
+        "6 new practice questions on seizures and lung disease"
+      ]
+    },
+    {
+      "version": "v887",
+      "date": "2026-12-20",
+      "changes": [
+        "34 new practice questions on joint disorders, lung disease and critical care, kidney disease, seizures, heatstroke and aging"
+      ]
+    },
+    {
+      "version": "v886",
+      "date": "2026-12-20",
+      "changes": [
+        "16 new practice questions on endocarditis, meningitis, encephalitis, urinary and soft-tissue infection, and giant cell arteritis and arthritis in older adults."
+      ]
+    },
+    {
+      "version": "v885",
+      "date": "2026-12-20",
+      "changes": [
+        "22 new practice questions (batch 5)"
+      ]
+    },
+    {
       "version": "v884",
       "date": "2026-12-20",
       "changes": [
