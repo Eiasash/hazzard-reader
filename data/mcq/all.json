@@ -645663,6 +645663,3210 @@
     }
   },
   {
+    "id": "mcq-cbfa12281a246d6ddef2a48d",
+    "sourceIndex": 41195,
+    "kind": "practice",
+    "q": "An 81-year-old man with acute tubular injury after sepsis passes 150 mL of urine daily. He has pulmonary edema, and his oxygen requirement keeps rising despite repeated high-dose intravenous furosemide. He is alert; potassium is 5.2 mmol/L. What is the most appropriate next step?",
+    "o": [
+      "Start temporary dialysis",
+      "Infuse intravenous isotonic saline",
+      "Give a larger furosemide dose",
+      "Restrict dietary potassium"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Life-threatening fluid overload that medical treatment cannot control is an indication for dialysis. His rising oxygen need despite high-dose furosemide meets it, although he remains alert.**\n\n**A. Start temporary dialysis.** His fluid overload threatens his breathing and has not yielded to diuretics. This indication applies even with potassium of 5.2 mmol/L and no change in alertness.\n**B. Infuse intravenous isotonic saline.** Isotonic fluid corrects volume depletion, but he has pulmonary edema that more fluid would aggravate. It would fit low blood pressure, a fast pulse and a dry mouth after fluid loss.\n**C. Give a larger furosemide dose.** Repeated high-dose treatment has already failed while his breathing worsens. A diuretic would be the step if his overload were still untreated or were responding.\n**D. Restrict dietary potassium.** Diet with diuretics can often manage raised potassium without urgency, but it does not relieve pulmonary edema. It would suit a raised potassium level in a patient who was breathing comfortably.\n\nTrap: Give a larger furosemide dose is tempting because diuretics treat overload, but repeated high doses have already failed as his oxygen need rose.\n\nReference · Hazzard 8e, Ch. 83, p. 1283.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1283",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, p. 1283",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start temporary dialysis.** His fluid overload threatens his breathing and has not yielded to diuretics. This indication applies even with potassium of 5.2 mmol/L and no change in alertness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Infuse intravenous isotonic saline.** Isotonic fluid corrects volume depletion, but he has pulmonary edema that more fluid would aggravate. It would fit low blood pressure, a fast pulse and a dry mouth after fluid loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give a larger furosemide dose.** Repeated high-dose treatment has already failed while his breathing worsens. A diuretic would be the step if his overload were still untreated or were responding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Restrict dietary potassium.** Diet with diuretics can often manage raised potassium without urgency, but it does not relieve pulmonary edema. It would suit a raised potassium level in a patient who was breathing comfortably."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Life-threatening fluid overload that medical treatment cannot control is an indication for dialysis. His rising oxygen need despite high-dose furosemide meets it, although he remains alert.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give a larger furosemide dose is tempting because diuretics treat overload, but repeated high doses have already failed as his oxygen need rose.\n\nReference · Hazzard 8e, Ch. 83, p. 1283."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9bd5d216484c8a2874b0b428",
+    "sourceIndex": 41196,
+    "kind": "practice",
+    "q": "An 81-year-old woman with chronic kidney disease is admitted with pneumonia. Her previously stable creatinine of 1.8 mg/dL has reached 4.4 mg/dL over 5 days. Urine output is 0.7 mL/kg per hour. How should her kidney status be classified?",
+    "o": [
+      "Stage 1 acute injury",
+      "Stage 2 acute injury",
+      "Stage 3 acute injury",
+      "Chronic progression alone"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In acute kidney injury, a creatinine that climbs above 4.0 mg/dL meets stage 3, even when the rise from baseline is less than threefold.**\n\n**A. Stage 1 acute injury.** This would fit a rise that met the diagnostic definition but stayed below twice baseline and below 4.0 mg/dL, whereas hers has gone well beyond that.\n**B. Stage 2 acute injury.** Her level is about 2.4 times baseline, within the 2.0 to 2.9 range, but it has also crossed 4.0 mg/dL, which assigns the higher stage.\n**C. Stage 3 acute injury.** Her creatinine rose within 7 days to 4.4 mg/dL, above the 4.0 mg/dL criterion, so the preserved urine output does not lower the stage.\n**D. Chronic progression alone.** A rise of this size over 5 days meets the definition of acute injury, and existing chronic kidney disease does not exclude it.\n\nTrap: Stage 2 acute injury is tempting because her creatinine is between two and three times baseline, but the level above 4.0 mg/dL meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372.",
+    "ref": "Harrison 22e, Ch. 321, p. 2372",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2372",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 1 acute injury.** This would fit a rise that met the diagnostic definition but stayed below twice baseline and below 4.0 mg/dL, whereas hers has gone well beyond that."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 2 acute injury.** Her level is about 2.4 times baseline, within the 2.0 to 2.9 range, but it has also crossed 4.0 mg/dL, which assigns the higher stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 3 acute injury.** Her creatinine rose within 7 days to 4.4 mg/dL, above the 4.0 mg/dL criterion, so the preserved urine output does not lower the stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic progression alone.** A rise of this size over 5 days meets the definition of acute injury, and existing chronic kidney disease does not exclude it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In acute kidney injury, a creatinine that climbs above 4.0 mg/dL meets stage 3, even when the rise from baseline is less than threefold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 2 acute injury is tempting because her creatinine is between two and three times baseline, but the level above 4.0 mg/dL meets a stage 3 criterion.\n\nReference · Harrison 22e, Ch. 321, p. 2372."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e64696eeed5950bde1b8a46c",
+    "sourceIndex": 41197,
+    "kind": "practice",
+    "q": "A 74-year-old man has 2 weeks of fatigue and poor oral intake. He takes no diuretic. Creatinine has risen from 1.0 to 2.7 mg/dL, and fractional sodium excretion is 0.6%. Urine microscopy shows dysmorphic red cells and red-cell casts. What is the most appropriate next step?",
+    "o": [
+      "Give isotonic saline and recheck creatinine",
+      "Measure complement levels and autoantibodies",
+      "Measure serum free light chain levels",
+      "Give intravenous furosemide and chart urine output"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Red-cell casts with dysmorphic red cells point to glomerulonephritis, so immune blood tests come next. A low fractional sodium excretion does not establish prerenal injury.**\n\n**A. Give isotonic saline and recheck creatinine.** Poor intake and sodium excretion of 0.6% invite a fluid trial, but low values are often seen early in glomerulonephritis. Saline would fit intravascular volume depletion without evidence of glomerular disease.\n**B. Measure complement levels and autoantibodies.** Depressed complement and high autoantibody titers help diagnose glomerulonephritis and vasculitis, which his sediment suggests. Early diagnosis matters because therapy is generally less effective once injury is severe.\n**C. Measure serum free light chain levels.** This assay helps diagnose myeloma, but his urine findings point to a glomerular process. It would lead if a low blood anion gap suggested unmeasured cationic proteins.\n**D. Give intravenous furosemide and chart urine output.** The urine flow response can help predict progression in oliguric kidney injury. It does not explain why his urine contains red-cell casts.\n\nTrap: Give isotonic saline and recheck creatinine is tempting with poor intake and sodium excretion below 1%, but red-cell casts indicate glomerular disease.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383",
+    "ref": "Harrison 22e, Ch. 321, pp. 2381–2383",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2381–2383",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Give isotonic saline and recheck creatinine.** Poor intake and sodium excretion of 0.6% invite a fluid trial, but low values are often seen early in glomerulonephritis. Saline would fit intravascular volume depletion without evidence of glomerular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure complement levels and autoantibodies.** Depressed complement and high autoantibody titers help diagnose glomerulonephritis and vasculitis, which his sediment suggests. Early diagnosis matters because therapy is generally less effective once injury is severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure serum free light chain levels.** This assay helps diagnose myeloma, but his urine findings point to a glomerular process. It would lead if a low blood anion gap suggested unmeasured cationic proteins."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give intravenous furosemide and chart urine output.** The urine flow response can help predict progression in oliguric kidney injury. It does not explain why his urine contains red-cell casts."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Red-cell casts with dysmorphic red cells point to glomerulonephritis, so immune blood tests come next. A low fractional sodium excretion does not establish prerenal injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Give isotonic saline and recheck creatinine is tempting with poor intake and sodium excretion below 1%, but red-cell casts indicate glomerular disease.\n\nReference · Harrison 22e, Ch. 321, pp. 2381–2383"
+      }
+    ]
+  },
+  {
+    "id": "mcq-b224f713b46ae9b13684b76b",
+    "sourceIndex": 41198,
+    "kind": "practice",
+    "q": "An 84-year-old woman was admitted with acute kidney injury. Her usual creatinine is 0.9 mg/dL. The last three daily values were 3.8, 2.9 and 2.1 mg/dL. Today's result gives an estimated filtration rate of 22 mL/min for antibiotic dosing. Which statement best describes her kidney function?",
+    "o": [
+      "Her current filtration is probably above the calculated value",
+      "Her current filtration is probably close to the calculated value",
+      "Her current filtration is probably below the calculated value",
+      "Her current filtration has probably regained its pre-admission level"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Serum creatinine lags behind changes in filtration. While hers is still falling, her true filtration is probably higher than an equation using today's value suggests.**\n\n**A. Her current filtration is probably above the calculated value.** Her creatinine has dropped from 3.8 to 2.1 mg/dL, and the blood level trails the recovery in filtration. The antibiotic dose therefore needs review as her function changes.\n**B. Her current filtration is probably close to the calculated value.** Estimating equations assume a steady state, and a fall from 2.9 to 2.1 mg/dL in a day shows she is not in one. This would fit if her creatinine had stayed level.\n**C. Her current filtration is probably below the calculated value.** This is the expected error while creatinine is still climbing and has not yet caught up with lost function. Her values have instead fallen across the last three days.\n**D. Her current filtration has probably regained its pre-admission level.** Today's 2.1 mg/dL remains well above her usual 0.9 mg/dL, so full recovery has not been shown. This would fit once creatinine had settled back to that level.\n\nTrap: Her current filtration is probably below the calculated value is a familiar warning in acute kidney injury, but it applies to a rising creatinine and hers is falling.\n\nReference · Harrison 22e, Ch. 321, p. 2380.",
+    "ref": "Harrison 22e, Ch. 321, p. 2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her current filtration is probably above the calculated value.** Her creatinine has dropped from 3.8 to 2.1 mg/dL, and the blood level trails the recovery in filtration. The antibiotic dose therefore needs review as her function changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her current filtration is probably close to the calculated value.** Estimating equations assume a steady state, and a fall from 2.9 to 2.1 mg/dL in a day shows she is not in one. This would fit if her creatinine had stayed level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her current filtration is probably below the calculated value.** This is the expected error while creatinine is still climbing and has not yet caught up with lost function. Her values have instead fallen across the last three days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her current filtration has probably regained its pre-admission level.** Today's 2.1 mg/dL remains well above her usual 0.9 mg/dL, so full recovery has not been shown. This would fit once creatinine had settled back to that level."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Serum creatinine lags behind changes in filtration. While hers is still falling, her true filtration is probably higher than an equation using today's value suggests.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her current filtration is probably below the calculated value is a familiar warning in acute kidney injury, but it applies to a rising creatinine and hers is falling.\n\nReference · Harrison 22e, Ch. 321, p. 2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-64995856ccb576c340cdfb27",
+    "sourceIndex": 41199,
+    "kind": "practice",
+    "q": "An 83-year-old woman takes warfarin for atrial fibrillation. After a course of antibiotics, her international normalized ratio has risen from 2.4 to 8.6. Creatinine has climbed from 1.0 to 2.3 mg/dL. Urine microscopy shows numerous red cells and red cell casts. What is the most likely cause?",
+    "o": [
+      "Small-vessel vasculitis that inflames the glomeruli",
+      "Glomerular bleeding that plugs the renal tubules",
+      "Antibiotic allergy that inflames the renal interstitium",
+      "Cholesterol crystals that block small renal arteries"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Excessive anticoagulation can cause glomerular bleeding, with red cell casts that obstruct and injure the tubules. Her sharp rise in anticoagulant effect points to this cause.**\n\n**A. Small-vessel vasculitis that inflames the glomeruli.** Vasculitis also produces red cell casts, but it does not account for the abrupt over-anticoagulation. It would lead if palpable purpura or sinusitis accompanied the injury while her ratio stayed in its usual range.\n**B. Glomerular bleeding that plugs the renal tubules.** Her ratio rose from 2.4 to 8.6 and the urine shows red cells in casts, indicating bleeding within the nephron. Obstructing casts and tubular injury then raise creatinine.\n**C. Antibiotic allergy that inflames the renal interstitium.** Antibiotics can cause acute interstitial nephritis, but red cell casts point to glomerular bleeding. Eosinophilia, sterile pyuria and white cell casts after the course would favor this diagnosis.\n**D. Cholesterol crystals that block small renal arteries.** Atheroembolism can follow anticoagulation, but her findings indicate bleeding through the glomeruli. Livedo reticularis or retinal plaques, particularly after manipulation of the aorta, would support it.\n\nTrap: Small-vessel vasculitis that inflames the glomeruli is suggested by the red cell casts, but her ratio has climbed to 8.6, which offers a direct cause of glomerular bleeding.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Small-vessel vasculitis that inflames the glomeruli.** Vasculitis also produces red cell casts, but it does not account for the abrupt over-anticoagulation. It would lead if palpable purpura or sinusitis accompanied the injury while her ratio stayed in its usual range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Glomerular bleeding that plugs the renal tubules.** Her ratio rose from 2.4 to 8.6 and the urine shows red cells in casts, indicating bleeding within the nephron. Obstructing casts and tubular injury then raise creatinine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antibiotic allergy that inflames the renal interstitium.** Antibiotics can cause acute interstitial nephritis, but red cell casts point to glomerular bleeding. Eosinophilia, sterile pyuria and white cell casts after the course would favor this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cholesterol crystals that block small renal arteries.** Atheroembolism can follow anticoagulation, but her findings indicate bleeding through the glomeruli. Livedo reticularis or retinal plaques, particularly after manipulation of the aorta, would support it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Excessive anticoagulation can cause glomerular bleeding, with red cell casts that obstruct and injure the tubules. Her sharp rise in anticoagulant effect points to this cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Small-vessel vasculitis that inflames the glomeruli is suggested by the red cell casts, but her ratio has climbed to 8.6, which offers a direct cause of glomerular bleeding.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2ecfc38db30e0e51531e741d",
+    "sourceIndex": 41200,
+    "kind": "practice",
+    "q": "An 83-year-old woman taking furosemide for ankle swelling has eaten and drunk little for several days. Her blood pressure falls on standing. Creatinine has risen from 1.0 to 1.8 mg/dL. Fractional sodium excretion is 2.4%, and urine sediment shows hyaline casts. What is the most likely diagnosis?",
+    "o": [
+      "Urinary tract obstruction",
+      "Ischemic tubular necrosis",
+      "Acute interstitial nephritis",
+      "Prerenal azotemia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Diuretic treatment can keep fractional sodium excretion above 1% despite volume depletion. Her postural pressure fall and hyaline casts point to prerenal azotemia.**\n\n**A. Urinary tract obstruction.** Her history supplies reduced intake and signs of volume depletion rather than a setting for blockage. A pelvic tumor with a dilated collecting system on imaging would favor obstruction.\n**B. Ischemic tubular necrosis.** This often raises fractional sodium excretion above 1%, but its characteristic sediment has granular or tubular epithelial cell casts. Such casts in her urine would favor it.\n**C. Acute interstitial nephritis.** White blood cell casts would point toward this diagnosis, particularly after exposure to a culprit drug such as an antibiotic. Her sediment instead shows hyaline casts.\n**D. Prerenal azotemia.** Poor intake, a postural fall in blood pressure and hyaline casts fit reduced kidney perfusion, and furosemide explains the sodium result. Her response to restoring circulating volume would be the most diagnostic confirmation.\n\nTrap: Ischemic tubular necrosis is tempting because fractional sodium excretion exceeds 1%, but furosemide can produce that result in a volume-depleted patient.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2379–2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2379–2381",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urinary tract obstruction.** Her history supplies reduced intake and signs of volume depletion rather than a setting for blockage. A pelvic tumor with a dilated collecting system on imaging would favor obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ischemic tubular necrosis.** This often raises fractional sodium excretion above 1%, but its characteristic sediment has granular or tubular epithelial cell casts. Such casts in her urine would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute interstitial nephritis.** White blood cell casts would point toward this diagnosis, particularly after exposure to a culprit drug such as an antibiotic. Her sediment instead shows hyaline casts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prerenal azotemia.** Poor intake, a postural fall in blood pressure and hyaline casts fit reduced kidney perfusion, and furosemide explains the sodium result. Her response to restoring circulating volume would be the most diagnostic confirmation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diuretic treatment can keep fractional sodium excretion above 1% despite volume depletion. Her postural pressure fall and hyaline casts point to prerenal azotemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ischemic tubular necrosis is tempting because fractional sodium excretion exceeds 1%, but furosemide can produce that result in a volume-depleted patient.\n\nReference · Harrison 22e, Ch. 321, pp. 2379–2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-83d020f96e192ab4ba794074",
+    "sourceIndex": 41201,
+    "kind": "practice",
+    "q": "An 81-year-old woman has had diarrhea for 5 days, with dry mucous membranes and postural hypotension. Creatinine has risen from 0.9 to 2.8 mg/dL. Platelets have fallen from 240,000 to 58,000 per microliter. Which test should come next?",
+    "o": [
+      "Fractional sodium excretion",
+      "Kidney and bladder ultrasound",
+      "Peripheral blood smear",
+      "Serum creatine kinase"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute kidney injury with a falling platelet count after diarrhea raises thrombotic microangiopathy. A smear for fragmented red cells comes next, even when volume depletion is also present.**\n\n**A. Fractional sodium excretion.** Her diarrhea, dry mucosa and postural hypotension make prerenal azotemia plausible, and this would be a reasonable test if her platelets had stayed normal. Volume depletion alone does not explain the new thrombocytopenia.\n**B. Kidney and bladder ultrasound.** Imaging would lead if she had clues to obstruction, such as kidney stones or a pelvic tumor. Her presentation is a diarrheal illness with a sharp fall in platelets.\n**C. Peripheral blood smear.** Her diarrheal illness, kidney injury and new thrombocytopenia suggest hemolytic-uremic syndrome. Schistocytes on the smear would support it, along with anemia and a raised lactate dehydrogenase.\n**D. Serum creatine kinase.** This would be the next test after immobilization, seizures or crush injury, especially with heme-positive urine containing few red cells. Her history gives no such route to muscle injury.\n\nTrap: Fractional sodium excretion is tempting with such clear signs of fluid loss, but volume depletion does not account for platelets falling from 240,000 to 58,000 per microliter.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378–2380",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378–2380",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fractional sodium excretion.** Her diarrhea, dry mucosa and postural hypotension make prerenal azotemia plausible, and this would be a reasonable test if her platelets had stayed normal. Volume depletion alone does not explain the new thrombocytopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney and bladder ultrasound.** Imaging would lead if she had clues to obstruction, such as kidney stones or a pelvic tumor. Her presentation is a diarrheal illness with a sharp fall in platelets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Peripheral blood smear.** Her diarrheal illness, kidney injury and new thrombocytopenia suggest hemolytic-uremic syndrome. Schistocytes on the smear would support it, along with anemia and a raised lactate dehydrogenase."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum creatine kinase.** This would be the next test after immobilization, seizures or crush injury, especially with heme-positive urine containing few red cells. Her history gives no such route to muscle injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute kidney injury with a falling platelet count after diarrhea raises thrombotic microangiopathy. A smear for fragmented red cells comes next, even when volume depletion is also present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fractional sodium excretion is tempting with such clear signs of fluid loss, but volume depletion does not account for platelets falling from 240,000 to 58,000 per microliter.\n\nReference · Harrison 22e, Ch. 321, pp. 2378–2380."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5eeb6d81c3deb30e27068493",
+    "sourceIndex": 41202,
+    "kind": "practice",
+    "q": "An 81-year-old nursing home resident began prednisone 5 days ago. Blood urea nitrogen has risen from 18 to 44 mg/dL, while creatinine remains 0.9 mg/dL and hemoglobin is unchanged. Which statement best describes her urea rise?",
+    "o": [
+      "Her urea rise reflects reduced blood flow to the kidneys",
+      "Her urea rise reflects bleeding in the upper digestive tract",
+      "Her urea rise reflects an effect of glucocorticoid treatment",
+      "Her urea rise reflects a new acute injury to the kidneys"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Glucocorticoids can raise blood urea nitrogen out of proportion to creatinine. Her newly started treatment is the best explanation for this isolated urea rise.**\n\n**A. Her urea rise reflects reduced blood flow to the kidneys.** A urea nitrogen to creatinine ratio above 20 can indicate prerenal azotemia, but her new prednisone is another cause of this pattern. Reduced flow would be the leading explanation if, without that drug, she had diarrhea, dry mucous membranes and a postural fall in blood pressure.\n**B. Her urea rise reflects bleeding in the upper digestive tract.** Upper gastrointestinal bleeding can raise urea disproportionately, but her unchanged hemoglobin gives no support for blood loss. Black stools with a falling hemoglobin would make bleeding the leading concern.\n**C. Her urea rise reflects an effect of glucocorticoid treatment.** Prednisone is a glucocorticoid, a recognized cause of urea rising out of proportion to creatinine. Her ratio is now about 49 while creatinine remains 0.9 mg/dL.\n**D. Her urea rise reflects a new acute injury to the kidneys.** Acute kidney injury is defined by a rise in creatinine or a fall in urine output, and her creatinine has not changed. A creatinine rise of at least 0.3 mg/dL within 48 hours would meet the definition.\n\nTrap: Her urea rise reflects reduced blood flow to the kidneys is the tempting reading of a ratio above 20, but her newly started glucocorticoid can produce that ratio through another route.\n\nReference · Harrison 22e, Ch. 321, pp. 2372, 2379, 2381",
+    "ref": "Harrison 22e, Ch. 321, pp. 2372, 2379, 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2372, 2379, 2381",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her urea rise reflects reduced blood flow to the kidneys.** A urea nitrogen to creatinine ratio above 20 can indicate prerenal azotemia, but her new prednisone is another cause of this pattern. Reduced flow would be the leading explanation if, without that drug, she had diarrhea, dry mucous membranes and a postural fall in blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her urea rise reflects bleeding in the upper digestive tract.** Upper gastrointestinal bleeding can raise urea disproportionately, but her unchanged hemoglobin gives no support for blood loss. Black stools with a falling hemoglobin would make bleeding the leading concern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her urea rise reflects an effect of glucocorticoid treatment.** Prednisone is a glucocorticoid, a recognized cause of urea rising out of proportion to creatinine. Her ratio is now about 49 while creatinine remains 0.9 mg/dL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her urea rise reflects a new acute injury to the kidneys.** Acute kidney injury is defined by a rise in creatinine or a fall in urine output, and her creatinine has not changed. A creatinine rise of at least 0.3 mg/dL within 48 hours would meet the definition."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Glucocorticoids can raise blood urea nitrogen out of proportion to creatinine. Her newly started treatment is the best explanation for this isolated urea rise.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her urea rise reflects reduced blood flow to the kidneys is the tempting reading of a ratio above 20, but her newly started glucocorticoid can produce that ratio through another route.\n\nReference · Harrison 22e, Ch. 321, pp. 2372, 2379, 2381"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1a0e0d8b044d36a3797f2f70",
+    "sourceIndex": 41203,
+    "kind": "practice",
+    "q": "An 84-year-old man began an anticholinergic agent for urinary urgency 10 days ago. His creatinine has since risen from 1.1 to 2.4 mg/dL. He still passes about 1.5 liters of urine daily, and blood pressure is at his usual level. What is the most likely cause?",
+    "o": [
+      "Obstructed outflow at the bladder neck",
+      "Allergic inflammation of the renal interstitium",
+      "Inadequate blood flow reaching the glomeruli",
+      "Ischemic necrosis of the renal tubules"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**When creatinine rises soon after an anticholinergic drug is started, suspect obstruction at the bladder neck. A preserved daily urine volume does not exclude a partial blockage.**\n\n**A. Obstructed outflow at the bladder neck.** His new anticholinergic agent is a known cause of this obstruction. Passing 1.5 liters daily can hide a partial blockage, because the filtration rate is normally far higher than the urine flow rate.\n**B. Allergic inflammation of the renal interstitium.** Recognized triggers include proton pump inhibitors, nonsteroidal anti-inflammatory drugs and several antibiotics, rather than the agent he started. It would be favored after a proton pump inhibitor, particularly with eosinophils in the blood or urine.\n**C. Inadequate blood flow reaching the glomeruli.** This prerenal state is suggested by losses such as vomiting or diarrhea, whereas his history supplies a new drug and his usual blood pressure. It would lead if he had several days of diarrhea with falling blood pressure.\n**D. Ischemic necrosis of the renal tubules.** This injury can follow prolonged underperfusion, which his history does not show. It would be a stronger choice after a long spell of hypotension, with kidney function failing to recover once circulation was restored.\n\nTrap: Inadequate blood flow reaching the glomeruli is tempting because prerenal azotemia is the most common form of acute kidney injury, but the newly started anticholinergic agent points to obstruction despite his urine volume.\n\nReference · Harrison 22e, Ch. 321, pp. 2373, 2377, 2378",
+    "ref": "Harrison 22e, Ch. 321, pp. 2373, 2377, 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2373, 2377, 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obstructed outflow at the bladder neck.** His new anticholinergic agent is a known cause of this obstruction. Passing 1.5 liters daily can hide a partial blockage, because the filtration rate is normally far higher than the urine flow rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allergic inflammation of the renal interstitium.** Recognized triggers include proton pump inhibitors, nonsteroidal anti-inflammatory drugs and several antibiotics, rather than the agent he started. It would be favored after a proton pump inhibitor, particularly with eosinophils in the blood or urine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inadequate blood flow reaching the glomeruli.** This prerenal state is suggested by losses such as vomiting or diarrhea, whereas his history supplies a new drug and his usual blood pressure. It would lead if he had several days of diarrhea with falling blood pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ischemic necrosis of the renal tubules.** This injury can follow prolonged underperfusion, which his history does not show. It would be a stronger choice after a long spell of hypotension, with kidney function failing to recover once circulation was restored."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When creatinine rises soon after an anticholinergic drug is started, suspect obstruction at the bladder neck. A preserved daily urine volume does not exclude a partial blockage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inadequate blood flow reaching the glomeruli is tempting because prerenal azotemia is the most common form of acute kidney injury, but the newly started anticholinergic agent points to obstruction despite his urine volume.\n\nReference · Harrison 22e, Ch. 321, pp. 2373, 2377, 2378"
+      }
+    ]
+  },
+  {
+    "id": "mcq-83aaadb86aad04b33709ec8e",
+    "sourceIndex": 41204,
+    "kind": "practice",
+    "q": "A 79-year-old woman had creatinine 0.9 mg/dL and urine albumin-to-creatinine ratio 10 mg/g just before septic shock 7 weeks ago. Creatinine peaked at 3.4 and now stays near 1.9. Estimated filtration rate is 26 mL/min/1.73 m², and the ratio is 90 mg/g. Which statement best describes her kidney condition?",
+    "o": [
+      "She now has chronic kidney disease from this episode",
+      "She already had chronic kidney disease before this episode",
+      "She still has acute kidney injury from this episode",
+      "She now has acute kidney disease from this episode"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Kidney dysfunction that follows acute injury and lasts more than a week, but not yet 3 months, can be termed acute kidney disease. At 7 weeks she falls within this interval.**\n\n**A. She now has chronic kidney disease from this episode.** Her filtration rate is below 60 and her ratio above 30 mg/g, but chronic kidney disease requires such an abnormality for at least 3 months. This would fit if these results persisted to that point.\n**B. She already had chronic kidney disease before this episode.** Just before the shock her creatinine was 0.9 mg/dL and her ratio of 10 mg/g was below the 30 mg/g threshold. This would fit if a raised ratio or a filtration rate below 60 had been present for at least 3 months beforehand.\n**C. She still has acute kidney injury from this episode.** Her creatinine has fallen from its peak and now holds steady weeks after the insult, which places her beyond the initial injury phase. A continued substantial rise in serial results would instead show acute injury.\n**D. She now has acute kidney disease from this episode.** Her dysfunction began with acute kidney injury during septic shock and has persisted for 7 weeks, which is longer than a week and short of 3 months.\n\nTrap: She now has chronic kidney disease from this episode is tempting because both current results cross the chronic thresholds, but the dysfunction has not yet lasted 3 months.\n\nReference · Harrison 22e, Ch. 321, p. 2378.",
+    "ref": "Harrison 22e, Ch. 321, p. 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She now has chronic kidney disease from this episode.** Her filtration rate is below 60 and her ratio above 30 mg/g, but chronic kidney disease requires such an abnormality for at least 3 months. This would fit if these results persisted to that point."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She already had chronic kidney disease before this episode.** Just before the shock her creatinine was 0.9 mg/dL and her ratio of 10 mg/g was below the 30 mg/g threshold. This would fit if a raised ratio or a filtration rate below 60 had been present for at least 3 months beforehand."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She still has acute kidney injury from this episode.** Her creatinine has fallen from its peak and now holds steady weeks after the insult, which places her beyond the initial injury phase. A continued substantial rise in serial results would instead show acute injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She now has acute kidney disease from this episode.** Her dysfunction began with acute kidney injury during septic shock and has persisted for 7 weeks, which is longer than a week and short of 3 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Kidney dysfunction that follows acute injury and lasts more than a week, but not yet 3 months, can be termed acute kidney disease. At 7 weeks she falls within this interval.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: She now has chronic kidney disease from this episode is tempting because both current results cross the chronic thresholds, but the dysfunction has not yet lasted 3 months.\n\nReference · Harrison 22e, Ch. 321, p. 2378."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cbff21d2939dce61849cef5d",
+    "sourceIndex": 41205,
+    "kind": "practice",
+    "q": "A 78-year-old woman on lisinopril has used ibuprofen for 5 days of right flank pain. Creatinine has risen from 0.9 to 2.8 mg/dL in a month. Blood pressure is her usual 134/78 mm Hg and her mouth is moist. Ultrasound shows a dilated right renal pelvis and a normal left kidney. Which statement best describes her kidney injury?",
+    "o": [
+      "The blocked right ureter is the main reason for the rise",
+      "Her anti-inflammatory drug is the main reason for the rise",
+      "Urine held in her bladder is the main reason for the rise",
+      "Loss of fluid from her body is the main reason for the rise"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Blocking one ureter usually does not raise creatinine markedly when the other kidney works normally. Her marked rise therefore points to ibuprofen taken with lisinopril.**\n\n**A. The blocked right ureter is the main reason for the rise.** With a normal left kidney and a recent creatinine of 0.9 mg/dL, obstruction on one side is unlikely to explain this rise. It could do so if her right kidney were her only functioning one.\n**B. Her anti-inflammatory drug is the main reason for the rise.** A nonsteroidal anti-inflammatory drug taken with an angiotensin-converting enzyme inhibitor lowers glomerular perfusion and filtration. Such drugs also double the risk of acute kidney injury after age 65.\n**C. Urine held in her bladder is the main reason for the rise.** Only her right renal pelvis is dilated, which does not suggest a block at the bladder outlet. This would fit dilatation on both sides with a bladder that fails to empty.\n**D. Loss of fluid from her body is the main reason for the rise.** Her usual blood pressure and moist mouth do not support volume depletion. This would fit after vomiting or diarrhea with low blood pressure, a fast pulse and a dry mouth.\n\nTrap: The blocked right ureter is the main reason for the rise looks convincing with flank pain and a dilated pelvis, but her normal left kidney makes a marked creatinine rise unlikely from that block alone.\n\nReference · Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 83, pp. 1279, 1280, 1282, 1283",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The blocked right ureter is the main reason for the rise.** With a normal left kidney and a recent creatinine of 0.9 mg/dL, obstruction on one side is unlikely to explain this rise. It could do so if her right kidney were her only functioning one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her anti-inflammatory drug is the main reason for the rise.** A nonsteroidal anti-inflammatory drug taken with an angiotensin-converting enzyme inhibitor lowers glomerular perfusion and filtration. Such drugs also double the risk of acute kidney injury after age 65."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urine held in her bladder is the main reason for the rise.** Only her right renal pelvis is dilated, which does not suggest a block at the bladder outlet. This would fit dilatation on both sides with a bladder that fails to empty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of fluid from her body is the main reason for the rise.** Her usual blood pressure and moist mouth do not support volume depletion. This would fit after vomiting or diarrhea with low blood pressure, a fast pulse and a dry mouth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Blocking one ureter usually does not raise creatinine markedly when the other kidney works normally. Her marked rise therefore points to ibuprofen taken with lisinopril.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The blocked right ureter is the main reason for the rise looks convincing with flank pain and a dilated pelvis, but her normal left kidney makes a marked creatinine rise unlikely from that block alone.\n\nReference · Hazzard 8e, Ch. 83, pp. 1279, 1280, 1282, 1283."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7fba125ffa075fbb88559d08",
+    "sourceIndex": 41206,
+    "kind": "practice",
+    "q": "An 82-year-old woman with heart failure takes ramipril. Six days after naproxen is added, creatinine rises from 1.0 to 1.6 mg/dL. It returns to 1.0 soon after the change is reversed. Which process best explains this episode?",
+    "o": [
+      "Loss of angiotensin-driven efferent constriction",
+      "Blockage of urine flow at the bladder outlet",
+      "Ischemic necrosis of renal tubular cells",
+      "Loss of prostaglandin-driven renal vasodilation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In a patient with heart failure, a rapidly reversible creatinine rise after adding a nonsteroidal anti-inflammatory drug reflects disrupted prostaglandin support of kidney perfusion.**\n\n**A. Loss of angiotensin-driven efferent constriction.** Inhibitors of the renin-angiotensin system can impair this response, but the change before her rise was the addition of naproxen. This would be the answer if ramipril had been started or increased instead.\n**B. Blockage of urine flow at the bladder outlet.** This is a postrenal cause, whereas her rise followed a drug that disturbs blood flow regulation within the kidney. It would fit if a catheter released a large volume of retained urine and kidney function then recovered.\n**C. Ischemic necrosis of renal tubular cells.** Prolonged underperfusion can cause this injury, but her prompt return to baseline fits a reversible change without parenchymal damage. Necrosis would be considered if creatinine stayed raised after perfusion was restored.\n**D. Loss of prostaglandin-driven renal vasodilation.** Heart failure can lower kidney perfusion, which increases production of vasodilator prostaglandins to protect filtration. Naproxen, a nonsteroidal anti-inflammatory drug, interferes with this autoregulatory response.\n\nTrap: Loss of angiotensin-driven efferent constriction is tempting because she takes ramipril, but the drug added before the rise was naproxen.\n\nReference · Harrison 22e, Ch. 321, p. 2373",
+    "ref": "Harrison 22e, Ch. 321, p. 2373",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2373",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loss of angiotensin-driven efferent constriction.** Inhibitors of the renin-angiotensin system can impair this response, but the change before her rise was the addition of naproxen. This would be the answer if ramipril had been started or increased instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Blockage of urine flow at the bladder outlet.** This is a postrenal cause, whereas her rise followed a drug that disturbs blood flow regulation within the kidney. It would fit if a catheter released a large volume of retained urine and kidney function then recovered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ischemic necrosis of renal tubular cells.** Prolonged underperfusion can cause this injury, but her prompt return to baseline fits a reversible change without parenchymal damage. Necrosis would be considered if creatinine stayed raised after perfusion was restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of prostaglandin-driven renal vasodilation.** Heart failure can lower kidney perfusion, which increases production of vasodilator prostaglandins to protect filtration. Naproxen, a nonsteroidal anti-inflammatory drug, interferes with this autoregulatory response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a patient with heart failure, a rapidly reversible creatinine rise after adding a nonsteroidal anti-inflammatory drug reflects disrupted prostaglandin support of kidney perfusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Loss of angiotensin-driven efferent constriction is tempting because she takes ramipril, but the drug added before the rise was naproxen.\n\nReference · Harrison 22e, Ch. 321, p. 2373"
+      }
+    ]
+  },
+  {
+    "id": "mcq-d84056e9fca51db891462fef",
+    "sourceIndex": 41207,
+    "kind": "practice",
+    "q": "An 84-year-old woman is admitted after 4 days of diarrhea. No earlier blood results exist. Creatinine is 3.1 mg/dL on admission and 4.2 mg/dL two days later. Which investigation will now add most to defining her kidney disorder?",
+    "o": [
+      "Measure renal size and cortex by ultrasound",
+      "Measure the serum cystatin C concentration",
+      "Track serum creatinine over the following days",
+      "Measure the urine albumin-to-creatinine ratio"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Her rising creatinine already establishes acute injury, so the open question is whether chronic disease lies beneath it. Small kidneys with a thin cortex on ultrasound would point to chronic disease.**\n\n**A. Measure renal size and cortex by ultrasound.** Her rise from 3.1 to 4.2 mg/dL has settled that there is acute injury, but no baseline shows what came before. Small, shrunken kidneys with cortical thinning would be a clue to underlying chronic kidney disease.\n**B. Measure the serum cystatin C concentration.** A current value is another measure of filtration and, without an earlier one, does not show how long impairment has been present. With a recent earlier cystatin C result and no earlier creatinine, it could demonstrate an acute change.\n**C. Track serum creatinine over the following days.** Monitoring remains part of her care, but the rise of 1.1 mg/dL within 48 hours already shows acute injury, as it exceeds the threshold of 0.3 mg/dL. This would be the informative step for showing acute injury if only the admission value existed.\n**D. Measure the urine albumin-to-creatinine ratio.** A ratio above 30 mg/g defines chronic kidney disease when it persists for at least 3 months, which one result during this admission cannot show. It would help when follow-up over that period can establish persistent kidney damage.\n\nTrap: Track serum creatinine over the following days is tempting when no baseline exists, but the rise already seen within 48 hours has established acute injury.\n\nReference · Harrison 22e, Ch. 321, p. 2378.",
+    "ref": "Harrison 22e, Ch. 321, p. 2378",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2378",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure renal size and cortex by ultrasound.** Her rise from 3.1 to 4.2 mg/dL has settled that there is acute injury, but no baseline shows what came before. Small, shrunken kidneys with cortical thinning would be a clue to underlying chronic kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Measure the serum cystatin C concentration.** A current value is another measure of filtration and, without an earlier one, does not show how long impairment has been present. With a recent earlier cystatin C result and no earlier creatinine, it could demonstrate an acute change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Track serum creatinine over the following days.** Monitoring remains part of her care, but the rise of 1.1 mg/dL within 48 hours already shows acute injury, as it exceeds the threshold of 0.3 mg/dL. This would be the informative step for showing acute injury if only the admission value existed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Measure the urine albumin-to-creatinine ratio.** A ratio above 30 mg/g defines chronic kidney disease when it persists for at least 3 months, which one result during this admission cannot show. It would help when follow-up over that period can establish persistent kidney damage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her rising creatinine already establishes acute injury, so the open question is whether chronic disease lies beneath it. Small kidneys with a thin cortex on ultrasound would point to chronic disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Track serum creatinine over the following days is tempting when no baseline exists, but the rise already seen within 48 hours has established acute injury.\n\nReference · Harrison 22e, Ch. 321, p. 2378."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b170c7c985a2833835e9fa7c",
+    "sourceIndex": 41208,
+    "kind": "practice",
+    "q": "An 82-year-old man with a permanent pacemaker has 5 weeks of low back pain. Magnetic resonance imaging shows L2–L3 vertebral osteomyelitis in his native spine. Blood cultures drawn on three separate days each grew the same coagulase-negative staphylococcus. Which statement best describes this isolate?",
+    "o": [
+      "It is likely the cause, carried to the vertebra by persisting bacteremia",
+      "It is likely the cause, introduced into the vertebra by direct inoculation",
+      "It is likely a contaminant, because the affected spine holds no implant",
+      "It is likely a contaminant, and erosive osteochondrosis explains the scan"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Coagulase-negative staphylococci are generally contaminants when no spinal implant is present, but prolonged bacteremia is the exception that lets them infect a native spine.**\n\n**A. It is likely the cause, carried to the vertebra by persisting bacteremia.** The same organism on three separate days shows bacteremia that has lasted, the setting in which it can cause native spinal osteomyelitis. Infected pacemaker electrodes are a recognized source, so his device needs assessment as the primary focus.\n**B. It is likely the cause, introduced into the vertebra by direct inoculation.** Direct inoculation follows events such as spinal surgery, epidural infiltration or trauma, whereas his findings point to spread through the blood. This route would fit if his pain had begun after an epidural infiltration.\n**C. It is likely a contaminant, because the affected spine holds no implant.** His repeated growth over three separate days indicates persisting bacteremia, so the lack of a spinal implant does not dismiss the organism. Contamination would be the likelier reading if a single sample had grown it and the others had stayed sterile.\n**D. It is likely a contaminant, and erosive osteochondrosis explains the scan.** Erosive osteochondrosis is the most common mimic and deserves particular thought when blood cultures are negative. His cultures repeatedly grow one organism, which supports infection.\n\nTrap: It is likely a contaminant, because the affected spine holds no implant, follows the usual reading of this organism, but its growth on three separate days points to prolonged bacteremia.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062.",
+    "ref": "Harrison 22e, Ch. 136, pp. 1061–1062",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 136, pp. 1061–1062",
+      "outcome": "VERIFIED",
+      "release": "v884"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is likely the cause, carried to the vertebra by persisting bacteremia.** The same organism on three separate days shows bacteremia that has lasted, the setting in which it can cause native spinal osteomyelitis. Infected pacemaker electrodes are a recognized source, so his device needs assessment as the primary focus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It is likely the cause, introduced into the vertebra by direct inoculation.** Direct inoculation follows events such as spinal surgery, epidural infiltration or trauma, whereas his findings point to spread through the blood. This route would fit if his pain had begun after an epidural infiltration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It is likely a contaminant, because the affected spine holds no implant.** His repeated growth over three separate days indicates persisting bacteremia, so the lack of a spinal implant does not dismiss the organism. Contamination would be the likelier reading if a single sample had grown it and the others had stayed sterile."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It is likely a contaminant, and erosive osteochondrosis explains the scan.** Erosive osteochondrosis is the most common mimic and deserves particular thought when blood cultures are negative. His cultures repeatedly grow one organism, which supports infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Coagulase-negative staphylococci are generally contaminants when no spinal implant is present, but prolonged bacteremia is the exception that lets them infect a native spine.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It is likely a contaminant, because the affected spine holds no implant, follows the usual reading of this organism, but its growth on three separate days points to prolonged bacteremia.\n\nReference · Harrison 22e, Ch. 136, pp. 1061–1062."
+      }
+    ]
+  },
+  {
+    "id": "mcq-02fdc28066410ddf81702f65",
+    "sourceIndex": 41087,
+    "kind": "practice",
+    "q": "An 84-year-old woman feels well at clinic follow-up with a serum thyrotropin of 7.4 mIU/L and free thyroxine within the reference range. Two weeks ago she was discharged after hospitalization for acute pneumonia. Which clinical step is most appropriate?",
+    "o": [
+      "Start low-dose thyroid replacement",
+      "Consult an endocrinologist promptly",
+      "Observe clinically with routine care",
+      "Repeat the hormone test at follow-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mild thyrotropin elevation during recovery from acute illness in an octogenarian may be transient and falls near the higher age-adjusted upper limit, so testing should be repeated at baseline.**\n\n**A. Start low-dose thyroid replacement.** Starting lower than full replacement dosages is appropriate for confirmed clinical endocrine deficiency because metabolic clearance declines with age and excessive thyroid hormone worsens osteoporosis. Initiating therapy during recovery from acute illness risks unnecessary overtreatment.\n**B. Consult an endocrinologist promptly.** Multidisciplinary endocrinology consultation is useful for complex or severe endocrine disorders. A mild, asymptomatic thyrotropin elevation shortly after pneumonia can be rechecked first in geriatric primary care.\n**C. Observe clinically with routine care.** Although the upper limit of serum thyrotropin is higher at 7 to 8 mIU/L in adults 80 years and older, skipping repeat confirmation risks overlooking persistent endocrine dysfunction once acute illness resolves.\n**D. Repeat the hormone test at follow-up.** Hormone concentrations can be transiently altered by acute illness, including slight thyrotropin elevation during recovery. Repeating hormone testing once baseline health status is fully restored is crucial before initiating treatment.\n\nTrap: Starting low-dose thyroid replacement treats overt hypothyroidism in older adults, but a thyrotropin of 7.4 mIU/L two weeks after acute pneumonia may be transient and requires retesting.\n\nReference · Hazzard 8e, Ch. 97, p. 1526.",
+    "explanationParts": [
+      {
+        "text": "**Mild thyrotropin elevation during recovery from acute illness in an octogenarian may be transient and falls near the higher age-adjusted upper limit, so testing should be repeated at baseline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting low-dose thyroid replacement treats overt hypothyroidism in older adults, but a thyrotropin of 7.4 mIU/L two weeks after acute pneumonia may be transient and requires retesting.\n\nReference · Hazzard 8e, Ch. 97, p. 1526."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start low-dose thyroid replacement.** Starting lower than full replacement dosages is appropriate for confirmed clinical endocrine deficiency because metabolic clearance declines with age and excessive thyroid hormone worsens osteoporosis. Initiating therapy during recovery from acute illness risks unnecessary overtreatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Consult an endocrinologist promptly.** Multidisciplinary endocrinology consultation is useful for complex or severe endocrine disorders. A mild, asymptomatic thyrotropin elevation shortly after pneumonia can be rechecked first in geriatric primary care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observe clinically with routine care.** Although the upper limit of serum thyrotropin is higher at 7 to 8 mIU/L in adults 80 years and older, skipping repeat confirmation risks overlooking persistent endocrine dysfunction once acute illness resolves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat the hormone test at follow-up.** Hormone concentrations can be transiently altered by acute illness, including slight thyrotropin elevation during recovery. Repeating hormone testing once baseline health status is fully restored is crucial before initiating treatment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 97, p. 1526",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 97, p. 1526",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-13a9a4a26f6cd545117b8e4f",
+    "sourceIndex": 41088,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with ten months of progressive bradykinesia, limb rigidity, and slowed gait that showed minimal improvement on dopaminergic therapy. Medication reconciliation identifies daily reserpine prescribed abroad for blood pressure control. Which diagnosis best explains his presentation?",
+    "o": [
+      "Idiopathic Parkinson disease",
+      "Drug-induced parkinsonism",
+      "Normal pressure hydrocephalus",
+      "Atypical parkinsonian syndrome"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reserpine is a dopamine storage depleter that causes secondary drug-induced parkinsonism, which typically shows poor improvement with dopaminergic therapy.**\n\n**A. Idiopathic Parkinson disease.** Patients with idiopathic Parkinson disease almost always respond favorably to dopaminergic medications, particularly with improvement in bradykinesia and rigidity. Minimal dopaminergic response during daily reserpine exposure points away from primary idiopathic disease.\n**B. Drug-induced parkinsonism.** Medications causing secondary parkinsonism include dopamine receptor blockers such as antipsychotics and dopamine storage depleters such as reserpine. Secondary parkinsonism generally fails to respond to dopaminergic medications, making recognition of reserpine essential.\n**C. Normal pressure hydrocephalus.** Normal pressure hydrocephalus is a structural cause of secondary parkinsonism. Here, an explicit offending dopamine-depleting medication explains the levodopa-refractory parkinsonism.\n**D. Atypical parkinsonian syndrome.** Atypical parkinsonian disorders such as progressive supranuclear palsy, multiple system atrophy, or corticobasal syndrome also respond poorly to dopaminergic therapy. However, daily reserpine exposure must first be recognized as a reversible drug-induced cause.\n\nTrap: Atypical parkinsonian syndrome causes progressive bradykinesia and rigidity with minimal dopaminergic response, but daily reserpine exposure points to reversible drug-induced parkinsonism from dopamine storage depletion.\n\nReference · Hazzard 8e, Ch. 61, pp. 935–936.",
+    "explanationParts": [
+      {
+        "text": "**Reserpine is a dopamine storage depleter that causes secondary drug-induced parkinsonism, which typically shows poor improvement with dopaminergic therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atypical parkinsonian syndrome causes progressive bradykinesia and rigidity with minimal dopaminergic response, but daily reserpine exposure points to reversible drug-induced parkinsonism from dopamine storage depletion.\n\nReference · Hazzard 8e, Ch. 61, pp. 935–936."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic Parkinson disease.** Patients with idiopathic Parkinson disease almost always respond favorably to dopaminergic medications, particularly with improvement in bradykinesia and rigidity. Minimal dopaminergic response during daily reserpine exposure points away from primary idiopathic disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Drug-induced parkinsonism.** Medications causing secondary parkinsonism include dopamine receptor blockers such as antipsychotics and dopamine storage depleters such as reserpine. Secondary parkinsonism generally fails to respond to dopaminergic medications, making recognition of reserpine essential."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Normal pressure hydrocephalus.** Normal pressure hydrocephalus is a structural cause of secondary parkinsonism. Here, an explicit offending dopamine-depleting medication explains the levodopa-refractory parkinsonism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Atypical parkinsonian syndrome.** Atypical parkinsonian disorders such as progressive supranuclear palsy, multiple system atrophy, or corticobasal syndrome also respond poorly to dopaminergic therapy. However, daily reserpine exposure must first be recognized as a reversible drug-induced cause."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 935–936",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 935–936",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-177ece0dba3f992d3c9c841f",
+    "sourceIndex": 41089,
+    "kind": "practice",
+    "q": "A 71-year-old woman with chronic inflammatory demyelinating polyneuropathy began monthly intravenous immunoglobulin for progressive gait weakness. Her strength and walking have improved substantially. However, each infusion triggers severe headaches and requires repeated attempts due to poor venous access. Which next step is most appropriate?",
+    "o": [
+      "Extend intravenous immunoglobulin dosing intervals",
+      "Transition to subcutaneous immunoglobulin therapy",
+      "Switch to high-dose oral prednisone therapy",
+      "Add an oral immunosuppressive medication"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients with chronic inflammatory demyelinating polyneuropathy who respond to intravenous immunoglobulin but develop infusion headaches or poor venous access should transition to subcutaneous immunoglobulin.**\n\n**A. Extend intravenous immunoglobulin dosing intervals.** Gradually lengthening intervals or reducing doses suits responsive patients who tolerate intravenous infusions well, without resolving poor venous access or post-infusion headaches.\n**B. Transition to subcutaneous immunoglobulin therapy.** Subcutaneous immunoglobulin given 2 to 3 times weekly at an equivalent or slightly higher monthly total dose is used for patients with intravenous side effects such as headaches, poor venous access, frequent dosing needs, or preference for convenience.\n**C. Switch to high-dose oral prednisone therapy.** Glucocorticoids are an alternative therapy when initial immunoglobulin fails, but long-term bone demineralization, gastrointestinal bleeding, and cushingoid changes are problematic in an immunoglobulin responder.\n**D. Add an oral immunosuppressive medication.** Agents such as azathioprine, methotrexate, cyclosporine, or cyclophosphamide are reserved for patients who fail immunoglobulin, plasma exchange, and glucocorticoids.\n\nTrap: Extending intravenous immunoglobulin dosing intervals fits a typical good responder, but severe infusion-triggered headaches and poor venous access make switching routes the appropriate next step.\n\nReference · Harrison 22e, Ch. 458, p. 3622.",
+    "explanationParts": [
+      {
+        "text": "**Patients with chronic inflammatory demyelinating polyneuropathy who respond to intravenous immunoglobulin but develop infusion headaches or poor venous access should transition to subcutaneous immunoglobulin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extending intravenous immunoglobulin dosing intervals fits a typical good responder, but severe infusion-triggered headaches and poor venous access make switching routes the appropriate next step.\n\nReference · Harrison 22e, Ch. 458, p. 3622."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Extend intravenous immunoglobulin dosing intervals.** Gradually lengthening intervals or reducing doses suits responsive patients who tolerate intravenous infusions well, without resolving poor venous access or post-infusion headaches."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transition to subcutaneous immunoglobulin therapy.** Subcutaneous immunoglobulin given 2 to 3 times weekly at an equivalent or slightly higher monthly total dose is used for patients with intravenous side effects such as headaches, poor venous access, frequent dosing needs, or preference for convenience."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to high-dose oral prednisone therapy.** Glucocorticoids are an alternative therapy when initial immunoglobulin fails, but long-term bone demineralization, gastrointestinal bleeding, and cushingoid changes are problematic in an immunoglobulin responder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add an oral immunosuppressive medication.** Agents such as azathioprine, methotrexate, cyclosporine, or cyclophosphamide are reserved for patients who fail immunoglobulin, plasma exchange, and glucocorticoids."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 458, p. 3622",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch458",
+    "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 458, p. 3622",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2b1c5d975fe4b5b68808179c",
+    "sourceIndex": 41090,
+    "kind": "practice",
+    "q": "A 78-year-old retired teacher visits clinic worrying about declining mental sharpness over the past year. He manages his household independently. His main difficulty is misunderstanding spoken conversations, whereas he understands written text accurately. What is the most appropriate next step?",
+    "o": [
+      "Arrange formal hearing testing",
+      "Screen for mood and medication causes",
+      "Test real-world daily functioning",
+      "Offer reassurance and routine follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Hearing loss impairs perception of spoken language and mimics language comprehension decline, so auditory evaluation is required first in older adults with spoken comprehension complaints.**\n\n**A. Arrange formal hearing testing.** Language comprehension remains relatively intact across the lifespan, whereas common age-related hearing loss reduces perception of spoken language and should be assessed and ruled out in patients reporting comprehension trouble.\n**B. Screen for mood and medication causes.** Evaluating depression, anxiety, and medication effects is prioritized when an older adult exhibits pronounced impairment of attention rather than isolated difficulty understanding spoken speech.\n**C. Test real-world daily functioning.** Assessing actual functional abilities alongside neuropsychological testing clarifies whether mild laboratory executive slowing affects daily planning, whereas this patient already manages his household independently.\n**D. Offer reassurance and routine follow-up.** Reassurance alone fits ubiquitous normal-aging memory lapses such as briefly forgetting why one entered a room, rather than an untreated sensory deficit mimicking language impairment.\n\nTrap: Offering reassurance and routine follow-up may appeal when daily independence is intact, but misunderstanding spoken conversations while accurately understanding written text signals an auditory deficit that requires evaluation.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855.",
+    "explanationParts": [
+      {
+        "text": "**Hearing loss impairs perception of spoken language and mimics language comprehension decline, so auditory evaluation is required first in older adults with spoken comprehension complaints.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Offering reassurance and routine follow-up may appeal when daily independence is intact, but misunderstanding spoken conversations while accurately understanding written text signals an auditory deficit that requires evaluation.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange formal hearing testing.** Language comprehension remains relatively intact across the lifespan, whereas common age-related hearing loss reduces perception of spoken language and should be assessed and ruled out in patients reporting comprehension trouble."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Screen for mood and medication causes.** Evaluating depression, anxiety, and medication effects is prioritized when an older adult exhibits pronounced impairment of attention rather than isolated difficulty understanding spoken speech."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test real-world daily functioning.** Assessing actual functional abilities alongside neuropsychological testing clarifies whether mild laboratory executive slowing affects daily planning, whereas this patient already manages his household independently."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Offer reassurance and routine follow-up.** Reassurance alone fits ubiquitous normal-aging memory lapses such as briefly forgetting why one entered a room, rather than an untreated sensory deficit mimicking language impairment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 854–855",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 854–855",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-44c94bb5a8cdb17823c6cec5",
+    "sourceIndex": 41091,
+    "kind": "practice",
+    "q": "A 78-year-old lifelong nonsmoker with up-to-date respiratory vaccinations asks how to preserve her long-term lung function during a routine preventive visit. A recent thoracic spine radiograph shows vertebral compression fractures with loss of height. Which intervention is most specifically indicated to protect her future breathing capacity?",
+    "o": [
+      "Abdominal weight reduction program",
+      "Pharmacologic osteoporosis treatment",
+      "Heart failure medical optimization",
+      "Cardiopulmonary rehabilitation program"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treating osteoporosis to prevent vertebral fractures preserves chest wall height and size and promotes long-term lung health in older adults.**\n\n**A. Abdominal weight reduction program.** Minimizing abdominal fat eases diaphragmatic work in patients with truncal obesity, whereas this patient's documented threat to chest wall mechanics is vertebral fracture.\n**B. Pharmacologic osteoporosis treatment.** Osteoporosis leads to vertebral fractures that reduce chest wall height and size and impair breathing, so treating osteoporosis and preventing further fractures helps promote future lung health.\n**C. Heart failure medical optimization.** Managing cardiovascular conditions such as heart failure supports respiratory health when cardiac disease is present, rather than addressing thoracic vertebral collapse.\n**D. Cardiopulmonary rehabilitation program.** Cardiac and pulmonary rehabilitation is vital to reverse functional decline in older adults with chronic heart or lung disease recovering from an acute illness, rather than preventing vertebral fractures.\n\nTrap: Cardiopulmonary rehabilitation program is tempting as a general measure to preserve lung capacity, but vertebral compression fractures with height loss specifically call for osteoporosis treatment to protect chest wall size.\n\nReference · Hazzard 8e, Ch. 80, pp. 1232–1233.",
+    "explanationParts": [
+      {
+        "text": "**Treating osteoporosis to prevent vertebral fractures preserves chest wall height and size and promotes long-term lung health in older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cardiopulmonary rehabilitation program is tempting as a general measure to preserve lung capacity, but vertebral compression fractures with height loss specifically call for osteoporosis treatment to protect chest wall size.\n\nReference · Hazzard 8e, Ch. 80, pp. 1232–1233."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Abdominal weight reduction program.** Minimizing abdominal fat eases diaphragmatic work in patients with truncal obesity, whereas this patient's documented threat to chest wall mechanics is vertebral fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pharmacologic osteoporosis treatment.** Osteoporosis leads to vertebral fractures that reduce chest wall height and size and impair breathing, so treating osteoporosis and preventing further fractures helps promote future lung health."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heart failure medical optimization.** Managing cardiovascular conditions such as heart failure supports respiratory health when cardiac disease is present, rather than addressing thoracic vertebral collapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiopulmonary rehabilitation program.** Cardiac and pulmonary rehabilitation is vital to reverse functional decline in older adults with chronic heart or lung disease recovering from an acute illness, rather than preventing vertebral fractures."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, pp. 1232–1233",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1232–1233",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-53f0bdd6facd6499fe3610a2",
+    "sourceIndex": 41092,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with two years of worsening right-hand shaking disrupting pouring drinks and signing checks. On examination, the hand stays quiet in his lap, oscillates when outstretched, and worsens during finger-to-nose reaching, with normal finger tapping and tone. Which diagnosis is most likely?",
+    "o": [
+      "Early idiopathic Parkinson disease",
+      "Mixed Parkinson disease and essential tremor",
+      "Isolated unilateral essential tremor",
+      "Secondary drug-induced parkinsonism"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n\n**A. Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it.\n**B. Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here.\n**C. Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing.\n**D. Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone.\n\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940.",
+    "explanationParts": [
+      {
+        "text": "**Essential tremor can present unilaterally and is characterized by postural and kinetic shaking worsening with handwriting or reaching while sparing rest posture and rapid limb movement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Early idiopathic Parkinson disease is commonly suspected when hand shaking is unilateral, but a postural and kinetic pattern worsening on finger-to-nose reaching with normal finger tapping and tone favors isolated unilateral essential tremor.\n\nReference · Hazzard 8e, Ch. 61, pp. 939–940."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Early idiopathic Parkinson disease.** Idiopathic Parkinson disease requires bradykinesia and typically presents with a predominant rest tremor alongside limb rigidity. Normal finger tapping, normal tone, and absence of rest tremor argue against it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mixed Parkinson disease and essential tremor.** Parkinson disease and essential tremor can occasionally coexist as mixed asymmetric tremor syndromes. Coexisting Parkinson disease would still manifest bradykinesia or rest tremor, which are lacking here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Isolated unilateral essential tremor.** Essential tremor is a common misdiagnosis for Parkinson disease and can be unilateral, though it is more often bilateral. It is typically absent at rest, emerges when holding the arms outstretched, and increases in amplitude during kinetic tasks such as handwriting or finger-to-nose testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Secondary drug-induced parkinsonism.** Exposure to neuroleptic agents or metoclopramide causes parkinsonism with bradykinesia and rigidity rather than an isolated postural and kinetic tremor with normal tapping and tone."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 939–940",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 939–940",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-71e0d9e3f1bad84a49a75393",
+    "sourceIndex": 41095,
+    "kind": "practice",
+    "q": "A 75-year-old man with Parkinson disease adds entacapone to each carbidopa-levodopa dose for wearing-off stiffness. Three weeks later, motor fluctuations have improved, and he calls clinic reporting a new finding: darkened reddish-orange urine with clear sclerae and normal urinalysis. Which management step is most appropriate?",
+    "o": [
+      "Continue current therapy and reassure the patient",
+      "Continue current therapy with periodic liver testing",
+      "Discontinue the adjunct for severe intolerance",
+      "Continue the adjunct and reduce levodopa dosing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Urine discoloration during catechol-O-methyltransferase inhibitor therapy results from benign metabolite accumulation and requires only reassurance while continuing effective treatment.**\n\n**A. Continue current therapy and reassure the patient.** Catechol-O-methyltransferase inhibitors commonly cause urine discoloration because of harmless metabolite accumulation, which is of no clinical concern. Because motor fluctuations have improved, continuing entacapone with reassurance is appropriate.\n**B. Continue current therapy with periodic liver testing.** Periodic liver function monitoring is required with tolcapone because of rare cases of fatal hepatic toxicity. Liver problems have not been encountered with entacapone or opicapone.\n**C. Discontinue the adjunct for severe intolerance.** Severe diarrhea has been described with tolcapone and to a lesser degree with entacapone, necessitating stopping therapy in 5% to 10% of patients. Benign urine discoloration does not warrant drug discontinuation.\n**D. Continue the adjunct and reduce levodopa dosing.** Dopaminergic adverse effects of catechol-O-methyltransferase inhibitors, such as nausea, vomiting, or increased dyskinesia, are usually controlled by down-titrating levodopa by 20% to 30%. This patient has benign metabolite discoloration rather than excess dopaminergic symptoms.\n\nTrap: Periodic liver testing is required during tolcapone therapy because of rare fatal hepatotoxicity, but entacapone does not cause liver injury and harmless metabolite-related urine discoloration warrants continuing current therapy with reassurance.\n\nReference · Harrison 22e, Ch. 446, p. 3503.",
+    "explanationParts": [
+      {
+        "text": "**Urine discoloration during catechol-O-methyltransferase inhibitor therapy results from benign metabolite accumulation and requires only reassurance while continuing effective treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Periodic liver testing is required during tolcapone therapy because of rare fatal hepatotoxicity, but entacapone does not cause liver injury and harmless metabolite-related urine discoloration warrants continuing current therapy with reassurance.\n\nReference · Harrison 22e, Ch. 446, p. 3503."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue current therapy and reassure the patient.** Catechol-O-methyltransferase inhibitors commonly cause urine discoloration because of harmless metabolite accumulation, which is of no clinical concern. Because motor fluctuations have improved, continuing entacapone with reassurance is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue current therapy with periodic liver testing.** Periodic liver function monitoring is required with tolcapone because of rare cases of fatal hepatic toxicity. Liver problems have not been encountered with entacapone or opicapone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue the adjunct for severe intolerance.** Severe diarrhea has been described with tolcapone and to a lesser degree with entacapone, necessitating stopping therapy in 5% to 10% of patients. Benign urine discoloration does not warrant drug discontinuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue the adjunct and reduce levodopa dosing.** Dopaminergic adverse effects of catechol-O-methyltransferase inhibitors, such as nausea, vomiting, or increased dyskinesia, are usually controlled by down-titrating levodopa by 20% to 30%. This patient has benign metabolite discoloration rather than excess dopaminergic symptoms."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 446, p. 3503",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch446",
+    "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 446, p. 3503",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-798afff1d36857910e15f260",
+    "sourceIndex": 41096,
+    "kind": "practice",
+    "q": "A 74-year-old woman is newly diagnosed with idiopathic inflammatory myopathy after developing progressive symmetric proximal weakness and elevated creatine kinase. She has severe cutaneous disease and positive anti-p155/140 serology. Which targeted workup carries the highest priority?",
+    "o": [
+      "Comprehensive malignancy workup",
+      "Interstitial pulmonary workup",
+      "Dedicated cardiac workup",
+      "Oropharyngeal swallowing workup"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Positive anti-p155/140 serology with severe cutaneous dermatomyositis strongly signals cancer-associated myositis and prioritizes malignancy evaluation.**\n\n**A. Comprehensive malignancy workup.** Anti-p155/140 autoantibodies occur in 40% to 75% of cancer-associated dermatomyositis cases and are linked to severe cutaneous disease in adults, making malignancy evaluation the top priority.\n**B. Interstitial pulmonary workup.** A high frequency of interstitial pneumonitis characterizes antisynthetase syndrome with anti-Jo-1 antibodies rather than anti-p155/140 positivity.\n**C. Dedicated cardiac workup.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy associated with anti-signal recognition particle (SRP) antibodies rather than anti-p155/140 disease.\n**D. Oropharyngeal swallowing workup.** Dysphagia is an important extramuscular manifestation of inflammatory myopathies, yet this presentation highlights severe cutaneous disease and a cancer-associated antibody profile rather than swallowing symptoms.\n\nTrap: Interstitial pulmonary workup is tempting because cardiopulmonary complications occur across inflammatory myopathies, but severe cutaneous disease with anti-p155/140 positivity specifically flags cancer-associated myositis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592.",
+    "explanationParts": [
+      {
+        "text": "**Positive anti-p155/140 serology with severe cutaneous dermatomyositis strongly signals cancer-associated myositis and prioritizes malignancy evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Interstitial pulmonary workup is tempting because cardiopulmonary complications occur across inflammatory myopathies, but severe cutaneous disease with anti-p155/140 positivity specifically flags cancer-associated myositis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Comprehensive malignancy workup.** Anti-p155/140 autoantibodies occur in 40% to 75% of cancer-associated dermatomyositis cases and are linked to severe cutaneous disease in adults, making malignancy evaluation the top priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Interstitial pulmonary workup.** A high frequency of interstitial pneumonitis characterizes antisynthetase syndrome with anti-Jo-1 antibodies rather than anti-p155/140 positivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dedicated cardiac workup.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy associated with anti-signal recognition particle (SRP) antibodies rather than anti-p155/140 disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oropharyngeal swallowing workup.** Dysphagia is an important extramuscular manifestation of inflammatory myopathies, yet this presentation highlights severe cutaneous disease and a cancer-associated antibody profile rather than swallowing symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, p. 1592",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, p. 1592",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8016d5f1d693346fc4a7fc97",
+    "sourceIndex": 41097,
+    "kind": "practice",
+    "q": "A 79-year-old woman taking atorvastatin reports bilateral shoulder and hip aching with trouble rising from a low chair. Examination shows symmetric proximal tenderness and intact reflexes. On individual muscle testing, she sustains contraction against full resistance for 4 seconds. Which diagnosis is most likely?",
+    "o": [
+      "Idiopathic inflammatory myopathy",
+      "Inclusion body myositis",
+      "Drug-induced myopathy",
+      "Polymyalgia rheumatica"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sustaining full-resistance contraction for 2 to 4 seconds indicates intact individual muscle strength, pointing to polymyalgia rheumatica rather than primary myopathy.**\n\n**A. Idiopathic inflammatory myopathy.** Primary inflammatory myopathies typically present with objective symmetric proximal muscle weakness on examination, whereas muscle pain and tenderness are uncommon findings.\n**B. Inclusion body myositis.** Inclusion body myositis produces a gradual, insidious objective loss of muscle mass and strength, characteristically in an asymmetric or combined proximal and distal pattern.\n**C. Drug-induced myopathy.** Lipid-lowering agents can cause myopathy in older adults, yet true myopathy manifests with objective proximal weakness rather than preserved strength on manual testing.\n**D. Polymyalgia rheumatica.** Difficulty rising from a chair without arms can occur even in healthy older adults, and symmetric proximal aching with tenderness alongside intact 2 to 4 second full-resistance contraction fits polymyalgia rheumatica.\n\nTrap: Drug-induced myopathy is tempting because she takes a lipid-lowering agent and struggles to rise from a chair, but sustaining full resistance for 4 seconds rules out objective myopathic weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590.",
+    "explanationParts": [
+      {
+        "text": "**Sustaining full-resistance contraction for 2 to 4 seconds indicates intact individual muscle strength, pointing to polymyalgia rheumatica rather than primary myopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Drug-induced myopathy is tempting because she takes a lipid-lowering agent and struggles to rise from a chair, but sustaining full resistance for 4 seconds rules out objective myopathic weakness.\n\nReference · Hazzard 8e, Ch. 100, pp. 1589–1590."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idiopathic inflammatory myopathy.** Primary inflammatory myopathies typically present with objective symmetric proximal muscle weakness on examination, whereas muscle pain and tenderness are uncommon findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Inclusion body myositis.** Inclusion body myositis produces a gradual, insidious objective loss of muscle mass and strength, characteristically in an asymmetric or combined proximal and distal pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Drug-induced myopathy.** Lipid-lowering agents can cause myopathy in older adults, yet true myopathy manifests with objective proximal weakness rather than preserved strength on manual testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Polymyalgia rheumatica.** Difficulty rising from a chair without arms can occur even in healthy older adults, and symmetric proximal aching with tenderness alongside intact 2 to 4 second full-resistance contraction fits polymyalgia rheumatica."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, pp. 1589–1590",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8234a5aebe0c2d4e6cf0bbf9",
+    "sourceIndex": 41098,
+    "kind": "practice",
+    "q": "A 71-year-old woman has fluctuating ptosis, diplopia, and arm fatigue with preserved reflexes. Acetylcholine receptor and muscle-specific kinase antibodies are negative. She undergoes repetitive nerve stimulation. Evoked muscle response amplitude decreases by 6 percent at three pulses per second. What is the best next step?",
+    "o": [
+      "Start oral pyridostigmine therapy",
+      "Order orbital magnetic resonance imaging",
+      "Test presynaptic calcium channel antibodies",
+      "Refer for single-fiber electromyography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**An amplitude decrement not exceeding 10 percent on repetitive nerve stimulation is normal, so more sensitive single-fiber electromyography is needed to confirm double-seronegative myasthenia gravis.**\n\n**A. Start oral pyridostigmine therapy.** Initiating symptomatic therapy follows electrodiagnostic confirmation when repetitive nerve stimulation demonstrates a rapid reduction exceeding 10 percent, rather than a normal study in a seronegative patient.\n**B. Order orbital magnetic resonance imaging.** Head and orbital imaging evaluates compressive intracranial mass lesions when nonfluctuating diplopia suggests cranial nerve compression.\n**C. Test presynaptic calcium channel antibodies.** Testing for presynaptic calcium channel autoantibodies is indicated when proximal leg weakness, depressed reflexes, autonomic symptoms, or an incremental high-rate response suggests Lambert–Eaton myasthenic syndrome.\n**D. Refer for single-fiber electromyography.** Because normal individuals show amplitude changes not exceeding 10 percent at two to three pulses per second, a 6 percent drop is normal and warrants specialized single-fiber electromyography.\n\nTrap: Starting oral pyridostigmine therapy is appealing for classic fluctuating weakness, but a 6 percent decrement falls below the diagnostic 10 percent threshold and requires higher-sensitivity electrodiagnostic confirmation.\n\nReference · Harrison 22e, Ch. 459, pp. 3627–3628.",
+    "explanationParts": [
+      {
+        "text": "**An amplitude decrement not exceeding 10 percent on repetitive nerve stimulation is normal, so more sensitive single-fiber electromyography is needed to confirm double-seronegative myasthenia gravis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting oral pyridostigmine therapy is appealing for classic fluctuating weakness, but a 6 percent decrement falls below the diagnostic 10 percent threshold and requires higher-sensitivity electrodiagnostic confirmation.\n\nReference · Harrison 22e, Ch. 459, pp. 3627–3628."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral pyridostigmine therapy.** Initiating symptomatic therapy follows electrodiagnostic confirmation when repetitive nerve stimulation demonstrates a rapid reduction exceeding 10 percent, rather than a normal study in a seronegative patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order orbital magnetic resonance imaging.** Head and orbital imaging evaluates compressive intracranial mass lesions when nonfluctuating diplopia suggests cranial nerve compression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test presynaptic calcium channel antibodies.** Testing for presynaptic calcium channel autoantibodies is indicated when proximal leg weakness, depressed reflexes, autonomic symptoms, or an incremental high-rate response suggests Lambert–Eaton myasthenic syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for single-fiber electromyography.** Because normal individuals show amplitude changes not exceeding 10 percent at two to three pulses per second, a 6 percent drop is normal and warrants specialized single-fiber electromyography."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 459, pp. 3627–3628",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch459",
+    "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 459, pp. 3627–3628",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-87337972e3986e96274f9def",
+    "sourceIndex": 41099,
+    "kind": "practice",
+    "q": "An 82-year-old man with chronic heart failure and mild chronic bronchitis attends a clinic visit. Vital signs and volume status are stable on unchanged medications, and resting oxygen saturation is 95%. He is recovering 2 weeks after pneumonia hospitalization well below his baseline walking tolerance. Which outpatient step is most appropriate?",
+    "o": [
+      "Cardiopulmonary rehabilitation referral",
+      "Osteoporosis fracture-prevention therapy",
+      "Home supplemental oxygen initiation",
+      "Routine outpatient clinic follow-up"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults with chronic heart or lung disease recovering from an acute illness should be referred for cardiac and pulmonary rehabilitation to reverse functional decline.**\n\n**A. Cardiopulmonary rehabilitation referral.** Aging slows and limits recovery from acute illnesses in patients with chronic cardiac or pulmonary conditions, and referral to cardiac and pulmonary rehabilitation is vital to mitigate and reverse resulting functional declines.\n**B. Osteoporosis fracture-prevention therapy.** Treating osteoporosis and preventing fractures helps protect future chest wall size and long-term lung health, yet it does not reverse acute post-hospitalization functional decline.\n**C. Home supplemental oxygen initiation.** Resting oxygen saturation of 95% shows preserved oxygenation, whereas his primary need is structured functional recovery after an acute illness.\n**D. Routine outpatient clinic follow-up.** Expectant follow-up alone risks incomplete functional recovery because older adults with chronic cardiopulmonary disease often experience significant lasting decline after acute illnesses.\n\nTrap: Routine outpatient clinic follow-up is tempting because vital signs and volume status have stabilized, but incomplete functional recovery after acute pneumonia with chronic cardiopulmonary disease warrants dedicated rehabilitation.\n\nReference · Hazzard 8e, Ch. 80, p. 1233.",
+    "explanationParts": [
+      {
+        "text": "**Older adults with chronic heart or lung disease recovering from an acute illness should be referred for cardiac and pulmonary rehabilitation to reverse functional decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Routine outpatient clinic follow-up is tempting because vital signs and volume status have stabilized, but incomplete functional recovery after acute pneumonia with chronic cardiopulmonary disease warrants dedicated rehabilitation.\n\nReference · Hazzard 8e, Ch. 80, p. 1233."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cardiopulmonary rehabilitation referral.** Aging slows and limits recovery from acute illnesses in patients with chronic cardiac or pulmonary conditions, and referral to cardiac and pulmonary rehabilitation is vital to mitigate and reverse resulting functional declines."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Osteoporosis fracture-prevention therapy.** Treating osteoporosis and preventing fractures helps protect future chest wall size and long-term lung health, yet it does not reverse acute post-hospitalization functional decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Home supplemental oxygen initiation.** Resting oxygen saturation of 95% shows preserved oxygenation, whereas his primary need is structured functional recovery after an acute illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Routine outpatient clinic follow-up.** Expectant follow-up alone risks incomplete functional recovery because older adults with chronic cardiopulmonary disease often experience significant lasting decline after acute illnesses."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, p. 1233",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, p. 1233",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-94d61aa07d3be97b7fe1ea63",
+    "sourceIndex": 41100,
+    "kind": "practice",
+    "q": "A 76-year-old man has progressive dementia with unremarkable brain imaging, brisk gait, calm sleep, and intact vision. Pronounced daily fluctuations in alertness supply a single core feature, and confirming probable dementia with Lewy bodies will guide safe prescribing. Which diagnostic test is most appropriate next?",
+    "o": [
+      "Order myocardial sympathetic scintigraphy",
+      "Order amyloid positron emission tomography",
+      "Order tau positron emission tomography",
+      "Perform clinic odor identification testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sympathetic denervation on myocardial scintigraphy is an indicative biomarker that can substitute for one of the four core clinical features to meet the threshold for probable dementia with Lewy bodies.**\n\n**A. Order myocardial sympathetic scintigraphy.** Probable dementia with Lewy bodies requires progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder, and recurrent visual hallucinations. Myocardial scintigraphy showing sympathetic denervation can substitute for one core criterion to reach the probable threshold.\n**B. Order amyloid positron emission tomography.** Amyloid positron emission tomography detects cerebral amyloid plaques when diagnostic uncertainty remains. Because manifest dementia with Lewy bodies often carries cortical amyloid plaques, amyloid imaging cannot substitute for a core diagnostic criterion.\n**C. Order tau positron emission tomography.** Tau positron emission tomography detects neurofibrillary tangles in uncertain neurodegenerative dementias. It is not among the biomarker tests that substitute for a core clinical feature of probable dementia with Lewy bodies.\n**D. Perform clinic odor identification testing.** Impaired odor identification correlates with postmortem Parkinson disease pathology, but also occurs in Alzheimer disease and dementia with Lewy bodies. It does not substitute for a core feature to establish probable dementia with Lewy bodies.\n\nTrap: Amyloid positron emission tomography detects cerebral amyloid plaques in uncertain dementia, but establishing probable dementia with Lewy bodies from a single core clinical feature requires an indicative biomarker such as myocardial sympathetic scintigraphy.\n\nReference · Hazzard 8e, Ch. 61, pp. 941–942.",
+    "explanationParts": [
+      {
+        "text": "**Sympathetic denervation on myocardial scintigraphy is an indicative biomarker that can substitute for one of the four core clinical features to meet the threshold for probable dementia with Lewy bodies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amyloid positron emission tomography detects cerebral amyloid plaques in uncertain dementia, but establishing probable dementia with Lewy bodies from a single core clinical feature requires an indicative biomarker such as myocardial sympathetic scintigraphy.\n\nReference · Hazzard 8e, Ch. 61, pp. 941–942."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order myocardial sympathetic scintigraphy.** Probable dementia with Lewy bodies requires progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder, and recurrent visual hallucinations. Myocardial scintigraphy showing sympathetic denervation can substitute for one core criterion to reach the probable threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order amyloid positron emission tomography.** Amyloid positron emission tomography detects cerebral amyloid plaques when diagnostic uncertainty remains. Because manifest dementia with Lewy bodies often carries cortical amyloid plaques, amyloid imaging cannot substitute for a core diagnostic criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order tau positron emission tomography.** Tau positron emission tomography detects neurofibrillary tangles in uncertain neurodegenerative dementias. It is not among the biomarker tests that substitute for a core clinical feature of probable dementia with Lewy bodies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform clinic odor identification testing.** Impaired odor identification correlates with postmortem Parkinson disease pathology, but also occurs in Alzheimer disease and dementia with Lewy bodies. It does not substitute for a core feature to establish probable dementia with Lewy bodies."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 941–942",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 941–942",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a4be310e304f55d52250d62b",
+    "sourceIndex": 41101,
+    "kind": "practice",
+    "q": "A 79-year-old woman visits the emergency department after a fall. She wakes mildly sleepy for five seconds, then stays alert. She misses the year and recites five months backward. Her son reports fluctuating confusion starting four days ago, recurring overnight. Which clinical interpretation and action fit best?",
+    "o": [
+      "Possible delirium; search for acute precipitants",
+      "Possible cognitive impairment; arrange dementia follow-up",
+      "Unlikely cognitive disorder; proceed with routine discharge",
+      "Indeterminate screen; await collateral history before clearing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An acute fluctuating mental change adds four points on the 4 Assessment Test, raising her total score to six and indicating possible delirium requiring precipitant evaluation.**\n\n**A. Possible delirium; search for acute precipitants.** Mild sleepiness lasting less than 10 seconds scores 0, one orientation error scores 1, reciting below 7 months backward scores 1, and acute fluctuation within 2 weeks evident in the past 24 hours scores 4, totaling 6 (4 or above indicates possible delirium requiring precipitant treatment and inpatient collaboration).\n**B. Possible cognitive impairment; arrange dementia follow-up.** A score between 1 and 3 indicates possible cognitive impairment without delirium, which would apply if her deficits reflected a stable baseline without acute fluctuation.\n**C. Unlikely cognitive disorder; proceed with routine discharge.** A total score of 0 makes delirium or cognitive impairment unlikely, requiring intact alertness, zero orientation mistakes, at least 7 months backward, and no acute change.\n**D. Indeterminate screen; await collateral history before clearing.** Collateral history must be sought when acute-change information is incomplete despite a score of 0, whereas her son already confirmed acute fluctuating confusion.\n\nTrap: Classifying this as possible cognitive impairment for dementia follow-up overlooks the acute-change domain, but her son's report of fluctuating confusion over four days crosses the threshold into possible delirium.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212.",
+    "explanationParts": [
+      {
+        "text": "**An acute fluctuating mental change adds four points on the 4 Assessment Test, raising her total score to six and indicating possible delirium requiring precipitant evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Classifying this as possible cognitive impairment for dementia follow-up overlooks the acute-change domain, but her son's report of fluctuating confusion over four days crosses the threshold into possible delirium.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Possible delirium; search for acute precipitants.** Mild sleepiness lasting less than 10 seconds scores 0, one orientation error scores 1, reciting below 7 months backward scores 1, and acute fluctuation within 2 weeks evident in the past 24 hours scores 4, totaling 6 (4 or above indicates possible delirium requiring precipitant treatment and inpatient collaboration)."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Possible cognitive impairment; arrange dementia follow-up.** A score between 1 and 3 indicates possible cognitive impairment without delirium, which would apply if her deficits reflected a stable baseline without acute fluctuation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Unlikely cognitive disorder; proceed with routine discharge.** A total score of 0 makes delirium or cognitive impairment unlikely, requiring intact alertness, zero orientation mistakes, at least 7 months backward, and no acute change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Indeterminate screen; await collateral history before clearing.** Collateral history must be sought when acute-change information is incomplete despite a score of 0, whereas her son already confirmed acute fluctuating confusion."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 15, pp. 211–212",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 15, pp. 211–212",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a5b5ae007163272b7919d999",
+    "sourceIndex": 41102,
+    "kind": "practice",
+    "q": "A 73-year-old woman reports chronic hand pain, difficulty gripping jars, and 20 minutes of morning stiffness. Examination shows tender hand joints with normal skin temperature. Hand radiographs show joint space narrowing across three metacarpophalangeal joints with intact distal interphalangeal contours. Which next step is most appropriate?",
+    "o": [
+      "Treat as primary osteoarthritis",
+      "Obtain cervical spine tomography",
+      "Observe as incidental radiographic wear",
+      "Investigate an alternative arthritis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Radiographic involvement of more than two metacarpophalangeal joints crosses the threshold suggesting a type of arthritis other than osteoarthritis and requires further investigation.**\n\n**A. Treat as primary osteoarthritis.** Primary hand osteoarthritis typically affects the first carpometacarpal, distal interphalangeal, and proximal interphalangeal joints, and other arthritides should be excluded when the joint distribution is atypical.\n**B. Obtain cervical spine tomography.** Cervical spine osteoarthritis can impair hand dexterity alongside neck or radicular pain, yet it does not explain joint space narrowing across multiple metacarpophalangeal joints.\n**C. Observe as incidental radiographic wear.** Although radiographic degenerative changes often occur in older adults with minimal symptoms, this woman has symptomatic hand pain and an atypical metacarpophalangeal distribution.\n**D. Investigate an alternative arthritis.** Involvement of more than two metacarpophalangeal joints points away from osteoarthritis toward a different type of arthritis, warranting targeted diagnostic evaluation.\n\nTrap: Treat as primary osteoarthritis is tempting because morning stiffness lasts 20 minutes and gripping is difficult, but narrowing across three metacarpophalangeal joints exceeds the two-joint threshold for osteoarthritis.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–782.",
+    "explanationParts": [
+      {
+        "text": "**Radiographic involvement of more than two metacarpophalangeal joints crosses the threshold suggesting a type of arthritis other than osteoarthritis and requires further investigation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treat as primary osteoarthritis is tempting because morning stiffness lasts 20 minutes and gripping is difficult, but narrowing across three metacarpophalangeal joints exceeds the two-joint threshold for osteoarthritis.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–782."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treat as primary osteoarthritis.** Primary hand osteoarthritis typically affects the first carpometacarpal, distal interphalangeal, and proximal interphalangeal joints, and other arthritides should be excluded when the joint distribution is atypical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain cervical spine tomography.** Cervical spine osteoarthritis can impair hand dexterity alongside neck or radicular pain, yet it does not explain joint space narrowing across multiple metacarpophalangeal joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Observe as incidental radiographic wear.** Although radiographic degenerative changes often occur in older adults with minimal symptoms, this woman has symptomatic hand pain and an atypical metacarpophalangeal distribution."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Investigate an alternative arthritis.** Involvement of more than two metacarpophalangeal joints points away from osteoarthritis toward a different type of arthritis, warranting targeted diagnostic evaluation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, pp. 781–782",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 781–782",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c81b73c17e1b4afa00ca23fb",
+    "sourceIndex": 41104,
+    "kind": "practice",
+    "q": "A 73-year-old man presents with eighteen months of bradykinesia and limb rigidity, plus an atypical clinical red flag. Eye movements, cerebellar testing, and medication review are unremarkable. Subsequent evaluation documents asymmetric rest tremor and a marked response to levodopa. Which clinical diagnostic conclusion is most appropriate?",
+    "o": [
+      "Confirm an atypical parkinsonian diagnosis",
+      "Pursue a secondary parkinsonian etiology",
+      "Retain a Parkinson disease diagnosis",
+      "Reclassify as premotor Parkinson disease"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Modern clinical diagnostic criteria allow red flags to be counterbalanced by supportive features such as asymmetric rest tremor and marked levodopa responsiveness to retain a Parkinson disease diagnosis.**\n\n**A. Confirm an atypical parkinsonian diagnosis.** Atypical parkinsonisms such as multiple-system atrophy or progressive supranuclear palsy are suggested when absolute exclusions or uncounterbalanced atypical features dominate. A single red flag does not establish atypical parkinsonism when strong supportive features counterbalance it.\n**B. Pursue a secondary parkinsonian etiology.** Secondary parkinsonism arises from drugs, vascular disease, trauma, tumor, infection, toxins, or liver failure. Medication review is unremarkable, and asymmetric rest tremor with brisk levodopa benefit strongly predicts idiopathic Parkinson disease.\n**C. Retain a Parkinson disease diagnosis.** Bradykinesia and rigidity paired with rest tremor, motor asymmetry, and a good levodopa response predict pathologic Parkinson disease in above 90% of patients. Under revised clinical criteria, red flags can be counterbalanced by supportive criteria to permit a diagnosis of Parkinson disease.\n**D. Reclassify as premotor Parkinson disease.** Premotor Parkinson disease refers to nondopaminergic manifestations such as constipation, anosmia, and rapid eye movement sleep behavior disorder occurring before classic motor parkinsonism develops. This patient already displays established motor parkinsonism.\n\nTrap: An atypical parkinsonian diagnosis is tempting when a red flag accompanies bradykinesia and rigidity, but counterbalancing supportive features including asymmetric rest tremor and a marked levodopa response permit retaining a Parkinson disease diagnosis.\n\nReference · Harrison 22e, Ch. 446, p. 3495.",
+    "explanationParts": [
+      {
+        "text": "**Modern clinical diagnostic criteria allow red flags to be counterbalanced by supportive features such as asymmetric rest tremor and marked levodopa responsiveness to retain a Parkinson disease diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An atypical parkinsonian diagnosis is tempting when a red flag accompanies bradykinesia and rigidity, but counterbalancing supportive features including asymmetric rest tremor and a marked levodopa response permit retaining a Parkinson disease diagnosis.\n\nReference · Harrison 22e, Ch. 446, p. 3495."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Confirm an atypical parkinsonian diagnosis.** Atypical parkinsonisms such as multiple-system atrophy or progressive supranuclear palsy are suggested when absolute exclusions or uncounterbalanced atypical features dominate. A single red flag does not establish atypical parkinsonism when strong supportive features counterbalance it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pursue a secondary parkinsonian etiology.** Secondary parkinsonism arises from drugs, vascular disease, trauma, tumor, infection, toxins, or liver failure. Medication review is unremarkable, and asymmetric rest tremor with brisk levodopa benefit strongly predicts idiopathic Parkinson disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Retain a Parkinson disease diagnosis.** Bradykinesia and rigidity paired with rest tremor, motor asymmetry, and a good levodopa response predict pathologic Parkinson disease in above 90% of patients. Under revised clinical criteria, red flags can be counterbalanced by supportive criteria to permit a diagnosis of Parkinson disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reclassify as premotor Parkinson disease.** Premotor Parkinson disease refers to nondopaminergic manifestations such as constipation, anosmia, and rapid eye movement sleep behavior disorder occurring before classic motor parkinsonism develops. This patient already displays established motor parkinsonism."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 446, p. 3495",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch446",
+    "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 446, p. 3495",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-c872a9469bcbda95553925f2",
+    "sourceIndex": 41105,
+    "kind": "practice",
+    "q": "A 78-year-old man with sarcopenia and a baseline serum testosterone of 240 ng/dL returns after 6 months of treatment. His primary goal is improved walking mobility, and the clinic needs a straightforward office measure with an established threshold for clinically relevant gain. Which assessment is most appropriate?",
+    "o": [
+      "Repeat body-composition mass scanning",
+      "Serial handgrip dynamometer testing",
+      "Standardized physical performance testing",
+      "Long-term quality-of-life tracking"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Physical performance measures are the preferred practical office tools to evaluate sarcopenia treatment response because they have accepted thresholds for clinically relevant improvement.**\n\n**A. Repeat body-composition mass scanning.** Although testosterone can increase muscle mass when levels fall below 200 to 300 ng/dL, mass gains are difficult to measure reliably, do not reflect improved physical function, and are rarely relevant to older patients.\n**B. Serial handgrip dynamometer testing.** Strength gains are harder to obtain with available therapies, and a minimum clinically significant difference for muscle strength has not yet been defined in older patients with sarcopenia.\n**C. Standardized physical performance testing.** Physical performance measures align with improved mobility, which patients rate as their most desired outcome, and gains over 0.1 m/s in gait speed or over 1 point on the Short Physical Performance Battery (SPPB) are accepted as clinically relevant.\n**D. Long-term quality-of-life tracking.** Final outcomes such as quality of life, fall frequency, and daily living activities are highly relevant to patients, yet they are less straightforward to determine during routine office follow-up.\n\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738.",
+    "explanationParts": [
+      {
+        "text": "**Physical performance measures are the preferred practical office tools to evaluate sarcopenia treatment response because they have accepted thresholds for clinically relevant improvement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serial handgrip dynamometer testing is tempting because grip strength is easy to measure at clinic visits, but it lacks a defined clinically significant threshold for improvement.\n\nReference · Hazzard 8e, Ch. 49, p. 738."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat body-composition mass scanning.** Although testosterone can increase muscle mass when levels fall below 200 to 300 ng/dL, mass gains are difficult to measure reliably, do not reflect improved physical function, and are rarely relevant to older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serial handgrip dynamometer testing.** Strength gains are harder to obtain with available therapies, and a minimum clinically significant difference for muscle strength has not yet been defined in older patients with sarcopenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Standardized physical performance testing.** Physical performance measures align with improved mobility, which patients rate as their most desired outcome, and gains over 0.1 m/s in gait speed or over 1 point on the Short Physical Performance Battery (SPPB) are accepted as clinically relevant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long-term quality-of-life tracking.** Final outcomes such as quality of life, fall frequency, and daily living activities are highly relevant to patients, yet they are less straightforward to determine during routine office follow-up."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, p. 738",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, p. 738",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e8d6e1413fe1fe7c3a39c5c2",
+    "sourceIndex": 41106,
+    "kind": "practice",
+    "q": "A 72-year-old woman with hypertension and hypercholesterolemia has progressive forgetfulness. Brain imaging shows evident structural atrophy, and testing confirms marked delayed recall deficits. She remains independent and functions normally within society. Which classification best guides her management?",
+    "o": [
+      "Clinical dementia; plan daily functional care",
+      "Normal aging; reassure about expected atrophy",
+      "Reversible imbalance; correct metabolic factors",
+      "Mild cognitive impairment; modify vascular risks"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**More severe cognitive deficits and evident brain structural changes accompanied by retained daily independence define mild cognitive impairment, warranting lifestyle changes and risk-factor correction.**\n\n**A. Clinical dementia; plan daily functional care.** Dementia is a cognitive disorder that impairs daily function, whereas this patient retains independence and functions normally within society.\n**B. Normal aging; reassure about expected atrophy.** Healthy aging causes gray-matter atrophy without disease and milder cognitive changes, rather than the more severe deficits and evident structural changes seen here.\n**C. Reversible imbalance; correct metabolic factors.** Treating metabolic or hormonal imbalances mitigates associated cognitive decline, whereas evident brain structural atrophy with marked recall loss fits a transitional neurodegenerative stage.\n**D. Mild cognitive impairment; modify vascular risks.** Mild cognitive impairment features more severe cognitive deficits and evident structural brain changes while preserving independence, carrying a 10 percent to 15 percent annual dementia conversion rate that lifestyle and medical risk correction may help delay.\n\nTrap: Diagnosing clinical dementia for daily functional care is tempting given marked recall deficits and structural atrophy, but her retained independence and normal societal functioning place her in the transitional mild impairment stage.\n\nReference · Hazzard 8e, Ch. 56, pp. 835–836.",
+    "explanationParts": [
+      {
+        "text": "**More severe cognitive deficits and evident brain structural changes accompanied by retained daily independence define mild cognitive impairment, warranting lifestyle changes and risk-factor correction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnosing clinical dementia for daily functional care is tempting given marked recall deficits and structural atrophy, but her retained independence and normal societal functioning place her in the transitional mild impairment stage.\n\nReference · Hazzard 8e, Ch. 56, pp. 835–836."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clinical dementia; plan daily functional care.** Dementia is a cognitive disorder that impairs daily function, whereas this patient retains independence and functions normally within society."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal aging; reassure about expected atrophy.** Healthy aging causes gray-matter atrophy without disease and milder cognitive changes, rather than the more severe deficits and evident structural changes seen here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reversible imbalance; correct metabolic factors.** Treating metabolic or hormonal imbalances mitigates associated cognitive decline, whereas evident brain structural atrophy with marked recall loss fits a transitional neurodegenerative stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mild cognitive impairment; modify vascular risks.** Mild cognitive impairment features more severe cognitive deficits and evident structural brain changes while preserving independence, carrying a 10 percent to 15 percent annual dementia conversion rate that lifestyle and medical risk correction may help delay."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 56, pp. 835–836",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "56",
+    "chapterTitle": "The Aging Brain",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 56, pp. 835–836",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f7a4f3cebe02f085a370ffdd",
+    "sourceIndex": 41107,
+    "kind": "practice",
+    "q": "A 74-year-old woman with Parkinson disease on carbidopa-levodopa develops painful, sustained twisting contractions that impair walking. Reducing levodopa causes disabling bradykinesia. The contractions remain strictly localized to her left foot muscles throughout the dosing cycle while hand dexterity stays intact. Which additional treatment is most appropriate?",
+    "o": [
+      "Administer local botulinum toxin",
+      "Start oral amantadine therapy",
+      "Add bedtime extended-release levodopa",
+      "Refer for deep brain stimulation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Disabling focal dystonic contractions outside the hands can be targeted directly with local botulinum toxin injections to improve function and quality of life.**\n\n**A. Administer local botulinum toxin.** Depending on anatomic distribution and disability, dystonic dyskinesias can be treated with local chemodenervation injections such as botulinum toxin, significantly improving quality of life. Because local weakening can impair hand function, focal foot dystonia with intact hands is a favorable target.\n**B. Start oral amantadine therapy.** Amantadine suppresses generalized peak-dose dyskinesias when lowering levodopa is insufficient or poorly tolerated. It is less targeted than focal chemodenervation for isolated painful foot dystonia persisting across the dosing cycle.\n**C. Add bedtime extended-release levodopa.** Bedtime extended-release levodopa addresses early-morning off dystonia and nocturnal bradykinesia causing sleep-maintenance insomnia. It does not selectively resolve focal foot dystonia present throughout the dosing cycle.\n**D. Refer for deep brain stimulation.** Surgical stimulation is encouraged for patients with generalized off dyskinesias outside early-morning off dystonia or refractory motor fluctuations. Local chemodenervation is less invasive and directly addresses strictly focal limb dystonia.\n\nTrap: Oral amantadine therapy suppresses generalized peak-dose dyskinesias when lowering levodopa worsens bradykinesia, but strictly focal dystonic contractions isolated to the foot with intact hand dexterity are best targeted with local botulinum toxin.\n\nReference · Hazzard 8e, Ch. 61, pp. 946–947.",
+    "explanationParts": [
+      {
+        "text": "**Disabling focal dystonic contractions outside the hands can be targeted directly with local botulinum toxin injections to improve function and quality of life.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral amantadine therapy suppresses generalized peak-dose dyskinesias when lowering levodopa worsens bradykinesia, but strictly focal dystonic contractions isolated to the foot with intact hand dexterity are best targeted with local botulinum toxin.\n\nReference · Hazzard 8e, Ch. 61, pp. 946–947."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer local botulinum toxin.** Depending on anatomic distribution and disability, dystonic dyskinesias can be treated with local chemodenervation injections such as botulinum toxin, significantly improving quality of life. Because local weakening can impair hand function, focal foot dystonia with intact hands is a favorable target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start oral amantadine therapy.** Amantadine suppresses generalized peak-dose dyskinesias when lowering levodopa is insufficient or poorly tolerated. It is less targeted than focal chemodenervation for isolated painful foot dystonia persisting across the dosing cycle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add bedtime extended-release levodopa.** Bedtime extended-release levodopa addresses early-morning off dystonia and nocturnal bradykinesia causing sleep-maintenance insomnia. It does not selectively resolve focal foot dystonia present throughout the dosing cycle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for deep brain stimulation.** Surgical stimulation is encouraged for patients with generalized off dyskinesias outside early-morning off dystonia or refractory motor fluctuations. Local chemodenervation is less invasive and directly addresses strictly focal limb dystonia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 946–947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 946–947",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-62c5b9db3f40ecdee6de5c27",
+    "sourceIndex": 41108,
+    "kind": "practice",
+    "q": "An 80-year-old woman with Parkinson disease dementia on stable carbidopa-levodopa has disrupted sleep most nights for two months, with calm daytime attention. After midnight, she repeatedly paces, becomes agitated, and calls out confusedly while walking easily. Which bedtime medication is most appropriate?",
+    "o": [
+      "Start bedtime extended-release levodopa",
+      "Start low-dose bedtime quetiapine",
+      "Start low-dose bedtime trazodone",
+      "Start low-dose bedtime clonazepam"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n\n**A. Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause.\n**B. Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents.\n**C. Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia.\n**D. Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment.\n\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947.",
+    "explanationParts": [
+      {
+        "text": "**In patients with Parkinson disease dementia who experience nighttime neurobehavioral disturbances such as nocturnal agitation and confusion, low-dose bedtime quetiapine is useful without worsening parkinsonism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bedtime extended-release levodopa treats sleep-maintenance insomnia caused by nocturnal bradykinesia, but easy midnight walking with agitation and confusion reflects dementia-related nighttime neurobehavioral disturbance best managed with low-dose bedtime quetiapine.\n\nReference · Hazzard 8e, Ch. 61, p. 947."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start bedtime extended-release levodopa.** Bedtime extended-release levodopa helps sleep-maintenance insomnia caused by nocturnal bradykinesia and difficulty turning in bed. This patient walks easily after midnight, excluding nocturnal akinesia as the primary cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start low-dose bedtime quetiapine.** In demented patients with Parkinson disease, low nighttime doses of quetiapine are useful when neurobehavioral disturbances occur at night. Quetiapine also avoids worsening motor parkinsonism compared with other antipsychotic agents."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start low-dose bedtime trazodone.** Low-dose sedating antidepressants such as trazodone or mirtazapine are conventional treatments for sleep-onset insomnia. They do not specifically address midnight confusional agitation in Parkinson disease dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start low-dose bedtime clonazepam.** Bedtime clonazepam is the mainstay of medical therapy for dream-enactment behavior in rapid eye movement sleep behavior disorder, though benzodiazepines carry cognitive and fall risks. This patient has awake midnight pacing and agitation rather than dream enactment."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 947",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-925ab73abc0a22707ef4193c",
+    "sourceIndex": 41109,
+    "kind": "practice",
+    "q": "A 74-year-old man presents eighteen days after onset of Guillain–Barré syndrome. His weakness stabilized three days ago, and cerebrospinal fluid has normal cell count with elevated protein. He cannot lift his legs off the bed or sit unaided. Which management step is most appropriate?",
+    "o": [
+      "Start intravenous immunoglobulin therapy",
+      "Manage conservatively without immunotherapy",
+      "Order human immunodeficiency virus serology",
+      "Arrange early surgical tracheotomy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Even after reaching the plateau stage in Guillain–Barré syndrome, immunotherapy remains indicated when severe motor weakness makes ongoing immunologic attack impossible to exclude.**\n\n**A. Start intravenous immunoglobulin therapy.** Although immunotherapy is generally omitted after plateau, treatment remains indicated for severe motor weakness when ongoing immune attack cannot be excluded, with intravenous immunoglobulin often chosen initially for ease and safety.\n**B. Manage conservatively without immunotherapy.** Conservative care without intravenous immunoglobulin or plasma exchange is reserved for occasional patients with very mild forms who have already reached a plateau.\n**C. Order human immunodeficiency virus serology.** Serologic testing for human immunodeficiency virus is indicated in Guillain–Barré syndrome patients with risk factors or cerebrospinal fluid pleocytosis, whereas his fluid cell count is normal.\n**D. Arrange early surgical tracheotomy.** Tracheotomy is considered early after 2 weeks of intubation for prolonged ventilatory failure, rather than in a non-intubated patient.\n\nTrap: Managing conservatively without immunotherapy is tempting once weakness has stabilized after two weeks, but his inability to lift his legs or sit unaided represents severe weakness that still warrants immunotherapy.\n\nReference · Harrison 22e, Ch. 458, pp. 3620–3621.",
+    "explanationParts": [
+      {
+        "text": "**Even after reaching the plateau stage in Guillain–Barré syndrome, immunotherapy remains indicated when severe motor weakness makes ongoing immunologic attack impossible to exclude.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Managing conservatively without immunotherapy is tempting once weakness has stabilized after two weeks, but his inability to lift his legs or sit unaided represents severe weakness that still warrants immunotherapy.\n\nReference · Harrison 22e, Ch. 458, pp. 3620–3621."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start intravenous immunoglobulin therapy.** Although immunotherapy is generally omitted after plateau, treatment remains indicated for severe motor weakness when ongoing immune attack cannot be excluded, with intravenous immunoglobulin often chosen initially for ease and safety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Manage conservatively without immunotherapy.** Conservative care without intravenous immunoglobulin or plasma exchange is reserved for occasional patients with very mild forms who have already reached a plateau."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order human immunodeficiency virus serology.** Serologic testing for human immunodeficiency virus is indicated in Guillain–Barré syndrome patients with risk factors or cerebrospinal fluid pleocytosis, whereas his fluid cell count is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange early surgical tracheotomy.** Tracheotomy is considered early after 2 weeks of intubation for prolonged ventilatory failure, rather than in a non-intubated patient."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 458, pp. 3620–3621",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch458",
+    "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 458, pp. 3620–3621",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b2df2334a0b1e4a0c9bda0d1",
+    "sourceIndex": 41110,
+    "kind": "practice",
+    "q": "A 77-year-old woman with chronic knee osteoarthritis has a body mass index of 23 and attends supervised aquatic exercise. She asks for an additional nonpharmacologic measure to improve ambulation and lower fall risk. Examination shows medial joint-line tenderness and varus instability on standing. Which intervention is most effective?",
+    "o": [
+      "Tibiofemoral stabilizing knee brace",
+      "Neoprene compression knee sleeve",
+      "Structured weight loss program",
+      "Supervised tai chi classes"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A tibiofemoral knee brace is strongly recommended and more effective than a neoprene sleeve for knee osteoarthritis with varus instability.**\n\n**A. Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability.\n**B. Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present.\n**C. Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy body mass index of 23.\n**D. Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance.\n\nTrap: Neoprene compression knee sleeve is tempting because sleeves add benefit over medical treatment alone, but a tibiofemoral knee brace is more effective for varus instability.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786.",
+    "explanationParts": [
+      {
+        "text": "**A tibiofemoral knee brace is strongly recommended and more effective than a neoprene sleeve for knee osteoarthritis with varus instability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Neoprene compression knee sleeve is tempting because sleeves add benefit over medical treatment alone, but a tibiofemoral knee brace is more effective for varus instability.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–786."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tibiofemoral stabilizing knee brace.** A tibiofemoral knee brace is strongly recommended for tibiofemoral osteoarthritis and reduces pain while improving stability, ambulation, and fall risk in patients with varus or valgus instability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neoprene compression knee sleeve.** Although a neoprene sleeve offers added benefit compared with medical therapy alone, a knee brace tends to be more effective, particularly when varus instability is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Structured weight loss program.** Losing more than 5% of body weight within 20 weeks improves knee osteoarthritis pain and disability in overweight or obese individuals, whereas she already has a healthy body mass index of 23."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Supervised tai chi classes.** Tai chi improves strength, balance, and self-efficacy while lowering fall risk in lower-extremity osteoarthritis, yet it does not directly stabilize mechanical varus knee instability during stance."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 52, pp. 785–786",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 785–786",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-be56fc9b9d7e01d096299431",
+    "sourceIndex": 41111,
+    "kind": "practice",
+    "q": "A 78-year-old man is brought in comatose after being found unresponsive in bed. Vital signs are stable, and cervical alignment is intact. Passive head rotation elicits fixed horizontal gaze. Both pupils are round, 4 mm, and react briskly to light. Which etiology is most likely?",
+    "o": [
+      "Toxic drug overdose",
+      "Structural brainstem lesion",
+      "Supratentorial mass herniation",
+      "Deep thalamic hemorrhage"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Absent reflex eye movements alongside normal midsize reactive pupils distinguish drug-induced coma from structural brainstem damage.**\n\n**A. Toxic drug overdose.** Certain drug overdoses abolish reflex eye movements while sparing pupillary size and light reaction, separating toxic coma from structural brainstem injury.\n**B. Structural brainstem lesion.** Absent reflex eye movements typically signify structural brainstem damage, yet round midsize 2.5 to 5 mm reactive pupils essentially exclude upper midbrain injury and favor toxic coma.\n**C. Supratentorial mass herniation.** Third nerve compression from a cerebral mass enlarges a pupil above 6 mm with poor reactivity or causes bilaterally dilated unreactive pupils, whereas midsize reactive pupils argue against herniation.\n**D. Deep thalamic hemorrhage.** Thalamic hemorrhage typically produces bilaterally small 1 to 2.5 mm reactive pupils and downward inward eye deviation rather than 4 mm briskly reactive pupils.\n\nTrap: Structural brainstem lesion is tempting because fixed gaze on head rotation usually indicates brainstem injury, but preserved 4 mm briskly reactive pupils point to a toxic cause.\n\nReference · Harrison 22e, Ch. 30, p. 190.",
+    "explanationParts": [
+      {
+        "text": "**Absent reflex eye movements alongside normal midsize reactive pupils distinguish drug-induced coma from structural brainstem damage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Structural brainstem lesion is tempting because fixed gaze on head rotation usually indicates brainstem injury, but preserved 4 mm briskly reactive pupils point to a toxic cause.\n\nReference · Harrison 22e, Ch. 30, p. 190."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Toxic drug overdose.** Certain drug overdoses abolish reflex eye movements while sparing pupillary size and light reaction, separating toxic coma from structural brainstem injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Structural brainstem lesion.** Absent reflex eye movements typically signify structural brainstem damage, yet round midsize 2.5 to 5 mm reactive pupils essentially exclude upper midbrain injury and favor toxic coma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supratentorial mass herniation.** Third nerve compression from a cerebral mass enlarges a pupil above 6 mm with poor reactivity or causes bilaterally dilated unreactive pupils, whereas midsize reactive pupils argue against herniation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Deep thalamic hemorrhage.** Thalamic hemorrhage typically produces bilaterally small 1 to 2.5 mm reactive pupils and downward inward eye deviation rather than 4 mm briskly reactive pupils."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 30, p. 190",
+    "images": [],
+    "topic": 70,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch30",
+    "chapterTitle": "Harrison 22e ch. 30 – Coma",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 30, p. 190",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
     "id": "mcq-9fa25df44286f494eef4b26d",
     "sourceIndex": 41671,
     "kind": "practice",
