@@ -717539,5 +717539,806 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-0108edd9323d4d92d611fa16",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "A 72-year-old woman presents with two months of symmetric hip and shoulder weakness, elevated serum creatine kinase, and biopsy-confirmed inflammatory myopathy. She also has low-grade fever, symmetric hand arthritis, and mechanic's hands. Which targeted extramuscular workup is the highest priority?",
+    "o": [
+      "Comprehensive screening for occult malignancy",
+      "Chest evaluation for interstitial pneumonitis",
+      "Cardiac evaluation for myocardial involvement",
+      "Swallowing evaluation for myopathic dysphagia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Inflammatory myopathy accompanied by fever, arthritis, and mechanic's hands characterizes antisynthetase syndrome, which carries a high frequency of interstitial pneumonitis and makes pulmonary evaluation the highest priority.**\n\n**A. Comprehensive screening for occult malignancy.** Cancer-associated myositis is strongly linked to adult dermatomyositis with severe cutaneous disease and anti-p155/140 autoantibodies. Here, fever, symmetric arthritis, and mechanic's hands point specifically to antisynthetase syndrome, where interstitial lung involvement is the hallmark extramuscular risk.\n**B. Chest evaluation for interstitial pneumonitis.** Antisynthetase syndrome combines inflammatory myositis with mechanic's hands, arthritis, fever, and sometimes Gottron papules. Because this phenotype carries a high frequency of interstitial pneumonitis, targeted chest evaluation for interstitial lung disease is the highest priority.\n**C. Cardiac evaluation for myocardial involvement.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy with severe weakness and markedly elevated creatine kinase. Arthritis, fever, and mechanic's hands instead identify antisynthetase syndrome.\n**D. Swallowing evaluation for myopathic dysphagia.** Dysphagia is a recognized extramuscular manifestation of idiopathic inflammatory myopathies alongside constitutional, cutaneous, articular, and cardiopulmonary features. Without swallowing symptoms, the antisynthetase triad of arthritis, fever, and mechanic's hands prioritizes pulmonary evaluation for interstitial pneumonitis.\n\nTrap: Comprehensive screening for occult malignancy is a reflex in older adults with inflammatory myopathy, but fever, symmetric arthritis, and mechanic's hands specify antisynthetase syndrome and prioritize chest evaluation for interstitial pneumonitis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592.",
+    "explanationParts": [
+      {
+        "text": "**Inflammatory myopathy accompanied by fever, arthritis, and mechanic's hands characterizes antisynthetase syndrome, which carries a high frequency of interstitial pneumonitis and makes pulmonary evaluation the highest priority.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Comprehensive screening for occult malignancy is a reflex in older adults with inflammatory myopathy, but fever, symmetric arthritis, and mechanic's hands specify antisynthetase syndrome and prioritize chest evaluation for interstitial pneumonitis.\n\nReference · Hazzard 8e, Ch. 100, p. 1592."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Comprehensive screening for occult malignancy.** Cancer-associated myositis is strongly linked to adult dermatomyositis with severe cutaneous disease and anti-p155/140 autoantibodies. Here, fever, symmetric arthritis, and mechanic's hands point specifically to antisynthetase syndrome, where interstitial lung involvement is the hallmark extramuscular risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chest evaluation for interstitial pneumonitis.** Antisynthetase syndrome combines inflammatory myositis with mechanic's hands, arthritis, fever, and sometimes Gottron papules. Because this phenotype carries a high frequency of interstitial pneumonitis, targeted chest evaluation for interstitial lung disease is the highest priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cardiac evaluation for myocardial involvement.** Frequent myocardial involvement is characteristic of acute-onset necrotizing myopathy with severe weakness and markedly elevated creatine kinase. Arthritis, fever, and mechanic's hands instead identify antisynthetase syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Swallowing evaluation for myopathic dysphagia.** Dysphagia is a recognized extramuscular manifestation of idiopathic inflammatory myopathies alongside constitutional, cutaneous, articular, and cardiopulmonary features. Without swallowing symptoms, the antisynthetase triad of arthritis, fever, and mechanic's hands prioritizes pulmonary evaluation for interstitial pneumonitis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 100, p. 1592",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "100",
+    "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 100, p. 1592",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-011f525d845dacae533a07eb",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "A 73-year-old man presents with ten days of ptosis, diplopia, dysphagia, neck extensor weakness, and proximal arm weakness. Deep tendon reflexes and sensation are intact. Symptoms began after his second cycle of an immune checkpoint inhibitor. Evaluation for which associated or mimicking condition is most urgent?",
+    "o": [
+      "Mediastinal thymic tumor",
+      "Autoimmune myocarditis",
+      "Precipitating infection",
+      "Intracranial mass lesion"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Myasthenia gravis developing after immune checkpoint inhibitor cycles frequently overlaps with myositis and myocarditis, and concurrent myocarditis accounts for most fatalities in fulminant presentations, making urgent cardiac evaluation essential.**\n\n**A. Mediastinal thymic tumor.** Thymomas occur in approximately 10% of patients with typical acetylcholine receptor antibody-positive myasthenia gravis (MG). Although thymic assessment is standard in idiopathic MG, acute symptom onset after checkpoint inhibitor therapy shifts immediate priority toward fatal concurrent myocarditis.\n**B. Autoimmune myocarditis.** Immune checkpoint inhibitor (ICI) therapy for cancer can induce autoimmune MG, typically beginning after the first or second treatment cycle with ocular, bulbar, neck, and limb weakness. Myositis and myocarditis frequently coexist with ICI-associated MG, and fulminant fatality remains high mainly because of concurrent myocarditis.\n**C. Precipitating infection.** Unrelated infections can worsen established MG and precipitate a myasthenic exacerbation or crisis. Here, new-onset generalized weakness emerging immediately after the second ICI cycle points to a drug-induced autoimmune complication rather than infection-triggered relapse of chronic disease.\n**D. Intracranial mass lesion.** Intracranial mass lesions are included in the differential diagnosis of cranial muscle weakness mimicking MG. However, diffuse neck extensor and proximal arm weakness arising after ICI cycles indicates systemic neuromuscular autoimmunity rather than a focal intracranial mass.\n\nTrap: Mediastinal thymic tumor screening is standard in idiopathic MG, but symptom onset right after the second ICI cycle identifies checkpoint inhibitor-induced MG where concurrent myocarditis poses the greatest risk of death.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3627.",
+    "explanationParts": [
+      {
+        "text": "**Myasthenia gravis developing after immune checkpoint inhibitor cycles frequently overlaps with myositis and myocarditis, and concurrent myocarditis accounts for most fatalities in fulminant presentations, making urgent cardiac evaluation essential.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mediastinal thymic tumor screening is standard in idiopathic MG, but symptom onset right after the second ICI cycle identifies checkpoint inhibitor-induced MG where concurrent myocarditis poses the greatest risk of death.\n\nReference · Harrison 22e, Ch. 459, pp. 3626–3627."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mediastinal thymic tumor.** Thymomas occur in approximately 10% of patients with typical acetylcholine receptor antibody-positive myasthenia gravis (MG). Although thymic assessment is standard in idiopathic MG, acute symptom onset after checkpoint inhibitor therapy shifts immediate priority toward fatal concurrent myocarditis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Autoimmune myocarditis.** Immune checkpoint inhibitor (ICI) therapy for cancer can induce autoimmune MG, typically beginning after the first or second treatment cycle with ocular, bulbar, neck, and limb weakness. Myositis and myocarditis frequently coexist with ICI-associated MG, and fulminant fatality remains high mainly because of concurrent myocarditis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Precipitating infection.** Unrelated infections can worsen established MG and precipitate a myasthenic exacerbation or crisis. Here, new-onset generalized weakness emerging immediately after the second ICI cycle points to a drug-induced autoimmune complication rather than infection-triggered relapse of chronic disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intracranial mass lesion.** Intracranial mass lesions are included in the differential diagnosis of cranial muscle weakness mimicking MG. However, diffuse neck extensor and proximal arm weakness arising after ICI cycles indicates systemic neuromuscular autoimmunity rather than a focal intracranial mass."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 459, pp. 3626–3627",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch459",
+    "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 459, pp. 3626–3627",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-07b7ebf731dde01feddda5ae",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "An 80-year-old man with severe Alzheimer disease takes a low antipsychotic dose at bedtime for dangerous aggression despite behavioral care. He tolerates treatment well, yet outbursts persist. His wife's log shows episodes occur during bathing and dressing after waking. What is the most appropriate next step?",
+    "o": [
+      "Increase the bedtime antipsychotic dose",
+      "Shift the antipsychotic dose to morning",
+      "Divide the antipsychotic into twice-daily doses",
+      "Switch to a different oral antipsychotic"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Caregiver behavior logs documenting the timing and pattern of episodes guide optimal medication administration. Moving this patient's bedtime dose to morning targets predictable aggression during bathing and dressing after waking.**\n\n**A. Increase the bedtime antipsychotic dose.** Although medications should be slowly titrated upward as tolerated to improve target symptoms, escalating a bedtime dose fails to align drug timing with bathing and dressing behaviors after waking and raises adverse-effect risk.\n**B. Shift the antipsychotic dose to morning.** Behavior logs kept by caregivers help identify optimal times for medication administration, such as timing a dose prior to predictable difficult behaviors like bathing or dressing.\n**C. Divide the antipsychotic into twice-daily doses.** Adding a nighttime dose is unnecessary when documented aggression clusters around bathing and dressing after waking, and older adults carry an elevated risk of medication adverse effects.\n**D. Switch to a different oral antipsychotic.** Changing agents is premature before aligning administration timing with the documented pattern of bathing and dressing behaviors to improve target symptoms.\n\nTrap: Increasing the bedtime antipsychotic dose is appropriate when well-tolerated therapy fails to control general symptoms, but his wife's log shows outbursts occur during bathing and dressing after waking.\n\nReference · Hazzard 8e, Ch. 60, p. 926.",
+    "explanationParts": [
+      {
+        "text": "**Caregiver behavior logs documenting the timing and pattern of episodes guide optimal medication administration. Moving this patient's bedtime dose to morning targets predictable aggression during bathing and dressing after waking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Increasing the bedtime antipsychotic dose is appropriate when well-tolerated therapy fails to control general symptoms, but his wife's log shows outbursts occur during bathing and dressing after waking.\n\nReference · Hazzard 8e, Ch. 60, p. 926."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase the bedtime antipsychotic dose.** Although medications should be slowly titrated upward as tolerated to improve target symptoms, escalating a bedtime dose fails to align drug timing with bathing and dressing behaviors after waking and raises adverse-effect risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shift the antipsychotic dose to morning.** Behavior logs kept by caregivers help identify optimal times for medication administration, such as timing a dose prior to predictable difficult behaviors like bathing or dressing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Divide the antipsychotic into twice-daily doses.** Adding a nighttime dose is unnecessary when documented aggression clusters around bathing and dressing after waking, and older adults carry an elevated risk of medication adverse effects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to a different oral antipsychotic.** Changing agents is premature before aligning administration timing with the documented pattern of bathing and dressing behaviors to improve target symptoms."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 926",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 926",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0f36a5a2c1f30c2502074463",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "A 76-year-old woman visits clinic for three months of forgetting instructions and struggling with paperwork. She recalls remote events and repeats whispered words accurately. On quiet single-task testing, she repeatedly loses focus within seconds on one information stream. Which interpretation and action is most appropriate?",
+    "o": [
+      "Normal learning slowing; reassure and teach recall strategies",
+      "Auditory perception loss; arrange formal hearing testing",
+      "Abnormal vigilance loss; pursue medical and psychosocial workup",
+      "Executive task decline; examine real-world daily task performance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pronounced impairment of sustained attention is not typical of normal aging and disrupts other cognitive functions. Complete medical and psychosocial evaluation is warranted to identify treatable causes and adjust offending medications.**\n\n**A. Normal learning slowing; reassure and teach recall strategies.** Healthy aging slows initial learning of new information while keeping memory strategies helpful and daily independence intact. This pattern does not account for pronounced inability to sustain focus on one stream of information.\n**B. Auditory perception loss; arrange formal hearing testing.** Hearing loss is common in older adults and can mimic difficulties with spoken language comprehension, requiring formal assessment when suspected. Her accurate repetition of whispered words rules out auditory loss as the primary barrier.\n**C. Abnormal vigilance loss; pursue medical and psychosocial workup.** Sustained attention does not decline significantly with healthy aging, so pronounced vigilance failure requires a complete medical and psychosocial evaluation for illness, chronic pain, medications, depression, or anxiety. Because effective attention underpins nearly all other cognitive functions, resolving its causes takes priority.\n**D. Executive task decline; examine real-world daily task performance.** Checking actual functional abilities helps distinguish mild age-related slowing on formal executive tests from a true dysexecutive syndrome. Here, however, severe failure to maintain basic vigilance undermines registration before higher executive planning can succeed.\n\nTrap: Executive task decline; examine real-world daily task performance is tempting because she struggles with paperwork, but repeatedly losing focus within seconds on a single task identifies pronounced vigilance impairment requiring medical and psychosocial evaluation first.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855.",
+    "explanationParts": [
+      {
+        "text": "**Pronounced impairment of sustained attention is not typical of normal aging and disrupts other cognitive functions. Complete medical and psychosocial evaluation is warranted to identify treatable causes and adjust offending medications.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Executive task decline; examine real-world daily task performance is tempting because she struggles with paperwork, but repeatedly losing focus within seconds on a single task identifies pronounced vigilance impairment requiring medical and psychosocial evaluation first.\n\nReference · Hazzard 8e, Ch. 57, pp. 854–855."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Normal learning slowing; reassure and teach recall strategies.** Healthy aging slows initial learning of new information while keeping memory strategies helpful and daily independence intact. This pattern does not account for pronounced inability to sustain focus on one stream of information."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Auditory perception loss; arrange formal hearing testing.** Hearing loss is common in older adults and can mimic difficulties with spoken language comprehension, requiring formal assessment when suspected. Her accurate repetition of whispered words rules out auditory loss as the primary barrier."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abnormal vigilance loss; pursue medical and psychosocial workup.** Sustained attention does not decline significantly with healthy aging, so pronounced vigilance failure requires a complete medical and psychosocial evaluation for illness, chronic pain, medications, depression, or anxiety. Because effective attention underpins nearly all other cognitive functions, resolving its causes takes priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Executive task decline; examine real-world daily task performance.** Checking actual functional abilities helps distinguish mild age-related slowing on formal executive tests from a true dysexecutive syndrome. Here, however, severe failure to maintain basic vigilance undermines registration before higher executive planning can succeed."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 854–855",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 854–855",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3671082063b153f4b63779c6",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "A 78-year-old woman visits a geriatric clinic for difficulty rising from low chairs and two recent falls. Her standardized handgrip strength measures 13 kg. Recent skeletal imaging showed normal bone mineral density alongside markedly reduced appendicular lean mass. Which assessment is most appropriate next?",
+    "o": [
+      "Dual-energy X-ray absorptiometry",
+      "Short Physical Performance Battery",
+      "Bedside bioelectrical impedance analysis",
+      "Self-administered sarcopenia screening questionnaire"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once low handgrip strength and low appendicular lean mass make sarcopenia very likely, assessing whole-body physical performance is the next step to define severity and functional impact.**\n\n**A. Dual-energy X-ray absorptiometry.** Dual-energy X-ray absorptiometry (DXA) has the widest evidence for estimating appendicular lean mass while simultaneously measuring bone mineral density. Because both skeletal density and markedly reduced appendicular lean mass have already been established, repeating muscle mass imaging is unnecessary.\n**B. Short Physical Performance Battery.** Physical performance reflects composite whole-body function and is used to evaluate the severity of sarcopenia after low muscle strength and low muscle mass are identified. The Short Physical Performance Battery (SPPB) combines gait speed with balance and sit-to-stand testing, directly addressing her falls and chair-rise difficulty.\n**C. Bedside bioelectrical impedance analysis.** Bioelectrical impedance analysis (BIA) is a bedside method to estimate muscle mass, although population- and device-specific equations limit its standardization and accuracy. It adds no new diagnostic value after markedly reduced appendicular lean mass is already confirmed.\n**D. Self-administered sarcopenia screening questionnaire.** A self-administered screening questionnaire helps identify candidates for diagnostic testing in high-prevalence clinical settings such as geriatric clinics. It is unnecessary once low grip strength below the female cutoff of 16 kg and reduced lean mass are already documented.\n\nTrap: Dual-energy X-ray absorptiometry is the standard step after low handgrip strength to evaluate lean mass and bone density together, but recent skeletal imaging has already documented normal bone mineral density and markedly reduced appendicular lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734–735.",
+    "explanationParts": [
+      {
+        "text": "**Once low handgrip strength and low appendicular lean mass make sarcopenia very likely, assessing whole-body physical performance is the next step to define severity and functional impact.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dual-energy X-ray absorptiometry is the standard step after low handgrip strength to evaluate lean mass and bone density together, but recent skeletal imaging has already documented normal bone mineral density and markedly reduced appendicular lean mass.\n\nReference · Hazzard 8e, Ch. 49, pp. 734–735."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dual-energy X-ray absorptiometry.** Dual-energy X-ray absorptiometry (DXA) has the widest evidence for estimating appendicular lean mass while simultaneously measuring bone mineral density. Because both skeletal density and markedly reduced appendicular lean mass have already been established, repeating muscle mass imaging is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Short Physical Performance Battery.** Physical performance reflects composite whole-body function and is used to evaluate the severity of sarcopenia after low muscle strength and low muscle mass are identified. The Short Physical Performance Battery (SPPB) combines gait speed with balance and sit-to-stand testing, directly addressing her falls and chair-rise difficulty."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bedside bioelectrical impedance analysis.** Bioelectrical impedance analysis (BIA) is a bedside method to estimate muscle mass, although population- and device-specific equations limit its standardization and accuracy. It adds no new diagnostic value after markedly reduced appendicular lean mass is already confirmed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Self-administered sarcopenia screening questionnaire.** A self-administered screening questionnaire helps identify candidates for diagnostic testing in high-prevalence clinical settings such as geriatric clinics. It is unnecessary once low grip strength below the female cutoff of 16 kg and reduced lean mass are already documented."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 49, pp. 734–735",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "Muscle Aging and Sarcopenia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, pp. 734–735",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3840d4b02ac85d6c16e3848c",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "A 79-year-old woman with moderate Alzheimer disease returns with her daughter 1 month after a nonpharmacologic plan was prescribed for evening shouting and restlessness. Medical evaluation was unremarkable, and symptoms persist. Her daughter admits she left the plan unattempted. What is the most appropriate next step?",
+    "o": [
+      "Address caregiver barriers to home interventions",
+      "Arrange an in-home occupational therapy evaluation",
+      "Initiate targeted psychotropic medication therapy",
+      "Arrange temporary substitute respite care"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When evaluating an ineffective behavioral plan, the clinician must first confirm whether it was attempted. If the caregiver did not implement the intervention, understanding barriers and brainstorming solutions precedes escalating to medications.**\n\n**A. Address caregiver barriers to home interventions.** During the evaluate phase of dementia behavioral care, if a caregiver did not implement recommended strategies, the clinician should explore barriers and brainstorm practical solutions with the caregiver before advancing therapy.\n**B. Arrange an in-home occupational therapy evaluation.** In-home occupational therapy assesses functional care needs and home environmental safety, but it does not address why the prescribed behavioral plan was left unattempted.\n**C. Initiate targeted psychotropic medication therapy.** Nonpharmacologic approaches are first-line therapy, and psychotropics should be used only after other efforts have been made unless clear-cut major depression or dangerous psychosis or aggression is present.\n**D. Arrange temporary substitute respite care.** Respite care provides temporary caregiver relief through substitute care, yet the immediate priority is identifying barriers that prevented the daughter from attempting the behavioral plan.\n\nTrap: Targeted psychotropic medication therapy is considered when nonpharmacologic approaches fail, but her daughter left the prescribed plan unattempted and no dangerous aggression or psychosis is present.\n\nReference · Hazzard 8e, Ch. 60, pp. 924–925.",
+    "explanationParts": [
+      {
+        "text": "**When evaluating an ineffective behavioral plan, the clinician must first confirm whether it was attempted. If the caregiver did not implement the intervention, understanding barriers and brainstorming solutions precedes escalating to medications.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Targeted psychotropic medication therapy is considered when nonpharmacologic approaches fail, but her daughter left the prescribed plan unattempted and no dangerous aggression or psychosis is present.\n\nReference · Hazzard 8e, Ch. 60, pp. 924–925."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Address caregiver barriers to home interventions.** During the evaluate phase of dementia behavioral care, if a caregiver did not implement recommended strategies, the clinician should explore barriers and brainstorm practical solutions with the caregiver before advancing therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange an in-home occupational therapy evaluation.** In-home occupational therapy assesses functional care needs and home environmental safety, but it does not address why the prescribed behavioral plan was left unattempted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate targeted psychotropic medication therapy.** Nonpharmacologic approaches are first-line therapy, and psychotropics should be used only after other efforts have been made unless clear-cut major depression or dangerous psychosis or aggression is present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange temporary substitute respite care.** Respite care provides temporary caregiver relief through substitute care, yet the immediate priority is identifying barriers that prevented the daughter from attempting the behavioral plan."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 924–925",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 924–925",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8d4750ef19dee57effe673a4",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "A 77-year-old woman with hypertension is admitted with acute left arm weakness and facial droop. Cervical and cerebral arteries are patent, echocardiography is unremarkable, and hospital telemetry shows sinus rhythm. Brain magnetic resonance imaging shows a 3.2 cm cortical-subcortical infarct. Which next step is most appropriate?",
+    "o": [
+      "Initiate long-term systemic anticoagulation",
+      "Treat as small-vessel lacunar infarction",
+      "Obtain blood cultures for bacterial endocarditis",
+      "Order prolonged ambulatory electrocardiography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Lacunar infarcts are noncortical lesions up to 1.5 to 2 cm in diameter. A 3.2 cm cortical-subcortical infarct with patent arteries and sinus rhythm lacks a lacunar or large-vessel etiology and demands prolonged rhythm surveillance for occult atrial fibrillation.**\n\n**A. Initiate long-term systemic anticoagulation.** Anticoagulant therapy is standard practice when a definite cardiac source such as atrial fibrillation or a left ventricular thrombus is confirmed, which has not yet been demonstrated on echocardiography or hospital telemetry.\n**B. Treat as small-vessel lacunar infarction.** Lacunar infarction is defined as a small noncortical lesion measuring up to 1.5 to 2 cm from occlusion of a single penetrating artery, which is excluded by a 3.2 cm cortical-subcortical infarct.\n**C. Obtain blood cultures for bacterial endocarditis.** Bacterial endocarditis is a definite embolic cardiac source where anticoagulation is hazardous, yet this patient has an unremarkable echocardiogram without features pointing to valvular infection.\n**D. Order prolonged ambulatory electrocardiography.** In older adults, a distal cortical-subcortical infarct without a lacunar or large-vessel pattern demands prolonged rhythm monitoring such as prolonged Holter or implantable recording to detect clinically occult atrial fibrillation.\n\nTrap: Treating as small-vessel lacunar infarction is tempting in a hypertensive patient with patent arteries and sinus rhythm, but the 3.2 cm cortical-subcortical infarct exceeds the 1.5 to 2 cm noncortical lacunar threshold.\n\nReference · Hazzard 8e, Ch. 62, pp. 960–961.",
+    "explanationParts": [
+      {
+        "text": "**Lacunar infarcts are noncortical lesions up to 1.5 to 2 cm in diameter. A 3.2 cm cortical-subcortical infarct with patent arteries and sinus rhythm lacks a lacunar or large-vessel etiology and demands prolonged rhythm surveillance for occult atrial fibrillation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Treating as small-vessel lacunar infarction is tempting in a hypertensive patient with patent arteries and sinus rhythm, but the 3.2 cm cortical-subcortical infarct exceeds the 1.5 to 2 cm noncortical lacunar threshold.\n\nReference · Hazzard 8e, Ch. 62, pp. 960–961."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate long-term systemic anticoagulation.** Anticoagulant therapy is standard practice when a definite cardiac source such as atrial fibrillation or a left ventricular thrombus is confirmed, which has not yet been demonstrated on echocardiography or hospital telemetry."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Treat as small-vessel lacunar infarction.** Lacunar infarction is defined as a small noncortical lesion measuring up to 1.5 to 2 cm from occlusion of a single penetrating artery, which is excluded by a 3.2 cm cortical-subcortical infarct."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain blood cultures for bacterial endocarditis.** Bacterial endocarditis is a definite embolic cardiac source where anticoagulation is hazardous, yet this patient has an unremarkable echocardiogram without features pointing to valvular infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order prolonged ambulatory electrocardiography.** In older adults, a distal cortical-subcortical infarct without a lacunar or large-vessel pattern demands prolonged rhythm monitoring such as prolonged Holter or implantable recording to detect clinically occult atrial fibrillation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 62, pp. 960–961",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "62",
+    "chapterTitle": "Cerebrovascular Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 62, pp. 960–961",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9282e42a12d3104cd484ccba",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "An 80-year-old hospitalized man with severe malnutrition and postoperative delirium cannot swallow safely and repeatedly removes his nasogastric tube despite supportive care. Safe oral intake is expected to return within 1 to 2 weeks. Which management step is most appropriate?",
+    "o": [
+      "Pursue percutaneous gastrostomy placement",
+      "Shift feeds to nocturnal infusion",
+      "Switch early to parenteral nutrition",
+      "Convert to postpyloric enteral feeding"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In confused or delirious patients with repeated nasogastric tube self-extubation, an early switch to parenteral nutrition is preferred when the expected duration of nutritional support is short at 1 to 2 weeks.**\n\n**A. Pursue percutaneous gastrostomy placement.** Early percutaneous gastrostomy placement is better tolerated by confused or uncooperative patients when longer-term support is likely, alongside reevaluating care preferences and intervention goals. Here, safe oral intake is expected to return within 1 to 2 weeks.\n**B. Shift feeds to nocturnal infusion.** Delivering enteral nutrients primarily at night is used after daily requirements are reached to allow greater daytime freedom of movement. Nocturnal delivery does not resolve agitation or repeated nasogastric tube self-extubation.\n**C. Switch early to parenteral nutrition.** Nasogastric tubes are often poorly tolerated in delirious patients with frequent self-extubation. An early switch to parenteral nutrition is advocated when patients are confused or delirious and expected therapy duration is 1 to 2 weeks.\n**D. Convert to postpyloric enteral feeding.** Postpyloric feeding is a management strategy for pulmonary aspiration or gastrointestinal intolerance such as gastric retention, nausea, and vomiting. It does not address agitation-driven nasogastric tube self-extubation.\n\nTrap: Percutaneous gastrostomy placement is also used for confused patients who repeatedly pull out nasogastric tubes, but safe oral intake is expected to return within 1 to 2 weeks rather than requiring longer-term support.\n\nReference · Hazzard 8e, Ch. 30, p. 431.",
+    "explanationParts": [
+      {
+        "text": "**In confused or delirious patients with repeated nasogastric tube self-extubation, an early switch to parenteral nutrition is preferred when the expected duration of nutritional support is short at 1 to 2 weeks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Percutaneous gastrostomy placement is also used for confused patients who repeatedly pull out nasogastric tubes, but safe oral intake is expected to return within 1 to 2 weeks rather than requiring longer-term support.\n\nReference · Hazzard 8e, Ch. 30, p. 431."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pursue percutaneous gastrostomy placement.** Early percutaneous gastrostomy placement is better tolerated by confused or uncooperative patients when longer-term support is likely, alongside reevaluating care preferences and intervention goals. Here, safe oral intake is expected to return within 1 to 2 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shift feeds to nocturnal infusion.** Delivering enteral nutrients primarily at night is used after daily requirements are reached to allow greater daytime freedom of movement. Nocturnal delivery does not resolve agitation or repeated nasogastric tube self-extubation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch early to parenteral nutrition.** Nasogastric tubes are often poorly tolerated in delirious patients with frequent self-extubation. An early switch to parenteral nutrition is advocated when patients are confused or delirious and expected therapy duration is 1 to 2 weeks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Convert to postpyloric enteral feeding.** Postpyloric feeding is a management strategy for pulmonary aspiration or gastrointestinal intolerance such as gastric retention, nausea, and vomiting. It does not address agitation-driven nasogastric tube self-extubation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 30, p. 431",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 431",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9496ece521c8e5a735d1e0f1",
+    "sourceIndex": 42807,
+    "kind": "practice",
+    "q": "An 80-year-old woman visits the emergency department for mild cellulitis; she is medically stabilized on oral antibiotics and ready to leave with her son. She is fully alert, yet a completed caregiver questionnaire shows high risk for underlying dementia. What is the most appropriate next step?",
+    "o": [
+      "Admit to an inpatient ward for medical stabilization",
+      "Administer an informant questionnaire to detect missed impairment",
+      "Adapt care transitions for medication comprehension and recall",
+      "Provide standard written discharge instructions and routine follow-up"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When a medically stabilized older emergency patient screens at high risk for possible dementia, reflexive hospital admission is inappropriate. Clinicians should adapt care transitions to ensure discharge safety, medication comprehension, and follow-up recall.**\n\n**A. Admit to an inpatient ward for medical stabilization.** Reflexive hospital admission is not appropriate for suspected dementia, and dementia screening alone does not identify patients more likely to benefit from admission. Inpatient admission would apply if she were not yet medically stabilized.\n**B. Administer an informant questionnaire to detect missed impairment.** Informant-based screening avoids false-negative results that performance tests often yield in more highly educated patients. Because a caregiver questionnaire was already completed and showed high risk, repeating screening is unnecessary.\n**C. Adapt care transitions for medication comprehension and recall.** Effective geriatric emergency care for suspected cognitive dysfunction requires verifying discharge safety and whether the patient will understand and remember discharge instructions, prescribed or deprescribed medications, and follow-up plans. Because emergency dementia screens are not diagnostic, transitions of care should be adapted and communicated clearly without causing preventable diagnostic anxiety.\n**D. Provide standard written discharge instructions and routine follow-up.** Unadapted discharge instructions fit patients with intact cognitive capacity. When possible dementia is recognized, discharging without adapting transitions risks poor understanding or recall of medications and follow-up plans.\n\nTrap: Admit to an inpatient ward for medical stabilization may seem safer after a positive dementia screen, but she is already medically stabilized on oral antibiotics and dementia screening alone does not justify reflexive admission.\n\nReference · Hazzard 8e, Ch. 15, p. 213.",
+    "explanationParts": [
+      {
+        "text": "**When a medically stabilized older emergency patient screens at high risk for possible dementia, reflexive hospital admission is inappropriate. Clinicians should adapt care transitions to ensure discharge safety, medication comprehension, and follow-up recall.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Admit to an inpatient ward for medical stabilization may seem safer after a positive dementia screen, but she is already medically stabilized on oral antibiotics and dementia screening alone does not justify reflexive admission.\n\nReference · Hazzard 8e, Ch. 15, p. 213."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Admit to an inpatient ward for medical stabilization.** Reflexive hospital admission is not appropriate for suspected dementia, and dementia screening alone does not identify patients more likely to benefit from admission. Inpatient admission would apply if she were not yet medically stabilized."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Administer an informant questionnaire to detect missed impairment.** Informant-based screening avoids false-negative results that performance tests often yield in more highly educated patients. Because a caregiver questionnaire was already completed and showed high risk, repeating screening is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adapt care transitions for medication comprehension and recall.** Effective geriatric emergency care for suspected cognitive dysfunction requires verifying discharge safety and whether the patient will understand and remember discharge instructions, prescribed or deprescribed medications, and follow-up plans. Because emergency dementia screens are not diagnostic, transitions of care should be adapted and communicated clearly without causing preventable diagnostic anxiety."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Provide standard written discharge instructions and routine follow-up.** Unadapted discharge instructions fit patients with intact cognitive capacity. When possible dementia is recognized, discharging without adapting transitions risks poor understanding or recall of medications and follow-up plans."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 15, p. 213",
+    "images": [],
+    "topic": 75,
+    "law": false,
+    "chapter": "15",
+    "chapterTitle": "Emergency Department Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 15, p. 213",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]

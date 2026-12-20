@@ -239832,6 +239832,504 @@
       "locator": "p. 1531",
       "firstSix": "Primary adrenal insufficiency due to tuberculosis",
       "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/opening@1470fa988c90d4aa29d78b1e09e11a9df398e5d42062708292c35f014b28becb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/0@81850d36d33215f06fa36ba92e3e549a0cb6be660043e65fb03d865e6f6910d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "d2df2d67ed45db10da737d31a0f02d51028a3c9c7d1ed003bd6820c83f397f45"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/0@e8e019a13b754e3346e15b0e85c8b8b344020506d1550a901d7d1e6c5668c468": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/1@701bf46d1abffb0639b2b2eeccb51e8aafee98f50e18e2498fb58b9c5779991e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/1@a95865be16d367a6d7f6e9eb98fe5dd51ec0241ce012a19f84ecafcd93462138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/2@92b6afe7706cab2c070442299300566f29d46fa7f62cb064a95ac3a024397bd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/2@e63aea5a9c7ac1b3873d4a4c6fd84f17ab14cca1f4d22c69f0ce346986a82277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "RNP 7SLRNA 5 10 Acute-onset necrotizing",
+      "sha256": "d2df2d67ed45db10da737d31a0f02d51028a3c9c7d1ed003bd6820c83f397f45"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/3@423ad89d313078254fc527c7b21b264919d0e63ec60fb37e5f09fe574f1bc6c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "In addition extramuscular manifestations may include",
+      "sha256": "a4d28dc5482f1fa3adcebb43f1c4c5fe8e87366e58137efc026ba91050ea63f7"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/option/3@f254f328eceda78b1da73d06a3a2f009285b7cbcca8f0d5a7ca22bcd5e3fde45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-0108edd9323d4d92d611fa16/trap@191e7d9d1df71d730cc216e8aa484b06fec881b363cc4d971c857319791c7d6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1592",
+      "firstSix": "Phenylalanyl 15 20 5 10 5",
+      "sha256": "3c03574a9642cfb8d7889febd4624803945162f220d5dd14c669bd47b00fd066"
+    },
+    "question/mcq-011f525d845dacae533a07eb/opening@ffd9a8a3c7928a37585d04a54617e46a6a0ad7c0b5f724e62feb9ee8e034b6a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "TABLE 459-1 Diagnosis of Myasthenia Gravis",
+      "sha256": "01740ccba6f2e22acb0129651c887f16b8066790b1643b4d3473a1627c943fc3"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/0@d8a9ffc3a401a78d72434ee70b3165216f57e558bf59d7605067b86446957e6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3626",
+      "firstSix": "Exacerbations and remissions may occur particularly",
+      "sha256": "ec3f95c1a6ec36559331f9bb7e16b11d419d15e32e78dec5002cee542fcccb26"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/0@e25c0a483577e94c98350cf534ca0878d809d4ed02d6ba6e356a136dba847c2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "TABLE 459-1 Diagnosis of Myasthenia Gravis",
+      "sha256": "01740ccba6f2e22acb0129651c887f16b8066790b1643b4d3473a1627c943fc3"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/1@d9945f3713ec66109aa944db91d69b9155a8a3255333191585f49a29b78bd1b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Patients usu ally improve when the",
+      "sha256": "ddaca6ca3124d51eca810126a1054461d663fbd40f0941ff4a2bcae3b98d70c8"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/1@f46967bcd7d5e9953e58740a5ae6750a04ad44dabbf99dbfc9aee95bf763dfb7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Symptoms typically begin after the first",
+      "sha256": "7f3cfd7d566b70f71cb767ccddb41a371dce90c003f7697e2cbfe9fdc61f1394"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/2@194e215c58fe9867ecf18dfa5558ac9c203ad71cb7c0ac7a3fc4e3821b2d3923": {
+      "source": "Harrison 22e",
+      "locator": "p. 3626",
+      "firstSix": "Unrelated infections systemic disorders or tapering",
+      "sha256": "f27698f671fdcf359d80a8de89d63846874f63ae87c18521698b8aebe1829c07"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/2@d673ec461df739234b8b7f1e8be6247a62298eb567ec144bbf5843828c71a42b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Differential Diagnosis Other conditions that cause",
+      "sha256": "fb6ef777d7374adeb9e8a5d821701ec60e1c85f22158e0241d6a9e79a3f2d1b5"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/3@6fc2377c8cc40a5413ceaeb5cb79fbe3af31b750ae47b8d3be0ca5256f458798": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "TABLE 459-1 Diagnosis of Myasthenia Gravis",
+      "sha256": "01740ccba6f2e22acb0129651c887f16b8066790b1643b4d3473a1627c943fc3"
+    },
+    "question/mcq-011f525d845dacae533a07eb/option/3@7a4f125db084f6f141b790d47efc2c7303cb21030c3894f8e1eb4aefcbb075b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Differential Diagnosis Other conditions that cause",
+      "sha256": "fb6ef777d7374adeb9e8a5d821701ec60e1c85f22158e0241d6a9e79a3f2d1b5"
+    },
+    "question/mcq-011f525d845dacae533a07eb/trap@d99e5bc058a4e837f73aab6e972ff8d595925a15776b06ff44b734ebe1e7f449": {
+      "source": "Harrison 22e",
+      "locator": "p. 3627",
+      "firstSix": "Symptoms typically begin after the first",
+      "sha256": "7f3cfd7d566b70f71cb767ccddb41a371dce90c003f7697e2cbfe9fdc61f1394"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/opening@9f30f661a9e5976628fec25e75744cd0c3691dc1026ceec101cd149700d91dcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Behavior logs kept by the caregiver",
+      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/opening@bb770c45cbfc3ffc11d661133055d2d991e98c16103634a1231487998cda4cbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/option/0@558d2d37127a3bfba6ef773600c825c1d4d0f6d784344ad76131394b85a1d47d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Although a slow titration schedule is",
+      "sha256": "0de944e66f702d92bb4763265f799360ae1405dfe95457025af60acbe3db94a9"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/option/1@39eae823d3844d8479e391d90bc7d0e2538a89b540e9390f753406e827e57fd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Behavior logs kept by the caregiver",
+      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/option/2@3cb71e1860fafd9061ad1a3b3494b471d102eaeb9420ed01fc2c1d2243cca1c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "It is important to keep in",
+      "sha256": "035a27c67646b5e92a4c569ba391209e883cda451b5307a09fba7e64019a6ed7"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/option/3@0ebfc8d1f20c4c3940ed23c7061f8cfd2623f3a41b4aef9ccc20e880822a3ce6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Behavior logs kept by the caregiver",
+      "sha256": "4ccdc0c7da8effd8e95581673a4f7264b593c9a93a83c7c143ad0ff9c4a6a7ca"
+    },
+    "question/mcq-07b7ebf731dde01feddda5ae/trap@eea025c9e22ca41b86675169fd3d82a5381b9b67023a4e4ef840fee6cd2fc78f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/opening@0a977b9c9985b04dec42d3922652f9534350c6949f9fce098639aab2eaec2542": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Pronounced impairment of attention is not",
+      "sha256": "da1193822de5ea2aeba65a79c93a3db819d3512ee538289d0c0cf2b622c1d5a7"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/opening@2c6c28645d92379dbf8a3938de525862b62a473c8ced37e8dd58230c74e27f6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Pronounced impairment of attention is not",
+      "sha256": "da1193822de5ea2aeba65a79c93a3db819d3512ee538289d0c0cf2b622c1d5a7"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/0@81f2ecf263cbc5f37e9f59bf4ee01e092be7132108f5c09a2c68e85ba355ffde": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Divided attention or the ability to",
+      "sha256": "1673477abdb0be42796863faead1822544bb690838fc757df7513620575073d4"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/0@df1caab2a3fcf1dd537c87759461c40a7a8665a977a637fdd9bf3fde032ff843": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
+      "sha256": "e50505984260e944fcd82628b28c6197f7b3ae06dac1ef38bcfa9cc893f05080"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/1@711880dd19e3dc567b614468b48c877ff0bc880db98bade6f1c3368c31e130bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "While hearing loss which is common",
+      "sha256": "fc5effba0967cbeebdf075eae70cf94733dc50375c768dfa3b5e96843e720e87"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/1@74f1f3fd5090c83bdf96b763e73b1037faf871f59e3905715c57d40ad359795e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Language comprehension involves discerning the simple",
+      "sha256": "9cbb45a31ce10c1614d053b8fa2a64f8d71450d43b4cc24f383b74b1bc2454ad"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/2@9e013608c9aaf544dc411a5dea4bcc627d54bdf097cd3a988320fb977d1fb75b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "As the ability to effectively attend",
+      "sha256": "d4dd87b551962f3bbe7008dd3a0f0a8f2539dd1c7219de7d6e2da6312ace8022"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/2@b3299390833e49422ffb3367e7030c4a6f89acfbd2f8a163eadea61becb2d9d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Pronounced impairment of attention is not",
+      "sha256": "da1193822de5ea2aeba65a79c93a3db819d3512ee538289d0c0cf2b622c1d5a7"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/3@1b17a6c37e58849b1b8a7303322ad95b30d85c4122fbacc9b7011790478012a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Thus it is important to assess",
+      "sha256": "c10537285f6cb43ef9958050f4dd85b9ed3fd47ab8f012fb20408d152abb8896"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/option/3@324878b53500cdedb7731aad3f3efda3d79f9ca73fd04b736fcc0104c9467715": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "It should be noted that changes",
+      "sha256": "11a94da98335edf853625d0e002a744339bb06dddc23a7ec9d7575a5f0d9fffb"
+    },
+    "question/mcq-0f36a5a2c1f30c2502074463/trap@bcf3a76f62b24a5c3ac962746b0b9af3edb93240880f172539ea8c2cfa3678a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "Pronounced impairment of attention is not",
+      "sha256": "da1193822de5ea2aeba65a79c93a3db819d3512ee538289d0c0cf2b622c1d5a7"
+    },
+    "question/mcq-3671082063b153f4b63779c6/opening@bb1d44956f2de3f3c1d5b08b89231f9bd623a5bb4e629f037c9de70d090475b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "Finding a very low muscle mass",
+      "sha256": "bdd49c183277a405b68a651dcc63981289e7e1d6a0e9f9f4e272640a1e399100"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/0@cccbe7b014644ddd275facbf5d7853981de5a303fb33ea0c11eb18815f1841ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/0@cd5e2922573a45087a7af956bb185ce63c9b1d33933584a2119555d684dac7f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "As mentioned this is because all",
+      "sha256": "64fe722c5756796fbd711dc793003db7b1527ccf01a308baf5751626182e09bd"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/1@435026794dc64bcf5f2093922f8344a49cca69816324e317c249c3bc5badcb1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "The diagnosis of sarcopenia using any",
+      "sha256": "e2d86c45784553befc326598ae9ca7f149e8aa342def85ac234af51bd1f5a8c8"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/1@ae95bda5ac30347f94e1409df3255799cdc634a84ee77efdc1c9a904290eb79a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The Short Physical Performance Battery SPPB",
+      "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/2@09ebfdd5cdec657c449d633240877dcc14db44a415d9e2ed331155be22fe0f81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "Usually appendicular lean mass skeletal muscle",
+      "sha256": "beae9d174dad3501dea1c71a0ff8f4a46701e26f47260e7bdf3698f5720f784c"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/2@1479b0316d35850671b96359c25e8b1d1379c13a0f305cb4b047288de0f67f8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "BIA is useful as a bedside",
+      "sha256": "656581046609df497c1fe0fdfdbe18f5acb99941d194b8b50845c17bd1ad25ef"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/3@72d64f4614b40bc6c87f69dd8980122395e292f7fd82556f2c8b4f3dfe7d00da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "question/mcq-3671082063b153f4b63779c6/option/3@e1ad2d1cc45ccd2f239866b73b4afe23b52457a5d4279d9618f735cc18e0347f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 734",
+      "firstSix": "This instrument can be used in",
+      "sha256": "3c2e1b2839c36ffefb361cc1c807423350cfd301d0065030a3da52a51800ed71"
+    },
+    "question/mcq-3671082063b153f4b63779c6/trap@218772fbf36e7c09654c348bc45b102f1824792ddf3dd0d78970650b83d8e340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "The most widely used methods to",
+      "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/opening@1646d246c2f6ee08a9ac03180936a6b1056007ffd2f438590b9a96b044203d60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "If the caregiver did not implement",
+      "sha256": "5bc0279a6f629f7529c5da2f1ddb0f4aea64d9136b0f72e970ad17a1e308f063"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/opening@dc83f19f94dffbda1f20ae2af387015f72361355fea5119802d3bd025d7a8dd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
+      "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/option/0@f1f1e87cc7b67c56a000376499bb22e4f1c524793db1cf5e2c746f5fc221aa89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "If the caregiver did not implement",
+      "sha256": "5bc0279a6f629f7529c5da2f1ddb0f4aea64d9136b0f72e970ad17a1e308f063"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/option/1@6f1570e576a7d3d325b115ac521d6804c54dd63800944b378ab4931c74a6d894": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "In-home occupational therapy assessments using a",
+      "sha256": "52b6316a6b4fa3db5a9a8cfe7de3b3224e644f4344563b42d3f8e7b1e5e4086e"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/option/2@56e77190065531decc1fcea61997086f554289461d2e0221add787d6c7c5f991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/option/3@9581e4269448def0575784b5fafa14172f4236404a3e928f551b5f31ed519a91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Utilization of respite from caregiving as",
+      "sha256": "f3469838043ef387fd3e097ddf871428b954b2a7e7081d55609a6e86319deacb"
+    },
+    "question/mcq-3840d4b02ac85d6c16e3848c/trap@485054be82b3523dc2e24f59dac924120f553450a2cf7ca2fcf1abfc4c4f6234": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "PHARMACOLOGIC MANAGEMENT Some patients who do",
+      "sha256": "de1cdcf45fa6254028e34b57635f7acaaac78a1a90f40c82f62a1e1b158775ef"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/opening@05edec2d0d4c36c3109dc4db1cf4fcc7b3b0603bc4655590b0bf189cdf698c45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 961",
+      "firstSix": "In practical terms the absence of",
+      "sha256": "f119f3c19c2a7c4da78aad65bd4c320ac12ae34447dd6b63b4881c2047f90583"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/opening@a172143532f28ff55c3f48fdf04df78a17111832202116854ba651f85316aac3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Small-vessel lacunar stroke/TIA subtype A lacunar",
+      "sha256": "7621ccfd8cf0a5a1f2fd055cd58511261db1f24e628e15889659db6b127cdd91"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/0@e281d3b76e525aa84c8ed3a7f0bc00df14c35dcec478ba93b1df2f2876074918": {
+      "source": "Hazzard 8e",
+      "locator": "p. 961",
+      "firstSix": "TABLE 62-1 EMBOLIC STROKE CLASSIFICATION Cardiac",
+      "sha256": "6bfa0300911791881d2bc00769544f701f44e94587a81a4604246ef13865c064"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/1@c8c16accc1601f91dfbd59f56c4472d73568bdd62fdb7638458bb1403103a232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Small-vessel lacunar stroke/TIA subtype A lacunar",
+      "sha256": "7621ccfd8cf0a5a1f2fd055cd58511261db1f24e628e15889659db6b127cdd91"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/2@b8d493778b3e0ec48c1386a32b39a68eb30c82b38bc6acf53ab35a5b086f4f5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 961",
+      "firstSix": "Left ventricular thrombi Left atrial thrombi",
+      "sha256": "fa0942f946a3d94784c672ddeeba742e90eac2ccad5c6239804448545af4ce1b"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/option/3@8035de13afc659aad898d2dbe82d39afad8604fcff0fd4e4bcf6e8b191e0f563": {
+      "source": "Hazzard 8e",
+      "locator": "p. 961",
+      "firstSix": "In practical terms the absence of",
+      "sha256": "f119f3c19c2a7c4da78aad65bd4c320ac12ae34447dd6b63b4881c2047f90583"
+    },
+    "question/mcq-8d4750ef19dee57effe673a4/trap@3b1363540cd095853a3d17e27d5bf4e1729bebc2a1917e033ea4fdda3f97963f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "Small-vessel lacunar stroke/TIA subtype A lacunar",
+      "sha256": "7621ccfd8cf0a5a1f2fd055cd58511261db1f24e628e15889659db6b127cdd91"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/opening@59be6425488dca77968de4943b19cc3af2e9d4087829d5b9170c8183e0fbc493": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Some have advocated for an early",
+      "sha256": "ee9706b35e01c31f236644cec4ea60c755e8867cb889258436af220ef7f22e05"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/0@53bcd19f825c32e2a8fbf013a13086091e0d478a1f416759e212138ffb201697": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "If longer-term support is likely early",
+      "sha256": "123a2e53c28dba0873fadd570700cff197a24bdcd9c7655671f0ed5d0349b35f"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/0@59207d68d8dcb895ef0796974758ef0694d3bcd6307953764ad042bf0db127b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Some have advocated for an early",
+      "sha256": "ee9706b35e01c31f236644cec4ea60c755e8867cb889258436af220ef7f22e05"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/1@2aacbfa30630e34ff95a9584aa7ec90ee4daae7e89a9c36fc40699de98086a8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/1@649b891018d7234abd0d49bf714587c14cec107290fb51086bc6cb297178f0f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Once daily requirements are reached further",
+      "sha256": "b335e3bcdd2ed7d47729f74715c758b69c9b31c8baff7b06a6c6d09bcace3166"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/2@3878abc130a4058e27b3b0fa745eca89008c973266c8a4ebaa26f8522834d660": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "NG tubes are often not well",
+      "sha256": "808b89fa4a216df419d90ab33874bd96aa161d507d74a5daf0337f9adacc7080"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/2@3e749eedcf9bddf1a3a8833c1c6bcdcbfa2def222dd01972fc8971e85315239b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Some have advocated for an early",
+      "sha256": "ee9706b35e01c31f236644cec4ea60c755e8867cb889258436af220ef7f22e05"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/3@43b84167caaac36f6156eeed9565502777b0cbe75ef531108b15453494151e37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/option/3@89172f13599f678887ca0dddc72cb89e8220cdbbee31ae69afbeb2a8703c2ba1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "NG tubes are often not well",
+      "sha256": "808b89fa4a216df419d90ab33874bd96aa161d507d74a5daf0337f9adacc7080"
+    },
+    "question/mcq-9282e42a12d3104cd484ccba/trap@34d8ba5cf593ce997932bc8121e569bd7626ec1a07dd6c19e0e411da41574f1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "If longer-term support is likely early",
+      "sha256": "123a2e53c28dba0873fadd570700cff197a24bdcd9c7655671f0ed5d0349b35f"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/opening@16255fc971af7e2ae40ed729286b60788420f6d4fb6dd227b0a8e3c9b9b7a65b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Does the patient understand the discharge",
+      "sha256": "db3e5f2f505133d988e14abb21a89e61f3340b1a46bb03377d68a5d20e246b78"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/opening@aa2d54d2c5ce391349c28f46e3fc5495e3d7ea1d9532e4e36d9772c224f20e34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "The recognition of possible dementia in",
+      "sha256": "eb5a0aa7543fa5d31212c537f637a7324fa82c7d4c4bc95289e7f7ac3148616f"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/0@085fc2ef577b1062225843b090999b6cfdf12de50e09d9b9e7d71719bedda97f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "If otherwise medically stabilized is this",
+      "sha256": "cbe0ff3144991eed8128b79f665cf3ce4a0a4a184d6a6a407f276d7f6f72f33a"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/0@aceb14539e2448a9a55d6fa6d6b959b16f51e9172165e0825c4c8adc8b745d03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Since dementia is incurable screening has",
+      "sha256": "6cf249b788bcab6e16c274452aa7d1be6a6ab017512dc5f6c83efaf761e83eb5"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/1@bc2bffad9d19467606f5781b30927faa0b05c08df9ef94c855a6a8171987054c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/1@fbd34d594f57708e31193b360e107d4c7a8d80409156d55621f87a75873371e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/2@b19607ab5be781f5e9f68e03008da873296d0ed62f6bdeb37086f6eb2a8dd403": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Does the patient understand the discharge",
+      "sha256": "db3e5f2f505133d988e14abb21a89e61f3340b1a46bb03377d68a5d20e246b78"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/2@b676ed56f22f17e4e8a1534ea0276347872a5e63baa6512dd1c80217826dc0cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "In addition whereas AMT-4 O3DY and",
+      "sha256": "64b86b3b6ef5219882e46c492838cd388e307dc650f853f1d4f7f6a08dcaa3d5"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/3@c57b60c780cdfa491b438aff31adceed68ba568d3b005a7cd99836011373f4f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Although reflexive hospital admission is probably",
+      "sha256": "fafb02b5fe3ace463e90f01fe7a8bcd6c5f9fab0d98905c196b35945c8e77cc1"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/option/3@eee418712a8e82fe20e812c6ccf2297bcd6182672d9083ab4ce81c64b8b35e33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Does the patient understand the discharge",
+      "sha256": "db3e5f2f505133d988e14abb21a89e61f3340b1a46bb03377d68a5d20e246b78"
+    },
+    "question/mcq-9496ece521c8e5a735d1e0f1/trap@619981ac389c9880157acbff8ce720bdd100aa9d74e569a8b895dba42ed692e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 213",
+      "firstSix": "Since dementia is incurable screening has",
+      "sha256": "6cf249b788bcab6e16c274452aa7d1be6a6ab017512dc5f6c83efaf761e83eb5"
     }
   },
   "corrections": {
