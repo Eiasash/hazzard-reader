@@ -223237,66 +223237,6 @@
       "firstSix": "Does the patient have cognitive or",
       "sha256": "18414bb49414713e3f98f9a87e320eaddc4612600ef04ec995b264f657102609"
     },
-    "question/mcq-8d6bb2c739a334782369575f/opening@b30edb4e6c07bde9029b84bdd678a47236b44adfe5a083e1c6811a25c6adb9fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Patients with severe renal impairment on",
-      "sha256": "abda8b0bf67a9ffa3a2e8d2e3c2e2ee17f2022b9ec81ba991f6cb115cdabf4d6"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/0@a4948d8a556d399519777e90d75f30c049413f084139ec116df5deb02c61e623": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "ACETYLCHOLINESTERASE INHIBITORS Rivastigmine available as generic",
-      "sha256": "20c74c48419d78ab33d48b62effb1b8c1993bf9e4bf0c9fbf6156cbe048fdc68"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/0@f8550159bda0d503cdc32fe59c046448e255b418427f52c500c599d0d7f4ce88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/1@3a4c1b56aa57d8477f8d658eded913f811e9de4793ae2d32389e3cda21c4c3e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/1@dd1ae04ad809f555e25f62c464ec0d0ee2aa07d01516fab47f07045db3d790d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/2@7632d82215c54f1356eb800bfd7e16277a7b81ca92fec931939eb51b04f3cca3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/2@7f96eea3aad0a06225098dadd2c36e22f440abc10e45863dc9b75d3968cea976": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Capsules can be taken intact or",
-      "sha256": "a33e9297e4c253dd8a8f07d22cf41550ab70e18f50d9d42c232c6f806a1a55a9"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/3@d89713333c2e1e2f1fe2ae97db040bff6df50f48a5d293dacf879423e1b1260a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/option/3@fd000b05a796e377b9b3f4131cdd1794e7a49e18eaa8df011f5e43b21bf9124f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-8d6bb2c739a334782369575f/trap@e9371c3c3cbebdf25c081fdebd5d2fab9e8c0760b79bba46e781179799657820": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
     "question/mcq-8ef381af38c3ab4319e24c3c/opening@7a6b0f6347560eeeb041b8743b1ba03c375d87f9990b0df2365bd918436b6cb3": {
       "source": "Hazzard 8e",
       "locator": "p. 986",
@@ -223356,66 +223296,6 @@
       "locator": "p. 986",
       "firstSix": "Stridor is associated with decreased survival",
       "sha256": "9ade68b010455d608f011cf99b277e0cdc873c1d3b9e892b3d0ab8ed265d4b13"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/opening@9238f2727f6f09f90b97b504e39cd15a7a67f37cd2e8f11e8a8f87899cd2d0d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/0@7ffdbc7128378d9ef4545356ca18acb3ebc769a0cbe88eacaaa43a617273edb3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "While vertical gaze palsy can be",
-      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/0@b12cecc8ca3bdf2d0985d7aa6c6cdf006b83ef9be9b47494f8a412e5e29adef1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "PROGRESSIVE SUPRANUCLEAR PALSY PSP also referred",
-      "sha256": "bf392b2e517cf3feb2c18f5002d49aad8a951cbfc41161a6413a4d750766d37d"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/1@86424b5bb21483ace5dd2fc4d1e2248c508fee1eff2ba8b684ef9bf9d6b53859": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/1@b0636fd2e592d5a26f055280e2744c2a7f0caeb119423bcbbde7ad933b41a9f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/2@8157d3b1675dce0e93f29f9f67829a66d5d556c824bc38b81fac361bfbdcf9df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/2@d1e243a510f5fbae4724831882489f6bd03ea04f96ae86a5d3698fcd873fa783": {
-      "source": "Hazzard 8e",
-      "locator": "p. 993",
-      "firstSix": "parietooccipital metabolism on FDG-PET with spared",
-      "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/3@10692e2fc70895068db12a35afcaedd45b18065a147a0796d31cdba7c05ee5d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "While vertical gaze palsy can be",
-      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/option/3@5dd5ed6d04c77799555ee8a23684c59d8db0ad57fd8b37ce75aaf4518abf4245": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "The oculocephalic reflex for vertical movement",
-      "sha256": "cc2ce3e91aabe0856e3990a6755093d656a912bf06e036a1e060a28c464ddea3"
-    },
-    "question/mcq-9ff2bc6b6abf98ebe3ea14e5/trap@d351ea98124f77444ae5476d274fce65ba36ddd5d0242c285b77a20f00aea84e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "While vertical gaze palsy can be",
-      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
     },
     "question/mcq-d3a534d06f43db35d8c02de1/opening@efed8543d2d8903909f823b585a3250cf17be2ef5f0aded35c7c5464f7a3c56d": {
       "source": "Hazzard 8e",
@@ -224053,66 +223933,6 @@
       "firstSix": "Caregivers should be forewarned that an",
       "sha256": "e942c9bc5e1cebf74948061bf3e26741b60f5997ffbd8bc11e7c9d53a9b00792"
     },
-    "question/mcq-beb2e8431dde6b0bccd99a75/opening@2ef6f57774b6afad1b441b5ecc545bd1476050b0ad5a75a0a37bea06d66e9b36": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/0@b4455201bf8f7b053598aaf2aead1bb70859fdee7b0ec4b7dfa7338ad75766d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Oral disintegrating tablets should be dissolved",
-      "sha256": "9f45aa290378bcc0ecce660f20d13f247aab7a237ac9a02e070d59d75ecf9fbd"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/0@b726896fdbbf1392b72b71f9c6cd91f3f14335a8590cff40d41db7462939b5b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/1@77a8c079195700ff9441dbae89c3e05ceffcf0c44301478e73c3cfb54e205c49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "TABLE 59-7 I FDA-APPROVED MEDICATIONS FOR",
-      "sha256": "70761c0a706471c2816bef98537d9aadc9c14bc1cb045229240fa9a9a6c0fddb"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/1@bea01cc07f4e0620652a2a1083d798c831c279fcf7409b0f42d4f7418a2790a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "8 16 and 24-mg extended-release capsules",
-      "sha256": "11a7ea4aa943ef9e6959cb38c70f30bbefb4b3a4ead9ede3ec028c3bc2a348bf"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/2@72488a06f15b95635dce68ef21a0fcb853e784dbe060073546957d6d1ab9be44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Should not be used in patients",
-      "sha256": "f95e23211fdac00d512d3e88b8c3de0caa6a2262412603ec898e55ea7a247b29"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/2@ca61784362a4d708a1561f2ed128d9ef8f2f258d187310a6b2007d9d0befe282": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/3@41f04b64d716a0e3572c79fe5424246b79d5ca29925a62079d88686e2df0ca03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/option/3@a3fc52b4ac3eb5e72358d026dffb00a1a6abfbc029198033b430bd3d1e6066f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Apply patch on intact skin for",
-      "sha256": "736fd6f9e9d8a051fe0414fde0045f059b2258f87b5e2d44e8ec904184be1879"
-    },
-    "question/mcq-beb2e8431dde6b0bccd99a75/trap@771bed8becf293f7ee3a486d844f3207320bcfdb7a72b29547bc18d8168e1b81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
-      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
-    },
     "question/mcq-d751e95da8bf0c52b94a7599/opening@d507eb762de8ee84ee1846359c94c50b45d4f4524a310b90584f3a9f4c525165": {
       "source": "Hazzard 8e",
       "locator": "p. 989",
@@ -224208,66 +224028,6 @@
       "locator": "p. 870",
       "firstSix": "In moderate-to-later stages of the disease",
       "sha256": "912bb9b163d1512821336f04482c0b0b369270a9cabe68cd0f44f089abd9c065"
-    },
-    "question/mcq-92771b6ec63b69115da64827/opening@c388a51260ebd7208af23f3f369fc65e6bce98afacbf27d6eab567b7e48a2c6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "When delusional misidentification such as mistaking",
-      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/0@5ef0bbc9d6adb909ead8608dbc011c9494727d61d898d390f393ce08dd4c7229": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "DISORDERS ASSOCIATED WITH α-SYNUCLEIN DEPOSITION Dementia",
-      "sha256": "7408e6c78ced7cd83dc8b15fa24213e3deb8865014c62eb5969b12616158ea95"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/0@90a24fb2f0243669fe4dd49dd88df89f893760515a6159ac914a0f6db3710261": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "In contrast to the hallucinations sometimes",
-      "sha256": "d5c5d046b59ef35acf6b28c73e36ff42b45d47f3870551ba92eb648dabaa2c62"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/1@874955d1f88898da7d893f8dd91f3bdfe15b561b008787b9f03e326680745512": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "When delusional misidentification such as mistaking",
-      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/1@9f47e65358f273dd1bf8df7d5ce0797ccd5074a6f3f7cfb5629e7f77fd130a65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Accurate diagnosis has clinical implications as",
-      "sha256": "f8b9323a8e9968755458c5c46de04e19e7dc5313256e70cea8aa1734832988bb"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/2@7a986860ce26a3eb461ea9abb924976e0b50a8f67b037785a5c12bc81a2a2711": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In PDD cognitive deterioration occurs in",
-      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/2@83543a54a68ce3974a82f31e1e8fae3f28d8c2a2b46c665ae1150ce4d856df77": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "In contrast research criteria for DLB",
-      "sha256": "47c1b2dbf0e2c6acbe693eecb0a6356a3914cc10859386405b17ff2dd4b37283"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/3@11b4231fcf7de5cf700ca964f40d8f83a7a8bb1599e87c8bfef66ad3dc79d71c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "When REM behavior occurs in association",
-      "sha256": "9cf6e0808cb9ada74a27b62e7eaa53c4d591395c2be08424e2241d04ff679ef4"
-    },
-    "question/mcq-92771b6ec63b69115da64827/option/3@b809391b04ee56e072d0dcf00ae99d13d36a6cd10226591eea1c007dd3551805": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "DISORDERS ASSOCIATED WITH α-SYNUCLEIN DEPOSITION Dementia",
-      "sha256": "7408e6c78ced7cd83dc8b15fa24213e3deb8865014c62eb5969b12616158ea95"
-    },
-    "question/mcq-92771b6ec63b69115da64827/trap@02238fed8a026a97a68fe4c4e623d15bf9acfcc5c16da063a66005e6ee754ed3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "When delusional misidentification such as mistaking",
-      "sha256": "10c5eb6034709574e972971423d10e7286fda799ac68ca5bb702c51f9d120e4d"
     }
   },
   "corrections": {
