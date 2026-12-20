@@ -147,7 +147,7 @@ Once dysfunction is identified, take a thorough medical, sexual, and partner his
 Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (<a href="?chapter=37#book-table-37-3">Table 37-3</a>). The four agents are sildenafil, vardenafil, tadalafil, and avanafil. Pooled trial data show similar 45% to 90% efficacy, ease of use, and good tolerability. All require sexual stimulation to release nitric oxide and block cyclic guanosine monophosphate breakdown.
 
 - **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
-- **Reduced responders:** Men with diabetes or prior radical prostatectomy have worse baseline ED and respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
+- **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
 - **Contraindications and interactions:** Strictly contraindicated with nitrates because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
 
