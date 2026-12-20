@@ -10,14 +10,13 @@ window.HazzardPracticeDirectory = (() => {
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = q => HazzardMCQ.sourceLabel(q);
   let optionsRequest,optionText,prepSerial=0;
-  const prepared=new Map(),memberships=new Map();
-  function chapterIds(chapter){
-    if(!memberships.has(chapter)){
-      const request=HazzardStudyHome.libraryStats().then(data=>new Set([...(data.evidence.currentChapters[chapter]||[]),...(chapter==='law'?data.law||[]:chapter==='articles'?data.articles||[]:[])]))
-        .catch(error=>{memberships.delete(chapter);throw error;});
-      memberships.set(chapter,request);
-    }
-    return memberships.get(chapter);
+  const prepared=new Map();
+  let memberships;
+  async function chapterIds(chapter){
+    memberships ||= HazzardStudyHome.libraryStats().then(({stats,evidence,law,articles})=>
+      HazzardMCQ.chapterMembership(stats.all,evidence,law,articles)
+    ).catch(error=>{memberships=null;throw error;});
+    return (await memberships).get(chapter)||new Set();
   }
   const settledChapterIds=new Map();
   async function prepareSearch(rows,term){
@@ -46,7 +45,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   function matches(rows,kind,term){
     const query=HazzardSearchTerms.compile(term),pool=rows.filter(q=>kind==='all'||q.kind===kind);
-    if(query.chapter){const members=settledChapterIds.get(query.chapter);return pool.filter(q=>String(HazzardMCQ.studyChapter(q))===query.chapter||members?.has(q.id));}
+    if(query.chapter){const members=settledChapterIds.get(query.chapter);return pool.filter(q=>members?.has(q.id));}
     if(!query.text)return pool;
     const ranked=[];
     for(const q of pool){
@@ -267,13 +266,8 @@ window.HazzardPracticeDirectory = (() => {
   // so every question in the pool belongs to at least one topic. A tag whose questions are all retired is no topic.
   const harrisonFiled=q=>/^ima-harrison-/.test(String(q.chapter));
   function chapterMembership(context){
-    const map=new Map(Object.entries(context.evidence.currentChapters||{}).map(([id,ids])=>[id,new Set(ids)]));
-    for(const [id,collection] of [['law','israeliLawEthics'],['articles','suppliedArticles']])
-      map.set(id,new Set([...(map.get(id)||[]),...(context.collections[collection]?.ids||[])]));
-    for(const q of context.catalog){
-      const chapter=HazzardMCQ.studyChapter(q);
-      if(chapter!=null)map.get(String(chapter))?.add(q.id);
-    }
+    const map=HazzardMCQ.chapterMembership(context.catalog,context.evidence,
+      context.collections.israeliLawEthics?.ids,context.collections.suppliedArticles?.ids);
     for(const q of context.catalog){
       if(!harrisonFiled(q)||q.retired||HazzardMCQ.retired(q.id))continue;
       for(const tag of HazzardMCQ.membership(q)){
@@ -583,8 +577,8 @@ window.HazzardPracticeDirectory = (() => {
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
-      const {retry,allowDue}=openWork(selection.mode),number=n=>n.toLocaleString('en-US');
-      const open=selection.mode==='unanswered'?shown:retry?HazzardMCQ.pick('ready',{rows:shown,answers,allowDue}):HazzardMCQ.unanswered(shown,answers);
+      const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-US');
+      const open=HazzardMCQ.pick('setRows',{rows:shown,answers,...policy});
       start.href=setURL(!open.length);
       start.textContent=open.length?'Start questions':'All answered · Redo these';
       start.hidden=false;

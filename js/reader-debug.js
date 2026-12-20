@@ -39,7 +39,7 @@
     progress=Object.fromEntries(fields.filter(k=>Number.isSafeInteger(e.detail[k])).map(k=>[k,e.detail[k]]));
   });
   const controls=[
-    ['[data-debug]','diagnostics'],['#readerUpdateButton,#chapterUpdate','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
+    ['[data-debug]','diagnostics'],['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
     ['.open-table,.open-printed-table','table viewer'],['.reading-table-title','toggle table'],['.table-bookmark','bookmark'],
     ['[data-option]','answer'],['[data-mcq=next]','next question'],['[data-mcq=prev]','previous question'],
     ['[data-mcq=navigate]','question list'],['[data-mcq]','question control'],['[data-review-link]','today'],

@@ -221,6 +221,24 @@ window.HazzardMCQ = (() => {
   }
   // A review can teach a Harrison chapter while belonging to a numbered Hazzard study set.
   const studyChapter=q=>q?.studyChapter??q?.chapter;
+  // A chapter includes its bibliography, its collection and every question
+  // filed there. Collection lists alone omit newer practice questions.
+  function chapterMembership(catalog,evidence,lawIds,articleIds){
+    const map=new Map();
+    function add(key,ids){
+      if(!map.has(key))map.set(key,new Set());
+      const members=map.get(key);
+      for(const id of ids||[])members.add(currentId(id));
+    }
+    for(const [key,ids] of Object.entries(evidence.currentChapters||{}))add(key,ids);
+    for(const [key,group] of Object.entries(evidence.study||{}))if(group.ids)add(key,group.ids);
+    add('law',lawIds);add('articles',articleIds);
+    for(const q of catalog){
+      const chapter=studyChapter(q);
+      if(chapter!=null)map.get(String(chapter))?.add(currentId(q.id));
+    }
+    return map;
+  }
   // Only automatic study draws use this rule. An official slot stays eligible
   // even when the reader assigns it to an off-syllabus chapter.
   const inSyllabusMix=q=>q.kind!=='practice'||!window.HazzardElectiveChapters?.has(String(studyChapter(q)));
@@ -1311,7 +1329,13 @@ window.HazzardMCQ = (() => {
   }
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
+  function setRows({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,weakDrill=false}){
+    if(weakDrill)rows=rows.filter(inSyllabusMix);
+    if(redo)return rows;
+    return retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers,undefined,unansweredOnly);
+  }
   const pickers={
+    setRows,
     ready:readyForPractice,
     // Keep the menu order and row identities, even for grouped and linked questions.
     menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf,true):rows,
@@ -1329,9 +1353,8 @@ window.HazzardMCQ = (() => {
     review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
-    set:({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,size=0,weakDrill=false})=>{
-      if(weakDrill)rows=rows.filter(inSyllabusMix);
-      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers,undefined,unansweredOnly);
+    set:options=>{
+      const {size=0,redo=false}=options,open=setRows(options);
       const ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
     },
@@ -1587,7 +1610,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

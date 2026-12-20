@@ -209,14 +209,6 @@ function prepareReadCompanionDoc(target,html,plates){
   }
   HazzardChapterContent.formatReadEndMatter(doc,target);
   HazzardChapterContent.smoothPageMarkers(doc);
-  HazzardStudyPage.indexBookObjects(doc,target);
-  const objectPageMap=new Map();
-  let objPg=0;
-  for(const node of doc.querySelectorAll('a.pg[data-page],[id^="book-table-"],[id^="book-figure-"]')){
-    if(!HazzardChapterContent.isProseNode(node))continue;
-    if(node.matches('a.pg[data-page]'))objPg=Number(node.dataset.page)||objPg;
-    else if(objPg>0)objectPageMap.set(node.id,objPg);
-  }
   const pageProse=new Map(),pageTables=new Map(),allProse=[];
   const pushItem=(map,pg,item)=>{
     if(!map.has(pg))map.set(pg,[]);
@@ -293,7 +285,23 @@ function prepareReadCompanionDoc(target,html,plates){
     if(!page||!plates[file])continue;
     for(const text of plates[file])pushItem(pageTables,page,{page,text,tokens:extractCompanionTokens(text),anchor:'p'+page});
   }
-  return {kind:'read',target,doc,objectPageMap,pageProse,pageTables,allProse};
+  // Only Summary links to a table or figure need the Study object index.
+  // A question opened directly can match printed pages before Study loads.
+  let objects;
+  return {kind:'read',target,doc,pageProse,pageTables,allProse,
+    get objectPageMap(){return objects ||= indexObjectPages(doc,target);}
+  };
+}
+function indexObjectPages(doc,target){
+  HazzardStudyPage.indexBookObjects(doc,target);
+  const objectPageMap=new Map();
+  let objPg=0;
+  for(const node of doc.querySelectorAll('a.pg[data-page],[id^="book-table-"],[id^="book-figure-"]')){
+    if(!HazzardChapterContent.isProseNode(node))continue;
+    if(node.matches('a.pg[data-page]'))objPg=Number(node.dataset.page)||objPg;
+    else if(objPg>0)objectPageMap.set(node.id,objPg);
+  }
+  return objectPageMap;
 }
 function extractStudyLinksAndPages(el,base){
   const clone=el.cloneNode(true);
@@ -422,18 +430,22 @@ function studyCitationAtReadingLine(base,top){
     if(r.bottom<=top+4||r.top>=bottom||el.closest(STUDY_ITEM_SKIP_SEL)||!isVisibleReaderNode(el,reader.copy))continue;
     if(el.matches('li')&&el.querySelector(':scope>ul>li,:scope>ol>li,:scope>p:not(.note p)'))continue;
     if(el.closest('.reading-sources,.section-sources'))return null;
-    const info=extractStudyLinksAndPages(el,base),queryText=info.cleanText;
-    const page=info.cites.find(c=>c.type==='page'),objects=info.cites.filter(c=>c.type==='object'),law=info.cites.find(c=>c.type==='law');
+    const {cites,pageLinks,cleanText:query,selfHePage,selfHeEnd,examPage}=extractStudyLinksAndPages(el,base);
+    const objects=cites.filter(c=>c.type==='object'),law=cites.find(c=>c.type==='law');
     const objectLabels=objects.map(c=>c.label);
-    if(page)return {chapter:page.chapter,page:page.page,allPages:collectOrderedPages(info.pageLinks,page.chapter).expanded,objectLabels,queryText};
-    if(objects.length)return {chapter:objects[0].chapter,objectId:objects[0].objectId,objectLabels,queryText};
-    if(info.selfHePage){
-      const allPages=[info.selfHePage];
-      if(info.selfHeEnd-info.selfHePage<=35)for(let n=info.selfHePage+1;n<=info.selfHeEnd;n++)allPages.push(n);
-      return {chapter:base,page:info.selfHePage,allPages,queryText};
+    if(pageLinks.length){
+      const chapters=[...new Set(pageLinks.map(c=>c.chapter))];
+      const locations=chapters.flatMap(chapter=>collectOrderedPages(pageLinks,chapter).expanded.map(page=>({chapter,page})));
+      return {locations,objectLabels,query};
     }
-    if(info.examPage)return {chapter:base,page:info.examPage,queryText};
-    if(law)return {chapter:'law',lawAnchor:law.anchor,queryText};
+    if(objects.length)return {locations:objects,objectLabels,query};
+    if(selfHePage){
+      const locations=[{chapter:base,page:selfHePage}];
+      if(selfHeEnd-selfHePage<=35)for(let page=selfHePage+1;page<=selfHeEnd;page++)locations.push({chapter:base,page});
+      return {locations,query};
+    }
+    if(examPage)return {locations:[{chapter:base,page:examPage}],query};
+    if(law)return {locations:[law],query};
     return null;
   }
   return null;
@@ -457,7 +469,7 @@ function pickBestReadPassage(prep,page,queryText,objectLabels=[],anchorHint=''){
   }
   return best;
 }
-async function matchQuestionPassage(request){
+async function matchReadPassage(request){
   const chapters=[...new Set(request.locations.map(p=>p.chapter))];
   const docs=new Map(await Promise.all(chapters.map(async ch=>{
     try{return [ch,await ensureCompanionDoc(ch,'read')];}
@@ -465,16 +477,21 @@ async function matchQuestionPassage(request){
   })));
   let best=null;
   for(const location of request.locations){
-    const {chapter,page,anchor,cue}=location,prep=docs.get(chapter);
+    const {chapter,anchor,cue,objectId}=location,prep=docs.get(chapter);
     if(!prep)continue;
-    const candidate=pickBestReadPassage(prep,page,cue||request.query,[],anchor);
-    if(!candidate||!candidate.score&&!candidate.atAnchor)continue;
+    let page=location.page;
+    if(objectId){
+      page=prep.objectPageMap.get(objectId)||prep.objectPageMap.get(objectId.replace(/[a-z]$/,''));
+      if(!page)continue;
+    }
+    const candidate=pickBestReadPassage(prep,page,cue||request.query,request.objectLabels,anchor);
+    if(!candidate||!candidate.score&&!candidate.atAnchor&&location.type!=='law')continue;
     const {item}=candidate;
     // Only the overlap with the actual answer is comparable across different cues.
     const score=cue?scoreCompanionCandidate(item.text,item.tokens,extractCompanionTokens(request.query,true),[]):candidate.score;
     const exact=candidate.atAnchor||!!cue&&item.text.includes(cue);
     if(!best||exact&&!best.exact||!!exact===!!best.exact&&score>best.score)
-      best={...location,item,score,exact};
+      best={...location,page,item,score,exact};
   }
   return best;
 }
@@ -606,18 +623,13 @@ async function relatedPassage(){
   if(!wideReader.matches||!reading){hideAll();return;}
   if(!questionActive&&reader.cid==='articles'){hideAll();return;}
   const selected=reader.cid,base=reader.cid.replace(/s$/,''),study=base==='law'?'laws':base+'s';
-  let target=reader.currentMode==='read'?study:base;
-  const request=mcqHost?.bookPassage;
-  if(questionActive){
-    if(!request){hideAll();return;}
-    target=request.locations[0].chapter;
-  }
-  if(!reader.manifestChapters.some(c=>String(c.number)===target)){hideAll();return;}
+  const target=reader.currentMode==='read'?study:base;
+  if(questionActive?!mcqHost.bookPassage:!reader.manifestChapters.some(c=>String(c.number)===target)){hideAll();return;}
   if(companionCollapsed&&(questionActive||reader.currentMode==='read')){
     renderCompanionState({hidden:true,reopenHidden:false},mcqHost||readerScroll);return;
   }
   const top=readingTopEdge();
-  let title='',preview='',linkText='',linkHref='',resolvedTarget=target;
+  let title='',preview='',linkText='',linkHref='';
   if(!questionActive&&reader.currentMode==='read'){
     const pos=readPositionInfo(top);
     const key='study:'+target;
@@ -633,48 +645,19 @@ async function relatedPassage(){
     preview=bestCompanionExcerpt(item.text,(pos.blockText||'')+' '+pos.headingText,420,[],item.trailingCite);
     linkText='Open summary passage';
     linkHref='?chapter='+encodeURIComponent(target)+(item.anchor?'#'+encodeURIComponent(item.anchor):'');
-  }else if(questionActive){
-    hideAll();
-    const chosen=await matchQuestionPassage(request);
-    if(generation!==companionGeneration||selected!==reader.cid||mcqHost.bookPassage!==request||!chosen)return;
-    title='Book passage';
-    preview=bestCompanionExcerpt(chosen.item.text,chosen.cue||request.query,420);
-    linkText=chosen.page?'Open page '+chosen.page:'Open book passage';
-    linkHref=HazzardEvidence.pageURL(chosen);
   }else{
-    const cited=studyCitationAtReadingLine(base,top);
-    if(!cited){hideAll();return;}
-    resolvedTarget=cited.chapter||base;
-    if(!reader.manifestChapters.some(c=>String(c.number)===resolvedTarget))resolvedTarget=base;
-    const key='read:'+resolvedTarget;
-    let prep=companionPrepared.get(key);
-    if(!prep){
-      hideAll();
-      try{prep=await ensureCompanionDoc(resolvedTarget,'read');}catch{companionDocs.delete(key);return;}
-      if(generation!==companionGeneration||selected!==reader.cid||reader.currentMode!=='study')return;
-    }
-    let pageNum=cited?.page||0;
-    if(!pageNum&&cited?.objectId){
-      const oid=cited.objectId;
-      pageNum=prep.objectPageMap.get(oid)||(/^[a-z]$/.test(oid.slice(-1))?prep.objectPageMap.get(oid.slice(0,-1)):0)||0;
-    }
-    const hasPageContent=p=>(prep.pageProse.get(p)?.length||0)>0||(prep.pageTables.get(p)?.length||0)>0;
-    if(pageNum>0&&!hasPageContent(pageNum)&&cited?.allPages?.length){
-      const alt=cited.allPages.find(hasPageContent);
-      if(alt)pageNum=alt;
-    }
-    if(!pageNum&&!cited.lawAnchor){hideAll();return;}
-    if(cited.lawAnchor&&!prep.doc.getElementById(cited.lawAnchor)){hideAll();return;}
-    const chosen=pickBestReadPassage(prep,pageNum,cited.queryText||'',cited.objectLabels||[],cited.lawAnchor||'');
-    if(!chosen||(!cited.lawAnchor&&!chosen.score)){
-      hideAll();return;
-    }
-    const outPage=pageNum||chosen.page||0;
-    const outAnchor=outPage?'p'+outPage:(cited?.lawAnchor||chosen.item.anchor||'');
+    const request=questionActive?mcqHost.bookPassage:studyCitationAtReadingLine(base,top);
+    if(!request){hideAll();return;}
+    if(questionActive||request.locations.some(p=>!companionPrepared.has('read:'+p.chapter)))hideAll();
+    const chosen=await matchReadPassage(request);
+    if(generation!==companionGeneration||selected!==reader.cid)return;
+    if(questionActive?mcqHost.bookPassage!==request:reader.currentMode!=='study')return;
+    if(!chosen){hideAll();return;}
     title='Book passage';
-    preview=bestCompanionExcerpt(chosen.item.text,cited?.queryText||'',420,cited?.objectLabels||[]);
-    linkText=outPage?'Open page '+outPage:'Open book passage';
-    linkHref='?chapter='+encodeURIComponent(resolvedTarget)+(outAnchor?'#'+encodeURIComponent(outAnchor):'');
+    preview=bestCompanionExcerpt(chosen.item.text,chosen.cue||request.query,420,request.objectLabels);
+    linkText=chosen.page?'Open page '+chosen.page:'Open book passage';
+    const anchor=chosen.anchor||'p'+chosen.page;
+    linkHref=questionActive?HazzardEvidence.pageURL(chosen):'?chapter='+encodeURIComponent(chosen.chapter)+'#'+encodeURIComponent(anchor);
   }
   if(!preview||/^(?:sources?|references?|asked)\s*[:·]/i.test(preview.trim())){hideAll();return;}
   if(!questionActive&&reader.currentMode==='study'&&requestedStudyPassage!==reader.cid){

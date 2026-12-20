@@ -31,7 +31,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let track=dependencies.activeTrack;
      const params=new URL(location.href).searchParams;
      const attemptParams=new URLSearchParams(params);
-     for(const name of ['q','practiceResume','askedTitle','findText'])attemptParams.delete(name);
+     for(const name of ['q','practiceResume','askedTitle','askedRelated','findText'])attemptParams.delete(name);
      attemptParams.sort();
      const attemptRoute=attemptParams.toString();
      const crossed=mockMode?{
@@ -603,7 +603,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else pool=visible(!reviewMode,true);
         }
         // Scoped searches use only the questions present in this queue.
-        if(chapterQuery){const members=await HazzardPracticeDirectory.chapterIds(chapterQuery);pool=pool.filter(q=>String(studyChapter(q))===chapterQuery||members.has(q.id));}
+        if(chapterQuery){const members=await HazzardPracticeDirectory.chapterIds(chapterQuery);pool=pool.filter(q=>members.has(q.id));}
         const activePool=pool.filter(q=>!q.retired);
         const textMap=activePool.some(q=>!HazzardQuestionData.ready(q))?await HazzardQuestionData.loadSearchText():null;
         const saved=readSaved().questions;
@@ -760,7 +760,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(todayMode)return overdueMode?'Overdue reviews':bonusMode?'Next questions':'Today';
        if(savedOnly)return 'Saved questions';
        if(weakTopic)return params.get('weakTopics')||'Weak spots practice';
-       if(askedSet)return askedTitle?'Asked in exams · '+askedTitle:'Asked in exams';
+       if(askedSet){
+         const label=params.get('askedRelated')==='1'?'Related questions':'Asked in exams';
+         return askedTitle?label+' · '+askedTitle:label;
+       }
       if(practiceSetRun&&params.get('setTitle'))return params.get('setTitle').slice(0,120);
       if(retrySession&&params.get('from')==='tutor')return 'Tutor test';
        if(retrySession&&params.get('from')==='past-exam')return 'Past exam practice';
@@ -1430,17 +1433,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(chapterIds||compactBank){
            [context]=await Promise.all([HazzardStudyHome.reviewContext(),(lawChapter||articleChapter)?loadAliases():null]);
            ({toc,topics,collections}=context);
-           if(crossChapter)items=context.catalog;
-           else if(lawChapter){
-            const lawSet=new Set(collections.israeliLawEthics.ids);
-            items=context.catalog.filter(q=>q.chapter==='law'||lawSet.has(q.id));
-          }else if(articleChapter){
-            const artSet=new Set(collections.suppliedArticles?.ids||[]);
-            items=context.catalog.filter(q=>artSet.has(q.id));
-          }else{
-            const assigned=chapterIds&&new Set(chapterIds);
-            items=assigned?context.catalog.filter(q=>assigned.has(q.id)||studyChapter(q)===chapter):context.catalog;
-          }
+           directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
+           const assigned=directoryMembers.get(chapter);
+           items=crossChapter||!assigned?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
         }else if(reviewMode){
@@ -1451,7 +1446,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           evidence=await HazzardEvidence.load();
            if(window.HazzardHomeSummary)try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
          }
-         if(context)directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
         bookChapters=toc.chapters;harrisonSummaries=await HazzardEvidence.summaryPages();
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
         const studyOnly=!!evidence.study[chapter]?.studyOnly;

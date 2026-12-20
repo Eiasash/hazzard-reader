@@ -32,22 +32,16 @@ window.HazzardStats=(()=>{
     if(log.ok)log.value=m.mergeLog(m.emptyLog(),log.value).items;
     return {answers,review,bad,log,settings,simulation,paper};
   }
-  // A chapter's questions: the ones it cites (or its Israeli law / Required articles collection).
-  function chapterIds(key,evidence,lawIds,articleIds){
-    if(key==='law'&&lawIds)return lawIds;
-    if(key==='articles'&&articleIds)return articleIds;
-    // The library index already carries the resolved chapter memberships.
-    // Other callers can pass the full bibliography instead.
-    if(evidence.currentChapters)return /^\d+$/.test(key)?evidence.currentChapters[key]||[]:evidence.study[key]?.ids||[];
-    return HazzardEvidence.studyIds(evidence,key);
-  }
-  function inChapter(chKey,evidence,lawIds,articleIds){
-    const ids=new Set(chapterIds(chKey,evidence,lawIds,articleIds).map(M().currentId));
-    return q=>ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(M().studyChapter(q))===chKey);
-  }
+  // Chapters, topic ranking and Cram share a single membership map per model.
+  const chapterMaps=new WeakMap();
   function chapterQuestions(pool,chKey,evidence,m,lawIds,articleIds){
-    const member=inChapter(chKey,evidence,lawIds,articleIds);
-    return pool.filter(member);
+    let saved=chapterMaps.get(m);
+    if(!saved||saved.evidence!==evidence||saved.lawIds!==lawIds||saved.articleIds!==articleIds){
+      saved={evidence,lawIds,articleIds,map:M().chapterMembership(m.all,evidence,lawIds,articleIds)};
+      chapterMaps.set(m,saved);
+    }
+    const members=saved.map.get(chKey);
+    return members?pool.filter(q=>members.has(q.id)):[];
   }
   // Every official question that can be practised: the past-exam pool of the exam-track lines in Progress.
   const officialAvailable=m=>m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q));
@@ -300,7 +294,7 @@ window.HazzardStats=(()=>{
     const [{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
     if(!m.ready)throw Error('The answer record is unavailable.');
     const official=rankingPool(m);
-    const rows=ids.map((id,order)=>{const members=new Set(chapterIds(id,evidence,law,articles).map(M().currentId));return rowMeasure(m,official.filter(q=>members.has(q.id)),{id,order});});
+    const rows=ids.map((id,order)=>rowMeasure(m,chapterQuestions(official,id,evidence,m,law,articles),{id,order}));
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function topicRow(r,href){

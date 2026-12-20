@@ -71,25 +71,7 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
-/* Jump controls occupy the right side of the Sections strip on phones,
-   and the scroller's reserved right gutter on the large layout. */
-body:not(.reader-section-mode) #fastScroll.reading-scroll-tools,
-body #fastScroll.reading-scroll-tools {
-  right:max(8px,env(safe-area-inset-right,0px));width:44px;gap:4px;
-}
-.reading-scroll-tools #fastScrollTrack {display:none}
-body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom) {
-  min-width:44px!important;min-height:40px!important;width:44px;height:40px;padding:0;text-align:center;
-  font:600 var(--type-control)/1 var(--ui);background:none;border:0;border-radius:6px;box-shadow:none;color:var(--accent);
-}
-body #fastScroll.reading-scroll-tools :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
-@media(width < 1200px) {
-  body #fastScroll.reading-scroll-tools {
-    top:auto;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap,0px) + 1px);
-    width:auto;flex-direction:row;
-  }
-  body:not(:has(#readerActions #edgeSections:not([hidden]))) #fastScroll.reading-scroll-tools {display:none}
-}
+/* Reserve the right edge for the scroll controls on wide screens. */
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
 }

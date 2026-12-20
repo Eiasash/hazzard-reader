@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v930', RELEASED = '20.12.2026';
+  const VERSION = 'v931', RELEASED = '20.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -163,8 +163,6 @@
       setFlag(updateButton, 'hidden', state !== 'waiting');
       if (updateButton.textContent !== text) updateButton.textContent = text;
       setFlag(updateButton, 'disabled', applying);
-      const chapterUpdate = document.querySelector('[data-chapter-update]');
-      if (chapterUpdate) { setFlag(chapterUpdate, 'hidden', !waiting()); setFlag(chapterUpdate, 'disabled', applying); chapterUpdate.onclick = applyUpdate; }
       const download=document.getElementById('downloadOffline'),status=document.getElementById('settingsOfflineStatus');
       const again=document.getElementById('redownloadOffline');
       if(download&&again&&status){
@@ -322,7 +320,7 @@
         // Use fresh worker dependencies on new installations. Already installed
         // copies are protected by the release-specific import in sw.js.
         const reg=prior||await sw.register('sw.js',{updateViaCache:'none'});
-        if(prior&&!prior.installing&&!prior.waiting)prior.update().catch(()=>{});
+        if(prior&&!prior.installing)prior.update().catch(()=>{});
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
         track(reg);
         requestStatus();
@@ -421,11 +419,61 @@
       });
       render();
     }
-    async function applyUpdate(event, reloadWorker) {
+    // A pull used to reload first. The old controller served its own shell and
+    // the new worker arrived too late for that navigation's receipt check.
+    async function checkNow(signal){
+      if(!sw||!navigator.onLine)return;
+      const reg=registration||await sw.getRegistration();
+      if(!reg?.active)return;
+      if(reg!==registration)track(reg);
+      if(!reg.installing){
+        let timer;
+        try{
+          await Promise.race([reg.update(),new Promise(resolve=>{timer=setTimeout(resolve,4000);})]);
+        }finally{clearTimeout(timer);}
+      }
+      // Installation includes pack verification. Keep serving the current
+      // reader while it finishes. Only a checked waiting worker can win.
+      if(signal.aborted||(!reg.installing&&(!reg.waiting||waiting())))return;
+      await new Promise(resolve=>{
+        const worker=reg.installing||reg.waiting;
+        function finish(){
+          clearTimeout(timer);
+          signal.removeEventListener('abort',finish);
+          worker.removeEventListener('statechange',check);
+          sw.removeEventListener('message',check);
+          resolve();
+        }
+        function check(){
+          if(waiting()===worker||worker.state==='redundant'||worker===sw.controller)finish();
+        }
+        const timer=setTimeout(finish,45000);
+        signal.addEventListener('abort',finish,{once:true});
+        worker.addEventListener('statechange',check);
+        sw.addEventListener('message',check);
+        requestStatus();
+        check();
+      });
+    }
+    async function requestRefresh(event){
+      event?.preventDefault();event?.stopImmediatePropagation();
+      if(applying)return;
+      if(event)window.HazzardStorage?.requestPersistence();
+      const page=location.href,request=new AbortController(),{signal}=request;
+      // An open copy remains usable during verification. A new interaction
+      // cancels the reload so it cannot interrupt a note or a new question.
+      const cancel=()=>request.abort();
+      for(const type of ['pointerdown','keydown','pagehide','visibilitychange'])
+        addEventListener(type,cancel,{signal,capture:true});
+      try{await checkNow(signal);}catch{retryWhenVisible();}
+      const interrupted=signal.aborted||location.href!==page||document.hidden;
+      request.abort();
+      if(!interrupted)await applyUpdate(event?null:waiting(),!event);
+    }
+    window.HazzardRefresh=()=>requestRefresh();
+    async function applyUpdate(reloadWorker, pull=false) {
       const worker=waiting();
-      if (applying || (reloadWorker ? worker!==reloadWorker : !worker&&!reloadOnly())) return;
-      event?.preventDefault(); event?.stopImmediatePropagation();
-      if (event) window.HazzardStorage?.requestPersistence();
+      if (applying || (!pull&&(reloadWorker ? worker!==reloadWorker : !worker&&!reloadOnly()))) return;
       trace(reloadWorker||!worker?'refresh':'update tap',{nextVersion:versions.get(worker||sw.controller)});
       applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
       // Freeze interactions only during the requested save/activation, so a new
@@ -442,12 +490,13 @@
         applying = false; applyPhase = ''; saveError = HazzardHealth.plain(error, 'Could not save before update.');
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
+        if(pull)throw error;
         return;
       }
       let fellBack = false;
       try {
         // Saving can outlive a worker. Never send the tap to its replacement.
-        let activated = worker ? sw.controller===worker : reloadOnly();
+        let activated = worker ? sw.controller===worker : pull||reloadOnly();
         if (worker && !activated && (waiting()===worker || worker.state==='activating')) {
           applyPhase='opening';render();
           activated = await new Promise((resolve, reject) => {
@@ -470,7 +519,7 @@
             sw.addEventListener('controllerchange', changed);
             if(worker.state==='activating')return;
             const message = {type:'HAZZARD_APPLY_UPDATE', online:navigator.onLine};
-            if (reloadWorker) Object.assign(message,{via:'refresh',reloadStartedAt:performance.timeOrigin});
+            if (reloadWorker) Object.assign(message,{via:'refresh',reloadStartedAt:pull?Date.now():performance.timeOrigin});
             if (channel) {
               channel.port1.onmessage = msg => {
                 const data = msg.data || {};
@@ -495,7 +544,7 @@
             }
           });
         }
-        if (!activated) {
+        if (!activated && !pull) {
           applying = false; applyPhase = '';
           surfaces.forEach((element, i) => { element.inert = previous[i]; });
           render();
@@ -509,9 +558,10 @@
         applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, 'Could not install the update.');
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
+        if(pull)throw error;
       }
     }
-    updateButton.addEventListener('click', applyUpdate, true);
+    updateButton.addEventListener('click', requestRefresh, true);
     addEventListener('online', () => { updateError = ''; requestStatus(); if (!retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
@@ -560,7 +610,7 @@
         if(rollover&&(waiting()||reloadOnly()))retryWhenVisible(0);
         if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
           refreshWorker=null;
-          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(null,source);
+          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(source);
         }
       });
       if(!navigator.onLine)sw.getRegistration().then(reg=>{

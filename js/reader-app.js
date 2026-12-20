@@ -31,7 +31,7 @@ if(!location.search&&!location.hash){
   }
   else url.searchParams.set('home','1');
   const saved=launchScreen?.state&&typeof launchScreen.state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(launchScreen.state,k)).map(k=>[k,launchScreen.state[k]])):{};
-  history.replaceState({...history.state,...saved},'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
+  HazzardScreenResume.keep(saved,url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
 const questionScroller=()=>document.querySelector('#statsViewport:not([hidden])')||document.querySelector('#mcqViewport:not([hidden])');
 let savedReadingScreen=launchScreen;
@@ -328,7 +328,7 @@ $('#chapterSortChoices').onclick=async event=>{
   paintChapterSort();
   if(chapterSort==='weak')url.searchParams.set('chapterSort','weak');else url.searchParams.delete('chapterSort');
   try{const raw=localStorage.getItem(CHAPTER_SORT_KEY);if(raw!==null&&!['number','title','yield','recent','weak'].includes(raw))HazzardStorage.preserveUnreadable(CHAPTER_SORT_KEY,raw);HazzardStorage.setItem(CHAPTER_SORT_KEY,chapterSort);}catch{}
-  history.replaceState(history.state,'',url);await sortChapterRows();refreshLibraryMarks();syncLibraryHeader();chapterSearch.searchChapters();
+  HazzardScreenResume.keep({},url);await sortChapterRows();refreshLibraryMarks();syncLibraryHeader();chapterSearch.searchChapters();
 };
 let copy=$('#copy'),chapterTitle='Home',cid='home';
 const panel=$('#panel'),fab=$('#readerTools');
@@ -1123,12 +1123,9 @@ function syncTabs(){
   fab.hidden=active==='notebook';
   for(const button of chapterHeader.querySelectorAll('[data-panel="contents"]'))button.setAttribute('aria-expanded',String(pane==='contents'));
 }
-// Keep tab destinations and full trail snapshots in sessionStorage (localStorage stays untouched).
+// Each tab resumes its own destination. A second tap goes to its root.
 const tabRoots={home:'?home=1',chapters:'?tab=chapters',drugs:'?chapter=drugs',notebook:'?tab=notebook',practice:'?practice=1',tools:'?tab=settings'};
-// The last screen of each bottom tab: device-local, so it survives the app being killed; never in backups.
-const tabMemoryKey='hazzard-tab-visits:'+location.pathname;
-let tabVisits={},lastChapterContext=initialLast?baseChapterId(initialLast):'';
-try{tabVisits=JSON.parse(localStorage.getItem(tabMemoryKey)??sessionStorage.getItem(tabMemoryKey)??'{}')||{};}catch{}
+let lastChapterContext=initialLast?baseChapterId(initialLast):'';
 function syncLibraryCurrentChapter(){
   const target=readingPage&&cid?baseChapterId(cid):(lastChapterContext||baseChapterId(readJSON(PLACE_KEY,{}).last?.chapter||''));
   for(const row of $$('#chapterRows [data-chapter-row]')){
@@ -1263,18 +1260,9 @@ function rememberTabVisit(snapshot){
   const key=tabVisitKey();
   if(!Object.hasOwn(tabRoots,key))return;
   if(panel.open&&panel.dataset.currentPane==='contents')return;
-  const state={...history.state};
-  if(snapshot.mcq)state.hazzardPracticeTab=snapshot.mcq;
-  delete state.hazzardPreviousURL;delete state.hazzardDepth;delete state.hazzardTabReturn;delete state.hazzardTrail;
-  if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
-  tabVisits[key]={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
-   if(!panel.open&&cid==='bank'&&state.bonusBatch&&!state.bonusBatch.overdue&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'))tabVisits.bonus=tabVisits[key];
-  // Only this tab's entry is written: another window (the installed app beside a browser tab) keeps its own visits.
-  try{
-    let stored={};try{stored=JSON.parse(localStorage.getItem(tabMemoryKey)||'{}')||{};}catch{}
-    stored[key]=tabVisits[key];if(tabVisits.bonus)stored.bonus=tabVisits.bonus;
-    localStorage.setItem(tabMemoryKey,JSON.stringify(stored));
-  }catch{}
+  const batch=history.state?.bonusBatch;
+  const rememberNext=!panel.open&&cid==='bank'&&batch&&!batch.overdue&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem');
+  HazzardScreenResume.rememberTab(key,snapshot,rememberNext);
 }
 function restoreTabViewport(visit){
   if(!visit)return;
@@ -1307,7 +1295,7 @@ function handleTab(button){
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
   if(currentTab===tab){router.go(tabRoots[tab],{force:true});return;}
-  if(openTabVisit(tabVisits[tab]))return;
+  if(openTabVisit(HazzardScreenResume.tabVisit(tab)))return;
   // A tab not visited yet on this device: Chapters starts from the saved reading place, as Resume does.
   const last=readJSON(PLACE_KEY,{}).last?.chapter;
   if(tab==='chapters'&&last&&manifestChapters.some(c=>String(c.number)===String(last))){
@@ -2556,7 +2544,7 @@ function storedSheetFields(p){
 }
 function showResumeNotice(){
    if(history.state?.readerResumeNotice===cid)return;
-  history.replaceState({...history.state,readerResumeNotice:cid},'');
+  HazzardScreenResume.keep({readerResumeNotice:cid});
   clearResumeNotice();
    if(cid==='drugs'){
      const text=readingResume.cloneNode(true);text.removeAttribute('id');
@@ -3091,11 +3079,9 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   }
   function syncFastScroll(){
     const target=fastScrollTarget(),m=fastScrollMetrics(target);
-    const reading=target===readerScroll;
-    fastScroll.classList.toggle('reading-scroll-tools',reading);
     fastScroll.classList.toggle('scroll-inactive',!m);
     if(!m){fastScroll.classList.remove('is-visible');return;}
-    const trackH=reading?0:fastScrollTrack.clientHeight;
+    const trackH=fastScrollTrack.clientHeight;
     if(trackH>0){
       const thumbH=Math.max(44,Math.min(trackH*0.5,Math.round(trackH*(m.viewH/m.scrollH))));
       const top=Math.round(m.ratio*Math.max(0,trackH-thumbH));
@@ -3215,8 +3201,13 @@ if(matchMedia('(pointer: coarse)').matches){
     indicator.textContent='Refreshing…';
     indicator.hidden=false;
     try{
-      // The Update button's save path: notes, the open question and its answer state, the place and snapshots.
-      await window.HazzardPrepareUpdate?.();
+      if(window.HazzardRefresh){
+        await window.HazzardRefresh();
+        refreshing=false;reset();
+        return;
+      }
+      // The status module may still be loading on a first visit.
+      await prepareReaderUpdate();
     }catch(error){
       refreshing=false;
       indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,'Your changes could not be saved.');
@@ -3397,7 +3388,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSav
 // Home follows the last chapter actually read, across chapters.
 // The Next questions set (or a Bonus set from before it) still open across day changes; peek returns it without opening it.
 function resumeTodayBonus(peek=false){
-  const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
+  const visit=HazzardScreenResume.tabVisit('bonus'),batch=visit?.state?.bonusBatch;
   const open=batch&&!batch.overdue&&(batch.next||batch.day===HazzardReview.day())&&batch.ids.some(id=>!batch.answers[id]?.checked);
   return peek?(open?batch:null):open&&openTabVisit(visit);
 }
@@ -4093,10 +4084,10 @@ function showChapterInfo(){
   if(!body.childElementCount||info.open)return;
   const url=new URL(location.href);
   if(url.searchParams.get('info')!=='1'){
-    if(currentView==='reader'&&readingPage)history.replaceState({...history.state,hazzardReaderY:readerScroll.scrollTop,hazzardReadingAnchor:readingReturnAnchor()},'');
+    if(currentView==='reader'&&readingPage)HazzardScreenResume.keep({hazzardReaderY:readerScroll.scrollTop,hazzardReadingAnchor:readingReturnAnchor()});
     url.searchParams.set('info','1');
     if(router.commitUI)router.commitUI(url,{...history.state},false);
-    else history.pushState({...history.state},'',url);
+    else HazzardScreenResume.push({},url);
   }
   info.showModal();
 }
@@ -4432,16 +4423,16 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(requestedTab==='home'||requestedTab==='practice'){url.searchParams.delete('tab');url.searchParams.set(requestedTab,'1');}
   else if(requestedTab&&!Object.hasOwn(tabDestinations,requestedTab))url.search='?home=1';
   if(requestedPanel&&requestedPanel!=='flashcards'&&!settingsParts.has(requestedPanel)&&!document.querySelector('[data-pane="'+CSS.escape(requestedPanel)+'"]'))url.search='?home=1';
-  if(url.href!==requested)history.replaceState(history.state,'',url);
+  if(url.href!==requested)HazzardScreenResume.keep({},url);
   launchParams=url.searchParams;
   const tab=launchParams.get('tab'),settings=launchParams.get('debug')==='1',hub=launchParams.get('practice')==='1';
   const stats=launchParams.get('stats')==='1';opensOnHome=settings||!!tab||hub||launchParams.get('home')==='1';
   let routeChapter=launchParams.get('chapter')||(!opensOnHome&&!stats&&launchParams.has('q')?'bank':'home');
   if(!stats&&!settings&&!hub&&!Object.hasOwn(tabDestinations,tab)&&!launchParams.has('panel')&&(routeChapter==='home'||!['bank','mock','drugs'].includes(routeChapter)&&!manifestChapters.some(c=>String(c.number)===routeChapter)&&(manifestLoaded||!/^\d+s?$/.test(routeChapter))&&!['laws','law','articles'].includes(routeChapter))){
     routeChapter='home';opensOnHome=true;
-    if(!launchParams.has('home')){url.search='?home=1';launchParams=url.searchParams;history.replaceState(history.state,'',url);}
+    if(!launchParams.has('home')){url.search='?home=1';launchParams=url.searchParams;HazzardScreenResume.keep({},url);}
   }
-  if(!launchParams.has('chapter')&&routeChapter==='bank'){url.searchParams.set('chapter','bank');history.replaceState(history.state,'',url);launchParams=url.searchParams;}
+  if(!launchParams.has('chapter')&&routeChapter==='bank'){url.searchParams.set('chapter','bank');HazzardScreenResume.keep({},url);launchParams=url.searchParams;}
   // A direct Chapters visit can follow an unscrolled chapter with no saved place.
   const from=tab==='chapters'&&!priorURL&&router.trail().previousURL;
   const context=from?new URL(from,url).searchParams.get('chapter'):!opensOnHome&&!stats?routeChapter:null;
@@ -4637,7 +4628,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(state?.hazzardTabReturn){
     const question=activeSnap?.mcq?.question;
     if(!question||question===$('#mcqViewport [data-bank-id]')?.dataset.bankId)restoreTabViewport(state.hazzardTabReturn);
-    const current={...history.state};delete current.hazzardTabReturn;history.replaceState(current,'');
+    HazzardScreenResume.drop('hazzardTabReturn');
   }
   delete readerScroll.dataset.pendingLayout;
   const restoreSurfaceY=Number.isFinite(activeSnap?.surfaceY)?activeSnap.surfaceY:state?.hazzardSurfaceY;
@@ -4652,7 +4643,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
    if(!returningToSummary&&state?.hazzardTabReturn&&currentView==='reader'&&activeSnap?.width!==readerScroll.clientWidth){
     restoreReadingReturn(activeSnap?.readingAnchor||state?.hazzardReadingAnchor);
   }
-  if(!history.state?.hazzardView)history.replaceState({...restored,...history.state,hazzardReaderY:readerHasScrolled&&!$('#reader').hidden?readerScroll.scrollTop:0},'');
+  if(!history.state?.hazzardView)HazzardScreenResume.keep({...restored,...history.state,hazzardReaderY:readerHasScrolled&&!$('#reader').hidden?readerScroll.scrollTop:0});
   if(returningToSummary){
     const link=copy.querySelector('.chapter-revision-link');
     const rect=link?.getBoundingClientRect();
