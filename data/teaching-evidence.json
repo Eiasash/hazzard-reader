@@ -239856,6 +239856,18 @@
       "locator": "p. 1531",
       "firstSix": "Primary adrenal insufficiency due to tuberculosis",
       "sha256": "fde4518f91b713ef95a9677ef4e0e83ff2d10f999891dffe52a5f604919c73b3"
+    },
+    "flashcard/ch87-study-recall-15@311b09050ff851ea682a5949cdf3a699985378c2f840c10d7702091b0146bba3": {
+      "source": "guidelines/FDA-label-alvimopan-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1 INDICATIONS AND USAGE Alvimopan capsules",
+      "sha256": "c33611c20f7bf8499d5df667b5cf439e543e055ddf20a7f7f532cc80b10eb4b3"
+    },
+    "study/87s/sentence/5983b528e43d9e9fab60@5983b528e43d9e9fab603e26345a5d81af53e177a600a66b00611e5a56b13548": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid unless for gastroparesis with a",
+      "sha256": "94bc14b9dd8684e89c71bdb9214723a5dbbba28ebbeb335ee73107f8ebe4a43a"
     }
   },
   "corrections": {
@@ -244281,7 +244293,7 @@
     },
     "study/87s": {
       "issue": "agystudy-b1-study-87s",
-      "change": "aaf83a771bd7cdea10b4d38cc52e3bdabfe7f7c5208d0217cf93698c8761d993"
+      "change": "f7409d0d30e06200f49024ff83eb425df6f69bd96108ac97af1222ae8d549a54"
     },
     "study/90s": {
       "issue": "r4-guide#10",
@@ -246253,7 +246265,7 @@
     },
     "flashcard/ch77-study-recall-7": {
       "issue": "agystudy-b1-flashcard-ch77-study-recall-7",
-      "change": "8286225b6f323ac338cfb4676e29175f49f9b1e36c83ae73076cda1f729d10cb"
+      "change": "ec005bcabf4aa2f3d5b654d91f041747775d73c159d8edcc1f38170c3bdfb76e"
     },
     "flashcard/ch81-study-recall-16": {
       "issue": "r4-held#12",
@@ -246265,7 +246277,7 @@
     },
     "flashcard/ch87-study-recall-15": {
       "issue": "agystudy-b1-flashcard-ch87-study-recall-15",
-      "change": "f23350be5f9706d37e4bf880750dc7e4af455f310542e20b5b473cc0ed396112"
+      "change": "96bd36fa168ddf011b789716e57b14161debaa38c8f2498c6eeb63161c3dc079"
     },
     "flashcard/ch87-study-recall-2": {
       "issue": "r2-pg7#17",

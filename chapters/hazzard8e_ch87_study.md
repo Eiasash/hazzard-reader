@@ -173,7 +173,7 @@ Spinal cord injury causes acquired megacolon in over half of cases. Degenerative
 
 In one study, 56% of outpatients with type 2 diabetes reported constipation versus 30% of controls, and one-third of constipated diabetic patients lack neuropathic symptoms. Acute hyperglycemia blunts the gastrocolic reflex, and immobile diabetic transit reaches 200 ± 144 hours (shortened by acarbose). Glycemic control may matter. Hazzard limits continuous **metoclopramide** to 12 weeks with a 2-week holiday to curb tardive dyskinesia.
 
-> Current practice (not the book): Avoid metoclopramide in older adults except for gastroparesis and cap total duration at ≤12 weeks (a drug holiday does not reset cumulative tardive dyskinesia risk) — AGS Beers Criteria; FDA boxed warning (also check the Israeli Pramin label).
+> Current practice (not the book): Avoid metoclopramide in older adults except for gastroparesis and limit the course to 12 weeks for tardive dyskinesia risk (check the Israeli Pramin label) — AGS Beers Criteria.
 
 **Hypokalemia** blunts neuronal acetylcholine stimulation of smooth muscle. Exclude hypokalemia in pseudo-obstruction or volvulus. Hypercalcemia slows neural conduction, myxedema causes gut-wall edema, and 63% of hemodialysis patients reported constipation in one survey. Posterior vaginal wall prolapse (rectocele), not anterior prolapse, raises outlet-delay risk, presumably by mechanical obstruction.
 
@@ -701,7 +701,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-15"><summary>Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?</summary>
 
-<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>]. However, the FDA reserves alvimopan for postoperative ileus rather than chronic opioid-induced constipation.
+<strong>Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [<a href="?chapter=87#p1376">p. 1376</a>].</strong> Glycerin is the first-line suppository, followed by bisacodyl [<a href="?chapter=87#p1377">p. 1377</a>]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [<a href="?chapter=87#p1378">p. 1378</a>]. Alvimopan is not a treatment for chronic opioid-induced constipation.
 
 </details>
 

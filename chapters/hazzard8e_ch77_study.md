@@ -515,7 +515,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-7"><summary>How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?</summary>
 
-<strong>Mobitz type I shows progressive PR prolongation before a nonconducted P wave, Mobitz type II has a constant PR interval, and third-degree block has no atrioventricular (AV) conduction [<a href="?chapter=77#p1198">p. 1198</a>].</strong> High-grade AV block has ≥2 consecutive nonconducted P waves [<a href="?chapter=77#p1199">p. 1199</a>]. Pace acquired Mobitz type II, high-grade, or third-degree AV block not due to reversible or physiologic causes [<a href="?chapter=77#p1199">p. 1199</a>]. Hazzard's table adds "symptomatic," whereas guidelines pace nonreversible acquired Mobitz type II, high-grade, or complete heart block regardless of symptoms.
+<strong>Mobitz type I shows progressive PR prolongation before a nonconducted P wave, Mobitz type II has a constant PR interval, and third-degree block has no atrioventricular (AV) conduction [<a href="?chapter=77#p1198">p. 1198</a>].</strong> High-grade AV block has ≥2 consecutive nonconducted P waves [<a href="?chapter=77#p1199">p. 1199</a>]. Pace acquired Mobitz type II, high-grade, or third-degree AV block not due to reversible or physiologic causes [<a href="?chapter=77#p1199">p. 1199</a>].
 
 </details>
 
