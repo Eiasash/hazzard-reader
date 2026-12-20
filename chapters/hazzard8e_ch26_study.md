@@ -6,7 +6,7 @@ A patient with decision-making capacity decides on their own care; when capacity
 
 ## Regulation and malpractice
 
-**The law applies to older patients in full.** Rules developed for younger adults govern older persons with equal force, and chronological age never diminishes legal rights. Health professionals are regulated through licensure standards, public-payment conditions, and civil malpractice liability. Criminal law applies to egregious intentional misconduct such as patient abuse or billing fraud.
+**The law applies to older patients in full.** Rules developed for younger adults govern older persons with equal force, and chronological age never diminishes legal rights. Health professionals are regulated through licensure standards, public-payment conditions, and civil malpractice liability. Criminal law may punish particularly egregious, intentional misconduct such as patient abuse or billing fraud.
 
 **A fall with injury does not prove malpractice.** Professionals do not guarantee outcomes, yet "doing one's best" does not excuse unintentional care below the legal standard. Conversely, an unexpected injury may occur despite reasonable care, and substandard care alone does not prove causation. A civil claimant must prove four elements by a preponderance of the evidence, meaning more likely than not:
 
@@ -21,7 +21,7 @@ A patient with decision-making capacity decides on their own care; when capacity
 
 Causation requires showing the negligence was a "substantial factor" or "but for" cause. No unforeseeable superseding event, such as suicide after a delayed cancer diagnosis, may break that chain.
 
-**Punitive damages** are rare and punish reckless or ongoing neglect, such as severe pressure ulcers. Standard liability insurance policies ordinarily exclude punitive awards.
+**Punitive damages** are very rare and punish conduct that is reckless or malicious, such as severe pressure ulcers from ongoing neglect. Standard liability insurance policies ordinarily exclude punitive awards.
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard p. 361–363</a> (Table 26-1)</p>
 
@@ -105,7 +105,7 @@ An expert medical certificate follows [guardianship in long-term hospitalization
 
 **Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity; the patient should be told when a springing proxy takes effect so that they can protest.
 
-**Substituted judgment guides surrogates.** Whenever realistically feasible, surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would based on the patient's known values. Still, even close relatives often fail to predict a patient's wishes accurately.
+**Substituted judgment guides surrogates.** Whenever realistically feasible, surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would, based on the patient's own preferences and values to the extent these can be ascertained. Still, even close relatives often fail to predict a patient's wishes accurately.
 
 Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
 

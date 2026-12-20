@@ -245473,6 +245473,24 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/26s/sentence/7bd2695bb0846daad3a2@7bd2695bb0846daad3a23191552d1c88c2d7c797af46416711cacd360ebf3ecd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 366",
+      "firstSix": "Under this latter approach the surrogate",
+      "sha256": "5923384f7c4e24e52070e7537fbdabd33d6e54f36688bb6c92cd822fb8ead9b7"
+    },
+    "study/26s/sentence/90106e647673486dc779@90106e647673486dc77990f1d254c198355216445cbda7c4e6ef7716fa9b7aaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 362",
+      "firstSix": "Particularly egregious intentional misbehavior such as",
+      "sha256": "a515cd2d62d798b1cf5d6da719370f057b5a24666f0de6d9da1e3275ad517fc4"
+    },
+    "study/26s/sentence/fc5b81068f9a63d3aefb@fc5b81068f9a63d3aefb073f1d58cd64140ef9d255247e59705ba9741dd81d49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 363",
+      "firstSix": "In very rare circumstances punitive or",
+      "sha256": "ba85ceb413352053fb5c44ea5bbdc1c77c404e615f5948d82b759250f7470933"
+    },
     "flashcard/ch89-study-recall-11@9fb7b3ef88f1d84bcc802a65a8f71f80ed005cff89d43a5f7461c7f23a60c498": {
       "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
       "locator": "section: RESULTS",
@@ -253036,8 +253054,8 @@
       "change": "b33e5c9c03d2badc74e925e88055926c7d2205b9a6e4d493582ebe3d03b778f3"
     },
     "study/26s": {
-      "issue": "srccheck#P1-A11-driving-form-foot-drop",
-      "change": "118e41fb7aaff20070324a3e9fafce5d50fdb10496f0b38e9c904b5cb6669752"
+      "issue": "hazzard-study#ch26",
+      "change": "99a5ea7c7c3beab22e2da9ab6f748bca9106558b0b45bf11ebc25b167220c9c0"
     },
     "study/2s": {
       "issue": "hazzard-study#ch2",
