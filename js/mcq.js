@@ -230,8 +230,8 @@ window.HazzardMCQ = (() => {
       const members=map.get(key);
       for(const id of ids||[])members.add(currentId(id));
     }
-    for(const [key,ids] of Object.entries(evidence.currentChapters||{}))add(key,ids);
-    for(const [key,group] of Object.entries(evidence.study||{}))if(group.ids)add(key,group.ids);
+    for(const [key,ids] of Object.entries(evidence?.currentChapters||{}))add(key,ids);
+    for(const [key,group] of Object.entries(evidence?.study||{}))if(group.ids)add(key,group.ids);
     add('law',lawIds);add('articles',articleIds);
     for(const q of catalog){
       const chapter=studyChapter(q);
