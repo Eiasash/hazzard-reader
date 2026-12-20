@@ -247080,6 +247080,36 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/90s/sentence/55d901267d54174c45c0@55d901267d54174c45c0b1ba7c3072130533dae8897e9c47c0ec55e16daf31a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients who relapse quickly after local",
+      "sha256": "0fcc9cb04b3eb4771304d635a0bd04024d022480a6698d75b7c7d0881d76a87a"
+    },
+    "study/90s/sentence/9d645967d36a0eabd997@9d645967d36a0eabd99775791321692cb3dce780334f71cbb109bafba781ef94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1414",
+      "firstSix": "It is important therefore that patients",
+      "sha256": "996096057effc4a58634cd6fe8a676c8ea480266a7f1b37c97b028c14defa771"
+    },
+    "study/90s/sentence/a412f1e60d98a549999e@a412f1e60d98a549999e0453c005b9bfacbe6fe7d27f3fe140fcaaf1836bd16b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "Strontium-89 and samarium-153 are both β-emitters",
+      "sha256": "9611fab43e9d987d16b0d7da74b61f1fe1e879c7ada5630a9806790171d36794"
+    },
+    "study/90s/sentence/ac74f88e6fa7605e855d@ac74f88e6fa7605e855d35983c941ff26b4a0df29b37b9333d1a7d813860de22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1412",
+      "firstSix": "Several of these tools are available",
+      "sha256": "7c0695c4b95bc5f8ea6bc5726eb7d60694f8beffd31dc3feef382d024ca80fad"
+    },
+    "study/90s/sentence/f908d7413bb879749dbb@f908d7413bb879749dbbf7073f2b4159811ba8c5df6d3fe44a472af00b5ba849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Most studies have demonstrated a 2",
+      "sha256": "a472a872e738227270d6f5b01dea9095ec31cd9fd635dd6e5fe7226c67f49ca0"
     }
   },
   "corrections": {
@@ -251508,8 +251538,8 @@
       "change": "6b40f44de366a70af73e17171db49788c25e51e26e9b8d61b56091b13a242ee4"
     },
     "study/90s": {
-      "issue": "r4-guide#10",
-      "change": "628a51673c0d7ed6a6c6c72f874d98b65e510cbaad5dd7222d1a2526d94069b3"
+      "issue": "hazzard-study#ch90",
+      "change": "d7bf30e8c5826a2c928f6d9f46540a7909d7ec4cc7926c688d86af3c2fdc6a4f"
     },
     "study/93s": {
       "issue": "srccheck#P3-ch93-slnb",
