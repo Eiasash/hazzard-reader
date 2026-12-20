@@ -225253,66 +225253,6 @@
       "firstSix": "They should also be informed that",
       "sha256": "a7017eeeb3d1693028a2fe37dc7c98708d45bae56cec0da6f60fe39ea408af0f"
     },
-    "question/mcq-45d4f20c3237a444feabf548/opening@986aa4e631ed0b9f058287c7c9449bd0f4cbb02569cc50a05eec433b589d47fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/0@3d5768436fd51dfc5ea624df67b5f1fd764654bb243ad8247bca67581409cb0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "Indications for prosthesis are based on",
-      "sha256": "39a12481b9966a87eb026c12bdb6903d0161e4df212c5b13152dd4b64c246ed0"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/0@4c1c55c3b1a8ca060aea74e4724571694c80b8af3b39caf14010fc773b8c266f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/1@4c2ffbff39475b065532e66f0829cd2564d02c32d010c2a46f53c91fb3de0978": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/1@efba5781b31df07838afb5e6bba3804a1b728d9757bfe41cdc53e2031e0a6320": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Some researchers also recommend that at",
-      "sha256": "294b764d32985457dbbb21b3d0eca00e3afef12804c6349a850af964f8a80bec"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/2@d6bc20d8ec653dbd9db8755c9c907cd2706382039cec2a2a4d0526c38dcc4673": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "While firm criteria for prosthetic prescription",
-      "sha256": "e89483fd2956180c9e114873798bdee27536bbdecf2137ee61325cacc6499364"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/2@da620bc6952f99d5883bda8f66774d609ad673a9c9f6afe551a85008656575fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Facilitating the transition of individuals with",
-      "sha256": "7c537da4a3f4a238360566f57cc7985bb44c150f98118de39b2c7c8171879c60"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/3@4ed58d866415cd0e300d12c3ff0fe63c2e79346fe596321288e8b0cac8833375": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/option/3@d5e03a5372dbbf32ac2a75a9bf2b9f63ee765b9dcc2b85e2049815beda1da79c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 831",
-      "firstSix": "To date studies have not included",
-      "sha256": "6e4d179d6cfd4fb685288fbef332f8fe84dc152fe54fa72be85429b20f696c57"
-    },
-    "question/mcq-45d4f20c3237a444feabf548/trap@bdbfca50cd5f7900d12297346d221ba31b8b7718c1b22dfc568581fc86db3ca6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 832",
-      "firstSix": "Increased muscle mass and strength occur",
-      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd"
-    },
     "question/mcq-4ac1ae7e5b0cdb41f6c477dc/opening@7165545f53157e60841f28cec5076b5747549596ffd6e455a65be55dd84ecd8b": {
       "source": "Hazzard 8e",
       "locator": "p. 828",
@@ -225348,66 +225288,6 @@
       "locator": "p. 828",
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/opening@67b86f306af9eda2dd46fe68add6ce4d213c1d3f0d924572ce67cd07930b358f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "To achieve benefits endurance training needs",
-      "sha256": "16caf7df5e354a6cab42e34c8098168c94d2d6c93b8dbf2821ff20a3e1de3a7f"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/0@576b3a835efc0c7ab5a3b16d74f0cf248ea44ab975c719ee394b07455c73a94a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "For example when a patient achieves",
-      "sha256": "e6d93daa107d9c6c8790e47a9f41e79900c54e459a9365e7c48d49a4b6520812"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/0@90f9335d6f3c68344d32c9fcac9c54d4ed4f464a605794fa5bb7682b376cb8f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 823",
-      "firstSix": "The expected functional outcome for each",
-      "sha256": "d512c30ad48fb64fefd31ee52abafd7e909108ca93fe3c082025b1de5aea4d88"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/1@284e6c2297163cc138a6208e9951185cd774486ec75c2eec195bd1a2388aacd0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "In comparison to younger adults older",
-      "sha256": "783bb9ce809921693858de9b1b14c021f1aae367574c49345643b0c179316717"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/1@766cbad306ffa05af1feb9cae425a7b7a0e8fc4e5c9ea2ae88bb3dfe58609d7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
-      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/2@832db6c712fc09bd069c3a10a91c7e05abcdf2d866c47ccf58c60faf96952dee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "A common question often asked is",
-      "sha256": "3aa4e8a900b3481818a5f2e47f4e1ea53f94ca4d4a221cded832e05ef9077a54"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/2@83c546c6b45db674cab29f4cef3442f0a8dceb176ba91a4f96921893f38ed75c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Although aerobic exercise often does not",
-      "sha256": "98208e91eba31ed30365279f3807a55ab13d77ae187dda67ad70783de18bbbb2"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/3@492b8839e3c4025aa2a1bdc0e1392f70de3803416a16d0b3b716f0bf50b3652f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "To achieve benefits endurance training needs",
-      "sha256": "16caf7df5e354a6cab42e34c8098168c94d2d6c93b8dbf2821ff20a3e1de3a7f"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/option/3@c9a5cb62047af6f5acd10d8e9b60d582e72d4c87ae9d6e6211108579e1776c38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
-      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
-    },
-    "question/mcq-5298ed5297539e4a91698a19/trap@5ff604c190f1d9d68c39ff599943455011dd6182ce8031cbe0f0c610e7e774b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "For example when a patient achieves",
-      "sha256": "e6d93daa107d9c6c8790e47a9f41e79900c54e459a9365e7c48d49a4b6520812"
     },
     "question/mcq-67088690f11bae0070a29f5f/opening@b430535dce5b2810bafc7d6ce5e0ea0a948d15d6d1e541eae158064adef73009": {
       "source": "Hazzard 8e",
@@ -225606,66 +225486,6 @@
       "locator": "p. 809",
       "firstSix": "Overall aerobic exercise training programs or",
       "sha256": "5746f49a9950dd93f2b21e3df575a025659903b909ef2bf2798629ab4d4483d0"
-    },
-    "question/mcq-aa19159161d922be471765ec/opening@357979c960d0c22b659e9cc57a7caa4922cb7c05f297c54ba03317fdc04493d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "Differentiating the causal pathway in this",
-      "sha256": "c2570311f592b13f11dfa3e47a0f1cc0b051b81f45b26592206357254cf3d91f"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/0@865387e7dc6f110df34da26f385f26cc8ab5d93d84276f275762180be70147ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 819",
-      "firstSix": "Important issues include not only improving",
-      "sha256": "d92fa866e3435a38b9590b081b325b035fd6ca2b986ab9462ba506766b177a8e"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/0@c4272021d5b36e0bbd318556dc6d785e34d8c3fe859928dd350cac7ec57c53cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "For the patient with osteoarthritis an",
-      "sha256": "0db5cafd60f1975179099f831c1e99a5e1431770a527a27be0ee1704d59bd74f"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/1@2aab2f13d47883077bfc52889ad8313a99ec63a8d7a2d5127236759bd431ad0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "The appropriate setting is usually determined",
-      "sha256": "ca52d915e1306cc214f3bfc432a83ae6a0c3b5e9b801ab8dc6e470d6303a0096"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/1@6ede30898fe61707a2d85e422bc6c7b382365c4507345b3d141d7bb3390d8cc7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "For example while the impairment may",
-      "sha256": "678015b54c4be26a7d6ca2fb82676ab8234efcc8024e9fe777100a7a078af1db"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/2@058268b88ab92acd55291d4c17ec4d9a4509874a241eb9557490bc91a4580f42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "For example a person's walking difficulty",
-      "sha256": "69d0a161b65d6c9426ec440ef5433163c60f2acde95a2c2965e816f4abe8c556"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/2@fe0286fcb73de73d55163dd0a0cef504c64d200e108c75c5fa7cb09b9c9ba145": {
-      "source": "Hazzard 8e",
-      "locator": "p. 819",
-      "firstSix": "Important issues include not only improving",
-      "sha256": "d92fa866e3435a38b9590b081b325b035fd6ca2b986ab9462ba506766b177a8e"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/3@272cbc26ea009daddc467594e3203f7077c4f689f8e9add5fb9893603fea1740": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "TABLE 55-1 PHYSICAL PERFORMANCE TESTS USED",
-      "sha256": "af08222ba3050c24b33a0d0b3cdaf32cfc93cfe4dbae8015acbebfa63835d5ea"
-    },
-    "question/mcq-aa19159161d922be471765ec/option/3@56bb749cdf92afbae589849864861d58805c2186b747bbddf040a10369f362c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "For example while the impairment may",
-      "sha256": "678015b54c4be26a7d6ca2fb82676ab8234efcc8024e9fe777100a7a078af1db"
-    },
-    "question/mcq-aa19159161d922be471765ec/trap@2c1b71d490df94af7a3cc60b8b16b2c1e4f5e3b8c0539fafe441a7585b00ed80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 820",
-      "firstSix": "For the patient with osteoarthritis an",
-      "sha256": "0db5cafd60f1975179099f831c1e99a5e1431770a527a27be0ee1704d59bd74f"
     },
     "question/mcq-b1301f87c03da7628e080984/opening@c50c57f22ece381bb2150c4d6ec59b40ad99e8cf48ac9d8fec77146564460003": {
       "source": "Hazzard 8e",
@@ -226039,66 +225859,6 @@
       "firstSix": "Levodopa has a relatively short serum",
       "sha256": "2244f2cf625d0c4efb1a773f8b881d06d04948a97d20b2e353ad7888a3905701"
     },
-    "question/mcq-5f00265057f27d33a77d0963/opening@7bcfa726ed0907c4cd675163253d8fc50ebf57ae41cfe10df771ef19300494dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Though SSRIs are generally well tolerated",
-      "sha256": "d6647174a9746843f1a0be7889ab0c09871e46cd991d2af2a5c64d546cbd610c"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/0@656013cb1ad7603dd5f394ab6a089b9f20321f0aa4def3c98c671be3ddc7aad2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "These side effects usually improve after",
-      "sha256": "263d6ff9bd40d7935c0a253401ba09bbf571a125ef8c1ec2bddaac2454552a62"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/0@fe3252c4b1b6c7b5a46260058b55806f9d49c227a8cf145555d6c14fafdfe63f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Subsequent subgroup analysis found that mirtazapine",
-      "sha256": "2fa3acf534141157f89137eafc1ea379af12d4bf7864fe72cd8267e5723516d6"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/1@2d82742d88d08a2fb2e8cd575a65af2e92a5f0910a7e921ceddb9f012b3ea6be": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Though it has been shown to",
-      "sha256": "be65828559a520c9222877a532fcec4b056ff0eca11af4a6f96e92c5f1a14509"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/1@6c7cf7ba63b1f05d36cdcf51c74555e60a91a5deeec3765fa8fb3acba663d3e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "These side effects usually improve after",
-      "sha256": "263d6ff9bd40d7935c0a253401ba09bbf571a125ef8c1ec2bddaac2454552a62"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/2@7a6dc06fb76db3170623bad08fa5decea7572e416af91c02a33a3a133bb69628": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Hyponatremia may occur with SSRI treatment",
-      "sha256": "8f9063438e709c83768cc73c778de5837a7605dff0631060cc3a89126f0663ce"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/2@abb11824a11139d2581dca9ba6a57ea67d36bda2a5d21cf23745167281e6b35d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "A longer 12-week randomized double blind",
-      "sha256": "20d932a1914f3771058b1c44e6ccf788c919c41e6830c5a8af350ca1c6b6c866"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/3@88d5410a7552e79a685e8120bacc661cfd8cf2b61af7afde9f4400e22ba9af73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "the R-enantiomer whereas clinical improvements were",
-      "sha256": "126fb509e811888351d6edaebf98328517ac66f5ba80d4ae963468f7aecdd3dc"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/option/3@a1f50152ef2038377a92f6641cd0a1fe61136edc9248b4a84a34d27891751df9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Though SSRIs are generally well tolerated",
-      "sha256": "d6647174a9746843f1a0be7889ab0c09871e46cd991d2af2a5c64d546cbd610c"
-    },
-    "question/mcq-5f00265057f27d33a77d0963/trap@25cfd981fc1700b55a780b435ddf18f8df64e3489e5091128f9995622ca8b85a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "These side effects usually improve after",
-      "sha256": "263d6ff9bd40d7935c0a253401ba09bbf571a125ef8c1ec2bddaac2454552a62"
-    },
     "question/mcq-bae74e8792c7d520b0a8181f/opening@4c867113e50332219822811e1208908db4cbb84dcc1d62a52900e6924a7e155d": {
       "source": "Hazzard 8e",
       "locator": "p. 945",
@@ -226458,54 +226218,6 @@
       "locator": "p. 693",
       "firstSix": "For wounds with large amounts of",
       "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/opening@80ce8e32b0d2fe96c46ee8fc0c8a1a2c1e0ef151bda9e5f41d6dd8443b6868b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "If properly treated these wounds should",
-      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/0@1ea38bb0dad2832b07415ae41ce0bbdc91b0f173618a315644efad0480c03ac8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Eschar usually forms and surgical debridement",
-      "sha256": "f5aa94975380a945d5e82cb3076ec2263392857ba1235e12346abe5cfd09203d"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/1@276c815cdd7a5f0834241d8031cfe07c543e40b787879c6ba02593bff0ad8f31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Osteomyelitis is a common outcome when",
-      "sha256": "50c125ad6ae52bd64771f51d77d2bfaff479cdf5978264e2e39a44f5a3a575d9"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/2@6b67cf5b96ff55aee36865616f92cdf9e3caf8ea82709e8a6d8ad5c3756dff73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam dressings",
-      "sha256": "421c448ae64f970027e3cfc0e77e602d01ebd2ccbf5f30d42068319dd0dc4790"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/2@71613bce49bf24ac4d9382f5a12815d27023aaf76a97264c6126979d330cbff8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "If properly treated these wounds should",
-      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/3@47ae039adb220ddd8b3eaa377ea39c92bc68192af4508f7e37f254435686707e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Incontinence assessment and management with scheduled",
-      "sha256": "e06055f384c38b0c27562e7274f211fecc60ca8b2a10dfaf7b49ddbb999c407e"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/option/3@ea13508719fe8e374e34835fe1b6bc48682b4d2e09e20bf78c50697591e6cffd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Conditions that reduce the tolerance of",
-      "sha256": "73f9f49f3f8d3e6e0310c72ff075a781b31d415e6b11c17be372b02c514f3170"
-    },
-    "question/mcq-bd40651432c411ae8877ef5b/trap@1d844fc706cde6c080becd26d66aba336598af9b1f28201d3b92f439c6a8b89a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Stage 2 PI often develops as",
-      "sha256": "f692b3a2fa0c0f963927732d56308013b5992477babe099e316a89ebfecc90cb"
     },
     "question/mcq-da22122303baad720bb8e519/opening@98289646e9befd347d7e264a92165123b88ecbddb6cf54f24237bd236469fec1": {
       "source": "Hazzard 8e",
