@@ -419,7 +419,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 <details class="study-self-check" data-check-key="100s:recall-1"><summary>What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?</summary>
 
-<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with CK usually ≤12× normal [<a href="?chapter=100#p1595">p. 1595</a>]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [<a href="?chapter=100#p1596">p. 1596</a>].
+<strong>Sporadic inclusion body myositis</strong> causes often asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness, with CK no more than 12 times normal in most patients [<a href="?chapter=100#p1595">p. 1595</a>]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [<a href="?chapter=100#p1596">p. 1596</a>].
 
 </details>
 
