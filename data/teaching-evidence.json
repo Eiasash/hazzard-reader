@@ -245467,6 +245467,12 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/32s/sentence/57a759da280f9f4a1845@57a759da280f9f4a1845e4b77d6690ebfdd79c48833ad3bcdf12bd618eba6733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 457",
+      "firstSix": "While periodontal healing after surgery tends",
+      "sha256": "1ccc1ab5f4daa89ae5a523112d6e4deecccd108d89d528d2f31380f68a563816"
+    },
     "study/86s/sentence/ad0eb12d68fb6c00d4fe@ad0eb12d68fb6c00d4fee370e0cedeeb19a24360978a57b4b62789075904a636": {
       "source": "Hazzard 8e",
       "locator": "p. 1341",
@@ -253086,8 +253092,8 @@
       "change": "80fb8ce815901ed5801847ee5b39eb976bf5fe1e03dcf759c270d433d9309975"
     },
     "study/32s": {
-      "change": "ddf3bf15e752843de10cf4e7903786b5973aad622fbd2c58d86bf8e16cc25154",
-      "issue": "r2-pg4#74/r2-pg4#75"
+      "issue": "hazzard-study#ch32",
+      "change": "3dc6f66e3c147b263fb966f5d98ce6278f39de0f2ce578cadc5247e9d5340d7b"
     },
     "study/35s": {
       "issue": "r4-minor#86",
