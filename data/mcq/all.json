@@ -758270,5 +758270,717 @@
         "text": "\nTrap: FOLFIRINOX is the nearest miss, since it was better than gemcitabine alone, but diarrhea is among its side effects and she has daily watery diarrhea.\n\nReference · Hazzard 8e, Ch. 92, pp. 1445–1446."
       }
     ]
+  },
+  {
+    "id": "mcq-1cf93916d87df1a9e6ee5ccd",
+    "sourceIndex": 45111,
+    "kind": "practice",
+    "q": "A 76-year-old woman, fully active, has metastatic pancreatic adenocarcinoma that progressed after all standard chemotherapy. Tumor testing shows deficient DNA mismatch repair. Which treatment is most appropriate?",
+    "o": [
+      "Pembrolizumab",
+      "Cetuximab",
+      "Trastuzumab",
+      "Supportive care alone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Deficient tumor deoxyribonucleic acid (DNA) mismatch repair is a specific indication for certain immunoregulatory agents, irrespective of the disease site of origin.**\n\n**A. Pembrolizumab.** Deficiency in a tumor mismatch repair system is a specific indication for certain immunoregulatory agents, such as pembrolizumab, irrespective of the disease site. Pancreatic adenocarcinoma is otherwise listed among cancers with insufficient data for immunoregulatory antibody treatment.\n**B. Cetuximab.** Epidermal growth factor receptor (EGFR)-directed antibodies such as cetuximab have activity in colorectal cancer refractory to chemotherapy; her tumor is pancreatic.\n**C. Trastuzumab.** Trastuzumab targets human epidermal growth factor receptor 2 (HER2/neu), which is overexpressed on epithelial cancers, especially breast and certain gastrointestinal cancers; nothing in her testing points to HER2/neu overexpression.\n**D. Supportive care alone.** Without mismatch repair deficiency, pancreatic adenocarcinoma is among the cancers with insufficient data to support immunoregulatory antibody treatment, and supportive care alone would be the choice left.\n\nTrap: Supportive care alone is the nearest miss, since pancreatic adenocarcinoma is listed among cancers with insufficient data for immunoregulatory antibodies; the exception is mismatch repair deficiency, which her tumor has.\n\nReference · Harrison 22e, Ch. 78, pp. 558–560.",
+    "ref": "Harrison 22e, Ch. 78, pp. 558–560",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch78",
+    "chapterTitle": "Harrison 22e ch. 78 – Principles of Cancer Treatment",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 78, pp. 558–560",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pembrolizumab.** Deficiency in a tumor mismatch repair system is a specific indication for certain immunoregulatory agents, such as pembrolizumab, irrespective of the disease site. Pancreatic adenocarcinoma is otherwise listed among cancers with insufficient data for immunoregulatory antibody treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cetuximab.** Epidermal growth factor receptor (EGFR)-directed antibodies such as cetuximab have activity in colorectal cancer refractory to chemotherapy; her tumor is pancreatic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Trastuzumab.** Trastuzumab targets human epidermal growth factor receptor 2 (HER2/neu), which is overexpressed on epithelial cancers, especially breast and certain gastrointestinal cancers; nothing in her testing points to HER2/neu overexpression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Supportive care alone.** Without mismatch repair deficiency, pancreatic adenocarcinoma is among the cancers with insufficient data to support immunoregulatory antibody treatment, and supportive care alone would be the choice left."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Deficient tumor deoxyribonucleic acid (DNA) mismatch repair is a specific indication for certain immunoregulatory agents, irrespective of the disease site of origin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supportive care alone is the nearest miss, since pancreatic adenocarcinoma is listed among cancers with insufficient data for immunoregulatory antibodies; the exception is mismatch repair deficiency, which her tumor has.\n\nReference · Harrison 22e, Ch. 78, pp. 558–560."
+      }
+    ]
+  },
+  {
+    "id": "mcq-00a04588bead99d2debe4a86",
+    "sourceIndex": 45112,
+    "kind": "practice",
+    "q": "A 78-year-old woman has hormone receptor–positive breast cancer with bone and lymph node metastases, stable for 14 months on an aromatase inhibitor. Pain has worsened at one rib, the site of a known metastasis; the nodal disease is unchanged and painless. What is the best next step?",
+    "o": [
+      "Palliative radiation to the lymph nodes",
+      "Palliative radiation to the rib",
+      "Single-agent chemotherapy",
+      "Denosumab alone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Localized, symptomatic lesions in bone, lymph nodes, skin and brain should be considered for palliative radiation therapy, which relieves symptoms in the majority of patients; her pain arises from one rib lesion.**\n\n**A. Palliative radiation to the lymph nodes.** Lymph node lesions are also considered for palliative radiation therapy when localized and symptomatic, but her nodal disease is unchanged and painless.\n**B. Palliative radiation to the rib.** Her pain arises from one localized bone lesion, and palliative radiation therapy relieves symptoms in the majority of patients.\n**C. Single-agent chemotherapy.** Chemotherapy is usually the treatment of choice once cancer is refractory to endocrine therapy, and it may be first-line if disease is life-threatening or rapidly progressive; her disease has been stable for 14 months on an aromatase inhibitor.\n**D. Denosumab alone.** Osteoclast inhibition with denosumab reduces the risk of skeletal-related events in women with bone metastases, which would be the aim if her bone disease were painless, but her localized symptomatic lesion calls for palliative radiation therapy.\n\nTrap: Denosumab alone looks right for bone metastases, but her single painful rib lesion is a localized, symptomatic lesion that should be considered for palliative radiation therapy.\n\nReference · Hazzard 8e, Ch. 89, pp. 1403–1404.",
+    "ref": "Hazzard 8e, Ch. 89, pp. 1403–1404",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "89",
+    "chapterTitle": "BREAST DISEASE",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 89, pp. 1403–1404",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Palliative radiation to the lymph nodes.** Lymph node lesions are also considered for palliative radiation therapy when localized and symptomatic, but her nodal disease is unchanged and painless."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Palliative radiation to the rib.** Her pain arises from one localized bone lesion, and palliative radiation therapy relieves symptoms in the majority of patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Single-agent chemotherapy.** Chemotherapy is usually the treatment of choice once cancer is refractory to endocrine therapy, and it may be first-line if disease is life-threatening or rapidly progressive; her disease has been stable for 14 months on an aromatase inhibitor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Denosumab alone.** Osteoclast inhibition with denosumab reduces the risk of skeletal-related events in women with bone metastases, which would be the aim if her bone disease were painless, but her localized symptomatic lesion calls for palliative radiation therapy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Localized, symptomatic lesions in bone, lymph nodes, skin and brain should be considered for palliative radiation therapy, which relieves symptoms in the majority of patients; her pain arises from one rib lesion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Denosumab alone looks right for bone metastases, but her single painful rib lesion is a localized, symptomatic lesion that should be considered for palliative radiation therapy.\n\nReference · Hazzard 8e, Ch. 89, pp. 1403–1404."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a832b807c5f21df6a19f3690",
+    "sourceIndex": 45113,
+    "kind": "practice",
+    "q": "An 82-year-old woman has hormone receptor–positive breast cancer with newly found bone and lung metastases. She has mild diffuse bone aching, walks unaided, and is about to start an aromatase inhibitor. Her daughter drives her to every visit. Which referral should be added now?",
+    "o": [
+      "Hospice referral",
+      "Radiation oncology referral",
+      "Palliative care referral",
+      "Patient navigation referral"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Palliative care consultation should be considered for all older patients with metastatic breast cancer, early in their course and preferably at diagnosis, alongside standard cancer treatment.**\n\n**A. Hospice referral.** Transition to hospice is recommended for those who have not had palliative care interventions at the end of life; she is walking unaided and starting treatment, and patients receiving palliative care can be easily transitioned to hospice later.\n**B. Radiation oncology referral.** Localized, symptomatic bone lesions are considered for palliative radiation therapy, but her aching is mild and diffuse, with no localized lesion described.\n**C. Palliative care referral.** Integrating palliative care with standard cancer treatment can lead to significant improvements in quality of life and even survival, and her newly found metastases make her a candidate.\n**D. Patient navigation referral.** Patients felt to be at risk for problems with system navigation and social issues should be referred for patient navigation, social work, and resource assistance; her daughter drives her to every visit, so no such risk is shown.\n\nTrap: Hospice referral is the nearest miss, because metastatic breast cancer is incurable, but she is at the start of treatment and palliative care can be easily transitioned to hospice later.\n\nReference · Hazzard 8e, Ch. 89, pp. 1403, 1406.",
+    "ref": "Hazzard 8e, Ch. 89, pp. 1403, 1406",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "89",
+    "chapterTitle": "BREAST DISEASE",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 89, pp. 1403, 1406",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hospice referral.** Transition to hospice is recommended for those who have not had palliative care interventions at the end of life; she is walking unaided and starting treatment, and patients receiving palliative care can be easily transitioned to hospice later."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radiation oncology referral.** Localized, symptomatic bone lesions are considered for palliative radiation therapy, but her aching is mild and diffuse, with no localized lesion described."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Palliative care referral.** Integrating palliative care with standard cancer treatment can lead to significant improvements in quality of life and even survival, and her newly found metastases make her a candidate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Patient navigation referral.** Patients felt to be at risk for problems with system navigation and social issues should be referred for patient navigation, social work, and resource assistance; her daughter drives her to every visit, so no such risk is shown."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Palliative care consultation should be considered for all older patients with metastatic breast cancer, early in their course and preferably at diagnosis, alongside standard cancer treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hospice referral is the nearest miss, because metastatic breast cancer is incurable, but she is at the start of treatment and palliative care can be easily transitioned to hospice later.\n\nReference · Hazzard 8e, Ch. 89, pp. 1403, 1406."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d8cbd37a9899a39fa75ac5a2",
+    "sourceIndex": 45114,
+    "kind": "practice",
+    "q": "A 78-year-old independent man has metastatic nonsquamous lung cancer with no targetable alteration. He received carboplatin and pemetrexed alone as first-line treatment, and the liver metastases have grown after four cycles. He has no autoimmune disease. Which second-line treatment is best?",
+    "o": [
+      "Docetaxel alone",
+      "Nivolumab",
+      "Docetaxel with ramucirumab",
+      "Erlotinib"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**For advanced non-small-cell lung cancer in patients who did not receive immunotherapy first-line, checkpoint inhibitors are approved second-line and showed superior overall survival with better tolerability than docetaxel.**\n\n**A. Docetaxel alone.** Docetaxel is an approved second-line option. However, the checkpoint inhibitors were compared with it and showed superior overall survival with better tolerability.\n**B. Nivolumab.** Nivolumab is one of three immune checkpoint inhibitors approved second-line for patients who did not receive immunotherapy first-line. His first-line carboplatin and pemetrexed contained no immunotherapy.\n**C. Docetaxel with ramucirumab.** The survival advantage of this combination over docetaxel monotherapy is relatively small. In the few patients aged 70 or older no survival benefit over docetaxel monotherapy was seen, and in older adults adding angiogenesis inhibition to chemotherapy brings more toxicity without survival benefit.\n**D. Erlotinib.** Erlotinib is among the approved options for second-line therapy or beyond. His tumor has no targetable alteration.\n\nTrap: Docetaxel alone is the nearest miss, but checkpoint inhibitors beat it for overall survival with better tolerability in patients who did not receive immunotherapy first-line.\n\nReference · Hazzard 8e, Ch. 91, p. 1431.",
+    "ref": "Hazzard 8e, Ch. 91, p. 1431",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "91",
+    "chapterTitle": "LUNG CANCER",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 91, p. 1431",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Docetaxel alone.** Docetaxel is an approved second-line option. However, the checkpoint inhibitors were compared with it and showed superior overall survival with better tolerability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nivolumab.** Nivolumab is one of three immune checkpoint inhibitors approved second-line for patients who did not receive immunotherapy first-line. His first-line carboplatin and pemetrexed contained no immunotherapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Docetaxel with ramucirumab.** The survival advantage of this combination over docetaxel monotherapy is relatively small. In the few patients aged 70 or older no survival benefit over docetaxel monotherapy was seen, and in older adults adding angiogenesis inhibition to chemotherapy brings more toxicity without survival benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Erlotinib.** Erlotinib is among the approved options for second-line therapy or beyond. His tumor has no targetable alteration."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For advanced non-small-cell lung cancer in patients who did not receive immunotherapy first-line, checkpoint inhibitors are approved second-line and showed superior overall survival with better tolerability than docetaxel.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Docetaxel alone is the nearest miss, but checkpoint inhibitors beat it for overall survival with better tolerability in patients who did not receive immunotherapy first-line.\n\nReference · Hazzard 8e, Ch. 91, p. 1431."
+      }
+    ]
+  },
+  {
+    "id": "mcq-72ab3ddd4d1a035ff4b825bb",
+    "sourceIndex": 45115,
+    "kind": "practice",
+    "q": "A 76-year-old man began an anti-PD-1 antibody for lung cancer 10 weeks ago. He now has swollen, painful wrists and knuckles with morning stiffness, and he has had no joint treatment yet. Which drug should be started first?",
+    "o": [
+      "Methotrexate",
+      "Prednisone",
+      "Hydroxychloroquine",
+      "Tocilizumab"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rheumatic immune-related adverse events of immune checkpoint inhibitors are most commonly treated with corticosteroids. Management should be transdisciplinary, together with oncology.**\n\n**A. Methotrexate.** Methotrexate is among the immunosuppressive medications preferred only when a rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right if his arthritis had not responded to them.\n**B. Prednisone.** Prednisone is a corticosteroid, the treatment most commonly used for rheumatic immune-related adverse events, and his arthritis began after he started an anti-PD-1 antibody, which is an immune checkpoint inhibitor.\n**C. Hydroxychloroquine.** Hydroxychloroquine is likewise preferred only if the rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right after corticosteroids have failed.\n**D. Tocilizumab.** Tocilizumab, an interleukin-6 receptor (IL-6R) inhibitor, is an anti-interleukin-6 treatment preferred only if corticosteroids fail; it would be right in that case.\n\nTrap: Methotrexate is the nearest miss because it is listed among preferred treatments, but it is used only if the arthritis is unresponsive to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1627–1628",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1627–1628",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Methotrexate.** Methotrexate is among the immunosuppressive medications preferred only when a rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right if his arthritis had not responded to them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prednisone.** Prednisone is a corticosteroid, the treatment most commonly used for rheumatic immune-related adverse events, and his arthritis began after he started an anti-PD-1 antibody, which is an immune checkpoint inhibitor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hydroxychloroquine.** Hydroxychloroquine is likewise preferred only if the rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right after corticosteroids have failed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Tocilizumab.** Tocilizumab, an interleukin-6 receptor (IL-6R) inhibitor, is an anti-interleukin-6 treatment preferred only if corticosteroids fail; it would be right in that case."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rheumatic immune-related adverse events of immune checkpoint inhibitors are most commonly treated with corticosteroids. Management should be transdisciplinary, together with oncology.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Methotrexate is the nearest miss because it is listed among preferred treatments, but it is used only if the arthritis is unresponsive to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b43fa99b09f35d8c1ea9db0e",
+    "sourceIndex": 45116,
+    "kind": "practice",
+    "q": "A 72-year-old woman with primary Sjögren syndrome has had 4 months of worsening dyspnea. Computed tomography shows interstitial pneumonitis, and she now needs oxygen walking across a room. Her joints are not painful. Which drug should be considered?",
+    "o": [
+      "Rituximab",
+      "Azathioprine",
+      "Hydroxychloroquine",
+      "Leflunomide"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rituximab may be considered for severe systemic manifestations of Sjögren syndrome, such as interstitial pneumonitis.**\n\n**A. Rituximab.** Her interstitial pneumonitis is severe, since she needs oxygen walking across a room, and rituximab may be considered for severe systemic manifestations such as interstitial pneumonitis.\n**B. Azathioprine.** For extraglandular disease, azathioprine may be more beneficial than leflunomide or sulfasalazine, so it would be right if her pneumonitis were not severe.\n**C. Hydroxychloroquine.** Hydroxychloroquine should be considered first line for musculoskeletal symptoms; it would be right if she had joint pain.\n**D. Leflunomide.** Leflunomide can be prescribed for musculoskeletal symptoms if hydroxychloroquine is ineffective; it would be right if she had joint pain that did not respond to hydroxychloroquine.\n\nTrap: Azathioprine is the nearest miss, since it may be more beneficial than leflunomide or sulfasalazine for extraglandular disease, but her pneumonitis is severe, the setting in which rituximab may be considered.\n\nReference · Hazzard 8e, Ch. 101, pp. 1623–1624.",
+    "ref": "Hazzard 8e, Ch. 101, pp. 1623–1624",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, pp. 1623–1624",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rituximab.** Her interstitial pneumonitis is severe, since she needs oxygen walking across a room, and rituximab may be considered for severe systemic manifestations such as interstitial pneumonitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Azathioprine.** For extraglandular disease, azathioprine may be more beneficial than leflunomide or sulfasalazine, so it would be right if her pneumonitis were not severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hydroxychloroquine.** Hydroxychloroquine should be considered first line for musculoskeletal symptoms; it would be right if she had joint pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Leflunomide.** Leflunomide can be prescribed for musculoskeletal symptoms if hydroxychloroquine is ineffective; it would be right if she had joint pain that did not respond to hydroxychloroquine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rituximab may be considered for severe systemic manifestations of Sjögren syndrome, such as interstitial pneumonitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Azathioprine is the nearest miss, since it may be more beneficial than leflunomide or sulfasalazine for extraglandular disease, but her pneumonitis is severe, the setting in which rituximab may be considered.\n\nReference · Hazzard 8e, Ch. 101, pp. 1623–1624."
+      }
+    ]
+  },
+  {
+    "id": "mcq-75809868abae22fe86410215",
+    "sourceIndex": 45117,
+    "kind": "practice",
+    "q": "A 78-year-old man has chronic sinus disease and two stable lung nodules, with biopsy-proven granulomatosis with polyangiitis. He has no cough, hemoptysis or hypoxia, and urine sediment is bland. eGFR is 25 from long-standing diabetic kidney disease. Which induction regimen should he receive?",
+    "o": [
+      "Methotrexate with glucocorticoids",
+      "Cyclophosphamide with glucocorticoids",
+      "Azathioprine with glucocorticoids",
+      "Mycophenolate mofetil with glucocorticoids"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In nonsevere granulomatosis with polyangiitis, methotrexate or mycophenolate mofetil together with glucocorticoids may be used to induce remission. Methotrexate is contraindicated in renal insufficiency.**\n\n**A. Methotrexate with glucocorticoids.** Methotrexate is eliminated by the kidney and contraindicated in renal insufficiency, as this increases the risk for toxicity, and his estimated glomerular filtration rate (eGFR) is 25. It would be a suitable choice with preserved kidney function.\n**B. Cyclophosphamide with glucocorticoids.** Cyclophosphamide is rarely, if ever, justified for nonsevere granulomatosis with polyangiitis, and his nodular lung disease has no respiratory compromise. Alveolar hemorrhage or active glomerulonephritis would make the disease severe.\n**C. Azathioprine with glucocorticoids.** Treatment has two phases, induction followed by maintenance, and azathioprine is among the maintenance agents. It would fit once induction has brought remission.\n**D. Mycophenolate mofetil with glucocorticoids.** For disease that is not immediately organ- or life-threatening, this combination may be given to induce and then maintain remission, which leaves it as the option when methotrexate cannot be used.\n\nTrap: The nearest miss is methotrexate with glucocorticoids, the other nonsevere option; his eGFR of 25 means renal insufficiency, which contraindicates it.\n\nReference · Harrison 22e, Ch. 375, pp. 2895, 2898–2899.",
+    "ref": "Harrison 22e, Ch. 375, pp. 2895, 2898–2899",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch375",
+    "chapterTitle": "Harrison 22e ch. 375 – The Vasculitis Syndromes",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 375, pp. 2895, 2898–2899",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Methotrexate with glucocorticoids.** Methotrexate is eliminated by the kidney and contraindicated in renal insufficiency, as this increases the risk for toxicity, and his estimated glomerular filtration rate (eGFR) is 25. It would be a suitable choice with preserved kidney function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cyclophosphamide with glucocorticoids.** Cyclophosphamide is rarely, if ever, justified for nonsevere granulomatosis with polyangiitis, and his nodular lung disease has no respiratory compromise. Alveolar hemorrhage or active glomerulonephritis would make the disease severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Azathioprine with glucocorticoids.** Treatment has two phases, induction followed by maintenance, and azathioprine is among the maintenance agents. It would fit once induction has brought remission."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mycophenolate mofetil with glucocorticoids.** For disease that is not immediately organ- or life-threatening, this combination may be given to induce and then maintain remission, which leaves it as the option when methotrexate cannot be used."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In nonsevere granulomatosis with polyangiitis, methotrexate or mycophenolate mofetil together with glucocorticoids may be used to induce remission. Methotrexate is contraindicated in renal insufficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The nearest miss is methotrexate with glucocorticoids, the other nonsevere option; his eGFR of 25 means renal insufficiency, which contraindicates it.\n\nReference · Harrison 22e, Ch. 375, pp. 2895, 2898–2899."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e3dc4c9a4ee8d9529014b5b8",
+    "sourceIndex": 45118,
+    "kind": "practice",
+    "q": "A 78-year-old woman with acute leukemia is about to start chemotherapy expected to cause prolonged neutropenia. She has a chronic cough, and tuberculosis testing is negative. Which room is most appropriate?",
+    "o": [
+      "Positive-pressure room with high-efficiency filtered air",
+      "Negative-pressure room with high-efficiency filtered exhaust",
+      "Single room with contact precautions",
+      "Single room with standard precautions"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Patients who will experience prolonged neutropenia during treatment of leukemia require protective isolation rooms with positive-pressure, high-efficiency particulate air (HEPA)-filtered airflow and sealed seams to repel mold spores.**\n\n**A. Positive-pressure room with high-efficiency filtered air.** Some immunocompromised hospitalized patients are highly susceptible to nosocomial mold infections, which are usually acquired through inhalation, and her chemotherapy will cause prolonged neutropenia.\n**B. Negative-pressure room with high-efficiency filtered exhaust.** Negative airflow with HEPA filtration is used at hospital construction sites to minimize leakage of particles containing mold spores into patient care areas. She needs a protective isolation room with positive-pressure airflow.\n**C. Single room with contact precautions.** Contact precautions are followed strictly for a colonized or infected patient. She requires a protective isolation room because of prolonged neutropenia.\n**D. Single room with standard precautions.** Patients who will experience prolonged neutropenia during treatment of leukemia require protective isolation rooms, which this room is not.\n\nTrap: Negative-pressure room with high-efficiency filtered exhaust is tempting, but her need is a protective isolation room with positive-pressure airflow.\n\nReference · Harrison 22e, Ch. 147, p. 1150.",
+    "ref": "Harrison 22e, Ch. 147, p. 1150",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch147",
+    "chapterTitle": "Harrison 22e ch. 147 – Infections Acquired in Health Care Facilities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 147, p. 1150",
+      "outcome": "VERIFIED",
+      "release": "v941"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Positive-pressure room with high-efficiency filtered air.** Some immunocompromised hospitalized patients are highly susceptible to nosocomial mold infections, which are usually acquired through inhalation, and her chemotherapy will cause prolonged neutropenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Negative-pressure room with high-efficiency filtered exhaust.** Negative airflow with HEPA filtration is used at hospital construction sites to minimize leakage of particles containing mold spores into patient care areas. She needs a protective isolation room with positive-pressure airflow."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Single room with contact precautions.** Contact precautions are followed strictly for a colonized or infected patient. She requires a protective isolation room because of prolonged neutropenia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Single room with standard precautions.** Patients who will experience prolonged neutropenia during treatment of leukemia require protective isolation rooms, which this room is not."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients who will experience prolonged neutropenia during treatment of leukemia require protective isolation rooms with positive-pressure, high-efficiency particulate air (HEPA)-filtered airflow and sealed seams to repel mold spores.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Negative-pressure room with high-efficiency filtered exhaust is tempting, but her need is a protective isolation room with positive-pressure airflow.\n\nReference · Harrison 22e, Ch. 147, p. 1150."
+      }
+    ]
   }
 ]
