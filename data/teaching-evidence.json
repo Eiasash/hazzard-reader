@@ -241087,12 +241087,6 @@
       "firstSix": "At exercise testing isolated ventricular ectopic",
       "sha256": "ae8ea0c0ea1bd5f928132cb805a94a733975ff173110d295e0e52893c1535c5e"
     },
-    "study/107s/row/3973ae45845b4148f2d7@3973ae45845b4148f2d7862528b7c04b4ee6153a0c625878f78d30fa7cd034e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1722",
-      "firstSix": "The protease inhibitors are particularly problematic",
-      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
-    },
     "study/107s/sentence/6c72288a36620d5e6308@6c72288a36620d5e6308bf542ac0c2d4626d7da69f19de2caf0393ede06aae9a": {
       "source": "Hazzard 8e",
       "locator": "p. 1728",
@@ -252540,6 +252534,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/107s/row/e4d61ac91e3257e58171@e4d61ac91e3257e58171727c32ed96124d38f841634b3606f1ed3005076c738a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1722",
+      "firstSix": "The protease inhibitors are particularly problematic",
+      "sha256": "6cfdb11a6285c8e90ca1a3a10a6420c7690952ae53355c9f332e49d569b0f027"
     }
   },
   "corrections": {
@@ -256481,7 +256481,7 @@
     },
     "study/107s": {
       "issue": "hazzard-study#ch107",
-      "change": "d8ab95bbceeea7fb852bc711fbfd5d02a9b03d43f80e06464180cd4c66d7b703"
+      "change": "57f3c4dfcaf1c155207ae1893266569cfb836403dc333c1bea50f76ccebabb6b"
     },
     "study/11s": {
       "issue": "r4-guide#89",
