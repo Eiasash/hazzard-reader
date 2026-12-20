@@ -709360,5 +709360,3565 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-2c6f5ce47ff52aa0b2ec34b3",
+    "sourceIndex": 44414,
+    "kind": "practice",
+    "q": "An independent 79-year-old man with known aortic stenosis calls himself well. He now pauses halfway up one flight of stairs until chest pressure eases. Peak aortic velocity is 4.4 m/s and ejection fraction 60%. Coronary angiography shows minor plaque. Which statement best describes his situation?",
+    "o": [
+      "Surveillance echocardiography is adequate care for him now",
+      "Coronary narrowing is the main source of his chest pressure",
+      "Exercise testing is contraindicated for him at present",
+      "His expected survival matches that of men of his own age"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**His chest pressure on the stairs is angina from severe aortic stenosis, so he is symptomatic. Exercise testing is then contraindicated, and valve replacement should be considered.**\n\n**A. Surveillance echocardiography is adequate care for him now.** Routine echocardiographic follow-up suits severe stenosis while a patient is truly free of symptoms. His angina on the stairs instead calls for referral for possible valve replacement.\n**B. Coronary narrowing is the main source of his chest pressure.** His angiogram shows minor plaque, and aortic stenosis can cause angina without significant coronary disease. The likely mechanism is subendocardial ischemia, with high oxygen demand in the thickened ventricle and reduced coronary flow reserve.\n**C. Exercise testing is contraindicated for him at present.** A peak velocity above 4 m/s marks severe stenosis, and his chest pressure shows that it is symptomatic. Exercising such a patient carries a high risk of severe hemodynamic compromise.\n**D. His expected survival matches that of men of his own age.** This applies to aortic stenosis without symptoms. Survival declines significantly once symptoms such as his angina develop.\n\nTrap: Surveillance echocardiography is adequate care for him now may seem right because he calls himself well and his ejection fraction is 60%, but his pause for chest pressure is a symptom.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1150–1152",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1150–1152",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surveillance echocardiography is adequate care for him now.** Routine echocardiographic follow-up suits severe stenosis while a patient is truly free of symptoms. His angina on the stairs instead calls for referral for possible valve replacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Coronary narrowing is the main source of his chest pressure.** His angiogram shows minor plaque, and aortic stenosis can cause angina without significant coronary disease. The likely mechanism is subendocardial ischemia, with high oxygen demand in the thickened ventricle and reduced coronary flow reserve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exercise testing is contraindicated for him at present.** A peak velocity above 4 m/s marks severe stenosis, and his chest pressure shows that it is symptomatic. Exercising such a patient carries a high risk of severe hemodynamic compromise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His expected survival matches that of men of his own age.** This applies to aortic stenosis without symptoms. Survival declines significantly once symptoms such as his angina develop."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His chest pressure on the stairs is angina from severe aortic stenosis, so he is symptomatic. Exercise testing is then contraindicated, and valve replacement should be considered.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Surveillance echocardiography is adequate care for him now may seem right because he calls himself well and his ejection fraction is 60%, but his pause for chest pressure is a symptom.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152"
+      }
+    ]
+  },
+  {
+    "id": "mcq-ed44760d42dc25eb37a63384",
+    "sourceIndex": 44415,
+    "kind": "practice",
+    "q": "An independent 82-year-old man on catheter hemodialysis has fever and sudden breathlessness. Blood pressure is 80/42 mm Hg, his limbs are cold and his lungs are congested. Echocardiography shows severe aortic regurgitation with a large mobile vegetation. He wants full treatment. What is the most appropriate next step?",
+    "o": [
+      "Valve replacement after the antibiotic course",
+      "Emergency surgical replacement of the valve",
+      "Vasodilator therapy with repeat echocardiography",
+      "Cardiac catheterization before a surgical decision"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute aortic regurgitation causing shock and lung congestion is a surgical emergency. Endocarditis as its cause does not make the failing circulation safe to manage by waiting.**\n\n**A. Valve replacement after the antibiotic course.** Waiting for the course to end leaves an acute severe leak uncorrected while he is already in shock. A later date might be weighed if he were hemodynamically stable without heart failure.\n**B. Emergency surgical replacement of the valve.** His sudden breathlessness, low blood pressure, cold limbs and congested lungs show that the infected, leaking valve has caused circulatory failure, which calls for surgery now.\n**C. Vasodilator therapy with repeat echocardiography.** Vasodilators are the medical treatment for aortic regurgitation, mainly relevant to chronic disease without an indication for surgery. His acute leak with shock and congestion needs mechanical correction.\n**D. Cardiac catheterization before a surgical decision.** A large mobile aortic vegetation contraindicates catheterization. It is otherwise routine when a patient is being evaluated for aortic valve replacement.\n\nTrap: Valve replacement after the antibiotic course is tempting because the infection is still active, but shock from acute regurgitation makes surgery an emergency.\n\nReference · Hazzard 8e, Ch. 75, pp. 1153–1154.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1153–1154",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1153–1154",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Valve replacement after the antibiotic course.** Waiting for the course to end leaves an acute severe leak uncorrected while he is already in shock. A later date might be weighed if he were hemodynamically stable without heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Emergency surgical replacement of the valve.** His sudden breathlessness, low blood pressure, cold limbs and congested lungs show that the infected, leaking valve has caused circulatory failure, which calls for surgery now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Vasodilator therapy with repeat echocardiography.** Vasodilators are the medical treatment for aortic regurgitation, mainly relevant to chronic disease without an indication for surgery. His acute leak with shock and congestion needs mechanical correction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiac catheterization before a surgical decision.** A large mobile aortic vegetation contraindicates catheterization. It is otherwise routine when a patient is being evaluated for aortic valve replacement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute aortic regurgitation causing shock and lung congestion is a surgical emergency. Endocarditis as its cause does not make the failing circulation safe to manage by waiting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Valve replacement after the antibiotic course is tempting because the infection is still active, but shock from acute regurgitation makes surgery an emergency.\n\nReference · Hazzard 8e, Ch. 75, pp. 1153–1154."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3c1b495b3743473e9107cc2b",
+    "sourceIndex": 44416,
+    "kind": "practice",
+    "q": "A 78-year-old man with calcific aortic stenosis develops chest pressure when walking uphill, easing with rest. He is in sinus rhythm. Echocardiography shows valve area 1.3 cm², peak velocity 3.4 m/s, mean gradient 29 mm Hg and ejection fraction 62%. What is the most appropriate next step?",
+    "o": [
+      "Coronary angiography",
+      "Ambulatory rhythm monitoring",
+      "Referral for aortic valve replacement",
+      "Repeat echocardiography in 1 to 2 years"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Exertional angina with only moderate aortic stenosis calls for a search for coronary disease before the symptom is attributed to the valve.**\n\n**A. Coronary angiography.** Angina in aortic stenosis may come from coexisting coronary artery disease, which needs to be tested when the valve is only moderately narrowed. If coronary bypass surgery were then needed, replacing a moderately stenotic valve at the same operation is accepted practice.\n**B. Ambulatory rhythm monitoring.** Arrhythmia can cause syncope in aortic stenosis, but his complaint is exertional chest pressure that eases with rest. Monitoring would be more relevant to unexplained fainting spells.\n**C. Referral for aortic valve replacement.** His valve area, velocity and gradient are all in the moderate range, whereas replacement for symptoms applies to severe stenosis. A valve area below 1.0 cm² with matching high flow velocity and gradient would favor this referral.\n**D. Repeat echocardiography in 1 to 2 years.** This interval suits monitoring of moderate stenosis in a stable patient. His new exertional chest pressure needs evaluation now.\n\nTrap: Referral for aortic valve replacement is tempting once symptoms appear, but his valve measurements show moderate rather than severe stenosis.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1150–1152",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1150–1152",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Coronary angiography.** Angina in aortic stenosis may come from coexisting coronary artery disease, which needs to be tested when the valve is only moderately narrowed. If coronary bypass surgery were then needed, replacing a moderately stenotic valve at the same operation is accepted practice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ambulatory rhythm monitoring.** Arrhythmia can cause syncope in aortic stenosis, but his complaint is exertional chest pressure that eases with rest. Monitoring would be more relevant to unexplained fainting spells."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Referral for aortic valve replacement.** His valve area, velocity and gradient are all in the moderate range, whereas replacement for symptoms applies to severe stenosis. A valve area below 1.0 cm² with matching high flow velocity and gradient would favor this referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat echocardiography in 1 to 2 years.** This interval suits monitoring of moderate stenosis in a stable patient. His new exertional chest pressure needs evaluation now."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Exertional angina with only moderate aortic stenosis calls for a search for coronary disease before the symptom is attributed to the valve.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referral for aortic valve replacement is tempting once symptoms appear, but his valve measurements show moderate rather than severe stenosis.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6573ea7837d3577e1b84bac1",
+    "sourceIndex": 44417,
+    "kind": "practice",
+    "q": "An 83-year-old woman with a bovine pericardial aortic valve needs scaling below the gum line. Her chart lists penicillin allergy from a childhood rash, but last winter she completed a week of co-amoxiclav uneventfully. She takes her tablets unaided. What is the best preparation for the visit?",
+    "o": [
+      "Oral cephalexin 2 g one hour beforehand",
+      "Intravenous ampicillin 2 g thirty minutes beforehand",
+      "Oral amoxicillin 2 g one hour beforehand",
+      "Dental treatment with no antibiotic beforehand"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A prosthetic valve and work below the gum line call for antibiotic prophylaxis. Her uneventful recent co-amoxiclav course supports using the standard drug despite the allergy label.**\n\n**A. Oral cephalexin 2 g one hour beforehand.** This is an alternative for penicillin allergy, and it would fit if last winter's course had brought on a rash.\n**B. Intravenous ampicillin 2 g thirty minutes beforehand.** This route is for a patient unable to take oral medicines, whereas she takes her tablets unaided.\n**C. Oral amoxicillin 2 g one hour beforehand.** Her tissue valve counts as prosthetic and scaling manipulates the gums, while co-amoxiclav, which contains amoxicillin, caused her no trouble.\n**D. Dental treatment with no antibiotic beforehand.** Bioprosthetic valves need cover for gingival manipulation; omitting it would suit a nondental procedure without active infection.\n\nTrap: Oral cephalexin 2 g one hour beforehand looks appropriate because her chart records penicillin allergy, but she has since completed a penicillin-containing course uneventfully.\n\nReference · Hazzard 8e, Ch. 75, p. 1161",
+    "ref": "Hazzard 8e, Ch. 75, p. 1161",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, p. 1161",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral cephalexin 2 g one hour beforehand.** This is an alternative for penicillin allergy, and it would fit if last winter's course had brought on a rash."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous ampicillin 2 g thirty minutes beforehand.** This route is for a patient unable to take oral medicines, whereas she takes her tablets unaided."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral amoxicillin 2 g one hour beforehand.** Her tissue valve counts as prosthetic and scaling manipulates the gums, while co-amoxiclav, which contains amoxicillin, caused her no trouble."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dental treatment with no antibiotic beforehand.** Bioprosthetic valves need cover for gingival manipulation; omitting it would suit a nondental procedure without active infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A prosthetic valve and work below the gum line call for antibiotic prophylaxis. Her uneventful recent co-amoxiclav course supports using the standard drug despite the allergy label.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral cephalexin 2 g one hour beforehand looks appropriate because her chart records penicillin allergy, but she has since completed a penicillin-containing course uneventfully.\n\nReference · Hazzard 8e, Ch. 75, p. 1161"
+      }
+    ]
+  },
+  {
+    "id": "mcq-4c9402d900c63d16aafb3641",
+    "sourceIndex": 44418,
+    "kind": "practice",
+    "q": "A 76-year-old woman with long-standing hypertension has had stable chest pressure on hills for 5 months. She walks briskly daily. Resting electrocardiogram shows high left precordial voltage with downsloping lateral ST depression and T-wave inversion. Estimated probability of coronary disease is 50%. What is the most appropriate next test?",
+    "o": [
+      "Exercise electrocardiography",
+      "Exercise echocardiography",
+      "Adenosine perfusion imaging",
+      "Invasive coronary angiography"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A resting tracing showing left ventricular hypertrophy with strain calls for stress imaging. Because she can walk and her probability of coronary disease is intermediate, exercise echocardiography is the appropriate test.**\n\n**A. Exercise electrocardiography.** Her high voltage with resting ST depression and T-wave inversion indicates left ventricular hypertrophy with strain, which calls for added imaging. This test would be the first strategy if her baseline tracing were normal.\n**B. Exercise echocardiography.** She can exercise, and adding imaging improves diagnostic accuracy beyond the stress tracing alone while showing the location and extent of coronary disease.\n**C. Adenosine perfusion imaging.** A drug stressor is an alternative for patients who cannot exercise, but she walks briskly every day. It would suit her if disability prevented exercise testing.\n**D. Invasive coronary angiography.** A probability of 50% is intermediate, where stress testing has its greatest effect on decisions. Direct catheterization would be considered with a high pretest probability if revascularization were an appropriate option.\n\nTrap: Exercise electrocardiography is tempting because she walks well and her symptoms are stable, but her abnormal resting tracing requires imaging.\n\nReference · Hazzard 8e, Ch. 74, pp. 1137–1138.",
+    "ref": "Hazzard 8e, Ch. 74, pp. 1137–1138",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "74",
+    "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 74, pp. 1137–1138",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Exercise electrocardiography.** Her high voltage with resting ST depression and T-wave inversion indicates left ventricular hypertrophy with strain, which calls for added imaging. This test would be the first strategy if her baseline tracing were normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exercise echocardiography.** She can exercise, and adding imaging improves diagnostic accuracy beyond the stress tracing alone while showing the location and extent of coronary disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Adenosine perfusion imaging.** A drug stressor is an alternative for patients who cannot exercise, but she walks briskly every day. It would suit her if disability prevented exercise testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Invasive coronary angiography.** A probability of 50% is intermediate, where stress testing has its greatest effect on decisions. Direct catheterization would be considered with a high pretest probability if revascularization were an appropriate option."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A resting tracing showing left ventricular hypertrophy with strain calls for stress imaging. Because she can walk and her probability of coronary disease is intermediate, exercise echocardiography is the appropriate test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Exercise electrocardiography is tempting because she walks well and her symptoms are stable, but her abnormal resting tracing requires imaging.\n\nReference · Hazzard 8e, Ch. 74, pp. 1137–1138."
+      }
+    ]
+  },
+  {
+    "id": "mcq-486e2639e96c16027870ada2",
+    "sourceIndex": 44419,
+    "kind": "practice",
+    "q": "An 84-year-old woman with hypertensive heart disease has had chest tightness and palpitations for four hours. Electrocardiography shows atrial fibrillation at 135 per minute. High-sensitivity troponin is 48 ng/L on arrival and 50 ng/L three hours later (upper reference limit 14). What best explains the troponin results?",
+    "o": [
+      "Type 2 myocardial infarction",
+      "Acute myocarditis",
+      "Type 1 myocardial infarction",
+      "Chronic myocardial injury"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A raised troponin that neither rises nor falls significantly on serial testing points to chronic myocardial injury, even when chest symptoms accompany a rapid rhythm.**\n\n**A. Type 2 myocardial infarction.** Her rapid rhythm makes this tempting, but infarction requires a rising or falling troponin; a significant rise from ischemia provoked by this tachycardia would support it.\n**B. Acute myocarditis.** Myocarditis can produce acute myocardial injury, which would show a changing concentration rather than two nearly identical values.\n**C. Type 1 myocardial infarction.** Chest tightness with a raised troponin is not enough for this diagnosis, because her results lack the required rise or fall.\n**D. Chronic myocardial injury.** Her values of 48 and 50 ng/L both exceed the limit of 14 but are essentially unchanged over three hours, which fits persistent elevation from underlying structural heart disease.\n\nTrap: Type 2 myocardial infarction is tempting with a heart rate of 135 per minute, but her troponin shows no significant rise or fall.\n\nReference · Harrison 22e, Ch. 15, p. 107.",
+    "ref": "Harrison 22e, Ch. 15, p. 107",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch15",
+    "chapterTitle": "Harrison 22e ch. 15 – Chest Discomfort",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 15, p. 107",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Type 2 myocardial infarction.** Her rapid rhythm makes this tempting, but infarction requires a rising or falling troponin; a significant rise from ischemia provoked by this tachycardia would support it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute myocarditis.** Myocarditis can produce acute myocardial injury, which would show a changing concentration rather than two nearly identical values."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Type 1 myocardial infarction.** Chest tightness with a raised troponin is not enough for this diagnosis, because her results lack the required rise or fall."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic myocardial injury.** Her values of 48 and 50 ng/L both exceed the limit of 14 but are essentially unchanged over three hours, which fits persistent elevation from underlying structural heart disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A raised troponin that neither rises nor falls significantly on serial testing points to chronic myocardial injury, even when chest symptoms accompany a rapid rhythm.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Type 2 myocardial infarction is tempting with a heart rate of 135 per minute, but her troponin shows no significant rise or fall.\n\nReference · Harrison 22e, Ch. 15, p. 107."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b9bb0f3cf7824f9f9f9d6a33",
+    "sourceIndex": 44420,
+    "kind": "practice",
+    "q": "An 84-year-old woman develops retrosternal pressure two days after hip fracture repair. Hemoglobin is 7.1 g/dL. Electrocardiography shows new lateral repolarization changes. High-sensitivity troponin rises from 32 to 240 ng/L (upper limit 14). What is the most likely diagnosis?",
+    "o": [
+      "Myocardial infarction from coronary thrombosis",
+      "Reversible ischemia from coronary thrombosis",
+      "Myocardial infarction from supply–demand imbalance",
+      "Reversible ischemia from supply–demand imbalance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Ischemia with acute myocardial injury in a markedly anemic patient points to infarction from failed oxygen delivery (type 2), rather than from an acute coronary clot.**\n\n**A. Myocardial infarction from coronary thrombosis.** This type 1 infarction is the main alternative, but her hemoglobin of 7.1 g/dL gives a clear reason for inadequate oxygen delivery. It would be the better choice with the same pain and troponin rise and a normal hemoglobin.\n**B. Reversible ischemia from coronary thrombosis.** Thrombotic ischemia without detectable acute injury is unstable angina, whereas her troponin climbs from 32 to 240 ng/L. A normal hemoglobin with troponin remaining below the upper limit would favor this choice.\n**C. Myocardial infarction from supply–demand imbalance.** Her rising troponin shows acute injury, and the chest pressure with new tracing changes indicates ischemia. Anemia lowers the oxygen carried to the heart muscle, so supply fails to meet its needs.\n**D. Reversible ischemia from supply–demand imbalance.** Anemia can provoke unstable ischemic symptoms, but her troponin rise shows that myocardial injury has occurred. This would fit the same anemia without detectable acute injury.\n\nTrap: Myocardial infarction from coronary thrombosis is tempting with new tracing changes and a rising troponin, but the hemoglobin of 7.1 g/dL points to an imbalance between oxygen supply and demand.\n\nReference · Harrison 22e, Ch. 15, p. 102.",
+    "ref": "Harrison 22e, Ch. 15, p. 102",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch15",
+    "chapterTitle": "Harrison 22e ch. 15 – Chest Discomfort",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 15, p. 102",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Myocardial infarction from coronary thrombosis.** This type 1 infarction is the main alternative, but her hemoglobin of 7.1 g/dL gives a clear reason for inadequate oxygen delivery. It would be the better choice with the same pain and troponin rise and a normal hemoglobin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reversible ischemia from coronary thrombosis.** Thrombotic ischemia without detectable acute injury is unstable angina, whereas her troponin climbs from 32 to 240 ng/L. A normal hemoglobin with troponin remaining below the upper limit would favor this choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Myocardial infarction from supply–demand imbalance.** Her rising troponin shows acute injury, and the chest pressure with new tracing changes indicates ischemia. Anemia lowers the oxygen carried to the heart muscle, so supply fails to meet its needs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reversible ischemia from supply–demand imbalance.** Anemia can provoke unstable ischemic symptoms, but her troponin rise shows that myocardial injury has occurred. This would fit the same anemia without detectable acute injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ischemia with acute myocardial injury in a markedly anemic patient points to infarction from failed oxygen delivery (type 2), rather than from an acute coronary clot.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Myocardial infarction from coronary thrombosis is tempting with new tracing changes and a rising troponin, but the hemoglobin of 7.1 g/dL points to an imbalance between oxygen supply and demand.\n\nReference · Harrison 22e, Ch. 15, p. 102."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d9da822e1184f65d61be2ecf",
+    "sourceIndex": 44421,
+    "kind": "practice",
+    "q": "An 82-year-old woman with an anterior ST-segment elevation myocardial infarction develops blood pressure 84/52 mm Hg and sinus tachycardia. Catheter measurements show left ventricular filling pressure of 10 mm Hg and cardiac index of 1.9 L/min/m². Which statement best describes her initial treatment?",
+    "o": [
+      "Her low cardiac index calls first for a vasopressor infusion",
+      "Her rapid heart rate calls first for a beta blocker",
+      "Her poor forward flow calls first for intravenous fluid",
+      "Her anterior infarct calls first for intravenous furosemide"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**After infarction, hypotension with a reduced cardiac index and a left ventricular filling pressure below 15 mm Hg may respond to volume expansion. Cautious fluid comes before more vigorous therapy.**\n\n**A. Her low cardiac index calls first for a vasopressor infusion.** Her index is reduced, but the low filling pressure points to inadequate filling, which should be corrected first. More vigorous support would be considered if hypotension persisted after filling had been restored.\n**B. Her rapid heart rate calls first for a beta blocker.** A beta blocker suits sinus tachycardia from sympathetic overstimulation, as in a hyperdynamic state. Her cardiac output is low, so the cause of the fast rate should be treated first.\n**C. Her poor forward flow calls first for intravenous fluid.** Her filling pressure of 10 mm Hg with a cardiac index of 1.9 L/min/m² is the pattern that may respond to volume. Fluid is given cautiously while oxygenation is monitored continuously.\n**D. Her anterior infarct calls first for intravenous furosemide.** A loop diuretic lowers filling pressure, which is already low in her case. Diuresis usually helps when filling pressure is above 22 mm Hg and cardiac index is normal.\n\nTrap: Her low cardiac index calls first for a vasopressor infusion is tempting because both her pressure and output are low, but a filling pressure of 10 mm Hg means that volume should be restored first.\n\nReference · Harrison 22e, Ch. 286, pp. 2123–2124.",
+    "ref": "Harrison 22e, Ch. 286, pp. 2123–2124",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 286, pp. 2123–2124",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her low cardiac index calls first for a vasopressor infusion.** Her index is reduced, but the low filling pressure points to inadequate filling, which should be corrected first. More vigorous support would be considered if hypotension persisted after filling had been restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her rapid heart rate calls first for a beta blocker.** A beta blocker suits sinus tachycardia from sympathetic overstimulation, as in a hyperdynamic state. Her cardiac output is low, so the cause of the fast rate should be treated first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her poor forward flow calls first for intravenous fluid.** Her filling pressure of 10 mm Hg with a cardiac index of 1.9 L/min/m² is the pattern that may respond to volume. Fluid is given cautiously while oxygenation is monitored continuously."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her anterior infarct calls first for intravenous furosemide.** A loop diuretic lowers filling pressure, which is already low in her case. Diuresis usually helps when filling pressure is above 22 mm Hg and cardiac index is normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After infarction, hypotension with a reduced cardiac index and a left ventricular filling pressure below 15 mm Hg may respond to volume expansion. Cautious fluid comes before more vigorous therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her low cardiac index calls first for a vasopressor infusion is tempting because both her pressure and output are low, but a filling pressure of 10 mm Hg means that volume should be restored first.\n\nReference · Harrison 22e, Ch. 286, pp. 2123–2124."
+      }
+    ]
+  },
+  {
+    "id": "mcq-162a023de500309c27f979f7",
+    "sourceIndex": 44422,
+    "kind": "practice",
+    "q": "An 80-year-old woman, three days after anterior ST-elevation myocardial infarction, has sharp pain spreading to the left trapezius and a friction rub. Blood pressure is 128/74 mm Hg. She receives therapeutic enoxaparin. Echocardiography shows a small pericardial effusion and a mobile mass at the akinetic apex. What is the best plan?",
+    "o": [
+      "Suspend enoxaparin until the friction rub resolves",
+      "Drain the effusion before giving further enoxaparin",
+      "Continue enoxaparin at the current full dose",
+      "Continue enoxaparin at a lower preventive dose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A demonstrated left ventricular thrombus is a compelling indication for anticoagulation, so full treatment continues although post-infarction pericarditis would otherwise argue against it.**\n\n**A. Suspend enoxaparin until the friction rub resolves.** Anticoagulants can cause tamponade in acute pericarditis, so withholding them would fit if her apex held no thrombus and there were no other compelling indication. Here, stopping would leave a mobile thrombus untreated.\n**B. Drain the effusion before giving further enoxaparin.** Her effusion is small and her blood pressure is preserved, so tamponade is not the present problem. Drainage would become relevant if accumulating fluid were compromising her circulation.\n**C. Continue enoxaparin at the current full dose.** The mobile mass at her akinetic apex is a mural thrombus, and systemic anticoagulation appears to markedly lower the risk of embolism from it. This outweighs the concern raised by her pericarditis, while she is watched for tamponade.\n**D. Continue enoxaparin at a lower preventive dose.** A mural thrombus calls for full therapeutic anticoagulation, which a preventive dose does not provide. A lower dose might suit a patient needing protection against venous thrombosis alone, without a ventricular clot or pericarditis.\n\nTrap: Suspend enoxaparin until the friction rub resolves is the usual caution in post-infarction pericarditis, but the thrombus at her apex is a compelling reason to keep anticoagulating.\n\nReference · Harrison 22e, Ch. 286, pp. 2121, 2125.",
+    "ref": "Harrison 22e, Ch. 286, pp. 2121, 2125",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 286, pp. 2121, 2125",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Suspend enoxaparin until the friction rub resolves.** Anticoagulants can cause tamponade in acute pericarditis, so withholding them would fit if her apex held no thrombus and there were no other compelling indication. Here, stopping would leave a mobile thrombus untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Drain the effusion before giving further enoxaparin.** Her effusion is small and her blood pressure is preserved, so tamponade is not the present problem. Drainage would become relevant if accumulating fluid were compromising her circulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue enoxaparin at the current full dose.** The mobile mass at her akinetic apex is a mural thrombus, and systemic anticoagulation appears to markedly lower the risk of embolism from it. This outweighs the concern raised by her pericarditis, while she is watched for tamponade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue enoxaparin at a lower preventive dose.** A mural thrombus calls for full therapeutic anticoagulation, which a preventive dose does not provide. A lower dose might suit a patient needing protection against venous thrombosis alone, without a ventricular clot or pericarditis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A demonstrated left ventricular thrombus is a compelling indication for anticoagulation, so full treatment continues although post-infarction pericarditis would otherwise argue against it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Suspend enoxaparin until the friction rub resolves is the usual caution in post-infarction pericarditis, but the thrombus at her apex is a compelling reason to keep anticoagulating.\n\nReference · Harrison 22e, Ch. 286, pp. 2121, 2125."
+      }
+    ]
+  },
+  {
+    "id": "mcq-be21d837141e482a5b5c4d04",
+    "sourceIndex": 44423,
+    "kind": "practice",
+    "q": "An 84-year-old woman who barely ate for weeks is admitted and starts tube feeding with high-dose daily thiamine. Echocardiography on admission is normal. Three days later she is breathless, with new global left ventricular dysfunction. Which treatment targets the most likely cause?",
+    "o": [
+      "Calcium repletion",
+      "Additional thiamine",
+      "Selenium supplementation",
+      "Phosphate replacement"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**New heart failure in early refeeding after prolonged starvation should raise suspicion of low phosphate. Treatment is aimed at restoring it.**\n\n**A. Calcium repletion.** Calcium deficiency causes severe heart failure when it is chronic, as with hypoparathyroidism or intestinal dysfunction, whereas her ventricle was normal days ago. It would fit long-standing failure with low calcium after neck surgery had damaged the parathyroid glands.\n**B. Additional thiamine.** She is already receiving high-dose thiamine, which makes this deficiency a less likely explanation for the new dysfunction. It would be the choice if she had been fed without it, particularly with vasodilation and high-output failure.\n**C. Selenium supplementation.** Selenium deficiency can cause cardiomyopathy, but dysfunction appearing within days of renewed feeding points to phosphate instead. It would fit a cardiomyopathy accompanied by a documented low selenium level.\n**D. Phosphate replacement.** Low phosphate can develop in early refeeding, and phosphate is needed for efficient energy transfer. Her ventricle weakened three days after feeding began, so phosphate should be measured and replaced.\n\nTrap: Additional thiamine is tempting because poor intake with heart failure suggests beriberi, but she is already receiving high-dose thiamine.\n\nReference · Harrison 22e, Ch. 269, p. 2018.",
+    "ref": "Harrison 22e, Ch. 269, p. 2018",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch269",
+    "chapterTitle": "Harrison 22e ch. 269 – Dilated Cardiomyopathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 269, p. 2018",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Calcium repletion.** Calcium deficiency causes severe heart failure when it is chronic, as with hypoparathyroidism or intestinal dysfunction, whereas her ventricle was normal days ago. It would fit long-standing failure with low calcium after neck surgery had damaged the parathyroid glands."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Additional thiamine.** She is already receiving high-dose thiamine, which makes this deficiency a less likely explanation for the new dysfunction. It would be the choice if she had been fed without it, particularly with vasodilation and high-output failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Selenium supplementation.** Selenium deficiency can cause cardiomyopathy, but dysfunction appearing within days of renewed feeding points to phosphate instead. It would fit a cardiomyopathy accompanied by a documented low selenium level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Phosphate replacement.** Low phosphate can develop in early refeeding, and phosphate is needed for efficient energy transfer. Her ventricle weakened three days after feeding began, so phosphate should be measured and replaced."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New heart failure in early refeeding after prolonged starvation should raise suspicion of low phosphate. Treatment is aimed at restoring it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Additional thiamine is tempting because poor intake with heart failure suggests beriberi, but she is already receiving high-dose thiamine.\n\nReference · Harrison 22e, Ch. 269, p. 2018."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f6207d68539193ecb96cea35",
+    "sourceIndex": 44424,
+    "kind": "practice",
+    "q": "An 83-year-old man with atrial fibrillation on uninterrupted apixaban, heart failure and colon cancer resected 9 years ago has 5 hours of sudden, severe abdominal pain. For 7 months, meals brought on cramps and he lost weight. Blood pressure is 146/84 mm Hg; the abdomen is soft. Which statement best describes the likely cause?",
+    "o": [
+      "His heart rhythm favors a clot carried from heart to artery",
+      "His pain on eating favors a clot formed on a narrowed artery",
+      "His heart failure favors artery spasm from poor blood flow",
+      "His past bowel cancer favors a clot in the intestinal veins"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Months of pain after meals with weight loss indicate already narrowed intestinal arteries. New severe pain on that background points to thrombosis at a narrowing, despite his atrial fibrillation.**\n\n**A. His heart rhythm favors a clot carried from heart to artery.** Atrial fibrillation does predispose to embolism, but he has taken apixaban without interruption and had months of meal-related symptoms first. An embolus would be more likely without that history and with his anticoagulant stopped.\n**B. His pain on eating favors a clot formed on a narrowed artery.** Seven months of cramps after meals with weight loss fit chronic mesenteric ischemia. His sudden severe pain now fits acute thrombosis on that existing atherosclerosis.\n**C. His heart failure favors artery spasm from poor blood flow.** Heart failure raises the risk of nonocclusive ischemia, but this follows acute circulatory instability and his blood pressure is 146/84 mm Hg. It would be the leading cause if the pain had begun during shock.\n**D. His past bowel cancer favors a clot in the intestinal veins.** Malignancy can lead to mesenteric venous thrombosis, but his cancer was resected 9 years ago and his earlier symptoms point to arterial disease. An active cancer without that meal-related history would make a venous clot more plausible.\n\nTrap: His heart rhythm favors a clot carried from heart to artery is tempting because atrial fibrillation is a recognized source of emboli, but 7 months of pain after meals point to an artery that was already narrowed.\n\nReference · Harrison 22e, Ch. 340, pp. 2587–2588.",
+    "ref": "Harrison 22e, Ch. 340, pp. 2587–2588",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch340",
+    "chapterTitle": "Harrison 22e ch. 340 – Mesenteric Vascular Insufficiency",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 340, pp. 2587–2588",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His heart rhythm favors a clot carried from heart to artery.** Atrial fibrillation does predispose to embolism, but he has taken apixaban without interruption and had months of meal-related symptoms first. An embolus would be more likely without that history and with his anticoagulant stopped."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His pain on eating favors a clot formed on a narrowed artery.** Seven months of cramps after meals with weight loss fit chronic mesenteric ischemia. His sudden severe pain now fits acute thrombosis on that existing atherosclerosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His heart failure favors artery spasm from poor blood flow.** Heart failure raises the risk of nonocclusive ischemia, but this follows acute circulatory instability and his blood pressure is 146/84 mm Hg. It would be the leading cause if the pain had begun during shock."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His past bowel cancer favors a clot in the intestinal veins.** Malignancy can lead to mesenteric venous thrombosis, but his cancer was resected 9 years ago and his earlier symptoms point to arterial disease. An active cancer without that meal-related history would make a venous clot more plausible."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Months of pain after meals with weight loss indicate already narrowed intestinal arteries. New severe pain on that background points to thrombosis at a narrowing, despite his atrial fibrillation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His heart rhythm favors a clot carried from heart to artery is tempting because atrial fibrillation is a recognized source of emboli, but 7 months of pain after meals point to an artery that was already narrowed.\n\nReference · Harrison 22e, Ch. 340, pp. 2587–2588."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0e5a0f6058c95f33fd75d823",
+    "sourceIndex": 44425,
+    "kind": "practice",
+    "q": "A 74-year-old man with type 2 diabetes walks briskly for 40 minutes every Monday, Wednesday, Friday and Saturday. On Tuesdays and Thursdays, his class practises balance drills and stretching. Glycated hemoglobin is above his goal. Which addition to his weekly program is most appropriate?",
+    "o": [
+      "Two weekly sessions of resistance training",
+      "Two weekly sessions of moderate cycling",
+      "Two weekly sessions of balance training",
+      "Two weekly sessions of flexibility training"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**His walking already meets the aerobic goal, and his class covers balance and flexibility. The missing component is resistance training, needed at least twice per week.**\n\n**A. Two weekly sessions of resistance training.** Neither his walking nor his balance and stretching class provides planned strengthening work. Adults with diabetes should perform resistance training at least twice per week as part of their routine.\n**B. Two weekly sessions of moderate cycling.** His four brisk walks of 40 minutes each already meet the minimum of 150 minutes over at least 3 days. Added aerobic sessions would address a shortfall that he does not have.\n**C. Two weekly sessions of balance training.** Balance exercise matters for older adults with diabetes, but his class already provides it twice weekly. It would fill the gap if the class offered strengthening and stretching instead.\n**D. Two weekly sessions of flexibility training.** His stretching already addresses range of motion. Flexibility work would be the missing element if the class consisted of strengthening and balance exercises.\n\nTrap: Two weekly sessions of moderate cycling may seem attractive because glycated hemoglobin is above goal, but his aerobic activity already meets the weekly minimum while strengthening is missing.\n\nReference · Hazzard 8e, Ch. 99, p. 1574",
+    "ref": "Hazzard 8e, Ch. 99, p. 1574",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, p. 1574",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Two weekly sessions of resistance training.** Neither his walking nor his balance and stretching class provides planned strengthening work. Adults with diabetes should perform resistance training at least twice per week as part of their routine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Two weekly sessions of moderate cycling.** His four brisk walks of 40 minutes each already meet the minimum of 150 minutes over at least 3 days. Added aerobic sessions would address a shortfall that he does not have."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Two weekly sessions of balance training.** Balance exercise matters for older adults with diabetes, but his class already provides it twice weekly. It would fill the gap if the class offered strengthening and stretching instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Two weekly sessions of flexibility training.** His stretching already addresses range of motion. Flexibility work would be the missing element if the class consisted of strengthening and balance exercises."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**His walking already meets the aerobic goal, and his class covers balance and flexibility. The missing component is resistance training, needed at least twice per week.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Two weekly sessions of moderate cycling may seem attractive because glycated hemoglobin is above goal, but his aerobic activity already meets the weekly minimum while strengthening is missing.\n\nReference · Hazzard 8e, Ch. 99, p. 1574"
+      }
+    ]
+  },
+  {
+    "id": "mcq-c5a88c76c847d50f0fbd763f",
+    "sourceIndex": 44426,
+    "kind": "practice",
+    "q": "An 81-year-old woman who walked daily has become breathless on stairs over the past week. Her pulse is 116 per minute with no repeating pattern. Echocardiography shows aortic valve area 1.2 cm², mean gradient 31 mm Hg and ejection fraction 60%. Which statement best describes her condition?",
+    "o": [
+      "Progression to severe obstruction probably brought on her symptoms",
+      "Oxygen shortage in thickened muscle probably brought on her symptoms",
+      "Weakening of systolic function probably brought on her symptoms",
+      "Loss of atrial contraction probably brought on her symptoms"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her aortic stenosis is moderate, but her rhythm has changed. An ageing, thickened ventricle depends on atrial contraction to fill, so atrial fibrillation often brings on symptoms.**\n\n**A. Progression to severe obstruction probably brought on her symptoms.** Her valve area of 1.2 cm² and mean gradient of 31 mm Hg are in the moderate range. This statement would fit an area below 1.0 cm² with a mean gradient above 40 mm Hg.\n**B. Oxygen shortage in thickened muscle probably brought on her symptoms.** Ischemia of the inner layer of a thickened ventricle can cause angina, but her complaint is breathlessness that fits a new rhythm. This would be the leading explanation for exertional chest pain with a regular pulse and normal coronary arteries.\n**C. Weakening of systolic function probably brought on her symptoms.** Her ejection fraction of 60% shows preserved systolic function. This statement would become a serious explanation if her ejection fraction had fallen below 50%.\n**D. Loss of atrial contraction probably brought on her symptoms.** A pulse with no repeating pattern indicates atrial fibrillation, in step with her recent decline. Aortic stenosis and ageing cause diastolic dysfunction, so losing atrial contraction removes filling on which she had come to rely.\n\nTrap: Progression to severe obstruction probably brought on her symptoms is tempting in a newly breathless patient with aortic stenosis, but her valve area of 1.2 cm² places the stenosis in the moderate range.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1150–1152",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1150–1152",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Progression to severe obstruction probably brought on her symptoms.** Her valve area of 1.2 cm² and mean gradient of 31 mm Hg are in the moderate range. This statement would fit an area below 1.0 cm² with a mean gradient above 40 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oxygen shortage in thickened muscle probably brought on her symptoms.** Ischemia of the inner layer of a thickened ventricle can cause angina, but her complaint is breathlessness that fits a new rhythm. This would be the leading explanation for exertional chest pain with a regular pulse and normal coronary arteries."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Weakening of systolic function probably brought on her symptoms.** Her ejection fraction of 60% shows preserved systolic function. This statement would become a serious explanation if her ejection fraction had fallen below 50%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of atrial contraction probably brought on her symptoms.** A pulse with no repeating pattern indicates atrial fibrillation, in step with her recent decline. Aortic stenosis and ageing cause diastolic dysfunction, so losing atrial contraction removes filling on which she had come to rely."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her aortic stenosis is moderate, but her rhythm has changed. An ageing, thickened ventricle depends on atrial contraction to fill, so atrial fibrillation often brings on symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Progression to severe obstruction probably brought on her symptoms is tempting in a newly breathless patient with aortic stenosis, but her valve area of 1.2 cm² places the stenosis in the moderate range.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152"
+      }
+    ]
+  },
+  {
+    "id": "mcq-17b4d4b1fd2614bababaca6a",
+    "sourceIndex": 44427,
+    "kind": "practice",
+    "q": "An 81-year-old man is admitted with an anterior myocardial infarction. He breathes comfortably only when sitting upright, and a third heart sound is audible. Pulse is 108/min, blood pressure 128/76 mm Hg and ejection fraction 35%. Which statement best describes beta-blocker therapy for him?",
+    "o": [
+      "His congestion argues against oral metoprolol today",
+      "His ejection fraction argues for oral bisoprolol today",
+      "His pulse rate argues for intravenous metoprolol today",
+      "His blood pressure argues against oral bisoprolol today"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Active heart failure during acute myocardial infarction is a reason to hold back a beta-blocker. His treatment should wait until the congestion has settled.**\n\n**A. His congestion argues against oral metoprolol today.** Needing to sit upright to breathe, together with a third heart sound, shows active heart failure now. Early beta-blockade in infarction could worsen that failure and lead to poorer outcomes.\n**B. His ejection fraction argues for oral bisoprolol today.** A depressed ejection fraction supports long-term beta-blockade, but his current failure makes today the wrong time. This would be right if he lay flat comfortably and had become clinically stable.\n**C. His pulse rate argues for intravenous metoprolol today.** His rapid pulse comes with signs of heart failure, so it is not a reason to force the rate down with a beta-blocker. With ongoing ischemic pain, raised blood pressure and no signs of failure, the anti-ischemic and pressure-lowering actions could favor this early treatment.\n**D. His blood pressure argues against oral bisoprolol today.** A pressure of 128/76 mm Hg is not a hypotensive barrier to treatment. This would be the leading concern in a patient without congestion whose pressure was low, since older patients are vulnerable to drugs that lower it.\n\nTrap: His ejection fraction argues for oral bisoprolol today is tempting because a low ejection fraction is a familiar indication, but his active heart failure means the start should wait.\n\nReference · Hazzard 8e, Ch. 74, pp. 1140–1141",
+    "ref": "Hazzard 8e, Ch. 74, pp. 1140–1141",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "74",
+    "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 74, pp. 1140–1141",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". His congestion argues against oral metoprolol today.** Needing to sit upright to breathe, together with a third heart sound, shows active heart failure now. Early beta-blockade in infarction could worsen that failure and lead to poorer outcomes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". His ejection fraction argues for oral bisoprolol today.** A depressed ejection fraction supports long-term beta-blockade, but his current failure makes today the wrong time. This would be right if he lay flat comfortably and had become clinically stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". His pulse rate argues for intravenous metoprolol today.** His rapid pulse comes with signs of heart failure, so it is not a reason to force the rate down with a beta-blocker. With ongoing ischemic pain, raised blood pressure and no signs of failure, the anti-ischemic and pressure-lowering actions could favor this early treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". His blood pressure argues against oral bisoprolol today.** A pressure of 128/76 mm Hg is not a hypotensive barrier to treatment. This would be the leading concern in a patient without congestion whose pressure was low, since older patients are vulnerable to drugs that lower it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Active heart failure during acute myocardial infarction is a reason to hold back a beta-blocker. His treatment should wait until the congestion has settled.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: His ejection fraction argues for oral bisoprolol today is tempting because a low ejection fraction is a familiar indication, but his active heart failure means the start should wait.\n\nReference · Hazzard 8e, Ch. 74, pp. 1140–1141"
+      }
+    ]
+  },
+  {
+    "id": "mcq-927ef01528c4b306b842210e",
+    "sourceIndex": 44428,
+    "kind": "practice",
+    "q": "A 79-year-old woman with permanent atrial fibrillation has her first non-ST-elevation myocardial infarction. A coronary stent is placed uneventfully, and she is now pain-free and ready for home. Which statement best describes her antithrombotic treatment at discharge?",
+    "o": [
+      "She should go home on aspirin with ticagrelor.",
+      "She should go home on apixaban with clopidogrel.",
+      "She should go home on apixaban with ticagrelor.",
+      "She should go home on aspirin with clopidogrel."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Her atrial fibrillation calls for an anticoagulant and her new stent for a platelet inhibitor. She goes home on apixaban with clopidogrel, and aspirin is stopped early.**\n\n**A. She should go home on aspirin with ticagrelor.** Her atrial fibrillation requires long-term anticoagulation, which this pair lacks. It would be a favored regimen after this infarction in a patient without a need for anticoagulation or a high bleeding risk.\n**B. She should go home on apixaban with clopidogrel.** Apixaban covers her atrial fibrillation and clopidogrel accompanies it after the recent stent. Aspirin is stopped at discharge or at 1 week, the pair continues until month 12, and apixaban then continues alone.\n**C. She should go home on apixaban with ticagrelor.** Apixaban is appropriate, but clopidogrel is the platelet inhibitor paired with an anticoagulant in this setting. A change to ticagrelor would be considered for a new coronary event occurring despite clopidogrel and aspirin.\n**D. She should go home on aspirin with clopidogrel.** This pair leaves her atrial fibrillation without an anticoagulant. It could suit a patient without that need whose bleeding risk is high.\n\nTrap: She should go home on aspirin with ticagrelor reflects the usual preference after this kind of infarction, but her atrial fibrillation requires an anticoagulant.\n\nReference · Harrison 22e, Ch. 285, p. 2112.",
+    "ref": "Harrison 22e, Ch. 285, p. 2112",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch285",
+    "chapterTitle": "Harrison 22e ch. 285 – Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 285, p. 2112",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She should go home on aspirin with ticagrelor.** Her atrial fibrillation requires long-term anticoagulation, which this pair lacks. It would be a favored regimen after this infarction in a patient without a need for anticoagulation or a high bleeding risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". She should go home on apixaban with clopidogrel.** Apixaban covers her atrial fibrillation and clopidogrel accompanies it after the recent stent. Aspirin is stopped at discharge or at 1 week, the pair continues until month 12, and apixaban then continues alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She should go home on apixaban with ticagrelor.** Apixaban is appropriate, but clopidogrel is the platelet inhibitor paired with an anticoagulant in this setting. A change to ticagrelor would be considered for a new coronary event occurring despite clopidogrel and aspirin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". She should go home on aspirin with clopidogrel.** This pair leaves her atrial fibrillation without an anticoagulant. It could suit a patient without that need whose bleeding risk is high."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her atrial fibrillation calls for an anticoagulant and her new stent for a platelet inhibitor. She goes home on apixaban with clopidogrel, and aspirin is stopped early.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: She should go home on aspirin with ticagrelor reflects the usual preference after this kind of infarction, but her atrial fibrillation requires an anticoagulant.\n\nReference · Harrison 22e, Ch. 285, p. 2112."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cd239f7df043da67455c678c",
+    "sourceIndex": 44429,
+    "kind": "practice",
+    "q": "A 79-year-old man had a coronary stent placed 12 hours ago for anterior myocardial infarction. He has drunk little for two days. He is pain-free, with sinus rhythm at 112/min, blood pressure 128/78 mm Hg and new crackles at both lung bases. Which treatment is most appropriate now?",
+    "o": [
+      "Intravenous saline",
+      "Intravenous furosemide",
+      "Intravenous metoprolol",
+      "Intravenous amiodarone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**New crackles at the lung bases point to heart failure behind his fast sinus rhythm, so treat the congestion first. Acute heart failure also excludes early beta blockade.**\n\n**A. Intravenous saline.** His low intake raises the question of hypovolemia, but added volume would worsen his congestion. Cautious fluid would fit hypotension due to volume depletion.\n**B. Intravenous furosemide.** His new basal crackles indicate heart failure, the primary problem behind this sinus tachycardia. A loop diuretic lowers left ventricular filling pressure and relieves pulmonary congestion.\n**C. Intravenous metoprolol.** His heart rate above 60 and systolic pressure above 100 mm Hg do not offset signs of acute heart failure. A beta blocker would suit tachycardia from sympathetic overactivity without such signs.\n**D. Intravenous amiodarone.** His fast rhythm is sinus, so there is no ventricular arrhythmia for this drug to treat. It would suit sustained ventricular tachycardia that was well tolerated hemodynamically.\n\nTrap: Intravenous metoprolol is tempting because his heart is racing and his blood pressure would tolerate it, but new basal crackles signal acute heart failure.\n\nReference · Harrison 22e, Ch. 286, pp. 2118, 2122, 2123, 2124",
+    "ref": "Harrison 22e, Ch. 286, pp. 2118, 2122, 2123, 2124",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 286, pp. 2118, 2122, 2123, 2124",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous saline.** His low intake raises the question of hypovolemia, but added volume would worsen his congestion. Cautious fluid would fit hypotension due to volume depletion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous furosemide.** His new basal crackles indicate heart failure, the primary problem behind this sinus tachycardia. A loop diuretic lowers left ventricular filling pressure and relieves pulmonary congestion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous metoprolol.** His heart rate above 60 and systolic pressure above 100 mm Hg do not offset signs of acute heart failure. A beta blocker would suit tachycardia from sympathetic overactivity without such signs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous amiodarone.** His fast rhythm is sinus, so there is no ventricular arrhythmia for this drug to treat. It would suit sustained ventricular tachycardia that was well tolerated hemodynamically."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New crackles at the lung bases point to heart failure behind his fast sinus rhythm, so treat the congestion first. Acute heart failure also excludes early beta blockade.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous metoprolol is tempting because his heart is racing and his blood pressure would tolerate it, but new basal crackles signal acute heart failure.\n\nReference · Harrison 22e, Ch. 286, pp. 2118, 2122, 2123, 2124"
+      }
+    ]
+  },
+  {
+    "id": "mcq-88f6db5f6e2c39cfa08b772c",
+    "sourceIndex": 44430,
+    "kind": "practice",
+    "q": "An 81-year-old woman with dementia is admitted with new confusion. Electrocardiography shows inferior ST-segment elevation. Troponin is 8 times the upper reference limit on arrival, 6 times six hours later and 4 times the next morning. What is the most likely explanation?",
+    "o": [
+      "An infarction that began a few hours before admission",
+      "An infarction that began several days before admission",
+      "A healed old infarct with ongoing chronic heart injury",
+      "A second infarction today, days after a first one"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Troponin that falls from the first sample onward indicates a peak before arrival, and it can stay raised for days, so her infarction began several days earlier.**\n\n**A. An infarction that began a few hours before admission.** Her troponin is highest on arrival and then falls, whereas an infarct this recent would be expected to show a rise. This explanation would fit if the later values were higher than the first.\n**B. An infarction that began several days before admission.** Her values of 8, 6 and 4 times the limit are the falling limb of an infarct, and troponin typically stays raised for at least 7 to 10 days after ST-segment elevation infarction. At her age such an event may present as confusion without reported pain.\n**C. A healed old infarct with ongoing chronic heart injury.** A clear serial fall supports a recent infarction, for which a rise or fall in values is a criterion. This explanation would be considered if her troponin stayed at the same level across samples.\n**D. A second infarction today, days after a first one.** Her values fall at each sample, with nothing to suggest a new event on top of an earlier one. This explanation would fit if, after a known recent infarct, the creatine kinase cardiac fraction had risen again.\n\nTrap: An infarction that began a few hours before admission is tempting because she has new confusion and ST-segment elevation, but her troponin is already falling from the time she arrives.\n\nReference · Harrison 22e, Ch. 286, pp. 2115–2116.",
+    "ref": "Harrison 22e, Ch. 286, pp. 2115–2116",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 286, pp. 2115–2116",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". An infarction that began a few hours before admission.** Her troponin is highest on arrival and then falls, whereas an infarct this recent would be expected to show a rise. This explanation would fit if the later values were higher than the first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". An infarction that began several days before admission.** Her values of 8, 6 and 4 times the limit are the falling limb of an infarct, and troponin typically stays raised for at least 7 to 10 days after ST-segment elevation infarction. At her age such an event may present as confusion without reported pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A healed old infarct with ongoing chronic heart injury.** A clear serial fall supports a recent infarction, for which a rise or fall in values is a criterion. This explanation would be considered if her troponin stayed at the same level across samples."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A second infarction today, days after a first one.** Her values fall at each sample, with nothing to suggest a new event on top of an earlier one. This explanation would fit if, after a known recent infarct, the creatine kinase cardiac fraction had risen again."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Troponin that falls from the first sample onward indicates a peak before arrival, and it can stay raised for days, so her infarction began several days earlier.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An infarction that began a few hours before admission is tempting because she has new confusion and ST-segment elevation, but her troponin is already falling from the time she arrives.\n\nReference · Harrison 22e, Ch. 286, pp. 2115–2116."
+      }
+    ]
+  },
+  {
+    "id": "mcq-52186bfe6596d7d67440a7cc",
+    "sourceIndex": 44431,
+    "kind": "practice",
+    "q": "A 76-year-old man with type 2 diabetes on diet alone has spider angiomas and shifting abdominal dullness. Platelets are 84,000 per microliter and estimated filtration rate 68 mL/min/1.73 m². Glucose is about 125 mg/dL fasting and 230 to 260 mg/dL after meals. Which statement best describes his treatment options?",
+    "o": [
+      "Glipizide would suit him, since his filtration rate is preserved",
+      "Acarbose would suit him, since little of it reaches his blood",
+      "Insulin would suit him, since its dosing is very flexible",
+      "Pioglitazone would suit him, since it improves insulin action"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spider angiomas, ascites and a low platelet count point to advanced cirrhosis. Of these choices, insulin fits, with dose adjustment and glucose monitoring.**\n\n**A. Glipizide would suit him, since his filtration rate is preserved.** Sulfonylureas depend on the liver for metabolism and should not be used with significant liver disease, even when kidney function allows them. With a healthy liver and no concern about hypoglycemia, glipizide could be considered.\n**B. Acarbose would suit him, since little of it reaches his blood.** Acarbose is contraindicated in cirrhosis, although it is not absorbed to any significant degree. With a healthy liver it could suit his rises after meals, lowering glycated hemoglobin by about 0.5%.\n**C. Insulin would suit him, since its dosing is very flexible.** Insulin can be used safely in liver insufficiency with appropriate dose changes and glucose monitoring, which fits this man's liver findings. Severe liver insufficiency can impair recovery from low glucose, so monitoring matters.\n**D. Pioglitazone would suit him, since it improves insulin action.** It enhances insulin sensitivity, but it can cause fluid retention and edema in a man who already has ascites. It could be an option in a patient without fluid overload, heart failure or fracture risk.\n\nTrap: Acarbose would suit him, since little of it reaches his blood, is tempting because his glucose rises after meals and the drug stays in the gut, but cirrhosis is a contraindication to it.\n\nReference · Hazzard 8e, Ch. 99, pp. 1578–1581, 1584",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1578–1581, 1584",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1578–1581, 1584",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glipizide would suit him, since his filtration rate is preserved.** Sulfonylureas depend on the liver for metabolism and should not be used with significant liver disease, even when kidney function allows them. With a healthy liver and no concern about hypoglycemia, glipizide could be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acarbose would suit him, since little of it reaches his blood.** Acarbose is contraindicated in cirrhosis, although it is not absorbed to any significant degree. With a healthy liver it could suit his rises after meals, lowering glycated hemoglobin by about 0.5%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Insulin would suit him, since its dosing is very flexible.** Insulin can be used safely in liver insufficiency with appropriate dose changes and glucose monitoring, which fits this man's liver findings. Severe liver insufficiency can impair recovery from low glucose, so monitoring matters."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pioglitazone would suit him, since it improves insulin action.** It enhances insulin sensitivity, but it can cause fluid retention and edema in a man who already has ascites. It could be an option in a patient without fluid overload, heart failure or fracture risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spider angiomas, ascites and a low platelet count point to advanced cirrhosis. Of these choices, insulin fits, with dose adjustment and glucose monitoring.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acarbose would suit him, since little of it reaches his blood, is tempting because his glucose rises after meals and the drug stays in the gut, but cirrhosis is a contraindication to it.\n\nReference · Hazzard 8e, Ch. 99, pp. 1578–1581, 1584"
+      }
+    ]
+  },
+  {
+    "id": "mcq-1976c84dd1a3af6620ef7128",
+    "sourceIndex": 44432,
+    "kind": "practice",
+    "q": "A 78-year-old man with hypertension had a cold last week. Since this morning he has had constant spinning and vomiting. His eyes beat vertically, and the movement persists when he fixes his gaze on a target. What is the best next step?",
+    "o": [
+      "Caloric testing of the inner ear",
+      "Computed tomography of the brain",
+      "Magnetic resonance imaging of the brain",
+      "A brief course of a sedating antihistamine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Vertical nystagmus that persists on visual fixation indicates a central cause of vertigo, so the brain stem needs magnetic resonance imaging.**\n\n**A. Caloric testing of the inner ear.** Caloric testing examines the peripheral vestibular system. It would be considered if the eye movements were horizontal and settled when he fixed his gaze.\n**B. Computed tomography of the brain.** Imaging is needed when a stroke is suspected, but this method is less sensitive for lesions in the brain stem. It would serve if the better method were unavailable.\n**C. Magnetic resonance imaging of the brain.** Vertical nystagmus that fixation does not suppress marks a central lesion. Magnetic resonance imaging is preferred because it detects brain stem lesions with greater sensitivity.\n**D. A brief course of a sedating antihistamine.** Low doses for an acute attack are the accepted use of these drugs. That would suit inner ear inflammation after a cold, but his eye signs point to the brain.\n\nTrap: A brief course of a sedating antihistamine is tempting because vertigo after a cold suggests labyrinthitis, but nystagmus from the inner ear is horizontal or rotatory and fades with fixation.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673–675.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 670, 673–675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 670, 673–675",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Caloric testing of the inner ear.** Caloric testing examines the peripheral vestibular system. It would be considered if the eye movements were horizontal and settled when he fixed his gaze."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Computed tomography of the brain.** Imaging is needed when a stroke is suspected, but this method is less sensitive for lesions in the brain stem. It would serve if the better method were unavailable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnetic resonance imaging of the brain.** Vertical nystagmus that fixation does not suppress marks a central lesion. Magnetic resonance imaging is preferred because it detects brain stem lesions with greater sensitivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A brief course of a sedating antihistamine.** Low doses for an acute attack are the accepted use of these drugs. That would suit inner ear inflammation after a cold, but his eye signs point to the brain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Vertical nystagmus that persists on visual fixation indicates a central cause of vertigo, so the brain stem needs magnetic resonance imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A brief course of a sedating antihistamine is tempting because vertigo after a cold suggests labyrinthitis, but nystagmus from the inner ear is horizontal or rotatory and fades with fixation.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673–675."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8a22120668cde924cdc29ae3",
+    "sourceIndex": 44433,
+    "kind": "practice",
+    "q": "A 79-year-old woman collapsed for a few seconds while climbing stairs and recovered at once. She feels well. Pressure is 138/78 mm Hg lying and 132/76 standing. Auscultation reveals a harsh systolic murmur that earlier records do not mention. What is the best plan?",
+    "o": [
+      "Admit her for rhythm monitoring and an echo",
+      "Discharge her with a wearable rhythm recorder",
+      "Discharge her with advice on fluids and salt",
+      "Admit her for intravenous fluids and a recheck"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Fainting during exertion with a newly found murmur is high risk and calls for hospital admission with a cardiac evaluation, however well the patient feels afterward.**\n\n**A. Admit her for rhythm monitoring and an echo.** Collapse during exertion and a murmur that was never recorded before are both reasons to admit. Echocardiography is warranted when a suspicious murmur is heard.\n**B. Discharge her with a wearable rhythm recorder.** Outpatient recording would suit an unexplained faint without high-risk features. It leaves a new murmur and a collapse on effort unexplained while she is at home.\n**C. Discharge her with advice on fluids and salt.** This plan suits reflex or postural fainting in a person who can be watched at home. Her standing pressure is steady, and her collapse came during effort.\n**D. Admit her for intravenous fluids and a recheck.** Admission for volume depletion is right when a patient cannot keep up a normal fluid status. Her lying and standing pressures are steady.\n\nTrap: Discharge her with a wearable rhythm recorder is tempting because she recovered at once and feels well, but collapse on exertion with a new murmur points to structural heart disease.\n\nReference · Hazzard 8e, Ch. 45, pp. 671–673.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 671–673",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 671–673",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Admit her for rhythm monitoring and an echo.** Collapse during exertion and a murmur that was never recorded before are both reasons to admit. Echocardiography is warranted when a suspicious murmur is heard."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discharge her with a wearable rhythm recorder.** Outpatient recording would suit an unexplained faint without high-risk features. It leaves a new murmur and a collapse on effort unexplained while she is at home."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discharge her with advice on fluids and salt.** This plan suits reflex or postural fainting in a person who can be watched at home. Her standing pressure is steady, and her collapse came during effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Admit her for intravenous fluids and a recheck.** Admission for volume depletion is right when a patient cannot keep up a normal fluid status. Her lying and standing pressures are steady."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fainting during exertion with a newly found murmur is high risk and calls for hospital admission with a cardiac evaluation, however well the patient feels afterward.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharge her with a wearable rhythm recorder is tempting because she recovered at once and feels well, but collapse on exertion with a new murmur points to structural heart disease.\n\nReference · Hazzard 8e, Ch. 45, pp. 671–673."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6f6397c08d9909e99e5ad4f0",
+    "sourceIndex": 44434,
+    "kind": "practice",
+    "q": "An 81-year-old man became sweaty and nauseated while straining on the toilet, then lost consciousness for seconds. He is fully recovered. Electrocardiography, examination and standing pressures are normal. His daughter lives with him. What is the most appropriate plan?",
+    "o": [
+      "Discharge him with a wearable rhythm recorder",
+      "Discharge him with advice to avoid triggers",
+      "Admit him for a day of close observation",
+      "Admit him for an echo and monitoring"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A faint provoked by straining, with a normal cardiac evaluation, is a reflex faint, and the patient can go home if someone can observe him.**\n\n**A. Discharge him with a wearable rhythm recorder.** Recording suits a faint that stays unexplained or comes without a trigger. His has a clear cause.\n**B. Discharge him with advice to avoid triggers.** His faint followed straining with a warning phase, which fits a reflex faint, and his heart evaluation is normal. Such patients can go home when they can be observed, stay hydrated and be kept safe.\n**C. Admit him for a day of close observation.** Admission for at least 24 hours suits recurrent episodes or a person who has nobody to watch over him. His daughter lives with him.\n**D. Admit him for an echo and monitoring.** This suits fainting with a new murmur, on exertion or with an abnormal tracing. His examination and electrocardiogram are normal.\n\nTrap: Admit him for a day of close observation is tempting at his age, but his faint has a clear reflex trigger and he will have company at home.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–673.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 667, 671–673",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 667, 671–673",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discharge him with a wearable rhythm recorder.** Recording suits a faint that stays unexplained or comes without a trigger. His has a clear cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discharge him with advice to avoid triggers.** His faint followed straining with a warning phase, which fits a reflex faint, and his heart evaluation is normal. Such patients can go home when they can be observed, stay hydrated and be kept safe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Admit him for a day of close observation.** Admission for at least 24 hours suits recurrent episodes or a person who has nobody to watch over him. His daughter lives with him."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Admit him for an echo and monitoring.** This suits fainting with a new murmur, on exertion or with an abnormal tracing. His examination and electrocardiogram are normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A faint provoked by straining, with a normal cardiac evaluation, is a reflex faint, and the patient can go home if someone can observe him.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Admit him for a day of close observation is tempting at his age, but his faint has a clear reflex trigger and he will have company at home.\n\nReference · Hazzard 8e, Ch. 45, pp. 667, 671–673."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9c71b66602b8fc470bc8bfe2",
+    "sourceIndex": 44435,
+    "kind": "practice",
+    "q": "A 74-year-old man had a myocardial infarction years ago and has fainted twice abruptly. Ejection fraction is 46%, and his tracing shows block in two fascicles. Four weeks of continuous recording showed sinus rhythm; he had no faint in that time. What is the best next test?",
+    "o": [
+      "Implantable loop recorder",
+      "Tilt table testing",
+      "Electrophysiological study",
+      "Exercise stress testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When an arrhythmia is suspected from heart disease and conduction block but prolonged monitoring shows nothing, electrophysiological study is the next test.**\n\n**A. Implantable loop recorder.** This is an early choice for unexplained fainting when the heart and tracing are normal. His scar and conduction disease make an inducible arrhythmia likely enough to look for now.\n**B. Tilt table testing.** Tilt studies have many false positives and suit fainting that stays unexplained in a person whose heart is sound. His infarction and conduction disease point to an arrhythmia first.\n**C. Electrophysiological study.** An old infarction and block in two fascicles raise the chance of an inducible arrhythmia or impending high-degree block. This study is indicated when an arrhythmia is suspected but prolonged monitoring has not shown it.\n**D. Exercise stress testing.** Stress testing is indicated when fainting comes during exercise. His attacks were not linked to effort.\n\nTrap: Implantable loop recorder is tempting because longer recording might catch an attack, but his old infarction and fascicular block justify looking for an inducible arrhythmia now.\n\nReference · Hazzard 8e, Ch. 45, pp. 671–672.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 671–672",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 671–672",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Implantable loop recorder.** This is an early choice for unexplained fainting when the heart and tracing are normal. His scar and conduction disease make an inducible arrhythmia likely enough to look for now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tilt table testing.** Tilt studies have many false positives and suit fainting that stays unexplained in a person whose heart is sound. His infarction and conduction disease point to an arrhythmia first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Electrophysiological study.** An old infarction and block in two fascicles raise the chance of an inducible arrhythmia or impending high-degree block. This study is indicated when an arrhythmia is suspected but prolonged monitoring has not shown it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Exercise stress testing.** Stress testing is indicated when fainting comes during exercise. His attacks were not linked to effort."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When an arrhythmia is suspected from heart disease and conduction block but prolonged monitoring shows nothing, electrophysiological study is the next test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Implantable loop recorder is tempting because longer recording might catch an attack, but his old infarction and fascicular block justify looking for an inducible arrhythmia now.\n\nReference · Hazzard 8e, Ch. 45, pp. 671–672."
+      }
+    ]
+  },
+  {
+    "id": "mcq-37c5c16a83b774dcea48e938",
+    "sourceIndex": 44436,
+    "kind": "practice",
+    "q": "An 83-year-old woman has had three sudden faints in a year. An implanted recorder captured sinus rhythm at 74 per minute throughout the latest one. Clinic pressures are steady on standing, and her echocardiogram is normal. What is the best next step?",
+    "o": [
+      "Implantation of a permanent pacemaker",
+      "Electrophysiological study of the heart",
+      "Continued watching with the recorder",
+      "Ambulatory blood pressure monitoring"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sinus rhythm recorded during a faint excludes an arrhythmia as its cause, so the search turns to falls in blood pressure around daily activities.**\n\n**A. Implantation of a permanent pacemaker.** Pacing treats block or sinus node disease that causes symptoms. Her rate stayed at 74 per minute while she was unconscious.\n**B. Electrophysiological study of the heart.** This study looks for an arrhythmia that monitoring has failed to show. Her recording covered an actual faint and has answered that question.\n**C. Continued watching with the recorder.** More recording would fit if she had not yet fainted with the device in place. The decisive correlation has already been obtained.\n**D. Ambulatory blood pressure monitoring.** A normal rhythm during a faint excludes arrhythmia and leaves hypotension to be found. Pressure should be measured during daily activities such as meals and taking medication.\n\nTrap: Continued watching with the recorder is tempting because the recorder has not found a cause, but a recording made during a faint already excludes arrhythmia.\n\nReference · Hazzard 8e, Ch. 45, pp. 671, 672, 675.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 671, 672, 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 671, 672, 675",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Implantation of a permanent pacemaker.** Pacing treats block or sinus node disease that causes symptoms. Her rate stayed at 74 per minute while she was unconscious."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Electrophysiological study of the heart.** This study looks for an arrhythmia that monitoring has failed to show. Her recording covered an actual faint and has answered that question."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continued watching with the recorder.** More recording would fit if she had not yet fainted with the device in place. The decisive correlation has already been obtained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ambulatory blood pressure monitoring.** A normal rhythm during a faint excludes arrhythmia and leaves hypotension to be found. Pressure should be measured during daily activities such as meals and taking medication."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sinus rhythm recorded during a faint excludes an arrhythmia as its cause, so the search turns to falls in blood pressure around daily activities.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continued watching with the recorder is tempting because the recorder has not found a cause, but a recording made during a faint already excludes arrhythmia.\n\nReference · Hazzard 8e, Ch. 45, pp. 671, 672, 675."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3143bad55a529f3259995b6a",
+    "sourceIndex": 44437,
+    "kind": "practice",
+    "q": "An 82-year-old woman takes amlodipine and perindopril with breakfast. Home readings fall by 32 mm Hg systolic within an hour of that meal, when she feels faint. At other times her systolic pressure is about 150 mm Hg, lying or standing. What is the best plan?",
+    "o": [
+      "Take both tablets at mid-morning",
+      "Stop both of her tablets altogether",
+      "Start fludrocortisone each morning",
+      "Wear waist-high support stockings"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When blood pressure falls after eating, antihypertensive drugs are given between meals rather than with them.**\n\n**A. Take both tablets at mid-morning.** Her drop follows eating, and blood pressure drugs should be given between meals rather than with them. She keeps her treatment without adding its effect to that of the meal.\n**B. Stop both of her tablets altogether.** This would suit a woman whose pressure was low throughout the day. Her systolic pressure of about 150 mm Hg at other times still needs treatment.\n**C. Start fludrocortisone each morning.** This drug is for severe forms that persist after simpler measures. She has not yet tried separating her tablets from food.\n**D. Wear waist-high support stockings.** Pressure-graded stockings help when the fall comes on standing. Her lying and standing readings are alike.\n\nTrap: Stop both of her tablets altogether is tempting because the tablets seem to cause her faintness, but her pressure is high for the rest of the day and the timing is at fault.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 675.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 668, 675",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 668, 675",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Take both tablets at mid-morning.** Her drop follows eating, and blood pressure drugs should be given between meals rather than with them. She keeps her treatment without adding its effect to that of the meal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop both of her tablets altogether.** This would suit a woman whose pressure was low throughout the day. Her systolic pressure of about 150 mm Hg at other times still needs treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start fludrocortisone each morning.** This drug is for severe forms that persist after simpler measures. She has not yet tried separating her tablets from food."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Wear waist-high support stockings.** Pressure-graded stockings help when the fall comes on standing. Her lying and standing readings are alike."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When blood pressure falls after eating, antihypertensive drugs are given between meals rather than with them.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop both of her tablets altogether is tempting because the tablets seem to cause her faintness, but her pressure is high for the rest of the day and the timing is at fault.\n\nReference · Hazzard 8e, Ch. 45, pp. 668, 675."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4de6d273e0aaff34e39dfe19",
+    "sourceIndex": 44438,
+    "kind": "practice",
+    "q": "A 75-year-old man has imbalance, ringing and hearing loss in his left ear. Audiometry shows that the loss is worst at high frequencies, and touching the left cornea produces no blink. What is the most likely diagnosis?",
+    "o": [
+      "Meniere disease of the left ear",
+      "A tumor of the vestibular nerve",
+      "Inflammation of the labyrinth",
+      "Drug injury to the inner ear"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**One-sided high-frequency hearing loss with a lost corneal reflex points to acoustic neuroma rather than inner ear disease.**\n\n**A. Meniere disease of the left ear.** This also gives one-sided sensorineural loss, but the loss is greater at low frequencies. It typically causes attacks of dizziness lasting hours.\n**B. A tumor of the vestibular nerve.** Loss of the corneal reflex with one-sided hearing loss and tinnitus suggests acoustic neuroma. Its hearing loss is greater at high frequencies.\n**C. Inflammation of the labyrinth.** This commonly follows a viral infection and presents with vertigo. It does not account for the absent blink.\n**D. Drug injury to the inner ear.** Drugs such as aminoglycosides damage the vestibular organs on both sides. His findings are confined to the left.\n\nTrap: Meniere disease of the left ear is tempting because it also joins dizziness, tinnitus and hearing loss, but its loss is in the low frequencies and it spares the cornea.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673–674.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 670, 673–674",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 670, 673–674",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Meniere disease of the left ear.** This also gives one-sided sensorineural loss, but the loss is greater at low frequencies. It typically causes attacks of dizziness lasting hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A tumor of the vestibular nerve.** Loss of the corneal reflex with one-sided hearing loss and tinnitus suggests acoustic neuroma. Its hearing loss is greater at high frequencies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inflammation of the labyrinth.** This commonly follows a viral infection and presents with vertigo. It does not account for the absent blink."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Drug injury to the inner ear.** Drugs such as aminoglycosides damage the vestibular organs on both sides. His findings are confined to the left."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**One-sided high-frequency hearing loss with a lost corneal reflex points to acoustic neuroma rather than inner ear disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Meniere disease of the left ear is tempting because it also joins dizziness, tinnitus and hearing loss, but its loss is in the low frequencies and it spares the cornea.\n\nReference · Hazzard 8e, Ch. 45, pp. 670, 673–674."
+      }
+    ]
+  },
+  {
+    "id": "mcq-349fbc4c250c4251c1913eae",
+    "sourceIndex": 44439,
+    "kind": "practice",
+    "q": "An 84-year-old woman was found beside her bed this morning. She says she must have tripped on the rug but recalls nothing of it. Her face is bruised and her hands are unmarked. She walks steadily today. Which assessment should come first?",
+    "o": [
+      "A gait assessment with strength testing",
+      "Electroencephalography and brain imaging",
+      "A home visit with a review of hazards",
+      "Electrocardiography and standing pressures"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**An unwitnessed fall with facial injury and no recall should be treated as possible syncope, because older people often forget losing consciousness.**\n\n**A. A gait assessment with strength testing.** These help when weakness or poor gait explains a fall. She is walking steadily.\n**B. Electroencephalography and brain imaging.** These help when a seizure or a focal neurological deficit is suspected. She has no such finding and walks normally.\n**C. A home visit with a review of hazards.** Hazards matter when a person trips and can describe it. Her missing recall makes a simple trip uncertain.\n**D. Electrocardiography and standing pressures.** Amnesia for the event and facial injury from lost protective reflexes suggest that she lost consciousness. These tests start the evaluation of syncope.\n\nTrap: A home visit with a review of hazards is tempting because she blames the rug, but she has no memory of tripping and did not protect her face.\n\nReference · Hazzard 8e, Ch. 45, pp. 665, 667, 669, 671–672.",
+    "ref": "Hazzard 8e, Ch. 45, pp. 665, 667, 669, 671–672",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 45, pp. 665, 667, 669, 671–672",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A gait assessment with strength testing.** These help when weakness or poor gait explains a fall. She is walking steadily."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Electroencephalography and brain imaging.** These help when a seizure or a focal neurological deficit is suspected. She has no such finding and walks normally."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A home visit with a review of hazards.** Hazards matter when a person trips and can describe it. Her missing recall makes a simple trip uncertain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Electrocardiography and standing pressures.** Amnesia for the event and facial injury from lost protective reflexes suggest that she lost consciousness. These tests start the evaluation of syncope."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An unwitnessed fall with facial injury and no recall should be treated as possible syncope, because older people often forget losing consciousness.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A home visit with a review of hazards is tempting because she blames the rug, but she has no memory of tripping and did not protect her face.\n\nReference · Hazzard 8e, Ch. 45, pp. 665, 667, 669, 671–672."
+      }
+    ]
+  },
+  {
+    "id": "mcq-61c8425f265b943daa5bc2e5",
+    "sourceIndex": 44440,
+    "kind": "practice",
+    "q": "A 74-year-old woman is found drowsy after a sudden collapse at home. Blood pressure is 186/98 mm Hg. Her electrocardiogram shows deep, wide T-wave inversions in the chest leads with a corrected QT interval of 570 ms. Troponin is slightly raised. Which investigation comes first?",
+    "o": [
+      "Computed tomography of the head",
+      "Urgent coronary angiography",
+      "Serum potassium and magnesium",
+      "Bedside echocardiography"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Deep, wide T-wave inversions with a very long QT interval in a patient with sudden loss of alertness suggest intracranial bleeding.**\n\n**A. Computed tomography of the head.** Marked prolongation with deep, wide T-wave inversions may occur with intracranial bleeding, particularly subarachnoid hemorrhage. Her collapse and drowsiness make the brain the first place to look.\n**B. Urgent coronary angiography.** Deep inverted T waves after ischemic chest pain usually mean a severe narrowing of the left anterior descending artery. She has drowsiness rather than chest pain, and her repolarization is grossly prolonged.\n**C. Serum potassium and magnesium.** Low potassium prolongs repolarization, often with prominent U waves. Blood tests will be sent, but they should not delay the search for a bleed.\n**D. Bedside echocardiography.** Stress cardiomyopathy can accompany a brain injury and also inverts T waves. Finding it would not reveal the event that made her drowsy.\n\nTrap: Urgent coronary angiography is tempting because the T waves and troponin suggest a coronary event, but sudden drowsiness with marked QT prolongation points to a bleed in the brain.\n\nReference · Harrison 22e, Ch. 247, pp. 1873–1874.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1873–1874",
+    "images": [],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 247, pp. 1873–1874",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Computed tomography of the head.** Marked prolongation with deep, wide T-wave inversions may occur with intracranial bleeding, particularly subarachnoid hemorrhage. Her collapse and drowsiness make the brain the first place to look."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urgent coronary angiography.** Deep inverted T waves after ischemic chest pain usually mean a severe narrowing of the left anterior descending artery. She has drowsiness rather than chest pain, and her repolarization is grossly prolonged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum potassium and magnesium.** Low potassium prolongs repolarization, often with prominent U waves. Blood tests will be sent, but they should not delay the search for a bleed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bedside echocardiography.** Stress cardiomyopathy can accompany a brain injury and also inverts T waves. Finding it would not reveal the event that made her drowsy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Deep, wide T-wave inversions with a very long QT interval in a patient with sudden loss of alertness suggest intracranial bleeding.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urgent coronary angiography is tempting because the T waves and troponin suggest a coronary event, but sudden drowsiness with marked QT prolongation points to a bleed in the brain.\n\nReference · Harrison 22e, Ch. 247, pp. 1873–1874."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a4f15d730720d308efa7a40e",
+    "sourceIndex": 44441,
+    "kind": "practice",
+    "q": "A 77-year-old man with hypertension has had constant severe chest pain for nine hours. Four electrocardiograms during the pain are normal, as are repeated troponin levels. Blood pressure is 178/96 mm Hg. What is the most appropriate next test?",
+    "o": [
+      "Coronary angiography today",
+      "Exercise testing tomorrow",
+      "Another electrocardiogram in an hour",
+      "Computed tomography of the aorta"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Prolonged chest pain with repeatedly normal electrocardiograms should prompt a search for a cause outside the coronary arteries.**\n\n**A. Coronary angiography today.** This would follow evolving electrocardiographic changes or a rising troponin. Nine hours of pain without either makes infarction distinctly unlikely.\n**B. Exercise testing tomorrow.** Exercise testing looks for ischemia in a stable patient whose pain comes with effort. His pain is constant and unexplained.\n**C. Another electrocardiogram in an hour.** Repeating the tracing is right after a single normal one, which does not exclude infarction. Four normal tracings during the pain have already answered this.\n**D. Computed tomography of the aorta.** A normal tracing throughout an infarct is distinctly uncommon, so prolonged pain calls for a search outside the coronary arteries. Hypertension with unexplained severe pain makes the aorta the first concern.\n\nTrap: Another electrocardiogram in an hour is tempting because one normal tracing does not exclude infarction, but his four tracings during nine hours of pain were all normal.\n\nReference · Harrison 22e, Ch. 247, p. 1873.",
+    "ref": "Harrison 22e, Ch. 247, p. 1873",
+    "images": [],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 247, p. 1873",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Coronary angiography today.** This would follow evolving electrocardiographic changes or a rising troponin. Nine hours of pain without either makes infarction distinctly unlikely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exercise testing tomorrow.** Exercise testing looks for ischemia in a stable patient whose pain comes with effort. His pain is constant and unexplained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Another electrocardiogram in an hour.** Repeating the tracing is right after a single normal one, which does not exclude infarction. Four normal tracings during the pain have already answered this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Computed tomography of the aorta.** A normal tracing throughout an infarct is distinctly uncommon, so prolonged pain calls for a search outside the coronary arteries. Hypertension with unexplained severe pain makes the aorta the first concern."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prolonged chest pain with repeatedly normal electrocardiograms should prompt a search for a cause outside the coronary arteries.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Another electrocardiogram in an hour is tempting because one normal tracing does not exclude infarction, but his four tracings during nine hours of pain were all normal.\n\nReference · Harrison 22e, Ch. 247, p. 1873."
+      }
+    ]
+  },
+  {
+    "id": "mcq-6816d1c2b2bcdc7fb875d168",
+    "sourceIndex": 44442,
+    "kind": "practice",
+    "q": "A 78-year-old woman with high blood pressure and heart failure takes furosemide and digoxin. Her tracing shows ST depression and inverted T waves in V5 and V6, where the R waves are unusually tall. The QT interval is normal. What best explains the ST-T changes?",
+    "o": [
+      "Effect of digoxin on repolarization",
+      "Hypertrophy of the left ventricle",
+      "Low potassium from furosemide",
+      "Ischemia of the lateral wall"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**ST depression and T-wave inversion confined to leads with tall R waves point to left ventricular hypertrophy.**\n\n**A. Effect of digoxin on repolarization.** Digoxin scoops the ST segment and shortens the QT interval. Her interval is normal, and the drug does not enlarge R waves.\n**B. Hypertrophy of the left ventricle.** Repolarization changes of this kind appear in the leads with prominent R waves when the left ventricle is hypertrophied. The tall R waves in V5 and V6 fit this.\n**C. Low potassium from furosemide.** Low potassium depresses the ST segment but lengthens repolarization, often with prominent U waves. Her QT interval is normal.\n**D. Ischemia of the lateral wall.** Ischemia can produce the same ST-T changes, particularly with chest pain or a new change. The tall R waves in the same leads favor hypertrophy.\n\nTrap: Effect of digoxin on repolarization is tempting because digoxin commonly depresses the ST segment, but a normal QT interval and tall R waves in the same leads point to hypertrophy.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1873–1874.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1871, 1873–1874",
+    "images": [],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 247, pp. 1871, 1873–1874",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Effect of digoxin on repolarization.** Digoxin scoops the ST segment and shortens the QT interval. Her interval is normal, and the drug does not enlarge R waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypertrophy of the left ventricle.** Repolarization changes of this kind appear in the leads with prominent R waves when the left ventricle is hypertrophied. The tall R waves in V5 and V6 fit this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Low potassium from furosemide.** Low potassium depresses the ST segment but lengthens repolarization, often with prominent U waves. Her QT interval is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ischemia of the lateral wall.** Ischemia can produce the same ST-T changes, particularly with chest pain or a new change. The tall R waves in the same leads favor hypertrophy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**ST depression and T-wave inversion confined to leads with tall R waves point to left ventricular hypertrophy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Effect of digoxin on repolarization is tempting because digoxin commonly depresses the ST segment, but a normal QT interval and tall R waves in the same leads point to hypertrophy.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1873–1874."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a57224b0e6c8952ace7c90f3",
+    "sourceIndex": 44443,
+    "kind": "practice",
+    "q": "A 75-year-old man is found confused at home with a pulse of 128 per minute. His tracing shows sinus rhythm, ventricular complexes of 134 ms and a long QT interval. Serum potassium and calcium are normal. What most likely explains the tracing?",
+    "o": [
+      "Systemic hypothermia",
+      "Subarachnoid bleeding",
+      "Overdose of digoxin",
+      "Overdose of amitriptyline"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Sinus tachycardia with widened ventricular complexes and a long QT interval in a confused patient suggests tricyclic overdose.**\n\n**A. Systemic hypothermia.** Low body temperature prolongs repolarization but brings a slow pulse and a hump at the J point. His pulse is fast.\n**B. Subarachnoid bleeding.** Intracranial bleeding can greatly prolong the QT interval, sometimes with deep inverted T waves. It does not characteristically widen the ventricular complex.\n**C. Overdose of digoxin.** Digitalis shortens the QT interval and scoops the ST segment. His interval is long.\n**D. Overdose of amitriptyline.** Tricyclic drugs slow ventricular conduction and prolong repolarization. Wide complexes, a long interval and sinus tachycardia together fit an overdose.\n\nTrap: Subarachnoid bleeding is tempting in a confused man with a long QT interval, but widening of the ventricular complex with sinus tachycardia points to a tricyclic drug.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1874–1875",
+    "images": [],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 247, pp. 1874–1875",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Systemic hypothermia.** Low body temperature prolongs repolarization but brings a slow pulse and a hump at the J point. His pulse is fast."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Subarachnoid bleeding.** Intracranial bleeding can greatly prolong the QT interval, sometimes with deep inverted T waves. It does not characteristically widen the ventricular complex."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Overdose of digoxin.** Digitalis shortens the QT interval and scoops the ST segment. His interval is long."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Overdose of amitriptyline.** Tricyclic drugs slow ventricular conduction and prolong repolarization. Wide complexes, a long interval and sinus tachycardia together fit an overdose."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sinus tachycardia with widened ventricular complexes and a long QT interval in a confused patient suggests tricyclic overdose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Subarachnoid bleeding is tempting in a confused man with a long QT interval, but widening of the ventricular complex with sinus tachycardia points to a tricyclic drug.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f9dfdb4244048f6929e9c3de",
+    "sourceIndex": 44444,
+    "kind": "practice",
+    "q": "A 76-year-old man has chronic severe aortic regurgitation without symptoms. Ejection fraction is 61%, and the end-systolic dimension is 42 mm. Blood pressure is 168/62 mm Hg on repeated visits, with a pulse of 64 per minute. What is the most appropriate treatment?",
+    "o": [
+      "Start daily perindopril",
+      "Start daily bisoprolol",
+      "Refer him for valve surgery",
+      "Continue with no medication"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In chronic aortic regurgitation with normal ventricular function, hypertension is treated with a vasodilator rather than a drug that slows the heart.**\n\n**A. Start daily perindopril.** A vasodilator lowers the pressure against which the ventricle ejects. It is indicated in an asymptomatic hypertensive patient with normal ventricular function.\n**B. Start daily bisoprolol.** Beta blockers are not first choice because they slow the heart. They may help once the left ventricle is impaired.\n**C. Refer him for valve surgery.** Surgery is for symptoms, an ejection fraction below 50% or marked dilatation. He has none of these.\n**D. Continue with no medication.** Vasodilators bring no benefit when blood pressure is normal. His is clearly raised.\n\nTrap: Start daily bisoprolol is tempting because it treats hypertension, but slowing the heart makes a beta blocker a poor first choice in aortic regurgitation.\n\nReference · Hazzard 8e, Ch. 75, pp. 1154–1155.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1154–1155",
+    "images": [],
+    "topic": 52,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1154–1155",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start daily perindopril.** A vasodilator lowers the pressure against which the ventricle ejects. It is indicated in an asymptomatic hypertensive patient with normal ventricular function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start daily bisoprolol.** Beta blockers are not first choice because they slow the heart. They may help once the left ventricle is impaired."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer him for valve surgery.** Surgery is for symptoms, an ejection fraction below 50% or marked dilatation. He has none of these."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue with no medication.** Vasodilators bring no benefit when blood pressure is normal. His is clearly raised."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In chronic aortic regurgitation with normal ventricular function, hypertension is treated with a vasodilator rather than a drug that slows the heart.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start daily bisoprolol is tempting because it treats hypertension, but slowing the heart makes a beta blocker a poor first choice in aortic regurgitation.\n\nReference · Hazzard 8e, Ch. 75, pp. 1154–1155."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3c07cd1e29ac5af4f2687d2e",
+    "sourceIndex": 44445,
+    "kind": "practice",
+    "q": "A 72-year-old woman with moderate rheumatic mitral stenosis becomes breathless when hurrying. She is in sinus rhythm at 94 per minute, rising to 138 on a short walk. Blood pressure is 134/80 mm Hg, the lungs are clear and weight is stable. Which drug is most suitable to start?",
+    "o": [
+      "Furosemide",
+      "Perindopril",
+      "Bisoprolol",
+      "Warfarin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In mitral stenosis with sinus rhythm and symptoms on exertion, slowing the heart with a beta blocker lengthens filling time and helps.**\n\n**A. Furosemide.** A diuretic relieves pulmonary edema in mitral stenosis. Her lungs are clear and her weight is stable.\n**B. Perindopril.** A vasodilator reduces afterload, which helps in aortic regurgitation. It does not improve filling through a narrowed mitral valve.\n**C. Bisoprolol.** Her rate climbs quickly and shortens the time for blood to cross the narrowed valve. Slowing the heart in sinus rhythm lengthens diastolic filling and eases symptoms on exertion.\n**D. Warfarin.** Anticoagulation is for atrial fibrillation, an earlier embolus or a left atrial clot. She is in sinus rhythm and has had none.\n\nTrap: Furosemide is tempting because breathlessness in mitral stenosis suggests congestion, but her lungs are clear and the problem is a fast heart rate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1154, 1156.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1154, 1156",
+    "images": [],
+    "topic": 52,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1154, 1156",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Furosemide.** A diuretic relieves pulmonary edema in mitral stenosis. Her lungs are clear and her weight is stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perindopril.** A vasodilator reduces afterload, which helps in aortic regurgitation. It does not improve filling through a narrowed mitral valve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bisoprolol.** Her rate climbs quickly and shortens the time for blood to cross the narrowed valve. Slowing the heart in sinus rhythm lengthens diastolic filling and eases symptoms on exertion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Warfarin.** Anticoagulation is for atrial fibrillation, an earlier embolus or a left atrial clot. She is in sinus rhythm and has had none."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In mitral stenosis with sinus rhythm and symptoms on exertion, slowing the heart with a beta blocker lengthens filling time and helps.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Furosemide is tempting because breathlessness in mitral stenosis suggests congestion, but her lungs are clear and the problem is a fast heart rate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1154, 1156."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3a20b162c250f6ca350cebcc",
+    "sourceIndex": 44446,
+    "kind": "practice",
+    "q": "A 76-year-old man takes flecainide, bisoprolol, apixaban and atorvastatin. Flecainide has kept him in sinus rhythm for three years. Last week he had exertional chest pressure, and angiography showed severe narrowing of two coronary arteries. Renal function is normal. Which of his drugs should be stopped?",
+    "o": [
+      "The anticoagulant",
+      "The beta blocker",
+      "The antiarrhythmic",
+      "The statin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Class Ic antiarrhythmic drugs such as flecainide are contraindicated once coronary artery disease is found, even when they have worked well.**\n\n**A. The anticoagulant.** His stroke risk continues even while he is in sinus rhythm. Serious bleeding or advanced liver disease would be a reason to stop it.\n**B. The beta blocker.** Symptomatic bradycardia or conduction block would be a reason to stop it. It also slows conduction through the atrioventricular node if fibrillation returns.\n**C. The antiarrhythmic.** Class Ic antiarrhythmic drugs are contraindicated in coronary artery disease. His angiogram has now shown it, so another way to control the rhythm is needed.\n**D. The statin.** Treatment of the underlying heart disease should be optimized, and a statin is part of that now that his coronary narrowing is known.\n\nTrap: The anticoagulant is tempting because he has stayed in sinus rhythm for years, but the new coronary disease makes flecainide the dangerous drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1201, 1202, 1203, 1206.",
+    "ref": "Hazzard 8e, Ch. 77, pp. 1201, 1202, 1203, 1206",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 77, pp. 1201, 1202, 1203, 1206",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The anticoagulant.** His stroke risk continues even while he is in sinus rhythm. Serious bleeding or advanced liver disease would be a reason to stop it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The beta blocker.** Symptomatic bradycardia or conduction block would be a reason to stop it. It also slows conduction through the atrioventricular node if fibrillation returns."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The antiarrhythmic.** Class Ic antiarrhythmic drugs are contraindicated in coronary artery disease. His angiogram has now shown it, so another way to control the rhythm is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The statin.** Treatment of the underlying heart disease should be optimized, and a statin is part of that now that his coronary narrowing is known."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Class Ic antiarrhythmic drugs such as flecainide are contraindicated once coronary artery disease is found, even when they have worked well.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The anticoagulant is tempting because he has stayed in sinus rhythm for years, but the new coronary disease makes flecainide the dangerous drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1201, 1202, 1203, 1206."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9f170f89af931e36db291f1f",
+    "sourceIndex": 44447,
+    "kind": "practice",
+    "q": "An 84-year-old woman feels well two days after transcatheter aortic valve replacement. Every beat is conducted on her electrocardiogram, with a new left bundle branch block since the procedure. Blood pressure is normal. What is the best plan now?",
+    "o": [
+      "Discharge with a routine visit in six months",
+      "Temporary pacing with a week on the ward",
+      "Permanent pacemaker before discharge",
+      "Discharge with ambulatory rhythm monitoring"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A new bundle branch block after transcatheter valve replacement calls for rhythm surveillance after discharge, because high-degree block may appear later.**\n\n**A. Discharge with a routine visit in six months.** This would suit a patient whose conduction is unchanged after the procedure. A new bundle branch block carries a risk of later high-degree block.\n**B. Temporary pacing with a week on the ward.** Temporary pacing supports a patient who has high-degree block. She has shown none.\n**C. Permanent pacemaker before discharge.** A pacemaker is indicated for new symptomatic atrioventricular block with hemodynamic instability. She feels well and conducts every beat.\n**D. Discharge with ambulatory rhythm monitoring.** In up to 30% of patients with a new left bundle branch block, high-degree block first appears after discharge. Careful surveillance for bradycardia is therefore recommended.\n\nTrap: Permanent pacemaker before discharge is tempting because block after this procedure often leads to pacing, but she has no symptoms and no atrioventricular block.\n\nReference · Hazzard 8e, Ch. 77, p. 1200.",
+    "ref": "Hazzard 8e, Ch. 77, p. 1200",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 77, p. 1200",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discharge with a routine visit in six months.** This would suit a patient whose conduction is unchanged after the procedure. A new bundle branch block carries a risk of later high-degree block."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Temporary pacing with a week on the ward.** Temporary pacing supports a patient who has high-degree block. She has shown none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Permanent pacemaker before discharge.** A pacemaker is indicated for new symptomatic atrioventricular block with hemodynamic instability. She feels well and conducts every beat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Discharge with ambulatory rhythm monitoring.** In up to 30% of patients with a new left bundle branch block, high-degree block first appears after discharge. Careful surveillance for bradycardia is therefore recommended."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A new bundle branch block after transcatheter valve replacement calls for rhythm surveillance after discharge, because high-degree block may appear later.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Permanent pacemaker before discharge is tempting because block after this procedure often leads to pacing, but she has no symptoms and no atrioventricular block.\n\nReference · Hazzard 8e, Ch. 77, p. 1200."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ac91a63190f0d0d4bdba2a3f",
+    "sourceIndex": 44448,
+    "kind": "practice",
+    "q": "A 74-year-old man has low libido and fatigue. Morning testosterone is low on two occasions, with luteinizing hormone in the low-normal range. Prolactin is normal, body mass index is 25, and he takes slow-release morphine for spinal pain. What best explains his low testosterone?",
+    "o": [
+      "Suppression by an analgesic",
+      "Failure of both testes",
+      "A mass in the pituitary",
+      "Suppression by obesity"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Low testosterone with low-normal luteinizing hormone in a man taking an opioid is usually functional suppression that can reverse.**\n\n**A. Suppression by an analgesic.** Opioids suppress gonadotropins and testosterone, which gives this pattern. The deficiency is functional and can reverse if the drug is withdrawn.\n**B. Failure of both testes.** Testicular failure raises luteinizing hormone and follicle-stimulating hormone. His luteinizing hormone is in the low-normal range.\n**C. A mass in the pituitary.** A structural lesion also lowers both hormones, often with a raised prolactin or loss of other pituitary hormones. His prolactin is normal and a drug accounts for the pattern.\n**D. Suppression by obesity.** Obesity is another reversible cause of functional hypogonadism. His body mass index is 25.\n\nTrap: A mass in the pituitary is tempting because low-normal luteinizing hormone points to the pituitary, but his opioid suppresses it without any structural lesion.\n\nReference · Hazzard 8e, Ch. 97, pp. 1533–1534.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1533–1534",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1533–1534",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Suppression by an analgesic.** Opioids suppress gonadotropins and testosterone, which gives this pattern. The deficiency is functional and can reverse if the drug is withdrawn."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Failure of both testes.** Testicular failure raises luteinizing hormone and follicle-stimulating hormone. His luteinizing hormone is in the low-normal range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A mass in the pituitary.** A structural lesion also lowers both hormones, often with a raised prolactin or loss of other pituitary hormones. His prolactin is normal and a drug accounts for the pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Suppression by obesity.** Obesity is another reversible cause of functional hypogonadism. His body mass index is 25."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Low testosterone with low-normal luteinizing hormone in a man taking an opioid is usually functional suppression that can reverse.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A mass in the pituitary is tempting because low-normal luteinizing hormone points to the pituitary, but his opioid suppresses it without any structural lesion.\n\nReference · Hazzard 8e, Ch. 97, pp. 1533–1534."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c51598c28cd29823afa184d2",
+    "sourceIndex": 44449,
+    "kind": "practice",
+    "q": "A 73-year-old man with proven testosterone deficiency has used a daily gel for eight months. His fatigue is unchanged. His morning testosterone is now in the middle of the normal range, and hematocrit is 46%. What is the best plan?",
+    "o": [
+      "Continue the gel at a higher daily dose",
+      "Stop the gel and seek another cause",
+      "Stop the gel until the blood count falls",
+      "Continue the gel at the same daily dose"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When symptoms persist after six months of testosterone with good adherence and a normal blood level, treatment is stopped and another cause is sought.**\n\n**A. Continue the gel at a higher daily dose.** A higher dose would fit a level still below the normal range. His level has already been restored.\n**B. Stop the gel and seek another cause.** Symptoms that persist after 6 months despite good adherence and a normal level are not due to testosterone deficiency. Other causes of fatigue should be considered.\n**C. Stop the gel until the blood count falls.** Treatment is interrupted when hematocrit exceeds 54%. His is 46%.\n**D. Continue the gel at the same daily dose.** More time at this dose would be reasonable for muscle strength or bone density, which can take up to 12 months. Vitality should improve within 3 months.\n\nTrap: Continue the gel at a higher daily dose is tempting because he still has the symptoms of deficiency, but his testosterone level is already normal.\n\nReference · Hazzard 8e, Ch. 97, pp. 1535–1536.",
+    "ref": "Hazzard 8e, Ch. 97, pp. 1535–1536",
+    "images": [],
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 97, pp. 1535–1536",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue the gel at a higher daily dose.** A higher dose would fit a level still below the normal range. His level has already been restored."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop the gel and seek another cause.** Symptoms that persist after 6 months despite good adherence and a normal level are not due to testosterone deficiency. Other causes of fatigue should be considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop the gel until the blood count falls.** Treatment is interrupted when hematocrit exceeds 54%. His is 46%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue the gel at the same daily dose.** More time at this dose would be reasonable for muscle strength or bone density, which can take up to 12 months. Vitality should improve within 3 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When symptoms persist after six months of testosterone with good adherence and a normal blood level, treatment is stopped and another cause is sought.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue the gel at a higher daily dose is tempting because he still has the symptoms of deficiency, but his testosterone level is already normal.\n\nReference · Hazzard 8e, Ch. 97, pp. 1535–1536."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fe28f65e7c3d59b77b3eda85",
+    "sourceIndex": 44450,
+    "kind": "practice",
+    "q": "A 77-year-old man says he feels well. Echocardiography shows severe aortic stenosis with an ejection fraction of 62%. Since retiring he has given up gardening and spends most of the day in his armchair. He would accept an operation only if the valve limited him. What is the best next step?",
+    "o": [
+      "Referral for valve replacement now",
+      "Echocardiography again in six months",
+      "Supervised exercise testing",
+      "Cardiac catheterization"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In severe aortic stenosis, supervised exercise testing is the way to check an inactive patient who reports no symptoms.**\n\n**A. Referral for valve replacement now.** Replacement is indicated once symptoms or a fall in ejection fraction appear. Neither has been shown, and he would refuse an operation without symptoms.\n**B. Echocardiography again in six months.** Regular imaging suits a patient who is truly free of symptoms. An active man with good effort tolerance could be followed this way.\n**C. Supervised exercise testing.** His inactivity may be hiding symptoms. Exercise testing brings out symptoms in as many as a third of patients who report none.\n**D. Cardiac catheterization.** Catheterization is done when replacement is already planned, to look for coronary disease. That decision has not been reached.\n\nTrap: Echocardiography again in six months is tempting because he reports no symptoms, but his armchair life means that this has not been tested.\n\nReference · Hazzard 8e, Ch. 75, pp. 1151–1152.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1151–1152",
+    "images": [],
+    "topic": 52,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1151–1152",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Referral for valve replacement now.** Replacement is indicated once symptoms or a fall in ejection fraction appear. Neither has been shown, and he would refuse an operation without symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Echocardiography again in six months.** Regular imaging suits a patient who is truly free of symptoms. An active man with good effort tolerance could be followed this way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supervised exercise testing.** His inactivity may be hiding symptoms. Exercise testing brings out symptoms in as many as a third of patients who report none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiac catheterization.** Catheterization is done when replacement is already planned, to look for coronary disease. That decision has not been reached."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In severe aortic stenosis, supervised exercise testing is the way to check an inactive patient who reports no symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Echocardiography again in six months is tempting because he reports no symptoms, but his armchair life means that this has not been tested.\n\nReference · Hazzard 8e, Ch. 75, pp. 1151–1152."
+      }
+    ]
+  },
+  {
+    "id": "mcq-da5e1d383fcfbc7ddc83f19e",
+    "sourceIndex": 44451,
+    "kind": "practice",
+    "q": "A 76-year-old woman with autoimmune thyroid disease has iron deficiency anemia that did not respond to six weeks of supervised iron tablets. Stool tests for blood are negative and tissue transglutaminase antibodies are absent. Vitamin B12 is also low. What is the most likely cause of her iron deficiency?",
+    "o": [
+      "Celiac disease",
+      "Atrophic gastritis",
+      "Right colon cancer",
+      "Large hiatal hernia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Iron deficiency that resists supervised oral iron, with a low vitamin B12 and autoimmune thyroid disease, suggests atrophic gastritis.**\n\n**A. Celiac disease.** Celiac disease also reduces iron absorption. Absent transglutaminase antibodies make it unlikely.\n**B. Atrophic gastritis.** Autoimmune gastritis reduces the absorption of both iron and vitamin B12. This accounts for the failure of supervised tablets.\n**C. Right colon cancer.** Slow bleeding from the right colon is an important cause at her age. Negative stool tests and a low vitamin B12 point away from it.\n**D. Large hiatal hernia.** A large hernia causes chronic blood loss. It would not lower vitamin B12 or prevent a response to tablets.\n\nTrap: Right colon cancer is tempting because colon cancer must be considered in an older patient, but failed absorption of both iron and vitamin B12 points to the stomach.\n\nReference · Harrison 22e, Ch. 102, p. 766.",
+    "ref": "Harrison 22e, Ch. 102, p. 766",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch102",
+    "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 102, p. 766",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Celiac disease.** Celiac disease also reduces iron absorption. Absent transglutaminase antibodies make it unlikely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Atrophic gastritis.** Autoimmune gastritis reduces the absorption of both iron and vitamin B12. This accounts for the failure of supervised tablets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Right colon cancer.** Slow bleeding from the right colon is an important cause at her age. Negative stool tests and a low vitamin B12 point away from it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Large hiatal hernia.** A large hernia causes chronic blood loss. It would not lower vitamin B12 or prevent a response to tablets."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Iron deficiency that resists supervised oral iron, with a low vitamin B12 and autoimmune thyroid disease, suggests atrophic gastritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Right colon cancer is tempting because colon cancer must be considered in an older patient, but failed absorption of both iron and vitamin B12 points to the stomach.\n\nReference · Harrison 22e, Ch. 102, p. 766."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0b1a62fb3a563d81ebbfa463",
+    "sourceIndex": 44452,
+    "kind": "practice",
+    "q": "A 79-year-old woman has had sudden palpitations for 20 minutes. The monitor shows a regular narrow-complex tachycardia at 190 per minute. She is pale and drowsy, with blood pressure 76/44 mm Hg. Vagal maneuvers have failed. What is the most appropriate treatment now?",
+    "o": [
+      "Synchronized cardioversion",
+      "Urgent catheter ablation",
+      "Intravenous adenosine",
+      "Intravenous diltiazem"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Supraventricular tachycardia that causes low blood pressure and drowsiness needs immediate synchronized cardioversion rather than a drug.**\n\n**A. Synchronized cardioversion.** Acute supraventricular tachycardia with hemodynamic instability is treated with a synchronized shock. Her low pressure and drowsiness meet that condition.\n**B. Urgent catheter ablation.** Ablation prevents further attacks, but it is planned after the acute episode. Her failing circulation needs treatment within minutes.\n**C. Intravenous adenosine.** Adenosine is the usual next drug after vagal maneuvers in a stable patient. Her pressure and drowsiness show that her circulation is failing.\n**D. Intravenous diltiazem.** Intravenous diltiazem suits acute supraventricular tachycardia in a stable patient, but her circulation is already failing, which calls for a shock.\n\nTrap: Intravenous adenosine is tempting because adenosine usually follows failed vagal maneuvers, but she is hemodynamically unstable.\n\nReference · Hazzard 8e, Ch. 77, p. 1206.",
+    "ref": "Hazzard 8e, Ch. 77, p. 1206",
+    "images": [],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 77, p. 1206",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Synchronized cardioversion.** Acute supraventricular tachycardia with hemodynamic instability is treated with a synchronized shock. Her low pressure and drowsiness meet that condition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urgent catheter ablation.** Ablation prevents further attacks, but it is planned after the acute episode. Her failing circulation needs treatment within minutes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous adenosine.** Adenosine is the usual next drug after vagal maneuvers in a stable patient. Her pressure and drowsiness show that her circulation is failing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous diltiazem.** Intravenous diltiazem suits acute supraventricular tachycardia in a stable patient, but her circulation is already failing, which calls for a shock."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Supraventricular tachycardia that causes low blood pressure and drowsiness needs immediate synchronized cardioversion rather than a drug.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous adenosine is tempting because adenosine usually follows failed vagal maneuvers, but she is hemodynamically unstable.\n\nReference · Hazzard 8e, Ch. 77, p. 1206."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7d2f0a1fa4fc1daf8881f799",
+    "sourceIndex": 44453,
+    "kind": "practice",
+    "q": "A 79-year-old woman has received six infusions of ferric carboxymaltose this year and her hemoglobin is now 12.6 g/dL. For a month she has had weak thighs and pain in both feet and hips. Radiographs show two healing metatarsal fractures. Which blood test is most useful now?",
+    "o": [
+      "Creatine kinase",
+      "Serum phosphate",
+      "Serum ferritin",
+      "Thyrotropin level"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Bone pain, weakness and fractures after repeated ferric carboxymaltose infusions suggest low phosphate with osteomalacia.**\n\n**A. Creatine kinase.** Creatine kinase would miss the mineral that ferric carboxymaltose lowers. Bone fractures after several high-dose infusions suggest osteomalacia rather than muscle disease.\n**B. Serum phosphate.** Ferric carboxymaltose can lower phosphate by raising fibroblast growth factor 23. After several high-dose infusions this may lead to osteomalacia and fractures.\n**C. Serum ferritin.** Ferritin shows how full her iron stores are. Her hemoglobin has recovered, and full stores would not explain bone pain and fractures.\n**D. Thyrotropin level.** Thyrotropin would also miss it, because this preparation acts through fibroblast growth factor 23. Her repeated infusions are the more direct explanation.\n\nTrap: Serum ferritin is tempting because she has had so much iron, but this preparation harms bone by lowering phosphate.\n\nReference · Harrison 22e, Ch. 102, pp. 766–767.",
+    "ref": "Harrison 22e, Ch. 102, pp. 766–767",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch102",
+    "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 102, pp. 766–767",
+      "outcome": "VERIFIED",
+      "release": "v917"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Creatine kinase.** Creatine kinase would miss the mineral that ferric carboxymaltose lowers. Bone fractures after several high-dose infusions suggest osteomalacia rather than muscle disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum phosphate.** Ferric carboxymaltose can lower phosphate by raising fibroblast growth factor 23. After several high-dose infusions this may lead to osteomalacia and fractures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum ferritin.** Ferritin shows how full her iron stores are. Her hemoglobin has recovered, and full stores would not explain bone pain and fractures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Thyrotropin level.** Thyrotropin would also miss it, because this preparation acts through fibroblast growth factor 23. Her repeated infusions are the more direct explanation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bone pain, weakness and fractures after repeated ferric carboxymaltose infusions suggest low phosphate with osteomalacia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum ferritin is tempting because she has had so much iron, but this preparation harms bone by lowering phosphate.\n\nReference · Harrison 22e, Ch. 102, pp. 766–767."
+      }
+    ]
   }
 ]
