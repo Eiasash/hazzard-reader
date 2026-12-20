@@ -150,13 +150,13 @@ Regular skin exams, sun protection, and monthly self-checks; close node checks f
 
 > Current practice (not the book): With many AKs on badly sun-damaged skin, field therapy with topical 5-fluorouracil (with or without calcipotriol) or imiquimod reduces progression to SCC, and oral nicotinamide 500 mg twice daily may reduce new AKs and SCCs — Harrison 22e, p. 609, 2025. UV protection and cryosurgery remain first-line, with photodynamic therapy and diclofenac as alternatives (2021 American AK guideline).
 
-MMS is safe in older adults, with identical 7% complication rates at age ≥80 and <80. Adults <66 report higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
+MMS is safe in older adults, with identical 7% complication rates at age ≥80 and <80. In one study, adults <66 reported higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
 
 Incomplete standard excision requires further treatment or MMS re-excision. Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension.
 
 ### Systemic therapy and follow-up
 
-For advanced BCC, **vismodegib** (150 mg orally daily) is indicated for both metastatic and locally advanced disease. It achieves 33% metastatic and 48% locally advanced responses. Sonidegib (200 mg daily on an empty stomach) is indicated only for locally advanced BCC; it yielded 15% metastatic and 43% locally advanced trial responses.
+For advanced BCC, **vismodegib** (150 mg orally daily) is indicated for both metastatic and locally advanced disease. Its reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib (200 mg daily on an empty stomach) is indicated only for locally advanced BCC; it yielded 15% metastatic and 43% locally advanced trial responses.
 
 In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults showed similar efficacy but more serious adverse events. Common Hedgehog inhibitor toxicities include:
 - Muscle spasms, alopecia, and weight loss

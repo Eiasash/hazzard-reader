@@ -247080,6 +247080,18 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/93s/sentence/bc16f72b49cc5f55557c@bc16f72b49cc5f55557c1e9c70a9ad61925143acb0fdb3e1999ac9330b3e78a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Large scale studies have reported no",
+      "sha256": "c6f97709cae3af2c8d7a67aa64c29d8b19075d1a0b3255857685f452246e1877"
+    },
+    "study/93s/sentence/cd6ea7845d9552f67002@cd6ea7845d9552f6700264b167f866328bf243ac28feff89c54ace694269f3f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Vismodegib's reported objective response rates approach",
+      "sha256": "7cea2d9cdb11ed29d25809a5df15eeb4173af52de8d305eeee657eff4b73f83b"
     }
   },
   "corrections": {
@@ -251512,8 +251524,8 @@
       "change": "628a51673c0d7ed6a6c6c72f874d98b65e510cbaad5dd7222d1a2526d94069b3"
     },
     "study/93s": {
-      "issue": "srccheck#P3-ch93-slnb",
-      "change": "bc66e79fc15def767fb1f816ff93c37549b473de1eab1f000a10d35a975bddef"
+      "issue": "hazzard-study#ch93",
+      "change": "f9098334c39b5bc5e02669bbc7e30a5f556ee65dade6db487866ce6a4430747c"
     },
     "study/96s": {
       "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094",
