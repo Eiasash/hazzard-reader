@@ -134131,72 +134131,6 @@
       "firstSix": "function and motivation of the patient",
       "sha256": "4dcffa06c1d73f3df1ae7629a4caaa17e86f53d1e2f3da75b09881a0656ce5bd"
     },
-    "question/mcq-db0d77e3eba4ee45af9ed027/opening@dfdf3d09cab48c0c27d58d97450f0348b6ea4c5037b79adb0d0734a643c5e58e": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/opening@f353fb168c952446c5e5ba387204a148ca3ba31b5e7ba27032d712784f38d964": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/0@4c274bff537f6f8eb43908f487ff5503c234a9a130817591652f77ca84af599e": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/0@bd787ff749e11ba989a46fcfdd316285a12db17c14aad3c18526fcba5cfe3a80": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/1@2fa0f75273b3717bed87249a94ae78cd2bd4223ff8420f9cce257a65691f8ad8": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/1@6c4f9e44d4405784159fe28a9574cc5cc5e54c5330605297b42c09ad3c914efc": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/2@be7d5314fb1f690b66705e17a81231a0e7203b13bc2d8b1378f4216bc7364234": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/2@e8d42e879203ada1580069ec6a380797914d7d6d30395809fec7891e2074cede": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/3@37db562e29b83625fdd1b6f516e81da0e99a4fc94710aa79eef17a69a588194d": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/option/3@52baf7fc75cb7422570d158fa9db9bf965bfcb3fb03b90a28d1eb44313c1256c": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "question/mcq-db0d77e3eba4ee45af9ed027/trap@55cff2486f463caa4be1189932762d9bc48655f6c059836abcba9f257c08a434": {
-      "firstSix": "Implementation 29 ONS offered to an",
-      "locator": "PDF p. 11",
-      "sha256": "cf0e711483be4be7e2dbc94d5b0c83a5ad2ad997ee515aa25b7d71bae1378982",
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
     "question/mcq-db33e5272b5446975d8f55e1/opening@4f3ddea112866351a81016dc044206b49b72b50c4cea686e633f9d0062972055": {
       "firstSix": "Use of occlusive dressings maintains a",
       "locator": "p. 696",
@@ -270612,8 +270546,8 @@
       "change": "892e9559049af8cb6bb2680847cb390ad7883d23169947c91f95f513a81c4780"
     },
     "question/mcq-db0d77e3eba4ee45af9ed027": {
-      "issue": "review-B7-mcq-db0d77e3eba4ee45af9ed027",
-      "change": "d1fe1bc6e768202e9249aaec0c25037d2ea734bf17421f4e9db67fe7b51db7db"
+      "issue": "Eias-ruling/retired-arithmetic-not-judgement",
+      "change": "c437257f592295c01e0cdc1ccd3411ed0f849cb6dc92680089a45d0deaeadf92"
     },
     "question/mcq-d21dbe775dc9b856a2dc43af": {
       "issue": "review-B7-mcq-d21dbe775dc9b856a2dc43af",
