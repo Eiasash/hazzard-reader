@@ -17625,7 +17625,7 @@
     "id": "ch82-study-recall-10",
     "chapter": "82",
     "front": "Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?",
-    "back": "Refeeding, insulin, and bicarbonate drop potassium; avoid dextrose; oral is safest (or 10–20 mEq IV with rechecks), as dextrose stimulates insulin-driven cellular K shift. (p. 1270)",
+    "back": "Refeeding, aggressive insulin, or bicarbonate drops potassium; consider avoiding parenteral dextrose in severe hypokalemia until partially corrected. Oral is safest; otherwise give 10–20 mEq at a time with rechecks, as dextrose stimulates insulin-driven cellular K shift. (p. 1270)",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-10"
@@ -17638,7 +17638,7 @@
     "id": "ch82-study-recall-11",
     "chapter": "82",
     "front": "What causes spurious hyperkalemia, why is a normal ECG unreliable in hyperkalemia, and which drug combinations and endocrine disorder deserve special attention?",
-    "back": "Hemolysis, thrombocytosis, or leukocytosis causes spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency; normal ECGs mislead because classic changes rarely appear. (p. 1271)",
+    "back": "Hemolysis, severe thrombocytosis, severe leukocytosis, or red-cell disorders cause spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency; normal ECGs mislead because classic changes rarely appear. (p. 1271)",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-11"
@@ -17677,7 +17677,7 @@
     "id": "ch82-study-recall-14",
     "chapter": "82",
     "front": "What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?",
-    "back": "APOL1 variants drive progression [p. 1273]. Protein restriction eases uremia in established CKD, not normal kidney aging [p. 1274]. KDIGO suggests maintaining 0.8 g/kg/day protein in CKD G3–G5 (KDIGO CKD guideline). Living donors followed >20 years stay stable, challenging hyperfiltration-driven aging [p. 1274].",
+    "back": "APOL1 variants, found only with recent African ancestry, drive nondiabetic kidney disease [p. 1273]. Protein restriction eases uremia in established CKD, not normal kidney aging [p. 1274]. Living donors followed >20 years stay stable, challenging hyperfiltration-driven aging [p. 1274].",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-14"

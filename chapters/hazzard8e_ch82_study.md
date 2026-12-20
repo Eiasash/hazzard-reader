@@ -173,7 +173,7 @@ As GFR declines, **fractional potassium excretion still rises, but less than in 
 
 ### Hypokalemia
 
-Hypokalemia means a serum potassium **below 3.5 mEq/L (3.5 mmol/L)**. Rare in healthy adults, it affects up to 5% of older adults on diuretics or low-potassium diets. It also affects 21% of hospitalized patients.
+Hypokalemia means a serum potassium **below 3.5 mEq/L (3.5 mmol/L)**. Rare in healthy adults, it affects up to 5% of older adults (often from diuretics or low-potassium diets). It also affects 21% of hospitalized patients.
 
 Three mechanisms cause hypokalemia:
 
@@ -286,7 +286,7 @@ Hypokalemia in hospitalized patients | 21% | p. 1270
 
 Human kidneys grow through adolescence, peak in early adulthood, and shrink after the fourth decade. Mass loss occurs chiefly in the cortex, with relative sparing of the medulla.
 
-Young healthy kidneys hold roughly 1 million nephrons with no postnatal nephrogenesis. Nephron counts decline from around the fourth decade. Low birth weight remains an unproved risk hypothesis.
+Each young healthy kidney holds roughly 1 million nephrons with no postnatal nephrogenesis. Nephron counts decline from around the fourth decade. Low birth weight remains an unproved risk hypothesis.
 
 **Structural kidney changes in normal aging**
 
@@ -490,13 +490,13 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-10"><summary>Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?</summary>
 
-<strong>Refeeding, insulin, and bicarbonate drop potassium; avoid dextrose; oral is safest</strong> (or 10–20 mEq IV with rechecks), as dextrose stimulates insulin-driven cellular K shift. (<a href="?chapter=82#p1270">p. 1270</a>)
+<strong>Refeeding, aggressive insulin, or bicarbonate drops potassium; consider avoiding parenteral dextrose in severe hypokalemia until partially corrected</strong>. Oral is safest; otherwise give 10–20 mEq at a time with rechecks, as dextrose stimulates insulin-driven cellular K shift. (<a href="?chapter=82#p1270">p. 1270</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="82s:recall-11"><summary>What causes spurious hyperkalemia, why is a normal ECG unreliable in hyperkalemia, and which drug combinations and endocrine disorder deserve special attention?</summary>
 
-<strong>Hemolysis, thrombocytosis, or leukocytosis causes spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency</strong>; normal ECGs mislead because classic changes rarely appear. (<a href="?chapter=82#p1271">p. 1271</a>)
+<strong>Hemolysis, severe thrombocytosis, severe leukocytosis, or red-cell disorders cause spurious hyperkalemia; watch TMP-SMX plus spironolactone, dual RAAS, and adrenal insufficiency</strong>; normal ECGs mislead because classic changes rarely appear. (<a href="?chapter=82#p1271">p. 1271</a>)
 
 </details>
 
@@ -510,7 +510,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-14"><summary>What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?</summary>
 
-<strong>APOL1 variants drive progression</strong> [<a href="?chapter=82#p1273">p. 1273</a>]. <strong>Protein restriction eases uremia in established CKD, not normal kidney aging</strong> [<a href="?chapter=82#p1274">p. 1274</a>]. KDIGO suggests maintaining 0.8 g/kg/day protein in CKD G3–G5 (KDIGO CKD guideline). <strong>Living donors followed >20 years stay stable</strong>, challenging hyperfiltration-driven aging [<a href="?chapter=82#p1274">p. 1274</a>].
+<strong>APOL1 variants, found only with recent African ancestry, drive nondiabetic kidney disease</strong> [<a href="?chapter=82#p1273">p. 1273</a>]. <strong>Protein restriction eases uremia in established CKD, not normal kidney aging</strong> [<a href="?chapter=82#p1274">p. 1274</a>]. <strong>Living donors followed >20 years stay stable</strong>, challenging hyperfiltration-driven aging [<a href="?chapter=82#p1274">p. 1274</a>].
 
 </details>
 
