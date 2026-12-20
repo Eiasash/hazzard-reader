@@ -26397,7 +26397,7 @@
       "past": 8,
       "resolved": 6,
       "fallback": 0,
-      "practice": 21,
+      "practice": 22,
       "chapterLinked": 2
     },
     "96": {
@@ -26596,7 +26596,7 @@
       "past": 10,
       "resolved": 6,
       "fallback": 0,
-      "practice": 18,
+      "practice": 22,
       "chapterLinked": 4
     },
     "105": {
@@ -26622,7 +26622,7 @@
       "past": 16,
       "resolved": 8,
       "fallback": 0,
-      "practice": 26,
+      "practice": 29,
       "chapterLinked": 8
     },
     "106": {
@@ -26673,7 +26673,7 @@
       "past": 5,
       "resolved": 5,
       "fallback": 0,
-      "practice": 11,
+      "practice": 12,
       "chapterLinked": 0
     }
   },
