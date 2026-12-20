@@ -310,7 +310,7 @@ Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity p
 | Capecitabine, tucatinib | Hand-foot syndrome; capecitabine also diarrhea, tucatinib also hepatotoxicity and fatigue |
 | Lapatinib, pertuzumab | Diarrhea, rash, decreased left ventricular function |
 | Ado-trastuzumab emtansine (T-DM1) | Elevated liver enzymes, thrombocytopenia, fatigue |
-| Fam-trastuzumab deruxtecan | Interstitial lung disease |
+| Fam-trastuzumab deruxtecan | Alopecia, fatigue, interstitial lung disease |
 
 ### Endocrine therapy toxicities
 
@@ -491,7 +491,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-11"><summary>Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?</summary>
 
-<strong>Planned treatment >3 months (4 points) and anthracycline (1 point)</strong> contribute alongside falls. One or more falls (≥1) add 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [<a href="?chapter=89#p1403">p. 1403</a>]
+<strong>Planned treatment >3 months (4 points) and anthracycline (1 point)</strong> contribute alongside falls. One or more falls in the past 6 months (≥1) add 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [<a href="?chapter=89#p1403">p. 1403</a>]
 
 </details>
 
@@ -515,7 +515,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-15"><summary>What is the follow-up schedule after early breast cancer, and which routine tests are not done?</summary>
 
-<strong>History/exam q3–6mo (yr 1–3), q6–12mo (yr 3–5), then yearly; yearly mammogram</strong> and gynecologic exam (tamoxifen, intact uterus); no routine labs, tumor markers, or asymptomatic imaging. (<a href="?chapter=89#p1405">p. 1405</a>)
+<strong>History/exam q3–6mo (yr 1–3), q6–12mo (yr 3–5), then yearly; yearly (or every other year) mammogram if life expectancy is at least 5–10 years</strong> and yearly gynecologic exam (tamoxifen, intact uterus); no routine labs, tumor markers, or asymptomatic imaging. (<a href="?chapter=89#p1405">p. 1405</a>)
 
 </details>
 

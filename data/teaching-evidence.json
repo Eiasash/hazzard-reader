@@ -5713,12 +5713,6 @@
       "firstSix": "Among the findings to date are",
       "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
-    "flashcard/ch89-study-recall-11@0a313307cc624a2eeadd3716ef844c301a796aa3a0fc992aefe2d615fa16ed94": {
-      "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Eight independent predictors were identified each",
-      "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
-    },
     "flashcard/ch89-study-recall-11@21dc1684e88a72b3d65ee9a1165eea67ef340c7a45353d1c5c2c1f93bbd32415": {
       "source": "Hazzard 8e",
       "locator": "p. 1403",
@@ -247080,6 +247074,24 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "flashcard/ch89-study-recall-11@9fb7b3ef88f1d84bcc802a65a8f71f80ed005cff89d43a5f7461c7f23a60c498": {
+      "source": "guidelines/PubMed-33444080-Magnuson-2021-CARG-BC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Eight independent predictors were identified each",
+      "sha256": "36dd3a7b02365b153364ae84b2ca83911d497508bd82d5ed37fb4fa6ab4118b9"
+    },
+    "flashcard/ch89-study-recall-15@d54e680f5701f19258ed5c49eaab739e5ed6cd2abe617dff6cd54a47d82df1c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1405",
+      "firstSix": "FREQUENCY OF EXAMINATION 1 3 Y",
+      "sha256": "1f777e791a9c92e46c4ba7ea4355df6c0b8fdb34ec6faf14f640a9fb78c8b63f"
+    },
+    "study/89s/row/b600fc2e8ea88ba08d5b@b600fc2e8ea88ba08d5b9b98c24a900bb8dbd013f2ee78b045122652e5d7cd31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
     }
   },
   "corrections": {
@@ -252720,8 +252732,8 @@
       "change": "3bc3bcaead41f5339d89b6519666dd38f88d883365b5f1e80eb23d7655c928ad"
     },
     "flashcard/ch89-study-recall-11": {
-      "issue": "r2-pg1#38",
-      "change": "aa8509a9e06a94748bc1aff1da4aae7a776bcc1411e761820120fe607f552dde"
+      "issue": "hazzard-study#ch89",
+      "change": "4d47125bdb9bc43421d034f8fb956cb27c9fb9b080921638576355562439a99a"
     },
     "flashcard/ch89-study-recall-7": {
       "issue": "r2-pg1#35/r2fix/r2fix3",
@@ -252744,8 +252756,8 @@
       "change": "6c56de1a7922a37ba5cbb3fcf830234d56e57692b31e5d29de9a572ea0860b93"
     },
     "study/89s": {
-      "issue": "r4-guide.8",
-      "change": "eee29a36f4ae513a3be1b9139e57f3aa46bc88e3f66cc64af31c05c367d9c90f"
+      "issue": "hazzard-study#ch89",
+      "change": "4ab8e65ddb0b271ad8ad5e8d78c853b53462124adbbf82b53fa772ef980fb44e"
     },
     "flashcard/ch18-study-10": {
       "issue": "r4-minor#53",
@@ -272734,6 +272746,10 @@
     "flashcard/ch101-study-recall-11": {
       "issue": "hazzard-study#ch101",
       "change": "69ce1198740247c492407c844457e4f27688d1947aa6887e9595f7ae73ba5cc8"
+    },
+    "flashcard/ch89-study-recall-15": {
+      "issue": "hazzard-study#ch89",
+      "change": "b7a7f4827e4f9c17dbfa2482cea1dbbd9d2e6710984d20aee17afc48fcf81ed8"
     }
   }
 }
