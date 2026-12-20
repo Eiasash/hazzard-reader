@@ -664027,5 +664027,925 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-cecb926949a99b7456341c53",
+    "sourceIndex": 42733,
+    "kind": "practice",
+    "q": "A 74-year-old man has recovered from his second gout flare; serum urate is 9.2 mg/dL. Creatinine is 2.4 mg/dL and estimated glomerular filtration rate is 24 mL/min. Genotyping shows he carries the human leukocyte antigen B*5801 allele. Which urate-lowering drug should be started?",
+    "o": [
+      "Allopurinol starting at 50 mg daily",
+      "Febuxostat without dose adjustment",
+      "Probenecid starting at 250 mg twice daily",
+      "Pegloticase combined with methotrexate"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A patient who carries the human leukocyte antigen B*5801 allele needs an alternative to allopurinol. Febuxostat has been used in carriers and needs no dose adjustment in moderate to severe kidney disease.**\n\n**A. Allopurinol starting at 50 mg daily.** With an estimated glomerular filtration rate below 30 mL/min, a start at 50 mg daily would be the right allopurinol dose. Because he carries the allele, an alternative urate-lowering agent should be given instead.\n**B. Febuxostat without dose adjustment.** Febuxostat is a xanthine oxidase inhibitor considered not to require dose adjustment in moderate to severe chronic kidney disease. It has also been used in patients who carry the allele, which fits this patient.\n**C. Probenecid starting at 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.4 mg/dL. It would be a second-line option in a patient with good renal function.\n**D. Pegloticase combined with methotrexate.** Pegloticase is reserved for patients who do not tolerate or fail full doses of other treatments, and he has not yet received any. It would be considered after such failure.\n\nTrap: Allopurinol starting at 50 mg daily, the low renal dose ... but he carries the allele, so an alternative urate-lowering agent is required.\n\nReference · Harrison 22e, Ch. 384, p. 2960.",
+    "ref": "Harrison 22e, Ch. 384, p. 2960",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, p. 2960",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Allopurinol starting at 50 mg daily.** With an estimated glomerular filtration rate below 30 mL/min, a start at 50 mg daily would be the right allopurinol dose. Because he carries the allele, an alternative urate-lowering agent should be given instead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Febuxostat without dose adjustment.** Febuxostat is a xanthine oxidase inhibitor considered not to require dose adjustment in moderate to severe chronic kidney disease. It has also been used in patients who carry the allele, which fits this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Probenecid starting at 250 mg twice daily.** Probenecid is generally not effective when serum creatinine is above 2 mg/dL, and his is 2.4 mg/dL. It would be a second-line option in a patient with good renal function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pegloticase combined with methotrexate.** Pegloticase is reserved for patients who do not tolerate or fail full doses of other treatments, and he has not yet received any. It would be considered after such failure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A patient who carries the human leukocyte antigen B*5801 allele needs an alternative to allopurinol. Febuxostat has been used in carriers and needs no dose adjustment in moderate to severe kidney disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Allopurinol starting at 50 mg daily, the low renal dose ... but he carries the allele, so an alternative urate-lowering agent is required.\n\nReference · Harrison 22e, Ch. 384, p. 2960."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a638ac5ac5f5a3a08af32975",
+    "sourceIndex": 42734,
+    "kind": "practice",
+    "q": "A 79-year-old man has proximal deep vein thrombosis. Today is day 3 of enoxaparin plus warfarin 5 mg daily, and his international normalized ratio is 2.4, within the 2.0 to 3.0 target. What is the best plan?",
+    "o": [
+      "Stop enoxaparin today, keep warfarin dose",
+      "Stop enoxaparin after 1 more day, keep warfarin dose",
+      "Stop enoxaparin after 1 more day, lower warfarin dose",
+      "Stop enoxaparin after 2 more days, keep warfarin dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Established thrombosis requires a rapidly acting parenteral anticoagulant alongside warfarin for at least 5 days. On day 3, enoxaparin continues for 2 more days to reach 5.**\n\n**A. Stop enoxaparin today, keep warfarin dose.** Stopping today leaves only 3 days of overlap, short of the at least 5 days needed with established thrombosis. It would be right once 5 days of overlap were complete.\n**B. Stop enoxaparin after 1 more day, keep warfarin dose.** One more day gives 4 days of overlap, still short of 5. It would be right if today were day 4.\n**C. Stop enoxaparin after 1 more day, lower warfarin dose.** One more day gives 4 days of overlap, still short of 5. Warfarin is usually started at 5-10 mg and the international normalized ratio (INR) of 2.4 is already within the 2.0-3.0 target for most indications, while lower doses are used for patients with genetic polymorphisms that increase sensitivity to warfarin, and none is stated here.\n**D. Stop enoxaparin after 2 more days, keep warfarin dose.** Day 3 plus 2 more days gives 5 days of overlap, as required because the antithrombotic effect of warfarin is delayed. Concomitant treatment with the parenteral anticoagulant should be continued until the INR has been therapeutic for at least 2 consecutive days, which his in-range INR will have met by then if it stays in range.\n\nTrap: Stop enoxaparin today, keep warfarin dose, but the INR is in range after only 3 days, short of the at least 5 days of overlap that established thrombosis requires.\n\nReference · Harrison 22e, Ch. 123, pp. 951–952.",
+    "ref": "Harrison 22e, Ch. 123, pp. 951–952",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, pp. 951–952",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop enoxaparin today, keep warfarin dose.** Stopping today leaves only 3 days of overlap, short of the at least 5 days needed with established thrombosis. It would be right once 5 days of overlap were complete."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop enoxaparin after 1 more day, keep warfarin dose.** One more day gives 4 days of overlap, still short of 5. It would be right if today were day 4."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop enoxaparin after 1 more day, lower warfarin dose.** One more day gives 4 days of overlap, still short of 5. Warfarin is usually started at 5-10 mg and the international normalized ratio (INR) of 2.4 is already within the 2.0-3.0 target for most indications, while lower doses are used for patients with genetic polymorphisms that increase sensitivity to warfarin, and none is stated here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop enoxaparin after 2 more days, keep warfarin dose.** Day 3 plus 2 more days gives 5 days of overlap, as required because the antithrombotic effect of warfarin is delayed. Concomitant treatment with the parenteral anticoagulant should be continued until the INR has been therapeutic for at least 2 consecutive days, which his in-range INR will have met by then if it stays in range."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Established thrombosis requires a rapidly acting parenteral anticoagulant alongside warfarin for at least 5 days. On day 3, enoxaparin continues for 2 more days to reach 5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop enoxaparin today, keep warfarin dose, but the INR is in range after only 3 days, short of the at least 5 days of overlap that established thrombosis requires.\n\nReference · Harrison 22e, Ch. 123, pp. 951–952."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2b200093047851c3ff900f96",
+    "sourceIndex": 42735,
+    "kind": "practice",
+    "q": "A 77-year-old man with bronchiectasis coughs up about 200 mL of blood at once. Auscultation and chest radiograph localize the bleeding to the left lung. He is alert with a strong cough that clears clot from his airway. What is the best immediate step?",
+    "o": [
+      "Position with right side down",
+      "Intubate with a size 8.5 tube",
+      "Position with left side down",
+      "Arrange bronchial artery embolization"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When the side of bleeding is known, the patient is positioned with the bleeding side down so gravity keeps blood out of the nonbleeding lung. Here the bleeding is in the left lung.**\n\n**A. Position with right side down.** This would place the nonbleeding lung down and let blood run into it. It would be right if the bleeding were localized to the right lung.\n**B. Intubate with a size 8.5 tube.** A strong cough can often clear clot from the airway, and he is alert and coughing strongly. It would be right if he became drowsy and could not protect his airway.\n**C. Position with left side down.** The bleeding is localized to the left lung, so lying on that side uses gravity to keep blood out of the nonbleeding lung.\n**D. Arrange bronchial artery embolization.** Embolization is the procedure of choice for controlling the bleeding, but protecting the nonbleeding lung is paramount because asphyxiation can happen quickly. It would be right once the lung is protected and bleeding continues.\n\nTrap: Arrange bronchial artery embolization ... but protecting the nonbleeding lung comes first, and positioning with the bleeding side down does that while he coughs effectively.\n\nReference · Harrison 22e, Ch. 41, p. 276.",
+    "ref": "Harrison 22e, Ch. 41, p. 276",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch41",
+    "chapterTitle": "Harrison 22e ch. 41 – Hemoptysis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 41, p. 276",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Position with right side down.** This would place the nonbleeding lung down and let blood run into it. It would be right if the bleeding were localized to the right lung."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intubate with a size 8.5 tube.** A strong cough can often clear clot from the airway, and he is alert and coughing strongly. It would be right if he became drowsy and could not protect his airway."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Position with left side down.** The bleeding is localized to the left lung, so lying on that side uses gravity to keep blood out of the nonbleeding lung."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange bronchial artery embolization.** Embolization is the procedure of choice for controlling the bleeding, but protecting the nonbleeding lung is paramount because asphyxiation can happen quickly. It would be right once the lung is protected and bleeding continues."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When the side of bleeding is known, the patient is positioned with the bleeding side down so gravity keeps blood out of the nonbleeding lung. Here the bleeding is in the left lung.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange bronchial artery embolization ... but protecting the nonbleeding lung comes first, and positioning with the bleeding side down does that while he coughs effectively.\n\nReference · Harrison 22e, Ch. 41, p. 276."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7ba2a5b5cfd978a8b3a8ffed",
+    "sourceIndex": 42736,
+    "kind": "practice",
+    "q": "An 84-year-old woman is found pulseless in an unheated apartment with a core temperature of 24°C. Compressions continue during rewarming, and an extracorporeal circuit is ready. After 2 hours, serum potassium is 13.1 mmol/L. What is the best next step?",
+    "o": [
+      "Continue compressions and start extracorporeal rewarming",
+      "Pause compressions to confirm perfusion",
+      "Stop resuscitation efforts and declare death",
+      "Continue compressions with active rewarming to 33°C"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Potassium above 12 mmol/L reflects widespread cell lysis and a grave prognosis, which supports ending resuscitation for this woman at 13.1 mmol/L.**\n\n**A. Continue compressions and start extracorporeal rewarming.** Extracorporeal life support should be considered in nonperfusing patients without documented contraindications to resuscitation. Her potassium of 13.1 mmol/L is above 12 mmol/L, which makes the prognosis grave; this would be right with a potassium that is not markedly raised.\n**B. Pause compressions to confirm perfusion.** Continuous compressions are normally recommended and interruptions should be avoided if possible. A pause would be right only if echocardiography or end-tidal carbon dioxide monitoring suggested that she was perfusing.\n**C. Stop resuscitation efforts and declare death.** Her potassium of 13.1 mmol/L is above 12 mmol/L, which reflects widespread cell lysis and a grave prognosis as resuscitation proceeds. Termination before rewarming past 33°C should rest on the type and severity of the precipitants, and this marker meets that test.\n**D. Continue compressions with active rewarming to 33°C.** The decision to terminate before rewarming past 33°C should be predicated on the type and severity of the precipitants, and her potassium indicates a grave prognosis. This would be right with a potassium below 12 mmol/L and no extracorporeal option available.\n\nTrap: Continue compressions and start extracorporeal rewarming ... but a potassium of 13.1 mmol/L, above 12 mmol/L, signals widespread cell lysis and a grave prognosis.\n\nReference · Harrison 22e, Ch. 477, pp. 3769–3770.",
+    "ref": "Harrison 22e, Ch. 477, pp. 3769–3770",
+    "images": [],
+    "topic": 60,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch477",
+    "chapterTitle": "Harrison 22e ch. 477 – Hypothermia and Peripheral Cold Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 477, pp. 3769–3770",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue compressions and start extracorporeal rewarming.** Extracorporeal life support should be considered in nonperfusing patients without documented contraindications to resuscitation. Her potassium of 13.1 mmol/L is above 12 mmol/L, which makes the prognosis grave; this would be right with a potassium that is not markedly raised."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pause compressions to confirm perfusion.** Continuous compressions are normally recommended and interruptions should be avoided if possible. A pause would be right only if echocardiography or end-tidal carbon dioxide monitoring suggested that she was perfusing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stop resuscitation efforts and declare death.** Her potassium of 13.1 mmol/L is above 12 mmol/L, which reflects widespread cell lysis and a grave prognosis as resuscitation proceeds. Termination before rewarming past 33°C should rest on the type and severity of the precipitants, and this marker meets that test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue compressions with active rewarming to 33°C.** The decision to terminate before rewarming past 33°C should be predicated on the type and severity of the precipitants, and her potassium indicates a grave prognosis. This would be right with a potassium below 12 mmol/L and no extracorporeal option available."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Potassium above 12 mmol/L reflects widespread cell lysis and a grave prognosis, which supports ending resuscitation for this woman at 13.1 mmol/L.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue compressions and start extracorporeal rewarming ... but a potassium of 13.1 mmol/L, above 12 mmol/L, signals widespread cell lysis and a grave prognosis.\n\nReference · Harrison 22e, Ch. 477, pp. 3769–3770."
+      }
+    ]
+  },
+  {
+    "id": "mcq-448e5b93246cc6a31aa77735",
+    "sourceIndex": 42737,
+    "kind": "practice",
+    "q": "A 74-year-old man has an infected aortic graft growing Staphylococcus. Hematuria and proteinuria appear, and creatinine rises from 100 to 250 micromol/L over 3 weeks. Serum complement is low. Biopsy shows membranoproliferative glomerulonephritis. What is the best treatment?",
+    "o": [
+      "Brief antibiotics, then supportive care",
+      "Pulse steroids and cyclophosphamide",
+      "Supportive care with dialysis as needed",
+      "Antibiotics as for endocarditis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Glomerulonephritis accompanying a persistent staphylococcal infection of a vascular graft is treated by eradicating the infection, with most patients managed as if they have endocarditis.**\n\n**A. Brief antibiotics, then supportive care.** Eradication of infection in endocarditis-associated glomerulonephritis takes 4-6 weeks of antibiotics, so a brief course is inadequate for this patient. A short course with supportive care fits poststreptococcal glomerulonephritis with an active streptococcal infection.\n**B. Pulse steroids and cyclophosphamide.** Immunosuppression does not address the cause here, because treatment focuses on eradicating the infection. It would be considered if the picture were antineutrophil cytoplasmic antibody (ANCA)-associated vasculitis, which sometimes accompanies endocarditis and is treated differently.\n**C. Supportive care with dialysis as needed.** Supportive care is the treatment of poststreptococcal glomerulonephritis, where hypertension and edema are controlled and dialysis is given as needed. This patient has a persistent staphylococcal infection that must be eradicated.\n**D. Antibiotics as for endocarditis.** In infection-associated glomerulonephritis, treatment focuses on eradicating the infection, with most patients treated as if they have endocarditis. This patient has an infected vascular graft growing Staphylococcus, the predominant organism in adults.\n\nTrap: Pulse steroids and cyclophosphamide ... but creatinine rising with low complement and a proliferative biopsy here reflects infection-associated glomerulonephritis, which is treated by eradicating the infection.\n\nReference · Harrison 22e, Ch. 326, p. 2417.",
+    "ref": "Harrison 22e, Ch. 326, p. 2417",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch326",
+    "chapterTitle": "Harrison 22e ch. 326 – Glomerular Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 326, p. 2417",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brief antibiotics, then supportive care.** Eradication of infection in endocarditis-associated glomerulonephritis takes 4-6 weeks of antibiotics, so a brief course is inadequate for this patient. A short course with supportive care fits poststreptococcal glomerulonephritis with an active streptococcal infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pulse steroids and cyclophosphamide.** Immunosuppression does not address the cause here, because treatment focuses on eradicating the infection. It would be considered if the picture were antineutrophil cytoplasmic antibody (ANCA)-associated vasculitis, which sometimes accompanies endocarditis and is treated differently."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supportive care with dialysis as needed.** Supportive care is the treatment of poststreptococcal glomerulonephritis, where hypertension and edema are controlled and dialysis is given as needed. This patient has a persistent staphylococcal infection that must be eradicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Antibiotics as for endocarditis.** In infection-associated glomerulonephritis, treatment focuses on eradicating the infection, with most patients treated as if they have endocarditis. This patient has an infected vascular graft growing Staphylococcus, the predominant organism in adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Glomerulonephritis accompanying a persistent staphylococcal infection of a vascular graft is treated by eradicating the infection, with most patients managed as if they have endocarditis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pulse steroids and cyclophosphamide ... but creatinine rising with low complement and a proliferative biopsy here reflects infection-associated glomerulonephritis, which is treated by eradicating the infection.\n\nReference · Harrison 22e, Ch. 326, p. 2417."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9f600f63ad081c464e922c83",
+    "sourceIndex": 42738,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had shoulder pain for 4 months. Direct pressure over the joint at the top of the shoulder reproduces local pain, and bony enlargement is palpable. What is the most likely origin of her pain?",
+    "o": [
+      "Glenohumeral joint",
+      "Acromioclavicular joint",
+      "Subacromial bursa",
+      "Rotator cuff tendons"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Palpation of the acromioclavicular joint may disclose local pain and bony hypertrophy. Her local pain with bony enlargement at the joint on top of the shoulder places the origin there.**\n\n**A. Glenohumeral joint.** Glenohumeral pain is best detected by pressing anteriorly just medial and inferior to the coracoid process while rotating the humeral head, not at the top of the shoulder. It would be right if that maneuver reproduced her pain.\n**B. Acromioclavicular joint.** Palpation of this joint may disclose local pain and bony hypertrophy, which is what she has.\n**C. Subacromial bursa.** Bursal tenderness is sought by direct pressure lateral to and immediately beneath the acromion, which is not where her pain is reproduced. It would be right if pressure at that site reproduced her pain.\n**D. Rotator cuff tendons.** Rotator cuff tendinitis is suggested by pain on active abduction but not passive abduction, lateral deltoid pain, night pain and impingement signs, not by local bony tenderness at a joint. It would be right if active abduction alone provoked her pain.\n\nTrap: Rotator cuff tendons ... but rotator cuff disease is suggested by pain on active abduction, and her finding is local pain with bony enlargement on palpation of the joint at the top of the shoulder.\n\nReference · Harrison 22e, Ch. 382, p. 2943.",
+    "ref": "Harrison 22e, Ch. 382, p. 2943",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, p. 2943",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glenohumeral joint.** Glenohumeral pain is best detected by pressing anteriorly just medial and inferior to the coracoid process while rotating the humeral head, not at the top of the shoulder. It would be right if that maneuver reproduced her pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acromioclavicular joint.** Palpation of this joint may disclose local pain and bony hypertrophy, which is what she has."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Subacromial bursa.** Bursal tenderness is sought by direct pressure lateral to and immediately beneath the acromion, which is not where her pain is reproduced. It would be right if pressure at that site reproduced her pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rotator cuff tendons.** Rotator cuff tendinitis is suggested by pain on active abduction but not passive abduction, lateral deltoid pain, night pain and impingement signs, not by local bony tenderness at a joint. It would be right if active abduction alone provoked her pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Palpation of the acromioclavicular joint may disclose local pain and bony hypertrophy. Her local pain with bony enlargement at the joint on top of the shoulder places the origin there.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rotator cuff tendons ... but rotator cuff disease is suggested by pain on active abduction, and her finding is local pain with bony enlargement on palpation of the joint at the top of the shoulder.\n\nReference · Harrison 22e, Ch. 382, p. 2943."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f86e2c294fb730007912a295",
+    "sourceIndex": 42739,
+    "kind": "practice",
+    "q": "A 70-year-old man on long-term hemodialysis takes daily ascorbic acid and has mild wrist swelling with preserved joint spaces on radiographs. Synovial fluid has 1,200 leukocytes per microliter and shiny nonbirefringent globules that stain bright red with alizarin red. Which treatment is preferred?",
+    "o": [
+      "Increase dialysis frequency",
+      "Stop ascorbic acid supplements",
+      "Add a phosphate-lowering agent",
+      "Refer for joint replacement"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Shiny nonbirefringent globules that stain bright red with alizarin red S indicate apatite, and in hemodialysis patients agents that lower serum phosphate may resorb apatite deposits.**\n\n**A. Increase dialysis frequency.** Increased dialysis frequency has produced only slight improvement in calcium oxalate arthropathy. It would be considered if the fluid showed bipyramidal, strongly birefringent crystals.\n**B. Stop ascorbic acid supplements.** Ascorbic acid is metabolized to oxalate, which is inadequately cleared in uremia and by dialysis. Stopping it would matter if bipyramidal, strongly birefringent oxalate crystals were found, not for apatite globules.\n**C. Add a phosphate-lowering agent.** Agents that lower serum phosphate levels may lead to resorption of deposits in renal failure patients receiving hemodialysis. The nonbirefringent globules staining bright red with alizarin red S identify apatite here.\n**D. Refer for joint replacement.** Symptoms of apatite disease range from minimal to severe pain and disability that may lead to joint replacement surgery. This patient has mild swelling, whereas severe pain and disability would make referral appropriate.\n\nTrap: Stop ascorbic acid supplements ... but the nonbirefringent globules that stain bright red with alizarin red S identify apatite, whereas ascorbic acid matters only for bipyramidal, strongly birefringent oxalate crystals.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962.",
+    "ref": "Harrison 22e, Ch. 384, pp. 2961–2962",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 384, pp. 2961–2962",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increase dialysis frequency.** Increased dialysis frequency has produced only slight improvement in calcium oxalate arthropathy. It would be considered if the fluid showed bipyramidal, strongly birefringent crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop ascorbic acid supplements.** Ascorbic acid is metabolized to oxalate, which is inadequately cleared in uremia and by dialysis. Stopping it would matter if bipyramidal, strongly birefringent oxalate crystals were found, not for apatite globules."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add a phosphate-lowering agent.** Agents that lower serum phosphate levels may lead to resorption of deposits in renal failure patients receiving hemodialysis. The nonbirefringent globules staining bright red with alizarin red S identify apatite here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for joint replacement.** Symptoms of apatite disease range from minimal to severe pain and disability that may lead to joint replacement surgery. This patient has mild swelling, whereas severe pain and disability would make referral appropriate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Shiny nonbirefringent globules that stain bright red with alizarin red S indicate apatite, and in hemodialysis patients agents that lower serum phosphate may resorb apatite deposits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stop ascorbic acid supplements ... but the nonbirefringent globules that stain bright red with alizarin red S identify apatite, whereas ascorbic acid matters only for bipyramidal, strongly birefringent oxalate crystals.\n\nReference · Harrison 22e, Ch. 384, pp. 2961–2962."
+      }
+    ]
+  },
+  {
+    "id": "mcq-394e287be214d91f2ed6ad35",
+    "sourceIndex": 42740,
+    "kind": "practice",
+    "q": "An 84-year-old woman has had mild discomfort and persistent swelling in the front of her upper arm since lifting a heavy bag 3 weeks ago. What is the most likely diagnosis?",
+    "o": [
+      "Bicipital groove tendinitis",
+      "Shoulder calcific tendinitis",
+      "Rotator cuff tendon tear",
+      "Long head of biceps rupture"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In an older person, rupture of the long head of the biceps may cause little or no pain and is recognized by persistent swelling of the biceps. Surgery is usually not necessary in this setting.**\n\n**A. Bicipital groove tendinitis.** Acute inflammation causes anterior shoulder pain that radiates down the biceps into the forearm, with tenderness over the bicipital groove. It would be right if she had that pain rather than persistent swelling.\n**B. Shoulder calcific tendinitis.** Calcification within the tendon may evoke sudden and severe shoulder pain, and the diagnosis can be made by radiograph or ultrasound. It would be right if she had sudden severe shoulder pain with calcium deposits on a radiograph.\n**C. Rotator cuff tendon tear.** Symptoms of a tear are pain along with weakness of abduction and external rotation of the shoulder, and the diagnosis is established by ultrasound or magnetic resonance imaging. It would be right if she had that weakness instead of persistent swelling.\n**D. Long head of biceps rupture.** Rupture of the tendon in an older person may cause little or no pain and is recognized by persistent swelling of the biceps produced by retraction of the long head. Surgery is usually not necessary in this setting.\n\nTrap: Rotator cuff tendon tear ... but acute tears can follow lifting a heavy object and present with pain and weakness of abduction and external rotation, not persistent swelling of the biceps.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2974",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bicipital groove tendinitis.** Acute inflammation causes anterior shoulder pain that radiates down the biceps into the forearm, with tenderness over the bicipital groove. It would be right if she had that pain rather than persistent swelling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shoulder calcific tendinitis.** Calcification within the tendon may evoke sudden and severe shoulder pain, and the diagnosis can be made by radiograph or ultrasound. It would be right if she had sudden severe shoulder pain with calcium deposits on a radiograph."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rotator cuff tendon tear.** Symptoms of a tear are pain along with weakness of abduction and external rotation of the shoulder, and the diagnosis is established by ultrasound or magnetic resonance imaging. It would be right if she had that weakness instead of persistent swelling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Long head of biceps rupture.** Rupture of the tendon in an older person may cause little or no pain and is recognized by persistent swelling of the biceps produced by retraction of the long head. Surgery is usually not necessary in this setting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older person, rupture of the long head of the biceps may cause little or no pain and is recognized by persistent swelling of the biceps. Surgery is usually not necessary in this setting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rotator cuff tendon tear ... but acute tears can follow lifting a heavy object and present with pain and weakness of abduction and external rotation, not persistent swelling of the biceps.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b8387cc5115588bdb77f7db0",
+    "sourceIndex": 42741,
+    "kind": "practice",
+    "q": "A 72-year-old woman who takes a statin has had lower limb pain for 3 months that worsens when she climbs stairs. Palpation reproduces tenderness over the lateral femoral condyle. What is the most likely diagnosis?",
+    "o": [
+      "Iliotibial band syndrome",
+      "Plantar fasciitis",
+      "Patellar tendinitis",
+      "Drug-induced tendinopathy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Aching or burning pain where the iliotibial band courses over the lateral femoral condyle of the knee indicates iliotibial band syndrome. Patellar tendinitis is tender at the lower pole of the patella instead.**\n\n**A. Iliotibial band syndrome.** This condition most commonly presents with aching or burning pain where the band courses over the lateral femoral condyle of the knee, which matches her localized tenderness.\n**B. Plantar fasciitis.** Pain is made worse on going up stairs, but tenderness is elicited over the inferior heel at the attachment of the plantar fascia to the calcaneus. It would be the key if her tenderness were over the inferior heel.\n**C. Patellar tendinitis.** This condition causes pain on going up stairs, but tenderness is noted over the lower pole of the patella, not the lateral femoral condyle. It would be the key if her tenderness were over the lower pole of the patella.\n**D. Drug-induced tendinopathy.** Statins are among the drug classes most associated with tendinopathies, which present with pain and potentially swelling over the tendon. It would be the key if she had pain and swelling over a lower limb tendon such as the Achilles tendon.\n\nTrap: Patellar tendinitis, because stairs aggravate knee pain ... but her tenderness is over the lateral femoral condyle, not the lower pole of the patella.\n\nReference · Harrison 22e, Ch. 387, pp. 2974–2975.",
+    "ref": "Harrison 22e, Ch. 387, pp. 2974–2975",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, pp. 2974–2975",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Iliotibial band syndrome.** This condition most commonly presents with aching or burning pain where the band courses over the lateral femoral condyle of the knee, which matches her localized tenderness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Plantar fasciitis.** Pain is made worse on going up stairs, but tenderness is elicited over the inferior heel at the attachment of the plantar fascia to the calcaneus. It would be the key if her tenderness were over the inferior heel."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Patellar tendinitis.** This condition causes pain on going up stairs, but tenderness is noted over the lower pole of the patella, not the lateral femoral condyle. It would be the key if her tenderness were over the lower pole of the patella."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Drug-induced tendinopathy.** Statins are among the drug classes most associated with tendinopathies, which present with pain and potentially swelling over the tendon. It would be the key if she had pain and swelling over a lower limb tendon such as the Achilles tendon."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aching or burning pain where the iliotibial band courses over the lateral femoral condyle of the knee indicates iliotibial band syndrome. Patellar tendinitis is tender at the lower pole of the patella instead.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Patellar tendinitis, because stairs aggravate knee pain ... but her tenderness is over the lateral femoral condyle, not the lower pole of the patella.\n\nReference · Harrison 22e, Ch. 387, pp. 2974–2975."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8575a5082a9b93f993441f48",
+    "sourceIndex": 42742,
+    "kind": "practice",
+    "q": "An 82-year-old woman takes a fixed warfarin dose for atrial fibrillation. Her international normalized ratio varies from 1.5 to 4.8 across visits. Same-morning samples at her clinic and at the hospital, which use different reagents, read 2.1 and 4.4. What is the best next step?",
+    "o": [
+      "Keep vitamin K intake steady",
+      "Adjust dose by genotype testing",
+      "Review recently started medicines",
+      "Use a single testing site"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The international normalized ratio varies with the reagent-coagulometer combination used. Her same-morning values differ between sites with different reagents, so testing at one site is the step.**\n\n**A. Keep vitamin K intake steady.** Fluctuations in dietary vitamin K intake affect the activity of warfarin, but diet cannot make two samples drawn the same morning read 2.1 and 4.4. This would be right if her ratios varied from day to day at one laboratory while her meals alternated between rich and poor in vitamin K.\n**B. Adjust dose by genotype testing.** Genetic variants change the warfarin dose requirement, but her fixed dose does not explain different results from samples drawn the same morning. Genotype would matter when choosing a lower dose for a patient about to begin warfarin.\n**C. Review recently started medicines.** A wide variety of drugs can alter absorption, clearance or metabolism of warfarin, but a drug effect would not give two different values from samples drawn the same morning. This would be right if her ratio rose after a new drug was started and both sites agreed.\n**D. Use a single testing site.** The precision of the international normalized ratio varies depending on reagent-coagulometer combinations, which leads to variability in the results. Her two same-morning values come from sites using different reagents, so one testing site avoids that variability.\n\nTrap: Review recently started medicines ... but samples drawn the same morning at two sites with different reagents disagree, which a drug effect on her own blood cannot explain.\n\nReference · Harrison 22e, Ch. 123, p. 951.",
+    "ref": "Harrison 22e, Ch. 123, p. 951",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, p. 951",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-6",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T01:25:34+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keep vitamin K intake steady.** Fluctuations in dietary vitamin K intake affect the activity of warfarin, but diet cannot make two samples drawn the same morning read 2.1 and 4.4. This would be right if her ratios varied from day to day at one laboratory while her meals alternated between rich and poor in vitamin K."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Adjust dose by genotype testing.** Genetic variants change the warfarin dose requirement, but her fixed dose does not explain different results from samples drawn the same morning. Genotype would matter when choosing a lower dose for a patient about to begin warfarin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Review recently started medicines.** A wide variety of drugs can alter absorption, clearance or metabolism of warfarin, but a drug effect would not give two different values from samples drawn the same morning. This would be right if her ratio rose after a new drug was started and both sites agreed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Use a single testing site.** The precision of the international normalized ratio varies depending on reagent-coagulometer combinations, which leads to variability in the results. Her two same-morning values come from sites using different reagents, so one testing site avoids that variability."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The international normalized ratio varies with the reagent-coagulometer combination used. Her same-morning values differ between sites with different reagents, so testing at one site is the step.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Review recently started medicines ... but samples drawn the same morning at two sites with different reagents disagree, which a drug effect on her own blood cannot explain.\n\nReference · Harrison 22e, Ch. 123, p. 951."
+      }
+    ]
   }
 ]
