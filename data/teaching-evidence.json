@@ -245455,6 +245455,24 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/33s/sentence/54bb809cf080327873c7@54bb809cf080327873c76489628f2be012caba056684db4d0cd568e183e3c37e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 474",
+      "firstSix": "When left untreated or if treatment",
+      "sha256": "4f1574bf6af72d87c814c644f9c2c68be053e0afa9584fec85c9b084189b5f3f"
+    },
+    "study/33s/sentence/d50bd397f98173ab40da@d50bd397f98173ab40da9359a131a44a46af9a957d37f8ed7595235707dd9cb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 473",
+      "firstSix": "Diabetic retinopathy The progression of diabetic",
+      "sha256": "2c4d537ff7eee1b0da871938c7b0e33f4fcb0da2ce59b6c1dbd5c4766b6a4d9f"
+    },
+    "study/33s/sentence/fc74188987b605dcf97a@fc74188987b605dcf97a8ba01bea63af889b3779cf3773967296969722e8de3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 485",
+      "firstSix": "Family and Social Support In a",
+      "sha256": "4dc96d7995537f0968f7686956b39169f2679d258e0cda196e515243b6aed2e3"
+    },
     "concept/long-term-ppi-adverse-effects@fe820e69de6d68225f1cbc8670b413468d47433bbc2a5695e3ba7e9de853be94": {
       "source": "Hazzard 8e",
       "locator": "p. 1323",
@@ -256024,8 +256042,8 @@
       "change": "c3725aa6ae81884d2860a056723b813a875fbcbc7a96b118d61236f842cf50d0"
     },
     "study/33s": {
-      "change": "c7a5b7a4e47447a78c097e0132433ddb368c7c3b6514f072be870331df3576f9",
-      "issue": "numbers-n3#28/29"
+      "issue": "hazzard-study#ch33",
+      "change": "889193e612f01fb7b16574de9e35ac0a3cff83fd3eb6c7115d71d608f959a041"
     },
     "study/36s": {
       "issue": "hazzard-study#ch36",
