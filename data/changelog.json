@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v915",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 60 practice questions on ECG reading, arrhythmia, blood counts, anemia, endocrine, valve disease, heart failure, thyroid, blood pressure and fainting."
+      ]
+    },
+    {
       "version": "v914",
       "date": "2026-12-20",
       "changes": [
