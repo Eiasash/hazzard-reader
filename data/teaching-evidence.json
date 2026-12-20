@@ -1172,12 +1172,6 @@
       "firstSix": "However the IGRA test is still",
       "sha256": "b9c312ef1f692909d4231effcc8e455e19acd410e886f3695bda7da20c5f2d22"
     },
-    "flashcard/ch104-vaccination-record@5aa9b4010882ef66aac20ba802f8f0d89bd4b4ca3e413080e94276b75fe8962c": {
-      "source": "guidelines/CDC-2026-pneumococcal-vaccine-recommendations-page.html",
-      "locator": "section: Routine vaccination recommendations",
-      "firstSix": "Administer PCV15 PCV20 or PCV21 for",
-      "sha256": "678480ff4dda44651cf381a2f41e0a013a926e485f7323f130f8c95caa62165b"
-    },
     "flashcard/ch106-cauti-definition@688269a396c5a1609e9807e109a6d461a8d6cdfd993ba5d31c37800de794724f": {
       "source": "Hazzard 8e",
       "locator": "p. 1707",
@@ -235273,6 +235267,60 @@
       "firstSix": "Low risk A goal of 3.0",
       "sha256": "518ceff1e0e9ba6e46c78f65ebbb1323e70d7df36155448283daaf9f9f995509"
     },
+    "flashcard/ch104-vaccination-record@205eba9a4c17a5b4a9548034a0fd27b86c85cf65792c6436dff8ebae8aab06c7": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במקרים אלה יש לתת מנת חיסון",
+      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
+    },
+    "flashcard/ch104-vaccination-record@bb7b5eed6f78ef7a84c62a87c8f9dd542ab124efd9001b4906ffdf9c5832b8e4": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+    },
+    "flashcard/ch104-vaccination-record@d65a0ce435c55a471923654dcc5fe358895085494f457348ccf6b6b57faa6226": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "IMMUNIZATION AND TRAVEL RECOMMENDATIONS FOR OLDER",
+      "sha256": "63cb191bdaa5b5c0046bbfa82da9b0fec662219b11c682ba7bc077e18f8bf2da"
+    },
+    "flashcard/ch104-vaccination-record@dc82c2e89cfee2b14be4778e73f7e756bbcdc06a1482c91e0d7d2c74d1c5dfb5": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064"
+    },
+    "study/104s/row/5a4d12995c5c6ab5d4a1@5a4d12995c5c6ab5d4a199e4e1f37e3d7b3eb671914d5f84c1773d51c3bee164": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+      "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+    },
+    "study/104s/row/eacd8bb536b5aa0cdf83@12bb5e6e87f83c5d8c2cb55ffef21aaa40f61649473d070a69bd1d34e4ea79f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/row/eacd8bb536b5aa0cdf83@2106a4a8bc4ddabd652fc8ac100ae66d415e5acee2ba39b3b82511d6b3e2f084": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "Short course of oral corticosteroids 5",
+      "sha256": "11b89fbffd60f91c215534ee2906a3d6520457753486740082ac21d26fff22f1"
+    },
+    "study/104s/sentence/cdd50753167a79033a4c@cdd50753167a79033a4c763166965c92a34dba2441a706def04b66014c85bdaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Primary treatment consists of fluid and",
+      "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69"
+    },
+    "study/104s/sentence/f53ef960098b3c1f6f34@f53ef960098b3c1f6f34bf990c1516cf44c95214ca5d50dde422fc3789d30d44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "This is particularly important in older",
+      "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
+    },
     "question/mcq-0176c89f15fb01e5942dadf9/opening@979b8ab0d13d2adc2592b93990bf31a14132408aabb710fde137de8b64c3f620": {
       "source": "Hazzard 8e",
       "locator": "p. 1447",
@@ -244314,8 +244362,8 @@
       "change": "55b9f41415da4b2a9d402eafda8425bdfb4ab59e338e0728ce1fe2489b5a0b9b"
     },
     "study/104s": {
-      "issue": "r2-pg5#0/26/27/28/29/32/34",
-      "change": "0e71bc82011bc9c8efae44a67113b1726b18033313c61b2c8382a516c879a02a"
+      "issue": "hazzard-study#ch104",
+      "change": "7c95d871e0c7c40b00377b83c396ee8728a6e2efc893174ed7699e752da6954d"
     },
     "study/107s": {
       "change": "af25f9fdde23a09bbc7a484edc1866c73a654fb8fac4422d58373bd9e95462ae",
@@ -244926,8 +244974,8 @@
       "change": "2adcb5bf85408df55b212eadb2e366add147bdcd3ae4c9a24694fdabae2cc1fb"
     },
     "flashcard/ch104-vaccination-record": {
-      "issue": "r2-fc#127",
-      "change": "d53cfb5d8afe1119b4321de02d833227462a2665eb580c171095c94ba2083a4d"
+      "issue": "hazzard-study#ch104",
+      "change": "0bfe48941713afee9a1919bffa0068474507667a59e6030d0fa34fbaf016509b"
     },
     "flashcard/ch106-cauti-definition": {
       "issue": "r4-minor#23",

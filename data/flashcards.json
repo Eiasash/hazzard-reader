@@ -8933,11 +8933,11 @@
     "page": null,
     "anchor": "ch104-vaccine-history",
     "front": "An 85-year-old entering long-term care cannot document a pneumococcal vaccine. What determines the next step?",
-    "back": "Verify records, then vaccinate per unknown-status schedule (PCV20 or PCV21, routine ≥50 years); prior pneumonia neither proves immunity nor replaces vaccination.",
+    "back": "Verify records, then vaccinate per the Israeli unknown-status schedule with a single dose of PCV20. It is given routinely at age ≥65 years, or ≥18 years in high-risk adults. Prior pneumonia neither proves immunity nor replaces vaccination.",
     "questionIds": [
       "mcq-4022e7f03af5b3eaeb7ba769"
     ],
-    "sourceLabel": "CDC & MoH pneumococcal vaccination guidelines"
+    "sourceLabel": "Israel Ministry of Health pneumococcal vaccine guide"
   },
   {
     "id": "ch104-nutritional-response",
