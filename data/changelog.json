@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v892",
+      "date": "2026-12-20",
+      "changes": [
+        "46 new practice questions (gapsD batch 7)"
+      ]
+    },
+    {
       "version": "v891",
       "date": "2026-12-20",
       "changes": [
