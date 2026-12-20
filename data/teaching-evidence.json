@@ -245479,6 +245479,30 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/30s/sentence/07423e9520f00be2f5a5@07423e9520f00be2f5a550670a4ee35241f541ef81b2527804eb1e3dc77204ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "The diet should include at least",
+      "sha256": "a239ec0469364e997fdc6f99be95875d55a3271bb22658e045ae7b9d6a5921d2"
+    },
+    "study/30s/sentence/34f01879cfe5888dabad@34f01879cfe5888dabad1a07c14badec910b916b5e037c313990979bd6d360cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "The risks of major complications with",
+      "sha256": "b08a8ef7d33bfa53ed38091daba3c0073f2195e48975cf4a7b3a1f0233357bd9"
+    },
+    "study/30s/sentence/696a2845a5fd22431cc9@696a2845a5fd22431cc9b4fc2b4aa37dfa882d6f68100300b20e7aa51f86c200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "This agent can cause hepatitis hirsutism",
+      "sha256": "1319d2737eada487ceed943127cebaa1a6c2a0c950aba9c5175ed999731c5b30"
+    },
+    "study/30s/sentence/9d7a6c099eb02c84be6b@979a4642d7c74f1982c088ff69f3bf6e0024f231d17bd7cc9280cfe1fd6b9f1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Management B deficiency can be treated",
+      "sha256": "fc8081b6bf499a5f4f6f7ee8d5cc35816b8110056fe8cd2d65f867fb56c9d506"
+    },
     "study/21s/sentence/294a33a7ad8dd92775d6@294a33a7ad8dd92775d639c5107a1b74c4321c7f1b0aa8bf5272df98009e791d": {
       "source": "Hazzard 8e",
       "locator": "p. 289",
@@ -253404,8 +253428,8 @@
       "change": "1594be19cd832d83d6494dd94786502214524c99c089a1180e06d0f2cca749f2"
     },
     "study/30s": {
-      "issue": "r4-guide#119",
-      "change": "23f6ddf71e4e3bee274398883e1b57e02c42b8ef111b02c31250c9428acc4221"
+      "issue": "hazzard-study#ch30",
+      "change": "c3725aa6ae81884d2860a056723b813a875fbcbc7a96b118d61236f842cf50d0"
     },
     "study/33s": {
       "change": "c7a5b7a4e47447a78c097e0132433ddb368c7c3b6514f072be870331df3576f9",
