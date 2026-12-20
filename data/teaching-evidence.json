@@ -2857,22 +2857,10 @@
       "firstSix": "If a nondisplaced fracture is found",
       "sha256": "358651596aa6d73f0901229af2513de7da5b1a4eb022d055bb7c2fe2099bb24f"
     },
-    "flashcard/ch53-study-recall-6@3b664572396fdd87408d3ecc2c596360ebfa360ef0d49122bc3f4e02b0f7fe09": {
-      "firstSix": "Older women lose nearly 3 of",
-      "locator": "p. 796",
-      "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch53-study-recall-6@653df94e365eca97f636081bc453daff7123b894787e0c9eb038a5a025e0c631": {
       "firstSix": "This is 12.5 times more than",
       "locator": "p. 796",
       "sha256": "e58a7914277cdd96bed53ee0800d38e0cede025eaf5a702610b37d1f1fdf29c6",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch53-study-recall-6@730458a2feb44e2163375aa4e7e1d02f6be1c1fef177e6bffa08541e9fe373ad": {
-      "firstSix": "The average woman who fractures a",
-      "locator": "p. 796",
-      "sha256": "f805746e4aa524ab85ae8916b611c3435c5d09d46260dff7b869abf973513707",
       "source": "Hazzard 8e"
     },
     "flashcard/ch53-study-recall-8@df696d98b6477254e090aed3e8287e294bb1693279a4bfa152e25fad03f48290": {
@@ -240378,6 +240366,18 @@
       "locator": "p. 1489",
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
+    },
+    "flashcard/ch53-study-recall-6@dea086d94523d20db1c70251a32135bc131101b4372925d7660aa2dd6ee2fe21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "The average woman who fractures a",
+      "sha256": "f805746e4aa524ab85ae8916b611c3435c5d09d46260dff7b869abf973513707"
+    },
+    "flashcard/ch53-study-recall-6@f4128341262ff542ddfbbd348eab4ed06fa846e0ca43db2b90f030bf768aca69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "Older women lose nearly 3 of",
+      "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5"
     }
   },
   "corrections": {
@@ -244218,8 +244218,8 @@
       "issue": "numbers-n2#37"
     },
     "flashcard/ch53-study-recall-6": {
-      "change": "05a9d369f414cc1c25077cf81b76a4af58b7604bbe383682b14cdcd7c30ba158",
-      "issue": "numbers-n2#2"
+      "issue": "hazzard-study#ch53",
+      "change": "e3931c976e18ed016c3872d491b6dd428a8dbed3e7834a967a05dc99db648b31"
     },
     "flashcard/ch53-study-recall-8": {
       "change": "9e6961c62b45b8649a36b576a56eac8556ae5732fc9bfa87f18bcff09b6fcafe",

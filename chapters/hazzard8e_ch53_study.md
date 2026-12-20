@@ -527,7 +527,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-6"><summary>What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?</summary>
 
-<strong>Lose 3–6% muscle and gain 3–4% fat.</strong> Contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [<a href="?chapter=53#p796">p. 796</a>]
+<strong>In women, muscle mass falls 3–6% within 2 months and fat mass rises 3–4% over the post-fracture year.</strong> In women, contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip within a year. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [<a href="?chapter=53#p796">p. 796</a>]
 
 </details>
 
