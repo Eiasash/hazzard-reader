@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v925",
+      "date": "2026-12-20",
+      "changes": [
+        "60 new practice questions, 33 weak practice questions rewritten as clinical decisions, and 83 weak or repeated questions retired."
+      ]
+    },
+    {
       "version": "v924",
       "date": "2026-12-20",
       "changes": [
