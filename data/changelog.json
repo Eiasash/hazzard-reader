@@ -2,13 +2,6 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v922",
-      "date": "2026-12-20",
-      "changes": [
-        "Add 10 clinical geriatric practice questions across nursing home care, pressure injuries, back pain, and sleep apnea"
-      ]
-    },
-    {
       "version": "v921",
       "date": "2026-12-20",
       "changes": [
