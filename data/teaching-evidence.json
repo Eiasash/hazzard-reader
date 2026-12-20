@@ -244620,6 +244620,12 @@
       "locator": "p. 1127",
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
+    },
+    "study/12s/sentence/447dc2a3a090eaeb1ea2@447dc2a3a090eaeb1ea268649d38d6e8be127fb36523f6268ffb35d14bb0b2ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In the fifth edition of the",
+      "sha256": "1a7ba7773132b1b863056d7a9326c05580bdde62d9855577717816651f1f986c"
     }
   },
   "corrections": {
@@ -248968,8 +248974,8 @@
       "change": "6c9f0c7bce9010f1400a2b3d9526b54eb105974be3b0e73c092a1a87efdc7cd3"
     },
     "study/12s": {
-      "change": "2c6c6a0180c6efb6142d9d124177018c9b2a0646bd94a772532e44f91c192232",
-      "issue": "numbers-n3#5"
+      "issue": "hazzard-study#ch12",
+      "change": "7fca5e2f756e943536b4934ddfcc7002b0d5ce6d7d5ca03b2e0c176df95c2bbb"
     },
     "study/15s": {
       "issue": "r4-guide#159",
