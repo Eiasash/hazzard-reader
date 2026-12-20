@@ -223147,24 +223147,6 @@
       "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
       "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
     },
-    "study/77s/row/e7e0206fd1a5969d7bc4@0f2c15117e33d95c0838d08214681ec854d73307e3b37baf614ae5866f68defe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/row/e7e0206fd1a5969d7bc4@dc46dfd14db626592ce6e3ed38b2aeeec10b043b8791b198469d2273944b33a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "CHA2DS2-VASc 2 in men or 3",
-      "sha256": "71622cbfe52a95d8ca040e38a7e2626dfa52f934a1d6b2fd5ca3e94064a58ff3"
-    },
-    "study/77s/row/e7e0206fd1a5969d7bc4@eea066449abf71d90dd1a2cb168209c3712461abb04e03eb4b0af012d688e4e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
     "study/77s/row/ee408e61351800aefb3d@8178ec795cb039e8da53ad2a88509ac912e142d1b62737400f0a13f930be3242": {
       "source": "Hazzard 8e",
       "locator": "p. 1199",
@@ -223200,12 +223182,6 @@
       "locator": "p. 1200",
       "firstSix": "Indications for pacing in patients with",
       "sha256": "c6b1e35583551466458e5c7f37299e471ef037d9a5e96427367404c897bef3fd"
-    },
-    "study/77s/sentence/41e87b10267c80953897@41e87b10267c80953897a2c06a435514a3b2ccafccef1d17cd5904d0c9779e3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
     },
     "study/81s/row/41950c8298ed5dcdac0e@c305d8cc28bec6d1699a6c4e8d05f656b0f473785404effc73ddf5a9ba90e1ce": {
       "source": "Hazzard 8e",
@@ -252540,6 +252516,18 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/77s/row/5f9d0758b805f1a0943a@0a16557ffee9908b9c87d2915fa195976c1fb0f47b19e89a8e7ab5fbfd74a937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "CHA2DS2-VASc 2 in men or 3",
+      "sha256": "71622cbfe52a95d8ca040e38a7e2626dfa52f934a1d6b2fd5ca3e94064a58ff3"
+    },
+    "study/77s/sentence/8294d2a3f544278a508e@8294d2a3f544278a508eff7c9302c6a857f486f3b2abc000ae3a60bae958dbc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Valvular AF refers to AF in",
+      "sha256": "6ba3fc51b909804d83ba77b697e094156b7dd1f1424b8d85938b01de7dc6088d"
     }
   },
   "corrections": {
@@ -256568,8 +256556,8 @@
       "change": "121b3ea3ef2379644d825a5634410443440a6313baf55eaaab12313c613b16e9"
     },
     "study/77s": {
-      "issue": "agystudy-b1-study-77s",
-      "change": "e80391142128699098402f97004e9783d57b7a220b124406057e6a31a214f619"
+      "issue": "hazzard-study#ch77",
+      "change": "cb3fe8d8f3c002d4010b94b198d02c73734be75d57f67ba79b82d99840025a1b"
     },
     "study/80s": {
       "change": "2456b64e676702847ad3743532d2fb13d11d0bb420a7e15d81666445362b8e0a",
