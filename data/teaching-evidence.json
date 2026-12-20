@@ -244620,6 +244620,18 @@
       "locator": "p. 1127",
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
+    },
+    "study/17s/sentence/32ab7dc12ac376bc429b@32ab7dc12ac376bc429bda8cf51bd750441848fce216c5b238d7aa959dfbba53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 241",
+      "firstSix": "Health maintenance strategies such as preventive",
+      "sha256": "51c33c36e6d56c6763df01158bff4a9a6b49a04d9480d6903fb3bfd74c5647e4"
+    },
+    "study/17s/sentence/6360d0ded2bcbc61bc4d@6360d0ded2bcbc61bc4dc03d0f5be55e38d3eed115b8a65547d0d795bfa78765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 241",
+      "firstSix": "Post-acute home health care homebased primary",
+      "sha256": "dee0713eff46dbd43745742ebc9e21f9e1b52474398f789606cf2aa757c7b41a"
     }
   },
   "corrections": {
@@ -248572,8 +248584,8 @@
       "issue": "numbers-n2#86"
     },
     "study/17s": {
-      "issue": "r5-held/A6",
-      "change": "9682ee7853321e2699b418dc24e659fe75c39a00a147a3681518f64b71f1c9e2"
+      "issue": "hazzard-study#ch17",
+      "change": "0007c47bc4b318a39d3137c4f10b0ee294ea9bdbd7ec953f12fd5b69aab21750"
     },
     "study/20s": {
       "issue": "agy-area6#2",
