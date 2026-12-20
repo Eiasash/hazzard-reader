@@ -105,7 +105,7 @@ Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain
 
 **Early-life hormonal and nutritional programming** permanently shapes adult aging (<a href="?chapter=1#book-figure-1-4">Figure 1-4</a>). Daily GH injections given to Ames dwarf mice starting at 2 weeks abolish their longevity. These injections also erase cellular stress resistance and low hypothalamic inflammation.
 
-By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They live 10% to 20% longer, suggesting early-life nutrients and hormones may set lasting late-life mortality risk.
+By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They can live 10% to 20% longer, suggesting early-life nutrients and hormones may set lasting late-life mortality risk.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p7">Hazzard pp. 7–11</a>, <a href="?chapter=1#p16">16</a></p>
 
@@ -206,7 +206,7 @@ Senescent cells can be deleted genetically in adult mice, and senolytic drugs ar
 
 Mouse longevity effects often depend on sex, genetic background, and laboratory conditions. SIRT6 extends life only in males, whereas Ames and Snell dwarfism affect both sexes. Mutant mTOR mice show smaller, sex-skewed gains.
 
-Because single-strain findings can reflect strain-specific tumors, independent replication is essential. DR extends lifespan further in Ames dwarf mice but not in GHR-KO mice. **SIRT1** is required for DR-induced muscle insulin sensitivity but dispensable for other DR effects.
+Because single-strain findings can reflect strain-specific tumors, independent replication is essential. DR extends lifespan further in Ames dwarf mice but not in GHR-KO mice. **SIRT1** is required for DR-induced muscle insulin sensitivity but dispensable for many other DR effects.
 
 ### Body size and IGF-1
 
