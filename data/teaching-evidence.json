@@ -7297,66 +7297,6 @@
       "sha256": "7ee82fbff60f19f7f707ec1f1ff5a4a09c0051840e03ee66d070eb61f074cf58",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0083dd8e473c3c176e97e2cf/opening@902b23ecf71b6801991c620d0d0ce6af3ae26cfdad18870823f43b547637a334": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "If a nondisplaced fracture is found",
-      "sha256": "358651596aa6d73f0901229af2513de7da5b1a4eb022d055bb7c2fe2099bb24f"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/0@0e38dbb459c54b9e9ae4ee79118991ec25ea65250d26ab736ea60f039ef2780b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Thus fractures in the femoral neck",
-      "sha256": "1308e0ace85735f67fec285c8103d1b350013dc232d1f525e3596cc350606434"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/0@b3fcaee1303d426ca092a24dffb1101212b6364ca69cbbdc4f53d886c0322249": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "A small percentage of fractures are",
-      "sha256": "d27230b5f72b2ceac9a361f3bf42bfcf32729b838023e582312c17450d7d535f"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/1@0cb5a09a539c8cb3a8520f4941ca899b9c263f779bb860f858b3431c3ee119ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Total hip replacement is thought to",
-      "sha256": "c211110d1d57a962ea92b0288aafc972bd74f5da0991b71d6e1efd20c5dd58d4"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/1@c361e6700f95e4873fb4f81c5af28959f1ef0a90997389ad402478f0ca3c3b00": {
-      "source": "Hazzard 8e",
-      "locator": "p. 793",
-      "firstSix": "In 2010 there were approximately 260",
-      "sha256": "a3e04d910ca742b315f1653d404d0f5f299f380835d73b2dcde3137e1f136837"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/2@505e034983834ffaa1d5625ef1a7e34bb1412fbae23e45c9d6413df372b630b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "If a nondisplaced fracture is found",
-      "sha256": "358651596aa6d73f0901229af2513de7da5b1a4eb022d055bb7c2fe2099bb24f"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/2@bc642dcedcd0fd51ab2b44b7634578bdbd9c5a43a01e675fb5a62294e8e1ead7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Nondisplaced fracture may progress to displaced",
-      "sha256": "1708abe42e508e8e047582554b93f0f5ab87ac6728447ccc008b0a70a7457ce7"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/3@e8465833dda55f9a685d4233ae545b6d9d9b4e10607a6e1a06332cb16eb233d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "In contrast the blood supply to",
-      "sha256": "b97d3a8ac204e3bfa01dd50fad47b889c795ebf996165d1480d783187d5f7194"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/option/3@eec11345c6a41a47beb2a02257b8727dd1dc55e0bca7c38bf760c367260413c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "The intent of this chapter is",
-      "sha256": "0c1b97eb4528afb9662c07bf751e8a6978203273a45e6e70bb2f7d18c793d786"
-    },
-    "question/mcq-0083dd8e473c3c176e97e2cf/trap@ceea0d6265c3866a0a01a3f38f3721d2c61c743ccd54b262fb54585906742b64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Thus fractures in the femoral neck",
-      "sha256": "1308e0ace85735f67fec285c8103d1b350013dc232d1f525e3596cc350606434"
-    },
     "question/mcq-00a1be37688c4a0104ed9956/opening@faecd6ae32044784604995ac2309c550d5e095e1bdf5644de63624f4f21b1952": {
       "source": "Hazzard 8e",
       "locator": "p. 911",
@@ -109282,60 +109222,6 @@
       "locator": "p. 1283",
       "sha256": "74926f992dc1f0542583ea8cadc15dcf68c3eae965c8cffecb098e5aeae5bc4c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/opening@5b61ecc027c4fea89a148322542f34a2ce500d1a9048813299bfed2839074455": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "TABLE 63-2 SOME LABORATORY TESTS COMMONLY",
-      "sha256": "dc2c5862088ff50e91dedc12c805a5fc5813c2bbcbf30a295b333658aaef109d"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/0@07ede3db3260075cc750dc4d66cbe78ac46d614ecbfef8c195aebcb1cef34e4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "The emergence of predominant behavior and",
-      "sha256": "8d38cb6ef166815d16848131f930c06d828852d14ec5bf68247d297161eed07a"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/0@cbd957596d8f2c88b6a1475c81284161ddfcc29c7d3ba41ec5342e748d8053a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Behavioral variant frontotemporal dementia bvFTD is",
-      "sha256": "c5352f7b729116e0f0d395afc37677a9413eb79a28db66cdb76cdd61d05c3755"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/1@075840056cf846b8f48cd125ab6a2dd594fe69e386eb62ad6610fd1c24077d44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Recent research criteria for bvFTD require",
-      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/2@25c2d22e92719f3b3247e201c7f13461f6202793c185098471fc83dac827bc18": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "The core features of DLB are",
-      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/2@e78bcf49c613e10ba916cc78ce8903f6ddbc0376c6d57cf0fd0db272e4ae8661": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "History of falls and dysphagia with",
-      "sha256": "1ecdf650a9a634544f30518e66368d3749ffecde6abf8dcbffd036cde5001abb"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/3@250d644c42514772a4a0a7967747239ecbbe4ce48aa9fe478badd1cf3a1f5d94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "Recent research criteria for bvFTD require",
-      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/option/3@b851712a66ce63fe6bdac065105c5d95243a9f87e03d5cc3851c6b42a09a173c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "It is important to realize that",
-      "sha256": "fb6c3be457e9d1c036237694c1b58bc242e3dc77a59cd6b88b4149a45989d497"
-    },
-    "question/mcq-954a18b58fb8599f8b1d13ad/trap@cce22676e49dc81f76f2184e51df207fac83571a59659e39cd07f79e7c82d237": {
-      "source": "Hazzard 8e",
-      "locator": "p. 982",
-      "firstSix": "TABLE 63-2 SOME LABORATORY TESTS COMMONLY",
-      "sha256": "dc2c5862088ff50e91dedc12c805a5fc5813c2bbcbf30a295b333658aaef109d"
     },
     "question/mcq-9589275e9e6cc01bc663adb2/opening@09ac903e9581b93ff0ea52d52b6fa80cad6236a51cab0eb97e7295c2435ae669": {
       "source": "Harrison 22e",
