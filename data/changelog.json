@@ -2,12 +2,20 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v941",
+      "version": "v942",
       "date": "2026-12-20",
       "changes": [
         "Faster: Home shows your score sooner on a slow connection, and the Israeli law and other long chapters open and scroll sooner on the phone",
         "A question opened from its own link can be read at once, while the rest of the question bank is still loading",
         "Erasing highlights: the text you drag over now has a red tint and stays readable in dark mode"
+      ]
+    },
+    {
+      "version": "v941",
+      "date": "2026-12-20",
+      "changes": [
+        "Cancer: new questions on pembrolizumab for mismatch-repair-deficient tumors, radiation for one painful bone metastasis, early palliative care in metastatic breast cancer, second-line immunotherapy in lung cancer and protective isolation during prolonged neutropenia",
+        "Rheumatology: new questions on prednisone for arthritis caused by cancer immunotherapy, rituximab for lung disease in Sjögren syndrome and choosing induction for granulomatosis with polyangiitis when the kidneys are weak"
       ]
     },
     {
