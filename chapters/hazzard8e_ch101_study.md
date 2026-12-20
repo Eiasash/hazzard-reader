@@ -17,7 +17,7 @@ Synovial T-cell activation drives pannus formation, localized osteoporosis, bony
 - **Proinflammatory cytokines:** tumor necrosis factor (TNF), interleukin (IL)-1, IL-6, IL-13, and IL-15.
 - **Other mediators:** metalloproteinases, transforming growth factor-beta, granulocyte colony-stimulating factor, and complement.
 - **Genetic factors:** human leukocyte antigen (HLA)-DRB1 shared epitope alleles, notably DR4, plus over 50 genome-wide association loci.
-- **Triggers:** parvovirus B19, Epstein-Barr virus, human T-lymphotropic virus type 1, periodontal *Porphyromonas gingivalis*, and gut dysbiosis.
+- **Infectious mimics and microbiome:** parvovirus B19, Epstein-Barr virus, and human T-lymphotropic virus type 1 can cause a transient RA-like illness, while periodontal *Porphyromonas gingivalis* and gut dysbiosis may contribute to RA pathogenesis.
 - **Pathways:** T-helper 1 and 17 cells, CD28 and CD60 signals, Janus kinase (JAK) signaling, B cells, and obesity.
 
 ![Figure 101-2: The inflammatory cascade in rheumatoid arthritis driving pannus and joint damage (p. 1609)](hazzard8e_ch101_figure101-2.webp)
@@ -47,7 +47,7 @@ The 2010 American College of Rheumatology/European League Against Rheumatism (AC
 - **Point drivers:** small joints weigh much heavier than large joints (>10 joints with ≥1 small = **5 pts**), and high-positive RF or ACPA (>3× ULN = **3 pts**) plus abnormal CRP/ESR (1 pt) and duration ≥6 weeks (1 pt) quickly cross 6.
 - **Geriatric caveat:** validation cohorts averaged age 46–58; **anti-CCP** stays stable with normal aging (unlike RF) and reaches 88%–96% specificity.
 
-A total score of **6 or more out of 10** classifies definite RA. Validation cohorts averaged 46 to 58 years of age. Utility in community adults older than 60 years therefore remains uncertain. Coexisting osteoarthritis, soft-tissue rheumatism, or cardiopulmonary disability also complicates functional remission assessment.
+A total score of **6 or more out of 10** classifies definite RA. Validation cohorts averaged 46 to 58 years of age. Utility in community adults older than 60 years therefore remains uncertain. Coexisting osteoarthritis, soft-tissue rheumatism, or cardiovascular or neurologic disease also complicates functional status and clinical remission assessment.
 
 Weighted equally with rheumatoid factor (RF), **anti-cyclic citrullinated peptide (anti-CCP)** antibodies target citrullinated synovial proteins. Anti-CCP matches immunoglobulin M (IgM) RF in sensitivity at 70% to 78%, while specificity reaches 88% to 96%. Unlike RF, anti-CCP stays stable with normal aging. It also marks erosive disease and may precede clinical onset by years.
 
@@ -288,7 +288,7 @@ The 2019 EULAR/ACR classification criteria are unvalidated in LOL. They require 
 
 Long-term antimalarials are foundational, using compounded **quinacrine** if hydroxychloroquine is precluded. Avoid nonsteroidal anti-inflammatory drugs (NSAIDs) in renal lupus. Reserve systemic steroids for severe disease, giving intravenous methylprednisolone 1 g/day up to 3 days in fulminant flares. Do not withhold cyclophosphamide, mycophenolate mofetil, azathioprine, or rituximab for major organ disease.
 
-Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). Mortality mainly reflects infection, cardiovascular disease, and stroke. Newer targeted options include:
+Overall cancer risk may be lower in LOL than in younger-onset lupus, except for non-Hodgkin lymphoma (NHL). Mortality mainly reflects infection, cardiovascular disease, and stroke. Newer targeted options include:
 
 - **Belimumab:** targets B-lymphocyte activating factor.
 - **Voclosporin:** oral calcineurin inhibitor for lupus nephritis.
@@ -495,7 +495,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 - Text misreports crude hospitalized-infection rates per 100 person-years (12.8, 20.0, 32.0, and 46.8) as percentage risk increases of 13%, 20%, 32%, and 47% (p. 1618).
 - Text uses the older name Pneumocystis carinii instead of Pneumocystis jirovecii (p. 1619).
 - Figure 101-4's caption misprints the 2007 United Kingdom General Practice Research Database source citation (p. 1620).
-- Text misspells voclosporin as 'Vovlosporin' and misprints belimumab's lupus nephritis approval expansion year as 2021 instead of December 2020 (p. 1622).
+- Text misspells voclosporin as 'Vovlosporin'.
 - Text uses the outdated term 'primary biliary cirrhosis' for primary biliary cholangitis, misspells silicone as 'silicon', and reverses drug class by printing 'cholinergic side effects' instead of anticholinergic side effects (p. 1623).
 - Text misspells creatine kinase as 'creatinine kinase' and misprints CTLA-4 as 'CRLA-4' (p. 1626).
 - Table 101-11's footnote misspells risankizumab as 'rizankizumab' (p. 1628).
@@ -621,9 +621,9 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 </details>
 
-<details class="study-self-check" data-check-key="101s:recall-11"><summary>When was belimumab first approved, and when was its indication expanded to lupus nephritis?</summary>
+<details class="study-self-check" data-check-key="101s:recall-11"><summary>What is belimumab, and in which lupus settings is it used?</summary>
 
-<strong>Approved in 2011; active lupus nephritis added in December 2020</strong>, expanding biologic options for severe renal SLE involvement. (<a href="?chapter=101#p1621">p. 1621</a>)
+<strong>Belimumab is a monoclonal antibody against B-lymphocyte activating factor (BAFF)</strong> used for active SLE and for active lupus nephritis. (<a href="?chapter=101#p1621">p. 1621</a>)
 
 </details>
 

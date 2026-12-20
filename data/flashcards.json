@@ -14668,8 +14668,8 @@
   {
     "id": "ch101-study-recall-11",
     "chapter": "101",
-    "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
-    "back": "Approved in 2011; active lupus nephritis added in December 2020, expanding biologic options for severe renal SLE involvement. (p. 1621)",
+    "front": "What is belimumab, and in which lupus settings is it used?",
+    "back": "Belimumab is a monoclonal antibody against B-lymphocyte activating factor (BAFF) used for active SLE and for active lupus nephritis. (p. 1621)",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-11"
@@ -16294,7 +16294,7 @@
     "id": "ch83-study-recall-5",
     "chapter": "83",
     "front": "How is AKI classified by urine output, and which category has the best prognosis?",
-    "back": "Nonoliguric (≥400 mL/day), oliguric (100 to <400), anuric (<100); nonoliguric carries the better prognosis because preserved output reflects milder injury. (p. 1280)",
+    "back": "Nonoliguric (>400 mL/day), oliguric (100–400), anuric (<100); nonoliguric carries the better prognosis because preserved output reflects milder injury. (p. 1280)",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-5"
@@ -16398,7 +16398,7 @@
     "id": "ch83-study-recall-13",
     "chapter": "83",
     "front": "Around what GFR does renal anemia typically develop, what type of anemia is it, and what hemoglobin and iron targets apply on hemodialysis?",
-    "back": "Normochromic, normocytic, hypoproliferative anemia develops ~GFR 35 mL/min from low erythropoietin; target Hb <11.5 g/dL; give HD IV iron if ferritin ≤500, TSAT ≤30%. (p. 1294)",
+    "back": "Normochromic, normocytic, hypoproliferative anemia develops around GFR 35 mL/min from low erythropoietin. The conservative hemoglobin target is near 11.5 (g/dL; printed as mg/dL). End-stage kidney disease (ESKD) patients have functional iron deficiency when ferritin is below 500 ng/mL or iron saturation is below 30%. (p. 1294)",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-13"
@@ -17092,7 +17092,7 @@
     "id": "ch27-study-recall-3",
     "chapter": "27",
     "front": "How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?",
-    "back": "One ADL dependency raises death odds 75%; one fall in 6 months raises complications, 30-day readmissions, institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (p. 373)",
+    "back": "One ADL dependency is associated with 75% greater odds of postoperative death. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (p. 373)",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-3"
@@ -17144,7 +17144,7 @@
     "id": "ch27-study-recall-7",
     "chapter": "27",
     "front": "How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?",
-    "back": "Pulmonary complications affect 14% (15%–20% pneumonia mortality); aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (p. 375)",
+    "back": "Major pulmonary complications affect an estimated 14% of older surgical patients. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (p. 375)",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-7"
@@ -17768,7 +17768,7 @@
     "id": "ch53-study-recall-6",
     "chapter": "53",
     "front": "What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?",
-    "back": "Lose 3–6% muscle and gain 3–4% fat. Contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [p. 796]",
+    "back": "In women, muscle mass falls 3–6% within 2 months and fat mass rises 3–4% over the post-fracture year. In women, contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip within a year. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [p. 796]",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-6"
