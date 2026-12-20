@@ -2,13 +2,25 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v935",
+      "version": "v936",
       "date": "2026-12-20",
       "changes": [
         "Reading chapters: Sections now fits beside the bottom tabs. Drag the right edge to move quickly through a long chapter.",
         "Book passage checks the cited pages when you open a question or summary. The weight loss question now opens page 231.",
         "Israeli law and Required articles now count the same questions in Chapters and Practice.",
         "Next questions keeps your place when another window is open. Pull down to check for an update before refreshing."
+      ]
+    },
+    {
+      "version": "v935",
+      "date": "2026-12-20",
+      "changes": [
+        "Breast cancer: new questions on when the sentinel node biopsy and breast radiation can be skipped after 70",
+        "Heart: new questions on a wall-motion abnormality in breathlessness, aspirin after a high calcium score, masked hypertension behind a thick heart muscle, and amyloid with a raised light chain",
+        "Infection, liver and lungs: new questions on a pacemaker pocket infection, recurrent variceal bleeding, infection with very low neutrophils, smoking-related lung disease and necrotic granulomas",
+        "Dementia, diabetes, pressure injuries, continence and Parkinson disease: 62 practice questions now use the medical terms and give every deciding fact",
+        "Eleven questions that only asked for a label, repeated another or had a key open to challenge were taken out",
+        "Summaries made faithful to the book: Prevention and Screening, Value-Based Care, Integrative Medicine and Health, Anesthesia and Coagulation Disorders"
       ]
     },
     {
