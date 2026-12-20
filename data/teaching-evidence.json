@@ -186278,12 +186278,6 @@
       "sha256": "e315735abf06f20628c247c5464bb885a3716ecddc22dd68b17b1a63ed34f0e1",
       "source": "Hazzard 8e"
     },
-    "study/62s/sentence/944b8c338e4070829e4d@944b8c338e4070829e4dd651f22aa9b532044a885c05ed38cd128efa53aec74c": {
-      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html",
-      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
-      "firstSix": "Additionally the company has confirmed that",
-      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d"
-    },
     "study/62s/sentence/96d749e0da2c625672ff@96d749e0da2c625672ffe1da7a1082101c895b10402d71a450ce574d045bcb6c": {
       "firstSix": "For people with persistent or progressive",
       "locator": "section: 1.3.5",
@@ -237727,6 +237721,12 @@
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
     },
+    "study/62s/sentence/b3e0050264fbd2c3ff0a@b3e0050264fbd2c3ff0ae6d89739130af483221c2a206a6730ec2a4d30250d2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 974",
+      "firstSix": "In cerebellar ischemic strokes larger than",
+      "sha256": "d381a909a2a2013357eaecc23a411148846cefa9267843667c7a509fbca3a65a"
+    },
     "flashcard/ch53-study-recall-6@dea086d94523d20db1c70251a32135bc131101b4372925d7660aa2dd6ee2fe21": {
       "source": "Hazzard 8e",
       "locator": "p. 796",
@@ -247248,8 +247248,8 @@
       "change": "2fff95f5e77dc416b61cd2b11c4ca4596dddc54eecb717808e37a5761d12d659"
     },
     "study/62s": {
-      "issue": "r5-follow.7",
-      "change": "016d42dad3e4d49b8be83847ad3856645545dff29a5a8dfde4aeab14f8eaeb71"
+      "issue": "hazzard-study#ch62",
+      "change": "f91d8c21d5e6b4c781749aa7cde26fcdbd0285e60e296242324c0b67feec0139"
     },
     "study/65s": {
       "change": "0d16151df2b53d844d8489460cbbfef0589f777325d393869bf40bef8bb30265",
