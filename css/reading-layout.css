@@ -146,7 +146,8 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
  body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
    display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
  }
- #copy[data-summary-mode=quick]:has(>.revision-exams+h1) {
+ /* Marked by the script that places it. A :has() test here made every page change restyle the whole chapter. */
+ #copy[data-summary-mode=quick][data-exams-by-title] {
    display:grid;grid-template-columns:minmax(0,1fr) auto;
    & > * {grid-column:1/-1}
    & > .revision-exams {grid-area:1/2;align-self:center;margin:0}

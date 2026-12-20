@@ -285,8 +285,3 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
   html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }
-
-/* Underlines distinguish links inside prose from the surrounding text. */
-:is(.reading-copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,blockquote,.mcq-option-rationale)
-  a[href]:not(:where(.study-abbr,.pg,.cite-line,.primary,[role=button],[aria-current],[data-standalone-link],:has(img))):not(:where(nav,.revision-switch,.inline-cite-group,.study-source-cite,.study-tested-line,.study-question-row,
-      .chapter-exam-membership,.exam-links,.asked-question-links,.exam-count-list,.clinical-sources,.law-source-index,

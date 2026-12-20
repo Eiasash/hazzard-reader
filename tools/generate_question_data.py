@@ -223,19 +223,6 @@ def generate(root=ROOT):
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
-    # Keep synchronous retired and hidden-practice sets in parity with canonical all.json.
-    ui = root / 'js/mcq.js'
-    source = ui.read_text(encoding='utf-8')
-    retired_section = re.search(r'const RETIRED_IDS=(.*?)(?=const STANDOUT_IDS=)', source, flags=re.S)
-    if not retired_section:
-        raise ValueError('Missing RETIRED_IDS declaration in js/mcq.js')
-    retired_ui = set(re.findall(r'"((?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16}))"', retired_section.group(1)))
-    expected_retired = {q['id'] for q in all_questions if q.get('retired')}
-    if retired_ui != expected_retired:
-        raise ValueError(
-            f'RETIRED_IDS in js/mcq.js out of sync with data/mcq/all.json: '
-            f'missing={sorted(expected_retired - retired_ui)}, extra={sorted(retired_ui - expected_retired)}'
-        )
     return outputs
 
 

@@ -39,7 +39,7 @@ window.HazzardStudyHome = (() => {
     }));
   }
 
-  let firstLoad,scoreLoad,studyLoad;
+  let firstLoad,scoreLoad,studyLoad,studyReady=false;
   async function json(path){
     const early=window.HazzardEarlyFetch?.get(path);
     window.HazzardEarlyFetch?.delete(path);
@@ -66,6 +66,7 @@ window.HazzardStudyHome = (() => {
         if(data.changed[i]!=null)changes.push({id:row.id,changedAt:data.changeDates[data.changed[i]]});
         return row;
       });
+      HazzardMCQ.noteRetired(catalog.filter(q=>q.retired).map(q=>q.id));
       for(const [id,date] of data.former)changes.push({id,changedAt:data.changeDates[date]});
       return {catalog,changes:[...changes,...HazzardChanged.legacy()],pair:data.pair};
     }).catch(error=>{scoreLoad=null;throw error;});
@@ -89,6 +90,7 @@ window.HazzardStudyHome = (() => {
       }
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
+      studyReady=true;
       return {catalog,review,changes,evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
     }).catch(error=>{studyLoad=null;throw error;});
   }
@@ -143,7 +145,7 @@ window.HazzardStudyHome = (() => {
     placeCard(host);
     try{
       const partial=!scoreLoad;
-      const [data]=await Promise.all([partial?firstScore():score(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      const [data]=await Promise.all([partial?firstScore():score(),HazzardMCQ.hasHistory()?HazzardMCQ.loadAliases():null,HazzardLoadScript('js/stats.js')]);
       const current=()=>ticket===turn&&!element('desk').hidden&&card.parentNode===host;
       if(!current())return;
       const model=HazzardStats.model({all:data.catalog,changes:data.changes});
@@ -159,5 +161,5 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
+  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
 })();

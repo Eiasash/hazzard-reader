@@ -1,9 +1,30 @@
 """Precompile Hebrew block direction and inline bidi markup from the canonical chapter files."""
 import json
+import re
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+
+QUESTION_ID = re.compile(r"\b(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})\b")
+
+
+def retired_links(manifest):
+    """Retired questions each chapter's text or cards still link to, so its Asked links leave them out."""
+    retired = {q["id"] for q in json.loads((ROOT / "data/mcq/all.json").read_text(encoding="utf-8")) if q.get("retired")}
+    found = {}
+    for chapter in manifest["chapters"]:
+        if not chapter.get("file"):
+            continue
+        id_ = str(chapter["number"])
+        text = (ROOT / "chapters" / chapter["file"]).read_text(encoding="utf-8")
+        if id_ in ("laws", "articles"):
+            text += (ROOT / "data/law-cards.json").read_text(encoding="utf-8")
+        ids = sorted(retired.intersection(QUESTION_ID.findall(text)))
+        if ids:
+            found[id_] = ids
+    return found
+
 
 def build(manifest):
     out = ROOT / "data/chapter-layout"
@@ -28,11 +49,14 @@ def build(manifest):
                 compiled.update(rows)
         finally:
             browser.close()
+    retired = retired_links(manifest)
     for chapter in manifest["chapters"]:
         id_ = str(chapter["number"])
         patches = compiled.get(id_, {})
+        if id_ in retired:
+            patches = {"dir": [], "runs": [], **patches, "retired": retired[id_]}
         file = out / (id_ + ".json")
-        if not patches.get("dir") and not patches.get("runs"):
+        if not any(patches.get(key) for key in ("dir", "runs", "retired")):
             chapter.pop("textLayout", None)
             if file.is_file():
                 file.unlink()
