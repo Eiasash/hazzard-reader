@@ -237739,6 +237739,48 @@
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
     },
+    "concept/glucocorticoid-red-flag-in-older-back-pain@5eed6507feaca22b9b0cd900557812d0a8f416188d34ff07d5dd96bde7a9dfaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "study/102s/sentence/0a16f005a2f373f5a9b3@0a16f005a2f373f5a9b365de83e20078d09140b5b3e97ddc433eafe71017ec45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "On physical examination these patients often",
+      "sha256": "b7bd50ef59abf8b5bbe1722cbf84898b2791c15f168a466c269b408a4a446575"
+    },
+    "study/102s/sentence/5e3de6768007c059ad62@5e3de6768007c059ad625c3e73650b87c7a17536d3b1f6d7afb67c1225b76511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Bracing is not usually needed for",
+      "sha256": "ca8591e20bc38dfdebee0110054a2c2af7cc92c37af70895fb40a67b828a2555"
+    },
+    "study/102s/sentence/5f4e2f6fe76f2e6a0dcb@5f4e2f6fe76f2e6a0dcb166669eb936a0cefabb68c1beba055c3dd4368771083": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "The Spine Patient Outcomes Research Trial",
+      "sha256": "bb3604a20bbb702d5ab51dc5404e0b2dc42cd9221e197b92b73997595d595ee1"
+    },
+    "study/102s/sentence/8f999726360f33a4e616@8f999726360f33a4e61683e02b62a6fe41775f7b9ab036693f80d47ad2fda4f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Education including management of expectations eg",
+      "sha256": "fd9369b8236f6cc3949ad522aeaa832ced1a3ada859a29afcb8978d83ec51a1c"
+    },
+    "study/102s/sentence/a3365b49c11674481dde@a3365b49c11674481dde185d462dbfe50c677257b1ee092a9f356a635c7ac2e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "On physical examination these patients often",
+      "sha256": "b7bd50ef59abf8b5bbe1722cbf84898b2791c15f168a466c269b408a4a446575"
+    },
+    "study/102s/sentence/dbf18033738e4debb38e@dbf18033738e4debb38ef8323bd024a644a47b13d644fd4c04cf1961c37f4208": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Neurogenic bladder dysfunction is usually associated",
+      "sha256": "5c5c8b07cfb5692a3a00343f14b92077961e3c8d97a1fc1fd3dffe9c5c63549b"
+    },
     "flashcard/ch101-study-recall-11@17bd069aea1ceb9cfb1334490e718d45686bd9b8252a26bbe711c1614936790f": {
       "source": "Hazzard 8e",
       "locator": "p. 1621",
@@ -246070,8 +246112,8 @@
       "issue": "check-concepts#87"
     },
     "concept/glucocorticoid-red-flag-in-older-back-pain": {
-      "change": "ce8805f9ad665f3fb8eeff5183038361e66d8202bf0f4d6e31032a3998ad9398",
-      "issue": "check-concepts#51"
+      "issue": "hazzard-study#ch102",
+      "change": "f74e08db05e5c84bebbfffcc2bc5cc465a5846c67e2da3316c69921689ef903c"
     },
     "concept/high-output-heart-failure-causes": {
       "change": "60f6fb8f352647a7b6130ff6d0b8a23cfb7b8b4f80b28c93a01e7a7a019203ea",
@@ -247498,8 +247540,8 @@
       "issue": "numbers-n3#149/150/151/152/153/154/155/156"
     },
     "study/102s": {
-      "change": "fa5ee9fa2fb19e300ac74a570d8ff78e0ce9cc86739981c160499a190121706a",
-      "issue": "r2-pg4#24/r2-pg4#25/r2-pg4#26/r2-pg4#27/r2-pg4#28/r2-pg4#30/r2-pg4#31/r2-pg4#32"
+      "issue": "hazzard-study#ch102",
+      "change": "8bcff58828c380a4048f92bf7c3b0c28155d117c98bb01b1a02b5875509b8a25"
     },
     "study/105s": {
       "change": "c59c7048350c042720998e9ced0a8141bbf9081c8c006fd10ef3abd2ecc4ba7b",

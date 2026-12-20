@@ -3623,7 +3623,7 @@
           "Classic mechanical sign of lumbar spinal stenosis, not systemic disease"
         ]
       ],
-      "trap": "Diabetes mellitus is also listed as a red flag (immunosuppression), but prolonged glucocorticoid use is the item listed with osteoporosis. Symptom duration just over 2 weeks (red-flag cutoff is >4–6 weeks) or uncomplicated diabetes without steroid use does not carry the dual fracture-and-infection red-flag weight of chronic glucocorticoids.",
+      "trap": "Diabetes mellitus is also listed as a red flag (immunosuppression), but prolonged glucocorticoid use is the item listed with osteoporosis. Symptom duration just over 2 weeks (red-flag cutoff is >6 weeks) or uncomplicated diabetes without steroid use does not carry the dual fracture-and-infection red-flag weight of chronic glucocorticoids.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 102, p. 1636",
