@@ -209287,66 +209287,6 @@
       "firstSix": "A weight loss of 5 or",
       "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
     },
-    "question/mcq-80153e5e6cc7ef75c490ba90/opening@bacd93c7e5deef9f4ca40d92d29e6de0f2c94d2973093791b0c6cb60fdf410f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Hypovitaminosis D widespread in older adults",
-      "sha256": "e30f1494f7f783dc5bf5ac00bf1d7cdd24ebdc2e85df042378fc8dfba1cef2e5"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/0@76b41f632b85e686796e4b873464acb81f679666767199b2cc9f745ed427de9e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 766",
-      "firstSix": "The early changes associated with age-related",
-      "sha256": "86804a1ec2d54412c601cd81da78bdecb44872625604822c28dcf7ca63468793"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/0@dc31322654da051415f013857e0c7328bf1b79c1b563b6f05040115386616011": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Thus rapid bone loss is seen",
-      "sha256": "f82f3316c73751a7ed75a93be3921ec975023dd1dce3ca7b7e825ca9a5561413"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/1@90f020f82ebaaf1330f9c29fef88eef6b75383fdd3808ec3c1c1842d2ee22399": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Subsequently there is a slower rate",
-      "sha256": "9987304589065d17aa260ab463f82d881e48bc1a9ff367d560c24366b755f842"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/1@b69fc3fdcf6b8e5b9fdb04874dc495d76a0db16839ccceaab90850c62db95a4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "The onset and triggers of age-related",
-      "sha256": "5b192da5de272c5cccad832b701cb38e748fa32cd765aed95a4cb4564d302234"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/2@18e4aa21ae85c3e7b6803e2a525365f32bfad89a3fe0b741d6a64753abeb1d4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Mediators and regulators of cell cell",
-      "sha256": "b0afb55638e23419d85221f9fe7c894f025cc3f2dc019d0f0b8b832c1be605b8"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/2@5d7fabd11fe1d4630c3f4e959d8416b9a1f23df293afdf17782f38aa2651d75d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Hypovitaminosis D widespread in older adults",
-      "sha256": "e30f1494f7f783dc5bf5ac00bf1d7cdd24ebdc2e85df042378fc8dfba1cef2e5"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/3@498a3d8c4c44471fe8fab42460ab6809777ab6eed16cc6726537f15d8adccbe5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "When calcium levels decrease PTH is",
-      "sha256": "cc20228e9a91e241af2e71031604d172d724311aaa43b95ac49cfa3f6b68f725"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/option/3@a23c88bdc77a49e711ddb5c22df01240d1b219f7b96ae4b1b5417eda2d760781": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Hypovitaminosis D is often but not",
-      "sha256": "37de427d92228f74ebc0dc1bc9b21ff379ae4b95ebe864b5d8daa35093f382ab"
-    },
-    "question/mcq-80153e5e6cc7ef75c490ba90/trap@c41c40124700225260812aa1f6e87e92d4f08b2798313f021fedadf502595ff2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 765",
-      "firstSix": "Hypovitaminosis D is often but not",
-      "sha256": "37de427d92228f74ebc0dc1bc9b21ff379ae4b95ebe864b5d8daa35093f382ab"
-    },
     "question/mcq-8c634d791bfa8fb79fa28c25/opening@1c05f0150862c976fd0d9b73db21b8ed53f2b99e785b8c9959ccb4c2396598be": {
       "source": "Hazzard 8e",
       "locator": "p. 931",
@@ -209586,66 +209526,6 @@
       "locator": "p. 777",
       "firstSix": "Romosozumab due to its anabolic effect",
       "sha256": "2188cab33bd2315a07937e31abc6aa2c61df014b4a4c767ed2429658f3a88e0d"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/opening@4234c8eee46d4028e3560b58624e85895446ea906ecbfeb98763205e13021747": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Citalopram 5 10 20 GI distress",
-      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/0@c2fd382e6b94c3ddef81d7efe3bf256c08a44f36afab9cbfe0848bdfb758df03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
-      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/0@e318e78c27a04856fc786fe1a2591f2739e4d8aa7ec01dde2622adce8f304dec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Hyponatremia may occur with SSRI treatment",
-      "sha256": "8f9063438e709c83768cc73c778de5837a7605dff0631060cc3a89126f0663ce"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/1@a71d7f8cdce04a918888bec1b589bf345297c7aa4acc61dbd84fa9b12d58f600": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Further analysis found that cognitive and",
-      "sha256": "752521b98cd206d811c6450e8c3831ece5cacdbb84a6acc33e2392eb9e577e93"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/1@cabc774ed5627296cfbffdbb21533614bed89f38ce3b571bf8b78a14cba74c55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Duloxetine 30 120 GI distress dry",
-      "sha256": "7e6de2b4a762e081d1ebe2e71817ee07a096c925e22cc39b395f1c411100e751"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/2@3546ea7015f405ed646a5d78db9dc58722f271904f0f2a5784f962b0ee7e4652": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/2@e27667883ecddce7061394d864b0cba2410968a8f6a6ac5d62e6dc0fcf935f2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
-      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/3@4b41b51fb3299801827ca5dd3a861459abdee1ee6152c88a77a7e12cd9356d47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Further limiting its use in older",
-      "sha256": "dd0be1b9c91598e299036ae3b52159f1ea2922c28c9b6c80dea4be5dac6d4a1a"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/option/3@70ed079f736cf4817e321b6c53276dfca38f1835ddb262dc2758469db1ff82e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
-      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
-    },
-    "question/mcq-ac6f340e26d40427fbd78468/trap@ae6dd374d06f7d6ce97019de7c0d3ee1f867a6603c5162e4022d22d68eb1e289": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
-      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
     },
     "question/mcq-afd34de32aa89edbadfb014c/opening@4673efdb785c5490c165f106f2238248bbf5d9802fd1418418e6d75570a5752a": {
       "source": "Hazzard 8e",
