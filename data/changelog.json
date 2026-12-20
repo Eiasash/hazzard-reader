@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v934",
+      "date": "2026-12-20",
+      "changes": [
+        "Rheumatology and muscle disease: new questions on hydroxychloroquine heart and muscle damage, choosing a rheumatoid arthritis drug after a blood clot or with heart failure, and alcohol-related muscle injury",
+        "Kidneys, fluids and sodium: new questions on falsely high potassium, fluids after relieving a blocked bladder, an infected blocked kidney, muscle breakdown with kidney injury, low sodium in heart failure and over-fast sodium correction",
+        "Infection, liver and gut: new questions on an infected hip replacement, liver cancer checks after hepatitis C cure, portal hypertensive gastropathy and pneumonia after influenza",
+        "Heart, hormones and blood: new questions on pacemaker syndrome, aldosterone excess, pheochromocytoma screening, iron before raising epoetin, systolic blood pressure targets and kidney damage from myeloma",
+        "Delirium: 8 practice questions now use the medical terms and give every deciding fact, on pain relief, visual illusions, carbon monoxide, catheters, serotonin toxicity, opioids and carbon dioxide retention",
+        "Summaries made faithful to the book: Patient-Centered Management of Chronic Diseases, Therapeutic Exercise, Coronary Heart Disease and Dyslipidemia, Lower GI Disorders and Gastrointestinal Malignancies"
+      ]
+    },
+    {
       "version": "v933",
       "date": "2026-12-20",
       "changes": [
