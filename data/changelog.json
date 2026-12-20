@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v941",
+      "date": "2026-12-20",
+      "changes": [
+        "Cancer: new questions on pembrolizumab for mismatch-repair-deficient tumors, radiation for one painful bone metastasis, early palliative care in metastatic breast cancer, second-line immunotherapy in lung cancer and protective isolation during prolonged neutropenia",
+        "Rheumatology: new questions on prednisone for arthritis caused by cancer immunotherapy, rituximab for lung disease in Sjögren syndrome and choosing induction for granulomatosis with polyangiitis when the kidneys are weak"
+      ]
+    },
+    {
       "version": "v940",
       "date": "2026-12-20",
       "changes": [

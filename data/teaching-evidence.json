@@ -257904,6 +257904,366 @@
       "locator": "p. 1727",
       "firstSix": "The best specimen is vesicle fluid",
       "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/opening@74ae827ce1a720351aae0a5de34228590da97ae20ba53fa98aa70334defb6291": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Women with localized symptomatic lesions in",
+      "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/option/0@cc7c4ce95c07d85aaf51935f9aaccba9b35d7688b2da13e150bacaee2dff46c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Women with localized symptomatic lesions in",
+      "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/option/1@fb8ccb9e4f1d85b0622ca9fa9b91c47773f10c1485c03fcdd411360d82ae6605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Women with localized symptomatic lesions in",
+      "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/option/2@662a6ec57d90667f1200468d293b8cc6ff31cff7cb8667d6211aa94276a51041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Once breast cancer is deemed refractory",
+      "sha256": "09c2e48716d9bf004d57583d352f7ac46ebf75d9b8c043af3f0efeb9d676b4d0"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/option/3@42695ee9c6a61b31b28d9804514513d8eda759fc3375d26b16a73f8ca9a9a14e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "Osteoclast inhibition with bisphosphonates or denosumab",
+      "sha256": "78f814b0651d9e43aca779cd541352fc412197bf687379bf95b8b3ea1084559e"
+    },
+    "question/mcq-00a04588bead99d2debe4a86/trap@dbce5ab9fb15b7c6de82edfc8d01989564bca57598872dc1e47f1d2b8e69a42a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Women with localized symptomatic lesions in",
+      "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/opening@a955fa4475a0e834d2aeb6b33e0fefc7b7dda5823b953d423e59367239e66f80": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Specifi cally detection of deficiencies in",
+      "sha256": "f1abf75134fb361a9e2cb89642390b0aa01066dd8c5a7221b700e67b1fb324a8"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/option/0@4fa641a297472bb33984229c08570ea7c29307b435773d23be090adfd0b34c5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Small-cell lung carcinoma Solid tumors with",
+      "sha256": "046fd90f57b48ed02283d51ef900161cf07fe21edd95da30775869bfdb1f48bc"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/option/0@c210110dfca110578d1250dcbadb8d67c140f34bd3226a0b0b694debd4f72dbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Specifi cally detection of deficiencies in",
+      "sha256": "f1abf75134fb361a9e2cb89642390b0aa01066dd8c5a7221b700e67b1fb324a8"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/option/1@d436f9f6cc2518b567075358f5953745ec1f8033666aaedee4a671d580166ae7": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "Epidermal growth factor receptor EGFR directed",
+      "sha256": "f83671ab9a777220a40b24476315f7049d6dff8cfe514d591dfccd7bf4041940"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/option/2@2f1808abdd5f932069680872c7ad67b71d59a02ee9a3328181e9c95636fc24ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 558",
+      "firstSix": "The HER2/neu receptor overexpressed on epithelial",
+      "sha256": "fc0939f1195816d7f1c05953a7dfb500036e765d34e6d5cb79b4c4aa7395892f"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/option/3@7f502bece3f339dae845b1e31fae61de4ecdc4827b45d3084463cbf760c72448": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Small-cell lung carcinoma Solid tumors with",
+      "sha256": "046fd90f57b48ed02283d51ef900161cf07fe21edd95da30775869bfdb1f48bc"
+    },
+    "question/mcq-1cf93916d87df1a9e6ee5ccd/trap@bcc62617349af2fe6ff73b95c6e5a595bd8a13c533d89b802d777313562c3210": {
+      "source": "Harrison 22e",
+      "locator": "p. 560",
+      "firstSix": "Small-cell lung carcinoma Solid tumors with",
+      "sha256": "046fd90f57b48ed02283d51ef900161cf07fe21edd95da30775869bfdb1f48bc"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/opening@cf7a6ffc0ba867d7d5e45583399d27e34fa6892f4114cb80a1a5c9ab86a10963": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/opening@faec1079a526d4b0e7b314030f426f92ef221a4d5ce9d6c83203da93b26c4969": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Rheumatic-IRAEs should be recognized early and",
+      "sha256": "9b2285d44ed8f152730ca029cc1415bff36b410578eed1f340dcbd09e243276f"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/option/0@45e51991d1416f5fb5c7a2141f3185cb728ee6010b39ecf168167325754d7bf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/option/1@2ea777f49391f65766a7c8df8ff0d2bfd0c3c780427226d363181dc987a39a69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/option/2@fc0524d945ea3ff284dc40a70507be831aafcddbf9137f7d3d58aa6012101be1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/option/3@f9c6e2efe207c35c7e4bc8e494806ac825e33e58fee3653d949d336517beaa88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-72ab3ddd4d1a035ff4b825bb/trap@7399d2d84216d738bcbaae95aa7f4dc7f21b3ebd70532dfa1a8c2ab836785995": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1627",
+      "firstSix": "Corticosteroids are most commonly used to",
+      "sha256": "bf26573d46e3b760c880072086b9e687047b01209e4131a54eb1ca775a45b392"
+    },
+    "question/mcq-75809868abae22fe86410215/opening@82123658ea63a5a7b4d0d0ce058b52bcd07e2fe4a9930fd6de0b77fd626cf6d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2895",
+      "firstSix": "Methotrexate is eliminated by the kidney",
+      "sha256": "c3923810ee0aa27da704e0e87253da1bce6093e4e730e78c46471706046ea8ce"
+    },
+    "question/mcq-75809868abae22fe86410215/opening@f54eb0176290b6d2d240fb8e8f0e59c1c869324964afba0cc97bffa6a7fcad07": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "REMISSION INDUCTION AND MAINTENANCE OF NONSEVERE",
+      "sha256": "e0c8c577f8dc49af41c2a81d0ae52ad7d3a98a5be47ed99fa2958bfc8e6425ef"
+    },
+    "question/mcq-75809868abae22fe86410215/option/0@75b1d01553e87d946cd9910375e9b791cfcc48722fa7186bfb9a3fec48a9ab2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2895",
+      "firstSix": "Methotrexate is eliminated by the kidney",
+      "sha256": "c3923810ee0aa27da704e0e87253da1bce6093e4e730e78c46471706046ea8ce"
+    },
+    "question/mcq-75809868abae22fe86410215/option/0@a811f348e30fa9435bb827cacfa6fb017ddd5334bf99e3c308c887b955c9164f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "REMISSION INDUCTION AND MAINTENANCE OF NONSEVERE",
+      "sha256": "e0c8c577f8dc49af41c2a81d0ae52ad7d3a98a5be47ed99fa2958bfc8e6425ef"
+    },
+    "question/mcq-75809868abae22fe86410215/option/1@88b6a8af8a4364b89bf90cc6bc195f9b00b069f08cc807cd925bb4bd9b7be12d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Treatment with cyclophos phamide is rarely",
+      "sha256": "8d80a7a9fca14bb0b7cdf1390926b0898f2dc5037cc4eb174a45350befcbc5f0"
+    },
+    "question/mcq-75809868abae22fe86410215/option/1@b21bca5a6dc0e2e8c08bcf40edc1787d632ab64212034a8ed2d246f260f2b266": {
+      "source": "Harrison 22e",
+      "locator": "p. 2898",
+      "firstSix": "Pulmonary involvement can be nonsevere when",
+      "sha256": "e6fcbe616c2fb92e4dc7ddf2c540cf318dc5a725acb7cc0fedfaeb285ed98cd1"
+    },
+    "question/mcq-75809868abae22fe86410215/option/2@21e72c946c58ed4a496541f904ce642d4aa466eeb1db131c675deb3b14e91a8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2898",
+      "firstSix": "Treatment of granulomatosis with polyangiitis is",
+      "sha256": "53c866f7ebc792ff94007448cc301cb67f3e45a16c7b6c365ed4cf8f489a5a2f"
+    },
+    "question/mcq-75809868abae22fe86410215/option/2@ac1ccc286a872d8496cd75dd8bf62e7e54a222fa2d63d42b379f82d4995dea61": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "Main tenance therapy with azathioprine methotrexate",
+      "sha256": "f6efc7f4fbb9b5ccb8e30465e74197b071ae72f9bf64042f25f6dd78ccc923ad"
+    },
+    "question/mcq-75809868abae22fe86410215/option/3@686affba1cf5f2fee4cf616765c644d49cdc3f6513d11af1301ddde82fea77ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "REMISSION INDUCTION AND MAINTENANCE OF NONSEVERE",
+      "sha256": "e0c8c577f8dc49af41c2a81d0ae52ad7d3a98a5be47ed99fa2958bfc8e6425ef"
+    },
+    "question/mcq-75809868abae22fe86410215/trap@2da5b7fd6f6d2260a98bf45bf3d9860fb87fda4fdfcf202cf12311d566da59c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2899",
+      "firstSix": "REMISSION INDUCTION AND MAINTENANCE OF NONSEVERE",
+      "sha256": "e0c8c577f8dc49af41c2a81d0ae52ad7d3a98a5be47ed99fa2958bfc8e6425ef"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/opening@96486046deed95c41276d5b84b2a17bf7a8aa7a77acce2bc25c3c776ecd4758a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "We suggest that a palliative care",
+      "sha256": "d15e6dd4f99f0acb20c5d63284312de859ae9b6436bd9cbf955a9dc74c5d4408"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/option/0@a93f78559c215f74e88ef267cd2d9363ec32626057bbd4f089d73c9f8d0df19d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "For those who have not had",
+      "sha256": "e28c1192f87bb5c302b88567a0791dbb3f8b37c9b217efe105664b51825d0e24"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/option/1@88be7894c4453f0105be44d11fc6428fdbb168a26b2b751fad9be45966fff926": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Women with localized symptomatic lesions in",
+      "sha256": "5ad6e4e855d9efe8a672082251dfdaa26dcac3f3a610ec281dbc07cf72fde33b"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/option/2@19067d465d29b6b7309bc522d9e15fa7fe9bf0d7f2790de760be9455a6c80892": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "Studies have shown that integrating palliative",
+      "sha256": "98d6a1a1d72fadbf77b683377ab54e91525c71c327fe2b5f2b0077e8e27bb5b8"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/option/3@ada8c9874f75fc823f59626fb58184dd372c15167ca892a4387e8e9abda45b25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "Patients felt to be at risk",
+      "sha256": "71e832cd30063b875d1eae5f2ecd8b3979cb10f796f836c2f4b14ca6975f1c2c"
+    },
+    "question/mcq-a832b807c5f21df6a19f3690/trap@94a3283b0dee7f9bb5a781eea138d504f1a7a5da2967bd6fcd10e612d87b3e85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1406",
+      "firstSix": "Those receiving palliative care can be",
+      "sha256": "4c0f7a021d2b9c38f011e8433dccd75401008fefeae675e6c847d2b2206d45d1"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/opening@c97ee0085fe034d7379d86210f195b0d6d798a4010b1a0531aef7478d456a498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1624",
+      "firstSix": "Rituximab may be considered for severe",
+      "sha256": "19d64f97803893f77bbb183e6e693d57ce66b5387dafc60bf8f2309a5c56c94d"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/option/0@39323617773d32b387362e0b2e7bad5a4b8693e6a1d4340f1a765fd7b35788e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1624",
+      "firstSix": "Rituximab may be considered for severe",
+      "sha256": "19d64f97803893f77bbb183e6e693d57ce66b5387dafc60bf8f2309a5c56c94d"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/option/1@87fcfc4ecf1eff8aff992b35362b81329b26919050edd0b25a44c14f99782d2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For extraglandular disease azathioprine may be",
+      "sha256": "ff8ea909578c211a1844987f9c5179e7986bb8cf53987e2061bbf7095f8ebbeb"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/option/2@7510b4f421957626401c4f3ed2d4eafa8de46dcd13f40fd31a8d69878a9bd1d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/option/3@1037d1b0410efd291cbd073abb1abb4098cffc926b33847fdb2af27ee71213a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For musculoskeletal symptoms hydroxychloroquine should be",
+      "sha256": "6b857f5cd4541eaa9342ca1d97090015aed48efdd8aba699315322690554ea68"
+    },
+    "question/mcq-b43fa99b09f35d8c1ea9db0e/trap@ddf6e9a67432913fb608a57b76c44eded0cbc156b064d253738351d41e5493ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1623",
+      "firstSix": "For extraglandular disease azathioprine may be",
+      "sha256": "ff8ea909578c211a1844987f9c5179e7986bb8cf53987e2061bbf7095f8ebbeb"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/opening@19213552a9e2ec081588686ab0b2ce6be0e566cc84764b92a6a68c63aee508ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "All three ICIs were compared to",
+      "sha256": "a464a10df9d550ba9c2116b9a43e0dde1ff4cc491815323b502f308787747654"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/0@39e67af6e09c25637f23789b7f1f2dbe8c041f9c3b83fa2a8afdcdd31f0f50d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "All three ICIs were compared to",
+      "sha256": "a464a10df9d550ba9c2116b9a43e0dde1ff4cc491815323b502f308787747654"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/0@91094b2188a6f751d3343aead0a2d23996799361ba68e6f7a522736a4f84ea55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "For second-line therapy or beyond for",
+      "sha256": "e75c7dace7c35a5721549720dac222000a0505fa39bcc4cd56c5a0616c5b4eee"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/1@3a7e9a6193c6a8646454a3b61b7b423c0af24c004d4f40e30be4f6c116abc70a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "For patients who did not receive",
+      "sha256": "f2ba32ab42c698cb159d82e01d2515cac5a4e8a959eca27a785f83f648191689"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/1@d4d78ff3175f94a3a9528da51a4f2fc3c3fbd901da7bfb5c6915e4c56d01c290": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "For patients who did not receive",
+      "sha256": "f2ba32ab42c698cb159d82e01d2515cac5a4e8a959eca27a785f83f648191689"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/2@10f333ff0617f3d8b5183204ee58027de46097eca78ccd004212f3f3b910ec97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "However the combination's survival advantage over",
+      "sha256": "9e98612fb9b2594a8ba2cf5541e5ef8f1ddec55f9e4d6b8a645fe36886b4bf06"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/2@54e937ac6a749d783385ce7cf2a1ac0e4b3aab69bc9b685053c2a63c445c0c65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "Based on subset analysis no survival",
+      "sha256": "bb525e546e468f39c028612e448cc54dbb84a198f021160f258fd6569b0b76a1"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/3@0b3cd5b72b28ee0e1970d887729a0ac04fbe1dbfabf994615f9fb5c08ba94d94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "For second-line therapy or beyond for",
+      "sha256": "e75c7dace7c35a5721549720dac222000a0505fa39bcc4cd56c5a0616c5b4eee"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/option/3@d4a971d6d344623fc7dc08f518134cd874f25504d933cdb445e763cdbb74325d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "For second-line therapy or beyond for",
+      "sha256": "e75c7dace7c35a5721549720dac222000a0505fa39bcc4cd56c5a0616c5b4eee"
+    },
+    "question/mcq-d8cbd37a9899a39fa75ac5a2/trap@914c5886d98a41d21cce529d3318500eac6530a41ffbdeac57e8b5357a70c871": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1431",
+      "firstSix": "All three ICIs were compared to",
+      "sha256": "a464a10df9d550ba9c2116b9a43e0dde1ff4cc491815323b502f308787747654"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/opening@15ae6fb040b554886c1f62c5b4913bf3df83e068c2aa26f6addec984ff6a6907": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Patients who will experience prolonged neutropenia",
+      "sha256": "6421815af0e527c3c634adc5e292e09cc516b9d7e8903f23ca8df909da936e68"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/0@35474c28fb1e586171c75f42845947566d70139f10734dfd92e40f2937a25ee5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "FUNGAL INFECTIONS E MOLD INFECTIONS Some",
+      "sha256": "9a566671240e49b016c142eec26e27f85a9f5c4f95bf1087f4109f68ab3173b4"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/1@25552bec51abab0d503acdbb86a12afd8e54537fc01437923d1ae240db0ee60a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Exposure to hospital construction is a",
+      "sha256": "6b4575022c0faff4f33a5073438a65e690f582b0cc52b238eb50b560d0524cec"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/1@f7e81665ac32976c01207fc73e7c2f6b2f2e883fd7c657d163682ea152c07819": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Patients who will experience prolonged neutropenia",
+      "sha256": "6421815af0e527c3c634adc5e292e09cc516b9d7e8903f23ca8df909da936e68"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/2@baf844a2f2dbd762cfd7c2ecb3dc57495712eda81f4283a9f391cc1959d3c319": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Patients who will experience prolonged neutropenia",
+      "sha256": "6421815af0e527c3c634adc5e292e09cc516b9d7e8903f23ca8df909da936e68"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/2@e16d7aa756d627b20258be94d3e956116b0f1701a18b30efd5f395dab238e63f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Hand hygiene and contact precautions should",
+      "sha256": "36166770f5691d2ea0aff92ca1396a6e7dce31de5cdac4527e5c0a897db291fe"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/option/3@7577085b46c0c3faab34b82b15408b6b5e0b7b9a70ccc7d1f06618781e198520": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Patients who will experience prolonged neutropenia",
+      "sha256": "6421815af0e527c3c634adc5e292e09cc516b9d7e8903f23ca8df909da936e68"
+    },
+    "question/mcq-e3dc4c9a4ee8d9529014b5b8/trap@330993b30d6d485cb4f708475e07d647bc6c5ad21ec6c9c608a11e5e190f1d11": {
+      "source": "Harrison 22e",
+      "locator": "p. 1150",
+      "firstSix": "Patients who will experience prolonged neutropenia",
+      "sha256": "6421815af0e527c3c634adc5e292e09cc516b9d7e8903f23ca8df909da936e68"
     }
   },
   "corrections": {
