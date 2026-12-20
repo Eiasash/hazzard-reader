@@ -247080,6 +247080,24 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/86s/sentence/ad0eb12d68fb6c00d4fe@ad0eb12d68fb6c00d4fee370e0cedeeb19a24360978a57b4b62789075904a636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1341",
+      "firstSix": "Nearly 1.2 million people in the",
+      "sha256": "a290f88ce42604141786c1e3e72b59d288e08261b87f19d497ffe234f7a9681d"
+    },
+    "study/86s/sentence/b3e7de004c30a44f3aa2@b3e7de004c30a44f3aa2b2b5aad6b0d49a4284afa462c2f268627b3e168eddf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "Percutaneous cholecystostomy drainage is an effective",
+      "sha256": "74b4ecfa18128a654821c5510217ef3acb1007b0b8398ae85dc9cedfb3f448fd"
+    },
+    "study/86s/sentence/cb1aeb706815480acf6b@cb1aeb706815480acf6b44bfcc4c5ecc8bff11a03ec22dc0847e328e1033d1d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1341",
+      "firstSix": "Prevalence data varies widely but it",
+      "sha256": "3b07beafc87f56ad1ad16b47a274756183ee84accbb8b6e0a25c91c6e1fce5a1"
     }
   },
   "corrections": {
@@ -251120,8 +251138,8 @@
       "change": "aa0b1d448c68a1464cdb15d6b2092c307aee423659286beb7da989e8424a3feb"
     },
     "study/86s": {
-      "issue": "r2-pg5#46/47/48/49/50/51/52/53",
-      "change": "f3d5774d9a3c29c4b9186ae36a8aeee37484828e05ade3d1e6f6048d268d2619"
+      "issue": "hazzard-study#ch86",
+      "change": "c5fbe31c6006091efbcf9959f6e1e53e5b03a095010376250fe50aff9d6b1292"
     },
     "study/8s": {
       "issue": "r4-guide#46",
