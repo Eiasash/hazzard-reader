@@ -212281,48 +212281,6 @@
       "firstSix": "For BCCs in patients with limited",
       "sha256": "53e34f3ae0207ed741913dbb4463c44bacec625b00ecd66e9d5b7c0091c51ec4"
     },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/opening@2f95ad73e27e1cf96a79af19acacfb2bffd302c769b2884ad1466710f4666e5f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
-      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/option/0@11828732627c778a0d9609c90df754b7a4947c0fe9502c392b82a513ef19e053": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
-      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/option/0@1812dbb6b775eeea2fc58b17b6bf34a04e0ed5e04197444164bdef853854fd38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Prompt cleansing after incontinent episodes with",
-      "sha256": "5ecbfadf3daae80c75858c4d4b834200790373e101458f4b6a6a8cc189f0ba4b"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/option/1@2b403ebfcf4ad51b4630e6145e1c3d6f3808774a36eb693ae3c91134d0d8b432": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
-      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/option/2@5cc4d2614ca842b55369f41f86b5820960b8c98b342ecfa19031d1e438cdb809": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Even though heel ankle and elbow",
-      "sha256": "2890bf70fe51831f2f406fbfdd82a4e078964c7bafe87af116e955933426c434"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/option/3@83805b95fe23c21f360b05d1f8f5869fc8db03261f925425c2e5fe56424e25c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Hip fracture patients are especially vulnerable",
-      "sha256": "8466a1176c63209138cb9079f7dc4af59b3b34eb861ed4749c33e531624cccdc"
-    },
-    "question/mcq-7e4af27ca40c6459d93dd2ff/trap@d93a25efedd7a478588cb0bc40cbef458693b8ee97d71b5c9ef2666968974a4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Use of prophylactic silicone foam hydrocolloid",
-      "sha256": "133390732fadaa3ab3e40164f3c4ca678723110c4ca60475b0369cb36c0e5c89"
-    },
     "question/mcq-ad27e373fc3376d50475f59c/opening@248866ed8fb0d13ee25324f948d865801dca2b2cbe2691f66a1a026f907f7428": {
       "source": "Hazzard 8e",
       "locator": "p. 1457",
