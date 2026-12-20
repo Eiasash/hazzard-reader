@@ -12692,7 +12692,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). [pp. 1358–1360]",
+    "back": "Anticholinergics have sole Level 1 evidence [p. 1358]. Black coffee boosts motility within 4 minutes unlike hot water [p. 1360] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [p. 1359]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and increases GI side effects [p. 1359].",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -12809,7 +12809,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: naldemedine, naloxegol, alvimopan, and methylnaltrexone) [p. 1378].",
+    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in chronic kidney disease (CKD) [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds peripherally acting μ-opioid receptor antagonists (PAMORAs: Hazzard lists naldemedine, naloxegol, alvimopan, and methylnaltrexone) [p. 1378]. However, the FDA reserves alvimopan for postoperative ileus rather than chronic opioid-induced constipation.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -14175,7 +14175,7 @@
     "id": "ch97-study-recall-3",
     "chapter": "97",
     "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
-    "back": "Triple hydrocortisone (~60 mg/day) for 3 days at ≥38.6°C (double >38°C, triple >39°C) or 100 mg IM if unable orally, preventing adrenal crisis. [pp. 1531–1532]",
+    "back": "Triple hydrocortisone (~60 mg daily) for 3 days at fever of 101.5°F or higher [pp. 1531–1532]. Give 100 mg IM hydrocortisone if unable to take oral doses, to prevent adrenal crisis [p. 1532]. (Current Endocrine Society guidelines use a graded fever rule rather than a single threshold.)",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-3"
@@ -14292,7 +14292,7 @@
     "id": "ch97-study-recall-18",
     "chapter": "97",
     "front": "Why are older adults simultaneously vulnerable to both hyponatremia and dehydration/hypernatremia?",
-    "back": "Relative ADH excess, low GFR, and SIADH drugs cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. (p. 1529)",
+    "back": "Relative ADH excess, low GFR, and SIADH drugs cause hyponatremia, while lower renin/aldosterone, blunted renal ADH response, and reduced thirst cause hypernatremia. [pp. 1529–1530] [p. 586] [p. 1270]",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-18"
@@ -14318,7 +14318,7 @@
     "id": "ch97-study-recall-20",
     "chapter": "97",
     "front": "How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?",
-    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm with >20 HU warrant multidisciplinary review for immediate surgery or staging (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
+    "back": "Hazzard: lipid-rich attenuation <10 HU excludes malignancy and pheochromocytoma [p. 1532]. Masses >4 cm are more likely to be malignant [p. 1532]. ESE/ENSAT guideline: homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses >4 cm that are inhomogeneous or >20 HU usually warrant surgery after multidisciplinary review (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol >1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-20"
@@ -14357,7 +14357,7 @@
     "id": "ch97-study-recall-23",
     "chapter": "97",
     "front": "Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?",
-    "back": "Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%); nocturnal/weight-bearing aching pain (40%); check bone-specific ALP or P1NP because monostotic disease spares total ALP. (p. 1541)",
+    "back": "Pelvis (~70%), spine/femur (~50%), skull (~40%), tibia/humerus (~30%) [p. 1541]. Nocturnal or weight-bearing aching bone pain occurs in about 40% [p. 1541]. Check bone-specific ALP or P1NP when total ALP is normal or liver disease coexists, because monostotic disease may leave total ALP normal or slightly elevated [p. 1542].",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-23"
@@ -16125,7 +16125,7 @@
     "id": "ch77-study-recall-7",
     "chapter": "77",
     "front": "How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?",
-    "back": "Mobitz type I shows progressive PR prolongation before a nonconducted P wave, Mobitz type II has a constant PR interval, and third-degree block has no atrioventricular (AV) conduction [p. 1198]. High-grade AV block has ≥2 consecutive nonconducted P waves [p. 1199]. Pace symptomatic acquired Mobitz type II, high-grade, or third-degree AV block not due to reversible or physiologic causes [p. 1199].",
+    "back": "Mobitz type I shows progressive PR prolongation before a nonconducted P wave, Mobitz type II has a constant PR interval, and third-degree block has no atrioventricular (AV) conduction [p. 1198]. High-grade AV block has ≥2 consecutive nonconducted P waves [p. 1199]. Pace acquired Mobitz type II, high-grade, or third-degree AV block not due to reversible or physiologic causes [p. 1199]. Hazzard's table adds \"symptomatic,\" whereas guidelines pace nonreversible acquired Mobitz type II, high-grade, or complete heart block regardless of symptoms.",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-7"
@@ -18536,14 +18536,14 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: raises INR (cut warfarin at least 50% and monitor), worsens hypoglycemia, and risks hyperkalemia in reduced CrCl. (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p. 1711)",
+    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [p. 1709]. Monitor INR closely and in most cases cut warfarin by at least 50% for the entire course [p. 1711]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1711",
-    "page": 1711
+    "anchor": "p1709",
+    "page": 1709
   },
   {
     "id": "ch106-study-recall-12",

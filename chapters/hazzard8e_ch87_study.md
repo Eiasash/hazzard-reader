@@ -647,7 +647,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
 
-<strong>Anticholinergics have sole Level 1 evidence [<a href="?chapter=87#p1358">p. 1358</a>].</strong> Black coffee boosts motility within 4 minutes unlike hot water [<a href="?chapter=87#p1360">p. 1360</a>] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [<a href="?chapter=87#p1359">p. 1359</a>]. Iron sulfate above 325 mg/day does not substantially increase absorption in older adults and increases GI side effects [<a href="?chapter=87#p1359">p. 1359</a>].
+<strong>Anticholinergics have sole Level 1 evidence [<a href="?chapter=87#p1358">p. 1358</a>].</strong> Black coffee boosts motility within 4 minutes unlike hot water [<a href="?chapter=87#p1360">p. 1360</a>] (decaffeinated coffee also stimulates motility). Verapamil and nifedipine constipate [<a href="?chapter=87#p1359">p. 1359</a>]. Iron sulfate above 325 mg daily does not substantially increase absorption in older adults and increases GI side effects [<a href="?chapter=87#p1359">p. 1359</a>].
 
 </details>
 

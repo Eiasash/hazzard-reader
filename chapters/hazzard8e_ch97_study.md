@@ -584,7 +584,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-3"><summary>What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?</summary>
 
-<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at fever of 101.5°F or higher [<a href="?chapter=97#p1531">pp. 1531–1532</a>]. Give 100 mg IM hydrocortisone if unable to take oral doses, to prevent adrenal crisis [<a href="?chapter=97#p1532">p. 1532</a>]. (Current Endocrine Society guidelines use a graded fever rule rather than a single threshold.)
+<strong>Triple hydrocortisone (~60 mg daily) for 3 days</strong> at fever of 101.5°F or higher [<a href="?chapter=97#p1531">pp. 1531–1532</a>]. Give 100 mg IM hydrocortisone if unable to take oral doses, to prevent adrenal crisis [<a href="?chapter=97#p1532">p. 1532</a>]. (Current Endocrine Society guidelines use a graded fever rule rather than a single threshold.)
 
 </details>
 
