@@ -730341,5 +730341,2142 @@
         "text": "\nTrap: Infiltration of the spleen by a tumor is the expected suspicion when Howell-Jolly bodies appear without splenectomy, but her earlier splenic irradiation already accounts for them.\n\nReference · Harrison 22e, Ch. 70, p. 482."
       }
     ]
+  },
+  {
+    "id": "mcq-97ed68ad29bc8c3488bd4582",
+    "sourceIndex": 44533,
+    "kind": "practice",
+    "q": "A 76-year-old woman swims laps four mornings weekly. Mitral prolapse causes severe regurgitation. She is in sinus rhythm, with blood pressure 122/74 mm Hg. Exercise testing provokes no symptoms. Ejection fraction is 66%, end-systolic diameter 34 mm and pulmonary artery pressure normal. Which advice is most appropriate?",
+    "o": [
+      "Slow her swimming to a gentle pace",
+      "Stop swimming until her valve is repaired",
+      "Continue swimming after adding a vasodilator",
+      "Continue her lap swimming as before"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symptom-free primary mitral regurgitation with preserved ventricular function and size and normal pulmonary pressure allows unrestricted exercise. With normal blood pressure, it also needs no drug treatment.**\n\n**A. Slow her swimming to a gentle pace.** Her ejection fraction is above 60%, her end-systolic diameter is below 40 mm and her pulmonary pressure is normal, so these findings give no reason to limit intensity. Ventricular dilation or pulmonary hypertension would remove the basis for unrestricted exercise.\n**B. Stop swimming until her valve is repaired.** She has no symptoms, ventricular dysfunction, dilation or pulmonary hypertension that would call for surgery now. Any of these findings would prompt consideration of repair.\n**C. Continue swimming after adding a vasodilator.** Vasodilators serve blood pressure control, and a symptom-free patient with normal blood pressure and ventricular function needs no treatment. Raised blood pressure would be a reason to add one.\n**D. Continue her lap swimming as before.** Exercise testing confirms that she is symptom-free, and her ventricle and pulmonary pressure are normal, so she may exercise without restriction while having echocardiography every 6 to 12 months.\n\nTrap: Slow her swimming to a gentle pace is tempting because the regurgitation is severe, but her preserved ventricle and normal pulmonary pressure permit unrestricted exercise.\n\nReference · Hazzard 8e, Ch. 75, p. 1159.",
+    "ref": "Hazzard 8e, Ch. 75, p. 1159",
+    "images": [],
+    "topic": 52,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, p. 1159",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Slow her swimming to a gentle pace.** Her ejection fraction is above 60%, her end-systolic diameter is below 40 mm and her pulmonary pressure is normal, so these findings give no reason to limit intensity. Ventricular dilation or pulmonary hypertension would remove the basis for unrestricted exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop swimming until her valve is repaired.** She has no symptoms, ventricular dysfunction, dilation or pulmonary hypertension that would call for surgery now. Any of these findings would prompt consideration of repair."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue swimming after adding a vasodilator.** Vasodilators serve blood pressure control, and a symptom-free patient with normal blood pressure and ventricular function needs no treatment. Raised blood pressure would be a reason to add one."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue her lap swimming as before.** Exercise testing confirms that she is symptom-free, and her ventricle and pulmonary pressure are normal, so she may exercise without restriction while having echocardiography every 6 to 12 months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symptom-free primary mitral regurgitation with preserved ventricular function and size and normal pulmonary pressure allows unrestricted exercise. With normal blood pressure, it also needs no drug treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Slow her swimming to a gentle pace is tempting because the regurgitation is severe, but her preserved ventricle and normal pulmonary pressure permit unrestricted exercise.\n\nReference · Hazzard 8e, Ch. 75, p. 1159."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5b6171b7517744fc6f64344f",
+    "sourceIndex": 44534,
+    "kind": "practice",
+    "q": "A 79-year-old man with chronic-phase chronic myeloid leukemia responded well to imatinib for four years. His fusion transcript level has now risen on two successive blood samples. He feels well. Pharmacy records show six 30-day supplies collected during the past year. What is the best next step?",
+    "o": [
+      "Replace imatinib with dasatinib and retest",
+      "Refer for donor stem cell transplantation",
+      "Maintain the current routine and retest",
+      "Set up supervised imatinib intake and retest"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A rising transcript level with about half the expected imatinib collected points to poor adherence. Reliable daily intake should be restored and response rechecked before changing therapy.**\n\n**A. Replace imatinib with dasatinib and retest.** A second-generation inhibitor is active after progression on imatinib, but his collections do not show that imatinib has had a fair trial.\n**B. Refer for donor stem cell transplantation.** Transplantation is mainly considered for younger patients with a suboptimal response and has a minimal role at his age because of morbidity and mortality.\n**C. Maintain the current routine and retest.** Continued monitoring alone would suit a stable response with full collections, whereas his present routine leaves large gaps in treatment.\n**D. Set up supervised imatinib intake and retest.** Six 30-day supplies cover only about half the year, and daily adherence is critical, so supporting intake and repeating molecular monitoring addresses the likely cause.\n\nTrap: Replace imatinib with dasatinib and retest is tempting when molecular response is slipping, but the pharmacy record shows that much of the prescribed imatinib was never collected.\n\nReference · Hazzard 8e, Ch. 95, p. 1490.",
+    "ref": "Hazzard 8e, Ch. 95, p. 1490",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, p. 1490",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace imatinib with dasatinib and retest.** A second-generation inhibitor is active after progression on imatinib, but his collections do not show that imatinib has had a fair trial."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for donor stem cell transplantation.** Transplantation is mainly considered for younger patients with a suboptimal response and has a minimal role at his age because of morbidity and mortality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Maintain the current routine and retest.** Continued monitoring alone would suit a stable response with full collections, whereas his present routine leaves large gaps in treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Set up supervised imatinib intake and retest.** Six 30-day supplies cover only about half the year, and daily adherence is critical, so supporting intake and repeating molecular monitoring addresses the likely cause."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A rising transcript level with about half the expected imatinib collected points to poor adherence. Reliable daily intake should be restored and response rechecked before changing therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Replace imatinib with dasatinib and retest is tempting when molecular response is slipping, but the pharmacy record shows that much of the prescribed imatinib was never collected.\n\nReference · Hazzard 8e, Ch. 95, p. 1490."
+      }
+    ]
+  },
+  {
+    "id": "mcq-60194757a18f459f8c5fc711",
+    "sourceIndex": 44535,
+    "kind": "practice",
+    "q": "An 84-year-old woman with chronic kidney disease has breathlessness on stairs, eased by furosemide, and still shops unaided. She is in sinus rhythm. Echocardiography shows calcium extending from the mitral annulus into the leaflet bases, valve area 1.2 cm² and mean gradient 8 mm Hg. What is the best management?",
+    "o": [
+      "Refer her for balloon mitral valvuloplasty",
+      "Refer her for surgical valve replacement",
+      "Arrange exercise echocardiography first",
+      "Continue medical therapy with follow-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Degenerative calcific mitral stenosis with manageable symptoms is treated medically, and intervention is often delayed until symptoms become severely limiting despite treatment.**\n\n**A. Refer her for balloon mitral valvuloplasty.** Calcium spreading from the annulus into the leaflets points to degenerative disease, whereas the best balloon results come with mobile, thin, little-calcified valves. It would suit a symptomatic rheumatic valve with those features and no atrial clot or significant regurgitation.\n**B. Refer her for surgical valve replacement.** Replacing a heavily calcified annulus is complex and carries substantially increased operative risk, particularly at an older age. It would be weighed if her symptoms became severely limiting and could no longer be controlled medically.\n**C. Arrange exercise echocardiography first.** Stress testing is useful when symptoms and resting severity disagree. Her stair breathlessness is compatible with the measured moderate stenosis, so no such discrepancy needs resolving.\n**D. Continue medical therapy with follow-up.** Her breathlessness has eased with a diuretic and she remains active, so medical care is working for this degenerative stenosis. Heart rate slowing with a beta-blocker may also help if exertional symptoms persist in sinus rhythm.\n\nTrap: Refer her for balloon mitral valvuloplasty is tempting because she has symptoms and a narrowed valve, but the calcium extending from the annulus marks a degenerative rather than a favorable rheumatic valve.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1158",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1156–1158",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1156–1158",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer her for balloon mitral valvuloplasty.** Calcium spreading from the annulus into the leaflets points to degenerative disease, whereas the best balloon results come with mobile, thin, little-calcified valves. It would suit a symptomatic rheumatic valve with those features and no atrial clot or significant regurgitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer her for surgical valve replacement.** Replacing a heavily calcified annulus is complex and carries substantially increased operative risk, particularly at an older age. It would be weighed if her symptoms became severely limiting and could no longer be controlled medically."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange exercise echocardiography first.** Stress testing is useful when symptoms and resting severity disagree. Her stair breathlessness is compatible with the measured moderate stenosis, so no such discrepancy needs resolving."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue medical therapy with follow-up.** Her breathlessness has eased with a diuretic and she remains active, so medical care is working for this degenerative stenosis. Heart rate slowing with a beta-blocker may also help if exertional symptoms persist in sinus rhythm."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Degenerative calcific mitral stenosis with manageable symptoms is treated medically, and intervention is often delayed until symptoms become severely limiting despite treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer her for balloon mitral valvuloplasty is tempting because she has symptoms and a narrowed valve, but the calcium extending from the annulus marks a degenerative rather than a favorable rheumatic valve.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1158"
+      }
+    ]
+  },
+  {
+    "id": "mcq-c2e9e498282dc134eda2d451",
+    "sourceIndex": 44536,
+    "kind": "practice",
+    "q": "A 79-year-old man bled heavily from a duodenal ulcer 8 days ago; his stools are now brown. Hemoglobin has risen from 7.6 to 8.5 g/dL, reticulocytes are raised, and the blood film shows nucleated red cells. White cell and platelet counts are normal. What is the most appropriate next step?",
+    "o": [
+      "Perform a bone marrow examination",
+      "Test for immune red cell destruction",
+      "Begin iron replacement",
+      "Begin erythropoietin injections"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**After heavy bleeding, nucleated red cells can reflect severe marrow stress. A recovering marrow needs enough iron to keep up its raised red cell output.**\n\n**A. Perform a bone marrow examination.** His recent heavy blood loss explains the nucleated red cells, and his hemoglobin is recovering. Marrow sampling would fit better if these cells appeared without bleeding or hemolysis, raising concern for disrupted marrow architecture.\n**B. Test for immune red cell destruction.** Raised reticulocytes and a climbing hemoglobin fit his response to bleeding. This testing would suit a raised count with spherocytes and no blood loss to explain it.\n**C. Begin iron replacement.** He has lost a large amount of blood and his marrow is responding. Red cell production can rise four- to fivefold within 1 to 2 weeks only when nutrients, especially iron, are adequate.\n**D. Begin erythropoietin injections.** His raised reticulocytes show that his marrow is already responding to stimulation. A weak hormone response would be a concern with chronic kidney disease and a low reticulocyte count despite adequate iron.\n\nTrap: Perform a bone marrow examination is tempting because nucleated red cells occur in many marrow disorders, but his heavy bleeding 8 days ago accounts for them.\n\nReference · Harrison 22e, Ch. 66, pp. 444, 447",
+    "ref": "Harrison 22e, Ch. 66, pp. 444, 447",
+    "images": [],
+    "topic": 85,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch66",
+    "chapterTitle": "Harrison 22e ch. 66 – Anemia and Polycythemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 66, pp. 444, 447",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform a bone marrow examination.** His recent heavy blood loss explains the nucleated red cells, and his hemoglobin is recovering. Marrow sampling would fit better if these cells appeared without bleeding or hemolysis, raising concern for disrupted marrow architecture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Test for immune red cell destruction.** Raised reticulocytes and a climbing hemoglobin fit his response to bleeding. This testing would suit a raised count with spherocytes and no blood loss to explain it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin iron replacement.** He has lost a large amount of blood and his marrow is responding. Red cell production can rise four- to fivefold within 1 to 2 weeks only when nutrients, especially iron, are adequate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin erythropoietin injections.** His raised reticulocytes show that his marrow is already responding to stimulation. A weak hormone response would be a concern with chronic kidney disease and a low reticulocyte count despite adequate iron."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After heavy bleeding, nucleated red cells can reflect severe marrow stress. A recovering marrow needs enough iron to keep up its raised red cell output.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Perform a bone marrow examination is tempting because nucleated red cells occur in many marrow disorders, but his heavy bleeding 8 days ago accounts for them.\n\nReference · Harrison 22e, Ch. 66, pp. 444, 447"
+      }
+    ]
+  },
+  {
+    "id": "mcq-4ed923544f02d408b643f147",
+    "sourceIndex": 44538,
+    "kind": "practice",
+    "q": "A 79-year-old woman with exertional fatigue has exercise echocardiography to look for coronary disease. Ejection fraction is 65% at rest and 61% at peak. Each wall segment thickens well at peak. Which statement best describes this change in ejection fraction?",
+    "o": [
+      "It is evidence of exercise-induced myocardial ischemia",
+      "It is consistent with the effect of normal aging",
+      "It resembles the response of healthy young adults",
+      "It is larger than advancing age would explain"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older woman, a mild fall in ejection fraction at peak exercise is compatible with healthy aging when the wall segments still thicken well.**\n\n**A. It is evidence of exercise-induced myocardial ischemia.** A wall motion abnormality developing with exercise would be abnormal even with a mild nonspecific fall in ejection fraction, but each of her segments thickens well at peak.\n**B. It is consistent with the effect of normal aging.** Her ejection fraction falls by 4 points, a mild decline that is considered normal in healthy older women, and her wall thickening gives no sign of a regional problem.\n**C. It resembles the response of healthy young adults.** Healthy young adults increase their ejection fraction more from rest to peak exercise, whereas hers fell. This would fit if her value had risen clearly.\n**D. It is larger than advancing age would explain.** A mild decline from rest to peak is expected in some healthy older women, and her change is small. This statement would suit a marked fall.\n\nTrap: It is evidence of exercise-induced myocardial ischemia is tempting because the value drops during stress, but each wall segment still thickens well at peak.\n\nReference · Hazzard 8e, Ch. 73, p. 1127.",
+    "ref": "Hazzard 8e, Ch. 73, p. 1127",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, p. 1127",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It is evidence of exercise-induced myocardial ischemia.** A wall motion abnormality developing with exercise would be abnormal even with a mild nonspecific fall in ejection fraction, but each of her segments thickens well at peak."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It is consistent with the effect of normal aging.** Her ejection fraction falls by 4 points, a mild decline that is considered normal in healthy older women, and her wall thickening gives no sign of a regional problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It resembles the response of healthy young adults.** Healthy young adults increase their ejection fraction more from rest to peak exercise, whereas hers fell. This would fit if her value had risen clearly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It is larger than advancing age would explain.** A mild decline from rest to peak is expected in some healthy older women, and her change is small. This statement would suit a marked fall."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older woman, a mild fall in ejection fraction at peak exercise is compatible with healthy aging when the wall segments still thicken well.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It is evidence of exercise-induced myocardial ischemia is tempting because the value drops during stress, but each wall segment still thickens well at peak.\n\nReference · Hazzard 8e, Ch. 73, p. 1127."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f807be28590633569f1b009d",
+    "sourceIndex": 44539,
+    "kind": "practice",
+    "q": "An 83-year-old man has had an infected pressure ulcer for 2 months and is increasingly tired. C-reactive protein is raised. Hemoglobin is 10.1 g/dL, mean corpuscular volume 84 fL, transferrin saturation 13% and ferritin 62 mcg/L. Which statement best describes his iron status?",
+    "o": [
+      "Infection is locking iron inside his well-filled stores",
+      "Infection is leaving his marrow with enough usable iron",
+      "Infection is masking a depletion of his iron stores",
+      "Infection aside, his ferritin meets the usual deficiency limit"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**When inflammation is present, ferritin below 100 mcg/L with low transferrin saturation points to depleted iron stores, because inflammation itself pushes ferritin up.**\n\n**A. Infection is locking iron inside his well-filled stores.** Raised hepcidin does trap iron in macrophages, but adequate stores would be expected to give a high ferritin, typically above 100 mcg/L, and his is 62 mcg/L. This would be right with a clearly raised ferritin and the same low saturation.\n**B. Infection is leaving his marrow with enough usable iron.** His transferrin saturation of 13% is below the 15 to 20% range under which red cell production becomes iron restricted. A normal saturation would be needed for this statement to fit.\n**C. Infection is masking a depletion of his iron stores.** Ferritin is an acute phase reactant, so his value of 62 mcg/L with a raised C-reactive protein and a transferrin saturation of 13% indicates depleted stores although it exceeds 30 mcg/L.\n**D. Infection aside, his ferritin meets the usual deficiency limit.** The usual single-test limit for iron deficiency is a ferritin below 30 mcg/L, and his 62 mcg/L is above it. This would be right with a ferritin under that limit, where the shortage would be evident without allowing for inflammation.\n\nTrap: Infection is locking iron inside his well-filled stores is tempting because inflammation raises hepcidin and lowers circulating iron, but his ferritin of 62 mcg/L is below the 100 mcg/L threshold used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768.",
+    "ref": "Harrison 22e, Ch. 102, pp. 765–768",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch102",
+    "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 102, pp. 765–768",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Infection is locking iron inside his well-filled stores.** Raised hepcidin does trap iron in macrophages, but adequate stores would be expected to give a high ferritin, typically above 100 mcg/L, and his is 62 mcg/L. This would be right with a clearly raised ferritin and the same low saturation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Infection is leaving his marrow with enough usable iron.** His transferrin saturation of 13% is below the 15 to 20% range under which red cell production becomes iron restricted. A normal saturation would be needed for this statement to fit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Infection is masking a depletion of his iron stores.** Ferritin is an acute phase reactant, so his value of 62 mcg/L with a raised C-reactive protein and a transferrin saturation of 13% indicates depleted stores although it exceeds 30 mcg/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Infection aside, his ferritin meets the usual deficiency limit.** The usual single-test limit for iron deficiency is a ferritin below 30 mcg/L, and his 62 mcg/L is above it. This would be right with a ferritin under that limit, where the shortage would be evident without allowing for inflammation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When inflammation is present, ferritin below 100 mcg/L with low transferrin saturation points to depleted iron stores, because inflammation itself pushes ferritin up.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Infection is locking iron inside his well-filled stores is tempting because inflammation raises hepcidin and lowers circulating iron, but his ferritin of 62 mcg/L is below the 100 mcg/L threshold used in inflammation.\n\nReference · Harrison 22e, Ch. 102, pp. 765–768."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d11f7e393abeddb0c2efe855",
+    "sourceIndex": 44540,
+    "kind": "practice",
+    "q": "A 78-year-old woman has taken iron tablets reliably for 3 months, without side effects. The anti-inflammatory drug that caused her gastric bleeding has been withdrawn. Hemoglobin has risen from 9.4 to 12.6 g/dL, and ferritin is 150 mcg/L. What is the most appropriate plan?",
+    "o": [
+      "Continue the tablets for three more months",
+      "Replace the tablets with an iron infusion",
+      "Continue the tablets as long-term prevention",
+      "Stop the iron tablets at this visit"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Oral iron is given to restore hemoglobin and refill iron stores. After 3 months, her hemoglobin of 12.6 g/dL and ferritin of 150 mcg/L show that both aims have been met.**\n\n**A. Continue the tablets for three more months.** Further treatment would serve to replenish stores, but her ferritin of 150 mcg/L shows that this has been achieved; it would suit her if ferritin were still below 30 mcg/L.\n**B. Replace the tablets with an iron infusion.** An infusion suits intolerance, malabsorption or severe anemia needing rapid correction, but she has responded to tablets without side effects and now has adequate stores.\n**C. Continue the tablets as long-term prevention.** Her stores are full and the cause of blood loss has been removed; longer treatment would be a consideration if a source of bleeding persisted.\n**D. Stop the iron tablets at this visit.** Her hemoglobin has recovered, her ferritin is well above the level of 30 mcg/L that indicates deficiency, and the drug that caused the bleeding has been withdrawn.\n\nTrap: Continue the tablets for three more months is tempting because treatment goes on after hemoglobin recovers in order to refill stores, but her ferritin of 150 mcg/L shows that they are already refilled.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766.",
+    "ref": "Harrison 22e, Ch. 102, pp. 765–766",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch102",
+    "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 102, pp. 765–766",
+      "outcome": "VERIFIED",
+      "release": "v928",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue the tablets for three more months.** Further treatment would serve to replenish stores, but her ferritin of 150 mcg/L shows that this has been achieved; it would suit her if ferritin were still below 30 mcg/L."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Replace the tablets with an iron infusion.** An infusion suits intolerance, malabsorption or severe anemia needing rapid correction, but she has responded to tablets without side effects and now has adequate stores."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue the tablets as long-term prevention.** Her stores are full and the cause of blood loss has been removed; longer treatment would be a consideration if a source of bleeding persisted."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop the iron tablets at this visit.** Her hemoglobin has recovered, her ferritin is well above the level of 30 mcg/L that indicates deficiency, and the drug that caused the bleeding has been withdrawn."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Oral iron is given to restore hemoglobin and refill iron stores. After 3 months, her hemoglobin of 12.6 g/dL and ferritin of 150 mcg/L show that both aims have been met.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue the tablets for three more months is tempting because treatment goes on after hemoglobin recovers in order to refill stores, but her ferritin of 150 mcg/L shows that they are already refilled.\n\nReference · Harrison 22e, Ch. 102, pp. 765–766."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a19050a873e53e6c2a637abf",
+    "sourceIndex": 44541,
+    "kind": "practice",
+    "q": "An 84-year-old woman taking bisoprolol feels faint. Her pulse is 46 and regular, and ventricular complexes last 88 ms. A P wave begins 100 ms before each complex; it is negative in lead II and positive in lead aVR. What is the most likely diagnosis?",
+    "o": [
+      "Sinus bradycardia",
+      "Ventricular escape rhythm",
+      "Junctional rhythm",
+      "Slow atrial fibrillation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**P waves negative in lead II and positive in lead aVR show reversed atrial activation. With a short interval before narrow complexes, they point to a rhythm from the atrioventricular (AV) junction.**\n\n**A. Sinus bradycardia.** A sinus impulse produces P waves that are positive in lead II and negative in lead aVR, the reverse of hers. It would be right with that polarity and a normal interval at the same slow rate.\n**B. Ventricular escape rhythm.** Her complexes last 88 ms, within the normal duration, and each follows a P wave at a set interval. This answer would fit broad, slow complexes with no related P waves.\n**C. Junctional rhythm.** Her reversed P waves fit an origin at the AV junction, and the 100 ms before each complex is shorter than the normal 120 to 200 ms.\n**D. Slow atrial fibrillation.** A distinct P wave precedes each beat and her pulse is regular. Fibrillation would fit an irregular pulse without distinct P waves.\n\nTrap: Sinus bradycardia looks natural with a slow, regular pulse, narrow complexes and a beta blocker, but her P waves are negative in lead II.\n\nReference · Harrison 22e, Ch. 247, p. 1869",
+    "ref": "Harrison 22e, Ch. 247, p. 1869",
+    "images": [],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 247, p. 1869",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sinus bradycardia.** A sinus impulse produces P waves that are positive in lead II and negative in lead aVR, the reverse of hers. It would be right with that polarity and a normal interval at the same slow rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ventricular escape rhythm.** Her complexes last 88 ms, within the normal duration, and each follows a P wave at a set interval. This answer would fit broad, slow complexes with no related P waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Junctional rhythm.** Her reversed P waves fit an origin at the AV junction, and the 100 ms before each complex is shorter than the normal 120 to 200 ms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Slow atrial fibrillation.** A distinct P wave precedes each beat and her pulse is regular. Fibrillation would fit an irregular pulse without distinct P waves."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**P waves negative in lead II and positive in lead aVR show reversed atrial activation. With a short interval before narrow complexes, they point to a rhythm from the atrioventricular (AV) junction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sinus bradycardia looks natural with a slow, regular pulse, narrow complexes and a beta blocker, but her P waves are negative in lead II.\n\nReference · Harrison 22e, Ch. 247, p. 1869"
+      }
+    ]
+  },
+  {
+    "id": "mcq-210257f7629fcfc410902c26",
+    "sourceIndex": 44543,
+    "kind": "practice",
+    "q": "A 77-year-old independent woman has gum bleeding. Platelets are 24,000 per microliter, clotting times are prolonged and fibrinogen is low. The blood film shows immature myeloid cells. Genetic results are expected in three days. What is the best next step?",
+    "o": [
+      "Begin azacitidine today",
+      "Begin intensive induction today",
+      "Begin tretinoin today",
+      "Transfuse and await genetic results"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bleeding with abnormal clotting and immature myeloid cells raises suspicion of acute promyelocytic leukemia. Tretinoin starts at once, without waiting for genetic confirmation.**\n\n**A. Begin azacitidine today.** This drug can help people with other acute myeloid leukemias who are unfit for intensive therapy or prefer another approach. It does not provide the differentiation therapy that her suspected subtype needs.\n**B. Begin intensive induction today.** This approach suits older adults with good function, minimal comorbidity and favorable or intermediate risk disease of another subtype. Her clotting picture calls for tretinoin now.\n**C. Begin tretinoin today.** Her prolonged clotting times and low fibrinogen, together with immature myeloid cells, make this subtype a real concern. Tretinoin overcomes its block in cell differentiation and should begin on suspicion.\n**D. Transfuse and await genetic results.** Genetic findings guide the choice of treatment in other acute myeloid leukemias. In this suspected subtype, hemorrhage is a frequent cause of early death, particularly while the disease is untreated.\n\nTrap: Transfuse and await genetic results is tempting because a translocation between chromosomes 15 and 17 characterizes the disease, but her bleeding with low fibrinogen makes clinical suspicion enough to start treatment.\n\nReference · Hazzard 8e, Ch. 95, pp. 1488–1489",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1488–1489",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, pp. 1488–1489",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin azacitidine today.** This drug can help people with other acute myeloid leukemias who are unfit for intensive therapy or prefer another approach. It does not provide the differentiation therapy that her suspected subtype needs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin intensive induction today.** This approach suits older adults with good function, minimal comorbidity and favorable or intermediate risk disease of another subtype. Her clotting picture calls for tretinoin now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin tretinoin today.** Her prolonged clotting times and low fibrinogen, together with immature myeloid cells, make this subtype a real concern. Tretinoin overcomes its block in cell differentiation and should begin on suspicion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transfuse and await genetic results.** Genetic findings guide the choice of treatment in other acute myeloid leukemias. In this suspected subtype, hemorrhage is a frequent cause of early death, particularly while the disease is untreated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bleeding with abnormal clotting and immature myeloid cells raises suspicion of acute promyelocytic leukemia. Tretinoin starts at once, without waiting for genetic confirmation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transfuse and await genetic results is tempting because a translocation between chromosomes 15 and 17 characterizes the disease, but her bleeding with low fibrinogen makes clinical suspicion enough to start treatment.\n\nReference · Hazzard 8e, Ch. 95, pp. 1488–1489"
+      }
+    ]
+  },
+  {
+    "id": "mcq-3895e1217627d2248667b39b",
+    "sourceIndex": 44544,
+    "kind": "practice",
+    "q": "A 78-year-old woman has a swollen left leg. Clinical probability of deep vein thrombosis is high, and D-dimer is 1,900 μg/L (cutoff 500). She says she cannot come back after today for further tests. What is the best imaging plan?",
+    "o": [
+      "Whole-leg compression ultrasound as a single study",
+      "Two-point compression ultrasound with a repeat in a week",
+      "Two-point compression ultrasound as a single study",
+      "Magnetic resonance venography as a single study"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When deep vein thrombosis is likely and the patient cannot return, choose whole-leg compression ultrasound, which examines proximal and distal veins at once without follow-up imaging.**\n\n**A. Whole-leg compression ultrasound as a single study.** It covers the venous network from the common femoral vein to the deep calf veins, removing the need for a follow-up scan that she cannot attend. It often finds distal clots, most of which resolve without extending, so such a finding needs judgement because overtreatment may increase bleeding.\n**B. Two-point compression ultrasound with a repeat in a week.** Serial scans safely exclude a proximal clot when thrombosis is likely and D-dimer is positive, and would suit a patient able to return. She cannot come back for the second scan.\n**C. Two-point compression ultrasound as a single study.** One normal two-point study allows anticoagulation to be withheld when thrombosis is unlikely, even with a positive D-dimer. Her clinical probability is high, so this single limited study could not safely exclude a proximal clot.\n**D. Magnetic resonance venography as a single study.** This sensitive test is expensive, not widely available and not recommended for routine use. It is an alternative when compression ultrasound is inconclusive or not feasible, as may occur with morbid obesity.\n\nTrap: Two-point compression ultrasound with a repeat in a week is a sound plan for a likely thrombosis with a positive D-dimer, but she cannot come back for the second scan.\n\nReference · Hazzard 8e, Ch. 96, p. 1518",
+    "ref": "Hazzard 8e, Ch. 96, p. 1518",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, p. 1518",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Whole-leg compression ultrasound as a single study.** It covers the venous network from the common femoral vein to the deep calf veins, removing the need for a follow-up scan that she cannot attend. It often finds distal clots, most of which resolve without extending, so such a finding needs judgement because overtreatment may increase bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Two-point compression ultrasound with a repeat in a week.** Serial scans safely exclude a proximal clot when thrombosis is likely and D-dimer is positive, and would suit a patient able to return. She cannot come back for the second scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Two-point compression ultrasound as a single study.** One normal two-point study allows anticoagulation to be withheld when thrombosis is unlikely, even with a positive D-dimer. Her clinical probability is high, so this single limited study could not safely exclude a proximal clot."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Magnetic resonance venography as a single study.** This sensitive test is expensive, not widely available and not recommended for routine use. It is an alternative when compression ultrasound is inconclusive or not feasible, as may occur with morbid obesity."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When deep vein thrombosis is likely and the patient cannot return, choose whole-leg compression ultrasound, which examines proximal and distal veins at once without follow-up imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Two-point compression ultrasound with a repeat in a week is a sound plan for a likely thrombosis with a positive D-dimer, but she cannot come back for the second scan.\n\nReference · Hazzard 8e, Ch. 96, p. 1518"
+      }
+    ]
+  },
+  {
+    "id": "mcq-a1266da6573711534b616d73",
+    "sourceIndex": 44545,
+    "kind": "practice",
+    "q": "An independent, otherwise healthy 76-year-old man with severe aortic regurgitation says he feels well. Ejection fraction is 62% and left ventricular end-systolic diameter 42 mm. On exercise testing, breathlessness stops him well below the expected workload. What is the most appropriate plan?",
+    "o": [
+      "Refer him for surgical valve replacement",
+      "Repeat his echocardiography in six months",
+      "Start a vasodilator and review in three months",
+      "Enrol him in supervised endurance training"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In severe aortic regurgitation, breathlessness on exercise testing can reveal symptoms that an older patient does not report, and symptoms support valve replacement despite preserved ventricular function.**\n\n**A. Refer him for surgical valve replacement.** His early breathlessness shows that he has symptoms, an indication for replacement in severe regurgitation whatever the ventricular function, and he is otherwise healthy. Waiting until ventricular dysfunction develops would worsen his outlook after surgery.\n**B. Repeat his echocardiography in six months.** His test has already shown a limitation, so waiting for more imaging delays surgery despite reassuring ventricular measurements. Scheduled echocardiographic follow-up would fit if he had reached the expected workload comfortably.\n**C. Start a vasodilator and review in three months.** Drug treatment does not replace surgery once symptoms appear in a man who is a candidate for an operation. It would be reasonable if other illnesses ruled out surgery.\n**D. Enrol him in supervised endurance training.** Freedom to take part in physical activity applies to patients without symptoms who have normal ventricular function, and his test shows limiting breathlessness. Training would be reasonable after a comfortable test at the planned level of effort.\n\nTrap: Repeat his echocardiography in six months is tempting with an ejection fraction of 62% and a diameter of 42 mm, but breathlessness on testing already makes him symptomatic.\n\nReference · Hazzard 8e, Ch. 75, p. 1155",
+    "ref": "Hazzard 8e, Ch. 75, p. 1155",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, p. 1155",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer him for surgical valve replacement.** His early breathlessness shows that he has symptoms, an indication for replacement in severe regurgitation whatever the ventricular function, and he is otherwise healthy. Waiting until ventricular dysfunction develops would worsen his outlook after surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat his echocardiography in six months.** His test has already shown a limitation, so waiting for more imaging delays surgery despite reassuring ventricular measurements. Scheduled echocardiographic follow-up would fit if he had reached the expected workload comfortably."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start a vasodilator and review in three months.** Drug treatment does not replace surgery once symptoms appear in a man who is a candidate for an operation. It would be reasonable if other illnesses ruled out surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Enrol him in supervised endurance training.** Freedom to take part in physical activity applies to patients without symptoms who have normal ventricular function, and his test shows limiting breathlessness. Training would be reasonable after a comfortable test at the planned level of effort."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In severe aortic regurgitation, breathlessness on exercise testing can reveal symptoms that an older patient does not report, and symptoms support valve replacement despite preserved ventricular function.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat his echocardiography in six months is tempting with an ejection fraction of 62% and a diameter of 42 mm, but breathlessness on testing already makes him symptomatic.\n\nReference · Hazzard 8e, Ch. 75, p. 1155"
+      }
+    ]
+  },
+  {
+    "id": "mcq-ba8f98a0e08eb4a99c9e4ea5",
+    "sourceIndex": 44533,
+    "kind": "practice",
+    "q": "An 80-year-old woman has a sudden cortical stroke and a new calf deep vein thrombosis. Carotid imaging shows minor plaque, and 2 weeks of rhythm monitoring shows occasional atrial premature beats. Which investigation is most appropriate next?",
+    "o": [
+      "A further month of cardiac rhythm monitoring",
+      "Angiographic imaging of the carotid arteries",
+      "Echocardiography with agitated saline contrast",
+      "Serial blood cultures for endocarditis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A stroke accompanied by venous thrombosis raises the possibility of paradoxical embolism, even at age 80. Echocardiography with agitated saline contrast looks for the atrial shunt that would allow it.**\n\n**A. A further month of cardiac rhythm monitoring.** Atrial premature beats are very common in healthy older adults and do not explain this stroke, while her venous clot makes a shunt the more pressing question.\n**B. Angiographic imaging of the carotid arteries.** Minor plaque gives little reason to pursue the carotids ahead of a route from her venous clot; an inconclusive first study would change this.\n**C. Echocardiography with agitated saline contrast.** Her calf thrombosis is a possible source of paradoxical embolism, and a patent foramen ovale is still present in about 20% of hearts at age 80.\n**D. Serial blood cultures for endocarditis.** Nothing in her presentation points to infection; fever with a new murmur would make cultures the priority.\n\nTrap: A further month of cardiac rhythm monitoring is tempting because atrial fibrillation is a familiar cause of stroke in old age, but her new venous thrombosis points first to a possible paradoxical embolus.\n\nReference · Hazzard 8e, Ch. 73, pp. 1120, 1122.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1120, 1122",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, pp. 1120, 1122",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A further month of cardiac rhythm monitoring.** Atrial premature beats are very common in healthy older adults and do not explain this stroke, while her venous clot makes a shunt the more pressing question."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Angiographic imaging of the carotid arteries.** Minor plaque gives little reason to pursue the carotids ahead of a route from her venous clot; an inconclusive first study would change this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Echocardiography with agitated saline contrast.** Her calf thrombosis is a possible source of paradoxical embolism, and a patent foramen ovale is still present in about 20% of hearts at age 80."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serial blood cultures for endocarditis.** Nothing in her presentation points to infection; fever with a new murmur would make cultures the priority."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A stroke accompanied by venous thrombosis raises the possibility of paradoxical embolism, even at age 80. Echocardiography with agitated saline contrast looks for the atrial shunt that would allow it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A further month of cardiac rhythm monitoring is tempting because atrial fibrillation is a familiar cause of stroke in old age, but her new venous thrombosis points first to a possible paradoxical embolus.\n\nReference · Hazzard 8e, Ch. 73, pp. 1120, 1122."
+      }
+    ]
+  },
+  {
+    "id": "mcq-384ddca674fcbc4494dd4024",
+    "sourceIndex": 44534,
+    "kind": "practice",
+    "q": "A 78-year-old woman has 6 months of breathlessness on hills. Doppler shows delayed relaxation, with normal resting systolic function. On invasive cycle testing, wall segments thicken well, pulse reaches 146 beats/min, and pulmonary capillary wedge pressure rises from 11 to 29 mm Hg. What best explains her symptoms?",
+    "o": [
+      "Expected loss of cardiac reserve with normal aging",
+      "Chronotropic incompetence limiting cardiac output",
+      "Heart failure with preserved ejection fraction",
+      "Myocardial ischemia brought on by the exertion"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Delayed relaxation can be normal at her age, but a steep rise in wedge pressure on exercise is not. With breathlessness and normal resting systolic function, it indicates heart failure.**\n\n**A. Expected loss of cardiac reserve with normal aging.** Healthy aging lowers peak heart rate, stroke volume and cardiac output, but peak wedge pressure is essentially unchanged and averaged 8 mm Hg in screened healthy people over 60. This would be the answer if her wedge pressure had stayed low at peak exercise.\n**B. Chronotropic incompetence limiting cardiac output.** Her peak of 146 beats/min is close to the average of 148 beats/min in healthy people over 60, so her rate response is preserved. This explanation would fit a peak rate far below that level.\n**C. Heart failure with preserved ejection fraction.** Her wedge pressure climbs to 29 mm Hg, far above that of healthy older adults, showing high left-sided filling pressure during exertion. With her symptoms and normal resting systolic function, this marks a change from cardiac aging to heart failure.\n**D. Myocardial ischemia brought on by the exertion.** Ischemia would be suggested by a new wall motion abnormality at peak, which is not a normal feature even in very old adults. Her wall segments thicken well during the test.\n\nTrap: Expected loss of cardiac reserve with normal aging is tempting because delayed relaxation and lower exercise capacity are usual in old age, but healthy aging does not raise peak wedge pressure to 29 mm Hg.\n\nReference · Hazzard 8e, Ch. 73, pp. 1123–1126.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1123–1126",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, pp. 1123–1126",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Expected loss of cardiac reserve with normal aging.** Healthy aging lowers peak heart rate, stroke volume and cardiac output, but peak wedge pressure is essentially unchanged and averaged 8 mm Hg in screened healthy people over 60. This would be the answer if her wedge pressure had stayed low at peak exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Chronotropic incompetence limiting cardiac output.** Her peak of 146 beats/min is close to the average of 148 beats/min in healthy people over 60, so her rate response is preserved. This explanation would fit a peak rate far below that level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heart failure with preserved ejection fraction.** Her wedge pressure climbs to 29 mm Hg, far above that of healthy older adults, showing high left-sided filling pressure during exertion. With her symptoms and normal resting systolic function, this marks a change from cardiac aging to heart failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Myocardial ischemia brought on by the exertion.** Ischemia would be suggested by a new wall motion abnormality at peak, which is not a normal feature even in very old adults. Her wall segments thicken well during the test."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Delayed relaxation can be normal at her age, but a steep rise in wedge pressure on exercise is not. With breathlessness and normal resting systolic function, it indicates heart failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Expected loss of cardiac reserve with normal aging is tempting because delayed relaxation and lower exercise capacity are usual in old age, but healthy aging does not raise peak wedge pressure to 29 mm Hg.\n\nReference · Hazzard 8e, Ch. 73, pp. 1123–1126."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9c7b16bbf13c39e329afe3c6",
+    "sourceIndex": 44535,
+    "kind": "practice",
+    "q": "An 84-year-old woman has follicular lymphoma with neck and groin nodes, each below 2 cm. She now has early satiety and aching from an enlarged spleen. Longstanding heart failure leaves her needing help to bathe and dress. She wants few side effects. What is the most appropriate management?",
+    "o": [
+      "Watchful waiting until the nodes enlarge",
+      "Rituximab given as a single agent",
+      "Rituximab with multidrug chemotherapy",
+      "Low-dose radiation to the neck nodes"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symptoms from an enlarged spleen call for treating follicular lymphoma even when nodes are small. For a frail older woman who wants few side effects, rituximab alone can provide effective palliation.**\n\n**A. Watchful waiting until the nodes enlarge.** Expectant monitoring suits asymptomatic disease with a low tumor burden, as it would without her spleen complaints. Symptomatic splenomegaly is already an indication for therapy, despite the small nodes.\n**B. Rituximab given as a single agent.** Her symptomatic spleen warrants treatment, and her frailty and wish for few side effects favor this palliative option.\n**C. Rituximab with multidrug chemotherapy.** Chemoimmunotherapy would suit symptomatic advanced disease in a patient fit to tolerate it. Current treatments are not curative, and her dependence and priorities favor limiting toxicity.\n**D. Low-dose radiation to the neck nodes.** Targeted radiation can palliate a frail patient when the irradiated site is causing the trouble. Her complaints come from the spleen, so treating the neck would leave them unaddressed.\n\nTrap: Watchful waiting until the nodes enlarge is tempting because every node is small, but her enlarged spleen is causing symptoms, which is itself a reason to treat.\n\nReference · Hazzard 8e, Ch. 95, p. 1499",
+    "ref": "Hazzard 8e, Ch. 95, p. 1499",
+    "images": [],
+    "topic": 53,
+    "law": false,
+    "chapter": "95",
+    "chapterTitle": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 95, p. 1499",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Watchful waiting until the nodes enlarge.** Expectant monitoring suits asymptomatic disease with a low tumor burden, as it would without her spleen complaints. Symptomatic splenomegaly is already an indication for therapy, despite the small nodes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rituximab given as a single agent.** Her symptomatic spleen warrants treatment, and her frailty and wish for few side effects favor this palliative option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rituximab with multidrug chemotherapy.** Chemoimmunotherapy would suit symptomatic advanced disease in a patient fit to tolerate it. Current treatments are not curative, and her dependence and priorities favor limiting toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Low-dose radiation to the neck nodes.** Targeted radiation can palliate a frail patient when the irradiated site is causing the trouble. Her complaints come from the spleen, so treating the neck would leave them unaddressed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symptoms from an enlarged spleen call for treating follicular lymphoma even when nodes are small. For a frail older woman who wants few side effects, rituximab alone can provide effective palliation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Watchful waiting until the nodes enlarge is tempting because every node is small, but her enlarged spleen is causing symptoms, which is itself a reason to treat.\n\nReference · Hazzard 8e, Ch. 95, p. 1499"
+      }
+    ]
+  },
+  {
+    "id": "mcq-bc65ecd540b4b57fd90aa4ce",
+    "sourceIndex": 44536,
+    "kind": "practice",
+    "q": "A 79-year-old woman awaits hip replacement. Periods, childbirth and everyday knocks never troubled her, but a tooth extraction and cholecystectomy in midlife each caused heavy bleeding. Platelets and prothrombin time are normal; activated partial thromboplastin time is 48 seconds (upper limit 35). What is the most likely cause?",
+    "o": [
+      "Von Willebrand disease",
+      "Acquired hemophilia A",
+      "Factor eleven deficiency",
+      "Lupus anticoagulant"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Excess bleeding brought out by procedures, with a prolonged activated partial thromboplastin time and normal prothrombin time, points here to factor eleven deficiency.**\n\n**A. Von Willebrand disease.** It typically causes mucocutaneous bleeding such as nosebleeds, easy bruising, heavy periods and bleeding after childbirth. Her periods, deliveries and daily knocks passed without trouble, whereas such symptoms would make it the leading choice.\n**B. Acquired hemophilia A.** This autoimmune inhibitor should be suspected with acute bleeding without trauma or a previously known bleeding tendency. Her excess bleeding dates back to midlife procedures, while a new spontaneous muscle hematoma after uneventful past surgery would favor it.\n**C. Factor eleven deficiency.** Its bleeding history is variable and often follows surgical procedures, which fits her two episodes. It also prolongs the activated partial thromboplastin time while the prothrombin time stays normal.\n**D. Lupus anticoagulant.** This common acquired inhibitor prolongs the same test, but it causes thrombosis instead of bleeding. It would be the likelier answer if her history were one of clots.\n\nTrap: Von Willebrand disease is tempting as the most common inherited bleeding disorder, but her periods, childbirth and daily knocks were trouble-free, unlike its usual mucocutaneous pattern.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
+    "ref": "Hazzard 8e, Ch. 96, p. 1512",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, p. 1512",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Von Willebrand disease.** It typically causes mucocutaneous bleeding such as nosebleeds, easy bruising, heavy periods and bleeding after childbirth. Her periods, deliveries and daily knocks passed without trouble, whereas such symptoms would make it the leading choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acquired hemophilia A.** This autoimmune inhibitor should be suspected with acute bleeding without trauma or a previously known bleeding tendency. Her excess bleeding dates back to midlife procedures, while a new spontaneous muscle hematoma after uneventful past surgery would favor it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Factor eleven deficiency.** Its bleeding history is variable and often follows surgical procedures, which fits her two episodes. It also prolongs the activated partial thromboplastin time while the prothrombin time stays normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lupus anticoagulant.** This common acquired inhibitor prolongs the same test, but it causes thrombosis instead of bleeding. It would be the likelier answer if her history were one of clots."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Excess bleeding brought out by procedures, with a prolonged activated partial thromboplastin time and normal prothrombin time, points here to factor eleven deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Von Willebrand disease is tempting as the most common inherited bleeding disorder, but her periods, childbirth and daily knocks were trouble-free, unlike its usual mucocutaneous pattern.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d0b3b1463679b17f3cf1709d",
+    "sourceIndex": 44537,
+    "kind": "practice",
+    "q": "An independent 78-year-old man with a previous anterior infarction is breathless on one flight of stairs despite furosemide, ramipril and bisoprolol. Echocardiography shows a flail posterior mitral leaflet, regurgitant volume 66 mL per beat and ejection fraction 40%. What is the most appropriate next step?",
+    "o": [
+      "Optimize heart failure drugs before reassessing the leak",
+      "Provide symptom-directed care without valve intervention",
+      "Test myocardial viability to plan revascularization alone",
+      "Refer him for surgical correction of the leaking valve"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A flail leaflet marks primary regurgitation. With a severe leak, symptoms and ejection fraction above 30%, valve surgery is indicated despite his previous infarction.**\n\n**A. Optimize heart failure drugs before reassessing the leak.** His leak arises from the failed leaflet itself, so symptoms already justify surgery. A drug-first course would be reasonable if intact leaflets leaked because of ventricular dysfunction, where the case for surgery is weaker.\n**B. Provide symptom-directed care without valve intervention.** This gives up an indicated operation in an independent man with a symptomatic primary leak. It would fit if his goals or a life-limiting illness ruled out surgery.\n**C. Test myocardial viability to plan revascularization alone.** Viability studies can help select patients with functional ischemic regurgitation for surgery. Revascularization by itself would leave his flail leaflet untreated.\n**D. Refer him for surgical correction of the leaking valve.** His flail leaflet makes the leak primary, and 66 mL per beat is severe because it is at least 60 mL. He has symptoms, and his ejection fraction of 40% remains above the 30% boundary.\n\nTrap: Optimize heart failure drugs before reassessing the leak is tempting with a previous infarction and reduced ejection fraction, but the flail leaflet shows that the valve itself has failed.\n\nReference · Hazzard 8e, Ch. 75, pp. 1158–1159",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1158–1159",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1158–1159",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Optimize heart failure drugs before reassessing the leak.** His leak arises from the failed leaflet itself, so symptoms already justify surgery. A drug-first course would be reasonable if intact leaflets leaked because of ventricular dysfunction, where the case for surgery is weaker."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Provide symptom-directed care without valve intervention.** This gives up an indicated operation in an independent man with a symptomatic primary leak. It would fit if his goals or a life-limiting illness ruled out surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Test myocardial viability to plan revascularization alone.** Viability studies can help select patients with functional ischemic regurgitation for surgery. Revascularization by itself would leave his flail leaflet untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer him for surgical correction of the leaking valve.** His flail leaflet makes the leak primary, and 66 mL per beat is severe because it is at least 60 mL. He has symptoms, and his ejection fraction of 40% remains above the 30% boundary."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A flail leaflet marks primary regurgitation. With a severe leak, symptoms and ejection fraction above 30%, valve surgery is indicated despite his previous infarction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Optimize heart failure drugs before reassessing the leak is tempting with a previous infarction and reduced ejection fraction, but the flail leaflet shows that the valve itself has failed.\n\nReference · Hazzard 8e, Ch. 75, pp. 1158–1159"
+      }
+    ]
+  },
+  {
+    "id": "mcq-92e133df46cab5c400fc61dd",
+    "sourceIndex": 44538,
+    "kind": "practice",
+    "q": "A 69-year-old woman with rheumatic mitral stenosis walks briskly every day without limitation. She is in sinus rhythm. Transesophageal echocardiography shows valve area 1.2 cm², pulmonary artery systolic pressure 62 mm Hg, pliable leaflets with little calcium, mild regurgitation and a clear left atrium. What is the most appropriate next step?",
+    "o": [
+      "Continue scheduled echocardiographic surveillance",
+      "Start long-term anticoagulation with warfarin",
+      "Arrange exercise Doppler echocardiography",
+      "Refer her for percutaneous balloon valvuloplasty"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pulmonary hypertension with a favorable valve and a clot-free atrium justifies referral for balloon valvuloplasty, even before symptoms appear.**\n\n**A. Continue scheduled echocardiographic surveillance.** Watching would suit a patient who feels well with normal pulmonary pressure, but her systolic pressure of 62 mm Hg is in the severe range, above 50 mm Hg.\n**B. Start long-term anticoagulation with warfarin.** Anticoagulation is indicated for paroxysmal or persistent atrial fibrillation, prior embolism or atrial thrombus, whereas she has sinus rhythm and a clear atrium.\n**C. Arrange exercise Doppler echocardiography.** Stress testing helps when resting severity and symptoms disagree or when a lesser stenosis may become significant on exertion. Her resting pressure already supports referral.\n**D. Refer her for percutaneous balloon valvuloplasty.** She has pulmonary hypertension, pliable leaflets with little calcium, mild regurgitation and no atrial clot, so intervention need not wait for symptoms.\n\nTrap: Continue scheduled echocardiographic surveillance is tempting because she walks briskly without limitation, but her pulmonary hypertension is itself a reason to intervene on this favorable valve.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1156–1157",
+    "images": [],
+    "topic": 17,
+    "law": false,
+    "chapter": "75",
+    "chapterTitle": "Valvular Heart Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 75, pp. 1156–1157",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue scheduled echocardiographic surveillance.** Watching would suit a patient who feels well with normal pulmonary pressure, but her systolic pressure of 62 mm Hg is in the severe range, above 50 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start long-term anticoagulation with warfarin.** Anticoagulation is indicated for paroxysmal or persistent atrial fibrillation, prior embolism or atrial thrombus, whereas she has sinus rhythm and a clear atrium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange exercise Doppler echocardiography.** Stress testing helps when resting severity and symptoms disagree or when a lesser stenosis may become significant on exertion. Her resting pressure already supports referral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer her for percutaneous balloon valvuloplasty.** She has pulmonary hypertension, pliable leaflets with little calcium, mild regurgitation and no atrial clot, so intervention need not wait for symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Pulmonary hypertension with a favorable valve and a clot-free atrium justifies referral for balloon valvuloplasty, even before symptoms appear.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue scheduled echocardiographic surveillance is tempting because she walks briskly without limitation, but her pulmonary hypertension is itself a reason to intervene on this favorable valve.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157."
+      }
+    ]
+  },
+  {
+    "id": "mcq-219090cc4a6cbc3f83389d04",
+    "sourceIndex": 44539,
+    "kind": "practice",
+    "q": "An 81-year-old woman with type 2 diabetes has lost 3 kg since winter. She shops, cooks and enjoys eating with neighbours, but now leaves meat, nuts and raw vegetables and fills up on soup and porridge. What is the best next step?",
+    "o": [
+      "Screen her for a depressive disorder",
+      "Examine her teeth, gums and dentures",
+      "Prescribe oral nutritional supplements",
+      "Arrange home help with meal preparation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Weight loss with avoidance of foods that need chewing calls for an oral health assessment, which belongs in the dietary evaluation of an older person with diabetes.**\n\n**A. Screen her for a depressive disorder.** Depression is common in diabetes and would be the priority with withdrawal or loss of interest, but she enjoys company at meals and has dropped particular textures.\n**B. Examine her teeth, gums and dentures.** She has given up hard and chewy foods while still taking soft ones, so a problem in her mouth should be looked for alongside a diet history.\n**C. Prescribe oral nutritional supplements.** Supplements leave the reason for her changed food choices unexamined; they would be considered if intake stayed inadequate after that reason had been addressed.\n**D. Arrange home help with meal preparation.** She still shops and cooks, so this support would fit a person who could no longer obtain or prepare daily meals.\n\nTrap: Screen her for a depressive disorder is tempting with weight loss in diabetes, but her loss of intake is confined to foods that need chewing while she still enjoys eating with others.\n\nReference · Hazzard 8e, Ch. 99, pp. 1568–1569",
+    "ref": "Hazzard 8e, Ch. 99, pp. 1568–1569",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, pp. 1568–1569",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Screen her for a depressive disorder.** Depression is common in diabetes and would be the priority with withdrawal or loss of interest, but she enjoys company at meals and has dropped particular textures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Examine her teeth, gums and dentures.** She has given up hard and chewy foods while still taking soft ones, so a problem in her mouth should be looked for alongside a diet history."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prescribe oral nutritional supplements.** Supplements leave the reason for her changed food choices unexamined; they would be considered if intake stayed inadequate after that reason had been addressed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange home help with meal preparation.** She still shops and cooks, so this support would fit a person who could no longer obtain or prepare daily meals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weight loss with avoidance of foods that need chewing calls for an oral health assessment, which belongs in the dietary evaluation of an older person with diabetes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Screen her for a depressive disorder is tempting with weight loss in diabetes, but her loss of intake is confined to foods that need chewing while she still enjoys eating with others.\n\nReference · Hazzard 8e, Ch. 99, pp. 1568–1569"
+      }
+    ]
+  },
+  {
+    "id": "mcq-fe3b7d29ea6f99040009c06c",
+    "sourceIndex": 44540,
+    "kind": "practice",
+    "q": "A 76-year-old man with type 2 diabetes has glycated hemoglobin of 8.9%, previously 7.3%. He manages his finances and recites his regimen accurately. Since his wife died, he has dropped his card club, skips tablets and calls glucose checks pointless. What is the best next step?",
+    "o": [
+      "Repeat structured diabetes education",
+      "Screen him for cognitive impairment",
+      "Screen him for depression",
+      "Add a once-daily basal insulin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When self-care lapses alongside withdrawal and a sense of futility after bereavement, look for depression before changing treatment, because it can strongly affect diabetes decisions.**\n\n**A. Repeat structured diabetes education.** He recites his regimen accurately, so a knowledge gap does not explain the missed tablets; teaching would fit if he could not describe his treatment.\n**B. Screen him for cognitive impairment.** This would lead if he had trouble planning, organizing or solving everyday problems, whereas he still manages his finances and knows his regimen.\n**C. Screen him for depression.** Giving up his club and regarding self-care as pointless since his wife's death point to low mood, which is more frequent in people with diabetes and carries added mortality risk in older patients.\n**D. Add a once-daily basal insulin.** He is not taking the tablets already prescribed, and a more demanding regimen leaves the cause of that lapse untreated.\n\nTrap: Screen him for cognitive impairment is tempting because diabetes raises that risk and doses are being missed, but his intact money management and recall of the regimen make mood the stronger explanation.\n\nReference · Hazzard 8e, Ch. 99, p. 1568",
+    "ref": "Hazzard 8e, Ch. 99, p. 1568",
+    "images": [],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 99, p. 1568",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat structured diabetes education.** He recites his regimen accurately, so a knowledge gap does not explain the missed tablets; teaching would fit if he could not describe his treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Screen him for cognitive impairment.** This would lead if he had trouble planning, organizing or solving everyday problems, whereas he still manages his finances and knows his regimen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Screen him for depression.** Giving up his club and regarding self-care as pointless since his wife's death point to low mood, which is more frequent in people with diabetes and carries added mortality risk in older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add a once-daily basal insulin.** He is not taking the tablets already prescribed, and a more demanding regimen leaves the cause of that lapse untreated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When self-care lapses alongside withdrawal and a sense of futility after bereavement, look for depression before changing treatment, because it can strongly affect diabetes decisions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Screen him for cognitive impairment is tempting because diabetes raises that risk and doses are being missed, but his intact money management and recall of the regimen make mood the stronger explanation.\n\nReference · Hazzard 8e, Ch. 99, p. 1568"
+      }
+    ]
+  },
+  {
+    "id": "mcq-41e20d0257f7673f66d6fa88",
+    "sourceIndex": 44533,
+    "kind": "practice",
+    "q": "An 84-year-old man with dementia has eaten poorly for weeks and now has large bruises. Prothrombin time and activated partial thromboplastin time are both prolonged. He has been taking pills from the organiser of his wife, whose doses follow regular clotting tests. Which statement best describes these results?",
+    "o": [
+      "Unintended vitamin K antagonist intake accounts for both results",
+      "A diet short of vitamin K accounts for both results",
+      "End-stage liver disease accounts for both results",
+      "Disseminated intravascular coagulation accounts for both results"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When both clotting times are long in an older adult who has been swallowing another person's monitored anticoagulant, excessive vitamin K antagonist effect is the leading explanation.**\n\n**A. Unintended vitamin K antagonist intake accounts for both results.** Doses guided by clotting tests indicate that his wife's pills include an anticoagulant such as warfarin, a vitamin K antagonist, and he has been taking them. Excessive anticoagulation with such a drug is among the most common causes of prolongation of both times in older adults.\n**B. A diet short of vitamin K accounts for both results.** Dietary deficiency usually prolongs the prothrombin time while the activated partial thromboplastin time stays normal, and here another person's anticoagulant explains both results better. It would lead if poor eating were the only exposure found.\n**C. End-stage liver disease accounts for both results.** This can prolong both times, but nothing in his history or findings points to a failing liver. It would be the choice in a patient with known end-stage liver disease and no access to anticoagulants.\n**D. Disseminated intravascular coagulation accounts for both results.** This acquired bleeding disorder is seen in settings such as sepsis, and the case describes no acute illness. It would be the choice if the bruising and abnormal results had arisen during severe infection.\n\nTrap: A diet short of vitamin K accounts for both results is tempting after weeks of poor eating, but he has been taking pills from a person whose treatment is dosed by clotting tests.\n\nReference · Hazzard 8e, Ch. 96, pp. 1510, 1512.",
+    "ref": "Hazzard 8e, Ch. 96, pp. 1510, 1512",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, pp. 1510, 1512",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Unintended vitamin K antagonist intake accounts for both results.** Doses guided by clotting tests indicate that his wife's pills include an anticoagulant such as warfarin, a vitamin K antagonist, and he has been taking them. Excessive anticoagulation with such a drug is among the most common causes of prolongation of both times in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A diet short of vitamin K accounts for both results.** Dietary deficiency usually prolongs the prothrombin time while the activated partial thromboplastin time stays normal, and here another person's anticoagulant explains both results better. It would lead if poor eating were the only exposure found."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". End-stage liver disease accounts for both results.** This can prolong both times, but nothing in his history or findings points to a failing liver. It would be the choice in a patient with known end-stage liver disease and no access to anticoagulants."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Disseminated intravascular coagulation accounts for both results.** This acquired bleeding disorder is seen in settings such as sepsis, and the case describes no acute illness. It would be the choice if the bruising and abnormal results had arisen during severe infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When both clotting times are long in an older adult who has been swallowing another person's monitored anticoagulant, excessive vitamin K antagonist effect is the leading explanation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A diet short of vitamin K accounts for both results is tempting after weeks of poor eating, but he has been taking pills from a person whose treatment is dosed by clotting tests.\n\nReference · Hazzard 8e, Ch. 96, pp. 1510, 1512."
+      }
+    ]
+  },
+  {
+    "id": "mcq-07f262bba83e5e3db89281a1",
+    "sourceIndex": 44534,
+    "kind": "practice",
+    "q": "A 78-year-old woman has taken apixaban for three months for a pulmonary embolism that struck two weeks after a hip replacement. She now walks as before, and blood count and kidney function are normal. What is the best plan?",
+    "o": [
+      "Stop apixaban at the present visit",
+      "Stop apixaban after three further months",
+      "Continue apixaban with yearly review",
+      "Change from apixaban to daily aspirin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Her pulmonary embolism followed surgery, a reversible trigger. Three months of anticoagulation is sufficient for such an event, so apixaban can now stop.**\n\n**A. Stop apixaban at the present visit.** Surgery provoked her embolism, which carries a low risk of recurrence, and she has finished three months of treatment. Further anticoagulation would expose her to bleeding, a risk that is higher in older adults.\n**B. Stop apixaban after three further months.** She has already completed the three months that suffice after a surgical trigger. This timing would fit if her treatment were only now beginning.\n**C. Continue apixaban with yearly review.** Extended treatment with yearly reassessment suits selected patients, such as those whose embolism had no identifiable trigger and whose bleeding risk is low to moderate. Hers followed a hip replacement, so normal blood tests do not by themselves justify carrying on.\n**D. Change from apixaban to daily aspirin.** Her course for this provoked event is complete, and an antiplatelet drug without a current indication adds bleeding risk. The change would need a separate present reason for aspirin.\n\nTrap: Continue apixaban with yearly review is tempting at 78 with reassuring blood tests, but her embolism followed a hip replacement.\n\nReference · Hazzard 8e, Ch. 96, pp. 1521–1522.",
+    "ref": "Hazzard 8e, Ch. 96, pp. 1521–1522, Table 96-9",
+    "images": [],
+    "topic": 80,
+    "law": false,
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 96, pp. 1521–1522, Table 96-9",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop apixaban at the present visit.** Surgery provoked her embolism, which carries a low risk of recurrence, and she has finished three months of treatment. Further anticoagulation would expose her to bleeding, a risk that is higher in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop apixaban after three further months.** She has already completed the three months that suffice after a surgical trigger. This timing would fit if her treatment were only now beginning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue apixaban with yearly review.** Extended treatment with yearly reassessment suits selected patients, such as those whose embolism had no identifiable trigger and whose bleeding risk is low to moderate. Hers followed a hip replacement, so normal blood tests do not by themselves justify carrying on."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Change from apixaban to daily aspirin.** Her course for this provoked event is complete, and an antiplatelet drug without a current indication adds bleeding risk. The change would need a separate present reason for aspirin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Her pulmonary embolism followed surgery, a reversible trigger. Three months of anticoagulation is sufficient for such an event, so apixaban can now stop.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue apixaban with yearly review is tempting at 78 with reassuring blood tests, but her embolism followed a hip replacement.\n\nReference · Hazzard 8e, Ch. 96, pp. 1521–1522."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f3986f453beee3a91864c141",
+    "sourceIndex": 44535,
+    "kind": "practice",
+    "q": "An 82-year-old woman takes amlodipine for hypertension. Since bisoprolol was added to it 8 weeks ago, she has tired on stairs. She is in sinus rhythm at 56 beats/min. Treadmill exercise stops for fatigue at 92 beats/min. Echocardiography shows normal resting function. What is the most appropriate next step?",
+    "o": [
+      "Start a program of supervised endurance training",
+      "Record her rhythm with ambulatory monitoring",
+      "Arrange stress imaging to look for myocardial ischemia",
+      "Substitute a different blood pressure medicine"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When exertional fatigue follows a beta-blocker added for blood pressure, replace that drug. A held-down pulse limits peak cardiac output, and aging narrows the compensating rise in stroke volume.**\n\n**A. Start a program of supervised endurance training.** Training can improve peak oxygen uptake in older people, but it leaves the new drug limit on her pulse in place. It would fit a gradual loss of capacity in someone taking no medicine that slows the heart.\n**B. Record her rhythm with ambulatory monitoring.** The recently added drug is an evident explanation for her slow pulse and low exercise heart rate. Monitoring would fit near-fainting, or a slow pulse that persisted after the drug was withdrawn.\n**C. Arrange stress imaging to look for myocardial ischemia.** Her complaint began with a drug that restrains the exercise pulse, so that cause should be removed first. Imaging would fit exertional chest pain, where new wall motion abnormalities would be abnormal at any age.\n**D. Substitute a different blood pressure medicine.** Her fatigue dates from the addition of bisoprolol, and reduced peak heart rate is the main reason exercise cardiac output falls with age. Younger people can partly offset a beta-blocked pulse with a larger stroke volume, but this reserve declines with aging.\n\nTrap: Record her rhythm with ambulatory monitoring is attractive because her resting and peak pulse are both low, but both findings follow the recent addition of a drug that slows the heart.\n\nReference · Hazzard 8e, Ch. 73, pp. 1126–1127, 1129",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1126–1127, 1129",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, pp. 1126–1127, 1129",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a program of supervised endurance training.** Training can improve peak oxygen uptake in older people, but it leaves the new drug limit on her pulse in place. It would fit a gradual loss of capacity in someone taking no medicine that slows the heart."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Record her rhythm with ambulatory monitoring.** The recently added drug is an evident explanation for her slow pulse and low exercise heart rate. Monitoring would fit near-fainting, or a slow pulse that persisted after the drug was withdrawn."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange stress imaging to look for myocardial ischemia.** Her complaint began with a drug that restrains the exercise pulse, so that cause should be removed first. Imaging would fit exertional chest pain, where new wall motion abnormalities would be abnormal at any age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Substitute a different blood pressure medicine.** Her fatigue dates from the addition of bisoprolol, and reduced peak heart rate is the main reason exercise cardiac output falls with age. Younger people can partly offset a beta-blocked pulse with a larger stroke volume, but this reserve declines with aging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When exertional fatigue follows a beta-blocker added for blood pressure, replace that drug. A held-down pulse limits peak cardiac output, and aging narrows the compensating rise in stroke volume.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Record her rhythm with ambulatory monitoring is attractive because her resting and peak pulse are both low, but both findings follow the recent addition of a drug that slows the heart.\n\nReference · Hazzard 8e, Ch. 73, pp. 1126–1127, 1129"
+      }
+    ]
+  },
+  {
+    "id": "mcq-a78c9f99a6d52e8a649aabdf",
+    "sourceIndex": 44536,
+    "kind": "practice",
+    "q": "An 84-year-old woman with diabetes, breathless on steep hills, has exercise echocardiography before joining a walking group. A few single ventricular premature beats, absent at rest, appear during exercise. At the expected workload, every wall segment thickens well. What is the most appropriate plan?",
+    "o": [
+      "Delay the walking group until further coronary testing is done",
+      "Join the walking group now and report new faintness or palpitations",
+      "Join the walking group now and record her rhythm for a full day",
+      "Join the walking group now and take a low-dose beta-blocker"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**A few single ventricular premature beats on exercise are an expected aging change at 84 when every wall segment thickens well at the expected workload, so walking need not wait.**\n\n**A. Delay the walking group until further coronary testing is done.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort.\n**B. Join the walking group now and report new faintness or palpitations.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look.\n**C. Join the walking group now and record her rhythm for a full day.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness.\n**D. Join the walking group now and take a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations.\n\nTrap: Delay the walking group until further coronary testing is done sounds prudent with diabetes and breathlessness, but every wall segment thickens well at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, p. 1122.",
+    "ref": "Hazzard 8e, Ch. 73, p. 1122",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, p. 1122",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Delay the walking group until further coronary testing is done.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Join the walking group now and report new faintness or palpitations.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Join the walking group now and record her rhythm for a full day.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Join the walking group now and take a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A few single ventricular premature beats on exercise are an expected aging change at 84 when every wall segment thickens well at the expected workload, so walking need not wait.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Delay the walking group until further coronary testing is done sounds prudent with diabetes and breathlessness, but every wall segment thickens well at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, p. 1122."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4a9b0601d02097631620711b",
+    "sourceIndex": 44537,
+    "kind": "practice",
+    "q": "An 82-year-old man wants to start brisk group exercise. He feels well and climbs three flights of stairs comfortably. Blood pressure and cardiac examination are normal. Electrocardiography shows left anterior fascicular block with normal atrioventricular conduction. Which statement best describes his situation?",
+    "o": [
+      "It fits age-related fascicular fibrosis; he can start training now",
+      "It fits age-related sinus node cell loss; he can start training now",
+      "It fits age-related sinus node cell loss; he needs rhythm monitoring first",
+      "It fits age-related fascicular fibrosis; he needs rhythm monitoring first"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**An isolated left anterior fascicular block in an older man who is well and active fits age-related conduction fibrosis, and it does not call for delaying exercise.**\n\n**A. It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance with normal atrioventricular conduction. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance.\n**B. It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his finding is a block in a fascicle. This reading would suit a man without symptoms whose tracing instead showed a slow sinus rate.\n**C. It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. This would be the reading if he had near-fainting spells and sinus pauses on his tracing.\n**D. It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his atrioventricular conduction is normal. Monitoring would come first if he reported unexplained fainting that raised concern for intermittent heart block.\n\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and his atrioventricular conduction is normal.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116–1117",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1116–1117",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 73, pp. 1116–1117",
+      "outcome": "VERIFIED",
+      "release": "v928"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance with normal atrioventricular conduction. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his finding is a block in a fascicle. This reading would suit a man without symptoms whose tracing instead showed a slow sinus rate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. This would be the reading if he had near-fainting spells and sinus pauses on his tracing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his atrioventricular conduction is normal. Monitoring would come first if he reported unexplained fainting that raised concern for intermittent heart block."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An isolated left anterior fascicular block in an older man who is well and active fits age-related conduction fibrosis, and it does not call for delaying exercise.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and his atrioventricular conduction is normal.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116–1117"
+      }
+    ]
   }
 ]
