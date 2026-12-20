@@ -2,38 +2,72 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v929",
+      "date": "2026-12-20",
+      "changes": [
+        "Infections in older adults: 21 new practice questions on pneumonia, meningitis, septic arthritis, liver and kidney abscesses, brucellosis, candidemia and a nursing-home norovirus outbreak",
+        "Acute kidney injury and acid-base: 6 new practice questions on low blood pressure for the patient, fluid choice and drug causes",
+        "Giant cell arteritis, rheumatoid arthritis and vasculitis: new questions on a flare, assessing memory before treatment, and choosing a drug after bladder cancer",
+        "Cancer follow-up and comfort care: new questions on bone density after pelvic radiation, hormone treatment alone for breast cancer, and treating painful thrush in comfort care",
+        "Heart failure, hypertension, iron and diabetes: new questions on salty food before calling heart failure refractory, choosing a first blood pressure drug, taking iron with tea, and a frail patient asking to diet",
+        "Delirium, urinary retention, pressure ulcers and depression: 10 practice questions made clearer as bedside decisions",
+        "Osteoarthritis and Aging of the Kidney summaries: wording made faithful to the book (anti-inflammatory and tramadol cautions, potassium)",
+        "Weak practice questions that repeated others were taken out"
+      ]
+    },
+    {
       "version": "v928",
       "date": "2026-12-20",
       "changes": [
-        "24 new practice questions and study corrections for chapters 27, 53, 62, 83, 101 and 102."
+        "Valvular Heart Disease: new practice questions on exercise advice, calcified mitral stenosis, valve surgery once symptoms appear on testing, and balloon valvuloplasty",
+        "The Aging Cardiovascular System: new questions on what exercise testing shows in healthy aging versus heart failure",
+        "Anemia, iron, leukemia and lymphoma: new questions on iron after bleeding, when to stop iron, leukemia treatment adherence, urgent treatment of a bleeding leukemia, and rituximab alone for lymphoma",
+        "Coagulation and Diabetes: new questions on a lifelong bleeding tendency, swallowed warfarin, stopping anticoagulation after a provoked clot, teeth and dentures, and depression",
+        "Summaries corrected against the book: Perioperative Care, Hip Fractures, Cerebrovascular Disease, Kidney Diseases, Rheumatoid Arthritis and Back Pain and Spinal Stenosis"
       ]
     },
     {
       "version": "v927",
       "date": "2026-12-20",
       "changes": [
-        "36 new practice questions, 48 practice questions rewritten as clinical decisions, 3 repeated questions retired, and study corrections for chapters 44, 49, 51 and 104."
+        "Respiratory and critical care: new practice questions on breathing-muscle weakness, home ventilation in COPD and pneumothorax after a central line",
+        "Anemia and marrow: new questions on pure red cell aplasia, polycythemia from sleep apnea, drug-induced low neutrophils and marrow infiltration",
+        "Heart failure, aortic aneurysm, carotid disease and thyroid: new questions on weight-gain action plans, aneurysm imaging, carotid symptoms, illness-related thyroid tests and fainting from carotid sinus pressure",
+        "Valve surgery: new questions on transcatheter versus surgical aortic valve replacement and mitral repair",
+        "End-of-life law and patient rights: law questions made into clear bedside decisions (dying patient's committee, advance directives, a guardian when the patient refuses)",
+        "Falls, Parkinson disease, delirium, incontinence and diabetes: practice questions made clearer as decisions",
+        "Summaries corrected against the book: Infection and Antimicrobial Selection, Sleep Disorders, Muscle Aging and Sarcopenia, and Osteoporosis",
+        "A few questions that repeated others were taken out"
       ]
     },
     {
       "version": "v926",
       "date": "2026-12-20",
       "changes": [
-        "34 new practice questions, 44 weak practice questions rewritten as clinical decisions, 35 weak or repeated questions retired, and study corrections for chapters 95 and 100."
+        "Liver, kidney and infection in cancer: 34 new practice questions, including cholangitis, neutropenic fever, catheter infection, low sodium and kidney injury",
+        "Drug safety across the book: 44 practice questions made clearer as bedside decisions (blood thinners before surgery, kidney-adjusted doses, metformin, opioid tapering, sodium and potassium)",
+        "Hematologic Malignancies and Myopathies summaries: corrected against the book",
+        "Weak questions that only tested scoring or arithmetic, or repeated others, were taken out"
       ]
     },
     {
       "version": "v925",
       "date": "2026-12-20",
       "changes": [
-        "60 new practice questions, 33 weak practice questions rewritten as clinical decisions, and 83 weak or repeated questions retired."
+        "Arrhythmias and ECG reading: new practice questions on atrial flutter, heart block, QT prolongation and reading ischemia",
+        "Pituitary, adrenal, parathyroid and thyroid: new practice questions on prolactin, hidden steroid use, high calcium and thyroiditis",
+        "Hypertension: new questions on stopping an unneeded drug, home readings and missed tablets",
+        "Gut, liver and infection: new practice questions on colitis, ascites, splenectomy and spinal infection",
+        "Dementia, frailty, kidney and blood questions made clearer as bedside decisions",
+        "Weak questions that only tested scoring or recall, or repeated others, were taken out"
       ]
     },
     {
       "version": "v924",
       "date": "2026-12-20",
       "changes": [
-        "Study corrections for chapters 77, 81, 87, 97 and 106, and 9 new clinical practice questions."
+        "Cardiac Arrhythmias, Chronic Obstructive Pulmonary Disease, Constipation, Aging of the Endocrine System and Urinary Tract Infections summaries: corrected against the book, with temperatures in Celsius",
+        "Dementia care, sarcopenia, stroke and nutrition: 9 new practice questions"
       ]
     },
     {
