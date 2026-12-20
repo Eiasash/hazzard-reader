@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v920",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 7 dementia, depression, movement disorder, and rehabilitation practice questions with verified evidence."
+      ]
+    },
+    {
+      "version": "v919",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 40 practice questions on chest pain and infarction, fainting and dizziness, ECG reading, valve disease, rhythm problems, testosterone, iron and diabetes."
+      ]
+    },
+    {
       "version": "v918",
       "date": "2026-12-20",
       "changes": [
