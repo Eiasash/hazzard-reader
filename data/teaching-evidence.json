@@ -187748,12 +187748,6 @@
       "sha256": "b8a0943a69641180f173c1137383b605eb46e029f80e87e3a2ab1eb196865383",
       "source": "Hazzard 8e"
     },
-    "study/85s/sentence/c402b7157e8be1cce9b0@c402b7157e8be1cce9b0d300908c6beb2bfef29a8810805bbf2b67a6011d38a9": {
-      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html",
-      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
-      "firstSix": "Based on available data the serious",
-      "sha256": "781797dfe87178ba096378096739c00986d8b4849e491adae39014f05815dc0f"
-    },
     "study/85s/sentence/c6443206d67ce0d40e38@c6443206d67ce0d40e38422be0cced97bf7b847068fdceeec0803ae5dc803b64": {
       "firstSix": "A series of meta-analyses of 34",
       "locator": "p. 1319",
@@ -247080,6 +247074,18 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "flashcard/ch85-study-20@7e11e6d4e79133d9dba16e876d7a8ef7a89e5c3361822fe9a57c04998a57c950": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Management Eradication of H pylori infection",
+      "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
+    },
+    "study/85s/sentence/6e5fa949a0058ac37943@6e5fa949a0058ac379436c9eef8572adc9521f8b59456eaa33bf0021c597925d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1316",
+      "firstSix": "Older patients report fewer typical symptoms",
+      "sha256": "ec0a6612232d7ab4ebb49196f73a9375726d7d63192fbb72d83aaab9fb029d87"
     }
   },
   "corrections": {
@@ -250780,8 +250786,8 @@
       "issue": "numbers-n1#98/100"
     },
     "study/85s": {
-      "issue": "r2-pg5#5/6/7/8/9/10/11/12/13/14/15/16/17/18/19/20/21/22/23/24/25",
-      "change": "b0cc5ea24a45fba37b67c0e3e079f32e06f08a35d0bf55edadb316c5b6948917"
+      "issue": "hazzard-study#ch85",
+      "change": "7dee69c653a8590a970e72d6d4ad7ba489e98bbfd7402a3251f396eaf3baf3b3"
     },
     "study/88s": {
       "issue": "r2-pg1#48/49/50/51/r2fix/r2fix2/r2fix3",
@@ -272734,6 +272740,10 @@
     "flashcard/ch101-study-recall-11": {
       "issue": "hazzard-study#ch101",
       "change": "69ce1198740247c492407c844457e4f27688d1947aa6887e9595f7ae73ba5cc8"
+    },
+    "flashcard/ch85-study-20": {
+      "issue": "hazzard-study#ch85",
+      "change": "49519b2b46176670cba6b79d16430c04b18be79daf7d5bbd1bac9a31486cf28f"
     }
   }
 }
