@@ -53,6 +53,12 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 
 **Read.** Supply one best answer and four or five comparable choices. Every distractor must be a plausible alternative until a specific fact rules it out. Ask a second reader to guess the key from wording alone. Redraft when the blind test picks the key from length, grammar, certainty, numbers or repeated clauses.
 
+**Read. The examiner's read (Eias, 20.12.2026).** Every item must make sense as a question the board would set, read as a whole by a geriatrician, not only pass the checks. Before an item ships, the reader answers four questions, and any no sends it back:
+1. **Would the board ask it, worded this way?** A real clinical decision about this patient, written in the medical terms the papers and the sources use (eGFR, ambulatory blood pressure monitoring, negative-pressure wound therapy, hypodermoclysis), never a lay paraphrase such as "filtration rate", "pressure recording", "suction pump" or "fluids under the skin". The stem's facts are coherent and clinically realistic, with nothing that contradicts itself or the setting.
+2. **Is the key the one defensible answer?** A specialist reading the stem could not argue that another choice is as good or better. If the question asks for the best explanation or the next step, the key is that, not only a possible cause.
+3. **Is every distractor a real temptation?** Each is something a half-prepared geriatrician would choose for this patient. An option no doctor would choose here (continuing metformin at full dose in septic shock) is dead.
+4. **Does every explanation block teach?** Each block gives the clinical reason, with the deciding fact, why this choice is right or wrong for this patient, and when it would be right. A filler line ("It would fit nobody in shock", "Check the bed after two weeks") fails even when the format check passes.
+
 **Check.** Compare the parallel schedules on `mcq-4a11d13f17c9ea44607c6c01` with the following defects.
 
 | Screen | Counterexample |
@@ -78,7 +84,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 | Vague key among concrete plans | “Refer for specialist review” or “Arrange a full assessment” beside three named treatments. | Name the concrete step the source supports, such as the specific evaluation, or make every choice the same kind of step. |
 | Middle ground or both (Eias, 19.12.2026) | The middle course or combination wins just by sitting between extremes or joining two choices. | Give another plausible middle course or another combination. Each fails on a different fact. |
 | Opposite pair or odd one out (Eias, 19.12.2026) | A plain negation of the key still fails. Watching or stopping a drug fails only when its direction alone gives away the answer. | Give at least one distractor the same category or direction, such as a second wait or stop option. |
-| Stem echo or stated answer (Eias, 19.12.2026) | The link alone picks the key, as in “Shorter sessions” after “loses track during long discussions”, or the stem says outright what works. | Keep a necessary term for a tube in place, a drug taken or a finding interpreted when a distractor engages the same element. Substitute a synonym. If losing the link alone makes the item harder, it was an echo. Shared words alone are not an echo: the blind test decides (Eias, 20.12.2026). |
+| Stem echo or stated answer (Eias, 19.12.2026) | The link alone picks the key, as in “Shorter sessions” after “loses track during long discussions”, or the stem says outright what works. | Keep a necessary term for a tube in place, a drug taken or a finding interpreted when a distractor engages the same element. Never swap a medical term for a lay paraphrase to break the link. If losing the link alone makes the item harder, it was an echo. Shared words alone are not an echo: the blind test decides (Eias, 20.12.2026). |
 
 **Read.** For a statement question, the four statements are about this patient, of matching certainty and length, and each names one specific fact. The keyed statement is right by the source; each other one is wrong on its named fact.
 
