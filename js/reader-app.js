@@ -22,8 +22,7 @@ const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill',
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
-  try{launchScreen=JSON.parse(HazzardScreenResume.lastScreen()||'null');}catch{launchScreen=null;}
-  if(!(launchScreen&&typeof launchScreen.url==='string'&&/^\?[^#]*[a-z]/i.test(launchScreen.url)&&!/[?&]panel=/.test(launchScreen.url)))launchScreen=null;
+  try{launchScreen=readerLaunchRecord(JSON.parse(HazzardScreenResume.lastScreen()||'null'));}catch{launchScreen=null;}
   if(launchScreen){const next=new URL(launchScreen.url,url);url.search=next.search;url.hash=next.hash;}
   else if(initialLast&&manifestData.chapters.some(c=>String(c.number)===initialLast)){
     url.searchParams.set('chapter',initialLast);
@@ -345,10 +344,16 @@ for(const link of appTabs.querySelectorAll('a')){
 }
 fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=tabIcon('<rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6M10 12h6"/>')+'';
 const chapterHeader=document.createElement('header');chapterHeader.id='chapterHeader';
- const navBack=document.createElement('button');
- navBack.type='button';navBack.id='navBack';
- navBack.className='quiet nav-trail-btn';
-navBack.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg>';navBack.setAttribute('aria-label','Back');navBack.title='Back';navBack.hidden=navBack.disabled=true;
+function trailButton(label){
+  const button=document.createElement('button');
+  button.type='button';button.id='nav'+label;button.className='quiet nav-trail-btn';
+  button.innerHTML=HazzardIcon(label.toLowerCase());
+  button.setAttribute('aria-label',label);button.title=label;
+  button.disabled=button.hidden=true;
+  return button;
+}
+const navBack=trailButton('Back'),navForward=trailButton('Forward');
+navForward.onclick=()=>router.forward();
 function questionScreenOpen(){
   return !!document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])');
 }
@@ -392,6 +397,7 @@ function syncTrailButtons(){
   chapterHeader.toggleAttribute('data-tab-root',tabRoot||(!route.size&&!document.getElementById('desk').hidden));
   navBack.disabled=!router||chapterHeader.hasAttribute('data-tab-root')||(!router.canBack()&&!parentDestination(route));
   navBack.hidden=navBack.disabled;
+  navForward.hidden=navForward.disabled=!router?.canForward();
 }
 addEventListener('hazzard-trail-change',syncTrailButtons);
 const libraryHeader=document.createElement('div');libraryHeader.className='library-header';libraryHeader.hidden=true;
@@ -403,7 +409,7 @@ const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
 const readerConnection=document.createElement('div');readerConnection.id='readerConnection';readerConnection.hidden=true;readerConnection.setAttribute('role','status');
- chapterHeader.append(fab,readerConnection);document.body.prepend(chapterHeader);
+ chapterHeader.append(fab,navForward,readerConnection);document.body.prepend(chapterHeader);
 const infoButton=document.createElement('button');infoButton.id='chapterInfoButton';infoButton.type='button';infoButton.textContent='Printed table notes';infoButton.hidden=true;$('[data-pane="contents"]').append(infoButton);
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';

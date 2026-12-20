@@ -284,7 +284,7 @@ window.HazzardRouter=(()=>{
     return trail.cursor>0;
   }
   function canForward(){
-    if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return false;
+    if(document.querySelector('#mcqViewport:is([data-timed-paper],[data-timed-exam]):not([hidden])'))return false;
     return trail.cursor<trail.entries.length-1;
   }
   function back(){
@@ -296,8 +296,7 @@ window.HazzardRouter=(()=>{
     history.back();
   }
   function forward(){
-    if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return;
-    if(trail.cursor>=trail.entries.length-1)return;
+    if(!canForward())return;
     saveCurrentSnapshot(trail.entries[trail.cursor]?.url,leave?.());
     traversing=true;
     history.forward();

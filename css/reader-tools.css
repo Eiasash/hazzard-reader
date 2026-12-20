@@ -155,8 +155,8 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 
 #chapterHeader:is([data-library="home"],[data-library="chapters"],[data-library="drugs"]){display:flex!important;height:46px!important;padding:1px 4px!important;gap:2px}
 #chapterHeader[data-library="drugs"]{height:52px!important;padding:4px 4px!important}
-#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,.library-header,#headerNotebook){display:none!important}
-#chapterHeader[data-library="chapters"]>:not(#navBack,.library-header,#findToggle,#headerNotebook){display:none!important}
+#chapterHeader:is([data-library="home"],[data-library="drugs"])>:not(#navBack,#navForward,.library-header,#headerNotebook){display:none!important}
+#chapterHeader[data-library="chapters"]>:not(#navBack,#navForward,.library-header,#findToggle,#headerNotebook){display:none!important}
 .library-header:not([hidden]){display:flex;gap:6px;flex:1;min-inline-size:0;width:auto;align-items:center}
 .library-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 .library-header input:focus-visible{outline-offset:-2px}
@@ -180,7 +180,7 @@ body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-sw
 }
 #readerViewport.has-study-views #reader{padding-top:calc(50px + var(--s4))}
 #chapterHeader .flash-header{display:none}
-body.flashcards-open #chapterHeader>:not(#navBack,.flash-header,#headerNotebook){display:none!important}
+body.flashcards-open #chapterHeader>:not(#navBack,#navForward,.flash-header,#headerNotebook){display:none!important}
 body.flashcards-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
 body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-items:center;gap:8px;flex:1;min-inline-size:0;width:auto}
 .flash-header strong{font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
@@ -212,7 +212,7 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 .settings-group>summary{min-height:44px;align-content:center;color:var(--accent);font:600 var(--type-control)/1.4 var(--ui);cursor:pointer}
 #chapterHeader>.nav-page-title{display:none}
 body.nav-page-open #chapterHeader{display:flex!important;height:46px!important;padding-inline:4px!important;gap:2px}
-body.nav-page-open #chapterHeader>:not(#navBack,.nav-page-title,#headerNotebook){display:none!important}
+body.nav-page-open #chapterHeader>:not(#navBack,#navForward,.nav-page-title,#headerNotebook){display:none!important}
 body.nav-page-open #chapterHeader>.nav-page-title{display:block!important;font:600 var(--type-body)/1.2 var(--ui);color:var(--ink)}
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}

@@ -92,12 +92,12 @@ window.HazzardReview = (() => {
     return last;
   }
   // overdue: only the questions due before today.
-  function due(v=read(),today=day(),includeHidden=false,overdue=false){
-    const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),bad=HazzardMCQ.badItems();
+  function due(v=read(),today=day(),overdue=false){
+    const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),serve=HazzardMCQ.servable();
     return Object.entries(v.items).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
-    }).filter(([id,r])=>!HazzardMCQ.retired(id)&&!bad[HazzardMCQ.currentId(id)]?.bad&&!HazzardMCQ.excluded(id)&&(includeHidden||!HazzardMCQ.standoutHidden(id))&&r.active&&(overdue?r.due<today:r.due<=today))
+    }).filter(([id,r])=>serve({id})&&r.active&&(overdue?r.due<today:r.due<=today))
       .sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
   }
   // A due question answered right outside Review counts as its review.
@@ -156,7 +156,7 @@ window.HazzardReview = (() => {
   function catalogDue(all, now=Date.now(), overdue=false){
     const v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);
     const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
-    return due(v,day(now),false,overdue).filter(id=>live.has(id));
+    return due(v,day(now),overdue).filter(id=>live.has(id));
   }
   function officialDue(all, now=Date.now()) {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
@@ -171,7 +171,7 @@ window.HazzardReview = (() => {
       // Keep old settings intact in backups. Only the review queue sets today's size.
       if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
       // A review outside today's eligible pool cannot enlarge the fresh batch.
-      const overdue=all?catalogDue(all,Date.now(),true):due(v,today,false,true);
+      const overdue=all?catalogDue(all,Date.now(),true):due(v,today,true);
       return overdue.length?BACKLOG_REVIEWS:DAY_REVIEWS;
     }catch{return DAY_REVIEWS;}
   }
@@ -314,11 +314,12 @@ window.HazzardReview = (() => {
     let v;
     try{v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);}catch{return null;}
     const today=day(now);
-    const live=new Set(all.filter(q=>!q.retired&&(!official||q.kind==='past')).map(q=>HazzardMCQ.currentId(q.id)));
+    const serve=HazzardMCQ.servable();
+    const live=new Set(all.filter(q=>serve(q)&&(!official||q.kind==='past')).map(q=>HazzardMCQ.currentId(q.id)));
     const answers=examDayAnswers(today);
     let earliest=null;
     for(const [id,r] of Object.entries(v.items)){
-      if(!live.has(id)||HazzardMCQ.retired(id)||HazzardMCQ.bad(id)||HazzardMCQ.excluded(id)||HazzardMCQ.standoutHidden(id))continue;
+      if(!live.has(id))continue;
       const s=scheduled(r);
       if(!s.active||typeof s.due!=='string')continue;
       const eff=effectiveDue(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt);

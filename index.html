@@ -72,6 +72,8 @@ window.HazzardTransient = (() => {
 // One icon set for the whole site, drawn on a 24 px grid in the tab bar's stroke style. Plain inline paths:
 // a sprite with <use> made a hidden copy of every icon and slowed Home's first style pass.
 const HAZZARD_ICONS = {
+  back: '<path d="m15 4-8 8 8 8"/>',
+  forward: '<path d="m9 4 8 8-8 8"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
@@ -126,18 +128,10 @@ const readerListRequest=params=>!params.has('q')&&!location.hash&&(params.has('b
 const readerOwnQuestion=url=>!url.hash&&url.searchParams.get('chapter')==='bank'&&url.searchParams.has('q')&&url.searchParams.size===2;
 const readerFullPaper=params=>params.get('chapter')==='mock'&&params.get('simulation')==='1';
 const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|laws?|articles)$/.test(params.get('chapter'))&&readerListRequest(params);
-(()=>{const query=new URLSearchParams(location.search);
-  let id=query.get('chapter');
-  const rootOpen=!location.search&&!location.hash;
-  if(rootOpen){
-    let lastCh='';
-    try{lastCh=String(JSON.parse(localStorage.getItem('hazzard-place-v1')||'null')?.last?.chapter||'');}catch{}
-    if(/^(?:\d+s?|laws?|articles)$/.test(lastCh))id=lastCh;
-    else document.documentElement.dataset.initialHome='';
-  }else if(query.get('home')==='1'&&!query.has('chapter')&&!query.has('tab')){
-    document.documentElement.dataset.initialHome='';
-  }
-  const isHome=document.documentElement.hasAttribute('data-initial-home');
+function startReaderRequests(){
+  const query=readerParams,id=readerChapter,directory=readerDirectory;
+  const isHome=(!query.size&&!readerEntry.hash)||(query.get('home')==='1'&&!query.has('chapter')&&!query.has('tab'));
+  if(isHome)document.documentElement.dataset.initialHome='';
   // Reserve the returning reader's space before the notebook and counts load.
   // These hints never supply a score, a title or a navigation target.
   if(isHome)try{
@@ -161,7 +155,6 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
       loaded.set(src,p);return p;
     };
   }
-  const directory=query.has('stats')||id==='bank'&&query.has('browse');
   if(!directory&&(id==='bank'||id==='mock'||query.get('view')==='questions'||query.has('q'))){
     window.HazzardLoadScript('js/question-search.js').catch(()=>{});
     if(!readerChapterList(query))try{if(localStorage.getItem('hazzard-answer-highlights-v1'))window.HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{});}catch{}
@@ -181,7 +174,7 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
     if(line?.day===today&&/^\d+ of \d+ left$/.test(line.label))window.HazzardTodayHint=line;
   }catch{}
   // Chapters and Notebook show their rows first and ask for the question counts themselves.
-  const needsQuestions=!readerFullPaper(query)&&!readerOwnQuestion(new URL(location.href))&&(directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
+  const needsQuestions=!readerFullPaper(query)&&!readerOwnQuestion(readerEntry)&&(directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
     query.has('q')||id==='bank'||id==='mock'||query.get('view')==='questions');
   if(needsQuestions)urls.push('data/home-question-summary.json');
   if(needsQuestions||readerFullPaper(query)||isHome&&!query.has('panel'))urls.push('data/home-first.json');
@@ -201,7 +194,7 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
     const job=fetch(url,{priority:summary?'low':'auto'});
     job.catch(()=>{});early.set(url,job);
   }
-  if(directory&&(location.hash==='#weak-spots'||query.get('onlyWeak')==='1'))urls.push('data/mistake-cards.json');
+  if(directory&&(readerEntry.hash==='#weak-spots'||query.get('onlyWeak')==='1'))urls.push('data/mistake-cards.json');
   if(directory||(query.has('browse')&&!readerChapterList(query)))urls.push('data/mcq/directory-start.json');
   if(query.has('q')||query.has('review')||query.has('session')||id==='mock'){
     urls.push('data/mcq/reader-chapters.json');
@@ -258,7 +251,7 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
       if(/^\d+s?$/.test(id))start('data/reader-references/'+id.replace(/s$/,'')+'.json');
     }).catch(()=>{}); // The regular route loader handles an unavailable manifest.
   }
-})();
+}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
@@ -270,7 +263,7 @@ const readerChapterList=params=>params.get('view')==='questions'&&/^(?:\d+s?|law
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v942" integrity="sha256-Cfwjsu47wAkAPDntnmFszbHT3a6flGBNcoxhBvO24R4= sha256-wbxUJY7kzJkWJLjnsdbpdd/v7x4WdJzs4voM+aS1pWE="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v943" integrity="sha256-b+rXEIHv6pKd/MBSkLubhCNy75UmMZGfJ4GAc2km3CY= sha256-ydOZwduhVIAF9/ngE9EDCTqh5gqyEJ6+cOLrQ+fdo48="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -336,19 +329,27 @@ const readerQuestionNames=params=>[
   ...(readerChapterList(params)?[]:['question-explanation',...readerAnswerNames,'flashcard-reading']),
   'changed-questions',params.get('simulation')==='1'?'exam-simulation':'mcq-view'
 ];
-const readerParams=new URLSearchParams(location.search);
+// Read the saved route once for every class of preload. The application
+// validates the durable record by the same rule after storage is ready.
+const readerLaunchRecord=record=>typeof record?.url==='string'&&/^\?[^#]*[a-z]/i.test(record.url)&&!/[?&]panel=/.test(record.url)?record:null;
+const readerEntry=new URL(location.href);
 if(!location.search&&!location.hash){
   try{
     const last=JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null');
-    if(last?.url)for(const [key,value] of new URL(last.url,location.href).searchParams)readerParams.set(key,value);
-    else{
-      const place=JSON.parse(localStorage.getItem('hazzard-place-v1')||'null');
-      if(place?.last?.chapter)readerParams.set('chapter',place.last.chapter);
+    if(readerLaunchRecord(last)){
+      const saved=new URL(last.url,readerEntry);
+      readerEntry.search=saved.search;readerEntry.hash=saved.hash;
     }
   }catch{}
+  if(!readerEntry.search)try{
+    const chapter=JSON.parse(localStorage.getItem('hazzard-place-v1')||'null')?.last?.chapter;
+    if(/^(?:\d+s?|laws?|articles|H\d+s)$/.test(chapter))readerEntry.searchParams.set('chapter',chapter);
+  }catch{}
 }
+const readerParams=readerEntry.searchParams;
 const readerChapter=readerParams.get('chapter')||'',readerTab=readerParams.get('tab');
 const readerDirectory=readerParams.has('stats')||readerChapter==='bank'&&readerParams.has('browse');
+startReaderRequests();
 const readerOpensQuestions=!readerDirectory&&['bank','mock'].includes(readerChapter)||readerParams.get('view')==='questions'||readerParams.has('q');
 const readerOpensBook=/^(?:\d+s?|laws?|articles|H\d+s)$/.test(readerChapter)&&!readerTab;
 const readerOpensNotebook=readerTab==='notebook'||readerParams.get('panel')==='notebook';
@@ -364,6 +365,7 @@ if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(
 if(readerDirectory)for(const name of ['question-data','chapter-content','search-terms','practice-directory','exam-evidence','mistake-cards'])startup.add(name);
 if(readerTab==='chapters')startup.add('chapter-search');
 if(readerTab==='settings')for(const name of ['reader-backup','chapter-content'])startup.add(name);
+if(readerParams.get('panel')==='diagnostics')startup.add('reader-debug-export');
 if(readerParams.get('home')==='1'||!readerParams.size)for(const name of ['reader-whats-new','stats','changed-questions'])startup.add(name);
 if(readerTab==='flashcards')for(const name of ['chapter-content','flashcard-reading','set-complete','flashcards'])startup.add(name);
 for(const name of startup){
@@ -947,7 +949,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v942</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v943</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

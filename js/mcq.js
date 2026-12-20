@@ -148,8 +148,8 @@ window.HazzardMCQ = (() => {
     return flag ? flag.saved : !!review[id]?.unsure;
   }
   // The collection and its practice action share saved or legacy Unsure questions that can still be served.
-  function savedQuestions(items,includeHidden=false){
-    const review=HazzardReview.read().items,saved=readSaved().questions,serve=servable(includeHidden);
+  function savedQuestions(items){
+    const review=HazzardReview.read().items,saved=readSaved().questions,serve=servable();
     return items.filter(q=>isSaved(currentId(q.id),saved,review)&&serve(q));
   }
   // Questions saved on the study day (Israeli date), newest first: [{id,at}]. Saved and then unsaved drops out.
@@ -159,14 +159,14 @@ window.HazzardMCQ = (() => {
   }
   function revisionButtons(q){
     const id=currentId(q.id),marked=isSaved(id,readSaved().questions,HazzardReview.read().items);
-    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+(marked?'Saved':'Save')+'</button>';
+    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+HazzardIcon('bookmark')+(marked?'Saved':'Save')+'</button>';
   }
   function mountQuestionTools(page){
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
     const header=page.querySelector('.mcq-topic-label,.sim-tools');
     if(!header||(!mark&&!note))return;
     const group=document.createElement('span');group.className='mcq-question-tools action-bar';
-    if(mark){mark.insertAdjacentHTML('afterbegin',HazzardIcon('bookmark'));group.append(mark);}
+    if(mark)group.append(mark);
     if(note)group.append(note);
     header.append(group);
     const emptied=page.querySelector('.mcq-confidence');
@@ -371,34 +371,11 @@ window.HazzardMCQ = (() => {
     return JSON.stringify(value,(key,item)=>key==='at'?undefined:
       record(item)?Object.fromEntries(Object.keys(item).sort().map(k=>[k,item[k]])):item);
   }
-  // Presentation only: every answer and accepted index stays in source coordinates.
-  // Practice items from chapters off the 2026 syllabus whose tested decision has no P005 source; all are retired.
-  // Stroke decisions resting on Harrison 22e Ch. 437–439 and hearing decisions resting on Lin (2024) are P005 reading.
-  const P005_IDS=new Set([
-    'mcq-93e64635664c322c2373bc71',
-    'mcq-2104f7bc0e98089cbf014728',
-    'mcq-f30028539307c40ad42d8153',
-    'mcq-b4f4cd298cb9dc69bfec895a',
-    'mcq-4326a9fd491a4053b9910ae4',
-    'mcq-b06df8d06b254d4a88344a1c',
-    'mcq-5c169d916a8bf5757e5e1b31',
-    'mcq-401fbc2cfe7b6b0384e9cb1d',
-    'mcq-bd3cafe99c31f9fec3a91125',
-    'mcq-a2cc06f4ec7abef33d3db8ff',
-    'mcq-5e86bb4c24a220acc42d4408',
-    'mcq-c6f67c258931f981b38f21d0',
-    'mcq-8a7ecc48d7fc64d23fb99543',
-    'mcq-6aec9f00166e07cc8581a9b1',
-    'mcq-0f26d680a9e547202e974f06',
-    'mcq-cffe10956485d34b0b9134a4',
-  ]);
-  const excluded=id=>P005_IDS.has(currentId(id));
   // Retired IDs also stay out of due and hidden-setting counts. The question summary marks them, and a chapter's
   // layout file lists the ones its text links to, so no screen downloads the whole list for itself.
   const retiredIds=new Set();
   function noteRetired(ids){for(const id of ids)retiredIds.add(id);}
   const retired=id=>retiredIds.has(currentId(id));
-  const STANDOUT_IDS=new Set([]);
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
   const settingNames=['includeStandout','shufflePastOptions','generatedSelected','drillSelected'];
   const defaultPracticeSettings=()=>({version:1,includeStandout:false,shufflePastOptions:true,generatedSelected:true,drillSelected:true,at:0});
@@ -406,10 +383,9 @@ window.HazzardMCQ = (() => {
   function settingsFromRaw(raw){try{const v=JSON.parse(raw);return validSettings(v)?v:null;}catch{return null;}}
   function readSettings(){return settingsFromRaw(localStorage.getItem(SETTINGS_KEY))||defaultPracticeSettings();}
   const mergeSettings=(a,b)=>!validSettings(a)?b:!validSettings(b)||a.at>=b.at?a:b;
-  let {includeStandout,shufflePastOptions}=readSettings();
-  const standoutHidden=id=>!includeStandout&&STANDOUT_IDS.has(currentId(id));
+  let {shufflePastOptions}=readSettings();
   function refreshSettings(){
-    ({includeStandout,shufflePastOptions}=readSettings());
+    ({shufflePastOptions}=readSettings());
     dispatchEvent(new Event('hazzard-practice-settings-change'));
     dispatchEvent(new Event('hazzard-review-change'));
   }
@@ -429,7 +405,6 @@ window.HazzardMCQ = (() => {
   // Several redraws of one tap report the same place; only a changed place is written (each write costs a notebook capture).
   function rememberPractice(screen,detail){try{const raw=JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)});if(localStorage.getItem(PLACE_KEY)!==raw)HazzardStorage.setItem(PLACE_KEY,raw);}catch{}}
   function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:p?.queue==='official'?'&review=1&queue=official':'&review=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
-  const EXCLUDED_NOTE='Excluded by P005 (IMA required reading)';
   function linkedOptions(q){
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
@@ -898,11 +873,10 @@ window.HazzardMCQ = (() => {
     if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
     return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
-  // A question a set may serve: not retired, not flagged bad, not excluded (P005), not held out of practice. One read of
-  // the bad flags per call.
-  function servable(includeHidden=false){
-    const flags=badItems();
-    return q=>!!q&&!q.retired&&!retired(q.id)&&!flags[currentId(q.id)]?.bad&&!excluded(q.id)&&(includeHidden||!standoutHidden(q.id));
+  // Use the same eligibility rule for counts, draws, search, menus and reviews.
+  // A previously marked item can still be inspected through its own link.
+  function servable({flags=badItems(),inspect=null}={}){
+    return q=>!!q&&!q.retired&&!retired(q.id)&&(q.id===inspect||!flags[currentId(q.id)]?.bad);
   }
   // Only the explicit Not answered filter includes practice rewrites.
   // Ordinary starts, coverage, Saved and Weak spots keep lifetime credit.
@@ -1034,8 +1008,8 @@ window.HazzardMCQ = (() => {
       return list.filter(q=>retry.has(q)).map(q=>q.id);
     },
     // Saved questions: saved (or a legacy Unsure flag) and servable; source order, or a seeded shuffle.
-    saved:({items,order='source',seed,includeHidden=false})=>{
-      const list=savedQuestions(items,includeHidden);
+    saved:({items,order='source',seed})=>{
+      const list=savedQuestions(items);
       return order==='shuffled'?shuffledBank(list,seed,false):list.sort((a,b)=>Number(generated(a))-Number(generated(b))||a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex);
     },
     // Create a test: size questions from the builder's pool, one per decision group, in a fresh order.
@@ -1265,21 +1239,21 @@ window.HazzardMCQ = (() => {
   }
   function mount(options){return HazzardMCQView(options,viewDependencies);}
   const viewDependencies={
-    EXCLUDED_NOTE,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
+    KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
-    mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
+    mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
     grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
-    standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
+    stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
     todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

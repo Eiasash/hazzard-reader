@@ -87021,7 +87021,7 @@
     "id": "mcq-cd3ae50636da0e5443e49921",
     "sourceIndex": 1081,
     "kind": "practice",
-    "q": "A 77-year-old man recovering from a long illness walks 60 meters along the ward alone and climbs six steps with a rail. He needs one person to pull him up from a low toilet, and the toilet at home has the same height. His wife can stand beside him and remind him, but she has a spinal fracture. Which step best shows whether he can go home now?",
+    "q": "A 77-year-old man recovering from a long illness walks 60 meters along the ward alone and climbs six steps with a rail. He needs one person to pull him up from a low toilet. His wife can stand beside him and remind him, but she has a spinal fracture. Which step best shows whether he can go home now?",
     "o": [
       "Test a longer walk with stairs",
       "Test transfers on a raised toilet seat",
@@ -87033,7 +87033,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Corridor independence does not establish safe toileting. Test a transfer using equipment suitable for the home and the amount of help his wife can provide.**\n\n**A. Test a longer walk with stairs.** Endurance matters for going out. He already walks and climbs enough to enter his home.\n**B. Test transfers on a raised toilet seat.** A raised seat lowers the demand of the one task that he cannot do alone. If he rises from it with reminders only, he can go home with that seat.\n**C. Train his wife with a transfer belt.** A belt helps a caregiver to guide and steady a patient. She would still have to take part of his weight, which is unsafe with a spinal fracture.\n**D. Test transfers from an armchair.** Armrests and a higher seat make rising easier, so success there is a good sign. It does not show that he can rise from the toilet that he will use at home.\n\nTrap: Test transfers from an armchair is tempting because it is the usual test of rising, but his difficulty is with the low toilet at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829.",
+    "explanation": "**Corridor independence does not establish safe toileting. Test a transfer using equipment suitable for the home and the amount of help his wife can provide.**\n\n**A. Test a longer walk with stairs.** Endurance matters for going out. He already walks and climbs enough to enter his home.\n**B. Test transfers on a raised toilet seat.** A raised seat reduces the demand of the transfer that needs physical help. Success with reminders alone would show that he could manage this task at home with the same equipment.\n**C. Train his wife with a transfer belt.** A belt helps a caregiver to guide and steady a patient. She would still have to take part of his weight, which is unsafe with a spinal fracture.\n**D. Test transfers from an armchair.** Armrests and a higher seat make rising easier, so success there is a good sign. It does not show that he can rise from the toilet that he will use at home.\n\nTrap: Testing transfers from an armchair is tempting, but armrests can mask the difficulty he has rising from a low toilet.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829.",
     "ref": "Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829",
     "images": [],
     "topic": 36,
@@ -87045,9 +87045,9 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829",
       "outcome": "VERIFIED",
-      "release": "v938",
+      "release": "v943",
       "route": "meaning",
-      "changedAt": "2026-12-20T16:25:18+00:00",
+      "changedAt": "2026-12-20T19:08:31+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -87062,7 +87062,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Test transfers on a raised toilet seat.** A raised seat lowers the demand of the one task that he cannot do alone. If he rises from it with reminders only, he can go home with that seat."
+          "body": ". Test transfers on a raised toilet seat.** A raised seat reduces the demand of the transfer that needs physical help. Success with reminders alone would show that he could manage this task at home with the same equipment."
         }
       ],
       [
@@ -87105,7 +87105,7 @@
         ]
       },
       {
-        "text": "\nTrap: Test transfers from an armchair is tempting because it is the usual test of rising, but his difficulty is with the low toilet at home.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829."
+        "text": "\nTrap: Testing transfers from an armchair is tempting, but armrests can mask the difficulty he has rising from a low toilet.\n\nReference · Hazzard 8e, Ch. 55, pp. 819, 822, 823, 829."
       }
     ],
     "content_changed": true
@@ -103867,7 +103867,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An indwelling catheter is not a treatment for leakage. It is justified for a short time when hourly output guides the treatment of an unstable patient.**\n\n**A. Assisted bedside commode.** A commode with help suits a patient who can get up. It would be right if she were stable and needed only a daily total.\n**B. Weighed absorbent pads.** Weighed pads give a rough daily figure. They would fit if she were stable and could not use a commode.\n**C. External female catheter.** An external device collects urine without entering the bladder. It would fit if she were stable and slept badly because of leaks.\n**D. Indwelling urethral catheter.** Exact hourly figures steer her treatment. Remove the catheter as soon as her pressure is stable.\n\nTrap: External female catheter is tempting because it avoids infection, but hourly figures now guide her treatment.\n\nReference · Hazzard 8e, Ch. 47, pp. 707, 708, 710, 715.",
+    "explanation": "**An indwelling catheter is not a treatment for leakage. It is justified for a short time when hourly output guides the treatment of an unstable patient.**\n\n**A. Assisted bedside commode.** A commode with help suits a patient who can get up. It would be right if she were stable and needed only a daily total.\n**B. Weighed absorbent pads.** Weighed pads give a rough daily figure. They would fit if she were stable and could not use a commode.\n**C. External female catheter.** A female external catheter fits over the urethra. Here, shock and the need for hourly urine measurements justify temporary indwelling catheterization.\n**D. Indwelling urethral catheter.** Exact hourly figures steer her treatment. Remove the catheter as soon as her pressure is stable.\n\nTrap: An external catheter is tempting for leakage, but she needs hourly urine measurements during shock.\n\nReference · Hazzard 8e, Ch. 47, pp. 707, 708, 710, 715.",
     "ref": "Hazzard 8e, Ch. 47, pp. 707, 708, 710, 715",
     "images": [],
     "topic": 11,
@@ -103903,7 +103903,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". External female catheter.** An external device collects urine without entering the bladder. It would fit if she were stable and slept badly because of leaks."
+          "body": ". External female catheter.** A female external catheter fits over the urethra. Here, shock and the need for hourly urine measurements justify temporary indwelling catheterization."
         }
       ],
       [
@@ -103939,7 +103939,7 @@
         ]
       },
       {
-        "text": "\nTrap: External female catheter is tempting because it avoids infection, but hourly figures now guide her treatment.\n\nReference · Hazzard 8e, Ch. 47, pp. 707, 708, 710, 715."
+        "text": "\nTrap: An external catheter is tempting for leakage, but she needs hourly urine measurements during shock.\n\nReference · Hazzard 8e, Ch. 47, pp. 707, 708, 710, 715."
       }
     ],
     "content_changed": true
@@ -109616,7 +109616,7 @@
     "id": "mcq-a0f0930ec8107ebe4ba2ebf6",
     "sourceIndex": 1324,
     "kind": "practice",
-    "q": "A 79-year-old man fell while stepping down from a curb. He wants to train at home with a therapist's plan. He rises from a chair five times in 12 seconds. He is a little tired after 400 meters, and his calves are slightly tight. On a stepping test he places his feet slowly and catches his toes. Which exercise should come first?",
+    "q": "A 79-year-old man fell while stepping down from a curb. He wants to train at home with a therapist's plan. He rises from a chair five times in 12 seconds. He is a little tired after 400 meters, and his calves are slightly tight. When asked to place his feet on successive targets, he is slow and catches his toes. Which exercise should come first?",
     "o": [
       "Loaded chair rises",
       "Rapid stepping practice",
@@ -109640,9 +109640,9 @@
       "source": "Hazzard 8e and NICE NG249",
       "locator": "Hazzard 8e, Ch. 43, pp. 637, 638",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
-      "changedAt": "2026-12-20T13:52:58+00:00",
+      "changedAt": "2026-12-20T19:08:31+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -133340,7 +133340,7 @@
     "id": "mcq-929be238bcf157c5e795b077",
     "sourceIndex": 1579,
     "kind": "practice",
-    "q": "An 81-year-old woman has grown cold toward her family over three years and no longer recognizes well-known singers on television. Her speech is fluent and grammatical, but she names few objects and asks what common words mean. Handed a teapot and told its name, she still cannot say what it is for. Which diagnosis fits best?",
+    "q": "An 81-year-old woman has grown cold toward her family over three years and no longer recognizes well-known singers on television. Her speech is fluent and grammatical, but she names few objects and asks what common words mean. Handed a teapot and told its name, she still cannot say what it is for. Her language and object recognition deficits most closely resemble those of which syndrome?",
     "o": [
       "Semantic variant primary progressive aphasia",
       "Behavioral variant frontotemporal dementia",
@@ -133352,7 +133352,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of knowledge about objects and famous people with fluent, grammatical speech is the semantic variant. When it begins on the right side, loss of empathy comes early.**\n\n**A. Semantic variant primary progressive aphasia.** She has lost the meaning of the object, not just its name, while fluency and grammar are kept. Right-sided disease brings loss of empathy and poor recognition of people.\n**B. Behavioral variant frontotemporal dementia.** It shares her loss of empathy. It would fit if she knew what objects were for and had impulsive, repetitive behavior.\n**C. Logopenic variant primary progressive aphasia.** Word finding and repetition of long phrases fail in this variant. It would fit if she paused for words but used the teapot correctly.\n**D. Dementia with Lewy bodies.** Fluctuating alertness, visual hallucinations and parkinsonism lead in this disease. It would fit if she saw strangers in the room.\n\nTrap: Behavioral variant frontotemporal dementia is tempting because she has lost empathy, but she has also lost the meaning of everyday objects.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988, 989, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants.",
+    "explanation": "**Fluent, grammatical speech with loss of word and object meaning resembles the semantic variant. Diagnosing primary progressive aphasia also requires language impairment to have predominated from the outset, which this history does not establish.**\n\n**A. Semantic variant primary progressive aphasia.** She has lost the meaning of the object, not just its name, while fluency and grammar are kept. Right-sided disease brings loss of empathy and poor recognition of people.\n**B. Behavioral variant frontotemporal dementia.** It shares her loss of empathy. It would fit if she knew what objects were for and had impulsive, repetitive behavior.\n**C. Logopenic variant primary progressive aphasia.** Word finding and repetition of long phrases fail in this variant. It would fit if she paused for words but used the teapot correctly.\n**D. Dementia with Lewy bodies.** Fluctuating alertness, visual hallucinations and parkinsonism lead in this disease. It would fit if she saw strangers in the room.\n\nTrap: Behavioral variant frontotemporal dementia is tempting because she has lost empathy, but she has also lost the meaning of everyday objects.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988, 989, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants.",
     "ref": "Hazzard 8e, Ch. 63, pp. 987, 988, 989, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants",
     "images": [],
     "topic": 6,
@@ -133361,12 +133361,12 @@
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, Ch. 63, pp. 987, 988, 989, 993, Table 63-5 and Gorno-Tempini et al., Neurology 2011, Classification into primary progressive aphasia variants",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T13:16:22+00:00",
+      "changedAt": "2026-12-20T19:09:59+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -133401,7 +133401,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Loss of knowledge about objects and famous people with fluent, grammatical speech is the semantic variant. When it begins on the right side, loss of empathy comes early.**\n"
+        "text": "**Fluent, grammatical speech with loss of word and object meaning resembles the semantic variant. Diagnosing primary progressive aphasia also requires language impairment to have predominated from the outset, which this history does not establish.**\n"
       },
       {
         "options": [
@@ -137351,7 +137351,7 @@
     "id": "mcq-32dcdaa3fb20b8370e0e5930",
     "sourceIndex": 1622,
     "kind": "practice",
-    "q": "An 80-year-old man recovered from psychotic depression after electroconvulsive therapy. Six months later he learns new information normally and remains well, but cannot recall his daughter's wedding the year before treatment. His cognitive testing has returned to baseline. What most likely explains the gap?",
+    "q": "An 80-year-old man recovered from psychotic depression after electroconvulsive therapy. Six months later he cannot recall his daughter's wedding the year before treatment. His cognitive testing has returned to baseline. What most likely explains the gap?",
     "o": [
       "Transient retrograde amnesia",
       "Persistent anterograde amnesia",
@@ -137363,7 +137363,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Gaps in autobiographical memory can persist after electroconvulsive therapy despite recovery on formal cognitive tests.**\n\n**A. Transient retrograde amnesia.** Early memory problems generally clear within weeks and concern events around treatment rather than a remote wedding.\n**B. Persistent anterograde amnesia.** The wedding predated treatment and he can learn new information, which argues against an encoding problem now.\n**C. Recurrence of his depression.** Mood symptoms can contribute to perceived cognitive impairment, but he remains well with a circumscribed memory gap.\n**D. Persistent retrograde amnesia.** Persistent gaps for personal events have been reported even when measured cognitive performance recovers.\n\nTrap: Persistent anterograde amnesia can be suspected after treatment, but he learns new information normally and the missing memory is of an earlier event.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1.",
+    "explanation": "**Gaps in autobiographical memory can persist after electroconvulsive therapy despite recovery on formal cognitive tests.**\n\n**A. Transient retrograde amnesia.** Early memory problems generally clear within weeks and concern events around treatment rather than a remote wedding.\n**B. Persistent anterograde amnesia.** Anterograde amnesia would impair memory for events after treatment. The wedding took place before it.\n**C. Recurrence of his depression.** Depression can affect perceived cognition, but a circumscribed gap for a personal event can persist after formal testing recovers.\n**D. Persistent retrograde amnesia.** Persistent gaps for personal events have been reported even when measured cognitive performance recovers.\n\nTrap: Persistent anterograde amnesia is tempting because the complaint follows treatment, but the missing memory predates it.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1.",
     "ref": "Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1",
     "images": [],
     "topic": 7,
@@ -137372,12 +137372,12 @@
     "chapterTitle": "Major Depression",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
       "locator": "Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T13:16:22+00:00",
+      "changedAt": "2026-12-20T19:09:59+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -137392,14 +137392,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Persistent anterograde amnesia.** The wedding predated treatment and he can learn new information, which argues against an encoding problem now."
+          "body": ". Persistent anterograde amnesia.** Anterograde amnesia would impair memory for events after treatment. The wedding took place before it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recurrence of his depression.** Mood symptoms can contribute to perceived cognitive impairment, but he remains well with a circumscribed memory gap."
+          "body": ". Recurrence of his depression.** Depression can affect perceived cognition, but a circumscribed gap for a personal event can persist after formal testing recovers."
         }
       ],
       [
@@ -137435,7 +137435,7 @@
         ]
       },
       {
-        "text": "\nTrap: Persistent anterograde amnesia can be suspected after treatment, but he learns new information normally and the missing memory is of an earlier event.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1."
+        "text": "\nTrap: Persistent anterograde amnesia is tempting because the complaint follows treatment, but the missing memory predates it.\n\nReference · Hazzard 8e, ch. 65, p. 1014 and Lam et al., Can J Psychiatry 2024, Electroconvulsive Therapy, cognitive effects following Table 8.1."
       }
     ],
     "content_changed": true
@@ -487208,19 +487208,19 @@
     "id": "mcq-9cf0fed8ba8006ad62b2ae9f",
     "sourceIndex": 6968,
     "kind": "practice",
-    "q": "A 75-year-old man has had pain and stiffness of both shoulders and hips for three months. C-reactive protein was high, and he started prednisone 20 mg daily four weeks ago. He reports no relief, has lost 6 kg and has a new cough. He smoked for 45 years. He has no headache, jaw claudication or visual symptoms. Which investigation is best now?",
+    "q": "A 75-year-old man has had pain and stiffness of both shoulders and hips for three months. C-reactive protein was high, and he started prednisone 20 mg daily four weeks ago. He reports no relief, has lost 6 kg and has a new cough. He smoked for 45 years. He has no headache, jaw claudication or visual symptoms. Which alternative diagnosis should be investigated first?",
     "o": [
-      "Ultrasonography of both shoulders",
-      "Temporal artery biopsy",
-      "Computed tomography of the chest and abdomen",
-      "Electromyography of the thighs"
+      "Shoulder impingement",
+      "Giant cell arteritis",
+      "Occult malignancy",
+      "Inflammatory myopathy"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Polymyalgia rheumatica improves within 2 weeks of prednisone and is almost gone by 4 weeks. No response reopens the diagnosis, and hidden cancer is one of the conditions that can imitate it.**\n\n**A. Ultrasonography of both shoulders.** Ultrasound shows bursitis and tendon sheath inflammation in polymyalgia. It would help before treatment if the diagnosis were in doubt.\n**B. Temporal artery biopsy.** Failure to improve on prednisone can also point to giant cell arteritis. Biopsy would come first with a new headache, jaw claudication or scalp tenderness, and he has none of these.\n**C. Computed tomography of the chest and abdomen.** Occult malignancy can look like polymyalgia. Weight loss, a new cough and heavy smoking with no response to prednisone make this the first search.\n**D. Electromyography of the thighs.** Electromyography helps when muscle disease is suspected. It would fit if his thighs were weak and his creatine kinase were high.\n\nTrap: Temporal artery biopsy is tempting because prednisone has failed, but he has no cranial symptoms and has signs of a hidden cancer.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601, 1602.",
+    "explanation": "**Polymyalgia rheumatica improves within 2 weeks of prednisone and is almost gone by 4 weeks. No response reopens the diagnosis, and hidden cancer is one of the conditions that can imitate it.**\n\n**A. Shoulder impingement.** Shoulder impingement can mimic the shoulder symptoms, but it does not account for hip stiffness, weight loss and cough.\n**B. Giant cell arteritis.** Failure to improve on prednisone can also point to giant cell arteritis. Temporal artery biopsy merits consideration, especially if headache, jaw claudication or visual symptoms appear.\n**C. Occult malignancy.** Occult malignancy can look like polymyalgia. Weight loss, a new cough and heavy smoking with no response to prednisone make this the first search.\n**D. Inflammatory myopathy.** Electromyography helps when muscle disease is suspected. It would fit if his thighs were weak and his creatine kinase were high.\n\nTrap: Giant cell arteritis is tempting after failure of prednisone, but the new cough and weight loss in a long-term smoker make occult malignancy a priority.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601, 1602.",
     "ref": "Hazzard 8e, Ch. 100, pp. 1601, 1602",
     "images": [],
     "topic": 54,
@@ -487229,12 +487229,12 @@
     "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 100",
       "locator": "Hazzard 8e, Ch. 100, pp. 1601, 1602",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T14:01:57+00:00",
+      "changedAt": "2026-12-20T19:08:31+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -487242,28 +487242,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ultrasonography of both shoulders.** Ultrasound shows bursitis and tendon sheath inflammation in polymyalgia. It would help before treatment if the diagnosis were in doubt."
+          "body": ". Shoulder impingement.** Shoulder impingement can mimic the shoulder symptoms, but it does not account for hip stiffness, weight loss and cough."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Temporal artery biopsy.** Failure to improve on prednisone can also point to giant cell arteritis. Biopsy would come first with a new headache, jaw claudication or scalp tenderness, and he has none of these."
+          "body": ". Giant cell arteritis.** Failure to improve on prednisone can also point to giant cell arteritis. Temporal artery biopsy merits consideration, especially if headache, jaw claudication or visual symptoms appear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Computed tomography of the chest and abdomen.** Occult malignancy can look like polymyalgia. Weight loss, a new cough and heavy smoking with no response to prednisone make this the first search."
+          "body": ". Occult malignancy.** Occult malignancy can look like polymyalgia. Weight loss, a new cough and heavy smoking with no response to prednisone make this the first search."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Electromyography of the thighs.** Electromyography helps when muscle disease is suspected. It would fit if his thighs were weak and his creatine kinase were high."
+          "body": ". Inflammatory myopathy.** Electromyography helps when muscle disease is suspected. It would fit if his thighs were weak and his creatine kinase were high."
         }
       ]
     ],
@@ -487292,7 +487292,7 @@
         ]
       },
       {
-        "text": "\nTrap: Temporal artery biopsy is tempting because prednisone has failed, but he has no cranial symptoms and has signs of a hidden cancer.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601, 1602."
+        "text": "\nTrap: Giant cell arteritis is tempting after failure of prednisone, but the new cough and weight loss in a long-term smoker make occult malignancy a priority.\n\nReference · Hazzard 8e, Ch. 100, pp. 1601, 1602."
       }
     ],
     "content_changed": true
@@ -627989,22 +627989,22 @@
     "id": "mcq-00c716278a7b75a579257063",
     "sourceIndex": 30185,
     "kind": "practice",
-    "q": "An 88-year-old woman with end-stage cancer in palliative care has a stage 4 sacral pressure injury managed for comfort on an active support surface. She experiences severe pain during each bed turn, while the clean wound drains lightly. What is the most appropriate next step?",
+    "q": "An 88-year-old woman with end-stage cancer has a stage 4 sacral pressure injury. She receives comfort care on an active support surface and has severe pain when staff turn her. How should staff schedule her analgesia?",
     "o": [
-      "Administer analgesia prior to scheduled repositioning",
-      "Place topical metronidazole into the wound",
-      "Switch to a highly absorptive dressing",
-      "Perform targeted debridement of necrotic tissue"
+      "Thirty minutes before each turn",
+      "At the start of each turn",
+      "Immediately after each turn",
+      "Before each dressing change"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In palliative pressure injury care, pain management is a priority, and giving pain medication 30 to 40 minutes before repositioning eases movement-related pain.**\n\n**A. Administer analgesia prior to scheduled repositioning.** Palliative wound care prioritizes comfort by using reactive or active support surfaces, lengthening turning intervals as needed, using positioning devices, and giving pain medication 30 to 40 minutes prior to repositioning for patients with pain on movement.\n**B. Place topical metronidazole into the wound.** Placing metronidazole into the wound bed is used specifically to control odorous drainage rather than movement-induced pain.\n**C. Switch to a highly absorptive dressing.** Highly absorptive dressings reduce the frequency of dressing changes when heavy exudate is burdensome.\n**D. Perform targeted debridement of necrotic tissue.** Palliative wound care may include debridement when necrotic tissue requires removal, which is unnecessary in a clean wound bed.\n\nTrap: Switching to a highly absorptive dressing is tempting in palliative wound care to reduce dressing changes, but her clean wound drains lightly while each bed turn provokes severe pain.\n\nReference · Hazzard 8e, Ch. 46, p. 698.",
+    "explanation": "**In palliative pressure injury care, anticipate pain on movement. Give pain medication 30 to 40 minutes before repositioning.**\n\n**A. Thirty minutes before each turn.** This gives the analgesic time to act before the scheduled movement that provokes her pain.\n**B. At the start of each turn.** Starting when staff begin the turn leaves no time for premedication before the painful movement.\n**C. Immediately after each turn.** Medication after a turn can address pain that persists, but it misses the predictable trigger.\n**D. Before each dressing change.** Premedication for dressing changes targets procedural pain at the wound. Her pain is tied to repositioning, which has its own schedule.\n\nTrap: Giving analgesia at the start of each turn targets the right event but misses the interval needed before movement.\n\nReference · Hazzard 8e, Ch. 46, p. 698.",
     "explanationParts": [
       {
-        "text": "**In palliative pressure injury care, pain management is a priority, and giving pain medication 30 to 40 minutes before repositioning eases movement-related pain.**\n"
+        "text": "**In palliative pressure injury care, anticipate pain on movement. Give pain medication 30 to 40 minutes before repositioning.**\n"
       },
       {
         "options": [
@@ -628027,7 +628027,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching to a highly absorptive dressing is tempting in palliative wound care to reduce dressing changes, but her clean wound drains lightly while each bed turn provokes severe pain.\n\nReference · Hazzard 8e, Ch. 46, p. 698."
+        "text": "\nTrap: Giving analgesia at the start of each turn targets the right event but misses the interval needed before movement.\n\nReference · Hazzard 8e, Ch. 46, p. 698."
       }
     ],
     "optionRationales": [
@@ -628035,28 +628035,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Administer analgesia prior to scheduled repositioning.** Palliative wound care prioritizes comfort by using reactive or active support surfaces, lengthening turning intervals as needed, using positioning devices, and giving pain medication 30 to 40 minutes prior to repositioning for patients with pain on movement."
+          "body": ". Thirty minutes before each turn.** This gives the analgesic time to act before the scheduled movement that provokes her pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Place topical metronidazole into the wound.** Placing metronidazole into the wound bed is used specifically to control odorous drainage rather than movement-induced pain."
+          "body": ". At the start of each turn.** Starting when staff begin the turn leaves no time for premedication before the painful movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to a highly absorptive dressing.** Highly absorptive dressings reduce the frequency of dressing changes when heavy exudate is burdensome."
+          "body": ". Immediately after each turn.** Medication after a turn can address pain that persists, but it misses the predictable trigger."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Perform targeted debridement of necrotic tissue.** Palliative wound care may include debridement when necrotic tissue requires removal, which is unnecessary in a clean wound bed."
+          "body": ". Before each dressing change.** Premedication for dressing changes targets procedural pain at the wound. Her pain is tied to repositioning, which has its own schedule."
         }
       ]
     ],
@@ -628071,8 +628071,11 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 46, p. 698",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v943",
+      "changedAt": "2026-12-20T19:08:31+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-bb3c283f55103abbd9c45b25",
@@ -628090,7 +628093,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Wet, boggy heel eschar is unstable eschar and requires surgical debridement because of wound sepsis, even in a patient with peripheral arterial disease.**\n\n**A. Leave the eschar intact and offload the heel.** Leaving eschar intact applies strictly to stable eschar that is dry, adherent, and not boggy on an ischemic limb or heel. Once the tissue becomes wet and boggy, keeping it intact risks worsening wound sepsis.\n**B. Systemic antibiotics without debridement.** Antibiotics treat spreading infection of the surrounding tissue. They do not reach dead tissue, which has to be removed.\n**C. Enzymatic debridement ointment.** Enzymes loosen dead tissue slowly over days to weeks. They suit a stable wound when surgery is not possible, and a wet, boggy eschar may hide pus.\n**D. Surgical debridement of the eschar.** Eschar that is wet and boggy to palpation represents unstable eschar requiring surgical debridement due to wound sepsis. This overrides the usual rule of leaving stable dry heel eschar undisturbed.\n\nTrap: Leave the eschar intact and offload the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689.",
+    "explanation": "**Wet, boggy heel eschar is unstable eschar and requires surgical debridement because of wound sepsis, even in a patient with peripheral arterial disease.**\n\n**A. Leave the eschar intact and offload the heel.** Leaving eschar intact applies strictly to stable eschar that is dry, adherent, and not boggy on an ischemic limb or heel. Once the tissue becomes wet and boggy, keeping it intact risks worsening wound sepsis.\n**B. Systemic antibiotics without debridement.** Systemic antibiotics are indicated for signs of systemic infection such as sepsis. Antibiotics alone leave the wet, boggy eschar in place when it needs surgical removal.\n**C. Enzymatic debridement ointment.** Enzymatic debridement suits a wound that has stalled without acute infection. Wet, boggy eschar instead calls for surgical debridement because of the risk of wound sepsis.\n**D. Surgical debridement of the eschar.** Eschar that is wet and boggy to palpation represents unstable eschar requiring surgical debridement due to wound sepsis. This overrides the usual rule of leaving stable dry heel eschar undisturbed.\n\nTrap: Leave the eschar intact and offload the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689, 695–697.",
     "explanationParts": [
       {
         "text": "**Wet, boggy heel eschar is unstable eschar and requires surgical debridement because of wound sepsis, even in a patient with peripheral arterial disease.**\n"
@@ -628116,7 +628119,7 @@
         ]
       },
       {
-        "text": "\nTrap: Leave the eschar intact and offload the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689."
+        "text": "\nTrap: Leave the eschar intact and offload the heel is tempting in peripheral arterial disease, but wet and boggy tissue on palpation identifies unstable eschar requiring surgical debridement.\n\nReference · Hazzard 8e, Ch. 46, pp. 688–689, 695–697."
       }
     ],
     "optionRationales": [
@@ -628131,14 +628134,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Systemic antibiotics without debridement.** Antibiotics treat spreading infection of the surrounding tissue. They do not reach dead tissue, which has to be removed."
+          "body": ". Systemic antibiotics without debridement.** Systemic antibiotics are indicated for signs of systemic infection such as sepsis. Antibiotics alone leave the wet, boggy eschar in place when it needs surgical removal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Enzymatic debridement ointment.** Enzymes loosen dead tissue slowly over days to weeks. They suit a stable wound when surgery is not possible, and a wet, boggy eschar may hide pus."
+          "body": ". Enzymatic debridement ointment.** Enzymatic debridement suits a wound that has stalled without acute infection. Wet, boggy eschar instead calls for surgical debridement because of the risk of wound sepsis."
         }
       ],
       [
@@ -628149,7 +628152,7 @@
         }
       ]
     ],
-    "ref": "Hazzard 8e, Ch. 46, pp. 688–689",
+    "ref": "Hazzard 8e, Ch. 46, pp. 688–689, 695–697",
     "images": [],
     "topic": 10,
     "law": false,
@@ -632380,7 +632383,7 @@
     "q": "A 79-year-old woman with cirrhosis and ascites has her third episode of confusion in four months. Before each episode she had halved her lactulose because of bloating, and she now passes one formed stool daily. Ascitic neutrophils number 90 per microliter, and imaging shows small portosystemic collaterals. Which change should be made first?",
     "o": [
       "Titrate lactulose to two or three soft stools",
-      "Add rifaximin to the current lactulose dose",
+      "Replace lactulose with rifaximin",
       "Refer for closure of the collateral vessels",
       "Give an intravenous cephalosporin"
     ],
@@ -632389,7 +632392,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Lactulose is titrated to two to three soft stools daily. Her episodes followed dose cuts, so restore an adequate dose before calling it a treatment failure.**\n\n**A. Titrate lactulose to two or three soft stools.** One formed stool daily falls short of the goal, and each episode followed a lower dose. Raise the dose, address the bloating, and teach her and her family to adjust it by stool count.\n**B. Add rifaximin to the current lactulose dose.** Rifaximin is added for recurrent episodes or when lactulose is not tolerated. It would be the next step if she relapsed while passing two to three soft stools daily.\n**C. Refer for closure of the collateral vessels.** Closure can help when large portosystemic shunts accompany symptoms that recur despite treatment. Her collaterals are small, and her medical treatment is not yet adequate.\n**D. Give an intravenous cephalosporin.** Her count of 90 neutrophils per microliter is below the diagnostic level for spontaneous bacterial peritonitis, which is more than 250. An intravenous third-generation cephalosporin would be right with a count above that level.\n\nTrap: Add rifaximin to the current lactulose dose is tempting after a third episode, but the episodes followed cuts in the lactulose dose.\n\nReference · Harrison 22e, Ch. 355, pp. 2716, 2717.",
+    "explanation": "**Titrate lactulose to two to three soft stools daily. Rifaximin can be added for recurrent episodes or difficulty tolerating lactulose.**\n\n**A. Titrate lactulose to two or three soft stools.** One formed stool daily falls short of the goal, and each episode followed a lower dose. Raise the dose, address the bloating, and teach her and her family to adjust it by stool count.\n**B. Replace lactulose with rifaximin.** Rifaximin can be added for her recurrences or difficulty tolerating lactulose. That is different from replacing lactulose when she has halved the dose and is below the stool target.\n**C. Refer for closure of the collateral vessels.** Closure can help when large portosystemic shunts accompany symptoms that recur despite treatment. Her collaterals are small, and her medical treatment is not yet adequate.\n**D. Give an intravenous cephalosporin.** Her count of 90 neutrophils per microliter is below the diagnostic level for spontaneous bacterial peritonitis, which is more than 250. An intravenous third-generation cephalosporin would be right with a count above that level.\n\nTrap: Replacing lactulose with rifaximin is tempting after three episodes, but rifaximin can be added while lactulose is titrated to its stool target.\n\nReference · Harrison 22e, Ch. 355, pp. 2716, 2717.",
     "ref": "Harrison 22e, Ch. 355, pp. 2716, 2717",
     "images": [],
     "topic": 57,
@@ -632401,10 +632404,10 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 355, pp. 2716, 2717",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T14:01:57+00:00"
+      "changedAt": "2026-12-20T19:08:31+00:00"
     },
     "optionRationales": [
       [
@@ -632418,7 +632421,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add rifaximin to the current lactulose dose.** Rifaximin is added for recurrent episodes or when lactulose is not tolerated. It would be the next step if she relapsed while passing two to three soft stools daily."
+          "body": ". Replace lactulose with rifaximin.** Rifaximin can be added for her recurrences or difficulty tolerating lactulose. That is different from replacing lactulose when she has halved the dose and is below the stool target."
         }
       ],
       [
@@ -632438,7 +632441,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Lactulose is titrated to two to three soft stools daily. Her episodes followed dose cuts, so restore an adequate dose before calling it a treatment failure.**\n"
+        "text": "**Titrate lactulose to two to three soft stools daily. Rifaximin can be added for recurrent episodes or difficulty tolerating lactulose.**\n"
       },
       {
         "options": [
@@ -632461,7 +632464,7 @@
         ]
       },
       {
-        "text": "\nTrap: Add rifaximin to the current lactulose dose is tempting after a third episode, but the episodes followed cuts in the lactulose dose.\n\nReference · Harrison 22e, Ch. 355, pp. 2716, 2717."
+        "text": "\nTrap: Replacing lactulose with rifaximin is tempting after three episodes, but rifaximin can be added while lactulose is titrated to its stool target.\n\nReference · Harrison 22e, Ch. 355, pp. 2716, 2717."
       }
     ],
     "content_changed": true
@@ -671500,7 +671503,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Although benzodiazepines are avoided first-line in general delirium, lorazepam is the treatment of choice for delirium caused by medication-related withdrawal syndromes.**\n\n**A. Haloperidol.** Haloperidol is a last resort in severe delirium that threatens safety. It does not treat withdrawal and can lower the seizure threshold.\n**B. Olanzapine.** Olanzapine is an alternative to haloperidol when other measures fail. It does not replace the missing benzodiazepine.\n**C. Lorazepam.** Benzodiazepines usually worsen delirium, but they are the treatment for withdrawal from a benzodiazepine or alcohol. Restart it at a dose that settles the signs, and plan a slow taper later.\n**D. Dexmedetomidine.** Dexmedetomidine shortened delirium in ventilated patients in intensive care. It needs continuous monitoring and does not prevent withdrawal seizures.\n\nTrap: Haloperidol is the usual last resort for dangerous delirium in hospital, but tremor, sweating and a missing nightly benzodiazepine point to withdrawal.\n\nReference · Hazzard 8e, Ch. 58, pp. 888–889.",
+    "explanation": "**Although benzodiazepines are avoided first-line in general delirium, lorazepam is the treatment of choice for delirium caused by medication-related withdrawal syndromes.**\n\n**A. Haloperidol.** Haloperidol can be a last resort for dangerous agitation in delirium. His missed benzodiazepine and new autonomic signs point to withdrawal, which calls for a benzodiazepine.\n**B. Olanzapine.** Olanzapine is an alternative to haloperidol when other measures fail. It does not replace the missing benzodiazepine.\n**C. Lorazepam.** Benzodiazepines are generally avoided in delirium because they can cause oversedation. Abrupt interruption of his long-standing nightly dose makes medication withdrawal the exception here.\n**D. Dexmedetomidine.** Dexmedetomidine shortened delirium in ventilated intensive care patients. This ward patient instead has signs of medication withdrawal, for which a benzodiazepine is preferred.\n\nTrap: Haloperidol is the usual last resort for dangerous delirium in hospital, but tremor, sweating and a missing nightly benzodiazepine point to withdrawal.\n\nReference · Hazzard 8e, Ch. 58, pp. 888–889.",
     "explanationParts": [
       {
         "text": "**Although benzodiazepines are avoided first-line in general delirium, lorazepam is the treatment of choice for delirium caused by medication-related withdrawal syndromes.**\n"
@@ -671534,7 +671537,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Haloperidol.** Haloperidol is a last resort in severe delirium that threatens safety. It does not treat withdrawal and can lower the seizure threshold."
+          "body": ". Haloperidol.** Haloperidol can be a last resort for dangerous agitation in delirium. His missed benzodiazepine and new autonomic signs point to withdrawal, which calls for a benzodiazepine."
         }
       ],
       [
@@ -671548,14 +671551,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lorazepam.** Benzodiazepines usually worsen delirium, but they are the treatment for withdrawal from a benzodiazepine or alcohol. Restart it at a dose that settles the signs, and plan a slow taper later."
+          "body": ". Lorazepam.** Benzodiazepines are generally avoided in delirium because they can cause oversedation. Abrupt interruption of his long-standing nightly dose makes medication withdrawal the exception here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dexmedetomidine.** Dexmedetomidine shortened delirium in ventilated patients in intensive care. It needs continuous monitoring and does not prevent withdrawal seizures."
+          "body": ". Dexmedetomidine.** Dexmedetomidine shortened delirium in ventilated intensive care patients. This ward patient instead has signs of medication withdrawal, for which a benzodiazepine is preferred."
         }
       ]
     ],
@@ -672758,7 +672761,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Short-acting glucuronidated benzodiazepines such as lorazepam are reserved sparingly for acute emergencies with severe agitation threatening harm when alternatives fail, especially in complex medical comorbidities.**\n\n**A. Lorazepam.** Benzodiazepines are generally avoided in dementia, but an emergency with danger to others when alternatives have failed is an accepted exception. Lorazepam is short-acting and cleared by glucuronidation, which suits liver disease, so use one low dose and watch his breathing and gait.\n**B. Haloperidol.** Haloperidol is the antipsychotic with the longest record in acute agitation. A drug of this class prolonged his corrected QT interval to 530 ms last month, so it should be avoided.\n**C. Diazepam.** Diazepam is also a benzodiazepine, but it has long-acting metabolites that accumulate in old age and liver disease. Sedation and falls could last for days.\n**D. Donepezil.** Cholinesterase inhibitors can give modest benefit for chronic behavioral symptoms over weeks. They do not act in an emergency.\n\nTrap: Haloperidol is tempting as the familiar emergency drug, but a drug of this class has already prolonged his corrected QT interval to 530 ms.\n\nReference · Hazzard 8e, Ch. 60, p. 931.",
+    "explanation": "**Short-acting glucuronidated benzodiazepines such as lorazepam are reserved sparingly for acute emergencies with severe agitation threatening harm when alternatives fail, especially in complex medical comorbidities.**\n\n**A. Lorazepam.** Benzodiazepines are generally avoided in dementia, but an emergency with danger to others when alternatives have failed is an accepted exception. Lorazepam is short-acting and cleared by glucuronidation, which suits liver disease, so use one low dose and watch his breathing and gait.\n**B. Haloperidol.** Haloperidol is the antipsychotic with the longest record in acute agitation. A drug of this class prolonged his corrected QT interval to 530 ms last month, so it should be avoided.\n**C. Diazepam.** Diazepam is also a benzodiazepine, but it has long-acting metabolites that accumulate in old age and liver disease. Sedation and falls could last for days.\n**D. Donepezil.** Cholinesterase inhibitors can give modest benefit for chronic behavioral symptoms over weeks. They do not act in an emergency.\n\nTrap: Haloperidol is tempting as the familiar emergency drug, but a drug of this class has already prolonged his corrected QT interval to 530 ms.\n\nReference · Hazzard 8e, Ch. 60, pp. 928, 931 and Ch. 58, p. 889.",
     "explanationParts": [
       {
         "text": "**Short-acting glucuronidated benzodiazepines such as lorazepam are reserved sparingly for acute emergencies with severe agitation threatening harm when alternatives fail, especially in complex medical comorbidities.**\n"
@@ -672784,7 +672787,7 @@
         ]
       },
       {
-        "text": "\nTrap: Haloperidol is tempting as the familiar emergency drug, but a drug of this class has already prolonged his corrected QT interval to 530 ms.\n\nReference · Hazzard 8e, Ch. 60, p. 931."
+        "text": "\nTrap: Haloperidol is tempting as the familiar emergency drug, but a drug of this class has already prolonged his corrected QT interval to 530 ms.\n\nReference · Hazzard 8e, Ch. 60, pp. 928, 931 and Ch. 58, p. 889."
       }
     ],
     "optionRationales": [
@@ -672817,7 +672820,7 @@
         }
       ]
     ],
-    "ref": "Hazzard 8e, Ch. 60, p. 931",
+    "ref": "Hazzard 8e, Ch. 60, pp. 928, 931 and Ch. 58, p. 889",
     "images": [],
     "topic": 8,
     "law": false,
@@ -704319,8 +704322,8 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**In a hypertensive emergency, contraindications guide the choice of intravenous drug. Severe aortic stenosis rules out nicardipine, while her heart rhythm, rate and conduction permit labetalol.**\n\n**A. Intravenous nicardipine.** This commonly used agent needs no dose adjustment for age, but it is contraindicated by her severe aortic stenosis. It would suit her if she had obstructive airway disease instead of the valve lesion.\n**B. Oral chlorthalidone.** Headache, vomiting and confusion at this pressure point to active organ damage, which needs supervised intravenous treatment. Restarting an oral drug as an outpatient would fit a patient without symptoms who had stopped it.\n**C. Intravenous nitroprusside.** This potent vasodilator must be monitored closely to avoid overshooting into hypotension, and that monitoring is not available yet. It would be an option in intensive care with an arterial line.\n**D. Intravenous labetalol.** It is effective for her hypertensive emergency and is not ruled out by aortic stenosis. Her sinus rhythm at 84 per minute with normal conduction shows neither bradycardia nor heart block.\n\nTrap: Intravenous nicardipine is the familiar choice for an older adult with a hypertensive emergency, but severe aortic stenosis contraindicates it.\n\nReference · Harrison 22e, Ch. 288, p. 2148.",
-    "ref": "Harrison 22e, Ch. 288, p. 2148",
+    "explanation": "**In a hypertensive emergency, contraindications guide the choice of intravenous drug. Severe aortic stenosis rules out nicardipine, while her heart rhythm, rate and conduction permit labetalol.**\n\n**A. Intravenous nicardipine.** This commonly used agent needs no dose adjustment for age, but it is contraindicated by her severe aortic stenosis. It would suit her if she had obstructive airway disease instead of the valve lesion.\n**B. Oral chlorthalidone.** Headache, vomiting and confusion at this pressure point to active organ damage, which needs supervised intravenous treatment. Restarting an oral drug as an outpatient would fit a patient without symptoms who had stopped it.\n**C. Intravenous nitroprusside.** Nitroprusside is a second-line option in a hypertensive emergency. Its rapid effect requires careful pressure monitoring to avoid overshooting into hypotension.\n**D. Intravenous labetalol.** It is effective for her hypertensive emergency and is not ruled out by aortic stenosis. Her sinus rhythm at 84 per minute with normal conduction shows neither bradycardia nor heart block.\n\nTrap: Intravenous nicardipine is the familiar choice for an older adult with a hypertensive emergency, but severe aortic stenosis contraindicates it.\n\nReference · Harrison 22e, Ch. 288, p. 2148 and British and Irish Hypertension Society 2023 position document on hypertensive crisis, Which medications should be employed? and Hypertensive encephalopathy.",
+    "ref": "Harrison 22e, Ch. 288, p. 2148 and British and Irish Hypertension Society 2023 position document on hypertensive crisis, Which medications should be employed? and Hypertensive encephalopathy",
     "images": [],
     "topic": 19,
     "law": false,
@@ -704329,7 +704332,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 288, p. 2148",
+      "locator": "Harrison 22e, Ch. 288, p. 2148 and British and Irish Hypertension Society 2023 position document on hypertensive crisis, Which medications should be employed? and Hypertensive encephalopathy",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning",
@@ -704355,7 +704358,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous nitroprusside.** This potent vasodilator must be monitored closely to avoid overshooting into hypotension, and that monitoring is not available yet. It would be an option in intensive care with an arterial line."
+          "body": ". Intravenous nitroprusside.** Nitroprusside is a second-line option in a hypertensive emergency. Its rapid effect requires careful pressure monitoring to avoid overshooting into hypotension."
         }
       ],
       [
@@ -704391,7 +704394,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous nicardipine is the familiar choice for an older adult with a hypertensive emergency, but severe aortic stenosis contraindicates it.\n\nReference · Harrison 22e, Ch. 288, p. 2148."
+        "text": "\nTrap: Intravenous nicardipine is the familiar choice for an older adult with a hypertensive emergency, but severe aortic stenosis contraindicates it.\n\nReference · Harrison 22e, Ch. 288, p. 2148 and British and Irish Hypertension Society 2023 position document on hypertensive crisis, Which medications should be employed? and Hypertensive encephalopathy."
       }
     ],
     "content_changed": true
@@ -716353,19 +716356,19 @@
     "id": "mcq-677f5b3ac5c4b5025d0c0ac7",
     "sourceIndex": 44467,
     "kind": "practice",
-    "q": "A 79-year-old man with heart failure, ejection fraction 25% and infarction six years ago takes aspirin. He was hospitalized last year for gastrointestinal bleeding on aspirin. Last month his arm suddenly turned cold and pale, and a clot was removed from an otherwise healthy brachial artery. Electrocardiograms show sinus rhythm. Which antithrombotic plan is best?",
+    "q": "A 79-year-old man with heart failure, ejection fraction 25% and infarction six years ago takes aspirin. He was hospitalized last year for gastrointestinal bleeding on aspirin. Last month his arm suddenly turned cold and pale, and a clot was removed from an otherwise healthy brachial artery. Electrocardiograms show sinus rhythm. Which regimen is indicated to prevent another arterial embolus?",
     "o": [
-      "Replace aspirin with warfarin",
-      "Add warfarin to aspirin",
-      "Continue aspirin alone",
-      "Replace aspirin with clopidogrel"
+      "Warfarin targeting an international normalized ratio of 2 to 3",
+      "Warfarin targeting an international normalized ratio of 1.5 to 2",
+      "Aspirin alone",
+      "Clopidogrel alone"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Previous embolism changes antithrombotic treatment in systolic heart failure despite sinus rhythm. Without it or another specific indication, the value of such treatment for preventing emboli is unproven.**\n\n**A. Replace aspirin with warfarin.** The sudden cold arm and the clot in an otherwise healthy artery indicate an embolus, so he needs warfarin with a target international normalized ratio of 2 to 3. His infarction is remote and he has bled on aspirin, so aspirin is stopped.\n**B. Add warfarin to aspirin.** Anticoagulation is appropriate, but adding it to a drug that has already caused bleeding raises the risk further. It would be considered soon after a coronary stent or infarction.\n**C. Continue aspirin alone.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm.\n**D. Replace aspirin with clopidogrel.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for.\n\nTrap: Continue aspirin alone is tempting because his rhythm is regular and trials found no overall advantage for warfarin, but his recent embolism is a specific reason to anticoagulate.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "explanation": "**Previous embolism changes antithrombotic treatment in systolic heart failure despite sinus rhythm. Without it or another specific indication, the value of such treatment for preventing emboli is unproven.**\n\n**A. Warfarin targeting an international normalized ratio of 2 to 3.** The sudden cold arm and clot in a healthy artery suggest an arterial embolus. This is an indication for warfarin with a target international normalized ratio (INR) of 2 to 3 despite sinus rhythm.\n**B. Warfarin targeting an international normalized ratio of 1.5 to 2.** His prior bleeding makes a lower target tempting, but it would leave him below the recommended range for an arterial embolus.\n**C. Aspirin alone.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm.\n**D. Clopidogrel alone.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for.\n\nTrap: Continue aspirin alone is tempting because his rhythm is regular and trials found no overall advantage for warfarin, but his recent embolism is a specific reason to anticoagulate.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
     "images": [],
     "topic": 18,
@@ -716377,38 +716380,38 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 76, pp. 1183–1184",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T14:01:57+00:00"
+      "changedAt": "2026-12-20T19:08:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace aspirin with warfarin.** The sudden cold arm and the clot in an otherwise healthy artery indicate an embolus, so he needs warfarin with a target international normalized ratio of 2 to 3. His infarction is remote and he has bled on aspirin, so aspirin is stopped."
+          "body": ". Warfarin targeting an international normalized ratio of 2 to 3.** The sudden cold arm and clot in a healthy artery suggest an arterial embolus. This is an indication for warfarin with a target international normalized ratio (INR) of 2 to 3 despite sinus rhythm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add warfarin to aspirin.** Anticoagulation is appropriate, but adding it to a drug that has already caused bleeding raises the risk further. It would be considered soon after a coronary stent or infarction."
+          "body": ". Warfarin targeting an international normalized ratio of 1.5 to 2.** His prior bleeding makes a lower target tempting, but it would leave him below the recommended range for an arterial embolus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue aspirin alone.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm."
+          "body": ". Aspirin alone.** This could be reasonable without the arm event, since warfarin did not improve the primary outcome over aspirin in a trial of reduced ejection fraction with sinus rhythm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace aspirin with clopidogrel.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for."
+          "body": ". Clopidogrel alone.** Clopidogrel, aspirin and warfarin gave similar overall results in one heart failure trial, but an antiplatelet drug does not provide the anticoagulation that his embolism calls for."
         }
       ]
     ],
@@ -731595,20 +731598,20 @@
     "id": "mcq-4eab4fd317b760c7aca0785e",
     "sourceIndex": 44493,
     "kind": "practice",
-    "q": "An 81-year-old woman attends a geriatric clinic for fatigue. Her blood smear shows Howell-Jolly bodies. She remembers drugs and then \"radiation to the spleen\" for immune thrombocytopenia 20 years ago. Ultrasound shows a small spleen of normal texture. What most likely explains the smear finding?",
+    "q": "An 81-year-old woman is assessed for fatigue. She received splenic irradiation for immune thrombocytopenia 20 years ago. Ultrasonography shows a small spleen of normal texture. Her blood film shows Howell-Jolly bodies. Loss of which splenic function most directly explains this finding?",
     "o": [
-      "Infiltration of the spleen by tumor",
-      "Functional hyposplenism after irradiation",
-      "Previous splenectomy",
-      "Autosplenectomy from repeated infarcts"
+      "Culling damaged erythrocytes",
+      "Pitting circulating erythrocytes",
+      "Clearing opsonized bacteria",
+      "Producing antibodies to polysaccharides"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Harrison",
-    "explanation": "**Splenic irradiation leaves a patient functionally hyposplenic. Her past radiotherapy over the spleen therefore accounts for the Howell-Jolly bodies.**\n\n**A. Infiltration of the spleen by tumor.** These red cell changes in a person whose spleen is present should raise suspicion of tumor. It would fit an enlarged spleen or focal lesions on imaging.\n**B. Functional hyposplenism after irradiation.** Splenic irradiation for an autoimmune disease causes functional hyposplenism, although the spleen is still there. She should treat any unexplained fever as a medical emergency.\n**C. Previous splenectomy.** Removal also produces Howell-Jolly bodies and is the commonest cause. Ultrasound shows that her spleen is still in place.\n**D. Autosplenectomy from repeated infarcts.** This process, called autosplenectomy, often follows the numerous infarcts of childhood sickle cell crises. It would fit a patient with sickle cell disease, whereas her recorded disorder is immune thrombocytopenia.\n\nTrap: Infiltration of the spleen by tumor is the expected suspicion when Howell-Jolly bodies appear without splenectomy, but her spleen is small and was irradiated.\n\nReference · Harrison 22e, Ch. 70, p. 482.",
-    "ref": "Harrison 22e, Ch. 70, p. 482",
+    "explanation": "**Splenic irradiation can leave a spleen in place but impair its function. Howell-Jolly bodies are nuclear remnants normally removed from circulating red cells by pitting.**\n\n**A. Culling damaged erythrocytes.** Culling removes entire damaged red cells. The abnormality here is an inclusion retained within a circulating cell.\n**B. Pitting circulating erythrocytes.** Pitting removes nuclear remnants as erythrocytes pass through splenic slits. Impaired pitting leaves Howell-Jolly bodies on the blood film.\n**C. Clearing opsonized bacteria.** Defective bacterial clearance increases susceptibility to infection, but it does not explain a nuclear remnant inside a red cell.\n**D. Producing antibodies to polysaccharides.** Poor antibody responses to capsular polysaccharides also raise infection risk. They do not account for these erythrocyte inclusions.\n\nTrap: Culling damaged erythrocytes is tempting because the spleen filters red cells, but culling removes the whole cell while pitting removes the inclusion.\n\nReference · Harrison 22e, Ch. 70, pp. 479, 482.",
+    "ref": "Harrison 22e, Ch. 70, pp. 479, 482",
     "images": [],
     "topic": 27,
     "law": false,
@@ -731617,46 +731620,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 70, p. 482",
+      "locator": "Harrison 22e, Ch. 70, pp. 479, 482",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T13:52:58+00:00"
+      "changedAt": "2026-12-20T19:08:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Infiltration of the spleen by tumor.** These red cell changes in a person whose spleen is present should raise suspicion of tumor. It would fit an enlarged spleen or focal lesions on imaging."
+          "body": ". Culling damaged erythrocytes.** Culling removes entire damaged red cells. The abnormality here is an inclusion retained within a circulating cell."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional hyposplenism after irradiation.** Splenic irradiation for an autoimmune disease causes functional hyposplenism, although the spleen is still there. She should treat any unexplained fever as a medical emergency."
+          "body": ". Pitting circulating erythrocytes.** Pitting removes nuclear remnants as erythrocytes pass through splenic slits. Impaired pitting leaves Howell-Jolly bodies on the blood film."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Previous splenectomy.** Removal also produces Howell-Jolly bodies and is the commonest cause. Ultrasound shows that her spleen is still in place."
+          "body": ". Clearing opsonized bacteria.** Defective bacterial clearance increases susceptibility to infection, but it does not explain a nuclear remnant inside a red cell."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Autosplenectomy from repeated infarcts.** This process, called autosplenectomy, often follows the numerous infarcts of childhood sickle cell crises. It would fit a patient with sickle cell disease, whereas her recorded disorder is immune thrombocytopenia."
+          "body": ". Producing antibodies to polysaccharides.** Poor antibody responses to capsular polysaccharides also raise infection risk. They do not account for these erythrocyte inclusions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Splenic irradiation leaves a patient functionally hyposplenic. Her past radiotherapy over the spleen therefore accounts for the Howell-Jolly bodies.**\n"
+        "text": "**Splenic irradiation can leave a spleen in place but impair its function. Howell-Jolly bodies are nuclear remnants normally removed from circulating red cells by pitting.**\n"
       },
       {
         "options": [
@@ -731679,7 +731682,7 @@
         ]
       },
       {
-        "text": "\nTrap: Infiltration of the spleen by tumor is the expected suspicion when Howell-Jolly bodies appear without splenectomy, but her spleen is small and was irradiated.\n\nReference · Harrison 22e, Ch. 70, p. 482."
+        "text": "\nTrap: Culling damaged erythrocytes is tempting because the spleen filters red cells, but culling removes the whole cell while pitting removes the inclusion.\n\nReference · Harrison 22e, Ch. 70, pp. 479, 482."
       }
     ],
     "content_changed": true
@@ -733665,17 +733668,17 @@
     "kind": "practice",
     "q": "An 84-year-old woman with diabetes, breathless on steep hills, has exercise echocardiography before joining a walking group. A few single ventricular premature beats, absent at rest, appear during exercise. At the expected workload, every wall segment thickens well. What is the most appropriate plan?",
     "o": [
-      "Delay the walking group until further coronary testing is done",
-      "Join the walking group now and report new faintness or palpitations",
-      "Join the walking group now and record her rhythm for a full day",
-      "Join the walking group now and take a low-dose beta-blocker"
+      "Arrange further coronary testing",
+      "Begin the group walking program",
+      "Arrange ambulatory rhythm monitoring",
+      "Start a low-dose beta-blocker"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A few single ventricular premature beats on exercise are an expected aging change at 84 when every wall segment thickens well at the expected workload, so walking need not wait.**\n\n**A. Delay the walking group until further coronary testing is done.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort.\n**B. Join the walking group now and report new faintness or palpitations.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look.\n**C. Join the walking group now and record her rhythm for a full day.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness.\n**D. Join the walking group now and take a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations.\n\nTrap: Delay the walking group until further coronary testing is done sounds prudent with diabetes and breathlessness, but every wall segment thickens well at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1127.",
+    "explanation": "**A few single ventricular premature beats on exercise are an expected aging change at 84 when every wall segment thickens well at the expected workload, so walking need not wait.**\n\n**A. Arrange further coronary testing.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort.\n**B. Begin the group walking program.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look.\n**C. Arrange ambulatory rhythm monitoring.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness.\n**D. Start a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations.\n\nTrap: Further coronary testing is tempting with diabetes and breathlessness, but wall motion remains normal at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1127.",
     "ref": "Hazzard 8e, Ch. 73, pp. 1122, 1127",
     "images": [],
     "topic": 81,
@@ -733685,37 +733688,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 73, p. 1122",
+      "locator": "Hazzard 8e, Ch. 73, pp. 1122, 1127",
       "outcome": "VERIFIED",
-      "release": "v928"
+      "release": "v943",
+      "changedAt": "2026-12-20T19:08:31+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delay the walking group until further coronary testing is done.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort."
+          "body": ". Arrange further coronary testing.** Every wall segment thickens well at the expected workload, so her exercise images give no sign of ischemia behind the beats. Further testing before training would fit if a segment stopped thickening normally at peak effort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Join the walking group now and report new faintness or palpitations.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look."
+          "body": ". Begin the group walking program.** Isolated ventricular ectopic beats occurred at exercise testing in more than half of highly screened adults older than 80 years, and her wall response is reassuring. She can start training, and new symptoms would prompt another look."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Join the walking group now and record her rhythm for a full day.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness."
+          "body": ". Arrange ambulatory rhythm monitoring.** Her beats are few and single, a pattern consistent with normal aging, so a longer recording adds little here. It would be reasonable if she had unexplained spells of faintness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Join the walking group now and take a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations."
+          "body": ". Start a low-dose beta-blocker.** Her beats are an expected finding rather than a disorder that needs suppression. Drug treatment would be a consideration if they caused troubling palpitations."
         }
       ]
     ],
@@ -733744,9 +733749,10 @@
         ]
       },
       {
-        "text": "\nTrap: Delay the walking group until further coronary testing is done sounds prudent with diabetes and breathlessness, but every wall segment thickens well at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1127."
+        "text": "\nTrap: Further coronary testing is tempting with diabetes and breathlessness, but wall motion remains normal at the expected workload.\n\nReference · Hazzard 8e, Ch. 73, pp. 1122, 1127."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-4a9b0601d02097631620711b",
@@ -735819,7 +735825,7 @@
     "kind": "practice",
     "q": "A 76-year-old man is assessed for slowly progressive memory loss. A treponemal screening test is reactive, and a second treponemal test confirms it. The rapid plasma reagin test is nonreactive. Records show that he completed penicillin treatment for early syphilis in 1984. Which interpretation fits his results best?",
     "o": [
-      "Adequately treated past syphilis",
+      "Persistence of treponemal antibodies",
       "Late neurosyphilis",
       "Biologic false-positive result",
       "Early primary syphilis"
@@ -735829,7 +735835,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Treponemal tests often remain reactive after syphilis has been cured, so they cannot show current infection alone. With adequate past treatment and a nonreactive reagin test, they do not explain his memory loss.**\n\n**A. Adequately treated past syphilis.** His recorded treatment and nonreactive reagin test fit past infection. The search for another cause of memory loss should continue.\n**B. Late neurosyphilis.** Late syphilis can affect the brain, and the reagin test can become nonreactive with time. This would need to be considered if he had never been treated or had new neurologic signs.\n**C. Biologic false-positive result.** A false screening reaction is suspected when a second treponemal test is nonreactive. His second test is reactive.\n**D. Early primary syphilis.** In very early infection the reagin test can still be nonreactive. A recent exposure or a genital ulcer would point to that.\n\nTrap: Late neurosyphilis is tempting in a man with memory loss, but he was treated, and treponemal tests often remain reactive after cure.\n\nReference · Harrison 22e, Ch. 187, pp. 1431, 1433.",
+    "explanation": "**Treponemal tests often remain reactive after syphilis has been cured, so they cannot show current infection alone. With adequate past treatment and a nonreactive reagin test, they do not explain his memory loss.**\n\n**A. Persistence of treponemal antibodies.** His recorded treatment and nonreactive reagin test fit past infection. The search for another cause of memory loss should continue.\n**B. Late neurosyphilis.** Late syphilis can affect the brain, and the reagin test can become nonreactive with time. This would need to be considered if he had never been treated or had new neurologic signs.\n**C. Biologic false-positive result.** A false screening reaction is suspected when a second treponemal test is nonreactive. His second test is reactive.\n**D. Early primary syphilis.** In very early infection the reagin test can still be nonreactive. A recent exposure or a genital ulcer would point to that.\n\nTrap: Late neurosyphilis is tempting in a man with memory loss, but he was treated, and treponemal tests often remain reactive after cure.\n\nReference · Harrison 22e, Ch. 187, pp. 1431, 1433.",
     "ref": "Harrison 22e, Ch. 187, pp. 1431, 1433",
     "images": [],
     "topic": 27,
@@ -735841,17 +735847,17 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 187, pp. 1431, 1433",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T13:52:58+00:00"
+      "changedAt": "2026-12-20T19:08:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adequately treated past syphilis.** His recorded treatment and nonreactive reagin test fit past infection. The search for another cause of memory loss should continue."
+          "body": ". Persistence of treponemal antibodies.** His recorded treatment and nonreactive reagin test fit past infection. The search for another cause of memory loss should continue."
         }
       ],
       [
@@ -736650,8 +736656,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative care does not exclude every antimicrobial drug. When infection itself causes distress and is quickly reversible, as in painful oral or esophageal candidiasis, treatment is palliation.**\n\n**A. Increase her opioid dose.** Opioids ease pain of many causes while treatment takes effect. They leave the cause of her painful swallowing in place.\n**B. Refer for upper endoscopy.** Endoscopy would confirm the cause but requires the hospital visit she declined. It is considered when treatment fails.\n**C. Start hypodermoclysis.** Subcutaneous fluids can relieve thirst in selected patients. They do not relieve the odynophagia that keeps her from drinking.\n**D. Give oral fluconazole.** Oral plaques with odynophagia point to candidiasis, which usually improves within days. She can swallow the capsules and accepts treatment for comfort, so this respects her limits.\n\nTrap: Increase her opioid dose is tempting because she has agreed to no more antibiotics, but a short antifungal course removes the cause of her pain.\n\nReference · Hazzard 8e, Ch. 104, p. 1671.",
-    "ref": "Hazzard 8e, Ch. 104, p. 1671",
+    "explanation": "**Palliative care does not exclude every antimicrobial drug. When infection itself causes distress and is quickly reversible, as in painful oral or esophageal candidiasis, treatment is palliation.**\n\n**A. Increase her opioid dose.** Opioids ease pain of many causes while treatment takes effect. They leave the cause of her painful swallowing in place.\n**B. Refer for upper endoscopy.** Endoscopy would confirm the cause but requires the hospital visit she declined. It is considered when treatment fails.\n**C. Start hypodermoclysis.** Subcutaneous fluids can relieve thirst in selected patients. They do not relieve the odynophagia that keeps her from drinking.\n**D. Give oral fluconazole.** Oral plaques with odynophagia point to candidiasis, which usually improves within days. She can swallow the capsules and accepts treatment for comfort, so this respects her limits.\n\nTrap: Increase her opioid dose is tempting because she has agreed to no more antibiotics, but a short antifungal course removes the cause of her pain.\n\nReference · Hazzard 8e, Ch. 104, p. 1671 and Harrison 22e, Ch. 222, p. 1710, Table 222-3.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1671 and Harrison 22e, Ch. 222, p. 1710, Table 222-3",
     "images": [],
     "topic": 27,
     "law": false,
@@ -736660,7 +736666,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 104, p. 1671",
+      "locator": "Hazzard 8e, Ch. 104, p. 1671 and Harrison 22e, Ch. 222, p. 1710, Table 222-3",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning",
@@ -736722,7 +736728,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increase her opioid dose is tempting because she has agreed to no more antibiotics, but a short antifungal course removes the cause of her pain.\n\nReference · Hazzard 8e, Ch. 104, p. 1671."
+        "text": "\nTrap: Increase her opioid dose is tempting because she has agreed to no more antibiotics, but a short antifungal course removes the cause of her pain.\n\nReference · Hazzard 8e, Ch. 104, p. 1671 and Harrison 22e, Ch. 222, p. 1710, Table 222-3."
       }
     ],
     "content_changed": true
@@ -737540,7 +737546,7 @@
     "id": "mcq-8e2d985df28ce6189893f062",
     "sourceIndex": 45045,
     "kind": "practice",
-    "q": "A 76-year-old man has had mild pain in the left lower abdomen for a day. He has vomited twice since the morning, and his son lives with him. Computed tomography shows diverticulitis without an abscess. He takes tacrolimus and prednisone after a kidney transplant. Which plan fits best?",
+    "q": "A 76-year-old man has had mild pain in the left lower abdomen for a day. He has vomited twice this morning and cannot keep his tablets down. His son lives with him. Computed tomography shows diverticulitis without an abscess. He takes tacrolimus and prednisone after a kidney transplant. Which plan fits best?",
     "o": [
       "Clear fluids at home without antibiotics",
       "Clear fluids at home with oral antibiotics",
@@ -737564,10 +737570,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 84, p. 1303",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v943",
       "route": "meaning",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T14:01:57+00:00"
+      "changedAt": "2026-12-20T19:08:31+00:00"
     },
     "optionRationales": [
       [
@@ -739797,19 +739803,19 @@
     "id": "mcq-eb3aaa728019d2361b8cbc63",
     "sourceIndex": 45045,
     "kind": "practice",
-    "q": "An 82-year-old woman was discharged 10 days ago after a hospital stay for pneumonia. She has since fallen twice at home, walks with a frame and lives with her daughter. Which plan best reduces her falls?",
+    "q": "An 82-year-old woman discharged 10 days ago after pneumonia has fallen twice at home. She walks with a frame and lives with her daughter. Her daughter asks about individual balance training with a trained exercise leader. Which feature most limits the expected fall reduction from exercise alone?",
     "o": [
-      "Individually prescribed home exercise program three times weekly",
-      "Vision assessment with treatment of deficits found",
-      "Progressive group balance training for three hours weekly",
-      "Multifactorial intervention targeting risks found on assessment"
+      "Individual rather than group training",
+      "Use of a trained exercise leader",
+      "Age over 80 years",
+      "Recent hospital discharge"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Exercise alone has not reduced falls in people recently discharged from hospital, and one home program increased them. An intervention targeting the risk factors found on assessment is the supported plan.**\n\n**A. Individually prescribed home exercise program three times weekly.** One home-based exercise program significantly increased falls by 43% in people recently discharged from hospital. It would suit a community-dwelling person with no recent admission.\n**B. Vision assessment with treatment of deficits found.** A trial that assessed vision and gave vision-related treatment raised the fall rate by about 50%. Vision measures help when targeted, such as expedited cataract surgery or single-lens distance glasses for regular multifocal wearers.\n**C. Progressive group balance training for three hours weekly.** Programs with high balance challenge and at least three hours weekly reduce falls in community-dwelling older people. This was not shown for people recently discharged from hospital, who are the group at issue here.\n**D. Multifactorial intervention targeting risks found on assessment.** Multifactorial interventions have prevented falls in community, hospital and residential settings. Exercise in these frailer patients may need to be part of such a package or supplemented with education.\n\nTrap: Individually prescribed home exercise program three times weekly is tempting because exercise is the best-supported single strategy, but in a person recently discharged from hospital it has not reduced falls and one home program increased them.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639",
+    "explanation": "**Exercise alone has not reduced falls in older people recently discharged from hospital. One home exercise program in this population increased falls.**\n\n**A. Individual rather than group training.** Individual and group programs can both reduce falls in older people living in the community. Choosing individual sessions does not explain the concern here.\n**B. Use of a trained exercise leader.** Programs led by a trained exercise leader as well as by a health professional have reduced falls. The proposed instructor is not the limiting feature.\n**C. Age over 80 years.** Even the oldest community groups have benefited from exercise. Age alone does not account for the different results after hospitalization.\n**D. Recent hospital discharge.** She came home only 10 days ago. In recently discharged older adults, exercise alone has not reduced falls, and one home program increased them.\n\nTrap: Age over 80 years is tempting, but exercise can prevent falls even at advanced ages. The important distinction is how recently she left hospital.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639.",
     "ref": "Hazzard 8e, Ch. 43, pp. 638–639",
     "images": [],
     "topic": 4,
@@ -739819,43 +739825,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 43, pp. 638–639",
+      "locator": "Hazzard 8e, Ch. 43, pp. 638–639",
       "outcome": "VERIFIED",
-      "release": "v930"
+      "release": "v943",
+      "changedAt": "2026-12-20T19:08:31+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Individually prescribed home exercise program three times weekly.** One home-based exercise program significantly increased falls by 43% in people recently discharged from hospital. It would suit a community-dwelling person with no recent admission."
+          "body": ". Individual rather than group training.** Individual and group programs can both reduce falls in older people living in the community. Choosing individual sessions does not explain the concern here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vision assessment with treatment of deficits found.** A trial that assessed vision and gave vision-related treatment raised the fall rate by about 50%. Vision measures help when targeted, such as expedited cataract surgery or single-lens distance glasses for regular multifocal wearers."
+          "body": ". Use of a trained exercise leader.** Programs led by a trained exercise leader as well as by a health professional have reduced falls. The proposed instructor is not the limiting feature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progressive group balance training for three hours weekly.** Programs with high balance challenge and at least three hours weekly reduce falls in community-dwelling older people. This was not shown for people recently discharged from hospital, who are the group at issue here."
+          "body": ". Age over 80 years.** Even the oldest community groups have benefited from exercise. Age alone does not account for the different results after hospitalization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multifactorial intervention targeting risks found on assessment.** Multifactorial interventions have prevented falls in community, hospital and residential settings. Exercise in these frailer patients may need to be part of such a package or supplemented with education."
+          "body": ". Recent hospital discharge.** She came home only 10 days ago. In recently discharged older adults, exercise alone has not reduced falls, and one home program increased them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exercise alone has not reduced falls in people recently discharged from hospital, and one home program increased them. An intervention targeting the risk factors found on assessment is the supported plan.**\n"
+        "text": "**Exercise alone has not reduced falls in older people recently discharged from hospital. One home exercise program in this population increased falls.**\n"
       },
       {
         "options": [
@@ -739878,9 +739886,10 @@
         ]
       },
       {
-        "text": "\nTrap: Individually prescribed home exercise program three times weekly is tempting because exercise is the best-supported single strategy, but in a person recently discharged from hospital it has not reduced falls and one home program increased them.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639"
+        "text": "\nTrap: Age over 80 years is tempting, but exercise can prevent falls even at advanced ages. The important distinction is how recently she left hospital.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-04e8f1b99aedca7c9b65aee2",
@@ -749920,7 +749929,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An older, stiffer ventricle relies on atrial contraction to fill. When symptoms persist after atrial fibrillation despite euvolemia and a controlled ventricular rate, restoring sinus rhythm is the next step.**\n\n**A. Increase the bisoprolol dose.** Her rate is already controlled at rest and after walking, so further slowing would not return the lost atrial contribution; this would suit a persistently fast ventricular rate.\n**B. Increase the furosemide dose.** She is already euvolemic, so more diuretic does not address the loss of atrial filling; a higher dose would fit persistent congestion.\n**C. Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction, which can supply a large share of ventricular filling in older people, is the remaining target.\n**D. Arrange atrioventricular node ablation and pacing.** This controls the ventricular rate while the atria continue to fibrillate, and her rate is already controlled; it would be considered for a fast rate that drug therapy could not control.\n\nTrap: Increase the bisoprolol dose is tempting because rate control is the familiar response to atrial fibrillation, but her ventricular rate is already controlled both at rest and on walking.\n\nReference · Hazzard 8e, Ch. 76, pp. 1168–1169",
+    "explanation": "**An older, stiffer ventricle relies on atrial contraction to fill. When symptoms persist after atrial fibrillation despite euvolemia and a controlled ventricular rate, restoring sinus rhythm is the next step.**\n\n**A. Increase the bisoprolol dose.** Her rate is already controlled at rest and after walking, so further slowing would not return the lost atrial contribution; this would suit a persistently fast ventricular rate.\n**B. Increase the furosemide dose.** She is already euvolemic, so more diuretic does not address the loss of atrial filling; a higher dose would fit persistent congestion.\n**C. Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction, which can supply a large share of ventricular filling in older people, is the remaining target.\n**D. Arrange atrioventricular node ablation and pacing.** This controls the ventricular rate while the atria continue to fibrillate, and her rate is already controlled; it would be considered for a fast rate that drug therapy could not control.\n\nTrap: Increase the bisoprolol dose is tempting because rate control is the familiar response to atrial fibrillation, but her ventricular rate is already controlled both at rest and on walking.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201.",
     "ref": "Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201",
     "images": [],
     "topic": 18,
@@ -749989,7 +749998,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increase the bisoprolol dose is tempting because rate control is the familiar response to atrial fibrillation, but her ventricular rate is already controlled both at rest and on walking.\n\nReference · Hazzard 8e, Ch. 76, pp. 1168–1169"
+        "text": "\nTrap: Increase the bisoprolol dose is tempting because rate control is the familiar response to atrial fibrillation, but her ventricular rate is already controlled both at rest and on walking.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201."
       }
     ]
   },
@@ -752234,7 +752243,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Atrial fibrillation with rheumatic mitral valve narrowing and an enlarged left atrium calls for warfarin. The newer oral anticoagulants are offered as an alternative in nonvalvular atrial fibrillation.**\n\n**A. Warfarin.** Her atrial fibrillation, rheumatic mitral disease and enlarged left atrium support anticoagulation to an international normalized ratio (INR) of 2 to 3. This justifies the blood tests despite her dislike of them.\n**B. Apixaban.** It may replace warfarin in nonvalvular atrial fibrillation, but her rhythm disorder accompanies rheumatic mitral narrowing. It would be a reasonable choice if her mitral valve were normal.\n**C. Warfarin plus aspirin.** Her findings call for warfarin, but nothing in her history gives a separate reason for aspirin. Adding it would be justified with known coronary heart disease, particularly a recent myocardial infarction.\n**D. No antithrombotic therapy.** Antithrombotic benefit is unproven in left ventricular systolic dysfunction without atrial fibrillation, rheumatic mitral valve disease or prior embolism. She has atrial fibrillation and rheumatic mitral disease, so anticoagulation is indicated.\n\nTrap: Apixaban is tempting because she dislikes blood tests, but her atrial fibrillation accompanies rheumatic mitral valve narrowing.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
+    "explanation": "**Atrial fibrillation with rheumatic mitral valve narrowing and an enlarged left atrium calls for warfarin. The newer oral anticoagulants are offered as an alternative in nonvalvular atrial fibrillation.**\n\n**A. Warfarin.** Her atrial fibrillation, rheumatic mitral disease and enlarged left atrium support anticoagulation to an international normalized ratio (INR) of 2 to 3. This justifies the blood tests despite her dislike of them.\n**B. Apixaban.** It may replace warfarin in nonvalvular atrial fibrillation, but her rhythm disorder accompanies rheumatic mitral narrowing. It would be a reasonable choice if her mitral valve were normal.\n**C. Warfarin plus aspirin.** Warfarin addresses her risk of embolism from atrial fibrillation with rheumatic mitral stenosis. A recent myocardial infarction would be a separate reason to consider aspirin, but no such indication is given here.\n**D. No antithrombotic therapy.** Antithrombotic benefit is unproven in left ventricular systolic dysfunction without atrial fibrillation, rheumatic mitral valve disease or prior embolism. She has atrial fibrillation and rheumatic mitral disease, so anticoagulation is indicated.\n\nTrap: Apixaban is tempting because she dislikes blood tests, but her atrial fibrillation accompanies rheumatic mitral valve narrowing.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184",
     "images": [],
     "topic": 18,
@@ -752267,7 +752276,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Warfarin plus aspirin.** Her findings call for warfarin, but nothing in her history gives a separate reason for aspirin. Adding it would be justified with known coronary heart disease, particularly a recent myocardial infarction."
+          "body": ". Warfarin plus aspirin.** Warfarin addresses her risk of embolism from atrial fibrillation with rheumatic mitral stenosis. A recent myocardial infarction would be a separate reason to consider aspirin, but no such indication is given here."
         }
       ],
       [
@@ -755349,8 +755358,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**New orthopnea during a saline infusion in an older patient with heart failure signals iatrogenic volume overload: stop the fluid and remove the excess, despite the low urine output.**\n\n**A. Stop the saline and give furosemide.** Orthopnea after intravenous fluid points to postoperative volume overload, so the infusion should end and the excess be removed. Electrolytes and blood pressure need close watch, because older patients are prone to diuretic-induced disturbances and to harm from overdiuresis.\n**B. Give a 500 mL bolus and continue the saline.** With impaired ventricular filling, even a small added volume can raise ventricular pressure abruptly and worsen her congestion. Fluid replacement would suit volume contraction from poor intake without signs of congestion.\n**C. Continue the saline and recheck creatinine tomorrow.** Waiting for another result lets the infusion add to the volume that is now causing her orthopnea. This could be reasonable if she were free of congestion, her kidney function were recovering and she still could not drink enough.\n**D. Stop the saline and encourage oral fluids.** Ending the infusion is appropriate, but encouraging her to drink adds fluid and does not remove the excess already causing congestion. This would fit a patient without orthopnea who no longer needs intravenous fluid.\n\nTrap: Give a 500 mL bolus and continue the saline is tempting because urine output has fallen and creatinine has risen, but her new orthopnea shows that added volume is already poorly tolerated.\n\nReference · Hazzard 8e, Ch. 76, pp. 1170, 1172, 1173",
-    "ref": "Hazzard 8e, Ch. 76, pp. 1170, 1172, 1173",
+    "explanation": "**New orthopnea during a saline infusion in an older patient with heart failure signals iatrogenic volume overload: stop the fluid and remove the excess, despite the low urine output.**\n\n**A. Stop the saline and give furosemide.** A diuretic relieves pulmonary congestion in heart failure with preserved ejection fraction, the likely cause of her new orthopnea. With her creatinine already rising, excessive diuresis could cause hypotension and worsen prerenal azotemia.\n**B. Give a 500 mL bolus and continue the saline.** With impaired ventricular filling, even a small added volume can raise ventricular pressure abruptly and worsen her congestion. Fluid replacement would suit volume contraction from poor intake without signs of congestion.\n**C. Continue the saline and recheck creatinine tomorrow.** Waiting for another result lets the infusion add to the volume that is now causing her orthopnea. This could be reasonable if she were free of congestion, her kidney function were recovering and she still could not drink enough.\n**D. Stop the saline and encourage oral fluids.** Ending the infusion is appropriate, but encouraging her to drink adds fluid and does not remove the excess already causing congestion. This would fit a patient without orthopnea who no longer needs intravenous fluid.\n\nTrap: Give a 500 mL bolus and continue the saline is tempting because urine output has fallen and creatinine has risen, but her new orthopnea shows that added volume is already poorly tolerated.\n\nReference · Hazzard 8e, Ch. 76, pp. 1170, 1172–1173, 1186.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1170, 1172–1173, 1186",
     "images": [],
     "topic": 18,
     "law": false,
@@ -755368,7 +755377,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop the saline and give furosemide.** Orthopnea after intravenous fluid points to postoperative volume overload, so the infusion should end and the excess be removed. Electrolytes and blood pressure need close watch, because older patients are prone to diuretic-induced disturbances and to harm from overdiuresis."
+          "body": ". Stop the saline and give furosemide.** A diuretic relieves pulmonary congestion in heart failure with preserved ejection fraction, the likely cause of her new orthopnea. With her creatinine already rising, excessive diuresis could cause hypotension and worsen prerenal azotemia."
         }
       ],
       [
@@ -755418,7 +755427,7 @@
         ]
       },
       {
-        "text": "\nTrap: Give a 500 mL bolus and continue the saline is tempting because urine output has fallen and creatinine has risen, but her new orthopnea shows that added volume is already poorly tolerated.\n\nReference · Hazzard 8e, Ch. 76, pp. 1170, 1172, 1173"
+        "text": "\nTrap: Give a 500 mL bolus and continue the saline is tempting because urine output has fallen and creatinine has risen, but her new orthopnea shows that added volume is already poorly tolerated.\n\nReference · Hazzard 8e, Ch. 76, pp. 1170, 1172–1173, 1186."
       }
     ]
   },
@@ -755527,7 +755536,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Prior endocarditis is a high-risk condition, and a dental procedure that manipulates gingival tissue warrants prophylaxis; without allergy, the standard oral regimen is amoxicillin 2 g 1 hour before.**\n\n**A. Azithromycin 500 mg orally 1 hour before.** Azithromycin 500 mg orally 1 hour before is a regimen for penicillin allergy. He has no drug allergies, so the standard amoxicillin regimen applies.\n**B. Amoxicillin 2 g orally 1 hour before.** His previous endocarditis places him in the high-risk group, and subgingival scaling manipulates gingival tissue. Amoxicillin 2 g orally 1 hour before the procedure is the standard oral regimen.\n**C. Clindamycin 600 mg orally 1 hour before.** Clindamycin prophylaxis has been associated with fatal and nonfatal adverse reactions with Clostridioides difficile infection. It is now recommended against for prophylaxis.\n**D. No antibiotic prophylaxis.** Prior endocarditis remains a high-risk condition for which prophylaxis is advised before dental procedures, even after cure. Prophylaxis is not advised for other lesions, so withholding it would fit valve disease without previous endocarditis.\n\nTrap: No antibiotic prophylaxis is tempting because the endocarditis was cured, but prior endocarditis stays a high-risk condition for which prophylaxis is advised.\n\nReference · Harrison 22e, Ch. 133, p. 1048.",
+    "explanation": "**Prior endocarditis is a high-risk condition, and a dental procedure that manipulates gingival tissue warrants prophylaxis; without allergy, the standard oral regimen is amoxicillin 2 g 1 hour before.**\n\n**A. Azithromycin 500 mg orally 1 hour before.** Azithromycin 500 mg orally 1 hour before is a regimen for penicillin allergy. He has no drug allergies, so the standard amoxicillin regimen applies.\n**B. Amoxicillin 2 g orally 1 hour before.** His previous endocarditis places him in the high-risk group, and subgingival scaling manipulates gingival tissue. Amoxicillin 2 g orally 1 hour before the procedure is the standard oral regimen.\n**C. Clindamycin 600 mg orally 1 hour before.** Clindamycin prophylaxis has been associated with fatal and nonfatal adverse reactions with Clostridioides difficile infection. It is now recommended against for prophylaxis.\n**D. No antibiotic prophylaxis.** Previous endocarditis is itself a high-risk condition, even with a native valve. Omitting prophylaxis would fit isolated native valve disease without prior endocarditis or another high-risk condition.\n\nTrap: No antibiotic prophylaxis is tempting because the endocarditis was cured, but prior endocarditis stays a high-risk condition for which prophylaxis is advised.\n\nReference · Harrison 22e, Ch. 133, p. 1048.",
     "ref": "Harrison 22e, Ch. 133, p. 1048",
     "images": [],
     "topic": 27,
@@ -755567,7 +755576,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No antibiotic prophylaxis.** Prior endocarditis remains a high-risk condition for which prophylaxis is advised before dental procedures, even after cure. Prophylaxis is not advised for other lesions, so withholding it would fit valve disease without previous endocarditis."
+          "body": ". No antibiotic prophylaxis.** Previous endocarditis is itself a high-risk condition, even with a native valve. Omitting prophylaxis would fit isolated native valve disease without prior endocarditis or another high-risk condition."
         }
       ]
     ],
@@ -758020,7 +758029,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Laboratory testing is indicated when herpes zoster must be differentiated from herpes simplex, particularly in an immunocompromised host; polymerase chain reaction (PCR) is preferred, and crusts are acceptable when vesicle fluid is lacking.**\n\n**A. PCR of vesicle fluid.** Vesicle fluid is the best specimen, but no vesicles remain on this patient. It would be right if intact vesicles were still present.\n**B. Clinical diagnosis without testing.** Zoster is easily diagnosed when an older adult has a typical dermatomal vesicular rash and pain. Here a previous herpes simplex history and chemotherapy make differentiation necessary, so testing is needed.\n**C. PCR of lesion crusts.** Lacking vesicle fluid, crusts are an acceptable specimen, and PCR is preferred because it is highly sensitive and specific.\n**D. PCR of cerebrospinal fluid.** Testing may be needed for suspected organ involvement, but this patient has no such sign and crusts can be sampled. It would be right if organ involvement were suspected.\n\nTrap: PCR of vesicle fluid is tempting, but vesicle fluid is the best specimen only while vesicles remain, and every lesion here has crusted.\n\nReference · Hazzard 8e, Ch. 107, p. 1727.",
+    "explanation": "**Laboratory testing is indicated when herpes zoster must be differentiated from herpes simplex, particularly in an immunocompromised host; polymerase chain reaction (PCR) is preferred, and crusts are acceptable when vesicle fluid is lacking.**\n\n**A. PCR of vesicle fluid.** Vesicle fluid is the best specimen, but no vesicles remain on this patient. It would be right if intact vesicles were still present.\n**B. Clinical diagnosis without testing.** Zoster is easily diagnosed when an older adult has a typical dermatomal vesicular rash and pain. Here a previous herpes simplex history and chemotherapy make differentiation necessary, so testing is needed.\n**C. PCR of lesion crusts.** Lacking vesicle fluid, crusts are an acceptable specimen, and PCR is preferred because it is highly sensitive and specific.\n**D. PCR of cerebrospinal fluid.** Cerebrospinal fluid is among the specimens that can be tested when vesicle fluid is unavailable. Here the question concerns a rash with accessible crusts, which can be sampled directly.\n\nTrap: PCR of vesicle fluid is tempting, but vesicle fluid is the best specimen only while vesicles remain, and every lesion here has crusted.\n\nReference · Hazzard 8e, Ch. 107, p. 1727.",
     "ref": "Hazzard 8e, Ch. 107, p. 1727",
     "images": [],
     "topic": 27,
@@ -758060,7 +758069,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PCR of cerebrospinal fluid.** Testing may be needed for suspected organ involvement, but this patient has no such sign and crusts can be sampled. It would be right if organ involvement were suspected."
+          "body": ". PCR of cerebrospinal fluid.** Cerebrospinal fluid is among the specimens that can be tested when vesicle fluid is unavailable. Here the question concerns a rash with accessible crusts, which can be sampled directly."
         }
       ]
     ],
@@ -758643,7 +758652,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rheumatic immune-related adverse events of immune checkpoint inhibitors are most commonly treated with corticosteroids. Management should be transdisciplinary, together with oncology.**\n\n**A. Methotrexate.** Methotrexate is among the immunosuppressive medications preferred only when a rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right if his arthritis had not responded to them.\n**B. Prednisone.** Prednisone is a corticosteroid, the treatment most commonly used for rheumatic immune-related adverse events, and his arthritis began after he started an anti-PD-1 antibody, which is an immune checkpoint inhibitor.\n**C. Hydroxychloroquine.** Hydroxychloroquine is likewise preferred only if the rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right after corticosteroids have failed.\n**D. Tocilizumab.** Tocilizumab, an interleukin-6 receptor (IL-6R) inhibitor, is an anti-interleukin-6 treatment preferred only if corticosteroids fail; it would be right in that case.\n\nTrap: Methotrexate is the nearest miss because it is listed among preferred treatments, but it is used only if the arthritis is unresponsive to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628.",
+    "explanation": "**Rheumatic immune-related adverse events of immune checkpoint inhibitors are most commonly treated with corticosteroids. Management should be transdisciplinary, together with oncology.**\n\n**A. Methotrexate.** Methotrexate is an option for checkpoint inhibitor arthritis that does not respond to corticosteroids. His arthritis has not yet had a corticosteroid trial.\n**B. Prednisone.** Prednisone is a corticosteroid, the treatment most commonly used for rheumatic immune-related adverse events, and his arthritis began after he started an anti-PD-1 antibody, which is an immune checkpoint inhibitor.\n**C. Hydroxychloroquine.** Hydroxychloroquine is one of the options after an inadequate corticosteroid response. His hand symptoms are untreated, so that escalation is premature.\n**D. Tocilizumab.** Interleukin-6 blockade is an escalation option when corticosteroids fail. He is presenting for initial treatment of the arthritis.\n\nTrap: Methotrexate is tempting for inflammatory arthritis, but here it would be considered after an inadequate response to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628.",
     "ref": "Hazzard 8e, Ch. 101, pp. 1627–1628",
     "images": [],
     "topic": 54,
@@ -758662,7 +758671,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Methotrexate.** Methotrexate is among the immunosuppressive medications preferred only when a rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right if his arthritis had not responded to them."
+          "body": ". Methotrexate.** Methotrexate is an option for checkpoint inhibitor arthritis that does not respond to corticosteroids. His arthritis has not yet had a corticosteroid trial."
         }
       ],
       [
@@ -758676,14 +758685,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hydroxychloroquine.** Hydroxychloroquine is likewise preferred only if the rheumatic immune-related adverse event is unresponsive to corticosteroids; it would be right after corticosteroids have failed."
+          "body": ". Hydroxychloroquine.** Hydroxychloroquine is one of the options after an inadequate corticosteroid response. His hand symptoms are untreated, so that escalation is premature."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tocilizumab.** Tocilizumab, an interleukin-6 receptor (IL-6R) inhibitor, is an anti-interleukin-6 treatment preferred only if corticosteroids fail; it would be right in that case."
+          "body": ". Tocilizumab.** Interleukin-6 blockade is an escalation option when corticosteroids fail. He is presenting for initial treatment of the arthritis."
         }
       ]
     ],
@@ -758712,7 +758721,7 @@
         ]
       },
       {
-        "text": "\nTrap: Methotrexate is the nearest miss because it is listed among preferred treatments, but it is used only if the arthritis is unresponsive to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628."
+        "text": "\nTrap: Methotrexate is tempting for inflammatory arthritis, but here it would be considered after an inadequate response to corticosteroids.\n\nReference · Hazzard 8e, Ch. 101, pp. 1627–1628."
       }
     ]
   },

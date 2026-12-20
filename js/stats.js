@@ -44,7 +44,7 @@ window.HazzardStats=(()=>{
     return members?pool.filter(q=>members.has(q.id)):[];
   }
   // Every official question that can be practised: the past-exam pool of the exam-track lines in Progress.
-  const officialAvailable=m=>m.all.filter(q=>q.kind==='past'&&!M().excluded(q.id)&&m.eligible(q));
+  const officialAvailable=m=>m.all.filter(q=>q.kind==='past'&&m.eligible(q));
   // The one pool every topic and chapter count and ranking uses (Chapters, a chapter's exam line, Weak spots,
   // Today's weak draw): subspecialty past papers unless the source pills add Practice questions or Basic track is chosen,
   // which counts the basic-track papers instead of the subspecialty ones (never mixed).
@@ -57,7 +57,7 @@ window.HazzardStats=(()=>{
   function rankingPool(m,choice=poolChoice()){
     const key=choice.kind+':'+choice.track,kept=pools.get(m);
     if(kept?.key===key)return kept.list;
-    const list=m.all.filter(q=>m.eligible(q)&&!M().excluded(q.id)&&
+    const list=m.all.filter(q=>m.eligible(q)&&
       (q.kind==='past'?choice.kind!=='practice'&&q.t.endsWith('-Basic')===(choice.track==='Basic'):choice.kind!=='past'));
     pools.set(m,{key,list});
     return list;
@@ -84,7 +84,7 @@ window.HazzardStats=(()=>{
   function model(data,s=snapshot()){
     const changes=new Map();for(const c of data.changes){const id=M().currentId(c.id),at=Date.parse(c.changedAt);changes.set(id,Math.max(changes.get(id)||0,at));}
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
-    const eligible=q=>!q.retired&&!M().retired(q.id)&&!s.bad.value?.[q.id]?.bad&&!(q.kind!=='past'&&!s.settings.value?.includeStandout&&M().standoutHidden(q.id));
+    const eligible=M().servable({flags:s.bad.value||{}});
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
     // Wording gates which choice may be shown, not the outcome logged on the first try.
     // A revision timestamp matters only for a legacy record without a first grade.
@@ -159,7 +159,7 @@ window.HazzardStats=(()=>{
   // Count past-exam and practice questions answered at least once,
   // and today's answers split into new and reviews.
   function progressCounts(m){
-    const coverage=officialCoverage(m),pool=m.all.filter(q=>q.kind==='practice'&&!M().excluded(q.id)&&m.eligible(q));
+    const coverage=officialCoverage(m),pool=m.all.filter(q=>q.kind==='practice'&&m.eligible(q));
     let today=null;try{today=M().answeredToday();}catch{}
     return {coverage,past:m.measure(coverage.available),practice:m.measure(pool),today};
   }
