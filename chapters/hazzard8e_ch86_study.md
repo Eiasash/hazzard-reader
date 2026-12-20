@@ -73,7 +73,7 @@ Treatment is supportive, focusing on hydration and symptom control. Screen and v
 
 ### Hepatitis B
 
-Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA) virus infecting over 350 million people worldwide. Acute HBV is uncommon in older adults. However, **chronicity risk increases with older age** at acquisition, possibly from declining cellular immunity. Chronic HBV progressively elevates HCC risk with advancing age, while serology guides diagnosis (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
+Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA) virus chronically infecting over 350 million people worldwide. Acute HBV is uncommon in older adults. However, **chronicity risk increases with older age** at acquisition, possibly from declining cellular immunity. Chronic HBV progressively elevates HCC risk with advancing age, while serology guides diagnosis (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
 
 **Hepatitis B serologic markers and their clinical interpretation**
 
@@ -92,7 +92,7 @@ Because vaccine seroconversion declines with age, older adults may require an **
 
 ### Hepatitis C
 
-**Hepatitis C virus (HCV)** is a blood-borne RNA virus infecting roughly 71 million people globally. Among infected patients, 50% to 80% develop chronic infection. Screen older adults for HCV, especially those with past intravenous or intranasal drug use or blood products received before 1992. Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
+**Hepatitis C virus (HCV)** is a blood-borne RNA virus chronically infecting an estimated 71 million people globally. Among infected patients, 50% to 80% develop chronic infection. Screen older adults for HCV, especially those with past intravenous or intranasal drug use or blood products received before 1992. Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
 
 Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high despite negative antibody (<a href="?chapter=86#book-table-86-4">Table 86-4</a>). Oral **direct-acting antivirals (DAAs)** eradicate HCV in over 90% of patients, often in 8 weeks. Cirrhosis blunts this response, and drug interactions require careful review. Crucially, HCV cure in established cirrhosis lowers but does not eliminate HCC risk, so surveillance must continue.
 
@@ -234,7 +234,7 @@ For acute cholecystitis, **transabdominal ultrasound** is first-line, detecting 
 
 Asymptomatic gallstones need no treatment because their natural history is benign. Treat acute cholecystitis promptly with intravenous (IV) fluids, antibiotics, analgesia, and source control. For fit candidates, **early same-admission laparoscopic cholecystectomy** outperforms delayed surgery. Compared with open surgery, laparoscopy offers less pain, shorter stays, and lower cost; its complications often involve biliary trauma.
 
-General anesthesia is unsafe in frail, cardiopulmonary-unstable patients. Examples include a bedbound 92-year-old with advanced dementia developing atrial fibrillation and pulmonary congestion despite IV fluids and antibiotics. **Percutaneous cholecystostomy (gallbladder drainage)** provides nonoperative source control, including in acalculous cholecystitis, as a bridge or definitive therapy. For patients declining surgery, ursodiol dissolves cholesterol stones only, with at least 50% recurrence.
+General anesthesia is unsafe in frail, cardiopulmonary-unstable patients. Examples include a bedbound 92-year-old with advanced dementia developing atrial fibrillation and pulmonary congestion despite IV fluids and antibiotics. **Percutaneous cholecystostomy (gallbladder drainage)** provides nonoperative source control, including in acalculous cholecystitis in select cases, as a bridge or often definitive therapy. For patients declining surgery, ursodiol dissolves cholesterol stones only, with at least 50% recurrence.
 
 **Algorithm — diagnosing and managing acute biliary disease in older adults (p. 1345)**
 
