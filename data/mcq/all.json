@@ -97240,7 +97240,7 @@
     "retiredReason": "The key combines two solutions to two explicit clues. Both medication review and help with meals have dedicated cases."
   },
   {
-    "id": "mcq-db0d77e3eba4ee45af9ed027",
+    "id": "mcq-db0d77e3eba4ee45af9ed027", "retired": true,
     "sourceIndex": 1191,
     "kind": "practice",
     "q": "An 81-year-old with malnutrition, heart failure and chronic obstructive pulmonary disease has a daily fluid limit that leaves 250 mL for oral supplements. Which daily serving meets the minimum energy and protein goals for oral supplementation within that allowance?",
