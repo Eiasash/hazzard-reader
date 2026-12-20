@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v923",
+      "version": "v924",
       "date": "2026-12-20",
       "changes": [
         "Correct study pages, tables, key numbers, memory aids, and flashcards across Chapters 77, 81, 87, 97, and 106 against Hazzard 8e and current guidelines."
+      ]
+    },
+    {
+      "version": "v923",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 8 clinical geriatric practice questions across nursing home care, pressure injuries, back pain, and sleep apnea"
       ]
     },
     {
