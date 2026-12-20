@@ -248910,6 +248910,18 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/9s/sentence/68e1809dc19879502432@68e1809dc19879502432d7b7696c8b2707d74c82f02c94fcbc8f438a8966edc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 144",
+      "firstSix": "TABLE 9-8 CAUSES OF BELL PALSY",
+      "sha256": "289d9ec41b467d072ccd17d5819ad737cfb1f1c0baa15fda58e0c98ec26bb469"
+    },
+    "study/9s/sentence/8811fa640f1a2d2c7946@8811fa640f1a2d2c79469f4fc6dd43aad5afc92a6e4878fd3c422f0319cfbcfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 134",
+      "firstSix": "This can also be seen in",
+      "sha256": "2bd6fd2fb16f25a02f949eaba5454346af047090ad7684a8219771ed47c2fa25"
     }
   },
   "corrections": {
@@ -255354,8 +255366,8 @@
       "change": "f316330ad67402883376de7f0fd2d46d0f95cdc0270f30590d303f521164f563"
     },
     "study/9s": {
-      "issue": "r4-guide#149",
-      "change": "52647bb659fde8db143c9ae88b59401cb18ada9c19bd07a8191f83fbfb2e338b"
+      "issue": "hazzard-study#ch9",
+      "change": "9b89773034126cfb4078b3616ddb6c891d646e921466e8b8bec24bebfa500360"
     },
     "study/72s": {
       "issue": "r4-guide#64",
