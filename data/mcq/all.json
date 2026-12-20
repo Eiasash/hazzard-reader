@@ -690909,5 +690909,1696 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-1dba30decb8dea9379fe69cf",
+    "sourceIndex": 42234,
+    "kind": "practice",
+    "q": "A 72-year-old woman with memory decline presents after two generalized seizures. Brain magnetic resonance imaging shows age-expected parenchyma, and levetiracetam is started. Her symptoms evolved over six weeks with behavioral shifts, and antibody testing confirms autoimmune encephalitis. Which additional management is most appropriate?",
+    "o": [
+      "Add another antiseizure drug and check levels",
+      "Track cognitive progression and bone mineral density",
+      "Start immunosuppression and search for malignancy",
+      "Start antimicrobial therapy and image cardiac valves"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In addition to antiseizure therapy, autoimmune or paraneoplastic encephalitis requires immunosuppressive medication alongside identification and treatment of any underlying malignancy.**\n\n**A. Add another antiseizure drug and check levels.** Suitable older-adult antiseizure agents such as levetiracetam are selected to minimize drug interactions and side effects, with organ function affecting serum levels. Because levetiracetam was just started and the cause is autoimmune encephalitis, escalating antiseizure therapy alone misses disease-directed treatment.\n**B. Track cognitive progression and bone mineral density.** Comorbid epilepsy in Alzheimer disease is associated with faster cognitive decline, and antiseizure therapy carries risks of cognitive dysfunction and reduced bone mineral density. That longitudinal plan fits chronic neurodegenerative epilepsy rather than acute antibody-confirmed encephalitis.\n**C. Start immunosuppression and search for malignancy.** Encephalitis caused by autoimmune or paraneoplastic disease commonly presents with subacute cognitive or behavioral changes and seizures requiring direct antibody testing for diagnosis. Alongside antiseizure drugs, treatment requires immunosuppressive drugs as well as identification and treatment of underlying malignancy.\n**D. Start antimicrobial therapy and image cardiac valves.** Infective endocarditis in older adults with valvular heart disease can cause septic emboli or cerebral abscesses presenting with seizures. Normal brain parenchyma and confirmed autoimmune antibodies make infective endocarditis unlikely here.\n\nTrap: Tracking cognitive progression and bone mineral density fits chronic epilepsy complicating Alzheimer disease, but subacute behavioral changes over six weeks with confirmed autoimmune encephalitis require immunosuppressive therapy and malignancy evaluation.\n\nReference · Hazzard 8e, Ch. 63, p. 994.",
+    "explanationParts": [
+      {
+        "text": "**In addition to antiseizure therapy, autoimmune or paraneoplastic encephalitis requires immunosuppressive medication alongside identification and treatment of any underlying malignancy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tracking cognitive progression and bone mineral density fits chronic epilepsy complicating Alzheimer disease, but subacute behavioral changes over six weeks with confirmed autoimmune encephalitis require immunosuppressive therapy and malignancy evaluation.\n\nReference · Hazzard 8e, Ch. 63, p. 994."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add another antiseizure drug and check levels.** Suitable older-adult antiseizure agents such as levetiracetam are selected to minimize drug interactions and side effects, with organ function affecting serum levels. Because levetiracetam was just started and the cause is autoimmune encephalitis, escalating antiseizure therapy alone misses disease-directed treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Track cognitive progression and bone mineral density.** Comorbid epilepsy in Alzheimer disease is associated with faster cognitive decline, and antiseizure therapy carries risks of cognitive dysfunction and reduced bone mineral density. That longitudinal plan fits chronic neurodegenerative epilepsy rather than acute antibody-confirmed encephalitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start immunosuppression and search for malignancy.** Encephalitis caused by autoimmune or paraneoplastic disease commonly presents with subacute cognitive or behavioral changes and seizures requiring direct antibody testing for diagnosis. Alongside antiseizure drugs, treatment requires immunosuppressive drugs as well as identification and treatment of underlying malignancy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start antimicrobial therapy and image cardiac valves.** Infective endocarditis in older adults with valvular heart disease can cause septic emboli or cerebral abscesses presenting with seizures. Normal brain parenchyma and confirmed autoimmune antibodies make infective endocarditis unlikely here."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, p. 994",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 994",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2b4cea4e41b7da9545fcddb9",
+    "sourceIndex": 42235,
+    "kind": "practice",
+    "q": "A 71-year-old woman has 2 years of isolated progressive language decline with impaired naming and preserved daily independence. Routine laboratory studies and general neurologic examination are normal. On testing, she forgets portions of longer phrases during repetition and partially paraphrases them. Which clinical priority is most appropriate?",
+    "o": [
+      "Confirm Alzheimer biomarkers for cholinesterase therapy",
+      "Track serial exams for emerging motor syndromes",
+      "Prepare relatives for early behavioral disinhibition",
+      "Counsel family regarding impaired person recognition"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Forgetting portions of longer phrases during repetition with partial paraphrasing characterizes logopenic primary progressive aphasia, which usually reflects underlying Alzheimer disease and warrants biomarker confirmation to guide cholinesterase inhibitor therapy.**\n\n**A. Confirm Alzheimer biomarkers for cholinesterase therapy.** Logopenic primary progressive aphasia causes impaired naming and short-term phonologic memory deficits in which patients forget portions of longer phrases during repetition and partially paraphrase them. Because this syndrome is usually a language presentation of Alzheimer disease, confirming Alzheimer disease with imaging or other biomarkers identifies patients who may respond to cholinesterase inhibitors.\n**B. Track serial exams for emerging motor syndromes.** Careful follow-up for motor features of progressive supranuclear palsy, corticobasal degeneration, or amyotrophic lateral sclerosis is specifically emphasized in nonfluent primary progressive aphasia. That variant features labored, apraxic speech with grammar errors rather than echoic repetition deficits.\n**C. Prepare relatives for early behavioral disinhibition.** Early disinhibition, hyperorality, and compulsions occur most characteristically in semantic primary progressive aphasia because degeneration spreads into right medial frontal and orbitofrontal regions. Behavioral symptoms are typically absent in logopenic primary progressive aphasia because those structures are generally spared.\n**D. Counsel family regarding impaired person recognition.** Difficulty recognizing familiar people and loss of empathy characterize the right-hemispheric semantic variant of primary progressive aphasia. This patient instead displays the phrase-repetition deficit typical of logopenic disease.\n\nTrap: Tracking serial exams for emerging motor syndromes is crucial in nonfluent primary progressive aphasia, but forgetting portions of longer phrases during repetition with partial paraphrasing indicates logopenic aphasia usually driven by Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988.",
+    "explanationParts": [
+      {
+        "text": "**Forgetting portions of longer phrases during repetition with partial paraphrasing characterizes logopenic primary progressive aphasia, which usually reflects underlying Alzheimer disease and warrants biomarker confirmation to guide cholinesterase inhibitor therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tracking serial exams for emerging motor syndromes is crucial in nonfluent primary progressive aphasia, but forgetting portions of longer phrases during repetition with partial paraphrasing indicates logopenic aphasia usually driven by Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Confirm Alzheimer biomarkers for cholinesterase therapy.** Logopenic primary progressive aphasia causes impaired naming and short-term phonologic memory deficits in which patients forget portions of longer phrases during repetition and partially paraphrase them. Because this syndrome is usually a language presentation of Alzheimer disease, confirming Alzheimer disease with imaging or other biomarkers identifies patients who may respond to cholinesterase inhibitors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Track serial exams for emerging motor syndromes.** Careful follow-up for motor features of progressive supranuclear palsy, corticobasal degeneration, or amyotrophic lateral sclerosis is specifically emphasized in nonfluent primary progressive aphasia. That variant features labored, apraxic speech with grammar errors rather than echoic repetition deficits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prepare relatives for early behavioral disinhibition.** Early disinhibition, hyperorality, and compulsions occur most characteristically in semantic primary progressive aphasia because degeneration spreads into right medial frontal and orbitofrontal regions. Behavioral symptoms are typically absent in logopenic primary progressive aphasia because those structures are generally spared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Counsel family regarding impaired person recognition.** Difficulty recognizing familiar people and loss of empathy characterize the right-hemispheric semantic variant of primary progressive aphasia. This patient instead displays the phrase-repetition deficit typical of logopenic disease."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 987–988",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 987–988",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-37057e6c09bd6ce6dbd1ab2f",
+    "sourceIndex": 42236,
+    "kind": "practice",
+    "q": "A 72-year-old manager reports persistent difficulty juggling work projects over a year, though daily output remains intact. Formal memory and executive tests are normal, and behavior is calm. Physical examination, depression screen, and medication reconciliation are normal. What is the most appropriate next step?",
+    "o": [
+      "Repeat cognitive screening annually",
+      "Review medical, mood, and drug contributors",
+      "Refer to a dementia specialist",
+      "Reassure and resume routine primary care"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent self-reported cognitive decline with normal standardized testing represents subjective cognitive decline and warrants annual cognitive screening once reversible contributors are excluded.**\n\n**A. Repeat cognitive screening annually.** Patients with subjective cognitive decline—persistent self-identified decline despite normal standardized cognitive testing—should be screened for cognitive dysfunction annually to detect objective decline.\n**B. Review medical, mood, and drug contributors.** Identifying subjective cognitive decline prompts thorough evaluation of medical, psychological, and medication contributors, which are already normal after her examination, depression screen, and medication reconciliation.\n**C. Refer to a dementia specialist.** Specialist referral is recommended for atypical presentations, functional decline out of proportion to testing, or significant behavioral issues rather than calm, uncomplicated subjective decline.\n**D. Reassure and resume routine primary care.** Normal aging involves mild isolated lapses without progressive risk, whereas subjective cognitive decline carries increased risk of progression to mild cognitive impairment and dementia and merits annual screening.\n\nTrap: Reviewing medical, mood, and drug contributors is the initial priority in subjective cognitive decline, but her physical examination, depression screen, and medication reconciliation are already normal.\n\nReference · Hazzard 8e, Ch. 59, p. 907.",
+    "explanationParts": [
+      {
+        "text": "**Persistent self-reported cognitive decline with normal standardized testing represents subjective cognitive decline and warrants annual cognitive screening once reversible contributors are excluded.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reviewing medical, mood, and drug contributors is the initial priority in subjective cognitive decline, but her physical examination, depression screen, and medication reconciliation are already normal.\n\nReference · Hazzard 8e, Ch. 59, p. 907."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat cognitive screening annually.** Patients with subjective cognitive decline—persistent self-identified decline despite normal standardized cognitive testing—should be screened for cognitive dysfunction annually to detect objective decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Review medical, mood, and drug contributors.** Identifying subjective cognitive decline prompts thorough evaluation of medical, psychological, and medication contributors, which are already normal after her examination, depression screen, and medication reconciliation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer to a dementia specialist.** Specialist referral is recommended for atypical presentations, functional decline out of proportion to testing, or significant behavioral issues rather than calm, uncomplicated subjective decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reassure and resume routine primary care.** Normal aging involves mild isolated lapses without progressive risk, whereas subjective cognitive decline carries increased risk of progression to mild cognitive impairment and dementia and merits annual screening."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 907",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 907",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3b07a6e690d246a43281ffcf",
+    "sourceIndex": 42237,
+    "kind": "practice",
+    "q": "A 75-year-old woman has 6 months of forgetfulness and poor problem solving; her husband confirms she cannot pay bills. Testing shows memory and executive deficits, with normal blood tests and brain imaging. Simultaneously, she developed pervasive sadness, guilt, and hopelessness. What is the best conclusion?",
+    "o": [
+      "Active psychiatric illness precludes a dementia diagnosis",
+      "Clinical features satisfy probable Alzheimer disease dementia",
+      "Clinical features satisfy mild cognitive impairment",
+      "Vascular brain injury precludes probable Alzheimer disease"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Core diagnostic criteria for dementia require that cognitive and functional symptoms are not explained by an active major psychiatric disorder such as depression.**\n\n**A. Active psychiatric illness precludes a dementia diagnosis.** All-cause dementia criteria require that cognitive symptoms are not explained by delirium or a major psychiatric disorder. Depression in older adults can mimic dementia and must be addressed before diagnosing probable Alzheimer disease dementia.\n**B. Clinical features satisfy probable Alzheimer disease dementia.** Probable Alzheimer disease dementia requires insidious multi-domain cognitive decline interfering with usual activities, but only after excluding a major psychiatric disorder or other comorbidity that could substantially affect cognition.\n**C. Clinical features satisfy mild cognitive impairment.** Mild cognitive impairment requires preserved functional independence and also excludes deficits occurring exclusively in the context of a major depressive disorder. This patient cannot pay bills and has active depressive symptoms.\n**D. Vascular brain injury precludes probable Alzheimer disease.** Substantial concomitant cerebrovascular disease—such as a temporally related stroke, multiple or extensive infarcts, or severe white matter hyperintensity burden—precludes probable Alzheimer disease dementia, whereas her brain imaging is normal.\n\nTrap: Clinical features satisfy probable Alzheimer disease dementia fits multi-domain decline with impaired bill payment, but her simultaneous pervasive sadness, guilt, and hopelessness point to an active psychiatric disorder that precludes diagnosing dementia now.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896.",
+    "explanationParts": [
+      {
+        "text": "**Core diagnostic criteria for dementia require that cognitive and functional symptoms are not explained by an active major psychiatric disorder such as depression.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Clinical features satisfy probable Alzheimer disease dementia fits multi-domain decline with impaired bill payment, but her simultaneous pervasive sadness, guilt, and hopelessness point to an active psychiatric disorder that precludes diagnosing dementia now.\n\nReference · Hazzard 8e, Ch. 59, pp. 895–896."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Active psychiatric illness precludes a dementia diagnosis.** All-cause dementia criteria require that cognitive symptoms are not explained by delirium or a major psychiatric disorder. Depression in older adults can mimic dementia and must be addressed before diagnosing probable Alzheimer disease dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Clinical features satisfy probable Alzheimer disease dementia.** Probable Alzheimer disease dementia requires insidious multi-domain cognitive decline interfering with usual activities, but only after excluding a major psychiatric disorder or other comorbidity that could substantially affect cognition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clinical features satisfy mild cognitive impairment.** Mild cognitive impairment requires preserved functional independence and also excludes deficits occurring exclusively in the context of a major depressive disorder. This patient cannot pay bills and has active depressive symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vascular brain injury precludes probable Alzheimer disease.** Substantial concomitant cerebrovascular disease—such as a temporally related stroke, multiple or extensive infarcts, or severe white matter hyperintensity burden—precludes probable Alzheimer disease dementia, whereas her brain imaging is normal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 895–896",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 895–896",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5d1b80fb4917b7ca53928b77",
+    "sourceIndex": 42239,
+    "kind": "practice",
+    "q": "A 74-year-old man with hypertension, hearing loss, and obstructive sleep apnea has eight months of forgetfulness and poor concentration. He hears clearly with hearing aids and feels cheerful, yet stopped his airway pressure device due to painful leaks. What is the most appropriate next step?",
+    "o": [
+      "Arrange audiology review for hearing aid fit",
+      "Contact respiratory therapy for mask options",
+      "Obtain brain imaging and carotid ultrasound",
+      "Administer a structured depression screening tool"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Untreated obstructive sleep apnea causes hypoxia with profound cognitive effects, so difficulties using continuous positive airway pressure should be reported to respiratory therapy for better-fitting mask options.**\n\n**A. Arrange audiology review for hearing aid fit.** Uncorrected hearing loss mimics cognitive dysfunction because patients cannot properly encode spoken information, making hearing aid fit important to verify. Here, he already hears clearly with his hearing aids.\n**B. Contact respiratory therapy for mask options.** In patients with diagnosed obstructive sleep apnea, clinicians should assess regular continuous positive airway pressure use and report tolerance problems to sleep medicine or respiratory therapy to seek alternative mask options. Addressing sleep-apnea hypoxia targets a major reversible driver of his cognitive complaints.\n**C. Obtain brain imaging and carotid ultrasound.** Neuroimaging combined with carotid ultrasound or magnetic resonance angiography is indicated for carotid bruits or sudden cognitive changes. His eight-month gradual decline alongside stopped sleep-apnea treatment does not point to acute cerebrovascular disease.\n**D. Administer a structured depression screening tool.** Older adults with depression often report poor concentration and forgetfulness, warranting mood evaluation with pointed questions or a brief tool such as the Geriatric Depression Scale (GDS). Because he feels cheerful and has untreated obstructive sleep apnea, restoring airway pressure therapy takes priority.\n\nTrap: Arranging audiology review is tempting because hearing loss commonly mimics cognitive decline, but he hears clearly with his hearing aids while untreated obstructive sleep apnea from painful mask leaks directly explains his symptoms.\n\nReference · Hazzard 8e, Ch. 59, p. 905.",
+    "explanationParts": [
+      {
+        "text": "**Untreated obstructive sleep apnea causes hypoxia with profound cognitive effects, so difficulties using continuous positive airway pressure should be reported to respiratory therapy for better-fitting mask options.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arranging audiology review is tempting because hearing loss commonly mimics cognitive decline, but he hears clearly with his hearing aids while untreated obstructive sleep apnea from painful mask leaks directly explains his symptoms.\n\nReference · Hazzard 8e, Ch. 59, p. 905."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange audiology review for hearing aid fit.** Uncorrected hearing loss mimics cognitive dysfunction because patients cannot properly encode spoken information, making hearing aid fit important to verify. Here, he already hears clearly with his hearing aids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Contact respiratory therapy for mask options.** In patients with diagnosed obstructive sleep apnea, clinicians should assess regular continuous positive airway pressure use and report tolerance problems to sleep medicine or respiratory therapy to seek alternative mask options. Addressing sleep-apnea hypoxia targets a major reversible driver of his cognitive complaints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain brain imaging and carotid ultrasound.** Neuroimaging combined with carotid ultrasound or magnetic resonance angiography is indicated for carotid bruits or sudden cognitive changes. His eight-month gradual decline alongside stopped sleep-apnea treatment does not point to acute cerebrovascular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer a structured depression screening tool.** Older adults with depression often report poor concentration and forgetfulness, warranting mood evaluation with pointed questions or a brief tool such as the Geriatric Depression Scale (GDS). Because he feels cheerful and has untreated obstructive sleep apnea, restoring airway pressure therapy takes priority."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 905",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 905",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8ef381af38c3ab4319e24c3c",
+    "sourceIndex": 42243,
+    "kind": "practice",
+    "q": "A 67-year-old man with multiple system atrophy and late executive cognitive decline attends clinic with his wife. He has mild limb stiffness, mild orthostatic lightheadedness, and poor sleep. Lately, his wife hears nocturnal stridor with breathing pauses while he sleeps. Which management step is the highest priority?",
+    "o": [
+      "Start bedtime oral melatonin",
+      "Start positive airway pressure",
+      "Initiate daytime oral midodrine",
+      "Initiate a levodopa trial"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nocturnal stridor and obstructive sleep apnea in multiple system atrophy carry decreased survival and sudden death risk, making positive airway pressure therapy the highest priority.**\n\n**A. Start bedtime oral melatonin.** Bedtime melatonin or low-dose clonazepam may improve rapid eye movement sleep behavior disorder in multiple system atrophy. It does not relieve upper airway obstruction caused by nocturnal stridor and breathing pauses.\n**B. Start positive airway pressure.** Nocturnal stridor and obstructive sleep apnea occur frequently in multiple system atrophy, and stridor is associated with decreased survival and risk of sudden death. Positive airway pressure devices alongside lateral decubitus sleeping are recommended to minimize airway obstruction.\n**C. Initiate daytime oral midodrine.** Midodrine increases sympathetic tone when symptomatic orthostatic hypotension persists despite nonpharmacologic measures such as avoiding heavy meals, elastic stockings, and head-of-bed elevation. Mild orthostatic lightheadedness takes lower priority than life-threatening nocturnal stridor.\n**D. Initiate a levodopa trial.** About one-third of patients with multiple system atrophy respond to levodopa for parkinsonian symptoms in early stages. Mild limb stiffness is less urgent than addressing nocturnal stridor and apneas.\n\nTrap: Starting bedtime oral melatonin treats dream-enacting sleep disturbance in multiple system atrophy, but nocturnal stridor with breathing pauses signals airway obstruction with sudden death risk requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 63, p. 986.",
+    "explanationParts": [
+      {
+        "text": "**Nocturnal stridor and obstructive sleep apnea in multiple system atrophy carry decreased survival and sudden death risk, making positive airway pressure therapy the highest priority.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting bedtime oral melatonin treats dream-enacting sleep disturbance in multiple system atrophy, but nocturnal stridor with breathing pauses signals airway obstruction with sudden death risk requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 63, p. 986."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start bedtime oral melatonin.** Bedtime melatonin or low-dose clonazepam may improve rapid eye movement sleep behavior disorder in multiple system atrophy. It does not relieve upper airway obstruction caused by nocturnal stridor and breathing pauses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start positive airway pressure.** Nocturnal stridor and obstructive sleep apnea occur frequently in multiple system atrophy, and stridor is associated with decreased survival and risk of sudden death. Positive airway pressure devices alongside lateral decubitus sleeping are recommended to minimize airway obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate daytime oral midodrine.** Midodrine increases sympathetic tone when symptomatic orthostatic hypotension persists despite nonpharmacologic measures such as avoiding heavy meals, elastic stockings, and head-of-bed elevation. Mild orthostatic lightheadedness takes lower priority than life-threatening nocturnal stridor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate a levodopa trial.** About one-third of patients with multiple system atrophy respond to levodopa for parkinsonian symptoms in early stages. Mild limb stiffness is less urgent than addressing nocturnal stridor and apneas."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, p. 986",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 986",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d3a534d06f43db35d8c02de1",
+    "sourceIndex": 42246,
+    "kind": "practice",
+    "q": "A 74-year-old man with progressive memory loss, delusions, and ataxia was diagnosed with neurosyphilis. Blood pressure and glucose are at goal, and human immunodeficiency virus testing is negative. He completed penicillin treatment, yet short-term memory and mental status deficits persist. What is the best next step?",
+    "o": [
+      "Initiate penicillin therapy for active neurosyphilis",
+      "Intensify medical therapy for diabetes and hypertension",
+      "Perform formal neuropsychological cognitive evaluation",
+      "Start occupational therapy or cognitive rehabilitation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Evidence for cognitive recovery after penicillin treatment of neurosyphilis is limited, so post-treatment care focuses on occupational therapy or cognitive rehabilitation to maximize remaining cognitive function.**\n\n**A. Initiate penicillin therapy for active neurosyphilis.** Penicillin is the primary antimicrobial therapy when neurosyphilis is initially diagnosed. Because he has already completed penicillin treatment and evidence for cognitive reversal with penicillin is limited, post-treatment rehabilitation is now the priority.\n**B. Intensify medical therapy for diabetes and hypertension.** Treating common systemic risk factors such as diabetes mellitus and hypertension helps prevent deleterious cognitive effects. However, his blood pressure and glucose are already at goal, making further intensification unnecessary.\n**C. Perform formal neuropsychological cognitive evaluation.** Neuropsychological assessment helps characterize uncertain cognitive status to determine whether symptoms warrant concern or further treatment. Here, his neurosyphilis diagnosis and persistent memory and mental status deficits are already established, calling for rehabilitative care.\n**D. Start occupational therapy or cognitive rehabilitation.** Although neurosyphilis is often classified as a reversible dementia, evidence supporting cognitive benefit from penicillin treatment is limited. Following penicillin treatment, palliative care includes occupational therapy or cognitive rehabilitation to help maximize remaining cognitive function.\n\nTrap: Initiate penicillin therapy for active neurosyphilis is tempting for a classically reversible infectious dementia, but he has already completed penicillin treatment and now needs occupational therapy or cognitive rehabilitation for persistent deficits.\n\nReference · Hazzard 8e, Ch. 57, p. 877.",
+    "explanationParts": [
+      {
+        "text": "**Evidence for cognitive recovery after penicillin treatment of neurosyphilis is limited, so post-treatment care focuses on occupational therapy or cognitive rehabilitation to maximize remaining cognitive function.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Initiate penicillin therapy for active neurosyphilis is tempting for a classically reversible infectious dementia, but he has already completed penicillin treatment and now needs occupational therapy or cognitive rehabilitation for persistent deficits.\n\nReference · Hazzard 8e, Ch. 57, p. 877."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate penicillin therapy for active neurosyphilis.** Penicillin is the primary antimicrobial therapy when neurosyphilis is initially diagnosed. Because he has already completed penicillin treatment and evidence for cognitive reversal with penicillin is limited, post-treatment rehabilitation is now the priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intensify medical therapy for diabetes and hypertension.** Treating common systemic risk factors such as diabetes mellitus and hypertension helps prevent deleterious cognitive effects. However, his blood pressure and glucose are already at goal, making further intensification unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform formal neuropsychological cognitive evaluation.** Neuropsychological assessment helps characterize uncertain cognitive status to determine whether symptoms warrant concern or further treatment. Here, his neurosyphilis diagnosis and persistent memory and mental status deficits are already established, calling for rehabilitative care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start occupational therapy or cognitive rehabilitation.** Although neurosyphilis is often classified as a reversible dementia, evidence supporting cognitive benefit from penicillin treatment is limited. Following penicillin treatment, palliative care includes occupational therapy or cognitive rehabilitation to help maximize remaining cognitive function."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, p. 877",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, p. 877",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d62deab51a05457e247608dd",
+    "sourceIndex": 42247,
+    "kind": "practice",
+    "q": "An 84-year-old man with established Alzheimer disease is seen with his family during a clinic review. He has received regular medical visits for several years. His illness has now progressed to its late stage with worsening physical discomfort. Which clinical step is most appropriate now?",
+    "o": [
+      "Continue routine primary care cognitive follow-up",
+      "Obtain ancillary laboratory studies and neuroimaging",
+      "Refer for clinical trial participation in novel therapy",
+      "Initiate hospice care for symptom management"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once Alzheimer disease reaches the late stage with growing physical distress, hospice care should be initiated to support symptom management.**\n\n**A. Continue routine primary care cognitive follow-up.** Primary care clinicians can effectively diagnose and manage Alzheimer disease through history, examination, and brief cognitive testing across much of its course. Progression into late-stage illness with worsening physical discomfort now calls for specialized hospice symptom support.\n**B. Obtain ancillary laboratory studies and neuroimaging.** Ancillary laboratory tests and neuroimaging help differentiate causes of memory loss and dementia subtypes during diagnostic workup. Because Alzheimer disease is already established over several years, repeating diagnostic tests will not relieve late-stage discomfort.\n**C. Refer for clinical trial participation in novel therapy.** Promoting clinical research participation among willing patients and families supports development of novel therapies to delay or arrest disease progression. Investigative disease-modifying trials do not address immediate symptom comfort in late-stage illness.\n**D. Initiate hospice care for symptom management.** Hospice care helps with symptom management late in the course of Alzheimer disease. Initiating hospice aligns clinical support directly with the patient's advancing discomfort and family needs.\n\nTrap: Continue routine primary care cognitive follow-up is appropriate during stable earlier stages of Alzheimer disease, but progression into late-stage illness with worsening physical discomfort calls for hospice symptom management.\n\nReference · Hazzard 8e, Ch. 59, p. 917.",
+    "explanationParts": [
+      {
+        "text": "**Once Alzheimer disease reaches the late stage with growing physical distress, hospice care should be initiated to support symptom management.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue routine primary care cognitive follow-up is appropriate during stable earlier stages of Alzheimer disease, but progression into late-stage illness with worsening physical discomfort calls for hospice symptom management.\n\nReference · Hazzard 8e, Ch. 59, p. 917."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue routine primary care cognitive follow-up.** Primary care clinicians can effectively diagnose and manage Alzheimer disease through history, examination, and brief cognitive testing across much of its course. Progression into late-stage illness with worsening physical discomfort now calls for specialized hospice symptom support."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain ancillary laboratory studies and neuroimaging.** Ancillary laboratory tests and neuroimaging help differentiate causes of memory loss and dementia subtypes during diagnostic workup. Because Alzheimer disease is already established over several years, repeating diagnostic tests will not relieve late-stage discomfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for clinical trial participation in novel therapy.** Promoting clinical research participation among willing patients and families supports development of novel therapies to delay or arrest disease progression. Investigative disease-modifying trials do not address immediate symptom comfort in late-stage illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate hospice care for symptom management.** Hospice care helps with symptom management late in the course of Alzheimer disease. Initiating hospice aligns clinical support directly with the patient's advancing discomfort and family needs."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 917",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 917",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-def9a832eb6ddde525f6ac16",
+    "sourceIndex": 42248,
+    "kind": "practice",
+    "q": "An 84-year-old man with advanced Alzheimer disease lives at home with his wife, who feels emotionally drained watching his gradual personality change. Over 3 weeks he has started coughing with meals and losing weight. What is the most appropriate immediate intervention?",
+    "o": [
+      "Use modified diets with one-on-one feeding",
+      "Enroll his wife in an Alzheimer support group",
+      "Arrange respite services and home health aides",
+      "Repeat cognitive testing to gauge decline trajectory"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**When swallowing difficulties emerge in advanced Alzheimer disease, modified diets and one-on-one feeding help maintain nutrition while avoiding feeding tubes.**\n\n**A. Use modified diets with one-on-one feeding.** As swallowing difficulties develop in advanced Alzheimer disease, modified diets and one-on-one feeding help maintain nutritional status, whereas feeding tubes are not recommended because they do not improve survival, comfort, or aspiration risk.\n**B. Enroll his wife in an Alzheimer support group.** Alzheimer support groups offer comfort as caregivers grieve cognitive and personality changes, though addressing his new swallowing difficulty and weight loss is the immediate clinical priority.\n**C. Arrange respite services and home health aides.** Respite services and home aides help sustain home care and support caregiver well-being, but they do not directly address his acute mealtime coughing and weight loss.\n**D. Repeat cognitive testing to gauge decline trajectory.** Repeat cognitive testing informs families about expected progression earlier after initial medical treatment, rather than guiding acute dysphagia management in advanced dementia.\n\nTrap: Enrolling his wife in an Alzheimer support group helps caregivers grieving personality changes, but his 3 weeks of coughing with meals and weight loss require immediate swallowing and feeding adjustments.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917.",
+    "explanationParts": [
+      {
+        "text": "**When swallowing difficulties emerge in advanced Alzheimer disease, modified diets and one-on-one feeding help maintain nutrition while avoiding feeding tubes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enrolling his wife in an Alzheimer support group helps caregivers grieving personality changes, but his 3 weeks of coughing with meals and weight loss require immediate swallowing and feeding adjustments.\n\nReference · Hazzard 8e, Ch. 59, pp. 916–917."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use modified diets with one-on-one feeding.** As swallowing difficulties develop in advanced Alzheimer disease, modified diets and one-on-one feeding help maintain nutritional status, whereas feeding tubes are not recommended because they do not improve survival, comfort, or aspiration risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Enroll his wife in an Alzheimer support group.** Alzheimer support groups offer comfort as caregivers grieve cognitive and personality changes, though addressing his new swallowing difficulty and weight loss is the immediate clinical priority."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange respite services and home health aides.** Respite services and home aides help sustain home care and support caregiver well-being, but they do not directly address his acute mealtime coughing and weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat cognitive testing to gauge decline trajectory.** Repeat cognitive testing informs families about expected progression earlier after initial medical treatment, rather than guiding acute dysphagia management in advanced dementia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 916–917",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 916–917",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-13067389ef3eb120c42f0602",
+    "sourceIndex": 42251,
+    "kind": "practice",
+    "q": "An 80-year-old woman with Alzheimer disease attends clinic with her daughter for management review after reversible medical contributors are excluded. Lately, she has left stove burners lit and grown agitated during daily bathing. Which element of her dementia care plan should take immediate priority?",
+    "o": [
+      "Pharmacologic therapy to delay symptom progression",
+      "Advance care planning for patient goals",
+      "Nonpharmacologic strategies for behavior and safety",
+      "Education and support for care partners"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Standard dementia management uses nonpharmacologic strategies to optimize function, behavior, and safety when household hazards and bathing agitation emerge.**\n\n**A. Pharmacologic therapy to delay symptom progression.** Medications are integrated into standard care to delay overall symptom progression. They do not directly address immediate stove hazards or bathing agitation.\n**B. Advance care planning for patient goals.** Advance care planning prior to loss of decisional capacity develops patient-centered goals of care. It guides future choices rather than resolving active household safety risks.\n**C. Nonpharmacologic strategies for behavior and safety.** Current standard-of-care management plans integrate nonpharmacologic strategies specifically to optimize function, behavior, and safety. Unattended stove burners and bathing agitation require immediate behavioral and environmental interventions.\n**D. Education and support for care partners.** Care plans also provide education and support for patients and care partners. While helpful alongside care, caregiver support alone does not directly resolve acute stove safety hazards.\n\nTrap: Education and support for care partners is part of comprehensive dementia care, but unattended lit stove burners and bathing agitation specifically require immediate nonpharmacologic behavior and safety strategies.\n\nReference · Hazzard 8e, Ch. 59, pp. 893–894.",
+    "explanationParts": [
+      {
+        "text": "**Standard dementia management uses nonpharmacologic strategies to optimize function, behavior, and safety when household hazards and bathing agitation emerge.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Education and support for care partners is part of comprehensive dementia care, but unattended lit stove burners and bathing agitation specifically require immediate nonpharmacologic behavior and safety strategies.\n\nReference · Hazzard 8e, Ch. 59, pp. 893–894."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pharmacologic therapy to delay symptom progression.** Medications are integrated into standard care to delay overall symptom progression. They do not directly address immediate stove hazards or bathing agitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Advance care planning for patient goals.** Advance care planning prior to loss of decisional capacity develops patient-centered goals of care. It guides future choices rather than resolving active household safety risks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nonpharmacologic strategies for behavior and safety.** Current standard-of-care management plans integrate nonpharmacologic strategies specifically to optimize function, behavior, and safety. Unattended stove burners and bathing agitation require immediate behavioral and environmental interventions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Education and support for care partners.** Care plans also provide education and support for patients and care partners. While helpful alongside care, caregiver support alone does not directly resolve acute stove safety hazards."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 893–894",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 893–894",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2c9f6e4f0443025595a2c806",
+    "sourceIndex": 42252,
+    "kind": "practice",
+    "q": "A 78-year-old woman's son reports two years of worsening recall and judgment preventing independent bill payment. Testing confirms impaired learning and reasoning, with normal alertness, euthymic mood, and unremarkable brain imaging. Throughout this period, she took daily diphenhydramine and oxybutynin. Which clinical determination is most appropriate?",
+    "o": [
+      "Defer probable Alzheimer diagnosis pending medication review",
+      "Diagnose probable Alzheimer disease dementia from presentation",
+      "Defer dementia diagnosis pending major psychiatric review",
+      "Diagnose dementia with substantial cerebrovascular disease burden"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Probable Alzheimer disease dementia should not be diagnosed when a patient uses medication that could have a substantial effect on cognition.**\n\n**A. Defer probable Alzheimer diagnosis pending medication review.** Probable Alzheimer disease dementia should not be applied when there is evidence of medication use that could have a substantial effect on cognition. Reviewing and addressing her daily diphenhydramine and oxybutynin is required before assigning this diagnosis.\n**B. Diagnose probable Alzheimer disease dementia from presentation.** Probable Alzheimer disease dementia requires insidious onset over months to years with clear-cut worsening in learning and at least one other cognitive domain. However, this diagnosis should not be applied when a patient uses medication that could have a substantial effect on cognition.\n**C. Defer dementia diagnosis pending major psychiatric review.** All-cause dementia should not be diagnosed when cognitive symptoms are explained by a major psychiatric disorder. Her euthymic mood argues against a major psychiatric explanation for her two-year decline.\n**D. Diagnose dementia with substantial cerebrovascular disease burden.** Probable Alzheimer disease dementia should not be applied when there is substantial concomitant cerebrovascular disease, such as multiple infarcts or severe white matter hyperintensity burden. Her unremarkable brain imaging does not show substantial cerebrovascular disease.\n\nTrap: Diagnose probable Alzheimer disease dementia from presentation is tempting given her two-year decline in learning and reasoning, but her daily diphenhydramine and oxybutynin use represents medication that could substantially affect cognition.\n\nReference · Hazzard 8e, Ch. 59, p. 895.",
+    "explanationParts": [
+      {
+        "text": "**Probable Alzheimer disease dementia should not be diagnosed when a patient uses medication that could have a substantial effect on cognition.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnose probable Alzheimer disease dementia from presentation is tempting given her two-year decline in learning and reasoning, but her daily diphenhydramine and oxybutynin use represents medication that could substantially affect cognition.\n\nReference · Hazzard 8e, Ch. 59, p. 895."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Defer probable Alzheimer diagnosis pending medication review.** Probable Alzheimer disease dementia should not be applied when there is evidence of medication use that could have a substantial effect on cognition. Reviewing and addressing her daily diphenhydramine and oxybutynin is required before assigning this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diagnose probable Alzheimer disease dementia from presentation.** Probable Alzheimer disease dementia requires insidious onset over months to years with clear-cut worsening in learning and at least one other cognitive domain. However, this diagnosis should not be applied when a patient uses medication that could have a substantial effect on cognition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defer dementia diagnosis pending major psychiatric review.** All-cause dementia should not be diagnosed when cognitive symptoms are explained by a major psychiatric disorder. Her euthymic mood argues against a major psychiatric explanation for her two-year decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diagnose dementia with substantial cerebrovascular disease burden.** Probable Alzheimer disease dementia should not be applied when there is substantial concomitant cerebrovascular disease, such as multiple infarcts or severe white matter hyperintensity burden. Her unremarkable brain imaging does not show substantial cerebrovascular disease."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 895",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 895",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-69719194c4e703036dab54f6",
+    "sourceIndex": 42253,
+    "kind": "practice",
+    "q": "A 78-year-old man with early Alzheimer disease lives in a two-story home with his daughter, handles basic self-care independently, and acknowledges recent forgetfulness. Recently, he got lost driving to his usual store yet insists memory decline does not affect driving. Which counseling intervention is most urgent?",
+    "o": [
+      "Counsel family on advance care directives",
+      "Educate caregivers to limit unsafe behaviors",
+      "Recommend regular exercise and social activities",
+      "Advise moving to single-level housing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Executive dysfunction in early Alzheimer disease causes incomplete deficit awareness despite acknowledging forgetfulness, making caregiver education to limit unsafe behaviors such as driving the most urgent priority.**\n\n**A. Counsel family on advance care directives.** Educating families about expected disease progression supports preparing advance directives and durable powers of attorney. However, an active driving safety hazard requires immediate caregiver education to restrict unsafe behavior first.\n**B. Educate caregivers to limit unsafe behaviors.** Even when patients with early Alzheimer disease acknowledge cognitive decline, executive deficits prevent translating memory problems into everyday risks such as driving. Providing ample caregiver education increases patient and family compliance with recommendations to limit unsafe behaviors.\n**C. Recommend regular exercise and social activities.** Behavioral and lifestyle interventions including exercise, healthful eating, and cognitive and social engagement are helpful in early Alzheimer disease. They do not address the immediate danger of becoming lost while driving.\n**D. Advise moving to single-level housing.** Moving to a single-level house or retirement community can be a useful longer-term lifestyle planning step in Alzheimer disease. It is less urgent than addressing unsafe driving caused by incomplete deficit awareness.\n\nTrap: Counseling on advance care directives is an important early step in Alzheimer disease, but getting lost driving to a familiar store while denying driving risk reflects incomplete deficit awareness requiring urgent caregiver education to limit unsafe behaviors.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869.",
+    "explanationParts": [
+      {
+        "text": "**Executive dysfunction in early Alzheimer disease causes incomplete deficit awareness despite acknowledging forgetfulness, making caregiver education to limit unsafe behaviors such as driving the most urgent priority.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Counseling on advance care directives is an important early step in Alzheimer disease, but getting lost driving to a familiar store while denying driving risk reflects incomplete deficit awareness requiring urgent caregiver education to limit unsafe behaviors.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Counsel family on advance care directives.** Educating families about expected disease progression supports preparing advance directives and durable powers of attorney. However, an active driving safety hazard requires immediate caregiver education to restrict unsafe behavior first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Educate caregivers to limit unsafe behaviors.** Even when patients with early Alzheimer disease acknowledge cognitive decline, executive deficits prevent translating memory problems into everyday risks such as driving. Providing ample caregiver education increases patient and family compliance with recommendations to limit unsafe behaviors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Recommend regular exercise and social activities.** Behavioral and lifestyle interventions including exercise, healthful eating, and cognitive and social engagement are helpful in early Alzheimer disease. They do not address the immediate danger of becoming lost while driving."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Advise moving to single-level housing.** Moving to a single-level house or retirement community can be a useful longer-term lifestyle planning step in Alzheimer disease. It is less urgent than addressing unsafe driving caused by incomplete deficit awareness."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 868–869",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 868–869",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-91d58ea10ca0d01cc47987d4",
+    "sourceIndex": 42256,
+    "kind": "practice",
+    "q": "A 77-year-old woman visits clinic with her husband after a brief hospitalization. He reports word-finding pauses, word substitutions, and talking around terms, with preserved recent recall. Thorough interviewing shows these deficits progressed over two years and now disrupt usual daily errands. What is the most appropriate next step?",
+    "o": [
+      "Reassure regarding expected normal cognitive aging",
+      "Observe for recovery after recent acute illness",
+      "Obtain a collateral timeline preceding recent stress",
+      "Initiate formal diagnostic evaluation for dementia"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Progressive cognitive deficits that interfere with usual daily activities cross the threshold beyond normal aging and warrant formal diagnostic evaluation, even with a nonamnestic language onset.**\n\n**A. Reassure regarding expected normal cognitive aging.** Deficits that progress and interfere with usual daily activities are differentiated from normal aging. A change in functional status is not expected with normal aging and warrants further evaluation.\n**B. Observe for recovery after recent acute illness.** Cognitive symptoms first noticed during hospitalization often preceded the stressful event by months to years on careful interviewing. Two years of prior progression rules out simple recovery from acute illness.\n**C. Obtain a collateral timeline preceding recent stress.** A thorough interview is essential when symptoms appear around a stressful event such as hospitalization. Here, thorough interviewing already established two years of progressive decline preceding the hospitalization.\n**D. Initiate formal diagnostic evaluation for dementia.** Nonamnestic presentations of Alzheimer disease commonly begin with marked word-finding problems progressing to paraphasic errors and circumlocution. Because her progressive deficits now disrupt usual daily errands, formal diagnostic evaluation is warranted.\n\nTrap: Reassure regarding expected normal cognitive aging may seem tempting because recent recall is preserved, but progressive language deficits disrupting usual daily errands exceed normal aging and warrant formal evaluation.\n\nReference · Hazzard 8e, Ch. 59, p. 900.",
+    "explanationParts": [
+      {
+        "text": "**Progressive cognitive deficits that interfere with usual daily activities cross the threshold beyond normal aging and warrant formal diagnostic evaluation, even with a nonamnestic language onset.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassure regarding expected normal cognitive aging may seem tempting because recent recall is preserved, but progressive language deficits disrupting usual daily errands exceed normal aging and warrant formal evaluation.\n\nReference · Hazzard 8e, Ch. 59, p. 900."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reassure regarding expected normal cognitive aging.** Deficits that progress and interfere with usual daily activities are differentiated from normal aging. A change in functional status is not expected with normal aging and warrants further evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Observe for recovery after recent acute illness.** Cognitive symptoms first noticed during hospitalization often preceded the stressful event by months to years on careful interviewing. Two years of prior progression rules out simple recovery from acute illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain a collateral timeline preceding recent stress.** A thorough interview is essential when symptoms appear around a stressful event such as hospitalization. Here, thorough interviewing already established two years of progressive decline preceding the hospitalization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate formal diagnostic evaluation for dementia.** Nonamnestic presentations of Alzheimer disease commonly begin with marked word-finding problems progressing to paraphasic errors and circumlocution. Because her progressive deficits now disrupt usual daily errands, formal diagnostic evaluation is warranted."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 900",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 900",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a1f67cc915e84de47a4dc33a",
+    "sourceIndex": 42258,
+    "kind": "practice",
+    "q": "A 71-year-old man evaluated for dementia with Lewy bodies has cognitive slowing, bilateral limb rigidity, and vivid dreams acted out physically during sleep. Recently, he has developed severe autonomic dysfunction with repeated syncope and unexplained loss of consciousness. Which alternative neurodegenerative disorder should also be considered?",
+    "o": [
+      "Progressive supranuclear palsy",
+      "Corticobasal degeneration",
+      "Parkinson disease dementia",
+      "Multiple system atrophy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**When rapid eye movement sleep behavior disorder occurs alongside severe autonomic symptoms such as repeated syncope, multiple system atrophy should be considered as an alternative to dementia with Lewy bodies.**\n\n**A. Progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by falls, dysphagia, and vertical gaze abnormalities with a preserved oculocephalic reflex. Rapid eye movement sleep behavior disorder and severe autonomic syncope do not typify this disorder.\n**B. Corticobasal degeneration.** Horizontal gaze abnormalities and pyramidal or extrapyramidal motor signs are more characteristic of corticobasal degeneration. Dream-enactment sleep behavior paired with severe autonomic failure favors another syndrome.\n**C. Parkinson disease dementia.** Parkinson disease dementia shares clinical overlap with dementia with Lewy bodies, though rapid eye movement sleep behavior disorder occurs in 15% of Parkinson disease patients compared with 60% of multiple system atrophy cases. Severe autonomic syncope with dream enactment specifically prompts consideration of multiple system atrophy.\n**D. Multiple system atrophy.** Autonomic dysfunction can cause repeated syncope and unexplained loss of consciousness, and when rapid eye movement sleep behavior disorder occurs with severe autonomic symptoms, multiple system atrophy rather than dementia with Lewy bodies should also be considered. Recognizing this distinction guides evaluation and prognostic counseling.\n\nTrap: Parkinson disease dementia overlaps clinically with dementia with Lewy bodies and parkinsonian rigidity, but dream-enactment sleep behavior combined with severe autonomic syncope specifically raises concern for multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–983.",
+    "explanationParts": [
+      {
+        "text": "**When rapid eye movement sleep behavior disorder occurs alongside severe autonomic symptoms such as repeated syncope, multiple system atrophy should be considered as an alternative to dementia with Lewy bodies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Parkinson disease dementia overlaps clinically with dementia with Lewy bodies and parkinsonian rigidity, but dream-enactment sleep behavior combined with severe autonomic syncope specifically raises concern for multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–983."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by falls, dysphagia, and vertical gaze abnormalities with a preserved oculocephalic reflex. Rapid eye movement sleep behavior disorder and severe autonomic syncope do not typify this disorder."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Corticobasal degeneration.** Horizontal gaze abnormalities and pyramidal or extrapyramidal motor signs are more characteristic of corticobasal degeneration. Dream-enactment sleep behavior paired with severe autonomic failure favors another syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Parkinson disease dementia.** Parkinson disease dementia shares clinical overlap with dementia with Lewy bodies, though rapid eye movement sleep behavior disorder occurs in 15% of Parkinson disease patients compared with 60% of multiple system atrophy cases. Severe autonomic syncope with dream enactment specifically prompts consideration of multiple system atrophy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Multiple system atrophy.** Autonomic dysfunction can cause repeated syncope and unexplained loss of consciousness, and when rapid eye movement sleep behavior disorder occurs with severe autonomic symptoms, multiple system atrophy rather than dementia with Lewy bodies should also be considered. Recognizing this distinction guides evaluation and prognostic counseling."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 982–983",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 982–983",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a888ed62120719f875de47a8",
+    "sourceIndex": 42259,
+    "kind": "practice",
+    "q": "A 79-year-old man with moderate Alzheimer disease (creatinine clearance 42 mL/min) takes memantine 10 mg tablets and rivastigmine 6 mg capsules twice daily. After recent escalation, he develops nausea, anorexia, dyspepsia, and weakness. His wife confirms he takes every capsule with meals. Which adjustment is most appropriate?",
+    "o": [
+      "Lower the memantine daily dose",
+      "Lower the rivastigmine daily dose",
+      "Give rivastigmine doses with meals",
+      "Switch memantine to extended-release capsules"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nausea, anorexia, dyspepsia, and weakness reflect rivastigmine capsule intolerance, and patients with moderate-to-severe renal impairment taking capsules with meals may only tolerate lower doses.**\n\n**A. Lower the memantine daily dose.** In severe renal impairment with creatinine clearance of 5 to 29 mL/min, the memantine target dose is 5 mg twice daily, whereas his creatinine clearance is 42 mL/min. Memantine tablets typically cause dizziness, headache, confusion, or constipation rather than dyspepsia, anorexia, and weakness.\n**B. Lower the rivastigmine daily dose.** Nausea, vomiting, anorexia, dyspepsia, and weakness are typical adverse effects of oral rivastigmine capsules. Because patients with moderate-to-severe renal impairment may only tolerate lower doses and he already takes capsules with meals, lowering the rivastigmine dose is appropriate.\n**C. Give rivastigmine doses with meals.** Rivastigmine capsules should be taken with meals to improve gastrointestinal tolerability. His wife confirms he already takes every capsule with meals, so mealtime administration will not resolve his symptoms.\n**D. Switch memantine to extended-release capsules.** Patients taking memantine 10 mg twice daily may switch to extended-release 28 mg daily the day following the last 10 mg dose. Switching his memantine formulation does not address rivastigmine-induced anorexia, dyspepsia, and weakness.\n\nTrap: Giving rivastigmine doses with meals addresses capsule gastrointestinal intolerance in fasting patients, but his wife confirms he already takes every capsule with meals.\n\nReference · Hazzard 8e, Ch. 59, pp. 913–914.",
+    "explanationParts": [
+      {
+        "text": "**Nausea, anorexia, dyspepsia, and weakness reflect rivastigmine capsule intolerance, and patients with moderate-to-severe renal impairment taking capsules with meals may only tolerate lower doses.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Giving rivastigmine doses with meals addresses capsule gastrointestinal intolerance in fasting patients, but his wife confirms he already takes every capsule with meals.\n\nReference · Hazzard 8e, Ch. 59, pp. 913–914."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower the memantine daily dose.** In severe renal impairment with creatinine clearance of 5 to 29 mL/min, the memantine target dose is 5 mg twice daily, whereas his creatinine clearance is 42 mL/min. Memantine tablets typically cause dizziness, headache, confusion, or constipation rather than dyspepsia, anorexia, and weakness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower the rivastigmine daily dose.** Nausea, vomiting, anorexia, dyspepsia, and weakness are typical adverse effects of oral rivastigmine capsules. Because patients with moderate-to-severe renal impairment may only tolerate lower doses and he already takes capsules with meals, lowering the rivastigmine dose is appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give rivastigmine doses with meals.** Rivastigmine capsules should be taken with meals to improve gastrointestinal tolerability. His wife confirms he already takes every capsule with meals, so mealtime administration will not resolve his symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch memantine to extended-release capsules.** Patients taking memantine 10 mg twice daily may switch to extended-release 28 mg daily the day following the last 10 mg dose. Switching his memantine formulation does not address rivastigmine-induced anorexia, dyspepsia, and weakness."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, pp. 913–914",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 913–914",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-ad97b66a48b6c1f150ddd2b4",
+    "sourceIndex": 42260,
+    "kind": "practice",
+    "q": "A 76-year-old man presents with cognitive and behavioral decline impairing household independence. Routine blood tests are normal, and structural brain magnetic resonance imaging shows mild age-consistent atrophy. His decline developed subacutely over five weeks with new focal seizures. Which test is most appropriate next?",
+    "o": [
+      "Fluorodeoxyglucose positron emission tomography",
+      "Dopamine transporter nuclear imaging",
+      "Direct antibody panel testing",
+      "Genetic mutation panel testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Subacute cognitive and behavioral decline accompanied by new seizures with nonlesional brain imaging suggests autoimmune or paraneoplastic encephalitis, requiring direct antibody testing for diagnosis.**\n\n**A. Fluorodeoxyglucose positron emission tomography.** Metabolic neuroimaging helps characterize chronic neurodegenerative dementias such as dementia with Lewy bodies showing reduced parietooccipital metabolism. It does not establish the cause of a subacute five-week cognitive decline with new seizures.\n**B. Dopamine transporter nuclear imaging.** Dopamine transporter imaging demonstrates reduced putamenal signal in chronic parkinsonian dementias such as Parkinson disease dementia. It is not indicated for evaluating subacute behavioral decline with new-onset seizures.\n**C. Direct antibody panel testing.** Encephalitis caused by autoimmune or paraneoplastic disease commonly presents with subacute cognitive or behavioral changes and seizures. Direct testing for antibodies is required to establish the diagnosis and guide immunosuppressive therapy and malignancy evaluation.\n**D. Genetic mutation panel testing.** Genetic testing is used to evaluate progressive familial spinocerebellar ataxia syndromes, though mutation yield falls above age 40. It does not diagnose subacute encephalitic decline presenting with seizures.\n\nTrap: Fluorodeoxyglucose positron emission tomography is appropriate for chronic neurodegenerative dementia with unremarkable structural imaging, but subacute five-week decline with new focal seizures indicates suspected autoimmune or paraneoplastic encephalitis requiring direct antibody testing.\n\nReference · Hazzard 8e, Ch. 63, pp. 993–994.",
+    "explanationParts": [
+      {
+        "text": "**Subacute cognitive and behavioral decline accompanied by new seizures with nonlesional brain imaging suggests autoimmune or paraneoplastic encephalitis, requiring direct antibody testing for diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fluorodeoxyglucose positron emission tomography is appropriate for chronic neurodegenerative dementia with unremarkable structural imaging, but subacute five-week decline with new focal seizures indicates suspected autoimmune or paraneoplastic encephalitis requiring direct antibody testing.\n\nReference · Hazzard 8e, Ch. 63, pp. 993–994."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fluorodeoxyglucose positron emission tomography.** Metabolic neuroimaging helps characterize chronic neurodegenerative dementias such as dementia with Lewy bodies showing reduced parietooccipital metabolism. It does not establish the cause of a subacute five-week cognitive decline with new seizures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dopamine transporter nuclear imaging.** Dopamine transporter imaging demonstrates reduced putamenal signal in chronic parkinsonian dementias such as Parkinson disease dementia. It is not indicated for evaluating subacute behavioral decline with new-onset seizures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Direct antibody panel testing.** Encephalitis caused by autoimmune or paraneoplastic disease commonly presents with subacute cognitive or behavioral changes and seizures. Direct testing for antibodies is required to establish the diagnosis and guide immunosuppressive therapy and malignancy evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Genetic mutation panel testing.** Genetic testing is used to evaluate progressive familial spinocerebellar ataxia syndromes, though mutation yield falls above age 40. It does not diagnose subacute encephalitic decline presenting with seizures."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 993–994",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 993–994",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bcb6b59e644700d885cbeb7a",
+    "sourceIndex": 42261,
+    "kind": "practice",
+    "q": "An 80-year-old woman with Alzheimer disease lives with her husband. Her comorbidities include diabetes on basal-bolus therapy, chronic arthritis, and planned elective knee surgery later this year. Recently, her capillary glucose readings have swung widely despite unchanged prescriptions. Which caregiver intervention is most appropriate at this visit?",
+    "o": [
+      "Record agitation timing to optimize analgesic dosing",
+      "Seek prompt medical evaluation for acute confusion",
+      "Directly observe insulin dosing and meal intake",
+      "Maintain sleep cycles and daytime activities postoperatively"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In Alzheimer disease, forgetting comorbid medications destabilizes chronic conditions, so caregivers of diabetic patients may need to directly observe insulin administration and meal intake.**\n\n**A. Record agitation timing to optimize analgesic dosing.** Logging when agitation peaks helps optimize pain medication timing in patients with Alzheimer disease and significant chronic pain. Her current instability is erratic glucose control rather than pain-related agitation.\n**B. Seek prompt medical evaluation for acute confusion.** Educating families that acute confusion may signal an underlying infection or medical illness helps them obtain timely care for sudden behavioral changes. Her presentation reflects fluctuating capillary glucose rather than acute confusion.\n**C. Directly observe insulin dosing and meal intake.** Patients with Alzheimer disease can forget important medications for comorbid illnesses, which can worsen confusion and metabolic control. Direct caregiver observation of insulin administration and meal intake helps maintain steady glucose control.\n**D. Maintain sleep cycles and daytime activities postoperatively.** Preserving sleep-wake cycles, daytime activities, sensory aids, and pain control reduces escalating postoperative delirium after surgical procedures. That counseling prepares for future surgery rather than addressing her active glycemic swings.\n\nTrap: Maintaining sleep cycles and daytime activities postoperatively lowers delirium risk after planned knee surgery, but her active problem at this visit is wide capillary glucose swings despite unchanged prescriptions.\n\nReference · Hazzard 8e, Ch. 59, p. 916.",
+    "explanationParts": [
+      {
+        "text": "**In Alzheimer disease, forgetting comorbid medications destabilizes chronic conditions, so caregivers of diabetic patients may need to directly observe insulin administration and meal intake.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maintaining sleep cycles and daytime activities postoperatively lowers delirium risk after planned knee surgery, but her active problem at this visit is wide capillary glucose swings despite unchanged prescriptions.\n\nReference · Hazzard 8e, Ch. 59, p. 916."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Record agitation timing to optimize analgesic dosing.** Logging when agitation peaks helps optimize pain medication timing in patients with Alzheimer disease and significant chronic pain. Her current instability is erratic glucose control rather than pain-related agitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Seek prompt medical evaluation for acute confusion.** Educating families that acute confusion may signal an underlying infection or medical illness helps them obtain timely care for sudden behavioral changes. Her presentation reflects fluctuating capillary glucose rather than acute confusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Directly observe insulin dosing and meal intake.** Patients with Alzheimer disease can forget important medications for comorbid illnesses, which can worsen confusion and metabolic control. Direct caregiver observation of insulin administration and meal intake helps maintain steady glucose control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Maintain sleep cycles and daytime activities postoperatively.** Preserving sleep-wake cycles, daytime activities, sensory aids, and pain control reduces escalating postoperative delirium after surgical procedures. That counseling prepares for future surgery rather than addressing her active glycemic swings."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 59, p. 916",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 916",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d751e95da8bf0c52b94a7599",
+    "sourceIndex": 42263,
+    "kind": "practice",
+    "q": "A 68-year-old woman has 18 months of grandiose delusions, sudden religious preoccupation, and impulsive spending. Cognitive screening is 28 of 30, and executive testing is normal. She also displays cold blunted affect, repetitive counting, and sweet cravings with 12 kg weight gain. Which diagnosis is most likely?",
+    "o": [
+      "Late-onset bipolar affective disorder",
+      "Behavioral frontotemporal dementia",
+      "Late-life major depressive disorder",
+      "Early-stage Alzheimer disease dementia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Grandiose delusions, abrupt religious shifts, cold blunted affect, stereotyped counting, and sweet-craving weight gain indicate behavioral frontotemporal dementia even when brief screening and executive testing remain normal.**\n\n**A. Late-onset bipolar affective disorder.** Behavioral frontotemporal dementia is frequently misdiagnosed as primary psychiatric illness such as bipolar disorder because delusions and attitude shifts can dominate early presentation. Cold blunted affect, purposeless repetitive counting, and sweet cravings with marked weight gain identify frontotemporal neurodegeneration.\n**B. Behavioral frontotemporal dementia.** Core features include grandiose delusions, changed religious beliefs, cold blunted affect, stereotyped counting, and sweet cravings causing large weight gain. Brief cognitive screening scores can stay high despite functional disability, and executive deficits are not mandatory early in the course.\n**C. Late-life major depressive disorder.** Primary depression can resemble early apathy or withdrawal, whereas depression itself is uncommon in behavioral frontotemporal dementia. Grandiose delusions, stereotyped counting, and sweet cravings causing 12 kg weight gain argue against a primary depressive syndrome.\n**D. Early-stage Alzheimer disease dementia.** Alzheimer disease typically presents with prominent early memory impairment rather than primary personality and behavioral changes with a 28 of 30 screening score. Preserved brief screening performance alongside compulsive counting and sweet cravings favors frontotemporal dementia.\n\nTrap: Late-onset bipolar affective disorder is tempting given grandiose delusions, religious preoccupation, impulsive spending, and normal executive testing, but cold blunted affect, stereotyped counting, and sweet cravings with 12 kg weight gain point to behavioral frontotemporal dementia.\n\nReference · Hazzard 8e, Ch. 63, pp. 989–990.",
+    "explanationParts": [
+      {
+        "text": "**Grandiose delusions, abrupt religious shifts, cold blunted affect, stereotyped counting, and sweet-craving weight gain indicate behavioral frontotemporal dementia even when brief screening and executive testing remain normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Late-onset bipolar affective disorder is tempting given grandiose delusions, religious preoccupation, impulsive spending, and normal executive testing, but cold blunted affect, stereotyped counting, and sweet cravings with 12 kg weight gain point to behavioral frontotemporal dementia.\n\nReference · Hazzard 8e, Ch. 63, pp. 989–990."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Late-onset bipolar affective disorder.** Behavioral frontotemporal dementia is frequently misdiagnosed as primary psychiatric illness such as bipolar disorder because delusions and attitude shifts can dominate early presentation. Cold blunted affect, purposeless repetitive counting, and sweet cravings with marked weight gain identify frontotemporal neurodegeneration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Behavioral frontotemporal dementia.** Core features include grandiose delusions, changed religious beliefs, cold blunted affect, stereotyped counting, and sweet cravings causing large weight gain. Brief cognitive screening scores can stay high despite functional disability, and executive deficits are not mandatory early in the course."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Late-life major depressive disorder.** Primary depression can resemble early apathy or withdrawal, whereas depression itself is uncommon in behavioral frontotemporal dementia. Grandiose delusions, stereotyped counting, and sweet cravings causing 12 kg weight gain argue against a primary depressive syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Early-stage Alzheimer disease dementia.** Alzheimer disease typically presents with prominent early memory impairment rather than primary personality and behavioral changes with a 28 of 30 screening score. Preserved brief screening performance alongside compulsive counting and sweet cravings favors frontotemporal dementia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 989–990",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 989–990",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f09183ac6f7aad2f40d89f35",
+    "sourceIndex": 42266,
+    "kind": "practice",
+    "q": "An 81-year-old woman with Alzheimer disease lives with her husband, who assists with bathing and grooming. She swallows comfortably and communicates simply. Examination and urinalysis are normal. Over six weeks, she has developed wandering and nocturnal agitation. Which management step is most appropriate next?",
+    "o": [
+      "Advance directives and driving safety counseling",
+      "Regular physical exercise and social engagement",
+      "Predictable daily schedule and sleep routine",
+      "Round-the-clock caregiving and nursing support"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In moderate-to-later Alzheimer disease with wandering and agitation, establishing a predictable daily schedule with activity and good nighttime sleep helps once reversible causes are excluded.**\n\n**A. Advance directives and driving safety counseling.** Education about expected course, advance directives, durable powers of attorney, and driving safety is prioritized earlier in Alzheimer disease while patients and families prepare for future decline.\n**B. Regular physical exercise and social engagement.** Behavioral lifestyle interventions such as exercise, healthful eating, and cognitive and social activities help maintain physical health and quality of life in earlier stages rather than directly addressing nocturnal agitation.\n**C. Predictable daily schedule and sleep routine.** Maintaining a regular, predictable schedule that includes daytime activity and ensuring good nighttime sleep helps manage wandering and agitation in moderate-to-later Alzheimer disease after infection and pain are assessed.\n**D. Round-the-clock caregiving and nursing support.** Round-the-clock care is typically required in late-stage disease when patients develop swallowing difficulties, impaired communication, or bladder and bowel control loss.\n\nTrap: Round-the-clock caregiving and nursing support may seem necessary given her dependence in bathing and grooming, but she swallows comfortably, communicates simply, and has wandering and nocturnal agitation amenable to structured routines.\n\nReference · Hazzard 8e, Ch. 57, pp. 869–870.",
+    "explanationParts": [
+      {
+        "text": "**In moderate-to-later Alzheimer disease with wandering and agitation, establishing a predictable daily schedule with activity and good nighttime sleep helps once reversible causes are excluded.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Round-the-clock caregiving and nursing support may seem necessary given her dependence in bathing and grooming, but she swallows comfortably, communicates simply, and has wandering and nocturnal agitation amenable to structured routines.\n\nReference · Hazzard 8e, Ch. 57, pp. 869–870."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Advance directives and driving safety counseling.** Education about expected course, advance directives, durable powers of attorney, and driving safety is prioritized earlier in Alzheimer disease while patients and families prepare for future decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Regular physical exercise and social engagement.** Behavioral lifestyle interventions such as exercise, healthful eating, and cognitive and social activities help maintain physical health and quality of life in earlier stages rather than directly addressing nocturnal agitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Predictable daily schedule and sleep routine.** Maintaining a regular, predictable schedule that includes daytime activity and ensuring good nighttime sleep helps manage wandering and agitation in moderate-to-later Alzheimer disease after infection and pain are assessed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Round-the-clock caregiving and nursing support.** Round-the-clock care is typically required in late-stage disease when patients develop swallowing difficulties, impaired communication, or bladder and bowel control loss."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 869–870",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 869–870",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
