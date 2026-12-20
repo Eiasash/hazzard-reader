@@ -237739,6 +237739,42 @@
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
     },
+    "flashcard/ch27-study-recall-3@055e7cf14caa61fd1330ca115a9094eb8a42fd06486786343245c5a27b55b67e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "dressing grooming transferring or bathing prior",
+      "sha256": "4c059a534b87bf39920019dd9c58c17b686a2d77d6a05530ab46be7c66943a87"
+    },
+    "flashcard/ch27-study-recall-3@708c0bab53574aaba1ad8c6887146e48d97d08b0ee8904cd31c2389e76fd9501": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "When examined in older adults undergoing",
+      "sha256": "1f9f133c9469e87e2561f7d5025e5790fa720c5015bb22ecaa2633817c4bf822"
+    },
+    "flashcard/ch27-study-recall-7@506ac949181f48a1385e69d26990916a100fbab91478bb70b776aabd7cf16119": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "An estimated 14 of older patients",
+      "sha256": "f5a17aa07a8dd997dc330bcf863db118bb4394d065f50ffab0cbe1532685ee6b"
+    },
+    "flashcard/ch27-study-recall-7@8dd4a1aceccb7460eecf8e4c4d6fa4fe0d04ed1ca20fb7afdfc1d90760443d16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 376",
+      "firstSix": "Advancing age is also associated with",
+      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
+    },
+    "flashcard/ch27-study-recall-7@b003237626f381e839b0d73a0b8592c3190616f5639259b877dd52af75a44cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Postoperative pneumonia in older patients is",
+      "sha256": "bd40282993a893a32fc1eb75ffdff566d7408cdff291e998b497b4c39f4a7ede"
+    },
+    "study/27s/sentence/4403aa94e59734486121@4403aa94e597344861210fd8975a5949c0a55b85e3185a8553b498901aedcceb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "The use of a urinary catheter",
+      "sha256": "635a640484445020ac3aa8ddc52a951515cbbd38694cce18f2225f1ec03e510f"
+    },
     "concept/glucocorticoid-red-flag-in-older-back-pain@5eed6507feaca22b9b0cd900557812d0a8f416188d34ff07d5dd96bde7a9dfaf": {
       "source": "Hazzard 8e",
       "locator": "p. 1636",
@@ -247568,8 +247604,8 @@
       "change": "b42b7752d17643967a627dceef523f4002d64abf2ff5cd354e0fc5d6d3d148c9"
     },
     "study/27s": {
-      "issue": "srccheck#P1-cram27-enoxaparin-unsourced",
-      "change": "d0206babb3207bf7aa426d9f136b96054783b2ed99428a65e9ef9710d2a7f204"
+      "issue": "hazzard-study#ch27",
+      "change": "1594be19cd832d83d6494dd94786502214524c99c089a1180e06d0f2cca749f2"
     },
     "study/30s": {
       "issue": "r4-guide#119",
@@ -268802,6 +268838,14 @@
     "flashcard/ch95-study-recall-10": {
       "issue": "agystudy-b4-flashcard-ch95-study-recall-10",
       "change": "5ea3a198182c79215765204930852cbd06eb5ac2662798ed7259f4192275c048"
+    },
+    "flashcard/ch27-study-recall-3": {
+      "issue": "hazzard-study#ch27",
+      "change": "93d79769a8549b551609d11d276126b2e08ac5da353bc71c0785c414f2cd5a67"
+    },
+    "flashcard/ch27-study-recall-7": {
+      "issue": "hazzard-study#ch27",
+      "change": "8577b5f935f36f23e580a7aa7360d21600fb4a6541bab20096b34eb0592c525e"
     },
     "flashcard/ch101-study-recall-11": {
       "issue": "hazzard-study#ch101",

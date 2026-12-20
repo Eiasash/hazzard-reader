@@ -291,7 +291,7 @@ Start medical-surgical co-management as soon as surgery is scheduled because old
 
 ![Table 27-4 continued: Daily postoperative geriatric assessment and management strategies (p. 378)](hazzard8e_ch27_table-27-4-continued_p378.webp)
 
-Schedule multimodal analgesia rather than as-needed dosing because postoperative pain is routinely undertreated in older adults. Remove urinary catheters by the morning after surgery and avoid use past **48 hours**. Consider intermittent catheterization for retention, and give no prophylactic antimicrobials to patients who need a long-term catheter. Early mobilization helps reduce thromboembolism, atelectasis, orthostatic hypotension, and pressure sores.
+Schedule multimodal analgesia rather than as-needed dosing because postoperative pain is routinely undertreated in older adults. Remove urinary catheters by the morning after surgery and avoid use past **48 hours** unless retention cannot be managed by other means. Consider intermittent catheterization for retention, and give no prophylactic antimicrobials to patients who need a long-term catheter. Early mobilization helps reduce thromboembolism, atelectasis, orthostatic hypotension, and pressure sores.
 
 Reduced postoperative arm movement can trigger **adhesive capsulitis** (frozen shoulder). It occurs especially in women over 50 or patients with four chronic conditions:
 
@@ -514,7 +514,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-3"><summary>How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?</summary>
 
-<strong>One ADL dependency raises death odds 75%</strong>; one fall in 6 months raises complications, 30-day readmissions, institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (<a href="?chapter=27#p373">p. 373</a>)
+<strong>One ADL dependency is associated with 75% greater odds of postoperative death</strong>. Before elective colorectal or cardiac surgery, one fall in 6 months is associated with complications, 30-day readmissions and institutionalization. Screen unassisted transfers, dressing/bathing, meals, shopping. (<a href="?chapter=27#p373">p. 373</a>)
 
 </details>
 
@@ -552,7 +552,7 @@ Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p3
 
 <details class="study-self-check" data-check-key="27s:recall-7"><summary>How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?</summary>
 
-<strong>Pulmonary complications affect 14% (15%–20% pneumonia mortality)</strong>; aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (<a href="?chapter=27#p375">p. 375</a>)
+<strong>Major pulmonary complications affect an estimated 14% of older surgical patients</strong>. Postoperative pneumonia carries 15%–20% mortality. Aspiration reflects neurologic dysphagia and GI aging: weak peristalsis, low sphincter tone, hiatal hernia, delayed emptying, reflux. (<a href="?chapter=27#p375">p. 375</a>)
 
 </details>
 
