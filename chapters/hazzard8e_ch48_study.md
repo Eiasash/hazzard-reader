@@ -196,7 +196,7 @@ Mistreatment is associated with more ED visits, hospitalizations, dementia, depr
 |---|---|
 | Before an episode | Recognize triggers such as alcohol use; identify helpful neighbors or relatives; save local shelter numbers; pack cash, cards, keys, and identification; practice a mock emergency call and a danger code |
 | During an episode | Activate the plan quickly and discreetly; briefly appease the abuser if safe; use self-defense tools only with extreme caution |
-| After an episode | Expect family violence to recur and escalate; change locks promptly; consider a protection order; inform neighbors and the landlord the abuser no longer lives there |
+| After an episode | Expect family violence, a chronic problem, usually to recur and escalate; change locks promptly; consider a protection order; inform neighbors and the landlord the abuser no longer lives there |
 
 ### Capacity decides the route
 
