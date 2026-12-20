@@ -247080,6 +247080,30 @@
       "locator": "PDF p. 12",
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
+    },
+    "study/10s/sentence/658da45299ce414ec02e@658da45299ce414ec02eba763c18a505f742e5fe3e1199ce7d6a05b3244d0755": {
+      "source": "Hazzard 8e",
+      "locator": "p. 153",
+      "firstSix": "Although there are movements toward limited",
+      "sha256": "49d3780aa903b3eb84c2972a8b8c5fc24dba3ca0096a0188fa4b0117a4d4bdce"
+    },
+    "study/10s/sentence/9f3c3c5defeeea6fe352@9f3c3c5defeeea6fe3526adcd5c02954e25cf3538f71a4805b56a051975166e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "A demonstrated problem with finances is",
+      "sha256": "eeb463c8889f044a88afcdea4357f6cf6a50408e766582b71ce0299ac106a7c5"
+    },
+    "study/10s/sentence/c6c5727db6e34b612be9@c6c5727db6e34b612be9ec23905931c7caa8be4afda93e238147247f254dabfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 155",
+      "firstSix": "what he or she is doing",
+      "sha256": "66d055b89529dc25a5f405fe73d2bc1ebef9ea2a67c379c9dd15bfaf7f3cf844"
+    },
+    "study/10s/sentence/eba0e69ee3f53a5b27ae@eba0e69ee3f53a5b27ae61bad3feeebf566feee81193a1e23000c04d6f9ccdbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 154",
+      "firstSix": "Gross impairment of cortical function especially",
+      "sha256": "dbfc06fa75afa436eb928a3927b9d01709e6073378c902ac773e48dd9cee5bec"
     }
   },
   "corrections": {
@@ -250716,8 +250740,8 @@
       "change": "016d3acf4ca555957e35426913d1d72f592f4d21dfb271d113f3d6d944d1a962"
     },
     "study/10s": {
-      "issue": "r2-pg5#3/76/77",
-      "change": "ae41dd2ca4dfb9ecc94a540759887a97da03884e9400ba99582c70bdf39e32d5"
+      "issue": "hazzard-study#ch10",
+      "change": "df537ad79982cd1163835a2e4bee6741af59c700d448f58ab3baf079c4bd59d4"
     },
     "study/22s": {
       "change": "98f33f29d5349d26ce6ead50dd869f562f410d0acdf54dd4e7cfb1be69d75f39",
