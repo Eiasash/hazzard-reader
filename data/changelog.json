@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v917",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 18 behavioral symptoms, osteoporosis, nutrition, and back pain practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v916",
       "date": "2026-12-20",
       "changes": [
