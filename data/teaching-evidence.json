@@ -245455,6 +245455,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/41s/sentence/06dff5c82bc74d82c46d@06dff5c82bc74d82c46d71578fb885a77daf5b547036fb5b27e5e89df53e6cf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 613",
+      "firstSix": "Treatment burden increases the risk of",
+      "sha256": "9b413769c1a1fe3275b47698c3677a566778442014cc583f3207297d31dd7ecb"
+    },
+    "study/41s/sentence/828e8e5a00c2d3df0820@828e8e5a00c2d3df082023ea74b84937e90ed58c82cc89d260ae6d65445ff4d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 613",
+      "firstSix": "While there are unfortunately few tools",
+      "sha256": "2960be02e13e066304c926ccb08fedcd8412654e2ca100a051b6334e78c1c275"
+    },
     "study/33s/sentence/54bb809cf080327873c7@54bb809cf080327873c76489628f2be012caba056684db4d0cd568e183e3c37e": {
       "source": "Hazzard 8e",
       "locator": "p. 474",
@@ -255654,8 +255666,8 @@
       "change": "56a4734c639003154f59499c5c5ff02c1eeadc79642bac600084c2052a2f826f"
     },
     "study/41s": {
-      "change": "33e718ec5605f46406655f1fdb2b4e8ec1287ebe62c638474129960f2f1d6c3d",
-      "issue": "numbers-n2#96"
+      "issue": "hazzard-study#ch41",
+      "change": "d72d446e7c3ac5f3f55dca12c95e25fc47e25df82f1cf012cecfe69fee3c8a13"
     },
     "study/44s": {
       "issue": "hazzard-study#ch44",

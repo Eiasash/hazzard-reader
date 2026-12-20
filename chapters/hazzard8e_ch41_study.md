@@ -214,7 +214,7 @@ Validated tools guide these conversations across care settings. The **Patient Pr
 
 ### Assessing and discussing health trajectory
 
-**Health trajectory** means likely patterns of change in function, health status, or quality of life, including death risk. Discussing functional expectations, such as repeated hospitalizations or needing supportive housing, helps as much as numeric prognosis.
+**Health trajectory** means likely patterns of change in function, health status, or quality of life, including death risk. Discussing functional expectations, such as repeated hospitalizations or needing supportive housing, may be just as helpful as a more precise prognosis.
 
 - **Time horizons:** Frame decisions across 1–2, 2–5, 6–10, or 10+ year horizons. Life-expectancy calculators at `www.eprognosis.org` can support these estimates.
 - **Lag time (time to benefit):** Compare expected survival against lag times as practical guides, not rigid survival cutoffs. Many cancer screenings take about 10 years, versus 2 to 3 years for antihypertensive therapy.
@@ -224,7 +224,7 @@ Validated tools guide these conversations across care settings. The **Patient Pr
 
 **Treatment burden** is the negative effect of managing treatments and health tasks on quality of life. Approximately 40% of older adults report treatment burden. Patients and caregivers average 2 hours per day on health tasks, such as checking blood sugar. They also spend an average of 2 hours per health care visit.
 
-Heavy burden triggers a **self-reinforcing cycle**: workload causes nonadherence, poor control (high BP) follows, and clinicians intensify therapy. Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
+Heavy burden triggers a **self-reinforcing cycle**: workload increases the risk of nonadherence, which may lead to poor control (eg, high BP), and clinicians then further intensify therapy. Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
 
 ### Refining and aligning the treatment plan
 
