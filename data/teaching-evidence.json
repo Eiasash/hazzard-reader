@@ -241015,12 +241015,6 @@
       "firstSix": "association between frailty measured using the",
       "sha256": "3b93e3527f4842cbf5e41b66df3defc9024b85a28b2a2ebfde27c8f4f9aca2b9"
     },
-    "flashcard/ch88-study-recall-3@f335e67edee14523ac1383275e09c35bff94b0ab3c5b5649d73431385c59f46c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 160",
-      "firstSix": "If the life expectancy approximates the",
-      "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
-    },
     "flashcard/ch88-study-recall-3@fd2c4e16665deb46e93f9dc2baf1a56ee9ee82c57b828a7745457dd3244635d7": {
       "source": "Hazzard 8e",
       "locator": "p. 161",
@@ -252540,6 +252534,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch88-study-recall-3@307dd09fb994b65d7fe51e273bf74892372e326901ef88b060eab204e1cd35e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 160",
+      "firstSix": "If the life expectancy approximates the",
+      "sha256": "858f1f0697c768d9428d70ee3fd2ea56c8edd51daca46a9b11b039917379668e"
     }
   },
   "corrections": {
@@ -278189,7 +278189,7 @@
     },
     "flashcard/ch88-study-recall-3": {
       "issue": "hazzard-study#ch88",
-      "change": "769070601ad6cf3c2777e5b7cbf475ca63694964e3a52d56ee3af194d44c6c09"
+      "change": "e2f8ce7a65c88ef2b73f370dec8f43c70e66b7df552d3bae771426a87bee9250"
     },
     "concept/aging-heart-fibrosis-and-sinoatrial-pacemaker-loss": {
       "issue": "hazzard-study#ch73",
