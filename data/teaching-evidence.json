@@ -240337,18 +240337,6 @@
       "firstSix": "The reported prevalence of hyperthyroidism in",
       "sha256": "b48719ed3458f7d34c006fe03e7d59db3051d583ae2c389ef3bab27bf4334252"
     },
-    "study/100s/sentence/5cd7985de5ddcf74bbc2@5cd7985de5ddcf74bbc28dfadf480aa83f553ec4c52471a546a763fc28fc8208": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1597",
-      "firstSix": "Paradoxically serum CK levels are usually",
-      "sha256": "88185046c6bed01b0c1d855e2583d4b88b1db758c11214c67b66a244c3b019f5"
-    },
-    "study/100s/sentence/7840b7de1f2950652949@7840b7de1f29506529496cd8e9fea79336652e8cb0ba53d70cb77ad77c6f752f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1598",
-      "firstSix": "Other risk factors include patient characteristics",
-      "sha256": "e44c578c1775445cbb4afd5ec31fe998edc3866c2d04f66d6e68ca30c3cedbda"
-    },
     "study/100s/sentence/d0445e4c75340bfc790f@d0445e4c75340bfc790f04402a10a28b1e2f48bc592a05ffd3471694d15aadc9": {
       "source": "Hazzard 8e",
       "locator": "p. 1594",
@@ -240385,23 +240373,11 @@
       "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
       "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9"
     },
-    "study/95s/sentence/35dd53f30f0a28514398@35dd53f30f0a28514398dde7a47bf4eb1140807df5aa977c05e22e9644fec6d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1486",
-      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
-      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
-    },
     "study/95s/sentence/774aa4c32cec816604ee@774aa4c32cec816604eeac13d41dc39d2f5df6584e9e3f43082a05d9dab9daff": {
       "source": "Hazzard 8e",
       "locator": "p. 1489",
       "firstSix": "Induction therapy is followed by consolidation",
       "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
-    },
-    "study/95s/sentence/c233810ed4e21b0300f4@c233810ed4e21b0300f4e98fe600001d610ab3a3fdc66a4ba92f221b331b709f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1506",
-      "firstSix": "A periumbilical fat pad aspiration may",
-      "sha256": "2738e407838d00712867f5ae0a0595846560f475e7f95b0b6904b415f6f34d2f"
     }
   },
   "corrections": {
@@ -244027,7 +244003,7 @@
     },
     "study/100s": {
       "issue": "agystudy-b4-study-100s",
-      "change": "90bbdcbb884a2fd047ba1f531ec3ae04d2f9e733386aa32fd92c49ca96358319"
+      "change": "4cda8a4c3ba63abae9cb281be7287691ae4e5f9a4a615802a547caef8933cbc6"
     },
     "study/103s": {
       "issue": "r4-guide#84",
@@ -244455,7 +244431,7 @@
     },
     "study/95s": {
       "issue": "agystudy-b4-study-95s",
-      "change": "1188d1bdd86c8bd9cc5dade0e5c7941cefa953dd53c9825a5a28c1456c3d3baa"
+      "change": "c65d34335d8d5d438949876e0505c385d99ce0283712bdc2593ec8c0e4ee5eed"
     },
     "study/98s": {
       "issue": "r4-guide#152/r4-guide#153/r4-guide#154",
