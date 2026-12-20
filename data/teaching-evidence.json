@@ -202477,54 +202477,6 @@
       "firstSix": "Does the patient have cognitive or",
       "sha256": "18414bb49414713e3f98f9a87e320eaddc4612600ef04ec995b264f657102609"
     },
-    "question/mcq-699ab703a104dc6612c72650/opening@64477a795821afc6ae917298df87717ebb2fc92d09eea13cdac3c7d725a25290": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients who present with isolated language",
-      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/0@2da44467ddb4710449f70d674579130129b4ec00f25170547e37b6c3ad160026": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "bvFTD overlaps considerably with the two",
-      "sha256": "de1191f770c97d3869dea59e88c97ef70d0b627e37ae6436ce28e34577fa65ad"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/0@324cb6ca29abc49c72a43e1a7b5fd1971299f77b81dfe7226bfe8091c967bbba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients who present with isolated language",
-      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/1@d2fba2edbdb7789512f1d8cf350343d60fe8cd3f9c29f4203c09307539a65c5d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "When cognitive testing is completed suspicion",
-      "sha256": "a8905afd7ebdee515fd987a99896de4cc99f5cb5073a8ff09c44e677a2742ec1"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/2@9fe2e747dadc28612728fad52c7e17db6e64d76aaf324ecfa3f81d4146750ec8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 986",
-      "firstSix": "The pattern of cognitive impairment is",
-      "sha256": "7f3568bfd8dc5235b49c2c7d69f95fb61102558e44db073239c5be1fe20ec998"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/3@62a213776895d6f20e3abec4aed26217249500cdfaf9305d078aaf3e42e5545a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients who present with isolated language",
-      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
-    },
-    "question/mcq-699ab703a104dc6612c72650/option/3@d2fd4c34344d002287bcfa21223499ca0bc59756659dbec6ccce53d67531308e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients who present with isolated language",
-      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
-    },
-    "question/mcq-699ab703a104dc6612c72650/trap@907b69599779735233bc7761408b8efa30456eeb0629252453e9b87dc164fa0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 987",
-      "firstSix": "Patients who present with isolated language",
-      "sha256": "284c4ee8029bde8b1b9ffac99a5fcdf6924e96a99e27a1e708d6aec6410c9de1"
-    },
     "question/mcq-82fddbdf2c81c84b22f63bff/opening@540111617246a64d467fcff733ac2154d9b2efe45c4cc04f718707759948ae26": {
       "source": "Hazzard 8e",
       "locator": "p. 872",
@@ -202968,66 +202920,6 @@
       "locator": "p. 917",
       "firstSix": "Caregiver involvement in Alzheimer support groups",
       "sha256": "b52708db7e312281a7e153dc1aea60cf9a726484fb58923a074e96a87e514112"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/opening@cd9a8d119cea9e62c856f75d53ed29cac03d3abdba80e3a825f2d3971045289b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Advanced care planning prior to loss",
-      "sha256": "7136277e3cafa3a78fa9bb620257806306cfae6031ba4d0748be42d1135933e0"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/0@80430a685d33fe146656a5528e061f9c2ff98e1e851260ddf03fc2b820bd7d09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Advanced care planning prior to loss",
-      "sha256": "7136277e3cafa3a78fa9bb620257806306cfae6031ba4d0748be42d1135933e0"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/0@e632c85f3822f823d8ed5c2a66678ddd28729139db6f8a784f40fc1499d721b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "pharmacologic therapies to delay symptom progression",
-      "sha256": "9a0c5c2ecf49be98aa6c80a55c09e411246a8b540e03f53cad9d6f67d83d53c6"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/1@3388656a5086445c147a3a3bb01ac06405fdea9566c7db099afa72e9a54e8e08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 893",
-      "firstSix": "Recognizing the enormity of the burden",
-      "sha256": "a89869bb41ba171affb0d7a4028eefc2011a80e640126812cf7b9b0068cfdc2d"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/1@bc00205cc48095b59cf069036a02a5cabc357d722c3d3961f0041e4329cd3800": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Advanced care planning prior to loss",
-      "sha256": "7136277e3cafa3a78fa9bb620257806306cfae6031ba4d0748be42d1135933e0"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/2@15681b072f4e4d8288c52d034af2d08032bcbc5326ab7bce0826d7831a790545": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "pharmacologic therapies to delay symptom progression",
-      "sha256": "9a0c5c2ecf49be98aa6c80a55c09e411246a8b540e03f53cad9d6f67d83d53c6"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/2@d313eede09307cd26856b034f5fdec813ad39a16c31d881852a867c4b7221612": {
-      "source": "Hazzard 8e",
-      "locator": "p. 893",
-      "firstSix": "Recognizing the enormity of the burden",
-      "sha256": "a89869bb41ba171affb0d7a4028eefc2011a80e640126812cf7b9b0068cfdc2d"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/3@10ac17424e4a1d1e88f10569f5f1426ed92feaf0003cf4cf8f1076c9c78c6d1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "pharmacologic therapies to delay symptom progression",
-      "sha256": "9a0c5c2ecf49be98aa6c80a55c09e411246a8b540e03f53cad9d6f67d83d53c6"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/option/3@cf48a4ec54034d580723526a86522c518c6a80b3ce4938766ee5bdcfcf621e99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 893",
-      "firstSix": "Recognizing the enormity of the burden",
-      "sha256": "a89869bb41ba171affb0d7a4028eefc2011a80e640126812cf7b9b0068cfdc2d"
-    },
-    "question/mcq-e121d01b93c01c1ef16151e0/trap@78ad247005001a50e79ac24172244fbf7f45f72a078f29e09fed46a676da22da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 893",
-      "firstSix": "There are currently no proven preventive",
-      "sha256": "d4240b7f2cb82a02db018e9517251b72f09735b6397903a03ef0a10249a8a964"
     },
     "question/mcq-f43384d1aa36e6e811aab152/opening@54f1c86eb458cc0803cdd3a9f964acfb2dcdeea24b0c3539d39df6eaf8682c39": {
       "source": "Hazzard 8e",
