@@ -234061,12 +234061,6 @@
       "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
       "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
     },
-    "study/95s/row/fecc946458aed3652ad5@fecc946458aed3652ad59c9a3f1f67af2f9571810ae4f73d7ff1ef2ca1b822a6": {
-      "source": "Harrison 22e",
-      "locator": "p. 888",
-      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
-      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9"
-    },
     "study/95s/sentence/061ddbf18c7dd2ff496d@061ddbf18c7dd2ff496ddf0da7a96bf7b0b01133d10cb1d99a8f61dee103aa1a": {
       "source": "Harrison 22e",
       "locator": "p. 888",
@@ -252540,6 +252534,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/95s/row/1a1965f1e2b649bf5a85@1a1965f1e2b649bf5a857305421ede6c0595824bb0f3e41ab4cda90195388a32": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "260 e Involved uninvolved serum free",
+      "sha256": "310b1873e28d59d2ee784ddd64fcbed63f27f6d3f4b56ab403850ae99508f873"
     }
   },
   "corrections": {
@@ -256592,8 +256592,8 @@
       "change": "ea167161ce1cbe0f117bd71cf7a1a3b4d5092c10f16665b89ed92cabb5b543e1"
     },
     "study/95s": {
-      "issue": "agystudy-b4-study-95s",
-      "change": "c65d34335d8d5d438949876e0505c385d99ce0283712bdc2593ec8c0e4ee5eed"
+      "issue": "hazzard-study#ch95",
+      "change": "d291ebcd4450943f43745c9f8ac61b8afe5257b4b312ac60e0b4c7e2d1a12b7c"
     },
     "study/98s": {
       "issue": "r4-guide#152/r4-guide#153/r4-guide#154",
