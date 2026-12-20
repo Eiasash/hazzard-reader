@@ -4837,12 +4837,6 @@
       "firstSix": "The most common location of the",
       "sha256": "7dd926b29511df35900bf6972a81a59ba7933be70dba2c3d2a7ab96176b8c89c"
     },
-    "flashcard/ch78-study-recall-1@a69ef3bbb487a938e080346489938e69e7c5d5d074b2643c51f3f02aba146510": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1210",
-      "firstSix": "The patient with true vasculogenic claudication",
-      "sha256": "93b03950882fa9659a5eab3532d615e2df6600f53be34557987ee677d6927441"
-    },
     "flashcard/ch78-study-recall-1@e3a86293d17c69f48c3038d9a19498db2706a35a09eda49c53c2e6ad44e3da7c": {
       "source": "Hazzard 8e",
       "locator": "p. 1209",
@@ -248910,6 +248904,30 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "flashcard/ch78-cilostazol-heart-failure@c46d2d95c039be1f7e1fc62af5014fdf729b2164b232ecf95bbc28cf0f135864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1211",
+      "firstSix": "Cilostazol has the most data supporting",
+      "sha256": "6f3575211acf3bd5a6a6d77a0eb8e84deb9454e81245c39e2c5320429bbceb96"
+    },
+    "flashcard/ch78-study-recall-12@307c153e8e1aaad8f6cf575f07e80d8bd14abd3936fc8978a1f4c4caeed3ee32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "AAA less than 4 cm having",
+      "sha256": "86043c33cf06e76a5f47a95f1d7983a451b124a423a41229e579740a039aad37"
+    },
+    "flashcard/ch78-study-recall-1@fdbb90b5ce8fbadd3e64e6ebac37ac09e524b0eb8a883b37a1609146956954b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "The patient with true vasculogenic claudication",
+      "sha256": "93b03950882fa9659a5eab3532d615e2df6600f53be34557987ee677d6927441"
+    },
+    "study/78s/sentence/080f76198a4bce586e87@080f76198a4bce586e87f0317bb8a626369fffb2415bd21b743771eb90dfeada": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1214",
+      "firstSix": "It is indicated in patients with",
+      "sha256": "022b9a44558a2059a689d75a3e25df513bceea3b618ba6674f7f7f3a5345259a"
     }
   },
   "corrections": {
@@ -253322,8 +253340,8 @@
       "change": "c604ac003fd391e7d86bd2250850a1917a6b8b37619d007b0621253bec6df65b"
     },
     "study/78s": {
-      "change": "51510d8f31685d4fca05549b6639de663283ea3ce1336de505d1c554ac7e9128",
-      "issue": "numbers-n3#105/106/107"
+      "issue": "hazzard-study#ch78",
+      "change": "1901b790ad9016e75acf87361015edad18b50da4e45068bce848007f075525bd"
     },
     "study/81s": {
       "issue": "agystudy-b1-study-81s",
@@ -254274,8 +254292,8 @@
       "change": "fb50ae6db6f3ff5845e08f5a5a5f30aa53e9f6f568912fcc2bc74561ed26382f"
     },
     "flashcard/ch78-study-recall-1": {
-      "issue": "r2-pg5#81",
-      "change": "864050dd86d6c3fe61aad8fc9c3b79e64466e7e3d44b25e2799090dc7400910e"
+      "issue": "hazzard-study#ch78",
+      "change": "f124c4c93adb13253160eddf0457f988929a7cec0f74c97ef15c595a6fdd6096"
     },
     "flashcard/ch78-study-recall-13": {
       "issue": "r4-minor#42",
@@ -274608,6 +274626,14 @@
     "question/mcq-9f0a8e5a629c3fdcf3d2c82f": {
       "issue": "weakfix-batch07-classes-mcq-9f0a8e5a629c3fdcf3d2c82f",
       "change": "177ff67b1a7c5017cd69d66233aad3edfa0374dd275fbed52c597d58d6cc9a30"
+    },
+    "flashcard/ch78-cilostazol-heart-failure": {
+      "issue": "hazzard-study#ch78",
+      "change": "0deb31336bf09248e97eb4db83aa2d507fdc06235294cf7776873e7d63951019"
+    },
+    "flashcard/ch78-study-recall-12": {
+      "issue": "hazzard-study#ch78",
+      "change": "ba5382f47f8ad2177d54e48b4f0b44d60b272585c153e0c26f65631c46c857ee"
     }
   }
 }

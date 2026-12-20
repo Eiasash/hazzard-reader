@@ -351,7 +351,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-1"><summary>How does neurogenic claudication from spinal stenosis differ from vascular claudication?</summary>
 
-<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; takes 15 min to hours to resolve) [<a href="?chapter=78#p1210">p. 1210</a>]. Vascular claudication starts after a fixed distance of two to three blocks [<a href="?chapter=78#p1210">p. 1210</a>]. Pain resolves within 10 min of ceasing activity [<a href="?chapter=78#p1209">p. 1209</a>].
+<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; takes 15 min to hours to resolve) [<a href="?chapter=78#p1210">p. 1210</a>]. Vascular claudication starts after a relatively fixed distance (commonly two to three blocks) [<a href="?chapter=78#p1210">p. 1210</a>]. Pain resolves within 10 min of ceasing activity [<a href="?chapter=78#p1209">p. 1209</a>].
 
 </details>
 
@@ -421,7 +421,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 </details>
 
-<details class="study-self-check" data-check-key="78s:recall-12"><summary>How does annual AAA rupture risk escalate from &lt;4 cm to ≥7 cm?</summary>
+<details class="study-self-check" data-check-key="78s:recall-12"><summary>How does annual AAA rupture risk escalate from &lt;4 cm to &gt;7 cm?</summary>
 
 <strong>Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, >7.0 cm 30%/yr</strong> as wall tension escalates exponentially. (<a href="?chapter=78#p1215">p. 1215</a>)
 
