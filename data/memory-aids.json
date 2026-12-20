@@ -8210,7 +8210,7 @@
       },
       {
         "title": "Energetics, neurology, and epidemiology",
-        "mnemonic": "Metabolic Rate Rises to Cope, then Drops to Fail.",
+        "mnemonic": "Resting metabolism may rise to compensate, then falls as frailty develops.",
         "page": "626",
         "groups": [
           {
@@ -9226,7 +9226,7 @@
       },
       {
         "title": "Persistent incontinence types",
-        "mnemonic": "Stress leaks WITH cough (simultaneous), Urgency leaks AFTER (>3 s urge), Overflow drips FULL, Functional blocks the WAY, Mixed combines.",
+        "mnemonic": "Stress leaks WITH the cough, bladder contractions can cause leakage AFTER it, overflow drips when FULL, functional barriers block the WAY, mixed combines types.",
         "groups": [
           {
             "title": "",
@@ -11488,7 +11488,7 @@
       },
       {
         "title": "Systemic medical cognitive risks",
-        "mnemonic": "Pump, Pressure, Sugar, Filter, Breath — 14 fixable body risks drive 45% of dementia.",
+        "mnemonic": "Heart, pressure, sugar, kidneys, breathing — check medical contributors to cognitive change.",
         "page": "856–860",
         "groups": [
           {
@@ -11622,7 +11622,7 @@
       },
       {
         "title": "Behavioral variant FTD",
-        "mnemonic": "Frontotemporal = Filter fails first: Behavior breaks around 60 while Memory and screeners stay normal.",
+        "mnemonic": "Frontotemporal dementia can erode the social filter early while other abilities remain relatively spared.",
         "page": "864, 873",
         "groups": [
           {
@@ -22978,7 +22978,7 @@
       },
       {
         "title": "Resistant pneumonia risk scores",
-        "mnemonic": "Half flagged, few resistant — count Shorr 4-3-2-1 down to zero to clear resistance.",
+        "mnemonic": "Zero Shorr points lower suspicion for drug resistance but do not rule it out (84% negative predictive value).",
         "page": "1682–1684",
         "groups": [
           {
