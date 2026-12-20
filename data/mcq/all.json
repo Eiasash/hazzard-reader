@@ -164677,20 +164677,20 @@
     "id": "mcq-376038432d200b30e0b61d20",
     "sourceIndex": 1918,
     "kind": "practice",
-    "q": "An 81-year-old man on hemodialysis is waiting for a session because of high potassium. He becomes drowsy and weak. Pulse is 88 and regular, and he breathes easily. He was given intravenous insulin three hours ago. Which bedside check comes first?",
+    "q": "An 81-year-old man on hemodialysis is waiting for a session because of high potassium. He becomes drowsy and weak. Pulse is 88 and regular, and he breathes easily. He was given intravenous insulin three hours ago. Which test comes first?",
     "o": [
       "Electrocardiogram",
       "Capillary glucose",
       "Venous potassium",
-      "Bladder ultrasound"
+      "Blood urea nitrogen"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Insulin given for high potassium can lower glucose for hours. Blood glucose is checked for 6 hours after the dose, even when glucose was given with it.**\n\n**A. Electrocardiogram.** An electrocardiogram shows the effect of potassium on the heart. It would come first if he had received no insulin.\n**B. Capillary glucose.** He is drowsy and weak three hours after insulin. A late fall in glucose is likely and can be treated at once.\n**C. Venous potassium.** Potassium can climb again as insulin wears off. It would come first if his glucose were normal.\n**D. Bladder ultrasound.** Ultrasound detects a full bladder. It would fit if he still passed urine and had lower abdominal pain.\n\nTrap: Electrocardiogram is tempting because his potassium is high, but he received insulin three hours ago.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, p. 2380.",
-    "ref": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, p. 2380",
+    "explanation": "**Insulin given for high potassium can lower glucose for hours. Blood glucose is checked for 6 hours after the dose, even when glucose was given with it.**\n\n**A. Electrocardiogram.** An electrocardiogram shows the effect of potassium on the heart. It would come first if he had received no insulin.\n**B. Capillary glucose.** He is drowsy and weak three hours after insulin. A late fall in glucose is likely and can be treated at once.\n**C. Venous potassium.** Potassium can climb again as insulin wears off. It would come first if his glucose were normal.\n**D. Blood urea nitrogen.** Waste products build up while dialysis waits, but blood urea nitrogen correlates poorly with uremic symptoms. It does not explain a change three hours after insulin, which a glucose reading can show at once.\n\nTrap: Electrocardiogram is tempting because his potassium is high, but he received insulin three hours ago.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, pp. 2380, 2382.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, pp. 2380, 2382",
     "images": [],
     "topic": 73,
     "law": false,
@@ -164700,11 +164700,11 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e and United Kingdom Kidney Association",
-      "locator": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, p. 2380",
+      "locator": "Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, pp. 2380, 2382",
       "outcome": "VERIFIED",
-      "release": "v925",
-      "route": "weakfix",
-      "changedAt": "2026-12-20T09:49:24+00:00",
+      "release": "v946",
+      "route": "fixleft",
+      "changedAt": "2026-12-20T21:31:58+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -164733,7 +164733,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bladder ultrasound.** Ultrasound detects a full bladder. It would fit if he still passed urine and had lower abdominal pain."
+          "body": ". Blood urea nitrogen.** Waste products build up while dialysis waits, but blood urea nitrogen correlates poorly with uremic symptoms. It does not explain a change three hours after insulin, which a glucose reading can show at once."
         }
       ]
     ],
@@ -164762,7 +164762,7 @@
         ]
       },
       {
-        "text": "\nTrap: Electrocardiogram is tempting because his potassium is high, but he received insulin three hours ago.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, p. 2380."
+        "text": "\nTrap: Electrocardiogram is tempting because his potassium is high, but he received insulin three hours ago.\n\nReference · Hazzard 8e, Ch. 82, p. 1271 and United Kingdom Kidney Association, Management of Hyperkalaemia in Adults, July 2026, guidelines 16.3.3 and 17.2. Harrison 22e, Ch. 321, pp. 2380, 2382."
       }
     ],
     "content_changed": true
@@ -610650,7 +610650,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Upper gastrointestinal bleeding with no marker of risk can be managed as an outpatient. Only about 1% of these patients need transfusion or treatment of the bleeding, or die.**\n\n**A. Discharge with outpatient gastroscopy.** Her pulse, blood pressure, hemoglobin and urea are all normal. Serious harm is very unlikely, and gastroscopy can follow in clinic.\n**B. Discharge without gastroscopy.** The cause still has to be found at her age. Omitting it would fit a frail patient near the end of life.\n**C. Admission with gastroscopy within 24 hours.** Admission suits patients with a risk marker. It would be right if she had melena or a low hemoglobin.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Admission with gastroscopy within 24 hours is tempting after hematemesis, but every marker of risk is normal.\n\nReference · Harrison 22e, Ch. 51, p. 319.",
+    "explanation": "**Upper gastrointestinal bleeding with a risk score of 0 or 1 can be managed as an outpatient. Only about 1% of patients who need transfusion or treatment of the bleeding, or who die, have so low a score.**\n\n**A. Discharge with outpatient gastroscopy.** Her pulse, blood pressure, hemoglobin and urea are all normal. Serious harm is very unlikely, and gastroscopy can follow in clinic.\n**B. Discharge without gastroscopy.** The cause still has to be found at her age. Omitting it would fit a frail patient near the end of life.\n**C. Admission with gastroscopy within 24 hours.** Admission suits patients with a risk marker. It would be right if she had melena or a low hemoglobin.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Admission with gastroscopy within 24 hours is tempting after hematemesis, but every marker of risk is normal.\n\nReference · Harrison 22e, Ch. 51, p. 319.",
     "ref": "Harrison 22e, Ch. 51, p. 319",
     "images": [],
     "topic": 57,
@@ -610699,7 +610699,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Upper gastrointestinal bleeding with no marker of risk can be managed as an outpatient. Only about 1% of these patients need transfusion or treatment of the bleeding, or die.**\n"
+        "text": "**Upper gastrointestinal bleeding with a risk score of 0 or 1 can be managed as an outpatient. Only about 1% of patients who need transfusion or treatment of the bleeding, or who die, have so low a score.**\n"
       },
       {
         "options": [
@@ -629426,20 +629426,20 @@
     "id": "mcq-539684582a2575653229b0ff",
     "sourceIndex": 41090,
     "kind": "practice",
-    "q": "A 77-year-old woman with lobular breast cancer has headache, unsteady gait and new facial palsy. Spinal fluid contains malignant cells, and intrathecal chemotherapy is planned. A radiolabeled tracer injected into the spinal fluid stops at the mid-thoracic canal. What is the best next step?",
+    "q": "A 77-year-old woman with lobular breast cancer has headache, unsteady gait and new facial palsy. Spinal fluid contains malignant cells, and intrathecal chemotherapy is planned. Brain magnetic resonance imaging shows normal-sized ventricles. A radiolabeled tracer injected into the spinal fluid stops at the mid-thoracic canal. What is the best next step?",
     "o": [
-      "Begin intrathecal chemotherapy as planned",
-      "Give radiation therapy to restore flow",
-      "Repeat the lumbar puncture for cytology",
-      "Obtain a radiolabeled flow study"
+      "Intrathecal chemotherapy by lumbar puncture as planned",
+      "Radiation therapy to the thoracic block",
+      "Ventriculoperitoneal shunt placement",
+      "Intrathecal chemotherapy through an intraventricular reservoir"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Harrison",
-    "explanation": "**Obstructed spinal fluid flow can disturb the spread of intrathecal chemotherapy. Radiation therapy may correct the obstruction, so it should be addressed before she receives the drug.**\n\n**A. Begin intrathecal chemotherapy as planned.** Her tracer stops in the thoracic canal, so the drug may be poorly distributed, with lower efficacy or greater toxicity. Starting it would be reasonable if the study showed unobstructed flow.\n**B. Give radiation therapy to restore flow.** The arrested tracer shows obstructed flow in her spinal canal. Radiation therapy may correct this abnormality, which stands in the way of the planned treatment.\n**C. Repeat the lumbar puncture for cytology.** Malignant cells have already been demonstrated, which establishes the diagnosis. Another sample is indicated when compatible symptoms accompany negative cytology, because up to 40% of patients may have false-negative results.\n**D. Obtain a radiolabeled flow study.** The tracer result already comes from such a study and shows the obstruction. This would be the next step if intrathecal chemotherapy were planned and flow had not yet been assessed.\n\nTrap: Begin intrathecal chemotherapy as planned is tempting because the diagnosis is confirmed, but the arrested tracer shows that the drug's path is obstructed.\n\nReference · Harrison 22e, Ch. 80, p. 590.",
-    "ref": "Harrison 22e, Ch. 80, p. 590",
+    "explanation": "**Obstructed spinal fluid flow can disturb the spread of intrathecal chemotherapy. Radiation therapy may correct the obstruction, so it should be addressed before she receives the drug.**\n\n**A. Intrathecal chemotherapy by lumbar puncture as planned.** Her tracer stops in the thoracic canal, so the drug may be poorly distributed, with lower efficacy or greater toxicity. Starting it would be reasonable if the study showed unobstructed flow.\n**B. Radiation therapy to the thoracic block.** The arrested tracer shows obstructed flow in her spinal canal. Radiation therapy may correct this abnormality before intrathecal chemotherapy is given.\n**C. Ventriculoperitoneal shunt placement.** A shunt may effectively palliate the intracranial hypertension and hydrocephalus that neoplastic meningitis can cause. Her ventricles are normal in size, and a shunt would not clear the block in her spinal canal.\n**D. Intrathecal chemotherapy through an intraventricular reservoir.** An intraventricular reservoir is another way to give intrathecal chemotherapy, but abnormal flow in the spinal canal still affects how the drug is distributed. It would suit a patient whose flow study were normal.\n\nTrap: Intrathecal chemotherapy by lumbar puncture as planned is tempting because the diagnosis is confirmed, but the arrested tracer shows that the drug's path is obstructed.\n\nReference · Harrison 22e, Ch. 80, pp. 590, 591.",
+    "ref": "Harrison 22e, Ch. 80, pp. 590, 591",
     "images": [],
     "topic": 26,
     "law": false,
@@ -629448,37 +629448,40 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 80, p. 590",
+      "locator": "Harrison 22e, Ch. 80, pp. 590, 591",
       "outcome": "VERIFIED",
-      "release": "v873"
+      "release": "v946",
+      "route": "fixleft",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-20T21:31:58+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Begin intrathecal chemotherapy as planned.** Her tracer stops in the thoracic canal, so the drug may be poorly distributed, with lower efficacy or greater toxicity. Starting it would be reasonable if the study showed unobstructed flow."
+          "body": ". Intrathecal chemotherapy by lumbar puncture as planned.** Her tracer stops in the thoracic canal, so the drug may be poorly distributed, with lower efficacy or greater toxicity. Starting it would be reasonable if the study showed unobstructed flow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give radiation therapy to restore flow.** The arrested tracer shows obstructed flow in her spinal canal. Radiation therapy may correct this abnormality, which stands in the way of the planned treatment."
+          "body": ". Radiation therapy to the thoracic block.** The arrested tracer shows obstructed flow in her spinal canal. Radiation therapy may correct this abnormality before intrathecal chemotherapy is given."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat the lumbar puncture for cytology.** Malignant cells have already been demonstrated, which establishes the diagnosis. Another sample is indicated when compatible symptoms accompany negative cytology, because up to 40% of patients may have false-negative results."
+          "body": ". Ventriculoperitoneal shunt placement.** A shunt may effectively palliate the intracranial hypertension and hydrocephalus that neoplastic meningitis can cause. Her ventricles are normal in size, and a shunt would not clear the block in her spinal canal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain a radiolabeled flow study.** The tracer result already comes from such a study and shows the obstruction. This would be the next step if intrathecal chemotherapy were planned and flow had not yet been assessed."
+          "body": ". Intrathecal chemotherapy through an intraventricular reservoir.** An intraventricular reservoir is another way to give intrathecal chemotherapy, but abnormal flow in the spinal canal still affects how the drug is distributed. It would suit a patient whose flow study were normal."
         }
       ]
     ],
@@ -629507,9 +629510,10 @@
         ]
       },
       {
-        "text": "\nTrap: Begin intrathecal chemotherapy as planned is tempting because the diagnosis is confirmed, but the arrested tracer shows that the drug's path is obstructed.\n\nReference · Harrison 22e, Ch. 80, p. 590."
+        "text": "\nTrap: Intrathecal chemotherapy by lumbar puncture as planned is tempting because the diagnosis is confirmed, but the arrested tracer shows that the drug's path is obstructed.\n\nReference · Harrison 22e, Ch. 80, pp. 590, 591."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-fc087145681216477157503b",
@@ -630860,14 +630864,14 @@
       "Her treatment should be abandoned for good, even if function recovers",
       "Her injury stems from cytokine release and calls for interleukin-6 blockade",
       "Her ventricular function is likely to recover once therapy is held",
-      "Her ventricular function is likely to stay reduced despite withdrawal"
+      "Her injury is likely to depend on the cumulative dose received"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Harrison",
-    "explanation": "**Heart injury from trastuzumab is usually reversible and unrelated to dose. Her marked fall in ejection fraction calls for interrupting treatment, with recovery expected.**\n\n**A. Her treatment should be abandoned for good, even if function recovers.** Trastuzumab is interrupted when the ejection fraction falls significantly, and its injury is usually reversible. Not restarting the drug after recovery is the rule for myocarditis caused by immune checkpoint inhibitors.\n**B. Her injury stems from cytokine release and calls for interleukin-6 blockade.** This describes cytokine release syndrome after chimeric antigen receptor T-cell therapy. Trastuzumab injures the heart by a different mechanism, inhibiting intrinsic cardiac repair.\n**C. Her ventricular function is likely to recover once therapy is held.** Her ejection fraction has dropped from 62% to 43% on trastuzumab, so treatment is interrupted. This toxicity is usually reversible and is not associated with pathologic changes in cardiac myofibrils.\n**D. Her ventricular function is likely to stay reduced despite withdrawal.** Heart failure that is often irreversible is typical of anthracyclines such as doxorubicin. It would be the concern if she had developed it on one of those drugs.\n\nTrap: Her ventricular function is likely to stay reduced despite withdrawal is tempting because her age, hypertension and diabetes raise the risk of anthracycline injury, but her drug is trastuzumab, whose toxicity is usually reversible.\n\nReference · Harrison 22e, Ch. 100, p. 754",
+    "explanation": "**Heart injury from trastuzumab is usually reversible and unrelated to dose. Her marked fall in ejection fraction calls for interrupting treatment, with recovery expected.**\n\n**A. Her treatment should be abandoned for good, even if function recovers.** Trastuzumab is interrupted when the ejection fraction falls significantly, and its injury is usually reversible. Not restarting the drug after recovery is the rule for myocarditis caused by immune checkpoint inhibitors.\n**B. Her injury stems from cytokine release and calls for interleukin-6 blockade.** This describes cytokine release syndrome after chimeric antigen receptor T-cell therapy. Trastuzumab injures the heart by a different mechanism, inhibiting intrinsic cardiac repair.\n**C. Her ventricular function is likely to recover once therapy is held.** Her ejection fraction has dropped from 62% to 43% on trastuzumab, so treatment is interrupted. This toxicity is usually reversible and is not associated with pathologic changes in cardiac myofibrils.\n**D. Her injury is likely to depend on the cumulative dose received.** Dose-related injury, often irreversible, is the pattern of anthracyclines such as doxorubicin, whereas trastuzumab cardiotoxicity is not dose related. It would be the concern if her fall had followed doxorubicin.\n\nTrap: Her injury is likely to depend on the cumulative dose received is tempting because cardiac injury from anthracyclines behaves that way, but trastuzumab cardiotoxicity is not dose related and is usually reversible.\n\nReference · Harrison 22e, Ch. 100, p. 754",
     "ref": "Harrison 22e, Ch. 100, p. 754",
     "images": [],
     "topic": 26,
@@ -630877,9 +630881,12 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 100, p. 754",
+      "locator": "Harrison 22e, Ch. 100, p. 754",
       "outcome": "VERIFIED",
-      "release": "v873"
+      "release": "v946",
+      "route": "fixleft",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-20T22:00:32+00:00"
     },
     "optionRationales": [
       [
@@ -630907,7 +630914,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her ventricular function is likely to stay reduced despite withdrawal.** Heart failure that is often irreversible is typical of anthracyclines such as doxorubicin. It would be the concern if she had developed it on one of those drugs."
+          "body": ". Her injury is likely to depend on the cumulative dose received.** Dose-related injury, often irreversible, is the pattern of anthracyclines such as doxorubicin, whereas trastuzumab cardiotoxicity is not dose related. It would be the concern if her fall had followed doxorubicin."
         }
       ]
     ],
@@ -630936,9 +630943,10 @@
         ]
       },
       {
-        "text": "\nTrap: Her ventricular function is likely to stay reduced despite withdrawal is tempting because her age, hypertension and diabetes raise the risk of anthracycline injury, but her drug is trastuzumab, whose toxicity is usually reversible.\n\nReference · Harrison 22e, Ch. 100, p. 754"
+        "text": "\nTrap: Her injury is likely to depend on the cumulative dose received is tempting because cardiac injury from anthracyclines behaves that way, but trastuzumab cardiotoxicity is not dose related and is usually reversible.\n\nReference · Harrison 22e, Ch. 100, p. 754"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-172f48e565d2d7dd659ad27d",
@@ -634114,20 +634122,20 @@
     "id": "mcq-619dab16d27d374747f173cd",
     "sourceIndex": 41099,
     "kind": "practice",
-    "q": "An 80-year-old woman with controlled hypertension has pitting swelling of the left leg up to the knee, noticed 4 days ago. The right leg is of normal size. What is the most likely mechanism of the edema?",
+    "q": "An 80-year-old woman with controlled hypertension had a stroke 3 years ago that left her right leg weak. She now has pitting swelling of the left leg up to the knee, noticed 4 days ago. The right leg is of normal size. What is the most likely mechanism of the edema?",
     "o": [
       "Lymphatic or venous obstruction",
       "Low oncotic pressure from hypoalbuminemia",
       "Venous congestion from heart failure",
-      "Primary renal sodium and water retention"
+      "Reduced drainage from a paralyzed leg"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Harrison",
-    "explanation": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Heart failure, hypoalbuminemia and renal retention cause edema that is generalized or more extensive in both legs.**\n\n**A. Lymphatic or venous obstruction.** Edema limited to one leg is usually the result of venous and/or lymphatic obstruction, which fits swelling of the left leg alone.\n**B. Low oncotic pressure from hypoalbuminemia.** Edema from hypoproteinemia is characteristically generalized and especially evident in the eyelids and face in the morning. It would be right with generalized swelling and a serum albumin below 3.0 g/dL.\n**C. Venous congestion from heart failure.** Heart failure edema tends to be more extensive in the legs and accentuated in the evening, so it would be right if both legs were swollen with an evening pattern.\n**D. Primary renal sodium and water retention.** Renal edema results from primary retention of sodium and water by the kidney owing to renal dysfunction. It would be right with swelling in both legs and evidence of renal dysfunction such as an elevated serum creatinine.\n\nTrap: Venous congestion from heart failure ... but the swelling is confined to the left leg while the right leg is of normal size, and heart failure edema is more extensive in the legs.\n\nReference · Harrison 22e, Ch. 43, pp. 281–282",
-    "ref": "Harrison 22e, Ch. 43, pp. 281–282",
+    "explanation": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Paralysis of that leg is the other local cause, and heart failure or hypoalbuminemia gives edema in both legs or generalized edema.**\n\n**A. Lymphatic or venous obstruction.** Edema limited to one leg is usually the result of venous and/or lymphatic obstruction, which fits swelling of the left leg alone.\n**B. Low oncotic pressure from hypoalbuminemia.** Edema from hypoproteinemia is characteristically generalized and especially evident in the eyelids and face in the morning. It would be right with generalized swelling and a serum albumin below 3.0 g/dL.\n**C. Venous congestion from heart failure.** Heart failure edema tends to be more extensive in the legs and accentuated in the evening, so it would be right if both legs were swollen with an evening pattern.\n**D. Reduced drainage from a paralyzed leg.** Unilateral paralysis reduces lymphatic and venous drainage on the affected side and may also cause swelling of one leg. Her weak leg is the right, which is of normal size; it would be right if the swollen leg were the weak one.\n\nTrap: Reduced drainage from a paralyzed leg is tempting after her stroke, but the weak leg is the right, which is of normal size, and the swelling is in the left.\n\nReference · Harrison 22e, Ch. 43, pp. 281, 282",
+    "ref": "Harrison 22e, Ch. 43, pp. 281, 282",
     "images": [],
     "topic": 60,
     "law": false,
@@ -634136,11 +634144,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 43, pp. 281–282",
+      "locator": "Harrison 22e, Ch. 43, pp. 281, 282",
       "outcome": "VERIFIED",
-      "release": "gaps1912-3",
-      "route": "gaps1912",
-      "changedAt": "2026-12-19T21:41:15+00:00",
+      "release": "v946",
+      "route": "fixleft",
+      "changedAt": "2026-12-20T22:00:32+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -634169,13 +634177,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Primary renal sodium and water retention.** Renal edema results from primary retention of sodium and water by the kidney owing to renal dysfunction. It would be right with swelling in both legs and evidence of renal dysfunction such as an elevated serum creatinine."
+          "body": ". Reduced drainage from a paralyzed leg.** Unilateral paralysis reduces lymphatic and venous drainage on the affected side and may also cause swelling of one leg. Her weak leg is the right, which is of normal size; it would be right if the swollen leg were the weak one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Heart failure, hypoalbuminemia and renal retention cause edema that is generalized or more extensive in both legs.**\n"
+        "text": "**Edema limited to one leg is usually the result of venous or lymphatic obstruction. Paralysis of that leg is the other local cause, and heart failure or hypoalbuminemia gives edema in both legs or generalized edema.**\n"
       },
       {
         "options": [
@@ -634198,9 +634206,10 @@
         ]
       },
       {
-        "text": "\nTrap: Venous congestion from heart failure ... but the swelling is confined to the left leg while the right leg is of normal size, and heart failure edema is more extensive in the legs.\n\nReference · Harrison 22e, Ch. 43, pp. 281–282"
+        "text": "\nTrap: Reduced drainage from a paralyzed leg is tempting after her stroke, but the weak leg is the right, which is of normal size, and the swelling is in the left.\n\nReference · Harrison 22e, Ch. 43, pp. 281, 282"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-9193f825b16346613d312256",
@@ -639949,7 +639958,7 @@
     "q": "A 77-year-old woman has 10 days of warm, tender swelling of both wrists, several knuckles and both ankles, with 2 hours of morning stiffness. Her temperature is 36.9 °C and C-reactive protein is raised. What is the most appropriate next step?",
     "o": [
       "Synovial fluid analysis from one joint",
-      "Fibromyalgia care without further testing",
+      "Hospital admission for investigation",
       "Radiographs of the swollen joints",
       "Blood tests targeted at likely causes"
     ],
@@ -639958,7 +639967,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**New inflammatory arthritis in many joints may call for targeted laboratory investigation more than synovial fluid analysis. A single acutely inflamed joint is the setting for aspiration.**\n\n**A. Synovial fluid analysis from one joint.** Her new arthritis involves many joints, where fluid analysis is usually less informative than targeted laboratory work. Acute inflammation confined to one joint would make aspiration the priority.\n**B. Fibromyalgia care without further testing.** Fibromyalgia causes widespread pain with few abnormalities on examination or testing, whereas she has warm swelling and a raised C-reactive protein. Diffuse aching with disturbed sleep and a normal examination would favor it.\n**C. Radiographs of the swollen joints.** Her joints can be inspected and palpated directly, and the open question is the cause of new inflammation. Swelling that followed a fall would instead raise trauma or fracture.\n**D. Blood tests targeted at likely causes.** She has new inflammatory polyarthritis with a wide differential that includes rheumatoid arthritis, hepatitis-related arthritis, lupus and drug-induced lupus. Laboratory tests aimed at these possibilities come next.\n\nTrap: Synovial fluid analysis from one joint is tempting because her joints are warm, but with many joints newly inflamed, targeted laboratory investigation is the more useful step.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2941.",
+    "explanation": "**New inflammatory arthritis in many joints may call for targeted laboratory investigation more than synovial fluid analysis. A single acutely inflamed joint is the setting for aspiration.**\n\n**A. Synovial fluid analysis from one joint.** Her new arthritis involves many joints, where fluid analysis is usually less informative than targeted laboratory work. Acute inflammation confined to one joint would make aspiration the priority.\n**B. Hospital admission for investigation.** Rheumatic patients need not be admitted to hospital for widespread pain, serologic abnormalities or the initiation of new therapies, and her temperature is normal. Admission would fit a suspected septic arthritis, which is in the differential of new inflammatory polyarthritis.\n**C. Radiographs of the swollen joints.** Her joints can be inspected and palpated directly, and the open question is the cause of new inflammation. Swelling that followed a fall would instead raise trauma or fracture.\n**D. Blood tests targeted at likely causes.** She has new inflammatory polyarthritis with a wide differential that includes rheumatoid arthritis, hepatitis-related arthritis, lupus and drug-induced lupus. Laboratory tests aimed at these possibilities come next.\n\nTrap: Synovial fluid analysis from one joint is tempting because her joints are warm, but with many joints newly inflamed, targeted laboratory investigation is the more useful step.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2941.",
     "ref": "Harrison 22e, Ch. 382, pp. 2939, 2941",
     "images": [],
     "topic": 54,
@@ -639968,9 +639977,12 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 382, pp. 2939, 2941",
+      "locator": "Harrison 22e, Ch. 382, pp. 2939, 2941",
       "outcome": "VERIFIED",
-      "release": "v878"
+      "release": "v946",
+      "route": "fixleft",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-20T22:05:45+00:00"
     },
     "optionRationales": [
       [
@@ -639984,7 +639996,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fibromyalgia care without further testing.** Fibromyalgia causes widespread pain with few abnormalities on examination or testing, whereas she has warm swelling and a raised C-reactive protein. Diffuse aching with disturbed sleep and a normal examination would favor it."
+          "body": ". Hospital admission for investigation.** Rheumatic patients need not be admitted to hospital for widespread pain, serologic abnormalities or the initiation of new therapies, and her temperature is normal. Admission would fit a suspected septic arthritis, which is in the differential of new inflammatory polyarthritis."
         }
       ],
       [
@@ -640029,7 +640041,8 @@
       {
         "text": "\nTrap: Synovial fluid analysis from one joint is tempting because her joints are warm, but with many joints newly inflamed, targeted laboratory investigation is the more useful step.\n\nReference · Harrison 22e, Ch. 382, pp. 2939, 2941."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3d6902bee353e4f5255bdc9f",
@@ -646232,7 +646245,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Glucose given faster than 5 mg/kg/min in parenteral nutrition can cause hyperglycemia, more carbon dioxide and fatty liver. Lower the dextrose rate first.**\n\n**A. Reduce the lipid emulsion dose.** Lipid delivery should stay at or below 2.5 g/kg/day to prevent fat overload syndrome with hyperlipidemia and organ dysfunction. This patient receives 1.0 g/kg/day of fat, and raising the fat proportion of energy can help reduce hyperglycemia and carbon dioxide production.\n**B. Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit causes hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes.\n**C. Give lipid emulsions twice weekly.** Infusing fat emulsions two to three times weekly is generally sufficient when the sole goal is preventing essential fatty acid deficiency. Here, daily fat intake is safe and the complications stem from glucose overfeeding rather than lipid excess.\n**D. Slow the overall infusion rate.** Gradual upward titration from 25 to 50 mL/hour every 8 to 12 hours guides initial parenteral nutrition delivery as metabolic status permits. Because his excess delivery is specifically glucose at 6 mg/kg/min rather than overall formula excess, reducing dextrose selectively is preferable.\n\nTrap: Reducing the lipid emulsion dose prevents fat overload syndrome above 2.5 g/kg/day, but this patient receives 1.0 g/kg/day of fat while his glucose rate exceeds 5 mg/kg/min.\n\nReference · Hazzard 8e, Ch. 30, p. 433.",
+    "explanation": "**Glucose given faster than 5 mg/kg/min in parenteral nutrition can cause hyperglycemia, more carbon dioxide and fatty liver. Lower the dextrose rate first.**\n\n**A. Reduce the lipid emulsion dose.** Lipid delivery should stay at or below 2.5 g/kg/day to prevent fat overload syndrome with hyperlipidemia and organ dysfunction. This patient receives 1.0 g/kg/day of fat, and raising the fat proportion of energy can help reduce hyperglycemia and carbon dioxide production.\n**B. Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit can cause hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes, which fits his findings at 6 mg/kg/min.\n**C. Give lipid emulsions twice weekly.** Infusing fat emulsions two to three times weekly is generally sufficient when the sole goal is preventing essential fatty acid deficiency. Here, daily fat intake is safe and the complications stem from glucose overfeeding rather than lipid excess.\n**D. Slow the overall infusion rate.** Gradual upward titration from 25 to 50 mL/hour every 8 to 12 hours guides initial parenteral nutrition delivery as metabolic status permits. Because his excess delivery is specifically glucose at 6 mg/kg/min rather than overall formula excess, reducing dextrose selectively is preferable.\n\nTrap: Reducing the lipid emulsion dose prevents fat overload syndrome above 2.5 g/kg/day, but this patient receives 1.0 g/kg/day of fat while his glucose rate exceeds 5 mg/kg/min.\n\nReference · Hazzard 8e, Ch. 30, p. 433.",
     "explanationParts": [
       {
         "text": "**Glucose given faster than 5 mg/kg/min in parenteral nutrition can cause hyperglycemia, more carbon dioxide and fatty liver. Lower the dextrose rate first.**\n"
@@ -646273,7 +646286,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit causes hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes."
+          "body": ". Lower the dextrose infusion rate.** Stressed patients have a limited capacity to metabolize glucose, so glucose infusion rates should stay at or below 5 mg/kg/min. Overfeeding above this limit can cause hyperglycemia, increased carbon dioxide production, and conversion of excess glucose calories into fat with fatty liver changes, which fits his findings at 6 mg/kg/min."
         }
       ],
       [
@@ -649361,7 +649374,9 @@
       "locator": "Harrison 22e, Ch. 446, p. 3495",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
-    }
+    },
+    "retired": true,
+    "retiredReason": "the stem says only 'an atypical clinical red flag', and the deciding fact (which red flag, counterbalanced by supportive criteria) is not on the cited Harrison p. 3495, which gives no list; the local Hazzard Table 61-3 lists exclusion features that cannot be counterbalanced, so naming one would make the key wrong. Harrison Ch. 446 topic 40 keeps 71e0d9e3 and other items."
   },
   {
     "id": "mcq-c872a9469bcbda95553925f2",
@@ -652258,7 +652273,9 @@
         "text": "\nTrap: Osteoarthritis of the thumb base joint is tempting because thumb-side pain at age 73 suggests first carpometacarpal arthritis, but her pain is focal over the radial wrist, the thumb base is not tender, and repetitive lifting points to tendon sheath inflammation.\n\nReference · Harrison 22e, Ch. 382, pp. 2942–2943."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "live mcq-9045174d (Ch. 52) asks the same diagnosis of new radial wrist pain with almost the same four choices (de Quervain tenosynovitis, thumb-base osteoarthritis, carpal tunnel syndrome, rheumatoid wrist arthritis); the v937 stem change removed Finkelstein's test but not the frame. Harrison Ch. 382 topic 77 keeps 9f600f63, db8472f2 and other items."
   },
   {
     "id": "mcq-6a1ca8af3c883eeb6adee2aa",
@@ -652535,7 +652552,9 @@
       {
         "text": "\nTrap: Treat flares as they occur and follow clinically ... but at 44 she is below 50 years, the age at which metabolic disorders and inherited disease must be considered.\n\nReference · Harrison 22e, Ch. 384, pp. 2960–2961."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "its decision (metabolic screening for calcium pyrophosphate disease) depends on an age below 50, which keeps a 44-year-old patient outside a geriatrician's board (release read of meaning2-b08), and choice B (joint replacement with preserved joint space) is dead; a rebuilt version for a 78-year-old (first attack, eGFR 32 and clarithromycin, intra-articular glucocorticoid) still failed blind passes 2 and 3. Harrison Ch. 384 topic 77 keeps five other practice items (97def700, 68dd82ec, 970b362c, a5689022, f86e2c29)."
   },
   {
     "id": "mcq-97def700fbfbdafecf3fdd59",
@@ -654564,7 +654583,9 @@
       {
         "text": "\nTrap: Symptomatic clinical knee osteoarthritis is tempting because the radiograph shows osteoarthritis, but she walks and climbs stairs without pain.\n\nReference · Hazzard 8e, Ch. 52, pp. 781–783."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "it asks which label fits pain-free radiographic knee osteoarthritis, and crystal and inflammatory arthritis cannot compete in a pain-free walker without swelling; the only sound replacement (no treatment against three treatments) would make the key the lone 'no treatment' choice. Ch. 52 topic 77 keeps f9e892b5 and efa6898f."
   },
   {
     "id": "mcq-f104bfe00193e8de392241b3",
@@ -664543,7 +664564,7 @@
     "o": [
       "Emollients and mid-potency topical glucocorticoid",
       "Semipermeable dressing and surrounding topical steroid",
-      "Low-potency topical steroid and ketoconazole cream",
+      "Swab culture and oral antibiotic",
       "Cool moist compresses and high-potency topical steroid"
     ],
     "c": 1,
@@ -664551,7 +664572,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Venous stasis ulcers require gentle debridement, a semipermeable dressing, and compression, while topical glucocorticoids are restricted to surrounding skin because applying them to ulcers retards healing.**\n\n**A. Emollients and mid-potency topical glucocorticoid.** Emollients and mid-potency topical glucocorticoids are helpful for intact stasis dermatitis alongside leg elevation and compression. Once a stasis ulcer develops, the ulcer bed itself requires semipermeable dressing coverage without direct steroid application.\n**B. Semipermeable dressing and surrounding topical steroid.** Stasis ulcers should be kept clear of necrotic material and covered with a semipermeable dressing and compression. Glucocorticoids should not be applied to ulcers because they retard healing, but may be applied to surrounding skin to control itching and scratching.\n**C. Low-potency topical steroid and ketoconazole cream.** Low-potency topical glucocorticoids combined with topical ketoconazole are used to treat seborrheic dermatitis of the scalp, face, or body folds. This combination does not address venous stasis ulceration.\n**D. Cool moist compresses and high-potency topical steroid.** Cool moist compresses followed by a mid- to high-potency topical glucocorticoid are used for hand eczema. High-potency steroids over venous ulcers impair wound healing.\n\nTrap: Emollients and mid-potency topical glucocorticoids treat uncomplicated stasis dermatitis, but the new shallow medial malleolar ulcer requires a semipermeable dressing while restricting topical steroids to the surrounding inflamed skin.\n\nReference · Harrison 22e, Ch. 60, p. 385.",
+    "explanation": "**Venous stasis ulcers require gentle debridement, a semipermeable dressing, and compression, while topical glucocorticoids are restricted to surrounding skin because applying them to ulcers retards healing.**\n\n**A. Emollients and mid-potency topical glucocorticoid.** Emollients and mid-potency topical glucocorticoids are helpful for intact stasis dermatitis alongside leg elevation and compression. Once a stasis ulcer develops, the ulcer bed itself requires semipermeable dressing coverage without direct steroid application.\n**B. Semipermeable dressing and surrounding topical steroid.** Stasis ulcers should be kept clear of necrotic material and covered with a semipermeable dressing and compression. Glucocorticoids should not be applied to ulcers because they retard healing, but may be applied to surrounding skin to control itching and scratching.\n**C. Swab culture and oral antibiotic.** Superficial cultures of chronic stasis ulcers often grow polymicrobial colonizers and are of little use in showing secondary infection, and her ulcer needs dressing and compression. Antibiotics would be considered if spreading redness and warmth suggested a secondary infection.\n**D. Cool moist compresses and high-potency topical steroid.** Cool moist compresses followed by a mid- to high-potency topical glucocorticoid are used for hand eczema. High-potency steroids over venous ulcers impair wound healing.\n\nTrap: Emollients and mid-potency topical glucocorticoids treat uncomplicated stasis dermatitis, but the new shallow medial malleolar ulcer requires a semipermeable dressing while restricting topical steroids to the surrounding inflamed skin.\n\nReference · Harrison 22e, Ch. 60, p. 385.",
     "explanationParts": [
       {
         "text": "**Venous stasis ulcers require gentle debridement, a semipermeable dressing, and compression, while topical glucocorticoids are restricted to surrounding skin because applying them to ulcers retards healing.**\n"
@@ -664599,7 +664620,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-potency topical steroid and ketoconazole cream.** Low-potency topical glucocorticoids combined with topical ketoconazole are used to treat seborrheic dermatitis of the scalp, face, or body folds. This combination does not address venous stasis ulceration."
+          "body": ". Swab culture and oral antibiotic.** Superficial cultures of chronic stasis ulcers often grow polymicrobial colonizers and are of little use in showing secondary infection, and her ulcer needs dressing and compression. Antibiotics would be considered if spreading redness and warmth suggested a secondary infection."
         }
       ],
       [
@@ -664621,8 +664642,12 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 60, p. 385",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v946",
+      "route": "fixleft",
+      "changedAt": "2026-12-20T22:00:32+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-e29889e995b85eb6a36e9721",
@@ -677131,20 +677156,20 @@
     "id": "mcq-5004b5fadc93e5b16a80c6a5",
     "sourceIndex": 42820,
     "kind": "practice",
-    "q": "A 74-year-old man has fever, weight loss, abdominal pain and new hypertension. Creatinine has risen, urine sediment is bland, and hepatitis B surface antigen is positive. Computed tomography angiography of the abdominal arteries is normal. Which statement best describes his evaluation?",
+    "q": "A 74-year-old man has fever, weight loss, abdominal pain and new hypertension. Creatinine has risen, urine sediment is bland, and hepatitis B surface antigen is positive. Computed tomography angiography of the abdominal arteries is normal. What is the best next step?",
     "o": [
-      "His clinical picture already establishes polyarteritis nodosa",
-      "His urine findings favor microscopic polyangiitis instead",
-      "His suspected vasculitis still calls for a catheter dye study",
-      "His imaging result argues against polyarteritis nodosa"
+      "Start treatment for polyarteritis nodosa now",
+      "Biopsy of nerve and muscle",
+      "Catheter-directed arteriography",
+      "Look for another cause of his illness"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Harrison",
-    "explanation": "**When polyarteritis nodosa is suspected and no easily biopsied site is evident, a normal computed tomography angiogram does not settle the question. Catheter dye arteriography is needed to visualize the affected vessels.**\n\n**A. His clinical picture already establishes polyarteritis nodosa.** Diagnosis requires vasculitis on biopsy or, without accessible tissue, characteristic arteriographic changes, and his illness and hepatitis B result raise suspicion without showing either. This would fit if a catheter arteriogram had shown aneurysms in his renal or visceral arteries.\n**B. His urine findings favor microscopic polyangiitis instead.** Glomerulonephritis occurs in at least 79% of patients with microscopic polyangiitis, whereas polyarteritis nodosa causes kidney arteritis without it, so his bland sediment does not favor the former. A sediment indicating glomerulonephritis would shift the diagnosis that way.\n**C. His suspected vasculitis still calls for a catheter dye study.** His study used computed tomography, which currently lacks the resolution to show the affected vessels. A catheter-directed dye study can look for aneurysms or narrowed segments in his renal and visceral arteries.\n**D. His imaging result argues against polyarteritis nodosa.** A normal computed tomography study cannot resolve the vessels in question. This reading would carry weight if the normal study had been a catheter-directed arteriogram.\n\nTrap: His imaging result argues against polyarteritis nodosa if a normal angiogram of any type is trusted, but computed tomography lacks the resolution needed for these arteries.\n\nReference · Harrison 22e, Ch. 375, pp. 2900–2901.",
-    "ref": "Harrison 22e, Ch. 375, pp. 2900–2901",
+    "explanation": "**Polyarteritis nodosa is diagnosed by biopsy of an involved organ or, without accessible tissue, by catheter-directed arteriography. Computed tomography angiography lacks the resolution to exclude it.**\n\n**A. Start treatment for polyarteritis nodosa now.** Untreated polyarteritis nodosa has a 5-year survival of only 10 to 20 percent, but the diagnosis still needs biopsy or arteriographic proof. Treatment would follow once an arteriogram showed aneurysms or narrowed segments.\n**B. Biopsy of nerve and muscle.** Biopsy of symptomatic organs such as nodular skin lesions, painful testes and nerve or muscle gives the highest yield. His illness involves the abdomen and kidneys, so it would be right only with a neuropathy or muscle pain.\n**C. Catheter-directed arteriography.** Without easily accessible tissue, aneurysms or narrowed segments of the renal, hepatic and visceral arteries on arteriography are sufficient for the diagnosis. His computed tomography study lacks the resolution to show these vessels, so it does not exclude the disease.\n**D. Look for another cause of his illness.** A normal computed tomography angiogram cannot resolve the vessels that polyarteritis nodosa affects. Moving on would carry more weight after a normal catheter-directed arteriogram.\n\nTrap: Look for another cause of his illness is tempting after a normal angiogram, but computed tomography lacks the resolution to show the arteries polyarteritis nodosa affects.\n\nReference · Harrison 22e, Ch. 375, p. 2901.",
+    "ref": "Harrison 22e, Ch. 375, p. 2901",
     "images": [],
     "topic": 54,
     "law": false,
@@ -677153,43 +677178,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 375, pp. 2900–2901",
+      "locator": "Harrison 22e, Ch. 375, p. 2901",
       "outcome": "VERIFIED",
-      "release": "v900"
+      "release": "v946",
+      "route": "fixleft",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-20T22:00:32+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His clinical picture already establishes polyarteritis nodosa.** Diagnosis requires vasculitis on biopsy or, without accessible tissue, characteristic arteriographic changes, and his illness and hepatitis B result raise suspicion without showing either. This would fit if a catheter arteriogram had shown aneurysms in his renal or visceral arteries."
+          "body": ". Start treatment for polyarteritis nodosa now.** Untreated polyarteritis nodosa has a 5-year survival of only 10 to 20 percent, but the diagnosis still needs biopsy or arteriographic proof. Treatment would follow once an arteriogram showed aneurysms or narrowed segments."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His urine findings favor microscopic polyangiitis instead.** Glomerulonephritis occurs in at least 79% of patients with microscopic polyangiitis, whereas polyarteritis nodosa causes kidney arteritis without it, so his bland sediment does not favor the former. A sediment indicating glomerulonephritis would shift the diagnosis that way."
+          "body": ". Biopsy of nerve and muscle.** Biopsy of symptomatic organs such as nodular skin lesions, painful testes and nerve or muscle gives the highest yield. His illness involves the abdomen and kidneys, so it would be right only with a neuropathy or muscle pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His suspected vasculitis still calls for a catheter dye study.** His study used computed tomography, which currently lacks the resolution to show the affected vessels. A catheter-directed dye study can look for aneurysms or narrowed segments in his renal and visceral arteries."
+          "body": ". Catheter-directed arteriography.** Without easily accessible tissue, aneurysms or narrowed segments of the renal, hepatic and visceral arteries on arteriography are sufficient for the diagnosis. His computed tomography study lacks the resolution to show these vessels, so it does not exclude the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His imaging result argues against polyarteritis nodosa.** A normal computed tomography study cannot resolve the vessels in question. This reading would carry weight if the normal study had been a catheter-directed arteriogram."
+          "body": ". Look for another cause of his illness.** A normal computed tomography angiogram cannot resolve the vessels that polyarteritis nodosa affects. Moving on would carry more weight after a normal catheter-directed arteriogram."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When polyarteritis nodosa is suspected and no easily biopsied site is evident, a normal computed tomography angiogram does not settle the question. Catheter dye arteriography is needed to visualize the affected vessels.**\n"
+        "text": "**Polyarteritis nodosa is diagnosed by biopsy of an involved organ or, without accessible tissue, by catheter-directed arteriography. Computed tomography angiography lacks the resolution to exclude it.**\n"
       },
       {
         "options": [
@@ -677212,9 +677240,10 @@
         ]
       },
       {
-        "text": "\nTrap: His imaging result argues against polyarteritis nodosa if a normal angiogram of any type is trusted, but computed tomography lacks the resolution needed for these arteries.\n\nReference · Harrison 22e, Ch. 375, pp. 2900–2901."
+        "text": "\nTrap: Look for another cause of his illness is tempting after a normal angiogram, but computed tomography lacks the resolution to show the arteries polyarteritis nodosa affects.\n\nReference · Harrison 22e, Ch. 375, p. 2901."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-45fe41142507d198b2caa64b",
@@ -679360,7 +679389,9 @@
         "text": "\nTrap: Removal of senescent cells is tempting because it is another proposed treatment of aging, but that is the aim of senolytic drugs.\n\nReference · Hazzard 8e, Ch. 1, pp. 9, 11, 14 and Ch. 40, pp. 598, 599."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "the v937 rewrite kept a mechanism question (how rapamycin is thought to slow aging), so deleting the patient still leaves the same mechanism item the audit flagged; a decision version (whether she should take it) would make the key the lone 'do not take' choice. Ch. 1 topic 0 keeps practice item e3269315."
   },
   {
     "id": "mcq-e32693157e7baf12d8597d3d",
