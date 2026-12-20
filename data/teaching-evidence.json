@@ -228511,66 +228511,6 @@
       "firstSix": "לא כולל מטופל ששוחרר לביתו לתקופה",
       "sha256": "333ebad1054eae465f1c6f5eae5dcc0f9b43fc6f7998ac3966c7bcd502aa0c11"
     },
-    "question/mcq-d8f7159382da15a0359d3b39/opening@5d181e7dfc3ff2f5bb0f5d0b9833669c2f742b2a74250406e056c863a314bde2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "However given that healthy age-related airflow",
-      "sha256": "69bd200009e961e8881754b2d2ca0c0ae0c3b6ecae1071693c6948cbbe38bd89"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/0@498e7234ce982cfac2b74f0757bd54c36a6d1b1a80a32b8d2ce6cac71722fe94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "However given that healthy age-related airflow",
-      "sha256": "69bd200009e961e8881754b2d2ca0c0ae0c3b6ecae1071693c6948cbbe38bd89"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/0@539823011ab0305bab85f3eb4937320df5eeddf11d555f88fefe3e3d70b78b3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1243",
-      "firstSix": "In particular an FEV1/FVC less than",
-      "sha256": "0d5e05f01a8f639d6f526dedb587de632e89b64cdd0c4fe03af691748a979664"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/1@fd1b9caf820ab7df2206f5cc4b0194d4f5111583426dacec00a4ec260cfe4e33": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1243",
-      "firstSix": "obstruction defined by an FEV1/FVC Z-score",
-      "sha256": "25f27b489bb61fb86e801242ecdba54f16af43d420c42fdb141365cbac7bad6f"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/1@ff5f7b4a8fe4f96220b440a31b99f632b7abe80603300dfd521ec963911899f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1243",
-      "firstSix": "The GLI calculated Z-scores account for",
-      "sha256": "6e6e87bca22d31bd74ff5927399080770ea4c5b54e3200e7ddc1fe52f2d24a3d"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/2@9e42140f3806d5d88e0a85f4da39b05aa9931eefdc0735df1363edfbc207abc9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "This relates to overlap between symptoms",
-      "sha256": "2974a099e77d859c11b29750eeea2606686fd13463c425c3c02ebcb7972bafae"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/2@be7dfe21217ef6c9697cbed8d2b59542452b4b076932e3d1bd450625415cc46e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "Although the FEV6 is more reproducible",
-      "sha256": "965f1b526aa685ead43e48656e36ee1995bf2907de21314aa2a721f96cf9da32"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/3@ee4ff9a910fe984059a3258e85f96ab8c64a582b202233cdcce00cc689aa1334": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "Spirometry Given the above concerns and",
-      "sha256": "fe0e3e82ac54ef9be7480637b9283eae101eaa723ea30138cc32cd7dda12ca9a"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/option/3@f3c439562094f1757e8569e66b9e7617848b93d105c61697ac658069a33ad12e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "Prior work has shown however that",
-      "sha256": "dd9f788b19d0eb1c6335ee33ddc209ceaa71dd3ce23aca39bf30a69dbe904da8"
-    },
-    "question/mcq-d8f7159382da15a0359d3b39/trap@1550a587995dfd6c3b4bbd8889411a9e029e8adf12782e3b9751ed90b68bbf32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1242",
-      "firstSix": "However given that healthy age-related airflow",
-      "sha256": "69bd200009e961e8881754b2d2ca0c0ae0c3b6ecae1071693c6948cbbe38bd89"
-    },
     "question/mcq-e05cf4e9c14efe3190ae45e0/opening@735a99af92daf41fc2c75ee0af8988c2fdcf69f635cf3a4ed1dfa344552dcc49": {
       "source": "Hazzard 8e",
       "locator": "p. 644",
