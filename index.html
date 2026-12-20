@@ -72,6 +72,8 @@ window.HazzardTransient = (() => {
 // One icon set for the whole site, drawn on a 24 px grid in the tab bar's stroke style. Plain inline paths:
 // a sprite with <use> made a hidden copy of every icon and slowed Home's first style pass.
 const HAZZARD_ICONS = {
+  back: '<path d="m15 4-8 8 8 8"/>',
+  forward: '<path d="m9 4 8 8-8 8"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
@@ -261,7 +263,7 @@ function startReaderRequests(){
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v943" integrity="sha256-Ulg5vEBCsL1Md4/zVkINP1VnSvC0EAkIEnH6loyoYdg= sha256-fCnlLR5Nghs7rrZWL3wFEM0UHOhMuz24NZ48Xnb6OSg="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v943" integrity="sha256-b+rXEIHv6pKd/MBSkLubhCNy75UmMZGfJ4GAc2km3CY= sha256-ydOZwduhVIAF9/ngE9EDCTqh5gqyEJ6+cOLrQ+fdo48="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
