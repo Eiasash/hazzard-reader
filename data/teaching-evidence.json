@@ -239311,12 +239311,6 @@
       "firstSix": "For instance TMP/SMX along with many",
       "sha256": "135c45fc2340c7d6559cf92c5b5deb8564632351abb4a97eda36d3582976f918"
     },
-    "flashcard/ch77-study-recall-7@88811b98de8890f70d131475d90023ea4cafe160d5c539988ea022f8b31046e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
-      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
-    },
     "flashcard/ch87-study-recall-15@311b09050ff851ea682a5949cdf3a699985378c2f840c10d7702091b0146bba3": {
       "source": "guidelines/FDA-label-alvimopan-openFDA.json",
       "locator": "section: indications_and_usage",
@@ -240324,6 +240318,12 @@
       "locator": "p. 213",
       "firstSix": "Since dementia is incurable screening has",
       "sha256": "6cf249b788bcab6e16c274452aa7d1be6a6ab017512dc5f6c83efaf761e83eb5"
+    },
+    "flashcard/ch77-study-recall-7@056c683bf96117be81ab3138ff1c3df966cc31383a5e3ef0f67c5d2bdff16366": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
     }
   },
   "corrections": {
@@ -244749,7 +244749,7 @@
     },
     "study/87s": {
       "issue": "agystudy-b1-study-87s",
-      "change": "f7409d0d30e06200f49024ff83eb425df6f69bd96108ac97af1222ae8d549a54"
+      "change": "6b40f44de366a70af73e17171db49788c25e51e26e9b8d61b56091b13a242ee4"
     },
     "study/90s": {
       "issue": "r4-guide#10",
@@ -246718,10 +246718,6 @@
     "flashcard/ch77-study-recall-11": {
       "issue": "r2-pg5#59",
       "change": "815b4365c25ee141e7e51d20eb1869c1e3c010e5c984f1cfaefae7c97c4aa7f4"
-    },
-    "flashcard/ch77-study-recall-7": {
-      "issue": "agystudy-b1-flashcard-ch77-study-recall-7",
-      "change": "ec005bcabf4aa2f3d5b654d91f041747775d73c159d8edcc1f38170c3bdfb76e"
     },
     "flashcard/ch81-study-recall-16": {
       "issue": "r4-held#12",
@@ -265698,6 +265694,10 @@
     "flashcard/ch97-study-recall-23": {
       "issue": "agystudy-b1-flashcard-ch97-study-recall-23",
       "change": "50776af7353c6a1a2afef0c66b34cd533db415b22dd8023147908859eb7a0613"
+    },
+    "flashcard/ch77-study-recall-7": {
+      "issue": "r4-held#14",
+      "change": "2015e248d199790cb2c598c6f227de963cebf91e085398f88104bfb897f74704"
     }
   }
 }
