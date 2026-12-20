@@ -673580,5 +673580,895 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-04d1e19186d8bf4c81fcc771",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "A 79-year-old woman walks short indoor distances safely with a cane, but severe fatigue prevents walking across shopping centers, leading to social isolation. Her daughter drives her to errands in a standard car and assists with pushing. Which mobility aid is most appropriate for her outings?",
+    "o": [
+      "Four-wheeled rollator with resting seat",
+      "Lightweight folding manual wheelchair",
+      "Motorized outdoor power wheelchair",
+      "Two-wheeled rolling walking frame"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**When low walking endurance prevents extended shopping trips and causes social isolation, a foldable manual wheelchair supports community outings and car transport while counseling preserves safe indoor walking.**\n\n**A. Four-wheeled rollator with resting seat.** A four-wheeled rollator offers a resting seat and larger wheels for outdoor sidewalks, and requires coordination to operate hand brakes. Because severe fatigue prevents her from walking across shopping centers even with rest, a walker will not fully restore extended outings.\n**B. Lightweight folding manual wheelchair.** A wheelchair is indicated when walking endurance is low so the person can resume activities like shopping, maintaining quality of life and avoiding social isolation. Manual wheelchairs are lighter than power chairs and easy to fold for transport, though counseling is needed so wheelchair use does not discourage indoor walking.\n**C. Motorized outdoor power wheelchair.** Power chairs enhance outdoor and community mobility, but they are difficult to maneuver inside homes and require a car carrier for travel. Her daughter transports her in a standard car and can push a foldable manual chair.\n**D. Two-wheeled rolling walking frame.** A two-wheeled rolling walker provides more stability than three-wheeled or four-wheeled frames and supports a more normal gait pattern for walking. It does not solve severe endurance limits during prolonged shopping outings.\n\nTrap: Motorized outdoor power wheelchair is tempting for community outings with severe fatigue, but power chairs require a car carrier for travel whereas her daughter drives her in a standard car and assists with pushing.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828.",
+    "explanationParts": [
+      {
+        "text": "**When low walking endurance prevents extended shopping trips and causes social isolation, a foldable manual wheelchair supports community outings and car transport while counseling preserves safe indoor walking.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Motorized outdoor power wheelchair is tempting for community outings with severe fatigue, but power chairs require a car carrier for travel whereas her daughter drives her in a standard car and assists with pushing.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Four-wheeled rollator with resting seat.** A four-wheeled rollator offers a resting seat and larger wheels for outdoor sidewalks, and requires coordination to operate hand brakes. Because severe fatigue prevents her from walking across shopping centers even with rest, a walker will not fully restore extended outings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lightweight folding manual wheelchair.** A wheelchair is indicated when walking endurance is low so the person can resume activities like shopping, maintaining quality of life and avoiding social isolation. Manual wheelchairs are lighter than power chairs and easy to fold for transport, though counseling is needed so wheelchair use does not discourage indoor walking."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Motorized outdoor power wheelchair.** Power chairs enhance outdoor and community mobility, but they are difficult to maneuver inside homes and require a car carrier for travel. Her daughter transports her in a standard car and can push a foldable manual chair."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Two-wheeled rolling walking frame.** A two-wheeled rolling walker provides more stability than three-wheeled or four-wheeled frames and supports a more normal gait pattern for walking. It does not solve severe endurance limits during prolonged shopping outings."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 827–828",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 827–828",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-0b46134f91a81eb7d706266d",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "A 77-year-old man with mild Alzheimer dementia taking donepezil sits passively for hours daily and rarely initiates tasks, with neutral mood and normal sleep. Consistent nonpharmacologic strategies have failed to relieve his distressing apathy. Cardiovascular status and impulse control are normal. What is the best next step?",
+    "o": [
+      "Start oral modafinil",
+      "Start oral methylphenidate",
+      "Begin structured caregiver routines",
+      "Observe without new therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Pharmacotherapy is appropriate when nonpharmacologic approaches fail for distressing apathy in Alzheimer dementia, and methylphenidate has randomized trial evidence for reducing apathy symptoms.**\n\n**A. Start oral modafinil.** Modafinil is a wakefulness-promoting medication approved for narcolepsy, shift work sleep disorder, and obstructive sleep apnea. A randomized controlled trial in mild to moderate Alzheimer dementia with clinically significant apathy found no statistically significant benefit over placebo for apathy or caregiver burden.\n**B. Start oral methylphenidate.** Methylphenidate is a dopamine reuptake inhibitor that produced significant reductions in apathy symptoms in Alzheimer dementia in 6-week and 12-week randomized placebo-controlled trials. It is reasonable here because nonpharmacologic approaches were unsuccessful and he lacks schizophrenia, bipolar disease, or impulse control disorders, which contraindicate stimulants.\n**C. Begin structured caregiver routines.** Nonpharmacologic interventions are first-line therapy before starting medications for behavioral symptoms in dementia. However, pharmacotherapy is warranted once consistent nonpharmacologic strategies have failed and symptoms remain distressing.\n**D. Observe without new therapy.** Deferring medication is appropriate when symptoms are mild and non-distressing or when psychiatric history contraindicates stimulants. Here, apathy remains distressing despite consistent nonpharmacologic efforts, so targeted treatment is warranted.\n\nTrap: Beginning structured caregiver routines is the usual first-line step for neuropsychiatric symptoms in dementia, but consistent nonpharmacologic strategies have already failed to relieve his distressing apathy.\n\nReference · Hazzard 8e, Ch. 60, pp. 931–932.",
+    "explanationParts": [
+      {
+        "text": "**Pharmacotherapy is appropriate when nonpharmacologic approaches fail for distressing apathy in Alzheimer dementia, and methylphenidate has randomized trial evidence for reducing apathy symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Beginning structured caregiver routines is the usual first-line step for neuropsychiatric symptoms in dementia, but consistent nonpharmacologic strategies have already failed to relieve his distressing apathy.\n\nReference · Hazzard 8e, Ch. 60, pp. 931–932."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start oral modafinil.** Modafinil is a wakefulness-promoting medication approved for narcolepsy, shift work sleep disorder, and obstructive sleep apnea. A randomized controlled trial in mild to moderate Alzheimer dementia with clinically significant apathy found no statistically significant benefit over placebo for apathy or caregiver burden."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start oral methylphenidate.** Methylphenidate is a dopamine reuptake inhibitor that produced significant reductions in apathy symptoms in Alzheimer dementia in 6-week and 12-week randomized placebo-controlled trials. It is reasonable here because nonpharmacologic approaches were unsuccessful and he lacks schizophrenia, bipolar disease, or impulse control disorders, which contraindicate stimulants."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Begin structured caregiver routines.** Nonpharmacologic interventions are first-line therapy before starting medications for behavioral symptoms in dementia. However, pharmacotherapy is warranted once consistent nonpharmacologic strategies have failed and symptoms remain distressing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Observe without new therapy.** Deferring medication is appropriate when symptoms are mild and non-distressing or when psychiatric history contraindicates stimulants. Here, apathy remains distressing despite consistent nonpharmacologic efforts, so targeted treatment is warranted."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 931–932",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 931–932",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-11d6a7f88c3704d4d0a57c7b",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "A 78-year-old man with normal blood tests is evaluated for progressive cognitive decline now marked by disinhibition, inappropriate remarks, and repeated falls. Prior records show repetitive questioning and missed appointments began five years ago, whereas behavioral changes and falls appeared last year. Which diagnosis is most likely?",
+    "o": [
+      "Alzheimer disease dementia",
+      "Behavioral variant frontotemporal dementia",
+      "Progressive supranuclear palsy",
+      "Parkinson disease dementia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Evaluating neurodegenerative disorders emphasizes the earliest presenting symptoms, because disinhibition and repeated falls commonly emerge later across advanced dementias including Alzheimer disease.**\n\n**A. Alzheimer disease dementia.** Early symptoms reflect where the illness began, and initial repetitive questioning and missed appointments indicate early memory dysfunction typical of Alzheimer disease. As dementias advance, signs merge across disorders so late-stage basal ganglia falls and disinhibition lose diagnostic specificity.\n**B. Behavioral variant frontotemporal dementia.** Frontotemporal dementia is favored when inappropriate behavior and disinhibition are prominent presenting features in the relative absence of amnestic symptoms.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by an early history of repeated falls and dysphagia with vertical gaze abnormalities rather than falls emerging late in dementia.\n**D. Parkinson disease dementia.** In Parkinson disease dementia, unlike Alzheimer disease, motor and other symptoms of Parkinson disease generally predate dementia by many years.\n\nTrap: Behavioral variant frontotemporal dementia is tempting given current disinhibition and inappropriate remarks, but prior records show that memory loss began five years ago while behavioral changes appeared only last year.\n\nReference · Hazzard 8e, Ch. 63, pp. 981–982.",
+    "explanationParts": [
+      {
+        "text": "**Evaluating neurodegenerative disorders emphasizes the earliest presenting symptoms, because disinhibition and repeated falls commonly emerge later across advanced dementias including Alzheimer disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Behavioral variant frontotemporal dementia is tempting given current disinhibition and inappropriate remarks, but prior records show that memory loss began five years ago while behavioral changes appeared only last year.\n\nReference · Hazzard 8e, Ch. 63, pp. 981–982."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Alzheimer disease dementia.** Early symptoms reflect where the illness began, and initial repetitive questioning and missed appointments indicate early memory dysfunction typical of Alzheimer disease. As dementias advance, signs merge across disorders so late-stage basal ganglia falls and disinhibition lose diagnostic specificity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Behavioral variant frontotemporal dementia.** Frontotemporal dementia is favored when inappropriate behavior and disinhibition are prominent presenting features in the relative absence of amnestic symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Progressive supranuclear palsy.** Progressive supranuclear palsy is suggested by an early history of repeated falls and dysphagia with vertical gaze abnormalities rather than falls emerging late in dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Parkinson disease dementia.** In Parkinson disease dementia, unlike Alzheimer disease, motor and other symptoms of Parkinson disease generally predate dementia by many years."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 63, pp. 981–982",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, pp. 981–982",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1b5f46ae7f62020d83d22b8d",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "A 73-year-old man has eighteen months of progressive cognitive slowing, apathy, and mild gait unsteadiness from a frontotemporal lobar degeneration disorder. Over the past three months, his articulation has become slurred and he coughs when drinking liquids. Which multidisciplinary service is most urgent now?",
+    "o": [
+      "Psychiatric consultation",
+      "Speech-language pathology",
+      "Physical therapy services",
+      "Occupational therapy care"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with frontotemporal lobar degeneration disorders who develop dysarthria or dysphagia need prompt speech-language pathology consultation for communication and swallowing strategies.**\n\n**A. Psychiatric consultation.** Early psychiatric consultation and selective serotonin reuptake inhibitors can help manage distressing behavioral symptoms such as disinhibition or impulsivity in behavioral variant frontotemporal dementia. This patient's pressing new issue is bulbar dysfunction affecting articulation and swallowing.\n**B. Speech-language pathology.** Patients with primary or secondary language dysfunction in frontotemporal lobar degeneration syndromes benefit from early consultation with a speech-language pathologist. This service is especially important when dysarthria or dysphagia emerges, as shown by slurred articulation and coughing on liquids.\n**C. Physical therapy services.** Physical therapy assists early motor dysfunction and balance deficits in progressive supranuclear palsy, corticobasal syndrome, and frontotemporal dementia with motor neuron disease. Although mild gait unsteadiness is present, new coughing with liquids makes swallowing and communication assessment more urgent.\n**D. Occupational therapy care.** Occupational therapy helps maximize retained abilities and daily functioning in conditions such as vascular cognitive impairment. It does not directly address acute dysarthria and liquid-swallowing difficulty in frontotemporal lobar degeneration.\n\nTrap: Physical therapy services is tempting because mild gait unsteadiness is part of his motor syndrome, but new slurred articulation and coughing when drinking liquids indicate dysarthria and dysphagia requiring urgent speech-language pathology.\n\nReference · Hazzard 8e, Ch. 57, pp. 873–874.",
+    "explanationParts": [
+      {
+        "text": "**Patients with frontotemporal lobar degeneration disorders who develop dysarthria or dysphagia need prompt speech-language pathology consultation for communication and swallowing strategies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physical therapy services is tempting because mild gait unsteadiness is part of his motor syndrome, but new slurred articulation and coughing when drinking liquids indicate dysarthria and dysphagia requiring urgent speech-language pathology.\n\nReference · Hazzard 8e, Ch. 57, pp. 873–874."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Psychiatric consultation.** Early psychiatric consultation and selective serotonin reuptake inhibitors can help manage distressing behavioral symptoms such as disinhibition or impulsivity in behavioral variant frontotemporal dementia. This patient's pressing new issue is bulbar dysfunction affecting articulation and swallowing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Speech-language pathology.** Patients with primary or secondary language dysfunction in frontotemporal lobar degeneration syndromes benefit from early consultation with a speech-language pathologist. This service is especially important when dysarthria or dysphagia emerges, as shown by slurred articulation and coughing on liquids."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Physical therapy services.** Physical therapy assists early motor dysfunction and balance deficits in progressive supranuclear palsy, corticobasal syndrome, and frontotemporal dementia with motor neuron disease. Although mild gait unsteadiness is present, new coughing with liquids makes swallowing and communication assessment more urgent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Occupational therapy care.** Occupational therapy helps maximize retained abilities and daily functioning in conditions such as vascular cognitive impairment. It does not directly address acute dysarthria and liquid-swallowing difficulty in frontotemporal lobar degeneration."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 873–874",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 873–874",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2419e9bcce99015e8481ad2e",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "A 75-year-old woman in remission after a first major depressive episode on paroxetine 20 mg daily finished stopping the drug 3 days ago. Despite a prolonged gradual taper, she now has distressing shock-like sensations and dizziness while her mood remains stable. What is the best next step?",
+    "o": [
+      "Resume daily paroxetine 20 mg indefinitely",
+      "Restart paroxetine for a 2-to-4-week taper",
+      "Give a single fluoxetine 20 mg dose",
+      "Remain off medication and monitor symptoms"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When distressing antidepressant withdrawal symptoms persist despite a prolonged gradual taper, giving a single dose of fluoxetine 20 mg leverages its long half-life to smooth the final stage.**\n\n**A. Resume daily paroxetine 20 mg indefinitely.** Indefinite maintenance antidepressant therapy is reserved for patients with multiple prior depressive episodes or true depressive recurrence after stopping medication. This patient had a first episode and shows stable mood rather than relapse.\n**B. Restart paroxetine for a 2-to-4-week taper.** Most selective serotonin reuptake inhibitors can be tapered over 2 to 4 weeks to minimize withdrawal distress. Because withdrawal emerged despite an already prolonged gradual taper, repeating a standard taper is less helpful than a long-acting bridge.\n**C. Give a single fluoxetine 20 mg dose.** If withdrawal symptoms occur even after a long taper, a single dose of fluoxetine 20 mg can smooth the final stage of discontinuation. Because fluoxetine has a long half-life, it tapers itself without requiring further dosing.\n**D. Remain off medication and monitor symptoms.** Stopping without tapering applies to fluoxetine itself due to its long half-life, and simple monitoring suits mild natural fluctuation. Here, distressing shock-like sensations and dizziness warrant active relief of withdrawal.\n\nTrap: Restarting paroxetine for a 2-to-4-week taper is standard after abrupt discontinuation, but her shock-like sensations and dizziness occurred despite an already prolonged gradual taper.\n\nReference · Hazzard 8e, Ch. 65, p. 1016.",
+    "explanationParts": [
+      {
+        "text": "**When distressing antidepressant withdrawal symptoms persist despite a prolonged gradual taper, giving a single dose of fluoxetine 20 mg leverages its long half-life to smooth the final stage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Restarting paroxetine for a 2-to-4-week taper is standard after abrupt discontinuation, but her shock-like sensations and dizziness occurred despite an already prolonged gradual taper.\n\nReference · Hazzard 8e, Ch. 65, p. 1016."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resume daily paroxetine 20 mg indefinitely.** Indefinite maintenance antidepressant therapy is reserved for patients with multiple prior depressive episodes or true depressive recurrence after stopping medication. This patient had a first episode and shows stable mood rather than relapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Restart paroxetine for a 2-to-4-week taper.** Most selective serotonin reuptake inhibitors can be tapered over 2 to 4 weeks to minimize withdrawal distress. Because withdrawal emerged despite an already prolonged gradual taper, repeating a standard taper is less helpful than a long-acting bridge."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give a single fluoxetine 20 mg dose.** If withdrawal symptoms occur even after a long taper, a single dose of fluoxetine 20 mg can smooth the final stage of discontinuation. Because fluoxetine has a long half-life, it tapers itself without requiring further dosing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Remain off medication and monitor symptoms.** Stopping without tapering applies to fluoxetine itself due to its long half-life, and simple monitoring suits mild natural fluctuation. Here, distressing shock-like sensations and dizziness warrant active relief of withdrawal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 65, p. 1016",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1016",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-2605a48cd91185728a7b0a79",
+    "sourceIndex": 42800,
+    "kind": "practice",
+    "q": "An 82-year-old man with moderate Alzheimer dementia presents with withdrawal, low energy, and reduced interest in visits. These changes started abruptly two days ago with daytime fluctuation and marked inattention. Cranial nerves and motor strength are symmetric. What is the most appropriate initial step?",
+    "o": [
+      "Administer a dementia depression scale",
+      "Obtain brain computed tomography imaging",
+      "Order baseline medical laboratory studies",
+      "Administer an informant behavioral inventory"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute withdrawal, low energy, fluctuation, and inattention over two days indicate hypoactive delirium rather than primary depression, so clinicians must rule out underlying medical causes first with baseline laboratory studies.**\n\n**A. Administer a dementia depression scale.** Validated instruments such as the Cornell Scale for Depression in Dementia and the Geriatric Depression Scale help evaluate depressive symptoms in dementia. However, delirium must be ruled out first whenever acute changes in cognition or attention appear.\n**B. Obtain brain computed tomography imaging.** Brain imaging such as computed tomography or magnetic resonance imaging is indicated particularly when focal neurologic findings are present. Because his cranial nerves and motor strength are symmetric, urgent neuroimaging is not the primary initial step.\n**C. Order baseline medical laboratory studies.** Hypoactive delirium presents with acute onset over hours or days, a fluctuating course, inattention, severe apathy, lethargy, and withdrawal, and requires ruling out medical etiologies such as infection or metabolic imbalance. Acute new-onset behavioral changes in dementia warrant physical examination and laboratory testing including complete blood count, metabolic panel, liver function tests, and urinalysis with urine culture.\n**D. Administer an informant behavioral inventory.** Informant-based instruments such as the Neuropsychiatric Inventory-Questionnaire screen the presence and severity of behavioral symptoms as well as caregiver distress. Rating chronic symptom severity does not identify an acute medical trigger of hypoactive delirium.\n\nTrap: Administering a dementia depression scale is tempting for withdrawal and low energy in Alzheimer dementia, but abrupt onset over two days with fluctuation and marked inattention points to hypoactive delirium requiring medical laboratory evaluation first.\n\nReference · Hazzard 8e, Ch. 60, pp. 922–923.",
+    "explanationParts": [
+      {
+        "text": "**Acute withdrawal, low energy, fluctuation, and inattention over two days indicate hypoactive delirium rather than primary depression, so clinicians must rule out underlying medical causes first with baseline laboratory studies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Administering a dementia depression scale is tempting for withdrawal and low energy in Alzheimer dementia, but abrupt onset over two days with fluctuation and marked inattention points to hypoactive delirium requiring medical laboratory evaluation first.\n\nReference · Hazzard 8e, Ch. 60, pp. 922–923."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer a dementia depression scale.** Validated instruments such as the Cornell Scale for Depression in Dementia and the Geriatric Depression Scale help evaluate depressive symptoms in dementia. However, delirium must be ruled out first whenever acute changes in cognition or attention appear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain brain computed tomography imaging.** Brain imaging such as computed tomography or magnetic resonance imaging is indicated particularly when focal neurologic findings are present. Because his cranial nerves and motor strength are symmetric, urgent neuroimaging is not the primary initial step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order baseline medical laboratory studies.** Hypoactive delirium presents with acute onset over hours or days, a fluctuating course, inattention, severe apathy, lethargy, and withdrawal, and requires ruling out medical etiologies such as infection or metabolic imbalance. Acute new-onset behavioral changes in dementia warrant physical examination and laboratory testing including complete blood count, metabolic panel, liver function tests, and urinalysis with urine culture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer an informant behavioral inventory.** Informant-based instruments such as the Neuropsychiatric Inventory-Questionnaire screen the presence and severity of behavioral symptoms as well as caregiver distress. Rating chronic symptom severity does not identify an acute medical trigger of hypoactive delirium."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 922–923",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 922–923",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-41376431596728325bddf7b8",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "A 74-year-old man has 15 months of hand slowness, stiffness, and mild postural tremor while taking amlodipine for hypertension. Levodopa brought partial improvement. He also developed cerebellar gait unsteadiness, hyperreflexia, and prominent orthostatic hypotension. Which diagnostic test best clarifies the underlying cause?",
+    "o": [
+      "Brain magnetic resonance imaging",
+      "Dopamine transporter imaging",
+      "Olfactory identification testing",
+      "Cardiac sympathetic imaging"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Brain magnetic resonance imaging helps evaluate suspected multiple system atrophy by identifying cerebellar atrophy or brainstem signal changes, whereas dopamine transporter imaging cannot separate atypical neurodegenerative parkinsonism from Parkinson disease.**\n\n**A. Brain magnetic resonance imaging.** When cerebellar features, hyperreflexia, and prominent dysautonomia suggest multiple system atrophy, brain magnetic resonance imaging can reveal supportive findings such as prominent cerebellar atrophy or the hot cross bun sign on axial brainstem imaging. It also helps exclude focal basal ganglia lesions.\n**B. Dopamine transporter imaging.** Dopamine transporter imaging distinguishes Parkinson disease from essential tremor or drug-induced parkinsonism. However, it cannot differentiate Parkinson disease from other neurodegenerative parkinsonian disorders such as multiple system atrophy, because nigrostriatal loss occurs in each.\n**C. Olfactory identification testing.** Impaired olfactory identification supports Parkinson disease and correlates with postmortem pathology, though it also occurs in Alzheimer disease and dementia with Lewy bodies. It does not identify the structural cerebellar or brainstem findings of multiple system atrophy.\n**D. Cardiac sympathetic imaging.** Cardiac sympathetic denervation serves as a supportive criterion for Parkinson disease. Unlike structural brain imaging, it does not visualize cerebellar atrophy, brainstem changes, or focal basal ganglia lesions.\n\nTrap: Dopamine transporter imaging confirms nigrostriatal loss in atypical tremor or drug-induced parkinsonism, but cerebellar gait unsteadiness, hyperreflexia, and prominent orthostatic hypotension point to multiple system atrophy, which dopamine transporter imaging cannot separate from Parkinson disease.\n\nReference · Hazzard 8e, Ch. 61, pp. 940–941.",
+    "explanationParts": [
+      {
+        "text": "**Brain magnetic resonance imaging helps evaluate suspected multiple system atrophy by identifying cerebellar atrophy or brainstem signal changes, whereas dopamine transporter imaging cannot separate atypical neurodegenerative parkinsonism from Parkinson disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dopamine transporter imaging confirms nigrostriatal loss in atypical tremor or drug-induced parkinsonism, but cerebellar gait unsteadiness, hyperreflexia, and prominent orthostatic hypotension point to multiple system atrophy, which dopamine transporter imaging cannot separate from Parkinson disease.\n\nReference · Hazzard 8e, Ch. 61, pp. 940–941."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Brain magnetic resonance imaging.** When cerebellar features, hyperreflexia, and prominent dysautonomia suggest multiple system atrophy, brain magnetic resonance imaging can reveal supportive findings such as prominent cerebellar atrophy or the hot cross bun sign on axial brainstem imaging. It also helps exclude focal basal ganglia lesions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dopamine transporter imaging.** Dopamine transporter imaging distinguishes Parkinson disease from essential tremor or drug-induced parkinsonism. However, it cannot differentiate Parkinson disease from other neurodegenerative parkinsonian disorders such as multiple system atrophy, because nigrostriatal loss occurs in each."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Olfactory identification testing.** Impaired olfactory identification supports Parkinson disease and correlates with postmortem pathology, though it also occurs in Alzheimer disease and dementia with Lewy bodies. It does not identify the structural cerebellar or brainstem findings of multiple system atrophy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cardiac sympathetic imaging.** Cardiac sympathetic denervation serves as a supportive criterion for Parkinson disease. Unlike structural brain imaging, it does not visualize cerebellar atrophy, brainstem changes, or focal basal ganglia lesions."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 940–941",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 940–941",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-57705c191f85ece5b6394606",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "A 78-year-old man with mild Alzheimer dementia and severe affective major depression stopped sertraline after developing hyponatremia, which has now resolved. He sleeps soundly, has normal baseline findings, and has a history of psychotic symptoms. Which oral antidepressant is most appropriate to initiate?",
+    "o": [
+      "Escitalopram",
+      "Bupropion",
+      "Mirtazapine",
+      "Duloxetine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mirtazapine is the preferred alternative because selective serotonin reuptake inhibitors and serotonin norepinephrine reuptake inhibitors carry hyponatremia risk and bupropion is avoided with psychotic symptoms.**\n\n**A. Escitalopram.** Escitalopram is a selective serotonin reuptake inhibitor that can cause hyponatremia and the syndrome of inappropriate secretion of antidiuretic hormone. It is a poor choice after recent hyponatremia on sertraline.\n**B. Bupropion.** Bupropion is a dual inhibitor of norepinephrine and dopamine reuptake that is effective in depressed older adults. However, it should be avoided in individuals with a history of seizures or psychotic symptoms.\n**C. Mirtazapine.** Mirtazapine is a noradrenergic and specific serotonergic antidepressant that reduced depressive symptoms over placebo in patients with dementia who have primarily affective, severe psychological symptoms without sleep problems. It does not list hyponatremia among its common adverse effects and is not avoided in patients with psychotic symptoms.\n**D. Duloxetine.** Duloxetine is a serotonin norepinephrine reuptake inhibitor used in late-life depression, though evidence in dementia is limited. Its common adverse effects include hyponatremia, making it undesirable after sertraline-associated hyponatremia.\n\nTrap: Bupropion is an attractive alternative after sertraline-associated hyponatremia, but his history of psychotic symptoms makes bupropion inappropriate.\n\nReference · Hazzard 8e, Ch. 60, pp. 929–930.",
+    "explanationParts": [
+      {
+        "text": "**Mirtazapine is the preferred alternative because selective serotonin reuptake inhibitors and serotonin norepinephrine reuptake inhibitors carry hyponatremia risk and bupropion is avoided with psychotic symptoms.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bupropion is an attractive alternative after sertraline-associated hyponatremia, but his history of psychotic symptoms makes bupropion inappropriate.\n\nReference · Hazzard 8e, Ch. 60, pp. 929–930."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Escitalopram.** Escitalopram is a selective serotonin reuptake inhibitor that can cause hyponatremia and the syndrome of inappropriate secretion of antidiuretic hormone. It is a poor choice after recent hyponatremia on sertraline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bupropion.** Bupropion is a dual inhibitor of norepinephrine and dopamine reuptake that is effective in depressed older adults. However, it should be avoided in individuals with a history of seizures or psychotic symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mirtazapine.** Mirtazapine is a noradrenergic and specific serotonergic antidepressant that reduced depressive symptoms over placebo in patients with dementia who have primarily affective, severe psychological symptoms without sleep problems. It does not list hyponatremia among its common adverse effects and is not avoided in patients with psychotic symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Duloxetine.** Duloxetine is a serotonin norepinephrine reuptake inhibitor used in late-life depression, though evidence in dementia is limited. Its common adverse effects include hyponatremia, making it undesirable after sertraline-associated hyponatremia."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, pp. 929–930",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, pp. 929–930",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-80b3f0713e2b98cbb1f905c0",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "A 74-year-old man has eight months of progressive short-term memory decline, hallucinations, and gait ataxia. Brain magnetic resonance imaging shows generalized atrophy. Cerebrospinal fluid analysis confirms neurosyphilis. Which additional diagnostic evaluation is most indicated?",
+    "o": [
+      "Electroencephalographic recording",
+      "Intraventricular pressure measurement",
+      "Human immunodeficiency virus testing",
+      "Alzheimer cerebrospinal fluid biomarkers"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Confirmed neurosyphilis warrants testing for comorbid human immunodeficiency virus infection because neurosyphilis occurs more frequently in coinfected patients, including older adults.**\n\n**A. Electroencephalographic recording.** Electroencephalographic changes help diagnose rapidly progressive prion diseases, typically alongside magnetic resonance imaging hyperintensities and abnormal cerebrospinal fluid protein deposits. Here, cerebrospinal fluid testing has already established neurosyphilis.\n**B. Intraventricular pressure measurement.** Intraventricular pressure measurement aids the diagnosis of normal pressure hydrocephalus in patients presenting with gait disturbance, urinary incontinence, and ventricular dilatation on imaging. This patient has confirmed neurosyphilis with generalized atrophy rather than ventricular dilatation.\n**C. Human immunodeficiency virus testing.** Neurosyphilis is more likely to occur in patients with comorbid human immunodeficiency virus infection, so both conditions should be considered together during evaluation. Older adults remain at risk despite common clinical assumptions to the contrary.\n**D. Alzheimer cerebrospinal fluid biomarkers.** Alzheimer and viral cerebrospinal fluid or imaging biomarkers help separate mild cognitive deficits of treated human immunodeficiency virus infection from early Alzheimer disease. When neurosyphilis is confirmed, assessing for coexisting human immunodeficiency virus infection takes priority.\n\nTrap: Electroencephalographic recording is tempting for subacute dementia with hallucinations and gait ataxia, but cerebrospinal fluid analysis has already confirmed neurosyphilis, which specifically prompts evaluation for comorbid human immunodeficiency virus infection.\n\nReference · Hazzard 8e, Ch. 57, pp. 876–877.",
+    "explanationParts": [
+      {
+        "text": "**Confirmed neurosyphilis warrants testing for comorbid human immunodeficiency virus infection because neurosyphilis occurs more frequently in coinfected patients, including older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Electroencephalographic recording is tempting for subacute dementia with hallucinations and gait ataxia, but cerebrospinal fluid analysis has already confirmed neurosyphilis, which specifically prompts evaluation for comorbid human immunodeficiency virus infection.\n\nReference · Hazzard 8e, Ch. 57, pp. 876–877."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Electroencephalographic recording.** Electroencephalographic changes help diagnose rapidly progressive prion diseases, typically alongside magnetic resonance imaging hyperintensities and abnormal cerebrospinal fluid protein deposits. Here, cerebrospinal fluid testing has already established neurosyphilis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intraventricular pressure measurement.** Intraventricular pressure measurement aids the diagnosis of normal pressure hydrocephalus in patients presenting with gait disturbance, urinary incontinence, and ventricular dilatation on imaging. This patient has confirmed neurosyphilis with generalized atrophy rather than ventricular dilatation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Human immunodeficiency virus testing.** Neurosyphilis is more likely to occur in patients with comorbid human immunodeficiency virus infection, so both conditions should be considered together during evaluation. Older adults remain at risk despite common clinical assumptions to the contrary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alzheimer cerebrospinal fluid biomarkers.** Alzheimer and viral cerebrospinal fluid or imaging biomarkers help separate mild cognitive deficits of treated human immunodeficiency virus infection from early Alzheimer disease. When neurosyphilis is confirmed, assessing for coexisting human immunodeficiency virus infection takes priority."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 57, pp. 876–877",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "57",
+    "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 57, pp. 876–877",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b8d5472fc94a0781fba5cb05",
+    "sourceIndex": 42804,
+    "kind": "practice",
+    "q": "A 78-year-old man with Parkinson disease taking carbidopa-levodopa, pramipexole, entacapone, and amantadine develops bilateral ankle edema and visual hallucinations. Cardiac, renal, and metabolic evaluations are normal. Examination reveals livedo reticularis over both lower legs. Which medication adjustment is most appropriate?",
+    "o": [
+      "Discontinue amantadine",
+      "Discontinue pramipexole",
+      "Discontinue entacapone",
+      "Reduce carbidopa-levodopa"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Livedo reticularis paired with ankle edema and visual hallucinations identifies amantadine as the offending agent to discontinue.**\n\n**A. Discontinue amantadine.** Amantadine can induce livedo reticularis, ankle edema, visual hallucinations, and confusion. Older individuals often tolerate it poorly because of mental adverse effects, making discontinuation the priority here.\n**B. Discontinue pramipexole.** Dopamine agonists frequently cause ankle edema, hallucinations, confusion, sleep attacks, and impulse control problems in older adults. However, pramipexole does not explain his livedo reticularis.\n**C. Discontinue entacapone.** This catechol-O-methyltransferase inhibitor extends levodopa's plasma half-life to reduce motor fluctuations and can worsen dyskinesias, rather than causing livedo reticularis and ankle edema.\n**D. Reduce carbidopa-levodopa.** Lowering levodopa is appropriate when enhanced dopaminergic efficacy worsens dyskinesias, and levodopa is safer than dopamine agonists in patients older than 70 years. It does not explain livedo reticularis.\n\nTrap: Discontinue pramipexole is tempting because dopamine agonists commonly cause ankle edema and visual hallucinations in older adults, but livedo reticularis over both lower legs specifically points to amantadine.\n\nReference · Hazzard 8e, Ch. 61, pp. 943–944.",
+    "explanationParts": [
+      {
+        "text": "**Livedo reticularis paired with ankle edema and visual hallucinations identifies amantadine as the offending agent to discontinue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discontinue pramipexole is tempting because dopamine agonists commonly cause ankle edema and visual hallucinations in older adults, but livedo reticularis over both lower legs specifically points to amantadine.\n\nReference · Hazzard 8e, Ch. 61, pp. 943–944."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discontinue amantadine.** Amantadine can induce livedo reticularis, ankle edema, visual hallucinations, and confusion. Older individuals often tolerate it poorly because of mental adverse effects, making discontinuation the priority here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Discontinue pramipexole.** Dopamine agonists frequently cause ankle edema, hallucinations, confusion, sleep attacks, and impulse control problems in older adults. However, pramipexole does not explain his livedo reticularis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Discontinue entacapone.** This catechol-O-methyltransferase inhibitor extends levodopa's plasma half-life to reduce motor fluctuations and can worsen dyskinesias, rather than causing livedo reticularis and ankle edema."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reduce carbidopa-levodopa.** Lowering levodopa is appropriate when enhanced dopaminergic efficacy worsens dyskinesias, and levodopa is safer than dopamine agonists in patients older than 70 years. It does not explain livedo reticularis."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 943–944",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 943–944",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
