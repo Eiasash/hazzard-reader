@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v945",
+      "date": "2026-12-20",
+      "changes": [
+        "Clearer explanations in advance directives, delirium, heart failure, pressure injuries and more"
+      ]
+    },
+    {
       "version": "v944",
       "date": "2026-12-20",
       "changes": [
