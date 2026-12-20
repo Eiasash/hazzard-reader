@@ -99,7 +99,7 @@ In men, total testosterone declines about 1.2% per year. Lower dehydroepiandrost
 
 ### Silent presentation and fractures that trigger treatment
 
-Osteoporosis remains asymptomatic until a fracture occurs. Incidental osteopenia on a plain radiograph warrants formal DXA testing. At least one-third of these patients already have T-scores worse than −2.5.
+Osteoporosis remains asymptomatic until a fracture occurs. Incidental osteopenia on a plain radiograph warrants formal DXA testing. As many as a third or more of these patients may already have T-scores worse than −2.5.
 
 Undertreatment remains common across care settings. In one study, three-quarters of women with distal radius fractures went untreated. As many as 50% of women with a hip fracture leave hospital untreated.
 
@@ -504,7 +504,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-6"><summary>When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?</summary>
 
-<strong>Evaluate acute compression fracture, Z-score ≤−2.0, or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p. 768</a>)
+<strong>Evaluate acute compression fracture, osteoporosis on DXA (particularly a Z-score 2 SD or more below the age-matched mean), or men</strong> to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (<a href="?chapter=51#p768">p. 768</a>)
 
 </details>
 
@@ -526,7 +526,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-9"><summary>What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?</summary>
 
-<strong>Calcium 1,200–1,500 mg/day (now 1,000–1,200), vitamin D ≥800–1,000 IU/day</strong> are drug adjuncts only; bolus dosing (500,000 IU/year, 60,000 IU/month) increases falls and fractures. (<a href="?chapter=51#p772">p. 772</a>)
+<strong>Elemental calcium 1,200–1,500 mg/day</strong> for postmenopausal women and men older than 65 [<a href="?chapter=51#p772">p. 772</a>]. <strong>Vitamin D at least 800 IU/day</strong> [<a href="?chapter=51#p772">p. 772</a>]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [<a href="?chapter=51#p772">p. 772</a>]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [<a href="?chapter=51#p773">p. 773</a>].
 
 </details>
 
@@ -544,7 +544,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f755479112a3e00ce0716a7"><span>December 2021 Q11</span> When to consider a drug holiday</a> <a class="study-source-link" href="?chapter=51#p776" aria-label="8e teaching passage, p776">p776</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f755479112a3e00ce0716a7"><span>December 2021 Q11</span> When to consider a drug holiday</a> <a class="study-source-link" href="?chapter=51#p777" aria-label="8e teaching passage, p777">p777</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-54dfe84830860d7279d79548"><span>June 2022 Q99</span> Denosumab complications</a> <a class="study-source-link" href="?chapter=51#p776" aria-label="8e teaching passage, p776">p776</a></p>
 

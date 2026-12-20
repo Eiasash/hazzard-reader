@@ -8933,11 +8933,11 @@
     "page": null,
     "anchor": "ch104-vaccine-history",
     "front": "An 85-year-old entering long-term care cannot document a pneumococcal vaccine. What determines the next step?",
-    "back": "Verify records, then vaccinate per unknown-status schedule (PCV20 or PCV21, routine ≥50 years); prior pneumonia neither proves immunity nor replaces vaccination.",
+    "back": "Verify records, then vaccinate per the Israeli unknown-status schedule with a single dose of PCV20. It is given routinely at age ≥65 years, or ≥18 years in high-risk adults. Prior pneumonia neither proves immunity nor replaces vaccination.",
     "questionIds": [
       "mcq-4022e7f03af5b3eaeb7ba769"
     ],
-    "sourceLabel": "CDC & MoH pneumococcal vaccination guidelines"
+    "sourceLabel": "Israel Ministry of Health pneumococcal vaccine guide"
   },
   {
     "id": "ch104-nutritional-response",
@@ -11039,14 +11039,14 @@
     "id": "ch44-study-recall-13",
     "chapter": "44",
     "front": "What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?",
-    "back": "CBT-I is first-line since sleep hygiene fails [p. 659]. Exit bed at ~20 min [p. 662]. Set time in bed to sleep +15 min [p. 662]. Advance 15 min earlier at 80%–85% sleep efficiency [p. 662].",
+    "back": "CBT-I is first-line [p. 661]. Sleep hygiene alone is not generally effective for chronic insomnia [p. 661]. Exit bed at ~20 min [p. 662]. Set time in bed to sleep +15 min [p. 662]. Advance 15 min earlier at 80%–85% sleep efficiency [p. 662].",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p659",
-    "page": 659
+    "anchor": "p661",
+    "page": 661
   },
   {
     "id": "ch44-study-recall-14",
@@ -13278,7 +13278,7 @@
     "id": "ch51-study-recall-6",
     "chapter": "51",
     "front": "When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?",
-    "back": "Evaluate acute compression fracture, Z-score ≤−2.0, or men to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (p. 768)",
+    "back": "Evaluate acute compression fracture, osteoporosis on DXA (particularly a Z-score 2 SD or more below the age-matched mean), or men to catch reversible loss: T4/TSH (hyperthyroidism), ionized Ca/PTH (hyperparathyroidism), CBC/SPEP/UPEP (myeloma), bioavailable testosterone/prolactin (hypogonadism). (p. 768)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-6"
@@ -13317,7 +13317,7 @@
     "id": "ch51-study-recall-9",
     "chapter": "51",
     "front": "What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?",
-    "back": "Calcium 1,200–1,500 mg/day (now 1,000–1,200), vitamin D ≥800–1,000 IU/day are drug adjuncts only; bolus dosing (500,000 IU/year, 60,000 IU/month) increases falls and fractures. (p. 772)",
+    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-9"
@@ -17326,7 +17326,7 @@
     "id": "ch49-study-recall-7",
     "chapter": "49",
     "front": "What may cause low grip strength other than sarcopenia, and why still act on the finding?",
-    "back": "Hand osteoarthritis, low motivation, depression, stroke, neurologic/balance, or peripheral vascular disease; intervene because low grip predicts adverse outcomes regardless of cause. (p. 735)",
+    "back": "Hand osteoarthritis, low motivation, or neurologic disorders (the European Working Group on Sarcopenia in Older People also lists depression, stroke, balance disorders, or peripheral vascular disease); intervene because low grip predicts adverse outcomes regardless of cause. (p. 735)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-7"
@@ -17339,7 +17339,7 @@
     "id": "ch49-study-recall-8",
     "chapter": "49",
     "front": "How do you interpret low muscle mass when grip strength and gait speed are normal and food intake is poor?",
-    "back": "Malnutrition (GLIM: low mass phenotypic, poor intake etiologic); normal strength and gait argue against sarcopenia, whereas both low suggests secondary sarcopenia. (p. 736)",
+    "back": "Malnutrition (GLIM: low mass phenotypic, poor intake etiologic); normal strength and gait argue against sarcopenia, whereas both low in a malnourished patient usually means malnutrition has caused the sarcopenia. (p. 736)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-8"

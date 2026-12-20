@@ -175,7 +175,7 @@ Leukocytosis, younger adults | 60% | p. 1671
 
 | Endocarditis setting | Empiric regimen | Key clinical note |
 |---|---|---|
-| Native valve | Vancomycin + ceftriaxone | Severe penicillin allergy: vancomycin + gentamicin or daptomycin |
+| Native valve | Vancomycin + ceftriaxone | Severe penicillin allergy: vancomycin + gentamicin, or daptomycin alone |
 | Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced |
 | Prophylaxis indications | Same indications across ages | Age alone never changes endocarditis prophylaxis |
 
@@ -219,7 +219,7 @@ Recently hospitalized patients with severe pneumonia and prior CDI without diarr
 | Inpatient CAP | Ceftriaxone or ceftaroline + macrolide (or fluoroquinolone alone if moderate) | Give first dose within 6 hours |
 | Severe HAP | IV vancomycin + cefepime, piperacillin-tazobactam, or meropenem | Linezolid substitutes for vancomycin |
 | Acute sinusitis | Observation first, amoxicillin-clavulanate if >10 days (levofloxacin if refractory) | Oral cephalosporin if non-anaphylactic allergy |
-| Chronic bronchitis flare | Mild: amoxicillin, doxycycline, or trimethoprim-sulfamethoxazole (TMP-SMX). Severe: amoxicillin-clavulanate or respiratory fluoroquinolone | Add 5 days oral steroids if severe |
+| Chronic bronchitis flare | Mild–moderate: amoxicillin, doxycycline, or trimethoprim-sulfamethoxazole (TMP-SMX). Severe: amoxicillin-clavulanate or respiratory fluoroquinolone | Add 5 days oral steroids if severe |
 | Outpatient cystitis | Nitrofurantoin or TMP-SMX (treat new symptoms only) | Culture if refractory |
 | Pyelonephritis / catheter sepsis | 3rd-gen cephalosporin or fluoroquinolone (+ ampicillin or vancomycin if catheterized) | Cover enterococci and exchange catheter early |
 | Bacterial meningitis | Ampicillin + ceftriaxone + vancomycin + early dexamethasone | Aztreonam + vancomycin + TMP-SMX if severe allergy |
@@ -408,7 +408,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 - **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. Viscerotropic disease is a key hazard. Weigh low urban travel risk carefully, because exemption letters often suffice.
 - **Malaria chemoprophylaxis:** Adverse effects increase with age. Mefloquine causes dizziness, altered mental status, bradycardia, and QT prolongation. Verify local resistance patterns and cardiac drug interactions before prescribing.
-- **Travelers' diarrhea:** Illness affects 25% to 50% of travelers to developing regions. Fluid and electrolyte replacement is primary. Hazzard lists a fluoroquinolone for febrile or bloody illness alongside safe antimotility use.
+- **Travelers' diarrhea:** Illness affects 25% to 50% of travelers to developing regions. Fluid and electrolyte replacement is primary. Hazzard lists a fluoroquinolone for febrile, bloody, or prolonged illness, with antimotility agents safe when coadministered with antibiotics.
 
 > Current practice (not the book): Routine 10-year yellow fever boosters are no longer given, except for certain groups. Azithromycin (500 mg daily for 3 days, or a single 1000 mg dose) is preferred over fluoroquinolones for severe travelers' diarrhea — Harrison 22e, pp. 1014, 1019, 2025.
 
