@@ -667172,5 +667172,2586 @@
         "text": "\nTrap: Parathyroid damage from her neck operation is the main cause is tempting after a total thyroidectomy, but a parathyroid hormone level of 142 pg/mL shows that her glands are mounting a response.\n\nReference · Harrison 22e, Ch. 57, pp. 363–365."
       }
     ]
+  },
+  {
+    "id": "mcq-28a9bf24812a5990532b2127",
+    "sourceIndex": 42768,
+    "kind": "practice",
+    "q": "A 79-year-old man visits clinic after a transfemoral amputation with a healed residual limb and full hip motion. Previously an independent indoor walker, he has stable cardiopulmonary status, learns new transfers readily, and wants to walk at home. Which mobility plan is most appropriate?",
+    "o": [
+      "Optimize cardiopulmonary status before fitting",
+      "Select community-grade athletic prosthetic components",
+      "Fit a household-level prosthetic knee",
+      "Plan wheelchair mobility without prosthesis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prosthesis fitting should be considered irrespective of age and matched to expected functional level, medical reserve, learning ability, and motivation.**\n\n**A. Optimize cardiopulmonary status before fitting.** Medical and cardiopulmonary stability are essential before surgery and prosthetic mobilization so the patient can meet physiologic demands. His cardiopulmonary status is already stable.\n**B. Select community-grade athletic prosthetic components.** Higher-performance prosthetic knee components are reserved for individuals with potential to be active in the community or pursue athletic activities. His prior function and goal center on indoor ambulation.\n**C. Fit a household-level prosthetic knee.** Prosthesis use decreases energy expenditure for transfers and walking and is guided by motivation, prior walking ability, medical status, and skill learning rather than age. Household-level ambulatory potential matches a lower-performance prosthetic knee.\n**D. Plan wheelchair mobility without prosthesis.** Relying on prolonged wheelchair sitting risks joint contractures that hinder prosthetic ambulation. Because he is motivated, medically stable, and learns transfers readily, prosthetic ambulation should be pursued.\n\nTrap: Plan wheelchair mobility without prosthesis may seem safer after transfemoral amputation at advanced age, but his stable cardiopulmonary status, learning ability, and motivation support a household-level prosthesis.\n\nReference · Hazzard 8e, Ch. 55, p. 831.",
+    "explanationParts": [
+      {
+        "text": "**Prosthesis fitting should be considered irrespective of age and matched to expected functional level, medical reserve, learning ability, and motivation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Plan wheelchair mobility without prosthesis may seem safer after transfemoral amputation at advanced age, but his stable cardiopulmonary status, learning ability, and motivation support a household-level prosthesis.\n\nReference · Hazzard 8e, Ch. 55, p. 831."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Optimize cardiopulmonary status before fitting.** Medical and cardiopulmonary stability are essential before surgery and prosthetic mobilization so the patient can meet physiologic demands. His cardiopulmonary status is already stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Select community-grade athletic prosthetic components.** Higher-performance prosthetic knee components are reserved for individuals with potential to be active in the community or pursue athletic activities. His prior function and goal center on indoor ambulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fit a household-level prosthetic knee.** Prosthesis use decreases energy expenditure for transfers and walking and is guided by motivation, prior walking ability, medical status, and skill learning rather than age. Household-level ambulatory potential matches a lower-performance prosthetic knee."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plan wheelchair mobility without prosthesis.** Relying on prolonged wheelchair sitting risks joint contractures that hinder prosthetic ambulation. Because he is motivated, medically stable, and learns transfers readily, prosthetic ambulation should be pursued."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 831",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 831",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-28edd244f6f0a5314a4ab473",
+    "sourceIndex": 42769,
+    "kind": "practice",
+    "q": "A 76-year-old man recovering after an ischemic stroke has residual right hemiparesis and enters outpatient rehabilitation to improve function. He already walks independently on level ground and aims to increase walking speed and endurance. Which rehabilitation intervention is most appropriate?",
+    "o": [
+      "Constraint-induced upper-limb task practice",
+      "Prolonged low-intensity limb stretching",
+      "Partial body-weight treadmill training",
+      "Adapted stationary bicycle pedaling"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Treadmill training with partial body-weight support provides the greatest benefit for post-stroke patients who can already walk, improving walking speed and endurance.**\n\n**A. Constraint-induced upper-limb task practice.** Constraint-induced movement therapy restrains the stronger extremity to force use of the affected arm and improve upper-extremity motor function. It targets arm tasks rather than walking speed and endurance.\n**B. Prolonged low-intensity limb stretching.** Flexibility exercises use prolonged low-intensity stretching to increase muscle length and joint range of motion when stiffness limits tasks. His stated goal is faster, longer ambulation rather than relieving joint restriction.\n**C. Partial body-weight treadmill training.** Harness-supported, speed-controlled treadmill training allows greater task-specific gait practice than traditional training. Evidence after stroke indicates that patients who are already able to walk benefit most, with gains in walking speed and walking endurance.\n**D. Adapted stationary bicycle pedaling.** Securing a hemiparetic foot to a cycle pedal enables aerobic conditioning when significant post-stroke weakness prevents standard cycling. Because he already walks independently and seeks faster gait speed, task-specific treadmill gait training better matches his goal.\n\nTrap: Adapted stationary bicycle pedaling seems reasonable for post-stroke endurance, but he already walks independently on level ground and specifically aims to increase walking speed and endurance.\n\nReference · Hazzard 8e, Ch. 55, pp. 824–825.",
+    "explanationParts": [
+      {
+        "text": "**Treadmill training with partial body-weight support provides the greatest benefit for post-stroke patients who can already walk, improving walking speed and endurance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adapted stationary bicycle pedaling seems reasonable for post-stroke endurance, but he already walks independently on level ground and specifically aims to increase walking speed and endurance.\n\nReference · Hazzard 8e, Ch. 55, pp. 824–825."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Constraint-induced upper-limb task practice.** Constraint-induced movement therapy restrains the stronger extremity to force use of the affected arm and improve upper-extremity motor function. It targets arm tasks rather than walking speed and endurance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolonged low-intensity limb stretching.** Flexibility exercises use prolonged low-intensity stretching to increase muscle length and joint range of motion when stiffness limits tasks. His stated goal is faster, longer ambulation rather than relieving joint restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Partial body-weight treadmill training.** Harness-supported, speed-controlled treadmill training allows greater task-specific gait practice than traditional training. Evidence after stroke indicates that patients who are already able to walk benefit most, with gains in walking speed and walking endurance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adapted stationary bicycle pedaling.** Securing a hemiparetic foot to a cycle pedal enables aerobic conditioning when significant post-stroke weakness prevents standard cycling. Because he already walks independently and seeks faster gait speed, task-specific treadmill gait training better matches his goal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 824–825",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 824–825",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-33c6f951f060bcf20b1e50fb",
+    "sourceIndex": 42770,
+    "kind": "practice",
+    "q": "An 80-year-old woman is seen 8 months after hip fracture repair complicated by early pneumonia. She finished formal home physical therapy, bone therapy, and a fall-prevention workup, and wants maximal functional recovery. She travels easily to clinic with her daughter. Which rehabilitation plan is most appropriate?",
+    "o": [
+      "Continue a home-based mobility exercise program",
+      "Transition to routine follow-up after plateau",
+      "Arrange an extended course of home physical therapy",
+      "Refer to outpatient progressive-resistance training"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Continuing progressive-resistance exercise after formal rehabilitation improves physical function and quality of life during the year after hip fracture repair, even beyond 6 months after a complicated course.**\n\n**A. Continue a home-based mobility exercise program.** Home-based exercise programs produce modest functional improvement after hip fracture, but outpatient progressive-resistance training is more effective when the patient can attend clinic.\n**B. Transition to routine follow-up after plateau.** Most patients plateau functionally by 6 months after hip fracture, yet complications such as postoperative pneumonia alter this timeline and many patients continue to gain function with longer training.\n**C. Arrange an extended course of home physical therapy.** Home physical therapy serves homebound patients needing skilled home visits rather than ambulatory patients ready to transition to outpatient resistance exercise.\n**D. Refer to outpatient progressive-resistance training.** Continuing an exercise program after formal rehabilitation improves physical function during the year following surgical repair. Programs incorporating progressive-resistance training appear most effective for improving physical function and quality of life.\n\nTrap: Transition to routine follow-up after plateau assumes recovery ends at 6 months, but early postoperative pneumonia delayed her course and outpatient progressive-resistance training still improves function during the year after surgery.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802.",
+    "explanationParts": [
+      {
+        "text": "**Continuing progressive-resistance exercise after formal rehabilitation improves physical function and quality of life during the year after hip fracture repair, even beyond 6 months after a complicated course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Transition to routine follow-up after plateau assumes recovery ends at 6 months, but early postoperative pneumonia delayed her course and outpatient progressive-resistance training still improves function during the year after surgery.\n\nReference · Hazzard 8e, Ch. 53, pp. 801–802."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue a home-based mobility exercise program.** Home-based exercise programs produce modest functional improvement after hip fracture, but outpatient progressive-resistance training is more effective when the patient can attend clinic."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transition to routine follow-up after plateau.** Most patients plateau functionally by 6 months after hip fracture, yet complications such as postoperative pneumonia alter this timeline and many patients continue to gain function with longer training."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange an extended course of home physical therapy.** Home physical therapy serves homebound patients needing skilled home visits rather than ambulatory patients ready to transition to outpatient resistance exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer to outpatient progressive-resistance training.** Continuing an exercise program after formal rehabilitation improves physical function during the year following surgical repair. Programs incorporating progressive-resistance training appear most effective for improving physical function and quality of life."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, pp. 801–802",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, pp. 801–802",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-45d4f20c3237a444feabf548",
+    "sourceIndex": 42771,
+    "kind": "practice",
+    "q": "A 78-year-old man with sarcopenia and deconditioning completes supervised strengthening sessions twice weekly with steady technique to build muscle mass and strength. His current weight equals 40% of single-repetition maximum, and he feels mild fatigue afterward. Which adjustment is most appropriate?",
+    "o": [
+      "Maintain the current weekly regimen",
+      "Switch to rapid low-load repetitions",
+      "Transition to community exercise classes",
+      "Raise the resistance training load"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Increasing muscle mass and strength in sarcopenia requires loading muscles at 60% to 80% of one-repetition maximum, two to three times weekly.**\n\n**A. Maintain the current weekly regimen.** Continuing at 40% of single-repetition maximum stays below the 60% to 80% threshold required to build muscle mass and strength. Maintaining the regimen suits patients already training within that target range.\n**B. Switch to rapid low-load repetitions.** Low-intensity, high-velocity resistance training at least once weekly targets sarcopenic loss of muscle power rather than hypertrophy. It supplements rather than replaces heavier loading aimed at increasing muscle mass and strength.\n**C. Transition to community exercise classes.** Moving from supervised rehabilitation to community-based exercise programs helps maintain activity after completing rehabilitation. This patient is still in active strengthening and has not yet reached an effective training load.\n**D. Raise the resistance training load.** Loading muscles at 60% to 80% of one-repetition maximum, two to three times weekly, increases muscle mass and strength in sarcopenia and deconditioning. Raising his 40% workload into this range addresses his goal.\n\nTrap: Maintain the current weekly regimen seems reasonable given steady technique and mild post-session fatigue, but his 40% workload falls below the 60% to 80% threshold needed to gain muscle mass and strength.\n\nReference · Hazzard 8e, Ch. 55, p. 832.",
+    "explanationParts": [
+      {
+        "text": "**Increasing muscle mass and strength in sarcopenia requires loading muscles at 60% to 80% of one-repetition maximum, two to three times weekly.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Maintain the current weekly regimen seems reasonable given steady technique and mild post-session fatigue, but his 40% workload falls below the 60% to 80% threshold needed to gain muscle mass and strength.\n\nReference · Hazzard 8e, Ch. 55, p. 832."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maintain the current weekly regimen.** Continuing at 40% of single-repetition maximum stays below the 60% to 80% threshold required to build muscle mass and strength. Maintaining the regimen suits patients already training within that target range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to rapid low-load repetitions.** Low-intensity, high-velocity resistance training at least once weekly targets sarcopenic loss of muscle power rather than hypertrophy. It supplements rather than replaces heavier loading aimed at increasing muscle mass and strength."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to community exercise classes.** Moving from supervised rehabilitation to community-based exercise programs helps maintain activity after completing rehabilitation. This patient is still in active strengthening and has not yet reached an effective training load."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the resistance training load.** Loading muscles at 60% to 80% of one-repetition maximum, two to three times weekly, increases muscle mass and strength in sarcopenia and deconditioning. Raising his 40% workload into this range addresses his goal."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 832",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 832",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-4ac1ae7e5b0cdb41f6c477dc",
+    "sourceIndex": 42772,
+    "kind": "practice",
+    "q": "An 82-year-old woman living at home requires bilateral support for indoor walking because a cane gives insufficient stability. Lifting a frame with each step quickly exhausts her arms, and operating hand-lever locks makes her lose balance. Which mobility aid is most appropriate?",
+    "o": [
+      "Standard pick-up walker",
+      "Four-wheeled rollator walker",
+      "Two-wheeled rolling walker",
+      "Folding manual wheelchair"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When a patient needs bilateral indoor support without lifting a frame each step or managing hand brakes, a two-wheeled rolling walker balances a smoother gait with greater stability.**\n\n**A. Standard pick-up walker.** A standard four-point pick-up walker requires lifting with each step, demanding arm strength and endurance and producing a slow walking speed that exhausts this patient.\n**B. Four-wheeled rollator walker.** Although a rollator moves smoothly outdoors and includes a seat, it is less stable than a two-wheeled walker and requires greater skill to operate hand brakes when standing and sitting.\n**C. Two-wheeled rolling walker.** A two-wheeled rolling walker permits a more normal gait pattern and speed without lifting each step, while having two rather than three or four wheels provides greater stability.\n**D. Folding manual wheelchair.** Wheelchairs are reserved for patients who can no longer walk safely or have low endurance, because supplying a wheelchair to an ambulatory patient may discourage walking and reduce strength.\n\nTrap: A four-wheeled rollator walker avoids lifting with each step, but it is less stable and requires hand-brake coordination that disrupts this patient's balance.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828.",
+    "explanationParts": [
+      {
+        "text": "**When a patient needs bilateral indoor support without lifting a frame each step or managing hand brakes, a two-wheeled rolling walker balances a smoother gait with greater stability.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A four-wheeled rollator walker avoids lifting with each step, but it is less stable and requires hand-brake coordination that disrupts this patient's balance.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Standard pick-up walker.** A standard four-point pick-up walker requires lifting with each step, demanding arm strength and endurance and producing a slow walking speed that exhausts this patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Four-wheeled rollator walker.** Although a rollator moves smoothly outdoors and includes a seat, it is less stable than a two-wheeled walker and requires greater skill to operate hand brakes when standing and sitting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Two-wheeled rolling walker.** A two-wheeled rolling walker permits a more normal gait pattern and speed without lifting each step, while having two rather than three or four wheels provides greater stability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Folding manual wheelchair.** Wheelchairs are reserved for patients who can no longer walk safely or have low endurance, because supplying a wheelchair to an ambulatory patient may discourage walking and reduce strength."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 827–828",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 827–828",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5298ed5297539e4a91698a19",
+    "sourceIndex": 42773,
+    "kind": "practice",
+    "q": "A 77-year-old man recovering from deconditioning wants greater aerobic capacity for housework. He walks continuously for 25 minutes at 60% of maximal oxygen consumption comfortably on two days each week. Which change to his routine best achieves endurance gains?",
+    "o": [
+      "Advance walking speed or distance",
+      "Split walking into ten-minute bouts",
+      "Shift walking to a therapy pool",
+      "Raise walking to three weekly sessions"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Endurance training must be performed three to five times per week to achieve aerobic benefits.**\n\n**A. Advance walking speed or distance.** Once a patient achieves a walking target, increasing distance or speed provides the overload needed for functional change. Here, his weekly frequency still falls below the endurance threshold.\n**B. Split walking into ten-minute bouts.** Several 10-minute sessions daily offer benefits similar to a 30-minute session for older beginners who cannot sustain longer bouts. He already tolerates 25 minutes of continuous walking comfortably.\n**C. Shift walking to a therapy pool.** Moving aerobic exercise to a therapeutic pool helps older adults whose physical limitations restrict land-based training. He walks comfortably on land, so changing venues does not fix his low weekly frequency.\n**D. Raise walking to three weekly sessions.** To achieve aerobic benefits, endurance training needs to be performed three to five times per week. Although he already walks 25 minutes at 60% of maximal oxygen consumption, exercising only two days weekly falls below this threshold.\n\nTrap: Advancing walking speed or distance is appropriate when a walking goal has been achieved at adequate frequency, but walking on only two days each week falls short of the three-to-five-times-weekly endurance threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 824.",
+    "explanationParts": [
+      {
+        "text": "**Endurance training must be performed three to five times per week to achieve aerobic benefits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Advancing walking speed or distance is appropriate when a walking goal has been achieved at adequate frequency, but walking on only two days each week falls short of the three-to-five-times-weekly endurance threshold.\n\nReference · Hazzard 8e, Ch. 55, p. 824."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Advance walking speed or distance.** Once a patient achieves a walking target, increasing distance or speed provides the overload needed for functional change. Here, his weekly frequency still falls below the endurance threshold."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Split walking into ten-minute bouts.** Several 10-minute sessions daily offer benefits similar to a 30-minute session for older beginners who cannot sustain longer bouts. He already tolerates 25 minutes of continuous walking comfortably."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Shift walking to a therapy pool.** Moving aerobic exercise to a therapeutic pool helps older adults whose physical limitations restrict land-based training. He walks comfortably on land, so changing venues does not fix his low weekly frequency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise walking to three weekly sessions.** To achieve aerobic benefits, endurance training needs to be performed three to five times per week. Although he already walks 25 minutes at 60% of maximal oxygen consumption, exercising only two days weekly falls below this threshold."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 824",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 824",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-67088690f11bae0070a29f5f",
+    "sourceIndex": 42774,
+    "kind": "practice",
+    "q": "An 82-year-old man enters inpatient rehabilitation 7 days after hip fracture repair. He receives anticoagulation for thrombosis prevention, daily skin checks, and physical therapy. Between therapy sessions he remains largely immobile and requires regular opioid analgesia. Which preventive order is most appropriate?",
+    "o": [
+      "Initiate therapy for mild postfracture depressive symptoms",
+      "Prescribe a scheduled prophylactic bowel regimen",
+      "Prescribe oral nutritional supplements for weight loss",
+      "Arrange a postdischarge home hazard modification visit"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduced mobility combined with regular opioid analgesia during hip fracture rehabilitation carries high constipation risk and requires a scheduled prophylactic bowel regimen.**\n\n**A. Initiate therapy for mild postfracture depressive symptoms.** Treating mild depression is useful when depressive symptoms or lingering anxiety appear after hip fracture, but no mood disturbance is present here.\n**B. Prescribe a scheduled prophylactic bowel regimen.** Complications of immobility persist throughout the rehabilitation stay despite ongoing therapy. Because decreased mobility and frequent narcotic analgesia commonly cause constipation, an adequate prophylactic bowel regimen is needed.\n**C. Prescribe oral nutritional supplements for weight loss.** Monitoring weight and nutritional status is vital during recovery, yet supplements are directed at weight loss or poor intake rather than opioid-related immobility.\n**D. Arrange a postdischarge home hazard modification visit.** Home environment assessment is part of multidisciplinary fall-risk reduction after returning home, rather than the immediate inpatient preventive order for opioid-induced constipation.\n\nTrap: Arrange a postdischarge home hazard modification visit supports later fall prevention, but his marked immobility and regular opioid analgesia on day 7 demand an immediate prophylactic bowel regimen.\n\nReference · Hazzard 8e, Ch. 53, p. 801.",
+    "explanationParts": [
+      {
+        "text": "**Reduced mobility combined with regular opioid analgesia during hip fracture rehabilitation carries high constipation risk and requires a scheduled prophylactic bowel regimen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange a postdischarge home hazard modification visit supports later fall prevention, but his marked immobility and regular opioid analgesia on day 7 demand an immediate prophylactic bowel regimen.\n\nReference · Hazzard 8e, Ch. 53, p. 801."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate therapy for mild postfracture depressive symptoms.** Treating mild depression is useful when depressive symptoms or lingering anxiety appear after hip fracture, but no mood disturbance is present here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prescribe a scheduled prophylactic bowel regimen.** Complications of immobility persist throughout the rehabilitation stay despite ongoing therapy. Because decreased mobility and frequent narcotic analgesia commonly cause constipation, an adequate prophylactic bowel regimen is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prescribe oral nutritional supplements for weight loss.** Monitoring weight and nutritional status is vital during recovery, yet supplements are directed at weight loss or poor intake rather than opioid-related immobility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange a postdischarge home hazard modification visit.** Home environment assessment is part of multidisciplinary fall-risk reduction after returning home, rather than the immediate inpatient preventive order for opioid-induced constipation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 53, p. 801",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "53",
+    "chapterTitle": "Hip Fractures",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 53, p. 801",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7db41df957d64f7725aa8960",
+    "sourceIndex": 42775,
+    "kind": "practice",
+    "q": "A 76-year-old woman reports difficulty walking outdoors while remaining independent in basic self-care at home. Heart and lung findings are normal. Her limitation progressed gradually over two years with weight-bearing knee pain and radiographic osteoarthritis. Which management step is most appropriate?",
+    "o": [
+      "Start a knee-strengthening exercise program",
+      "Refer for orthopedic knee intervention",
+      "Pursue a cardiopulmonary diagnostic workup",
+      "Arrange an inpatient rehabilitation stay"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Identifying knee osteoarthritis as the cause of walking limitation directs therapy toward strengthening the muscles around the knee.**\n\n**A. Start a knee-strengthening exercise program.** For patients with knee osteoarthritis, an exercise program focused on strengthening the musculature around the knee decreases pain and improves walking ability. Her gradual weight-bearing knee pain and radiographic osteoarthritis fit this pathway directly.\n**B. Refer for orthopedic knee intervention.** Surgical intervention may be a better option when walking difficulty is caused by a meniscal tear rather than osteoarthritis. Because her disability stems from chronic osteoarthritis, targeted exercise is preferred.\n**C. Pursue a cardiopulmonary diagnostic workup.** Differentiating cardiopulmonary from musculoskeletal causes guides testing when shortness of breath limits walking. Her weight-bearing knee pain and normal heart and lung findings indicate a musculoskeletal cause.\n**D. Arrange an inpatient rehabilitation stay.** Choosing between inpatient, subacute, and home settings depends on disability severity and complicating comorbidities. Because she remains independent in home self-care, inpatient admission is unnecessary.\n\nTrap: Referring for orthopedic knee intervention is appropriate when walking difficulty results from a meniscal tear, but her gradual weight-bearing pain and radiographic osteoarthritis respond to periarticular strengthening exercise.\n\nReference · Hazzard 8e, Ch. 55, p. 820.",
+    "explanationParts": [
+      {
+        "text": "**Identifying knee osteoarthritis as the cause of walking limitation directs therapy toward strengthening the muscles around the knee.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Referring for orthopedic knee intervention is appropriate when walking difficulty results from a meniscal tear, but her gradual weight-bearing pain and radiographic osteoarthritis respond to periarticular strengthening exercise.\n\nReference · Hazzard 8e, Ch. 55, p. 820."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a knee-strengthening exercise program.** For patients with knee osteoarthritis, an exercise program focused on strengthening the musculature around the knee decreases pain and improves walking ability. Her gradual weight-bearing knee pain and radiographic osteoarthritis fit this pathway directly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for orthopedic knee intervention.** Surgical intervention may be a better option when walking difficulty is caused by a meniscal tear rather than osteoarthritis. Because her disability stems from chronic osteoarthritis, targeted exercise is preferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pursue a cardiopulmonary diagnostic workup.** Differentiating cardiopulmonary from musculoskeletal causes guides testing when shortness of breath limits walking. Her weight-bearing knee pain and normal heart and lung findings indicate a musculoskeletal cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange an inpatient rehabilitation stay.** Choosing between inpatient, subacute, and home settings depends on disability severity and complicating comorbidities. Because she remains independent in home self-care, inpatient admission is unnecessary."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 820",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 820",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-7f7496a107d2b0ee31a0d338",
+    "sourceIndex": 42776,
+    "kind": "practice",
+    "q": "A 78-year-old man with Parkinson disease reports worsening walking difficulty despite stable dopaminergic therapy. He lives independently and manages daily self-care. He maintains upright posture and stretches daily, yet his feet repeatedly freeze when turning or crossing doorways. Which rehabilitation approach is most appropriate?",
+    "o": [
+      "Postural flexibility stretch training",
+      "External auditory cueing training",
+      "Heavy-load muscle strength training",
+      "High-velocity muscle power training"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**For a patient with Parkinson disease experiencing freezing of gait despite stable therapy, external cueing with auditory pacing or visual cues helps improve gait and reduce freezing episodes.**\n\n**A. Postural flexibility stretch training.** Flexibility exercises improve general physical function in parkinsonism, yet this patient already maintains upright posture and stretches daily while continuing to experience gait freezing.\n**B. External auditory cueing training.** External cueing strategies using auditory pacing, visual cues, or a walking stick help improve gait and decrease freezing episodes in patients with parkinsonism.\n**C. Heavy-load muscle strength training.** Loading muscles at 60% to 80% of maximal lift two to three times weekly builds muscle mass and strength in sarcopenia and deconditioning rather than directly addressing freezing episodes.\n**D. High-velocity muscle power training.** Low-intensity, high-velocity resistance exercise at least once weekly is recommended by some researchers to counter the loss of muscle power in sarcopenia rather than gait freezing.\n\nTrap: Postural flexibility stretch training improves physical function in Parkinson disease, but this patient already stretches daily with upright posture and specifically needs help for freezing episodes.\n\nReference · Hazzard 8e, Ch. 55, p. 832.",
+    "explanationParts": [
+      {
+        "text": "**For a patient with Parkinson disease experiencing freezing of gait despite stable therapy, external cueing with auditory pacing or visual cues helps improve gait and reduce freezing episodes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Postural flexibility stretch training improves physical function in Parkinson disease, but this patient already stretches daily with upright posture and specifically needs help for freezing episodes.\n\nReference · Hazzard 8e, Ch. 55, p. 832."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Postural flexibility stretch training.** Flexibility exercises improve general physical function in parkinsonism, yet this patient already maintains upright posture and stretches daily while continuing to experience gait freezing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". External auditory cueing training.** External cueing strategies using auditory pacing, visual cues, or a walking stick help improve gait and decrease freezing episodes in patients with parkinsonism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heavy-load muscle strength training.** Loading muscles at 60% to 80% of maximal lift two to three times weekly builds muscle mass and strength in sarcopenia and deconditioning rather than directly addressing freezing episodes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High-velocity muscle power training.** Low-intensity, high-velocity resistance exercise at least once weekly is recommended by some researchers to counter the loss of muscle power in sarcopenia rather than gait freezing."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 832",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 832",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-8b37a9d45165857b790d42d1",
+    "sourceIndex": 42777,
+    "kind": "practice",
+    "q": "A 78-year-old man with treated hypertension and osteopenia asks to start an outpatient rehabilitation program. Resting blood pressure is 132/76 mm Hg in regular sinus rhythm. Echocardiography shows severe aortic stenosis. Which clinical recommendation is most appropriate?",
+    "o": [
+      "Begin moderate aerobic and gentle resistance training",
+      "Begin vigorous weight-bearing aerobic and resistance training",
+      "Defer exercise training pending cardiac valve evaluation",
+      "Defer exercise training pending blood pressure reduction"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severe aortic stenosis is a contraindication to exercise training in older adults, requiring deferral of structured rehabilitation until the valvular disease is evaluated.**\n\n**A. Begin moderate aerobic and gentle resistance training.** Moderate aerobic exercise lowers blood pressure in mild-to-moderate hypertension, and low-to-moderate resistance training with proper breathing avoids excessive pressure spikes. However, starting exercise is contraindicated in the presence of severe aortic stenosis.\n**B. Begin vigorous weight-bearing aerobic and resistance training.** Vigorous weight-bearing aerobic or resistance exercise can increase bone mineral density in older adults with low bone mass. Because this patient has severe aortic stenosis, vigorous training poses unacceptable cardiovascular risk and must be deferred.\n**C. Defer exercise training pending cardiac valve evaluation.** Although exercise training benefits most cardiovascular patients, severe aortic stenosis and other significant valvular diseases are explicit contraindications to exercise training. Rehabilitation should be deferred until cardiology evaluates and addresses his valvular lesion.\n**D. Defer exercise training pending blood pressure reduction.** Uncontrolled hypertension is a contraindication to initiating exercise training. This patient's resting blood pressure is well controlled at 132/76 mm Hg, so hypertension is not the reason to defer rehabilitation.\n\nTrap: Moderate aerobic and gentle resistance training is safe and effective for treated hypertension with osteopenia, but echocardiography reveals severe aortic stenosis, which contraindicates exercise training.\n\nReference · Hazzard 8e, Ch. 54, pp. 809–810.",
+    "explanationParts": [
+      {
+        "text": "**Severe aortic stenosis is a contraindication to exercise training in older adults, requiring deferral of structured rehabilitation until the valvular disease is evaluated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moderate aerobic and gentle resistance training is safe and effective for treated hypertension with osteopenia, but echocardiography reveals severe aortic stenosis, which contraindicates exercise training.\n\nReference · Hazzard 8e, Ch. 54, pp. 809–810."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin moderate aerobic and gentle resistance training.** Moderate aerobic exercise lowers blood pressure in mild-to-moderate hypertension, and low-to-moderate resistance training with proper breathing avoids excessive pressure spikes. However, starting exercise is contraindicated in the presence of severe aortic stenosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin vigorous weight-bearing aerobic and resistance training.** Vigorous weight-bearing aerobic or resistance exercise can increase bone mineral density in older adults with low bone mass. Because this patient has severe aortic stenosis, vigorous training poses unacceptable cardiovascular risk and must be deferred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defer exercise training pending cardiac valve evaluation.** Although exercise training benefits most cardiovascular patients, severe aortic stenosis and other significant valvular diseases are explicit contraindications to exercise training. Rehabilitation should be deferred until cardiology evaluates and addresses his valvular lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer exercise training pending blood pressure reduction.** Uncontrolled hypertension is a contraindication to initiating exercise training. This patient's resting blood pressure is well controlled at 132/76 mm Hg, so hypertension is not the reason to defer rehabilitation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 54, pp. 809–810",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "54",
+    "chapterTitle": "Therapeutic Exercise",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 54, pp. 809–810",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9c6e4aef41f9faf01bead5d0",
+    "sourceIndex": 42778,
+    "kind": "practice",
+    "q": "A 75-year-old man with intact sensation begins rehabilitation after a knee injury with mild joint effusion and pain. During therapy, he cannot initiate voluntary quadriceps contraction despite full passive knee extension. Which physical modality best complements his exercise program?",
+    "o": [
+      "Therapeutic ultrasound heating",
+      "Transcutaneous nerve stimulation",
+      "Neuromuscular electrical stimulation",
+      "Cold pack cryotherapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**After knee injury or surgery, pain and joint effusion can inhibit quadriceps activation, making neuromuscular electrical stimulation useful to retrain muscle contraction.**\n\n**A. Therapeutic ultrasound heating.** Ultrasound is a deep heating modality used for tissue contractures, tendonitis, and musculoskeletal pain. It does not directly trigger quadriceps motor unit recruitment when voluntary activation is inhibited.\n**B. Transcutaneous nerve stimulation.** Transcutaneous electrical nerve stimulation (TENS) is used primarily for pain management by placing electrodes over nerves or painful areas. It is not used to retrain impaired quadriceps contraction after joint injury.\n**C. Neuromuscular electrical stimulation.** After knee surgery or injury, pain and joint effusion often cause patients to lose voluntary quadriceps contraction. Neuromuscular stimulation retrains the quadriceps muscle to counteract immobilization atrophy, with adequate rest periods to limit rapid fatigue.\n**D. Cold pack cryotherapy.** Cold therapy provides short-term analgesia that can help patients move painful joints. Although helpful for pain, cryotherapy does not actively stimulate and retrain inhibited quadriceps contraction.\n\nTrap: Cold pack cryotherapy is appealing for mild knee effusion and pain, but he specifically cannot initiate voluntary quadriceps contraction despite full passive extension.\n\nReference · Hazzard 8e, Ch. 55, p. 826.",
+    "explanationParts": [
+      {
+        "text": "**After knee injury or surgery, pain and joint effusion can inhibit quadriceps activation, making neuromuscular electrical stimulation useful to retrain muscle contraction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cold pack cryotherapy is appealing for mild knee effusion and pain, but he specifically cannot initiate voluntary quadriceps contraction despite full passive extension.\n\nReference · Hazzard 8e, Ch. 55, p. 826."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Therapeutic ultrasound heating.** Ultrasound is a deep heating modality used for tissue contractures, tendonitis, and musculoskeletal pain. It does not directly trigger quadriceps motor unit recruitment when voluntary activation is inhibited."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transcutaneous nerve stimulation.** Transcutaneous electrical nerve stimulation (TENS) is used primarily for pain management by placing electrodes over nerves or painful areas. It is not used to retrain impaired quadriceps contraction after joint injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neuromuscular electrical stimulation.** After knee surgery or injury, pain and joint effusion often cause patients to lose voluntary quadriceps contraction. Neuromuscular stimulation retrains the quadriceps muscle to counteract immobilization atrophy, with adequate rest periods to limit rapid fatigue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cold pack cryotherapy.** Cold therapy provides short-term analgesia that can help patients move painful joints. Although helpful for pain, cryotherapy does not actively stimulate and retrain inhibited quadriceps contraction."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 826",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 826",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-aa19159161d922be471765ec",
+    "sourceIndex": 42779,
+    "kind": "practice",
+    "q": "A 78-year-old woman with knee osteoarthritis and chronic heart disease reports progressive walking difficulty over several months. During short walks, she stops because of shortness of breath while her knees feel comfortable. What is the most appropriate next step?",
+    "o": [
+      "Start a knee-strengthening exercise program",
+      "Perform a cardiopulmonary diagnostic workup",
+      "Refer for orthopedic surgical evaluation",
+      "Perform detailed lower-limb muscle testing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Differentiating cardiopulmonary from musculoskeletal symptoms during walking guides the diagnostic workup and targets rehabilitation therapy.**\n\n**A. Start a knee-strengthening exercise program.** Strengthening the muscles around the knee reduces pain and improves walking when osteoarthritis causes weight-bearing limitation. Her knees feel comfortable during walks, so musculoskeletal strengthening does not address her primary barrier.\n**B. Perform a cardiopulmonary diagnostic workup.** Walking limitation caused by shortness of breath rather than weight-bearing pain points to a cardiopulmonary pathway requiring targeted workup. Identifying comorbid cardiac or pulmonary dysfunction helps refine evaluation and direct appropriate rehabilitation therapy.\n**C. Refer for orthopedic surgical evaluation.** Surgical intervention may be preferred when walking difficulty stems from a meniscal tear rather than osteoarthritis. Her exertional dyspnea with comfortable knees does not suggest a surgical knee lesion.\n**D. Perform detailed lower-limb muscle testing.** Isolated strength and range-of-motion testing follows a positive office functional screening maneuver to pinpoint musculoskeletal deficits. Here, her history already links the walking limitation to exertional shortness of breath.\n\nTrap: Start a knee-strengthening exercise program is tempting given her known knee osteoarthritis, but she stops walking because of shortness of breath while her knees remain comfortable.\n\nReference · Hazzard 8e, Ch. 55, p. 820.",
+    "explanationParts": [
+      {
+        "text": "**Differentiating cardiopulmonary from musculoskeletal symptoms during walking guides the diagnostic workup and targets rehabilitation therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Start a knee-strengthening exercise program is tempting given her known knee osteoarthritis, but she stops walking because of shortness of breath while her knees remain comfortable.\n\nReference · Hazzard 8e, Ch. 55, p. 820."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start a knee-strengthening exercise program.** Strengthening the muscles around the knee reduces pain and improves walking when osteoarthritis causes weight-bearing limitation. Her knees feel comfortable during walks, so musculoskeletal strengthening does not address her primary barrier."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform a cardiopulmonary diagnostic workup.** Walking limitation caused by shortness of breath rather than weight-bearing pain points to a cardiopulmonary pathway requiring targeted workup. Identifying comorbid cardiac or pulmonary dysfunction helps refine evaluation and direct appropriate rehabilitation therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for orthopedic surgical evaluation.** Surgical intervention may be preferred when walking difficulty stems from a meniscal tear rather than osteoarthritis. Her exertional dyspnea with comfortable knees does not suggest a surgical knee lesion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform detailed lower-limb muscle testing.** Isolated strength and range-of-motion testing follows a positive office functional screening maneuver to pinpoint musculoskeletal deficits. Here, her history already links the walking limitation to exertional shortness of breath."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 820",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 820",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b1301f87c03da7628e080984",
+    "sourceIndex": 42780,
+    "kind": "practice",
+    "q": "A 79-year-old woman with knee osteoarthritis completes hip fracture rehabilitation. She transfers independently, walks steadily on level floors with a walker, and remains optimistic. She lives alone in a second-floor walk-up apartment with her daughter 6 hours away. Which next management step is most appropriate?",
+    "o": [
+      "Discharge home with outpatient mobility review",
+      "Arrange counseling to strengthen coping strategies",
+      "Extend inpatient training for self-care independence",
+      "Resolve home access barriers before discharge"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Environmental barriers such as upstairs living without nearby support create disability even after level-ground mobility recovers and must be resolved before discharge.**\n\n**A. Discharge home with outpatient mobility review.** Direct home discharge works when the home environment supports current mobility. Similar physical impairments produce different disability patterns depending on the living environment, making immediate return to a walk-up apartment unsafe.\n**B. Arrange counseling to strengthen coping strategies.** Personal factors such as coping styles interact with health conditions to shape functioning. She remains optimistic, so poor coping is not her limiting barrier.\n**C. Extend inpatient training for self-care independence.** Recovering self-care ability and mobility is a core goal of geriatric rehabilitation. Because she already transfers independently and walks steadily on level floors, additional routine inpatient mobility training does not solve her apartment stairs.\n**D. Resolve home access barriers before discharge.** Disability arises from the dynamic interaction between health conditions and contextual factors, including the physical and social environment. Living alone in a second-floor apartment with her daughter 6 hours away requires addressing access and support barriers before discharge.\n\nTrap: Discharging home with outpatient mobility review seems appropriate once level-ground walking and transfers recover, but living alone in a second-floor walk-up apartment 6 hours from her daughter creates unaddressed environmental barriers.\n\nReference · Hazzard 8e, Ch. 55, pp. 817–818.",
+    "explanationParts": [
+      {
+        "text": "**Environmental barriers such as upstairs living without nearby support create disability even after level-ground mobility recovers and must be resolved before discharge.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discharging home with outpatient mobility review seems appropriate once level-ground walking and transfers recover, but living alone in a second-floor walk-up apartment 6 hours from her daughter creates unaddressed environmental barriers.\n\nReference · Hazzard 8e, Ch. 55, pp. 817–818."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discharge home with outpatient mobility review.** Direct home discharge works when the home environment supports current mobility. Similar physical impairments produce different disability patterns depending on the living environment, making immediate return to a walk-up apartment unsafe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange counseling to strengthen coping strategies.** Personal factors such as coping styles interact with health conditions to shape functioning. She remains optimistic, so poor coping is not her limiting barrier."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extend inpatient training for self-care independence.** Recovering self-care ability and mobility is a core goal of geriatric rehabilitation. Because she already transfers independently and walks steadily on level floors, additional routine inpatient mobility training does not solve her apartment stairs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Resolve home access barriers before discharge.** Disability arises from the dynamic interaction between health conditions and contextual factors, including the physical and social environment. Living alone in a second-floor apartment with her daughter 6 hours away requires addressing access and support barriers before discharge."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 817–818",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 817–818",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b3992666de23ae1e862b936d",
+    "sourceIndex": 42781,
+    "kind": "practice",
+    "q": "An 82-year-old man enters rehabilitation for generalized weakness and slow transfers after a prolonged illness. After two weeks of supervised exercise, his limb strength remains unchanged. Assessment shows marked unintentional weight loss and poor food intake. Which adjustment best guides his rehabilitation plan?",
+    "o": [
+      "Improve nutritional status during care",
+      "Use familiar tasks without carryover",
+      "Set measurable stepwise functional goals",
+      "Redirect goals toward symptom comfort"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Malnutrition prevents muscle building, so rehabilitation gains remain limited until nutritional status is improved.**\n\n**A. Improve nutritional status during care.** Patients with malnutrition are unable to build muscle, limiting the effectiveness of rehabilitative interventions until nutrition improves. Addressing his marked weight loss and poor intake directly targets the barrier to strength gains.\n**B. Use familiar tasks without carryover.** Relying on preserved skills and interventions without carryover is designed for patients with cognitive impairment. This patient's stalled strength stems from poor nutrition rather than impaired memory or learning.\n**C. Set measurable stepwise functional goals.** Well-defined, easily measured patient-centered goals help overcome limited motivation during rehabilitation. His evaluation points to undernutrition rather than poor engagement as the main obstacle.\n**D. Redirect goals toward symptom comfort.** Directing interventions toward reducing patient discomfort and caregiver burden applies to terminal illness with short life expectancy. This patient has a reversible nutritional barrier after prolonged illness.\n\nTrap: Set measurable stepwise functional goals is a common response to stalled rehabilitation progress, but marked weight loss and poor food intake identify malnutrition as the primary block to building muscle.\n\nReference · Hazzard 8e, Ch. 55, p. 821.",
+    "explanationParts": [
+      {
+        "text": "**Malnutrition prevents muscle building, so rehabilitation gains remain limited until nutritional status is improved.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Set measurable stepwise functional goals is a common response to stalled rehabilitation progress, but marked weight loss and poor food intake identify malnutrition as the primary block to building muscle.\n\nReference · Hazzard 8e, Ch. 55, p. 821."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Improve nutritional status during care.** Patients with malnutrition are unable to build muscle, limiting the effectiveness of rehabilitative interventions until nutrition improves. Addressing his marked weight loss and poor intake directly targets the barrier to strength gains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Use familiar tasks without carryover.** Relying on preserved skills and interventions without carryover is designed for patients with cognitive impairment. This patient's stalled strength stems from poor nutrition rather than impaired memory or learning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Set measurable stepwise functional goals.** Well-defined, easily measured patient-centered goals help overcome limited motivation during rehabilitation. His evaluation points to undernutrition rather than poor engagement as the main obstacle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Redirect goals toward symptom comfort.** Directing interventions toward reducing patient discomfort and caregiver burden applies to terminal illness with short life expectancy. This patient has a reversible nutritional barrier after prolonged illness."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 821",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 821",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-cdbfccb1bd82c0166fa03953",
+    "sourceIndex": 42782,
+    "kind": "practice",
+    "q": "An 80-year-old man with painful right knee osteoarthritis brings a gifted straight cane to clinic because walking feels awkward. He uses it in his left hand with steady support, but with his arm fully extended the cane top reaches his mid-forearm. Which modification is best?",
+    "o": [
+      "Switch to a broad-based quad cane",
+      "Move the cane to the opposite hand",
+      "Upgrade to a two-wheeled rolling walker",
+      "Adjust the handle to wrist level"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A properly fitted cane positions its handle at wrist level with the arm fully extended; a cane reaching mid-forearm is too tall and should be shortened to wrist height.**\n\n**A. Switch to a broad-based quad cane.** A quad cane stands upright when released, yet its broad base can be too large for stairs and this patient already obtains steady support from his straight cane.\n**B. Move the cane to the opposite hand.** Canes should be held in the hand opposite the involved extremity to maintain a normal gait, and this patient already holds his cane in the left hand opposite his arthritic right knee.\n**C. Upgrade to a two-wheeled rolling walker.** A walker is prescribed when a cane fails to provide sufficient unilateral support, whereas this patient demonstrates steady support with a single cane.\n**D. Adjust the handle to wrist level.** Devices obtained informally are frequently misadjusted and can cause falls; setting the cane handle to wrist level with the arm fully extended restores proper height.\n\nTrap: Moving the cane to the opposite hand corrects a common error, but this patient already holds the cane in his left hand opposite the painful right knee.\n\nReference · Hazzard 8e, Ch. 55, p. 827.",
+    "explanationParts": [
+      {
+        "text": "**A properly fitted cane positions its handle at wrist level with the arm fully extended; a cane reaching mid-forearm is too tall and should be shortened to wrist height.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moving the cane to the opposite hand corrects a common error, but this patient already holds the cane in his left hand opposite the painful right knee.\n\nReference · Hazzard 8e, Ch. 55, p. 827."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to a broad-based quad cane.** A quad cane stands upright when released, yet its broad base can be too large for stairs and this patient already obtains steady support from his straight cane."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Move the cane to the opposite hand.** Canes should be held in the hand opposite the involved extremity to maintain a normal gait, and this patient already holds his cane in the left hand opposite his arthritic right knee."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Upgrade to a two-wheeled rolling walker.** A walker is prescribed when a cane fails to provide sufficient unilateral support, whereas this patient demonstrates steady support with a single cane."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adjust the handle to wrist level.** Devices obtained informally are frequently misadjusted and can cause falls; setting the cane handle to wrist level with the arm fully extended restores proper height."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 827",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 827",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e7428ce3affd2f04b436f1e9",
+    "sourceIndex": 42783,
+    "kind": "practice",
+    "q": "A 76-year-old woman with osteoarthritis and sensory neuropathy reports progressive right foot pain during daily walks. Her skin is intact. Examination reveals focal weight-bearing tenderness beneath the ball of the forefoot, with preserved arch contour and strong ankle dorsiflexion. Which orthotic device is most appropriate?",
+    "o": [
+      "Scaphoid pad arch insert",
+      "Metatarsal pad shoe insert",
+      "Heel spur cushion insert",
+      "Plastic ankle-foot orthosis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**For localized weight-bearing pain beneath the forefoot with intact arch contour and dorsiflexion, a metatarsal pad transfers load from the metatarsal heads to the metatarsal shafts.**\n\n**A. Scaphoid pad arch insert.** Scaphoid pads are foot orthoses designed to correct flattening of the longitudinal arches, whereas this patient has a preserved arch contour.\n**B. Metatarsal pad shoe insert.** Shoe inserts relieve pain and protect insensitive feet, and a metatarsal pad specifically transfers weight away from the painful metatarsal heads onto the metatarsal shafts.\n**C. Heel spur cushion insert.** Heel spur cushions are shoe inserts intended to relieve plantar heel discomfort rather than focal weight-bearing pain beneath the forefoot.\n**D. Plastic ankle-foot orthosis.** Ankle-foot orthoses are prescribed for weakness or paresis of ankle dorsiflexors to prevent foot drop during gait, whereas this patient has strong dorsiflexion.\n\nTrap: A scaphoid pad arch insert relieves foot discomfort from flattened arches, but examination here shows preserved arch contour with tenderness specifically beneath the forefoot.\n\nReference · Hazzard 8e, Ch. 55, p. 829.",
+    "explanationParts": [
+      {
+        "text": "**For localized weight-bearing pain beneath the forefoot with intact arch contour and dorsiflexion, a metatarsal pad transfers load from the metatarsal heads to the metatarsal shafts.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A scaphoid pad arch insert relieves foot discomfort from flattened arches, but examination here shows preserved arch contour with tenderness specifically beneath the forefoot.\n\nReference · Hazzard 8e, Ch. 55, p. 829."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Scaphoid pad arch insert.** Scaphoid pads are foot orthoses designed to correct flattening of the longitudinal arches, whereas this patient has a preserved arch contour."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Metatarsal pad shoe insert.** Shoe inserts relieve pain and protect insensitive feet, and a metatarsal pad specifically transfers weight away from the painful metatarsal heads onto the metatarsal shafts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Heel spur cushion insert.** Heel spur cushions are shoe inserts intended to relieve plantar heel discomfort rather than focal weight-bearing pain beneath the forefoot."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plastic ankle-foot orthosis.** Ankle-foot orthoses are prescribed for weakness or paresis of ankle dorsiflexors to prevent foot drop during gait, whereas this patient has strong dorsiflexion."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, p. 829",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, p. 829",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e9e7c2e8da6a40f1bf596791",
+    "sourceIndex": 42784,
+    "kind": "practice",
+    "q": "A 77-year-old woman visits clinic reporting new difficulty managing household tasks at home. She lives independently, feels upbeat, and walks briskly with comfortable breathing. On brief office screening, she cannot lift a heavy book onto an overhead shelf. Which evaluation step is most appropriate next?",
+    "o": [
+      "Test pinch strength and hand coordination",
+      "Conduct shoulder range and muscle testing",
+      "Measure gait speed and chair rises",
+      "Screen cognition, mood, and social support"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**An abnormal brief office overhead-lift screen requires detailed shoulder range-of-motion and muscle testing to isolate the underlying cause.**\n\n**A. Test pinch strength and hand coordination.** Resisting paper removal and writing a sentence evaluate pinch strength and fine motor coordination for grooming and feeding. Her screening deficit involves overhead arm elevation for housework rather than hand dexterity.\n**B. Conduct shoulder range and muscle testing.** Lifting a heavy book overhead screens upper-extremity strength and range of motion related to housework. Because brief screening maneuvers are less accurate than detailed examinations, failure warrants additional range-of-motion and muscle testing.\n**C. Measure gait speed and chair rises.** Gait speed, timed chair stands, and static balance form the short physical performance battery for lower-extremity function and fall risk. She already walks briskly, and her deficit lies in overhead shoulder function.\n**D. Screen cognition, mood, and social support.** Assessing emotional, cognitive, and social barriers is crucial when real-world mobility declines without clear physical impairment. Here, a positive physical screening maneuver directs the next step toward isolating shoulder mechanics.\n\nTrap: Test pinch strength and hand coordination also evaluates upper-extremity tasks during office screening, but failing the overhead book lift specifically calls for detailed shoulder range-of-motion and muscle testing.\n\nReference · Hazzard 8e, Ch. 55, pp. 820–821.",
+    "explanationParts": [
+      {
+        "text": "**An abnormal brief office overhead-lift screen requires detailed shoulder range-of-motion and muscle testing to isolate the underlying cause.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Test pinch strength and hand coordination also evaluates upper-extremity tasks during office screening, but failing the overhead book lift specifically calls for detailed shoulder range-of-motion and muscle testing.\n\nReference · Hazzard 8e, Ch. 55, pp. 820–821."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Test pinch strength and hand coordination.** Resisting paper removal and writing a sentence evaluate pinch strength and fine motor coordination for grooming and feeding. Her screening deficit involves overhead arm elevation for housework rather than hand dexterity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Conduct shoulder range and muscle testing.** Lifting a heavy book overhead screens upper-extremity strength and range of motion related to housework. Because brief screening maneuvers are less accurate than detailed examinations, failure warrants additional range-of-motion and muscle testing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure gait speed and chair rises.** Gait speed, timed chair stands, and static balance form the short physical performance battery for lower-extremity function and fall risk. She already walks briskly, and her deficit lies in overhead shoulder function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Screen cognition, mood, and social support.** Assessing emotional, cognitive, and social barriers is crucial when real-world mobility declines without clear physical impairment. Here, a positive physical screening maneuver directs the next step toward isolating shoulder mechanics."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 820–821",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 820–821",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-eaf6ac4872ab5d076eb3fd29",
+    "sourceIndex": 42785,
+    "kind": "practice",
+    "q": "A 76-year-old man with atherosclerotic vascular disease enters outpatient rehabilitation to improve endurance and lower future cardiovascular risk. His primary diagnosis is stable coronary artery disease with comfortable legs during sustained walking. Which initial management plan is most appropriate?",
+    "o": [
+      "Supervised walking guided by exertional calf pain",
+      "Combined aerobic conditioning and strength training",
+      "Percutaneous coronary intervention and home walking",
+      "Moderate aerobic walking in short daily bouts"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In older adults with stable coronary artery disease, combining aerobic conditioning and strength training enhances gains in aerobic capacity beyond either modality alone and lowers future cardiovascular events.**\n\n**A. Supervised walking guided by exertional calf pain.** Supervised walking paced by claudication pain—at onset, mild to moderate, or maximal tolerable intensity—is the initial noninvasive prescription for symptomatic peripheral artery disease. This patient has stable coronary artery disease with comfortable legs during walking rather than claudication.\n**B. Combined aerobic conditioning and strength training.** Both aerobic exercise and strength training improve aerobic exercise capacity similarly in coronary heart disease, and combining the two modalities enhances those improvements. Comprehensive cardiac rehabilitation pairs both modalities to improve risk factors and lower future cardiovascular events.\n**C. Percutaneous coronary intervention and home walking.** In stable coronary artery disease, exercise training improves aerobic capacity and achieves higher event-free survival, with fewer hospitalizations and repeat procedures, than percutaneous coronary intervention. Routine revascularization is not preferred over rehabilitation for stable disease.\n**D. Moderate aerobic walking in short daily bouts.** Short bouts of physical activity reduce coronary heart disease risk as effectively as longer continuous sessions when total energy expenditure matches. However, omitting strength training forgoes the enhanced aerobic capacity gains achieved by combining both modalities in coronary heart disease.\n\nTrap: Supervised walking guided by exertional calf pain is first-line rehabilitation for peripheral artery disease, but this patient has stable coronary artery disease with comfortable legs during sustained walking.\n\nReference · Hazzard 8e, Ch. 54, pp. 807–808.",
+    "explanationParts": [
+      {
+        "text": "**In older adults with stable coronary artery disease, combining aerobic conditioning and strength training enhances gains in aerobic capacity beyond either modality alone and lowers future cardiovascular events.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Supervised walking guided by exertional calf pain is first-line rehabilitation for peripheral artery disease, but this patient has stable coronary artery disease with comfortable legs during sustained walking.\n\nReference · Hazzard 8e, Ch. 54, pp. 807–808."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Supervised walking guided by exertional calf pain.** Supervised walking paced by claudication pain—at onset, mild to moderate, or maximal tolerable intensity—is the initial noninvasive prescription for symptomatic peripheral artery disease. This patient has stable coronary artery disease with comfortable legs during walking rather than claudication."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Combined aerobic conditioning and strength training.** Both aerobic exercise and strength training improve aerobic exercise capacity similarly in coronary heart disease, and combining the two modalities enhances those improvements. Comprehensive cardiac rehabilitation pairs both modalities to improve risk factors and lower future cardiovascular events."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Percutaneous coronary intervention and home walking.** In stable coronary artery disease, exercise training improves aerobic capacity and achieves higher event-free survival, with fewer hospitalizations and repeat procedures, than percutaneous coronary intervention. Routine revascularization is not preferred over rehabilitation for stable disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Moderate aerobic walking in short daily bouts.** Short bouts of physical activity reduce coronary heart disease risk as effectively as longer continuous sessions when total energy expenditure matches. However, omitting strength training forgoes the enhanced aerobic capacity gains achieved by combining both modalities in coronary heart disease."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 54, pp. 807–808",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "54",
+    "chapterTitle": "Therapeutic Exercise",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 54, pp. 807–808",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f8f0ccaa7d9f22349e981c12",
+    "sourceIndex": 42786,
+    "kind": "practice",
+    "q": "An 81-year-old man is evaluated 5 weeks after below-knee amputation for vascular disease. His residual limb is well healed and comfortable, and his cardiopulmonary status is stable. He has severe dementia and requires two caregivers for bed transfers and dressing. Which rehabilitation plan is most appropriate?",
+    "o": [
+      "Focus training on nonprosthetic functional mobility",
+      "Begin preprosthetic strength and endurance training",
+      "Coordinate prosthetic fitting for gait training",
+      "Prioritize postoperative pain and contracture care"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Wearing a prosthesis is generally impractical in patients with severe dementia or dependence in basic daily transfers and dressing.**\n\n**A. Focus training on nonprosthetic functional mobility.** Wearing a prosthesis may not be practical in persons with severe dementia. Patients who are not independent in basic activities such as transferring and dressing are typically not good prosthetic candidates.\n**B. Begin preprosthetic strength and endurance training.** Preprosthetic training improves strength and endurance to achieve optimal prosthetic outcomes in suitable candidates. Because severe dementia and dependence in transfers and dressing preclude practical prosthetic use, this step is inappropriate.\n**C. Coordinate prosthetic fitting for gait training.** Collaborating with a physical therapist and prosthetist ensures proper fit and prosthetic training for eligible amputees. His severe dementia and caregiver dependence make prosthetic ambulation impractical.\n**D. Prioritize postoperative pain and contracture care.** Relieving pain and preventing muscle atrophy and contractures are primary goals during the initial postoperative period. His limb is already well healed and comfortable at 5 weeks.\n\nTrap: Beginning preprosthetic strength and endurance training optimizes outcomes in medically stable amputees, but severe dementia and needing two caregivers for transfers and dressing make him a poor prosthetic candidate.\n\nReference · Hazzard 8e, Ch. 55, pp. 829–830.",
+    "explanationParts": [
+      {
+        "text": "**Wearing a prosthesis is generally impractical in patients with severe dementia or dependence in basic daily transfers and dressing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Beginning preprosthetic strength and endurance training optimizes outcomes in medically stable amputees, but severe dementia and needing two caregivers for transfers and dressing make him a poor prosthetic candidate.\n\nReference · Hazzard 8e, Ch. 55, pp. 829–830."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Focus training on nonprosthetic functional mobility.** Wearing a prosthesis may not be practical in persons with severe dementia. Patients who are not independent in basic activities such as transferring and dressing are typically not good prosthetic candidates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Begin preprosthetic strength and endurance training.** Preprosthetic training improves strength and endurance to achieve optimal prosthetic outcomes in suitable candidates. Because severe dementia and dependence in transfers and dressing preclude practical prosthetic use, this step is inappropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Coordinate prosthetic fitting for gait training.** Collaborating with a physical therapist and prosthetist ensures proper fit and prosthetic training for eligible amputees. His severe dementia and caregiver dependence make prosthetic ambulation impractical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prioritize postoperative pain and contracture care.** Relieving pain and preventing muscle atrophy and contractures are primary goals during the initial postoperative period. His limb is already well healed and comfortable at 5 weeks."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 55, pp. 829–830",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 829–830",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-20dd7ce83c32148bd168762c",
+    "sourceIndex": 42787,
+    "kind": "practice",
+    "q": "A 77-year-old man with Parkinson disease taking his last daytime medication at 18:00 reports worsening insomnia for three months. Cognition is intact. He falls asleep promptly but wakes around 2:00 stiff and unable to adjust his bedclothes. Which bedtime addition is most appropriate?",
+    "o": [
+      "Add bedtime trazodone",
+      "Add bedtime melatonin",
+      "Add bedtime levodopa",
+      "Add bedtime quetiapine"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sleep-maintenance insomnia with nocturnal bradykinesia in Parkinson disease reflects overnight loss of levodopa effect and responds to bedtime levodopa.**\n\n**A. Add bedtime trazodone.** Low-dose sedating antidepressants such as trazodone are conventional options for sleep-onset insomnia in Parkinson disease. Because he falls asleep promptly and wakes later with stiffness, sleep-onset insomnia is unlikely.\n**B. Add bedtime melatonin.** Melatonin may be tried first for dream-enactment behavior in rapid eye movement (REM) sleep behavior disorder. His middle-of-the-night awakenings stem from stiffness and difficulty moving in bed rather than dream enactment.\n**C. Add bedtime levodopa.** Because levodopa has a relatively short serum half-life, overnight wearing off commonly causes middle-of-the-night bradykinesia with difficulty moving in bed or adjusting bedclothes. Instituting or increasing a bedtime dose of levodopa helps relieve this form of sleep-maintenance insomnia.\n**D. Add bedtime quetiapine.** Low nighttime doses of quetiapine may be useful when neurobehavioral disturbances disrupt sleep in patients with dementia. This patient has intact cognition and wakes from motor stiffness rather than behavioral disturbance.\n\nTrap: Add bedtime trazodone is a standard treatment for insomnia in Parkinson disease, but prompt sleep onset followed by middle-of-the-night stiffness points to nocturnal bradykinesia rather than sleep-onset insomnia.\n\nReference · Hazzard 8e, Ch. 61, p. 947.",
+    "explanationParts": [
+      {
+        "text": "**Sleep-maintenance insomnia with nocturnal bradykinesia in Parkinson disease reflects overnight loss of levodopa effect and responds to bedtime levodopa.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add bedtime trazodone is a standard treatment for insomnia in Parkinson disease, but prompt sleep onset followed by middle-of-the-night stiffness points to nocturnal bradykinesia rather than sleep-onset insomnia.\n\nReference · Hazzard 8e, Ch. 61, p. 947."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add bedtime trazodone.** Low-dose sedating antidepressants such as trazodone are conventional options for sleep-onset insomnia in Parkinson disease. Because he falls asleep promptly and wakes later with stiffness, sleep-onset insomnia is unlikely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add bedtime melatonin.** Melatonin may be tried first for dream-enactment behavior in rapid eye movement (REM) sleep behavior disorder. His middle-of-the-night awakenings stem from stiffness and difficulty moving in bed rather than dream enactment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add bedtime levodopa.** Because levodopa has a relatively short serum half-life, overnight wearing off commonly causes middle-of-the-night bradykinesia with difficulty moving in bed or adjusting bedclothes. Instituting or increasing a bedtime dose of levodopa helps relieve this form of sleep-maintenance insomnia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add bedtime quetiapine.** Low nighttime doses of quetiapine may be useful when neurobehavioral disturbances disrupt sleep in patients with dementia. This patient has intact cognition and wakes from motor stiffness rather than behavioral disturbance."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, p. 947",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 947",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5f00265057f27d33a77d0963",
+    "sourceIndex": 42788,
+    "kind": "practice",
+    "q": "A 78-year-old woman with Alzheimer dementia takes escitalopram for severe depressive symptoms. She reports nausea, anorexia, and daytime drowsiness. Examination is unchanged, and serum sodium is 138 mmol/L. She initiated this medication five days ago. What is the most appropriate next step?",
+    "o": [
+      "Switch to oral mirtazapine",
+      "Switch to oral bupropion",
+      "Hold therapy for electrolyte recheck",
+      "Maintain the current daily dose"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Common early side effects of selective serotonin reuptake inhibitors, including nausea, anorexia, and drowsiness, usually improve after 1 to 2 weeks once hyponatremia is excluded.**\n\n**A. Switch to oral mirtazapine.** Although mirtazapine showed subgroup benefit for severe affective depression without sleep problems, it increases daytime sleepiness in dementia. Switching prematurely at five days is unwarranted when early side effects usually improve.\n**B. Switch to oral bupropion.** Bupropion is effective in depressed older adults who do not tolerate another antidepressant, provided there is no history of seizures or psychosis. Switching after five days abandons treatment before expected tolerance develops.\n**C. Hold therapy for electrolyte recheck.** Hyponatremia may occur with selective serotonin reuptake inhibitor treatment and should be assessed in older adults. Because her serum sodium is already 138 mmol/L with an unchanged examination, holding therapy for repeat testing is unnecessary.\n**D. Maintain the current daily dose.** Common adverse effects of selective serotonin reuptake inhibitors, including nausea, anorexia, and drowsiness, usually improve after 1 to 2 weeks. At five days with normal serum sodium, continuing the present dose is appropriate.\n\nTrap: Switching to oral bupropion is reasonable when sedating or gastrointestinal adverse effects persist chronically, but at five days these symptoms fall within the 1 to 2 weeks during which early side effects usually improve.\n\nReference · Hazzard 8e, Ch. 60, p. 930.",
+    "explanationParts": [
+      {
+        "text": "**Common early side effects of selective serotonin reuptake inhibitors, including nausea, anorexia, and drowsiness, usually improve after 1 to 2 weeks once hyponatremia is excluded.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switching to oral bupropion is reasonable when sedating or gastrointestinal adverse effects persist chronically, but at five days these symptoms fall within the 1 to 2 weeks during which early side effects usually improve.\n\nReference · Hazzard 8e, Ch. 60, p. 930."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to oral mirtazapine.** Although mirtazapine showed subgroup benefit for severe affective depression without sleep problems, it increases daytime sleepiness in dementia. Switching prematurely at five days is unwarranted when early side effects usually improve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Switch to oral bupropion.** Bupropion is effective in depressed older adults who do not tolerate another antidepressant, provided there is no history of seizures or psychosis. Switching after five days abandons treatment before expected tolerance develops."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hold therapy for electrolyte recheck.** Hyponatremia may occur with selective serotonin reuptake inhibitor treatment and should be assessed in older adults. Because her serum sodium is already 138 mmol/L with an unchanged examination, holding therapy for repeat testing is unnecessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Maintain the current daily dose.** Common adverse effects of selective serotonin reuptake inhibitors, including nausea, anorexia, and drowsiness, usually improve after 1 to 2 weeks. At five days with normal serum sodium, continuing the present dose is appropriate."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 60, p. 930",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 930",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bae74e8792c7d520b0a8181f",
+    "sourceIndex": 42789,
+    "kind": "practice",
+    "q": "A 76-year-old man with Parkinson disease has taken carbidopa-levodopa three times daily for 5 years and reports bothersome episodes disrupting his daily routine. Slowness and tremor predictably return 4 hours after his midday tablet and ease after the next dose. Which adjunctive therapy is most appropriate?",
+    "o": [
+      "Add oral domperidone",
+      "Add oral entacapone",
+      "Add subcutaneous apomorphine",
+      "Add oral amantadine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Predictable wearing-off occurring at a specific time of day responds to entacapone taken simultaneously with the preceding carbidopa-levodopa dose.**\n\n**A. Add oral domperidone.** Domperidone is a peripherally active dopamine receptor blocker useful for preventing gastrointestinal upset from levodopa and dopamine agonists. It does not reduce motor wearing-off episodes.\n**B. Add oral entacapone.** Catechol-O-methyltransferase inhibitors are useful for treating wearing-off, defined as motor symptoms returning when an adequate levodopa dose lasts less than 6 hours. Because entacapone is short acting, it can be given strategically just with the carbidopa-levodopa dose preceding a specific-time-of-day off period.\n**C. Add subcutaneous apomorphine.** Subcutaneous apomorphine is a powerful dopamine agonist that can cause intense nausea and is used for faster relief to overcome a disabling sudden off state. Moreover, dopamine agonists are more likely than levodopa to cause hallucinations, confusion, and psychosis in older adults.\n**D. Add oral amantadine.** Amantadine is the established effective antidyskinetic agent for reducing the severity of levodopa-induced dyskinesias rather than predictable wearing-off. Older individuals often tolerate amantadine poorly because of mental adverse effects including confusion and hallucinations.\n\nTrap: Add subcutaneous apomorphine also treats off periods, but it causes intense nausea and is reserved for rapid rescue of disabling sudden off states rather than predictable afternoon wearing-off.\n\nReference · Hazzard 8e, Ch. 61, pp. 944–945.",
+    "explanationParts": [
+      {
+        "text": "**Predictable wearing-off occurring at a specific time of day responds to entacapone taken simultaneously with the preceding carbidopa-levodopa dose.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add subcutaneous apomorphine also treats off periods, but it causes intense nausea and is reserved for rapid rescue of disabling sudden off states rather than predictable afternoon wearing-off.\n\nReference · Hazzard 8e, Ch. 61, pp. 944–945."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add oral domperidone.** Domperidone is a peripherally active dopamine receptor blocker useful for preventing gastrointestinal upset from levodopa and dopamine agonists. It does not reduce motor wearing-off episodes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add oral entacapone.** Catechol-O-methyltransferase inhibitors are useful for treating wearing-off, defined as motor symptoms returning when an adequate levodopa dose lasts less than 6 hours. Because entacapone is short acting, it can be given strategically just with the carbidopa-levodopa dose preceding a specific-time-of-day off period."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add subcutaneous apomorphine.** Subcutaneous apomorphine is a powerful dopamine agonist that can cause intense nausea and is used for faster relief to overcome a disabling sudden off state. Moreover, dopamine agonists are more likely than levodopa to cause hallucinations, confusion, and psychosis in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add oral amantadine.** Amantadine is the established effective antidyskinetic agent for reducing the severity of levodopa-induced dyskinesias rather than predictable wearing-off. Older individuals often tolerate amantadine poorly because of mental adverse effects including confusion and hallucinations."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 944–945",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 944–945",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-dfa12d48c8a4de870e1354ac",
+    "sourceIndex": 42790,
+    "kind": "practice",
+    "q": "A 79-year-old man with long-standing Parkinson disease and treated hypertension has worsening motor fluctuations and off-state slowing. He is now confined to a wheelchair, cannot perform daily activities, has progressive dysphagia and cognitive decline, and is considering nursing home placement. Which management step is most appropriate?",
+    "o": [
+      "Consult palliative care regarding care goals",
+      "Refer for movement-disorder surgical candidacy evaluation",
+      "Initiate a home-based exercise training program",
+      "Refer for multidisciplinary outpatient rehabilitation therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with late-stage Parkinson disease who are wheelchair-bound, unable to perform daily activities, developing progressive dysphagia, or considering nursing home placement benefit from palliative care consultation and goals-of-care discussions.**\n\n**A. Consult palliative care regarding care goals.** Palliative care consultation is particularly helpful for late-stage Parkinson disease patients who are confined to a wheelchair, unable to perform daily activities, considering nursing home placement, or facing progressive dysphagia requiring feeding tube discussions. Addressing goals of care empowers patients at risk for loss of autonomy.\n**B. Refer for movement-disorder surgical candidacy evaluation.** Deep brain stimulation is indicated for difficult-to-manage motor fluctuations or medication-refractory tremor in suitable surgical candidates. Significant gait impairment and cognitive difficulties make patients poor surgical candidates and can worsen after surgery.\n**C. Initiate a home-based exercise training program.** Home-based exercise programs improve off-state motor function in Parkinson disease. However, his wheelchair confinement, progressive dysphagia, and anticipated nursing home placement require urgent palliative care and goals-of-care planning.\n**D. Refer for multidisciplinary outpatient rehabilitation therapy.** Multidisciplinary rehabilitative care models improve quality of life in Parkinson disease. His advanced disability with wheelchair dependence, dysphagia, and cognitive decline instead calls for palliative care consultation.\n\nTrap: Refer for movement-disorder surgical candidacy evaluation is considered for disabling motor fluctuations in Parkinson disease, but his wheelchair dependence, progressive dysphagia, and cognitive decline make him a poor surgical candidate and warrant palliative care consultation.\n\nReference · Hazzard 8e, Ch. 61, pp. 949–950.",
+    "explanationParts": [
+      {
+        "text": "**Patients with late-stage Parkinson disease who are wheelchair-bound, unable to perform daily activities, developing progressive dysphagia, or considering nursing home placement benefit from palliative care consultation and goals-of-care discussions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Refer for movement-disorder surgical candidacy evaluation is considered for disabling motor fluctuations in Parkinson disease, but his wheelchair dependence, progressive dysphagia, and cognitive decline make him a poor surgical candidate and warrant palliative care consultation.\n\nReference · Hazzard 8e, Ch. 61, pp. 949–950."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Consult palliative care regarding care goals.** Palliative care consultation is particularly helpful for late-stage Parkinson disease patients who are confined to a wheelchair, unable to perform daily activities, considering nursing home placement, or facing progressive dysphagia requiring feeding tube discussions. Addressing goals of care empowers patients at risk for loss of autonomy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for movement-disorder surgical candidacy evaluation.** Deep brain stimulation is indicated for difficult-to-manage motor fluctuations or medication-refractory tremor in suitable surgical candidates. Significant gait impairment and cognitive difficulties make patients poor surgical candidates and can worsen after surgery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate a home-based exercise training program.** Home-based exercise programs improve off-state motor function in Parkinson disease. However, his wheelchair confinement, progressive dysphagia, and anticipated nursing home placement require urgent palliative care and goals-of-care planning."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for multidisciplinary outpatient rehabilitation therapy.** Multidisciplinary rehabilitative care models improve quality of life in Parkinson disease. His advanced disability with wheelchair dependence, dysphagia, and cognitive decline instead calls for palliative care consultation."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 61, pp. 949–950",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 949–950",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-05e6f6a793a25081a4d1802a",
+    "sourceIndex": 42791,
+    "kind": "practice",
+    "q": "An 83-year-old nursing home resident has a stage 3 sacral pressure injury still open after 60 days of therapy. Over the past two weeks, surface area and drainage have steadily decreased, with healthy granulation tissue filling the bed. Which clinical decision is most appropriate?",
+    "o": [
+      "Modify the local wound treatment regimen now",
+      "Continue the current wound management plan",
+      "Transition to routine care for final closure",
+      "Perform surgical debridement of the wound bed"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Stage 3 and 4 pressure injuries heal much more slowly than stage 2 injuries, so decreasing size, decreasing drainage, and healthy granulation tissue support continuing the current treatment plan.**\n\n**A. Modify the local wound treatment regimen now.** Treatment should be changed if a wound shows no signs of healing in 2 weeks, or immediately if the wound is deteriorating. Over the past two weeks, this ulcer has demonstrated steady healing progress rather than stagnation or decline.\n**B. Continue the current wound management plan.** Only 17% of stage 3 or 4 pressure injuries heal in 60 days, compared with 75% of stage 2 injuries. Decreasing surface area, decreasing exudate, and healthy granulation tissue confirm active healing under the present plan.\n**C. Transition to routine care for final closure.** Final wound closure is measured by the presence of epithelium completely covering the wound. Because this stage 3 injury remains open with exposed granulation tissue, active wound treatment remains necessary.\n**D. Perform surgical debridement of the wound bed.** Surgical debridement is needed for wet, boggy unstable eschar associated with wound sepsis. This wound bed contains healthy granulation tissue rather than boggy necrotic eschar.\n\nTrap: Modify the local wound treatment regimen now applies when a wound fails to show healing signs over 2 weeks or deteriorates, but this ulcer's surface area and drainage have steadily decreased with healthy granulation tissue.\n\nReference · Hazzard 8e, Ch. 46, p. 689.",
+    "explanationParts": [
+      {
+        "text": "**Stage 3 and 4 pressure injuries heal much more slowly than stage 2 injuries, so decreasing size, decreasing drainage, and healthy granulation tissue support continuing the current treatment plan.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Modify the local wound treatment regimen now applies when a wound fails to show healing signs over 2 weeks or deteriorates, but this ulcer's surface area and drainage have steadily decreased with healthy granulation tissue.\n\nReference · Hazzard 8e, Ch. 46, p. 689."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Modify the local wound treatment regimen now.** Treatment should be changed if a wound shows no signs of healing in 2 weeks, or immediately if the wound is deteriorating. Over the past two weeks, this ulcer has demonstrated steady healing progress rather than stagnation or decline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue the current wound management plan.** Only 17% of stage 3 or 4 pressure injuries heal in 60 days, compared with 75% of stage 2 injuries. Decreasing surface area, decreasing exudate, and healthy granulation tissue confirm active healing under the present plan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transition to routine care for final closure.** Final wound closure is measured by the presence of epithelium completely covering the wound. Because this stage 3 injury remains open with exposed granulation tissue, active wound treatment remains necessary."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform surgical debridement of the wound bed.** Surgical debridement is needed for wet, boggy unstable eschar associated with wound sepsis. This wound bed contains healthy granulation tissue rather than boggy necrotic eschar."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 689",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 689",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-1bc89fd22f783eea71420515",
+    "sourceIndex": 42792,
+    "kind": "practice",
+    "q": "A 79-year-old woman in rehabilitation developed a localized maroon sacral patch after lying on her floor overnight, recorded as a deep tissue pressure injury. One week later, the surface opens and exposes subcutaneous tissue. Which clinical decision is most appropriate now?",
+    "o": [
+      "Observe the area for recovery without tissue loss",
+      "Preserve dry adherent eschar without local debridement",
+      "Investigate alternative vascular or dermatologic causes",
+      "Reclassify the ulcer as full-thickness tissue loss"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once subcutaneous tissue or deeper structures become visible after epidermal breakdown, an evolving deep tissue pressure injury crosses the threshold into a full-thickness pressure injury.**\n\n**A. Observe the area for recovery without tissue loss.** An evolving deep tissue pressure injury may resolve without tissue loss while skin stays intact or reveals only a dark wound bed. Once subcutaneous tissue is exposed, full-thickness tissue loss has already occurred.\n**B. Preserve dry adherent eschar without local debridement.** Leaving dry, adherent, intact eschar undisturbed applies to stable eschar without erythema or fluctuance on an ischemic limb or heel. This patient has an open sacral ulcer with visible subcutaneous tissue rather than stable heel eschar.\n**C. Investigate alternative vascular or dermatologic causes.** Deep tissue pressure injury should not be used to describe vascular, traumatic, neuropathic, or dermatologic conditions when prolonged pressure is absent. Here prolonged overnight floor immobilization over the sacrum explains pressure-induced tissue breakdown.\n**D. Reclassify the ulcer as full-thickness tissue loss.** Whenever necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures become visible, the lesion indicates a full-thickness pressure injury such as stage 3, stage 4, or unstageable. Exposed subcutaneous tissue at the sacral base requires updating the classification from deep tissue injury.\n\nTrap: Observing the area for recovery without tissue loss applies while a deep tissue pressure injury remains intact, but exposed subcutaneous tissue confirms full-thickness tissue loss requiring reclassification.\n\nReference · Hazzard 8e, Ch. 46, p. 688.",
+    "explanationParts": [
+      {
+        "text": "**Once subcutaneous tissue or deeper structures become visible after epidermal breakdown, an evolving deep tissue pressure injury crosses the threshold into a full-thickness pressure injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Observing the area for recovery without tissue loss applies while a deep tissue pressure injury remains intact, but exposed subcutaneous tissue confirms full-thickness tissue loss requiring reclassification.\n\nReference · Hazzard 8e, Ch. 46, p. 688."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Observe the area for recovery without tissue loss.** An evolving deep tissue pressure injury may resolve without tissue loss while skin stays intact or reveals only a dark wound bed. Once subcutaneous tissue is exposed, full-thickness tissue loss has already occurred."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Preserve dry adherent eschar without local debridement.** Leaving dry, adherent, intact eschar undisturbed applies to stable eschar without erythema or fluctuance on an ischemic limb or heel. This patient has an open sacral ulcer with visible subcutaneous tissue rather than stable heel eschar."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Investigate alternative vascular or dermatologic causes.** Deep tissue pressure injury should not be used to describe vascular, traumatic, neuropathic, or dermatologic conditions when prolonged pressure is absent. Here prolonged overnight floor immobilization over the sacrum explains pressure-induced tissue breakdown."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reclassify the ulcer as full-thickness tissue loss.** Whenever necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures become visible, the lesion indicates a full-thickness pressure injury such as stage 3, stage 4, or unstageable. Exposed subcutaneous tissue at the sacral base requires updating the classification from deep tissue injury."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 688",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 688",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-a6e720cbcc3341fe2865d3b8",
+    "sourceIndex": 42793,
+    "kind": "practice",
+    "q": "An 81-year-old man recovering from a tibial fracture has a stage 2 pressure injury on his left heel. A bulky external orthopedic fixator spans his lower tibia and ankle. He rests supine in bed most of the day. Which management measure is most appropriate?",
+    "o": [
+      "Apply a redistribution foam heel dressing",
+      "Fit a specialized heel off-loading device",
+      "Add an extra-immersion mattress overlay",
+      "Schedule regular side-to-side bed turning"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Heel pressure injuries are normally managed with a heel off-loading device, but when the leg cannot be placed in that device, a pressure redistribution foam dressing should be applied to the heel.**\n\n**A. Apply a redistribution foam heel dressing.** When a leg with a heel pressure injury cannot be placed in a heel off-loading device, applying a pressure redistribution foam dressing to the heel is recommended. The bulky external fixator spanning his lower tibia and ankle precludes placing the limb in a suspension device.\n**B. Fit a specialized heel off-loading device.** A heel off-loading device is the preferred management for a heel pressure injury when the leg can be accommodated, whereas pillows are unreliable. The external orthopedic fixator across the tibia and ankle prevents using that device.\n**C. Add an extra-immersion mattress overlay.** Upscaling the mattress or adding an overlay increases immersion when a patient refuses to stay off a sacral pressure injury. It does not substitute for direct local heel protection when an injured heel rests on the bed.\n**D. Schedule regular side-to-side bed turning.** Side-to-side turning is the ideal strategy to keep a sacral pressure injury free from pressure. Routine turning schedules do not provide the targeted local heel protection needed here.\n\nTrap: Fit a specialized heel off-loading device is standard first-line management for a heel pressure injury, but the bulky external orthopedic fixator spanning his lower tibia and ankle prevents placing the leg into that device.\n\nReference · Hazzard 8e, Ch. 46, p. 690.",
+    "explanationParts": [
+      {
+        "text": "**Heel pressure injuries are normally managed with a heel off-loading device, but when the leg cannot be placed in that device, a pressure redistribution foam dressing should be applied to the heel.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fit a specialized heel off-loading device is standard first-line management for a heel pressure injury, but the bulky external orthopedic fixator spanning his lower tibia and ankle prevents placing the leg into that device.\n\nReference · Hazzard 8e, Ch. 46, p. 690."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apply a redistribution foam heel dressing.** When a leg with a heel pressure injury cannot be placed in a heel off-loading device, applying a pressure redistribution foam dressing to the heel is recommended. The bulky external fixator spanning his lower tibia and ankle precludes placing the limb in a suspension device."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fit a specialized heel off-loading device.** A heel off-loading device is the preferred management for a heel pressure injury when the leg can be accommodated, whereas pillows are unreliable. The external orthopedic fixator across the tibia and ankle prevents using that device."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add an extra-immersion mattress overlay.** Upscaling the mattress or adding an overlay increases immersion when a patient refuses to stay off a sacral pressure injury. It does not substitute for direct local heel protection when an injured heel rests on the bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Schedule regular side-to-side bed turning.** Side-to-side turning is the ideal strategy to keep a sacral pressure injury free from pressure. Routine turning schedules do not provide the targeted local heel protection needed here."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 690",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 690",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-acc28715733fa06a4dfd612c",
+    "sourceIndex": 42794,
+    "kind": "practice",
+    "q": "A 76-year-old woman in rehabilitation has a stage 2 sacral pressure injury treated with a hydrocolloid wafer. Healing has been slow. The bed is clean with light drainage, yet staff replace the intact wafer daily. Which wound-care modification is most appropriate?",
+    "o": [
+      "Use a nonstick dressing to protect new tissue",
+      "Space dressing changes to every 3 to 5 days",
+      "Switch to a composite dressing for higher absorbency",
+      "Apply an antiseptic cleanser for 10 to 15 minutes"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Semi-occlusive hydrocolloid dressings for stage 2 pressure injuries should be changed every 3 to 5 days so gathered wound fluid can support epithelial migration.**\n\n**A. Use a nonstick dressing to protect new tissue.** Nonstick dressings are indicated instead of regular gauze when frequent dressing changes are required so newly healed tissue is not stripped away. This clean wound already has an intact semi-occlusive wafer and does not require daily changes.\n**B. Space dressing changes to every 3 to 5 days.** Semi-occlusive dressings such as hydrocolloids and foams improve healing of stage 2 pressure injuries when changed every 3 to 5 days, allowing wound fluid to collect beneath the dressing and promote epithelial migration. Replacing an intact hydrocolloid daily interrupts this moist healing environment.\n**C. Switch to a composite dressing for higher absorbency.** Combining dressing categories into a composite product increases absorbency when drainage exceeds the limited capacity of a hydrocolloid alone. This ulcer has light drainage beneath an intact wafer rather than heavy exudate.\n**D. Apply an antiseptic cleanser for 10 to 15 minutes.** Applying an antiseptic wound cleanser for 10 to 15 minutes helps manage debris-laden or infected wounds while limiting prolonged fibroblast cytotoxicity. For a clean wound bed, gentle physiologic cleansing is sufficient and the main error is replacing the intact wafer daily.\n\nTrap: Applying an antiseptic cleanser for 10 to 15 minutes targets wounds with heavy debris or infection, but this clean stage 2 ulcer with light drainage needs its intact hydrocolloid spaced to every 3 to 5 days.\n\nReference · Hazzard 8e, Ch. 46, pp. 692–693.",
+    "explanationParts": [
+      {
+        "text": "**Semi-occlusive hydrocolloid dressings for stage 2 pressure injuries should be changed every 3 to 5 days so gathered wound fluid can support epithelial migration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Applying an antiseptic cleanser for 10 to 15 minutes targets wounds with heavy debris or infection, but this clean stage 2 ulcer with light drainage needs its intact hydrocolloid spaced to every 3 to 5 days.\n\nReference · Hazzard 8e, Ch. 46, pp. 692–693."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Use a nonstick dressing to protect new tissue.** Nonstick dressings are indicated instead of regular gauze when frequent dressing changes are required so newly healed tissue is not stripped away. This clean wound already has an intact semi-occlusive wafer and does not require daily changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Space dressing changes to every 3 to 5 days.** Semi-occlusive dressings such as hydrocolloids and foams improve healing of stage 2 pressure injuries when changed every 3 to 5 days, allowing wound fluid to collect beneath the dressing and promote epithelial migration. Replacing an intact hydrocolloid daily interrupts this moist healing environment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to a composite dressing for higher absorbency.** Combining dressing categories into a composite product increases absorbency when drainage exceeds the limited capacity of a hydrocolloid alone. This ulcer has light drainage beneath an intact wafer rather than heavy exudate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Apply an antiseptic cleanser for 10 to 15 minutes.** Applying an antiseptic wound cleanser for 10 to 15 minutes helps manage debris-laden or infected wounds while limiting prolonged fibroblast cytotoxicity. For a clean wound bed, gentle physiologic cleansing is sufficient and the main error is replacing the intact wafer daily."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 692–693",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 692–693",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bd40651432c411ae8877ef5b",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "An 83-year-old man in long-term care has a superficial open heel ulcer exposing moist pink dermis. Despite regular offloading and moist dressings, the ulcer base remains clean and pink, and the wound has persisted unchanged for 9 weeks. What is the most appropriate next step?",
+    "o": [
+      "Prepare for surgical wound debridement",
+      "Evaluate for underlying bone infection",
+      "Continue the current dressing plan",
+      "Evaluate for impaired arterial perfusion"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Properly treated stage 2 pressure injuries should heal in 2 to 4 weeks, so persistence at 9 weeks requires evaluating arterial perfusion and alternative diagnoses.**\n\n**A. Prepare for surgical wound debridement.** Deep tissue pressure injuries usually form eschar that often requires surgical debridement, whereas this superficial ulcer has a clean pink dermal base.\n**B. Evaluate for underlying bone infection.** Osteomyelitis is a common cause of nonhealing in stage 4 pressure injuries with exposed bone, whereas this wound exposes dermis alone.\n**C. Continue the current dressing plan.** Properly treated stage 2 pressure injuries should heal in 2 to 4 weeks. Maintaining unchanged local care at 9 weeks delays addressing factors preventing healing.\n**D. Evaluate for impaired arterial perfusion.** Reduced arterial perfusion lowers skin and soft-tissue tolerance for pressure and shear. Arterial ulcers are also an important differential diagnosis for a persistent heel wound.\n\nTrap: Continue the current dressing plan is appropriate within the expected 2 to 4 week healing window for stage 2 injuries, but persistence unchanged for 9 weeks signals delayed healing requiring vascular evaluation.\n\nReference · Hazzard 8e, Ch. 46, pp. 685–686.",
+    "explanationParts": [
+      {
+        "text": "**Properly treated stage 2 pressure injuries should heal in 2 to 4 weeks, so persistence at 9 weeks requires evaluating arterial perfusion and alternative diagnoses.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continue the current dressing plan is appropriate within the expected 2 to 4 week healing window for stage 2 injuries, but persistence unchanged for 9 weeks signals delayed healing requiring vascular evaluation.\n\nReference · Hazzard 8e, Ch. 46, pp. 685–686."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prepare for surgical wound debridement.** Deep tissue pressure injuries usually form eschar that often requires surgical debridement, whereas this superficial ulcer has a clean pink dermal base."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluate for underlying bone infection.** Osteomyelitis is a common cause of nonhealing in stage 4 pressure injuries with exposed bone, whereas this wound exposes dermis alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue the current dressing plan.** Properly treated stage 2 pressure injuries should heal in 2 to 4 weeks. Maintaining unchanged local care at 9 weeks delays addressing factors preventing healing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluate for impaired arterial perfusion.** Reduced arterial perfusion lowers skin and soft-tissue tolerance for pressure and shear. Arterial ulcers are also an important differential diagnosis for a persistent heel wound."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, pp. 685–686",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 685–686",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-da22122303baad720bb8e519",
+    "sourceIndex": 42796,
+    "kind": "practice",
+    "q": "An 82-year-old woman in long-term care is reviewed for nutritional support of a stage 4 sacral pressure injury. She takes all nourishment by mouth. Oral meals and supplements meet healing targets, while heavy wound exudate continues. Which nutritional intervention is most appropriate?",
+    "o": [
+      "Provide added free water and extra fluids",
+      "Add a high-energy, high-protein oral supplement",
+      "Liberalize restrictive therapeutic dietary limits",
+      "Start a daily multivitamin and mineral tablet"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients receiving supplemental feeding require added free water, and heavily exuding pressure injuries further increase daily fluid needs.**\n\n**A. Provide added free water and extra fluids.** Free water should be added to the intake of patients receiving supplemental feeding, and additional fluids may be needed for heavily exuding wounds, fever, vomiting, sweating, or diarrhea. Because this patient already takes oral supplements and has heavy exudate, increasing fluid intake addresses her active nutritional gap.\n**B. Add a high-energy, high-protein oral supplement.** High-energy, high-protein oral supplements support pressure injury healing when regular intake falls short of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein daily. This patient already receives oral supplements that meet her healing targets.\n**C. Liberalize restrictive therapeutic dietary limits.** Modifying or liberalizing dietary restrictions helps when therapeutic meal limits reduce oral food and fluid consumption. Here the patient is already meeting daily nutritional targets on oral meals and supplements.\n**D. Start a daily multivitamin and mineral tablet.** A daily multivitamin and mineral supplement is recommended for patients with suspected nutritional deficiencies, whereas extra micronutrients show no proven benefit without deficiency. This patient is meeting healing targets on regular meals and supplements rather than showing suspected deficiency.\n\nTrap: Adding a high-energy, high-protein oral supplement is beneficial when oral intake falls below healing targets, but this patient already meets targets on supplements while heavy wound exudate requires added free water and extra fluids.\n\nReference · Hazzard 8e, Ch. 46, p. 692.",
+    "explanationParts": [
+      {
+        "text": "**Patients receiving supplemental feeding require added free water, and heavily exuding pressure injuries further increase daily fluid needs.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Adding a high-energy, high-protein oral supplement is beneficial when oral intake falls below healing targets, but this patient already meets targets on supplements while heavy wound exudate requires added free water and extra fluids.\n\nReference · Hazzard 8e, Ch. 46, p. 692."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Provide added free water and extra fluids.** Free water should be added to the intake of patients receiving supplemental feeding, and additional fluids may be needed for heavily exuding wounds, fever, vomiting, sweating, or diarrhea. Because this patient already takes oral supplements and has heavy exudate, increasing fluid intake addresses her active nutritional gap."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add a high-energy, high-protein oral supplement.** High-energy, high-protein oral supplements support pressure injury healing when regular intake falls short of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg protein daily. This patient already receives oral supplements that meet her healing targets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Liberalize restrictive therapeutic dietary limits.** Modifying or liberalizing dietary restrictions helps when therapeutic meal limits reduce oral food and fluid consumption. Here the patient is already meeting daily nutritional targets on oral meals and supplements."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start a daily multivitamin and mineral tablet.** A daily multivitamin and mineral supplement is recommended for patients with suspected nutritional deficiencies, whereas extra micronutrients show no proven benefit without deficiency. This patient is meeting healing targets on regular meals and supplements rather than showing suspected deficiency."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 46, p. 692",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 692",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
