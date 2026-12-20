@@ -2671,12 +2671,6 @@
       "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch52-study-recall-13@9ae54f842f1622a44f82d84ba58be6789a39168d12976084cad02def257c3e35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 788",
-      "firstSix": "Narcotic analgesics Tramadol is a weak",
-      "sha256": "e7bdbcedb960366408791476283cd722fd6a18cd7b5708aee73311a00a0a230b"
-    },
     "flashcard/ch52-study-recall-13@e1001cb632a2fd739f005d250291b93547bfac73e9fd0682c3f220c657ddc865": {
       "source": "Hazzard 8e",
       "locator": "p. 788",
@@ -243120,6 +243114,48 @@
       "locator": "p. 768",
       "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
       "source": "Hazzard 8e"
+    },
+    "concept/prolonged-acetaminophen-cap-in-osteoarthritis@1ff0d1f0a3be3290ac715770274450cf68b9e767be3773cba0f7768e6719e936": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Regular monitoring for hepatotoxicity is recommended",
+      "sha256": "6c6db869d2930d1efb0f78077d6f7a3c66c6cb87f0fc2bd5261bd24e4f099896"
+    },
+    "flashcard/ch52-study-recall-13@b77978ad9e010287245504aa9140da1ca4bb4a2ff65a9ad0d195c8284b1118f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Narcotic analgesics Tramadol is a weak",
+      "sha256": "e7bdbcedb960366408791476283cd722fd6a18cd7b5708aee73311a00a0a230b"
+    },
+    "flashcard/ch52-tramadol-mortality@278081847f186d2f2ed276315103f6f69054de670d562ef4b1552fec2beca36d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "However respiratory depression and constipation are",
+      "sha256": "77958463e09946eefa586f4bbdff040cea448947678b63353f38640da96cf863"
+    },
+    "study/52s/sentence/10f3907e55953fef1c9b@10f3907e55953fef1c9bb0e18a4e6bf9427b6cc6cbfffff3667e51d89832e19c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Initially the medication should be started",
+      "sha256": "fa61fe821ed0a9e1c0e8d3da5414c1c1a419db2e56c62f330833e303d4235e19"
+    },
+    "study/52s/sentence/19d22cb09bd3064743fa@19d22cb09bd3064743fa5af8975bf8cf17df13eedb41fe90a2eb8a6c6f45534a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 784",
+      "firstSix": "Mobilization of the sesamoid apparatus and",
+      "sha256": "5ab49d05f594e0084de979a81bd2f94f8a3bbb3be36032653f6161cef6d766d8"
+    },
+    "study/52s/sentence/858f58823687af483105@858f58823687af483105601880245fbe0127ca4c37a7e26b7aae0388d04d5d0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "At this time efficacy in treating",
+      "sha256": "7fd99672d446634b2ad7042ddfe3ab99367762cda8c56325985c400ca2e0254b"
+    },
+    "study/52s/sentence/8ad5a09d382fa32df8be@8ad5a09d382fa32df8bed8e2c7ca2ed3d3b8c8fa78234fb7e5e0681fa978a1ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Rubefacients containing salicylates eg trolamine salicylate",
+      "sha256": "62f6a8ad9ba9a7a1205068ab5e43696fc1af050b74eafdc4c057052cbc5967f6"
     }
   },
   "corrections": {
@@ -246780,8 +246816,8 @@
       "change": "586dd0ae5f76015c26da1e8401cd1f88a9623eb099f56dc7be5f69bb60398dda"
     },
     "study/52s": {
-      "issue": "r2-pg6#65/66/67/68/69/70/r2fix",
-      "change": "a6f9d7228687dc1d43b2244774d2884838b61ac7870c08483f260fbac08c8362"
+      "issue": "hazzard-study#ch52",
+      "change": "e0055f89e7f7dc7dfb0ecf0cbd145168683a019fbfd22a1b043aac3a4be3bdc9"
     },
     "study/55s": {
       "issue": "agy-area6#1-2",
@@ -247828,8 +247864,8 @@
       "change": "70bddc39d4a52a77d1dfefe1b37b280c673d3b299f480a7910bde27a32f188ce"
     },
     "flashcard/ch52-tramadol-mortality": {
-      "issue": "r2-fc#80",
-      "change": "6974e96e43294e796d00b5b3cff879b73e7da5237836ced5f39bfc1a10fc1382"
+      "issue": "hazzard-study#ch52",
+      "change": "0986810c26137799a10c380d38e7b94dd91868df88f17bb3ef13542d147667d6"
     },
     "flashcard/ch52-unstable-knee": {
       "issue": "r2-fc#81",
@@ -248520,8 +248556,8 @@
       "issue": "r2-pg6#68"
     },
     "flashcard/ch52-study-recall-13": {
-      "issue": "r4-minor#32",
-      "change": "4a50124b8f471b99a7bf1c296fdb4b63f4d995c0eb2ddfcc3845cea5218c9bdb"
+      "issue": "hazzard-study#ch52",
+      "change": "86e2647f689cb7cb6693caca663bd6994094b6b495486d91d65b9d533ff417c3"
     },
     "flashcard/ch52-study-recall-15": {
       "change": "08b793216c29a5a8797e5ce5d2989de27106b854facc3a6829c3bf5b3481f8fb",
@@ -268738,6 +268774,10 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "concept/prolonged-acetaminophen-cap-in-osteoarthritis": {
+      "issue": "hazzard-study#ch52",
+      "change": "4d273fa55b15644200961406b0655f0b4b3629cf7afe1e8dd0efd12b2436107b"
     }
   }
 }

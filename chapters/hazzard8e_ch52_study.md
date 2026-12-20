@@ -168,7 +168,7 @@ Management aims to reduce pain, improve function, and optimize quality of life u
 
 **Quadriceps strengthening** particularly aids knee OA, and balance training improves postural stability. Combining strengthening and neuromuscular physical therapy improves symptoms in two-thirds of patients with advanced knee OA. However, strenuous stair climbing, heavy lifting, and running require caution.
 
-In **advanced OA**, rehabilitation starts with stretching and isometrics like chair leg extensions, wall sits, and hip extensions. First MTP OA also requires sesamoid mobilization and hallux plantar flexor strengthening. Patients then progress to isotonic strengthening (squats, wall slides, leg presses) and aerobic exercise. Water-based exercise is low impact and particularly helps severe OA with marked deconditioning.
+In **advanced OA**, rehabilitation starts with stretching and isometrics like chair leg extensions, wall sits, and hip extensions. First MTP OA also benefits from sesamoid mobilization and hallux plantar flexor strengthening. Patients then progress to isotonic strengthening (squats, wall slides, leg presses) and aerobic exercise. Water-based exercise is low impact and particularly helps severe OA with marked deconditioning.
 
 **Weight loss** improves pain, stiffness, and disability in overweight or obese patients with knee or hip OA. Guidelines recommend weight loss for knee and hip OA, not hand OA (Figure 52-4). Structured programs build steady dietary and activity habits with ongoing support, avoiding fad diets and rebound weight gain. A realistic initial goal is losing more than 5% of body weight within 20 weeks.
 
@@ -216,13 +216,13 @@ Figure 52-5 (p. 786): treatments the 2019 guideline advises against for hand, kn
 
 **Topical nonsteroidal anti-inflammatory drugs (NSAIDs)**, like over-the-counter diclofenac 1% gel, are first-line for hand, knee, and foot OA. Plasma exposure is roughly one-tenth of oral dosing, limiting gastrointestinal (GI) and renal risk. However, deep hip joints limit topical NSAID efficacy.
 
-Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better tolerated. Capsaicin also helps foot OA, but it lacks hand efficacy and risks eye contamination. Salicylate rubefacients have scant data and often cause local burning or erythema.
+Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better tolerated. Capsaicin also helps foot OA, whereas hand efficacy is not well demonstrated (with high eye-contamination risk) and hip benefit is lacking. Salicylate rubefacients have scant data and can cause local burning, stinging, or erythema.
 
 > Current practice (not the book): 2026 ACR strongly recommends topical NSAIDs for knee and hand OA and conditionally prefers them over oral NSAIDs. Over-the-counter diclofenac gel limits use to two body areas and retains GI and cardiovascular warnings.
 
 **Acetaminophen** gives little or no relief over placebo in some analyses. For osteoarthritis, Chapter 52 gives **3 g/day** with liver monitoring during prolonged treatment. Its attribution to the FDA is incorrect. The general adult ceiling is **4 g in 24 hours** across all products (Table 68-6, p. 1061; Israeli Acamol leaflet, 2025). Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism. NICE reserves paracetamol for occasional short-term use when other drugs are unsuitable or ineffective.
 
-**Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a short-acting drug like ibuprofen at the lowest dose, or switch to meloxicam or naproxen.
+**Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a low-cost short-acting drug like ibuprofen at the lowest dose, titrate slowly up to the maximum dose after a few weeks if needed, or switch to another agent (such as meloxicam or naproxen for dosing convenience).
 
 **NSAID organ risks, drug distinctions, and mitigation strategies**
 
@@ -415,7 +415,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 </details>
 
-<details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?</summary>  <strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that causes nausea, dizziness, somnolence, vomiting, dependence, and mortality, with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Avoid tramadol with other serotonergic drugs or a history of seizures [<a href="?chapter=68#p1061">p. 1061</a>].  </details>
+<details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?</summary>  <strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Avoid tramadol with other serotonergic drugs or a history of seizures [<a href="?chapter=68#p1061">p. 1061</a>].  </details>
 
 <details class="study-self-check" data-check-key="52s:recall-14"><summary>How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?</summary>
 
