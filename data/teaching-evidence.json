@@ -246943,6 +246943,12 @@
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
     },
+    "study/23s/sentence/a3ef3a17b4bac8a3ddc7@a3ef3a17b4bac8a3ddc74d6ade1a31522c19e14c71352b2b0d92fa49675e8e20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 318",
+      "firstSix": "Late-onset substance users may not develop",
+      "sha256": "ad00d5baee7eb99c241f7eb32fa9332fe22f0b0e662adceccd6f26a184426e77"
+    },
     "study/1s/sentence/05a89225129d0006fb22@05a89225129d0006fb2258e59431e829db429b447438db8f31c593b7f0bc2c3e": {
       "source": "Hazzard 8e",
       "locator": "p. 15",
@@ -256512,8 +256518,8 @@
       "change": "be5ecc4157d42410d9f0bce93cb23c9faf6c7c9f8fd6185215326adec0d1ec72"
     },
     "study/23s": {
-      "issue": "r4-guide#120",
-      "change": "b33e5c9c03d2badc74e925e88055926c7d2205b9a6e4d493582ebe3d03b778f3"
+      "issue": "hazzard-study#ch23",
+      "change": "d17aa8fe5be25d73f57b53716171a5845bd56a6d6aee745b6fa186848c2bb1d0"
     },
     "study/26s": {
       "issue": "hazzard-study#ch26",
