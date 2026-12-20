@@ -223039,36 +223039,6 @@
       "firstSix": "However a large prospective cohort study",
       "sha256": "4d68cd2235265670dafcb56d08d9f93a4058df7627a644620ba29e99df3d6199"
     },
-    "study/106s/row/250aa50615257385d886@00aa05fe0219ed3ed3c24293c44f8b91af868f2625cf61fdb30c9ec06486061c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "New or marked increase in frequency",
-      "sha256": "ee259a4839c3972e214a4656879003cbf64f6e2af00ec48b87c75e0afbaf8281"
-    },
-    "study/106s/row/250aa50615257385d886@16d04db08dd28d1fd23fd8e3184044a250e91fb74666fd7d8c4e94cad456383d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For frail older adults without an",
-      "sha256": "87df05ab3f1bc36ad4c3eaadbc7dbfaeb38af7f6358e8919a2e21f0d0bf591bc"
-    },
-    "study/106s/row/250aa50615257385d886@c424ec476c9b4cdc8eea5c92de5afffc8dbce85dbeb08edb984039b006979487": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "The 2012 SHEA surveillance definitions for",
-      "sha256": "cc15a1263aa377a9b81c4bfa32b4c6109e078fc4593efd59523d732fbd5d7ab8"
-    },
-    "study/106s/row/82e15b60c541639af22e@27fe922f2dd2e0f726fb9454d3de3ecdb0a8bb20d08785f1f38a8029aa3c9e1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For frail older adults with an",
-      "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63"
-    },
-    "study/106s/row/82e15b60c541639af22e@34220b115c53faa1c56c2ef8fe3dc0eaa5b4cf3e8302ca675be3cf0977c1118a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For frail older adults without an",
-      "sha256": "87df05ab3f1bc36ad4c3eaadbc7dbfaeb38af7f6358e8919a2e21f0d0bf591bc"
-    },
     "study/106s/sentence/03b44db5ddb936efc798@03b44db5ddb936efc798960683a5cec9dc04ddd077a0b8fa151525dd818f7bd3": {
       "source": "Hazzard 8e",
       "locator": "p. 1705",
@@ -252540,6 +252510,36 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "study/106s/row/8c159cdc201d35cfd96a@27fe922f2dd2e0f726fb9454d3de3ecdb0a8bb20d08785f1f38a8029aa3c9e1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For frail older adults with an",
+      "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63"
+    },
+    "study/106s/row/8c159cdc201d35cfd96a@768b87d300029f97b9b2bc4d0534f643b9ad2a6666b495aeaa80298b506db075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For frail older adults without an",
+      "sha256": "87df05ab3f1bc36ad4c3eaadbc7dbfaeb38af7f6358e8919a2e21f0d0bf591bc"
+    },
+    "study/106s/row/f63032564771e9a0d4cb@16d04db08dd28d1fd23fd8e3184044a250e91fb74666fd7d8c4e94cad456383d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Fevera or leukocytosisb and 1 of",
+      "sha256": "caa04bc03e5de6090837d57aa1cabfec141e9ce32e714e683ae9200f9820a335"
+    },
+    "study/106s/row/f63032564771e9a0d4cb@c424ec476c9b4cdc8eea5c92de5afffc8dbce85dbeb08edb984039b006979487": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "The 2012 SHEA surveillance definitions for",
+      "sha256": "cc15a1263aa377a9b81c4bfa32b4c6109e078fc4593efd59523d732fbd5d7ab8"
+    },
+    "study/106s/row/f63032564771e9a0d4cb@d8f54dae6645be93409e70c15850c2d2206851498e32245b9325a0798187741b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "New or marked increase in frequency",
+      "sha256": "ee259a4839c3972e214a4656879003cbf64f6e2af00ec48b87c75e0afbaf8281"
     }
   },
   "corrections": {
@@ -256172,8 +256172,8 @@
       "change": "0511b3a07b22ce3b6e90e706a20b07a097b1c10955b03d7cbba3a6d881e15830"
     },
     "study/106s": {
-      "issue": "agystudy-b1-study-106s",
-      "change": "016d3acf4ca555957e35426913d1d72f592f4d21dfb271d113f3d6d944d1a962"
+      "issue": "hazzard-study#ch106",
+      "change": "f2f61f169fabc637ed2094654d6b7391d3d189316a5ecd55cb1e4b038bf012a1"
     },
     "study/10s": {
       "issue": "hazzard-study#ch10",
