@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v921",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 36 practice questions on heart failure, diabetes, adrenal and calcium problems, dizziness, blood pressure, clotting tests and blood counts."
+      ]
+    },
+    {
       "version": "v920",
       "date": "2026-12-20",
       "changes": [
