@@ -240246,6 +240246,162 @@
       "locator": "p. 1694",
       "firstSix": "If pyrazinamide must be excluded from",
       "sha256": "afe68b8a7bf3f10cb8b6ec0205c1a427a4d045495c7f10e608dd182bea79c0b3"
+    },
+    "flashcard/ch100-gca-1990-criteria@58a73251ed7e4bac305569fdfaa1b98c2dd6e85cb1600556dd2cf3ce133261dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "New headache jaw claudication 8.7 5.8",
+      "sha256": "727fe18b334fd6de8504b2583590ebc3598918077f4156ccb64f231f6345fcfc"
+    },
+    "flashcard/ch100-gca-1990-criteria@eedd91deb40cd332485d1965bbad131ee47237f23f1d7950eab23c45750ea36d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "radioisotopes ultrasound and fat-suppressed magnetic resonance",
+      "sha256": "e3b27af0fd313382e9165881057aff3a4fc0b72b8494f73db14629291fdcddb5"
+    },
+    "flashcard/ch100-gca-1990-criteria@ff721f34bdf541b57ab021f0ea2f1c52b078f4314e8652fb7966542c5613eb6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "The 1990 American College of Rheumatology",
+      "sha256": "5ad64dabb5054eeef43409948d56e2ffb5908218bab4f9569f3136a243d4d95f"
+    },
+    "flashcard/ch100-gca-negative-biopsy@6979c2d260249fd311ff3e42c16e54947b7dfeca525af304e966fe4a725e10c3": {
+      "source": "guidelines/PubMed-42481270-2025-EULAR-PMR-LVV-Recommendations-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "For induction of remission GC should",
+      "sha256": "cc44aebfef5aca4c8070b11b8c154e5a5f44fb2b96930535fdb61645e3ec88d7"
+    },
+    "flashcard/ch100-gca-negative-biopsy@d9d584f6cf355363ce98cfee5d055b532e976e90aaf93a402b24c6c1f07d0d57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "An initial negative biopsy occurs in",
+      "sha256": "1900ff5e441b9c6d6f29708ee539dbe3b03f985a0647bd61960f044145a75663"
+    },
+    "flashcard/ch100-gca-steroid-sparing@5ac10114b2c15fa6f0d2e28171a2d6a738adda36eb46b0d7ee4b9b864aa654e1": {
+      "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Recommended Intravenous Dosage Regimen The recommended",
+      "sha256": "5a0a09034dcf6b9b90c35f9313d395a8b59dde6926e3c23cca8ffcfb24faa985"
+    },
+    "flashcard/ch100-gca-steroid-sparing@c63ab001ea82c9230b70a53f0ed4a02e5fa9d49d4760e1774fd70fa20e4afc50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "The efficacy and glucocorticoid-sparing effects of",
+      "sha256": "b64fd922ad244caf4238e83ce956f44686848c187909cb66c9c61795a420187e"
+    },
+    "flashcard/ch100-pmr-serology@3506e8c3e3ba958658b307f2cb63c483df98f5861aa1378883a97a891b7411d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1604",
+      "firstSix": "Fundoscopic exam revealing a chalky white",
+      "sha256": "db4a7b1862ea36a013231d34e620f9f2cf949f67fde7fcecd2a13e864dc4f1eb"
+    },
+    "flashcard/ch100-pmr-serology@3dee535ce14042c04bc26fd5b7bf808f8a2a298d9763271b4bc223dcd74bae2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Normochromic normocytic anemia during active disease",
+      "sha256": "9b25b917b8581df5277c07c9a90ab493005204890331d1b08fac2625d12fd865"
+    },
+    "flashcard/ch100-pmr-serology@eedd91deb40cd332485d1965bbad131ee47237f23f1d7950eab23c45750ea36d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "radioisotopes ultrasound and fat-suppressed magnetic resonance",
+      "sha256": "e3b27af0fd313382e9165881057aff3a4fc0b72b8494f73db14629291fdcddb5"
+    },
+    "flashcard/ch100-steroid-myopathy@125988e9c9f495e6a8456c1ecd7395fa410273eb79218b1f290f1d7578beb775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Therapy for steroid myopathy involves steroid",
+      "sha256": "6e9978db3f4915db5c10f735110a06689b3d84ad14b303b1a3b19fdee5873731"
+    },
+    "flashcard/ch100-steroid-myopathy@5ec0e5366a0bc512c08710fb225206b0320ace0e7f997d4ef1892a5206941fd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Muscle wasting leads to increased urinary",
+      "sha256": "45da621b9902e21a43e762b0e1ea5d2dc4aa4b1d9cc8bf212c5947339d0e7820"
+    },
+    "flashcard/ch100-study-recall-1@753adeb435e968b8cc506591b9e3ce3d8de3691cf39a7061b92b9d8d7aea8ae8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "Standard medical therapy for IIM corticosteroids",
+      "sha256": "4d127e24a489c12fde41f62d838192d43c18bed354b3ec94de6c2183805ff98d"
+    },
+    "flashcard/ch100-study-recall-1@892ba6028638399d127aef82c67a10ffa27d56c537f01ea4f8b7edcd19e80b0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "Twenty-three 29 of the patients were",
+      "sha256": "266e42a24475efe79fd25172f90f364589c9cdd25cd92215c468419482cb5592"
+    },
+    "study/100s/row/412d7e1e24765881cefd@412d7e1e24765881cefd7b293f499a5265d3e8ee226834e90279f790e2c6f777": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "The reported prevalence of hyperthyroidism in",
+      "sha256": "b48719ed3458f7d34c006fe03e7d59db3051d583ae2c389ef3bab27bf4334252"
+    },
+    "study/100s/sentence/5cd7985de5ddcf74bbc2@5cd7985de5ddcf74bbc28dfadf480aa83f553ec4c52471a546a763fc28fc8208": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1597",
+      "firstSix": "Paradoxically serum CK levels are usually",
+      "sha256": "88185046c6bed01b0c1d855e2583d4b88b1db758c11214c67b66a244c3b019f5"
+    },
+    "study/100s/sentence/7840b7de1f2950652949@7840b7de1f29506529496cd8e9fea79336652e8cb0ba53d70cb77ad77c6f752f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1598",
+      "firstSix": "Other risk factors include patient characteristics",
+      "sha256": "e44c578c1775445cbb4afd5ec31fe998edc3866c2d04f66d6e68ca30c3cedbda"
+    },
+    "study/100s/sentence/d0445e4c75340bfc790f@d0445e4c75340bfc790f04402a10a28b1e2f48bc592a05ffd3471694d15aadc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1594",
+      "firstSix": "These therapies include methotrexate azathioprine in",
+      "sha256": "406c47418e728ea515babae1ce5d945cb25be509fda297cb512d5f10b128a574"
+    },
+    "study/95s/diagram/3f8a6d7c6b00dc6c077c@3f8a6d7c6b00dc6c077ca3c889c3661541b64d2692ab060dc2bd264471458e5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "Prevention of complications in those with",
+      "sha256": "e58cd9c2c5ac2fe2040a4aad9869db21a81915ff1f563c8df25c4f0a85503103"
+    },
+    "study/95s/row/48b2382e3585a108d078@48b2382e3585a108d07878662f1d543ffecc1ac66474494fb4c0595b8bf29521": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1504",
+      "firstSix": "In a randomized trial of lenalidomide",
+      "sha256": "79865a5e7015cba9a74873bec41c8799f78444e8a179a04d80a4afe2b05666a5"
+    },
+    "study/95s/row/aee103edb15f9f7a71ba@aee103edb15f9f7a71ba6dd4ef8a81e3b80ab972f6218bf4c3f6f8833389bc64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
+      "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
+    },
+    "study/95s/row/fecc946458aed3652ad5@fecc946458aed3652ad59c9a3f1f67af2f9571810ae4f73d7ff1ef2ca1b822a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
+      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9"
+    },
+    "study/95s/sentence/061ddbf18c7dd2ff496d@061ddbf18c7dd2ff496ddf0da7a96bf7b0b01133d10cb1d99a8f61dee103aa1a": {
+      "source": "Harrison 22e",
+      "locator": "p. 888",
+      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
+      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9"
+    },
+    "study/95s/sentence/35dd53f30f0a28514398@35dd53f30f0a28514398dde7a47bf4eb1140807df5aa977c05e22e9644fec6d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
+      "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
+    },
+    "study/95s/sentence/774aa4c32cec816604ee@774aa4c32cec816604eeac13d41dc39d2f5df6584e9e3f43082a05d9dab9daff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Induction therapy is followed by consolidation",
+      "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
+    },
+    "study/95s/sentence/c233810ed4e21b0300f4@c233810ed4e21b0300f4e98fe600001d610ab3a3fdc66a4ba92f221b331b709f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "A periumbilical fat pad aspiration may",
+      "sha256": "2738e407838d00712867f5ae0a0595846560f475e7f95b0b6904b415f6f34d2f"
     }
   },
   "corrections": {
@@ -243870,8 +244026,8 @@
       "issue": "numbers-n1#143"
     },
     "study/100s": {
-      "issue": "r4-minor#85",
-      "change": "b7d7d7fc04bfe3a5d41f6fe62c65b3aafff8433b77ff89191e7537e73d073f9e"
+      "issue": "agystudy-b4-study-100s",
+      "change": "90bbdcbb884a2fd047ba1f531ec3ae04d2f9e733386aa32fd92c49ca96358319"
     },
     "study/103s": {
       "issue": "r4-guide#84",
@@ -244298,8 +244454,8 @@
       "change": "ea167161ce1cbe0f117bd71cf7a1a3b4d5092c10f16665b89ed92cabb5b543e1"
     },
     "study/95s": {
-      "issue": "r5-held.study.95s",
-      "change": "eba6cc1ab5443d2ea291bfb7d208b2cc739e896a4a6b321696d0e482eb130197"
+      "issue": "agystudy-b4-study-95s",
+      "change": "1188d1bdd86c8bd9cc5dade0e5c7941cefa953dd53c9825a5a28c1456c3d3baa"
     },
     "study/98s": {
       "issue": "r4-guide#152/r4-guide#153/r4-guide#154",
@@ -265812,6 +265968,38 @@
     "question/mcq-e4f2508f4c86ac9068671674": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-e4f2508f4c86ac9068671674",
       "change": "e545d1f4607326e72950a2634610be4c2de1f1b5c5f3e0f607851575c91e7b31"
+    },
+    "flashcard/ch100-gca-1990-criteria": {
+      "issue": "agystudy-b4-flashcard-ch100-gca-1990-criteria",
+      "change": "6055bf5523a2f94e96a48ad4dfe0fe57e7265452b3d351a1e6fed231d0712b7e"
+    },
+    "flashcard/ch100-gca-negative-biopsy": {
+      "issue": "agystudy-b4-flashcard-ch100-gca-negative-biopsy",
+      "change": "27d8ba2600ef94547c217a24bb5c38e990484ce87b7f52225beca40fac63e1db"
+    },
+    "flashcard/ch100-gca-steroid-sparing": {
+      "issue": "agystudy-b4-flashcard-ch100-gca-steroid-sparing",
+      "change": "ffd08cadc67e1fff984b6ce3702a63f4e7515ba2b61d69fff5c5f0acde34d16c"
+    },
+    "flashcard/ch100-pmr-serology": {
+      "issue": "agystudy-b4-flashcard-ch100-pmr-serology",
+      "change": "1aaeba1483acf5e1a9b4f98a300cab80545c5f5775ae415067ce6edd43bd545c"
+    },
+    "flashcard/ch100-steroid-myopathy": {
+      "issue": "agystudy-b4-flashcard-ch100-steroid-myopathy",
+      "change": "6063a54d8ab6f91391e3a4ce24941552725f73fe5da05fee6e89d0b5ef4d7917"
+    },
+    "flashcard/ch100-study-recall-1": {
+      "issue": "agystudy-b4-flashcard-ch100-study-recall-1",
+      "change": "2d0c7387f7293155ede761f07a32a8d4679980f18eac29a5ef3460f16ab0f9b2"
+    },
+    "flashcard/ch100-study-recall-11": {
+      "issue": "agystudy-b4-flashcard-ch100-study-recall-11",
+      "change": "0ff20205eb1d3be027e22b46777ecde2f120b78cc057be658ac5581bbfe4dfdb"
+    },
+    "flashcard/ch95-study-recall-10": {
+      "issue": "agystudy-b4-flashcard-ch95-study-recall-10",
+      "change": "5ea3a198182c79215765204930852cbd06eb5ac2662798ed7259f4192275c048"
     }
   }
 }

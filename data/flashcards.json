@@ -8041,7 +8041,7 @@
     "page": 1605,
     "anchor": "exam-p1605-mcq-6a914458cacf7c8f2fe7390b",
     "front": "Sudden visual decline and jaw claudication suggest giant cell arteritis (GCA), but the first temporal artery biopsy is negative. What now?",
-    "back": "Start high-dose glucocorticoids immediately (IV methylprednisolone 1,000 mg/day, 3 days) and image or biopsy contralaterally; skip lesions cause one-third false negatives.",
+    "back": "Start high-dose glucocorticoids immediately (15 mg/kg/day, e.g. IV methylprednisolone 1,000 mg/day, for active visual symptoms). Up to one-third of initial biopsies are negative—reevaluate the specimen first, as contralateral biopsy infrequently confirms GCA.",
     "questionIds": [
       "mcq-6a914458cacf7c8f2fe7390b"
     ]
@@ -8052,7 +8052,7 @@
     "page": 1605,
     "anchor": "exam-p1605-mcq-0aa5f686e3b59340f14db1f7",
     "front": "When should tocilizumab or upadacitinib be introduced in giant cell arteritis (GCA), and what lab monitoring caveat applies to IL-6 blockade?",
-    "back": "Add tocilizumab (162 mg SC) or upadacitinib (15 mg/day) with glucocorticoids for relapse or toxicity risk; IL-6 blockade suppresses CRP/ESR, masking flares.",
+    "back": "Add tocilizumab (162 mg SC weekly or every other week) or upadacitinib (15 mg/day) with glucocorticoids for relapse, prolonged therapy, or toxicity risk. IL-6 blockade suppresses CRP and ESR, masking flares.",
     "questionIds": [
       "mcq-0aa5f686e3b59340f14db1f7"
     ]
@@ -8063,11 +8063,11 @@
     "page": 1605,
     "anchor": "ch100-classification",
     "front": "Which findings belong to the 1990 ACR classification criteria for giant cell arteritis (GCA), and what is NOT included?",
-    "back": "≥3 of 5: age ≥50, new headache, tender/pulseless temporal artery, ESR ≥50 mm/h, mononuclear/granulomatous biopsy; excludes CRP, leukopenia, and PMN infiltrates.",
+    "back": "≥3 of 5 criteria: age ≥50, new headache, temporal artery tenderness or decreased pulsation, ESR ≥50 mm/h, and mononuclear or granulomatous biopsy. Excludes CRP, leukopenia, and PMN infiltrates.",
     "questionIds": [
       "mcq-186034b9ada01a15d0310a5d"
     ],
-    "sourceLabel": "Related Hazzard 8e teaching, p. 1605"
+    "sourceLabel": "Related Hazzard teaching"
   },
   {
     "id": "ch100-pmr-girdles",
@@ -8099,11 +8099,11 @@
     "page": 1601,
     "anchor": "ch100-pmr-labs",
     "front": "Which finding fits polymyalgia rheumatica (PMR) in a patient with shoulder stiffness, elevated CRP, positive RF, and an abnormal electromyogram (EMG)?",
-    "back": "Negative ANA fits PMR; positive RF suggests late-onset RA, CK and EMG are normal, and PMR causes normocytic anemia (two-thirds), not microcytic.",
+    "back": "Negative ANA fits PMR, whereas positive RF suggests late-onset RA. CK is normal, EMG is usually normal (rarely shows inflammatory myopathy), and anemia is normocytic (two-thirds), not microcytic.",
     "questionIds": [
       "mcq-d9237aba5608ead24fbab02e"
     ],
-    "sourceLabel": "Related Hazzard 8e teaching, p. 1601"
+    "sourceLabel": "Related Hazzard teaching"
   },
   {
     "id": "ch100-dermatomyositis-emg",
@@ -8157,7 +8157,7 @@
     "page": 1597,
     "anchor": "ch100-steroid",
     "front": "A patient receiving prolonged prednisone has weak hip flexors and a normal creatine kinase (CK). What findings confirm steroid myopathy and how is it treated?",
-    "back": "Type IIb atrophy, normal/noninflammatory EMG, and 24-h urine creatinuria >6% confirm it; taper glucocorticoids and start reconditioning exercise, which reduces muscle glucocorticoid receptors.",
+    "back": "Typical findings are type IIb fiber atrophy, a myopathic EMG without inflammatory changes, and 24-h urine creatinuria >6%. Taper glucocorticoids and start reconditioning exercise, which reduces muscle glucocorticoid receptors.",
     "questionIds": [
       "mcq-7a9040756ef9905402192678"
     ]
@@ -18302,14 +18302,14 @@
     "id": "ch95-study-recall-10",
     "chapter": "95",
     "front": "What BTK (Bruton tyrosine kinase)-inhibitor risks matter in an anticoagulated or antiplatelet-treated patient with CLL?",
-    "back": "Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. (p. 1491)",
+    "back": "Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. [pp. 1491, 1497]",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p1491",
-    "page": 1491
+    "anchor": "p1497",
+    "page": 1497
   },
   {
     "id": "ch95-study-recall-11",
@@ -24364,7 +24364,7 @@
     "id": "ch100-study-recall-1",
     "chapter": "100",
     "front": "What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?",
-    "back": "Sporadic inclusion body myositis causes asymmetric finger/wrist flexor, quadriceps, tibialis anterior weakness; use strength training, bracing, dysphagia care because immunosuppression fails (CK ≤12×). (p. 1595)",
+    "back": "Sporadic inclusion body myositis causes asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with CK usually ≤12× normal [p. 1595]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [p. 1596].",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-1"
@@ -24494,7 +24494,7 @@
     "id": "ch100-study-recall-11",
     "chapter": "100",
     "front": "How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?",
-    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (pp. 1596, 1599)",
+    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. [pp. 1596–1597, 1599]",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-11"

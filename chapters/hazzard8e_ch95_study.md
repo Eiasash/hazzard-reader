@@ -89,7 +89,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
 | Ringed sideroblasts failing ESAs | Luspatercept-aamt | Subcutaneous Smad2/3 fusion protein; reduces transfusion needs |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
-| Isolated `del(5q)` | Oral lenalidomide | Standard of care; causes myelosuppression and thrombosis; adjust even for mild renal impairment |
+| Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care; causes myelosuppression and thrombosis; adjust even for mild renal impairment |
 | Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival (even >75 years); myelosuppression worsens initially; assess after ≥4 cycles; trials treated all patients >6 months and responders >12 months |
 | Selected fit adults (60–75 years) | Allogeneic hematopoietic stem cell transplantation (HSCT) | Sole curative therapy using reduced-intensity conditioning (RIC); minimal data above age 75 |
 
@@ -151,7 +151,7 @@ A Modified Mini-Mental State Examination (3MS) score below 77 independently pred
 
 Acute promyelocytic leukemia (APL) is defined by `t(15;17)`, which fuses *PML* and *RARA*. It is a hematologic emergency presenting with bleeding from disseminated intravascular coagulation (DIC). **Start all-trans retinoic acid (ATRA) immediately upon suspicion** before genetic confirmation to prevent fatal early hemorrhage.
 
-Use ATRA plus arsenic trioxide (ATO) when the white blood cell (WBC) count is 10,000/µL or less. Use ATRA plus an anthracycline when WBC exceeds 10,000/µL. Curative induction achieves roughly **90% remission and disease-free survival**.
+Use ATRA plus arsenic trioxide (ATO) when the white blood cell (WBC) count is 10,000/µL or less. Use ATRA plus an anthracycline when WBC exceeds 10,000/µL. Induction followed by ATRA plus ATO-based consolidation achieves roughly **90% remission and disease-free survival**.
 
 Monitor closely for APL differentiation syndrome during the first 3 weeks and treat with glucocorticoids. Treat APL aggressively even in very old or frail adults, because non-chemotherapy regimens yield high cure rates.
 
@@ -396,7 +396,7 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 ```flow
 Monoclonal protein found (SPEP, immunofixation, 24-h urine, or serum free light chains): evaluate for attributable CRAB end-organ damage and bone marrow plasma cells (pp. 1501, 1503)
 (≥10% clonal marrow plasma cells or a biopsy-proven plasmacytoma) PLUS (attributable CRAB damage or any SLiM biomarker listed above)?
-yes: Active multiple myeloma requiring systemic therapy, bone protection, and infection prophylaxis (p. 1504)
+yes: Active multiple myeloma requiring systemic therapy, bone protection, and infection prophylaxis [pp. 1504–1505]
 no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if ≥30 g/L, urine ≥500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
 ```
 
@@ -416,7 +416,7 @@ The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cyto
 
 | Agent or strategy | Dosing and renal rules | Toxicities and prophylaxis |
 |---|---|---|
-| Low-dose dexamethasone | 40 mg orally weekly (stop after 9 months if intermediate-fit) | Better overall survival than high-dose steroids; fewer infections and venous thromboembolism (VTE) |
+| Low-dose dexamethasone | 40 mg orally weekly (stop after first 9 months of initial therapy if intermediate-fit) | Better overall survival than high-dose steroids; fewer infections and venous thromboembolism (VTE) |
 | Lenalidomide | Continuous lenalidomide–dexamethasone improves survival; **adjust dose for renal insufficiency** | VTE (give thromboprophylaxis) and cytopenias |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
 | Carfilzomib / daratumumab | Daratumumab (intravenous/subcutaneous) used in transplant-ineligible older adults | Carfilzomib: cardiotoxicity; daratumumab: infusion reactions, zoster prophylaxis |
@@ -480,7 +480,7 @@ Use mass spectrometry to type the amyloid deposit and distinguish light-chain di
 | 3–6 mo (50% in 5 y) | Smoldering myeloma monitoring and 5-y progression risk | — |
 | ≥10% + CRAB | Multiple myeloma: marrow plasma cells plus organ damage | — |
 | ≥60% | Myeloma-defining biomarker: clonal marrow plasma cells | — |
-| Ratio ≥100 | Myeloma-defining biomarker: involved/uninvolved free light-chain (FLC) ratio | — |
+| Ratio ≥100 (involved FLC ≥100 mg/L) | Myeloma-defining biomarker: involved/uninvolved free light-chain (FLC) ratio | — |
 | >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
 | 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
@@ -534,7 +534,7 @@ Table 95-7 (p. 1491): Rai stages 0 to 4 of chronic lymphocytic leukemia with the
 
 <details class="study-self-check" data-check-key="95s:recall-10"><summary>What BTK (Bruton tyrosine kinase)-inhibitor risks matter in an anticoagulated or antiplatelet-treated patient with CLL?</summary>
 
-<strong>Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension</strong>; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. (<a href="?chapter=95#p1491">p. 1491</a>)
+<strong>Bleeding (even with normal platelets) plus atrial fibrillation, heart failure, and hypertension</strong>; antiplatelets and anticoagulants compound this platelet-dysfunction bleeding risk. [<a href="?chapter=95#p1497">pp. 1491, 1497</a>]
 
 </details>
 
@@ -554,7 +554,7 @@ Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</stro
 
 <details class="study-self-check" data-check-key="95s:recall-13"><summary>What are the protein and marrow thresholds for non-IgM MGUS (monoclonal gammopathy of undetermined significance)?</summary>
 
-<strong>Serum monoclonal protein &lt;30 g/L and &lt;10% clonal marrow plasma cells</strong>, without CRAB end-organ damage or amyloidosis, which would define myeloma. (<a href="?chapter=95#p1502">p. 1502</a>)
+<strong>Serum monoclonal protein &lt;30 g/L and &lt;10% clonal marrow plasma cells</strong>, without CRAB end-organ damage (defining myeloma) or amyloidosis. [<a href="?chapter=95#p1502">pp. 1502–1503</a>]
 
 </details>
 
