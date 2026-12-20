@@ -232447,29 +232447,11 @@
       "firstSix": "If pyrazinamide must be excluded from",
       "sha256": "afe68b8a7bf3f10cb8b6ec0205c1a427a4d045495c7f10e608dd182bea79c0b3"
     },
-    "flashcard/ch100-gca-1990-criteria@58a73251ed7e4bac305569fdfaa1b98c2dd6e85cb1600556dd2cf3ce133261dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1604",
-      "firstSix": "New headache jaw claudication 8.7 5.8",
-      "sha256": "727fe18b334fd6de8504b2583590ebc3598918077f4156ccb64f231f6345fcfc"
-    },
     "flashcard/ch100-gca-1990-criteria@eedd91deb40cd332485d1965bbad131ee47237f23f1d7950eab23c45750ea36d": {
       "source": "Hazzard 8e",
       "locator": "p. 1601",
       "firstSix": "radioisotopes ultrasound and fat-suppressed magnetic resonance",
       "sha256": "e3b27af0fd313382e9165881057aff3a4fc0b72b8494f73db14629291fdcddb5"
-    },
-    "flashcard/ch100-gca-1990-criteria@ff721f34bdf541b57ab021f0ea2f1c52b078f4314e8652fb7966542c5613eb6a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "The 1990 American College of Rheumatology",
-      "sha256": "5ad64dabb5054eeef43409948d56e2ffb5908218bab4f9569f3136a243d4d95f"
-    },
-    "flashcard/ch100-gca-negative-biopsy@6979c2d260249fd311ff3e42c16e54947b7dfeca525af304e966fe4a725e10c3": {
-      "source": "guidelines/PubMed-42481270-2025-EULAR-PMR-LVV-Recommendations-abstract.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "For induction of remission GC should",
-      "sha256": "cc44aebfef5aca4c8070b11b8c154e5a5f44fb2b96930535fdb61645e3ec88d7"
     },
     "flashcard/ch100-gca-negative-biopsy@d9d584f6cf355363ce98cfee5d055b532e976e90aaf93a402b24c6c1f07d0d57": {
       "source": "Hazzard 8e",
@@ -232488,12 +232470,6 @@
       "locator": "p. 1605",
       "firstSix": "The efficacy and glucocorticoid-sparing effects of",
       "sha256": "b64fd922ad244caf4238e83ce956f44686848c187909cb66c9c61795a420187e"
-    },
-    "flashcard/ch100-pmr-serology@3506e8c3e3ba958658b307f2cb63c483df98f5861aa1378883a97a891b7411d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1604",
-      "firstSix": "Fundoscopic exam revealing a chalky white",
-      "sha256": "db4a7b1862ea36a013231d34e620f9f2cf949f67fde7fcecd2a13e864dc4f1eb"
     },
     "flashcard/ch100-pmr-serology@3dee535ce14042c04bc26fd5b7bf808f8a2a298d9763271b4bc223dcd74bae2d": {
       "source": "Hazzard 8e",
@@ -232524,12 +232500,6 @@
       "locator": "p. 1596",
       "firstSix": "Standard medical therapy for IIM corticosteroids",
       "sha256": "4d127e24a489c12fde41f62d838192d43c18bed354b3ec94de6c2183805ff98d"
-    },
-    "flashcard/ch100-study-recall-1@892ba6028638399d127aef82c67a10ffa27d56c537f01ea4f8b7edcd19e80b0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1595",
-      "firstSix": "Twenty-three 29 of the patients were",
-      "sha256": "266e42a24475efe79fd25172f90f364589c9cdd25cd92215c468419482cb5592"
     },
     "study/100s/row/412d7e1e24765881cefd@412d7e1e24765881cefd7b293f499a5265d3e8ee226834e90279f790e2c6f777": {
       "source": "Hazzard 8e",
@@ -250554,6 +250524,42 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "flashcard/ch100-gca-1990-criteria@021d4020b91e92e87c27a038a37a4b03144ca3371c926ca24caf3332c2075fff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Elevated ESR Erythrocyte sedimentation rate ESR",
+      "sha256": "beb6af789c53d083b1b31ae037cd55308d0956681f429dd559484d8da4be655a"
+    },
+    "flashcard/ch100-gca-1990-criteria@2da4f88374ea97e2b6bdad106e7fa6f362168c8799b1fd7611506170724c98d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Abnormal artery biopsy Biopsy specimen with",
+      "sha256": "1c6edba23ce93873b0b2211201cf66d436b5ee2ee4ec532009784488ec69f86c"
+    },
+    "flashcard/ch100-gca-1990-criteria@a9c35076a628cbb703b55644c0b6ddc08182d72ecadd65d3c7a4da31ef648372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "The 1990 American College of Rheumatology",
+      "sha256": "5ad64dabb5054eeef43409948d56e2ffb5908218bab4f9569f3136a243d4d95f"
+    },
+    "flashcard/ch100-gca-negative-biopsy@b07c6b4493b1976b145fe68ed69191cd32cd9e8680b0b30560f8759d95a333ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Even higher doses of 15 mg/kg",
+      "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b"
+    },
+    "flashcard/ch100-pmr-serology@ddd472610cb13e265fc6b4781392d31469b21648071a7801850d6fb96018d058": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "Rheumatoid factor and antinuclear antibody testing",
+      "sha256": "618d77d8909e3c1401474f0d6989878f330ada6b43caa1c51c7fb5808f57dec0"
+    },
+    "flashcard/ch100-study-recall-1@0dd3f143d0afc4de9fc04255669663b7100fd78fe411c321a373d5dd033d48e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "Muscle enzymes are normal in approximately",
+      "sha256": "f48cf52053f0dd1d7c87ce8dc8e610d826ea44c3b913bb62a8fd8d5ddf4d1eee"
     },
     "flashcard/ch97-study-recall-20@a0a95d12542d6d5b757ba1799ccf50f76c46231ad5de13ec988b0b22388f3581": {
       "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
@@ -279782,28 +279788,28 @@
       "change": "e545d1f4607326e72950a2634610be4c2de1f1b5c5f3e0f607851575c91e7b31"
     },
     "flashcard/ch100-gca-1990-criteria": {
-      "issue": "agystudy-b4-flashcard-ch100-gca-1990-criteria",
-      "change": "6055bf5523a2f94e96a48ad4dfe0fe57e7265452b3d351a1e6fed231d0712b7e"
+      "issue": "hazzard-study#ch100",
+      "change": "9f03702f74bca4a2f9b12709135a048698a15e8b15f7998f3b631499e07d89f7"
     },
     "flashcard/ch100-gca-negative-biopsy": {
-      "issue": "agystudy-b4-flashcard-ch100-gca-negative-biopsy",
-      "change": "27d8ba2600ef94547c217a24bb5c38e990484ce87b7f52225beca40fac63e1db"
+      "issue": "hazzard-study#ch100",
+      "change": "7263d68292b1c25083919fb6d444a9ea2a4543fd4bf9182d8befe30b3eb9908b"
     },
     "flashcard/ch100-gca-steroid-sparing": {
       "issue": "agystudy-b4-flashcard-ch100-gca-steroid-sparing",
       "change": "ffd08cadc67e1fff984b6ce3702a63f4e7515ba2b61d69fff5c5f0acde34d16c"
     },
     "flashcard/ch100-pmr-serology": {
-      "issue": "agystudy-b4-flashcard-ch100-pmr-serology",
-      "change": "1aaeba1483acf5e1a9b4f98a300cab80545c5f5775ae415067ce6edd43bd545c"
+      "issue": "hazzard-study#ch100",
+      "change": "f3fbd17989c4634d78a45e6592eb0f2a9795c4546d33b4524cabfa4ea930ab58"
     },
     "flashcard/ch100-steroid-myopathy": {
       "issue": "agystudy-b4-flashcard-ch100-steroid-myopathy",
       "change": "6063a54d8ab6f91391e3a4ce24941552725f73fe5da05fee6e89d0b5ef4d7917"
     },
     "flashcard/ch100-study-recall-1": {
-      "issue": "agystudy-b4-flashcard-ch100-study-recall-1",
-      "change": "2d0c7387f7293155ede761f07a32a8d4679980f18eac29a5ef3460f16ab0f9b2"
+      "issue": "hazzard-study#ch100",
+      "change": "d988783cdfa2cbd7b8f690f376389067c9a84557d507ec81df27a76c6bd91649"
     },
     "flashcard/ch100-study-recall-11": {
       "issue": "agystudy-b4-flashcard-ch100-study-recall-11",

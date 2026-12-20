@@ -8041,7 +8041,7 @@
     "page": 1605,
     "anchor": "exam-p1605-mcq-6a914458cacf7c8f2fe7390b",
     "front": "Sudden visual decline and jaw claudication suggest giant cell arteritis (GCA), but the first temporal artery biopsy is negative. What now?",
-    "back": "Start high-dose glucocorticoids immediately (15 mg/kg/day, e.g. IV methylprednisolone 1,000 mg/day, for active visual symptoms). Up to one-third of initial biopsies are negative—reevaluate the specimen first, as contralateral biopsy infrequently confirms GCA.",
+    "back": "Start glucocorticoids immediately; for active visual symptoms even higher doses of 15 mg/kg (e.g. 1,000 mg IV) per day are suggested. Up to one-third of initial biopsies are negative—reevaluate the specimen first, as contralateral biopsy infrequently confirms GCA.",
     "questionIds": [
       "mcq-6a914458cacf7c8f2fe7390b"
     ]
@@ -8063,7 +8063,7 @@
     "page": 1605,
     "anchor": "ch100-classification",
     "front": "Which findings belong to the 1990 ACR classification criteria for giant cell arteritis (GCA), and what is NOT included?",
-    "back": "≥3 of 5 criteria: age ≥50, new headache, temporal artery tenderness or decreased pulsation, ESR ≥50 mm/h, and mononuclear or granulomatous biopsy. Excludes CRP, leukopenia, and PMN infiltrates.",
+    "back": "At least three of the five criteria classify GCA. Criteria: age at onset ≥50, new headache, temporal artery tenderness or decreased pulsation, ESR ≥50 mm/h, and a biopsy with mononuclear infiltration or granulomatous inflammation. CRP, leukopenia, and PMN infiltrates are not criteria.",
     "questionIds": [
       "mcq-186034b9ada01a15d0310a5d"
     ],
@@ -8099,7 +8099,7 @@
     "page": 1601,
     "anchor": "ch100-pmr-labs",
     "front": "Which finding fits polymyalgia rheumatica (PMR) in a patient with shoulder stiffness, elevated CRP, positive RF, and an abnormal electromyogram (EMG)?",
-    "back": "Negative ANA fits PMR, whereas positive RF suggests late-onset RA. CK is normal, EMG is usually normal (rarely shows inflammatory myopathy), and anemia is normocytic (two-thirds), not microcytic.",
+    "back": "Rheumatoid factor and antinuclear antibody are negative in PMR; a positive RF points toward late-onset RA. CK is normal, EMG is usually normal (rarely shows inflammatory myopathy), and anemia is normocytic (two-thirds), not microcytic.",
     "questionIds": [
       "mcq-d9237aba5608ead24fbab02e"
     ],
@@ -24364,7 +24364,7 @@
     "id": "ch100-study-recall-1",
     "chapter": "100",
     "front": "What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?",
-    "back": "Sporadic inclusion body myositis causes asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with CK usually ≤12× normal [p. 1595]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [p. 1596].",
+    "back": "Sporadic inclusion body myositis causes often asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness, with CK no more than 12 times normal in most patients [p. 1595]. Use strength training, bracing, and dysphagia care because standard immunosuppression does not stop disease progression [p. 1596].",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-1"
