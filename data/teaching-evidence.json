@@ -248910,6 +248910,18 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/1s/sentence/05a89225129d0006fb22@05a89225129d0006fb2258e59431e829db429b447438db8f31c593b7f0bc2c3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 15",
+      "firstSix": "For example in mice SIRT1 is",
+      "sha256": "c32fe8d509ad4a60f56f448a8c4114f8d2c840c77b9f1f78e2dcb511a08c7b3a"
+    },
+    "study/1s/sentence/ef147d84ac50e627da22@ef147d84ac50e627da22a84361bcd9dcff94d4b604eb3be2a7f60af44008a78d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 8",
+      "firstSix": "Conversely restricting the amount of milk",
+      "sha256": "cebbf08c48963a8c92792cae4832611c27ff84310f26a2657fe9323ccc2c4151"
     }
   },
   "corrections": {
@@ -254442,8 +254454,8 @@
       "change": "2b46859a99035610248b91192f7e54fd68f4810f462c3297eccb7ab9bd849b8f"
     },
     "study/1s": {
-      "issue": "r4-guide#112",
-      "change": "74c072916c44200a5c159ec515b18291c3ec01a381ffdff95643b43e836cdfee"
+      "issue": "hazzard-study#ch1",
+      "change": "073e4776da1023c25cb6a51f7f03e363edfaad54f3c92c0f8d5127bb79b13a15"
     },
     "study/H387s": {
       "issue": "r2-pg7#87/88",
